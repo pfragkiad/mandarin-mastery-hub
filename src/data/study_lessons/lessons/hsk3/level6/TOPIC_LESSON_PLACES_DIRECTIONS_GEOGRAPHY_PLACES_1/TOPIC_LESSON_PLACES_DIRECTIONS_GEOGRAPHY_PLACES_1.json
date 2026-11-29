@@ -1,0 +1,1723 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-places-directions-geography-places-1",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Geography & Places: Part 1",
+    "subtitle": "Key vocabulary including 北美洲, 本土, 遍地, 侧, 城镇",
+    "description": "Learn to discuss geography & places in depth using 19 advanced terms such as 北美洲, 本土, 遍地.",
+    "slug": "hsk6-places-directions-geography-places-1"
+  },
+  "classification": {
+    "primary_topic_id": "places-directions",
+    "topic_ids": [
+      "places-directions"
+    ],
+    "tags": [
+      "places",
+      "geography",
+      "space"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "geography-places",
+    "subtopic_ids": [
+      "geography-places"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core geography & places terms: 北美洲, 本土, 遍地, 侧, 城镇, 村庄, 大洋洲.",
+    "Apply 岛, 地方, 地形, 地域, 都市, 方位, 高峰 accurately in formal and conversational contexts.",
+    "Integrate 海内外, 后退, 基地, 郊外, 街头 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "乘": "Characters:乘",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "二": "Characters:二",
+    "亚": "Characters:亚",
+    "交": "Characters:交",
+    "产": "Characters:产",
+    "人": "Characters:人",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "们": "Characters:们",
+    "任": "Characters:任",
+    "众": "Characters:众",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "侧": "Characters:侧",
+    "便": "Characters:便",
+    "俊": "Characters:俊",
+    "俗": "Characters:俗",
+    "候": "Characters:候",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "内": "Characters:内",
+    "准": "Characters:准",
+    "分": "Characters:分",
+    "初": "Characters:初",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "助": "Characters:助",
+    "努": "Characters:努",
+    "化": "Characters:化",
+    "北": "Characters:北",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "友": "Characters:友",
+    "发": "Characters:发",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "叶": "Characters:叶",
+    "司": "Characters:司",
+    "各": "Characters:各",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "吸": "Characters:吸",
+    "周": "Characters:周",
+    "味": "Characters:味",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "品": "Characters:品",
+    "哪": "Characters:哪",
+    "因": "Characters:因",
+    "围": "Characters:围",
+    "国": "Characters:国",
+    "图": "Characters:图",
+    "土": "Characters:土",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坐": "Characters:坐",
+    "型": "Characters:型",
+    "城": "Characters:城",
+    "域": "Characters:域",
+    "基": "Characters:基",
+    "境": "Characters:境",
+    "增": "Characters:增",
+    "复": "Characters:复",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "山": "Characters:山",
+    "屿": "Characters:屿",
+    "岛": "Characters:岛",
+    "峰": "Characters:峰",
+    "工": "Characters:工",
+    "左": "Characters:左",
+    "差": "Characters:差",
+    "市": "Characters:市",
+    "布": "Characters:布",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "庄": "Characters:庄",
+    "应": "Characters:应",
+    "府": "Characters:府",
+    "度": "Characters:度",
+    "座": "Characters:座",
+    "建": "Characters:建",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "引": "Characters:引",
+    "强": "Characters:强",
+    "形": "Characters:形",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "思": "Characters:思",
+    "悉": "Characters:悉",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "才": "Characters:才",
+    "承": "Characters:承",
+    "把": "Characters:把",
+    "担": "Characters:担",
+    "拥": "Characters:拥",
+    "择": "Characters:择",
+    "挤": "Characters:挤",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "援": "Characters:援",
+    "搭": "Characters:搭",
+    "政": "Characters:政",
+    "效": "Characters:效",
+    "救": "Characters:救",
+    "散": "Characters:散",
+    "整": "Characters:整",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "旁": "Characters:旁",
+    "旅": "Characters:旅",
+    "无": "Characters:无",
+    "日": "Characters:日",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "春": "Characters:春",
+    "是": "Characters:是",
+    "晨": "Characters:晨",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "期": "Characters:期",
+    "末": "Characters:末",
+    "本": "Characters:本",
+    "术": "Characters:术",
+    "杂": "Characters:杂",
+    "材": "Characters:材",
+    "村": "Characters:村",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "柄": "Characters:柄",
+    "标": "Characters:标",
+    "核": "Characters:核",
+    "楚": "Characters:楚",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "步": "Characters:步",
+    "段": "Characters:段",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "沿": "Characters:沿",
+    "法": "Characters:法",
+    "洋": "Characters:洋",
+    "洲": "Characters:洲",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "海": "Characters:海",
+    "添": "Characters:添",
+    "清": "Characters:清",
+    "游": "Characters:游",
+    "演": "Characters:演",
+    "澈": "Characters:澈",
+    "澳": "Characters:澳",
+    "灵": "Characters:灵",
+    "炊": "Characters:炊",
+    "点": "Characters:点",
+    "烟": "Characters:烟",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "熟": "Characters:熟",
+    "爱": "Characters:爱",
+    "牌": "Characters:牌",
+    "特": "Characters:特",
+    "环": "Characters:环",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "着": "Characters:着",
+    "知": "Characters:知",
+    "研": "Characters:研",
+    "确": "Characters:确",
+    "离": "Characters:离",
+    "种": "Characters:种",
+    "积": "Characters:积",
+    "空": "Characters:空",
+    "站": "Characters:站",
+    "章": "Characters:章",
+    "笑": "Characters:笑",
+    "第": "Characters:第",
+    "等": "Characters:等",
+    "筑": "Characters:筑",
+    "类": "Characters:类",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "纷": "Characters:纷",
+    "线": "Characters:线",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "绕": "Characters:绕",
+    "美": "Characters:美",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "船": "Characters:船",
+    "色": "Characters:色",
+    "艺": "Characters:艺",
+    "花": "Characters:花",
+    "落": "Characters:落",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "街": "Characters:街",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "览": "Characters:览",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "让": "Characters:让",
+    "训": "Characters:训",
+    "记": "Characters:记",
+    "许": "Characters:许",
+    "论": "Characters:论",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "调": "Characters:调",
+    "谨": "Characters:谨",
+    "起": "Characters:起",
+    "路": "Characters:路",
+    "踏": "Characters:踏",
+    "身": "Characters:身",
+    "车": "Characters:车",
+    "辨": "Characters:辨",
+    "边": "Characters:边",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "连": "Characters:连",
+    "退": "Characters:退",
+    "适": "Characters:适",
+    "选": "Characters:选",
+    "通": "Characters:通",
+    "遍": "Characters:遍",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "郊": "Characters:郊",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "铁": "Characters:铁",
+    "键": "Characters:键",
+    "镇": "Characters:镇",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "闹": "Characters:闹",
+    "阅": "Characters:阅",
+    "附": "Characters:附",
+    "际": "Characters:际",
+    "难": "Characters:难",
+    "雨": "Characters:雨",
+    "青": "Characters:青",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "题": "Characters:题",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "19 HSK 6 words for geography & places.",
+      "focus": "Master register, collocation, and nuanced usage for 北美洲, 本土, and 遍地."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-3638",
+          "hanzi": "北美洲",
+          "pinyin": "Běiměizhōu",
+          "meaning_en": "North America",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3638
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3638-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "她在北美洲工作过。",
+              "pinyin": "Tā zài Běiměizhōu gōngzuò guò.",
+              "english": "She has worked in North America.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3638-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "北美洲拥有多种不同的气候类型。",
+              "pinyin": "Běiměizhōu yōngyǒu duō zhǒng bù tóng de qìhòu lèixíng.",
+              "english": "North America has many different climate types.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3647",
+          "hanzi": "本土",
+          "pinyin": "běntǔ",
+          "meaning_en": "native; local",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3647
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3647-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是本土品牌吗？",
+              "pinyin": "Zhè shì běntǔ pǐnpái ma?",
+              "english": "Is this a local brand?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3647-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "该公司正努力开发适合本土市场的新产品。",
+              "pinyin": "Gāi gōngsī zhèng nǔlì kāifā shìhé běntǔ shìchǎng de xīn chǎnpǐn.",
+              "english": "The company is working to develop new products suited to the domestic market.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3659",
+          "hanzi": "遍地",
+          "pinyin": "biàndì",
+          "meaning_en": "everywhere; all over",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adverb"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3659
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3659-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "春天来了，遍地都是花。",
+              "pinyin": "Chūntiān lái le, biàndì dōu shì huā.",
+              "english": "Spring is here, and flowers are everywhere.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3659-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "大雨过后，山间遍地可见落叶和积水。",
+              "pinyin": "Dàyǔ guò hòu, shān jiān biàndì kějiàn luòyè hé jīshuǐ.",
+              "english": "After the heavy rain, fallen leaves and standing water could be seen everywhere in the mountains.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3711",
+          "hanzi": "侧",
+          "pinyin": "cè",
+          "meaning_en": "the side; inclined; lateral",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3711
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3711-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "请往左侧站一点。",
+              "pinyin": "Qǐng wǎng zuǒ cè zhàn yīdiǎn.",
+              "english": "Please stand a little to the left.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3711-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他侧过身，让老人先行。",
+              "pinyin": "Tā cè guòshēn, ràng lǎorén xiānxíng.",
+              "english": "He turned sideways to let the elderly man pass.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3765",
+          "hanzi": "城镇",
+          "pinyin": "chéngzhèn",
+          "meaning_en": "town; cities and towns",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3765
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3765-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "附近哪个城镇最热闹？",
+              "pinyin": "Fùjìn nǎge chéngzhèn zuì rènao?",
+              "english": "Which nearby town is the liveliest?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3765-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "铁路连接了沿线多个城镇。",
+              "pinyin": "Tiělù liánjiē le yán xiàn duō ge chéngzhèn.",
+              "english": "The railway connected several towns along its route.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3829",
+          "hanzi": "村庄",
+          "pinyin": "cūnzhuāng",
+          "meaning_en": "village; hamlet",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3829
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3829-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们成了整个村庄的笑柄。",
+              "pinyin": "Wǒmen chéngle zhěnggè cūnzhuāng de xiàobǐng.",
+              "english": "We've become a mockery to the whole village.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3829-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "清晨，炊烟在村庄上空升起。",
+              "pinyin": "Qīngchén, chuīyān zài cūnzhuāng shàng kōng shēngqǐ.",
+              "english": "Cooking smoke rose above the village at dawn.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3853",
+          "hanzi": "大洋洲",
+          "pinyin": "Dàyángzhōu",
+          "meaning_en": "Oceania",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3853
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3853-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "澳大利亚是大洋洲最大的国家。",
+              "pinyin": "Àodàlìyà shì Dàyángzhōu zuì dà de guójiā.",
+              "english": "Australia is the largest country in Oceania.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3853-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "大洋洲分布着许多岛屿。",
+              "pinyin": "Dàyángzhōu fēnbù zhe xǔduō dǎoyǔ.",
+              "english": "Many islands are scattered across Oceania.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3877",
+          "hanzi": "岛",
+          "pinyin": "dǎo",
+          "meaning_en": "island",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3877
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3877-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那个岛能坐船去吗？",
+              "pinyin": "Nàge dǎo néng zuò chuán qù ma?",
+              "english": "Can we get to that island by boat?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3877-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "小岛周围环绕着清澈的海水。",
+              "pinyin": "Xiǎo dǎo zhōuwéi huánrào zhe qīngchè de hǎishuǐ.",
+              "english": "Clear seawater surrounds the small island.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3892",
+          "hanzi": "地方",
+          "pinyin": "dìfāng",
+          "meaning_en": "local; regional; locality",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3892
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3892-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "地方政府有新通知吗？",
+              "pinyin": "Dìfāng zhèngfǔ yǒu xīn tōngzhī ma?",
+              "english": "Has the local government issued a new notice?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3892-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "地方文化为旅游发展增添了特色。",
+              "pinyin": "Dìfāng wénhuà wèi lǚyóu fāzhǎn zēngtiān le tèsè.",
+              "english": "Local culture gave tourism development a distinctive character.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3893",
+          "hanzi": "地形",
+          "pinyin": "dìxíng",
+          "meaning_en": "topography; terrain; landform",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3893
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3893-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你熟悉这里的地形吗？",
+              "pinyin": "Nǐ shúxi zhèlǐ de dìxíng ma?",
+              "english": "Are you familiar with the terrain here?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3893-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "复杂的地形增加了救援难度。",
+              "pinyin": "Fùzá de dìxíng zēngjiā le jiùyuán nándù.",
+              "english": "The complex terrain made the rescue more difficult.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3894",
+          "hanzi": "地域",
+          "pinyin": "dìyù",
+          "meaning_en": "area; district; region",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3894
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3894-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这种口味有地域差别吗？",
+              "pinyin": "Zhèzhǒng kǒuwèi yǒu dìyù chābié ma?",
+              "english": "Does this flavor vary by region?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3894-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "不同地域形成了各具特色的民俗。",
+              "pinyin": "Bù tóng dìyù xíngchéng le gè jù tèsè de mínsú.",
+              "english": "Different regions developed distinctive folk customs.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3924",
+          "hanzi": "都市",
+          "pinyin": "dūshì",
+          "meaning_en": "city; metropolis",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3924
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3924-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他强调都市生活的便利方面。",
+              "pinyin": "Tā qiángdiào dūshì shēnghuó de biànlì fāngmiàn.",
+              "english": "He stressed the convenient aspects of city life.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3924-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这座现代化都市吸引了众多青年才俊。",
+              "pinyin": "Zhè zuò xiàndàihuà dūshì xīyǐn le zhòngduō qīngnián cáijùn.",
+              "english": "This modern metropolis attracted many talented young people.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3970",
+          "hanzi": "方位",
+          "pinyin": "fāngwèi",
+          "meaning_en": "direction; points of the compass; bearing",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3970
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3970-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我不太会辨别方位。",
+              "pinyin": "Wǒ bù tài huì biànbié fāngwèi.",
+              "english": "I'm not good at finding my bearings.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3970-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "地图清楚标明了建筑的方位。",
+              "pinyin": "Dìtú qīngchu biāomíng le jiànzhù de fāngwèi.",
+              "english": "The map clearly indicates the building's orientation.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4034",
+          "hanzi": "高峰",
+          "pinyin": "gāofēng",
+          "meaning_en": "peak; summit; height",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4034
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4034-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你认为日本第二高峰是哪座山？",
+              "pinyin": "Nǐ rènwéi rìběn dì'èr gāofēng shì nǎ zuò shān?",
+              "english": "What mountain do you think is the second highest in Japan?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4034-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "早高峰时乘客常常挤在车门旁边。",
+              "pinyin": "Zǎo gāofēng shí chéngkè chángcháng jǐ zài chēmén pángbiān.",
+              "english": "During rush hour, passengers often crowd around train doors.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4119",
+          "hanzi": "海内外",
+          "pinyin": "hǎi nèiwài",
+          "meaning_en": "domestic and international; at home and abroad",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4119
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4119-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "海内外的朋友都来了。",
+              "pinyin": "Hǎi nèiwài de péngyou dōu lái le.",
+              "english": "Friends from home and abroad have all come.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4119-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "展览吸引了海内外的艺术爱好者。",
+              "pinyin": "Zhǎnlǎn xīyǐn le hǎi nèiwài de yìshù àihàozhě.",
+              "english": "The exhibition attracted art lovers from home and abroad.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4154",
+          "hanzi": "后退",
+          "pinyin": "hòutuì",
+          "meaning_en": "to recoil; to draw back; to fall back; to retreat",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4154
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4154-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我不确定该前进还是后退。",
+              "pinyin": "Wǒ bù quèdìng gāi qiánjìn háishi hòutuì.",
+              "english": "I was uncertain whether to advance or to retreat.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4154-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "有时候，我们应该后退一步想一想。",
+              "pinyin": "Yǒushíhou, wǒmen yīnggāi hòutuì yī bù xiǎng yī xiǎng.",
+              "english": "Once in a while, we should take a step back and think.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4208",
+          "hanzi": "基地",
+          "pinyin": "jīdì",
+          "meaning_en": "al-Qaeda",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4208
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4208-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "训练基地离这儿远吗？",
+              "pinyin": "Xùnliàn jīdì lí zhèr yuǎn ma?",
+              "english": "Is the training base far from here?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4208-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "该基地承担新材料的研发任务。",
+              "pinyin": "Gāi jīdì chéngdān xīn cáiliào de yánfā rènwu.",
+              "english": "The base undertakes research and development of new materials.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4272",
+          "hanzi": "郊外",
+          "pinyin": "jiāowài",
+          "meaning_en": "outskirts",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4272
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4272-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "咱们周末去郊外散步吧。",
+              "pinyin": "Zánmen zhōumò qù jiāowài sànbù ba.",
+              "english": "Let's walk in the countryside this weekend.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4272-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "周末，市民纷纷前往郊外踏青。",
+              "pinyin": "Zhōumò, shìmín fēnfēn qiánwǎng jiāowài tàqīng.",
+              "english": "At the weekend, residents headed to the countryside to enjoy the spring scenery.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4285",
+          "hanzi": "街头",
+          "pinyin": "jiētóu",
+          "meaning_en": "street",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "geography-places",
+          "subtopic_ids": [
+            "geography-places"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4285
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4285-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "街头那个表演你看了吗？",
+              "pinyin": "Jiētóu nàge biǎoyǎn nǐ kàn le ma?",
+              "english": "Have you seen that street performance?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4285-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "街头的艺人吸引了许多路人。",
+              "pinyin": "Jiētóu de yìrén xīyǐn le xǔduō lùrén.",
+              "english": "The street performer attracted many passersby.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 北美洲 (Běiměizhōu)",
+        "explanation": "北美洲 (Běiměizhōu) means “North America” (noun).",
+        "example_id": "ex-3638-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 本土 (běntǔ)",
+        "explanation": "本土 (běntǔ) means “native; local” (noun).",
+        "example_id": "ex-3647-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-3638-1",
+      "ex-3647-1",
+      "ex-3659-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 遍地?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 遍地 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 北美洲 (North America) and 本土 (native).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“北美洲”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“北美洲”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “Běiměizhōu” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “North America”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "本土",
+              "pinyin": "běntǔ",
+              "meaning_en": "native"
+            },
+            {
+              "id": "b",
+              "hanzi": "遍地",
+              "pinyin": "biàndì",
+              "meaning_en": "everywhere"
+            },
+            {
+              "id": "c",
+              "hanzi": "北美洲",
+              "pinyin": "Běiměizhōu",
+              "meaning_en": "North America"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "北美洲 (Běiměizhōu) means “North America”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “native”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "遍地",
+              "pinyin": "biàndì",
+              "meaning_en": "everywhere"
+            },
+            {
+              "id": "b",
+              "hanzi": "本土",
+              "pinyin": "běntǔ",
+              "meaning_en": "native"
+            },
+            {
+              "id": "c",
+              "hanzi": "北美洲",
+              "pinyin": "Běiměizhōu",
+              "meaning_en": "North America"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "本土 (běntǔ) means “native”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “everywhere”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "遍地",
+              "pinyin": "biàndì",
+              "meaning_en": "everywhere"
+            },
+            {
+              "id": "b",
+              "hanzi": "北美洲",
+              "pinyin": "Běiměizhōu",
+              "meaning_en": "North America"
+            },
+            {
+              "id": "c",
+              "hanzi": "本土",
+              "pinyin": "běntǔ",
+              "meaning_en": "native"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "遍地 (biàndì) means “everywhere”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Geography & Places",
+        "context_en": "Two advanced learners review how key geography & places terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“北美洲”和“本土”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “Běiměizhōu” hé “běntǔ”.",
+            "english": "Lately when discussing this topic, we often mention \"北美洲\" (North America) and \"本土\" (native)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“遍地”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “biàndì”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"遍地\" (everywhere), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“侧”和“城镇”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “cè” hé “chéngzhèn” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"侧\" (the side) and \"城镇\" (town) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“村庄”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “cūnzhuāng” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"村庄\" (village) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 北美洲 / 本土",
+          "explanation_en": "Use 在……中 / 用……来 to situate 北美洲 (North America) and 本土 (native) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 北美洲 / 本土 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + Běiměizhōu / běntǔ + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 北美洲 / 本土 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“北美洲”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “Běiměizhōu” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"北美洲\" (North America) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“本土”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “běntǔ”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"本土\" (native), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 遍地 / 侧",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 遍地 and 侧 across registers.",
+          "pattern_hanzi": "不仅 + 遍地 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + biàndì + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 遍地, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“遍地”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “biàndì” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"遍地\" (everywhere) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“侧”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “cè” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"侧\" (the side) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 北美洲, 本土, 遍地, 侧, and 城镇.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“北美洲”与“本土”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “Běiměizhōu” yǔ “běntǔ” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"北美洲\" and \"本土\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 遍地 (everywhere).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“遍地”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “biàndì” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"遍地\" (everywhere)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 侧 (the side).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“侧”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “cè” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"侧\" (the side) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 城镇 (town).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“城镇”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “chéngzhèn”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"城镇\" (town) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Geography & Places Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“北美洲”和“本土”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“遍地”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “Běiměizhōu” hé “běntǔ” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “biàndì” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"北美洲\" and \"本土\" is very important. Many learners initially memorize only literal meanings while overlooking how \"遍地\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“侧”和“城镇”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “cè” hé “chéngzhèn” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"侧\" and \"城镇\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 遍地?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 侧 and 城镇 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 北美洲 and 本土 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“北美洲”和“本土”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “Běiměizhōu” hé “běntǔ” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"北美洲\" and \"本土\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 遍地 (everywhere).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“遍地”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “biàndì”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"遍地\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 北美洲 (Běiměizhōu) from 本土 (běntǔ) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 北美洲 (Běiměizhōu), 本土 (běntǔ), 遍地 (biàndì).",
+      "review": {
+        "can_do": [
+          "Use 北美洲 and 本土 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 19 geography & places terms."
+        ],
+        "entry_ids": [
+          3638,
+          3647,
+          3659,
+          3711,
+          3765,
+          3829,
+          3853,
+          3877,
+          3892,
+          3893,
+          3894,
+          3924,
+          3970,
+          4034,
+          4119,
+          4154,
+          4208,
+          4272,
+          4285
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-places-directions-geography-places-1--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-places-directions-geography-places-1--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-places-directions-geography-places-1--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-places-directions-geography-places-1--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 北美洲 / 本土",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-places-directions-geography-places-1--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 遍地 / 侧",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-places-directions-geography-places-1--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-places-directions-geography-places-1--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-places-directions-geography-places-1--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-places-directions-geography-places-1--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-places-directions-geography-places-1--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-places-directions-geography-places-1--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-places-directions-geography-places-1--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-places-directions-geography-places-1--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-places-directions-geography-places-1--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 遍地?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-places-directions-geography-places-1--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 北美洲 (North America) and 本土 (native).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-places-directions-geography-places-1--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “North America”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-places-directions-geography-places-1--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “native”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-places-directions-geography-places-1--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “everywhere”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

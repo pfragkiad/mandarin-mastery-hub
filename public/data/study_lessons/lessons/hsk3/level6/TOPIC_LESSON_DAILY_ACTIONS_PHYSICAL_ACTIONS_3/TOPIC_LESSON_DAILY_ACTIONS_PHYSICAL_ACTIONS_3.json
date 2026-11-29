@@ -1,0 +1,1551 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-daily-actions-physical-actions-3",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Physical Actions: Part 3",
+    "subtitle": "Key vocabulary including 扭, 抛, 漂, 飘, 铺",
+    "description": "Learn to discuss physical actions in depth using 16 advanced terms such as 扭, 抛, 漂.",
+    "slug": "hsk6-daily-actions-physical-actions-3"
+  },
+  "classification": {
+    "primary_topic_id": "daily-actions",
+    "topic_ids": [
+      "daily-actions"
+    ],
+    "tags": [
+      "physical",
+      "actions",
+      "processes"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "physical-actions",
+    "subtopic_ids": [
+      "everyday-routines",
+      "physical-actions"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core physical actions terms: 扭, 抛, 漂, 飘, 铺, 撒.",
+    "Apply 散, 散, 拾, 搜集, 逃, 逃跑 accurately in formal and conversational contexts.",
+    "Integrate 淘汰, 突破, 拖, 拖延 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "云": "Characters:云",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "众": "Characters:众",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "伤": "Characters:伤",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "停": "Characters:停",
+    "像": "Characters:像",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "再": "Characters:再",
+    "农": "Characters:农",
+    "准": "Characters:准",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "加": "Characters:加",
+    "助": "Characters:助",
+    "匀": "Characters:匀",
+    "区": "Characters:区",
+    "升": "Characters:升",
+    "单": "Characters:单",
+    "却": "Characters:却",
+    "厂": "Characters:厂",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "受": "Characters:受",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "右": "Characters:右",
+    "叶": "Characters:叶",
+    "合": "Characters:合",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "员": "Characters:员",
+    "和": "Characters:和",
+    "哪": "Characters:哪",
+    "器": "Characters:器",
+    "回": "Characters:回",
+    "因": "Characters:因",
+    "团": "Characters:团",
+    "国": "Characters:国",
+    "圈": "Characters:圈",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "均": "Characters:均",
+    "坏": "Characters:坏",
+    "境": "Characters:境",
+    "壳": "Characters:壳",
+    "备": "Characters:备",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "层": "Characters:层",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "庄": "Characters:庄",
+    "床": "Characters:床",
+    "度": "Characters:度",
+    "延": "Characters:延",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "德": "Characters:德",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "惊": "Characters:惊",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "扎": "Characters:扎",
+    "扭": "Characters:扭",
+    "找": "Characters:找",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "抛": "Characters:抛",
+    "拖": "Characters:拖",
+    "择": "Characters:择",
+    "拾": "Characters:拾",
+    "损": "Characters:损",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搜": "Characters:搜",
+    "搭": "Characters:搭",
+    "撒": "Characters:撒",
+    "效": "Characters:效",
+    "救": "Characters:救",
+    "散": "Characters:散",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "旧": "Characters:旧",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "期": "Characters:期",
+    "术": "Characters:术",
+    "机": "Characters:机",
+    "村": "Characters:村",
+    "束": "Characters:束",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "林": "Characters:林",
+    "枚": "Characters:枚",
+    "果": "Characters:果",
+    "树": "Characters:树",
+    "核": "Characters:核",
+    "楚": "Characters:楚",
+    "楼": "Characters:楼",
+    "次": "Characters:次",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "每": "Characters:每",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "汰": "Characters:汰",
+    "沥": "Characters:沥",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "海": "Characters:海",
+    "淘": "Characters:淘",
+    "清": "Characters:清",
+    "渐": "Characters:渐",
+    "溪": "Characters:溪",
+    "漂": "Characters:漂",
+    "演": "Characters:演",
+    "灵": "Characters:灵",
+    "炊": "Characters:炊",
+    "点": "Characters:点",
+    "烟": "Characters:烟",
+    "然": "Characters:然",
+    "片": "Characters:片",
+    "狗": "Characters:狗",
+    "猴": "Characters:猴",
+    "现": "Characters:现",
+    "球": "Characters:球",
+    "理": "Characters:理",
+    "瓣": "Characters:瓣",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "田": "Characters:田",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "盐": "Characters:盐",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "着": "Characters:着",
+    "研": "Characters:研",
+    "破": "Characters:破",
+    "确": "Characters:确",
+    "离": "Characters:离",
+    "种": "Characters:种",
+    "积": "Characters:积",
+    "究": "Characters:究",
+    "空": "Characters:空",
+    "突": "Characters:突",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "箱": "Characters:箱",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "纸": "Characters:纸",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "缓": "Characters:缓",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "脚": "Characters:脚",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "舒": "Characters:舒",
+    "船": "Characters:船",
+    "花": "Characters:花",
+    "落": "Characters:落",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "被": "Characters:被",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "观": "Characters:观",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "让": "Characters:让",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "词": "Characters:词",
+    "试": "Characters:试",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谨": "Characters:谨",
+    "贝": "Characters:贝",
+    "资": "Characters:资",
+    "起": "Characters:起",
+    "跑": "Characters:跑",
+    "路": "Characters:路",
+    "踝": "Characters:踝",
+    "车": "Characters:车",
+    "辆": "Characters:辆",
+    "边": "Characters:边",
+    "达": "Characters:达",
+    "迅": "Characters:迅",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "述": "Characters:述",
+    "逃": "Characters:逃",
+    "选": "Characters:选",
+    "逐": "Characters:逐",
+    "速": "Characters:速",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "铺": "Characters:铺",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "队": "Characters:队",
+    "际": "Characters:际",
+    "难": "Characters:难",
+    "集": "Characters:集",
+    "雨": "Characters:雨",
+    "青": "Characters:青",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "韩": "Characters:韩",
+    "顺": "Characters:顺",
+    "题": "Characters:题",
+    "飘": "Characters:飘",
+    "高": "Characters:高",
+    "鸟": "Characters:鸟"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "16 HSK 6 words for physical actions.",
+      "focus": "Master register, collocation, and nuanced usage for 扭, 抛, and 漂."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-4559",
+          "hanzi": "扭",
+          "pinyin": "niǔ",
+          "meaning_en": "to turn; to twist; to wring",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4559
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4559-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "往右扭一下试试。",
+              "pinyin": "Wǎng yòu niǔ yíxià shì shì.",
+              "english": "Try turning it to the right.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4559-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她不小心扭伤了脚踝。",
+              "pinyin": "Tā bù xiǎoxīn niǔ shāng le jiǎohuái.",
+              "english": "She accidentally sprained her ankle.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4573",
+          "hanzi": "抛",
+          "pinyin": "pāo",
+          "meaning_en": "to throw; to toss; to fling",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4573
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4573-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把球抛给我。",
+              "pinyin": "Bǎ qiú pāo gěi wǒ.",
+              "english": "Throw me the ball.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4573-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他将救生圈抛向落水者。",
+              "pinyin": "Tā jiāng jiùshēngquān pāo xiàng luòshuǐ zhě.",
+              "english": "He threw the lifebuoy toward the person in the water.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4590",
+          "hanzi": "漂",
+          "pinyin": "piāo",
+          "meaning_en": "to float; to drift",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4590
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4590-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "小船漂到哪儿去了？",
+              "pinyin": "Xiǎochuán piāo dào nǎr qù le?",
+              "english": "Where has the little boat drifted?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4590-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "一片落叶顺着溪水漂向远方。",
+              "pinyin": "Yī piàn luòyè shùnzhe xīshuǐ piāo xiàng yuǎnfāng.",
+              "english": "A fallen leaf drifted away with the stream.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4591",
+          "hanzi": "飘",
+          "pinyin": "piāo",
+          "meaning_en": "to float (in the air); to flutter; to waft",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adjective"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4591
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4591-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你看，花瓣飘下来了。",
+              "pinyin": "Nǐ kàn, huābàn piāo xiàlái le.",
+              "english": "Look, the petals are floating down.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4591-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "炊烟在村庄上空缓缓飘散。",
+              "pinyin": "Chuīyān zài cūnzhuāng shàngkōng huǎnhuǎn piāo sàn.",
+              "english": "Cooking smoke drifted slowly over the village.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4610",
+          "hanzi": "铺",
+          "pinyin": "pū",
+          "meaning_en": "to spread; to display; to set up",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4610
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4610-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "先把床单铺好。",
+              "pinyin": "Xiān bǎ chuángdān pū hǎo.",
+              "english": "Spread out the bedsheet first.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4610-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工人在路面上铺了一层沥青。",
+              "pinyin": "Gōngrén zài lùmiàn shàng pū le yīcéng lìqīng.",
+              "english": "The workers laid a layer of asphalt on the road.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4723",
+          "hanzi": "撒",
+          "pinyin": "sǎ",
+          "meaning_en": "to scatter; to sprinkle; to spill",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4723
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4723-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "再撒一点盐吧。",
+              "pinyin": "Zài sǎ yīdiǎn yán ba.",
+              "english": "Sprinkle on a little more salt.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4723-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "农民将种子均匀撒在田间。",
+              "pinyin": "Nóngmín jiāng zhǒngzi jūnyún sǎ zài tiánjiān.",
+              "english": "The farmer scattered the seeds evenly across the field.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4726",
+          "hanzi": "散",
+          "pinyin": "sǎn",
+          "meaning_en": "to come loose; to let hang loose",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4726
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4726-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "头发散下来更舒服。",
+              "pinyin": "Tóufa sǎn xiàlái gèng shūfu.",
+              "english": "It's more comfortable to let your hair down.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4726-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她把散开的头发重新扎好。",
+              "pinyin": "Tā bǎ sǎn kāi de tóufa chóngxīn zhā hǎo.",
+              "english": "She tied up her loose hair again.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4728",
+          "hanzi": "散",
+          "pinyin": "sàn",
+          "meaning_en": "to scatter; to break up (a meeting etc); to disperse",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4728
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4728-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "雨停了，云也散了。",
+              "pinyin": "Yǔ tíng le, yún yě sàn le.",
+              "english": "The rain has stopped, and the clouds have dispersed.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4728-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "演出结束后，观众逐渐散去。",
+              "pinyin": "Yǎnchū jiéshù hòu, guānzhòng zhújiàn sàn qù.",
+              "english": "The audience gradually dispersed after the performance.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4793",
+          "hanzi": "拾",
+          "pinyin": "shí",
+          "meaning_en": "to pick up; to collate or arrange",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4793
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4793-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把地上的纸拾起来。",
+              "pinyin": "Bǎ dìshang de zhǐ shí qǐlái.",
+              "english": "Pick up the paper from the floor.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4793-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她在海边拾到一枚贝壳。",
+              "pinyin": "Tā zài hǎibiān shí dào yī méi bèiké.",
+              "english": "She found a shell on the beach.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4843",
+          "hanzi": "搜集",
+          "pinyin": "sōují",
+          "meaning_en": "to gather; to collect",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4843
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4843-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这些资料是怎么搜集的？",
+              "pinyin": "Zhèxiē zīliào shì zěnme sōují de?",
+              "english": "How were these materials collected?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4843-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究人员搜集了大量口述资料。",
+              "pinyin": "Yánjiū rényuán sōují le dàliàng kǒushù zīliào.",
+              "english": "Researchers collected extensive oral-history materials.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4870",
+          "hanzi": "逃",
+          "pinyin": "táo",
+          "meaning_en": "to escape; to run away; to flee",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4870
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4870-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别让小狗逃出去。",
+              "pinyin": "Bié ràng xiǎogǒu táo chūqù.",
+              "english": "Don't let the puppy escape.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4870-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "受惊的鸟迅速逃离了树林。",
+              "pinyin": "Shòujīng de niǎo xùnsù táo lí le shùlín.",
+              "english": "The startled bird quickly fled the woods.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4871",
+          "hanzi": "逃跑",
+          "pinyin": "táopǎo",
+          "meaning_en": "to flee from sth; to run away; to escape",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4871
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4871-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我的猴子逃跑了！",
+              "pinyin": "Wǒ de hóuzi táopǎo le!",
+              "english": "My monkey ran away!",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4871-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他每次逃跑都回到这个地区。",
+              "pinyin": "Tā měicì táopǎo dōu huídào zhège dìqū.",
+              "english": "Each time he escaped, he returned to this region.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4873",
+          "hanzi": "淘汰",
+          "pinyin": "táotài",
+          "meaning_en": "to wash out; (fig.) to cull; to weed out",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4873
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4873-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "德国被韩国淘汰。",
+              "pinyin": "Déguó bèi hánguó táotài.",
+              "english": "Germany was eliminated by South Korea.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4873-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "旧设备逐渐被工厂淘汰。",
+              "pinyin": "Jiù shèbèi zhújiàn bèi gōngchǎng táotài.",
+              "english": "The factory gradually phased out the old equipment.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4927",
+          "hanzi": "突破",
+          "pinyin": "tūpò",
+          "meaning_en": "to break through; to make a breakthrough; to surmount (an obstacle)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4927
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4927-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这次研究有突破吗？",
+              "pinyin": "Zhè cì yánjiū yǒu tūpò ma?",
+              "english": "Has there been a breakthrough in this research?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4927-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "团队在关键技术上取得了突破。",
+              "pinyin": "Tuánduì zài guānjiàn jìshù shàng qǔdé le tūpò.",
+              "english": "The team achieved a breakthrough in a key technology.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4945",
+          "hanzi": "拖",
+          "pinyin": "tuō",
+          "meaning_en": "to drag; to tow; to trail",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4945
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4945-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别拖着箱子上楼。",
+              "pinyin": "Bié tuō zhe xiāngzi shànglóu.",
+              "english": "Don't drag the suitcase upstairs.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4945-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "车辆把损坏的机器拖离现场。",
+              "pinyin": "Chēliàng bǎ sǔnhuài de jīqì tuō lí xiànchǎng.",
+              "english": "The vehicle towed the damaged machine away from the site.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4946",
+          "hanzi": "拖延",
+          "pinyin": "tuōyán",
+          "meaning_en": "to delay; to put off; to procrastinate",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4946
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4946-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我不像我以前那么拖延了。",
+              "pinyin": "Wǒ bù xiàng wǒ yǐqián nàme tuōyán le.",
+              "english": "I don't procrastinate as much as I used to.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4946-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "不要拖延去找工作的事。",
+              "pinyin": "Búyào tuōyán qù zhǎo gōngzuò de shì.",
+              "english": "Stop putting off finding a job.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 扭 (niǔ)",
+        "explanation": "扭 (niǔ) means “to turn; to twist; to wring” (verb).",
+        "example_id": "ex-4559-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 抛 (pāo)",
+        "explanation": "抛 (pāo) means “to throw; to toss; to fling” (verb).",
+        "example_id": "ex-4573-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-4559-1",
+      "ex-4573-1",
+      "ex-4590-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 漂?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 漂 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 扭 (to turn) and 抛 (to throw).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“扭”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“扭”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “niǔ” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “to turn”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "抛",
+              "pinyin": "pāo",
+              "meaning_en": "to throw"
+            },
+            {
+              "id": "b",
+              "hanzi": "漂",
+              "pinyin": "piāo",
+              "meaning_en": "to float"
+            },
+            {
+              "id": "c",
+              "hanzi": "扭",
+              "pinyin": "niǔ",
+              "meaning_en": "to turn"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "扭 (niǔ) means “to turn”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “to throw”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "漂",
+              "pinyin": "piāo",
+              "meaning_en": "to float"
+            },
+            {
+              "id": "b",
+              "hanzi": "抛",
+              "pinyin": "pāo",
+              "meaning_en": "to throw"
+            },
+            {
+              "id": "c",
+              "hanzi": "扭",
+              "pinyin": "niǔ",
+              "meaning_en": "to turn"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "抛 (pāo) means “to throw”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “to float”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "漂",
+              "pinyin": "piāo",
+              "meaning_en": "to float"
+            },
+            {
+              "id": "b",
+              "hanzi": "扭",
+              "pinyin": "niǔ",
+              "meaning_en": "to turn"
+            },
+            {
+              "id": "c",
+              "hanzi": "抛",
+              "pinyin": "pāo",
+              "meaning_en": "to throw"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "漂 (piāo) means “to float”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Physical Actions",
+        "context_en": "Two advanced learners review how key physical actions terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“扭”和“抛”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “niǔ” hé “pāo”.",
+            "english": "Lately when discussing this topic, we often mention \"扭\" (to turn) and \"抛\" (to throw)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“漂”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “piāo”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"漂\" (to float), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“飘”和“铺”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “piāo” hé “pū” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"飘\" (to float (in the air)) and \"铺\" (to spread) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“撒”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “sǎ” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"撒\" (to scatter) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 扭 / 抛",
+          "explanation_en": "Use 在……中 / 用……来 to situate 扭 (to turn) and 抛 (to throw) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 扭 / 抛 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + niǔ / pāo + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 扭 / 抛 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“扭”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “niǔ” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"扭\" (to turn) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“抛”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “pāo”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"抛\" (to throw), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 漂 / 飘",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 漂 and 飘 across registers.",
+          "pattern_hanzi": "不仅 + 漂 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + piāo + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 漂, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“漂”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “piāo” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"漂\" (to float) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“飘”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “piāo” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"飘\" (to float (in the air)) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 扭, 抛, 漂, 飘, and 铺.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“扭”与“抛”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “niǔ” yǔ “pāo” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"扭\" and \"抛\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 漂 (to float).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“漂”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “piāo” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"漂\" (to float)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 飘 (to float (in the air)).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“飘”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “piāo” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"飘\" (to float (in the air)) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 铺 (to spread).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“铺”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “pū”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"铺\" (to spread) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Physical Actions Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“扭”和“抛”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“漂”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “niǔ” hé “pāo” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “piāo” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"扭\" and \"抛\" is very important. Many learners initially memorize only literal meanings while overlooking how \"漂\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“飘”和“铺”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “piāo” hé “pū” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"飘\" and \"铺\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 漂?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 飘 and 铺 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 扭 and 抛 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“扭”和“抛”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “niǔ” hé “pāo” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"扭\" and \"抛\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 漂 (to float).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“漂”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “piāo”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"漂\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 扭 (niǔ) from 抛 (pāo) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 扭 (niǔ), 抛 (pāo), 漂 (piāo).",
+      "review": {
+        "can_do": [
+          "Use 扭 and 抛 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 16 physical actions terms."
+        ],
+        "entry_ids": [
+          4559,
+          4573,
+          4590,
+          4591,
+          4610,
+          4723,
+          4726,
+          4728,
+          4793,
+          4843,
+          4870,
+          4871,
+          4873,
+          4927,
+          4945,
+          4946
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-daily-actions-physical-actions-3--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-3--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-physical-actions-3--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-3--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 扭 / 抛",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-3--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 漂 / 飘",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-physical-actions-3--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-3--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-physical-actions-3--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-3--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-physical-actions-3--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-3--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-3--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-physical-actions-3--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-3--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 漂?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-3--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 扭 (to turn) and 抛 (to throw).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-3--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “to turn”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-3--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “to throw”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-3--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “to float”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

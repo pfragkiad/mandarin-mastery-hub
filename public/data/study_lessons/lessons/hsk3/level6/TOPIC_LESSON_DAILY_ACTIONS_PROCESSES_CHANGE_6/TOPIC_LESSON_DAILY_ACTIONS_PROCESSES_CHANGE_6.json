@@ -1,0 +1,1770 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-daily-actions-processes-change-6",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Processes & Change: Part 6",
+    "subtitle": "Key vocabulary including 看似, 扩展, 来临, 拦, 力度",
+    "description": "Learn to discuss processes & change in depth using 20 advanced terms such as 看似, 扩展, 来临.",
+    "slug": "hsk6-daily-actions-processes-change-6"
+  },
+  "classification": {
+    "primary_topic_id": "daily-actions",
+    "topic_ids": [
+      "daily-actions"
+    ],
+    "tags": [
+      "actions",
+      "processes",
+      "events"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "processes-change",
+    "subtopic_ids": [
+      "processes-change"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core processes & change terms: 看似, 扩展, 来临, 拦, 力度, 例外, 晾.",
+    "Apply 流动, 流入, 流通, 录像, 轮流, 埋, 漫长 accurately in formal and conversational contexts.",
+    "Integrate 密集, 免, 描绘, 描写, 命名, 模样 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "世": "Characters:世",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "临": "Characters:临",
+    "为": "Characters:为",
+    "之": "Characters:之",
+    "乎": "Characters:乎",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "乡": "Characters:乡",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "于": "Characters:于",
+    "五": "Characters:五",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "似": "Characters:似",
+    "但": "Characters:但",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "例": "Characters:例",
+    "保": "Characters:保",
+    "倒": "Characters:倒",
+    "候": "Characters:候",
+    "值": "Characters:值",
+    "储": "Characters:储",
+    "傻": "Characters:傻",
+    "像": "Characters:像",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "写": "Characters:写",
+    "决": "Characters:决",
+    "准": "Characters:准",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "则": "Characters:则",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "升": "Characters:升",
+    "单": "Characters:单",
+    "却": "Characters:却",
+    "厚": "Characters:厚",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "合": "Characters:合",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "员": "Characters:员",
+    "周": "Characters:周",
+    "命": "Characters:命",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "哪": "Characters:哪",
+    "商": "Characters:商",
+    "啊": "Characters:啊",
+    "善": "Characters:善",
+    "因": "Characters:因",
+    "围": "Characters:围",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "埋": "Characters:埋",
+    "塘": "Characters:塘",
+    "境": "Characters:境",
+    "士": "Characters:士",
+    "备": "Characters:备",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "存": "Characters:存",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "守": "Characters:守",
+    "安": "Characters:安",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "密": "Characters:密",
+    "对": "Characters:对",
+    "导": "Characters:导",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "山": "Characters:山",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "市": "Characters:市",
+    "布": "Characters:布",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "并": "Characters:并",
+    "度": "Characters:度",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "张": "Characters:张",
+    "当": "Characters:当",
+    "录": "Characters:录",
+    "待": "Characters:待",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "快": "Characters:快",
+    "忽": "Characters:忽",
+    "思": "Characters:思",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "打": "Characters:打",
+    "扩": "Characters:扩",
+    "把": "Characters:把",
+    "拍": "Characters:拍",
+    "拦": "Characters:拦",
+    "择": "Characters:择",
+    "按": "Characters:按",
+    "挺": "Characters:挺",
+    "接": "Characters:接",
+    "描": "Characters:描",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "摊": "Characters:摊",
+    "摩": "Characters:摩",
+    "收": "Characters:收",
+    "改": "Characters:改",
+    "效": "Characters:效",
+    "文": "Characters:文",
+    "无": "Characters:无",
+    "日": "Characters:日",
+    "旧": "Characters:旧",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "易": "Characters:易",
+    "昔": "Characters:昔",
+    "春": "Characters:春",
+    "是": "Characters:是",
+    "晒": "Characters:晒",
+    "景": "Characters:景",
+    "晾": "Characters:晾",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "期": "Characters:期",
+    "未": "Characters:未",
+    "末": "Characters:末",
+    "机": "Characters:机",
+    "村": "Characters:村",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "楚": "Characters:楚",
+    "模": "Characters:模",
+    "次": "Characters:次",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "每": "Characters:每",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "池": "Characters:池",
+    "沟": "Characters:沟",
+    "河": "Characters:河",
+    "治": "Characters:治",
+    "沿": "Characters:沿",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "清": "Characters:清",
+    "渠": "Characters:渠",
+    "湖": "Characters:湖",
+    "漫": "Characters:漫",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "爱": "Characters:爱",
+    "父": "Characters:父",
+    "片": "Characters:片",
+    "物": "Characters:物",
+    "狗": "Characters:狗",
+    "环": "Characters:环",
+    "理": "Characters:理",
+    "瑞": "Characters:瑞",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "界": "Characters:界",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "直": "Characters:直",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "着": "Characters:着",
+    "石": "Characters:石",
+    "确": "Characters:确",
+    "祖": "Characters:祖",
+    "票": "Characters:票",
+    "种": "Characters:种",
+    "租": "Characters:租",
+    "积": "Characters:积",
+    "空": "Characters:空",
+    "站": "Characters:站",
+    "章": "Characters:章",
+    "符": "Characters:符",
+    "等": "Characters:等",
+    "简": "Characters:简",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "终": "Characters:终",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "绘": "Characters:绘",
+    "缓": "Characters:缓",
+    "缝": "Characters:缝",
+    "群": "Characters:群",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "色": "Characters:色",
+    "范": "Characters:范",
+    "获": "Characters:获",
+    "衔": "Characters:衔",
+    "街": "Characters:街",
+    "衣": "Characters:衣",
+    "表": "Characters:表",
+    "被": "Characters:被",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "规": "Characters:规",
+    "视": "Characters:视",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "许": "Characters:许",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "词": "Characters:词",
+    "诗": "Characters:诗",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谨": "Characters:谨",
+    "谷": "Characters:谷",
+    "败": "Characters:败",
+    "费": "Characters:费",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "跟": "Characters:跟",
+    "路": "Characters:路",
+    "车": "Characters:车",
+    "轮": "Characters:轮",
+    "轻": "Characters:轻",
+    "较": "Characters:较",
+    "辆": "Characters:辆",
+    "边": "Characters:边",
+    "达": "Characters:达",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "通": "Characters:通",
+    "道": "Characters:道",
+    "遵": "Characters:遵",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "钞": "Characters:钞",
+    "错": "Characters:错",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "队": "Characters:队",
+    "阳": "Characters:阳",
+    "际": "Characters:际",
+    "难": "Characters:难",
+    "集": "Characters:集",
+    "雨": "Characters:雨",
+    "雪": "Characters:雪",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "项": "Characters:项",
+    "频": "Characters:频",
+    "题": "Characters:题",
+    "首": "Characters:首",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "20 HSK 6 words for processes & change.",
+      "focus": "Master register, collocation, and nuanced usage for 看似, 扩展, and 来临."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-4371",
+          "hanzi": "看似",
+          "pinyin": "kànsì",
+          "meaning_en": "to look as if; to seem",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4371
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4371-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那看似一文不值。",
+              "pinyin": "Nà kànsì yīwénbùzhí.",
+              "english": "It seems worthless.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4371-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "看似简单的问题并不容易解决。",
+              "pinyin": "Kànsì jiǎndān de wèntí bìng bù róngyì jiějué.",
+              "english": "The seemingly simple problem was not easy to solve.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4409",
+          "hanzi": "扩展",
+          "pinyin": "kuòzhǎn",
+          "meaning_en": "to extend; to expand",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4409
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4409-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "能扩展一下存储空间吗？",
+              "pinyin": "Néng kuòzhǎn yíxià cúnchǔ kōngjiān ma?",
+              "english": "Can the storage space be expanded?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4409-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "项目将服务范围扩展到周边乡村。",
+              "pinyin": "Xiàngmù jiāng fúwù fànwéi kuòzhǎn dào zhōubiān xiāngcūn.",
+              "english": "The project expanded its services to neighboring villages.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4413",
+          "hanzi": "来临",
+          "pinyin": "láilín",
+          "meaning_en": "to approach; to come closer",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4413
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4413-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "世界末日来临的时候，我就跟你走。",
+              "pinyin": "Shìjièmòrì láilín de shíhou, wǒ jiù gēn nǐ zǒu.",
+              "english": "I'll go with you when the end of the world arrives.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4413-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "在瑞士，春天在五月来临。",
+              "pinyin": "Zài ruìshì, chūntiān zài wǔyuè láilín.",
+              "english": "In Switzerland, spring comes in May.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4417",
+          "hanzi": "拦",
+          "pinyin": "lán",
+          "meaning_en": "to block sb's path; to obstruct; to flag down (a taxi)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4417
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4417-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "帮我拦辆出租车。",
+              "pinyin": "Bāng wǒ lán liàng chūzūchē.",
+              "english": "Help me hail a taxi.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4417-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员在入口拦住了未经许可的车辆。",
+              "pinyin": "Gōngzuòrényuán zài rùkǒu lán zhù le wèijīng xǔkě de chēliàng.",
+              "english": "Staff stopped unauthorized vehicles at the entrance.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4435",
+          "hanzi": "力度",
+          "pinyin": "lìdù",
+          "meaning_en": "strength; vigor; efforts",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4435
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4435-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "按摩的力度可以轻一点吗？",
+              "pinyin": "Ànmó de lìdù kěyǐ qīng yīdiǎn ma?",
+              "english": "Could you use less pressure for the massage?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4435-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "当地加大了环境治理的力度。",
+              "pinyin": "Dāngdì jiādà le huánjìng zhìlǐ de lìdù.",
+              "english": "The region intensified its environmental management efforts.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4441",
+          "hanzi": "例外",
+          "pinyin": "lìwài",
+          "meaning_en": "to be an exception",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4441
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4441-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "每个队都无一例外地被打败了。",
+              "pinyin": "Měige duì dōu wú yī lìwài de bèi dǎbài le.",
+              "english": "Every team, without exception, was defeated.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4441-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个月一直都很热，但今天是个例外。",
+              "pinyin": "Zhège yuè yìzhí dōu hěn rè, dàn jīntiān shì gè lìwài.",
+              "english": "It's been hot this month, but today's an exception.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4449",
+          "hanzi": "晾",
+          "pinyin": "liàng",
+          "meaning_en": "to dry in the air; (fig.) to cold-shoulder",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4449
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4449-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把衣服晾到阳台上。",
+              "pinyin": "Bǎ yīfu liàng dào yángtái shàng.",
+              "english": "Hang the clothes out on the balcony.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4449-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "村民将收获的谷物摊开晾晒。",
+              "pinyin": "Cūnmín jiāng shōuhuò de gǔwù tānkāi liàng shài.",
+              "english": "The villagers spread out the harvested grain to dry.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4456",
+          "hanzi": "流动",
+          "pinyin": "liúdòng",
+          "meaning_en": "to flow; to circulate; to move about; mobile; (of assets) liquid",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4456
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4456-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里的人口流动很大。",
+              "pinyin": "Zhèlǐ de rénkǒu liúdòng hěn dà.",
+              "english": "There's a lot of population movement here.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4456-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "河水在石缝之间缓缓流动。",
+              "pinyin": "Héshuǐ zài shífèng zhījiān huǎnhuǎn liúdòng.",
+              "english": "Water flowed slowly between the rocks.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4458",
+          "hanzi": "流入",
+          "pinyin": "liúrù",
+          "meaning_en": "to flow into; inflow",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4458
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4458-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这条河流入哪个湖？",
+              "pinyin": "Zhè tiáo hé liúrù nǎge hú?",
+              "english": "Which lake does this river flow into?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4458-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "雨水沿着沟渠流入池塘。",
+              "pinyin": "Yǔshuǐ yán zhe gōuqú liúrù chítáng.",
+              "english": "Rainwater flowed along the channels into the pond.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4459",
+          "hanzi": "流通",
+          "pinyin": "liútōng",
+          "meaning_en": "to circulate; to distribute",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4459
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4459-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这张旧钞票还能流通吗？",
+              "pinyin": "Zhè zhāng jiù chāopiào hái néng liútōng ma?",
+              "english": "Is this old banknote still in circulation?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4459-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "道路改善加快了商品流通。",
+              "pinyin": "Dàolù gǎishàn jiākuài le shāngpǐn liútōng.",
+              "english": "Improved roads sped up the circulation of goods.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4463",
+          "hanzi": "录像",
+          "pinyin": "lùxiàng",
+          "meaning_en": "to videotape; to videorecord",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4463
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4463-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我的录像机可以拍高清视频。",
+              "pinyin": "Wǒ de lùxiàng jī kěyǐ pāi gāoqīng shìpín.",
+              "english": "My camera can shoot high-definition video.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4463-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员保存了活动的录像。",
+              "pinyin": "Gōngzuò rényuán bǎocún le huódòng de lùxiàng.",
+              "english": "Staff kept a video recording of the event.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4477",
+          "hanzi": "轮流",
+          "pinyin": "lúnliú",
+          "meaning_en": "to alternate; to take turns",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4477
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4477-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们轮流照看小狗吧。",
+              "pinyin": "Wǒmen lúnliú zhàokàn xiǎogǒu ba.",
+              "english": "Let's take turns looking after the puppy.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4477-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "队员轮流值守，确保设备安全。",
+              "pinyin": "Duìyuán lúnliú zhíshǒu, quèbǎo shèbèi ānquán.",
+              "english": "Team members took turns keeping watch to safeguard the equipment.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4487",
+          "hanzi": "埋",
+          "pinyin": "mái",
+          "meaning_en": "to bury",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4487
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4487-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把种子埋进去。",
+              "pinyin": "Bǎ zhǒngzi mái jìnqù.",
+              "english": "Bury the seeds in it.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4487-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "厚厚的积雪埋住了山间小路。",
+              "pinyin": "Hòu hòu de jīxuě mái zhù le shān jiān xiǎolù.",
+              "english": "Thick snow buried the mountain path.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4490",
+          "hanzi": "漫长",
+          "pinyin": "màncháng",
+          "meaning_en": "very long; endless",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4490
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4490-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "看来今天会是漫长的一天啊。",
+              "pinyin": "Kànlái jīntiān huì shì màncháng de yī tiān'a.",
+              "english": "Looks like today will be a long day.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4490-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "漫长的等待终于有了结果。",
+              "pinyin": "Màncháng de děngdài zhōngyú yǒu le jiéguǒ.",
+              "english": "The long wait finally produced a result.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4504",
+          "hanzi": "密集",
+          "pinyin": "mìjí",
+          "meaning_en": "concentrated; crowded together; intensive",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adjective"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4504
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4504-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "前面的人群很密集。",
+              "pinyin": "Qiánmiàn de rénqún hěn mìjí.",
+              "english": "The crowd ahead is dense.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4504-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "站点在市中心分布较为密集。",
+              "pinyin": "Zhàndiǎn zài shìzhōngxīn fēnbù jiàowéi mìjí.",
+              "english": "The stations are fairly densely distributed in the city center.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4507",
+          "hanzi": "免",
+          "pinyin": "miǎn",
+          "meaning_en": "to excuse sb; to exempt; to remove or dismiss from office",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4507
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4507-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这次就免了你的运费。",
+              "pinyin": "Zhè cì jiù miǎn le nǐ de yùnfèi.",
+              "english": "We'll waive your shipping fee this time.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4507-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "符合条件的学生可免交学费。",
+              "pinyin": "Fúhé tiáojiàn de xuéshēng kě miǎn jiāo xuéfèi.",
+              "english": "Eligible students may be exempted from tuition fees.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4514",
+          "hanzi": "描绘",
+          "pinyin": "miáohuì",
+          "meaning_en": "to describe; to depict; to portray",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4514
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4514-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你能描绘一下那里的景色吗？",
+              "pinyin": "Nǐ néng miáohuì yíxià nàlǐ de jǐngsè ma?",
+              "english": "Can you describe the scenery there?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4514-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "小说生动描绘了乡村生活。",
+              "pinyin": "Xiǎoshuō shēngdòng miáohuì le xiāngcūn shēnghuó.",
+              "english": "The novel vividly depicts rural life.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4515",
+          "hanzi": "描写",
+          "pinyin": "miáoxiě",
+          "meaning_en": "to describe; to depict; to portray",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4515
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4515-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你最想描写哪个人物？",
+              "pinyin": "Nǐ zuì xiǎng miáoxiě nǎge rénwù?",
+              "english": "Which character do you most want to describe?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4515-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这位诗人的作品收录了多首描写自然的诗。",
+              "pinyin": "Zhèwèi shīrén de zuòpǐn shōulù le duō shǒu miáoxiě zìrán de shī.",
+              "english": "The poet's collection includes many poems depicting nature.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4530",
+          "hanzi": "命名",
+          "pinyin": "mìngmíng",
+          "meaning_en": "to give a name to; to dub; to christen",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4530
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4530-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他以他祖父的名字被命名。",
+              "pinyin": "Tā yǐ tā zǔfù de míngzi bèi mìngmíng.",
+              "english": "He was named after his grandfather.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4530-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "不遵守命名规则会导致解析错误。",
+              "pinyin": "Bù zūnshǒu mìngmíng guīzé huì dǎozhì jiěxī cuòwù.",
+              "english": "Not complying with the naming conventions will result in parse errors.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4537",
+          "hanzi": "模样",
+          "pinyin": "múyàng",
+          "meaning_en": "look; style; appearance",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4537
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4537-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你看他傻乎乎的模样，倒也挺可爱。",
+              "pinyin": "Nǐ kàn tā shǎhūhū de múyàng, dào yě tǐng kě’ài.",
+              "english": "Look at him. He looks like an idiot but he's also very cute.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4537-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "照片保留了老街昔日的模样。",
+              "pinyin": "Zhàopiàn bǎoliú le lǎojiē xīrì de múyàng.",
+              "english": "The photograph preserved the old street's former appearance.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 看似 (kànsì)",
+        "explanation": "看似 (kànsì) means “to look as if; to seem” (verb).",
+        "example_id": "ex-4371-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 扩展 (kuòzhǎn)",
+        "explanation": "扩展 (kuòzhǎn) means “to extend; to expand” (verb).",
+        "example_id": "ex-4409-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-4371-1",
+      "ex-4409-1",
+      "ex-4413-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 来临?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 来临 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 看似 (to look as if) and 扩展 (to extend).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“看似”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“看似”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “kànsì” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “to look as if”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "扩展",
+              "pinyin": "kuòzhǎn",
+              "meaning_en": "to extend"
+            },
+            {
+              "id": "b",
+              "hanzi": "来临",
+              "pinyin": "láilín",
+              "meaning_en": "to approach"
+            },
+            {
+              "id": "c",
+              "hanzi": "看似",
+              "pinyin": "kànsì",
+              "meaning_en": "to look as if"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "看似 (kànsì) means “to look as if”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “to extend”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "来临",
+              "pinyin": "láilín",
+              "meaning_en": "to approach"
+            },
+            {
+              "id": "b",
+              "hanzi": "扩展",
+              "pinyin": "kuòzhǎn",
+              "meaning_en": "to extend"
+            },
+            {
+              "id": "c",
+              "hanzi": "看似",
+              "pinyin": "kànsì",
+              "meaning_en": "to look as if"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "扩展 (kuòzhǎn) means “to extend”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “to approach”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "来临",
+              "pinyin": "láilín",
+              "meaning_en": "to approach"
+            },
+            {
+              "id": "b",
+              "hanzi": "看似",
+              "pinyin": "kànsì",
+              "meaning_en": "to look as if"
+            },
+            {
+              "id": "c",
+              "hanzi": "扩展",
+              "pinyin": "kuòzhǎn",
+              "meaning_en": "to extend"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "来临 (láilín) means “to approach”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Processes & Change",
+        "context_en": "Two advanced learners review how key processes & change terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“看似”和“扩展”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “kànsì” hé “kuòzhǎn”.",
+            "english": "Lately when discussing this topic, we often mention \"看似\" (to look as if) and \"扩展\" (to extend)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“来临”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “láilín”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"来临\" (to approach), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“拦”和“力度”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “lán” hé “lìdù” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"拦\" (to block sb's path) and \"力度\" (strength) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“例外”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “lìwài” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"例外\" (to be an exception) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 看似 / 扩展",
+          "explanation_en": "Use 在……中 / 用……来 to situate 看似 (to look as if) and 扩展 (to extend) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 看似 / 扩展 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + kànsì / kuòzhǎn + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 看似 / 扩展 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“看似”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “kànsì” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"看似\" (to look as if) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“扩展”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “kuòzhǎn”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"扩展\" (to extend), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 来临 / 拦",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 来临 and 拦 across registers.",
+          "pattern_hanzi": "不仅 + 来临 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + láilín + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 来临, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“来临”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “láilín” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"来临\" (to approach) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“拦”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “lán” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"拦\" (to block sb's path) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 看似, 扩展, 来临, 拦, and 力度.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“看似”与“扩展”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “kànsì” yǔ “kuòzhǎn” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"看似\" and \"扩展\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 来临 (to approach).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“来临”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “láilín” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"来临\" (to approach)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 拦 (to block sb's path).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“拦”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “lán” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"拦\" (to block sb's path) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 力度 (strength).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“力度”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “lìdù”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"力度\" (strength) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Processes & Change Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“看似”和“扩展”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“来临”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “kànsì” hé “kuòzhǎn” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “láilín” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"看似\" and \"扩展\" is very important. Many learners initially memorize only literal meanings while overlooking how \"来临\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“拦”和“力度”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “lán” hé “lìdù” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"拦\" and \"力度\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 来临?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 拦 and 力度 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 看似 and 扩展 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“看似”和“扩展”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “kànsì” hé “kuòzhǎn” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"看似\" and \"扩展\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 来临 (to approach).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“来临”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “láilín”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"来临\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 看似 (kànsì) from 扩展 (kuòzhǎn) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Watch polyphonic characters and tone accuracy in this lesson, especially 长 (cháng / zhǎng) in 漫长.",
+      "review": {
+        "can_do": [
+          "Use 看似 and 扩展 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 20 processes & change terms."
+        ],
+        "entry_ids": [
+          4371,
+          4409,
+          4413,
+          4417,
+          4435,
+          4441,
+          4449,
+          4456,
+          4458,
+          4459,
+          4463,
+          4477,
+          4487,
+          4490,
+          4504,
+          4507,
+          4514,
+          4515,
+          4530,
+          4537
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-daily-actions-processes-change-6--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-6--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-processes-change-6--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-6--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 看似 / 扩展",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-6--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 来临 / 拦",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-processes-change-6--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-6--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-processes-change-6--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-6--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-processes-change-6--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-6--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-6--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-processes-change-6--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-6--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 来临?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-6--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 看似 (to look as if) and 扩展 (to extend).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-6--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “to look as if”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-6--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “to extend”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-6--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “to approach”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

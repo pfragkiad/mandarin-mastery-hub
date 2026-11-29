@@ -1,0 +1,1445 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-family-relationships-2",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Family & Relationships: Part 2",
+    "subtitle": "Key vocabulary including 娶, 人家, 思念, 同伴, 团圆",
+    "description": "Learn to discuss family & relationships in depth using 15 advanced terms such as 娶, 人家, 思念.",
+    "slug": "hsk6-family-relationships-2"
+  },
+  "classification": {
+    "primary_topic_id": "family-relationships",
+    "topic_ids": [
+      "family-relationships"
+    ],
+    "tags": [
+      "family",
+      "relationships",
+      "kinship"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Recognize and use core family & relationships terms: 娶, 人家, 思念, 同伴, 团圆.",
+    "Apply 外甥, 媳妇, 喜事, 姨, 遗传 accurately in formal and conversational contexts.",
+    "Integrate 长辈, 侄子, 终身, 转身, 祖先 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "习": "Characters:习",
+    "乡": "Characters:乡",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "们": "Characters:们",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "传": "Characters:传",
+    "伴": "Characters:伴",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "侄": "Characters:侄",
+    "候": "Characters:候",
+    "停": "Characters:停",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "写": "Characters:写",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "分": "Characters:分",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "刺": "Characters:刺",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "助": "Characters:助",
+    "升": "Characters:升",
+    "博": "Characters:博",
+    "占": "Characters:占",
+    "却": "Characters:却",
+    "历": "Characters:历",
+    "压": "Characters:压",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "友": "Characters:友",
+    "发": "Characters:发",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "史": "Characters:史",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "否": "Characters:否",
+    "吧": "Characters:吧",
+    "员": "Characters:员",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "响": "Characters:响",
+    "哪": "Characters:哪",
+    "喜": "Characters:喜",
+    "回": "Characters:回",
+    "因": "Characters:因",
+    "团": "Characters:团",
+    "圆": "Characters:圆",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "境": "Characters:境",
+    "备": "Characters:备",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "夜": "Characters:夜",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妇": "Characters:妇",
+    "妨": "Characters:妨",
+    "姨": "Characters:姨",
+    "娶": "Characters:娶",
+    "媳": "Characters:媳",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "它": "Characters:它",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "尊": "Characters:尊",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "居": "Characters:居",
+    "展": "Characters:展",
+    "山": "Characters:山",
+    "岁": "Characters:岁",
+    "差": "Characters:差",
+    "己": "Characters:己",
+    "师": "Characters:师",
+    "带": "Characters:带",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "度": "Characters:度",
+    "式": "Characters:式",
+    "录": "Characters:录",
+    "影": "Characters:影",
+    "征": "Characters:征",
+    "待": "Characters:待",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忙": "Characters:忙",
+    "念": "Characters:念",
+    "忽": "Characters:忽",
+    "思": "Characters:思",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "户": "Characters:户",
+    "打": "Characters:打",
+    "把": "Characters:把",
+    "择": "Characters:择",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "故": "Characters:故",
+    "效": "Characters:效",
+    "敌": "Characters:敌",
+    "教": "Characters:教",
+    "敬": "Characters:敬",
+    "文": "Characters:文",
+    "方": "Characters:方",
+    "族": "Characters:族",
+    "无": "Characters:无",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "春": "Characters:春",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "期": "Characters:期",
+    "末": "Characters:末",
+    "村": "Characters:村",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "核": "Characters:核",
+    "格": "Characters:格",
+    "桌": "Characters:桌",
+    "楚": "Characters:楚",
+    "歌": "Characters:歌",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "步": "Characters:步",
+    "段": "Characters:段",
+    "母": "Characters:母",
+    "毛": "Characters:毛",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "清": "Characters:清",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "物": "Characters:物",
+    "特": "Characters:特",
+    "猫": "Characters:猫",
+    "理": "Characters:理",
+    "甥": "Characters:甥",
+    "用": "Characters:用",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "着": "Characters:着",
+    "知": "Characters:知",
+    "研": "Characters:研",
+    "确": "Characters:确",
+    "碰": "Characters:碰",
+    "祖": "Characters:祖",
+    "秋": "Characters:秋",
+    "种": "Characters:种",
+    "积": "Characters:积",
+    "究": "Characters:究",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "算": "Characters:算",
+    "系": "Characters:系",
+    "素": "Characters:素",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "终": "Characters:终",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "统": "Characters:统",
+    "绣": "Characters:绣",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "育": "Characters:育",
+    "能": "Characters:能",
+    "脚": "Characters:脚",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "色": "Characters:色",
+    "节": "Characters:节",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "被": "Characters:被",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "观": "Characters:观",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谨": "Characters:谨",
+    "谱": "Characters:谱",
+    "资": "Characters:资",
+    "起": "Characters:起",
+    "跟": "Characters:跟",
+    "身": "Characters:身",
+    "转": "Characters:转",
+    "辈": "Characters:辈",
+    "达": "Characters:达",
+    "迁": "Characters:迁",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "道": "Characters:道",
+    "遗": "Characters:遗",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "邻": "Characters:邻",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "钱": "Characters:钱",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "阅": "Characters:阅",
+    "际": "Characters:际",
+    "随": "Characters:随",
+    "难": "Characters:难",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "题": "Characters:题",
+    "饭": "Characters:饭",
+    "馆": "Characters:馆",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "15 HSK 6 words for family & relationships.",
+      "focus": "Master register, collocation, and nuanced usage for 娶, 人家, and 思念."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-4677",
+          "hanzi": "娶",
+          "pinyin": "qǔ",
+          "meaning_en": "to take a wife; to marry (a woman)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4677
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4677-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他打算什么时候娶她？",
+              "pinyin": "Tā dǎsuàn shénmeshíhou qǔ tā?",
+              "english": "When does he plan to marry her?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4677-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他娶了一位来自邻村的教师。",
+              "pinyin": "Tā qǔ le yī wèi láizì lín cūn de jiàoshī.",
+              "english": "He married a teacher from a neighboring village.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4695",
+          "hanzi": "人家",
+          "pinyin": "rénjia",
+          "meaning_en": "other people; sb else; he, she or they",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4695
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4695-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "对不起，这位子是否被人家占了？",
+              "pinyin": "Duìbuqǐ, zhèwèi zi shìfǒu bèi rénjia zhàn le?",
+              "english": "Excuse me, is this seat taken?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4695-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "山脚下住着几户人家。",
+              "pinyin": "Shān jiǎo xià zhù zhe jǐ hù rénjia.",
+              "english": "Several households live at the foot of the mountain.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4840",
+          "hanzi": "思念",
+          "pinyin": "sīniàn",
+          "meaning_en": "to think of; to long for; to miss",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4840
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4840-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你会思念远方的朋友吗？",
+              "pinyin": "Nǐ huì sīniàn yuǎnfāng de péngyou ma?",
+              "english": "Do you miss your friends who live far away?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4840-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她写的歌词表达了对故乡的思念。",
+              "pinyin": "Tā xiě de gēcí biǎodá le duì gùxiāng de sīniàn.",
+              "english": "The lyrics she wrote express longing for her hometown.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4909",
+          "hanzi": "同伴",
+          "pinyin": "tóngbàn",
+          "meaning_en": "companion; comrade; fellow",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4909
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4909-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "敌人的敌人就是同伴。",
+              "pinyin": "Dírén de dírén jiùshì tóngbàn.",
+              "english": "An enemy of an enemy is a friend.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4909-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她停下脚步，等待后面的同伴。",
+              "pinyin": "Tā tíng xià jiǎobù, děngdài hòumiàn de tóngbàn.",
+              "english": "She stopped to wait for her companion behind her.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4938",
+          "hanzi": "团圆",
+          "pinyin": "tuányuán",
+          "meaning_en": "to have a reunion",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4938
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4938-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今年能回家团圆吗？",
+              "pinyin": "Jīnnián néng huíjiā tuányuán ma?",
+              "english": "Can you return home for a reunion this year?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4938-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "中秋之夜，一家人终于团圆。",
+              "pinyin": "Zhōngqiū zhī yè, yījiārén zhōngyú tuányuán.",
+              "english": "The family was finally reunited on Mid-Autumn night.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4956",
+          "hanzi": "外甥",
+          "pinyin": "wàisheng",
+          "meaning_en": "sister's son; wife's sibling's son",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4956
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4956-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我外甥今年上小学。",
+              "pinyin": "Wǒ wàisheng jīnnián shàng xiǎoxué.",
+              "english": "My sister's son starts primary school this year.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4956-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "周末她带外甥去参观博物馆。",
+              "pinyin": "Zhōumò tā dài wàisheng qù cānguān bówùguǎn.",
+              "english": "She took her nephew to visit the museum on the weekend.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5004",
+          "hanzi": "媳妇",
+          "pinyin": "xífu",
+          "meaning_en": "(dialect) wife; (dialect) young married woman",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5004
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5004-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你媳妇今天来不来？",
+              "pinyin": "Nǐ xífu jīntiān lái bù lái?",
+              "english": "Is your wife coming today?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5004-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她和媳妇一起准备了晚饭。",
+              "pinyin": "Tā hé xífu yìqǐ zhǔnbèi le wǎnfàn.",
+              "english": "She prepared dinner together with her daughter-in-law.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5007",
+          "hanzi": "喜事",
+          "pinyin": "xǐshì",
+          "meaning_en": "happy occasion; wedding",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5007
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5007-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你家最近有什么喜事？",
+              "pinyin": "Nǐ jiā zuìjìn yǒu shénme xǐshì?",
+              "english": "Has your family had any happy events lately?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5007-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "村里办喜事时，邻居们都来帮忙。",
+              "pinyin": "Cūnlǐ bàn xǐshì shí, línjū men dōu lái bāngmáng.",
+              "english": "When the village celebrated a happy occasion, neighbors all came to help.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5159",
+          "hanzi": "姨",
+          "pinyin": "yí",
+          "meaning_en": "mother's sister; aunt",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5159
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5159-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我姨明天来看我。",
+              "pinyin": "Wǒ yí míngtiān lái kàn wǒ.",
+              "english": "My aunt is coming to see me tomorrow.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5159-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她跟随姨母学会了传统刺绣。",
+              "pinyin": "Tā gēnsuí yí mǔ xuéhuì le chuántǒng cìxiù.",
+              "english": "She learned traditional embroidery from her maternal aunt.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5162",
+          "hanzi": "遗传",
+          "pinyin": "yíchuán",
+          "meaning_en": "to inherit (a trait); to pass on (to one's offspring)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5162
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5162-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这种毛色能遗传给小猫吗？",
+              "pinyin": "Zhè zhǒng máosè néng yíchuán gěi xiǎomāo ma?",
+              "english": "Can this coat color be inherited by the kittens?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5162-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究分析了遗传因素对这种特征的影响。",
+              "pinyin": "Yánjiū fēnxī le yíchuán yīnsù duì zhèzhǒng tèzhēng de yǐngxiǎng.",
+              "english": "The study analyzed how genetic factors influence this trait.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5266",
+          "hanzi": "长辈",
+          "pinyin": "zhǎngbèi",
+          "meaning_en": "one's elders; older generation",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5266
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5266-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我尊敬长辈。",
+              "pinyin": "Wǒ zūnjìng zhǎngbèi.",
+              "english": "I respect the elderly.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5266-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "春节时，长辈常给孩子们压岁钱。",
+              "pinyin": "Chūnjié shí, zhǎngbèi cháng gěi háizimen yāsuìqián.",
+              "english": "At Spring Festival, elders often give children lucky money.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5300",
+          "hanzi": "侄子",
+          "pinyin": "zhízi",
+          "meaning_en": "brother's son; nephew",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5300
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5300-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是你的侄子吗？",
+              "pinyin": "Zhè shì nǐ de zhízi ma?",
+              "english": "Is this your nephew?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5300-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她带着侄子参观了博物馆。",
+              "pinyin": "Tā dài zhe zhízi cānguān le bówùguǎn.",
+              "english": "She took her brother's son to visit the museum.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5325",
+          "hanzi": "终身",
+          "pinyin": "zhōngshēn",
+          "meaning_en": "lifelong; all one's life; marriage",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5325
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5325-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个会员资格是终身的吗？",
+              "pinyin": "Zhège huìyuán zīgé shì zhōngshēn de ma?",
+              "english": "Does this membership last for life?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5325-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她终身致力于乡村教育。",
+              "pinyin": "Tā zhōngshēn zhìlìyú xiāngcūn jiàoyù.",
+              "english": "She devoted her entire life to rural education.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5367",
+          "hanzi": "转身",
+          "pinyin": "zhuǎnshēn",
+          "meaning_en": "(of a person) to turn round; to face about; (of a widow) to remarry (archaic)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5367
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5367-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你转身看看后面。",
+              "pinyin": "Nǐ zhuǎnshēn kànkan hòumiàn.",
+              "english": "Turn around and look behind you.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5367-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他转身时不小心碰到了桌角。",
+              "pinyin": "Tā zhuǎnshēn shí bù xiǎoxīn pèngdào le zhuō jiǎo.",
+              "english": "When turning around, he accidentally bumped into the corner of the table.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5398",
+          "hanzi": "祖先",
+          "pinyin": "zǔxiān",
+          "meaning_en": "ancestors; forebears; (biology) ancestral species; ancient species from which present-day species evolved",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "family-relationships",
+          "topic_ids": [
+            "family-relationships"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5398
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5398-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你知道自己的祖先来自哪儿吗？",
+              "pinyin": "Nǐ zhīdào zìjǐ de zǔxiān láizì nǎr ma?",
+              "english": "Do you know where your ancestors came from?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5398-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "族谱记录了祖先迁居的历史。",
+              "pinyin": "Zúpǔ jìlù le zǔxiān qiānjū de lìshǐ.",
+              "english": "The genealogy records the ancestors' history of migration.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 娶 (qǔ)",
+        "explanation": "娶 (qǔ) means “to take a wife; to marry (a woman)” (verb).",
+        "example_id": "ex-4677-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 人家 (rénjia)",
+        "explanation": "人家 (rénjia) means “other people; sb else; he, she or they” (pronoun).",
+        "example_id": "ex-4695-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-4677-1",
+      "ex-4695-1",
+      "ex-4840-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 思念?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 思念 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 娶 (to take a wife) and 人家 (other people).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“娶”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“娶”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “qǔ” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “to take a wife”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "人家",
+              "pinyin": "rénjia",
+              "meaning_en": "other people"
+            },
+            {
+              "id": "b",
+              "hanzi": "思念",
+              "pinyin": "sīniàn",
+              "meaning_en": "to think of"
+            },
+            {
+              "id": "c",
+              "hanzi": "娶",
+              "pinyin": "qǔ",
+              "meaning_en": "to take a wife"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "娶 (qǔ) means “to take a wife”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “other people”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "思念",
+              "pinyin": "sīniàn",
+              "meaning_en": "to think of"
+            },
+            {
+              "id": "b",
+              "hanzi": "人家",
+              "pinyin": "rénjia",
+              "meaning_en": "other people"
+            },
+            {
+              "id": "c",
+              "hanzi": "娶",
+              "pinyin": "qǔ",
+              "meaning_en": "to take a wife"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "人家 (rénjia) means “other people”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “to think of”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "思念",
+              "pinyin": "sīniàn",
+              "meaning_en": "to think of"
+            },
+            {
+              "id": "b",
+              "hanzi": "娶",
+              "pinyin": "qǔ",
+              "meaning_en": "to take a wife"
+            },
+            {
+              "id": "c",
+              "hanzi": "人家",
+              "pinyin": "rénjia",
+              "meaning_en": "other people"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "思念 (sīniàn) means “to think of”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Family & Relationships",
+        "context_en": "Two advanced learners review how key family & relationships terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“娶”和“人家”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “qǔ” hé “rénjia”.",
+            "english": "Lately when discussing this topic, we often mention \"娶\" (to take a wife) and \"人家\" (other people)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“思念”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “sīniàn”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"思念\" (to think of), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“同伴”和“团圆”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “tóngbàn” hé “tuányuán” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"同伴\" (companion) and \"团圆\" (to have a reunion) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“外甥”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “wàisheng” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"外甥\" (sister's son) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 娶 / 人家",
+          "explanation_en": "Use 在……中 / 用……来 to situate 娶 (to take a wife) and 人家 (other people) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 娶 / 人家 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + qǔ / rénjia + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 娶 / 人家 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“娶”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “qǔ” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"娶\" (to take a wife) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“人家”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “rénjia”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"人家\" (other people), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 思念 / 同伴",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 思念 and 同伴 across registers.",
+          "pattern_hanzi": "不仅 + 思念 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + sīniàn + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 思念, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“思念”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “sīniàn” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"思念\" (to think of) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“同伴”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “tóngbàn” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"同伴\" (companion) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 娶, 人家, 思念, 同伴, and 团圆.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“娶”与“人家”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “qǔ” yǔ “rénjia” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"娶\" and \"人家\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 思念 (to think of).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“思念”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “sīniàn” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"思念\" (to think of)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 同伴 (companion).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“同伴”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “tóngbàn” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"同伴\" (companion) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 团圆 (to have a reunion).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“团圆”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “tuányuán”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"团圆\" (to have a reunion) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Family & Relationships Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“娶”和“人家”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“思念”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “qǔ” hé “rénjia” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “sīniàn” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"娶\" and \"人家\" is very important. Many learners initially memorize only literal meanings while overlooking how \"思念\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“同伴”和“团圆”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “tóngbàn” hé “tuányuán” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"同伴\" and \"团圆\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 思念?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 同伴 and 团圆 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 娶 and 人家 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“娶”和“人家”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “qǔ” hé “rénjia” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"娶\" and \"人家\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 思念 (to think of).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“思念”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “sīniàn”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"思念\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 娶 (qǔ) from 人家 (rénjia) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Watch polyphonic characters and tone accuracy in this lesson, especially 传 (chuán / zhuàn) in 遗传, 长 (cháng / zhǎng) in 长辈.",
+      "review": {
+        "can_do": [
+          "Use 娶 and 人家 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 15 family & relationships terms."
+        ],
+        "entry_ids": [
+          4677,
+          4695,
+          4840,
+          4909,
+          4938,
+          4956,
+          5004,
+          5007,
+          5159,
+          5162,
+          5266,
+          5300,
+          5325,
+          5367,
+          5398
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-family-relationships-2--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-family-relationships-2--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-family-relationships-2--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-family-relationships-2--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 娶 / 人家",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-family-relationships-2--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 思念 / 同伴",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-family-relationships-2--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-family-relationships-2--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-family-relationships-2--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-family-relationships-2--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-family-relationships-2--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-family-relationships-2--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-family-relationships-2--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-family-relationships-2--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-family-relationships-2--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 思念?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-family-relationships-2--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 娶 (to take a wife) and 人家 (other people).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-family-relationships-2--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “to take a wife”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-family-relationships-2--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “other people”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-family-relationships-2--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “to think of”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

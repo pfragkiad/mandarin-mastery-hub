@@ -1026,6 +1026,516 @@
       "optional": 4,
       "estimated_minutes": 20
     },
+    "topic-hsk6-abstract-concepts-1": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-abstract-concepts-2": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-abstract-concepts-3": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-abstract-concepts-4": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-abstract-concepts-5": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-abstract-concepts-6": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-abstract-concepts-7": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-animals-weather-animals-wildlife": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-animals-weather-nature-ecology-1": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-animals-weather-nature-ecology-2": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-animals-weather-nature-ecology-3": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-animals-weather-weather-climate": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-communication-social-1": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-communication-social-2": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-communication-social-3": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-communication-social-4": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-communication-social-5": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-daily-actions-physical-actions-1": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-daily-actions-physical-actions-2": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-daily-actions-physical-actions-3": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-daily-actions-physical-actions-4": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-daily-actions-processes-change-1": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-daily-actions-processes-change-10": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-daily-actions-processes-change-11": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-daily-actions-processes-change-2": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-daily-actions-processes-change-3": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-daily-actions-processes-change-4": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-daily-actions-processes-change-5": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-daily-actions-processes-change-6": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-daily-actions-processes-change-7": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-daily-actions-processes-change-8": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-daily-actions-processes-change-9": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-family-relationships-1": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-family-relationships-2": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-food-drink-1": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-food-drink-2": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-grammar-functions-1": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-grammar-functions-2": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-health-wellbeing-1": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-health-wellbeing-2": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-health-wellbeing-3": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-health-wellbeing-4": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-health-wellbeing-5": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-home-objects-clothing-accessories": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-home-objects-everyday-objects-1": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-home-objects-everyday-objects-2": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-home-objects-everyday-objects-3": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-home-objects-home-household": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-leisure-media-arts-entertainment-1": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-leisure-media-arts-entertainment-2": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-leisure-media-arts-entertainment-3": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-leisure-media-media-literature": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-leisure-media-sports-recreation": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-numbers-quantities-1": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-numbers-quantities-2": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-numbers-quantities-3": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-people-identity": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-places-directions-geography-places-1": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-places-directions-geography-places-2": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-places-directions-position-direction": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-qualities-feelings-emotions-attitudes-1": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-qualities-feelings-emotions-attitudes-2": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-qualities-feelings-emotions-attitudes-3": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-qualities-feelings-emotions-attitudes-4": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-qualities-feelings-judgments-evaluation-1": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-qualities-feelings-judgments-evaluation-2": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-qualities-feelings-judgments-evaluation-3": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-qualities-feelings-judgments-evaluation-4": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-qualities-feelings-judgments-evaluation-5": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-qualities-feelings-judgments-evaluation-6": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-qualities-feelings-judgments-evaluation-7": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-qualities-feelings-physical-properties": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-reference-questions": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-school-language-1": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-school-language-2": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-school-language-3": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-science-technology-digital-technology": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-science-technology-science-research-1": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-science-technology-science-research-2": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-science-technology-science-research-3": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-science-technology-science-research-4": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-shopping-money-money-finance-1": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-shopping-money-money-finance-2": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-shopping-money-shopping-commerce-1": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-shopping-money-shopping-commerce-2": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-shopping-money-shopping-commerce-3": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-society-government-law-government-politics-1": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-society-government-law-government-politics-2": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-society-government-law-law-rights-1": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-society-government-law-law-rights-2": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-society-government-law-society-community-1": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-society-government-law-society-community-2": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-society-government-law-society-community-3": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-society-government-law-society-community-4": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-time-calendar-1": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-time-calendar-2": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-time-calendar-3": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-time-calendar-4": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-travel-transport-1": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-travel-transport-2": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-work-jobs-1": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
+    "topic-hsk6-work-jobs-2": {
+      "required": 9,
+      "optional": 3,
+      "estimated_minutes": 20
+    },
     "topic-introducing-people-by-name": {
       "required": 15,
       "optional": 3,

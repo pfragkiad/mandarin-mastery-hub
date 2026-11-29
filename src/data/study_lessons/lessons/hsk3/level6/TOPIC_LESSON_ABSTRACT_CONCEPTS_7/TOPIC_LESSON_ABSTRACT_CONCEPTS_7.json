@@ -1,0 +1,1690 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-abstract-concepts-7",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Abstract Concepts: Part 7",
+    "subtitle": "Key vocabulary including 约束, 遭到, 遭受, 遭遇, 战胜",
+    "description": "Learn to discuss abstract concepts in depth using 19 advanced terms such as 约束, 遭到, 遭受.",
+    "slug": "hsk6-abstract-concepts-7"
+  },
+  "classification": {
+    "primary_topic_id": "abstract-concepts",
+    "topic_ids": [
+      "abstract-concepts"
+    ],
+    "tags": [
+      "concepts",
+      "reasoning",
+      "principles"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Recognize and use core abstract concepts terms: 约束, 遭到, 遭受, 遭遇, 战胜, 障碍, 真相.",
+    "Apply 正规, 证实, 只顾, 指定, 指挥, 智力, 众人 accurately in formal and conversational contexts.",
+    "Integrate 众所周知, 主导, 专注, 自愿, 阻挡 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "业": "Characters:业",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "亮": "Characters:亮",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "任": "Characters:任",
+    "伍": "Characters:伍",
+    "众": "Characters:众",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "供": "Characters:供",
+    "做": "Characters:做",
+    "先": "Characters:先",
+    "光": "Characters:光",
+    "免": "Characters:免",
+    "全": "Characters:全",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "兽": "Characters:兽",
+    "军": "Characters:军",
+    "农": "Characters:农",
+    "决": "Characters:决",
+    "冷": "Characters:冷",
+    "准": "Characters:准",
+    "击": "Characters:击",
+    "分": "Characters:分",
+    "刘": "Characters:刘",
+    "则": "Characters:则",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "助": "Characters:助",
+    "区": "Characters:区",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "反": "Characters:反",
+    "发": "Characters:发",
+    "受": "Characters:受",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "吃": "Characters:吃",
+    "各": "Characters:各",
+    "合": "Characters:合",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "员": "Characters:员",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "响": "Characters:响",
+    "哭": "Characters:哭",
+    "啊": "Characters:啊",
+    "喝": "Characters:喝",
+    "嘲": "Characters:嘲",
+    "因": "Characters:因",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "均": "Characters:均",
+    "培": "Characters:培",
+    "堵": "Characters:堵",
+    "境": "Characters:境",
+    "墙": "Characters:墙",
+    "备": "Characters:备",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "失": "Characters:失",
+    "头": "Characters:头",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "寂": "Characters:寂",
+    "察": "Characters:察",
+    "对": "Characters:对",
+    "导": "Characters:导",
+    "就": "Characters:就",
+    "居": "Characters:居",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "并": "Characters:并",
+    "序": "Characters:序",
+    "度": "Characters:度",
+    "式": "Characters:式",
+    "强": "Characters:强",
+    "当": "Characters:当",
+    "形": "Characters:形",
+    "影": "Characters:影",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忘": "Characters:忘",
+    "忽": "Characters:忽",
+    "怀": "Characters:怀",
+    "思": "Characters:思",
+    "总": "Characters:总",
+    "息": "Characters:息",
+    "情": "Characters:情",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "愿": "Characters:愿",
+    "戏": "Characters:戏",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "战": "Characters:战",
+    "所": "Characters:所",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "把": "Characters:把",
+    "报": "Characters:报",
+    "择": "Characters:择",
+    "持": "Characters:持",
+    "指": "Characters:指",
+    "按": "Characters:按",
+    "挡": "Characters:挡",
+    "挥": "Characters:挥",
+    "损": "Characters:损",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "揭": "Characters:揭",
+    "搭": "Characters:搭",
+    "撤": "Characters:撤",
+    "支": "Characters:支",
+    "改": "Characters:改",
+    "效": "Characters:效",
+    "文": "Characters:文",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "日": "Characters:日",
+    "旧": "Characters:旧",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "智": "Characters:智",
+    "暴": "Characters:暴",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "望": "Characters:望",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "机": "Characters:机",
+    "束": "Characters:束",
+    "来": "Characters:来",
+    "构": "Characters:构",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "查": "Characters:查",
+    "核": "Characters:核",
+    "楚": "Characters:楚",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "求": "Characters:求",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "汽": "Characters:汽",
+    "沉": "Characters:沉",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "注": "Characters:注",
+    "洪": "Characters:洪",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "消": "Characters:消",
+    "清": "Characters:清",
+    "渐": "Characters:渐",
+    "游": "Characters:游",
+    "源": "Characters:源",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "爱": "Characters:爱",
+    "物": "Characters:物",
+    "狮": "Characters:狮",
+    "猜": "Characters:猜",
+    "环": "Characters:环",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "田": "Characters:田",
+    "由": "Characters:由",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "疑": "Characters:疑",
+    "的": "Characters:的",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "知": "Characters:知",
+    "研": "Characters:研",
+    "确": "Characters:确",
+    "碍": "Characters:碍",
+    "示": "Characters:示",
+    "离": "Characters:离",
+    "积": "Characters:积",
+    "究": "Characters:究",
+    "章": "Characters:章",
+    "笑": "Characters:笑",
+    "等": "Characters:等",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "约": "Characters:约",
+    "级": "Characters:级",
+    "线": "Characters:线",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "终": "Characters:终",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "绕": "Characters:绕",
+    "考": "Characters:考",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "职": "Characters:职",
+    "胜": "Characters:胜",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "至": "Characters:至",
+    "致": "Characters:致",
+    "茶": "Characters:茶",
+    "葛": "Characters:葛",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "街": "Characters:街",
+    "表": "Characters:表",
+    "被": "Characters:被",
+    "袭": "Characters:袭",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "规": "Characters:规",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "让": "Characters:让",
+    "训": "Characters:训",
+    "议": "Characters:议",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "证": "Characters:证",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "诸": "Characters:诸",
+    "读": "Characters:读",
+    "谁": "Characters:谁",
+    "调": "Characters:调",
+    "谨": "Characters:谨",
+    "负": "Characters:负",
+    "责": "Characters:责",
+    "败": "Characters:败",
+    "资": "Characters:资",
+    "起": "Characters:起",
+    "足": "Characters:足",
+    "车": "Characters:车",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "逐": "Characters:逐",
+    "途": "Characters:途",
+    "通": "Characters:通",
+    "造": "Characters:造",
+    "遇": "Characters:遇",
+    "道": "Characters:道",
+    "遭": "Characters:遭",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "阅": "Characters:阅",
+    "队": "Characters:队",
+    "阻": "Characters:阻",
+    "际": "Characters:际",
+    "障": "Characters:障",
+    "难": "Characters:难",
+    "雨": "Characters:雨",
+    "雪": "Characters:雪",
+    "需": "Characters:需",
+    "静": "Characters:静",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "项": "Characters:项",
+    "顾": "Characters:顾",
+    "题": "Characters:题",
+    "风": "Characters:风",
+    "饭": "Characters:饭",
+    "驯": "Characters:驯",
+    "验": "Characters:验",
+    "高": "Characters:高",
+    "默": "Characters:默"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "19 HSK 6 words for abstract concepts.",
+      "focus": "Master register, collocation, and nuanced usage for 约束, 遭到, and 遭受."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-5228",
+          "hanzi": "约束",
+          "pinyin": "yuēshù",
+          "meaning_en": "to restrict; to limit to; to constrain",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5228
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5228-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我在这里总感到约束。",
+              "pinyin": "Wǒ zài zhèlǐ zǒng gǎndào yuēshù.",
+              "english": "I feel always restricted here.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5228-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "明确的规则对各方行为形成约束。",
+              "pinyin": "Míngquè de guīzé duì gèfāng xíngwéi xíngchéng yuēshù.",
+              "english": "Clear rules constrain the behavior of all parties.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5248",
+          "hanzi": "遭到",
+          "pinyin": "zāodào",
+          "meaning_en": "to suffer; to meet with (sth unfortunate)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5248
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5248-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我的问题遭到了冷寂的沉默。",
+              "pinyin": "Wǒ de wèntí zāodào le lěngjì de chénmò.",
+              "english": "My questions were met with a frosty silence.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5248-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这项提议遭到了部分居民的反对。",
+              "pinyin": "Zhè xiàng tíyì zāodào le bùfen jūmín de fǎnduì.",
+              "english": "The proposal met with opposition from some residents.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5249",
+          "hanzi": "遭受",
+          "pinyin": "zāoshòu",
+          "meaning_en": "to suffer; to sustain (loss, misfortune)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5249
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5249-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里遭受过洪水袭击吗？",
+              "pinyin": "Zhèlǐ zāoshòuguo hóngshuǐ xíjī ma?",
+              "english": "Has this place suffered flooding before?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5249-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "暴雨让部分农田遭受损失。",
+              "pinyin": "Bàoyǔ ràng bùfen nóngtián zāoshòu sǔnshī.",
+              "english": "The heavy rain caused losses in some fields.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5250",
+          "hanzi": "遭遇",
+          "pinyin": "zāoyù",
+          "meaning_en": "to meet with; to encounter (esp. misfortune or hardship)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5250
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5250-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你们途中遭遇风暴了吗？",
+              "pinyin": "Nǐmen tú zhōng zāoyù fēngbào le ma?",
+              "english": "Did you encounter a storm on the way?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5250-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "考察队在途中遭遇了暴风雪。",
+              "pinyin": "Kǎocháduì zàitú zhōng zāoyù le bàofēngxuě.",
+              "english": "The expedition encountered a blizzard along the way.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5263",
+          "hanzi": "战胜",
+          "pinyin": "zhànshèng",
+          "meaning_en": "to prevail over; to defeat; to surmount",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5263
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5263-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你终于战胜这个对手了！",
+              "pinyin": "Nǐ zhōngyú zhànshèng zhège duìshǒu le!",
+              "english": "You've finally beaten this opponent!",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5263-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "刘备和诸葛亮是一支无法战胜的队伍。",
+              "pinyin": "Liúbèi hé zhūgěliàng shì yī zhī wúfǎ zhànshèng de duìwu.",
+              "english": "Liu Bei and Zhuge Liang are an unbeatable team.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5268",
+          "hanzi": "障碍",
+          "pinyin": "zhàng’ài",
+          "meaning_en": "barrier; obstruction; hindrance",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5268
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5268-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "没有愿望是最大的障碍。",
+              "pinyin": "Méiyǒu yuànwàng shì zuì dà de zhàng’ài.",
+              "english": "Having no will is the worst handicap.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5268-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "汽车绕过了前方的障碍物。",
+              "pinyin": "Qìchē ràoguò le qiánfāng de zhàng’ài wù.",
+              "english": "The car drove around the obstacle ahead.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5278",
+          "hanzi": "真相",
+          "pinyin": "zhēnxiàng",
+          "meaning_en": "the truth about sth; the actual facts",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5278
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5278-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你想知道事情的真相吗？",
+              "pinyin": "Nǐ xiǎng zhīdào shìqing de zhēnxiàng ma?",
+              "english": "Do you want to know the truth about what happened?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5278-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "调查逐渐揭示了事件真相。",
+              "pinyin": "Diàochá zhújiàn jiēshì le shìjiàn zhēnxiàng.",
+              "english": "The investigation gradually revealed the truth about the incident.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5288",
+          "hanzi": "正规",
+          "pinyin": "zhèngguī",
+          "meaning_en": "regular; according to standards",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5288
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5288-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是正规的培训机构吗？",
+              "pinyin": "Zhè shì zhèngguī de péixùn jīgòu ma?",
+              "english": "Is this a properly accredited training institution?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5288-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家机构提供正规的职业培训。",
+              "pinyin": "Zhè jiā jīgòu tígōng zhèngguī de zhíyè péixùn.",
+              "english": "This institution provides formal vocational training.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5291",
+          "hanzi": "证实",
+          "pinyin": "zhèngshí",
+          "meaning_en": "to confirm (sth to be true); to verify",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5291
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5291-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这一消息证实了我的怀疑。",
+              "pinyin": "Zhè yī xiāoxi zhèngshí le wǒ de huáiyí.",
+              "english": "The news confirmed my suspicions.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5291-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这一结果证实了我的猜想。",
+              "pinyin": "Zhè yī jiéguǒ zhèngshí le wǒ de cāixiǎng.",
+              "english": "The result confirmed my hypothesis.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5307",
+          "hanzi": "只顾",
+          "pinyin": "zhǐgù",
+          "meaning_en": "to focus solely on; to pay attention only to; to be preoccupied with",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5307
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5307-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别只顾着哭，做些什么啊！",
+              "pinyin": "Bié zhǐgù zhe kū, zuò xiē shénme a!",
+              "english": "Don't just whine, do something!",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5307-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他只顾看书，忘记了吃饭。",
+              "pinyin": "Tā zhǐgù kànshū, wàngjì le chīfàn.",
+              "english": "He was so absorbed in reading that he forgot to eat.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5308",
+          "hanzi": "指定",
+          "pinyin": "zhǐdìng",
+          "meaning_en": "to appoint; to assign; to indicate clearly and with certainty",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5308
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5308-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "咱们在指定地点见面吧。",
+              "pinyin": "Zánmen zài zhǐdìng dìdiǎn jiànmiàn ba.",
+              "english": "Let's meet at the designated place.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5308-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生按要求完成了指定任务。",
+              "pinyin": "Xuéshēng àn yāoqiú wánchéng le zhǐdìng rènwu.",
+              "english": "The students completed the assigned task as required.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5309",
+          "hanzi": "指挥",
+          "pinyin": "zhǐhuī",
+          "meaning_en": "to conduct; to command; to direct",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5309
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5309-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "狮子听从驯兽师的指挥。",
+              "pinyin": "Shīzi tīngcóng xùnshòushī de zhǐhuī.",
+              "english": "The lion followed the trainer's commands.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5309-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "现场负责人指挥人员有序撤离。",
+              "pinyin": "Xiànchǎng fùzérén zhǐhuī rényuán yǒuxù chèlí.",
+              "english": "The person in charge directed an orderly evacuation.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5319",
+          "hanzi": "智力",
+          "pinyin": "zhìlì",
+          "meaning_en": "intelligence; intellect",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5319
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5319-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个游戏考验智力吗？",
+              "pinyin": "Zhège yóuxì kǎoyàn zhìlì ma?",
+              "english": "Does this game test intelligence?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5319-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究讨论了环境对智力发展的影响。",
+              "pinyin": "Yánjiū tǎolùn le huánjìng duì zhìlì fāzhǎn de yǐngxiǎng.",
+              "english": "The study discussed the environment's influence on intellectual development.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5332",
+          "hanzi": "众人",
+          "pinyin": "zhòngrén",
+          "meaning_en": "everyone",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5332
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5332-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他在众人面前被嘲笑。",
+              "pinyin": "Tā zài zhòngrén miànqián bèi cháoxiào.",
+              "english": "He was laughed at in public.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5332-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他的决定得到了众人的支持。",
+              "pinyin": "Tā de juédìng dédào le zhòngrén de zhīchí.",
+              "english": "His decision received everyone's support.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5333",
+          "hanzi": "众所周知",
+          "pinyin": "zhòngsuǒzhōuzhī",
+          "meaning_en": "(idiom) as everyone knows",
+          "primary_pos_id": "fixed-expression",
+          "pos_ids": [
+            "fixed-expression"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5333
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5333-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "众所周知，他爱喝茶。",
+              "pinyin": "Zhòngsuǒzhōuzhī, tā ài hēchá.",
+              "english": "As everyone knows, he loves tea.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5333-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "众所周知，水资源对农业至关重要。",
+              "pinyin": "Zhòngsuǒzhōuzhī, shuǐzīyuán duì nóngyè zhìguān zhòngyào.",
+              "english": "As everyone knows, water resources are crucial to agriculture.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5346",
+          "hanzi": "主导",
+          "pinyin": "zhǔdǎo",
+          "meaning_en": "to lead; to direct; to dominate",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5346
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5346-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这项工作由谁主导？",
+              "pinyin": "Zhè xiàng gōngzuò yóu shéi zhǔdǎo?",
+              "english": "Who is leading this project?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5346-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "当地居民主导了旧街区的改造。",
+              "pinyin": "Dāngdìjūmín zhǔdǎo le jiù jiēqū de gǎizào.",
+              "english": "Local residents led the old neighborhood's renovation.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5362",
+          "hanzi": "专注",
+          "pinyin": "zhuānzhù",
+          "meaning_en": "to focus; to concentrate; to give one's full attention",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5362
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5362-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我需要安静才能专注。",
+              "pinyin": "Wǒ xūyào ānjìng cáinéng zhuānzhù.",
+              "english": "I need quiet to concentrate.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5362-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "通常人们失败并非能力不足，而是不够专注。",
+              "pinyin": "Tōngcháng rénmen shībài bìngfēi nénglì bùzú, érshì búgòu zhuānzhù.",
+              "english": "The average man fails not because he lacks ability, but because he lacks ability to concentrate.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5383",
+          "hanzi": "自愿",
+          "pinyin": "zìyuàn",
+          "meaning_en": "voluntarily; of one's own free will",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5383
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5383-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "去不去都可以，完全自愿。",
+              "pinyin": "Qù bú qù dōu kěyǐ, wánquán zìyuàn.",
+              "english": "Whether you go or not is fine; it's completely voluntary.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5383-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "所有参与者均自愿报名。",
+              "pinyin": "Suǒyǒu cānyùzhě jūn zìyuàn bàomíng.",
+              "english": "All participants registered voluntarily.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5396",
+          "hanzi": "阻挡",
+          "pinyin": "zǔdǎng",
+          "meaning_en": "to stop; to resist; to obstruct",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5396
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5396-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这堵墙会阻挡光线。",
+              "pinyin": "Zhè dǔqiáng huì zǔdǎng guāngxiàn.",
+              "english": "This wall will block the light.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5396-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "日本军队看来强大得不可阻挡。",
+              "pinyin": "Rìběn jūnduì kànlái qiángdà de bùkě zǔdǎng.",
+              "english": "The Japanese military forces seemed too strong to stop.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 约束 (yuēshù)",
+        "explanation": "约束 (yuēshù) means “to restrict; to limit to; to constrain” (verb).",
+        "example_id": "ex-5228-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 遭到 (zāodào)",
+        "explanation": "遭到 (zāodào) means “to suffer; to meet with (sth unfortunate)” (verb).",
+        "example_id": "ex-5248-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-5228-1",
+      "ex-5248-1",
+      "ex-5249-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 遭受?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 遭受 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 约束 (to restrict) and 遭到 (to suffer).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“约束”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“约束”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “yuēshù” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “to restrict”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "遭到",
+              "pinyin": "zāodào",
+              "meaning_en": "to suffer"
+            },
+            {
+              "id": "b",
+              "hanzi": "遭受",
+              "pinyin": "zāoshòu",
+              "meaning_en": "to suffer"
+            },
+            {
+              "id": "c",
+              "hanzi": "约束",
+              "pinyin": "yuēshù",
+              "meaning_en": "to restrict"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "约束 (yuēshù) means “to restrict”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “to suffer”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "遭受",
+              "pinyin": "zāoshòu",
+              "meaning_en": "to suffer"
+            },
+            {
+              "id": "b",
+              "hanzi": "遭到",
+              "pinyin": "zāodào",
+              "meaning_en": "to suffer"
+            },
+            {
+              "id": "c",
+              "hanzi": "约束",
+              "pinyin": "yuēshù",
+              "meaning_en": "to restrict"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "遭到 (zāodào) means “to suffer”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “to suffer”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "遭受",
+              "pinyin": "zāoshòu",
+              "meaning_en": "to suffer"
+            },
+            {
+              "id": "b",
+              "hanzi": "约束",
+              "pinyin": "yuēshù",
+              "meaning_en": "to restrict"
+            },
+            {
+              "id": "c",
+              "hanzi": "遭到",
+              "pinyin": "zāodào",
+              "meaning_en": "to suffer"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "遭受 (zāoshòu) means “to suffer”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Abstract Concepts",
+        "context_en": "Two advanced learners review how key abstract concepts terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“约束”和“遭到”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “yuēshù” hé “zāodào”.",
+            "english": "Lately when discussing this topic, we often mention \"约束\" (to restrict) and \"遭到\" (to suffer)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“遭受”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “zāoshòu”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"遭受\" (to suffer), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“遭遇”和“战胜”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “zāoyù” hé “zhànshèng” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"遭遇\" (to meet with) and \"战胜\" (to prevail over) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“障碍”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “zhàng’ài” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"障碍\" (barrier) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 约束 / 遭到",
+          "explanation_en": "Use 在……中 / 用……来 to situate 约束 (to restrict) and 遭到 (to suffer) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 约束 / 遭到 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + yuēshù / zāodào + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 约束 / 遭到 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“约束”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “yuēshù” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"约束\" (to restrict) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“遭到”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “zāodào”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"遭到\" (to suffer), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 遭受 / 遭遇",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 遭受 and 遭遇 across registers.",
+          "pattern_hanzi": "不仅 + 遭受 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + zāoshòu + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 遭受, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“遭受”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “zāoshòu” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"遭受\" (to suffer) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“遭遇”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “zāoyù” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"遭遇\" (to meet with) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 约束, 遭到, 遭受, 遭遇, and 战胜.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“约束”与“遭到”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “yuēshù” yǔ “zāodào” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"约束\" and \"遭到\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 遭受 (to suffer).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“遭受”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “zāoshòu” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"遭受\" (to suffer)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 遭遇 (to meet with).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“遭遇”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “zāoyù” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"遭遇\" (to meet with) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 战胜 (to prevail over).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“战胜”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “zhànshèng”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"战胜\" (to prevail over) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Abstract Concepts Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“约束”和“遭到”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“遭受”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “yuēshù” hé “zāodào” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “zāoshòu” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"约束\" and \"遭到\" is very important. Many learners initially memorize only literal meanings while overlooking how \"遭受\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“遭遇”和“战胜”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “zāoyù” hé “zhànshèng” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"遭遇\" and \"战胜\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 遭受?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 遭遇 and 战胜 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 约束 and 遭到 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“约束”和“遭到”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “yuēshù” hé “zāodào” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"约束\" and \"遭到\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 遭受 (to suffer).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“遭受”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “zāoshòu”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"遭受\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 约束 (yuēshù) from 遭到 (zāodào) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 约束 (yuēshù), 遭到 (zāodào), 遭受 (zāoshòu).",
+      "review": {
+        "can_do": [
+          "Use 约束 and 遭到 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 19 abstract concepts terms."
+        ],
+        "entry_ids": [
+          5228,
+          5248,
+          5249,
+          5250,
+          5263,
+          5268,
+          5278,
+          5288,
+          5291,
+          5307,
+          5308,
+          5309,
+          5319,
+          5332,
+          5333,
+          5346,
+          5362,
+          5383,
+          5396
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-abstract-concepts-7--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-abstract-concepts-7--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-abstract-concepts-7--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-abstract-concepts-7--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 约束 / 遭到",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-abstract-concepts-7--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 遭受 / 遭遇",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-abstract-concepts-7--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-abstract-concepts-7--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-abstract-concepts-7--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-abstract-concepts-7--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-abstract-concepts-7--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-abstract-concepts-7--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-abstract-concepts-7--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-abstract-concepts-7--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-abstract-concepts-7--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 遭受?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-abstract-concepts-7--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 约束 (to restrict) and 遭到 (to suffer).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-abstract-concepts-7--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “to restrict”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-abstract-concepts-7--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “to suffer”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-abstract-concepts-7--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “to suffer”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

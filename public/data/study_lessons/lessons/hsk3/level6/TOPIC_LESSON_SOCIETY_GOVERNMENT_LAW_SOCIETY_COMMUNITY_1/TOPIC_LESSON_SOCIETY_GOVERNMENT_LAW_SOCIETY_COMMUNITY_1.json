@@ -1,0 +1,1609 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-society-government-law-society-community-1",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Society & Community: Part 1",
+    "subtitle": "Key vocabulary including 补贴, 朝代, 撤销, 崇拜, 传承",
+    "description": "Learn to discuss society & community in depth using 17 advanced terms such as 补贴, 朝代, 撤销.",
+    "slug": "hsk6-society-government-law-society-community-1"
+  },
+  "classification": {
+    "primary_topic_id": "society-government-law",
+    "topic_ids": [
+      "society-government-law"
+    ],
+    "tags": [
+      "society",
+      "law",
+      "governance"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "society-community",
+    "subtopic_ids": [
+      "society-community"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core society & community terms: 补贴, 朝代, 撤销, 崇拜, 传承, 大臣.",
+    "Apply 大使, 道德, 典礼, 法规, 革命, 公安 accurately in formal and conversational contexts.",
+    "Integrate 公告, 公民, 公益, 公元, 公众 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "业": "Characters:业",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "代": "Characters:代",
+    "们": "Characters:们",
+    "企": "Characters:企",
+    "众": "Characters:众",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "传": "Characters:传",
+    "位": "Characters:位",
+    "低": "Characters:低",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "依": "Characters:依",
+    "保": "Characters:保",
+    "偷": "Characters:偷",
+    "元": "Characters:元",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "典": "Characters:典",
+    "写": "Characters:写",
+    "决": "Characters:决",
+    "况": "Characters:况",
+    "准": "Characters:准",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "划": "Characters:划",
+    "初": "Characters:初",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "化": "Characters:化",
+    "区": "Characters:区",
+    "十": "Characters:十",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "历": "Characters:历",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "史": "Characters:史",
+    "各": "Characters:各",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "否": "Characters:否",
+    "吧": "Characters:吧",
+    "吸": "Characters:吸",
+    "告": "Characters:告",
+    "员": "Characters:员",
+    "命": "Characters:命",
+    "和": "Characters:和",
+    "哪": "Characters:哪",
+    "器": "Characters:器",
+    "因": "Characters:因",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "基": "Characters:基",
+    "境": "Characters:境",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "它": "Characters:它",
+    "守": "Characters:守",
+    "安": "Characters:安",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "山": "Characters:山",
+    "崇": "Characters:崇",
+    "差": "Characters:差",
+    "已": "Characters:已",
+    "布": "Characters:布",
+    "师": "Characters:师",
+    "带": "Characters:带",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "应": "Characters:应",
+    "府": "Characters:府",
+    "度": "Characters:度",
+    "庭": "Characters:庭",
+    "建": "Characters:建",
+    "式": "Characters:式",
+    "引": "Characters:引",
+    "当": "Characters:当",
+    "录": "Characters:录",
+    "很": "Characters:很",
+    "律": "Characters:律",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "德": "Characters:德",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "思": "Characters:思",
+    "情": "Characters:情",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "愿": "Characters:愿",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "房": "Characters:房",
+    "所": "Characters:所",
+    "扩": "Characters:扩",
+    "承": "Characters:承",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "抓": "Characters:抓",
+    "护": "Characters:护",
+    "报": "Characters:报",
+    "拜": "Characters:拜",
+    "择": "Characters:择",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "撤": "Characters:撤",
+    "收": "Characters:收",
+    "改": "Characters:改",
+    "政": "Characters:政",
+    "效": "Characters:效",
+    "救": "Characters:救",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "无": "Characters:无",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "朝": "Characters:朝",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "机": "Characters:机",
+    "权": "Characters:权",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "查": "Characters:查",
+    "标": "Characters:标",
+    "校": "Characters:校",
+    "核": "Characters:核",
+    "格": "Characters:格",
+    "案": "Characters:案",
+    "楚": "Characters:楚",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "毕": "Characters:毕",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "求": "Characters:求",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "法": "Characters:法",
+    "注": "Characters:注",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "清": "Characters:清",
+    "演": "Characters:演",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "牲": "Characters:牲",
+    "特": "Characters:特",
+    "牺": "Characters:牺",
+    "王": "Characters:王",
+    "环": "Characters:环",
+    "理": "Characters:理",
+    "瓷": "Characters:瓷",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "益": "Characters:益",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "确": "Characters:确",
+    "礼": "Characters:礼",
+    "积": "Characters:积",
+    "程": "Characters:程",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "筑": "Characters:筑",
+    "筹": "Characters:筹",
+    "篇": "Characters:篇",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "纪": "Characters:纪",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "统": "Characters:统",
+    "美": "Characters:美",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "臣": "Characters:臣",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "色": "Characters:色",
+    "艺": "Characters:艺",
+    "英": "Characters:英",
+    "衔": "Characters:衔",
+    "补": "Characters:补",
+    "表": "Characters:表",
+    "被": "Characters:被",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "规": "Characters:规",
+    "览": "Characters:览",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "许": "Characters:许",
+    "论": "Characters:论",
+    "识": "Characters:识",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "课": "Characters:课",
+    "调": "Characters:调",
+    "谨": "Characters:谨",
+    "负": "Characters:负",
+    "责": "Characters:责",
+    "贴": "Characters:贴",
+    "资": "Characters:资",
+    "起": "Characters:起",
+    "路": "Characters:路",
+    "车": "Characters:车",
+    "辆": "Characters:辆",
+    "边": "Characters:边",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "通": "Characters:通",
+    "道": "Characters:道",
+    "遵": "Characters:遵",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "金": "Characters:金",
+    "销": "Characters:销",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "阅": "Characters:阅",
+    "际": "Characters:际",
+    "难": "Characters:难",
+    "集": "Characters:集",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "革": "Characters:革",
+    "须": "Characters:须",
+    "题": "Characters:题",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "17 HSK 6 words for society & community.",
+      "focus": "Master register, collocation, and nuanced usage for 补贴, 朝代, and 撤销."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-3670",
+          "hanzi": "补贴",
+          "pinyin": "bǔtiē",
+          "meaning_en": "subsidy; to subsidize",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3670
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3670-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "买这辆电动车有补贴吗？",
+              "pinyin": "Mǎi zhè liàng diàndòngchē yǒu bǔtiē ma?",
+              "english": "Is there a subsidy for buying this electric car?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3670-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "政府计划扩大对低收入家庭的住房补贴。",
+              "pinyin": "Zhèngfǔ jìhuà kuòdà duì dī shōurù jiātíng de zhùfáng bǔtiē.",
+              "english": "The government plans to expand housing subsidies for low-income families.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3742",
+          "hanzi": "朝代",
+          "pinyin": "cháodài",
+          "meaning_en": "dynasty; reign (of a king)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3742
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3742-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是哪个朝代的瓷器？",
+              "pinyin": "Zhè shì nǎge cháodài de cíqì?",
+              "english": "Which dynasty is this porcelain from?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3742-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "不同朝代的建筑各具特色。",
+              "pinyin": "Bù tóng cháodài de jiànzhù gè jù tèsè.",
+              "english": "Buildings from different dynasties have distinctive features.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3749",
+          "hanzi": "撤销",
+          "pinyin": "chèxiāo",
+          "meaning_en": "to cancel; to revoke; to rescind; (computing) to undo",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3749
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3749-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个决定能撤销吗？",
+              "pinyin": "Zhège juédìng néng chèxiāo ma?",
+              "english": "Can this decision be revoked?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3749-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "有关部门依法撤销了该许可。",
+              "pinyin": "Yǒuguān bùmén yīfǎ chèxiāo le gāi xǔkě.",
+              "english": "The authorities revoked the permit in accordance with the law.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3778",
+          "hanzi": "崇拜",
+          "pinyin": "chóngbài",
+          "meaning_en": "to worship",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3778
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3778-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "学生们崇拜新的英语老师。",
+              "pinyin": "Xuéshēng men chóngbài xīn de yīngyǔ lǎoshī.",
+              "english": "The students adore the new English teacher.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3778-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "孩子十分崇拜这位运动员。",
+              "pinyin": "Háizi shífēn chóngbài zhè wèi yùndòngyuán.",
+              "english": "The child greatly admired this athlete.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3801",
+          "hanzi": "传承",
+          "pinyin": "chuánchéng",
+          "meaning_en": "to pass on (to future generations)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3801
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3801-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们应当把文化传承到下一代。",
+              "pinyin": "Wǒmen yīngdāng bǎ wénhuà chuánchéng dào xiàyīdài.",
+              "english": "We should pass on our culture to the next generation.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3801-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "当地学校通过课程传承传统技艺。",
+              "pinyin": "Dāngdì xuéxiào tōngguò kèchéng chuánchéng chuántǒng jìyì.",
+              "english": "Local schools pass on traditional crafts through their courses.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3844",
+          "hanzi": "大臣",
+          "pinyin": "dàchén",
+          "meaning_en": "chancellor (of a monarchy); cabinet minister",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3844
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3844-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这位大臣负责什么事务？",
+              "pinyin": "Zhè wèi dàchén fùzé shénme shìwù?",
+              "english": "What affairs is this minister responsible for?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3844-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "大臣向国王报告了边境情况。",
+              "pinyin": "Dàchén xiàng guówáng bàogào le biānjìng qíngkuàng.",
+              "english": "The minister reported the situation at the border to the king.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3852",
+          "hanzi": "大使",
+          "pinyin": "dàshǐ",
+          "meaning_en": "ambassador; envoy",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3852
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3852-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你见过那位大使吗？",
+              "pinyin": "Nǐ jiàn guò nà wèi dàshǐ ma?",
+              "english": "Have you met that ambassador?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3852-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "大使会见了当地大学的师生。",
+              "pinyin": "Dàshǐ huìjiàn le dāngdì dàxué de shīshēng.",
+              "english": "The ambassador met teachers and students at the local university.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3881",
+          "hanzi": "道德",
+          "pinyin": "dàodé",
+          "meaning_en": "virtue; morality; ethics",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3881
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3881-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "为了救许多人牺牲一个人是否道德？",
+              "pinyin": "Wèile jiù xǔduō rén xīshēng yīgèrén shìfǒu dàodé?",
+              "english": "Would it be ethical to sacrifice one person to save many?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3881-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个学校对学生的道德标准要求很高。",
+              "pinyin": "Zhège xuéxiào duì xuéshēng de dàodé biāozhǔn yāoqiú hěn gāo.",
+              "english": "This school sets high moral standards for pupils.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3896",
+          "hanzi": "典礼",
+          "pinyin": "diǎnlǐ",
+          "meaning_en": "ceremony; celebration",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3896
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3896-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我不想参加典礼。",
+              "pinyin": "Wǒ bùxiǎng cānjiā diǎnlǐ.",
+              "english": "I don't want to participate in the ceremony.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3896-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "毕业典礼上，学生们向老师告别。",
+              "pinyin": "Bìyè diǎnlǐ shàng, xuéshēng men xiàng lǎoshī gàobié.",
+              "english": "At graduation, the students said farewell to their teachers.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3961",
+          "hanzi": "法规",
+          "pinyin": "fǎguī",
+          "meaning_en": "legislation; statute",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3961
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3961-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "道路法规必须被严格遵守。",
+              "pinyin": "Dàolù fǎguī bìxū bèi yángé zūnshǒu.",
+              "english": "The rule of the road must be strictly observed.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3961-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "企业应当遵守相关环保法规。",
+              "pinyin": "Qǐyè yīngdāng zūnshǒu xiāngguān huánbǎo fǎguī.",
+              "english": "Companies should comply with relevant environmental regulations.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4043",
+          "hanzi": "革命",
+          "pinyin": "gémìng",
+          "meaning_en": "to withdraw the mandate of heaven (and transition to a new dynasty) (original meaning); to revolt (against sb or sth); to revolutionize (sth)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adjective"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4043
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4043-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我在写一篇有关法国大革命的论文。",
+              "pinyin": "Wǒ zài xiě yī piān yǒuguān fǎguó dà gémìng de lùnwén.",
+              "english": "I'm writing a paper on the French Revolution.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4043-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这场革命已经带来了很多改变。",
+              "pinyin": "Zhè chǎng gémìng yǐjīng dàilái le hěn duō gǎibiàn.",
+              "english": "The revolution has brought about many changes.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4053",
+          "hanzi": "公安",
+          "pinyin": "gōng’ān",
+          "meaning_en": "(Ministry of) Public Security; public safety; public security",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4053
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4053-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "公安人员把小偷抓住了。",
+              "pinyin": "Gōng’ān rényuán bǎ xiǎotōu zhuāzhù le.",
+              "english": "The policeman arrested the thief.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4053-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公安机关正在调查此案。",
+              "pinyin": "Gōng’ān jīguān zhèngzài diàochá cǐ àn.",
+              "english": "Public security authorities are investigating the case.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4054",
+          "hanzi": "公告",
+          "pinyin": "gōnggào",
+          "meaning_en": "post; announcement",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4054
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4054-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你看门口的公告了吗？",
+              "pinyin": "Nǐ kānmén kǒu de gōnggào le ma?",
+              "english": "Have you seen the notice at the entrance?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4054-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校发布公告，说明报名办法。",
+              "pinyin": "Xuéxiào fābù gōnggào, shuōmíng bàomíng bànfǎ.",
+              "english": "The school issued a notice explaining how to register.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4056",
+          "hanzi": "公民",
+          "pinyin": "gōngmín",
+          "meaning_en": "citizen",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4056
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4056-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我是美国的公民。",
+              "pinyin": "Wǒ shì měiguó de gōngmín.",
+              "english": "I'm an American citizen.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4056-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "法律保护公民的基本权利。",
+              "pinyin": "Fǎlǜ bǎohù gōngmín de jīběn quánlì.",
+              "english": "The law protects citizens' basic rights.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4058",
+          "hanzi": "公益",
+          "pinyin": "gōngyì",
+          "meaning_en": "public good; public welfare; public interest",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4058
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4058-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你愿意参加公益活动吗？",
+              "pinyin": "Nǐ yuànyì cānjiā gōngyì huódòng ma?",
+              "english": "Would you like to join a charity activity?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4058-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这场公益演出为山区学校筹集了资金。",
+              "pinyin": "Zhè chǎng gōngyì yǎnchū wèi shānqū xuéxiào chóují le zījīn.",
+              "english": "This charity performance raised funds for mountain schools.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4059",
+          "hanzi": "公元",
+          "pinyin": "gōngyuán",
+          "meaning_en": "CE (Common Era); Christian Era; AD (Anno Domini)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4059
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4059-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是公元多少年的事？",
+              "pinyin": "Zhè shì gōngyuán duōshao nián de shì?",
+              "english": "What year of the Common Era did this happen in?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4059-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "年表用公元纪年记录历史。",
+              "pinyin": "Nián biǎo yòng gōngyuán jì nián jìlù lìshǐ.",
+              "english": "The chronology records history using the Common Era dating system.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4061",
+          "hanzi": "公众",
+          "pinyin": "gōngzhòng",
+          "meaning_en": "public",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4061
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4061-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "展览大大地吸引了公众的注意。",
+              "pinyin": "Zhǎnlǎn dàdà de xīyǐn le gōngzhòng de zhùyì.",
+              "english": "The exhibition has drawn much attention from the public.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4061-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公众安全意识近年来有所提高。",
+              "pinyin": "Gōngzhòng ānquán yìshí jìnnián lái yǒusuǒ tígāo.",
+              "english": "Public awareness of safety has increased in recent years.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 补贴 (bǔtiē)",
+        "explanation": "补贴 (bǔtiē) means “subsidy; to subsidize” (verb).",
+        "example_id": "ex-3670-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 朝代 (cháodài)",
+        "explanation": "朝代 (cháodài) means “dynasty; reign (of a king)” (noun).",
+        "example_id": "ex-3742-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-3670-1",
+      "ex-3742-1",
+      "ex-3749-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 撤销?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 撤销 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 补贴 (subsidy) and 朝代 (dynasty).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“补贴”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“补贴”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “bǔtiē” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “subsidy”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "朝代",
+              "pinyin": "cháodài",
+              "meaning_en": "dynasty"
+            },
+            {
+              "id": "b",
+              "hanzi": "撤销",
+              "pinyin": "chèxiāo",
+              "meaning_en": "to cancel"
+            },
+            {
+              "id": "c",
+              "hanzi": "补贴",
+              "pinyin": "bǔtiē",
+              "meaning_en": "subsidy"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "补贴 (bǔtiē) means “subsidy”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “dynasty”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "撤销",
+              "pinyin": "chèxiāo",
+              "meaning_en": "to cancel"
+            },
+            {
+              "id": "b",
+              "hanzi": "朝代",
+              "pinyin": "cháodài",
+              "meaning_en": "dynasty"
+            },
+            {
+              "id": "c",
+              "hanzi": "补贴",
+              "pinyin": "bǔtiē",
+              "meaning_en": "subsidy"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "朝代 (cháodài) means “dynasty”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “to cancel”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "撤销",
+              "pinyin": "chèxiāo",
+              "meaning_en": "to cancel"
+            },
+            {
+              "id": "b",
+              "hanzi": "补贴",
+              "pinyin": "bǔtiē",
+              "meaning_en": "subsidy"
+            },
+            {
+              "id": "c",
+              "hanzi": "朝代",
+              "pinyin": "cháodài",
+              "meaning_en": "dynasty"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "撤销 (chèxiāo) means “to cancel”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Society & Community",
+        "context_en": "Two advanced learners review how key society & community terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“补贴”和“朝代”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “bǔtiē” hé “cháodài”.",
+            "english": "Lately when discussing this topic, we often mention \"补贴\" (subsidy) and \"朝代\" (dynasty)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“撤销”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “chèxiāo”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"撤销\" (to cancel), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“崇拜”和“传承”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “chóngbài” hé “chuánchéng” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"崇拜\" (to worship) and \"传承\" (to pass on (to future generations)) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“大臣”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “dàchén” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"大臣\" (chancellor (of a monarchy)) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 补贴 / 朝代",
+          "explanation_en": "Use 在……中 / 用……来 to situate 补贴 (subsidy) and 朝代 (dynasty) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 补贴 / 朝代 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + bǔtiē / cháodài + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 补贴 / 朝代 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“补贴”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “bǔtiē” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"补贴\" (subsidy) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“朝代”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “cháodài”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"朝代\" (dynasty), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 撤销 / 崇拜",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 撤销 and 崇拜 across registers.",
+          "pattern_hanzi": "不仅 + 撤销 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + chèxiāo + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 撤销, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“撤销”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “chèxiāo” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"撤销\" (to cancel) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“崇拜”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “chóngbài” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"崇拜\" (to worship) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 补贴, 朝代, 撤销, 崇拜, and 传承.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“补贴”与“朝代”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “bǔtiē” yǔ “cháodài” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"补贴\" and \"朝代\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 撤销 (to cancel).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“撤销”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “chèxiāo” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"撤销\" (to cancel)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 崇拜 (to worship).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“崇拜”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “chóngbài” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"崇拜\" (to worship) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 传承 (to pass on (to future generations)).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“传承”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “chuánchéng”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"传承\" (to pass on (to future generations)) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Society & Community Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“补贴”和“朝代”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“撤销”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “bǔtiē” hé “cháodài” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “chèxiāo” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"补贴\" and \"朝代\" is very important. Many learners initially memorize only literal meanings while overlooking how \"撤销\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“崇拜”和“传承”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “chóngbài” hé “chuánchéng” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"崇拜\" and \"传承\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 撤销?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 崇拜 and 传承 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 补贴 and 朝代 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“补贴”和“朝代”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “bǔtiē” hé “cháodài” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"补贴\" and \"朝代\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 撤销 (to cancel).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“撤销”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “chèxiāo”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"撤销\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 补贴 (bǔtiē) from 朝代 (cháodài) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Watch polyphonic characters and tone accuracy in this lesson, especially 传 (chuán / zhuàn) in 传承.",
+      "review": {
+        "can_do": [
+          "Use 补贴 and 朝代 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 17 society & community terms."
+        ],
+        "entry_ids": [
+          3670,
+          3742,
+          3749,
+          3778,
+          3801,
+          3844,
+          3852,
+          3881,
+          3896,
+          3961,
+          4043,
+          4053,
+          4054,
+          4056,
+          4058,
+          4059,
+          4061
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-society-government-law-society-community-1--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-society-community-1--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-society-government-law-society-community-1--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-society-community-1--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 补贴 / 朝代",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-society-community-1--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 撤销 / 崇拜",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-society-government-law-society-community-1--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-society-community-1--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-society-government-law-society-community-1--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-society-community-1--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-society-government-law-society-community-1--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-society-community-1--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-society-community-1--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-society-government-law-society-community-1--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-society-community-1--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 撤销?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-society-community-1--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 补贴 (subsidy) and 朝代 (dynasty).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-society-community-1--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “subsidy”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-society-community-1--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “dynasty”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-society-community-1--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “to cancel”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

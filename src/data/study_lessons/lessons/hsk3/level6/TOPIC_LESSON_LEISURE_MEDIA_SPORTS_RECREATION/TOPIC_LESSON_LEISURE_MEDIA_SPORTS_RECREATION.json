@@ -1,0 +1,1576 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-leisure-media-sports-recreation",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Sports & Recreation",
+    "subtitle": "Key vocabulary including 败, 棒球, 奔跑, 场馆, 季军",
+    "description": "Learn to discuss sports & recreation in depth using 17 advanced terms such as 败, 棒球, 奔跑.",
+    "slug": "hsk6-leisure-media-sports-recreation"
+  },
+  "classification": {
+    "primary_topic_id": "leisure-media",
+    "topic_ids": [
+      "leisure-media"
+    ],
+    "tags": [
+      "sports",
+      "media",
+      "culture"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "sports-recreation",
+    "subtopic_ids": [
+      "sports-recreation"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core sports & recreation terms: 败, 棒球, 奔跑, 场馆, 季军, 奖牌.",
+    "Apply 金牌, 棋子, 赛事, 台球, 体操, 田径 accurately in formal and conversational contexts.",
+    "Integrate 围棋, 象棋, 亚军, 银牌, 主办 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "两": "Characters:两",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "举": "Characters:举",
+    "久": "Characters:久",
+    "之": "Characters:之",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "亚": "Characters:亚",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "传": "Characters:传",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "做": "Characters:做",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "光": "Characters:光",
+    "免": "Characters:免",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "军": "Characters:军",
+    "决": "Characters:决",
+    "准": "Characters:准",
+    "分": "Characters:分",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "化": "Characters:化",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "历": "Characters:历",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "台": "Characters:台",
+    "史": "Characters:史",
+    "各": "Characters:各",
+    "合": "Characters:合",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "员": "Characters:员",
+    "和": "Characters:和",
+    "哪": "Characters:哪",
+    "因": "Characters:因",
+    "园": "Characters:园",
+    "围": "Characters:围",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "均": "Characters:均",
+    "坐": "Characters:坐",
+    "基": "Characters:基",
+    "境": "Characters:境",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "奔": "Characters:奔",
+    "奖": "Characters:奖",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "季": "Characters:季",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "它": "Characters:它",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "局": "Characters:局",
+    "届": "Characters:届",
+    "展": "Characters:展",
+    "差": "Characters:差",
+    "布": "Characters:布",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "度": "Characters:度",
+    "延": "Characters:延",
+    "建": "Characters:建",
+    "式": "Characters:式",
+    "径": "Characters:径",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "思": "Characters:思",
+    "恩": "Characters:恩",
+    "悠": "Characters:悠",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "所": "Characters:所",
+    "手": "Characters:手",
+    "打": "Characters:打",
+    "把": "Characters:把",
+    "择": "Characters:择",
+    "拿": "Characters:拿",
+    "持": "Characters:持",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "操": "Characters:操",
+    "支": "Characters:支",
+    "改": "Characters:改",
+    "放": "Characters:放",
+    "效": "Characters:效",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "日": "Characters:日",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "晨": "Characters:晨",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "术": "Characters:术",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "枚": "Characters:枚",
+    "果": "Characters:果",
+    "树": "Characters:树",
+    "核": "Characters:核",
+    "棋": "Characters:棋",
+    "棒": "Characters:棒",
+    "楚": "Characters:楚",
+    "次": "Characters:次",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "法": "Characters:法",
+    "注": "Characters:注",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "清": "Characters:清",
+    "滑": "Characters:滑",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "爷": "Characters:爷",
+    "牌": "Characters:牌",
+    "献": "Characters:献",
+    "球": "Characters:球",
+    "理": "Characters:理",
+    "用": "Characters:用",
+    "田": "Characters:田",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "盘": "Characters:盘",
+    "直": "Characters:直",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "着": "Characters:着",
+    "研": "Characters:研",
+    "确": "Characters:确",
+    "碍": "Characters:碍",
+    "离": "Characters:离",
+    "积": "Characters:积",
+    "移": "Characters:移",
+    "程": "Characters:程",
+    "究": "Characters:究",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "统": "Characters:统",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "艺": "Characters:艺",
+    "草": "Characters:草",
+    "获": "Characters:获",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谁": "Characters:谁",
+    "谨": "Characters:谨",
+    "象": "Characters:象",
+    "败": "Characters:败",
+    "赛": "Characters:赛",
+    "起": "Characters:起",
+    "跑": "Characters:跑",
+    "距": "Characters:距",
+    "达": "Characters:达",
+    "迎": "Characters:迎",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "通": "Characters:通",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "金": "Characters:金",
+    "银": "Characters:银",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "阅": "Characters:阅",
+    "队": "Characters:队",
+    "际": "Characters:际",
+    "障": "Characters:障",
+    "难": "Characters:难",
+    "雨": "Characters:雨",
+    "青": "Characters:青",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "项": "Characters:项",
+    "颗": "Characters:颗",
+    "题": "Characters:题",
+    "风": "Characters:风",
+    "饭": "Characters:饭",
+    "馆": "Characters:馆",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "17 HSK 6 words for sports & recreation.",
+      "focus": "Master register, collocation, and nuanced usage for 败, 棒球, and 奔跑."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-3613",
+          "hanzi": "败",
+          "pinyin": "bài",
+          "meaning_en": "to lose; be defeated",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3613
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3613-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们队昨天败给了他们。",
+              "pinyin": "Wǒmen duì zuótiān bài gěi le tāmen.",
+              "english": "Our team lost to them yesterday.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3613-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "客队在决赛中以一分之差败给主队。",
+              "pinyin": "Kèduì zài juésài zhōng yǐ yì fēn zhī chā bài gěi zhǔduì.",
+              "english": "The visiting team lost to the home side by one point in the final.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3621",
+          "hanzi": "棒球",
+          "pinyin": "bàngqiú",
+          "meaning_en": "baseball",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3621
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3621-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你会打棒球吗？",
+              "pinyin": "Nǐ huì dǎ bàngqiú ma?",
+              "english": "Do you know how to play baseball?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3621-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "棒球比赛因大雨而延期举行。",
+              "pinyin": "Bàngqiú bǐsài yīn dàyǔ ér yánqī jǔxíng.",
+              "english": "The baseball game was postponed because of heavy rain.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3644",
+          "hanzi": "奔跑",
+          "pinyin": "bēnpǎo",
+          "meaning_en": "to run quickly",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3644
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3644-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "孩子们在草地上奔跑。",
+              "pinyin": "Háizi men zài cǎodì shàng bēnpǎo.",
+              "english": "The children are running across the grass.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3644-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "孩子们迎着晨风在操场奔跑。",
+              "pinyin": "Háizimen yíng zhe chénfēng zài cāochǎng bēnpǎo.",
+              "english": "The children ran across the playground in the morning breeze.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3734",
+          "hanzi": "场馆",
+          "pinyin": "chǎngguǎn",
+          "meaning_en": "sporting venue; arena",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3734
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3734-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "比赛场馆离这儿远吗？",
+              "pinyin": "Bǐsài chǎngguǎn lí zhèr yuǎn ma?",
+              "english": "Is the competition venue far from here?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3734-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "所有场馆均设有无障碍通道。",
+              "pinyin": "Suǒyǒu chǎngguǎn jūn shèyǒu wúzhàng'ài tōngdào.",
+              "english": "All venues have accessible entrances.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4225",
+          "hanzi": "季军",
+          "pinyin": "jìjūn",
+          "meaning_en": "third in a race; bronze medalist",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4225
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4225-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你们拿了季军？",
+              "pinyin": "Nǐmen ná le jìjūn?",
+              "english": "You came third?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4225-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她在本届比赛中获得季军。",
+              "pinyin": "Tā zài běnjiè bǐsài zhōng huòdé jìjūn.",
+              "english": "She finished third in this competition.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4266",
+          "hanzi": "奖牌",
+          "pinyin": "jiǎngpái",
+          "meaning_en": "medal (awarded as a prize)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4266
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4266-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把奖牌给我看看。",
+              "pinyin": "Bǎ jiǎngpái gěi wǒ kànkan.",
+              "english": "Let me see your medal.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4266-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她将奖牌献给了一直支持她的家人。",
+              "pinyin": "Tā jiāng jiǎngpái xiàn gěi le yìzhí zhīchí tā de jiārén.",
+              "english": "She dedicated her medal to the family who had always supported her.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4301",
+          "hanzi": "金牌",
+          "pinyin": "jīnpái",
+          "meaning_en": "gold medal",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4301
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4301-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我得了金牌。",
+              "pinyin": "Wǒ déle jīnpái.",
+              "english": "I won the gold medal.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4301-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "运动员将金牌献给了恩师。",
+              "pinyin": "Yùndòngyuán jiāng jīnpái xiàngěi le ēnshī.",
+              "english": "The athlete dedicated the gold medal to the teacher who had guided her.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4617",
+          "hanzi": "棋子",
+          "pinyin": "qízǐ",
+          "meaning_en": "chess piece; (fig.) a pawn (used by others for their own purposes)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4617
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4617-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这颗棋子放哪儿？",
+              "pinyin": "Zhè kē qízǐ fàng nǎr?",
+              "english": "Where should I put this game piece?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4617-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他移动棋子，改变了棋盘上的局面。",
+              "pinyin": "Tā yídòng qízǐ, gǎibiàn le qípán shàng de júmiàn.",
+              "english": "He moved a piece, changing the situation on the board.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4725",
+          "hanzi": "赛事",
+          "pinyin": "sàishì",
+          "meaning_en": "competition (e.g. sporting)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4725
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4725-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你关注今年的赛事吗？",
+              "pinyin": "Nǐ guānzhù jīnnián de sàishì ma?",
+              "english": "Are you following this year's sporting events?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4725-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "主办方公布了各项赛事的日程。",
+              "pinyin": "Zhǔbànfāng gōngbù le gè xiàng sàishì de rìchéng.",
+              "english": "The organizers announced the schedules for the sporting events.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4858",
+          "hanzi": "台球",
+          "pinyin": "táiqiú",
+          "meaning_en": "billiards",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4858
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4858-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "地球比台球更光滑。",
+              "pinyin": "Dìqiú bǐ táiqiú gèng guānghuá.",
+              "english": "The Earth is smoother than a billiard ball.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4858-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "两名选手正在进行台球比赛。",
+              "pinyin": "Liǎng míng xuǎnshǒu zhèngzài jìnxíng táiqiú bǐsài.",
+              "english": "Two players are competing in a billiards match.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4884",
+          "hanzi": "体操",
+          "pinyin": "tǐcāo",
+          "meaning_en": "gymnastic; gymnastics",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4884
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4884-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "该做体操了！",
+              "pinyin": "Gāi zuò tǐcāo le!",
+              "english": "We're supposed to do gymnastics now!",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4884-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她每天练习体操的基本动作。",
+              "pinyin": "Tā měitiān liànxí tǐcāo de jīběn dòngzuò.",
+              "english": "She practices basic gymnastics movements every day.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4896",
+          "hanzi": "田径",
+          "pinyin": "tiánjìng",
+          "meaning_en": "track and field (athletics)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4896
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4896-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你参加田径队了吗？",
+              "pinyin": "Nǐ cānjiā tiánjìng duì le ma?",
+              "english": "Have you joined the track and field team?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4896-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "田径比赛将在新建场馆举行。",
+              "pinyin": "Tiánjìng bǐsài jiāng zài xīnjiàn chǎngguǎn jǔxíng.",
+              "english": "The track and field competition will take place at the new venue.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4972",
+          "hanzi": "围棋",
+          "pinyin": "wéiqí",
+          "meaning_en": "the game of Go",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4972
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4972-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我想学围棋。",
+              "pinyin": "Wǒ xiǎng xué wéiqí.",
+              "english": "I want to learn how to play \"Go\".",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4972-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "两位老人坐在树下研究围棋。",
+              "pinyin": "Liǎng wèi lǎorén zuò zài shù xià yánjiū wéiqí.",
+              "english": "The two elderly people sat beneath the tree studying Go.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5044",
+          "hanzi": "象棋",
+          "pinyin": "xiàngqí",
+          "meaning_en": "Chinese chess",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5044
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5044-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "爷爷晚饭后常去公园下象棋。",
+              "pinyin": "Yéye wǎnfàn hòu cháng qù gōngyuán xià xiàngqí.",
+              "english": "Grandpa often goes to the park to play Chinese chess after dinner.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5044-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "中国象棋有着悠久的历史传统。",
+              "pinyin": "Zhōngguó xiàngqí yǒuzhe yōujiǔ de lìshǐ chuántǒng.",
+              "english": "Chinese chess has a long historical tradition.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5100",
+          "hanzi": "亚军",
+          "pinyin": "yàjūn",
+          "meaning_en": "second place (in a sports contest); runner-up",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5100
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5100-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你们这次拿了亚军？",
+              "pinyin": "Nǐmen zhè cì ná le yàjūn?",
+              "english": "You came second this time?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5100-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她以微小差距获得了亚军。",
+              "pinyin": "Tā yǐ wēixiǎo chājù huòdé le yàjūn.",
+              "english": "She finished second by a narrow margin.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5177",
+          "hanzi": "银牌",
+          "pinyin": "yínpái",
+          "meaning_en": "silver medal",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5177
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5177-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你把银牌放在哪里了？",
+              "pinyin": "Nǐ bǎ yínpái fàng zài nǎlǐ le?",
+              "english": "Where did you put your silver medal?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5177-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她在决赛中获得了一枚银牌。",
+              "pinyin": "Tā zài juésài zhōng huòdé le yī méi yínpái.",
+              "english": "She won a silver medal in the final.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5344",
+          "hanzi": "主办",
+          "pinyin": "zhǔbàn",
+          "meaning_en": "to organize; to host (a conference or sports event)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "sports-recreation",
+          "subtopic_ids": [
+            "sports-recreation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5344
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5344-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这次活动是谁主办的？",
+              "pinyin": "Zhè cì huódòng shì shéi zhǔbàn de?",
+              "english": "Who is organizing this event?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5344-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "文化中心主办了一场青年艺术展。",
+              "pinyin": "Wénhuà zhōngxīn zhǔbàn le yī chǎng qīngnián yìshù zhǎn.",
+              "english": "The cultural center organized an exhibition of young artists' work.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 败 (bài)",
+        "explanation": "败 (bài) means “to lose; be defeated” (verb).",
+        "example_id": "ex-3613-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 棒球 (bàngqiú)",
+        "explanation": "棒球 (bàngqiú) means “baseball” (noun).",
+        "example_id": "ex-3621-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-3613-1",
+      "ex-3621-1",
+      "ex-3644-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 奔跑?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 奔跑 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 败 (to lose) and 棒球 (baseball).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“败”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“败”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “bài” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “to lose”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "棒球",
+              "pinyin": "bàngqiú",
+              "meaning_en": "baseball"
+            },
+            {
+              "id": "b",
+              "hanzi": "奔跑",
+              "pinyin": "bēnpǎo",
+              "meaning_en": "to run quickly"
+            },
+            {
+              "id": "c",
+              "hanzi": "败",
+              "pinyin": "bài",
+              "meaning_en": "to lose"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "败 (bài) means “to lose”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “baseball”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "奔跑",
+              "pinyin": "bēnpǎo",
+              "meaning_en": "to run quickly"
+            },
+            {
+              "id": "b",
+              "hanzi": "棒球",
+              "pinyin": "bàngqiú",
+              "meaning_en": "baseball"
+            },
+            {
+              "id": "c",
+              "hanzi": "败",
+              "pinyin": "bài",
+              "meaning_en": "to lose"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "棒球 (bàngqiú) means “baseball”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “to run quickly”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "奔跑",
+              "pinyin": "bēnpǎo",
+              "meaning_en": "to run quickly"
+            },
+            {
+              "id": "b",
+              "hanzi": "败",
+              "pinyin": "bài",
+              "meaning_en": "to lose"
+            },
+            {
+              "id": "c",
+              "hanzi": "棒球",
+              "pinyin": "bàngqiú",
+              "meaning_en": "baseball"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "奔跑 (bēnpǎo) means “to run quickly”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Sports & Recreation",
+        "context_en": "Two advanced learners review how key sports & recreation terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“败”和“棒球”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “bài” hé “bàngqiú”.",
+            "english": "Lately when discussing this topic, we often mention \"败\" (to lose) and \"棒球\" (baseball)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“奔跑”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “bēnpǎo”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"奔跑\" (to run quickly), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“场馆”和“季军”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “chǎngguǎn” hé “jìjūn” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"场馆\" (sporting venue) and \"季军\" (third in a race) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“奖牌”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “jiǎngpái” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"奖牌\" (medal (awarded as a prize)) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 败 / 棒球",
+          "explanation_en": "Use 在……中 / 用……来 to situate 败 (to lose) and 棒球 (baseball) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 败 / 棒球 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + bài / bàngqiú + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 败 / 棒球 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“败”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “bài” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"败\" (to lose) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“棒球”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “bàngqiú”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"棒球\" (baseball), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 奔跑 / 场馆",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 奔跑 and 场馆 across registers.",
+          "pattern_hanzi": "不仅 + 奔跑 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + bēnpǎo + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 奔跑, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“奔跑”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “bēnpǎo” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"奔跑\" (to run quickly) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“场馆”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “chǎngguǎn” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"场馆\" (sporting venue) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 败, 棒球, 奔跑, 场馆, and 季军.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“败”与“棒球”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “bài” yǔ “bàngqiú” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"败\" and \"棒球\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 奔跑 (to run quickly).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“奔跑”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “bēnpǎo” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"奔跑\" (to run quickly)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 场馆 (sporting venue).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“场馆”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “chǎngguǎn” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"场馆\" (sporting venue) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 季军 (third in a race).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“季军”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “jìjūn”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"季军\" (third in a race) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Sports & Recreation Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“败”和“棒球”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“奔跑”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “bài” hé “bàngqiú” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “bēnpǎo” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"败\" and \"棒球\" is very important. Many learners initially memorize only literal meanings while overlooking how \"奔跑\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“场馆”和“季军”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “chǎngguǎn” hé “jìjūn” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"场馆\" and \"季军\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 奔跑?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 场馆 and 季军 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 败 and 棒球 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“败”和“棒球”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “bài” hé “bàngqiú” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"败\" and \"棒球\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 奔跑 (to run quickly).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“奔跑”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “bēnpǎo”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"奔跑\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 败 (bài) from 棒球 (bàngqiú) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 败 (bài), 棒球 (bàngqiú), 奔跑 (bēnpǎo).",
+      "review": {
+        "can_do": [
+          "Use 败 and 棒球 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 17 sports & recreation terms."
+        ],
+        "entry_ids": [
+          3613,
+          3621,
+          3644,
+          3734,
+          4225,
+          4266,
+          4301,
+          4617,
+          4725,
+          4858,
+          4884,
+          4896,
+          4972,
+          5044,
+          5100,
+          5177,
+          5344
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-leisure-media-sports-recreation--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-leisure-media-sports-recreation--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-leisure-media-sports-recreation--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-leisure-media-sports-recreation--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 败 / 棒球",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-leisure-media-sports-recreation--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 奔跑 / 场馆",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-leisure-media-sports-recreation--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-leisure-media-sports-recreation--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-leisure-media-sports-recreation--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-leisure-media-sports-recreation--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-leisure-media-sports-recreation--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-leisure-media-sports-recreation--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-leisure-media-sports-recreation--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-leisure-media-sports-recreation--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-leisure-media-sports-recreation--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 奔跑?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-leisure-media-sports-recreation--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 败 (to lose) and 棒球 (baseball).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-leisure-media-sports-recreation--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “to lose”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-leisure-media-sports-recreation--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “baseball”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-leisure-media-sports-recreation--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “to run quickly”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

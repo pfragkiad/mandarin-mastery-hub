@@ -1,0 +1,1721 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-abstract-concepts-4",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Abstract Concepts: Part 4",
+    "subtitle": "Key vocabulary including 泡, 骗子, 坡, 前提, 枪",
+    "description": "Learn to discuss abstract concepts in depth using 20 advanced terms such as 泡, 骗子, 坡.",
+    "slug": "hsk6-abstract-concepts-4"
+  },
+  "classification": {
+    "primary_topic_id": "abstract-concepts",
+    "topic_ids": [
+      "abstract-concepts"
+    ],
+    "tags": [
+      "concepts",
+      "reasoning",
+      "principles"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Recognize and use core abstract concepts terms: 泡, 骗子, 坡, 前提, 枪, 强化, 切实.",
+    "Apply 倾向, 情形, 区分, 渠道, 取代, 热点, 人为 accurately in formal and conversational contexts.",
+    "Integrate 人行道, 认定, 认知, 融入, 设想, 实质 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "久": "Characters:久",
+    "么": "Characters:么",
+    "乙": "Characters:乙",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "二": "Characters:二",
+    "于": "Characters:于",
+    "交": "Characters:交",
+    "产": "Characters:产",
+    "亲": "Characters:亲",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "任": "Characters:任",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "保": "Characters:保",
+    "修": "Characters:修",
+    "倾": "Characters:倾",
+    "做": "Characters:做",
+    "充": "Characters:充",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "关": "Characters:关",
+    "兵": "Characters:兵",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "养": "Characters:养",
+    "决": "Characters:决",
+    "准": "Characters:准",
+    "凭": "Characters:凭",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "切": "Characters:切",
+    "初": "Characters:初",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "化": "Characters:化",
+    "区": "Characters:区",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "历": "Characters:历",
+    "原": "Characters:原",
+    "参": "Characters:参",
+    "及": "Characters:及",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "史": "Characters:史",
+    "合": "Characters:合",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "员": "Characters:员",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "品": "Characters:品",
+    "售": "Characters:售",
+    "商": "Characters:商",
+    "善": "Characters:善",
+    "因": "Characters:因",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坏": "Characters:坏",
+    "坡": "Characters:坡",
+    "境": "Characters:境",
+    "士": "Characters:士",
+    "备": "Characters:备",
+    "复": "Characters:复",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妙": "Characters:妙",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "居": "Characters:居",
+    "展": "Characters:展",
+    "山": "Characters:山",
+    "工": "Characters:工",
+    "巧": "Characters:巧",
+    "差": "Characters:差",
+    "己": "Characters:己",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "底": "Characters:底",
+    "度": "Characters:度",
+    "建": "Characters:建",
+    "式": "Characters:式",
+    "强": "Characters:强",
+    "当": "Characters:当",
+    "录": "Characters:录",
+    "形": "Characters:形",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "快": "Characters:快",
+    "忽": "Characters:忽",
+    "态": "Characters:态",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "您": "Characters:您",
+    "情": "Characters:情",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "把": "Characters:把",
+    "拓": "Characters:拓",
+    "择": "Characters:择",
+    "按": "Characters:按",
+    "损": "Characters:损",
+    "排": "Characters:排",
+    "接": "Characters:接",
+    "推": "Characters:推",
+    "措": "Characters:措",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "揭": "Characters:揭",
+    "搭": "Characters:搭",
+    "改": "Characters:改",
+    "故": "Characters:故",
+    "效": "Characters:效",
+    "教": "Characters:教",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "施": "Characters:施",
+    "无": "Characters:无",
+    "旧": "Characters:旧",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "显": "Characters:显",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "枪": "Characters:枪",
+    "查": "Characters:查",
+    "校": "Characters:校",
+    "核": "Characters:核",
+    "楚": "Characters:楚",
+    "楼": "Characters:楼",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "步": "Characters:步",
+    "段": "Characters:段",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "沿": "Characters:沿",
+    "法": "Characters:法",
+    "泡": "Characters:泡",
+    "注": "Characters:注",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "深": "Characters:深",
+    "清": "Characters:清",
+    "渐": "Characters:渐",
+    "渠": "Characters:渠",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "物": "Characters:物",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "甲": "Characters:甲",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "着": "Characters:着",
+    "知": "Characters:知",
+    "破": "Characters:破",
+    "确": "Characters:确",
+    "示": "Characters:示",
+    "社": "Characters:社",
+    "积": "Characters:积",
+    "穿": "Characters:穿",
+    "章": "Characters:章",
+    "第": "Characters:第",
+    "等": "Characters:等",
+    "筑": "Characters:筑",
+    "管": "Characters:管",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "线": "Characters:线",
+    "练": "Characters:练",
+    "组": "Characters:组",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "网": "Characters:网",
+    "美": "Characters:美",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "育": "Characters:育",
+    "能": "Characters:能",
+    "腿": "Characters:腿",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "英": "Characters:英",
+    "茶": "Characters:茶",
+    "蜒": "Characters:蜒",
+    "蜿": "Characters:蜿",
+    "融": "Characters:融",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "被": "Characters:被",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "规": "Characters:规",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "触": "Characters:触",
+    "言": "Characters:言",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "详": "Characters:详",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "调": "Characters:调",
+    "谎": "Characters:谎",
+    "谨": "Characters:谨",
+    "质": "Characters:质",
+    "购": "Characters:购",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "路": "Characters:路",
+    "身": "Characters:身",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "逐": "Characters:逐",
+    "通": "Characters:通",
+    "造": "Characters:造",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "采": "Characters:采",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "销": "Characters:销",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "闻": "Characters:闻",
+    "阅": "Characters:阅",
+    "际": "Characters:际",
+    "陡": "Characters:陡",
+    "除": "Characters:除",
+    "障": "Characters:障",
+    "难": "Characters:难",
+    "集": "Characters:集",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "顺": "Characters:顺",
+    "顾": "Characters:顾",
+    "题": "Characters:题",
+    "验": "Characters:验",
+    "骗": "Characters:骗",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "20 HSK 6 words for abstract concepts.",
+      "focus": "Master register, collocation, and nuanced usage for 泡, 骗子, and 坡."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-4574",
+          "hanzi": "泡",
+          "pinyin": "pào",
+          "meaning_en": "bubble; foam; blister",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4574
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4574-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "茶要泡多久？",
+              "pinyin": "Chá yào pào duōjiǔ?",
+              "english": "How long should the tea steep?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4574-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "细小的气泡从水底升起。",
+              "pinyin": "Xìxiǎo de qì pào cóng shuǐdǐ shēngqǐ.",
+              "english": "Tiny bubbles rose from the bottom of the water.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4589",
+          "hanzi": "骗子",
+          "pinyin": "piànzi",
+          "meaning_en": "swindler; a cheat",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4589
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4589-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这正可以说明您是个骗子。",
+              "pinyin": "Zhè zhèng kěyǐ shuōmíng nín shì gè piànzi.",
+              "english": "That just goes to prove that you are a liar.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4589-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "骗子的谎言很快被揭穿。",
+              "pinyin": "Piànzi de huǎngyán hěn kuài bèi jiēchuān.",
+              "english": "The swindler's lies were quickly exposed.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4604",
+          "hanzi": "坡",
+          "pinyin": "pō",
+          "meaning_en": "slope; hillside; sloping; inclined",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4604
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4604-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这坡太陡了。",
+              "pinyin": "Zhè pō tài dǒu le.",
+              "english": "This slope is too steep.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4604-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "小路沿着山坡蜿蜒而上。",
+              "pinyin": "Xiǎolù yánzhe shān pō wānyán ér shàng.",
+              "english": "The path wound up the hillside.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4637",
+          "hanzi": "前提",
+          "pinyin": "qiántí",
+          "meaning_en": "premise; precondition; prerequisite",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4637
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4637-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你这个结论的前提是什么？",
+              "pinyin": "Nǐ zhège jiélùn de qiántí shì shénme?",
+              "english": "What premise is your conclusion based on?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4637-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "充分准备是顺利完成任务的前提。",
+              "pinyin": "Chōngfèn zhǔnbèi shì shùnlì wánchéng rènwu de qiántí.",
+              "english": "Thorough preparation is a prerequisite for completing the task successfully.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4640",
+          "hanzi": "枪",
+          "pinyin": "qiāng",
+          "meaning_en": "gun; firearm; rifle",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4640
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4640-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这把枪是道具吗？",
+              "pinyin": "Zhè bǎ qiāng shì dàojù ma?",
+              "english": "Is this gun a prop?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4640-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "士兵按规定保管自己的枪。",
+              "pinyin": "Shìbīng àn guīdìng bǎoguǎn zìjǐ de qiāng.",
+              "english": "The soldier stored his gun according to regulations.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4641",
+          "hanzi": "强化",
+          "pinyin": "qiánghuà",
+          "meaning_en": "to strengthen; to intensify",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4641
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4641-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个动作能强化腿部力量吗？",
+              "pinyin": "Zhège dòngzuò néng qiánghuà tuǐbù lìliàng ma?",
+              "english": "Can this movement strengthen the legs?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4641-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校进一步强化了安全教育。",
+              "pinyin": "Xuéxiào jìnyíbù qiánghuà le ānquán jiàoyù.",
+              "english": "The school further strengthened safety education.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4648",
+          "hanzi": "切实",
+          "pinyin": "qièshí",
+          "meaning_en": "feasible; realistic; practical",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4648
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4648-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个办法能切实解决问题吗？",
+              "pinyin": "Zhège bànfǎ néng qièshí jiějué wèntí ma?",
+              "english": "Can this approach effectively solve the problem?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4648-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "有关部门采取切实措施改善居住条件。",
+              "pinyin": "Yǒuguān bùmén cǎiqǔ qièshí cuòshī gǎishàn jūzhù tiáojiàn.",
+              "english": "The authorities took practical measures to improve living conditions.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4655",
+          "hanzi": "倾向",
+          "pinyin": "qīngxiàng",
+          "meaning_en": "trend; tendency; orientation",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4655
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4655-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我会更倾向于第二句话。",
+              "pinyin": "Wǒ huì gèng qīngxiàng yú dì'èr jù huà.",
+              "english": "I would prefer the second sentence.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4655-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "调查显示，顾客倾向于线上购物。",
+              "pinyin": "Diàochá xiǎnshì, gùkè qīngxiàng yú xiàn shàng gòuwù.",
+              "english": "The survey showed that customers tended to shop online.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4666",
+          "hanzi": "情形",
+          "pinyin": "qíngxing",
+          "meaning_en": "circumstances; situation; state of affairs",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4666
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4666-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "当时是什么情形？",
+              "pinyin": "Dāngshí shì shénme qíngxing?",
+              "english": "What was the situation like then?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4666-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "现场工作人员详细记录了当时的情形。",
+              "pinyin": "Xiànchǎng gōngzuò rényuán xiángxì jìlù le dāngshí de qíngxing.",
+              "english": "On-site staff recorded the circumstances at the time in detail.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4673",
+          "hanzi": "区分",
+          "pinyin": "qūfēn",
+          "meaning_en": "to differentiate; to draw a distinction; to divide into categories",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4673
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4673-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里的甲和乙怎么区分？",
+              "pinyin": "Zhèlǐ de jiǎ hé yǐ zěnme qūfēn?",
+              "english": "How do you distinguish A and B here?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4673-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "只凭长相的话很难区分英国人和美国人。",
+              "pinyin": "Zhǐ píng zhǎngxiàng dehuà hěn nán qūfēn yīngguórén héměi guórén.",
+              "english": "It's hard to tell Englishmen from Americans just by the way they look.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4674",
+          "hanzi": "渠道",
+          "pinyin": "qúdào",
+          "meaning_en": "irrigation ditch; (fig.) channel; avenue",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4674
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4674-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你通过什么渠道买到的？",
+              "pinyin": "Nǐ tōngguò shénme qúdào mǎidào de?",
+              "english": "Through what channel did you buy it?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4674-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "商家拓展了产品销售渠道。",
+              "pinyin": "Shāngjiā tuòzhǎn le chǎnpǐn xiāoshòu qúdào.",
+              "english": "The seller expanded the product's sales channels.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4676",
+          "hanzi": "取代",
+          "pinyin": "qǔdài",
+          "meaning_en": "to replace; to supersede; to supplant",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4676
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4676-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我无法取代她做英语老师。",
+              "pinyin": "Wǒ wúfǎ qǔdài tā zuò yīngyǔ lǎoshī.",
+              "english": "I can't take the place of her as an English teacher.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4676-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新事物取代旧事物推动历史发展。",
+              "pinyin": "Xīn shìwù qǔdài jiùshì wù tuīdòng lìshǐ fāzhǎn.",
+              "english": "History develops through the replacement of the old by the new.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4688",
+          "hanzi": "热点",
+          "pinyin": "rèdiǎn",
+          "meaning_en": "hot spot; point of special interest",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4688
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4688-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "最近网上有什么新闻热点？",
+              "pinyin": "Zuìjìn wǎngshàng yǒu shénme xīnwén rèdiǎn?",
+              "english": "What are the trending news topics online lately?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4688-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "养老问题成为社会关注的热点。",
+              "pinyin": "Yǎnglǎo wèntí chéngwéi shèhuì guānzhù de rèdiǎn.",
+              "english": "Elderly care became a major topic of public interest.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4700",
+          "hanzi": "人为",
+          "pinyin": "rénwéi",
+          "meaning_en": "artificial; man-made; having human cause or origin",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4700
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4700-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个故障是人为造成的吗？",
+              "pinyin": "Zhège gùzhàng shì rénwéi zàochéng de ma?",
+              "english": "Was this fault caused by human action?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4700-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "调查排除了人为破坏的可能。",
+              "pinyin": "Diàochá páichú le rénwéi pòhuài de kěnéng.",
+              "english": "The investigation ruled out deliberate human damage.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4701",
+          "hanzi": "人行道",
+          "pinyin": "rénxíngdào",
+          "meaning_en": "sidewalk",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4701
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4701-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "在人行道上走。",
+              "pinyin": "Zài rénxíngdào shàng zǒu.",
+              "english": "Walk on the pavement.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4701-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工人修复了破损的人行道。",
+              "pinyin": "Gōngrén xiūfù le pòsǔn de rénxíngdào.",
+              "english": "The workers repaired the damaged sidewalk.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4704",
+          "hanzi": "认定",
+          "pinyin": "rèndìng",
+          "meaning_en": "to maintain (that sth is true); to determine (a fact); to believe firmly",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4704
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4704-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你怎么认定是他做的？",
+              "pinyin": "Nǐ zěnme rèndìng shì tā zuò de?",
+              "english": "How did you conclude that he did it?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4704-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "调查组认定设备故障是事故原因。",
+              "pinyin": "Diàochá zǔ rèndìng shèbèi gùzhàng shì shìgù yuányīn.",
+              "english": "The investigation team determined that equipment failure caused the accident.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4707",
+          "hanzi": "认知",
+          "pinyin": "rènzhī",
+          "meaning_en": "cognition; understanding",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4707
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4707-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这改变了我的认知。",
+              "pinyin": "Zhè gǎibiàn le wǒ de rènzhī.",
+              "english": "This changed my understanding.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4707-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "亲身体验加深了学生对生态的认知。",
+              "pinyin": "Qīnshēn tǐyàn jiāshēn le xuéshēng duìshēng tài de rènzhī.",
+              "english": "Firsthand experience deepened students' understanding of ecology.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4717",
+          "hanzi": "融入",
+          "pinyin": "róngrù",
+          "meaning_en": "to blend into; to integrate; to assimilate",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4717
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4717-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你融入新集体了吗？",
+              "pinyin": "Nǐ róngrù xīn jítǐ le ma?",
+              "english": "Have you settled into the new group?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4717-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "地方文化被巧妙地融入建筑设计。",
+              "pinyin": "Dìfāng wénhuà bèi qiǎomiào de róngrù jiànzhù shèjì.",
+              "english": "Local culture was skillfully incorporated into the architectural design.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4756",
+          "hanzi": "设想",
+          "pinyin": "shèxiǎng",
+          "meaning_en": "to imagine; to assume; to envisage",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4756
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4756-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我有一个设想。",
+              "pinyin": "Wǒ yǒu yīge shèxiǎng.",
+              "english": "I had a vision.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4756-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "设计师提出了改造旧楼的初步设想。",
+              "pinyin": "Shèjìshī tíchū le gǎizào jiù lóu de chūbù shèxiǎng.",
+              "english": "The designer proposed a preliminary plan for renovating the old building.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4792",
+          "hanzi": "实质",
+          "pinyin": "shízhì",
+          "meaning_en": "substance; essence",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4792
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4792-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "咱们先说问题的实质吧。",
+              "pinyin": "Zánmen xiānshuō wèntí de shízhì ba.",
+              "english": "Let's discuss the substance of the issue first.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4792-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "讨论逐渐触及问题的实质。",
+              "pinyin": "Tǎolùn zhújiàn chùjí wèntí de shízhì.",
+              "english": "The discussion gradually reached the heart of the issue.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 泡 (pào)",
+        "explanation": "泡 (pào) means “bubble; foam; blister” (noun).",
+        "example_id": "ex-4574-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 骗子 (piànzi)",
+        "explanation": "骗子 (piànzi) means “swindler; a cheat” (noun).",
+        "example_id": "ex-4589-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-4574-1",
+      "ex-4589-1",
+      "ex-4604-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 坡?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 坡 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 泡 (bubble) and 骗子 (swindler).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“泡”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“泡”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “pào” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “bubble”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "骗子",
+              "pinyin": "piànzi",
+              "meaning_en": "swindler"
+            },
+            {
+              "id": "b",
+              "hanzi": "坡",
+              "pinyin": "pō",
+              "meaning_en": "slope"
+            },
+            {
+              "id": "c",
+              "hanzi": "泡",
+              "pinyin": "pào",
+              "meaning_en": "bubble"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "泡 (pào) means “bubble”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “swindler”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "坡",
+              "pinyin": "pō",
+              "meaning_en": "slope"
+            },
+            {
+              "id": "b",
+              "hanzi": "骗子",
+              "pinyin": "piànzi",
+              "meaning_en": "swindler"
+            },
+            {
+              "id": "c",
+              "hanzi": "泡",
+              "pinyin": "pào",
+              "meaning_en": "bubble"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "骗子 (piànzi) means “swindler”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “slope”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "坡",
+              "pinyin": "pō",
+              "meaning_en": "slope"
+            },
+            {
+              "id": "b",
+              "hanzi": "泡",
+              "pinyin": "pào",
+              "meaning_en": "bubble"
+            },
+            {
+              "id": "c",
+              "hanzi": "骗子",
+              "pinyin": "piànzi",
+              "meaning_en": "swindler"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "坡 (pō) means “slope”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Abstract Concepts",
+        "context_en": "Two advanced learners review how key abstract concepts terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“泡”和“骗子”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “pào” hé “piànzi”.",
+            "english": "Lately when discussing this topic, we often mention \"泡\" (bubble) and \"骗子\" (swindler)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“坡”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “pō”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"坡\" (slope), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“前提”和“枪”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “qiántí” hé “qiāng” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"前提\" (premise) and \"枪\" (gun) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“强化”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “qiánghuà” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"强化\" (to strengthen) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 泡 / 骗子",
+          "explanation_en": "Use 在……中 / 用……来 to situate 泡 (bubble) and 骗子 (swindler) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 泡 / 骗子 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + pào / piànzi + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 泡 / 骗子 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“泡”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “pào” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"泡\" (bubble) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“骗子”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “piànzi”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"骗子\" (swindler), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 坡 / 前提",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 坡 and 前提 across registers.",
+          "pattern_hanzi": "不仅 + 坡 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + pō + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 坡, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“坡”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “pō” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"坡\" (slope) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“前提”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “qiántí” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"前提\" (premise) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 泡, 骗子, 坡, 前提, and 枪.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“泡”与“骗子”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “pào” yǔ “piànzi” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"泡\" and \"骗子\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 坡 (slope).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“坡”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “pō” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"坡\" (slope)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 前提 (premise).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“前提”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “qiántí” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"前提\" (premise) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 枪 (gun).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“枪”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “qiāng”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"枪\" (gun) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Abstract Concepts Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“泡”和“骗子”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“坡”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “pào” hé “piànzi” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “pō” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"泡\" and \"骗子\" is very important. Many learners initially memorize only literal meanings while overlooking how \"坡\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“前提”和“枪”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “qiántí” hé “qiāng” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"前提\" and \"枪\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 坡?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 前提 and 枪 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 泡 and 骗子 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“泡”和“骗子”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “pào” hé “piànzi” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"泡\" and \"骗子\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 坡 (slope).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“坡”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “pō”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"坡\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 泡 (pào) from 骗子 (piànzi) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Watch polyphonic characters and tone accuracy in this lesson, especially 为 (wèi / wéi) in 人为, 行 (xíng / háng) in 人行道.",
+      "review": {
+        "can_do": [
+          "Use 泡 and 骗子 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 20 abstract concepts terms."
+        ],
+        "entry_ids": [
+          4574,
+          4589,
+          4604,
+          4637,
+          4640,
+          4641,
+          4648,
+          4655,
+          4666,
+          4673,
+          4674,
+          4676,
+          4688,
+          4700,
+          4701,
+          4704,
+          4707,
+          4717,
+          4756,
+          4792
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-abstract-concepts-4--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-abstract-concepts-4--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-abstract-concepts-4--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-abstract-concepts-4--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 泡 / 骗子",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-abstract-concepts-4--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 坡 / 前提",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-abstract-concepts-4--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-abstract-concepts-4--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-abstract-concepts-4--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-abstract-concepts-4--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-abstract-concepts-4--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-abstract-concepts-4--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-abstract-concepts-4--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-abstract-concepts-4--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-abstract-concepts-4--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 坡?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-abstract-concepts-4--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 泡 (bubble) and 骗子 (swindler).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-abstract-concepts-4--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “bubble”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-abstract-concepts-4--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “swindler”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-abstract-concepts-4--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “slope”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

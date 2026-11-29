@@ -1,0 +1,1498 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-science-technology-digital-technology",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Digital Tech",
+    "subtitle": "Key vocabulary including 版本, 存储, 发电, 开启, 联网",
+    "description": "Learn to discuss digital tech in depth using 15 advanced terms such as 版本, 存储, 发电.",
+    "slug": "hsk6-science-technology-digital-technology"
+  },
+  "classification": {
+    "primary_topic_id": "science-technology",
+    "topic_ids": [
+      "science-technology"
+    ],
+    "tags": [
+      "digital",
+      "science",
+      "technology"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "digital-technology",
+    "subtopic_ids": [
+      "digital-technology",
+      "engineering-devices"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core digital tech terms: 版本, 存储, 发电, 开启, 联网.",
+    "Apply 浏览器, 流量, 喷, 启动, 启事 accurately in formal and conversational contexts.",
+    "Integrate 人工智能, 扫描, 事务, 收藏, 文档 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "两": "Characters:两",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "交": "Characters:交",
+    "产": "Characters:产",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "份": "Characters:份",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "修": "Characters:修",
+    "储": "Characters:储",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "准": "Characters:准",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "划": "Characters:划",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "功": "Characters:功",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "区": "Characters:区",
+    "升": "Characters:升",
+    "博": "Characters:博",
+    "却": "Characters:却",
+    "历": "Characters:历",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "古": "Characters:古",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "史": "Characters:史",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "启": "Characters:启",
+    "告": "Characters:告",
+    "员": "Characters:员",
+    "和": "Characters:和",
+    "哪": "Characters:哪",
+    "喜": "Characters:喜",
+    "喷": "Characters:喷",
+    "器": "Characters:器",
+    "因": "Characters:因",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "境": "Characters:境",
+    "增": "Characters:增",
+    "备": "Characters:备",
+    "复": "Characters:复",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "始": "Characters:始",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "存": "Characters:存",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "完": "Characters:完",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "密": "Characters:密",
+    "对": "Characters:对",
+    "寻": "Characters:寻",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "已": "Characters:已",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "幅": "Characters:幅",
+    "干": "Characters:干",
+    "平": "Characters:平",
+    "度": "Characters:度",
+    "座": "Characters:座",
+    "庭": "Characters:庭",
+    "建": "Characters:建",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "引": "Characters:引",
+    "张": "Characters:张",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "快": "Characters:快",
+    "忽": "Characters:忽",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "您": "Characters:您",
+    "情": "Characters:情",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "愿": "Characters:愿",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "所": "Characters:所",
+    "手": "Characters:手",
+    "扫": "Characters:扫",
+    "把": "Characters:把",
+    "招": "Characters:招",
+    "择": "Characters:择",
+    "据": "Characters:据",
+    "接": "Characters:接",
+    "描": "Characters:描",
+    "提": "Characters:提",
+    "插": "Characters:插",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "擎": "Characters:擎",
+    "收": "Characters:收",
+    "改": "Characters:改",
+    "效": "Characters:效",
+    "数": "Characters:数",
+    "整": "Characters:整",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "新": "Characters:新",
+    "无": "Characters:无",
+    "日": "Characters:日",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "景": "Characters:景",
+    "智": "Characters:智",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "朝": "Characters:朝",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "机": "Characters:机",
+    "权": "Characters:权",
+    "村": "Characters:村",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "栏": "Characters:栏",
+    "校": "Characters:校",
+    "核": "Characters:核",
+    "档": "Characters:档",
+    "楚": "Characters:楚",
+    "欢": "Characters:欢",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "泉": "Characters:泉",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "浏": "Characters:浏",
+    "涉": "Characters:涉",
+    "清": "Characters:清",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "版": "Characters:版",
+    "物": "Characters:物",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "登": "Characters:登",
+    "的": "Characters:的",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "着": "Characters:着",
+    "知": "Characters:知",
+    "确": "Characters:确",
+    "票": "Characters:票",
+    "积": "Characters:积",
+    "程": "Characters:程",
+    "空": "Characters:空",
+    "站": "Characters:站",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "筹": "Characters:筹",
+    "箱": "Characters:箱",
+    "篇": "Characters:篇",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "线": "Characters:线",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "络": "Characters:络",
+    "网": "Characters:网",
+    "翻": "Characters:翻",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "联": "Characters:联",
+    "聘": "Characters:聘",
+    "能": "Characters:能",
+    "脑": "Characters:脑",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "航": "Characters:航",
+    "节": "Characters:节",
+    "藏": "Characters:藏",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "览": "Characters:览",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "许": "Characters:许",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "证": "Characters:证",
+    "词": "Characters:词",
+    "译": "Characters:译",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谨": "Characters:谨",
+    "贴": "Characters:贴",
+    "资": "Characters:资",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "车": "Characters:车",
+    "软": "Characters:软",
+    "载": "Characters:载",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "通": "Characters:通",
+    "速": "Characters:速",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "邮": "Characters:邮",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "际": "Characters:际",
+    "难": "Characters:难",
+    "雾": "Characters:雾",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "页": "Characters:页",
+    "须": "Characters:须",
+    "题": "Characters:题",
+    "馆": "Characters:馆",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "15 HSK 6 words for digital tech.",
+      "focus": "Master register, collocation, and nuanced usage for 版本, 存储, and 发电."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-3617",
+          "hanzi": "版本",
+          "pinyin": "bǎnběn",
+          "meaning_en": "version; edition",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3617
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3617-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的软件是什么版本？",
+              "pinyin": "Nǐ de ruǎnjiàn shì shénme bǎnběn?",
+              "english": "Which version of the software do you have?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3617-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新版本修复了多个已知问题。",
+              "pinyin": "Xīn bǎnběn xiūfù le duō gè yǐzhī wèntí.",
+              "english": "The new version fixed several known issues.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3830",
+          "hanzi": "存储",
+          "pinyin": "cúnchǔ",
+          "meaning_en": "to store up; to stockpile; (computer) to save",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3830
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3830-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "手机存储空间不够了。",
+              "pinyin": "Shǒujī cúnchǔ kōngjiān búgòu le.",
+              "english": "My phone is running out of storage.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3830-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "服务器存储着大量历史资料。",
+              "pinyin": "Fúwùqì cúnchǔ zhe dàliàng lìshǐ zīliào.",
+              "english": "The server stores extensive historical records.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3951",
+          "hanzi": "发电",
+          "pinyin": "fādiàn",
+          "meaning_en": "to generate electricity; to send a telegram",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "engineering-devices",
+          "subtopic_ids": [
+            "engineering-devices"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3951
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3951-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里正在筹划建设一座发电站。",
+              "pinyin": "Zhèlǐ zhèngzài chóuhuà jiànshè yī zuò fādiàn zhàn.",
+              "english": "Plans are being drawn up to build a power station here.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3951-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "村里的小水电站开始发电。",
+              "pinyin": "Cūn lǐ de xiǎo shuǐ diàn zhàn kāishǐ fādiàn.",
+              "english": "The village's small hydropower station began generating electricity.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4363",
+          "hanzi": "开启",
+          "pinyin": "kāiqǐ",
+          "meaning_en": "to start; to begin; to initiate (an era, process, journey etc); (computing) to enable (a feature); (of a system or device) to start operating automatically; to self-initiate",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "engineering-devices",
+          "subtopic_ids": [
+            "engineering-devices"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4363
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4363-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "怎么开启这个功能？",
+              "pinyin": "Zěnme kāiqǐ zhège gōngnéng?",
+              "english": "How do I enable this feature?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4363-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新航线的开通开启了两地交流的新篇章。",
+              "pinyin": "Xīn hángxiàn de kāitōng kāiqǐ le liǎng de jiāoliú de xīn piānzhāng.",
+              "english": "The new air route opened a new chapter in exchanges between the two regions.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4444",
+          "hanzi": "联网",
+          "pinyin": "liánwǎng",
+          "meaning_en": "to connect (or be connected) to a network; to network",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4444
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4444-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "电脑联网了吗？",
+              "pinyin": "Diànnǎo liánwǎng le ma?",
+              "english": "Is the computer connected to the internet?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4444-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "设备联网后能够自动更新数据。",
+              "pinyin": "Shèbèi liánwǎng hòu nénggòu zìdòng gēngxīn shùjù.",
+              "english": "The device can update its data automatically once connected to the network.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4454",
+          "hanzi": "浏览器",
+          "pinyin": "liúlǎnqì",
+          "meaning_en": "browser (software)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4454
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4454-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你最喜欢哪一个网络浏览器？",
+              "pinyin": "Nǐ zuì xǐhuan nǎyīge wǎngluò liúlǎnqì?",
+              "english": "What's your favorite web browser?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4454-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "浏览器更新后，页面加载速度有所提高。",
+              "pinyin": "Liúlǎnqì gēngxīn hòu, yèmiàn jiāzài sùdù yǒusuǒ tígāo.",
+              "english": "Pages loaded faster after the browser update.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4457",
+          "hanzi": "流量",
+          "pinyin": "liúliàng",
+          "meaning_en": "flow rate; throughput of passengers; volume of traffic; (hydrology) discharge; data traffic; network traffic; website traffic; mobile data",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4457
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4457-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我这个月的手机流量快用完了。",
+              "pinyin": "Wǒ zhège yuè de shǒujī liúliàng kuài yòngwán le.",
+              "english": "I'm nearly out of mobile data this month.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4457-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "节日期间，景区的客流量大幅增加。",
+              "pinyin": "Jiérì qījiān, jǐngqū de kè liúliàng dàfú zēngjiā.",
+              "english": "Visitor numbers at the scenic area rose sharply during the holiday.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4581",
+          "hanzi": "喷",
+          "pinyin": "pēn",
+          "meaning_en": "to spout; to spurt; to spray; to puff; (slang) to criticize scathingly (esp. online)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4581
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4581-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别朝我喷水。",
+              "pinyin": "Bié cháo wǒ pēn shuǐ.",
+              "english": "Don't spray water at me.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4581-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "喷泉向空中喷出细密的水雾。",
+              "pinyin": "Pēn quán xiàng kōngzhōng pēn chū xìmì de shuǐwù.",
+              "english": "The fountain sprayed a fine mist into the air.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4618",
+          "hanzi": "启动",
+          "pinyin": "qǐdòng",
+          "meaning_en": "to start (a machine); (fig.) to set in motion; to launch (an operation)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "engineering-devices",
+          "subtopic_ids": [
+            "engineering-devices"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4618
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4618-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你必须重新启动你的电脑。",
+              "pinyin": "Nǐ bìxū chóngxīn qǐdòng nǐ de diànnǎo.",
+              "english": "You must reboot your computer.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4618-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他不情愿地启动引擎开车走了。",
+              "pinyin": "Tā bùqíngyuàn de qǐdòng yǐnqíng kāichē zǒu le.",
+              "english": "Reluctantly, he started the engine and drove off.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4621",
+          "hanzi": "启事",
+          "pinyin": "qǐshì",
+          "meaning_en": "announcement (written, on billboard, letter, newspaper or website); a notice",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4621
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4621-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你看到寻物启事了吗？",
+              "pinyin": "Nǐ kàndào xún wù qǐshì le ma?",
+              "english": "Have you seen the lost-property notice?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4621-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校在公告栏张贴了招聘启事。",
+              "pinyin": "Xuéxiào zài gōnggào lán zhāngtiē le zhāopìn qǐshì.",
+              "english": "The school posted a recruitment notice on the noticeboard.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4694",
+          "hanzi": "人工智能",
+          "pinyin": "réngōng zhìnéng",
+          "meaning_en": "artificial intelligence (AI)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4694
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4694-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你用过人工智能翻译吗？",
+              "pinyin": "Nǐ yòng guò réngōng zhìnéng fānyì ma?",
+              "english": "Have you used artificial intelligence for translation?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4694-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "人工智能正在改变部分生产流程。",
+              "pinyin": "Réngōng zhìnéng zhèngzài gǎibiàn bùfen shēngchǎn liúchéng.",
+              "english": "Artificial intelligence is changing some production processes.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4732",
+          "hanzi": "扫描",
+          "pinyin": "sǎomiáo",
+          "meaning_en": "to scan",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4732
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4732-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "帮我扫描这份文件。",
+              "pinyin": "Bāng wǒ sǎomiáo zhè fèn wénjiàn.",
+              "english": "Help me scan this document.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4732-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员扫描证件后完成了登记。",
+              "pinyin": "Gōngzuòrényuán sǎomiáo zhèngjiàn hòu wánchéng le dēngjì.",
+              "english": "Staff completed registration after scanning the documents.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4800",
+          "hanzi": "事务",
+          "pinyin": "shìwù",
+          "meaning_en": "(political, economic etc) affairs; work; transaction (as in a computer database)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4800
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4800-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你最好不要插手别人的事务。",
+              "pinyin": "Nǐ zuìhǎo búyào chāshǒu biérén de shìwù.",
+              "english": "It's best if you don't poke your nose into other people's business.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4800-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他无权干涉我们的家庭事务。",
+              "pinyin": "Tā wúquán gānshè wǒmen de jiātíng shìwù.",
+              "english": "He has no right to interfere in our family affairs.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4808",
+          "hanzi": "收藏",
+          "pinyin": "shōucáng",
+          "meaning_en": "to collect (works of art, dolls, antiques etc); to put away for safekeeping; (Internet) to bookmark",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4808
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4808-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我想看看您的邮票收藏。",
+              "pinyin": "Wǒ xiǎng kànkan nín de yóupiào shōucáng.",
+              "english": "I would like to have a look at your collection of stamps.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4808-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这座博物馆收藏了许多古书。",
+              "pinyin": "Zhè zuò bówùguǎn shōucáng le xǔduō gǔshū.",
+              "english": "This museum holds many old books.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4986",
+          "hanzi": "文档",
+          "pinyin": "wéndàng",
+          "meaning_en": "(computer) file; document; documentation",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "digital-technology",
+          "subtopic_ids": [
+            "digital-technology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4986
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4986-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把文档发到我的邮箱吧。",
+              "pinyin": "Bǎ wéndàng fādào wǒ de yóuxiāng ba.",
+              "english": "Send the document to my email address.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4986-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她把整理好的文档发给了同事。",
+              "pinyin": "Tā bǎ zhěnglǐ hǎo de wéndàng fāgěi le tóngshì.",
+              "english": "She sent the organized document to her colleague.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 版本 (bǎnběn)",
+        "explanation": "版本 (bǎnběn) means “version; edition” (noun).",
+        "example_id": "ex-3617-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 存储 (cúnchǔ)",
+        "explanation": "存储 (cúnchǔ) means “to store up; to stockpile; (computer) to save” (verb).",
+        "example_id": "ex-3830-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-3617-1",
+      "ex-3830-1",
+      "ex-3951-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 发电?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 发电 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 版本 (version) and 存储 (to store up).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“版本”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“版本”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “bǎnběn” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “version”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "存储",
+              "pinyin": "cúnchǔ",
+              "meaning_en": "to store up"
+            },
+            {
+              "id": "b",
+              "hanzi": "发电",
+              "pinyin": "fādiàn",
+              "meaning_en": "to generate electricity"
+            },
+            {
+              "id": "c",
+              "hanzi": "版本",
+              "pinyin": "bǎnběn",
+              "meaning_en": "version"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "版本 (bǎnběn) means “version”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “to store up”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "发电",
+              "pinyin": "fādiàn",
+              "meaning_en": "to generate electricity"
+            },
+            {
+              "id": "b",
+              "hanzi": "存储",
+              "pinyin": "cúnchǔ",
+              "meaning_en": "to store up"
+            },
+            {
+              "id": "c",
+              "hanzi": "版本",
+              "pinyin": "bǎnběn",
+              "meaning_en": "version"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "存储 (cúnchǔ) means “to store up”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “to generate electricity”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "发电",
+              "pinyin": "fādiàn",
+              "meaning_en": "to generate electricity"
+            },
+            {
+              "id": "b",
+              "hanzi": "版本",
+              "pinyin": "bǎnběn",
+              "meaning_en": "version"
+            },
+            {
+              "id": "c",
+              "hanzi": "存储",
+              "pinyin": "cúnchǔ",
+              "meaning_en": "to store up"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "发电 (fādiàn) means “to generate electricity”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Digital Tech",
+        "context_en": "Two advanced learners review how key digital tech terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“版本”和“存储”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “bǎnběn” hé “cúnchǔ”.",
+            "english": "Lately when discussing this topic, we often mention \"版本\" (version) and \"存储\" (to store up)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“发电”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “fādiàn”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"发电\" (to generate electricity), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“开启”和“联网”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “kāiqǐ” hé “liánwǎng” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"开启\" (to start) and \"联网\" (to connect (or be connected) to a network) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“浏览器”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “liúlǎnqì” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"浏览器\" (browser (software)) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 版本 / 存储",
+          "explanation_en": "Use 在……中 / 用……来 to situate 版本 (version) and 存储 (to store up) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 版本 / 存储 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + bǎnběn / cúnchǔ + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 版本 / 存储 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“版本”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “bǎnběn” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"版本\" (version) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“存储”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “cúnchǔ”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"存储\" (to store up), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 发电 / 开启",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 发电 and 开启 across registers.",
+          "pattern_hanzi": "不仅 + 发电 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + fādiàn + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 发电, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“发电”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “fādiàn” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"发电\" (to generate electricity) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“开启”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “kāiqǐ” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"开启\" (to start) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 版本, 存储, 发电, 开启, and 联网.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“版本”与“存储”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “bǎnběn” yǔ “cúnchǔ” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"版本\" and \"存储\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 发电 (to generate electricity).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“发电”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “fādiàn” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"发电\" (to generate electricity)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 开启 (to start).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“开启”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “kāiqǐ” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"开启\" (to start) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 联网 (to connect (or be connected) to a network).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“联网”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “liánwǎng”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"联网\" (to connect (or be connected) to a network) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Digital Tech Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“版本”和“存储”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“发电”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “bǎnběn” hé “cúnchǔ” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “fādiàn” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"版本\" and \"存储\" is very important. Many learners initially memorize only literal meanings while overlooking how \"发电\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“开启”和“联网”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “kāiqǐ” hé “liánwǎng” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"开启\" and \"联网\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 发电?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 开启 and 联网 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 版本 and 存储 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“版本”和“存储”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “bǎnběn” hé “cúnchǔ” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"版本\" and \"存储\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 发电 (to generate electricity).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“发电”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “fādiàn”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"发电\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 版本 (bǎnběn) from 存储 (cúnchǔ) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Watch polyphonic characters and tone accuracy in this lesson, especially 发 (fā / fà) in 发电.",
+      "review": {
+        "can_do": [
+          "Use 版本 and 存储 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 15 digital tech terms."
+        ],
+        "entry_ids": [
+          3617,
+          3830,
+          3951,
+          4363,
+          4444,
+          4454,
+          4457,
+          4581,
+          4618,
+          4621,
+          4694,
+          4732,
+          4800,
+          4808,
+          4986
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-science-technology-digital-technology--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-science-technology-digital-technology--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-science-technology-digital-technology--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-science-technology-digital-technology--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 版本 / 存储",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-science-technology-digital-technology--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 发电 / 开启",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-science-technology-digital-technology--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-science-technology-digital-technology--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-science-technology-digital-technology--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-science-technology-digital-technology--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-science-technology-digital-technology--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-science-technology-digital-technology--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-science-technology-digital-technology--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-science-technology-digital-technology--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-science-technology-digital-technology--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 发电?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-science-technology-digital-technology--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 版本 (version) and 存储 (to store up).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-science-technology-digital-technology--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “version”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-science-technology-digital-technology--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “to store up”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-science-technology-digital-technology--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “to generate electricity”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

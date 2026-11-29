@@ -1,0 +1,1608 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-society-government-law-society-community-2",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Society & Community: Part 2",
+    "subtitle": "Key vocabulary including 古迹, 古人, 官, 官方, 国歌",
+    "description": "Learn to discuss society & community in depth using 17 advanced terms such as 古迹, 古人, 官.",
+    "slug": "hsk6-society-government-law-society-community-2"
+  },
+  "classification": {
+    "primary_topic_id": "society-government-law",
+    "topic_ids": [
+      "society-government-law"
+    ],
+    "tags": [
+      "society",
+      "law",
+      "governance"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "society-community",
+    "subtopic_ids": [
+      "society-community"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core society & community terms: 古迹, 古人, 官, 官方, 国歌, 国情.",
+    "Apply 和平, 和谐, 皇帝, 纪律, 将军, 救灾 accurately in formal and conversational contexts.",
+    "Integrate 劳动力, 联合国, 面子, 民间, 民俗 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "临": "Characters:临",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "亚": "Characters:亚",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "介": "Characters:介",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "伍": "Characters:伍",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "传": "Characters:传",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "依": "Characters:依",
+    "俗": "Characters:俗",
+    "保": "Characters:保",
+    "修": "Characters:修",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "共": "Characters:共",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "军": "Characters:军",
+    "准": "Characters:准",
+    "减": "Characters:减",
+    "分": "Characters:分",
+    "初": "Characters:初",
+    "判": "Characters:判",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "努": "Characters:努",
+    "劳": "Characters:劳",
+    "化": "Characters:化",
+    "区": "Characters:区",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "双": "Characters:双",
+    "发": "Characters:发",
+    "受": "Characters:受",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "古": "Characters:古",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "员": "Characters:员",
+    "命": "Characters:命",
+    "和": "Characters:和",
+    "哪": "Characters:哪",
+    "唱": "Characters:唱",
+    "因": "Characters:因",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "城": "Characters:城",
+    "境": "Characters:境",
+    "墙": "Characters:墙",
+    "处": "Characters:处",
+    "复": "Characters:复",
+    "多": "Characters:多",
+    "夜": "Characters:夜",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "季": "Characters:季",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "守": "Characters:守",
+    "官": "Characters:官",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "将": "Characters:将",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "尼": "Characters:尼",
+    "居": "Characters:居",
+    "展": "Characters:展",
+    "差": "Characters:差",
+    "己": "Characters:己",
+    "已": "Characters:已",
+    "帝": "Characters:帝",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "序": "Characters:序",
+    "度": "Characters:度",
+    "建": "Characters:建",
+    "式": "Characters:式",
+    "当": "Characters:当",
+    "影": "Characters:影",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "律": "Characters:律",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "思": "Characters:思",
+    "恢": "Characters:恢",
+    "息": "Characters:息",
+    "情": "Characters:情",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "户": "Characters:户",
+    "所": "Characters:所",
+    "承": "Characters:承",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "抵": "Characters:抵",
+    "择": "Characters:择",
+    "持": "Characters:持",
+    "损": "Characters:损",
+    "接": "Characters:接",
+    "掩": "Characters:掩",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "政": "Characters:政",
+    "故": "Characters:故",
+    "效": "Characters:效",
+    "敌": "Characters:敌",
+    "救": "Characters:救",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "断": "Characters:断",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "日": "Characters:日",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "星": "Characters:星",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "机": "Characters:机",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "核": "Characters:核",
+    "格": "Characters:格",
+    "械": "Characters:械",
+    "楚": "Characters:楚",
+    "次": "Characters:次",
+    "歌": "Characters:歌",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "永": "Characters:永",
+    "求": "Characters:求",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "沙": "Characters:沙",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "消": "Characters:消",
+    "清": "Characters:清",
+    "灵": "Characters:灵",
+    "灾": "Characters:灾",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "爱": "Characters:爱",
+    "物": "Characters:物",
+    "特": "Characters:特",
+    "独": "Characters:独",
+    "率": "Characters:率",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "皇": "Characters:皇",
+    "直": "Characters:直",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "确": "Characters:确",
+    "社": "Characters:社",
+    "科": "Characters:科",
+    "秩": "Characters:秩",
+    "积": "Characters:积",
+    "站": "Characters:站",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "策": "Characters:策",
+    "管": "Characters:管",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "纪": "Characters:纪",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "绍": "Characters:绍",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "缺": "Characters:缺",
+    "网": "Characters:网",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "联": "Characters:联",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "艺": "Characters:艺",
+    "节": "Characters:节",
+    "虑": "Characters:虑",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "览": "Characters:览",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "议": "Characters:议",
+    "记": "Characters:记",
+    "讲": "Characters:讲",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "课": "Characters:课",
+    "谐": "Characters:谐",
+    "谨": "Characters:谨",
+    "象": "Characters:象",
+    "负": "Characters:负",
+    "责": "Characters:责",
+    "资": "Characters:资",
+    "赶": "Characters:赶",
+    "起": "Characters:起",
+    "路": "Characters:路",
+    "载": "Characters:载",
+    "边": "Characters:边",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "连": "Characters:连",
+    "迹": "Characters:迹",
+    "选": "Characters:选",
+    "道": "Characters:道",
+    "遵": "Characters:遵",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "错": "Characters:错",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "队": "Characters:队",
+    "附": "Characters:附",
+    "际": "Characters:际",
+    "降": "Characters:降",
+    "难": "Characters:难",
+    "需": "Characters:需",
+    "非": "Characters:非",
+    "靠": "Characters:靠",
+    "面": "Characters:面",
+    "项": "Characters:项",
+    "须": "Characters:须",
+    "领": "Characters:领",
+    "题": "Characters:题",
+    "饰": "Characters:饰",
+    "首": "Characters:首",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "17 HSK 6 words for society & community.",
+      "focus": "Master register, collocation, and nuanced usage for 古迹, 古人, and 官."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-4075",
+          "hanzi": "古迹",
+          "pinyin": "gǔjì",
+          "meaning_en": "place of historic interest; historical site",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4075
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4075-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "附近有哪些古迹？",
+              "pinyin": "Fùjìn yǒu nǎxiē gǔjì?",
+              "english": "What historical sites are nearby?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4075-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "修建道路时发现了一处古迹。",
+              "pinyin": "Xiūjiàn dàolù shí fāxiàn le yī chù gǔjì.",
+              "english": "A historical site was discovered during road construction.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4076",
+          "hanzi": "古人",
+          "pinyin": "gǔrén",
+          "meaning_en": "people of ancient times; the ancients; extinct human species such as Homo erectus or Homo neanderthalensis",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4076
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4076-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他是一位前无古人的大科学家。",
+              "pinyin": "Tā shì yī wèi qián wú gǔrén de dà kēxuéjiā.",
+              "english": "He is as great a scientist as ever lived.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4076-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "古人利用星象判断季节变化。",
+              "pinyin": "Gǔrén lìyòng xīngxiàng pànduàn jìjié biànhuà.",
+              "english": "People in ancient times used the stars to identify seasonal changes.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4092",
+          "hanzi": "官",
+          "pinyin": "guān",
+          "meaning_en": "government official; governmental; official",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4092
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4092-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他以前是个官。",
+              "pinyin": "Tā yǐqián shì gè guān.",
+              "english": "He used to be an official.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4092-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这位官员负责管理当地的水利事务。",
+              "pinyin": "Zhèwèi guān yuán fùzé guǎnlǐ dāngdì de shuǐlì shìwù.",
+              "english": "This official was responsible for local water management.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4093",
+          "hanzi": "官方",
+          "pinyin": "guānfāng",
+          "meaning_en": "government; official (approved or issued by an authority)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4093
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4093-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个消息有官方确认吗？",
+              "pinyin": "Zhège xiāoxi yǒu guānfāng quèrèn ma?",
+              "english": "Has this news been officially confirmed?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4093-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "用户可以从官方网站下载资料。",
+              "pinyin": "Yònghù kěyǐ cóng guānfāng wǎngzhàn xiàzài zīliào.",
+              "english": "Users can download materials from the official website.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4109",
+          "hanzi": "国歌",
+          "pinyin": "guógē",
+          "meaning_en": "national anthem",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4109
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4109-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你会唱这首国歌吗？",
+              "pinyin": "Nǐ huì chàng zhè shǒu guógē ma?",
+              "english": "Can you sing this national anthem?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4109-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "爱沙尼亚有它自己的国歌。",
+              "pinyin": "Àishāníyà yǒu tā zìjǐ de guógē.",
+              "english": "Estonia has its own national anthem.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4111",
+          "hanzi": "国情",
+          "pinyin": "guóqíng",
+          "meaning_en": "the characteristics and circumstances particular to a country; current state of a country",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4111
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4111-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你了解那里的国情吗？",
+              "pinyin": "Nǐ liǎojiě nàlǐ de guóqíng ma?",
+              "english": "Do you understand that country's circumstances?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4111-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "政策制定需要考虑具体国情。",
+              "pinyin": "Zhèngcè zhìdìng xūyào kǎolǜ jùtǐ guóqíng.",
+              "english": "Policy making must take national circumstances into account.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4139",
+          "hanzi": "和平",
+          "pinyin": "hépíng",
+          "meaning_en": "peace; peaceful",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4139
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4139-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "难道和平就永远无法降临吗？",
+              "pinyin": "Nándào hépíng jiù yǒngyuǎn wúfǎ jiànglín ma?",
+              "english": "Will peace never even come?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4139-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "双方过去是敌人，如今已经恢复了和平。",
+              "pinyin": "Shuāngfāng guòqù shì dírén, rújīn yǐjīng huīfù le hépíng.",
+              "english": "The two sides were formerly enemies but have now restored peace.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4140",
+          "hanzi": "和谐",
+          "pinyin": "héxié",
+          "meaning_en": "harmonious; harmony",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4140
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4140-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们必须学会与自然和谐共处。",
+              "pinyin": "Wǒmen bìxū xuéhuì yǔ zìrán héxié gòngchǔ.",
+              "english": "We must learn to live in harmony with nature.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4140-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "居民共同努力建设和谐社区。",
+              "pinyin": "Jūmín gòngtóng nǔlì jiànshè héxié shèqū.",
+              "english": "Residents worked together to build a harmonious community.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4180",
+          "hanzi": "皇帝",
+          "pinyin": "huángdì",
+          "meaning_en": "emperor",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4180
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4180-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "皇帝的生日在星期日。",
+              "pinyin": "Huángdì de shēngrì zài xīngqīrì.",
+              "english": "The Emperor's Birthday fell on Sunday.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4180-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "皇帝命人修复受损的城墙。",
+              "pinyin": "Huángdì mìngrén xiūfù shòusǔn de chéngqiáng.",
+              "english": "The emperor ordered the damaged city wall to be repaired.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4222",
+          "hanzi": "纪律",
+          "pinyin": "jìlǜ",
+          "meaning_en": "discipline",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4222
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4222-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "上课要遵守纪律。",
+              "pinyin": "Shàngkè yào zūnshǒu jìlǜ.",
+              "english": "We should observe classroom discipline.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4222-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "队伍依靠严格的纪律保持秩序。",
+              "pinyin": "Duìwu yīkào yángé de jìlǜ bǎochí zhìxù.",
+              "english": "The team maintained order through strict discipline.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4264",
+          "hanzi": "将军",
+          "pinyin": "jiāngjūn",
+          "meaning_en": "general; high-ranking military officer; fig. to embarrass",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4264
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4264-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那部电影讲的是一位老将军的故事。",
+              "pinyin": "Nà bù diànyǐng jiǎng de shì yí wèi lǎo jiāngjūn de gùshi.",
+              "english": "That film tells the story of an old general.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4264-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "将军率领部队抵达边境。",
+              "pinyin": "Jiāngjūn shuàilǐng bùduì dǐdá biānjìng.",
+              "english": "The general led the troops to the border.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4336",
+          "hanzi": "救灾",
+          "pinyin": "jiùzāi",
+          "meaning_en": "to relieve disaster; to help disaster victims",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4336
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4336-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这些物资是用来救灾的。",
+              "pinyin": "Zhèxiē wùzī shì yònglái jiùzāi de.",
+              "english": "These supplies are for disaster relief.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4336-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "救灾人员连夜赶往受灾地区。",
+              "pinyin": "Jiùzāi rényuán liányè gǎnwǎng shòuzāi dìqū.",
+              "english": "Disaster-relief workers traveled through the night to the affected area.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4422",
+          "hanzi": "劳动力",
+          "pinyin": "láodònglì",
+          "meaning_en": "labor force; manpower",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4422
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4422-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里缺劳动力吗？",
+              "pinyin": "Zhèlǐ quē láodònglì ma?",
+              "english": "Is labor in short supply here?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4422-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "机械化减少了对体力劳动力的需求。",
+              "pinyin": "Jīxièhuà jiǎnshǎo le duì tǐlì láodònglì de xūqiú.",
+              "english": "Mechanization reduced the demand for manual labor.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4443",
+          "hanzi": "联合国",
+          "pinyin": "Liánhéguó",
+          "meaning_en": "United Nations",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4443
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4443-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "不是所有国家都加入了联合国。",
+              "pinyin": "Bùshi suǒyǒu guójiā dōu jiārù le Liánhéguó.",
+              "english": "Not every country belongs to the U.N.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4443-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "联合国代表参加了此次会议。",
+              "pinyin": "Liánhéguó dàibiǎo cānjiā le cǐcì huìyì.",
+              "english": "United Nations representatives attended this meeting.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4513",
+          "hanzi": "面子",
+          "pinyin": "miànzi",
+          "meaning_en": "outer surface; the outside of sth; social prestige; face",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4513
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4513-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你就是要面子。",
+              "pinyin": "Nǐ jiùshì yào miànzi.",
+              "english": "You're only saving face!",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4513-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他承认了错误，没有为了面子而掩饰。",
+              "pinyin": "Tā chéngrèn le cuòwù, méiyǒu wèile miànzi ér yǎnshì.",
+              "english": "He admitted his mistake instead of hiding it to save face.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4519",
+          "hanzi": "民间",
+          "pinyin": "mínjiān",
+          "meaning_en": "among the people; popular; folk",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4519
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4519-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是民间传说吗？",
+              "pinyin": "Zhè shì mínjiān chuánshuō ma?",
+              "english": "Is this a folk legend?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4519-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这项技艺一直在民间流传。",
+              "pinyin": "Zhè xiàng jìyì yìzhí zài mínjiān liúchuán.",
+              "english": "This craft has long been passed down among ordinary people.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4520",
+          "hanzi": "民俗",
+          "pinyin": "mínsú",
+          "meaning_en": "popular custom",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4520
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4520-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里过年有什么民俗？",
+              "pinyin": "Zhèlǐ guònián yǒu shénme mínsú?",
+              "english": "What New Year folk customs are observed here?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4520-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "展览介绍了当地独特的民俗。",
+              "pinyin": "Zhǎnlǎn jièshào le dāngdì dútè de mínsú.",
+              "english": "The exhibition introduced the region's distinctive folk customs.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 古迹 (gǔjì)",
+        "explanation": "古迹 (gǔjì) means “place of historic interest; historical site” (noun).",
+        "example_id": "ex-4075-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 古人 (gǔrén)",
+        "explanation": "古人 (gǔrén) means “people of ancient times; the ancients; extinct human species such as Homo erectus or Homo neanderthalensis” (noun).",
+        "example_id": "ex-4076-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-4075-1",
+      "ex-4076-1",
+      "ex-4092-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 官?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 官 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 古迹 (place of historic interest) and 古人 (people of ancient times).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“古迹”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“古迹”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “gǔjì” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “place of historic interest”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "古人",
+              "pinyin": "gǔrén",
+              "meaning_en": "people of ancient times"
+            },
+            {
+              "id": "b",
+              "hanzi": "官",
+              "pinyin": "guān",
+              "meaning_en": "government official"
+            },
+            {
+              "id": "c",
+              "hanzi": "古迹",
+              "pinyin": "gǔjì",
+              "meaning_en": "place of historic interest"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "古迹 (gǔjì) means “place of historic interest”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “people of ancient times”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "官",
+              "pinyin": "guān",
+              "meaning_en": "government official"
+            },
+            {
+              "id": "b",
+              "hanzi": "古人",
+              "pinyin": "gǔrén",
+              "meaning_en": "people of ancient times"
+            },
+            {
+              "id": "c",
+              "hanzi": "古迹",
+              "pinyin": "gǔjì",
+              "meaning_en": "place of historic interest"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "古人 (gǔrén) means “people of ancient times”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “government official”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "官",
+              "pinyin": "guān",
+              "meaning_en": "government official"
+            },
+            {
+              "id": "b",
+              "hanzi": "古迹",
+              "pinyin": "gǔjì",
+              "meaning_en": "place of historic interest"
+            },
+            {
+              "id": "c",
+              "hanzi": "古人",
+              "pinyin": "gǔrén",
+              "meaning_en": "people of ancient times"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "官 (guān) means “government official”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Society & Community",
+        "context_en": "Two advanced learners review how key society & community terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“古迹”和“古人”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “gǔjì” hé “gǔrén”.",
+            "english": "Lately when discussing this topic, we often mention \"古迹\" (place of historic interest) and \"古人\" (people of ancient times)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“官”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “guān”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"官\" (government official), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“官方”和“国歌”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “guānfāng” hé “guógē” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"官方\" (government) and \"国歌\" (national anthem) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“国情”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “guóqíng” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"国情\" (the characteristics and circumstances particular to a country) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 古迹 / 古人",
+          "explanation_en": "Use 在……中 / 用……来 to situate 古迹 (place of historic interest) and 古人 (people of ancient times) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 古迹 / 古人 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + gǔjì / gǔrén + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 古迹 / 古人 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“古迹”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “gǔjì” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"古迹\" (place of historic interest) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“古人”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “gǔrén”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"古人\" (people of ancient times), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 官 / 官方",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 官 and 官方 across registers.",
+          "pattern_hanzi": "不仅 + 官 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + guān + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 官, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“官”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “guān” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"官\" (government official) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“官方”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “guānfāng” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"官方\" (government) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 古迹, 古人, 官, 官方, and 国歌.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“古迹”与“古人”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “gǔjì” yǔ “gǔrén” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"古迹\" and \"古人\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 官 (government official).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“官”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “guān” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"官\" (government official)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 官方 (government).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“官方”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “guānfāng” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"官方\" (government) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 国歌 (national anthem).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“国歌”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “guógē”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"国歌\" (national anthem) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Society & Community Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“古迹”和“古人”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“官”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “gǔjì” hé “gǔrén” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “guān” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"古迹\" and \"古人\" is very important. Many learners initially memorize only literal meanings while overlooking how \"官\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“官方”和“国歌”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “guānfāng” hé “guógē” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"官方\" and \"国歌\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 官?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 官方 and 国歌 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 古迹 and 古人 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“古迹”和“古人”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “gǔjì” hé “gǔrén” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"古迹\" and \"古人\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 官 (government official).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“官”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “guān”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"官\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 古迹 (gǔjì) from 古人 (gǔrén) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 古迹 (gǔjì), 古人 (gǔrén), 官 (guān).",
+      "review": {
+        "can_do": [
+          "Use 古迹 and 古人 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 17 society & community terms."
+        ],
+        "entry_ids": [
+          4075,
+          4076,
+          4092,
+          4093,
+          4109,
+          4111,
+          4139,
+          4140,
+          4180,
+          4222,
+          4264,
+          4336,
+          4422,
+          4443,
+          4513,
+          4519,
+          4520
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-society-government-law-society-community-2--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-society-community-2--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-society-government-law-society-community-2--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-society-community-2--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 古迹 / 古人",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-society-community-2--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 官 / 官方",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-society-government-law-society-community-2--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-society-community-2--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-society-government-law-society-community-2--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-society-community-2--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-society-government-law-society-community-2--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-society-community-2--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-society-community-2--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-society-government-law-society-community-2--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-society-community-2--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 官?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-society-community-2--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 古迹 (place of historic interest) and 古人 (people of ancient times).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-society-community-2--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “place of historic interest”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-society-community-2--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “people of ancient times”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-society-community-2--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “government official”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

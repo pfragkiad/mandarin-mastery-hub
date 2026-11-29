@@ -1,0 +1,1676 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-communication-social-4",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Communication & Social: Part 4",
+    "subtitle": "Key vocabulary including 认错, 认可, 认同, 实话, 手势",
+    "description": "Learn to discuss communication & social in depth using 19 advanced terms such as 认错, 认可, 认同.",
+    "slug": "hsk6-communication-social-4"
+  },
+  "classification": {
+    "primary_topic_id": "communication-social",
+    "topic_ids": [
+      "communication-social"
+    ],
+    "tags": [
+      "communication",
+      "discourse",
+      "social"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Recognize and use core communication & social terms: 认错, 认可, 认同, 实话, 手势, 算了, 谈论.",
+    "Apply 谈判, 听取, 通道, 通话, 痛快, 透, 透露 accurately in formal and conversational contexts.",
+    "Integrate 为止, 维护, 物体, 误解, 显著 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "业": "Characters:业",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "争": "Characters:争",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "交": "Characters:交",
+    "产": "Characters:产",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "们": "Characters:们",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "伟": "Characters:伟",
+    "但": "Characters:但",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "便": "Characters:便",
+    "信": "Characters:信",
+    "倒": "Characters:倒",
+    "先": "Characters:先",
+    "光": "Characters:光",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "公": "Characters:公",
+    "共": "Characters:共",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "内": "Characters:内",
+    "准": "Characters:准",
+    "减": "Characters:减",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "初": "Characters:初",
+    "判": "Characters:判",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "势": "Characters:势",
+    "勇": "Characters:勇",
+    "区": "Characters:区",
+    "升": "Characters:升",
+    "协": "Characters:协",
+    "却": "Characters:却",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "双": "Characters:双",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "号": "Characters:号",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "员": "Characters:员",
+    "和": "Characters:和",
+    "唯": "Characters:唯",
+    "喜": "Characters:喜",
+    "因": "Characters:因",
+    "团": "Characters:团",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "均": "Characters:均",
+    "境": "Characters:境",
+    "士": "Characters:士",
+    "声": "Characters:声",
+    "备": "Characters:备",
+    "复": "Characters:复",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "奋": "Characters:奋",
+    "女": "Characters:女",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "威": "Characters:威",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "完": "Characters:完",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "密": "Characters:密",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "山": "Characters:山",
+    "差": "Characters:差",
+    "已": "Characters:已",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "并": "Characters:并",
+    "庆": "Characters:庆",
+    "应": "Characters:应",
+    "府": "Characters:府",
+    "度": "Characters:度",
+    "式": "Characters:式",
+    "形": "Characters:形",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "快": "Characters:快",
+    "忽": "Characters:忽",
+    "思": "Characters:思",
+    "恢": "Characters:恢",
+    "情": "Characters:情",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "战": "Characters:战",
+    "截": "Characters:截",
+    "户": "Characters:户",
+    "房": "Characters:房",
+    "所": "Characters:所",
+    "手": "Characters:手",
+    "找": "Characters:找",
+    "把": "Characters:把",
+    "护": "Characters:护",
+    "抱": "Characters:抱",
+    "抵": "Characters:抵",
+    "择": "Characters:择",
+    "挡": "Characters:挡",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "政": "Characters:政",
+    "效": "Characters:效",
+    "救": "Characters:救",
+    "教": "Characters:教",
+    "整": "Characters:整",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "施": "Characters:施",
+    "无": "Characters:无",
+    "日": "Characters:日",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "显": "Characters:显",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "期": "Characters:期",
+    "未": "Characters:未",
+    "本": "Characters:本",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "树": "Characters:树",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "检": "Characters:检",
+    "棵": "Characters:棵",
+    "楚": "Characters:楚",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "歉": "Characters:歉",
+    "止": "Characters:止",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "死": "Characters:死",
+    "段": "Characters:段",
+    "比": "Characters:比",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "沟": "Characters:沟",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "测": "Characters:测",
+    "清": "Characters:清",
+    "湿": "Characters:湿",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "爱": "Characters:爱",
+    "物": "Characters:物",
+    "状": "Characters:状",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "由": "Characters:由",
+    "界": "Characters:界",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "番": "Characters:番",
+    "痛": "Characters:痛",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "研": "Characters:研",
+    "确": "Characters:确",
+    "祝": "Characters:祝",
+    "秘": "Characters:秘",
+    "积": "Characters:积",
+    "移": "Characters:移",
+    "究": "Characters:究",
+    "窗": "Characters:窗",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "算": "Characters:算",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "终": "Characters:终",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "统": "Characters:统",
+    "继": "Characters:继",
+    "续": "Characters:续",
+    "维": "Characters:维",
+    "置": "Characters:置",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "肃": "Characters:肃",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "至": "Characters:至",
+    "致": "Characters:致",
+    "著": "Characters:著",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "衣": "Characters:衣",
+    "补": "Characters:补",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "训": "Characters:训",
+    "议": "Characters:议",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谁": "Characters:谁",
+    "调": "Characters:调",
+    "谈": "Characters:谈",
+    "谨": "Characters:谨",
+    "负": "Characters:负",
+    "责": "Characters:责",
+    "赛": "Characters:赛",
+    "赢": "Characters:赢",
+    "起": "Characters:起",
+    "路": "Characters:路",
+    "辩": "Characters:辩",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "透": "Characters:透",
+    "通": "Characters:通",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "醒": "Characters:醒",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "错": "Characters:错",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "队": "Characters:队",
+    "阳": "Characters:阳",
+    "际": "Characters:际",
+    "难": "Characters:难",
+    "需": "Characters:需",
+    "露": "Characters:露",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "题": "Characters:题",
+    "高": "Characters:高",
+    "鼓": "Characters:鼓"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "19 HSK 6 words for communication & social.",
+      "focus": "Master register, collocation, and nuanced usage for 认错, 认可, and 认同."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-4703",
+          "hanzi": "认错",
+          "pinyin": "rèncuò",
+          "meaning_en": "to admit an error; to acknowledge one's mistake",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4703
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4703-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他们从不认错。",
+              "pinyin": "Tāmen cóng bù rèncuò.",
+              "english": "They never admit their own mistakes.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4703-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他主动认错，并提出了补救办法。",
+              "pinyin": "Tā zhǔdòng rèncuò, bìng tíchū le bǔjiù bànfǎ.",
+              "english": "He admitted his mistake and proposed a remedy.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4705",
+          "hanzi": "认可",
+          "pinyin": "rènkě",
+          "meaning_en": "to approve",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4705
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4705-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "大家认可这个办法吗？",
+              "pinyin": "Dàjiā rènkě zhège bànfǎ ma?",
+              "english": "Does everyone approve of this approach?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4705-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她的研究成果得到了同行的认可。",
+              "pinyin": "Tā de yánjiū chéngguǒ dédào le tóngháng de rènkě.",
+              "english": "Her research received recognition from her peers.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4706",
+          "hanzi": "认同",
+          "pinyin": "rèntóng",
+          "meaning_en": "to approve of; to endorse; to acknowledge",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4706
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4706-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你认同他的说法吗？",
+              "pinyin": "Nǐ rèntóng tā de shuōfǎ ma?",
+              "english": "Do you agree with what he said?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4706-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "不需要去理解女人，但是要认同和爱她们。",
+              "pinyin": "Bù xūyào qù lǐjiě nǚrén, dànshì yào rèntóng hé ài tāmen.",
+              "english": "There's no need to understand women, but rather accept and love them.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4789",
+          "hanzi": "实话",
+          "pinyin": "shíhuà",
+          "meaning_en": "truth",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4789
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4789-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "说实话，我并不喜欢你。",
+              "pinyin": "Shuō shíhuà, wǒ bìngbù xǐhuan nǐ.",
+              "english": "To be honest, I don't like you at all.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4789-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她终于鼓起勇气说出实话。",
+              "pinyin": "Tā zhōngyú gǔ qǐ yǒngqì shuōchū shíhuà.",
+              "english": "She finally found the courage to tell the truth.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4814",
+          "hanzi": "手势",
+          "pinyin": "shǒushì",
+          "meaning_en": "gesture; sign; signal",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4814
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4814-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个手势是什么意思？",
+              "pinyin": "Zhège shǒushì shì shénme yìsi?",
+              "english": "What does this gesture mean?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4814-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "教练用手势提醒队员调整位置。",
+              "pinyin": "Jiàoliàn yòng shǒushì tíxǐng duìyuán tiáozhěng wèizhì.",
+              "english": "The coach used a gesture to tell the players to reposition.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4847",
+          "hanzi": "算了",
+          "pinyin": "suànle",
+          "meaning_en": "let it be; let it pass; forget about it",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "particle"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4847
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4847-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "找不到就算了吧。",
+              "pinyin": "Zhǎobudào jiù suànle ba.",
+              "english": "If you can't find it, never mind.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4847-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他原想继续争辩，最后还是说了声算了。",
+              "pinyin": "Tā yuán xiǎng jìxù zhēngbiàn, zuìhòu háishi shuō le shēng suànle.",
+              "english": "He had wanted to keep arguing but finally said to let it go.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4861",
+          "hanzi": "谈论",
+          "pinyin": "tánlùn",
+          "meaning_en": "to discuss; to talk about",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4861
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4861-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们在严肃地谈论你的未来。",
+              "pinyin": "Wǒmen zài yánsù de tánlùn nǐ de wèilái.",
+              "english": "We are having a serious talk about your future.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4861-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我们那时在谈论事情，但我不记得是什么了。",
+              "pinyin": "Wǒmen nàshí zài tánlùn shìqing, dàn wǒ bù jìde shì shénme le.",
+              "english": "We were talking about something at that time, but I don't remember what.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4862",
+          "hanzi": "谈判",
+          "pinyin": "tánpàn",
+          "meaning_en": "to negotiate",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4862
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4862-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你们谈判有进展了吗？",
+              "pinyin": "Nǐmen tánpàn yǒu jìnzhǎn le ma?",
+              "english": "Have your negotiations made progress?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4862-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "双方经过谈判达成了协议。",
+              "pinyin": "Shuāngfāng jīngguò tánpàn dáchéng le xiéyì.",
+              "english": "The two sides reached an agreement through negotiations.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4902",
+          "hanzi": "听取",
+          "pinyin": "tīngqǔ",
+          "meaning_en": "to hear (news); to listen to",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4902
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4902-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你先听取大家的意见吧。",
+              "pinyin": "Nǐ xiān tīngqǔ dàjiā de yìjiàn ba.",
+              "english": "Listen to everyone's views first.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4902-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "政府应认真听取人民的意见。",
+              "pinyin": "Zhèngfǔ yīng rènzhēn tīngqǔ rénmín de yìjiàn.",
+              "english": "The government should carefully listen to the people's views.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4903",
+          "hanzi": "通道",
+          "pinyin": "tōngdào",
+          "meaning_en": "(communications) channel; thoroughfare; passage",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4903
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4903-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "一棵倒下的树挡住了通道。",
+              "pinyin": "Yī kē dǎoxià de shù dǎngzhù le tōngdào.",
+              "english": "A fallen tree blocked the path.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4903-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这条路是进入山区的唯一通道。",
+              "pinyin": "Zhè tiáo lù shì jìnrù shānqū de wéiyī tōngdào.",
+              "english": "This road is the only route into the mountain area.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4905",
+          "hanzi": "通话",
+          "pinyin": "tōnghuà",
+          "meaning_en": "to hold a conversation; to talk over the telephone",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4905
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4905-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你现在方便通话吗？",
+              "pinyin": "Nǐ xiànzài fāngbiàn tōnghuà ma?",
+              "english": "Is this a good time to talk on the phone?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4905-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "信号恢复后，双方重新通话。",
+              "pinyin": "Xìnhào huīfù hòu, shuāngfāng chóngxīn tōnghuà.",
+              "english": "The two sides resumed their phone conversation after the signal returned.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4915",
+          "hanzi": "痛快",
+          "pinyin": "tòngkuài",
+          "meaning_en": "delighted; straightforward; also pr.",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4915
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4915-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你能给个痛快话吗？",
+              "pinyin": "Nǐ néng gěi gè tòngkuài huà ma?",
+              "english": "Can you give me a straight answer?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4915-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "赢得比赛后，队员们痛快地庆祝了一番。",
+              "pinyin": "Yíngdé bǐsài hòu, duìyuán men tòngkuài de qìngzhù le yī fān.",
+              "english": "After winning the match, the players celebrated wholeheartedly.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4922",
+          "hanzi": "透",
+          "pinyin": "tòu",
+          "meaning_en": "(bound form) to penetrate; to seep through; to tell secretly; to leak; to appear; to show",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adjective"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4922
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4922-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这衣服都湿透了。",
+              "pinyin": "Zhè yīfu dōu shī tòu le.",
+              "english": "These clothes are soaked through.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4922-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "阳光透过窗户照进房间。",
+              "pinyin": "Yángguāng tòu guò chuānghu zhào jìn fángjiān.",
+              "english": "Sunlight streamed through the window into the room.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4924",
+          "hanzi": "透露",
+          "pinyin": "tòulù",
+          "meaning_en": "to leak out; to divulge; to reveal",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4924
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4924-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你本不该透露秘密的。",
+              "pinyin": "Nǐ běn bùgāi tòulù mìmì de.",
+              "english": "You ought not to have disclosed the secret.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4924-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她没有向外界透露会议内容。",
+              "pinyin": "Tā méiyǒu xiàng wàijiè tòulù huìyì nèiróng.",
+              "english": "She did not disclose the meeting's content to outsiders.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4970",
+          "hanzi": "为止",
+          "pinyin": "wéizhǐ",
+          "meaning_en": "until; (used in combination with words like 到 or 至 in constructs of the form 到...到...为止)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4970
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4970-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "到现在为止我们讨论什么来着？",
+              "pinyin": "Dàoxiànzài wéizhǐ wǒmen tǎolùn shénme láizhe?",
+              "english": "Remind me again what we've been discussing up to now?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4970-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "截至目前为止，所有样本均已完成检测。",
+              "pinyin": "Jiézhì mùqián wéizhǐ, suǒyǒu yàngběn jūn yǐ wánchéng jiǎncè.",
+              "english": "So far, testing has been completed on all samples.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4973",
+          "hanzi": "维护",
+          "pinyin": "wéihù",
+          "meaning_en": "to defend; to safeguard; to protect",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4973
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4973-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个设备由谁维护？",
+              "pinyin": "Zhège shèbèi yóu shéi wéihù?",
+              "english": "Who maintains this equipment?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4973-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "小区物业负责公共设施的日常维护。",
+              "pinyin": "Xiǎoqū wùyè fùzé gōnggòngshèshī de rìcháng wéihù.",
+              "english": "The residential property management company maintains common facilities.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4999",
+          "hanzi": "物体",
+          "pinyin": "wùtǐ",
+          "meaning_en": "object; body; substance",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4999
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4999-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是什么形状的物体？",
+              "pinyin": "Zhè shì shénme xíngzhuàng de wùtǐ?",
+              "english": "What shape is this object?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4999-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "系统能够自动检测物体的移动。",
+              "pinyin": "Xìtǒng nénggòu zìdòng jiǎncè wùtǐ de yídòng.",
+              "english": "The system can automatically detect the movement of objects.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5001",
+          "hanzi": "误解",
+          "pinyin": "wùjiě",
+          "meaning_en": "to misunderstand",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5001
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5001-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "如果我对你产生误解，我实在抱歉。",
+              "pinyin": "Rúguǒ wǒ duì nǐ chǎnshēng wùjiě, wǒ shízài bàoqiàn.",
+              "english": "If I've misjudged you, I'm terribly sorry.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5001-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "有效沟通有助于减少团队成员之间的误解。",
+              "pinyin": "Yǒuxiào gōutōng yǒuzhùyú jiǎnshǎo tuánduì chéngyuán zhījiān de wùjiě.",
+              "english": "Effective communication helps reduce misunderstandings among team members.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5024",
+          "hanzi": "显著",
+          "pinyin": "xiǎnzhù",
+          "meaning_en": "outstanding; notable; remarkable",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5024
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5024-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这次训练的效果很显著。",
+              "pinyin": "Zhè cì xùnliàn de xiàoguǒ hěn xiǎnzhù.",
+              "english": "The results of this training are very noticeable.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5024-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "一名伟大的战士威力显著，无需抵死奋战。",
+              "pinyin": "Yī míng wěidà de zhànshì wēilì xiǎnzhù, wúxū dǐ sǐ fènzhàn.",
+              "english": "A great warrior radiates strength. He doesn't have to fight to the death.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 认错 (rèncuò)",
+        "explanation": "认错 (rèncuò) means “to admit an error; to acknowledge one's mistake” (verb).",
+        "example_id": "ex-4703-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 认可 (rènkě)",
+        "explanation": "认可 (rènkě) means “to approve” (verb).",
+        "example_id": "ex-4705-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-4703-1",
+      "ex-4705-1",
+      "ex-4706-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 认同?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 认同 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 认错 (to admit an error) and 认可 (to approve).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“认错”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“认错”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “rèncuò” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “to admit an error”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "认可",
+              "pinyin": "rènkě",
+              "meaning_en": "to approve"
+            },
+            {
+              "id": "b",
+              "hanzi": "认同",
+              "pinyin": "rèntóng",
+              "meaning_en": "to approve of"
+            },
+            {
+              "id": "c",
+              "hanzi": "认错",
+              "pinyin": "rèncuò",
+              "meaning_en": "to admit an error"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "认错 (rèncuò) means “to admit an error”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “to approve”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "认同",
+              "pinyin": "rèntóng",
+              "meaning_en": "to approve of"
+            },
+            {
+              "id": "b",
+              "hanzi": "认可",
+              "pinyin": "rènkě",
+              "meaning_en": "to approve"
+            },
+            {
+              "id": "c",
+              "hanzi": "认错",
+              "pinyin": "rèncuò",
+              "meaning_en": "to admit an error"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "认可 (rènkě) means “to approve”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “to approve of”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "认同",
+              "pinyin": "rèntóng",
+              "meaning_en": "to approve of"
+            },
+            {
+              "id": "b",
+              "hanzi": "认错",
+              "pinyin": "rèncuò",
+              "meaning_en": "to admit an error"
+            },
+            {
+              "id": "c",
+              "hanzi": "认可",
+              "pinyin": "rènkě",
+              "meaning_en": "to approve"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "认同 (rèntóng) means “to approve of”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Communication & Social",
+        "context_en": "Two advanced learners review how key communication & social terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“认错”和“认可”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “rèncuò” hé “rènkě”.",
+            "english": "Lately when discussing this topic, we often mention \"认错\" (to admit an error) and \"认可\" (to approve)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“认同”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “rèntóng”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"认同\" (to approve of), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“实话”和“手势”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “shíhuà” hé “shǒushì” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"实话\" (truth) and \"手势\" (gesture) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“算了”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “suànle” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"算了\" (let it be) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 认错 / 认可",
+          "explanation_en": "Use 在……中 / 用……来 to situate 认错 (to admit an error) and 认可 (to approve) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 认错 / 认可 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + rèncuò / rènkě + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 认错 / 认可 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“认错”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “rèncuò” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"认错\" (to admit an error) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“认可”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “rènkě”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"认可\" (to approve), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 认同 / 实话",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 认同 and 实话 across registers.",
+          "pattern_hanzi": "不仅 + 认同 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + rèntóng + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 认同, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“认同”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “rèntóng” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"认同\" (to approve of) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“实话”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “shíhuà” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"实话\" (truth) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 认错, 认可, 认同, 实话, and 手势.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“认错”与“认可”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “rèncuò” yǔ “rènkě” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"认错\" and \"认可\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 认同 (to approve of).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“认同”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “rèntóng” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"认同\" (to approve of)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 实话 (truth).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“实话”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “shíhuà” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"实话\" (truth) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 手势 (gesture).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“手势”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “shǒushì”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"手势\" (gesture) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Communication & Social Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“认错”和“认可”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“认同”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “rèncuò” hé “rènkě” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “rèntóng” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"认错\" and \"认可\" is very important. Many learners initially memorize only literal meanings while overlooking how \"认同\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“实话”和“手势”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “shíhuà” hé “shǒushì” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"实话\" and \"手势\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 认同?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 实话 and 手势 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 认错 and 认可 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“认错”和“认可”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “rèncuò” hé “rènkě” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"认错\" and \"认可\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 认同 (to approve of).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“认同”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “rèntóng”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"认同\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 认错 (rèncuò) from 认可 (rènkě) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Watch polyphonic characters and tone accuracy in this lesson, especially 为 (wèi / wéi) in 为止.",
+      "review": {
+        "can_do": [
+          "Use 认错 and 认可 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 19 communication & social terms."
+        ],
+        "entry_ids": [
+          4703,
+          4705,
+          4706,
+          4789,
+          4814,
+          4847,
+          4861,
+          4862,
+          4902,
+          4903,
+          4905,
+          4915,
+          4922,
+          4924,
+          4970,
+          4973,
+          4999,
+          5001,
+          5024
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-communication-social-4--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-communication-social-4--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-communication-social-4--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-communication-social-4--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 认错 / 认可",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-communication-social-4--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 认同 / 实话",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-communication-social-4--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-communication-social-4--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-communication-social-4--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-communication-social-4--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-communication-social-4--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-communication-social-4--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-communication-social-4--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-communication-social-4--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-communication-social-4--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 认同?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-communication-social-4--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 认错 (to admit an error) and 认可 (to approve).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-communication-social-4--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “to admit an error”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-communication-social-4--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “to approve”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-communication-social-4--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “to approve of”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

@@ -1,0 +1,1173 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-places-directions-position-direction",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Position & Direction",
+    "subtitle": "Key vocabulary including 处处, 定位, 落, 立场, 全程",
+    "description": "Learn to discuss position & direction in depth using 9 advanced terms such as 处处, 定位, 落.",
+    "slug": "hsk6-places-directions-position-direction"
+  },
+  "classification": {
+    "primary_topic_id": "places-directions",
+    "topic_ids": [
+      "places-directions"
+    ],
+    "tags": [
+      "position",
+      "places",
+      "geography"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "position-direction",
+    "subtopic_ids": [
+      "position-direction"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core position & direction terms: 处处, 定位, 落.",
+    "Apply 立场, 全程, 闪 accurately in formal and conversational contexts.",
+    "Integrate 往来, 遥远, 远方 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "东": "Characters:东",
+    "两": "Characters:两",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "乎": "Characters:乎",
+    "乐": "Characters:乐",
+    "习": "Characters:习",
+    "乡": "Characters:乡",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "交": "Characters:交",
+    "亦": "Characters:亦",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "仍": "Characters:仍",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "供": "Characters:供",
+    "信": "Characters:信",
+    "先": "Characters:先",
+    "光": "Characters:光",
+    "免": "Characters:免",
+    "全": "Characters:全",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "准": "Characters:准",
+    "分": "Characters:分",
+    "刚": "Characters:刚",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "匆": "Characters:匆",
+    "匙": "Characters:匙",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "参": "Characters:参",
+    "双": "Characters:双",
+    "发": "Characters:发",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "号": "Characters:号",
+    "合": "Characters:合",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "员": "Characters:员",
+    "和": "Characters:和",
+    "因": "Characters:因",
+    "困": "Characters:困",
+    "图": "Characters:图",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "境": "Characters:境",
+    "处": "Characters:处",
+    "多": "Characters:多",
+    "夜": "Characters:夜",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "寄": "Characters:寄",
+    "对": "Characters:对",
+    "将": "Characters:将",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "庄": "Characters:庄",
+    "度": "Characters:度",
+    "开": "Characters:开",
+    "异": "Characters:异",
+    "式": "Characters:式",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "志": "Characters:志",
+    "忙": "Characters:忙",
+    "念": "Characters:念",
+    "忽": "Characters:忽",
+    "思": "Characters:思",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "愿": "Characters:愿",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "户": "Characters:户",
+    "才": "Characters:才",
+    "把": "Characters:把",
+    "择": "Characters:择",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "援": "Characters:援",
+    "搭": "Characters:搭",
+    "收": "Characters:收",
+    "故": "Characters:故",
+    "效": "Characters:效",
+    "救": "Characters:救",
+    "文": "Characters:文",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "日": "Characters:日",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "服": "Characters:服",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "村": "Characters:村",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "核": "Characters:核",
+    "楚": "Characters:楚",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "比": "Characters:比",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "清": "Characters:清",
+    "灯": "Characters:灯",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "用": "Characters:用",
+    "由": "Characters:由",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "益": "Characters:益",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "着": "Characters:着",
+    "确": "Characters:确",
+    "离": "Characters:离",
+    "积": "Characters:积",
+    "程": "Characters:程",
+    "立": "Characters:立",
+    "章": "Characters:章",
+    "笔": "Characters:笔",
+    "等": "Characters:等",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "繁": "Characters:繁",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "置": "Characters:置",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "色": "Characters:色",
+    "节": "Characters:节",
+    "花": "Characters:花",
+    "落": "Characters:落",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "被": "Characters:被",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谨": "Characters:谨",
+    "赛": "Characters:赛",
+    "起": "Characters:起",
+    "跟": "Characters:跟",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "通": "Characters:通",
+    "道": "Characters:道",
+    "遥": "Characters:遥",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "邮": "Characters:邮",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "钥": "Characters:钥",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "闪": "Characters:闪",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "队": "Characters:队",
+    "际": "Characters:际",
+    "陪": "Characters:陪",
+    "难": "Characters:难",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "频": "Characters:频",
+    "题": "Characters:题",
+    "馆": "Characters:馆",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "9 HSK 6 words for position & direction.",
+      "focus": "Master register, collocation, and nuanced usage for 处处, 定位, and 落."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-3799",
+          "hanzi": "处处",
+          "pinyin": "chùchù",
+          "meaning_en": "everywhere; in all respects",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "position-direction",
+          "subtopic_ids": [
+            "position-direction"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3799
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3799-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里处处都是花。",
+              "pinyin": "Zhèlǐ chùchù dōu shì huā.",
+              "english": "There are flowers everywhere here.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3799-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "展馆处处体现着节能理念。",
+              "pinyin": "Zhǎnguǎn chùchù tǐxiàn zhe jiénéng lǐniàn.",
+              "english": "The exhibition hall reflects energy-saving principles throughout.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3913",
+          "hanzi": "定位",
+          "pinyin": "dìngwèi",
+          "meaning_en": "to orientate; to position; to categorize (as)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "position-direction",
+          "subtopic_ids": [
+            "position-direction"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3913
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3913-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "地图上能定位吗？",
+              "pinyin": "Dìtú shàng néng dìngwèi ma?",
+              "english": "Can you locate it on the map?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3913-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "救援队通过信号准确定位了被困者的位置。",
+              "pinyin": "Jiùyuánduì tōngguò xìnhào zhǔnquè dìngwèi le bèikùn zhě de wèizhì.",
+              "english": "The rescue team precisely located the trapped person through the signal.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4410",
+          "hanzi": "落",
+          "pinyin": "là",
+          "meaning_en": "to leave out; to be missing; to leave behind or forget to bring",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "position-direction",
+          "subtopic_ids": [
+            "position-direction"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4410
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4410-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我把钥匙落在家里了。",
+              "pinyin": "Wǒ bǎ yàoshi là zàijiā lǐ le.",
+              "english": "I left my keys at home.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4410-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "匆忙离开时，他落下了一本笔记。",
+              "pinyin": "Cōngmáng líkāi shí, tā là xià le yī běn bǐjì.",
+              "english": "He left a notebook behind when departing in a hurry.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4439",
+          "hanzi": "立场",
+          "pinyin": "lìchǎng",
+          "meaning_en": "position; standpoint",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "position-direction",
+          "subtopic_ids": [
+            "position-direction"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4439
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4439-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的立场是什么？",
+              "pinyin": "Nǐ de lìchǎng shì shénme?",
+              "english": "What's your position on this?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4439-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "双方在主要问题上的立场仍有差异。",
+              "pinyin": "Shuāngfāng zài zhǔyào wèntí shàng de lìchǎng réng yǒu chāyì.",
+              "english": "The two sides still differ in their positions on the main issues.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4681",
+          "hanzi": "全程",
+          "pinyin": "quánchéng",
+          "meaning_en": "the whole distance; from beginning to end",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "position-direction",
+          "subtopic_ids": [
+            "position-direction"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4681
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4681-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你会全程陪着我吗？",
+              "pinyin": "Nǐ huì quánchéng péi zhe wǒ ma?",
+              "english": "Will you stay with me the whole way?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4681-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "比赛全程由志愿者提供服务。",
+              "pinyin": "Bǐsài quánchéng yóu zhìyuànzhě tígōng fúwù.",
+              "english": "Volunteers provided support throughout the competition.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4740",
+          "hanzi": "闪",
+          "pinyin": "shǎn",
+          "meaning_en": "to dodge; to duck out of the way; to beat it",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "position-direction",
+          "subtopic_ids": [
+            "position-direction"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4740
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4740-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "刚才有什么东西闪了一下？",
+              "pinyin": "Gāngcái yǒu shénme dōngxi shǎn le yíxià?",
+              "english": "Did something just flash?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4740-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "远处的灯光在夜色中闪动。",
+              "pinyin": "Yuǎnchù de dēngguāng zài yèsè zhōng shǎn dòng.",
+              "english": "Distant lights flickered in the night.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4963",
+          "hanzi": "往来",
+          "pinyin": "wǎnglái",
+          "meaning_en": "to go back and forth",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "position-direction",
+          "subtopic_ids": [
+            "position-direction"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4963
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4963-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你还跟他有往来吗？",
+              "pinyin": "Nǐ hái gēn tā yǒu wǎnglái ma?",
+              "english": "Are you still in contact with him?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4963-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "两地之间的人员往来日益频繁。",
+              "pinyin": "Liǎng de zhījiān de rényuán wǎnglái rìyì pínfán.",
+              "english": "Travel between the two regions has become increasingly frequent.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5126",
+          "hanzi": "遥远",
+          "pinyin": "yáoyuǎn",
+          "meaning_en": "distant; remote",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "position-direction",
+          "subtopic_ids": [
+            "position-direction"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5126
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5126-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那个村庄离这里很遥远吗？",
+              "pinyin": "Nàge cūnzhuāng lí zhèlǐ hěn yáoyuǎn ma?",
+              "english": "Is that village very far from here?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5126-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他收到了来自遥远故乡的信。",
+              "pinyin": "Tā shōudào le láizì yáoyuǎn gùxiāng de xìn.",
+              "english": "He received a letter from his distant hometown.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5227",
+          "hanzi": "远方",
+          "pinyin": "yuǎnfāng",
+          "meaning_en": "far away; a distant location",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "places-directions",
+          "topic_ids": [
+            "places-directions"
+          ],
+          "primary_subtopic_id": "position-direction",
+          "subtopic_ids": [
+            "position-direction"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5227
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5227-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "有朋自远方来，不亦乐乎？",
+              "pinyin": "Yǒu péng zì yuǎnfāng lái, bùyìlèhū?",
+              "english": "When a friend comes from afar, is that not delightful?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5227-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员将文件邮寄给了远方的客户。",
+              "pinyin": "Gōngzuòrényuán jiāng wénjiàn yóujì gěi le yuǎnfāng de kèhù.",
+              "english": "Staff mailed the documents to a client in another city.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 处处 (chùchù)",
+        "explanation": "处处 (chùchù) means “everywhere; in all respects” (adverb).",
+        "example_id": "ex-3799-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 定位 (dìngwèi)",
+        "explanation": "定位 (dìngwèi) means “to orientate; to position; to categorize (as)” (verb).",
+        "example_id": "ex-3913-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-3799-1",
+      "ex-3913-1",
+      "ex-4410-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 落?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 落 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 处处 (everywhere) and 定位 (to orientate).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“处处”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“处处”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “chùchù” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “everywhere”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "定位",
+              "pinyin": "dìngwèi",
+              "meaning_en": "to orientate"
+            },
+            {
+              "id": "b",
+              "hanzi": "落",
+              "pinyin": "là",
+              "meaning_en": "to leave out"
+            },
+            {
+              "id": "c",
+              "hanzi": "处处",
+              "pinyin": "chùchù",
+              "meaning_en": "everywhere"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "处处 (chùchù) means “everywhere”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “to orientate”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "落",
+              "pinyin": "là",
+              "meaning_en": "to leave out"
+            },
+            {
+              "id": "b",
+              "hanzi": "定位",
+              "pinyin": "dìngwèi",
+              "meaning_en": "to orientate"
+            },
+            {
+              "id": "c",
+              "hanzi": "处处",
+              "pinyin": "chùchù",
+              "meaning_en": "everywhere"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "定位 (dìngwèi) means “to orientate”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “to leave out”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "落",
+              "pinyin": "là",
+              "meaning_en": "to leave out"
+            },
+            {
+              "id": "b",
+              "hanzi": "处处",
+              "pinyin": "chùchù",
+              "meaning_en": "everywhere"
+            },
+            {
+              "id": "c",
+              "hanzi": "定位",
+              "pinyin": "dìngwèi",
+              "meaning_en": "to orientate"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "落 (là) means “to leave out”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Position & Direction",
+        "context_en": "Two advanced learners review how key position & direction terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“处处”和“定位”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “chùchù” hé “dìngwèi”.",
+            "english": "Lately when discussing this topic, we often mention \"处处\" (everywhere) and \"定位\" (to orientate)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“落”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “là”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"落\" (to leave out), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“立场”和“全程”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “lìchǎng” hé “quánchéng” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"立场\" (position) and \"全程\" (the whole distance) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“闪”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “shǎn” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"闪\" (to dodge) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 处处 / 定位",
+          "explanation_en": "Use 在……中 / 用……来 to situate 处处 (everywhere) and 定位 (to orientate) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 处处 / 定位 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + chùchù / dìngwèi + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 处处 / 定位 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“处处”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “chùchù” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"处处\" (everywhere) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“定位”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “dìngwèi”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"定位\" (to orientate), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 落 / 立场",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 落 and 立场 across registers.",
+          "pattern_hanzi": "不仅 + 落 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + là + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 落, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“落”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “là” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"落\" (to leave out) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“立场”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “lìchǎng” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"立场\" (position) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 处处, 定位, 落, 立场, and 全程.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“处处”与“定位”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “chùchù” yǔ “dìngwèi” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"处处\" and \"定位\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 落 (to leave out).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“落”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “là” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"落\" (to leave out)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 立场 (position).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“立场”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “lìchǎng” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"立场\" (position) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 全程 (the whole distance).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“全程”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “quánchéng”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"全程\" (the whole distance) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Position & Direction Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“处处”和“定位”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“落”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “chùchù” hé “dìngwèi” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “là” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"处处\" and \"定位\" is very important. Many learners initially memorize only literal meanings while overlooking how \"落\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“立场”和“全程”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “lìchǎng” hé “quánchéng” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"立场\" and \"全程\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 落?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 立场 and 全程 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 处处 and 定位 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“处处”和“定位”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “chùchù” hé “dìngwèi” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"处处\" and \"定位\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 落 (to leave out).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“落”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “là”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"落\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 处处 (chùchù) from 定位 (dìngwèi) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Watch polyphonic characters and tone accuracy in this lesson, especially 处 (chǔ / chù) in 处处.",
+      "review": {
+        "can_do": [
+          "Use 处处 and 定位 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 9 position & direction terms."
+        ],
+        "entry_ids": [
+          3799,
+          3913,
+          4410,
+          4439,
+          4681,
+          4740,
+          4963,
+          5126,
+          5227
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-places-directions-position-direction--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-places-directions-position-direction--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-places-directions-position-direction--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-places-directions-position-direction--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 处处 / 定位",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-places-directions-position-direction--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 落 / 立场",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-places-directions-position-direction--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-places-directions-position-direction--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-places-directions-position-direction--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-places-directions-position-direction--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-places-directions-position-direction--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-places-directions-position-direction--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-places-directions-position-direction--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-places-directions-position-direction--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-places-directions-position-direction--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 落?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-places-directions-position-direction--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 处处 (everywhere) and 定位 (to orientate).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-places-directions-position-direction--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “everywhere”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-places-directions-position-direction--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “to orientate”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-places-directions-position-direction--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “to leave out”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

@@ -1,0 +1,1309 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-people-identity",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "People & Identity",
+    "subtitle": "Key vocabulary including 榜样, 才华, 才能, 大师, 夫人",
+    "description": "Learn to discuss people & identity in depth using 12 advanced terms such as 榜样, 才华, 才能.",
+    "slug": "hsk6-people-identity"
+  },
+  "classification": {
+    "primary_topic_id": "people-identity",
+    "topic_ids": [
+      "people-identity"
+    ],
+    "tags": [
+      "people",
+      "identity",
+      "society"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Recognize and use core people & identity terms: 榜样, 才华, 才能, 大师.",
+    "Apply 夫人, 公主, 人士, 少儿 accurately in formal and conversational contexts.",
+    "Integrate 娃娃, 英雄, 婴儿, 助手 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "业": "Characters:业",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "乐": "Characters:乐",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "交": "Characters:交",
+    "亲": "Characters:亲",
+    "人": "Characters:人",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "供": "Characters:供",
+    "做": "Characters:做",
+    "像": "Characters:像",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "再": "Characters:再",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "初": "Characters:初",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "区": "Characters:区",
+    "升": "Characters:升",
+    "华": "Characters:华",
+    "却": "Characters:却",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "响": "Characters:响",
+    "哪": "Characters:哪",
+    "喜": "Characters:喜",
+    "因": "Characters:因",
+    "团": "Characters:团",
+    "围": "Characters:围",
+    "图": "Characters:图",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "堂": "Characters:堂",
+    "堪": "Characters:堪",
+    "境": "Characters:境",
+    "士": "Characters:士",
+    "复": "Characters:复",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "夫": "Characters:夫",
+    "头": "Characters:头",
+    "女": "Characters:女",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "妹": "Characters:妹",
+    "始": "Characters:始",
+    "娃": "Characters:娃",
+    "婴": "Characters:婴",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "差": "Characters:差",
+    "己": "Characters:己",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "应": "Characters:应",
+    "度": "Characters:度",
+    "弃": "Characters:弃",
+    "式": "Characters:式",
+    "影": "Characters:影",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "思": "Characters:思",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "护": "Characters:护",
+    "择": "Characters:择",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "放": "Characters:放",
+    "故": "Characters:故",
+    "效": "Characters:效",
+    "教": "Characters:教",
+    "整": "Characters:整",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "无": "Characters:无",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "术": "Characters:术",
+    "机": "Characters:机",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "树": "Characters:树",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "棋": "Characters:棋",
+    "楚": "Characters:楚",
+    "榜": "Characters:榜",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "比": "Characters:比",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "清": "Characters:清",
+    "演": "Characters:演",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "爱": "Characters:爱",
+    "爵": "Characters:爵",
+    "物": "Characters:物",
+    "王": "Characters:王",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "界": "Characters:界",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "皮": "Characters:皮",
+    "直": "Characters:直",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "知": "Characters:知",
+    "确": "Characters:确",
+    "积": "Characters:积",
+    "程": "Characters:程",
+    "立": "Characters:立",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "管": "Characters:管",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "终": "Characters:终",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "聚": "Characters:聚",
+    "肤": "Characters:肤",
+    "肺": "Characters:肺",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "艺": "Characters:艺",
+    "苏": "Characters:苏",
+    "英": "Characters:英",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "议": "Characters:议",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "课": "Characters:课",
+    "谨": "Characters:谨",
+    "贵": "Characters:贵",
+    "费": "Characters:费",
+    "资": "Characters:资",
+    "起": "Characters:起",
+    "软": "Characters:软",
+    "较": "Characters:较",
+    "达": "Characters:达",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "阅": "Characters:阅",
+    "队": "Characters:队",
+    "际": "Characters:际",
+    "难": "Characters:难",
+    "雄": "Characters:雄",
+    "需": "Characters:需",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "音": "Characters:音",
+    "题": "Characters:题",
+    "馆": "Characters:馆",
+    "高": "Characters:高",
+    "齐": "Characters:齐"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "12 HSK 6 words for people & identity.",
+      "focus": "Master register, collocation, and nuanced usage for 榜样, 才华, and 才能."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-3620",
+          "hanzi": "榜样",
+          "pinyin": "bǎngyàng",
+          "meaning_en": "role model; example",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3620
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3620-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "她一直是我的榜样。",
+              "pinyin": "Tā yìzhí shì wǒ de bǎngyàng.",
+              "english": "She has always been my role model.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3620-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "教师应以实际行动为学生树立榜样。",
+              "pinyin": "Jiàoshī yīng yǐ shíjì xíngdòng wèi xuéshēng shùlì bǎngyàng.",
+              "english": "Teachers should set an example for students through their actions.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3694",
+          "hanzi": "才华",
+          "pinyin": "cáihuá",
+          "meaning_en": "talent; gifts",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3694
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3694-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "她很有音乐才华。",
+              "pinyin": "Tā hěn yǒu yīnyuè cáihuá.",
+              "english": "She's very talented at music.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3694-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这次演出展现了她的音乐才华。",
+              "pinyin": "Zhè cì yǎnchū zhǎnxiàn le tā de yīnyuè cáihuá.",
+              "english": "This performance showed her musical talent.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3695",
+          "hanzi": "才能",
+          "pinyin": "cáinéng",
+          "meaning_en": "ability; talent",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3695
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3695-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他有管理团队的才能。",
+              "pinyin": "Tā yǒu guǎnlǐ tuánduì de cáinéng.",
+              "english": "He has a talent for managing teams.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3695-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校应为具有不同才能的学生提供发展机会。",
+              "pinyin": "Xuéxiào yīng wèi jùyǒu bù tóng cáinéng de xuéshēng tígōng fāzhǎn jīhuì.",
+              "english": "Schools should provide development opportunities for students with differing talents.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3851",
+          "hanzi": "大师",
+          "pinyin": "dàshī",
+          "meaning_en": "great master; master",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3851
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3851-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他真是围棋大师。",
+              "pinyin": "Tā zhēnshi wéiqí dàshī.",
+              "english": "He really is a Go master.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3851-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这位大师的作品影响了几代艺术家。",
+              "pinyin": "Zhèwèi dàshī de zuòpǐn yǐngxiǎng le jǐ dài yìshùjiā.",
+              "english": "This master's work influenced generations of artists.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3997",
+          "hanzi": "夫人",
+          "pinyin": "fūrén",
+          "meaning_en": "madam; Mrs.; lady",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3997
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3997-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他的夫人是我们的意大利语老师。",
+              "pinyin": "Tā de fūrén shì wǒmen de yìdàlìyǔ lǎoshī.",
+              "english": "His wife is our Italian teacher.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3997-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "女王为公爵夫人费心做了很多。",
+              "pinyin": "Nǚwáng wèi gōngjué fūrén fèixīn zuò le hěn duō.",
+              "english": "The Queen has gone to a lot of trouble for the Duchess.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4062",
+          "hanzi": "公主",
+          "pinyin": "gōngzhǔ",
+          "meaning_en": "princess",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4062
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4062-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "公主之前在哪里？",
+              "pinyin": "Gōngzhǔ zhīqián zài nǎlǐ?",
+              "english": "Where was the princess?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4062-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "你妹妹看上去那么高贵，就像是个公主一样。",
+              "pinyin": "Nǐ mèimei kànshangqu nàme gāoguì, jiù xiàng shì gè gōngzhǔ yíyàng.",
+              "english": "Your sister looks as noble as if she were a princess.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4698",
+          "hanzi": "人士",
+          "pinyin": "rénshì",
+          "meaning_en": "person; figure; public figure",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4698
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4698-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "知名文学界人士昨晚齐聚一堂。",
+              "pinyin": "Zhīmíng wénxué jiè rénshì zuówǎn qíjùyītáng.",
+              "english": "Noted literary personalities gathered together last evening.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4698-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她的演技堪比专业人士。",
+              "pinyin": "Tā de yǎnjì kānbǐ zhuānyè rénshì.",
+              "english": "Her acting is on the level of a professional.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4754",
+          "hanzi": "少儿",
+          "pinyin": "shào’ér",
+          "meaning_en": "child",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4754
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4754-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里有少儿读物吗？",
+              "pinyin": "Zhèlǐ yǒu shào’ér dúwù ma?",
+              "english": "Are there children's books here?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4754-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "图书馆设立了少儿阅读区。",
+              "pinyin": "Túshūguǎn shèlì le shào’ér yuèdú qū.",
+              "english": "The library established a children's reading area.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4949",
+          "hanzi": "娃娃",
+          "pinyin": "wáwa",
+          "meaning_en": "baby; small child; doll",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4949
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4949-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个娃娃是你自己做的吗？",
+              "pinyin": "Zhège wáwa shì nǐ zìjǐ zuò de ma?",
+              "english": "Did you make this doll by yourself?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4949-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她像喜爱自己的亲妹妹一样喜欢这个娃娃。",
+              "pinyin": "Tā xiàng xǐ’ài zìjǐ de qīn mèimei yíyàng xǐhuan zhège wáwa.",
+              "english": "She loves the doll like her own sister.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5186",
+          "hanzi": "英雄",
+          "pinyin": "yīngxióng",
+          "meaning_en": "hero",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5186
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5186-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我不喜欢没有英雄的小说。",
+              "pinyin": "Wǒ bù xǐhuan méiyǒu yīngxióng de xiǎoshuō.",
+              "english": "I don't like novels without heroes.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5186-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "故事中的英雄始终没有放弃。",
+              "pinyin": "Gùshi zhōng de yīngxióng shǐzhōng méiyǒu fàngqì.",
+              "english": "The hero in the story never gave up.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5187",
+          "hanzi": "婴儿",
+          "pinyin": "yīng’ér",
+          "meaning_en": "infant; baby",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5187
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5187-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你应该去上婴儿心肺复苏课程。",
+              "pinyin": "Nǐ yīnggāi qù shàng yīng’ér xīnfèi fùsū kèchéng.",
+              "english": "You should really take an infant CPR class.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5187-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "婴儿的皮肤比较软，需要小心护理。",
+              "pinyin": "Yīng’ér de pífū bǐjiào ruǎn, xūyào xiǎoxīn hùlǐ.",
+              "english": "A baby's skin is soft and needs gentle care.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5353",
+          "hanzi": "助手",
+          "pinyin": "zhùshǒu",
+          "meaning_en": "assistant; helper",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "people-identity",
+          "topic_ids": [
+            "people-identity"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5353
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5353-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我不再是你的助手了。",
+              "pinyin": "Wǒ bùzài shì nǐ de zhùshǒu le.",
+              "english": "I'm no longer your assistant.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5353-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "助手提前整理好了会议资料。",
+              "pinyin": "Zhùshǒu tíqián zhěnglǐ hǎo le huìyì zīliào.",
+              "english": "The assistant organized the meeting materials in advance.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 榜样 (bǎngyàng)",
+        "explanation": "榜样 (bǎngyàng) means “role model; example” (noun).",
+        "example_id": "ex-3620-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 才华 (cáihuá)",
+        "explanation": "才华 (cáihuá) means “talent; gifts” (noun).",
+        "example_id": "ex-3694-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-3620-1",
+      "ex-3694-1",
+      "ex-3695-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 才能?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 才能 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 榜样 (role model) and 才华 (talent).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“榜样”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“榜样”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “bǎngyàng” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “role model”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "才华",
+              "pinyin": "cáihuá",
+              "meaning_en": "talent"
+            },
+            {
+              "id": "b",
+              "hanzi": "才能",
+              "pinyin": "cáinéng",
+              "meaning_en": "ability"
+            },
+            {
+              "id": "c",
+              "hanzi": "榜样",
+              "pinyin": "bǎngyàng",
+              "meaning_en": "role model"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "榜样 (bǎngyàng) means “role model”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “talent”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "才能",
+              "pinyin": "cáinéng",
+              "meaning_en": "ability"
+            },
+            {
+              "id": "b",
+              "hanzi": "才华",
+              "pinyin": "cáihuá",
+              "meaning_en": "talent"
+            },
+            {
+              "id": "c",
+              "hanzi": "榜样",
+              "pinyin": "bǎngyàng",
+              "meaning_en": "role model"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "才华 (cáihuá) means “talent”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “ability”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "才能",
+              "pinyin": "cáinéng",
+              "meaning_en": "ability"
+            },
+            {
+              "id": "b",
+              "hanzi": "榜样",
+              "pinyin": "bǎngyàng",
+              "meaning_en": "role model"
+            },
+            {
+              "id": "c",
+              "hanzi": "才华",
+              "pinyin": "cáihuá",
+              "meaning_en": "talent"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "才能 (cáinéng) means “ability”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing People & Identity",
+        "context_en": "Two advanced learners review how key people & identity terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“榜样”和“才华”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “bǎngyàng” hé “cáihuá”.",
+            "english": "Lately when discussing this topic, we often mention \"榜样\" (role model) and \"才华\" (talent)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“才能”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “cáinéng”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"才能\" (ability), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“大师”和“夫人”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “dàshī” hé “fūrén” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"大师\" (great master) and \"夫人\" (madam) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“公主”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “gōngzhǔ” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"公主\" (princess) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 榜样 / 才华",
+          "explanation_en": "Use 在……中 / 用……来 to situate 榜样 (role model) and 才华 (talent) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 榜样 / 才华 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + bǎngyàng / cáihuá + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 榜样 / 才华 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“榜样”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “bǎngyàng” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"榜样\" (role model) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“才华”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “cáihuá”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"才华\" (talent), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 才能 / 大师",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 才能 and 大师 across registers.",
+          "pattern_hanzi": "不仅 + 才能 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + cáinéng + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 才能, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“才能”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “cáinéng” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"才能\" (ability) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“大师”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “dàshī” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"大师\" (great master) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 榜样, 才华, 才能, 大师, and 夫人.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“榜样”与“才华”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “bǎngyàng” yǔ “cáihuá” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"榜样\" and \"才华\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 才能 (ability).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“才能”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “cáinéng” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"才能\" (ability)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 大师 (great master).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“大师”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “dàshī” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"大师\" (great master) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 夫人 (madam).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“夫人”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “fūrén”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"夫人\" (madam) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering People & Identity Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“榜样”和“才华”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“才能”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “bǎngyàng” hé “cáihuá” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “cáinéng” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"榜样\" and \"才华\" is very important. Many learners initially memorize only literal meanings while overlooking how \"才能\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“大师”和“夫人”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “dàshī” hé “fūrén” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"大师\" and \"夫人\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 才能?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 大师 and 夫人 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 榜样 and 才华 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“榜样”和“才华”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “bǎngyàng” hé “cáihuá” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"榜样\" and \"才华\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 才能 (ability).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“才能”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “cáinéng”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"才能\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 榜样 (bǎngyàng) from 才华 (cáihuá) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 榜样 (bǎngyàng), 才华 (cáihuá), 才能 (cáinéng).",
+      "review": {
+        "can_do": [
+          "Use 榜样 and 才华 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 12 people & identity terms."
+        ],
+        "entry_ids": [
+          3620,
+          3694,
+          3695,
+          3851,
+          3997,
+          4062,
+          4698,
+          4754,
+          4949,
+          5186,
+          5187,
+          5353
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-people-identity--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-people-identity--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-people-identity--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-people-identity--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 榜样 / 才华",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-people-identity--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 才能 / 大师",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-people-identity--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-people-identity--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-people-identity--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-people-identity--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-people-identity--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-people-identity--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-people-identity--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-people-identity--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-people-identity--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 才能?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-people-identity--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 榜样 (role model) and 才华 (talent).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-people-identity--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “role model”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-people-identity--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “talent”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-people-identity--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “ability”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

@@ -1,0 +1,1552 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-home-objects-everyday-objects-2",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Everyday Objects: Part 2",
+    "subtitle": "Key vocabulary including 火柴, 家居, 剑, 箭, 胶带",
+    "description": "Learn to discuss everyday objects in depth using 16 advanced terms such as 火柴, 家居, 剑.",
+    "slug": "hsk6-home-objects-everyday-objects-2"
+  },
+  "classification": {
+    "primary_topic_id": "home-objects",
+    "topic_ids": [
+      "home-objects"
+    ],
+    "tags": [
+      "everyday",
+      "objects",
+      "household"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "everyday-objects",
+    "subtopic_ids": [
+      "everyday-objects"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core everyday objects terms: 火柴, 家居, 剑, 箭, 胶带, 胶水.",
+    "Apply 戒指, 卡片, 开关, 款式, 栏, 料 accurately in formal and conversational contexts.",
+    "Integrate 楼道, 棉, 木材, 暖气 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "于": "Characters:于",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "信": "Characters:信",
+    "修": "Characters:修",
+    "借": "Characters:借",
+    "做": "Characters:做",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "写": "Characters:写",
+    "农": "Characters:农",
+    "准": "Characters:准",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "列": "Characters:列",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "前": "Characters:前",
+    "剑": "Characters:剑",
+    "加": "Characters:加",
+    "助": "Characters:助",
+    "包": "Characters:包",
+    "区": "Characters:区",
+    "升": "Characters:升",
+    "卡": "Characters:卡",
+    "却": "Characters:却",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "口": "Characters:口",
+    "古": "Characters:古",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "合": "Characters:合",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "员": "Characters:员",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "哪": "Characters:哪",
+    "商": "Characters:商",
+    "善": "Characters:善",
+    "喜": "Characters:喜",
+    "因": "Characters:因",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "填": "Characters:填",
+    "境": "Characters:境",
+    "备": "Characters:备",
+    "复": "Characters:复",
+    "夏": "Characters:夏",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妥": "Characters:妥",
+    "妨": "Characters:妨",
+    "姓": "Characters:姓",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "完": "Characters:完",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "封": "Characters:封",
+    "射": "Characters:射",
+    "将": "Characters:将",
+    "就": "Characters:就",
+    "居": "Characters:居",
+    "屉": "Characters:屉",
+    "屋": "Characters:屋",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "布": "Characters:布",
+    "带": "Characters:带",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "帽": "Characters:帽",
+    "平": "Characters:平",
+    "序": "Characters:序",
+    "应": "Characters:应",
+    "度": "Characters:度",
+    "建": "Characters:建",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "弓": "Characters:弓",
+    "弦": "Characters:弦",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "恢": "Characters:恢",
+    "您": "Characters:您",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "戒": "Characters:戒",
+    "或": "Characters:或",
+    "把": "Characters:把",
+    "抽": "Characters:抽",
+    "择": "Characters:择",
+    "指": "Characters:指",
+    "按": "Characters:按",
+    "排": "Characters:排",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "摘": "Characters:摘",
+    "支": "Characters:支",
+    "收": "Characters:收",
+    "放": "Characters:放",
+    "效": "Characters:效",
+    "散": "Characters:散",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "新": "Characters:新",
+    "无": "Characters:无",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "暖": "Characters:暖",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "期": "Characters:期",
+    "木": "Characters:木",
+    "材": "Characters:材",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "枕": "Characters:枕",
+    "枚": "Characters:枚",
+    "果": "Characters:果",
+    "柜": "Characters:柜",
+    "查": "Characters:查",
+    "柴": "Characters:柴",
+    "栏": "Characters:栏",
+    "核": "Characters:核",
+    "格": "Characters:格",
+    "检": "Characters:检",
+    "棉": "Characters:棉",
+    "楚": "Characters:楚",
+    "楼": "Characters:楼",
+    "欢": "Characters:欢",
+    "款": "Characters:款",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "注": "Characters:注",
+    "洁": "Characters:洁",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "消": "Characters:消",
+    "清": "Characters:清",
+    "源": "Characters:源",
+    "火": "Characters:火",
+    "灯": "Characters:灯",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "熟": "Characters:熟",
+    "片": "Characters:片",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "田": "Characters:田",
+    "电": "Characters:电",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "疏": "Characters:疏",
+    "的": "Characters:的",
+    "盒": "Characters:盒",
+    "直": "Characters:直",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "确": "Characters:确",
+    "种": "Characters:种",
+    "积": "Characters:积",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "筑": "Characters:筑",
+    "简": "Characters:简",
+    "箭": "Characters:箭",
+    "箱": "Characters:箱",
+    "粘": "Characters:粘",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "纸": "Characters:纸",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "维": "Characters:维",
+    "缺": "Characters:缺",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "胶": "Characters:胶",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "良": "Characters:良",
+    "花": "Characters:花",
+    "薄": "Characters:薄",
+    "藏": "Characters:藏",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "衣": "Characters:衣",
+    "表": "Characters:表",
+    "装": "Characters:装",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "谨": "Characters:谨",
+    "起": "Characters:起",
+    "轻": "Characters:轻",
+    "达": "Characters:达",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "送": "Characters:送",
+    "适": "Characters:适",
+    "选": "Characters:选",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "采": "Characters:采",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "银": "Characters:银",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "闭": "Characters:闭",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "防": "Characters:防",
+    "际": "Characters:际",
+    "陈": "Characters:陈",
+    "难": "Characters:难",
+    "需": "Characters:需",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "靶": "Characters:靶",
+    "鞋": "Characters:鞋",
+    "顺": "Characters:顺",
+    "须": "Characters:须",
+    "题": "Characters:题",
+    "风": "Characters:风",
+    "飞": "Characters:飞",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "16 HSK 6 words for everyday objects.",
+      "focus": "Master register, collocation, and nuanced usage for 火柴, 家居, and 剑."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-4198",
+          "hanzi": "火柴",
+          "pinyin": "huǒchái",
+          "meaning_en": "match (for lighting fire)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4198
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4198-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "您有火柴吗？",
+              "pinyin": "Nín yǒu huǒchái ma?",
+              "english": "Do you have a match?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4198-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "最上面的抽屉里应该有一盒火柴。",
+              "pinyin": "Zuì shàngmiàn de chōuti lǐ yīnggāi yǒu yī hé huǒchái.",
+              "english": "There should be a box of matches in the top drawer.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4235",
+          "hanzi": "家居",
+          "pinyin": "jiājū",
+          "meaning_en": "home; residence",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4235
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4235-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喜欢什么风格的家居设计？",
+              "pinyin": "Nǐ xǐhuan shénme fēnggé de jiājū shèjì?",
+              "english": "What style of home design do you like?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4235-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "商场新开了一个家居用品专区。",
+              "pinyin": "Shāngchǎng xīn kāi le yīge jiājū yòngpǐn zhuānqū.",
+              "english": "The shopping center opened a new section for household goods.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4260",
+          "hanzi": "剑",
+          "pinyin": "jiàn",
+          "meaning_en": "double-edged sword",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4260
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4260-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这把剑是真的吗？",
+              "pinyin": "Zhè bǎ jiàn shì zhēnde ma?",
+              "english": "Is this sword real?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4260-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "展柜中陈列着一把古代的剑。",
+              "pinyin": "Zhǎnguì zhōng chénliè zhe yī bǎ gǔdài de jiàn.",
+              "english": "An ancient sword was displayed in the cabinet.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4263",
+          "hanzi": "箭",
+          "pinyin": "jiàn",
+          "meaning_en": "arrow",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4263
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4263-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这支箭射得真远。",
+              "pinyin": "Zhè zhī jiàn shè de zhēn yuǎn.",
+              "english": "That arrow went really far.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4263-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "箭从弓弦上飞出，直中靶心。",
+              "pinyin": "Jiàn cóng gōngxián shàng fēichū, zhí zhōng bǎxīn.",
+              "english": "The arrow flew from the bowstring and hit the bull's-eye.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4273",
+          "hanzi": "胶带",
+          "pinyin": "jiāodài",
+          "meaning_en": "adhesive tape; magnetic tape",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4273
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4273-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "借我一点胶带。",
+              "pinyin": "Jiè wǒ yīdiǎn jiāodài.",
+              "english": "Lend me some tape.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4273-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工人用胶带封好了纸箱。",
+              "pinyin": "Gōngrén yòng jiāodài fēng hǎo le zhǐxiāng.",
+              "english": "The worker sealed the cardboard box with tape.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4274",
+          "hanzi": "胶水",
+          "pinyin": "jiāoshuǐ",
+          "meaning_en": "glue",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4274
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4274-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我需要胶水。",
+              "pinyin": "Wǒ xūyào jiāoshuǐ.",
+              "english": "I need glue.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4274-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生用胶水将纸片粘在卡片上。",
+              "pinyin": "Xuéshēng yòng jiāoshuǐ jiāng zhǐpiàn zhān zài kǎpiàn shàng.",
+              "english": "The student used glue to stick the paper pieces onto the card.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4297",
+          "hanzi": "戒指",
+          "pinyin": "jièzhi",
+          "meaning_en": "(finger) ring",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4297
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4297-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们之间完了，把戒指还给我！",
+              "pinyin": "Wǒmen zhījiān wánle, bǎ jièzhi huángěi wǒ!",
+              "english": "It's over between us. Give me back my ring!",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4297-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她把那枚银戒指妥善收藏起来。",
+              "pinyin": "Tā bǎ nà méi yín jièzhi tuǒshàn shōucáng qǐlái.",
+              "english": "She carefully stored away the silver ring.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4360",
+          "hanzi": "卡片",
+          "pinyin": "kǎpiàn",
+          "meaning_en": "card",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4360
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4360-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "请按顺序排列这些卡片。",
+              "pinyin": "Qǐng àn shùnxù páiliè zhèxiē kǎpiàn.",
+              "english": "Please arrange these cards in order.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4360-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她把写好的卡片放进信封。",
+              "pinyin": "Tā bǎ xiě hǎo de kǎpiàn fàngjìn xìnfēng.",
+              "english": "She put the completed card into an envelope.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4362",
+          "hanzi": "开关",
+          "pinyin": "kāiguān",
+          "meaning_en": "power switch; gas valve",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4362
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4362-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "灯的开关在哪儿？",
+              "pinyin": "Dēng de kāiguān zài nǎr?",
+              "english": "Where's the light switch?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4362-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "维修前必须关闭电源开关。",
+              "pinyin": "Wéixiū qián bìxū guānbì diànyuán kāiguān.",
+              "english": "The power switch must be turned off before repairs.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4406",
+          "hanzi": "款式",
+          "pinyin": "kuǎnshì",
+          "meaning_en": "pattern; style; design",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4406
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4406-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这种款式的帽子现在很流行。",
+              "pinyin": "Zhèzhǒng kuǎnshì de màozi xiànzài hěn liúxíng.",
+              "english": "This style of hat is now in fashion.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4406-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新款服装的款式更加简洁。",
+              "pinyin": "Xīnkuǎn fúzhuāng de kuǎnshì gèngjiā jiǎnjié.",
+              "english": "The new clothing designs are simpler.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4418",
+          "hanzi": "栏",
+          "pinyin": "lán",
+          "meaning_en": "fence; railing; hurdle",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4418
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4418-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "姓名填在哪一栏？",
+              "pinyin": "Xìngmíng tián zài nǎ yī lán?",
+              "english": "Which column should I put my name in?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4418-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "表格的最后一栏用于填写备注。",
+              "pinyin": "Biǎogé de zuìhòu yī lán yòngyú tiánxiě bèizhù.",
+              "english": "The last column of the form is for remarks.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4450",
+          "hanzi": "料",
+          "pinyin": "liào",
+          "meaning_en": "material; fabric; feed",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4450
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4450-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个包是什么料做的？",
+              "pinyin": "Zhège bāo shì shénme liào zuò de?",
+              "english": "What material is this bag made from?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4450-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这种布料轻薄，适合制作夏衣。",
+              "pinyin": "Zhè zhǒng bùliào qīngbó, shìhé zhìzuò xiàyī.",
+              "english": "This fabric is light and thin, suitable for summer clothing.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4460",
+          "hanzi": "楼道",
+          "pinyin": "lóudào",
+          "meaning_en": "corridor; passageway (in storied building)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4460
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4460-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别把鞋放在楼道里。",
+              "pinyin": "Bié bǎ xié fàng zài lóudào lǐ.",
+              "english": "Don't leave shoes in the corridor.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4460-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "消防员检查了楼道的疏散条件。",
+              "pinyin": "Xiāofángyuán jiǎnchá le lóudào de shūsàn tiáojiàn.",
+              "english": "Firefighters checked evacuation access in the building's corridors.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4506",
+          "hanzi": "棉",
+          "pinyin": "mián",
+          "meaning_en": "generic term for cotton or kapok; cotton; padded or quilted with cotton",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4506
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4506-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个枕头里装的是棉吗？",
+              "pinyin": "Zhège zhěntou lǐ zhuāng de shì mián ma?",
+              "english": "Is this pillow filled with cotton?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4506-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "农民在田间采摘成熟的棉花。",
+              "pinyin": "Nóngmín zài tiánjiān cǎizhāi chéngshú de mián huā.",
+              "english": "Farmers picked ripe cotton in the fields.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4540",
+          "hanzi": "木材",
+          "pinyin": "mùcái",
+          "meaning_en": "wood",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4540
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4540-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他们要发送木材给我们。",
+              "pinyin": "Tāmen yào fāsòng mùcái gěi wǒmen.",
+              "english": "They will send us lumber.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4540-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "现在正缺良好的建筑木材。",
+              "pinyin": "Xiànzài zhèng quē liánghǎo de jiànzhù mùcái.",
+              "english": "There is a shortage of good building wood.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4564",
+          "hanzi": "暖气",
+          "pinyin": "nuǎnqì",
+          "meaning_en": "central heating; heater; warm air",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4564
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4564-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "屋里暖气怎么还没开？",
+              "pinyin": "Wū lǐ nuǎnqì zěnme hái méikāi?",
+              "english": "Why isn't the heating on indoors yet?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4564-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "维修后，楼里的暖气恢复了正常。",
+              "pinyin": "Wéixiū hòu, lóu lǐ de nuǎnqì huīfù le zhèngcháng.",
+              "english": "The building's heating returned to normal after repairs.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 火柴 (huǒchái)",
+        "explanation": "火柴 (huǒchái) means “match (for lighting fire)” (noun).",
+        "example_id": "ex-4198-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 家居 (jiājū)",
+        "explanation": "家居 (jiājū) means “home; residence” (noun).",
+        "example_id": "ex-4235-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-4198-1",
+      "ex-4235-1",
+      "ex-4260-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 剑?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 剑 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 火柴 (match (for lighting fire)) and 家居 (home).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“火柴”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“火柴”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “huǒchái” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “match (for lighting fire)”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "家居",
+              "pinyin": "jiājū",
+              "meaning_en": "home"
+            },
+            {
+              "id": "b",
+              "hanzi": "剑",
+              "pinyin": "jiàn",
+              "meaning_en": "double-edged sword"
+            },
+            {
+              "id": "c",
+              "hanzi": "火柴",
+              "pinyin": "huǒchái",
+              "meaning_en": "match (for lighting fire)"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "火柴 (huǒchái) means “match (for lighting fire)”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “home”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "剑",
+              "pinyin": "jiàn",
+              "meaning_en": "double-edged sword"
+            },
+            {
+              "id": "b",
+              "hanzi": "家居",
+              "pinyin": "jiājū",
+              "meaning_en": "home"
+            },
+            {
+              "id": "c",
+              "hanzi": "火柴",
+              "pinyin": "huǒchái",
+              "meaning_en": "match (for lighting fire)"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "家居 (jiājū) means “home”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “double-edged sword”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "剑",
+              "pinyin": "jiàn",
+              "meaning_en": "double-edged sword"
+            },
+            {
+              "id": "b",
+              "hanzi": "火柴",
+              "pinyin": "huǒchái",
+              "meaning_en": "match (for lighting fire)"
+            },
+            {
+              "id": "c",
+              "hanzi": "家居",
+              "pinyin": "jiājū",
+              "meaning_en": "home"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "剑 (jiàn) means “double-edged sword”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Everyday Objects",
+        "context_en": "Two advanced learners review how key everyday objects terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“火柴”和“家居”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “huǒchái” hé “jiājū”.",
+            "english": "Lately when discussing this topic, we often mention \"火柴\" (match (for lighting fire)) and \"家居\" (home)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“剑”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “jiàn”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"剑\" (double-edged sword), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“箭”和“胶带”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “jiàn” hé “jiāodài” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"箭\" (arrow) and \"胶带\" (adhesive tape) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“胶水”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “jiāoshuǐ” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"胶水\" (glue) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 火柴 / 家居",
+          "explanation_en": "Use 在……中 / 用……来 to situate 火柴 (match (for lighting fire)) and 家居 (home) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 火柴 / 家居 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + huǒchái / jiājū + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 火柴 / 家居 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“火柴”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “huǒchái” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"火柴\" (match (for lighting fire)) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“家居”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “jiājū”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"家居\" (home), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 剑 / 箭",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 剑 and 箭 across registers.",
+          "pattern_hanzi": "不仅 + 剑 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + jiàn + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 剑, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“剑”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “jiàn” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"剑\" (double-edged sword) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“箭”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “jiàn” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"箭\" (arrow) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 火柴, 家居, 剑, 箭, and 胶带.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“火柴”与“家居”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “huǒchái” yǔ “jiājū” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"火柴\" and \"家居\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 剑 (double-edged sword).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“剑”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “jiàn” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"剑\" (double-edged sword)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 箭 (arrow).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“箭”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “jiàn” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"箭\" (arrow) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 胶带 (adhesive tape).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“胶带”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “jiāodài”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"胶带\" (adhesive tape) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Everyday Objects Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“火柴”和“家居”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“剑”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “huǒchái” hé “jiājū” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “jiàn” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"火柴\" and \"家居\" is very important. Many learners initially memorize only literal meanings while overlooking how \"剑\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“箭”和“胶带”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “jiàn” hé “jiāodài” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"箭\" and \"胶带\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 剑?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 箭 and 胶带 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 火柴 and 家居 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“火柴”和“家居”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “huǒchái” hé “jiājū” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"火柴\" and \"家居\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 剑 (double-edged sword).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“剑”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “jiàn”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"剑\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 火柴 (huǒchái) from 家居 (jiājū) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 火柴 (huǒchái), 家居 (jiājū), 剑 (jiàn).",
+      "review": {
+        "can_do": [
+          "Use 火柴 and 家居 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 16 everyday objects terms."
+        ],
+        "entry_ids": [
+          4198,
+          4235,
+          4260,
+          4263,
+          4273,
+          4274,
+          4297,
+          4360,
+          4362,
+          4406,
+          4418,
+          4450,
+          4460,
+          4506,
+          4540,
+          4564
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-home-objects-everyday-objects-2--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-home-objects-everyday-objects-2--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-home-objects-everyday-objects-2--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-home-objects-everyday-objects-2--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 火柴 / 家居",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-home-objects-everyday-objects-2--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 剑 / 箭",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-home-objects-everyday-objects-2--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-home-objects-everyday-objects-2--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-home-objects-everyday-objects-2--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-home-objects-everyday-objects-2--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-home-objects-everyday-objects-2--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-home-objects-everyday-objects-2--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-home-objects-everyday-objects-2--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-home-objects-everyday-objects-2--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-home-objects-everyday-objects-2--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 剑?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-home-objects-everyday-objects-2--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 火柴 (match (for lighting fire)) and 家居 (home).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-home-objects-everyday-objects-2--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “match (for lighting fire)”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-home-objects-everyday-objects-2--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “home”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-home-objects-everyday-objects-2--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “double-edged sword”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

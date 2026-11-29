@@ -1,0 +1,1768 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-shopping-money-shopping-commerce-1",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Trade & Commerce: Part 1",
+    "subtitle": "Key vocabulary including 昂贵, 百货, 保修, 博览会, 采购",
+    "description": "Learn to discuss trade & commerce in depth using 20 advanced terms such as 昂贵, 百货, 保修.",
+    "slug": "hsk6-shopping-money-shopping-commerce-1"
+  },
+  "classification": {
+    "primary_topic_id": "shopping-money",
+    "topic_ids": [
+      "shopping-money"
+    ],
+    "tags": [
+      "shopping",
+      "commerce",
+      "finance"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "shopping-commerce",
+    "subtopic_ids": [
+      "shopping-commerce"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core trade & commerce terms: 昂贵, 百货, 保修, 博览会, 采购, 彩票, 产地.",
+    "Apply 厂家, 厂商, 畅销, 成交, 出场, 代理, 店铺 accurately in formal and conversational contexts.",
+    "Integrate 订单, 定价, 定制, 发票, 发行, 分期 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "万": "Characters:万",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "世": "Characters:世",
+    "两": "Characters:两",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "二": "Characters:二",
+    "于": "Characters:于",
+    "五": "Characters:五",
+    "亚": "Characters:亚",
+    "交": "Characters:交",
+    "产": "Characters:产",
+    "享": "Characters:享",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "付": "Characters:付",
+    "代": "Characters:代",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "价": "Characters:价",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "传": "Characters:传",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "依": "Characters:依",
+    "保": "Characters:保",
+    "修": "Characters:修",
+    "候": "Characters:候",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "内": "Characters:内",
+    "决": "Characters:决",
+    "况": "Characters:况",
+    "准": "Characters:准",
+    "减": "Characters:减",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "初": "Characters:初",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "前": "Characters:前",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "助": "Characters:助",
+    "包": "Characters:包",
+    "升": "Characters:升",
+    "单": "Characters:单",
+    "博": "Characters:博",
+    "即": "Characters:即",
+    "却": "Characters:却",
+    "厂": "Characters:厂",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "双": "Characters:双",
+    "发": "Characters:发",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "另": "Characters:另",
+    "只": "Characters:只",
+    "召": "Characters:召",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "叶": "Characters:叶",
+    "司": "Characters:司",
+    "各": "Characters:各",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "含": "Characters:含",
+    "员": "Characters:员",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "响": "Characters:响",
+    "售": "Characters:售",
+    "商": "Characters:商",
+    "回": "Characters:回",
+    "因": "Characters:因",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "块": "Characters:块",
+    "境": "Characters:境",
+    "声": "Characters:声",
+    "备": "Characters:备",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "头": "Characters:头",
+    "套": "Characters:套",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "姐": "Characters:姐",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "存": "Characters:存",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "屉": "Characters:屉",
+    "届": "Characters:届",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "已": "Characters:已",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "店": "Characters:店",
+    "度": "Characters:度",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "张": "Characters:张",
+    "彩": "Characters:彩",
+    "影": "Characters:影",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "急": "Characters:急",
+    "总": "Characters:总",
+    "您": "Characters:您",
+    "情": "Characters:情",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "户": "Characters:户",
+    "手": "Characters:手",
+    "把": "Characters:把",
+    "报": "Characters:报",
+    "抽": "Characters:抽",
+    "招": "Characters:招",
+    "择": "Characters:择",
+    "持": "Characters:持",
+    "按": "Characters:按",
+    "换": "Characters:换",
+    "据": "Characters:据",
+    "掌": "Characters:掌",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "支": "Characters:支",
+    "收": "Characters:收",
+    "效": "Characters:效",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "施": "Characters:施",
+    "无": "Characters:无",
+    "日": "Characters:日",
+    "时": "Characters:时",
+    "昂": "Characters:昂",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "材": "Characters:材",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "校": "Characters:校",
+    "核": "Characters:核",
+    "根": "Characters:根",
+    "格": "Characters:格",
+    "桌": "Characters:桌",
+    "楚": "Characters:楚",
+    "楼": "Characters:楼",
+    "次": "Characters:次",
+    "款": "Characters:款",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "求": "Characters:求",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "法": "Characters:法",
+    "注": "Characters:注",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "海": "Characters:海",
+    "清": "Characters:清",
+    "演": "Characters:演",
+    "澳": "Characters:澳",
+    "灵": "Characters:灵",
+    "炭": "Characters:炭",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "煤": "Characters:煤",
+    "牌": "Characters:牌",
+    "王": "Characters:王",
+    "理": "Characters:理",
+    "用": "Characters:用",
+    "由": "Characters:由",
+    "电": "Characters:电",
+    "畅": "Characters:畅",
+    "界": "Characters:界",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "百": "Characters:百",
+    "的": "Characters:的",
+    "直": "Characters:直",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "确": "Characters:确",
+    "示": "Characters:示",
+    "票": "Characters:票",
+    "积": "Characters:积",
+    "程": "Characters:程",
+    "立": "Characters:立",
+    "章": "Characters:章",
+    "第": "Characters:第",
+    "等": "Characters:等",
+    "签": "Characters:签",
+    "系": "Characters:系",
+    "紧": "Characters:紧",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "统": "Characters:统",
+    "续": "Characters:续",
+    "维": "Characters:维",
+    "缺": "Characters:缺",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "联": "Characters:联",
+    "能": "Characters:能",
+    "脑": "Characters:脑",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "节": "Characters:节",
+    "茶": "Characters:茶",
+    "营": "Characters:营",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "街": "Characters:街",
+    "衣": "Characters:衣",
+    "表": "Characters:表",
+    "装": "Characters:装",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "览": "Characters:览",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "订": "Characters:订",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "课": "Characters:课",
+    "谨": "Characters:谨",
+    "货": "Characters:货",
+    "购": "Characters:购",
+    "贵": "Characters:贵",
+    "费": "Characters:费",
+    "起": "Characters:起",
+    "车": "Characters:车",
+    "辆": "Characters:辆",
+    "达": "Characters:达",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "通": "Characters:通",
+    "遇": "Characters:遇",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "邮": "Characters:邮",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "采": "Characters:采",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "铺": "Characters:铺",
+    "销": "Characters:销",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "阅": "Characters:阅",
+    "附": "Characters:附",
+    "际": "Characters:际",
+    "陷": "Characters:陷",
+    "难": "Characters:难",
+    "集": "Characters:集",
+    "需": "Characters:需",
+    "非": "Characters:非",
+    "靠": "Characters:靠",
+    "面": "Characters:面",
+    "须": "Characters:须",
+    "题": "Characters:题",
+    "食": "Characters:食",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "20 HSK 6 words for trade & commerce.",
+      "focus": "Master register, collocation, and nuanced usage for 昂贵, 百货, and 保修."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-3605",
+          "hanzi": "昂贵",
+          "pinyin": "ángguì",
+          "meaning_en": "expensive; costly",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3605
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3605-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这块手表太昂贵了。",
+              "pinyin": "Zhè kuài shǒubiǎo tài ángguì le.",
+              "english": "This watch is far too expensive.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3605-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "由于维修费用昂贵，公司决定更换设备。",
+              "pinyin": "Yóuyú wéixiū fèiyong ángguì, gōngsī juédìng gēnghuàn shèbèi.",
+              "english": "Because repairs were costly, the company decided to replace the equipment.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3609",
+          "hanzi": "百货",
+          "pinyin": "bǎihuò",
+          "meaning_en": "department store goods; general merchandise",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3609
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3609-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "附近有百货商场吗？",
+              "pinyin": "Fùjìn yǒu bǎihuò shāngchǎng ma?",
+              "english": "Is there a department store nearby?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3609-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "商场一楼经营百货，二楼销售服装。",
+              "pinyin": "Shāngchǎng yī lóu jīngyíng bǎihuò, èr lóu xiāoshòu fúzhuāng.",
+              "english": "The shopping center sells general merchandise on the first floor and clothing on the second.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3625",
+          "hanzi": "保修",
+          "pinyin": "bǎoxiū",
+          "meaning_en": "to repair under warranty; warranty service",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3625
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3625-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这台电脑还在保修期内吗？",
+              "pinyin": "Zhè tái diànnǎo hái zài bǎoxiūqī nèi ma?",
+              "english": "Is this computer still under warranty?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3625-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "产品自购买之日起享有两年免费保修服务。",
+              "pinyin": "Chǎnpǐn zì gòumǎi zhī rì qǐ xiǎngyǒu liǎng nián miǎnfèi bǎoxiū fúwù.",
+              "english": "The product comes with two years of free warranty service from the date of purchase.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3665",
+          "hanzi": "博览会",
+          "pinyin": "bólǎnhuì",
+          "meaning_en": "expo; trade fair",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3665
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3665-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你想去那个博览会吗？",
+              "pinyin": "Nǐ xiǎng qù nàge bólǎnhuì ma?",
+              "english": "Would you like to go to that trade fair?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3665-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这届博览会展示了各地产品。",
+              "pinyin": "Zhè jiè bólǎnhuì zhǎnshì le gèdì chǎnpǐn.",
+              "english": "This fair displayed products from different regions.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3701",
+          "hanzi": "采购",
+          "pinyin": "cǎigòu",
+          "meaning_en": "to procure (for an enterprise etc); to purchase",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3701
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3701-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我去采购食材。",
+              "pinyin": "Wǒqù cǎigòu shícái.",
+              "english": "I'll go buy ingredients.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3701-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校统一采购了课桌。",
+              "pinyin": "Xuéxiào tǒngyī cǎigòu le kèzhuō.",
+              "english": "The school purchased desks centrally.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3705",
+          "hanzi": "彩票",
+          "pinyin": "cǎipiào",
+          "meaning_en": "lottery ticket",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3705
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3705-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "如果我中了彩票，我会买辆新车。",
+              "pinyin": "Rúguǒ wǒ zhōng le cǎipiào, wǒ huì mǎi liàng xīn chē.",
+              "english": "If I won the lottery, I'd buy a new car.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3705-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他把买来的彩票收进了抽屉。",
+              "pinyin": "Tā bǎ mǎi lái de cǎipiào shōu jìn le chōuti.",
+              "english": "He put the lottery ticket he had bought into a drawer.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3723",
+          "hanzi": "产地",
+          "pinyin": "chǎndì",
+          "meaning_en": "source (of a product); place of origin; manufacturing location",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3723
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3723-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "澳大利亚是世界第五大煤炭产地。",
+              "pinyin": "Àodàlìyà shì shìjiè dìwǔ dà méitàn chǎndì.",
+              "english": "Australia is the world's fifth-largest coal producer.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3723-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "包装上注明了茶叶的产地。",
+              "pinyin": "Bāozhuāng shàng zhùmíng le cháyè de chǎndì.",
+              "english": "The packaging identifies where the tea was grown.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3730",
+          "hanzi": "厂家",
+          "pinyin": "chǎngjiā",
+          "meaning_en": "factory; manufacturer; (coll.) a factory owner; the factory management",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3730
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3730-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "直接联系厂家吧。",
+              "pinyin": "Zhíjiē liánxì chǎngjiā ba.",
+              "english": "Contact the manufacturer directly.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3730-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "厂家召回了存在缺陷的产品。",
+              "pinyin": "Chǎngjiā zhàohuí le cúnzài quēxiàn de chǎnpǐn.",
+              "english": "The manufacturer recalled the defective products.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3731",
+          "hanzi": "厂商",
+          "pinyin": "chǎngshāng",
+          "meaning_en": "manufacturer; producer",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3731
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3731-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这家厂商可靠吗？",
+              "pinyin": "Zhè jiā chǎngshāng kěkào ma?",
+              "english": "Is this manufacturer reliable?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3731-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "多家厂商展示了节能设备。",
+              "pinyin": "Duō jiā chǎngshāng zhǎnshì le jiénéng shèbèi.",
+              "english": "Several manufacturers displayed energy-saving equipment.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3739",
+          "hanzi": "畅销",
+          "pinyin": "chàngxiāo",
+          "meaning_en": "to sell well",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3739
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3739-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这本小说很畅销吧？",
+              "pinyin": "Zhè běn xiǎoshuō hěn chàngxiāo ba?",
+              "english": "This novel sells well, doesn't it?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3739-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这款产品在海外持续畅销。",
+              "pinyin": "Zhè kuǎn chǎnpǐn zài hǎiwài chíxù chàngxiāo.",
+              "english": "This product continues to sell well overseas.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3757",
+          "hanzi": "成交",
+          "pinyin": "chéngjiāo",
+          "meaning_en": "to complete a contract; to reach a deal",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3757
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3757-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个价格能成交吗？",
+              "pinyin": "Zhège jiàgé néng chéngjiāo ma?",
+              "english": "Can we make a deal at this price?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3757-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "双方签订合同后正式成交。",
+              "pinyin": "Shuāngfāng qiāndìng hétóng hòu zhèngshì chéngjiāo.",
+              "english": "The deal was completed after both parties signed the contract.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3784",
+          "hanzi": "出场",
+          "pinyin": "chūchǎng",
+          "meaning_en": "(of a performer) to come onto the stage to perform; (of an athlete) to enter the arena to compete; (fig.) to enter the scene (e.g. a new product)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3784
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3784-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你什么时候出场？",
+              "pinyin": "Nǐ shénmeshíhou chūchǎng?",
+              "english": "When do you go on?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3784-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "演员在掌声中依次出场。",
+              "pinyin": "Yǎnyuán zài zhǎngshēng zhōng yī cì chūchǎng.",
+              "english": "The performers entered one by one to applause.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3857",
+          "hanzi": "代理",
+          "pinyin": "dàilǐ",
+          "meaning_en": "to act on behalf of sb in a responsible position; to act as an agent or proxy",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3857
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3857-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "万一有紧急情况，联系我的代理人。",
+              "pinyin": "Wànyī yǒu jǐnjí qíngkuàng, liánxì wǒ de dàilǐ rén.",
+              "english": "In case of an emergency, get in touch with my agent.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3857-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "如遇情况紧急，请立即联系我的代理。",
+              "pinyin": "Rú yù qíngkuàng jǐnjí, qǐng lìjí liánxì wǒ de dàilǐ.",
+              "english": "In case of an emergency, get in touch with my agent right away.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3903",
+          "hanzi": "店铺",
+          "pinyin": "diànpù",
+          "meaning_en": "store; shop",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3903
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3903-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这家店铺几点开门？",
+              "pinyin": "Zhè jiā diànpù jǐdiǎn kāimén?",
+              "english": "When does this shop open?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3903-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老街的店铺保留了传统招牌。",
+              "pinyin": "Lǎojiē de diànpù bǎoliú le chuántǒng zhāopai.",
+              "english": "The shops on the old street retained their traditional signs.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3909",
+          "hanzi": "订单",
+          "pinyin": "dìngdān",
+          "meaning_en": "(purchase) order",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3909
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3909-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "王小姐，您的订单已经准备好了。",
+              "pinyin": "Wáng xiǎojiě, nín de dìngdān yǐjīng zhǔnbèihǎole.",
+              "english": "Ms. Wang, your order is ready.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3909-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "订单总价已包含运费，无须另外支付。",
+              "pinyin": "Dìngdān zǒngjià yǐ bāohán yùnfèi, wúxū lìngwài zhīfù.",
+              "english": "The total order price includes shipping, with no additional payment required.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3911",
+          "hanzi": "定价",
+          "pinyin": "dìngjià",
+          "meaning_en": "to set a price; to fix a price",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3911
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3911-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这件衣服怎么定价？",
+              "pinyin": "Zhè jiàn yīfu zěnme dìngjià?",
+              "english": "How is this garment priced?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3911-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "商家根据成本和需求合理定价。",
+              "pinyin": "Shāngjiā gēnjù chéngběn hé xūqiú hélǐ dìngjià.",
+              "english": "The retailer sets reasonable prices based on costs and demand.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3915",
+          "hanzi": "定制",
+          "pinyin": "dìngzhì",
+          "meaning_en": "to have sth custom made",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3915
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3915-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我想定制一套西服。",
+              "pinyin": "Wǒ xiǎng dìngzhì yītào xīfú.",
+              "english": "I'd like a custom-made suit.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3915-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "厂家可按客户需求定制家具。",
+              "pinyin": "Chǎngjiā kě àn kèhù xūqiú dìngzhì jiājù.",
+              "english": "The manufacturer can customize furniture to customers' needs.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3955",
+          "hanzi": "发票",
+          "pinyin": "fāpiào",
+          "meaning_en": "invoice; receipt; bill; uniform invoice (abbr. for 统一发票)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3955
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3955-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "能开张发票吗？",
+              "pinyin": "Néng kāizhāng fāpiào ma?",
+              "english": "Could you issue an invoice?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3955-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "报销时须提交正式发票。",
+              "pinyin": "Bàoxiāo shí xū tíjiāo zhèngshì fāpiào.",
+              "english": "An official invoice must be submitted for reimbursement.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3956",
+          "hanzi": "发行",
+          "pinyin": "fāxíng",
+          "meaning_en": "to publish; to issue; to release; to distribute",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3956
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3956-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这本书什么时候发行？",
+              "pinyin": "Zhè běn shū shénmeshíhou fāxíng?",
+              "english": "When will this book be released?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3956-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他收集了不同年代发行的邮票。",
+              "pinyin": "Tā shōují le bù tóng niándài fāxíng de yóupiào.",
+              "english": "He collected stamps issued in different decades.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3986",
+          "hanzi": "分期",
+          "pinyin": "fēnqī",
+          "meaning_en": "by stages; staggered; step by step",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3986
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3986-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这台电脑能分期付款吗？",
+              "pinyin": "Zhè tái diànnǎo néng fēnqī fùkuǎn ma?",
+              "english": "Can I pay for this computer in installments?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3986-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工程分期实施，以减少交通影响。",
+              "pinyin": "Gōngchéng fēnqī shíshī, yǐ jiǎnshǎo jiāotōng yǐngxiǎng.",
+              "english": "The project is being implemented in phases to reduce its impact on traffic.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 昂贵 (ángguì)",
+        "explanation": "昂贵 (ángguì) means “expensive; costly” (adjective).",
+        "example_id": "ex-3605-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 百货 (bǎihuò)",
+        "explanation": "百货 (bǎihuò) means “department store goods; general merchandise” (noun).",
+        "example_id": "ex-3609-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-3605-1",
+      "ex-3609-1",
+      "ex-3625-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 保修?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 保修 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 昂贵 (expensive) and 百货 (department store goods).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“昂贵”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“昂贵”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “ángguì” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “expensive”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "百货",
+              "pinyin": "bǎihuò",
+              "meaning_en": "department store goods"
+            },
+            {
+              "id": "b",
+              "hanzi": "保修",
+              "pinyin": "bǎoxiū",
+              "meaning_en": "to repair under warranty"
+            },
+            {
+              "id": "c",
+              "hanzi": "昂贵",
+              "pinyin": "ángguì",
+              "meaning_en": "expensive"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "昂贵 (ángguì) means “expensive”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “department store goods”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "保修",
+              "pinyin": "bǎoxiū",
+              "meaning_en": "to repair under warranty"
+            },
+            {
+              "id": "b",
+              "hanzi": "百货",
+              "pinyin": "bǎihuò",
+              "meaning_en": "department store goods"
+            },
+            {
+              "id": "c",
+              "hanzi": "昂贵",
+              "pinyin": "ángguì",
+              "meaning_en": "expensive"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "百货 (bǎihuò) means “department store goods”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “to repair under warranty”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "保修",
+              "pinyin": "bǎoxiū",
+              "meaning_en": "to repair under warranty"
+            },
+            {
+              "id": "b",
+              "hanzi": "昂贵",
+              "pinyin": "ángguì",
+              "meaning_en": "expensive"
+            },
+            {
+              "id": "c",
+              "hanzi": "百货",
+              "pinyin": "bǎihuò",
+              "meaning_en": "department store goods"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "保修 (bǎoxiū) means “to repair under warranty”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Trade & Commerce",
+        "context_en": "Two advanced learners review how key trade & commerce terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“昂贵”和“百货”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “ángguì” hé “bǎihuò”.",
+            "english": "Lately when discussing this topic, we often mention \"昂贵\" (expensive) and \"百货\" (department store goods)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“保修”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “bǎoxiū”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"保修\" (to repair under warranty), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“博览会”和“采购”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “bólǎnhuì” hé “cǎigòu” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"博览会\" (expo) and \"采购\" (to procure (for an enterprise etc)) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“彩票”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “cǎipiào” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"彩票\" (lottery ticket) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 昂贵 / 百货",
+          "explanation_en": "Use 在……中 / 用……来 to situate 昂贵 (expensive) and 百货 (department store goods) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 昂贵 / 百货 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + ángguì / bǎihuò + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 昂贵 / 百货 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“昂贵”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “ángguì” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"昂贵\" (expensive) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“百货”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “bǎihuò”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"百货\" (department store goods), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 保修 / 博览会",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 保修 and 博览会 across registers.",
+          "pattern_hanzi": "不仅 + 保修 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + bǎoxiū + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 保修, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“保修”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “bǎoxiū” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"保修\" (to repair under warranty) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“博览会”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “bólǎnhuì” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"博览会\" (expo) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 昂贵, 百货, 保修, 博览会, and 采购.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“昂贵”与“百货”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “ángguì” yǔ “bǎihuò” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"昂贵\" and \"百货\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 保修 (to repair under warranty).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“保修”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “bǎoxiū” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"保修\" (to repair under warranty)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 博览会 (expo).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“博览会”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “bólǎnhuì” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"博览会\" (expo) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 采购 (to procure (for an enterprise etc)).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“采购”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “cǎigòu”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"采购\" (to procure (for an enterprise etc)) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Trade & Commerce Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“昂贵”和“百货”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“保修”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “ángguì” hé “bǎihuò” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “bǎoxiū” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"昂贵\" and \"百货\" is very important. Many learners initially memorize only literal meanings while overlooking how \"保修\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“博览会”和“采购”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “bólǎnhuì” hé “cǎigòu” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"博览会\" and \"采购\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 保修?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 博览会 and 采购 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 昂贵 and 百货 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“昂贵”和“百货”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “ángguì” hé “bǎihuò” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"昂贵\" and \"百货\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 保修 (to repair under warranty).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“保修”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “bǎoxiū”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"保修\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 昂贵 (ángguì) from 百货 (bǎihuò) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Watch polyphonic characters and tone accuracy in this lesson, especially 发 (fā / fà) in 发票, 发 (fā / fà) in 发行, 行 (xíng / háng) in 发行.",
+      "review": {
+        "can_do": [
+          "Use 昂贵 and 百货 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 20 trade & commerce terms."
+        ],
+        "entry_ids": [
+          3605,
+          3609,
+          3625,
+          3665,
+          3701,
+          3705,
+          3723,
+          3730,
+          3731,
+          3739,
+          3757,
+          3784,
+          3857,
+          3903,
+          3909,
+          3911,
+          3915,
+          3955,
+          3956,
+          3986
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-shopping-money-shopping-commerce-1--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-1--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-shopping-money-shopping-commerce-1--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-1--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 昂贵 / 百货",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-1--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 保修 / 博览会",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-shopping-money-shopping-commerce-1--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-1--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-shopping-money-shopping-commerce-1--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-1--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-shopping-money-shopping-commerce-1--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-1--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-1--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-shopping-money-shopping-commerce-1--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-1--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 保修?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-1--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 昂贵 (expensive) and 百货 (department store goods).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-1--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “expensive”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-1--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “department store goods”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-1--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “to repair under warranty”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

@@ -1,0 +1,1714 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-abstract-concepts-5",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Abstract Concepts: Part 5",
+    "subtitle": "Key vocabulary including 示范, 事项, 手法, 属, 思路",
+    "description": "Learn to discuss abstract concepts in depth using 20 advanced terms such as 示范, 事项, 手法.",
+    "slug": "hsk6-abstract-concepts-5"
+  },
+  "classification": {
+    "primary_topic_id": "abstract-concepts",
+    "topic_ids": [
+      "abstract-concepts"
+    ],
+    "tags": [
+      "concepts",
+      "reasoning",
+      "principles"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Recognize and use core abstract concepts terms: 示范, 事项, 手法, 属, 思路, 算是, 弹性.",
+    "Apply 特地, 特意, 体系, 田, 调节, 同类, 头脑 accurately in formal and conversational contexts.",
+    "Integrate 途径, 推测, 网, 危机, 为此, 系列 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "业": "Characters:业",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "临": "Characters:临",
+    "为": "Characters:为",
+    "举": "Characters:举",
+    "么": "Characters:么",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "乱": "Characters:乱",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "亚": "Characters:亚",
+    "交": "Characters:交",
+    "产": "Characters:产",
+    "亲": "Characters:亲",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "仔": "Characters:仔",
+    "他": "Characters:他",
+    "仪": "Characters:仪",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "价": "Characters:价",
+    "企": "Characters:企",
+    "休": "Characters:休",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "保": "Characters:保",
+    "做": "Characters:做",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "兴": "Characters:兴",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "内": "Characters:内",
+    "农": "Characters:农",
+    "决": "Characters:决",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "切": "Characters:切",
+    "列": "Characters:列",
+    "初": "Characters:初",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "化": "Characters:化",
+    "升": "Characters:升",
+    "协": "Characters:协",
+    "博": "Characters:博",
+    "危": "Characters:危",
+    "却": "Characters:却",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "及": "Characters:及",
+    "发": "Characters:发",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "司": "Characters:司",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "唯": "Characters:唯",
+    "商": "Characters:商",
+    "善": "Characters:善",
+    "因": "Characters:因",
+    "土": "Characters:土",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "块": "Characters:块",
+    "堂": "Characters:堂",
+    "境": "Characters:境",
+    "处": "Characters:处",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "套": "Characters:套",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "室": "Characters:室",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "寻": "Characters:寻",
+    "将": "Characters:将",
+    "尔": "Characters:尔",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "属": "Characters:属",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "布": "Characters:布",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "庄": "Characters:庄",
+    "度": "Characters:度",
+    "建": "Characters:建",
+    "式": "Characters:式",
+    "弹": "Characters:弹",
+    "径": "Characters:径",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "性": "Characters:性",
+    "总": "Characters:总",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "所": "Characters:所",
+    "手": "Characters:手",
+    "找": "Characters:找",
+    "把": "Characters:把",
+    "报": "Characters:报",
+    "择": "Characters:择",
+    "持": "Characters:持",
+    "按": "Characters:按",
+    "挺": "Characters:挺",
+    "据": "Characters:据",
+    "排": "Characters:排",
+    "接": "Characters:接",
+    "推": "Characters:推",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "摩": "Characters:摩",
+    "播": "Characters:播",
+    "收": "Characters:收",
+    "效": "Characters:效",
+    "教": "Characters:教",
+    "整": "Characters:整",
+    "文": "Characters:文",
+    "施": "Characters:施",
+    "无": "Characters:无",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "春": "Characters:春",
+    "是": "Characters:是",
+    "晰": "Characters:晰",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "期": "Characters:期",
+    "机": "Characters:机",
+    "村": "Characters:村",
+    "来": "Characters:来",
+    "构": "Characters:构",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "校": "Characters:校",
+    "核": "Characters:核",
+    "根": "Characters:根",
+    "格": "Characters:格",
+    "楚": "Characters:楚",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "步": "Characters:步",
+    "残": "Characters:残",
+    "段": "Characters:段",
+    "比": "Characters:比",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "沉": "Characters:沉",
+    "没": "Characters:没",
+    "河": "Characters:河",
+    "法": "Characters:法",
+    "注": "Characters:注",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "测": "Characters:测",
+    "济": "Characters:济",
+    "清": "Characters:清",
+    "渔": "Characters:渔",
+    "温": "Characters:温",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "片": "Characters:片",
+    "物": "Characters:物",
+    "特": "Characters:特",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "田": "Characters:田",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "知": "Characters:知",
+    "研": "Characters:研",
+    "破": "Characters:破",
+    "确": "Characters:确",
+    "示": "Characters:示",
+    "礼": "Characters:礼",
+    "种": "Characters:种",
+    "积": "Characters:积",
+    "究": "Characters:究",
+    "空": "Characters:空",
+    "突": "Characters:突",
+    "立": "Characters:立",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "算": "Characters:算",
+    "类": "Characters:类",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "线": "Characters:线",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "网": "Characters:网",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "脑": "Characters:脑",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "舒": "Characters:舒",
+    "节": "Characters:节",
+    "范": "Characters:范",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "议": "Characters:议",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "证": "Characters:证",
+    "评": "Characters:评",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谁": "Characters:谁",
+    "调": "Characters:调",
+    "谢": "Characters:谢",
+    "谨": "Characters:谨",
+    "赛": "Characters:赛",
+    "赢": "Characters:赢",
+    "赶": "Characters:赶",
+    "起": "Characters:起",
+    "跑": "Characters:跑",
+    "路": "Characters:路",
+    "较": "Characters:较",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "退": "Characters:退",
+    "逃": "Characters:逃",
+    "选": "Characters:选",
+    "途": "Characters:途",
+    "通": "Characters:通",
+    "遍": "Characters:遍",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "醒": "Characters:醒",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "阿": "Characters:阿",
+    "际": "Characters:际",
+    "难": "Characters:难",
+    "集": "Characters:集",
+    "需": "Characters:需",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "项": "Characters:项",
+    "题": "Characters:题",
+    "馆": "Characters:馆",
+    "高": "Characters:高",
+    "鱼": "Characters:鱼"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "20 HSK 6 words for abstract concepts.",
+      "focus": "Master register, collocation, and nuanced usage for 示范, 事项, and 手法."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-4797",
+          "hanzi": "示范",
+          "pinyin": "shìfàn",
+          "meaning_en": "to demonstrate; to show how to do sth",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4797
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4797-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你给我示范一遍吧。",
+              "pinyin": "Nǐ gěi wǒ shìfàn yībiàn ba.",
+              "english": "Show me how to do it once.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4797-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "教练亲自示范了正确的动作。",
+              "pinyin": "Jiàoliàn qīnzì shìfàn le zhèngquè de dòngzuò.",
+              "english": "The coach personally demonstrated the correct movement.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4801",
+          "hanzi": "事项",
+          "pinyin": "shìxiàng",
+          "meaning_en": "matter; item",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4801
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4801-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "注意事项都看过了吗？",
+              "pinyin": "Zhùyì shìxiàng dōu kànguo le ma?",
+              "english": "Have you read all the points to note?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4801-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "通知列出了报名时需要注意的事项。",
+              "pinyin": "Tōngzhī lièchū le bàomíng shí xūyào zhùyì de shìxiàng.",
+              "english": "The notice listed points to bear in mind when registering.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4813",
+          "hanzi": "手法",
+          "pinyin": "shǒufǎ",
+          "meaning_en": "technique; trick; skill",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4813
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4813-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个按摩手法很舒服。",
+              "pinyin": "Zhège ànmó shǒufǎ hěn shūfu.",
+              "english": "This massage technique feels very soothing.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4813-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "作者运用对比的手法突出人物性格。",
+              "pinyin": "Zuòzhě yùnyòng duìbǐ de shǒufǎ tūchū rénwù xìnggé.",
+              "english": "The author uses contrast to highlight the characters' personalities.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4824",
+          "hanzi": "属",
+          "pinyin": "shǔ",
+          "meaning_en": "to belong to; to be; to prove to be",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4824
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4824-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你属什么？",
+              "pinyin": "Nǐ shǔ shénme?",
+              "english": "What's your Chinese zodiac sign?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4824-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这片土地属集体所有。",
+              "pinyin": "Zhè piàn tǔdì shǔ jítǐ suǒyǒu.",
+              "english": "This land belongs to the collective.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4839",
+          "hanzi": "思路",
+          "pinyin": "sīlù",
+          "meaning_en": "line of thought; way of thinking",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4839
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4839-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的思路有点乱。",
+              "pinyin": "Nǐ de sīlù yǒudiǎn luàn.",
+              "english": "Your train of thought is a little confused.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4839-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "清晰的思路使论证更有说服力。",
+              "pinyin": "Qīngxī de sīlù shǐ lùnzhèng gèng yǒu shuōfúlì.",
+              "english": "A clear line of thought made the argument more convincing.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4848",
+          "hanzi": "算是",
+          "pinyin": "suànshì",
+          "meaning_en": "considered to be; at last",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adverb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4848
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4848-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这件事我算是都不了解。",
+              "pinyin": "Zhè jiàn shì wǒ suànshì dōu bùliǎo jiě.",
+              "english": "I know almost nothing about it.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4848-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "经过协商，问题总算是解决了。",
+              "pinyin": "Jīngguò xiéshāng, wèntí zǒng suànshì jiějué le.",
+              "english": "After negotiations, the problem was finally resolved.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4863",
+          "hanzi": "弹性",
+          "pinyin": "tánxìng",
+          "meaning_en": "flexibility; elasticity",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4863
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4863-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这块布挺有弹性。",
+              "pinyin": "Zhè kuài bù tǐng yǒu tánxìng.",
+              "english": "This fabric is quite stretchy.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4863-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公司决定从下月起实行弹性工作时间。",
+              "pinyin": "Gōngsī juédìng cóng xiàyuè qǐ shíxíng tánxìng gōngzuòshíjiān.",
+              "english": "The company decided to introduce flexible working hours starting next month.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4877",
+          "hanzi": "特地",
+          "pinyin": "tèdì",
+          "meaning_en": "specially; for a special purpose",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4877
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4877-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你是特地来找我的吗？",
+              "pinyin": "Nǐ shì tèdì lái zhǎo wǒ de ma?",
+              "english": "Did you make a special trip to see me?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4877-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她特地赶来参加老师的退休仪式。",
+              "pinyin": "Tā tèdì gǎnlái cānjiā lǎoshī de tuìxiū yíshì.",
+              "english": "She made a special trip to attend her teacher's retirement ceremony.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4880",
+          "hanzi": "特意",
+          "pinyin": "tèyì",
+          "meaning_en": "specially; intentionally",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4880
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4880-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我是特意来感谢你的。",
+              "pinyin": "Wǒ shì tèyì lái gǎnxiè nǐ de.",
+              "english": "I came specifically to thank you.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4880-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "会议将会在特意安排的礼堂里举行。",
+              "pinyin": "Huìyì jiānghuì zài tèyì ānpái de lǐtáng lǐ jǔxíng.",
+              "english": "The conference will be held in a specially selected church.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4886",
+          "hanzi": "体系",
+          "pinyin": "tǐxì",
+          "meaning_en": "system; setup",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4886
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4886-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这套评价体系怎么运作？",
+              "pinyin": "Zhè tào píngjià tǐxì zěnme yùnzuò?",
+              "english": "How does this evaluation system work?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4886-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校建立了完善的教学体系。",
+              "pinyin": "Xuéxiào jiànlì le wánshàn de jiàoxué tǐxì.",
+              "english": "The school established a comprehensive teaching system.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4895",
+          "hanzi": "田",
+          "pinyin": "tián",
+          "meaning_en": "field; farm",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4895
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4895-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那块田是谁家的？",
+              "pinyin": "Nà kuài tián shì shéi jiāde?",
+              "english": "Whose field is that?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4895-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "春天，农民在田里播种。",
+              "pinyin": "Chūntiān, nóngmín zài tián lǐ bōzhǒng.",
+              "english": "Farmers sow seeds in the fields in spring.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4897",
+          "hanzi": "调节",
+          "pinyin": "tiáojié",
+          "meaning_en": "to adjust; to regulate; to harmonize",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4897
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4897-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "空调温度怎么调节？",
+              "pinyin": "Kōngtiáo wēndù zěnme tiáojié?",
+              "english": "How do I adjust the air-conditioner temperature?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4897-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这种结构能够调节室内的空气流动。",
+              "pinyin": "Zhèzhǒng jiégòu nénggòu tiáojié shìnèi de kōngqìliú dòng.",
+              "english": "This structure can regulate indoor airflow.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4911",
+          "hanzi": "同类",
+          "pinyin": "tónglèi",
+          "meaning_en": "similar; same type; alike",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4911
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4911-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "同类不相残。",
+              "pinyin": "Tónglèi bù xiāng cán.",
+              "english": "A dog does not eat a dog.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4911-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究者比较了几种同类产品的性能。",
+              "pinyin": "Yánjiūzhě bǐjiào le jǐ zhǒng tónglèi chǎnpǐn de xìngnéng.",
+              "english": "The researchers compared the performance of several products of the same type.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4918",
+          "hanzi": "头脑",
+          "pinyin": "tóunǎo",
+          "meaning_en": "brains; mind; skull",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4918
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4918-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "没头脑和不高兴做了什么事？",
+              "pinyin": "Méi tóunǎo hé bù gāoxìng zuò le shénmeshì?",
+              "english": "What did Brainless and Unhappy do?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4918-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他保持头脑清醒，仔细分析问题。",
+              "pinyin": "Tā bǎochí tóunǎo qīngxǐng, zǐxì fēnxī wèntí.",
+              "english": "He kept a clear head and analyzed the problem carefully.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4932",
+          "hanzi": "途径",
+          "pinyin": "tújìng",
+          "meaning_en": "way; means; channel",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4932
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4932-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他寻找一切可能的逃生途径。",
+              "pinyin": "Tā xúnzhǎo yíqiè kěnéng de táoshēng tújìng.",
+              "english": "He looked for every possible means of escape.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4932-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "去那个村庄的唯一途径是过河。",
+              "pinyin": "Qù nàge cūnzhuāng de wéiyī tújìng shì guòhé.",
+              "english": "The only access to the village is from the river.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4939",
+          "hanzi": "推测",
+          "pinyin": "tuīcè",
+          "meaning_en": "to conjecture; to surmise; to speculate",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4939
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4939-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我在推测他可能赢得比赛。",
+              "pinyin": "Wǒ zài tuīcè tā kěnéng yíngdé bǐsài.",
+              "english": "I am speculating that he may win the game.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4939-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究者根据现有证据作出了初步推测。",
+              "pinyin": "Yánjiūzhě gēnjù xiànyǒu zhèngjù zuòchū le chūbù tuīcè.",
+              "english": "The researchers made a preliminary inference from the available evidence.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4961",
+          "hanzi": "网",
+          "pinyin": "wǎng",
+          "meaning_en": "net; web; network",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4961
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4961-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "网破了，鱼跑了。",
+              "pinyin": "Wǎng pò le, yú pǎo le.",
+              "english": "The net broke, and the fish escaped.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4961-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "渔民收起了沉重的渔网。",
+              "pinyin": "Yúmín shōu qǐ le chénzhòng de yú wǎng.",
+              "english": "The fisherman hauled in the heavy net.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4966",
+          "hanzi": "危机",
+          "pinyin": "wēijī",
+          "meaning_en": "crisis",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4966
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4966-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "阿尔及利亚正处于经济危机中。",
+              "pinyin": "Ā'ěrjílìyà zhèng chǔyú jīngjì wēijī zhōng.",
+              "english": "Algeria is in the midst of an economic crisis.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4966-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "企业通过调整业务度过了危机。",
+              "pinyin": "Qǐyè tōngguò tiáozhěng yèwù dùguò le wēijī.",
+              "english": "The company survived the crisis by adjusting its business.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4977",
+          "hanzi": "为此",
+          "pinyin": "wèicǐ",
+          "meaning_en": "for this reason; with regards to this; in this respect",
+          "primary_pos_id": "conjunction",
+          "pos_ids": [
+            "conjunction"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4977
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4977-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我为此对你生气。",
+              "pinyin": "Wǒ wèicǐ duì nǐ shēngqì.",
+              "english": "I'm angry with you about this.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4977-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "道路施工，为此公交线路临时调整。",
+              "pinyin": "Dàolù shīgōng, wèicǐ gōngjiāo xiànlù línshí tiáozhěng.",
+              "english": "The bus routes were temporarily changed because of roadworks.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5009",
+          "hanzi": "系列",
+          "pinyin": "xìliè",
+          "meaning_en": "series; set",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "abstract-concepts",
+          "topic_ids": [
+            "abstract-concepts"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5009
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5009-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这一系列你都看过吗？",
+              "pinyin": "Zhè yī xìliè nǐ dōu kàn guò ma?",
+              "english": "Have you seen all of this series?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5009-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "博物馆推出了一系列文化活动。",
+              "pinyin": "Bówùguǎn tuīchū le yī xìliè wénhuà huódòng.",
+              "english": "The museum launched a series of cultural activities.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 示范 (shìfàn)",
+        "explanation": "示范 (shìfàn) means “to demonstrate; to show how to do sth” (verb).",
+        "example_id": "ex-4797-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 事项 (shìxiàng)",
+        "explanation": "事项 (shìxiàng) means “matter; item” (noun).",
+        "example_id": "ex-4801-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-4797-1",
+      "ex-4801-1",
+      "ex-4813-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 手法?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 手法 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 示范 (to demonstrate) and 事项 (matter).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“示范”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“示范”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “shìfàn” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “to demonstrate”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "事项",
+              "pinyin": "shìxiàng",
+              "meaning_en": "matter"
+            },
+            {
+              "id": "b",
+              "hanzi": "手法",
+              "pinyin": "shǒufǎ",
+              "meaning_en": "technique"
+            },
+            {
+              "id": "c",
+              "hanzi": "示范",
+              "pinyin": "shìfàn",
+              "meaning_en": "to demonstrate"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "示范 (shìfàn) means “to demonstrate”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “matter”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "手法",
+              "pinyin": "shǒufǎ",
+              "meaning_en": "technique"
+            },
+            {
+              "id": "b",
+              "hanzi": "事项",
+              "pinyin": "shìxiàng",
+              "meaning_en": "matter"
+            },
+            {
+              "id": "c",
+              "hanzi": "示范",
+              "pinyin": "shìfàn",
+              "meaning_en": "to demonstrate"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "事项 (shìxiàng) means “matter”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “technique”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "手法",
+              "pinyin": "shǒufǎ",
+              "meaning_en": "technique"
+            },
+            {
+              "id": "b",
+              "hanzi": "示范",
+              "pinyin": "shìfàn",
+              "meaning_en": "to demonstrate"
+            },
+            {
+              "id": "c",
+              "hanzi": "事项",
+              "pinyin": "shìxiàng",
+              "meaning_en": "matter"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "手法 (shǒufǎ) means “technique”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Abstract Concepts",
+        "context_en": "Two advanced learners review how key abstract concepts terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“示范”和“事项”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “shìfàn” hé “shìxiàng”.",
+            "english": "Lately when discussing this topic, we often mention \"示范\" (to demonstrate) and \"事项\" (matter)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“手法”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “shǒufǎ”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"手法\" (technique), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“属”和“思路”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “shǔ” hé “sīlù” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"属\" (to belong to) and \"思路\" (line of thought) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“算是”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “suànshì” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"算是\" (considered to be) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 示范 / 事项",
+          "explanation_en": "Use 在……中 / 用……来 to situate 示范 (to demonstrate) and 事项 (matter) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 示范 / 事项 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + shìfàn / shìxiàng + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 示范 / 事项 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“示范”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “shìfàn” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"示范\" (to demonstrate) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“事项”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “shìxiàng”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"事项\" (matter), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 手法 / 属",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 手法 and 属 across registers.",
+          "pattern_hanzi": "不仅 + 手法 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + shǒufǎ + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 手法, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“手法”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “shǒufǎ” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"手法\" (technique) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“属”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “shǔ” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"属\" (to belong to) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 示范, 事项, 手法, 属, and 思路.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“示范”与“事项”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “shìfàn” yǔ “shìxiàng” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"示范\" and \"事项\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 手法 (technique).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“手法”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “shǒufǎ” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"手法\" (technique)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 属 (to belong to).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“属”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “shǔ” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"属\" (to belong to) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 思路 (line of thought).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“思路”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “sīlù”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"思路\" (line of thought) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Abstract Concepts Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“示范”和“事项”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“手法”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “shìfàn” hé “shìxiàng” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “shǒufǎ” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"示范\" and \"事项\" is very important. Many learners initially memorize only literal meanings while overlooking how \"手法\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“属”和“思路”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “shǔ” hé “sīlù” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"属\" and \"思路\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 手法?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 属 and 思路 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 示范 and 事项 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“示范”和“事项”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “shìfàn” hé “shìxiàng” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"示范\" and \"事项\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 手法 (technique).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“手法”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “shǒufǎ”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"手法\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 示范 (shìfàn) from 事项 (shìxiàng) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Watch polyphonic characters and tone accuracy in this lesson, especially 系 (xì / jì) in 体系, 调 (tiáo / diào) in 调节, 为 (wèi / wéi) in 为此.",
+      "review": {
+        "can_do": [
+          "Use 示范 and 事项 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 20 abstract concepts terms."
+        ],
+        "entry_ids": [
+          4797,
+          4801,
+          4813,
+          4824,
+          4839,
+          4848,
+          4863,
+          4877,
+          4880,
+          4886,
+          4895,
+          4897,
+          4911,
+          4918,
+          4932,
+          4939,
+          4961,
+          4966,
+          4977,
+          5009
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-abstract-concepts-5--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-abstract-concepts-5--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-abstract-concepts-5--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-abstract-concepts-5--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 示范 / 事项",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-abstract-concepts-5--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 手法 / 属",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-abstract-concepts-5--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-abstract-concepts-5--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-abstract-concepts-5--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-abstract-concepts-5--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-abstract-concepts-5--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-abstract-concepts-5--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-abstract-concepts-5--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-abstract-concepts-5--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-abstract-concepts-5--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 手法?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-abstract-concepts-5--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 示范 (to demonstrate) and 事项 (matter).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-abstract-concepts-5--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “to demonstrate”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-abstract-concepts-5--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “matter”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-abstract-concepts-5--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “technique”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

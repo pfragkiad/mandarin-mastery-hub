@@ -1,0 +1,1377 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-animals-weather-weather-climate",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Weather & Climate",
+    "subtitle": "Key vocabulary including 彩虹, 打雷, 风雨, 干旱, 干燥",
+    "description": "Learn to discuss weather & climate in depth using 13 advanced terms such as 彩虹, 打雷, 风雨.",
+    "slug": "hsk6-animals-weather-weather-climate"
+  },
+  "classification": {
+    "primary_topic_id": "animals-weather",
+    "topic_ids": [
+      "animals-weather"
+    ],
+    "tags": [
+      "nature",
+      "ecology",
+      "weather"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "weather-climate",
+    "subtopic_ids": [
+      "weather-climate"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core weather & climate terms: 彩虹, 打雷, 风雨, 干旱, 干燥.",
+    "Apply 寒冬, 旱灾, 雷, 晴朗, 湿度 accurately in formal and conversational contexts.",
+    "Integrate 严寒, 炎热, 阵雨 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "业": "Characters:业",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "临": "Characters:临",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "乎": "Characters:乎",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "仪": "Characters:仪",
+    "们": "Characters:们",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "传": "Characters:传",
+    "位": "Characters:位",
+    "低": "Characters:低",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "依": "Characters:依",
+    "停": "Characters:停",
+    "傍": "Characters:傍",
+    "储": "Characters:储",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "农": "Characters:农",
+    "冬": "Characters:冬",
+    "准": "Characters:准",
+    "凉": "Characters:凉",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "刚": "Characters:刚",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "加": "Characters:加",
+    "助": "Characters:助",
+    "化": "Characters:化",
+    "区": "Characters:区",
+    "升": "Characters:升",
+    "午": "Characters:午",
+    "却": "Characters:却",
+    "历": "Characters:历",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "受": "Characters:受",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "古": "Characters:古",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "合": "Characters:合",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "响": "Characters:响",
+    "器": "Characters:器",
+    "因": "Characters:因",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "境": "Characters:境",
+    "增": "Characters:增",
+    "声": "Characters:声",
+    "处": "Characters:处",
+    "备": "Characters:备",
+    "复": "Characters:复",
+    "夏": "Characters:夏",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "始": "Characters:始",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "实": "Characters:实",
+    "害": "Characters:害",
+    "家": "Characters:家",
+    "寒": "Characters:寒",
+    "对": "Characters:对",
+    "导": "Characters:导",
+    "就": "Characters:就",
+    "屋": "Characters:屋",
+    "展": "Characters:展",
+    "山": "Characters:山",
+    "差": "Characters:差",
+    "希": "Characters:希",
+    "带": "Characters:带",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "干": "Characters:干",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "应": "Characters:应",
+    "度": "Characters:度",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "录": "Characters:录",
+    "彩": "Characters:彩",
+    "影": "Characters:影",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "怕": "Characters:怕",
+    "思": "Characters:思",
+    "恢": "Characters:恢",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "户": "Characters:户",
+    "才": "Characters:才",
+    "打": "Characters:打",
+    "把": "Characters:把",
+    "择": "Characters:择",
+    "持": "Characters:持",
+    "挺": "Characters:挺",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "放": "Characters:放",
+    "效": "Characters:效",
+    "文": "Characters:文",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "早": "Characters:早",
+    "旱": "Characters:旱",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "显": "Characters:显",
+    "晚": "Characters:晚",
+    "晴": "Characters:晴",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "朗": "Characters:朗",
+    "望": "Characters:望",
+    "期": "Characters:期",
+    "村": "Characters:村",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "树": "Characters:树",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "楚": "Characters:楚",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "沉": "Characters:沉",
+    "河": "Characters:河",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "清": "Characters:清",
+    "湿": "Characters:湿",
+    "漠": "Characters:漠",
+    "灵": "Characters:灵",
+    "灾": "Characters:灾",
+    "炎": "Characters:炎",
+    "点": "Characters:点",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "燥": "Characters:燥",
+    "片": "Characters:片",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "田": "Characters:田",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "确": "Characters:确",
+    "积": "Characters:积",
+    "空": "Characters:空",
+    "立": "Characters:立",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "粮": "Characters:粮",
+    "糕": "Characters:糕",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "续": "Characters:续",
+    "缺": "Characters:缺",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "荒": "Characters:荒",
+    "虹": "Characters:虹",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谨": "Characters:谨",
+    "谷": "Characters:谷",
+    "起": "Characters:起",
+    "足": "Characters:足",
+    "转": "Characters:转",
+    "边": "Characters:边",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "销": "Characters:销",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "阅": "Characters:阅",
+    "阴": "Characters:阴",
+    "阵": "Characters:阵",
+    "际": "Characters:际",
+    "降": "Characters:降",
+    "随": "Characters:随",
+    "难": "Characters:难",
+    "雨": "Characters:雨",
+    "雪": "Characters:雪",
+    "雷": "Characters:雷",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "题": "Characters:题",
+    "风": "Characters:风",
+    "食": "Characters:食",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "13 HSK 6 words for weather & climate.",
+      "focus": "Master register, collocation, and nuanced usage for 彩虹, 打雷, and 风雨."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-3704",
+          "hanzi": "彩虹",
+          "pinyin": "cǎihóng",
+          "meaning_en": "rainbow",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3704
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3704-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你见到今天早上的彩虹了吗？",
+              "pinyin": "Nǐ jiàndào jīntiān zǎoshang de cǎihóng le ma?",
+              "english": "Did you see the rainbow this morning?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3704-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "雨后，一道彩虹出现在山谷上空。",
+              "pinyin": "Yǔ hòu, yídào cǎihóng chūxiàn zài shāngǔ shàng kōng.",
+              "english": "A rainbow appeared above the valley after the rain.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3841",
+          "hanzi": "打雷",
+          "pinyin": "dǎléi",
+          "meaning_en": "to rumble with thunder",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3841
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3841-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "外面打雷了，我很害怕！",
+              "pinyin": "Wàimiàn dǎléi le, wǒ hěn hàipà!",
+              "english": "It's thundering outside. I'm really scared!",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3841-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "傍晚开始打雷，随后下起大雨。",
+              "pinyin": "Bàngwǎn kāishǐ dǎléi, suíhòu xià qǐ dàyǔ.",
+              "english": "Thunder began in the evening, followed by heavy rain.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3994",
+          "hanzi": "风雨",
+          "pinyin": "fēngyǔ",
+          "meaning_en": "wind and rain; the elements; (fig.) trials and hardships",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3994
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3994-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "风雨这么大，别出门了。",
+              "pinyin": "Fēngyǔ zhème dà, bié chūmén le.",
+              "english": "Don't go out in this wind and rain.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3994-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "古树经历多年风雨，依然挺立。",
+              "pinyin": "Gǔshù jīnglì duōnián fēngyǔ, yīrán tǐnglì.",
+              "english": "The old tree remained upright after years of wind and rain.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4018",
+          "hanzi": "干旱",
+          "pinyin": "gānhàn",
+          "meaning_en": "drought; (of land, climate etc) arid; dry",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4018
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4018-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这边常发生干旱吗？",
+              "pinyin": "Zhèbiān cháng fāshēng gānhàn ma?",
+              "english": "Does drought often occur here?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4018-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "持续干旱导致河流水位下降。",
+              "pinyin": "Chíxù gānhàn dǎozhì héliú shuǐwèi xiàjiàng.",
+              "english": "The prolonged drought caused river levels to fall.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4020",
+          "hanzi": "干燥",
+          "pinyin": "gānzào",
+          "meaning_en": "(of weather, climate, soil etc) dry; arid; (of skin, mouth etc) dry; (fig.) dull; dry; boring",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4020
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4020-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是片干燥地区，几乎是一片荒漠。",
+              "pinyin": "Zhè shì piàn gānzào dìqū, jīhū shì yī piàn huāngmò.",
+              "english": "It is an arid region, almost a desert.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4020-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "样品应放在阴凉干燥的地方。",
+              "pinyin": "Yàngpǐn yīng fàng zài yīnliáng gānzào de dìfang.",
+              "english": "The samples should be kept in a cool, dry place.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4123",
+          "hanzi": "寒冬",
+          "pinyin": "hándōng",
+          "meaning_en": "cold winter",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4123
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4123-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "寒冬来临。",
+              "pinyin": "Hándōng láilín.",
+              "english": "Cold winter came on.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4123-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "村民储备了足够的粮食度过寒冬。",
+              "pinyin": "Cūnmín chǔbèi le zúgòu de liángshi dùguò hándōng.",
+              "english": "The villagers stored enough grain to get through the harsh winter.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4125",
+          "hanzi": "旱灾",
+          "pinyin": "hànzāi",
+          "meaning_en": "drought",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4125
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4125-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "旱灾影响到你家了吗？",
+              "pinyin": "Hànzāi yǐngxiǎng dào nǐ jiā le ma?",
+              "english": "Has the drought affected your family?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4125-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "持续的旱灾使农田严重缺水。",
+              "pinyin": "Chíxù de hànzāi shǐ nóngtián yánzhòng quēshuǐ.",
+              "english": "The prolonged drought left the fields severely short of water.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4428",
+          "hanzi": "雷",
+          "pinyin": "léi",
+          "meaning_en": "thunder; (bound form) (military) mine, as in 地雷 land mine; (Tw) (coll.) spoiler",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4428
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4428-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "刚才是不是响雷了？",
+              "pinyin": "Gāngcái shìbushì xiǎng léi le?",
+              "english": "Was that thunder just now?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4428-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "远处传来低沉的雷声。",
+              "pinyin": "Yuǎnchù chuánlái dīchén de léi shēng.",
+              "english": "A low rumble of thunder came from the distance.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4667",
+          "hanzi": "晴朗",
+          "pinyin": "qínglǎng",
+          "meaning_en": "sunny and cloudless",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4667
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4667-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我希望今天的天气是晴朗的。",
+              "pinyin": "Wǒ xīwàng jīntiān de tiānqì shì qínglǎng de.",
+              "english": "I wish it were fine today.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4667-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "雨停后，天空恢复了晴朗。",
+              "pinyin": "Yǔ tíng hòu, tiānkōng huīfù le qínglǎng.",
+              "english": "The sky became clear again after the rain stopped.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4780",
+          "hanzi": "湿度",
+          "pinyin": "shīdù",
+          "meaning_en": "humidity level",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4780
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4780-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "屋里的湿度有点高。",
+              "pinyin": "Wū lǐ de shīdù yǒudiǎn gāo.",
+              "english": "The humidity indoors is a little high.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4780-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "仪器记录了空气湿度的变化。",
+              "pinyin": "Yíqì jìlù le kōngqì shīdù de biànhuà.",
+              "english": "The instrument recorded changes in air humidity.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5107",
+          "hanzi": "严寒",
+          "pinyin": "yánhán",
+          "meaning_en": "bitter cold; severe winter",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5107
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5107-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你受得了这里的严寒吗？",
+              "pinyin": "Nǐ shòudeliǎo zhèlǐ de yánhán ma?",
+              "english": "Can you stand the bitter cold here?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5107-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "严寒天气增加了户外作业的难度。",
+              "pinyin": "Yánhán tiānqì zēngjiā le hùwài zuòyè de nándù.",
+              "english": "The bitter cold made outdoor work more difficult.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5111",
+          "hanzi": "炎热",
+          "pinyin": "yánrè",
+          "meaning_en": "blistering hot; sizzling hot (weather)",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5111
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5111-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "西西里的夏天炎热。",
+              "pinyin": "Xīxīlǐ de xiàtiān yánrè.",
+              "english": "Sicily is hot in summer.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5111-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "天气炎热时，雪糕的销量明显增加。",
+              "pinyin": "Tiānqì yánrè shí, xuěgāo de xiāoliàng míngxiǎn zēngjiā.",
+              "english": "Ice cream sales increase noticeably in hot weather.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5280",
+          "hanzi": "阵雨",
+          "pinyin": "zhènyǔ",
+          "meaning_en": "shower (rain)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "weather-climate",
+          "subtopic_ids": [
+            "weather-climate"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5280
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5280-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "明天天气晴转阵雨。",
+              "pinyin": "Míngtiān tiānqì qíng zhuǎn zhènyǔ.",
+              "english": "Tomorrow's weather should be sunny with occasional rain.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5280-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "午后的一场阵雨带来了凉意。",
+              "pinyin": "Wǔhòu de yī chǎng zhènyǔ dàilái le liángyì.",
+              "english": "An afternoon shower brought cooler air.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 彩虹 (cǎihóng)",
+        "explanation": "彩虹 (cǎihóng) means “rainbow” (noun).",
+        "example_id": "ex-3704-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 打雷 (dǎléi)",
+        "explanation": "打雷 (dǎléi) means “to rumble with thunder” (verb).",
+        "example_id": "ex-3841-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-3704-1",
+      "ex-3841-1",
+      "ex-3994-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 风雨?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 风雨 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 彩虹 (rainbow) and 打雷 (to rumble with thunder).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“彩虹”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“彩虹”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “cǎihóng” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “rainbow”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "打雷",
+              "pinyin": "dǎléi",
+              "meaning_en": "to rumble with thunder"
+            },
+            {
+              "id": "b",
+              "hanzi": "风雨",
+              "pinyin": "fēngyǔ",
+              "meaning_en": "wind and rain"
+            },
+            {
+              "id": "c",
+              "hanzi": "彩虹",
+              "pinyin": "cǎihóng",
+              "meaning_en": "rainbow"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "彩虹 (cǎihóng) means “rainbow”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “to rumble with thunder”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "风雨",
+              "pinyin": "fēngyǔ",
+              "meaning_en": "wind and rain"
+            },
+            {
+              "id": "b",
+              "hanzi": "打雷",
+              "pinyin": "dǎléi",
+              "meaning_en": "to rumble with thunder"
+            },
+            {
+              "id": "c",
+              "hanzi": "彩虹",
+              "pinyin": "cǎihóng",
+              "meaning_en": "rainbow"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "打雷 (dǎléi) means “to rumble with thunder”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “wind and rain”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "风雨",
+              "pinyin": "fēngyǔ",
+              "meaning_en": "wind and rain"
+            },
+            {
+              "id": "b",
+              "hanzi": "彩虹",
+              "pinyin": "cǎihóng",
+              "meaning_en": "rainbow"
+            },
+            {
+              "id": "c",
+              "hanzi": "打雷",
+              "pinyin": "dǎléi",
+              "meaning_en": "to rumble with thunder"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "风雨 (fēngyǔ) means “wind and rain”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Weather & Climate",
+        "context_en": "Two advanced learners review how key weather & climate terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“彩虹”和“打雷”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “cǎihóng” hé “dǎléi”.",
+            "english": "Lately when discussing this topic, we often mention \"彩虹\" (rainbow) and \"打雷\" (to rumble with thunder)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“风雨”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “fēngyǔ”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"风雨\" (wind and rain), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“干旱”和“干燥”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “gānhàn” hé “gānzào” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"干旱\" (drought) and \"干燥\" ((of weather, climate, soil etc) dry) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“寒冬”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “hándōng” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"寒冬\" (cold winter) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 彩虹 / 打雷",
+          "explanation_en": "Use 在……中 / 用……来 to situate 彩虹 (rainbow) and 打雷 (to rumble with thunder) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 彩虹 / 打雷 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + cǎihóng / dǎléi + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 彩虹 / 打雷 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“彩虹”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “cǎihóng” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"彩虹\" (rainbow) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“打雷”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “dǎléi”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"打雷\" (to rumble with thunder), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 风雨 / 干旱",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 风雨 and 干旱 across registers.",
+          "pattern_hanzi": "不仅 + 风雨 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + fēngyǔ + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 风雨, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“风雨”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “fēngyǔ” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"风雨\" (wind and rain) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“干旱”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “gānhàn” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"干旱\" (drought) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 彩虹, 打雷, 风雨, 干旱, and 干燥.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“彩虹”与“打雷”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “cǎihóng” yǔ “dǎléi” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"彩虹\" and \"打雷\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 风雨 (wind and rain).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“风雨”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “fēngyǔ” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"风雨\" (wind and rain)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 干旱 (drought).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“干旱”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “gānhàn” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"干旱\" (drought) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 干燥 ((of weather, climate, soil etc) dry).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“干燥”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “gānzào”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"干燥\" ((of weather, climate, soil etc) dry) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Weather & Climate Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“彩虹”和“打雷”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“风雨”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “cǎihóng” hé “dǎléi” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “fēngyǔ” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"彩虹\" and \"打雷\" is very important. Many learners initially memorize only literal meanings while overlooking how \"风雨\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“干旱”和“干燥”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “gānhàn” hé “gānzào” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"干旱\" and \"干燥\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 风雨?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 干旱 and 干燥 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 彩虹 and 打雷 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“彩虹”和“打雷”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “cǎihóng” hé “dǎléi” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"彩虹\" and \"打雷\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 风雨 (wind and rain).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“风雨”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “fēngyǔ”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"风雨\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 彩虹 (cǎihóng) from 打雷 (dǎléi) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 彩虹 (cǎihóng), 打雷 (dǎléi), 风雨 (fēngyǔ).",
+      "review": {
+        "can_do": [
+          "Use 彩虹 and 打雷 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 13 weather & climate terms."
+        ],
+        "entry_ids": [
+          3704,
+          3841,
+          3994,
+          4018,
+          4020,
+          4123,
+          4125,
+          4428,
+          4667,
+          4780,
+          5107,
+          5111,
+          5280
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-animals-weather-weather-climate--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-animals-weather-weather-climate--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-animals-weather-weather-climate--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-animals-weather-weather-climate--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 彩虹 / 打雷",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-animals-weather-weather-climate--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 风雨 / 干旱",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-animals-weather-weather-climate--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-animals-weather-weather-climate--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-animals-weather-weather-climate--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-animals-weather-weather-climate--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-animals-weather-weather-climate--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-animals-weather-weather-climate--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-animals-weather-weather-climate--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-animals-weather-weather-climate--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-animals-weather-weather-climate--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 风雨?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-animals-weather-weather-climate--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 彩虹 (rainbow) and 打雷 (to rumble with thunder).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-animals-weather-weather-climate--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “rainbow”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-animals-weather-weather-climate--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “to rumble with thunder”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-animals-weather-weather-climate--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “wind and rain”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

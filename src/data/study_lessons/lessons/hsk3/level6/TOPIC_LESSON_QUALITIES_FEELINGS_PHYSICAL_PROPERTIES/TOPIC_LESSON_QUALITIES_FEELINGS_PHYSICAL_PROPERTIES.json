@@ -1,0 +1,1563 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-qualities-feelings-physical-properties",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Physical Properties",
+    "subtitle": "Key vocabulary including 畅通, 对称, 拐弯, 广阔, 规矩",
+    "description": "Learn to discuss physical properties in depth using 16 advanced terms such as 畅通, 对称, 拐弯.",
+    "slug": "hsk6-qualities-feelings-physical-properties"
+  },
+  "classification": {
+    "primary_topic_id": "qualities-feelings",
+    "topic_ids": [
+      "qualities-feelings"
+    ],
+    "tags": [
+      "physical",
+      "qualities",
+      "attitudes"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "physical-properties",
+    "subtopic_ids": [
+      "physical-properties"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core physical properties terms: 畅通, 对称, 拐弯, 广阔, 规矩, 黑暗.",
+    "Apply 回头, 精美, 精致, 浓厚, 庞大, 恰好 accurately in formal and conversational contexts.",
+    "Integrate 人山人海, 歪, 弯曲, 鲜明 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "业": "Characters:业",
+    "两": "Characters:两",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "乱": "Characters:乱",
+    "了": "Characters:了",
+    "二": "Characters:二",
+    "交": "Characters:交",
+    "产": "Characters:产",
+    "亮": "Characters:亮",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "们": "Characters:们",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "侧": "Characters:侧",
+    "保": "Characters:保",
+    "候": "Characters:候",
+    "停": "Characters:停",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "关": "Characters:关",
+    "兴": "Characters:兴",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "准": "Characters:准",
+    "分": "Characters:分",
+    "列": "Characters:列",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "刻": "Characters:刻",
+    "前": "Characters:前",
+    "加": "Characters:加",
+    "助": "Characters:助",
+    "北": "Characters:北",
+    "匠": "Characters:匠",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "历": "Characters:历",
+    "厚": "Characters:厚",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "及": "Characters:及",
+    "发": "Characters:发",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "史": "Characters:史",
+    "合": "Characters:合",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "吹": "Characters:吹",
+    "和": "Characters:和",
+    "商": "Characters:商",
+    "回": "Characters:回",
+    "因": "Characters:因",
+    "国": "Characters:国",
+    "图": "Characters:图",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坐": "Characters:坐",
+    "堂": "Characters:堂",
+    "境": "Characters:境",
+    "处": "Characters:处",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "头": "Characters:头",
+    "套": "Characters:套",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妈": "Characters:妈",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "室": "Characters:室",
+    "害": "Characters:害",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "导": "Characters:导",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "局": "Characters:局",
+    "展": "Characters:展",
+    "山": "Characters:山",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "己": "Characters:己",
+    "布": "Characters:布",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "幅": "Characters:幅",
+    "平": "Characters:平",
+    "广": "Characters:广",
+    "庄": "Characters:庄",
+    "庞": "Characters:庞",
+    "度": "Characters:度",
+    "建": "Characters:建",
+    "弄": "Characters:弄",
+    "式": "Characters:式",
+    "弯": "Characters:弯",
+    "形": "Characters:形",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "怎": "Characters:怎",
+    "怕": "Characters:怕",
+    "思": "Characters:思",
+    "恰": "Characters:恰",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "房": "Characters:房",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "抵": "Characters:抵",
+    "拐": "Characters:拐",
+    "择": "Characters:择",
+    "挂": "Characters:挂",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "插": "Characters:插",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "效": "Characters:效",
+    "教": "Characters:教",
+    "散": "Characters:散",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "日": "Characters:日",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "景": "Characters:景",
+    "暗": "Characters:暗",
+    "曲": "Characters:曲",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "木": "Characters:木",
+    "本": "Characters:本",
+    "术": "Characters:术",
+    "村": "Characters:村",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "树": "Characters:树",
+    "核": "Characters:核",
+    "楚": "Characters:楚",
+    "模": "Characters:模",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "步": "Characters:步",
+    "歪": "Characters:歪",
+    "段": "Characters:段",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "气": "Characters:气",
+    "氛": "Characters:氛",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "治": "Characters:治",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "浓": "Characters:浓",
+    "海": "Characters:海",
+    "清": "Characters:清",
+    "火": "Characters:火",
+    "灯": "Characters:灯",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "片": "Characters:片",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "画": "Characters:画",
+    "畅": "Characters:畅",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "疏": "Characters:疏",
+    "的": "Characters:的",
+    "盒": "Characters:盒",
+    "盖": "Characters:盖",
+    "相": "Characters:相",
+    "省": "Characters:省",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "眼": "Characters:眼",
+    "着": "Characters:着",
+    "矩": "Characters:矩",
+    "确": "Characters:确",
+    "积": "Characters:积",
+    "称": "Characters:称",
+    "程": "Characters:程",
+    "空": "Characters:空",
+    "站": "Characters:站",
+    "章": "Characters:章",
+    "第": "Characters:第",
+    "等": "Characters:等",
+    "筑": "Characters:筑",
+    "精": "Characters:精",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "纹": "Characters:纹",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "络": "Characters:络",
+    "网": "Characters:网",
+    "美": "Characters:美",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "节": "Characters:节",
+    "花": "Characters:花",
+    "茶": "Characters:茶",
+    "草": "Characters:草",
+    "荡": "Characters:荡",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "被": "Characters:被",
+    "装": "Characters:装",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "覆": "Characters:覆",
+    "见": "Characters:见",
+    "规": "Characters:规",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "警": "Characters:警",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谨": "Characters:谨",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "趣": "Characters:趣",
+    "路": "Characters:路",
+    "车": "Characters:车",
+    "输": "Characters:输",
+    "边": "Characters:边",
+    "达": "Characters:达",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "通": "Characters:通",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "采": "Characters:采",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "铁": "Characters:铁",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "阔": "Characters:阔",
+    "际": "Characters:际",
+    "陷": "Characters:陷",
+    "难": "Characters:难",
+    "雕": "Characters:雕",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "题": "Characters:题",
+    "风": "Characters:风",
+    "高": "Characters:高",
+    "鲜": "Characters:鲜",
+    "黑": "Characters:黑"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "16 HSK 6 words for physical properties.",
+      "focus": "Master register, collocation, and nuanced usage for 畅通, 对称, and 拐弯."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-3738",
+          "hanzi": "畅通",
+          "pinyin": "chàngtōng",
+          "meaning_en": "unobstructed; unimpeded; free-flowing; smooth",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3738
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3738-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "现在路上畅通吗？",
+              "pinyin": "Xiànzài lùshang chàngtōng ma?",
+              "english": "Is traffic moving freely now?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3738-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "交警及时疏导，确保道路畅通。",
+              "pinyin": "Jiāojǐng jíshí shūdǎo, quèbǎo dàolù chàngtōng.",
+              "english": "Traffic police directed vehicles promptly to keep the roads clear.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3929",
+          "hanzi": "对称",
+          "pinyin": "duìchèn",
+          "meaning_en": "symmetry; symmetrical",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3929
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3929-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "两边不太对称吧？",
+              "pinyin": "Liǎngbiān bù tài duìchèn ba?",
+              "english": "The two sides aren't very symmetrical, are they?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3929-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "建筑的正面采用对称布局。",
+              "pinyin": "Jiànzhù de zhèngmiàn cǎiyòng duìchèn bùjú.",
+              "english": "The building's facade uses a symmetrical layout.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4086",
+          "hanzi": "拐弯",
+          "pinyin": "guǎiwān",
+          "meaning_en": "to go round a curve; to turn a corner",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4086
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4086-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你到这儿拐弯角上去坐地铁。",
+              "pinyin": "Nǐ dào zhèr guǎiwān jiǎo shàngqù zuò dìtiě.",
+              "english": "Turn here to get on the subway.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4086-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "往北拐弯走到第二条弄堂就是。",
+              "pinyin": "Wǎng běi guǎiwān zǒu dào dì'èr tiáo lòngtáng jiùshì.",
+              "english": "Turn north, walk to the second alley, and you're there.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4097",
+          "hanzi": "广阔",
+          "pinyin": "guǎngkuò",
+          "meaning_en": "wide; vast",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4097
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4097-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里的草原真广阔。",
+              "pinyin": "Zhèlǐ de cǎoyuán zhēn guǎngkuò.",
+              "english": "The grassland here is so vast.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4097-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新技术为行业发展展现了广阔前景。",
+              "pinyin": "Xīn jìshù wèi hángyè fāzhǎn zhǎnxiàn le guǎngkuò qiánjǐng.",
+              "english": "New technology opened up broad prospects for the industry's development.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4102",
+          "hanzi": "规矩",
+          "pinyin": "guīju",
+          "meaning_en": "lit. compass and set square; fig. established standard; rule",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4102
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4102-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里有什么规矩？",
+              "pinyin": "Zhèlǐ yǒu shénme guīju?",
+              "english": "What rules are there here?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4102-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他给自己定下每天早上散步的规矩。",
+              "pinyin": "Tā gěi zìjǐ dìngxià měitiān zǎoshang sànbù de guīju.",
+              "english": "He makes it a rule to take a walk every morning.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4142",
+          "hanzi": "黑暗",
+          "pinyin": "hēi’àn",
+          "meaning_en": "dark; darkly; darkness",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4142
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4142-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我害怕一个人处在黑暗之中。",
+              "pinyin": "Wǒ hàipà yīgèrén chǔzài hēi’àn zhīzhōng.",
+              "english": "I was scared to be alone in the dark.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4142-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "停电后，房间陷入一片黑暗。",
+              "pinyin": "Tíngdiàn hòu, fángjiān xiànrù yí piàn hēi'àn.",
+              "english": "The room fell into darkness after the power failed.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4186",
+          "hanzi": "回头",
+          "pinyin": "huítóu",
+          "meaning_en": "to turn round; to turn one's head",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adverb",
+            "conjunction"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4186
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4186-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "如果你想见她就回头。",
+              "pinyin": "Rúguǒ nǐ xiǎngjiàn tā jiù huítóu.",
+              "english": "Turn back if you want to see her.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4186-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他回头看了一眼空荡的教室。",
+              "pinyin": "Tā huítóu kàn le yì yǎn kōngdàng de jiàoshì.",
+              "english": "He looked back at the empty classroom.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4316",
+          "hanzi": "精美",
+          "pinyin": "jīngměi",
+          "meaning_en": "exquisite; elegant; fine",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4316
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4316-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这本书有精美的插图。",
+              "pinyin": "Zhè běn shū yǒu jīngměi de chātú.",
+              "english": "This book is beautifully illustrated.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4316-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "盒中装着一套精美的茶具。",
+              "pinyin": "Hé zhōngzhuāng zhe yītào jīngměi de chájù.",
+              "english": "The box contained an exquisite tea set.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4320",
+          "hanzi": "精致",
+          "pinyin": "jīngzhì",
+          "meaning_en": "delicate; fine; exquisite; refined",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4320
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4320-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个盒子真精致。",
+              "pinyin": "Zhège hézi zhēn jīngzhì.",
+              "english": "This box is exquisite.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4320-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工匠在木盒上雕刻了精致的花纹。",
+              "pinyin": "Gōngjiàng zài mù hé shàng diāokè le jīngzhì de huāwén.",
+              "english": "The craftsman carved exquisite patterns on the wooden box.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4562",
+          "hanzi": "浓厚",
+          "pinyin": "nónghòu",
+          "meaning_en": "dense; thick (fog, clouds etc); deep",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4562
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4562-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这儿节日气氛真浓厚。",
+              "pinyin": "Zhèr jiérì qìfēn zhēn nónghòu.",
+              "english": "The festive atmosphere here is really strong.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4562-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他对地方历史产生了浓厚的兴趣。",
+              "pinyin": "Tā duìdì fāng lìshǐ chǎnshēng le nónghòu de xìngqù.",
+              "english": "He developed a keen interest in local history.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4572",
+          "hanzi": "庞大",
+          "pinyin": "pángdà",
+          "meaning_en": "huge; enormous; tremendous",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4572
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4572-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个工程的规模太庞大了。",
+              "pinyin": "Zhège gōngchéng de guīmó tài pángdà le.",
+              "english": "This project's scale is enormous.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4572-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "庞大的运输网络覆盖了全省。",
+              "pinyin": "Pángdà de yùnshū wǎngluò fùgài le quánshěng.",
+              "english": "The extensive transport network covers the entire province.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4630",
+          "hanzi": "恰好",
+          "pinyin": "qiàhǎo",
+          "meaning_en": "as it turns out; by lucky coincidence; (of number, time, size etc) just right",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4630
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4630-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "着火的时候我妈妈恰好在那。",
+              "pinyin": "Zháohuǒ de shíhou wǒ māma qiàhǎo zài nà.",
+              "english": "My mother happened to be there when the fire broke out.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4630-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他抵达车站时，列车恰好进站。",
+              "pinyin": "Tā dǐdá chēzhàn shí, lièchē qiàhǎo jìnzhàn.",
+              "english": "The train was just arriving when he reached the station.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4697",
+          "hanzi": "人山人海",
+          "pinyin": "rénshān-rénhǎi",
+          "meaning_en": "(idiom) multitude; vast crowd",
+          "primary_pos_id": "fixed-expression",
+          "pos_ids": [
+            "fixed-expression"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4697
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4697-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "商场里真是人山人海。",
+              "pinyin": "Shāngchǎng lǐ zhēnshi rénshān rénhǎi.",
+              "english": "The shopping mall is absolutely packed.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4697-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "节日期间，广场上人山人海。",
+              "pinyin": "Jiérì qījiān, guǎngchǎng shàng rénshān rénhǎi.",
+              "english": "The square was packed with people during the festival.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4950",
+          "hanzi": "歪",
+          "pinyin": "wāi",
+          "meaning_en": "askew; at a crooked angle; devious",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4950
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4950-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这幅画挂歪了。",
+              "pinyin": "Zhè fú huà guà wāi le.",
+              "english": "This picture is hanging crooked.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4950-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "风把小树吹得歪向一侧。",
+              "pinyin": "Fēng bǎ xiǎoshù chuī de wāi xiàng yī cè.",
+              "english": "The wind bent the small tree to one side.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4957",
+          "hanzi": "弯曲",
+          "pinyin": "wānqū",
+          "meaning_en": "curved; crooked",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4957
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4957-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这条路怎么这么弯曲？",
+              "pinyin": "Zhè tiáo lù zěnme zhème wānqū?",
+              "english": "Why is this road so winding?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4957-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "弯曲的小路通向山后的村庄。",
+              "pinyin": "Wānqū de xiǎolù tōng xiàng shān hòu de cūnzhuāng.",
+              "english": "The winding path leads to the village behind the mountain.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5020",
+          "hanzi": "鲜明",
+          "pinyin": "xiānmíng",
+          "meaning_en": "(of colors) bright; fresh and clear; clear-cut; distinct",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "physical-properties",
+          "subtopic_ids": [
+            "physical-properties"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5020
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5020-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "广场被鲜明的灯火照亮。",
+              "pinyin": "Guǎngchǎng bèi xiānmíng de dēnghuǒ zhàoliàng.",
+              "english": "The square was illuminated by bright lights.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5020-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "中国之治与西方之乱形成了鲜明的对比。",
+              "pinyin": "Zhōngguó zhī zhì yǔ xīfāng zhī luàn xíngchéng le xiānmíng de duìbǐ.",
+              "english": "There is a stark contrast between China's order and the chaos of the West.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 畅通 (chàngtōng)",
+        "explanation": "畅通 (chàngtōng) means “unobstructed; unimpeded; free-flowing; smooth” (adjective).",
+        "example_id": "ex-3738-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 对称 (duìchèn)",
+        "explanation": "对称 (duìchèn) means “symmetry; symmetrical” (adjective).",
+        "example_id": "ex-3929-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-3738-1",
+      "ex-3929-1",
+      "ex-4086-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 拐弯?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 拐弯 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 畅通 (unobstructed) and 对称 (symmetry).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“畅通”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“畅通”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “chàngtōng” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “unobstructed”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "对称",
+              "pinyin": "duìchèn",
+              "meaning_en": "symmetry"
+            },
+            {
+              "id": "b",
+              "hanzi": "拐弯",
+              "pinyin": "guǎiwān",
+              "meaning_en": "to go round a curve"
+            },
+            {
+              "id": "c",
+              "hanzi": "畅通",
+              "pinyin": "chàngtōng",
+              "meaning_en": "unobstructed"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "畅通 (chàngtōng) means “unobstructed”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “symmetry”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "拐弯",
+              "pinyin": "guǎiwān",
+              "meaning_en": "to go round a curve"
+            },
+            {
+              "id": "b",
+              "hanzi": "对称",
+              "pinyin": "duìchèn",
+              "meaning_en": "symmetry"
+            },
+            {
+              "id": "c",
+              "hanzi": "畅通",
+              "pinyin": "chàngtōng",
+              "meaning_en": "unobstructed"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "对称 (duìchèn) means “symmetry”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “to go round a curve”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "拐弯",
+              "pinyin": "guǎiwān",
+              "meaning_en": "to go round a curve"
+            },
+            {
+              "id": "b",
+              "hanzi": "畅通",
+              "pinyin": "chàngtōng",
+              "meaning_en": "unobstructed"
+            },
+            {
+              "id": "c",
+              "hanzi": "对称",
+              "pinyin": "duìchèn",
+              "meaning_en": "symmetry"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "拐弯 (guǎiwān) means “to go round a curve”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Physical Properties",
+        "context_en": "Two advanced learners review how key physical properties terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“畅通”和“对称”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “chàngtōng” hé “duìchèn”.",
+            "english": "Lately when discussing this topic, we often mention \"畅通\" (unobstructed) and \"对称\" (symmetry)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“拐弯”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “guǎiwān”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"拐弯\" (to go round a curve), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“广阔”和“规矩”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “guǎngkuò” hé “guīju” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"广阔\" (wide) and \"规矩\" (lit. compass and set square) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“黑暗”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “hēi’àn” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"黑暗\" (dark) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 畅通 / 对称",
+          "explanation_en": "Use 在……中 / 用……来 to situate 畅通 (unobstructed) and 对称 (symmetry) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 畅通 / 对称 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + chàngtōng / duìchèn + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 畅通 / 对称 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“畅通”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “chàngtōng” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"畅通\" (unobstructed) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“对称”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “duìchèn”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"对称\" (symmetry), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 拐弯 / 广阔",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 拐弯 and 广阔 across registers.",
+          "pattern_hanzi": "不仅 + 拐弯 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + guǎiwān + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 拐弯, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“拐弯”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “guǎiwān” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"拐弯\" (to go round a curve) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“广阔”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “guǎngkuò” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"广阔\" (wide) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 畅通, 对称, 拐弯, 广阔, and 规矩.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“畅通”与“对称”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “chàngtōng” yǔ “duìchèn” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"畅通\" and \"对称\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 拐弯 (to go round a curve).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“拐弯”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “guǎiwān” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"拐弯\" (to go round a curve)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 广阔 (wide).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“广阔”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “guǎngkuò” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"广阔\" (wide) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 规矩 (lit. compass and set square).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“规矩”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “guīju”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"规矩\" (lit. compass and set square) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Physical Properties Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“畅通”和“对称”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“拐弯”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “chàngtōng” hé “duìchèn” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “guǎiwān” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"畅通\" and \"对称\" is very important. Many learners initially memorize only literal meanings while overlooking how \"拐弯\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“广阔”和“规矩”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “guǎngkuò” hé “guīju” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"广阔\" and \"规矩\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 拐弯?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 广阔 and 规矩 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 畅通 and 对称 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“畅通”和“对称”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “chàngtōng” hé “duìchèn” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"畅通\" and \"对称\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 拐弯 (to go round a curve).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“拐弯”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “guǎiwān”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"拐弯\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 畅通 (chàngtōng) from 对称 (duìchèn) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Watch polyphonic characters and tone accuracy in this lesson, especially 称 (chēng / chèn) in 对称.",
+      "review": {
+        "can_do": [
+          "Use 畅通 and 对称 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 16 physical properties terms."
+        ],
+        "entry_ids": [
+          3738,
+          3929,
+          4086,
+          4097,
+          4102,
+          4142,
+          4186,
+          4316,
+          4320,
+          4562,
+          4572,
+          4630,
+          4697,
+          4950,
+          4957,
+          5020
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-qualities-feelings-physical-properties--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-physical-properties--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-qualities-feelings-physical-properties--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-physical-properties--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 畅通 / 对称",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-physical-properties--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 拐弯 / 广阔",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-qualities-feelings-physical-properties--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-physical-properties--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-qualities-feelings-physical-properties--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-physical-properties--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-qualities-feelings-physical-properties--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-physical-properties--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-physical-properties--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-qualities-feelings-physical-properties--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-physical-properties--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 拐弯?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-physical-properties--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 畅通 (unobstructed) and 对称 (symmetry).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-physical-properties--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “unobstructed”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-physical-properties--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “symmetry”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-physical-properties--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “to go round a curve”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

@@ -1,0 +1,1663 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-time-calendar-3",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Time & Duration: Part 3",
+    "subtitle": "Key vocabulary including 日后, 日前, 日夜, 日益, 上旬",
+    "description": "Learn to discuss time & duration in depth using 19 advanced terms such as 日后, 日前, 日夜.",
+    "slug": "hsk6-time-calendar-3"
+  },
+  "classification": {
+    "primary_topic_id": "time-calendar",
+    "topic_ids": [
+      "time-calendar"
+    ],
+    "tags": [
+      "time",
+      "chronology",
+      "schedule"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Recognize and use core time & duration terms: 日后, 日前, 日夜, 日益, 上旬, 深夜, 时光.",
+    "Apply 时机, 事后, 瞬间, 岁数, 岁月, 突发, 往后 accurately in formal and conversational contexts.",
+    "Integrate 往年, 微小, 为期, 未, 下旬 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "世": "Characters:世",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "乐": "Characters:乐",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "五": "Characters:五",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "产": "Characters:产",
+    "享": "Characters:享",
+    "亲": "Characters:亲",
+    "人": "Characters:人",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "仪": "Characters:仪",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "仿": "Characters:仿",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "但": "Characters:但",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "佛": "Characters:佛",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "供": "Characters:供",
+    "依": "Characters:依",
+    "便": "Characters:便",
+    "倔": "Characters:倔",
+    "候": "Characters:候",
+    "停": "Characters:停",
+    "先": "Characters:先",
+    "光": "Characters:光",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "公": "Characters:公",
+    "六": "Characters:六",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "再": "Characters:再",
+    "况": "Characters:况",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "加": "Characters:加",
+    "助": "Characters:助",
+    "化": "Characters:化",
+    "十": "Characters:十",
+    "升": "Characters:升",
+    "单": "Characters:单",
+    "却": "Characters:却",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "双": "Characters:双",
+    "发": "Characters:发",
+    "受": "Characters:受",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "合": "Characters:合",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "员": "Characters:员",
+    "和": "Characters:和",
+    "喝": "Characters:喝",
+    "器": "Characters:器",
+    "回": "Characters:回",
+    "因": "Characters:因",
+    "团": "Characters:团",
+    "园": "Characters:园",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "培": "Characters:培",
+    "境": "Characters:境",
+    "增": "Characters:增",
+    "壮": "Characters:壮",
+    "复": "Characters:复",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "夜": "Characters:夜",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "失": "Characters:失",
+    "头": "Characters:头",
+    "奋": "Characters:奋",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "始": "Characters:始",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "完": "Characters:完",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "寻": "Characters:寻",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "层": "Characters:层",
+    "展": "Characters:展",
+    "岁": "Characters:岁",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "布": "Characters:布",
+    "希": "Characters:希",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "幕": "Characters:幕",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "应": "Characters:应",
+    "度": "Characters:度",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "录": "Characters:录",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "快": "Characters:快",
+    "忽": "Characters:忽",
+    "思": "Characters:思",
+    "总": "Characters:总",
+    "情": "Characters:情",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "慌": "Characters:慌",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "战": "Characters:战",
+    "找": "Characters:找",
+    "把": "Characters:把",
+    "择": "Characters:择",
+    "据": "Characters:据",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "援": "Characters:援",
+    "搭": "Characters:搭",
+    "效": "Characters:效",
+    "救": "Characters:救",
+    "敬": "Characters:敬",
+    "数": "Characters:数",
+    "文": "Characters:文",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "日": "Characters:日",
+    "旬": "Characters:旬",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "显": "Characters:显",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "望": "Characters:望",
+    "期": "Characters:期",
+    "未": "Characters:未",
+    "机": "Characters:机",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "校": "Characters:校",
+    "核": "Characters:核",
+    "梭": "Characters:梭",
+    "楚": "Characters:楚",
+    "止": "Characters:止",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "步": "Characters:步",
+    "段": "Characters:段",
+    "比": "Characters:比",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "永": "Characters:永",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "深": "Characters:深",
+    "清": "Characters:清",
+    "温": "Characters:温",
+    "演": "Characters:演",
+    "漫": "Characters:漫",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "烦": "Characters:烦",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "父": "Characters:父",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "界": "Characters:界",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "益": "Characters:益",
+    "目": "Characters:目",
+    "直": "Characters:直",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "瞬": "Characters:瞬",
+    "短": "Characters:短",
+    "研": "Characters:研",
+    "确": "Characters:确",
+    "离": "Characters:离",
+    "种": "Characters:种",
+    "积": "Characters:积",
+    "程": "Characters:程",
+    "究": "Characters:究",
+    "空": "Characters:空",
+    "突": "Characters:突",
+    "站": "Characters:站",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "糕": "Characters:糕",
+    "糟": "Characters:糟",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "肃": "Characters:肃",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "苦": "Characters:苦",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "览": "Characters:览",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "让": "Characters:让",
+    "训": "Characters:训",
+    "记": "Characters:记",
+    "许": "Characters:许",
+    "论": "Characters:论",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谨": "Characters:谨",
+    "负": "Characters:负",
+    "赶": "Characters:赶",
+    "起": "Characters:起",
+    "跟": "Characters:跟",
+    "路": "Characters:路",
+    "踪": "Characters:踪",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "退": "Characters:退",
+    "选": "Characters:选",
+    "通": "Characters:通",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "酒": "Characters:酒",
+    "释": "Characters:释",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "队": "Characters:队",
+    "阶": "Characters:阶",
+    "际": "Characters:际",
+    "降": "Characters:降",
+    "难": "Characters:难",
+    "雨": "Characters:雨",
+    "静": "Characters:静",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "预": "Characters:预",
+    "题": "Characters:题",
+    "高": "Characters:高",
+    "麻": "Characters:麻"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "19 HSK 6 words for time & duration.",
+      "focus": "Master register, collocation, and nuanced usage for 日后, 日前, and 日夜."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-4709",
+          "hanzi": "日后",
+          "pinyin": "rìhòu",
+          "meaning_en": "sometime; someday (in the future)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4709
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4709-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "日后有机会再合作吧。",
+              "pinyin": "Rìhòu yǒujī huì zài hézuò ba.",
+              "english": "Let's work together again when we get the chance.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4709-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这些记录为日后的研究提供了依据。",
+              "pinyin": "Zhèxiē jìlù wèi rìhòu de yánjiū tígōng le yījù.",
+              "english": "These records provided a basis for future research.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4710",
+          "hanzi": "日前",
+          "pinyin": "rìqián",
+          "meaning_en": "the other day; a few days ago",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4710
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4710-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你看了日前公布的名单吗？",
+              "pinyin": "Nǐ kàn le rìqián gōngbù de míngdān ma?",
+              "english": "Have you seen the list released a few days ago?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4710-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究团队日前公布了初步结果。",
+              "pinyin": "Yánjiū tuánduì rìqián gōngbù le chūbù jiéguǒ.",
+              "english": "The research team recently announced its preliminary findings.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4711",
+          "hanzi": "日夜",
+          "pinyin": "rìyè",
+          "meaning_en": "day and night; around the clock",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4711
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4711-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "赶路别日夜不停，太累了。",
+              "pinyin": "Gǎnlù bié rìyè bùtíng, tài lèi le.",
+              "english": "Don't travel day and night without stopping; it's exhausting.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4711-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "救援人员日夜奋战，寻找失踪者。",
+              "pinyin": "Jiùyuán rényuán rìyè fènzhàn, xúnzhǎo shīzōng zhě.",
+              "english": "Rescuers worked day and night to search for the missing.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4712",
+          "hanzi": "日益",
+          "pinyin": "rìyì",
+          "meaning_en": "day by day; more and more; increasingly",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4712
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4712-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里的交通日益方便了。",
+              "pinyin": "Zhèlǐ de jiāotōng rìyì fāngbiàn le.",
+              "english": "Transport here is becoming more convenient by the day.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4712-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "中国有日益壮大的中产阶层。",
+              "pinyin": "Zhōngguó yǒu rìyì zhuàngdà de zhōngchǎn jiēcéng.",
+              "english": "China has a growing middle class.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4753",
+          "hanzi": "上旬",
+          "pinyin": "shàngxún",
+          "meaning_en": "first third of a month",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4753
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4753-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "下个月上旬你有空吗？",
+              "pinyin": "Xiàgèyuè shàngxún nǐ yǒukòng ma?",
+              "english": "Are you free in the first ten days of next month?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4753-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "展览将于五月上旬开幕。",
+              "pinyin": "Zhǎnlǎn jiāng yú wǔyuè shàngxún kāimù.",
+              "english": "The exhibition will open in early May.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4764",
+          "hanzi": "深夜",
+          "pinyin": "shēnyè",
+          "meaning_en": "very late at night",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4764
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4764-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "在深夜，我总是如释重负。",
+              "pinyin": "Zài shēnyè, wǒ zǒngshì rúshìzhòngfù.",
+              "english": "I am always freed of all of my worries and concerns in the depth of the night.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4764-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "过去，我父亲常常喝酒直到深夜。",
+              "pinyin": "Guòqù, wǒ fùqīn chángcháng hējiǔ zhídào shēnyè.",
+              "english": "My father used to drink till late at night.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4783",
+          "hanzi": "时光",
+          "pinyin": "shíguāng",
+          "meaning_en": "time (esp. as sth that passes)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4783
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4783-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "希望你会享受在中国的时光。",
+              "pinyin": "Xīwàng nǐ huì xiǎngshòu zài Zhōngguó de shíguāng.",
+              "english": "I hope you will enjoy your time in China.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4783-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我快乐的校园时光，很快就要离我而去了。",
+              "pinyin": "Wǒ kuàilè de xiàoyuán shíguāng, hěn kuài jiùyào lí wǒ ér qù le.",
+              "english": "My happy schooldays will soon be behind me.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4784",
+          "hanzi": "时机",
+          "pinyin": "shíjī",
+          "meaning_en": "opportunity; opportune moment",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4784
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4784-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "现在是买它的最好时机。",
+              "pinyin": "Xiànzài shì mǎi tā de zuìhǎo shíjī.",
+              "english": "Now is a great time to buy one of those.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4784-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个时机很糟糕，但这种事永远没有好时候。",
+              "pinyin": "Zhège shíjī hěn zāogāo, dàn zhèzhǒng shì yǒngyuǎn méiyǒu hǎoshí hòu.",
+              "english": "I feel awful about the timing, but there's never a good time.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4799",
+          "hanzi": "事后",
+          "pinyin": "shìhòu",
+          "meaning_en": "after the event; in hindsight; in retrospect",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4799
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4799-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "事后你跟他解释了吗？",
+              "pinyin": "Shìhòu nǐ gēn tā jiěshì le ma?",
+              "english": "Did you explain it to him afterward?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4799-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "事后，工作人员认真分析了问题原因。",
+              "pinyin": "Shìhòu, gōngzuòrényuán rènzhēn fēnxī le wèntí yuányīn.",
+              "english": "Afterward, staff carefully analyzed the cause of the problem.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4838",
+          "hanzi": "瞬间",
+          "pinyin": "shùnjiān",
+          "meaning_en": "in an instant; in a flash",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4838
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4838-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我瞬间对你肃然起敬！",
+              "pinyin": "Wǒ shùnjiān duì nǐ sùránqǐjìng!",
+              "english": "I am immediately in awe of you!",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4838-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "在他们双目交接的瞬间，世界仿佛静止了。",
+              "pinyin": "Zài tāmen shuāng mù jiāojiē de shùnjiān, shìjiè fǎngfú jìngzhǐ le.",
+              "english": "When their eyes met, it was as if the world stood still.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4850",
+          "hanzi": "岁数",
+          "pinyin": "suìshu",
+          "meaning_en": "age (number of years old)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4850
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4850-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他岁数和你差不多。",
+              "pinyin": "Tā suìshu hé nǐ chàbuduō.",
+              "english": "He is about your age.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4850-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "跟着岁数增长他变得比以前倔。",
+              "pinyin": "Gēnzhe suìshu zēngzhǎng tā biànde bǐ yǐqián jué.",
+              "english": "As he grew older, he became more obstinate.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4851",
+          "hanzi": "岁月",
+          "pinyin": "suìyuè",
+          "meaning_en": "years; time",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4851
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4851-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "十年是一段漫长的岁月。",
+              "pinyin": "Shí nián shì yī duàn màncháng de suìyuè.",
+              "english": "Ten years is a really long period of time.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4851-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "人生苦短，岁月如梭。",
+              "pinyin": "Rénshēng kǔ duǎn, suìyuè rú suō.",
+              "english": "Life is short and time is swift.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4926",
+          "hanzi": "突发",
+          "pinyin": "tūfā",
+          "meaning_en": "to occur suddenly",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4926
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4926-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是突发情况，别慌。",
+              "pinyin": "Zhè shì tūfā qíngkuàng, bié huāng.",
+              "english": "This is an unexpected situation; don't panic.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4926-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "演练提高了应对突发事件的能力。",
+              "pinyin": "Yǎnliàn tígāo le yìngduì tūfā shìjiàn de nénglì.",
+              "english": "The drill improved the ability to respond to unexpected incidents.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4962",
+          "hanzi": "往后",
+          "pinyin": "wǎnghòu",
+          "meaning_en": "from now on; in the future; time to come",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4962
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4962-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "麻烦你再往后站一点。",
+              "pinyin": "Máfan nǐ zài wǎnghòu zhàn yì diǎn.",
+              "english": "Please stand a little farther back.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4962-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他往后退了一步，让出通道。",
+              "pinyin": "Tā wǎnghòu tuì le yí bù, ràng chū tōngdào.",
+              "english": "He stepped backward to clear the passage.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4964",
+          "hanzi": "往年",
+          "pinyin": "wǎngnián",
+          "meaning_en": "in former years; in previous years",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4964
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4964-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "往年这时候也这么热吗？",
+              "pinyin": "Wǎngnián zhèshí hòu yě zhème rè ma?",
+              "english": "Was it this hot at this time in previous years?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4964-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今年的降雨量明显少于往年。",
+              "pinyin": "Jīnnián de jiàngyǔliàng míngxiǎn shǎo yú wǎngnián.",
+              "english": "Rainfall this year was considerably lower than in previous years.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4967",
+          "hanzi": "微小",
+          "pinyin": "wēixiǎo",
+          "meaning_en": "minute (i.e. extremely small); infinitesimal",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4967
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4967-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个差别太微小了。",
+              "pinyin": "Zhège chābié tài wēixiǎo le.",
+              "english": "This difference is tiny.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4967-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "仪器记录了温度的微小变化。",
+              "pinyin": "Yíqì jìlù le wēndù de wēixiǎo biànhuà.",
+              "english": "The instrument recorded tiny changes in temperature.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4969",
+          "hanzi": "为期",
+          "pinyin": "wéiqī",
+          "meaning_en": "(to be done) by (a certain date); lasting (a certain time)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4969
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4969-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你参加为期几天的培训？",
+              "pinyin": "Nǐ cānjiā wéiqī jǐtiān de péixùn?",
+              "english": "How many days does your training course last?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4969-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "为期三天的培训正式开始。",
+              "pinyin": "Wéiqī sān tiān de péixùn zhèngshì kāishǐ.",
+              "english": "The three-day training program officially began.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4979",
+          "hanzi": "未",
+          "pinyin": "wèi",
+          "meaning_en": "not yet; did not; have not",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4979
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4979-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他还未回复我。",
+              "pinyin": "Tā hái wèi huífù wǒ.",
+              "english": "He hasn't replied to me yet.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4979-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "未经许可，外来人员不得进入。",
+              "pinyin": "Wèi jīng xǔkě, wàiláirén yuán bùdé jìnrù.",
+              "english": "Visitors may not enter without permission.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5016",
+          "hanzi": "下旬",
+          "pinyin": "xiàxún",
+          "meaning_en": "last third of the month",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5016
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5016-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我下个月下旬回来。",
+              "pinyin": "Wǒ xiàgèyuè xiàxún huílái.",
+              "english": "I'll return in the last ten days of next month.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5016-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工程预计在六月下旬完工。",
+              "pinyin": "Gōngchéng yùjì zài liùyuè xiàxún wángōng.",
+              "english": "The project is expected to be completed in late June.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 日后 (rìhòu)",
+        "explanation": "日后 (rìhòu) means “sometime; someday (in the future)” (noun).",
+        "example_id": "ex-4709-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 日前 (rìqián)",
+        "explanation": "日前 (rìqián) means “the other day; a few days ago” (noun).",
+        "example_id": "ex-4710-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-4709-1",
+      "ex-4710-1",
+      "ex-4711-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 日夜?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 日夜 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 日后 (sometime) and 日前 (the other day).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“日后”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“日后”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “rìhòu” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “sometime”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "日前",
+              "pinyin": "rìqián",
+              "meaning_en": "the other day"
+            },
+            {
+              "id": "b",
+              "hanzi": "日夜",
+              "pinyin": "rìyè",
+              "meaning_en": "day and night"
+            },
+            {
+              "id": "c",
+              "hanzi": "日后",
+              "pinyin": "rìhòu",
+              "meaning_en": "sometime"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "日后 (rìhòu) means “sometime”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “the other day”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "日夜",
+              "pinyin": "rìyè",
+              "meaning_en": "day and night"
+            },
+            {
+              "id": "b",
+              "hanzi": "日前",
+              "pinyin": "rìqián",
+              "meaning_en": "the other day"
+            },
+            {
+              "id": "c",
+              "hanzi": "日后",
+              "pinyin": "rìhòu",
+              "meaning_en": "sometime"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "日前 (rìqián) means “the other day”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “day and night”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "日夜",
+              "pinyin": "rìyè",
+              "meaning_en": "day and night"
+            },
+            {
+              "id": "b",
+              "hanzi": "日后",
+              "pinyin": "rìhòu",
+              "meaning_en": "sometime"
+            },
+            {
+              "id": "c",
+              "hanzi": "日前",
+              "pinyin": "rìqián",
+              "meaning_en": "the other day"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "日夜 (rìyè) means “day and night”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Time & Duration",
+        "context_en": "Two advanced learners review how key time & duration terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“日后”和“日前”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “rìhòu” hé “rìqián”.",
+            "english": "Lately when discussing this topic, we often mention \"日后\" (sometime) and \"日前\" (the other day)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“日夜”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “rìyè”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"日夜\" (day and night), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“日益”和“上旬”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “rìyì” hé “shàngxún” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"日益\" (day by day) and \"上旬\" (first third of a month) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“深夜”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “shēnyè” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"深夜\" (very late at night) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 日后 / 日前",
+          "explanation_en": "Use 在……中 / 用……来 to situate 日后 (sometime) and 日前 (the other day) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 日后 / 日前 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + rìhòu / rìqián + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 日后 / 日前 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“日后”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “rìhòu” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"日后\" (sometime) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“日前”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “rìqián”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"日前\" (the other day), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 日夜 / 日益",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 日夜 and 日益 across registers.",
+          "pattern_hanzi": "不仅 + 日夜 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + rìyè + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 日夜, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“日夜”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “rìyè” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"日夜\" (day and night) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“日益”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “rìyì” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"日益\" (day by day) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 日后, 日前, 日夜, 日益, and 上旬.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“日后”与“日前”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “rìhòu” yǔ “rìqián” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"日后\" and \"日前\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 日夜 (day and night).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“日夜”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “rìyè” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"日夜\" (day and night)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 日益 (day by day).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“日益”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “rìyì” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"日益\" (day by day) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 上旬 (first third of a month).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“上旬”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “shàngxún”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"上旬\" (first third of a month) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Time & Duration Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“日后”和“日前”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“日夜”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “rìhòu” hé “rìqián” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “rìyè” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"日后\" and \"日前\" is very important. Many learners initially memorize only literal meanings while overlooking how \"日夜\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“日益”和“上旬”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “rìyì” hé “shàngxún” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"日益\" and \"上旬\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 日夜?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 日益 and 上旬 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 日后 and 日前 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“日后”和“日前”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “rìhòu” hé “rìqián” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"日后\" and \"日前\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 日夜 (day and night).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“日夜”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “rìyè”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"日夜\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 日后 (rìhòu) from 日前 (rìqián) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Watch polyphonic characters and tone accuracy in this lesson, especially 数 (shù / shǔ) in 岁数, 发 (fā / fà) in 突发, 为 (wèi / wéi) in 为期.",
+      "review": {
+        "can_do": [
+          "Use 日后 and 日前 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 19 time & duration terms."
+        ],
+        "entry_ids": [
+          4709,
+          4710,
+          4711,
+          4712,
+          4753,
+          4764,
+          4783,
+          4784,
+          4799,
+          4838,
+          4850,
+          4851,
+          4926,
+          4962,
+          4964,
+          4967,
+          4969,
+          4979,
+          5016
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-time-calendar-3--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-time-calendar-3--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-time-calendar-3--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-time-calendar-3--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 日后 / 日前",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-time-calendar-3--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 日夜 / 日益",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-time-calendar-3--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-time-calendar-3--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-time-calendar-3--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-time-calendar-3--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-time-calendar-3--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-time-calendar-3--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-time-calendar-3--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-time-calendar-3--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-time-calendar-3--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 日夜?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-time-calendar-3--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 日后 (sometime) and 日前 (the other day).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-time-calendar-3--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “sometime”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-time-calendar-3--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “the other day”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-time-calendar-3--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “day and night”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

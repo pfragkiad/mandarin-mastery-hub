@@ -1,0 +1,1765 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-qualities-feelings-judgments-evaluation-5",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Judgments & Evaluation: Part 5",
+    "subtitle": "Key vocabulary including 青春, 清, 清洁, 清理, 清扫",
+    "description": "Learn to discuss judgments & evaluation in depth using 20 advanced terms such as 青春, 清, 清洁.",
+    "slug": "hsk6-qualities-feelings-judgments-evaluation-5"
+  },
+  "classification": {
+    "primary_topic_id": "qualities-feelings",
+    "topic_ids": [
+      "qualities-feelings"
+    ],
+    "tags": [
+      "judgments",
+      "qualities",
+      "attitudes"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "judgments-evaluation",
+    "subtopic_ids": [
+      "judgments-evaluation"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core judgments & evaluation terms: 青春, 清, 清洁, 清理, 清扫, 清晰, 缺陷.",
+    "Apply 热门, 柔软, 上当, 上进, 上述, 神奇, 生命力 accurately in formal and conversational contexts.",
+    "Integrate 适度, 适宜, 衰老, 素质, 踏实, 淘气 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "业": "Characters:业",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "二": "Characters:二",
+    "于": "Characters:于",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "产": "Characters:产",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "们": "Characters:们",
+    "任": "Characters:任",
+    "休": "Characters:休",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "传": "Characters:传",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "保": "Characters:保",
+    "信": "Characters:信",
+    "偷": "Characters:偷",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "养": "Characters:养",
+    "净": "Characters:净",
+    "准": "Characters:准",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "创": "Characters:创",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "化": "Characters:化",
+    "区": "Characters:区",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "厅": "Characters:厅",
+    "原": "Characters:原",
+    "厨": "Characters:厨",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "受": "Characters:受",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "台": "Characters:台",
+    "叶": "Characters:叶",
+    "叹": "Characters:叹",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "吸": "Characters:吸",
+    "员": "Characters:员",
+    "周": "Characters:周",
+    "命": "Characters:命",
+    "和": "Characters:和",
+    "善": "Characters:善",
+    "器": "Characters:器",
+    "因": "Characters:因",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "培": "Characters:培",
+    "基": "Characters:基",
+    "境": "Characters:境",
+    "复": "Characters:复",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "头": "Characters:头",
+    "奇": "Characters:奇",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妇": "Characters:妇",
+    "妨": "Characters:妨",
+    "婴": "Characters:婴",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "存": "Characters:存",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "它": "Characters:它",
+    "完": "Characters:完",
+    "宜": "Characters:宜",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "对": "Characters:对",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "尘": "Characters:尘",
+    "就": "Characters:就",
+    "尽": "Characters:尽",
+    "屏": "Characters:屏",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "已": "Characters:已",
+    "带": "Characters:带",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "幕": "Characters:幕",
+    "干": "Characters:干",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "度": "Characters:度",
+    "延": "Characters:延",
+    "式": "Characters:式",
+    "强": "Characters:强",
+    "当": "Characters:当",
+    "录": "Characters:录",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "志": "Characters:志",
+    "忽": "Characters:忽",
+    "态": "Characters:态",
+    "思": "Characters:思",
+    "恢": "Characters:恢",
+    "息": "Characters:息",
+    "惊": "Characters:惊",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "愿": "Characters:愿",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "房": "Characters:房",
+    "才": "Characters:才",
+    "扫": "Characters:扫",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "择": "Characters:择",
+    "持": "Characters:持",
+    "据": "Characters:据",
+    "接": "Characters:接",
+    "措": "Characters:措",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "摸": "Characters:摸",
+    "效": "Characters:效",
+    "数": "Characters:数",
+    "整": "Characters:整",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "断": "Characters:断",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "施": "Characters:施",
+    "无": "Characters:无",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "易": "Characters:易",
+    "春": "Characters:春",
+    "是": "Characters:是",
+    "显": "Characters:显",
+    "晰": "Characters:晰",
+    "暖": "Characters:暖",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "术": "Characters:术",
+    "材": "Characters:材",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "极": "Characters:极",
+    "构": "Characters:构",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "柔": "Characters:柔",
+    "株": "Characters:株",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "桌": "Characters:桌",
+    "植": "Characters:植",
+    "楚": "Characters:楚",
+    "模": "Characters:模",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "每": "Characters:每",
+    "毯": "Characters:毯",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "求": "Characters:求",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "汤": "Characters:汤",
+    "油": "Characters:油",
+    "法": "Characters:法",
+    "注": "Characters:注",
+    "洁": "Characters:洁",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "润": "Characters:润",
+    "淘": "Characters:淘",
+    "清": "Characters:清",
+    "温": "Characters:温",
+    "游": "Characters:游",
+    "湿": "Characters:湿",
+    "灵": "Characters:灵",
+    "灾": "Characters:灾",
+    "点": "Characters:点",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "片": "Characters:片",
+    "物": "Characters:物",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "疾": "Characters:疾",
+    "病": "Characters:病",
+    "的": "Characters:的",
+    "直": "Characters:直",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "确": "Characters:确",
+    "碍": "Characters:碍",
+    "神": "Characters:神",
+    "种": "Characters:种",
+    "积": "Characters:积",
+    "程": "Characters:程",
+    "章": "Characters:章",
+    "笑": "Characters:笑",
+    "等": "Characters:等",
+    "精": "Characters:精",
+    "系": "Characters:系",
+    "素": "Characters:素",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "统": "Characters:统",
+    "综": "Characters:综",
+    "缓": "Characters:缓",
+    "缺": "Characters:缺",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "脑": "Characters:脑",
+    "脚": "Characters:脚",
+    "腻": "Characters:腻",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "落": "Characters:落",
+    "衔": "Characters:衔",
+    "街": "Characters:街",
+    "表": "Characters:表",
+    "衰": "Characters:衰",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "许": "Characters:许",
+    "论": "Characters:论",
+    "识": "Characters:识",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "课": "Characters:课",
+    "谨": "Characters:谨",
+    "质": "Characters:质",
+    "赢": "Characters:赢",
+    "起": "Characters:起",
+    "路": "Characters:路",
+    "踏": "Characters:踏",
+    "躲": "Characters:躲",
+    "躺": "Characters:躺",
+    "软": "Characters:软",
+    "辑": "Characters:辑",
+    "达": "Characters:达",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "述": "Characters:述",
+    "适": "Characters:适",
+    "选": "Characters:选",
+    "逻": "Characters:逻",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "阅": "Characters:阅",
+    "阶": "Characters:阶",
+    "际": "Characters:际",
+    "除": "Characters:除",
+    "陷": "Characters:陷",
+    "障": "Characters:障",
+    "难": "Characters:难",
+    "青": "Characters:青",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "项": "Characters:项",
+    "须": "Characters:须",
+    "题": "Characters:题",
+    "骗": "Characters:骗",
+    "高": "Characters:高",
+    "齐": "Characters:齐"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "20 HSK 6 words for judgments & evaluation.",
+      "focus": "Master register, collocation, and nuanced usage for 青春, 清, and 清洁."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-4652",
+          "hanzi": "青春",
+          "pinyin": "qīngchūn",
+          "meaning_en": "youth; youthfulness",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4652
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4652-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你把青春都留在这里了。",
+              "pinyin": "Nǐ bǎ qīngchūn dōu liú zài zhèlǐ le.",
+              "english": "You spent your youth here.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4652-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "照片记录了他们青春的模样。",
+              "pinyin": "Zhàopiàn jìlù le tāmen qīngchūn de múyàng.",
+              "english": "The photograph captured how they looked in their youth.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4656",
+          "hanzi": "清",
+          "pinyin": "qīng",
+          "meaning_en": "(of water etc) clear; clean; quiet; still; pure; uncorrupted",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4656
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4656-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这汤很清，不油腻。",
+              "pinyin": "Zhè tāng hěn qīng, bù yóunì.",
+              "english": "This soup is clear and not greasy.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4656-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员清除了道路上的障碍物。",
+              "pinyin": "Gōngzuòrényuán qīng chúle dàolù shàng de zhàng'àiwù.",
+              "english": "Staff cleared obstacles from the road.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4659",
+          "hanzi": "清洁",
+          "pinyin": "qīngjié",
+          "meaning_en": "clean",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4659
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4659-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "厨房已经清洁好了吗？",
+              "pinyin": "Chúfáng yǐjīng qīngjié hǎo le ma?",
+              "english": "Has the kitchen been cleaned?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4659-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员保持展厅清洁整齐。",
+              "pinyin": "Gōngzuò rényuán bǎochí zhǎntīng qīngjié zhěngqí.",
+              "english": "Staff kept the exhibition hall clean and tidy.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4660",
+          "hanzi": "清理",
+          "pinyin": "qīnglǐ",
+          "meaning_en": "to clear up; to tidy up; to dispose of",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4660
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4660-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你必须把桌子清理干净。",
+              "pinyin": "Nǐ bìxū bǎ zhuōzi qīnglǐ gānjìng.",
+              "english": "You must clear the table.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4660-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "无数志愿者参与了灾后的清理工作。",
+              "pinyin": "Wúshù zhìyuànzhě cānyù le zāihòu de qīnglǐ gōngzuò.",
+              "english": "Countless volunteers helped with the cleanup after the disaster.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4661",
+          "hanzi": "清扫",
+          "pinyin": "qīngsǎo",
+          "meaning_en": "to tidy up; to mop up",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4661
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4661-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "每周二早上主妇用吸尘器清扫。",
+              "pinyin": "Měizhōu èr zǎoshang zhǔfù yòng xīchénqì qīngsǎo.",
+              "english": "Every Tuesday morning the housekeeper vacuums.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4661-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "志愿者清扫了街道上的落叶。",
+              "pinyin": "Zhìyuànzhě qīngsǎo le jiēdào shàng de luòyè.",
+              "english": "Volunteers swept the fallen leaves from the street.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4662",
+          "hanzi": "清晰",
+          "pinyin": "qīngxī",
+          "meaning_en": "clear; distinct",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4662
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4662-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这台电脑的屏幕很清晰。",
+              "pinyin": "Zhè tái diànnǎo de píngmù hěn qīngxī.",
+              "english": "This computer has a sharp screen.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4662-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "文章的逻辑结构清晰，容易理解。",
+              "pinyin": "Wénzhāng de luójí jiégòu qīngxī, róngyì lǐjiě.",
+              "english": "The article has a clear logical structure and is easy to follow.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4683",
+          "hanzi": "缺陷",
+          "pinyin": "quēxiàn",
+          "meaning_en": "defect; flaw",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4683
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4683-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "一些疾病的产生原因是基因缺陷。",
+              "pinyin": "Yìxiē jíbìng de chǎnshēng yuányīn shì jīyīn quēxiàn.",
+              "english": "Some diseases are caused by a defective gene.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4683-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个系统存在着许多缺陷和不尽完善的地方。",
+              "pinyin": "Zhège xìtǒng cúnzài zhe xǔduō quēxiàn hé bùjìn wánshàn de dìfāng.",
+              "english": "This system is bristling with defects and drawbacks.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4690",
+          "hanzi": "热门",
+          "pinyin": "rèmén",
+          "meaning_en": "popular; hot; in vogue",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4690
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4690-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是今年的热门专业吗？",
+              "pinyin": "Zhè shì jīnnián de rèmén zhuānyè ma?",
+              "english": "Is this a popular major this year?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4690-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "听说大数据技术现在很热门。",
+              "pinyin": "Tīngshuō dàshùjù jìshù xiànzài hěn rèmén.",
+              "english": "I hear that the network is very popular now.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4718",
+          "hanzi": "柔软",
+          "pinyin": "róuruǎn",
+          "meaning_en": "soft",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4718
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4718-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这条毯子摸起来很柔软。",
+              "pinyin": "Zhè tiáo tǎnzi mō qǐlái hěn róuruǎn.",
+              "english": "This blanket feels very soft.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4718-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "婴儿躺在柔软的毯子上。",
+              "pinyin": "Yīng'ér tǎng zài róuruǎn de tǎnzi shàng.",
+              "english": "The baby lay on a soft blanket.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4747",
+          "hanzi": "上当",
+          "pinyin": "shàngdàng",
+          "meaning_en": "to be fooled; to be duped",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4747
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4747-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我不会上当的。",
+              "pinyin": "Wǒ bùhuì shàngdàng de.",
+              "english": "I won't be fooled.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4747-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "直到那时，他才意识到他已经上当受骗。",
+              "pinyin": "Zhídào nàshí, tā cái yìshídào tā yǐjīng shàngdàng shòupiàn.",
+              "english": "Only then did he realize he had been deceived.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4749",
+          "hanzi": "上进",
+          "pinyin": "shàngjìn",
+          "meaning_en": "to make progress; to do better; to move forwards",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4749
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4749-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他要上进了。",
+              "pinyin": "Tā yào shàngjìn le.",
+              "english": "He is going to make progress.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4749-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他积极上进，工作能力不断提高。",
+              "pinyin": "Tā jījí shàngjìn, gōngzuò nénglì búduàn tígāo.",
+              "english": "He is motivated to improve, and his work skills keep developing.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4751",
+          "hanzi": "上述",
+          "pinyin": "shàngshù",
+          "meaning_en": "aforementioned; above-mentioned",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4751
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4751-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "上述材料都带齐了吗？",
+              "pinyin": "Shàngshù cáiliào dōu dài qí le ma?",
+              "english": "Have you brought all the materials mentioned above?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4751-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "上述措施将分阶段实施。",
+              "pinyin": "Shàngshù cuòshī jiāng fēn jiēduàn shíshī.",
+              "english": "The measures mentioned above will be implemented in stages.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4767",
+          "hanzi": "神奇",
+          "pinyin": "shénqí",
+          "meaning_en": "magical; mystical; miraculous",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4767
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4767-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "太神奇了。",
+              "pinyin": "Tài shénqí le.",
+              "english": "It's amazing.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4767-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "孩子们惊叹于大自然的神奇。",
+              "pinyin": "Háizimen jīngtàn yú dàzìrán de shénqí.",
+              "english": "The children marveled at the wonders of nature.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4772",
+          "hanzi": "生命力",
+          "pinyin": "shēngmìnglì",
+          "meaning_en": "vitality",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4772
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4772-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这株植物生命力真强。",
+              "pinyin": "Zhè zhū zhíwù shēngmìnglì zhēn qiáng.",
+              "english": "This plant is really hardy.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4772-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "传统文化在创新中展现出新的生命力。",
+              "pinyin": "Chuántǒng wénhuà zài chuàngxīn zhōng zhǎnxiàn chūxīn de shēngmìnglì.",
+              "english": "Traditional culture displays renewed vitality through innovation.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4805",
+          "hanzi": "适度",
+          "pinyin": "shìdù",
+          "meaning_en": "moderately; appropriate",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4805
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4805-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "运动要适度，别太累。",
+              "pinyin": "Yùndòng yào shìdù, bié tài lèi.",
+              "english": "Exercise in moderation; don't overexert yourself.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4805-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "适度的休息有助于恢复精力。",
+              "pinyin": "Shìdù de xiūxi yǒuzhùyú huīfù jīnglì.",
+              "english": "Moderate rest helps restore energy.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4806",
+          "hanzi": "适宜",
+          "pinyin": "shìyí",
+          "meaning_en": "suitable; appropriate",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4806
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4806-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "现在的气温适宜出游。",
+              "pinyin": "Xiànzài de qìwēn shìyí chūyóu.",
+              "english": "The temperature is suitable for an outing now.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4806-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这种植物适宜在温暖湿润的地区生长。",
+              "pinyin": "Zhèzhǒng zhíwù shìyí zài wēnnuǎn shīrùn de dìqū shēngzhǎng.",
+              "english": "This plant grows well in warm, humid regions.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4830",
+          "hanzi": "衰老",
+          "pinyin": "shuāilǎo",
+          "meaning_en": "old and weak",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4830
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4830-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "平时多运动能延缓衰老。",
+              "pinyin": "Píngshí duō yùndòng néng yánhuǎn shuāilǎo.",
+              "english": "Exercising regularly can slow down aging.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4830-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "小说中的老人已明显衰老。",
+              "pinyin": "Xiǎoshuō zhōng de lǎorén yǐ míngxiǎn shuāilǎo.",
+              "english": "The elderly character in the novel had visibly aged.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4845",
+          "hanzi": "素质",
+          "pinyin": "sùzhì",
+          "meaning_en": "inner quality; basic essence",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4845
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4845-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这项工作要求什么素质？",
+              "pinyin": "Zhè xiàng gōngzuò yāoqiú shénme sùzhì?",
+              "english": "What qualities does this job require?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4845-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "课程注重培养学生的综合素质。",
+              "pinyin": "Kèchéng zhùzhòng péiyǎng xuéshēng de zōnghé sùzhì.",
+              "english": "The course emphasizes developing students' overall abilities.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4855",
+          "hanzi": "踏实",
+          "pinyin": "tāshi",
+          "meaning_en": "firmly-based; steady; steadfast",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4855
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4855-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我是个脚踏实地的人。",
+              "pinyin": "Wǒ shì gè jiǎo tāshi de de rén.",
+              "english": "I have my feet firmly planted on the ground.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4855-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他踏实的工作态度赢得了同事的信任。",
+              "pinyin": "Tā tāshi de gōngzuò tàidù yíngdé le tóngshì de xìnrèn.",
+              "english": "His conscientious approach to work earned his colleagues' trust.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4872",
+          "hanzi": "淘气",
+          "pinyin": "táoqì",
+          "meaning_en": "naughty; mischievous",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4872
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4872-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我受不了淘气的小孩。",
+              "pinyin": "Wǒ shòubuliǎo táoqì de xiǎohái.",
+              "english": "I can't stand naughty children.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4872-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "淘气的孩子躲在门后偷笑。",
+              "pinyin": "Táoqì de háizi duǒ zài mén hòu tōuxiào.",
+              "english": "The mischievous child hid behind the door, giggling.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 青春 (qīngchūn)",
+        "explanation": "青春 (qīngchūn) means “youth; youthfulness” (noun).",
+        "example_id": "ex-4652-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 清 (qīng)",
+        "explanation": "清 (qīng) means “(of water etc) clear; clean; quiet; still; pure; uncorrupted” (adjective).",
+        "example_id": "ex-4656-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-4652-1",
+      "ex-4656-1",
+      "ex-4659-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 清洁?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 清洁 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 青春 (youth) and 清 ((of water etc) clear).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“青春”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“青春”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “qīngchūn” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “youth”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "清",
+              "pinyin": "qīng",
+              "meaning_en": "(of water etc) clear"
+            },
+            {
+              "id": "b",
+              "hanzi": "清洁",
+              "pinyin": "qīngjié",
+              "meaning_en": "clean"
+            },
+            {
+              "id": "c",
+              "hanzi": "青春",
+              "pinyin": "qīngchūn",
+              "meaning_en": "youth"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "青春 (qīngchūn) means “youth”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “(of water etc) clear”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "清洁",
+              "pinyin": "qīngjié",
+              "meaning_en": "clean"
+            },
+            {
+              "id": "b",
+              "hanzi": "清",
+              "pinyin": "qīng",
+              "meaning_en": "(of water etc) clear"
+            },
+            {
+              "id": "c",
+              "hanzi": "青春",
+              "pinyin": "qīngchūn",
+              "meaning_en": "youth"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "清 (qīng) means “(of water etc) clear”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “clean”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "清洁",
+              "pinyin": "qīngjié",
+              "meaning_en": "clean"
+            },
+            {
+              "id": "b",
+              "hanzi": "青春",
+              "pinyin": "qīngchūn",
+              "meaning_en": "youth"
+            },
+            {
+              "id": "c",
+              "hanzi": "清",
+              "pinyin": "qīng",
+              "meaning_en": "(of water etc) clear"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "清洁 (qīngjié) means “clean”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Judgments & Evaluation",
+        "context_en": "Two advanced learners review how key judgments & evaluation terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“青春”和“清”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “qīngchūn” hé “qīng”.",
+            "english": "Lately when discussing this topic, we often mention \"青春\" (youth) and \"清\" ((of water etc) clear)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“清洁”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “qīngjié”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"清洁\" (clean), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“清理”和“清扫”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “qīnglǐ” hé “qīngsǎo” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"清理\" (to clear up) and \"清扫\" (to tidy up) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“清晰”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “qīngxī” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"清晰\" (clear) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 青春 / 清",
+          "explanation_en": "Use 在……中 / 用……来 to situate 青春 (youth) and 清 ((of water etc) clear) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 青春 / 清 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + qīngchūn / qīng + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 青春 / 清 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“青春”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “qīngchūn” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"青春\" (youth) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“清”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “qīng”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"清\" ((of water etc) clear), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 清洁 / 清理",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 清洁 and 清理 across registers.",
+          "pattern_hanzi": "不仅 + 清洁 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + qīngjié + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 清洁, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“清洁”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “qīngjié” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"清洁\" (clean) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“清理”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “qīnglǐ” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"清理\" (to clear up) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 青春, 清, 清洁, 清理, and 清扫.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“青春”与“清”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “qīngchūn” yǔ “qīng” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"青春\" and \"清\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 清洁 (clean).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“清洁”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “qīngjié” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"清洁\" (clean)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 清理 (to clear up).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“清理”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “qīnglǐ” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"清理\" (to clear up) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 清扫 (to tidy up).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“清扫”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “qīngsǎo”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"清扫\" (to tidy up) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Judgments & Evaluation Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“青春”和“清”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“清洁”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “qīngchūn” hé “qīng” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “qīngjié” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"青春\" and \"清\" is very important. Many learners initially memorize only literal meanings while overlooking how \"清洁\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“清理”和“清扫”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “qīnglǐ” hé “qīngsǎo” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"清理\" and \"清扫\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 清洁?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 清理 and 清扫 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 青春 and 清 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“青春”和“清”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “qīngchūn” hé “qīng” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"青春\" and \"清\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 清洁 (clean).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“清洁”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “qīngjié”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"清洁\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 青春 (qīngchūn) from 清 (qīng) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 青春 (qīngchūn), 清 (qīng), 清洁 (qīngjié).",
+      "review": {
+        "can_do": [
+          "Use 青春 and 清 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 20 judgments & evaluation terms."
+        ],
+        "entry_ids": [
+          4652,
+          4656,
+          4659,
+          4660,
+          4661,
+          4662,
+          4683,
+          4690,
+          4718,
+          4747,
+          4749,
+          4751,
+          4767,
+          4772,
+          4805,
+          4806,
+          4830,
+          4845,
+          4855,
+          4872
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-qualities-feelings-judgments-evaluation-5--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-5--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-qualities-feelings-judgments-evaluation-5--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-5--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 青春 / 清",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-5--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 清洁 / 清理",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-qualities-feelings-judgments-evaluation-5--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-5--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-qualities-feelings-judgments-evaluation-5--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-5--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-qualities-feelings-judgments-evaluation-5--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-5--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-5--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-qualities-feelings-judgments-evaluation-5--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-5--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 清洁?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-5--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 青春 (youth) and 清 ((of water etc) clear).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-5--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “youth”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-5--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “(of water etc) clear”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-5--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “clean”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

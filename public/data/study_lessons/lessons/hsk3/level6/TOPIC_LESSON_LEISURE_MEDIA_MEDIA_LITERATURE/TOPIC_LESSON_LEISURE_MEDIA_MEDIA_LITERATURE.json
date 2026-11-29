@@ -1,0 +1,1662 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-leisure-media-media-literature",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Media & Literature",
+    "subtitle": "Key vocabulary including 版, 报刊, 报社, 编, 编辑",
+    "description": "Learn to discuss media & literature in depth using 18 advanced terms such as 版, 报刊, 报社.",
+    "slug": "hsk6-leisure-media-media-literature"
+  },
+  "classification": {
+    "primary_topic_id": "leisure-media",
+    "topic_ids": [
+      "leisure-media"
+    ],
+    "tags": [
+      "media",
+      "culture",
+      "leisure"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "media-literature",
+    "subtopic_ids": [
+      "media-literature"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core media & literature terms: 版, 报刊, 报社, 编, 编辑, 播.",
+    "Apply 成语, 构造, 给予, 录用, 散文, 诗歌 accurately in formal and conversational contexts.",
+    "Integrate 书籍, 书面, 线索, 一流, 著作, 专题 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "举": "Characters:举",
+    "么": "Characters:么",
+    "习": "Characters:习",
+    "乡": "Characters:乡",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "予": "Characters:予",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "介": "Characters:介",
+    "从": "Characters:从",
+    "仔": "Characters:仔",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "任": "Characters:任",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "传": "Characters:传",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "供": "Characters:供",
+    "保": "Characters:保",
+    "信": "Characters:信",
+    "充": "Characters:充",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "共": "Characters:共",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "典": "Characters:典",
+    "内": "Characters:内",
+    "再": "Characters:再",
+    "写": "Characters:写",
+    "决": "Characters:决",
+    "准": "Characters:准",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "刊": "Characters:刊",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "助": "Characters:助",
+    "化": "Characters:化",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "历": "Characters:历",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "台": "Characters:台",
+    "史": "Characters:史",
+    "司": "Characters:司",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "员": "Characters:员",
+    "和": "Characters:和",
+    "哪": "Characters:哪",
+    "喜": "Characters:喜",
+    "因": "Characters:因",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "型": "Characters:型",
+    "境": "Characters:境",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "失": "Characters:失",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "已": "Characters:已",
+    "布": "Characters:布",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "应": "Characters:应",
+    "度": "Characters:度",
+    "座": "Characters:座",
+    "式": "Characters:式",
+    "录": "Characters:录",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "快": "Characters:快",
+    "忽": "Characters:忽",
+    "思": "Characters:思",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "愧": "Characters:愧",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "所": "Characters:所",
+    "手": "Characters:手",
+    "找": "Characters:找",
+    "把": "Characters:把",
+    "护": "Characters:护",
+    "报": "Characters:报",
+    "择": "Characters:择",
+    "按": "Characters:按",
+    "据": "Characters:据",
+    "授": "Characters:授",
+    "排": "Characters:排",
+    "接": "Characters:接",
+    "描": "Characters:描",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "播": "Characters:播",
+    "故": "Characters:故",
+    "效": "Characters:效",
+    "教": "Characters:教",
+    "散": "Characters:散",
+    "数": "Characters:数",
+    "整": "Characters:整",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "施": "Characters:施",
+    "无": "Characters:无",
+    "日": "Characters:日",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "更": "Characters:更",
+    "替": "Characters:替",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "机": "Characters:机",
+    "李": "Characters:李",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "构": "Characters:构",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "架": "Characters:架",
+    "查": "Characters:查",
+    "核": "Characters:核",
+    "根": "Characters:根",
+    "桥": "Characters:桥",
+    "梁": "Characters:梁",
+    "检": "Characters:检",
+    "楚": "Characters:楚",
+    "欢": "Characters:欢",
+    "歌": "Characters:歌",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "比": "Characters:比",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "清": "Characters:清",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "片": "Characters:片",
+    "版": "Characters:版",
+    "环": "Characters:环",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "由": "Characters:由",
+    "申": "Characters:申",
+    "电": "Characters:电",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "白": "Characters:白",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "研": "Characters:研",
+    "确": "Characters:确",
+    "社": "Characters:社",
+    "积": "Characters:积",
+    "究": "Characters:究",
+    "章": "Characters:章",
+    "笔": "Characters:笔",
+    "第": "Characters:第",
+    "等": "Characters:等",
+    "篇": "Characters:篇",
+    "籍": "Characters:籍",
+    "系": "Characters:系",
+    "索": "Characters:索",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "纪": "Characters:纪",
+    "线": "Characters:线",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "绍": "Characters:绍",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "统": "Characters:统",
+    "编": "Characters:编",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "聘": "Characters:聘",
+    "能": "Characters:能",
+    "腻": "Characters:腻",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "良": "Characters:良",
+    "节": "Characters:节",
+    "范": "Characters:范",
+    "著": "Characters:著",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "被": "Characters:被",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "规": "Characters:规",
+    "视": "Characters:视",
+    "觉": "Characters:觉",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "触": "Characters:触",
+    "言": "Characters:言",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "讲": "Characters:讲",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "访": "Characters:访",
+    "词": "Characters:词",
+    "诗": "Characters:诗",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "谁": "Characters:谁",
+    "调": "Characters:调",
+    "谨": "Characters:谨",
+    "负": "Characters:负",
+    "责": "Characters:责",
+    "赢": "Characters:赢",
+    "起": "Characters:起",
+    "身": "Characters:身",
+    "转": "Characters:转",
+    "载": "Characters:载",
+    "辑": "Characters:辑",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "造": "Characters:造",
+    "遍": "Characters:遍",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "采": "Characters:采",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "阅": "Characters:阅",
+    "际": "Characters:际",
+    "难": "Characters:难",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "须": "Characters:须",
+    "频": "Characters:频",
+    "题": "Characters:题",
+    "首": "Characters:首",
+    "高": "Characters:高",
+    "齐": "Characters:齐"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "18 HSK 6 words for media & literature.",
+      "focus": "Master register, collocation, and nuanced usage for 版, 报刊, and 报社."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-3616",
+          "hanzi": "版",
+          "pinyin": "bǎn",
+          "meaning_en": "edition; printing; measure word for editions",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "classifier"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3616
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3616-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你买的是哪一版？",
+              "pinyin": "Nǐ mǎi de shì nǎ yì bǎn?",
+              "english": "Which edition did you buy?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3616-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这本书的第一版于去年出版。",
+              "pinyin": "Zhè běn shū de dì yī bǎn yú qùnián chūbǎn.",
+              "english": "The first edition of this book was published last year.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3627",
+          "hanzi": "报刊",
+          "pinyin": "bàokān",
+          "meaning_en": "newspapers and periodicals",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3627
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3627-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你平时看报刊吗？",
+              "pinyin": "Nǐ píngshí kàn bàokān ma?",
+              "english": "Do you usually read newspapers and magazines?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3627-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "传统报刊正在加快数字化转型。",
+              "pinyin": "Chuántǒng bàokān zhèngzài jiākuài shùzìhuà zhuǎnxíng.",
+              "english": "Traditional newspapers and periodicals are accelerating their digital transformation.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3628",
+          "hanzi": "报社",
+          "pinyin": "bàoshè",
+          "meaning_en": "newspaper office; news agency office",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3628
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3628-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "她在一家报社工作。",
+              "pinyin": "Tā zài yì jiā bàoshè gōngzuò.",
+              "english": "She works at a newspaper office.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3628-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "该报社近日公布了新的采访规范。",
+              "pinyin": "Gāi bàoshè jìnrì gōngbù le xīn de cǎifǎng guīfàn.",
+              "english": "The newspaper office recently published new interviewing guidelines.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3654",
+          "hanzi": "编",
+          "pinyin": "biān",
+          "meaning_en": "to compile; edit; weave",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3654
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3654-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你在编什么故事？",
+              "pinyin": "Nǐ zài biān shénme gùshi?",
+              "english": "What story are you making up?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3654-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这本词典由多位语言学者共同编成。",
+              "pinyin": "Zhè běn cídiǎn yóu duō wèi yǔyán xuézhě gòngtóng biān chéng.",
+              "english": "This dictionary was compiled jointly by several linguists.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3655",
+          "hanzi": "编辑",
+          "pinyin": "biānjí",
+          "meaning_en": "to edit; editor",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3655
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3655-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "谁负责编辑这段视频？",
+              "pinyin": "Shéi fùzé biānjí zhè duàn shìpín?",
+              "english": "Who's responsible for editing this video?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3655-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "编辑在出版前仔细检查了文章的事实和用词。",
+              "pinyin": "Biānjí zài chūbǎn qián zǐxì jiǎnchá le wénzhāng de shìshí hé yòng cí.",
+              "english": "The editor carefully checked the article's facts and wording before publication.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3662",
+          "hanzi": "播",
+          "pinyin": "bō",
+          "meaning_en": "to broadcast; play",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3662
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3662-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "能把这首歌再播一遍吗？",
+              "pinyin": "Néng bǎ zhè shǒu gē zài bō yí biàn ma?",
+              "english": "Could you play this song once more?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3662-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "电视台将在今晚播出这部纪录片。",
+              "pinyin": "Diànshìtái jiāng zài jīnwǎn bō chū zhè bù jìlùpiàn.",
+              "english": "The television station will broadcast the documentary tonight.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3760",
+          "hanzi": "成语",
+          "pinyin": "chéngyǔ",
+          "meaning_en": "Chinese set expression, typically of 4 characters, often alluding to a story or historical quotation; idiom; proverb; saying; adage",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3760
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3760-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我把成语全部还给老师了。",
+              "pinyin": "Wǒ bǎ chéngyǔ quánbù huángěilǎoshī le.",
+              "english": "I gave all of the Chinese proverbs back to the teacher.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3760-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "问心无愧是一个成语。",
+              "pinyin": "Wènxīnwúkuì shì yīge chéngyǔ.",
+              "english": "\"Having a clear conscience\" is an idiom.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4071",
+          "hanzi": "构造",
+          "pinyin": "gòuzào",
+          "meaning_en": "structure; composition; tectonic (geology)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4071
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4071-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是我所见过的最大型的构造了。",
+              "pinyin": "Zhè shì wǒ suǒjiàn guò de zuì dàxíng de gòuzào le.",
+              "english": "This is the most massive structure I've ever seen.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4071-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究人员分析了桥梁的内部构造。",
+              "pinyin": "Yánjiū rényuán fēnxī le qiáoliáng de nèibù gòuzào.",
+              "english": "The researchers analyzed the bridge's internal structure.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4221",
+          "hanzi": "给予",
+          "pinyin": "jǐyǔ",
+          "meaning_en": "(literary) to give; to accord; to render",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4221
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4221-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "能给予我们一些帮助吗？",
+              "pinyin": "Néng jǐyǔ wǒmen yìxiē bāngzhù ma?",
+              "english": "Could you give us some help?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4221-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师给予了学生充分的信任。",
+              "pinyin": "Lǎoshī jǐyǔ le xuéshēng chōngfèn de xìnrèn.",
+              "english": "The teacher placed full trust in the students.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4464",
+          "hanzi": "录用",
+          "pinyin": "lùyòng",
+          "meaning_en": "to hire (an employee); to accept (a manuscript) for publication",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4464
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4464-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你已经被这家公司录用了？",
+              "pinyin": "Nǐ yǐjīng bèi zhè jiā gōngsī lùyòng le?",
+              "english": "Have you been hired by this company?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4464-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公司决定录用这位应聘者。",
+              "pinyin": "Gōngsī juédìng lùyòng zhè wèi yìngpìn zhě.",
+              "english": "The company decided to hire this applicant.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4727",
+          "hanzi": "散文",
+          "pinyin": "sǎnwén",
+          "meaning_en": "(broadly) prose (as opposed to verse); (more narrowly) free-form literary prose, such as essays, sketches and reflections",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4727
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4727-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他不是诗人；他写的是散文。",
+              "pinyin": "Tā bùshi shīrén; tā xiě de shì sǎnwén.",
+              "english": "He isn't a poet; he's a prose writer.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4727-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这篇散文以细腻的笔触描写故乡。",
+              "pinyin": "Zhè piān sǎnwén yǐ xìnì de bǐchù miáoxiě gùxiāng.",
+              "english": "This essay depicts the author's hometown with delicate detail.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4778",
+          "hanzi": "诗歌",
+          "pinyin": "shīgē",
+          "meaning_en": "poem",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4778
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4778-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "中国诗歌以李白的诗最为有名。",
+              "pinyin": "Zhōngguó shīgē yǐ lǐbái de shī zuìwéi yǒumíng.",
+              "english": "Li Bai's work is the most famous of Chinese poetry.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4778-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "比起小说，他更喜欢诗歌。",
+              "pinyin": "Bǐqǐ xiǎoshuō, tā gèng xǐhuan shīgē.",
+              "english": "He prefers poetry to fiction.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4819",
+          "hanzi": "书籍",
+          "pinyin": "shūjí",
+          "meaning_en": "books; works",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4819
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4819-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我不觉得电视会代替书籍。",
+              "pinyin": "Wǒ bùjué de diànshì huì dàitì shūjí.",
+              "english": "I don't think television will take the place of books.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4819-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "书籍按主题整齐地排在架上。",
+              "pinyin": "Shūjí àn zhǔtí zhěngqí de pái zài jià shàng.",
+              "english": "The books were neatly arranged by topic on the shelves.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4820",
+          "hanzi": "书面",
+          "pinyin": "shūmiàn",
+          "meaning_en": "in writing; written",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4820
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4820-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这件事有书面记载吗？",
+              "pinyin": "Zhè jiàn shì yǒu shūmiàn jìzǎi ma?",
+              "english": "Is there a written record of this?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4820-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "申请人须提交书面说明。",
+              "pinyin": "Shēnqǐng rén xū tíjiāo shūmiàn shuōmíng.",
+              "english": "The applicant must submit a written explanation.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5032",
+          "hanzi": "线索",
+          "pinyin": "xiànsuǒ",
+          "meaning_en": "trail; clues; thread (of a story)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5032
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5032-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你发现什么新线索了吗？",
+              "pinyin": "Nǐ fāxiàn shénme xīn xiànsuǒ le ma?",
+              "english": "Have you found any new leads?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5032-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "调查人员根据线索找到了失主。",
+              "pinyin": "Diàochá rényuán gēnjù xiànsuǒ zhǎodào le shīzhǔ.",
+              "english": "Investigators found the owner by following the clues.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5142",
+          "hanzi": "一流",
+          "pinyin": "yīliú",
+          "meaning_en": "first-rate; top-tier; (literary) of the same kind or group",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5142
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5142-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们没机会赢那些一流选手。",
+              "pinyin": "Wǒmen méi jīhuì yíng nàxiē yīliú xuǎnshǒu.",
+              "english": "We have no chance against those top players.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5142-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "一流的设施为研究提供了良好条件。",
+              "pinyin": "Yīliú de shèshī wèi yánjiū tígōng le liánghǎo tiáojiàn.",
+              "english": "First-rate facilities provided favorable conditions for research.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5357",
+          "hanzi": "著作",
+          "pinyin": "zhùzuò",
+          "meaning_en": "literary work; book; article",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5357
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5357-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那位是一个著作等身的教授。",
+              "pinyin": "Nà wèi shì yīge zhùzuò děngshēn de jiàoshòu.",
+              "english": "She's a professor whose works you could stack up to head height.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5357-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这部著作系统介绍了地方历史。",
+              "pinyin": "Zhè bù zhùzuò xìtǒng jièshào le dìfāng lìshǐ.",
+              "english": "This work gives a systematic account of local history.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5360",
+          "hanzi": "专题",
+          "pinyin": "zhuāntí",
+          "meaning_en": "specific topic (addressed by a book, lecture, TV program etc); article, report or program etc on a specific topic",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "media-literature",
+          "subtopic_ids": [
+            "media-literature"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5360
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5360-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今晚的专题节目讲什么？",
+              "pinyin": "Jīnwǎn de zhuāntí jiémù jiǎng shénme?",
+              "english": "What's tonight's special program about?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5360-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "大学举办了有关环境保护的专题讲座。",
+              "pinyin": "Dàxué jǔbàn le yǒuguān huánjìngbǎohù de zhuāntí jiǎngzuò.",
+              "english": "The university held a special lecture on environmental protection.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 版 (bǎn)",
+        "explanation": "版 (bǎn) means “edition; printing; measure word for editions” (noun).",
+        "example_id": "ex-3616-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 报刊 (bàokān)",
+        "explanation": "报刊 (bàokān) means “newspapers and periodicals” (noun).",
+        "example_id": "ex-3627-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-3616-1",
+      "ex-3627-1",
+      "ex-3628-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 报社?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 报社 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 版 (edition) and 报刊 (newspapers and periodicals).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“版”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“版”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “bǎn” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “edition”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "报刊",
+              "pinyin": "bàokān",
+              "meaning_en": "newspapers and periodicals"
+            },
+            {
+              "id": "b",
+              "hanzi": "报社",
+              "pinyin": "bàoshè",
+              "meaning_en": "newspaper office"
+            },
+            {
+              "id": "c",
+              "hanzi": "版",
+              "pinyin": "bǎn",
+              "meaning_en": "edition"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "版 (bǎn) means “edition”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “newspapers and periodicals”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "报社",
+              "pinyin": "bàoshè",
+              "meaning_en": "newspaper office"
+            },
+            {
+              "id": "b",
+              "hanzi": "报刊",
+              "pinyin": "bàokān",
+              "meaning_en": "newspapers and periodicals"
+            },
+            {
+              "id": "c",
+              "hanzi": "版",
+              "pinyin": "bǎn",
+              "meaning_en": "edition"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "报刊 (bàokān) means “newspapers and periodicals”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “newspaper office”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "报社",
+              "pinyin": "bàoshè",
+              "meaning_en": "newspaper office"
+            },
+            {
+              "id": "b",
+              "hanzi": "版",
+              "pinyin": "bǎn",
+              "meaning_en": "edition"
+            },
+            {
+              "id": "c",
+              "hanzi": "报刊",
+              "pinyin": "bàokān",
+              "meaning_en": "newspapers and periodicals"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "报社 (bàoshè) means “newspaper office”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Media & Literature",
+        "context_en": "Two advanced learners review how key media & literature terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“版”和“报刊”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “bǎn” hé “bàokān”.",
+            "english": "Lately when discussing this topic, we often mention \"版\" (edition) and \"报刊\" (newspapers and periodicals)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“报社”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “bàoshè”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"报社\" (newspaper office), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“编”和“编辑”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “biān” hé “biānjí” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"编\" (to compile) and \"编辑\" (to edit) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“播”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “bō” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"播\" (to broadcast) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 版 / 报刊",
+          "explanation_en": "Use 在……中 / 用……来 to situate 版 (edition) and 报刊 (newspapers and periodicals) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 版 / 报刊 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + bǎn / bàokān + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 版 / 报刊 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“版”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “bǎn” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"版\" (edition) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“报刊”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “bàokān”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"报刊\" (newspapers and periodicals), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 报社 / 编",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 报社 and 编 across registers.",
+          "pattern_hanzi": "不仅 + 报社 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + bàoshè + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 报社, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“报社”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “bàoshè” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"报社\" (newspaper office) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“编”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “biān” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"编\" (to compile) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 版, 报刊, 报社, 编, and 编辑.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“版”与“报刊”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “bǎn” yǔ “bàokān” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"版\" and \"报刊\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 报社 (newspaper office).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“报社”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “bàoshè” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"报社\" (newspaper office)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 编 (to compile).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“编”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “biān” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"编\" (to compile) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 编辑 (to edit).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“编辑”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “biānjí”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"编辑\" (to edit) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Media & Literature Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“版”和“报刊”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“报社”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “bǎn” hé “bàokān” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “bàoshè” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"版\" and \"报刊\" is very important. Many learners initially memorize only literal meanings while overlooking how \"报社\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“编”和“编辑”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “biān” hé “biānjí” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"编\" and \"编辑\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 报社?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 编 and 编辑 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 版 and 报刊 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“版”和“报刊”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “bǎn” hé “bàokān” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"版\" and \"报刊\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 报社 (newspaper office).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“报社”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “bàoshè”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"报社\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 版 (bǎn) from 报刊 (bàokān) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 版 (bǎn), 报刊 (bàokān), 报社 (bàoshè).",
+      "review": {
+        "can_do": [
+          "Use 版 and 报刊 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 18 media & literature terms."
+        ],
+        "entry_ids": [
+          3616,
+          3627,
+          3628,
+          3654,
+          3655,
+          3662,
+          3760,
+          4071,
+          4221,
+          4464,
+          4727,
+          4778,
+          4819,
+          4820,
+          5032,
+          5142,
+          5357,
+          5360
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-leisure-media-media-literature--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-leisure-media-media-literature--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-leisure-media-media-literature--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-leisure-media-media-literature--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 版 / 报刊",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-leisure-media-media-literature--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 报社 / 编",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-leisure-media-media-literature--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-leisure-media-media-literature--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-leisure-media-media-literature--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-leisure-media-media-literature--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-leisure-media-media-literature--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-leisure-media-media-literature--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-leisure-media-media-literature--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-leisure-media-media-literature--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-leisure-media-media-literature--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 报社?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-leisure-media-media-literature--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 版 (edition) and 报刊 (newspapers and periodicals).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-leisure-media-media-literature--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “edition”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-leisure-media-media-literature--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “newspapers and periodicals”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-leisure-media-media-literature--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “newspaper office”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

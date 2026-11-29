@@ -1,0 +1,1668 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-health-wellbeing-5",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Health & Wellbeing: Part 5",
+    "subtitle": "Key vocabulary including 血管, 血型, 血压, 血液, 炎症",
+    "description": "Learn to discuss health & wellbeing in depth using 19 advanced terms such as 血管, 血型, 血压.",
+    "slug": "hsk6-health-wellbeing-5"
+  },
+  "classification": {
+    "primary_topic_id": "health-wellbeing",
+    "topic_ids": [
+      "health-wellbeing"
+    ],
+    "tags": [
+      "health",
+      "medicine",
+      "wellbeing"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Recognize and use core health & wellbeing terms: 血管, 血型, 血压, 血液, 炎症, 养老, 养老院.",
+    "Apply 医药, 有劲, 晕, 晕车, 再生, 症状, 肿 accurately in formal and conversational contexts.",
+    "Integrate 中毒, 中暑, 专科, 转移, 自杀 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "乘": "Characters:乘",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "产": "Characters:产",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "仔": "Characters:仔",
+    "他": "Characters:他",
+    "付": "Characters:付",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "企": "Characters:企",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "伤": "Characters:伤",
+    "伴": "Characters:伴",
+    "低": "Characters:低",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "例": "Characters:例",
+    "供": "Characters:供",
+    "信": "Characters:信",
+    "儿": "Characters:儿",
+    "充": "Characters:充",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "养": "Characters:养",
+    "再": "Characters:再",
+    "冠": "Characters:冠",
+    "准": "Characters:准",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "初": "Characters:初",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "助": "Characters:助",
+    "劲": "Characters:劲",
+    "区": "Characters:区",
+    "医": "Characters:医",
+    "升": "Characters:升",
+    "即": "Characters:即",
+    "却": "Characters:却",
+    "厂": "Characters:厂",
+    "压": "Characters:压",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "及": "Characters:及",
+    "发": "Characters:发",
+    "受": "Characters:受",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "合": "Characters:合",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "员": "Characters:员",
+    "和": "Characters:和",
+    "哪": "Characters:哪",
+    "唱": "Characters:唱",
+    "善": "Characters:善",
+    "因": "Characters:因",
+    "图": "Characters:图",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坐": "Characters:坐",
+    "型": "Characters:型",
+    "培": "Characters:培",
+    "境": "Characters:境",
+    "士": "Characters:士",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "存": "Characters:存",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "室": "Characters:室",
+    "害": "Characters:害",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "导": "Characters:导",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "局": "Characters:局",
+    "居": "Characters:居",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "干": "Characters:干",
+    "平": "Characters:平",
+    "废": "Characters:废",
+    "度": "Characters:度",
+    "式": "Characters:式",
+    "当": "Characters:当",
+    "录": "Characters:录",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "志": "Characters:志",
+    "忽": "Characters:忽",
+    "怀": "Characters:怀",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "息": "Characters:息",
+    "患": "Characters:患",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "愿": "Characters:愿",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "所": "Characters:所",
+    "手": "Characters:手",
+    "把": "Characters:把",
+    "护": "Characters:护",
+    "择": "Characters:择",
+    "损": "Characters:损",
+    "排": "Characters:排",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "效": "Characters:效",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "断": "Characters:断",
+    "新": "Characters:新",
+    "旋": "Characters:旋",
+    "无": "Characters:无",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "显": "Characters:显",
+    "晕": "Characters:晕",
+    "暑": "Characters:暑",
+    "更": "Characters:更",
+    "曾": "Characters:曾",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "杀": "Characters:杀",
+    "材": "Characters:材",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "查": "Characters:查",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "格": "Characters:格",
+    "检": "Characters:检",
+    "楚": "Characters:楚",
+    "概": "Characters:概",
+    "次": "Characters:次",
+    "歌": "Characters:歌",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "每": "Characters:每",
+    "毒": "Characters:毒",
+    "比": "Characters:比",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "泄": "Characters:泄",
+    "法": "Characters:法",
+    "洲": "Characters:洲",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "测": "Characters:测",
+    "液": "Characters:液",
+    "清": "Characters:清",
+    "渐": "Characters:渐",
+    "漏": "Characters:漏",
+    "灵": "Characters:灵",
+    "炎": "Characters:炎",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "物": "Characters:物",
+    "状": "Characters:状",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "疑": "Characters:疑",
+    "病": "Characters:病",
+    "症": "Characters:症",
+    "的": "Characters:的",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "研": "Characters:研",
+    "确": "Characters:确",
+    "示": "Characters:示",
+    "社": "Characters:社",
+    "科": "Characters:科",
+    "积": "Characters:积",
+    "移": "Characters:移",
+    "究": "Characters:究",
+    "立": "Characters:立",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "管": "Characters:管",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "纸": "Characters:纸",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "续": "Characters:续",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "肿": "Characters:肿",
+    "能": "Characters:能",
+    "脑": "Characters:脑",
+    "脚": "Characters:脚",
+    "腕": "Characters:腕",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "药": "Characters:药",
+    "血": "Characters:血",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "补": "Characters:补",
+    "表": "Characters:表",
+    "被": "Characters:被",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "让": "Characters:让",
+    "训": "Characters:训",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "诊": "Characters:诊",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "询": "Characters:询",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "调": "Characters:调",
+    "谨": "Characters:谨",
+    "费": "Characters:费",
+    "起": "Characters:起",
+    "车": "Characters:车",
+    "转": "Characters:转",
+    "达": "Characters:达",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "连": "Characters:连",
+    "送": "Characters:送",
+    "适": "Characters:适",
+    "选": "Characters:选",
+    "逐": "Characters:逐",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "阅": "Characters:阅",
+    "防": "Characters:防",
+    "际": "Characters:际",
+    "院": "Characters:院",
+    "陪": "Characters:陪",
+    "难": "Characters:难",
+    "需": "Characters:需",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "预": "Characters:预",
+    "题": "Characters:题",
+    "食": "Characters:食",
+    "验": "Characters:验",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "19 HSK 6 words for health & wellbeing.",
+      "focus": "Master register, collocation, and nuanced usage for 血管, 血型, and 血压."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-5093",
+          "hanzi": "血管",
+          "pinyin": "xuèguǎn",
+          "meaning_en": "vein; artery",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5093
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5093-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里能看见血管吗？",
+              "pinyin": "Zhèlǐ néng kànjiàn xuèguǎn ma?",
+              "english": "Can you see a blood vessel here?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5093-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医生仔细检查了受损的血管。",
+              "pinyin": "Yīshēng zǐxì jiǎnchá le shòusǔn de xuèguǎn.",
+              "english": "The doctor carefully examined the damaged blood vessel.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5094",
+          "hanzi": "血型",
+          "pinyin": "xuèxíng",
+          "meaning_en": "blood group; blood type",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5094
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5094-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的血型是什么？",
+              "pinyin": "Nǐ de xuèxíng shì shénme?",
+              "english": "What's your blood type?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5094-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "护士核对了病人的血型信息。",
+              "pinyin": "Hùshi hé duì le bìngrén de xuèxíng xìnxī.",
+              "english": "The nurse checked the patient's blood-type information.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5095",
+          "hanzi": "血压",
+          "pinyin": "xuèyā",
+          "meaning_en": "blood pressure",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5095
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5095-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我的血压很低。",
+              "pinyin": "Wǒ de xuèyā hěn dī.",
+              "english": "My blood pressure is low.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5095-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "护士记录了患者当天的血压。",
+              "pinyin": "Hùshi jìlù le huànzhě dàngtiān de xuèyā.",
+              "english": "The nurse recorded the patient's blood pressure that day.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5096",
+          "hanzi": "血液",
+          "pinyin": "xuèyè",
+          "meaning_en": "blood; (fig.) lifeblood",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5096
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5096-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "小脑需要连续不断的血液供给。",
+              "pinyin": "Xiǎonǎo xūyào liánxùbùduàn de xuèyè gōngjǐ.",
+              "english": "The cerebellum requires continuous blood supply.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5096-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "样本被送往实验室进行血液检测。",
+              "pinyin": "Yàngběn bèi sòng wǎng shíyànshì jìnxíng xuèyè jiǎncè.",
+              "english": "The sample was sent to the laboratory for blood testing.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5112",
+          "hanzi": "炎症",
+          "pinyin": "yánzhèng",
+          "meaning_en": "inflammation",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5112
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5112-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "检查发现炎症了吗？",
+              "pinyin": "Jiǎnchá fāxiàn yánzhèng le ma?",
+              "english": "Did the examination find inflammation?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5112-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "检查结果显示局部存在炎症。",
+              "pinyin": "Jiǎnchá jiéguǒ xiǎnshì júbù cúnzài yánzhèng.",
+              "english": "The examination showed localized inflammation.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5121",
+          "hanzi": "养老",
+          "pinyin": "yǎnglǎo",
+          "meaning_en": "to provide for the elderly (family members); to enjoy a life in retirement",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5121
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5121-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你想在哪儿养老？",
+              "pinyin": "Nǐ xiǎng zài nǎr yǎnglǎo?",
+              "english": "Where would you like to spend your retirement?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5121-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "社区不断完善养老服务。",
+              "pinyin": "Shèqū búduàn wánshàn yǎnglǎo fúwù.",
+              "english": "The community continues to improve elderly-care services.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5122",
+          "hanzi": "养老院",
+          "pinyin": "yǎnglǎoyuàn",
+          "meaning_en": "nursing home",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5122
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5122-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们今天得去养老院唱歌。",
+              "pinyin": "Wǒmen jīntiān de qù yǎnglǎoyuàn chànggē.",
+              "english": "We have to sing at an old folks home today.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5122-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "志愿者定期到养老院陪伴老人。",
+              "pinyin": "Zhìyuànzhě dìngqī dào yǎnglǎoyuàn péibàn lǎorén.",
+              "english": "Volunteers regularly visit the nursing home to spend time with elderly residents.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5154",
+          "hanzi": "医药",
+          "pinyin": "yīyào",
+          "meaning_en": "medical care and medicines; medicine (drug); medical",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5154
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5154-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "所有的医药费我大概要付多少？",
+              "pinyin": "Suǒyǒu de yīyào fèi wǒ dàgài yào fù duōshao?",
+              "english": "About how much will I have to pay for all the treatments?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5154-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "当地大力发展医药研究与生产。",
+              "pinyin": "Dāngdì dàlì fāzhǎn yīyào yánjiū yǔ shēngchǎn.",
+              "english": "The region is actively developing pharmaceutical research and production.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5204",
+          "hanzi": "有劲",
+          "pinyin": "yǒujìn",
+          "meaning_en": "vigorous; energetic; interesting; amusing",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adjective"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5204
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5204-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你今天干活真有劲。",
+              "pinyin": "Nǐ jīntiān gànhuó zhēn yǒujìn.",
+              "english": "You're really energetic at work today.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5204-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他干起活来格外有劲。",
+              "pinyin": "Tā gàn qǐ huó lái géwài yǒujìn.",
+              "english": "He worked with exceptional vigor.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5233",
+          "hanzi": "晕",
+          "pinyin": "yūn",
+          "meaning_en": "confused; dizzy; giddy",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5233
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5233-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我有点晕，先坐一会儿。",
+              "pinyin": "Wǒ yǒudiǎn yūn, xiān zuò yíhuìr.",
+              "english": "I feel a little dizzy; I'll sit down for a while.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5233-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "连续旋转让他感到有些晕。",
+              "pinyin": "Liánxù xuánzhuǎn ràng tā gǎndào yǒuxiē yūn.",
+              "english": "Spinning continuously made him feel a little dizzy.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5237",
+          "hanzi": "晕车",
+          "pinyin": "yùnchē",
+          "meaning_en": "to be carsick",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5237
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5237-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我的儿子每次乘坐公交车都会晕车。",
+              "pinyin": "Wǒ de érzi měicì chéngzuò gōngjiāochē dūhuì yùnchē.",
+              "english": "My son always gets sick when he rides a bus.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5237-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她因晕车而选择坐在前排。",
+              "pinyin": "Tā yīn yùnchē ér xuǎnzé zuò zàiqián pái.",
+              "english": "She chose a front seat because she gets motion sickness.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5244",
+          "hanzi": "再生",
+          "pinyin": "zàishēng",
+          "meaning_en": "to be reborn; to regenerate; to be a second so-and-so (famous dead person)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5244
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5244-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这些废纸还能再生利用吗？",
+              "pinyin": "Zhèxiē fèizhǐ hái néng zàishēng lìyòng ma?",
+              "english": "Can this waste paper still be recycled?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5244-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工厂提高了再生材料的使用比例。",
+              "pinyin": "Gōngchǎng tígāo le zàishēng cáiliào de shǐyòng bǐlì.",
+              "english": "The factory increased its use of recycled materials.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5293",
+          "hanzi": "症状",
+          "pinyin": "zhèngzhuàng",
+          "meaning_en": "symptom (of an illness)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5293
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5293-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你有新冠病毒的症状吗？",
+              "pinyin": "Nǐ yǒu xīnguānbìngdú de zhèngzhuàng ma?",
+              "english": "Do you have coronavirus symptoms?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5293-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医生询问了患者出现的症状。",
+              "pinyin": "Yīshēng xúnwèn le huànzhě chūxiàn de zhèngzhuàng.",
+              "english": "The doctor asked about the symptoms the patient had experienced.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5327",
+          "hanzi": "肿",
+          "pinyin": "zhǒng",
+          "meaning_en": "to swell",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5327
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5327-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的脚怎么肿了？",
+              "pinyin": "Nǐ de jiǎo zěnme zhǒng le?",
+              "english": "Why is your foot swollen?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5327-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "受伤的手腕逐渐肿了起来。",
+              "pinyin": "Shòushāng de shǒuwàn zhújiàn zhǒng le qǐlái.",
+              "english": "The injured wrist gradually became swollen.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5329",
+          "hanzi": "中毒",
+          "pinyin": "zhòngdú",
+          "meaning_en": "to be poisoned",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5329
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5329-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "有人怀疑是食物中毒吗？",
+              "pinyin": "Yǒurén huáiyí shì shíwù zhòngdú ma?",
+              "english": "Does anyone suspect food poisoning?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5329-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "调查发现，有害气体泄漏导致多人中毒。",
+              "pinyin": "Diàochá fāxiàn, yǒu hài qìtǐ xièlòu dǎozhì duō rén zhòngdú.",
+              "english": "The investigation found that a toxic-gas leak had poisoned several people.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5331",
+          "hanzi": "中暑",
+          "pinyin": "zhòngshǔ",
+          "meaning_en": "sunstroke; heatstroke",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5331
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5331-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "听说适时地补充水分可以预防中暑。",
+              "pinyin": "Tīngshuō shìshí de bǔchōng shuǐfèn kěyǐ yùfáng zhòngshǔ.",
+              "english": "I hear that keeping yourself hydrated at appropriate times can help prevent heatstroke.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5331-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员发现有人中暑，立即提供帮助。",
+              "pinyin": "Gōngzuòrényuán fāxiàn yǒurén zhòngshǔ, lìjí tígōng bāngzhù.",
+              "english": "Staff noticed that someone had heatstroke and promptly offered assistance.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5358",
+          "hanzi": "专科",
+          "pinyin": "zhuānkē",
+          "meaning_en": "specialized subject; branch (of medicine); specialized training school",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5358
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5358-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里有专科门诊吗？",
+              "pinyin": "Zhèlǐ yǒu zhuānkē ménzhěn ma?",
+              "english": "Is there a specialist clinic here?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5358-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她在专科学校学习护理。",
+              "pinyin": "Tā zài zhuānkē xuéxiào xuéxí hùlǐ.",
+              "english": "She studies nursing at a specialized college.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5368",
+          "hanzi": "转移",
+          "pinyin": "zhuǎnyí",
+          "meaning_en": "to shift; to relocate; to transfer; (fig.) to shift (attention); to change (the subject etc); (medicine) to metastasize",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5368
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5368-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "非洲是转移的大洲。",
+              "pinyin": "Fēizhōu shì zhuǎnyí de dàzhōu.",
+              "english": "Africa is a continent of migration.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5368-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "居民被及时转移到安全地区。",
+              "pinyin": "Jūmín bèi jíshí zhuǎnyí dào ānquán dìqū.",
+              "english": "The residents were moved promptly to a safe area.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5380",
+          "hanzi": "自杀",
+          "pinyin": "zìshā",
+          "meaning_en": "suicide; to take one's own life",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5380
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5380-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "听说他曾经企图自杀，是真的吗？",
+              "pinyin": "Tīngshuō tā céngjīng qǐtú zìshā, shì zhēnde ma?",
+              "english": "I heard he once attempted suicide; is that true?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5380-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医生参加了预防自杀的培训。",
+              "pinyin": "Yīshēng cānjiā le yùfáng zìshā de péixùn.",
+              "english": "The doctor attended training on suicide prevention.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 血管 (xuèguǎn)",
+        "explanation": "血管 (xuèguǎn) means “vein; artery” (noun).",
+        "example_id": "ex-5093-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 血型 (xuèxíng)",
+        "explanation": "血型 (xuèxíng) means “blood group; blood type” (noun).",
+        "example_id": "ex-5094-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-5093-1",
+      "ex-5094-1",
+      "ex-5095-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 血压?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 血压 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 血管 (vein) and 血型 (blood group).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“血管”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“血管”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “xuèguǎn” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “vein”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "血型",
+              "pinyin": "xuèxíng",
+              "meaning_en": "blood group"
+            },
+            {
+              "id": "b",
+              "hanzi": "血压",
+              "pinyin": "xuèyā",
+              "meaning_en": "blood pressure"
+            },
+            {
+              "id": "c",
+              "hanzi": "血管",
+              "pinyin": "xuèguǎn",
+              "meaning_en": "vein"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "血管 (xuèguǎn) means “vein”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “blood group”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "血压",
+              "pinyin": "xuèyā",
+              "meaning_en": "blood pressure"
+            },
+            {
+              "id": "b",
+              "hanzi": "血型",
+              "pinyin": "xuèxíng",
+              "meaning_en": "blood group"
+            },
+            {
+              "id": "c",
+              "hanzi": "血管",
+              "pinyin": "xuèguǎn",
+              "meaning_en": "vein"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "血型 (xuèxíng) means “blood group”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “blood pressure”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "血压",
+              "pinyin": "xuèyā",
+              "meaning_en": "blood pressure"
+            },
+            {
+              "id": "b",
+              "hanzi": "血管",
+              "pinyin": "xuèguǎn",
+              "meaning_en": "vein"
+            },
+            {
+              "id": "c",
+              "hanzi": "血型",
+              "pinyin": "xuèxíng",
+              "meaning_en": "blood group"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "血压 (xuèyā) means “blood pressure”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Health & Wellbeing",
+        "context_en": "Two advanced learners review how key health & wellbeing terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“血管”和“血型”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “xuèguǎn” hé “xuèxíng”.",
+            "english": "Lately when discussing this topic, we often mention \"血管\" (vein) and \"血型\" (blood group)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“血压”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “xuèyā”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"血压\" (blood pressure), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“血液”和“炎症”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “xuèyè” hé “yánzhèng” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"血液\" (blood) and \"炎症\" (inflammation) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“养老”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “yǎnglǎo” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"养老\" (to provide for the elderly (family members)) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 血管 / 血型",
+          "explanation_en": "Use 在……中 / 用……来 to situate 血管 (vein) and 血型 (blood group) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 血管 / 血型 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + xuèguǎn / xuèxíng + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 血管 / 血型 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“血管”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “xuèguǎn” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"血管\" (vein) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“血型”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “xuèxíng”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"血型\" (blood group), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 血压 / 血液",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 血压 and 血液 across registers.",
+          "pattern_hanzi": "不仅 + 血压 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + xuèyā + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 血压, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“血压”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “xuèyā” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"血压\" (blood pressure) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“血液”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “xuèyè” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"血液\" (blood) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 血管, 血型, 血压, 血液, and 炎症.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“血管”与“血型”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “xuèguǎn” yǔ “xuèxíng” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"血管\" and \"血型\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 血压 (blood pressure).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“血压”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “xuèyā” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"血压\" (blood pressure)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 血液 (blood).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“血液”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “xuèyè” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"血液\" (blood) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 炎症 (inflammation).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“炎症”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “yánzhèng”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"炎症\" (inflammation) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Health & Wellbeing Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“血管”和“血型”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“血压”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “xuèguǎn” hé “xuèxíng” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “xuèyā” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"血管\" and \"血型\" is very important. Many learners initially memorize only literal meanings while overlooking how \"血压\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“血液”和“炎症”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “xuèyè” hé “yánzhèng” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"血液\" and \"炎症\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 血压?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 血液 and 炎症 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 血管 and 血型 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“血管”和“血型”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “xuèguǎn” hé “xuèxíng” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"血管\" and \"血型\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 血压 (blood pressure).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“血压”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “xuèyā”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"血压\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 血管 (xuèguǎn) from 血型 (xuèxíng) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 血管 (xuèguǎn), 血型 (xuèxíng), 血压 (xuèyā).",
+      "review": {
+        "can_do": [
+          "Use 血管 and 血型 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 19 health & wellbeing terms."
+        ],
+        "entry_ids": [
+          5093,
+          5094,
+          5095,
+          5096,
+          5112,
+          5121,
+          5122,
+          5154,
+          5204,
+          5233,
+          5237,
+          5244,
+          5293,
+          5327,
+          5329,
+          5331,
+          5358,
+          5368,
+          5380
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-health-wellbeing-5--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-health-wellbeing-5--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-health-wellbeing-5--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-health-wellbeing-5--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 血管 / 血型",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-health-wellbeing-5--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 血压 / 血液",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-health-wellbeing-5--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-health-wellbeing-5--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-health-wellbeing-5--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-health-wellbeing-5--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-health-wellbeing-5--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-health-wellbeing-5--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-health-wellbeing-5--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-health-wellbeing-5--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-health-wellbeing-5--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 血压?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-health-wellbeing-5--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 血管 (vein) and 血型 (blood group).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-health-wellbeing-5--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “vein”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-health-wellbeing-5--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “blood group”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-health-wellbeing-5--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “blood pressure”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

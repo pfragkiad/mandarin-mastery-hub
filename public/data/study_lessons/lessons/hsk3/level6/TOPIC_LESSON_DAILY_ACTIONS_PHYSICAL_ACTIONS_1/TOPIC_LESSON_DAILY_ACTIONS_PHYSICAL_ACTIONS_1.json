@@ -1,0 +1,1599 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-daily-actions-physical-actions-1",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Physical Actions: Part 1",
+    "subtitle": "Key vocabulary including 摆, 摆放, 保管, 闭, 避",
+    "description": "Learn to discuss physical actions in depth using 17 advanced terms such as 摆, 摆放, 保管.",
+    "slug": "hsk6-daily-actions-physical-actions-1"
+  },
+  "classification": {
+    "primary_topic_id": "daily-actions",
+    "topic_ids": [
+      "daily-actions"
+    ],
+    "tags": [
+      "physical",
+      "actions",
+      "processes"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "physical-actions",
+    "subtopic_ids": [
+      "physical-actions"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core physical actions terms: 摆, 摆放, 保管, 闭, 避, 补.",
+    "Apply 采集, 踩, 撑, 持有, 闯, 打击 accurately in formal and conversational contexts.",
+    "Integrate 点击, 吊, 端, 对抗, 蹲 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "世": "Characters:世",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "伞": "Characters:伞",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "保": "Characters:保",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "准": "Characters:准",
+    "击": "Characters:击",
+    "分": "Characters:分",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "区": "Characters:区",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "厅": "Characters:厅",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "及": "Characters:及",
+    "双": "Characters:双",
+    "发": "Characters:发",
+    "受": "Characters:受",
+    "口": "Characters:口",
+    "古": "Characters:古",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "合": "Characters:合",
+    "吊": "Characters:吊",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "员": "Characters:员",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "器": "Characters:器",
+    "因": "Characters:因",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "域": "Characters:域",
+    "境": "Characters:境",
+    "备": "Characters:备",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "央": "Characters:央",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "始": "Characters:始",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "存": "Characters:存",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "安": "Characters:安",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "察": "Characters:察",
+    "对": "Characters:对",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "尘": "Characters:尘",
+    "就": "Characters:就",
+    "屋": "Characters:屋",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "幼": "Characters:幼",
+    "应": "Characters:应",
+    "府": "Characters:府",
+    "度": "Characters:度",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "弥": "Characters:弥",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "总": "Characters:总",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "房": "Characters:房",
+    "手": "Characters:手",
+    "打": "Characters:打",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "抗": "Characters:抗",
+    "择": "Characters:择",
+    "持": "Characters:持",
+    "按": "Characters:按",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "摆": "Characters:摆",
+    "撑": "Characters:撑",
+    "放": "Characters:放",
+    "政": "Characters:政",
+    "效": "Characters:效",
+    "文": "Characters:文",
+    "施": "Characters:施",
+    "无": "Characters:无",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "木": "Characters:木",
+    "本": "Characters:本",
+    "术": "Characters:术",
+    "机": "Characters:机",
+    "杆": "Characters:杆",
+    "李": "Characters:李",
+    "来": "Characters:来",
+    "板": "Characters:板",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "枪": "Characters:枪",
+    "柜": "Characters:柜",
+    "标": "Characters:标",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "梁": "Characters:梁",
+    "械": "Characters:械",
+    "椅": "Characters:椅",
+    "楚": "Characters:楚",
+    "楼": "Characters:楼",
+    "止": "Characters:止",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "法": "Characters:法",
+    "洞": "Characters:洞",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "消": "Characters:消",
+    "清": "Characters:清",
+    "漫": "Characters:漫",
+    "灯": "Characters:灯",
+    "灰": "Characters:灰",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "烟": "Characters:烟",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "物": "Characters:物",
+    "猫": "Characters:猫",
+    "玻": "Characters:玻",
+    "理": "Characters:理",
+    "璃": "Characters:璃",
+    "瓷": "Characters:瓷",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "田": "Characters:田",
+    "由": "Characters:由",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "盘": "Characters:盘",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "眼": "Characters:眼",
+    "着": "Characters:着",
+    "睛": "Characters:睛",
+    "研": "Characters:研",
+    "破": "Characters:破",
+    "确": "Characters:确",
+    "积": "Characters:积",
+    "究": "Characters:究",
+    "窗": "Characters:窗",
+    "章": "Characters:章",
+    "端": "Characters:端",
+    "等": "Characters:等",
+    "管": "Characters:管",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "红": "Characters:红",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "美": "Characters:美",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "苗": "Characters:苗",
+    "茶": "Characters:茶",
+    "菜": "Characters:菜",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "补": "Characters:补",
+    "表": "Characters:表",
+    "裤": "Characters:裤",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "观": "Characters:观",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "让": "Characters:让",
+    "训": "Characters:训",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "词": "Characters:词",
+    "试": "Characters:试",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "谨": "Characters:谨",
+    "负": "Characters:负",
+    "责": "Characters:责",
+    "贵": "Characters:贵",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "跟": "Characters:跟",
+    "踏": "Characters:踏",
+    "踩": "Characters:踩",
+    "蹲": "Characters:蹲",
+    "身": "Characters:身",
+    "载": "Characters:载",
+    "边": "Characters:边",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "通": "Characters:通",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "采": "Characters:采",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "钢": "Characters:钢",
+    "钮": "Characters:钮",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "闭": "Characters:闭",
+    "问": "Characters:问",
+    "闯": "Characters:闯",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "防": "Characters:防",
+    "际": "Characters:际",
+    "难": "Characters:难",
+    "集": "Characters:集",
+    "雨": "Characters:雨",
+    "雾": "Characters:雾",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "顶": "Characters:顶",
+    "题": "Characters:题",
+    "骑": "Characters:骑",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "17 HSK 6 words for physical actions.",
+      "focus": "Master register, collocation, and nuanced usage for 摆, 摆放, and 保管."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-3610",
+          "hanzi": "摆",
+          "pinyin": "bǎi",
+          "meaning_en": "to place; arrange; display",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3610
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3610-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把椅子摆在窗边吧。",
+              "pinyin": "Bǎ yǐzi bǎi zài chuāng biān ba.",
+              "english": "Put the chair by the window.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3610-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "展厅中央摆着一件古代瓷器。",
+              "pinyin": "Zhǎntīng zhōngyāng bǎi zhe yí jiàn gǔdài cíqì.",
+              "english": "A piece of ancient porcelain was displayed in the middle of the exhibition hall.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3611",
+          "hanzi": "摆放",
+          "pinyin": "bǎifàng",
+          "meaning_en": "to arrange; place neatly",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3611
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3611-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这些书应该怎么摆放？",
+              "pinyin": "Zhèxiē shū yīnggāi zěnme bǎifàng?",
+              "english": "How should these books be arranged?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3611-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员将展品按年代摆放在玻璃柜里。",
+              "pinyin": "Gōngzuò rényuán jiāng zhǎnpǐn àn niándài bǎifàng zài bōliguì lǐ.",
+              "english": "The staff arranged the exhibits chronologically in glass display cases.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3622",
+          "hanzi": "保管",
+          "pinyin": "bǎoguǎn",
+          "meaning_en": "to look after; safeguard; keep",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3622
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3622-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "能帮我保管一下行李吗？",
+              "pinyin": "Néng bāng wǒ bǎoguǎn yíxià xíngli ma?",
+              "english": "Could you look after my luggage for a moment?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3622-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "贵重物品应由专人负责保管。",
+              "pinyin": "Guìzhòng wùpǐn yīng yóu zhuānrén fùzé bǎoguǎn.",
+              "english": "Valuables should be kept under the care of designated personnel.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3652",
+          "hanzi": "闭",
+          "pinyin": "bì",
+          "meaning_en": "to close; shut",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3652
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3652-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "请把眼睛闭上。",
+              "pinyin": "Qǐng bǎ yǎnjing bì shàng.",
+              "english": "Please close your eyes.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3652-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "为防止灰尘进入，应及时闭好门窗。",
+              "pinyin": "Wèi fángzhǐ huī chén jìnrù, yīng jíshí bì hǎo ménchuāng.",
+              "english": "To prevent dust from entering, doors and windows should be closed promptly.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3653",
+          "hanzi": "避",
+          "pinyin": "bì",
+          "meaning_en": "to avoid; evade",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3653
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3653-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "下雨了，我们先避一避。",
+              "pinyin": "Xià yǔ le, wǒmen xiān bì yí bì.",
+              "english": "It is raining; let us take shelter for a moment.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3653-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "行人应避开施工区域，以确保自身安全。",
+              "pinyin": "Xíngrén yīng bì kāi shīgōng qūyù, yǐ quèbǎo zìshēn ānquán.",
+              "english": "Pedestrians should avoid construction areas to ensure their safety.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3667",
+          "hanzi": "补",
+          "pinyin": "bǔ",
+          "meaning_en": "to mend; repair; make up for",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3667
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3667-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "裤子破了，我来补一补。",
+              "pinyin": "Kùzi pò le, wǒ lái bǔ yì bǔ.",
+              "english": "Your pants are torn; I'll mend them.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3667-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "技术人员及时补好了设备上的一个小洞。",
+              "pinyin": "Jìshù rényuán jíshí bǔhǎo le shèbèi shàng de yí ge xiǎo dòng.",
+              "english": "The technician promptly repaired a small hole in the equipment.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3702",
+          "hanzi": "采集",
+          "pinyin": "cǎijí",
+          "meaning_en": "to gather; to collect; to harvest",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3702
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3702-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别在这里采集标本。",
+              "pinyin": "Bié zài zhèlǐ cǎijí biāoběn.",
+              "english": "Don't collect specimens here.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3702-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究人员采集了水样。",
+              "pinyin": "Yánjiū rényuán cǎijí le shuǐ yàng.",
+              "english": "Researchers collected water samples.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3706",
+          "hanzi": "踩",
+          "pinyin": "cǎi",
+          "meaning_en": "to step on; to tread; to stamp",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3706
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3706-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别踩到小猫。",
+              "pinyin": "Bié cǎi dào xiǎomāo.",
+              "english": "Don't step on the kitten.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3706-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他踩着踏板向前骑去。",
+              "pinyin": "Tā cǎi zhe tàbǎn xiàngqián qí qù.",
+              "english": "He pedaled forward.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3755",
+          "hanzi": "撑",
+          "pinyin": "chēng",
+          "meaning_en": "to support; to prop up; to push or move with a pole",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3755
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3755-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你把伞撑开吧。",
+              "pinyin": "Nǐ bǎ sǎn chēng kāi ba.",
+              "english": "Open the umbrella.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3755-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工人用木杆撑住了屋顶。",
+              "pinyin": "Gōngrén yòng mùgǎn chēngzhù le wūdǐng.",
+              "english": "The worker supported the roof with a wooden pole.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3770",
+          "hanzi": "持有",
+          "pinyin": "chíyǒu",
+          "meaning_en": "to hold (passport, views etc)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3770
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3770-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "为什么美国政府让人们持有枪械？",
+              "pinyin": "Wèi shénme měiguó zhèngfǔ ràng rénmen chíyǒu qiāngxiè?",
+              "english": "Why does the US government let people have guns?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3770-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她持有与我不同的观点。",
+              "pinyin": "Tā chíyǒu yǔ wǒ bù tóng de guāndiǎn.",
+              "english": "She has a view that is different from mine.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3811",
+          "hanzi": "闯",
+          "pinyin": "chuǎng",
+          "meaning_en": "to rush; to charge; to dash",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3811
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3811-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别闯红灯！",
+              "pinyin": "Bié chuǎng hóngdēng!",
+              "english": "Don't run the red light!",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3811-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "消防员闯进烟雾弥漫的房间。",
+              "pinyin": "Xiāofángyuán chuǎng jìn yānwù mímàn de fángjiān.",
+              "english": "Firefighters rushed into the smoke-filled room.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3837",
+          "hanzi": "打击",
+          "pinyin": "dǎjī",
+          "meaning_en": "to hit; to strike; to attack",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3837
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3837-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这会打击我们的生意。",
+              "pinyin": "Zhè huì dǎjī wǒmen de shēngyi.",
+              "english": "This could hurt our business.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3837-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他的去世让他的太太大受打击。",
+              "pinyin": "Tā de qùshì ràng tā de tàitai dà shòu dǎjī.",
+              "english": "His death was great shock to his wife.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3898",
+          "hanzi": "点击",
+          "pinyin": "diǎnjī",
+          "meaning_en": "to hit; to press; to strike (on the keyboard)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3898
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3898-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "点击这个按钮试试。",
+              "pinyin": "Diǎnjī zhège àn niǔ shìshì.",
+              "english": "Try clicking this button.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3898-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "开始下载时，请点击“保存”按钮。",
+              "pinyin": "Kāishǐ xiàzài shí, qǐng diǎnjī “bǎocún” ànniǔ.",
+              "english": "When you begin downloading, please press the \"Save\" button.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3904",
+          "hanzi": "吊",
+          "pinyin": "diào",
+          "meaning_en": "to suspend; to hang up; to hang a person",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3904
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3904-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把灯吊高一点吧。",
+              "pinyin": "Bǎ dēng diào gāo yīdiǎn ba.",
+              "english": "Hang the lamp a little higher.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3904-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "起重机把钢梁吊到楼顶。",
+              "pinyin": "Qǐzhòngjī bǎ gāngliáng diào dào lóudǐng.",
+              "english": "The crane hoisted the steel beam onto the roof.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3927",
+          "hanzi": "端",
+          "pinyin": "duān",
+          "meaning_en": "to hold sth level with both hands; to carry; to eliminate; to wipe out",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3927
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3927-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "帮我端一下这盘菜。",
+              "pinyin": "Bāng wǒ duān yíxià zhè pán cài.",
+              "english": "Help me carry this dish.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3927-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她双手端着热茶走进房间。",
+              "pinyin": "Tā shuāngshǒu duān zhe rèchá zǒujìn fángjiān.",
+              "english": "She entered the room carrying hot tea with both hands.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3931",
+          "hanzi": "对抗",
+          "pinyin": "duìkàng",
+          "meaning_en": "to withstand; to resist; to stand off",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3931
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3931-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别总跟我对抗。",
+              "pinyin": "Bié zǒng gēn wǒ duìkàng.",
+              "english": "Don't keep fighting me.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3931-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "运动员通过训练提高身体对抗能力。",
+              "pinyin": "Yùndòngyuán tōngguò xùnliàn tígāo shēntǐ duìkàng nénglì.",
+              "english": "Athletes improve their ability to withstand physical challenges through training.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3934",
+          "hanzi": "蹲",
+          "pinyin": "dūn",
+          "meaning_en": "to crouch; to squat; to stay (somewhere)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3934
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3934-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "蹲下来看看小猫。",
+              "pinyin": "Dūn xiàlái kànkan xiǎomāo.",
+              "english": "Crouch down and look at the kitten.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3934-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他蹲在田边观察幼苗。",
+              "pinyin": "Tā dūn zài tián biān guānchá yòumiáo.",
+              "english": "He crouched beside the field to examine the seedlings.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 摆 (bǎi)",
+        "explanation": "摆 (bǎi) means “to place; arrange; display” (verb).",
+        "example_id": "ex-3610-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 摆放 (bǎifàng)",
+        "explanation": "摆放 (bǎifàng) means “to arrange; place neatly” (verb).",
+        "example_id": "ex-3611-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-3610-1",
+      "ex-3611-1",
+      "ex-3622-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 保管?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 保管 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 摆 (to place) and 摆放 (to arrange).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“摆”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“摆”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “bǎi” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “to place”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "摆放",
+              "pinyin": "bǎifàng",
+              "meaning_en": "to arrange"
+            },
+            {
+              "id": "b",
+              "hanzi": "保管",
+              "pinyin": "bǎoguǎn",
+              "meaning_en": "to look after"
+            },
+            {
+              "id": "c",
+              "hanzi": "摆",
+              "pinyin": "bǎi",
+              "meaning_en": "to place"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "摆 (bǎi) means “to place”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “to arrange”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "保管",
+              "pinyin": "bǎoguǎn",
+              "meaning_en": "to look after"
+            },
+            {
+              "id": "b",
+              "hanzi": "摆放",
+              "pinyin": "bǎifàng",
+              "meaning_en": "to arrange"
+            },
+            {
+              "id": "c",
+              "hanzi": "摆",
+              "pinyin": "bǎi",
+              "meaning_en": "to place"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "摆放 (bǎifàng) means “to arrange”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “to look after”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "保管",
+              "pinyin": "bǎoguǎn",
+              "meaning_en": "to look after"
+            },
+            {
+              "id": "b",
+              "hanzi": "摆",
+              "pinyin": "bǎi",
+              "meaning_en": "to place"
+            },
+            {
+              "id": "c",
+              "hanzi": "摆放",
+              "pinyin": "bǎifàng",
+              "meaning_en": "to arrange"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "保管 (bǎoguǎn) means “to look after”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Physical Actions",
+        "context_en": "Two advanced learners review how key physical actions terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“摆”和“摆放”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “bǎi” hé “bǎifàng”.",
+            "english": "Lately when discussing this topic, we often mention \"摆\" (to place) and \"摆放\" (to arrange)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“保管”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “bǎoguǎn”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"保管\" (to look after), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“闭”和“避”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “bì” hé “bì” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"闭\" (to close) and \"避\" (to avoid) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“补”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “bǔ” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"补\" (to mend) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 摆 / 摆放",
+          "explanation_en": "Use 在……中 / 用……来 to situate 摆 (to place) and 摆放 (to arrange) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 摆 / 摆放 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + bǎi / bǎifàng + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 摆 / 摆放 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“摆”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “bǎi” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"摆\" (to place) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“摆放”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “bǎifàng”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"摆放\" (to arrange), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 保管 / 闭",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 保管 and 闭 across registers.",
+          "pattern_hanzi": "不仅 + 保管 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + bǎoguǎn + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 保管, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“保管”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “bǎoguǎn” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"保管\" (to look after) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“闭”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “bì” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"闭\" (to close) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 摆, 摆放, 保管, 闭, and 避.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“摆”与“摆放”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “bǎi” yǔ “bǎifàng” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"摆\" and \"摆放\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 保管 (to look after).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“保管”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “bǎoguǎn” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"保管\" (to look after)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 闭 (to close).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“闭”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “bì” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"闭\" (to close) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 避 (to avoid).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“避”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “bì”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"避\" (to avoid) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Physical Actions Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“摆”和“摆放”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“保管”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “bǎi” hé “bǎifàng” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “bǎoguǎn” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"摆\" and \"摆放\" is very important. Many learners initially memorize only literal meanings while overlooking how \"保管\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“闭”和“避”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “bì” hé “bì” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"闭\" and \"避\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 保管?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 闭 and 避 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 摆 and 摆放 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“摆”和“摆放”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “bǎi” hé “bǎifàng” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"摆\" and \"摆放\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 保管 (to look after).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“保管”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “bǎoguǎn”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"保管\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 摆 (bǎi) from 摆放 (bǎifàng) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 摆 (bǎi), 摆放 (bǎifàng), 保管 (bǎoguǎn).",
+      "review": {
+        "can_do": [
+          "Use 摆 and 摆放 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 17 physical actions terms."
+        ],
+        "entry_ids": [
+          3610,
+          3611,
+          3622,
+          3652,
+          3653,
+          3667,
+          3702,
+          3706,
+          3755,
+          3770,
+          3811,
+          3837,
+          3898,
+          3904,
+          3927,
+          3931,
+          3934
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-daily-actions-physical-actions-1--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-1--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-physical-actions-1--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-1--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 摆 / 摆放",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-1--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 保管 / 闭",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-physical-actions-1--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-1--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-physical-actions-1--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-1--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-physical-actions-1--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-1--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-1--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-physical-actions-1--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-1--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 保管?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-1--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 摆 (to place) and 摆放 (to arrange).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-1--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “to place”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-1--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “to arrange”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-1--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “to look after”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

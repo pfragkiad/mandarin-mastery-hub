@@ -1,0 +1,1669 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-health-wellbeing-2",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Health & Wellbeing: Part 2",
+    "subtitle": "Key vocabulary including 发育, 防治, 肥胖, 肺, 肺炎",
+    "description": "Learn to discuss health & wellbeing in depth using 19 advanced terms such as 发育, 防治, 肥胖.",
+    "slug": "hsk6-health-wellbeing-2"
+  },
+  "classification": {
+    "primary_topic_id": "health-wellbeing",
+    "topic_ids": [
+      "health-wellbeing"
+    ],
+    "tags": [
+      "health",
+      "medicine",
+      "wellbeing"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Recognize and use core health & wellbeing terms: 发育, 防治, 肥胖, 肺, 肺炎, 服用, 肝.",
+    "Apply 感染, 骨头, 胡子, 患, 患者, 饥饿, 急救 accurately in formal and conversational contexts.",
+    "Integrate 加重, 肩膀, 减压, 尽, 近视 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "仍": "Characters:仍",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "们": "Characters:们",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "伤": "Characters:伤",
+    "估": "Characters:估",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "例": "Characters:例",
+    "供": "Characters:供",
+    "依": "Characters:依",
+    "借": "Characters:借",
+    "停": "Characters:停",
+    "像": "Characters:像",
+    "儿": "Characters:儿",
+    "充": "Characters:充",
+    "先": "Characters:先",
+    "克": "Characters:克",
+    "免": "Characters:免",
+    "全": "Characters:全",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "内": "Characters:内",
+    "农": "Characters:农",
+    "况": "Characters:况",
+    "准": "Characters:准",
+    "减": "Characters:减",
+    "分": "Characters:分",
+    "初": "Characters:初",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "刮": "Characters:刮",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "努": "Characters:努",
+    "包": "Characters:包",
+    "区": "Characters:区",
+    "医": "Characters:医",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "压": "Characters:压",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "受": "Characters:受",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "吸": "Characters:吸",
+    "和": "Characters:和",
+    "咳": "Characters:咳",
+    "喝": "Characters:喝",
+    "嗽": "Characters:嗽",
+    "因": "Characters:因",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坚": "Characters:坚",
+    "境": "Characters:境",
+    "处": "Characters:处",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "姆": "Characters:姆",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "它": "Characters:它",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "害": "Characters:害",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "尽": "Characters:尽",
+    "居": "Characters:居",
+    "展": "Characters:展",
+    "山": "Characters:山",
+    "差": "Characters:差",
+    "己": "Characters:己",
+    "已": "Characters:已",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "度": "Characters:度",
+    "式": "Characters:式",
+    "录": "Characters:录",
+    "影": "Characters:影",
+    "很": "Characters:很",
+    "律": "Characters:律",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "志": "Characters:志",
+    "忽": "Characters:忽",
+    "态": "Characters:态",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "急": "Characters:急",
+    "怪": "Characters:怪",
+    "患": "Characters:患",
+    "情": "Characters:情",
+    "惯": "Characters:惯",
+    "愈": "Characters:愈",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "愿": "Characters:愿",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "户": "Characters:户",
+    "把": "Characters:把",
+    "担": "Characters:担",
+    "择": "Characters:择",
+    "持": "Characters:持",
+    "接": "Characters:接",
+    "措": "Characters:措",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "放": "Characters:放",
+    "故": "Characters:故",
+    "效": "Characters:效",
+    "救": "Characters:救",
+    "文": "Characters:文",
+    "方": "Characters:方",
+    "施": "Characters:施",
+    "旅": "Characters:旅",
+    "无": "Characters:无",
+    "日": "Characters:日",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "昏": "Characters:昏",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "期": "Characters:期",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "染": "Characters:染",
+    "查": "Characters:查",
+    "核": "Characters:核",
+    "检": "Characters:检",
+    "楚": "Characters:楚",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "比": "Characters:比",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "治": "Characters:治",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "海": "Characters:海",
+    "深": "Characters:深",
+    "清": "Characters:清",
+    "渐": "Characters:渐",
+    "灵": "Characters:灵",
+    "灾": "Characters:灾",
+    "炎": "Characters:炎",
+    "点": "Characters:点",
+    "烟": "Characters:烟",
+    "然": "Characters:然",
+    "熟": "Characters:熟",
+    "物": "Characters:物",
+    "状": "Characters:状",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "疗": "Characters:疗",
+    "疾": "Characters:疾",
+    "病": "Characters:病",
+    "痢": "Characters:痢",
+    "的": "Characters:的",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "眠": "Characters:眠",
+    "睡": "Characters:睡",
+    "知": "Characters:知",
+    "破": "Characters:破",
+    "确": "Characters:确",
+    "种": "Characters:种",
+    "积": "Characters:积",
+    "章": "Characters:章",
+    "童": "Characters:童",
+    "等": "Characters:等",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "续": "Characters:续",
+    "综": "Characters:综",
+    "美": "Characters:美",
+    "群": "Characters:群",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "肝": "Characters:肝",
+    "肥": "Characters:肥",
+    "肩": "Characters:肩",
+    "育": "Characters:育",
+    "肺": "Characters:肺",
+    "背": "Characters:背",
+    "胖": "Characters:胖",
+    "胡": "Characters:胡",
+    "能": "Characters:能",
+    "脸": "Characters:脸",
+    "膀": "Characters:膀",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "药": "Characters:药",
+    "虫": "Characters:虫",
+    "蛛": "Characters:蛛",
+    "蜘": "Characters:蜘",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "被": "Characters:被",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "规": "Characters:规",
+    "视": "Characters:视",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "让": "Characters:让",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "评": "Characters:评",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "详": "Characters:详",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "调": "Characters:调",
+    "谢": "Characters:谢",
+    "谨": "Characters:谨",
+    "负": "Characters:负",
+    "质": "Characters:质",
+    "起": "Characters:起",
+    "足": "Characters:足",
+    "转": "Characters:转",
+    "轻": "Characters:轻",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "迷": "Characters:迷",
+    "选": "Characters:选",
+    "逐": "Characters:逐",
+    "通": "Characters:通",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "酒": "Characters:酒",
+    "采": "Characters:采",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "防": "Characters:防",
+    "际": "Characters:际",
+    "降": "Characters:降",
+    "院": "Characters:院",
+    "难": "Characters:难",
+    "雨": "Characters:雨",
+    "非": "Characters:非",
+    "靠": "Characters:靠",
+    "面": "Characters:面",
+    "题": "Characters:题",
+    "食": "Characters:食",
+    "饥": "Characters:饥",
+    "饿": "Characters:饿",
+    "骨": "Characters:骨",
+    "高": "Characters:高",
+    "鱼": "Characters:鱼",
+    "龄": "Characters:龄"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "19 HSK 6 words for health & wellbeing.",
+      "focus": "Master register, collocation, and nuanced usage for 发育, 防治, and 肥胖."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-3958",
+          "hanzi": "发育",
+          "pinyin": "fāyù",
+          "meaning_en": "to develop; to mature",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3958
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3958-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "孩子的发育正常吗？",
+              "pinyin": "Háizi de fāyù zhèngcháng ma?",
+              "english": "Is the child developing normally?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3958-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "充足的睡眠有助于儿童发育。",
+              "pinyin": "Chōngzú de shuìmián yǒuzhùyú értóng fāyù.",
+              "english": "Adequate sleep helps children develop.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3972",
+          "hanzi": "防治",
+          "pinyin": "fángzhì",
+          "meaning_en": "to prevent and cure",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3972
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3972-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这种虫害怎么防治？",
+              "pinyin": "Zhèzhǒng chónghài zěnme fángzhì?",
+              "english": "How do we prevent and control this pest?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3972-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "农户采取综合措施防治病虫害。",
+              "pinyin": "Nónghù cǎiqǔ zōnghé cuòshī fángzhì bìngchónghài.",
+              "english": "Farmers take integrated measures to control pests and diseases.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3980",
+          "hanzi": "肥胖",
+          "pinyin": "féipàng",
+          "meaning_en": "fat; obese",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3980
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3980-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "很多美国人是肥胖的。",
+              "pinyin": "Hěn duō měiguórén shì féipàng de.",
+              "english": "Many Americans are obese.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3980-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "调查记录了不同年龄群体的肥胖比例。",
+              "pinyin": "Diàochá jìlù le bù tóng niánlíng qúntǐ de féipàng bǐlì.",
+              "english": "The survey recorded obesity rates across age groups.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3982",
+          "hanzi": "肺",
+          "pinyin": "fèi",
+          "meaning_en": "lung",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3982
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3982-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "吸烟对肺不好。",
+              "pinyin": "Xīyān duì fèi bùhǎo.",
+              "english": "Smoking is bad for your lungs.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3982-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医生通过影像检查评估肺的状况。",
+              "pinyin": "Yīshēng tōngguò yǐngxiàng jiǎnchá pínggū fèi de zhuàngkuàng.",
+              "english": "The doctor assessed the lungs using medical imaging.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3983",
+          "hanzi": "肺炎",
+          "pinyin": "fèiyán",
+          "meaning_en": "pneumonia; inflammation of the lungs",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3983
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3983-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他得了肺炎，难怪他在不停的咳嗽。",
+              "pinyin": "Tā déle fèiyán, nánguài tā zài bùtíng de késou.",
+              "english": "He's got pneumonia. No wonder he is coughing nonstop.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3983-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老人因肺炎住院接受治疗。",
+              "pinyin": "Lǎorén yīn fèiyán zhùyuàn jiēshòu zhìliáo.",
+              "english": "The elderly patient was hospitalized for pneumonia treatment.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4000",
+          "hanzi": "服用",
+          "pinyin": "fúyòng",
+          "meaning_en": "to take (medicine)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4000
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4000-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "医生让你服用什么药？",
+              "pinyin": "Yīshēng ràng nǐ fúyòng shénme yào?",
+              "english": "What medicine did the doctor tell you to take?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4000-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医生详细说明了药物服用方法。",
+              "pinyin": "Yīshēng xiángxì shuōmíng le yàowù fúyòng fāngfǎ.",
+              "english": "The doctor explained how to take the medicine in detail.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4021",
+          "hanzi": "肝",
+          "pinyin": "gān",
+          "meaning_en": "liver",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4021
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4021-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "喝酒太多会伤肝。",
+              "pinyin": "Hējiǔ tài duō huì shāng gān.",
+              "english": "Drinking too much can damage your liver.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4021-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "肝参与人体内多种物质的代谢。",
+              "pinyin": "Gān cānyù réntǐ nèi duōzhǒng wùzhì de dàixiè.",
+              "english": "The liver helps metabolize many substances in the body.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4025",
+          "hanzi": "感染",
+          "pinyin": "gǎnrǎn",
+          "meaning_en": "to infect; infection; (fig.) to influence",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4025
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4025-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我被他的故事感染了。",
+              "pinyin": "Wǒ bèi tā de gùshi gǎnrǎn le.",
+              "english": "I was very impressed by his story.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4025-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他感染了旅行者的痢疾。",
+              "pinyin": "Tā gǎnrǎn le lǚxíngzhě de lìji.",
+              "english": "He caught the traveler's diarrhea.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4079",
+          "hanzi": "骨头",
+          "pinyin": "gǔtou",
+          "meaning_en": "bone; moral character; bitterness",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4079
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4079-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "鱼里还有骨头，小心。",
+              "pinyin": "Yú lǐ háiyǒu gǔtou, xiǎoxīn.",
+              "english": "There are still bones in the fish; be careful.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4079-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医生检查了骨头愈合的情况。",
+              "pinyin": "Yīshēng jiǎnchá le gǔtou yùhé de qíngkuàng.",
+              "english": "The doctor examined how the bone was healing.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4157",
+          "hanzi": "胡子",
+          "pinyin": "húzi",
+          "meaning_en": "beard; mustache or whiskers; facial hair",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4157
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4157-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "刮胡子时，我把脸刮破了。",
+              "pinyin": "Guā húzi shí, wǒ bǎ liǎn guā pò le.",
+              "english": "I cut myself while shaving.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4157-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他留了胡子，为了让自己看起来更成熟。",
+              "pinyin": "Tā liú le húzi, wèile ràng zìjǐ kànqǐlai gèng chéngshú.",
+              "english": "He grew a beard to look more mature.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4178",
+          "hanzi": "患",
+          "pinyin": "huàn",
+          "meaning_en": "to suffer (from illness); to contract (a disease)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4178
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4178-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他患的是什么病？",
+              "pinyin": "Tā huàn de shì shénme bìng?",
+              "english": "What illness does he have?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4178-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他患病期间仍坚持阅读。",
+              "pinyin": "Tā huàn bìng qījiān réng jiānchí yuèdú.",
+              "english": "He continued reading throughout his illness.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4179",
+          "hanzi": "患者",
+          "pinyin": "huànzhě",
+          "meaning_en": "patient; sufferer",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4179
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4179-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "患者现在处于深度昏迷状态。",
+              "pinyin": "Huànzhě xiànzài chǔyú shēndù hūnmí zhuàngtài.",
+              "english": "The patient is in a deep coma.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4179-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "经过一段时间的治疗，患者病情逐渐好转。",
+              "pinyin": "Jīngguò yī duàn shíjiān de zhìliáo, huànzhě bìngqíng zhújiàn hǎozhuǎn.",
+              "english": "After a period of treatment, the patient's condition gradually improved.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4203",
+          "hanzi": "饥饿",
+          "pinyin": "jī’è",
+          "meaning_en": "hunger; starvation; famine",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4203
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4203-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我是只饥饿的蜘蛛。",
+              "pinyin": "Wǒ shì zhǐ jī’è de zhīzhū.",
+              "english": "I'm a starved spider.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4203-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "志愿者为饥饿的旅客提供食物。",
+              "pinyin": "Zhìyuànzhě wèi jī'è de lǚkè tígōng shíwù.",
+              "english": "Volunteers provided food for hungry travelers.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4218",
+          "hanzi": "急救",
+          "pinyin": "jíjiù",
+          "meaning_en": "to give emergency treatment",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4218
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4218-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你知道海姆利克急救法吗？",
+              "pinyin": "Nǐ zhīdào hǎi mǔ lì kè jíjiù fǎ ma?",
+              "english": "Do you know the Heimlich maneuver?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4218-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医生，请给这孩子急救。",
+              "pinyin": "Yīshēng, qǐng gěi zhè háizi jíjiù.",
+              "english": "Doctor, please give this child first aid.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4231",
+          "hanzi": "加重",
+          "pinyin": "jiāzhòng",
+          "meaning_en": "to make heavier; to emphasize; (of an illness etc) to become more serious",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4231
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4231-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别加重他的负担。",
+              "pinyin": "Bié jiāzhòng tā de fùdān.",
+              "english": "Don't add to his burden.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4231-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "持续降雨加重了山区的灾情。",
+              "pinyin": "Chíxù jiàngyǔ jiāzhòng le shānqū de zāiqíng.",
+              "english": "Continued rain worsened the disaster in the mountains.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4245",
+          "hanzi": "肩膀",
+          "pinyin": "jiānbǎng",
+          "meaning_en": "shoulder",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4245
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4245-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把你的肩膀借给我让我依靠。",
+              "pinyin": "Bǎ nǐ de jiānbǎng jiègěi wǒ ràng wǒ yīkào.",
+              "english": "Lend me your shoulder for me to lean on.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4245-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他把背包轻轻放在肩膀上。",
+              "pinyin": "Tā bǎ bēibāo qīngqīng fàng zài jiānbǎng shàng.",
+              "english": "He gently put the backpack on his shoulder.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4254",
+          "hanzi": "减压",
+          "pinyin": "jiǎnyā",
+          "meaning_en": "to reduce pressure; to relax",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4254
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4254-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你用什么方式减压？",
+              "pinyin": "Nǐ yòng shénme fāngshì jiǎnyā?",
+              "english": "How do you relieve stress?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4254-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "规律运动成为她日常减压的方式。",
+              "pinyin": "Guīlǜ yùndòng chéngwéi tā rìcháng jiǎnyā de fāngshì.",
+              "english": "Regular exercise became her everyday way of relieving stress.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4306",
+          "hanzi": "尽",
+          "pinyin": "jìn",
+          "meaning_en": "to use up; to exhaust; to end",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adverb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4306
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4306-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我已经尽了最大的努力。",
+              "pinyin": "Wǒ yǐjīng jìn le zuì dà de nǔlì.",
+              "english": "I've already done my best.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4306-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "志愿者尽全力帮助受灾居民。",
+              "pinyin": "Zhìyuànzhě jìn quánlì bāngzhù shòuzāi jūmín.",
+              "english": "Volunteers did everything they could to help disaster victims.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4312",
+          "hanzi": "近视",
+          "pinyin": "jìnshì",
+          "meaning_en": "myopic; nearsighted; (fig.) shortsighted",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4312
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4312-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你也近视吗？",
+              "pinyin": "Nǐ yě jìnshì ma?",
+              "english": "Are you short-sighted too?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4312-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "调查记录了学生的近视情况。",
+              "pinyin": "Diàochá jìlù le xuéshēng de jìnshì qíngkuàng.",
+              "english": "The survey recorded cases of short-sightedness among students.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 发育 (fāyù)",
+        "explanation": "发育 (fāyù) means “to develop; to mature” (verb).",
+        "example_id": "ex-3958-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 防治 (fángzhì)",
+        "explanation": "防治 (fángzhì) means “to prevent and cure” (verb).",
+        "example_id": "ex-3972-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-3958-1",
+      "ex-3972-1",
+      "ex-3980-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 肥胖?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 肥胖 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 发育 (to develop) and 防治 (to prevent and cure).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“发育”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“发育”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “fāyù” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “to develop”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "防治",
+              "pinyin": "fángzhì",
+              "meaning_en": "to prevent and cure"
+            },
+            {
+              "id": "b",
+              "hanzi": "肥胖",
+              "pinyin": "féipàng",
+              "meaning_en": "fat"
+            },
+            {
+              "id": "c",
+              "hanzi": "发育",
+              "pinyin": "fāyù",
+              "meaning_en": "to develop"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "发育 (fāyù) means “to develop”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “to prevent and cure”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "肥胖",
+              "pinyin": "féipàng",
+              "meaning_en": "fat"
+            },
+            {
+              "id": "b",
+              "hanzi": "防治",
+              "pinyin": "fángzhì",
+              "meaning_en": "to prevent and cure"
+            },
+            {
+              "id": "c",
+              "hanzi": "发育",
+              "pinyin": "fāyù",
+              "meaning_en": "to develop"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "防治 (fángzhì) means “to prevent and cure”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “fat”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "肥胖",
+              "pinyin": "féipàng",
+              "meaning_en": "fat"
+            },
+            {
+              "id": "b",
+              "hanzi": "发育",
+              "pinyin": "fāyù",
+              "meaning_en": "to develop"
+            },
+            {
+              "id": "c",
+              "hanzi": "防治",
+              "pinyin": "fángzhì",
+              "meaning_en": "to prevent and cure"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "肥胖 (féipàng) means “fat”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Health & Wellbeing",
+        "context_en": "Two advanced learners review how key health & wellbeing terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“发育”和“防治”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “fāyù” hé “fángzhì”.",
+            "english": "Lately when discussing this topic, we often mention \"发育\" (to develop) and \"防治\" (to prevent and cure)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“肥胖”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “féipàng”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"肥胖\" (fat), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“肺”和“肺炎”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “fèi” hé “fèiyán” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"肺\" (lung) and \"肺炎\" (pneumonia) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“服用”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “fúyòng” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"服用\" (to take (medicine)) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 发育 / 防治",
+          "explanation_en": "Use 在……中 / 用……来 to situate 发育 (to develop) and 防治 (to prevent and cure) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 发育 / 防治 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + fāyù / fángzhì + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 发育 / 防治 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“发育”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “fāyù” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"发育\" (to develop) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“防治”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “fángzhì”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"防治\" (to prevent and cure), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 肥胖 / 肺",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 肥胖 and 肺 across registers.",
+          "pattern_hanzi": "不仅 + 肥胖 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + féipàng + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 肥胖, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“肥胖”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “féipàng” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"肥胖\" (fat) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“肺”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “fèi” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"肺\" (lung) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 发育, 防治, 肥胖, 肺, and 肺炎.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“发育”与“防治”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “fāyù” yǔ “fángzhì” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"发育\" and \"防治\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 肥胖 (fat).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“肥胖”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “féipàng” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"肥胖\" (fat)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 肺 (lung).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“肺”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “fèi” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"肺\" (lung) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 肺炎 (pneumonia).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“肺炎”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “fèiyán”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"肺炎\" (pneumonia) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Health & Wellbeing Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“发育”和“防治”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“肥胖”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “fāyù” hé “fángzhì” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “féipàng” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"发育\" and \"防治\" is very important. Many learners initially memorize only literal meanings while overlooking how \"肥胖\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“肺”和“肺炎”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “fèi” hé “fèiyán” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"肺\" and \"肺炎\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 肥胖?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 肺 and 肺炎 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 发育 and 防治 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“发育”和“防治”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “fāyù” hé “fángzhì” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"发育\" and \"防治\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 肥胖 (fat).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“肥胖”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “féipàng”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"肥胖\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 发育 (fāyù) from 防治 (fángzhì) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Watch polyphonic characters and tone accuracy in this lesson, especially 发 (fā / fà) in 发育, 重 (zhòng / chóng) in 加重.",
+      "review": {
+        "can_do": [
+          "Use 发育 and 防治 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 19 health & wellbeing terms."
+        ],
+        "entry_ids": [
+          3958,
+          3972,
+          3980,
+          3982,
+          3983,
+          4000,
+          4021,
+          4025,
+          4079,
+          4157,
+          4178,
+          4179,
+          4203,
+          4218,
+          4231,
+          4245,
+          4254,
+          4306,
+          4312
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-health-wellbeing-2--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-health-wellbeing-2--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-health-wellbeing-2--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-health-wellbeing-2--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 发育 / 防治",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-health-wellbeing-2--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 肥胖 / 肺",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-health-wellbeing-2--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-health-wellbeing-2--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-health-wellbeing-2--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-health-wellbeing-2--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-health-wellbeing-2--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-health-wellbeing-2--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-health-wellbeing-2--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-health-wellbeing-2--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-health-wellbeing-2--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 肥胖?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-health-wellbeing-2--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 发育 (to develop) and 防治 (to prevent and cure).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-health-wellbeing-2--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “to develop”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-health-wellbeing-2--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “to prevent and cure”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-health-wellbeing-2--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “fat”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

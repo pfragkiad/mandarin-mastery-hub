@@ -1,0 +1,940 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-animals-weather-animals-wildlife",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Wildlife",
+    "subtitle": "Key vocabulary including 公, 狼, 母, 鲨鱼, 野生",
+    "description": "Learn to discuss wildlife in depth using 5 advanced terms such as 公, 狼, 母.",
+    "slug": "hsk6-animals-weather-animals-wildlife"
+  },
+  "classification": {
+    "primary_topic_id": "animals-weather",
+    "topic_ids": [
+      "animals-weather"
+    ],
+    "tags": [
+      "animals",
+      "nature",
+      "ecology"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "animals-wildlife",
+    "subtopic_ids": [
+      "animals-wildlife"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core wildlife terms: 公, 狼.",
+    "Apply 母, 鲨鱼 accurately in formal and conversational contexts.",
+    "Integrate 野生 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "们": "Characters:们",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "使": "Characters:使",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "兔": "Characters:兔",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "准": "Characters:准",
+    "分": "Characters:分",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "叫": "Characters:叫",
+    "合": "Characters:合",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "员": "Characters:员",
+    "和": "Characters:和",
+    "因": "Characters:因",
+    "围": "Characters:围",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "境": "Characters:境",
+    "声": "Characters:声",
+    "多": "Characters:多",
+    "夜": "Characters:夜",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "差": "Characters:差",
+    "带": "Characters:带",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "幼": "Characters:幼",
+    "度": "Characters:度",
+    "式": "Characters:式",
+    "录": "Characters:录",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "思": "Characters:思",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "把": "Characters:把",
+    "择": "Characters:择",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "效": "Characters:效",
+    "文": "Characters:文",
+    "无": "Characters:无",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "林": "Characters:林",
+    "果": "Characters:果",
+    "树": "Characters:树",
+    "核": "Characters:核",
+    "森": "Characters:森",
+    "楚": "Characters:楚",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "母": "Characters:母",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "法": "Characters:法",
+    "洲": "Characters:洲",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "清": "Characters:清",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "牙": "Characters:牙",
+    "物": "Characters:物",
+    "狼": "Characters:狼",
+    "猫": "Characters:猫",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "着": "Characters:着",
+    "研": "Characters:研",
+    "确": "Characters:确",
+    "积": "Characters:积",
+    "究": "Characters:究",
+    "穿": "Characters:穿",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "色": "Characters:色",
+    "范": "Characters:范",
+    "菇": "Characters:菇",
+    "蘑": "Characters:蘑",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谨": "Characters:谨",
+    "起": "Characters:起",
+    "边": "Characters:边",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "野": "Characters:野",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "阅": "Characters:阅",
+    "际": "Characters:际",
+    "院": "Characters:院",
+    "难": "Characters:难",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "题": "Characters:题",
+    "高": "Characters:高",
+    "鱼": "Characters:鱼",
+    "鲨": "Characters:鲨",
+    "鸡": "Characters:鸡",
+    "鸣": "Characters:鸣",
+    "鹿": "Characters:鹿",
+    "齿": "Characters:齿"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "5 HSK 6 words for wildlife.",
+      "focus": "Master register, collocation, and nuanced usage for 公, 狼, and 母."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-4052",
+          "hanzi": "公",
+          "pinyin": "gōng",
+          "meaning_en": "male (of animals); public",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "animals-wildlife",
+          "subtopic_ids": [
+            "animals-wildlife"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4052
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4052-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这只兔子是公的吧？",
+              "pinyin": "Zhè zhī tùzi shì gōng de ba?",
+              "english": "This rabbit is male, right?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4052-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公鸡在院子里高声鸣叫。",
+              "pinyin": "Gōngjī zài yuànzi lǐ gāoshēng míngjiào.",
+              "english": "The rooster crowed loudly in the courtyard.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4420",
+          "hanzi": "狼",
+          "pinyin": "láng",
+          "meaning_en": "wolf",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "animals-wildlife",
+          "subtopic_ids": [
+            "animals-wildlife"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4420
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4420-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那边是不是有狼？",
+              "pinyin": "Nàbiān shìbushì yǒu láng?",
+              "english": "Is there a wolf over there?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4420-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "狼在夜色中穿过森林。",
+              "pinyin": "Láng zài yèsè zhōng chuānguò sēnlín.",
+              "english": "The wolf crossed the forest in the darkness.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4538",
+          "hanzi": "母",
+          "pinyin": "mǔ",
+          "meaning_en": "female (of animals)",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "animals-wildlife",
+          "subtopic_ids": [
+            "animals-wildlife"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4538
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4538-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这只是母猫吗？",
+              "pinyin": "Zhè zhī shì mǔmāo ma?",
+              "english": "Is this a female cat?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4538-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "母鹿带着幼鹿穿过树林。",
+              "pinyin": "Mǔ lù dài zhe yòu lù chuānguò shùlín.",
+              "english": "The doe led her fawn through the woods.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4735",
+          "hanzi": "鲨鱼",
+          "pinyin": "shāyú",
+          "meaning_en": "shark",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "animals-wildlife",
+          "subtopic_ids": [
+            "animals-wildlife"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4735
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4735-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那是鲨鱼的牙齿吗？",
+              "pinyin": "Nàshi shāyú de yáchǐ ma?",
+              "english": "Is that a shark's tooth?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4735-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究人员记录了鲨鱼的活动范围。",
+              "pinyin": "Yánjiū rényuán jìlù le shāyú de huódòng fànwéi.",
+              "english": "Researchers recorded the sharks' range of movement.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5132",
+          "hanzi": "野生",
+          "pinyin": "yěshēng",
+          "meaning_en": "(of animals, plants etc) wild",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "animals-wildlife",
+          "subtopic_ids": [
+            "animals-wildlife"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5132
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5132-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是野生蘑菇吗？",
+              "pinyin": "Zhè shì yěshēng mógū ma?",
+              "english": "Is this a wild mushroom?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5132-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "为了看野生动物，他去了非洲。",
+              "pinyin": "Wèile kàn yěshēng dòngwù, tā qù le Fēizhōu.",
+              "english": "He went to Africa to see wild animals.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 公 (gōng)",
+        "explanation": "公 (gōng) means “male (of animals); public” (adjective).",
+        "example_id": "ex-4052-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 狼 (láng)",
+        "explanation": "狼 (láng) means “wolf” (noun).",
+        "example_id": "ex-4420-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-4052-1",
+      "ex-4420-1",
+      "ex-4538-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 母?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 母 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 公 (male (of animals)) and 狼 (wolf).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“公”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“公”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “gōng” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “male (of animals)”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "狼",
+              "pinyin": "láng",
+              "meaning_en": "wolf"
+            },
+            {
+              "id": "b",
+              "hanzi": "母",
+              "pinyin": "mǔ",
+              "meaning_en": "female (of animals)"
+            },
+            {
+              "id": "c",
+              "hanzi": "公",
+              "pinyin": "gōng",
+              "meaning_en": "male (of animals)"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "公 (gōng) means “male (of animals)”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “wolf”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "母",
+              "pinyin": "mǔ",
+              "meaning_en": "female (of animals)"
+            },
+            {
+              "id": "b",
+              "hanzi": "狼",
+              "pinyin": "láng",
+              "meaning_en": "wolf"
+            },
+            {
+              "id": "c",
+              "hanzi": "公",
+              "pinyin": "gōng",
+              "meaning_en": "male (of animals)"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "狼 (láng) means “wolf”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “female (of animals)”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "母",
+              "pinyin": "mǔ",
+              "meaning_en": "female (of animals)"
+            },
+            {
+              "id": "b",
+              "hanzi": "公",
+              "pinyin": "gōng",
+              "meaning_en": "male (of animals)"
+            },
+            {
+              "id": "c",
+              "hanzi": "狼",
+              "pinyin": "láng",
+              "meaning_en": "wolf"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "母 (mǔ) means “female (of animals)”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Wildlife",
+        "context_en": "Two advanced learners review how key wildlife terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“公”和“狼”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “gōng” hé “láng”.",
+            "english": "Lately when discussing this topic, we often mention \"公\" (male (of animals)) and \"狼\" (wolf)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“母”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “mǔ”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"母\" (female (of animals)), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“鲨鱼”和“野生”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “shāyú” hé “yěshēng” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"鲨鱼\" (shark) and \"野生\" ((of animals, plants etc) wild) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“公”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “gōng” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"公\" (male (of animals)) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 公 / 狼",
+          "explanation_en": "Use 在……中 / 用……来 to situate 公 (male (of animals)) and 狼 (wolf) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 公 / 狼 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + gōng / láng + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 公 / 狼 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“公”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “gōng” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"公\" (male (of animals)) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“狼”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “láng”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"狼\" (wolf), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 母 / 鲨鱼",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 母 and 鲨鱼 across registers.",
+          "pattern_hanzi": "不仅 + 母 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + mǔ + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 母, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“母”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “mǔ” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"母\" (female (of animals)) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“鲨鱼”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “shāyú” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"鲨鱼\" (shark) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 公, 狼, 母, 鲨鱼, and 野生.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“公”与“狼”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “gōng” yǔ “láng” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"公\" and \"狼\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 母 (female (of animals)).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“母”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “mǔ” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"母\" (female (of animals))."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 鲨鱼 (shark).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“鲨鱼”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “shāyú” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"鲨鱼\" (shark) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 野生 ((of animals, plants etc) wild).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“野生”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “yěshēng”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"野生\" ((of animals, plants etc) wild) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Wildlife Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“公”和“狼”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“母”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “gōng” hé “láng” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “mǔ” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"公\" and \"狼\" is very important. Many learners initially memorize only literal meanings while overlooking how \"母\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“鲨鱼”和“野生”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “shāyú” hé “yěshēng” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"鲨鱼\" and \"野生\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 母?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 鲨鱼 and 野生 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 公 and 狼 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“公”和“狼”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “gōng” hé “láng” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"公\" and \"狼\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 母 (female (of animals)).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“母”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “mǔ”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"母\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 公 (gōng) from 狼 (láng) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 公 (gōng), 狼 (láng), 母 (mǔ).",
+      "review": {
+        "can_do": [
+          "Use 公 and 狼 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 5 wildlife terms."
+        ],
+        "entry_ids": [
+          4052,
+          4420,
+          4538,
+          4735,
+          5132
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-animals-weather-animals-wildlife--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-animals-weather-animals-wildlife--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-animals-weather-animals-wildlife--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-animals-weather-animals-wildlife--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 公 / 狼",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-animals-weather-animals-wildlife--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 母 / 鲨鱼",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-animals-weather-animals-wildlife--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-animals-weather-animals-wildlife--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-animals-weather-animals-wildlife--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-animals-weather-animals-wildlife--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-animals-weather-animals-wildlife--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-animals-weather-animals-wildlife--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-animals-weather-animals-wildlife--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-animals-weather-animals-wildlife--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-animals-weather-animals-wildlife--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 母?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-animals-weather-animals-wildlife--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 公 (male (of animals)) and 狼 (wolf).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-animals-weather-animals-wildlife--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “male (of animals)”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-animals-weather-animals-wildlife--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “wolf”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-animals-weather-animals-wildlife--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “female (of animals)”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

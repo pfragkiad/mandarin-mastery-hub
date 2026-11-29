@@ -1,0 +1,1751 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-science-technology-science-research-1",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Science & Research: Part 1",
+    "subtitle": "Key vocabulary including 传输, 传真, 蛋白质, 地质, 电力",
+    "description": "Learn to discuss science & research in depth using 20 advanced terms such as 传输, 传真, 蛋白质.",
+    "slug": "hsk6-science-technology-science-research-1"
+  },
+  "classification": {
+    "primary_topic_id": "science-technology",
+    "topic_ids": [
+      "science-technology"
+    ],
+    "tags": [
+      "science",
+      "technology",
+      "research"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "science-research",
+    "subtopic_ids": [
+      "science-research"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core science & research terms: 传输, 传真, 蛋白质, 地质, 电力, 电源, 多媒体.",
+    "Apply 二氧化碳, 风力, 概率, 高新技术, 固体, 故障, 管道 accurately in formal and conversational contexts.",
+    "Integrate 合成, 化石, 话筒, 还原, 机械, 机制 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "业": "Characters:业",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "丰": "Characters:丰",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "二": "Characters:二",
+    "交": "Characters:交",
+    "产": "Characters:产",
+    "人": "Characters:人",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "介": "Characters:介",
+    "从": "Characters:从",
+    "以": "Characters:以",
+    "仪": "Characters:仪",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "传": "Characters:传",
+    "估": "Characters:估",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "供": "Characters:供",
+    "保": "Characters:保",
+    "修": "Characters:修",
+    "停": "Characters:停",
+    "先": "Characters:先",
+    "光": "Characters:光",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "关": "Characters:关",
+    "兴": "Characters:兴",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "冰": "Characters:冰",
+    "况": "Characters:况",
+    "准": "Characters:准",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "切": "Characters:切",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "功": "Characters:功",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "努": "Characters:努",
+    "化": "Characters:化",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "厂": "Characters:厂",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "含": "Characters:含",
+    "员": "Characters:员",
+    "和": "Characters:和",
+    "器": "Characters:器",
+    "因": "Characters:因",
+    "固": "Characters:固",
+    "图": "Characters:图",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "堵": "Characters:堵",
+    "境": "Characters:境",
+    "增": "Characters:增",
+    "备": "Characters:备",
+    "复": "Characters:复",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "媒": "Characters:媒",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "存": "Characters:存",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "室": "Characters:室",
+    "家": "Characters:家",
+    "宾": "Characters:宾",
+    "富": "Characters:富",
+    "对": "Characters:对",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "层": "Characters:层",
+    "展": "Characters:展",
+    "岩": "Characters:岩",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "应": "Characters:应",
+    "度": "Characters:度",
+    "建": "Characters:建",
+    "式": "Characters:式",
+    "引": "Characters:引",
+    "张": "Characters:张",
+    "强": "Characters:强",
+    "录": "Characters:录",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "您": "Characters:您",
+    "情": "Characters:情",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "所": "Characters:所",
+    "手": "Characters:手",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "择": "Characters:择",
+    "拿": "Characters:拿",
+    "持": "Characters:持",
+    "捂": "Characters:捂",
+    "据": "Characters:据",
+    "掉": "Characters:掉",
+    "接": "Characters:接",
+    "推": "Characters:推",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "揭": "Characters:揭",
+    "搭": "Characters:搭",
+    "故": "Characters:故",
+    "效": "Characters:效",
+    "教": "Characters:教",
+    "数": "Characters:数",
+    "整": "Characters:整",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "断": "Characters:断",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "暂": "Characters:暂",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "术": "Characters:术",
+    "机": "Characters:机",
+    "材": "Characters:材",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "查": "Characters:查",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "械": "Characters:械",
+    "检": "Characters:检",
+    "楚": "Characters:楚",
+    "概": "Characters:概",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "气": "Characters:气",
+    "氧": "Characters:氧",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "测": "Characters:测",
+    "浓": "Characters:浓",
+    "液": "Characters:液",
+    "清": "Characters:清",
+    "渡": "Characters:渡",
+    "源": "Characters:源",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "煤": "Characters:煤",
+    "照": "Characters:照",
+    "燃": "Characters:燃",
+    "片": "Characters:片",
+    "率": "Characters:率",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "白": "Characters:白",
+    "的": "Characters:的",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "石": "Characters:石",
+    "研": "Characters:研",
+    "确": "Characters:确",
+    "碳": "Characters:碳",
+    "示": "Characters:示",
+    "种": "Characters:种",
+    "积": "Characters:积",
+    "程": "Characters:程",
+    "稳": "Characters:稳",
+    "究": "Characters:究",
+    "站": "Characters:站",
+    "章": "Characters:章",
+    "笔": "Characters:笔",
+    "等": "Characters:等",
+    "筒": "Characters:筒",
+    "管": "Characters:管",
+    "类": "Characters:类",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "纤": "Characters:纤",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "绍": "Characters:绍",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "胞": "Characters:胞",
+    "能": "Characters:能",
+    "脑": "Characters:脑",
+    "腐": "Characters:腐",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "色": "Characters:色",
+    "蛋": "Characters:蛋",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "褐": "Characters:褐",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "视": "Characters:视",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "调": "Characters:调",
+    "谨": "Characters:谨",
+    "豆": "Characters:豆",
+    "质": "Characters:质",
+    "起": "Characters:起",
+    "越": "Characters:越",
+    "趣": "Characters:趣",
+    "轮": "Characters:轮",
+    "输": "Characters:输",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "送": "Characters:送",
+    "选": "Characters:选",
+    "通": "Characters:通",
+    "速": "Characters:速",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "阅": "Characters:阅",
+    "际": "Characters:际",
+    "障": "Characters:障",
+    "难": "Characters:难",
+    "雨": "Characters:雨",
+    "需": "Characters:需",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "项": "Characters:项",
+    "题": "Characters:题",
+    "风": "Characters:风",
+    "验": "Characters:验",
+    "高": "Characters:高",
+    "鱼": "Characters:鱼"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "20 HSK 6 words for science & research.",
+      "focus": "Master register, collocation, and nuanced usage for 传输, 传真, and 蛋白质."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-3806",
+          "hanzi": "传输",
+          "pinyin": "chuánshū",
+          "meaning_en": "to transmit",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "science-research",
+          "subtopic_ids": [
+            "science-research"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3806
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3806-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "文件还在传输吗？",
+              "pinyin": "Wénjiàn hái zài chuánshū ma?",
+              "english": "Is the file still being transmitted?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3806-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "光纤可以高速传输数据。",
+              "pinyin": "Guāngxiān kěyǐ gāosù chuánshū shùjù.",
+              "english": "Optical fibers can transmit data at high speed.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3807",
+          "hanzi": "传真",
+          "pinyin": "chuánzhēn",
+          "meaning_en": "a fax",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "science-research",
+          "subtopic_ids": [
+            "science-research"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3807
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3807-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "您能把地图传真给我吗？",
+              "pinyin": "Nín néng bǎ dìtú chuánzhēn gěi wǒ ma?",
+              "english": "Could you send me a map by facsimile?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3807-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "对方通过传真发送了合同。",
+              "pinyin": "Duìfāng tōngguò chuánzhēn fāsòng le hétóng.",
+              "english": "The other party sent the contract by fax.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3866",
+          "hanzi": "蛋白质",
+          "pinyin": "dànbáizhì",
+          "meaning_en": "protein",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "science-research",
+          "subtopic_ids": [
+            "science-research"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3866
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3866-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "豆腐含蛋白质吗？",
+              "pinyin": "Dòufu hán dànbáizhì ma?",
+              "english": "Does tofu contain protein?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3866-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "豆腐含有丰富的蛋白质。",
+              "pinyin": "Dòufu hányǒu fēngfù de dànbáizhì.",
+              "english": "Tofu is rich in protein.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3895",
+          "hanzi": "地质",
+          "pinyin": "dìzhì",
+          "meaning_en": "geology",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "science-research",
+          "subtopic_ids": [
+            "science-research"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3895
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3895-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你对地质感兴趣吗？",
+              "pinyin": "Nǐ duì dìzhì gǎn xìngqù ma?",
+              "english": "Are you interested in geology?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3895-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "地质调查揭示了岩层的变化。",
+              "pinyin": "Dìzhì diàochá jiēshì le yáncéng de biànhuà.",
+              "english": "The geological survey revealed changes in the rock layers.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3901",
+          "hanzi": "电力",
+          "pinyin": "diànlì",
+          "meaning_en": "electrical power; electricity",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "science-research",
+          "subtopic_ids": [
+            "science-research"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3901
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3901-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这台设备需要多少电力？",
+              "pinyin": "Zhè tái shèbèi xūyào duōshao diànlì?",
+              "english": "How much electrical power does this device need?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3901-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新建电站提高了电力供应能力。",
+              "pinyin": "Xīnjiàn diànzhàn tígāo le diànlì gōngyìng nénglì.",
+              "english": "The new power station increased electricity-supply capacity.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3902",
+          "hanzi": "电源",
+          "pinyin": "diànyuán",
+          "meaning_en": "power supply; power source",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "science-research",
+          "subtopic_ids": [
+            "science-research"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3902
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3902-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "先把电源关掉吧。",
+              "pinyin": "Xiān bǎ diànyuán guāndiào ba.",
+              "english": "Turn off the power first.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3902-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "检修前，工人切断了设备电源。",
+              "pinyin": "Jiǎnxiū qián, gōngrén qiēduàn le shèbèi diànyuán.",
+              "english": "The worker disconnected the equipment's power before maintenance.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3938",
+          "hanzi": "多媒体",
+          "pinyin": "duōméitǐ",
+          "meaning_en": "multimedia",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "science-research",
+          "subtopic_ids": [
+            "science-research"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3938
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3938-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "教室里有多媒体设备吗？",
+              "pinyin": "Jiàoshì lǐ yǒu duōméitǐ shèbèi ma?",
+              "english": "Does the classroom have multimedia equipment?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3938-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "教师运用多媒体展示实验过程。",
+              "pinyin": "Jiàoshī yùnyòng duōméitǐ zhǎnshì shíyàn guòchéng.",
+              "english": "The teacher used multimedia to demonstrate the experiment.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3948",
+          "hanzi": "二氧化碳",
+          "pinyin": "èryǎnghuàtàn",
+          "meaning_en": "carbon dioxide CO2",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "science-research",
+          "subtopic_ids": [
+            "science-research"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3948
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3948-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个仪器能测二氧化碳吗？",
+              "pinyin": "Zhège yíqì néngcè èryǎnghuàtàn ma?",
+              "english": "Can this instrument measure carbon dioxide?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3948-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "仪器记录了二氧化碳的浓度。",
+              "pinyin": "Yíqì jìlù le èryǎnghuàtàn de nóngdù.",
+              "english": "The instrument recorded the carbon-dioxide concentration.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3993",
+          "hanzi": "风力",
+          "pinyin": "fēnglì",
+          "meaning_en": "wind force; wind power",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "science-research",
+          "subtopic_ids": [
+            "science-research"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3993
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3993-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今天风力有多大？",
+              "pinyin": "Jīntiān fēnglì yǒu duōdà?",
+              "english": "How strong is the wind today?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3993-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "风力增强后，渡轮暂停运行。",
+              "pinyin": "Fēnglì zēngqiáng hòu, dùlún zàntíng yùnxíng.",
+              "english": "The ferry stopped operating when the wind grew stronger.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4016",
+          "hanzi": "概率",
+          "pinyin": "gàilǜ",
+          "meaning_en": "probability (math.)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "science-research",
+          "subtopic_ids": [
+            "science-research"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4016
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4016-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "下雨的概率高吗？",
+              "pinyin": "Xià yǔ de gàilǜ gāo ma?",
+              "english": "Is rain very likely?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4016-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "样本越大，估计的概率通常越稳定。",
+              "pinyin": "Yàngběn yuè dà, gūjì de gàilǜ tōngcháng yuè wěndìng.",
+              "english": "With larger samples, probability estimates are generally more stable.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4037",
+          "hanzi": "高新技术",
+          "pinyin": "gāoxīn-jìshù",
+          "meaning_en": "high tech; high technology",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "science-research",
+          "subtopic_ids": [
+            "science-research"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4037
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4037-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你想从事高新技术行业吗？",
+              "pinyin": "Nǐ xiǎng cóngshì gāoxīn jìshù hángyè ma?",
+              "english": "Do you want to work in a high-tech industry?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4037-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "高新技术推动了产业升级。",
+              "pinyin": "Gāoxīn jìshù tuīdòng le chǎnyè shēngjí.",
+              "english": "Advanced technology has driven industrial upgrading.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4081",
+          "hanzi": "固体",
+          "pinyin": "gùtǐ",
+          "meaning_en": "solid",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "science-research",
+          "subtopic_ids": [
+            "science-research"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4081
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4081-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "冰是固体，水是液体。",
+              "pinyin": "Bīngshì gùtǐ, shuǐshì yètǐ.",
+              "english": "Ice is a solid, and water is a liquid.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4081-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "实验中产生了少量白色固体。",
+              "pinyin": "Shíyàn zhōng chǎnshēng le shǎoliàng báisè gùtǐ.",
+              "english": "The experiment produced a small amount of white solid material.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4082",
+          "hanzi": "故障",
+          "pinyin": "gùzhàng",
+          "meaning_en": "malfunction; breakdown; defect",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "science-research",
+          "subtopic_ids": [
+            "science-research"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4082
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4082-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我的笔记本电脑发生故障了。",
+              "pinyin": "Wǒ de bǐjìběndiànnǎo fāshēng gùzhàng le.",
+              "english": "My laptop crashed.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4082-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我的电视机出故障了，所以我不得不拿去修。",
+              "pinyin": "Wǒ de diànshìjī chū gùzhàng le, suǒyǐ wǒ bùdébù ná qù xiū.",
+              "english": "My television was broken down, so I had to get it repaired.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4095",
+          "hanzi": "管道",
+          "pinyin": "guǎndào",
+          "meaning_en": "tubing; pipeline; (fig.) channel",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "science-research",
+          "subtopic_ids": [
+            "science-research"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4095
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4095-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "是不是管道堵了？",
+              "pinyin": "Shìbushì guǎndào dǔ le?",
+              "english": "Is the pipe blocked?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4095-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员定期检查地下管道。",
+              "pinyin": "Gōngzuòrényuán dìngqī jiǎnchá dìxià guǎndào.",
+              "english": "Staff regularly inspect the underground pipes.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4138",
+          "hanzi": "合成",
+          "pinyin": "héchéng",
+          "meaning_en": "to compose; to constitute",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "science-research",
+          "subtopic_ids": [
+            "science-research"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4138
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4138-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这张照片是合成的吗？",
+              "pinyin": "Zhè zhāng zhàopiàn shì héchéng de ma?",
+              "english": "Is this photograph a composite?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4138-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "实验室成功合成了一种新材料。",
+              "pinyin": "Shíyànshì chénggōng héchéng le yīzhǒng xīn cáiliào.",
+              "english": "The laboratory successfully synthesized a new material.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4166",
+          "hanzi": "化石",
+          "pinyin": "huàshí",
+          "meaning_en": "fossil",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "science-research",
+          "subtopic_ids": [
+            "science-research"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4166
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4166-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "褐煤是一种化石燃料。",
+              "pinyin": "Hèméi shì yīzhǒng huàshí ránliào.",
+              "english": "Lignite is a fossil fuel.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4166-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "岩层中发现了保存完整的鱼类化石。",
+              "pinyin": "Yáncéng zhōng fāxiàn le bǎocún wánzhěng de yúlèi huàshí.",
+              "english": "A well-preserved fish fossil was found in the rock layer.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4170",
+          "hanzi": "话筒",
+          "pinyin": "huàtǒng",
+          "meaning_en": "microphone; (telephone) receiver; handset; megaphone",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "science-research",
+          "subtopic_ids": [
+            "science-research"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4170
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4170-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "她用手捂住了电话的话筒。",
+              "pinyin": "Tā yòng shǒu wǔzhù le diànhuà de huàtǒng.",
+              "english": "She covered the mouthpiece of the phone with her hand.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4170-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "主持人拿起话筒介绍来宾。",
+              "pinyin": "Zhǔchí rén ná qǐ huàtǒng jièshào láibīn.",
+              "english": "The host picked up the microphone to introduce the guests.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4175",
+          "hanzi": "还原",
+          "pinyin": "huányuán",
+          "meaning_en": "to restore to the original state; to reconstruct (an event)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "science-research",
+          "subtopic_ids": [
+            "science-research"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4175
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4175-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你能把现场还原出来吗？",
+              "pinyin": "Nǐ néng bǎ xiànchǎng huányuán chūlái ma?",
+              "english": "Can you reconstruct the scene?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4175-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "调查人员努力还原事件的真实情况。",
+              "pinyin": "Diàochárényuán nǔlì huányuán shìjiàn de zhēnshí qíngkuàng.",
+              "english": "Investigators worked to establish the true circumstances of the incident.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4205",
+          "hanzi": "机械",
+          "pinyin": "jīxiè",
+          "meaning_en": "machine; machinery; mechanical; (fig.) rigid; inflexible",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "science-research",
+          "subtopic_ids": [
+            "science-research"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4205
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4205-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这项工作能用机械完成吗？",
+              "pinyin": "Zhè xiàng gōngzuò néng yòng jīxiè wánchéng ma?",
+              "english": "Can this job be done by machinery?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4205-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工厂引入机械设备提高生产效率。",
+              "pinyin": "Gōngchǎng yǐnrù jīxiè shèbèi tígāo shēngchǎn xiàolǜ.",
+              "english": "The factory introduced machinery to improve production efficiency.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4207",
+          "hanzi": "机制",
+          "pinyin": "jīzhì",
+          "meaning_en": "mechanism",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "science-technology",
+          "topic_ids": [
+            "science-technology"
+          ],
+          "primary_subtopic_id": "science-research",
+          "subtopic_ids": [
+            "science-research"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4207
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4207-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个机制是怎么运作的？",
+              "pinyin": "Zhège jīzhì shì zěnme yùnzuò de?",
+              "english": "How does this mechanism work?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4207-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究揭示了细胞修复的机制。",
+              "pinyin": "Yánjiū jiēshì le xìbāo xiūfù de jīzhì.",
+              "english": "The study revealed the mechanism of cell repair.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 传输 (chuánshū)",
+        "explanation": "传输 (chuánshū) means “to transmit” (verb).",
+        "example_id": "ex-3806-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 传真 (chuánzhēn)",
+        "explanation": "传真 (chuánzhēn) means “a fax” (noun).",
+        "example_id": "ex-3807-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-3806-1",
+      "ex-3807-1",
+      "ex-3866-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 蛋白质?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 蛋白质 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 传输 (to transmit) and 传真 (a fax).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“传输”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“传输”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “chuánshū” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “to transmit”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "传真",
+              "pinyin": "chuánzhēn",
+              "meaning_en": "a fax"
+            },
+            {
+              "id": "b",
+              "hanzi": "蛋白质",
+              "pinyin": "dànbáizhì",
+              "meaning_en": "protein"
+            },
+            {
+              "id": "c",
+              "hanzi": "传输",
+              "pinyin": "chuánshū",
+              "meaning_en": "to transmit"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "传输 (chuánshū) means “to transmit”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “a fax”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "蛋白质",
+              "pinyin": "dànbáizhì",
+              "meaning_en": "protein"
+            },
+            {
+              "id": "b",
+              "hanzi": "传真",
+              "pinyin": "chuánzhēn",
+              "meaning_en": "a fax"
+            },
+            {
+              "id": "c",
+              "hanzi": "传输",
+              "pinyin": "chuánshū",
+              "meaning_en": "to transmit"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "传真 (chuánzhēn) means “a fax”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “protein”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "蛋白质",
+              "pinyin": "dànbáizhì",
+              "meaning_en": "protein"
+            },
+            {
+              "id": "b",
+              "hanzi": "传输",
+              "pinyin": "chuánshū",
+              "meaning_en": "to transmit"
+            },
+            {
+              "id": "c",
+              "hanzi": "传真",
+              "pinyin": "chuánzhēn",
+              "meaning_en": "a fax"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "蛋白质 (dànbáizhì) means “protein”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Science & Research",
+        "context_en": "Two advanced learners review how key science & research terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“传输”和“传真”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “chuánshū” hé “chuánzhēn”.",
+            "english": "Lately when discussing this topic, we often mention \"传输\" (to transmit) and \"传真\" (a fax)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“蛋白质”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “dànbáizhì”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"蛋白质\" (protein), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“地质”和“电力”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “dìzhì” hé “diànlì” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"地质\" (geology) and \"电力\" (electrical power) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“电源”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “diànyuán” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"电源\" (power supply) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 传输 / 传真",
+          "explanation_en": "Use 在……中 / 用……来 to situate 传输 (to transmit) and 传真 (a fax) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 传输 / 传真 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + chuánshū / chuánzhēn + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 传输 / 传真 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“传输”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “chuánshū” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"传输\" (to transmit) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“传真”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “chuánzhēn”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"传真\" (a fax), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 蛋白质 / 地质",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 蛋白质 and 地质 across registers.",
+          "pattern_hanzi": "不仅 + 蛋白质 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + dànbáizhì + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 蛋白质, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“蛋白质”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “dànbáizhì” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"蛋白质\" (protein) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“地质”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “dìzhì” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"地质\" (geology) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 传输, 传真, 蛋白质, 地质, and 电力.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“传输”与“传真”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “chuánshū” yǔ “chuánzhēn” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"传输\" and \"传真\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 蛋白质 (protein).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“蛋白质”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “dànbáizhì” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"蛋白质\" (protein)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 地质 (geology).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“地质”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “dìzhì” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"地质\" (geology) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 电力 (electrical power).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“电力”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “diànlì”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"电力\" (electrical power) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Science & Research Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“传输”和“传真”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“蛋白质”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “chuánshū” hé “chuánzhēn” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “dànbáizhì” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"传输\" and \"传真\" is very important. Many learners initially memorize only literal meanings while overlooking how \"蛋白质\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“地质”和“电力”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “dìzhì” hé “diànlì” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"地质\" and \"电力\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 蛋白质?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 地质 and 电力 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 传输 and 传真 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“传输”和“传真”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “chuánshū” hé “chuánzhēn” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"传输\" and \"传真\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 蛋白质 (protein).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“蛋白质”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “dànbáizhì”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"蛋白质\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 传输 (chuánshū) from 传真 (chuánzhēn) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Watch polyphonic characters and tone accuracy in this lesson, especially 传 (chuán / zhuàn) in 传输, 传 (chuán / zhuàn) in 传真.",
+      "review": {
+        "can_do": [
+          "Use 传输 and 传真 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 20 science & research terms."
+        ],
+        "entry_ids": [
+          3806,
+          3807,
+          3866,
+          3895,
+          3901,
+          3902,
+          3938,
+          3948,
+          3993,
+          4016,
+          4037,
+          4081,
+          4082,
+          4095,
+          4138,
+          4166,
+          4170,
+          4175,
+          4205,
+          4207
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-science-technology-science-research-1--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-science-technology-science-research-1--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-science-technology-science-research-1--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-science-technology-science-research-1--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 传输 / 传真",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-science-technology-science-research-1--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 蛋白质 / 地质",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-science-technology-science-research-1--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-science-technology-science-research-1--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-science-technology-science-research-1--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-science-technology-science-research-1--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-science-technology-science-research-1--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-science-technology-science-research-1--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-science-technology-science-research-1--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-science-technology-science-research-1--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-science-technology-science-research-1--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 蛋白质?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-science-technology-science-research-1--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 传输 (to transmit) and 传真 (a fax).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-science-technology-science-research-1--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “to transmit”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-science-technology-science-research-1--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “a fax”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-science-technology-science-research-1--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “protein”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

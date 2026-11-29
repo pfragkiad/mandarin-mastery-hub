@@ -1,0 +1,1778 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-daily-actions-processes-change-8",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Processes & Change: Part 8",
+    "subtitle": "Key vocabulary including 融化, 入选, 弱点, 塞, 散发",
+    "description": "Learn to discuss processes & change in depth using 20 advanced terms such as 融化, 入选, 弱点.",
+    "slug": "hsk6-daily-actions-processes-change-8"
+  },
+  "classification": {
+    "primary_topic_id": "daily-actions",
+    "topic_ids": [
+      "daily-actions"
+    ],
+    "tags": [
+      "actions",
+      "processes",
+      "events"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "processes-change",
+    "subtopic_ids": [
+      "processes-change"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core processes & change terms: 融化, 入选, 弱点, 塞, 散发, 丧失, 筛选.",
+    "Apply 涉及, 摄像, 剩余, 试图, 收取, 书写, 树立 accurately in formal and conversational contexts.",
+    "Integrate 率领, 率先, 探索, 探讨, 掏, 提示 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "世": "Characters:世",
+    "东": "Characters:东",
+    "严": "Characters:严",
+    "丧": "Characters:丧",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "乎": "Characters:乎",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "互": "Characters:互",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "仍": "Characters:仍",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "伍": "Characters:伍",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "余": "Characters:余",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "信": "Characters:信",
+    "像": "Characters:像",
+    "先": "Characters:先",
+    "光": "Characters:光",
+    "克": "Characters:克",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "兰": "Characters:兰",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "写": "Characters:写",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "切": "Characters:切",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "前": "Characters:前",
+    "剩": "Characters:剩",
+    "力": "Characters:力",
+    "办": "Characters:办",
+    "功": "Characters:功",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "助": "Characters:助",
+    "努": "Characters:努",
+    "包": "Characters:包",
+    "化": "Characters:化",
+    "十": "Characters:十",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "参": "Characters:参",
+    "及": "Characters:及",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "员": "Characters:员",
+    "味": "Characters:味",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "哪": "Characters:哪",
+    "嘴": "Characters:嘴",
+    "回": "Characters:回",
+    "因": "Characters:因",
+    "图": "Characters:图",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "圾": "Characters:圾",
+    "垃": "Characters:垃",
+    "城": "Characters:城",
+    "堆": "Characters:堆",
+    "塞": "Characters:塞",
+    "境": "Characters:境",
+    "士": "Characters:士",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "失": "Characters:失",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "始": "Characters:始",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "它": "Characters:它",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "封": "Characters:封",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "层": "Characters:层",
+    "屏": "Characters:屏",
+    "展": "Characters:展",
+    "巧": "Characters:巧",
+    "差": "Characters:差",
+    "己": "Characters:己",
+    "市": "Characters:市",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "幅": "Characters:幅",
+    "幕": "Characters:幕",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "并": "Characters:并",
+    "庄": "Characters:庄",
+    "应": "Characters:应",
+    "度": "Characters:度",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "弟": "Characters:弟",
+    "弥": "Characters:弥",
+    "弱": "Characters:弱",
+    "影": "Characters:影",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "态": "Characters:态",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "性": "Characters:性",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "手": "Characters:手",
+    "把": "Characters:把",
+    "择": "Characters:择",
+    "拿": "Characters:拿",
+    "指": "Characters:指",
+    "按": "Characters:按",
+    "掏": "Characters:掏",
+    "探": "Characters:探",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "摄": "Characters:摄",
+    "操": "Characters:操",
+    "收": "Characters:收",
+    "放": "Characters:放",
+    "效": "Characters:效",
+    "散": "Characters:散",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "施": "Characters:施",
+    "无": "Characters:无",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "晰": "Characters:晰",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "期": "Characters:期",
+    "木": "Characters:木",
+    "未": "Characters:未",
+    "本": "Characters:本",
+    "机": "Characters:机",
+    "材": "Characters:材",
+    "村": "Characters:村",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "树": "Characters:树",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "楚": "Characters:楚",
+    "榜": "Characters:榜",
+    "次": "Characters:次",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "波": "Characters:波",
+    "洋": "Characters:洋",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "海": "Characters:海",
+    "涉": "Characters:涉",
+    "深": "Characters:深",
+    "清": "Characters:清",
+    "温": "Characters:温",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "片": "Characters:片",
+    "物": "Characters:物",
+    "犯": "Characters:犯",
+    "率": "Characters:率",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "瑞": "Characters:瑞",
+    "瓶": "Characters:瓶",
+    "甜": "Characters:甜",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "由": "Characters:由",
+    "界": "Characters:界",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "研": "Characters:研",
+    "确": "Characters:确",
+    "示": "Characters:示",
+    "神": "Characters:神",
+    "秀": "Characters:秀",
+    "科": "Characters:科",
+    "秘": "Characters:秘",
+    "积": "Characters:积",
+    "稿": "Characters:稿",
+    "究": "Characters:究",
+    "立": "Characters:立",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "筛": "Characters:筛",
+    "篇": "Characters:篇",
+    "类": "Characters:类",
+    "系": "Characters:系",
+    "索": "Characters:索",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "编": "Characters:编",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "背": "Characters:背",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "臭": "Characters:臭",
+    "致": "Characters:致",
+    "芒": "Characters:芒",
+    "苦": "Characters:苦",
+    "英": "Characters:英",
+    "融": "Characters:融",
+    "衔": "Characters:衔",
+    "补": "Characters:补",
+    "表": "Characters:表",
+    "袋": "Characters:袋",
+    "被": "Characters:被",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "规": "Characters:规",
+    "览": "Characters:览",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "言": "Characters:言",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "让": "Characters:让",
+    "训": "Characters:训",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "词": "Characters:词",
+    "试": "Characters:试",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谁": "Characters:谁",
+    "谨": "Characters:谨",
+    "象": "Characters:象",
+    "负": "Characters:负",
+    "责": "Characters:责",
+    "败": "Characters:败",
+    "费": "Characters:费",
+    "资": "Characters:资",
+    "赛": "Characters:赛",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "身": "Characters:身",
+    "软": "Characters:软",
+    "轻": "Characters:轻",
+    "辑": "Characters:辑",
+    "辣": "Characters:辣",
+    "达": "Characters:达",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "送": "Characters:送",
+    "逃": "Characters:逃",
+    "选": "Characters:选",
+    "通": "Characters:通",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "酸": "Characters:酸",
+    "释": "Characters:释",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "错": "Characters:错",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "闻": "Characters:闻",
+    "阅": "Characters:阅",
+    "队": "Characters:队",
+    "附": "Characters:附",
+    "际": "Characters:际",
+    "难": "Characters:难",
+    "雪": "Characters:雪",
+    "需": "Characters:需",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "项": "Characters:项",
+    "领": "Characters:领",
+    "题": "Characters:题",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "20 HSK 6 words for processes & change.",
+      "focus": "Master register, collocation, and nuanced usage for 融化, 入选, and 弱点."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-4716",
+          "hanzi": "融化",
+          "pinyin": "rónghuà",
+          "meaning_en": "to melt; to thaw; to dissolve",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4716
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4716-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "瑞士巧克力真的在你嘴里融化。",
+              "pinyin": "Ruìshì qiǎokèlì zhēnde zài nǐ zuǐlǐ rónghuà.",
+              "english": "Swiss chocolate really melts in your mouth.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4716-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "气温回升后，积雪开始融化。",
+              "pinyin": "Qìwēn huíshēng hòu, jīxuě kāishǐ rónghuà.",
+              "english": "After temperatures rose, the snow began to melt.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4721",
+          "hanzi": "入选",
+          "pinyin": "rùxuǎn",
+          "meaning_en": "to be included among those selected for",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4721
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4721-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的作品入选了吗？",
+              "pinyin": "Nǐ de zuòpǐn rùxuǎn le ma?",
+              "english": "Was your work selected?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4721-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "十幅摄影作品入选了年度展览。",
+              "pinyin": "Shí fú shèyǐng zuòpǐn rùxuǎn le niándù zhǎnlǎn.",
+              "english": "Ten photographs were selected for the annual exhibition.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4722",
+          "hanzi": "弱点",
+          "pinyin": "ruòdiǎn",
+          "meaning_en": "weak point; failing",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4722
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4722-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "谁都有弱点。",
+              "pinyin": "Shéi dōu yǒu ruòdiǎn.",
+              "english": "Everybody has weaknesses.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4722-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他在训练中努力弥补自身弱点。",
+              "pinyin": "Tā zài xùnliàn zhōng nǔlì míbǔ zìshēn ruòdiǎn.",
+              "english": "He worked to overcome his weaknesses during training.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4724",
+          "hanzi": "塞",
+          "pinyin": "sāi",
+          "meaning_en": "to plug; to stop up; to stuff in",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4724
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4724-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别往包里塞那么多东西。",
+              "pinyin": "Bié wǎng bāo lǐ sāi nàme duō dōngxi.",
+              "english": "Don't cram so many things into the bag.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4724-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她用软木塞封住瓶口。",
+              "pinyin": "Tā yòng ruǎnmù sāi fēng zhù píng kǒu.",
+              "english": "She sealed the bottle with a cork.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4729",
+          "hanzi": "散发",
+          "pinyin": "sànfā",
+          "meaning_en": "to distribute; to emit; to give off",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4729
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4729-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我在这个世界散发着自己的光芒。",
+              "pinyin": "Wǒ zài zhège shìjiè sànfā zhe zìjǐ de guāngmáng.",
+              "english": "I shine light in the world.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4729-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "垃圾长期堆放会散发难闻的臭味。",
+              "pinyin": "Lājī chángqī duīfàng huì sànfā nánwén de chòuwèi.",
+              "english": "Garbage left piled up for a long time gives off a foul odor.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4731",
+          "hanzi": "丧失",
+          "pinyin": "sàngshī",
+          "meaning_en": "to lose; to forfeit",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4731
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4731-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他完全丧失了能成功的信心。",
+              "pinyin": "Tā wánquán sàngshī le néng chénggōng de xìnxīn.",
+              "english": "He had lost all faith in his ability to succeed.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4731-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "失败并没有让他丧失信心。",
+              "pinyin": "Shībài bìng méiyǒu ràng tā sàngshī xìnxīn.",
+              "english": "Failure did not make him lose confidence.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4736",
+          "hanzi": "筛选",
+          "pinyin": "shāixuǎn",
+          "meaning_en": "to filter",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4736
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4736-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这些照片怎么筛选？",
+              "pinyin": "Zhèxiē zhàopiàn zěnme shāixuǎn?",
+              "english": "How should we select these photos?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4736-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "编辑从来稿中筛选出优秀作品。",
+              "pinyin": "Biānjí cónglái gǎo zhōng shāixuǎn chū yōuxiù zuòpǐn.",
+              "english": "The editors selected outstanding works from the submissions.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4760",
+          "hanzi": "涉及",
+          "pinyin": "shèjí",
+          "meaning_en": "to involve; to relate to; to concern; to touch upon",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4760
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4760-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "涉及到波兰语。",
+              "pinyin": "Shèjí dào bōlányǔ.",
+              "english": "The Polish language is involved.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4760-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这项研究涉及多个学科。",
+              "pinyin": "Zhè xiàng yánjiū shèjí duō ge xuékē.",
+              "english": "This research involves several disciplines.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4761",
+          "hanzi": "摄像",
+          "pinyin": "shèxiàng",
+          "meaning_en": "to videotape",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4761
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4761-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我弟弟手里拿着一个摄像机。",
+              "pinyin": "Wǒ dìdi shǒulǐ ná zhe yīge shèxiàng jī.",
+              "english": "My brother is holding a camera in his hand.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4761-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "摄像机对我而言是必需品。",
+              "pinyin": "Shèxiàng jī duì wǒ éryán shì bìxūpǐn.",
+              "english": "The camera was essential for me.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4775",
+          "hanzi": "剩余",
+          "pinyin": "shèngyú",
+          "meaning_en": "to remain; to be left over",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4775
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4775-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "剩余的材料放在哪里？",
+              "pinyin": "Shèngyú de cáiliào fàng zài nǎlǐ?",
+              "english": "Where should we put the remaining materials?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4775-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "剩余物资被送往附近村庄。",
+              "pinyin": "Shèngyú wù zī bèi sòng wǎng fùjìn cūnzhuāng.",
+              "english": "The remaining supplies were sent to nearby villages.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4802",
+          "hanzi": "试图",
+          "pinyin": "shìtú",
+          "meaning_en": "to attempt; to try",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4802
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4802-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们试图让手指互相交错。",
+              "pinyin": "Wǒmen shìtú ràng shǒuzhǐ hùxiāng jiāocuò.",
+              "english": "We kept our fingers crossed.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4802-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究人员试图解释这一神秘现象。",
+              "pinyin": "Yánjiū rényuán shìtú jiěshì zhè yī shénmì xiànxiàng.",
+              "english": "Researchers sought to explain this mysterious phenomenon.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4810",
+          "hanzi": "收取",
+          "pinyin": "shōuqǔ",
+          "meaning_en": "to receive; to collect",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4810
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4810-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里还收取服务费吗？",
+              "pinyin": "Zhèlǐ hái shōuqǔ fúwù fèi ma?",
+              "english": "Is there also a service charge here?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4810-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "服务中心按规定收取费用。",
+              "pinyin": "Fúwù zhōngxīn àn guīdìng shōuqǔ fèiyong.",
+              "english": "The service center charges fees according to regulations.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4821",
+          "hanzi": "书写",
+          "pinyin": "shūxiě",
+          "meaning_en": "to write",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4821
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4821-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "她在英文书写上很少犯错。",
+              "pinyin": "Tā zài yīngwén shūxiě shàng hěn shǎo fàncuò.",
+              "english": "When writing English, she rarely makes a mistake.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4821-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这本书写出了人生的酸甜苦辣。",
+              "pinyin": "Zhè běn shūxiě chū le rénshēng de suān tián kǔ là.",
+              "english": "The book portrays the joys and hardships of life.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4826",
+          "hanzi": "树立",
+          "pinyin": "shùlì",
+          "meaning_en": "to set up; to establish",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4826
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4826-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你应该给你的孩子们树立好榜样。",
+              "pinyin": "Nǐ yīnggāi gěi nǐ de háizimen shùlì hǎo bǎngyàng.",
+              "english": "You should give a good example to your children.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4826-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她认真负责的态度为年轻同事树立了榜样。",
+              "pinyin": "Tā rènzhēn fùzé de tàidù wèi niánqīng tóngshì shùlì le bǎngyàng.",
+              "english": "Her conscientious attitude set an example for her younger colleagues.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4831",
+          "hanzi": "率领",
+          "pinyin": "shuàilǐng",
+          "meaning_en": "to lead; to command; to head",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4831
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4831-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这次由谁率领队伍？",
+              "pinyin": "Zhè cì yóu shéi shuàilǐng duìwu?",
+              "english": "Who will lead the team this time?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4831-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "队长率领队员走进赛场。",
+              "pinyin": "Duìzhǎng shuàilǐng duìyuán zǒujìn sàichǎng.",
+              "english": "The captain led the players onto the field.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4832",
+          "hanzi": "率先",
+          "pinyin": "shuàixiān",
+          "meaning_en": "to take the lead; to show initiative",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4832
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4832-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "是她率先提出这个办法的。",
+              "pinyin": "Shì tā shuàixiān tíchū zhège bànfǎ de.",
+              "english": "She was the first to suggest this approach.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4832-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "该市率先实施了垃圾分类制度。",
+              "pinyin": "Gāi shì shuàixiān shíshī le lājīfēnlèi zhìdù.",
+              "english": "The city was the first to implement a waste-sorting system.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4864",
+          "hanzi": "探索",
+          "pinyin": "tànsuǒ",
+          "meaning_en": "to explore; to probe",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4864
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4864-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他探索一切逃走的可能性。",
+              "pinyin": "Tā tànsuǒ yíqiè táozǒu de kěnéngxìng.",
+              "english": "He is exploring the possibility of all escapes.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4864-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "海洋的深层仍然几乎未被探索。",
+              "pinyin": "Hǎiyáng de shēncéng réngrán jīhū wèi bèi tànsuǒ.",
+              "english": "The deep layers of the ocean are still almost unexplored.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4865",
+          "hanzi": "探讨",
+          "pinyin": "tàntǎo",
+          "meaning_en": "to investigate; to probe",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4865
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4865-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "学生们在探讨语言和文化。",
+              "pinyin": "Xuéshēng men zài tàntǎo yǔyán hé wénhuà.",
+              "english": "The students are talking about language and culture.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4865-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这篇论文探讨了城市交通问题。",
+              "pinyin": "Zhè piān lùnwén tàntǎo le chéngshì jiāotōng wèntí.",
+              "english": "This paper examines urban transportation issues.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4869",
+          "hanzi": "掏",
+          "pinyin": "tāo",
+          "meaning_en": "to fish out (from pocket); to scoop",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4869
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4869-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你掏一下口袋看看。",
+              "pinyin": "Nǐ tāo yíxià kǒudai kànkan.",
+              "english": "Check what's in your pocket.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4869-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他从背包里掏出地图。",
+              "pinyin": "Tā cóng bēibāo lǐ tāo chū dìtú.",
+              "english": "He pulled a map out of his backpack.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4882",
+          "hanzi": "提示",
+          "pinyin": "tíshì",
+          "meaning_en": "to point out; to remind (sb of sth); to suggest",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4882
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4882-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你可以给我一个提示吗？",
+              "pinyin": "Nǐ kěyǐ gěi wǒ yīge tíshì ma?",
+              "english": "Would you give me a hint?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4882-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "屏幕上出现了清晰的操作提示。",
+              "pinyin": "Píngmù shàng chūxiàn le qīngxī de cāozuò tíshì.",
+              "english": "Clear operating instructions appeared on the screen.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 融化 (rónghuà)",
+        "explanation": "融化 (rónghuà) means “to melt; to thaw; to dissolve” (verb).",
+        "example_id": "ex-4716-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 入选 (rùxuǎn)",
+        "explanation": "入选 (rùxuǎn) means “to be included among those selected for” (verb).",
+        "example_id": "ex-4721-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-4716-1",
+      "ex-4721-1",
+      "ex-4722-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 弱点?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 弱点 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 融化 (to melt) and 入选 (to be included among those selected for).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“融化”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“融化”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “rónghuà” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “to melt”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "入选",
+              "pinyin": "rùxuǎn",
+              "meaning_en": "to be included among those selected for"
+            },
+            {
+              "id": "b",
+              "hanzi": "弱点",
+              "pinyin": "ruòdiǎn",
+              "meaning_en": "weak point"
+            },
+            {
+              "id": "c",
+              "hanzi": "融化",
+              "pinyin": "rónghuà",
+              "meaning_en": "to melt"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "融化 (rónghuà) means “to melt”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “to be included among those selected for”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "弱点",
+              "pinyin": "ruòdiǎn",
+              "meaning_en": "weak point"
+            },
+            {
+              "id": "b",
+              "hanzi": "入选",
+              "pinyin": "rùxuǎn",
+              "meaning_en": "to be included among those selected for"
+            },
+            {
+              "id": "c",
+              "hanzi": "融化",
+              "pinyin": "rónghuà",
+              "meaning_en": "to melt"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "入选 (rùxuǎn) means “to be included among those selected for”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “weak point”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "弱点",
+              "pinyin": "ruòdiǎn",
+              "meaning_en": "weak point"
+            },
+            {
+              "id": "b",
+              "hanzi": "融化",
+              "pinyin": "rónghuà",
+              "meaning_en": "to melt"
+            },
+            {
+              "id": "c",
+              "hanzi": "入选",
+              "pinyin": "rùxuǎn",
+              "meaning_en": "to be included among those selected for"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "弱点 (ruòdiǎn) means “weak point”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Processes & Change",
+        "context_en": "Two advanced learners review how key processes & change terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“融化”和“入选”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “rónghuà” hé “rùxuǎn”.",
+            "english": "Lately when discussing this topic, we often mention \"融化\" (to melt) and \"入选\" (to be included among those selected for)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“弱点”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “ruòdiǎn”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"弱点\" (weak point), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“塞”和“散发”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “sāi” hé “sànfā” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"塞\" (to plug) and \"散发\" (to distribute) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“丧失”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “sàngshī” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"丧失\" (to lose) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 融化 / 入选",
+          "explanation_en": "Use 在……中 / 用……来 to situate 融化 (to melt) and 入选 (to be included among those selected for) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 融化 / 入选 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + rónghuà / rùxuǎn + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 融化 / 入选 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“融化”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “rónghuà” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"融化\" (to melt) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“入选”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “rùxuǎn”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"入选\" (to be included among those selected for), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 弱点 / 塞",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 弱点 and 塞 across registers.",
+          "pattern_hanzi": "不仅 + 弱点 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + ruòdiǎn + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 弱点, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“弱点”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “ruòdiǎn” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"弱点\" (weak point) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“塞”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “sāi” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"塞\" (to plug) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 融化, 入选, 弱点, 塞, and 散发.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“融化”与“入选”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “rónghuà” yǔ “rùxuǎn” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"融化\" and \"入选\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 弱点 (weak point).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“弱点”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “ruòdiǎn” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"弱点\" (weak point)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 塞 (to plug).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“塞”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “sāi” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"塞\" (to plug) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 散发 (to distribute).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“散发”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “sànfā”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"散发\" (to distribute) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Processes & Change Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“融化”和“入选”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“弱点”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “rónghuà” hé “rùxuǎn” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “ruòdiǎn” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"融化\" and \"入选\" is very important. Many learners initially memorize only literal meanings while overlooking how \"弱点\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“塞”和“散发”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “sāi” hé “sànfā” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"塞\" and \"散发\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 弱点?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 塞 and 散发 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 融化 and 入选 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“融化”和“入选”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “rónghuà” hé “rùxuǎn” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"融化\" and \"入选\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 弱点 (weak point).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“弱点”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “ruòdiǎn”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"弱点\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 融化 (rónghuà) from 入选 (rùxuǎn) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Watch polyphonic characters and tone accuracy in this lesson, especially 发 (fā / fà) in 散发.",
+      "review": {
+        "can_do": [
+          "Use 融化 and 入选 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 20 processes & change terms."
+        ],
+        "entry_ids": [
+          4716,
+          4721,
+          4722,
+          4724,
+          4729,
+          4731,
+          4736,
+          4760,
+          4761,
+          4775,
+          4802,
+          4810,
+          4821,
+          4826,
+          4831,
+          4832,
+          4864,
+          4865,
+          4869,
+          4882
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-daily-actions-processes-change-8--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-8--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-processes-change-8--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-8--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 融化 / 入选",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-8--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 弱点 / 塞",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-processes-change-8--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-8--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-processes-change-8--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-8--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-processes-change-8--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-8--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-8--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-processes-change-8--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-8--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 弱点?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-8--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 融化 (to melt) and 入选 (to be included among those selected for).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-8--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “to melt”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-8--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “to be included among those selected for”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-8--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “weak point”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

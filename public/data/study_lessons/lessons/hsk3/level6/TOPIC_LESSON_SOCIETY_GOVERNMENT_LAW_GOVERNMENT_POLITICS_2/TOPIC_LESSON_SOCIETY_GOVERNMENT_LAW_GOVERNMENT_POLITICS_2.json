@@ -1,0 +1,1348 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-society-government-law-government-politics-2",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Government & Politics: Part 2",
+    "subtitle": "Key vocabulary including 军队, 军人, 上台, 舌头, 士兵",
+    "description": "Learn to discuss government & politics in depth using 12 advanced terms such as 军队, 军人, 上台.",
+    "slug": "hsk6-society-government-law-government-politics-2"
+  },
+  "classification": {
+    "primary_topic_id": "society-government-law",
+    "topic_ids": [
+      "society-government-law"
+    ],
+    "tags": [
+      "government",
+      "society",
+      "law"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "government-politics",
+    "subtopic_ids": [
+      "government-politics"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core government & politics terms: 军队, 军人, 上台, 舌头.",
+    "Apply 士兵, 势力, 王子, 武器 accurately in formal and conversational contexts.",
+    "Integrate 战斗, 战争, 总裁, 总理 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "两": "Characters:两",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "争": "Characters:争",
+    "事": "Characters:事",
+    "二": "Characters:二",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "任": "Characters:任",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "伤": "Characters:伤",
+    "伸": "Characters:伸",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "依": "Characters:依",
+    "做": "Characters:做",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "兵": "Characters:兵",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "写": "Characters:写",
+    "军": "Characters:军",
+    "冲": "Characters:冲",
+    "决": "Characters:决",
+    "准": "Characters:准",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "划": "Characters:划",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "加": "Characters:加",
+    "助": "Characters:助",
+    "势": "Characters:势",
+    "升": "Characters:升",
+    "占": "Characters:占",
+    "却": "Characters:却",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "受": "Characters:受",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "台": "Characters:台",
+    "司": "Characters:司",
+    "吃": "Characters:吃",
+    "合": "Characters:合",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "命": "Characters:命",
+    "和": "Characters:和",
+    "哥": "Characters:哥",
+    "器": "Characters:器",
+    "因": "Characters:因",
+    "团": "Characters:团",
+    "园": "Characters:园",
+    "围": "Characters:围",
+    "国": "Characters:国",
+    "图": "Characters:图",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "城": "Characters:城",
+    "境": "Characters:境",
+    "士": "Characters:士",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "奖": "Characters:奖",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "威": "Characters:威",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "它": "Characters:它",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "宣": "Characters:宣",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "尽": "Characters:尽",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "己": "Characters:己",
+    "市": "Characters:市",
+    "布": "Characters:布",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "度": "Characters:度",
+    "廉": "Characters:廉",
+    "建": "Characters:建",
+    "式": "Characters:式",
+    "当": "Characters:当",
+    "役": "Characters:役",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "快": "Characters:快",
+    "忽": "Characters:忽",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "总": "Characters:总",
+    "患": "Characters:患",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "战": "Characters:战",
+    "执": "Characters:执",
+    "扩": "Characters:扩",
+    "承": "Characters:承",
+    "把": "Characters:把",
+    "择": "Characters:择",
+    "接": "Characters:接",
+    "描": "Characters:描",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "援": "Characters:援",
+    "搬": "Characters:搬",
+    "搭": "Characters:搭",
+    "放": "Characters:放",
+    "故": "Characters:故",
+    "效": "Characters:效",
+    "救": "Characters:救",
+    "文": "Characters:文",
+    "斗": "Characters:斗",
+    "新": "Characters:新",
+    "无": "Characters:无",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "服": "Characters:服",
+    "朝": "Characters:朝",
+    "期": "Characters:期",
+    "村": "Characters:村",
+    "束": "Characters:束",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "核": "Characters:核",
+    "楚": "Characters:楚",
+    "次": "Characters:次",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "武": "Characters:武",
+    "段": "Characters:段",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "清": "Characters:清",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "烫": "Characters:烫",
+    "然": "Characters:然",
+    "熟": "Characters:熟",
+    "物": "Characters:物",
+    "王": "Characters:王",
+    "环": "Characters:环",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "界": "Characters:界",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "知": "Characters:知",
+    "确": "Characters:确",
+    "积": "Characters:积",
+    "突": "Characters:突",
+    "章": "Characters:章",
+    "第": "Characters:第",
+    "等": "Characters:等",
+    "管": "Characters:管",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "继": "Characters:继",
+    "续": "Characters:续",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "股": "Characters:股",
+    "能": "Characters:能",
+    "脸": "Characters:脸",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "舌": "Characters:舌",
+    "英": "Characters:英",
+    "范": "Characters:范",
+    "获": "Characters:获",
+    "董": "Characters:董",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "被": "Characters:被",
+    "裁": "Characters:裁",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "访": "Characters:访",
+    "证": "Characters:证",
+    "词": "Characters:词",
+    "试": "Characters:试",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谨": "Characters:谨",
+    "资": "Characters:资",
+    "起": "Characters:起",
+    "轮": "Characters:轮",
+    "边": "Characters:边",
+    "达": "Characters:达",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "退": "Characters:退",
+    "选": "Characters:选",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "队": "Characters:队",
+    "附": "Characters:附",
+    "际": "Characters:际",
+    "随": "Characters:随",
+    "难": "Characters:难",
+    "集": "Characters:集",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "韩": "Characters:韩",
+    "顺": "Characters:顺",
+    "领": "Characters:领",
+    "题": "Characters:题",
+    "高": "Characters:高",
+    "鬼": "Characters:鬼",
+    "鲜": "Characters:鲜"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "12 HSK 6 words for government & politics.",
+      "focus": "Master register, collocation, and nuanced usage for 军队, 军人, and 上台."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-4357",
+          "hanzi": "军队",
+          "pinyin": "jūnduì",
+          "meaning_en": "armed forces; troops",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "government-politics",
+          "subtopic_ids": [
+            "government-politics"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4357
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4357-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你哥哥还在军队服役吗？",
+              "pinyin": "Nǐ gēge hái zài jūnduì fúyì ma?",
+              "english": "Is your elder brother still serving in the army?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4357-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "韩国随着朝鲜的外患而在边界附近集结军队。",
+              "pinyin": "Hánguó suízhe cháoxiǎn de wàihuàn ér zài biānjiè fùjìn jíjié jūnduì.",
+              "english": "As North Korea displays aggression, South Korea concentrates its forces near the border.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4358",
+          "hanzi": "军人",
+          "pinyin": "jūnrén",
+          "meaning_en": "serviceman; soldier; military personnel",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "government-politics",
+          "subtopic_ids": [
+            "government-politics"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4358
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4358-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他是一名退役军人。",
+              "pinyin": "Tā shì yì míng tuì yì jūnrén.",
+              "english": "He's a former serviceman.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4358-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "军人参加了当地的救援工作。",
+              "pinyin": "Jūnrén cānjiā le dāngdì de jiùyuán gōngzuò.",
+              "english": "Military personnel took part in the local rescue work.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4752",
+          "hanzi": "上台",
+          "pinyin": "shàngtái",
+          "meaning_en": "to rise to power (in politics); to go on stage (in the theater)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "government-politics",
+          "subtopic_ids": [
+            "government-politics"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4752
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4752-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "轮到你上台了。",
+              "pinyin": "Lúndào nǐ shàngtái le.",
+              "english": "It's your turn to go on stage.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4752-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "获奖者依次上台领取证书。",
+              "pinyin": "Huòjiǎngzhě yīcì shàngtái lǐngqǔ zhèngshū.",
+              "english": "The award winners went on stage in turn to receive their certificates.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4755",
+          "hanzi": "舌头",
+          "pinyin": "shétou",
+          "meaning_en": "tongue; enemy soldier captured for the purpose of extracting information",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "government-politics",
+          "subtopic_ids": [
+            "government-politics"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4755
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4755-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "吃面条时，小心烫到舌头。",
+              "pinyin": "Chī miàntiáo shí, xiǎoxīn tàngdào shétou.",
+              "english": "Be careful not to burn your tongue when eating noodles.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4755-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "孩子伸出舌头，做了个鬼脸。",
+              "pinyin": "Háizi shēnchū shétou, zuò le ge guǐliǎn.",
+              "english": "The child stuck out their tongue and made a face.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4796",
+          "hanzi": "士兵",
+          "pinyin": "shìbīng",
+          "meaning_en": "soldier",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "government-politics",
+          "subtopic_ids": [
+            "government-politics"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4796
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4796-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "很快，城市就被士兵占领了。",
+              "pinyin": "Hěn kuài, chéngshì jiù bèi shìbīng zhànlǐng le.",
+              "english": "The city was soon occupied by the soldiers.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4796-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "士兵帮助村民搬运救援物资。",
+              "pinyin": "Shìbīng bāngzhù cūnmín bānyùn jiùyuán wùzī.",
+              "english": "The soldiers helped villagers carry relief supplies.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4798",
+          "hanzi": "势力",
+          "pinyin": "shìlì",
+          "meaning_en": "power; influence; a force (military, political etc)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "government-politics",
+          "subtopic_ids": [
+            "government-politics"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4798
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4798-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他试图扩大自己的势力范围。",
+              "pinyin": "Tā shìtú kuòdà zìjǐ de shìlì fànwéi.",
+              "english": "He tried to enlarge his sphere of influence.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4798-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "小说描写了两股势力的冲突。",
+              "pinyin": "Xiǎoshuō miáoxiě le liǎnggǔ shìlì de chōngtū.",
+              "english": "The novel depicts a conflict between two opposing forces.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4960",
+          "hanzi": "王子",
+          "pinyin": "wángzǐ",
+          "meaning_en": "prince; son of a king",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "government-politics",
+          "subtopic_ids": [
+            "government-politics"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4960
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4960-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我见到了王子真人。",
+              "pinyin": "Wǒ jiàndào le wángzǐ zhēnrén.",
+              "english": "I met the prince himself.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4960-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "威廉王子是英国王位第二顺位继承人。",
+              "pinyin": "Wēilián wángzǐ shì yīngguó wángwèi dì'èr shùnwèi jìchéngrén.",
+              "english": "Prince William is second in line to the English throne.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4998",
+          "hanzi": "武器",
+          "pinyin": "wǔqì",
+          "meaning_en": "weapon; arms",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "government-politics",
+          "subtopic_ids": [
+            "government-politics"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4998
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4998-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "放下你们的武器。",
+              "pinyin": "Fàngxià nǐmen de wǔqì.",
+              "english": "Put down your weapons.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4998-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "熟练的士兵知道怎么以他们的环境为武器。",
+              "pinyin": "Shúliàn de shìbīng zhīdào zěnme yǐ tāmen de huánjìng wéi wǔqì.",
+              "english": "Skilled soldiers know how to use their environment as a weapon.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5262",
+          "hanzi": "战斗",
+          "pinyin": "zhàndòu",
+          "meaning_en": "struggle; battle",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "government-politics",
+          "subtopic_ids": [
+            "government-politics"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5262
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5262-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我会战斗到最后一口气。",
+              "pinyin": "Wǒ huì zhàndòu dào zuìhòu yìkǒuqì.",
+              "english": "I will fight to the last breath.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5262-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "尽管受了伤，他们还是继续战斗。",
+              "pinyin": "Jǐnguǎn shòu le shāng, tāmen háishi jìxù zhàndòu.",
+              "english": "Though wounded, they continued to fight.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5264",
+          "hanzi": "战争",
+          "pinyin": "zhànzhēng",
+          "meaning_en": "war; conflict",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "government-politics",
+          "subtopic_ids": [
+            "government-politics"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5264
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5264-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个故事发生在战争期间吗？",
+              "pinyin": "Zhège gùshi fāshēng zài zhànzhēng qījiān ma?",
+              "english": "Does this story take place during a war?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5264-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "战争结束后，村民重建家园。",
+              "pinyin": "Zhànzhēng jiéshù hòu, cūnmín chóngjiàn jiāyuán.",
+              "english": "The villagers rebuilt their homes after the war ended.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5387",
+          "hanzi": "总裁",
+          "pinyin": "zǒngcái",
+          "meaning_en": "chairman; director-general (of a company etc)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "government-politics",
+          "subtopic_ids": [
+            "government-politics"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5387
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5387-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "董事会一致决定任命她为执行总裁。",
+              "pinyin": "Dǒngshìhuì yízhì juédìng rènmìng tā wèi zhíxíng zǒngcái.",
+              "english": "The board unanimously decided to appoint her as CEO.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5387-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公司总裁宣布了新的发展计划。",
+              "pinyin": "Gōngsī zǒngcái xuānbù le xīn de fāzhǎn jìhuà.",
+              "english": "The company president announced a new development plan.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5389",
+          "hanzi": "总理",
+          "pinyin": "zǒnglǐ",
+          "meaning_en": "premier; prime minister",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "government-politics",
+          "subtopic_ids": [
+            "government-politics"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5389
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5389-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他是这个国家的总理。",
+              "pinyin": "Tā shì zhège guójiā de zǒnglǐ.",
+              "english": "He is the prime minister of this country.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5389-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "总理会见了来访的代表团。",
+              "pinyin": "Zǒnglǐ huìjiàn le láifǎng de dàibiǎo tuán.",
+              "english": "The prime minister met the visiting delegation.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 军队 (jūnduì)",
+        "explanation": "军队 (jūnduì) means “armed forces; troops” (noun).",
+        "example_id": "ex-4357-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 军人 (jūnrén)",
+        "explanation": "军人 (jūnrén) means “serviceman; soldier; military personnel” (noun).",
+        "example_id": "ex-4358-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-4357-1",
+      "ex-4358-1",
+      "ex-4752-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 上台?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 上台 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 军队 (armed forces) and 军人 (serviceman).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“军队”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“军队”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “jūnduì” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “armed forces”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "军人",
+              "pinyin": "jūnrén",
+              "meaning_en": "serviceman"
+            },
+            {
+              "id": "b",
+              "hanzi": "上台",
+              "pinyin": "shàngtái",
+              "meaning_en": "to rise to power (in politics)"
+            },
+            {
+              "id": "c",
+              "hanzi": "军队",
+              "pinyin": "jūnduì",
+              "meaning_en": "armed forces"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "军队 (jūnduì) means “armed forces”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “serviceman”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "上台",
+              "pinyin": "shàngtái",
+              "meaning_en": "to rise to power (in politics)"
+            },
+            {
+              "id": "b",
+              "hanzi": "军人",
+              "pinyin": "jūnrén",
+              "meaning_en": "serviceman"
+            },
+            {
+              "id": "c",
+              "hanzi": "军队",
+              "pinyin": "jūnduì",
+              "meaning_en": "armed forces"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "军人 (jūnrén) means “serviceman”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “to rise to power (in politics)”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "上台",
+              "pinyin": "shàngtái",
+              "meaning_en": "to rise to power (in politics)"
+            },
+            {
+              "id": "b",
+              "hanzi": "军队",
+              "pinyin": "jūnduì",
+              "meaning_en": "armed forces"
+            },
+            {
+              "id": "c",
+              "hanzi": "军人",
+              "pinyin": "jūnrén",
+              "meaning_en": "serviceman"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "上台 (shàngtái) means “to rise to power (in politics)”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Government & Politics",
+        "context_en": "Two advanced learners review how key government & politics terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“军队”和“军人”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “jūnduì” hé “jūnrén”.",
+            "english": "Lately when discussing this topic, we often mention \"军队\" (armed forces) and \"军人\" (serviceman)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“上台”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “shàngtái”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"上台\" (to rise to power (in politics)), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“舌头”和“士兵”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “shétou” hé “shìbīng” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"舌头\" (tongue) and \"士兵\" (soldier) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“势力”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “shìlì” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"势力\" (power) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 军队 / 军人",
+          "explanation_en": "Use 在……中 / 用……来 to situate 军队 (armed forces) and 军人 (serviceman) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 军队 / 军人 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + jūnduì / jūnrén + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 军队 / 军人 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“军队”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “jūnduì” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"军队\" (armed forces) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“军人”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “jūnrén”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"军人\" (serviceman), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 上台 / 舌头",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 上台 and 舌头 across registers.",
+          "pattern_hanzi": "不仅 + 上台 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + shàngtái + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 上台, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“上台”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “shàngtái” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"上台\" (to rise to power (in politics)) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“舌头”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “shétou” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"舌头\" (tongue) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 军队, 军人, 上台, 舌头, and 士兵.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“军队”与“军人”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “jūnduì” yǔ “jūnrén” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"军队\" and \"军人\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 上台 (to rise to power (in politics)).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“上台”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “shàngtái” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"上台\" (to rise to power (in politics))."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 舌头 (tongue).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“舌头”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “shétou” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"舌头\" (tongue) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 士兵 (soldier).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“士兵”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “shìbīng”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"士兵\" (soldier) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Government & Politics Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“军队”和“军人”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“上台”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “jūnduì” hé “jūnrén” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “shàngtái” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"军队\" and \"军人\" is very important. Many learners initially memorize only literal meanings while overlooking how \"上台\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“舌头”和“士兵”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “shétou” hé “shìbīng” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"舌头\" and \"士兵\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 上台?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 舌头 and 士兵 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 军队 and 军人 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“军队”和“军人”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “jūnduì” hé “jūnrén” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"军队\" and \"军人\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 上台 (to rise to power (in politics)).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“上台”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “shàngtái”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"上台\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 军队 (jūnduì) from 军人 (jūnrén) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 军队 (jūnduì), 军人 (jūnrén), 上台 (shàngtái).",
+      "review": {
+        "can_do": [
+          "Use 军队 and 军人 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 12 government & politics terms."
+        ],
+        "entry_ids": [
+          4357,
+          4358,
+          4752,
+          4755,
+          4796,
+          4798,
+          4960,
+          4998,
+          5262,
+          5264,
+          5387,
+          5389
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-society-government-law-government-politics-2--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-government-politics-2--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-society-government-law-government-politics-2--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-government-politics-2--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 军队 / 军人",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-government-politics-2--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 上台 / 舌头",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-society-government-law-government-politics-2--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-government-politics-2--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-society-government-law-government-politics-2--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-government-politics-2--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-society-government-law-government-politics-2--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-government-politics-2--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-government-politics-2--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-society-government-law-government-politics-2--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-government-politics-2--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 上台?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-government-politics-2--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 军队 (armed forces) and 军人 (serviceman).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-government-politics-2--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “armed forces”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-government-politics-2--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “serviceman”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-government-politics-2--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “to rise to power (in politics)”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

@@ -1,0 +1,1339 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-society-government-law-law-rights-1",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Law & Rights: Part 1",
+    "subtitle": "Key vocabulary including 保障, 暴力, 爆炸, 捕, 不得",
+    "description": "Learn to discuss law & rights in depth using 12 advanced terms such as 保障, 暴力, 爆炸.",
+    "slug": "hsk6-society-government-law-law-rights-1"
+  },
+  "classification": {
+    "primary_topic_id": "society-government-law",
+    "topic_ids": [
+      "society-government-law"
+    ],
+    "tags": [
+      "society",
+      "law",
+      "governance"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "law-rights",
+    "subtopic_ids": [
+      "law-rights"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core law & rights terms: 保障, 暴力, 爆炸, 捕.",
+    "Apply 不得, 不许, 惩罚, 处罚 accurately in formal and conversational contexts.",
+    "Integrate 法定, 法官, 犯, 封闭 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "业": "Characters:业",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "乘": "Characters:乘",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "任": "Characters:任",
+    "企": "Characters:企",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "伤": "Characters:伤",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "例": "Characters:例",
+    "供": "Characters:供",
+    "依": "Characters:依",
+    "保": "Characters:保",
+    "修": "Characters:修",
+    "假": "Characters:假",
+    "做": "Characters:做",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "再": "Characters:再",
+    "准": "Characters:准",
+    "分": "Characters:分",
+    "刑": "Characters:刑",
+    "刚": "Characters:刚",
+    "初": "Characters:初",
+    "判": "Characters:判",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "加": "Characters:加",
+    "助": "Characters:助",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "参": "Characters:参",
+    "反": "Characters:反",
+    "发": "Characters:发",
+    "受": "Characters:受",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "司": "Characters:司",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "吸": "Characters:吸",
+    "员": "Characters:员",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "哪": "Characters:哪",
+    "善": "Characters:善",
+    "因": "Characters:因",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "境": "Characters:境",
+    "声": "Characters:声",
+    "处": "Characters:处",
+    "备": "Characters:备",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "官": "Characters:官",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "害": "Characters:害",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "封": "Characters:封",
+    "将": "Characters:将",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "师": "Characters:师",
+    "带": "Characters:带",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "应": "Characters:应",
+    "度": "Characters:度",
+    "式": "Characters:式",
+    "形": "Characters:形",
+    "很": "Characters:很",
+    "律": "Characters:律",
+    "徒": "Characters:徒",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "态": "Characters:态",
+    "思": "Characters:思",
+    "您": "Characters:您",
+    "惩": "Characters:惩",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "才": "Characters:才",
+    "把": "Characters:把",
+    "护": "Characters:护",
+    "择": "Characters:择",
+    "按": "Characters:按",
+    "捕": "Characters:捕",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "携": "Characters:携",
+    "操": "Characters:操",
+    "效": "Characters:效",
+    "文": "Characters:文",
+    "无": "Characters:无",
+    "日": "Characters:日",
+    "旨": "Characters:旨",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "易": "Characters:易",
+    "是": "Characters:是",
+    "暂": "Characters:暂",
+    "暴": "Characters:暴",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "未": "Characters:未",
+    "机": "Characters:机",
+    "权": "Characters:权",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "楚": "Characters:楚",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "河": "Characters:河",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "消": "Characters:消",
+    "清": "Characters:清",
+    "渔": "Characters:渔",
+    "温": "Characters:温",
+    "灵": "Characters:灵",
+    "炸": "Characters:炸",
+    "点": "Characters:点",
+    "烟": "Characters:烟",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "燃": "Characters:燃",
+    "爆": "Characters:爆",
+    "物": "Characters:物",
+    "犯": "Characters:犯",
+    "状": "Characters:状",
+    "理": "Characters:理",
+    "用": "Characters:用",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "确": "Characters:确",
+    "积": "Characters:积",
+    "突": "Characters:突",
+    "章": "Characters:章",
+    "童": "Characters:童",
+    "等": "Characters:等",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "维": "Characters:维",
+    "罚": "Characters:罚",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "规": "Characters:规",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "许": "Characters:许",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "词": "Characters:词",
+    "试": "Characters:试",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谁": "Characters:谁",
+    "谈": "Characters:谈",
+    "谨": "Characters:谨",
+    "费": "Characters:费",
+    "起": "Characters:起",
+    "路": "Characters:路",
+    "车": "Characters:车",
+    "辆": "Characters:辆",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "违": "Characters:违",
+    "选": "Characters:选",
+    "造": "Characters:造",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "错": "Characters:错",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "闭": "Characters:闭",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "际": "Characters:际",
+    "障": "Characters:障",
+    "难": "Characters:难",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "题": "Characters:题",
+    "高": "Characters:高",
+    "鱼": "Characters:鱼"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "12 HSK 6 words for law & rights.",
+      "focus": "Master register, collocation, and nuanced usage for 保障, 暴力, and 爆炸."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-3626",
+          "hanzi": "保障",
+          "pinyin": "bǎozhàng",
+          "meaning_en": "to safeguard; guarantee; protection",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3626
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3626-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "谁来保障我们的安全？",
+              "pinyin": "Shéi lái bǎozhàng wǒmen de ānquán?",
+              "english": "Who will ensure our safety?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3626-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "完善的制度能够为消费者提供更好的保障。",
+              "pinyin": "Wánshàn de zhìdù nénggòu wèi xiāofèizhě tígōng gèng hǎo de bǎozhàng.",
+              "english": "A sound regulatory system can provide better protection for consumers.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3629",
+          "hanzi": "暴力",
+          "pinyin": "bàolì",
+          "meaning_en": "violence",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3629
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3629-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我反对任何形式的暴力。",
+              "pinyin": "Wǒ fǎnduì rènhé xíngshì de bàolì.",
+              "english": "I oppose violence in any form.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3629-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "相关法律旨在保护儿童免受暴力伤害。",
+              "pinyin": "Xiāngguān fǎlǜ zhǐzài bǎohù értóng miǎnshòu bàolì shānghài.",
+              "english": "The relevant laws aim to protect children from violence.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3633",
+          "hanzi": "爆炸",
+          "pinyin": "bàozhà",
+          "meaning_en": "explosion; to explode",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3633
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3633-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "刚才那是什么爆炸声？",
+              "pinyin": "Gāngcái nà shì shénme bàozhà shēng?",
+              "english": "What was that explosion just now?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3633-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "设备在高温下突然爆炸，造成多人受伤。",
+              "pinyin": "Shèbèi zài gāowēn xià tūrán bàozhà, zàochéng duō rén shòushāng.",
+              "english": "The equipment suddenly exploded in the heat, injuring several people.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3672",
+          "hanzi": "捕",
+          "pinyin": "bǔ",
+          "meaning_en": "to catch; capture",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3672
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3672-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你以前捕过鱼吗？",
+              "pinyin": "Nǐ yǐqián bǔ guò yú ma?",
+              "english": "Have you ever caught fish?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3672-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "渔民在河里捕到了不少鱼。",
+              "pinyin": "Yúmín zài hé lǐ bǔ dào le bùshǎo yú.",
+              "english": "The fishermen caught quite a few fish in the river.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3676",
+          "hanzi": "不得",
+          "pinyin": "bùdé",
+          "meaning_en": "must not; may not",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3676
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3676-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "老师说，考试时不得交谈。",
+              "pinyin": "Lǎoshī shuō, kǎoshì shí bùdé jiāotán.",
+              "english": "The teacher says we're not allowed to talk during the exam.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3676-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "乘客不得携带易燃物品上车。",
+              "pinyin": "Chéngkè bùdé xiédài yì rán wùpǐn shàng chē.",
+              "english": "Passengers must not bring flammable items aboard.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3683",
+          "hanzi": "不许",
+          "pinyin": "bùxǔ",
+          "meaning_en": "must not; not allowed",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3683
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3683-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里不许吸烟。",
+              "pinyin": "Zhèlǐ bùxǔ xīyān.",
+              "english": "Smoking isn't allowed here.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3683-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "按照安全规定，未经许可不许操作该设备。",
+              "pinyin": "Ànzhào ānquán guīdìng, wèijīng xǔkě bùxǔ cāozuò gāi shèbèi.",
+              "english": "Under safety regulations, the equipment may not be operated without permission.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3768",
+          "hanzi": "惩罚",
+          "pinyin": "chéngfá",
+          "meaning_en": "to punish",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3768
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3768-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "您为什么惩罚他们？",
+              "pinyin": "Nín wèi shénme chéngfá tāmen?",
+              "english": "What are you punishing them for?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3768-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "要是我们做了同样的事，我们将会受到惩罚。",
+              "pinyin": "Yàoshi wǒmen zuò le tóngyàng de shì, wǒmen jiānghuì shòudào chéngfá.",
+              "english": "Were we to do such a thing, we should be punished.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3796",
+          "hanzi": "处罚",
+          "pinyin": "chǔfá",
+          "meaning_en": "to penalize; to punish",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3796
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3796-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们按例处罚了他。",
+              "pinyin": "Wǒmen àn lì chǔfá le tā.",
+              "english": "We punished him according to the rules.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3796-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "违规车辆受到相应处罚。",
+              "pinyin": "Wéiguī chēliàng shòudào xiāngyìng chǔfá.",
+              "english": "Vehicles that broke the rules received the appropriate penalties.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3959",
+          "hanzi": "法定",
+          "pinyin": "fǎdìng",
+          "meaning_en": "statutory; law-based; legal",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3959
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3959-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "明天是法定假日吗？",
+              "pinyin": "Míngtiān shì fǎdìng jiàrì ma?",
+              "english": "Is tomorrow a statutory holiday?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3959-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "企业应依法保障员工的法定权利。",
+              "pinyin": "Qǐyè yīng yīfǎ bǎozhàng yuángōng de fǎdìng quánlì.",
+              "english": "Companies should protect employees' statutory rights in accordance with the law.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3960",
+          "hanzi": "法官",
+          "pinyin": "fǎguān",
+          "meaning_en": "judge (in court)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3960
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3960-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "法官在哪里？",
+              "pinyin": "Fǎguān zài nǎlǐ?",
+              "english": "Where's the judge?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3960-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "法官判了他一年有期徒刑。",
+              "pinyin": "Fǎguān pàn le tā yī nián yǒuqītúxíng.",
+              "english": "The judge sentenced him to one year's imprisonment.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3968",
+          "hanzi": "犯",
+          "pinyin": "fàn",
+          "meaning_en": "to violate; to offend; to assault",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3968
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3968-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别再犯同样的错了。",
+              "pinyin": "Bié zài fàn tóngyàng de cuò le.",
+              "english": "Don't make the same mistake again.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3968-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "司机因违反规定而犯了错。",
+              "pinyin": "Sījī yīn wéifǎn guīdìng ér fàn le cuò.",
+              "english": "The driver made a mistake by breaking the rules.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3995",
+          "hanzi": "封闭",
+          "pinyin": "fēngbì",
+          "meaning_en": "to close; to seal off; to close down (an illegal venue)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3995
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3995-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这段路还处于封闭状态吗？",
+              "pinyin": "Zhè duàn lù hái chǔyú fēngbì zhuàngtài ma?",
+              "english": "Is this stretch of road still closed?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3995-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "维修期间，入口暂时封闭。",
+              "pinyin": "Wéixiū qījiān, rùkǒu zànshí fēngbì.",
+              "english": "The entrance is temporarily closed during repairs.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 保障 (bǎozhàng)",
+        "explanation": "保障 (bǎozhàng) means “to safeguard; guarantee; protection” (verb).",
+        "example_id": "ex-3626-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 暴力 (bàolì)",
+        "explanation": "暴力 (bàolì) means “violence” (noun).",
+        "example_id": "ex-3629-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-3626-1",
+      "ex-3629-1",
+      "ex-3633-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 爆炸?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 爆炸 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 保障 (to safeguard) and 暴力 (violence).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“保障”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“保障”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “bǎozhàng” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “to safeguard”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "暴力",
+              "pinyin": "bàolì",
+              "meaning_en": "violence"
+            },
+            {
+              "id": "b",
+              "hanzi": "爆炸",
+              "pinyin": "bàozhà",
+              "meaning_en": "explosion"
+            },
+            {
+              "id": "c",
+              "hanzi": "保障",
+              "pinyin": "bǎozhàng",
+              "meaning_en": "to safeguard"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "保障 (bǎozhàng) means “to safeguard”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “violence”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "爆炸",
+              "pinyin": "bàozhà",
+              "meaning_en": "explosion"
+            },
+            {
+              "id": "b",
+              "hanzi": "暴力",
+              "pinyin": "bàolì",
+              "meaning_en": "violence"
+            },
+            {
+              "id": "c",
+              "hanzi": "保障",
+              "pinyin": "bǎozhàng",
+              "meaning_en": "to safeguard"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "暴力 (bàolì) means “violence”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “explosion”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "爆炸",
+              "pinyin": "bàozhà",
+              "meaning_en": "explosion"
+            },
+            {
+              "id": "b",
+              "hanzi": "保障",
+              "pinyin": "bǎozhàng",
+              "meaning_en": "to safeguard"
+            },
+            {
+              "id": "c",
+              "hanzi": "暴力",
+              "pinyin": "bàolì",
+              "meaning_en": "violence"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "爆炸 (bàozhà) means “explosion”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Law & Rights",
+        "context_en": "Two advanced learners review how key law & rights terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“保障”和“暴力”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “bǎozhàng” hé “bàolì”.",
+            "english": "Lately when discussing this topic, we often mention \"保障\" (to safeguard) and \"暴力\" (violence)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“爆炸”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “bàozhà”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"爆炸\" (explosion), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“捕”和“不得”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “bǔ” hé “bùdé” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"捕\" (to catch) and \"不得\" (must not) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“不许”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “bùxǔ” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"不许\" (must not) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 保障 / 暴力",
+          "explanation_en": "Use 在……中 / 用……来 to situate 保障 (to safeguard) and 暴力 (violence) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 保障 / 暴力 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + bǎozhàng / bàolì + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 保障 / 暴力 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“保障”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “bǎozhàng” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"保障\" (to safeguard) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“暴力”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “bàolì”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"暴力\" (violence), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 爆炸 / 捕",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 爆炸 and 捕 across registers.",
+          "pattern_hanzi": "不仅 + 爆炸 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + bàozhà + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 爆炸, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“爆炸”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “bàozhà” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"爆炸\" (explosion) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“捕”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “bǔ” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"捕\" (to catch) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 保障, 暴力, 爆炸, 捕, and 不得.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“保障”与“暴力”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “bǎozhàng” yǔ “bàolì” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"保障\" and \"暴力\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 爆炸 (explosion).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“爆炸”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “bàozhà” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"爆炸\" (explosion)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 捕 (to catch).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“捕”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “bǔ” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"捕\" (to catch) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 不得 (must not).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“不得”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “bùdé”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"不得\" (must not) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Law & Rights Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“保障”和“暴力”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“爆炸”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “bǎozhàng” hé “bàolì” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “bàozhà” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"保障\" and \"暴力\" is very important. Many learners initially memorize only literal meanings while overlooking how \"爆炸\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“捕”和“不得”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “bǔ” hé “bùdé” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"捕\" and \"不得\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 爆炸?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 捕 and 不得 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 保障 and 暴力 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“保障”和“暴力”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “bǎozhàng” hé “bàolì” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"保障\" and \"暴力\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 爆炸 (explosion).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“爆炸”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “bàozhà”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"爆炸\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 保障 (bǎozhàng) from 暴力 (bàolì) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Watch polyphonic characters and tone accuracy in this lesson, especially 得 (dé / de / děi) in 不得, 处 (chǔ / chù) in 处罚.",
+      "review": {
+        "can_do": [
+          "Use 保障 and 暴力 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 12 law & rights terms."
+        ],
+        "entry_ids": [
+          3626,
+          3629,
+          3633,
+          3672,
+          3676,
+          3683,
+          3768,
+          3796,
+          3959,
+          3960,
+          3968,
+          3995
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-society-government-law-law-rights-1--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-law-rights-1--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-society-government-law-law-rights-1--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-law-rights-1--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 保障 / 暴力",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-law-rights-1--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 爆炸 / 捕",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-society-government-law-law-rights-1--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-law-rights-1--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-society-government-law-law-rights-1--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-law-rights-1--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-society-government-law-law-rights-1--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-law-rights-1--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-law-rights-1--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-society-government-law-law-rights-1--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-law-rights-1--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 爆炸?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-law-rights-1--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 保障 (to safeguard) and 暴力 (violence).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-law-rights-1--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “to safeguard”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-law-rights-1--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “violence”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-law-rights-1--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “explosion”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

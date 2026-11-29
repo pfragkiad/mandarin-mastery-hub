@@ -1,0 +1,1601 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-school-language-2",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Education & Language: Part 2",
+    "subtitle": "Key vocabulary including 借鉴, 就读, 卷, 考察, 考古",
+    "description": "Learn to discuss education & language in depth using 18 advanced terms such as 借鉴, 就读, 卷.",
+    "slug": "hsk6-school-language-2"
+  },
+  "classification": {
+    "primary_topic_id": "school-language",
+    "topic_ids": [
+      "school-language"
+    ],
+    "tags": [
+      "education",
+      "study",
+      "language"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Recognize and use core education & language terms: 借鉴, 就读, 卷, 考察, 考古, 考核.",
+    "Apply 科, 科目, 课题, 朗读, 理科, 名额 accurately in formal and conversational contexts.",
+    "Integrate 目录, 念书, 启示, 入门, 升学, 声调 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "们": "Characters:们",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "传": "Characters:传",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "供": "Characters:供",
+    "便": "Characters:便",
+    "保": "Characters:保",
+    "借": "Characters:借",
+    "值": "Characters:值",
+    "偏": "Characters:偏",
+    "做": "Characters:做",
+    "停": "Characters:停",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "共": "Characters:共",
+    "关": "Characters:关",
+    "兴": "Characters:兴",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "分": "Characters:分",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "办": "Characters:办",
+    "功": "Characters:功",
+    "加": "Characters:加",
+    "助": "Characters:助",
+    "区": "Characters:区",
+    "医": "Characters:医",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "卷": "Characters:卷",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "古": "Characters:古",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "合": "Characters:合",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "启": "Characters:启",
+    "员": "Characters:员",
+    "和": "Characters:和",
+    "哪": "Characters:哪",
+    "喜": "Characters:喜",
+    "器": "Characters:器",
+    "四": "Characters:四",
+    "因": "Characters:因",
+    "团": "Characters:团",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "址": "Characters:址",
+    "均": "Characters:均",
+    "基": "Characters:基",
+    "境": "Characters:境",
+    "增": "Characters:增",
+    "声": "Characters:声",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "失": "Characters:失",
+    "头": "Characters:头",
+    "套": "Characters:套",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "存": "Characters:存",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "察": "Characters:察",
+    "对": "Characters:对",
+    "导": "Characters:导",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "尤": "Characters:尤",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "度": "Characters:度",
+    "建": "Characters:建",
+    "式": "Characters:式",
+    "强": "Characters:强",
+    "当": "Characters:当",
+    "录": "Characters:录",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "念": "Characters:念",
+    "忽": "Characters:忽",
+    "思": "Characters:思",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "所": "Characters:所",
+    "打": "Characters:打",
+    "找": "Characters:找",
+    "把": "Characters:把",
+    "报": "Characters:报",
+    "招": "Characters:招",
+    "择": "Characters:择",
+    "指": "Characters:指",
+    "掌": "Characters:掌",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "操": "Characters:操",
+    "故": "Characters:故",
+    "效": "Characters:效",
+    "数": "Characters:数",
+    "文": "Characters:文",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "普": "Characters:普",
+    "晰": "Characters:晰",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "朗": "Characters:朗",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "查": "Characters:查",
+    "校": "Characters:校",
+    "核": "Characters:核",
+    "案": "Characters:案",
+    "档": "Characters:档",
+    "楚": "Characters:楚",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "步": "Characters:步",
+    "段": "Characters:段",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "清": "Characters:清",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "片": "Characters:片",
+    "物": "Characters:物",
+    "献": "Characters:献",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "着": "Characters:着",
+    "短": "Characters:短",
+    "研": "Characters:研",
+    "确": "Characters:确",
+    "碎": "Characters:碎",
+    "示": "Characters:示",
+    "科": "Characters:科",
+    "积": "Characters:积",
+    "程": "Characters:程",
+    "究": "Characters:究",
+    "突": "Characters:突",
+    "章": "Characters:章",
+    "第": "Characters:第",
+    "等": "Characters:等",
+    "筑": "Characters:筑",
+    "算": "Characters:算",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "组": "Characters:组",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "统": "Characters:统",
+    "继": "Characters:继",
+    "续": "Characters:续",
+    "考": "Characters:考",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "范": "Characters:范",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "诊": "Characters:诊",
+    "词": "Characters:词",
+    "诗": "Characters:诗",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "课": "Characters:课",
+    "调": "Characters:调",
+    "谨": "Characters:谨",
+    "败": "Characters:败",
+    "起": "Characters:起",
+    "趣": "Characters:趣",
+    "轮": "Characters:轮",
+    "轻": "Characters:轻",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "适": "Characters:适",
+    "选": "Characters:选",
+    "通": "Characters:通",
+    "道": "Characters:道",
+    "遗": "Characters:遗",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "鉴": "Characters:鉴",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "阅": "Characters:阅",
+    "队": "Characters:队",
+    "际": "Characters:际",
+    "院": "Characters:院",
+    "陶": "Characters:陶",
+    "难": "Characters:难",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "题": "Characters:题",
+    "额": "Characters:额",
+    "风": "Characters:风",
+    "馆": "Characters:馆",
+    "首": "Characters:首",
+    "验": "Characters:验",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "18 HSK 6 words for education & language.",
+      "focus": "Master register, collocation, and nuanced usage for 借鉴, 就读, and 卷."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-4298",
+          "hanzi": "借鉴",
+          "pinyin": "jièjiàn",
+          "meaning_en": "to draw on (others' experience); to learn from (how others do things)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4298
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4298-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个办法值得借鉴。",
+              "pinyin": "Zhège bànfǎ zhídé jièjiàn.",
+              "english": "This approach is worth learning from.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4298-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "设计者借鉴了传统建筑的通风方式。",
+              "pinyin": "Shèjìzhě jièjiàn le chuántǒng jiànzhù de tōngfēng fāngshì.",
+              "english": "The designers drew on ventilation methods used in traditional buildings.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4338",
+          "hanzi": "就读",
+          "pinyin": "jiùdú",
+          "meaning_en": "to go to school",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4338
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4338-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我做完我的功课后，就读这本书。",
+              "pinyin": "Wǒ zuòwán wǒ de gōngkè hòu, jiùdú zhè běn shū.",
+              "english": "I read the book after I had finished my homework.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4338-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她目前就读于一所师范大学。",
+              "pinyin": "Tā mùqián jiùdú yú yī suǒ shīfàndàxué.",
+              "english": "She currently studies at a teacher-training university.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4354",
+          "hanzi": "卷",
+          "pinyin": "juàn",
+          "meaning_en": "volume; scroll; examination paper",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier",
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4354
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4354-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这套书有几卷？",
+              "pinyin": "Zhè tào shū yǒu jǐ juàn?",
+              "english": "How many volumes are in this set?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4354-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "档案馆保存着这部文献的第一卷。",
+              "pinyin": "Dàng'ànguǎn bǎocún zhe zhè bù wénxiàn de dìyī juàn.",
+              "english": "The archive holds the first volume of this document.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4375",
+          "hanzi": "考察",
+          "pinyin": "kǎochá",
+          "meaning_en": "to inspect; to observe and study",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4375
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4375-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你们去哪里考察了？",
+              "pinyin": "Nǐmen qù nǎlǐ kǎochá le?",
+              "english": "Where did you go for the field investigation?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4375-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "考察团队在当地停留了三天。",
+              "pinyin": "Kǎochá tuánduì zài dāngdì tíngliú le sān tiān.",
+              "english": "The field-study team stayed in the area for three days.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4376",
+          "hanzi": "考古",
+          "pinyin": "kǎogǔ",
+          "meaning_en": "to engage in archaeological studies",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4376
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4376-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你为什么想学考古？",
+              "pinyin": "Nǐ wèi shénme xiǎng xué kǎogǔ?",
+              "english": "Why do you want to study archaeology?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4376-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "考古工作者在遗址发现了陶器碎片。",
+              "pinyin": "Kǎogǔ gōngzuòzhě zài yízhǐ fāxiàn le táoqì suìpiàn.",
+              "english": "Archaeologists found pottery fragments at the site.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4377",
+          "hanzi": "考核",
+          "pinyin": "kǎohé",
+          "meaning_en": "to examine; to check up on; to assess",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4377
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4377-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这次考核难不难？",
+              "pinyin": "Zhè cì kǎohé nán bù nán?",
+              "english": "Is this assessment difficult?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4377-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "所有学员均通过了安全操作考核。",
+              "pinyin": "Suǒyǒu xuéyuán jūn tōngguò le ānquán cāozuò kǎohé.",
+              "english": "All trainees passed the assessment on safe operation.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4379",
+          "hanzi": "科",
+          "pinyin": "kē",
+          "meaning_en": "branch of study; administrative section; division",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4379
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4379-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你报的是哪一科？",
+              "pinyin": "Nǐ bào de shì nǎ yī kē?",
+              "english": "Which subject have you registered for?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4379-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医院将增设一个专科门诊。",
+              "pinyin": "Yīyuàn jiāng zēngshè yīge zhuān kē ménzhěn.",
+              "english": "The hospital will add a specialist outpatient clinic.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4381",
+          "hanzi": "科目",
+          "pinyin": "kēmù",
+          "meaning_en": "academic subject; field of study",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4381
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4381-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你最喜欢哪个科目？",
+              "pinyin": "Nǐ zuì xǐhuan nǎge kēmù?",
+              "english": "Which subject do you like best?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4381-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "数学是他最强的科目。",
+              "pinyin": "Shùxué shì tā zuì qiáng de kēmù.",
+              "english": "Mathematics is his best subject.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4388",
+          "hanzi": "课题",
+          "pinyin": "kètí",
+          "meaning_en": "task; problem; issue",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4388
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4388-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的研究课题是什么？",
+              "pinyin": "Nǐ de yánjiū kètí shì shénme?",
+              "english": "What's your research topic?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4388-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究小组完成了课题的初步调查。",
+              "pinyin": "Yánjiūxiǎozǔ wánchéng le kètí de chūbù diàochá.",
+              "english": "The research group completed the initial investigation for the project.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4421",
+          "hanzi": "朗读",
+          "pinyin": "lǎngdú",
+          "meaning_en": "to read aloud",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4421
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4421-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你能朗读这一段吗？",
+              "pinyin": "Nǐ néng lǎngdú zhè yī duàn ma?",
+              "english": "Can you read this paragraph aloud?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4421-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生们轮流朗读这首短诗。",
+              "pinyin": "Xuéshēngmen lúnliú lǎngdú zhè shǒu duǎnshī.",
+              "english": "The students took turns reading this short poem aloud.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4432",
+          "hanzi": "理科",
+          "pinyin": "lǐkē",
+          "meaning_en": "the sciences (as opposed to the humanities 文科)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4432
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4432-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你打算选理科吗？",
+              "pinyin": "Nǐ dǎsuàn xuǎn lǐkē ma?",
+              "english": "Are you planning to choose science subjects?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4432-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她对理科感兴趣，尤其喜欢物理。",
+              "pinyin": "Tā duì lǐkē gǎn xìngqù, yóuqí xǐhuan wùlǐ.",
+              "english": "She is interested in science subjects, especially physics.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4524",
+          "hanzi": "名额",
+          "pinyin": "míng’é",
+          "meaning_en": "quota; number of places; place (in an institution, a group etc)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4524
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4524-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "还有报名名额吗？",
+              "pinyin": "Háiyǒu bàomíng míng’é ma?",
+              "english": "Are there any registration places left?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4524-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校为偏远地区增加了招生名额。",
+              "pinyin": "Xuéxiào wèi piānyuǎn dìqū zēngjiā le zhāoshēng míng’é.",
+              "english": "The school added admission places for remote areas.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4541",
+          "hanzi": "目录",
+          "pinyin": "mùlù",
+          "meaning_en": "table of contents; catalog; (computing) directory",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4541
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4541-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "先看目录找找吧。",
+              "pinyin": "Xiān kàn mùlù zhǎo zhǎo ba.",
+              "english": "Check the contents page first.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4541-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "清晰的目录方便读者查找。",
+              "pinyin": "Qīngxī de mùlù fāngbiàn dúzhě cházhǎo.",
+              "english": "A clear table of contents helps readers find what they need.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4558",
+          "hanzi": "念书",
+          "pinyin": "niànshū",
+          "meaning_en": "to read; to study; to attend school",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4558
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4558-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你在哪儿念书？",
+              "pinyin": "Nǐ zài nǎr niànshū?",
+              "english": "Where do you go to school?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4558-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他年轻时在外地念书。",
+              "pinyin": "Tā niánqīng shí zàiwài de niànshū.",
+              "english": "He studied away from home when he was young.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4620",
+          "hanzi": "启示",
+          "pinyin": "qǐshì",
+          "meaning_en": "insight; inspiration; lesson",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4620
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4620-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个故事给你什么启示？",
+              "pinyin": "Zhège gùshi gěi nǐ shénme qǐshì?",
+              "english": "What insight did this story give you?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4620-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "失败的经验为后续研究提供了启示。",
+              "pinyin": "Shībài de jīngyàn wèi hòuxù yánjiū tígōng le qǐshì.",
+              "english": "The failed attempt provided insights for subsequent research.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4720",
+          "hanzi": "入门",
+          "pinyin": "rùmén",
+          "meaning_en": "to enter a door; to learn the basics of a subject; introduction (to a subject); (attributive) entry-level",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4720
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4720-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这本书适合入门吗？",
+              "pinyin": "Zhè běn shū shìhé rùmén ma?",
+              "english": "Is this book suitable for beginners?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4720-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "入门课程帮助学员掌握基本操作。",
+              "pinyin": "Rùmén kèchéng bāngzhù xuéyuán zhǎngwò jīběn cāozuò.",
+              "english": "The introductory course helps learners master basic operations.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4770",
+          "hanzi": "升学",
+          "pinyin": "shēngxué",
+          "meaning_en": "to enter the next grade school",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4770
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4770-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你还打算继续升学吗？",
+              "pinyin": "Nǐ hái dǎsuàn jìxù shēngxué ma?",
+              "english": "Are you planning to continue to higher education?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4770-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校为学生提供了升学指导。",
+              "pinyin": "Xuéxiào wèi xuéshēng tígōng le shēngxué zhǐdǎo.",
+              "english": "The school provided guidance on further study.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4774",
+          "hanzi": "声调",
+          "pinyin": "shēngdiào",
+          "meaning_en": "tone; note; a tone (on a Chinese syllable)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4774
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4774-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "她声调突然变了。",
+              "pinyin": "Tā shēngdiào tūrán biàn le.",
+              "english": "There was a sudden change in her tone.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4774-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "普通话共有四个基本声调。",
+              "pinyin": "Pǔtōnghuà gòngyǒu sì gè jīběn shēngdiào.",
+              "english": "Mandarin Chinese has four basic tones.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 借鉴 (jièjiàn)",
+        "explanation": "借鉴 (jièjiàn) means “to draw on (others' experience); to learn from (how others do things)” (verb).",
+        "example_id": "ex-4298-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 就读 (jiùdú)",
+        "explanation": "就读 (jiùdú) means “to go to school” (verb).",
+        "example_id": "ex-4338-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-4298-1",
+      "ex-4338-1",
+      "ex-4354-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 卷?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 卷 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 借鉴 (to draw on (others' experience)) and 就读 (to go to school).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“借鉴”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“借鉴”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “jièjiàn” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “to draw on (others' experience)”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "就读",
+              "pinyin": "jiùdú",
+              "meaning_en": "to go to school"
+            },
+            {
+              "id": "b",
+              "hanzi": "卷",
+              "pinyin": "juàn",
+              "meaning_en": "volume"
+            },
+            {
+              "id": "c",
+              "hanzi": "借鉴",
+              "pinyin": "jièjiàn",
+              "meaning_en": "to draw on (others' experience)"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "借鉴 (jièjiàn) means “to draw on (others' experience)”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “to go to school”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "卷",
+              "pinyin": "juàn",
+              "meaning_en": "volume"
+            },
+            {
+              "id": "b",
+              "hanzi": "就读",
+              "pinyin": "jiùdú",
+              "meaning_en": "to go to school"
+            },
+            {
+              "id": "c",
+              "hanzi": "借鉴",
+              "pinyin": "jièjiàn",
+              "meaning_en": "to draw on (others' experience)"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "就读 (jiùdú) means “to go to school”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “volume”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "卷",
+              "pinyin": "juàn",
+              "meaning_en": "volume"
+            },
+            {
+              "id": "b",
+              "hanzi": "借鉴",
+              "pinyin": "jièjiàn",
+              "meaning_en": "to draw on (others' experience)"
+            },
+            {
+              "id": "c",
+              "hanzi": "就读",
+              "pinyin": "jiùdú",
+              "meaning_en": "to go to school"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "卷 (juàn) means “volume”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Education & Language",
+        "context_en": "Two advanced learners review how key education & language terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“借鉴”和“就读”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “jièjiàn” hé “jiùdú”.",
+            "english": "Lately when discussing this topic, we often mention \"借鉴\" (to draw on (others' experience)) and \"就读\" (to go to school)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“卷”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “juàn”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"卷\" (volume), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“考察”和“考古”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “kǎochá” hé “kǎogǔ” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"考察\" (to inspect) and \"考古\" (to engage in archaeological studies) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“考核”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “kǎohé” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"考核\" (to examine) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 借鉴 / 就读",
+          "explanation_en": "Use 在……中 / 用……来 to situate 借鉴 (to draw on (others' experience)) and 就读 (to go to school) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 借鉴 / 就读 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + jièjiàn / jiùdú + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 借鉴 / 就读 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“借鉴”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “jièjiàn” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"借鉴\" (to draw on (others' experience)) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“就读”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “jiùdú”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"就读\" (to go to school), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 卷 / 考察",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 卷 and 考察 across registers.",
+          "pattern_hanzi": "不仅 + 卷 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + juàn + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 卷, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“卷”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “juàn” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"卷\" (volume) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“考察”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “kǎochá” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"考察\" (to inspect) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 借鉴, 就读, 卷, 考察, and 考古.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“借鉴”与“就读”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “jièjiàn” yǔ “jiùdú” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"借鉴\" and \"就读\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 卷 (volume).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“卷”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “juàn” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"卷\" (volume)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 考察 (to inspect).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“考察”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “kǎochá” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"考察\" (to inspect) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 考古 (to engage in archaeological studies).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“考古”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “kǎogǔ”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"考古\" (to engage in archaeological studies) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Education & Language Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“借鉴”和“就读”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“卷”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “jièjiàn” hé “jiùdú” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “juàn” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"借鉴\" and \"就读\" is very important. Many learners initially memorize only literal meanings while overlooking how \"卷\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“考察”和“考古”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “kǎochá” hé “kǎogǔ” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"考察\" and \"考古\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 卷?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 考察 and 考古 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 借鉴 and 就读 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“借鉴”和“就读”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “jièjiàn” hé “jiùdú” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"借鉴\" and \"就读\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 卷 (volume).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“卷”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “juàn”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"卷\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 借鉴 (jièjiàn) from 就读 (jiùdú) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Watch polyphonic characters and tone accuracy in this lesson, especially 调 (tiáo / diào) in 声调.",
+      "review": {
+        "can_do": [
+          "Use 借鉴 and 就读 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 18 education & language terms."
+        ],
+        "entry_ids": [
+          4298,
+          4338,
+          4354,
+          4375,
+          4376,
+          4377,
+          4379,
+          4381,
+          4388,
+          4421,
+          4432,
+          4524,
+          4541,
+          4558,
+          4620,
+          4720,
+          4770,
+          4774
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-school-language-2--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-school-language-2--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-school-language-2--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-school-language-2--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 借鉴 / 就读",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-school-language-2--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 卷 / 考察",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-school-language-2--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-school-language-2--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-school-language-2--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-school-language-2--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-school-language-2--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-school-language-2--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-school-language-2--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-school-language-2--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-school-language-2--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 卷?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-school-language-2--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 借鉴 (to draw on (others' experience)) and 就读 (to go to school).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-school-language-2--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “to draw on (others' experience)”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-school-language-2--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “to go to school”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-school-language-2--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “volume”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

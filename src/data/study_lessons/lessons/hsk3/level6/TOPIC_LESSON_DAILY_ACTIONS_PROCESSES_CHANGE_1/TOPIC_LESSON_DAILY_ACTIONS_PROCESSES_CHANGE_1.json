@@ -1,0 +1,1844 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-daily-actions-processes-change-1",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Processes & Change: Part 1",
+    "subtitle": "Key vocabulary including 摆脱, 暴露, 爆, 爆发, 被迫",
+    "description": "Learn to discuss processes & change in depth using 21 advanced terms such as 摆脱, 暴露, 爆.",
+    "slug": "hsk6-daily-actions-processes-change-1"
+  },
+  "classification": {
+    "primary_topic_id": "daily-actions",
+    "topic_ids": [
+      "daily-actions"
+    ],
+    "tags": [
+      "actions",
+      "processes",
+      "events"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "processes-change",
+    "subtopic_ids": [
+      "processes-change"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core processes & change terms: 摆脱, 暴露, 爆, 爆发, 被迫, 不顾, 步骤.",
+    "Apply 采纳, 参展, 拆除, 抄, 承办, 重建, 冲 accurately in formal and conversational contexts.",
+    "Integrate 抽奖, 筹备, 出力, 出示, 出于, 储存, 穿过 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "业": "Characters:业",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "举": "Characters:举",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "予": "Characters:予",
+    "争": "Characters:争",
+    "于": "Characters:于",
+    "亚": "Characters:亚",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "产": "Characters:产",
+    "人": "Characters:人",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "仍": "Characters:仍",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "们": "Characters:们",
+    "价": "Characters:价",
+    "份": "Characters:份",
+    "企": "Characters:企",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "传": "Characters:传",
+    "伴": "Characters:伴",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "保": "Characters:保",
+    "修": "Characters:修",
+    "做": "Characters:做",
+    "停": "Characters:停",
+    "储": "Characters:储",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "冲": "Characters:冲",
+    "准": "Characters:准",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "划": "Characters:划",
+    "列": "Characters:列",
+    "初": "Characters:初",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "刻": "Characters:刻",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "化": "Characters:化",
+    "十": "Characters:十",
+    "升": "Characters:升",
+    "博": "Characters:博",
+    "却": "Characters:却",
+    "厂": "Characters:厂",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "及": "Characters:及",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "受": "Characters:受",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "司": "Characters:司",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "吵": "Characters:吵",
+    "员": "Characters:员",
+    "和": "Characters:和",
+    "响": "Characters:响",
+    "喊": "Characters:喊",
+    "器": "Characters:器",
+    "因": "Characters:因",
+    "困": "Characters:困",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "址": "Characters:址",
+    "坏": "Characters:坏",
+    "培": "Characters:培",
+    "堵": "Characters:堵",
+    "塔": "Characters:塔",
+    "境": "Characters:境",
+    "墙": "Characters:墙",
+    "处": "Characters:处",
+    "备": "Characters:备",
+    "复": "Characters:复",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "失": "Characters:失",
+    "头": "Characters:头",
+    "奖": "Characters:奖",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "始": "Characters:始",
+    "委": "Characters:委",
+    "婚": "Characters:婚",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "存": "Characters:存",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "将": "Characters:将",
+    "尔": "Characters:尔",
+    "就": "Characters:就",
+    "届": "Characters:届",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "已": "Characters:已",
+    "巴": "Characters:巴",
+    "市": "Characters:市",
+    "布": "Characters:布",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "库": "Characters:库",
+    "废": "Characters:废",
+    "度": "Characters:度",
+    "建": "Characters:建",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "当": "Characters:当",
+    "影": "Characters:影",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "恩": "Characters:恩",
+    "您": "Characters:您",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "房": "Characters:房",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "承": "Characters:承",
+    "抄": "Characters:抄",
+    "把": "Characters:把",
+    "报": "Characters:报",
+    "抽": "Characters:抽",
+    "拆": "Characters:拆",
+    "择": "Characters:择",
+    "按": "Characters:按",
+    "挥": "Characters:挥",
+    "损": "Characters:损",
+    "排": "Characters:排",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "摆": "Characters:摆",
+    "改": "Characters:改",
+    "放": "Characters:放",
+    "效": "Characters:效",
+    "整": "Characters:整",
+    "文": "Characters:文",
+    "无": "Characters:无",
+    "旧": "Characters:旧",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "暂": "Characters:暂",
+    "暴": "Characters:暴",
+    "更": "Characters:更",
+    "曾": "Characters:曾",
+    "最": "Characters:最",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "机": "Characters:机",
+    "村": "Characters:村",
+    "束": "Characters:束",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "林": "Characters:林",
+    "果": "Characters:果",
+    "染": "Characters:染",
+    "查": "Characters:查",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "桥": "Characters:桥",
+    "梁": "Characters:梁",
+    "森": "Characters:森",
+    "楚": "Characters:楚",
+    "次": "Characters:次",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "步": "Characters:步",
+    "段": "Characters:段",
+    "比": "Characters:比",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "河": "Characters:河",
+    "法": "Characters:法",
+    "洞": "Characters:洞",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "消": "Characters:消",
+    "清": "Characters:清",
+    "渐": "Characters:渐",
+    "漏": "Characters:漏",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "爆": "Characters:爆",
+    "物": "Characters:物",
+    "特": "Characters:特",
+    "环": "Characters:环",
+    "球": "Characters:球",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "由": "Characters:由",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "病": "Characters:病",
+    "的": "Characters:的",
+    "皮": "Characters:皮",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "着": "Characters:着",
+    "确": "Characters:确",
+    "示": "Characters:示",
+    "礼": "Characters:礼",
+    "票": "Characters:票",
+    "积": "Characters:积",
+    "穿": "Characters:穿",
+    "突": "Characters:突",
+    "立": "Characters:立",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "筹": "Characters:筹",
+    "管": "Characters:管",
+    "类": "Characters:类",
+    "粮": "Characters:粮",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "纳": "Characters:纳",
+    "纷": "Characters:纷",
+    "纸": "Characters:纸",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "考": "Characters:考",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "肤": "Characters:肤",
+    "能": "Characters:能",
+    "脱": "Characters:脱",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "虑": "Characters:虑",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "街": "Characters:街",
+    "表": "Characters:表",
+    "被": "Characters:被",
+    "装": "Characters:装",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "规": "Characters:规",
+    "览": "Characters:览",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "让": "Characters:让",
+    "训": "Characters:训",
+    "议": "Characters:议",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "证": "Characters:证",
+    "评": "Characters:评",
+    "词": "Characters:词",
+    "诗": "Characters:诗",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "谁": "Characters:谁",
+    "调": "Characters:调",
+    "谨": "Characters:谨",
+    "赛": "Characters:赛",
+    "起": "Characters:起",
+    "身": "Characters:身",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "违": "Characters:违",
+    "迫": "Characters:迫",
+    "选": "Characters:选",
+    "逐": "Characters:逐",
+    "通": "Characters:通",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "醒": "Characters:醒",
+    "采": "Characters:采",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "闭": "Characters:闭",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "阳": "Characters:阳",
+    "阿": "Characters:阿",
+    "际": "Characters:际",
+    "除": "Characters:除",
+    "难": "Characters:难",
+    "雨": "Characters:雨",
+    "露": "Characters:露",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "须": "Characters:须",
+    "顾": "Characters:顾",
+    "题": "Characters:题",
+    "食": "Characters:食",
+    "馆": "Characters:馆",
+    "骤": "Characters:骤",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "21 HSK 6 words for processes & change.",
+      "focus": "Master register, collocation, and nuanced usage for 摆脱, 暴露, and 爆."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-3612",
+          "hanzi": "摆脱",
+          "pinyin": "bǎituō",
+          "meaning_en": "to get rid of; break free from",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3612
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3612-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我想摆脱这个坏习惯。",
+              "pinyin": "Wǒ xiǎng bǎituō zhège huài xíguàn.",
+              "english": "I want to break this bad habit.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3612-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "通过培训，部分失业者逐渐摆脱了就业困境。",
+              "pinyin": "Tōngguò péixùn, bùfen shīyè zhě zhújiàn bǎituō le jiùyè kùnjìng.",
+              "english": "Through training, some unemployed people gradually escaped their employment difficulties.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3630",
+          "hanzi": "暴露",
+          "pinyin": "bàolù",
+          "meaning_en": "to expose; reveal",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3630
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3630-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别让皮肤长时间暴露在太阳下。",
+              "pinyin": "Bié ràng pífū cháng shíjiān bàolù zài tàiyáng xià.",
+              "english": "Don't expose your skin to the sun for too long.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3630-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "调查结果暴露了管理制度中的严重漏洞。",
+              "pinyin": "Diàochá jiéguǒ bàolù le guǎnlǐ zhìdù zhōng de yánzhòng lòudòng.",
+              "english": "The investigation exposed serious weaknesses in the management system.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3631",
+          "hanzi": "爆",
+          "pinyin": "bào",
+          "meaning_en": "to burst; explode",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3631
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3631-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "气球突然爆了！",
+              "pinyin": "Qìqiú tūrán bào le!",
+              "english": "The balloon suddenly popped!",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3631-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "管道突然爆了，工人立刻停下了机器。",
+              "pinyin": "Guǎndào tūrán bào le, gōngrén lìkè tíng xià le jīqì.",
+              "english": "A pipe suddenly burst, and the workers immediately stopped the machine.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3632",
+          "hanzi": "爆发",
+          "pinyin": "bàofā",
+          "meaning_en": "to erupt; break out",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3632
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3632-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他们之间突然爆发了争吵。",
+              "pinyin": "Tāmen zhījiān tūrán bàofā le zhēngchǎo.",
+              "english": "An argument suddenly broke out between them.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3632-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "当地去年曾爆发严重的传染病。",
+              "pinyin": "Dāngdì qùnián céng bàofā yánzhòng de chuánrǎnbìng.",
+              "english": "A serious infectious disease broke out locally last year.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3643",
+          "hanzi": "被迫",
+          "pinyin": "bèipò",
+          "meaning_en": "to be forced to",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3643
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3643-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "因为大雨，比赛被迫取消了。",
+              "pinyin": "Yīnwèi dàyǔ, bǐsài bèipò qǔxiāo le.",
+              "english": "The match had to be cancelled because of heavy rain.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3643-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "受市场变化影响，该公司被迫调整生产计划。",
+              "pinyin": "Shòu shìchǎng biànhuà yǐngxiǎng, gāi gōngsī bèipò tiáozhěng shēngchǎn jìhuà.",
+              "english": "Due to market changes, the company was forced to adjust its production plan.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3677",
+          "hanzi": "不顾",
+          "pinyin": "búgù",
+          "meaning_en": "regardless of; to disregard",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3677
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3677-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他不顾下雨，还是出门了。",
+              "pinyin": "Tā búgù xià yǔ, háishi chūmén le.",
+              "english": "He went out despite the rain.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3677-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "一些企业不顾环保规定，仍然违法排放废水。",
+              "pinyin": "Yìxiē qǐyè búgù huánbǎo guīdìng, réngrán wéifǎ páifàng fèi shuǐ.",
+              "english": "Some companies disregard environmental regulations and continue illegally discharging wastewater.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3690",
+          "hanzi": "步骤",
+          "pinyin": "bùzhòu",
+          "meaning_en": "step; procedure",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3690
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3690-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个步骤怎么做？",
+              "pinyin": "Zhège bùzhòu zěnme zuò?",
+              "english": "How do you carry out this step?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3690-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "使用前，请按照说明书列出的步骤完成安装。",
+              "pinyin": "Shǐyòng qián, qǐng ànzhào shuōmíngshū liè chū de bùzhòu wánchéng ānzhuāng.",
+              "english": "Before use, please complete the installation by following the steps in the manual.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3703",
+          "hanzi": "采纳",
+          "pinyin": "cǎinà",
+          "meaning_en": "to accept; to adopt",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3703
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3703-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你会采纳我的建议吗？",
+              "pinyin": "Nǐ huì cǎinà wǒ de jiànyì ma?",
+              "english": "Will you take my advice?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3703-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "委员会采纳了修改意见。",
+              "pinyin": "Wěiyuánhuì cǎinà le xiūgǎi yìjiàn.",
+              "english": "The committee adopted the proposed revisions.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3707",
+          "hanzi": "参展",
+          "pinyin": "cānzhǎn",
+          "meaning_en": "to participate in an exhibition; to exhibit",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3707
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3707-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你今年还参展吗？",
+              "pinyin": "Nǐ jīnnián hái cānzhǎn ma?",
+              "english": "Are you exhibiting again this year?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3707-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "三十家企业报名参展。",
+              "pinyin": "Sānshí jiā qǐyè bàomíng cānzhǎn.",
+              "english": "Thirty companies registered for the exhibition.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3721",
+          "hanzi": "拆除",
+          "pinyin": "chāichú",
+          "meaning_en": "to tear down; to demolish; to dismantle",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3721
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3721-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这堵墙能拆除吗？",
+              "pinyin": "Zhè dǔqiáng néng chāichú ma?",
+              "english": "Can this wall be removed?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3721-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工人正在拆除废旧厂房。",
+              "pinyin": "Gōngrén zhèngzài chāichú fèijiù chǎngfáng.",
+              "english": "Workers are demolishing the disused factory buildings.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3740",
+          "hanzi": "抄",
+          "pinyin": "chāo",
+          "meaning_en": "to make a copy; to plagiarize; to search and seize",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3740
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3740-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "能让我抄一下地址吗？",
+              "pinyin": "Néng ràng wǒ chāo yíxià dìzhǐ ma?",
+              "english": "May I copy the address?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3740-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他把诗句工整地抄在纸上。",
+              "pinyin": "Tā bǎ shījù gōngzhěng de chāo zài zhǐ shàng.",
+              "english": "He neatly copied the lines of poetry onto paper.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3763",
+          "hanzi": "承办",
+          "pinyin": "chéngbàn",
+          "meaning_en": "to undertake; to accept a contract",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3763
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3763-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这次比赛谁来承办？",
+              "pinyin": "Zhè cì bǐsài shéi lái chéngbàn?",
+              "english": "Who will organize this competition?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3763-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "本届展览由市博物馆承办。",
+              "pinyin": "Běnjiè zhǎnlǎn yóu shì bówùguǎn chéngbàn.",
+              "english": "This year's exhibition is organized by the city museum.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3777",
+          "hanzi": "重建",
+          "pinyin": "chóngjiàn",
+          "meaning_en": "to rebuild; to reconstruct; to reestablish",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3777
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3777-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "特布恩能重建阿尔及利亚吗？",
+              "pinyin": "Tè bù ēn néng chóngjiàn ā'ěrjílìyà ma?",
+              "english": "Can Tebboune rebuild Algeria?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3777-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们说人类要重建巴别塔，我对此不予评价。",
+              "pinyin": "Tāmen shuō rénlèi yào chóngjiàn bābiétǎ, wǒ duì cǐ bùyǔ píngjià.",
+              "english": "They said humanity needs to rebuild the Tower of Babel, I have no comment on this.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3779",
+          "hanzi": "冲",
+          "pinyin": "chòng",
+          "meaning_en": "toward; facing; directed at",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "preposition"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3779
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3779-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别冲我喊！",
+              "pinyin": "Bié chòng wǒ hǎn!",
+              "english": "Don't shout at me!",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3779-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他冲着远处的同伴挥了挥手。",
+              "pinyin": "Tā chòng zhe yuǎnchù de tóngbàn huī le huīshǒu.",
+              "english": "He waved toward his companion in the distance.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3780",
+          "hanzi": "抽奖",
+          "pinyin": "chōujiǎng",
+          "meaning_en": "to draw a prize",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3780
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3780-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你参加抽奖了吗？",
+              "pinyin": "Nǐ cānjiā chōujiǎng le ma?",
+              "english": "Did you enter the prize draw?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3780-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "活动结束后将举行抽奖。",
+              "pinyin": "Huódòng jiéshù hòu jiāng jǔxíng chōujiǎng.",
+              "english": "A prize draw will be held after the event.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3783",
+          "hanzi": "筹备",
+          "pinyin": "chóubèi",
+          "meaning_en": "to get ready for sth",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3783
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3783-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "婚礼筹备得怎么样了？",
+              "pinyin": "Hūnlǐ chóubèi de zěnmeyàng le?",
+              "english": "How are the wedding preparations going?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3783-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "展览的筹备工作已经开始。",
+              "pinyin": "Zhǎnlǎn de chóubèi gōngzuò yǐjīng kāishǐ.",
+              "english": "Preparations for the exhibition have begun.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3786",
+          "hanzi": "出力",
+          "pinyin": "chūlì",
+          "meaning_en": "to exert oneself",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3786
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3786-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他也出力了。",
+              "pinyin": "Tā yě chūlì le.",
+              "english": "He contributed as well.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3786-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "村民纷纷出力修复受损的桥梁。",
+              "pinyin": "Cūnmín fēnfēn chūlì xiūfù shòusǔn de qiáoliáng.",
+              "english": "Villagers contributed their labor to repair the damaged bridge.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3789",
+          "hanzi": "出示",
+          "pinyin": "chūshì",
+          "meaning_en": "to show; to take out and show to others; to display",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3789
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3789-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "请出示您的票子。",
+              "pinyin": "Qǐng chūshì nín de piàozi.",
+              "english": "Please show your ticket.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3789-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "进入会场时，参加者必须出示身份证明。",
+              "pinyin": "Jìnrù huìchǎng shí, cānjiāzhě bìxū chūshì shēnfènzhèngmíng.",
+              "english": "Participants must show proof of identity when entering the venue.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3791",
+          "hanzi": "出于",
+          "pinyin": "chūyú",
+          "meaning_en": "to stem from",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3791
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3791-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我是出于好意才提醒你。",
+              "pinyin": "Wǒ shì chūyú hǎoyì cái tíxǐng nǐ.",
+              "english": "I reminded you out of kindness.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3791-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "出于安全考虑，入口暂时关闭。",
+              "pinyin": "Chūyú ānquánkǎolǜ, rùkǒu zànshí guānbì.",
+              "english": "The entrance was temporarily closed for safety reasons.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3797",
+          "hanzi": "储存",
+          "pinyin": "chǔcún",
+          "meaning_en": "to store; to stockpile",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3797
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3797-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这些粮食怎么储存？",
+              "pinyin": "Zhèxiē liángshi zěnme chǔcún?",
+              "english": "How should we store this grain?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3797-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "水库能够储存大量雨水。",
+              "pinyin": "Shuǐkù nénggòu chǔcún dàliàng yǔshuǐ.",
+              "english": "The reservoir can store large amounts of rainwater.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3800",
+          "hanzi": "穿过",
+          "pinyin": "chuānguò",
+          "meaning_en": "to pass through",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3800
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3800-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "穿过这条街就到了。",
+              "pinyin": "Chuānguò zhè tiáo jiē jiù dào le.",
+              "english": "We'll be there after crossing this street.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3800-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "河流穿过森林，流向平原。",
+              "pinyin": "Héliú chuānguò sēnlín, liú xiàng píngyuán.",
+              "english": "The river runs through the forest toward the plain.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 摆脱 (bǎituō)",
+        "explanation": "摆脱 (bǎituō) means “to get rid of; break free from” (verb).",
+        "example_id": "ex-3612-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 暴露 (bàolù)",
+        "explanation": "暴露 (bàolù) means “to expose; reveal” (verb).",
+        "example_id": "ex-3630-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-3612-1",
+      "ex-3630-1",
+      "ex-3631-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 爆?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 爆 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 摆脱 (to get rid of) and 暴露 (to expose).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“摆脱”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“摆脱”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “bǎituō” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “to get rid of”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "暴露",
+              "pinyin": "bàolù",
+              "meaning_en": "to expose"
+            },
+            {
+              "id": "b",
+              "hanzi": "爆",
+              "pinyin": "bào",
+              "meaning_en": "to burst"
+            },
+            {
+              "id": "c",
+              "hanzi": "摆脱",
+              "pinyin": "bǎituō",
+              "meaning_en": "to get rid of"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "摆脱 (bǎituō) means “to get rid of”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “to expose”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "爆",
+              "pinyin": "bào",
+              "meaning_en": "to burst"
+            },
+            {
+              "id": "b",
+              "hanzi": "暴露",
+              "pinyin": "bàolù",
+              "meaning_en": "to expose"
+            },
+            {
+              "id": "c",
+              "hanzi": "摆脱",
+              "pinyin": "bǎituō",
+              "meaning_en": "to get rid of"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "暴露 (bàolù) means “to expose”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “to burst”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "爆",
+              "pinyin": "bào",
+              "meaning_en": "to burst"
+            },
+            {
+              "id": "b",
+              "hanzi": "摆脱",
+              "pinyin": "bǎituō",
+              "meaning_en": "to get rid of"
+            },
+            {
+              "id": "c",
+              "hanzi": "暴露",
+              "pinyin": "bàolù",
+              "meaning_en": "to expose"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "爆 (bào) means “to burst”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Processes & Change",
+        "context_en": "Two advanced learners review how key processes & change terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“摆脱”和“暴露”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “bǎituō” hé “bàolù”.",
+            "english": "Lately when discussing this topic, we often mention \"摆脱\" (to get rid of) and \"暴露\" (to expose)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“爆”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “bào”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"爆\" (to burst), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“爆发”和“被迫”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “bàofā” hé “bèipò” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"爆发\" (to erupt) and \"被迫\" (to be forced to) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“不顾”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “búgù” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"不顾\" (regardless of) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 摆脱 / 暴露",
+          "explanation_en": "Use 在……中 / 用……来 to situate 摆脱 (to get rid of) and 暴露 (to expose) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 摆脱 / 暴露 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + bǎituō / bàolù + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 摆脱 / 暴露 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“摆脱”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “bǎituō” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"摆脱\" (to get rid of) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“暴露”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “bàolù”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"暴露\" (to expose), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 爆 / 爆发",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 爆 and 爆发 across registers.",
+          "pattern_hanzi": "不仅 + 爆 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + bào + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 爆, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“爆”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “bào” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"爆\" (to burst) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“爆发”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “bàofā” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"爆发\" (to erupt) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 摆脱, 暴露, 爆, 爆发, and 被迫.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“摆脱”与“暴露”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “bǎituō” yǔ “bàolù” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"摆脱\" and \"暴露\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 爆 (to burst).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“爆”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “bào” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"爆\" (to burst)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 爆发 (to erupt).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“爆发”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “bàofā” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"爆发\" (to erupt) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 被迫 (to be forced to).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“被迫”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “bèipò”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"被迫\" (to be forced to) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Processes & Change Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“摆脱”和“暴露”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“爆”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “bǎituō” hé “bàolù” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “bào” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"摆脱\" and \"暴露\" is very important. Many learners initially memorize only literal meanings while overlooking how \"爆\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“爆发”和“被迫”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “bàofā” hé “bèipò” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"爆发\" and \"被迫\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 爆?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 爆发 and 被迫 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 摆脱 and 暴露 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“摆脱”和“暴露”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “bǎituō” hé “bàolù” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"摆脱\" and \"暴露\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 爆 (to burst).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“爆”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “bào”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"爆\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 摆脱 (bǎituō) from 暴露 (bàolù) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Watch polyphonic characters and tone accuracy in this lesson, especially 发 (fā / fà) in 爆发, 重 (zhòng / chóng) in 重建.",
+      "review": {
+        "can_do": [
+          "Use 摆脱 and 暴露 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 21 processes & change terms."
+        ],
+        "entry_ids": [
+          3612,
+          3630,
+          3631,
+          3632,
+          3643,
+          3677,
+          3690,
+          3703,
+          3707,
+          3721,
+          3740,
+          3763,
+          3777,
+          3779,
+          3780,
+          3783,
+          3786,
+          3789,
+          3791,
+          3797,
+          3800
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-daily-actions-processes-change-1--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-1--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-processes-change-1--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-1--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 摆脱 / 暴露",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-1--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 爆 / 爆发",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-processes-change-1--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-1--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-processes-change-1--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-1--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-processes-change-1--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-1--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-1--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-processes-change-1--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-1--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 爆?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-1--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 摆脱 (to get rid of) and 暴露 (to expose).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-1--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “to get rid of”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-1--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “to expose”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-1--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “to burst”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

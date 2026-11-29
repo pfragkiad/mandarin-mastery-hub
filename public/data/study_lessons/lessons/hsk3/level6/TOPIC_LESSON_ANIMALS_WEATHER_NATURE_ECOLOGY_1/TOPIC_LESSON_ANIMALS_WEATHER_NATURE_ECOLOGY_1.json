@@ -1,0 +1,1663 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-animals-weather-nature-ecology-1",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Nature & Ecology: Part 1",
+    "subtitle": "Key vocabulary including 岸, 北极, 播种, 草原, 大地",
+    "description": "Learn to discuss nature & ecology in depth using 18 advanced terms such as 岸, 北极, 播种.",
+    "slug": "hsk6-animals-weather-nature-ecology-1"
+  },
+  "classification": {
+    "primary_topic_id": "animals-weather",
+    "topic_ids": [
+      "animals-weather"
+    ],
+    "tags": [
+      "nature",
+      "ecology",
+      "weather"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "nature-ecology",
+    "subtopic_ids": [
+      "nature-ecology"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core nature & ecology terms: 岸, 北极, 播种, 草原, 大地, 繁殖.",
+    "Apply 肥沃, 丰收, 高原, 沟, 海岸, 海拔 accurately in formal and conversational contexts.",
+    "Integrate 海面, 海域, 洪水, 花朵, 灰尘, 火灾 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "万": "Characters:万",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "丰": "Characters:丰",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "丽": "Characters:丽",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "于": "Characters:于",
+    "交": "Characters:交",
+    "亮": "Characters:亮",
+    "人": "Characters:人",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "候": "Characters:候",
+    "儿": "Characters:儿",
+    "充": "Characters:充",
+    "先": "Characters:先",
+    "光": "Characters:光",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "农": "Characters:农",
+    "冬": "Characters:冬",
+    "冷": "Characters:冷",
+    "准": "Characters:准",
+    "分": "Characters:分",
+    "创": "Characters:创",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "加": "Characters:加",
+    "助": "Characters:助",
+    "化": "Characters:化",
+    "北": "Characters:北",
+    "区": "Characters:区",
+    "千": "Characters:千",
+    "升": "Characters:升",
+    "南": "Characters:南",
+    "却": "Characters:却",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "又": "Characters:又",
+    "及": "Characters:及",
+    "发": "Characters:发",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "合": "Characters:合",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "命": "Characters:命",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "响": "Characters:响",
+    "因": "Characters:因",
+    "土": "Characters:土",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "域": "Characters:域",
+    "塘": "Characters:塘",
+    "境": "Characters:境",
+    "处": "Characters:处",
+    "多": "Characters:多",
+    "夜": "Characters:夜",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "始": "Characters:始",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "尘": "Characters:尘",
+    "就": "Characters:就",
+    "屋": "Characters:屋",
+    "展": "Characters:展",
+    "岸": "Characters:岸",
+    "峰": "Characters:峰",
+    "差": "Characters:差",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "并": "Characters:并",
+    "应": "Characters:应",
+    "度": "Characters:度",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "引": "Characters:引",
+    "影": "Characters:影",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "态": "Characters:态",
+    "思": "Characters:思",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "打": "Characters:打",
+    "把": "Characters:把",
+    "拔": "Characters:拔",
+    "择": "Characters:择",
+    "按": "Characters:按",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "摧": "Characters:摧",
+    "播": "Characters:播",
+    "擦": "Characters:擦",
+    "收": "Characters:收",
+    "效": "Characters:效",
+    "敏": "Characters:敏",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "无": "Characters:无",
+    "日": "Characters:日",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "易": "Characters:易",
+    "春": "Characters:春",
+    "是": "Characters:是",
+    "昼": "Characters:昼",
+    "晨": "Characters:晨",
+    "暴": "Characters:暴",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "朗": "Characters:朗",
+    "望": "Characters:望",
+    "朝": "Characters:朝",
+    "期": "Characters:期",
+    "朵": "Characters:朵",
+    "村": "Characters:村",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "极": "Characters:极",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "枝": "Characters:枝",
+    "架": "Characters:架",
+    "染": "Characters:染",
+    "查": "Characters:查",
+    "核": "Characters:核",
+    "植": "Characters:植",
+    "楚": "Characters:楚",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "殖": "Characters:殖",
+    "段": "Characters:段",
+    "毁": "Characters:毁",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "池": "Characters:池",
+    "污": "Characters:污",
+    "沃": "Characters:沃",
+    "沉": "Characters:沉",
+    "沟": "Characters:沟",
+    "沿": "Characters:沿",
+    "法": "Characters:法",
+    "波": "Characters:波",
+    "泳": "Characters:泳",
+    "洒": "Characters:洒",
+    "洪": "Characters:洪",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "测": "Characters:测",
+    "海": "Characters:海",
+    "清": "Characters:清",
+    "温": "Characters:温",
+    "游": "Characters:游",
+    "火": "Characters:火",
+    "灰": "Characters:灰",
+    "灵": "Characters:灵",
+    "灾": "Characters:灾",
+    "炉": "Characters:炉",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "片": "Characters:片",
+    "物": "Characters:物",
+    "玛": "Characters:玛",
+    "环": "Characters:环",
+    "玻": "Characters:玻",
+    "珠": "Characters:珠",
+    "球": "Characters:球",
+    "理": "Characters:理",
+    "璃": "Characters:璃",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "睡": "Characters:睡",
+    "确": "Characters:确",
+    "碎": "Characters:碎",
+    "种": "Characters:种",
+    "积": "Characters:积",
+    "穆": "Characters:穆",
+    "站": "Characters:站",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "米": "Characters:米",
+    "粉": "Characters:粉",
+    "粮": "Characters:粮",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "繁": "Characters:繁",
+    "红": "Characters:红",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "绿": "Characters:绿",
+    "缓": "Characters:缓",
+    "美": "Characters:美",
+    "翠": "Characters:翠",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "肥": "Characters:肥",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "船": "Characters:船",
+    "色": "Characters:色",
+    "花": "Characters:花",
+    "草": "Characters:草",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "被": "Characters:被",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "观": "Characters:观",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "调": "Characters:调",
+    "谨": "Characters:谨",
+    "起": "Characters:起",
+    "趁": "Characters:趁",
+    "足": "Characters:足",
+    "较": "Characters:较",
+    "边": "Characters:边",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "连": "Characters:连",
+    "适": "Characters:适",
+    "选": "Characters:选",
+    "通": "Characters:通",
+    "造": "Characters:造",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "金": "Characters:金",
+    "钮": "Characters:钮",
+    "键": "Characters:键",
+    "镇": "Characters:镇",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "阅": "Characters:阅",
+    "阳": "Characters:阳",
+    "际": "Characters:际",
+    "难": "Characters:难",
+    "雨": "Characters:雨",
+    "静": "Characters:静",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "题": "Characters:题",
+    "风": "Characters:风",
+    "食": "Characters:食",
+    "马": "Characters:马",
+    "驶": "Characters:驶",
+    "骑": "Characters:骑",
+    "高": "Characters:高",
+    "鱼": "Characters:鱼",
+    "麦": "Characters:麦"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "18 HSK 6 words for nature & ecology.",
+      "focus": "Master register, collocation, and nuanced usage for 岸, 北极, and 播种."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-3601",
+          "hanzi": "岸",
+          "pinyin": "àn",
+          "meaning_en": "riverbank; shore",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3601
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3601-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们在岸上等你。",
+              "pinyin": "Wǒmen zài àn shàng děng nǐ.",
+              "english": "We'll wait for you on the shore.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3601-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "游客站在岸边，望着远处的船。",
+              "pinyin": "Yóukè zhàn zài ànbiān, wàngzhe yuǎnchù de chuán.",
+              "english": "Visitors stood on the shore, looking at the distant boats.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3637",
+          "hanzi": "北极",
+          "pinyin": "běijí",
+          "meaning_en": "the Arctic; North Pole",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3637
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3637-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "北极的冬天有多冷？",
+              "pinyin": "Běijí de dōngtiān yǒu duō lěng?",
+              "english": "How cold is winter in the Arctic?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3637-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "全球气候变化正在影响北极的生态环境。",
+              "pinyin": "Quánqiú qìhòu biànhuà zhèngzài yǐngxiǎng běijí de shēngtài huánjìng.",
+              "english": "Global climate change is affecting the Arctic ecosystem.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3663",
+          "hanzi": "播种",
+          "pinyin": "bōzhǒng",
+          "meaning_en": "to sow; plant seeds",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3663
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3663-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "农民春天开始播种。",
+              "pinyin": "Nóngmín chūntiān kāishǐ bōzhǒng.",
+              "english": "Farmers begin sowing seeds in spring.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3663-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "农民趁雨后及时播种小麦。",
+              "pinyin": "Nóngmín chèn yǔ hòu jíshí bōzhǒng xiǎomài.",
+              "english": "The farmers sowed wheat promptly after the rain.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3710",
+          "hanzi": "草原",
+          "pinyin": "cǎoyuán",
+          "meaning_en": "grassland; prairie",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3710
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3710-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "咱们去草原骑马吧。",
+              "pinyin": "Zánmen qù cǎoyuán qímǎ ba.",
+              "english": "Let's ride horses on the grassland.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3710-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "雨后的草原一片翠绿。",
+              "pinyin": "Yǔ hòu de cǎoyuán yī piàn cuìlǜ.",
+              "english": "The grassland was bright green after the rain.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3846",
+          "hanzi": "大地",
+          "pinyin": "dàdì",
+          "meaning_en": "earth; mother earth",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3846
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3846-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "雨后大地真清新。",
+              "pinyin": "Yǔ hòu dàdì zhēn qīngxīn.",
+              "english": "The earth feels so fresh after the rain.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3846-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "朝阳照亮了沉睡的大地。",
+              "pinyin": "Zhāoyáng zhàoliàng le chénshuì de dàdì.",
+              "english": "The rising sun illuminated the sleeping earth.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3965",
+          "hanzi": "繁殖",
+          "pinyin": "fánzhí",
+          "meaning_en": "to breed; to reproduce; to propagate",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3965
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3965-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这种鱼容易繁殖吗？",
+              "pinyin": "Zhè zhǒng yú róngyì fánzhí ma?",
+              "english": "Does this kind of fish breed easily?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3965-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这种植物主要通过种子繁殖。",
+              "pinyin": "Zhèzhǒng zhíwù zhǔyào tōngguò zhǒngzi fánzhí.",
+              "english": "This plant reproduces mainly through seeds.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3981",
+          "hanzi": "肥沃",
+          "pinyin": "féiwò",
+          "meaning_en": "fertile",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3981
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3981-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这儿的土地真肥沃。",
+              "pinyin": "Zhèr de tǔdì zhēn féiwò.",
+              "english": "The soil here is really fertile.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3981-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "农民在肥沃的土地上种植粮食。",
+              "pinyin": "Nóngmín zài féiwò de tǔdì shàng zhòngzhí liángshi.",
+              "english": "Farmers grow grain on fertile land.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3991",
+          "hanzi": "丰收",
+          "pinyin": "fēngshōu",
+          "meaning_en": "to reap a bumper harvest",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3991
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3991-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今年又丰收了！",
+              "pinyin": "Jīnnián yòu fēngshōu le!",
+              "english": "We've had another bumper harvest this year!",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3991-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "充足的雨水为粮食丰收创造了条件。",
+              "pinyin": "Chōngzú de yǔshuǐ wèi liángshi fēngshōu chuàngzào le tiáojiàn.",
+              "english": "Sufficient rain made a bumper grain harvest possible.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4038",
+          "hanzi": "高原",
+          "pinyin": "gāoyuán",
+          "meaning_en": "plateau",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4038
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4038-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你适应这里的高原气候吗？",
+              "pinyin": "Nǐ shìyìng zhèlǐ de gāoyuán qìhòu ma?",
+              "english": "Are you used to the plateau climate here?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4038-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "高原地区昼夜温差较大。",
+              "pinyin": "Gāoyuán dìqū zhòuyè wēnchā jiàodà.",
+              "english": "Plateau regions have large differences between daytime and nighttime temperatures.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4070",
+          "hanzi": "沟",
+          "pinyin": "gōu",
+          "meaning_en": "ditch; gutter; groove",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4070
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4070-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "小心前面那条沟。",
+              "pinyin": "Xiǎoxīn qiánmiàn nà tiáo gōu.",
+              "english": "Watch out for the ditch ahead.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4070-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "雨水沿着沟流入池塘。",
+              "pinyin": "Yǔshuǐ yánzhe gōu liúrù chítáng.",
+              "english": "Rainwater flowed along the ditch into the pond.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4116",
+          "hanzi": "海岸",
+          "pinyin": "hǎi’àn",
+          "meaning_en": "coastal; seacoast",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4116
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4116-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他的村屋在海岸上。",
+              "pinyin": "Tā de cūn wū zài hǎi’àn shàng.",
+              "english": "His cottage is on the coast.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4116-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "小船沿着海岸缓缓向南行驶。",
+              "pinyin": "Xiǎochuán yán zhe hǎi'àn huǎnhuǎn xiàng nán xíngshǐ.",
+              "english": "The boat traveled slowly south along the coast.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4117",
+          "hanzi": "海拔",
+          "pinyin": "hǎibá",
+          "meaning_en": "height above sea level; elevation",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4117
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4117-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "珠穆朗玛峰的海拔有多高？",
+              "pinyin": "Zhūmùlǎngmǎfēng de hǎibá yǒu duō gāo?",
+              "english": "What is the height of Mt. Everest?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4117-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "该观测站位于海拔三千米处。",
+              "pinyin": "Gāi guāncè zhàn wèiyú hǎibá sān qiānmǐ chù.",
+              "english": "The observation station is situated at an altitude of three thousand meters.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4118",
+          "hanzi": "海面",
+          "pinyin": "hǎimiàn",
+          "meaning_en": "the surface of the sea; ocean surface",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4118
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4118-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今天海面看起来很平静。",
+              "pinyin": "Jīntiān hǎimiàn kàn qǐlái hěn píngjìng.",
+              "english": "The sea looks calm today.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4118-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "朝阳在海面上洒下金色的光。",
+              "pinyin": "Zhāoyáng zài hǎimiàn shàng sǎ xià jīnsè de guāng.",
+              "english": "The rising sun cast golden light across the sea.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4120",
+          "hanzi": "海域",
+          "pinyin": "hǎiyù",
+          "meaning_en": "sea area; territorial waters; maritime space",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4120
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4120-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这片海域可以游泳吗？",
+              "pinyin": "Zhè piàn hǎiyù kěyǐ yóuyǒng ma?",
+              "english": "Can we swim in these waters?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4120-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "有关部门对污染海域展开了调查。",
+              "pinyin": "Yǒuguān bùmén duì wūrǎn hǎiyù zhǎnkāi le diàochá.",
+              "english": "The authorities investigated the polluted waters.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4150",
+          "hanzi": "洪水",
+          "pinyin": "hóngshuǐ",
+          "meaning_en": "deluge; flood",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4150
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4150-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "小镇被暴风雨后的洪水摧毁了。",
+              "pinyin": "Xiǎozhèn bèi bàofēngyǔ hòu de hóngshuǐ cuīhuǐ le.",
+              "english": "The town was destroyed by the flood after the storm.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4150-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "连日暴雨引发了严重的洪水。",
+              "pinyin": "Liánrì bàoyǔ yǐnfā le yánzhòng de hóngshuǐ.",
+              "english": "Days of torrential rain caused severe flooding.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4161",
+          "hanzi": "花朵",
+          "pinyin": "huāduǒ",
+          "meaning_en": "flower",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4161
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4161-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你是我生命中最美丽的花朵。",
+              "pinyin": "Nǐ shì wǒ shēngmìng zhōng zuì měilì de huāduǒ.",
+              "english": "You are the prettiest flower in my life.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4161-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "晨光照亮了枝头的花朵。",
+              "pinyin": "Chénguāng zhàoliàng le zhī tóu de huāduǒ.",
+              "english": "The morning light illuminated the flowers on the branches.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4182",
+          "hanzi": "灰尘",
+          "pinyin": "huīchén",
+          "meaning_en": "dust",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4182
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4182-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你可能对花粉或灰尘过敏。",
+              "pinyin": "Nǐ kěnéng duì huāfěn huò huīchén guòmǐn.",
+              "english": "Probably you are allergic to pollen or dust.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4182-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "把架子上的灰尘擦一下。",
+              "pinyin": "Bǎ jiàzi shàng de huīchén cā yíxià.",
+              "english": "Clean the dust off the shelf.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4199",
+          "hanzi": "火灾",
+          "pinyin": "huǒzāi",
+          "meaning_en": "serious fire (in a city or a forest etc)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4199
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4199-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这场火灾的起因是一个微波炉。",
+              "pinyin": "Zhè chǎng huǒzāi de qǐyīn shì yīge wēibōlú.",
+              "english": "The cause of this fire was a microwave oven.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4199-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "万一发生火灾，打碎玻璃并按下红色按钮。",
+              "pinyin": "Wànyī fāshēng huǒzāi, dǎsuì bōli bìng ànxià hóngsè ànniǔ.",
+              "english": "In case of fire, break the glass and push the red button.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 岸 (àn)",
+        "explanation": "岸 (àn) means “riverbank; shore” (noun).",
+        "example_id": "ex-3601-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 北极 (běijí)",
+        "explanation": "北极 (běijí) means “the Arctic; North Pole” (noun).",
+        "example_id": "ex-3637-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-3601-1",
+      "ex-3637-1",
+      "ex-3663-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 播种?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 播种 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 岸 (riverbank) and 北极 (the Arctic).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“岸”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“岸”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “àn” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “riverbank”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "北极",
+              "pinyin": "běijí",
+              "meaning_en": "the Arctic"
+            },
+            {
+              "id": "b",
+              "hanzi": "播种",
+              "pinyin": "bōzhǒng",
+              "meaning_en": "to sow"
+            },
+            {
+              "id": "c",
+              "hanzi": "岸",
+              "pinyin": "àn",
+              "meaning_en": "riverbank"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "岸 (àn) means “riverbank”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “the Arctic”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "播种",
+              "pinyin": "bōzhǒng",
+              "meaning_en": "to sow"
+            },
+            {
+              "id": "b",
+              "hanzi": "北极",
+              "pinyin": "běijí",
+              "meaning_en": "the Arctic"
+            },
+            {
+              "id": "c",
+              "hanzi": "岸",
+              "pinyin": "àn",
+              "meaning_en": "riverbank"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "北极 (běijí) means “the Arctic”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “to sow”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "播种",
+              "pinyin": "bōzhǒng",
+              "meaning_en": "to sow"
+            },
+            {
+              "id": "b",
+              "hanzi": "岸",
+              "pinyin": "àn",
+              "meaning_en": "riverbank"
+            },
+            {
+              "id": "c",
+              "hanzi": "北极",
+              "pinyin": "běijí",
+              "meaning_en": "the Arctic"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "播种 (bōzhǒng) means “to sow”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Nature & Ecology",
+        "context_en": "Two advanced learners review how key nature & ecology terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“岸”和“北极”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “àn” hé “běijí”.",
+            "english": "Lately when discussing this topic, we often mention \"岸\" (riverbank) and \"北极\" (the Arctic)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“播种”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “bōzhǒng”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"播种\" (to sow), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“草原”和“大地”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “cǎoyuán” hé “dàdì” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"草原\" (grassland) and \"大地\" (earth) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“繁殖”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “fánzhí” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"繁殖\" (to breed) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 岸 / 北极",
+          "explanation_en": "Use 在……中 / 用……来 to situate 岸 (riverbank) and 北极 (the Arctic) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 岸 / 北极 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + àn / běijí + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 岸 / 北极 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“岸”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “àn” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"岸\" (riverbank) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“北极”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “běijí”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"北极\" (the Arctic), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 播种 / 草原",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 播种 and 草原 across registers.",
+          "pattern_hanzi": "不仅 + 播种 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + bōzhǒng + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 播种, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“播种”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “bōzhǒng” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"播种\" (to sow) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“草原”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “cǎoyuán” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"草原\" (grassland) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 岸, 北极, 播种, 草原, and 大地.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“岸”与“北极”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “àn” yǔ “běijí” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"岸\" and \"北极\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 播种 (to sow).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“播种”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “bōzhǒng” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"播种\" (to sow)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 草原 (grassland).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“草原”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “cǎoyuán” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"草原\" (grassland) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 大地 (earth).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“大地”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “dàdì”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"大地\" (earth) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Nature & Ecology Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“岸”和“北极”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“播种”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “àn” hé “běijí” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “bōzhǒng” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"岸\" and \"北极\" is very important. Many learners initially memorize only literal meanings while overlooking how \"播种\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“草原”和“大地”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “cǎoyuán” hé “dàdì” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"草原\" and \"大地\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 播种?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 草原 and 大地 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 岸 and 北极 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“岸”和“北极”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “àn” hé “běijí” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"岸\" and \"北极\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 播种 (to sow).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“播种”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “bōzhǒng”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"播种\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 岸 (àn) from 北极 (běijí) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 岸 (àn), 北极 (běijí), 播种 (bōzhǒng).",
+      "review": {
+        "can_do": [
+          "Use 岸 and 北极 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 18 nature & ecology terms."
+        ],
+        "entry_ids": [
+          3601,
+          3637,
+          3663,
+          3710,
+          3846,
+          3965,
+          3981,
+          3991,
+          4038,
+          4070,
+          4116,
+          4117,
+          4118,
+          4120,
+          4150,
+          4161,
+          4182,
+          4199
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-animals-weather-nature-ecology-1--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-animals-weather-nature-ecology-1--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-animals-weather-nature-ecology-1--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-animals-weather-nature-ecology-1--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 岸 / 北极",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-animals-weather-nature-ecology-1--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 播种 / 草原",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-animals-weather-nature-ecology-1--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-animals-weather-nature-ecology-1--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-animals-weather-nature-ecology-1--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-animals-weather-nature-ecology-1--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-animals-weather-nature-ecology-1--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-animals-weather-nature-ecology-1--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-animals-weather-nature-ecology-1--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-animals-weather-nature-ecology-1--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-animals-weather-nature-ecology-1--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 播种?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-animals-weather-nature-ecology-1--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 岸 (riverbank) and 北极 (the Arctic).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-animals-weather-nature-ecology-1--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “riverbank”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-animals-weather-nature-ecology-1--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “the Arctic”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-animals-weather-nature-ecology-1--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “to sow”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

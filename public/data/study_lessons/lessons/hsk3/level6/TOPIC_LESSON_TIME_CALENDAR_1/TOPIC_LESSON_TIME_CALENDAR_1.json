@@ -1,0 +1,1667 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-time-calendar-1",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Time & Duration: Part 1",
+    "subtitle": "Key vocabulary including 不曾, 不时, 常年, 场合, 场面",
+    "description": "Learn to discuss time & duration in depth using 19 advanced terms such as 不曾, 不时, 常年.",
+    "slug": "hsk6-time-calendar-1"
+  },
+  "classification": {
+    "primary_topic_id": "time-calendar",
+    "topic_ids": [
+      "time-calendar"
+    ],
+    "tags": [
+      "time",
+      "chronology",
+      "schedule"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Recognize and use core time & duration terms: 不曾, 不时, 常年, 场合, 场面, 此刻, 从未.",
+    "Apply 耽误, 当初, 当代, 当下, 当天, 钓鱼, 定时 accurately in formal and conversational contexts.",
+    "Integrate 顿时, 飞速, 高手, 工夫, 过后 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "乐": "Characters:乐",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "亲": "Characters:亲",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "仍": "Characters:仍",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "传": "Characters:传",
+    "似": "Characters:似",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "做": "Characters:做",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "内": "Characters:内",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "刻": "Characters:刻",
+    "前": "Characters:前",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "化": "Characters:化",
+    "区": "Characters:区",
+    "十": "Characters:十",
+    "升": "Characters:升",
+    "半": "Characters:半",
+    "却": "Characters:却",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "员": "Characters:员",
+    "呢": "Characters:呢",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "喂": "Characters:喂",
+    "善": "Characters:善",
+    "喜": "Characters:喜",
+    "回": "Characters:回",
+    "因": "Characters:因",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坐": "Characters:坐",
+    "境": "Characters:境",
+    "处": "Characters:处",
+    "备": "Characters:备",
+    "复": "Characters:复",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "夫": "Characters:夫",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "屋": "Characters:屋",
+    "展": "Characters:展",
+    "山": "Characters:山",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "已": "Characters:已",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "并": "Characters:并",
+    "广": "Characters:广",
+    "庆": "Characters:庆",
+    "度": "Characters:度",
+    "座": "Characters:座",
+    "建": "Characters:建",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "当": "Characters:当",
+    "录": "Characters:录",
+    "影": "Characters:影",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "思": "Characters:思",
+    "恢": "Characters:恢",
+    "息": "Characters:息",
+    "情": "Characters:情",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "手": "Characters:手",
+    "承": "Characters:承",
+    "把": "Characters:把",
+    "择": "Characters:择",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "收": "Characters:收",
+    "改": "Characters:改",
+    "放": "Characters:放",
+    "故": "Characters:故",
+    "效": "Characters:效",
+    "敏": "Characters:敏",
+    "整": "Characters:整",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "施": "Characters:施",
+    "无": "Characters:无",
+    "日": "Characters:日",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "映": "Characters:映",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "曾": "Characters:曾",
+    "替": "Characters:替",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "期": "Characters:期",
+    "未": "Characters:未",
+    "术": "Characters:术",
+    "机": "Characters:机",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "楚": "Characters:楚",
+    "欢": "Characters:欢",
+    "止": "Characters:止",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "每": "Characters:每",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "济": "Characters:济",
+    "消": "Characters:消",
+    "清": "Characters:清",
+    "湖": "Characters:湖",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "父": "Characters:父",
+    "爸": "Characters:爸",
+    "片": "Characters:片",
+    "版": "Characters:版",
+    "物": "Characters:物",
+    "球": "Characters:球",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "病": "Characters:病",
+    "的": "Characters:的",
+    "盗": "Characters:盗",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "确": "Characters:确",
+    "票": "Characters:票",
+    "离": "Characters:离",
+    "积": "Characters:积",
+    "穿": "Characters:穿",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "类": "Characters:类",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "网": "Characters:网",
+    "翻": "Characters:翻",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "耽": "Characters:耽",
+    "聚": "Characters:聚",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "艺": "Characters:艺",
+    "节": "Characters:节",
+    "花": "Characters:花",
+    "茶": "Characters:茶",
+    "藏": "Characters:藏",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "议": "Characters:议",
+    "记": "Characters:记",
+    "许": "Characters:许",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "词": "Characters:词",
+    "译": "Characters:译",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "诺": "Characters:诺",
+    "读": "Characters:读",
+    "谢": "Characters:谢",
+    "谨": "Characters:谨",
+    "资": "Characters:资",
+    "起": "Characters:起",
+    "路": "Characters:路",
+    "边": "Characters:边",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "适": "Characters:适",
+    "选": "Characters:选",
+    "通": "Characters:通",
+    "速": "Characters:速",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "钓": "Characters:钓",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "闹": "Characters:闹",
+    "阅": "Characters:阅",
+    "防": "Characters:防",
+    "际": "Characters:际",
+    "院": "Characters:院",
+    "障": "Characters:障",
+    "难": "Characters:难",
+    "集": "Characters:集",
+    "雨": "Characters:雨",
+    "雪": "Characters:雪",
+    "静": "Characters:静",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "音": "Characters:音",
+    "顿": "Characters:顿",
+    "题": "Characters:题",
+    "飞": "Characters:飞",
+    "食": "Characters:食",
+    "馆": "Characters:馆",
+    "高": "Characters:高",
+    "鱼": "Characters:鱼"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "19 HSK 6 words for time & duration.",
+      "focus": "Master register, collocation, and nuanced usage for 不曾, 不时, and 常年."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-3674",
+          "hanzi": "不曾",
+          "pinyin": "bùcéng",
+          "meaning_en": "never; not once",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3674
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3674-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你说的地方，我不曾去过。",
+              "pinyin": "Nǐ shuō de dìfang, wǒ bùcéng qùguo.",
+              "english": "I've never been to the place you mentioned.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3674-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "在过去十年里，该地区不曾发生过类似事件。",
+              "pinyin": "Zài guòqù shí nián lǐ, gāi dìqū bùcéng fāshēng guò lèisì shìjiàn.",
+              "english": "No similar incident occurred in the area during the past decade.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3681",
+          "hanzi": "不时",
+          "pinyin": "bùshí",
+          "meaning_en": "from time to time; occasionally",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb",
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3681
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3681-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他不时看看手机。",
+              "pinyin": "Tā bùshí kàn kàn shǒujī.",
+              "english": "He checks his phone from time to time.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3681-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "会议期间，不时有代表提出新的建议。",
+              "pinyin": "Huìyì qījiān, bùshí yǒu dàibiǎo tíchū xīn de jiànyì.",
+              "english": "During the meeting, delegates occasionally raised new suggestions.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3728",
+          "hanzi": "常年",
+          "pinyin": "chángnián",
+          "meaning_en": "all year round; for years on end; average year",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb",
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3728
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3728-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这儿常年都这么热吗？",
+              "pinyin": "Zhèr chángnián dōu zhème rè ma?",
+              "english": "Is it this hot here all year?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3728-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这座山的高处常年积雪。",
+              "pinyin": "Zhè zuò shān de gāochù chángnián jīxuě.",
+              "english": "The upper reaches of this mountain are snow-covered year-round.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3735",
+          "hanzi": "场合",
+          "pinyin": "chǎnghé",
+          "meaning_en": "occasion; situation; context; setting; venue",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3735
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3735-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个场合穿西服合适吗？",
+              "pinyin": "Zhège chǎnghé chuān xīfú héshì ma?",
+              "english": "Is a suit suitable for this occasion?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3735-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他在公开场合表达了谢意。",
+              "pinyin": "Tā zài gōngkāi chǎnghé biǎodá le xièyì.",
+              "english": "He expressed his thanks on a public occasion.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3737",
+          "hanzi": "场面",
+          "pinyin": "chǎngmiàn",
+          "meaning_en": "scene; spectacle; occasion",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3737
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3737-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "当时的场面很热闹吧？",
+              "pinyin": "Dāngshí de chǎngmiàn hěn rènao ba?",
+              "english": "The scene was lively then, wasn't it?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3737-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "照片记录了节日欢庆的场面。",
+              "pinyin": "Zhàopiàn jìlù le jiérì huānqìng de chǎngmiàn.",
+              "english": "The photograph captured the festive celebrations.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3819",
+          "hanzi": "此刻",
+          "pinyin": "cǐkè",
+          "meaning_en": "this moment; now; at present",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3819
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3819-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "此刻，你正在阅读并翻译这句。",
+              "pinyin": "Cǐkè, nǐ zhèngzài yuèdú bìng fānyì zhè jù.",
+              "english": "At this very moment, you're reading and translating this.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3819-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "此刻，广场上已聚集了许多人。",
+              "pinyin": "Cǐkè, guǎngchǎng shàng yǐ jùjí le xǔduō rén.",
+              "english": "By this time, many people had gathered in the square.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3824",
+          "hanzi": "从未",
+          "pinyin": "cóngwèi",
+          "meaning_en": "never",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3824
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3824-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我以前从未见过这样的事情。",
+              "pinyin": "Wǒ yǐqián cóngwèi jiàn guò zhèyàng de shìqing.",
+              "english": "I've never seen anything like this before.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3824-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "为了防止盗版，他有些电影从未在影院上映。",
+              "pinyin": "Wèile fángzhǐ dàobǎn, tā yǒuxiē diànyǐng cóngwèi zài yǐngyuàn shàngyìng.",
+              "english": "To prevent them from being pirated, some of his films were never shown at the cinema.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3864",
+          "hanzi": "耽误",
+          "pinyin": "dānwu",
+          "meaning_en": "to delay; to hold up; to waste time",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3864
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3864-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "事故耽误了我们半小时。",
+              "pinyin": "Shìgù dānwu le wǒmen bànxiǎoshí.",
+              "english": "An accident delayed us for half an hour.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3864-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "设备故障耽误了施工进度。",
+              "pinyin": "Shèbèi gùzhàng dānwu le shī gōng jìndù.",
+              "english": "Equipment failure delayed construction progress.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3868",
+          "hanzi": "当初",
+          "pinyin": "dāngchū",
+          "meaning_en": "at that time; originally",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3868
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3868-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我当初要是买音乐会的票就好了。",
+              "pinyin": "Wǒ dāngchū yàoshi mǎi yīnyuèhuì de piào jiù hǎo le.",
+              "english": "I wish I had bought a ticket for the concert.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3868-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他仍记得当初作出的承诺。",
+              "pinyin": "Tā réng jìde dāngchū zuòchū de chéngnuò.",
+              "english": "He still remembered the promise he had made at the beginning.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3869",
+          "hanzi": "当代",
+          "pinyin": "dāngdài",
+          "meaning_en": "the present age; the contemporary era",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3869
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3869-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喜欢当代小说吗？",
+              "pinyin": "Nǐ xǐhuan dāngdài xiǎoshuō ma?",
+              "english": "Do you like contemporary novels?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3869-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "展馆收藏了多位当代艺术家的作品。",
+              "pinyin": "Zhǎnguǎn shōucáng le duō wèi dāngdài yìshùjiā de zuòpǐn.",
+              "english": "The gallery houses works by several contemporary artists.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3872",
+          "hanzi": "当下",
+          "pinyin": "dāngxià",
+          "meaning_en": "immediately; at once; at that moment",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adverb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3872
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3872-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你当下最想做什么？",
+              "pinyin": "Nǐ dāngxià zuì xiǎng zuò shénme?",
+              "english": "What do you most want to do right now?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3872-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她对当下的流行很敏感。",
+              "pinyin": "Tā duì dāngxià de liúxíng hěn mǐngǎn.",
+              "english": "She follows the latest craze.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3874",
+          "hanzi": "当天",
+          "pinyin": "dàngtiān",
+          "meaning_en": "the same day",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3874
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3874-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我当天就能回来。",
+              "pinyin": "Wǒ dàngtiān jiù néng huílái.",
+              "english": "I can return the same day.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3874-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他替生病的同事完成了当天的工作。",
+              "pinyin": "Tā tì shēngbìng de tóngshì wánchéng le dàngtiān de gōngzuò.",
+              "english": "He completed the day's work for his sick colleague.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3905",
+          "hanzi": "钓鱼",
+          "pinyin": "diàoyú",
+          "meaning_en": "to fish (with line and hook); to angle; (fig.) to entrap; (Tw) to repeatedly nod one's head while dozing",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3905
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3905-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我父亲和我时不时地去钓鱼。",
+              "pinyin": "Wǒ fùqīn hé wǒ shíbùshí de qù diàoyú.",
+              "english": "My father and I go fishing from time to time.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3905-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老人坐在湖边安静地钓鱼。",
+              "pinyin": "Lǎorén zuò zài húbiān ānjìng de diàoyú.",
+              "english": "The elderly man sat quietly fishing beside the lake.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3912",
+          "hanzi": "定时",
+          "pinyin": "dìngshí",
+          "meaning_en": "to fix a time",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3912
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3912-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个开关能定时吗？",
+              "pinyin": "Zhège kāiguān néng dìngshí ma?",
+              "english": "Can this switch be set on a timer?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3912-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员每天定时给动物喂食。",
+              "pinyin": "Gōngzuòrényuán měitiān dìngshí gěi dòngwù wèishí.",
+              "english": "Staff feed the animals at scheduled times each day.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3935",
+          "hanzi": "顿时",
+          "pinyin": "dùnshí",
+          "meaning_en": "immediately; suddenly",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3935
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3935-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "听你这么说，我顿时放心了。",
+              "pinyin": "Tīng nǐ zhème shuō, wǒ dùnshí fàngxīn le.",
+              "english": "Hearing that immediately put me at ease.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3935-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "消息传来，屋内顿时安静下来。",
+              "pinyin": "Xiāoxi chuánlái, wūnèi dùnshí ānjìng xiàlái.",
+              "english": "When the news arrived, the room immediately fell silent.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3978",
+          "hanzi": "飞速",
+          "pinyin": "fēisù",
+          "meaning_en": "swift; rapidly",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3978
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3978-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这几年变化真是飞速。",
+              "pinyin": "Zhè jǐnián biànhuà zhēnshi fēisù.",
+              "english": "Things have changed so rapidly these past few years.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3978-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "当地经济在交通改善后飞速发展。",
+              "pinyin": "Dāngdì jīngjì zài jiāotōng gǎishàn hòu fēisù fāzhǎn.",
+              "english": "The local economy developed rapidly after transport improved.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4036",
+          "hanzi": "高手",
+          "pinyin": "gāoshǒu",
+          "meaning_en": "expert; past master; dab hand",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4036
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4036-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他离网球高手还差得远呢。",
+              "pinyin": "Tā lí wǎngqiú gāoshǒu hái chà de yuǎn ne.",
+              "english": "He is far from a good tennis player.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4036-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我爸爸是个钓鱼高手。",
+              "pinyin": "Wǒ bàba shì gè diàoyú gāoshǒu.",
+              "english": "My father is a skilled fisherman.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4050",
+          "hanzi": "工夫",
+          "pinyin": "gōngfu",
+          "meaning_en": "period of time (may be months, or mere seconds); spare time; skill",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4050
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4050-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你花了多少工夫学会的？",
+              "pinyin": "Nǐ huā le duōshao gōngfu xuéhuì de?",
+              "english": "How much time did it take you to learn this?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4050-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她花了不少工夫整理资料。",
+              "pinyin": "Tā huā le bùshǎo gōngfu zhěnglǐ zīliào.",
+              "english": "She spent considerable time organizing the materials.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4114",
+          "hanzi": "过后",
+          "pinyin": "guòhòu",
+          "meaning_en": "after the event",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4114
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4114-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "茶点过后我们接着开会。",
+              "pinyin": "Chádiǎn guòhòu wǒmen jiēzhe kāihuì.",
+              "english": "We will continue the meeting after some light refreshments.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4114-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "大雨过后，道路恢复了通行。",
+              "pinyin": "Dàyǔ guòhòu, dàolù huīfù le tōngxíng.",
+              "english": "The road reopened after the heavy rain.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 不曾 (bùcéng)",
+        "explanation": "不曾 (bùcéng) means “never; not once” (adverb).",
+        "example_id": "ex-3674-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 不时 (bùshí)",
+        "explanation": "不时 (bùshí) means “from time to time; occasionally” (adverb).",
+        "example_id": "ex-3681-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-3674-1",
+      "ex-3681-1",
+      "ex-3728-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 常年?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 常年 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 不曾 (never) and 不时 (from time to time).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“不曾”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“不曾”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “bùcéng” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “never”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "不时",
+              "pinyin": "bùshí",
+              "meaning_en": "from time to time"
+            },
+            {
+              "id": "b",
+              "hanzi": "常年",
+              "pinyin": "chángnián",
+              "meaning_en": "all year round"
+            },
+            {
+              "id": "c",
+              "hanzi": "不曾",
+              "pinyin": "bùcéng",
+              "meaning_en": "never"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "不曾 (bùcéng) means “never”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “from time to time”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "常年",
+              "pinyin": "chángnián",
+              "meaning_en": "all year round"
+            },
+            {
+              "id": "b",
+              "hanzi": "不时",
+              "pinyin": "bùshí",
+              "meaning_en": "from time to time"
+            },
+            {
+              "id": "c",
+              "hanzi": "不曾",
+              "pinyin": "bùcéng",
+              "meaning_en": "never"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "不时 (bùshí) means “from time to time”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “all year round”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "常年",
+              "pinyin": "chángnián",
+              "meaning_en": "all year round"
+            },
+            {
+              "id": "b",
+              "hanzi": "不曾",
+              "pinyin": "bùcéng",
+              "meaning_en": "never"
+            },
+            {
+              "id": "c",
+              "hanzi": "不时",
+              "pinyin": "bùshí",
+              "meaning_en": "from time to time"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "常年 (chángnián) means “all year round”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Time & Duration",
+        "context_en": "Two advanced learners review how key time & duration terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“不曾”和“不时”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “bùcéng” hé “bùshí”.",
+            "english": "Lately when discussing this topic, we often mention \"不曾\" (never) and \"不时\" (from time to time)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“常年”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “chángnián”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"常年\" (all year round), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“场合”和“场面”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “chǎnghé” hé “chǎngmiàn” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"场合\" (occasion) and \"场面\" (scene) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“此刻”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “cǐkè” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"此刻\" (this moment) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 不曾 / 不时",
+          "explanation_en": "Use 在……中 / 用……来 to situate 不曾 (never) and 不时 (from time to time) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 不曾 / 不时 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + bùcéng / bùshí + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 不曾 / 不时 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“不曾”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “bùcéng” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"不曾\" (never) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“不时”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “bùshí”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"不时\" (from time to time), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 常年 / 场合",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 常年 and 场合 across registers.",
+          "pattern_hanzi": "不仅 + 常年 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + chángnián + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 常年, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“常年”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “chángnián” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"常年\" (all year round) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“场合”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “chǎnghé” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"场合\" (occasion) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 不曾, 不时, 常年, 场合, and 场面.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“不曾”与“不时”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “bùcéng” yǔ “bùshí” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"不曾\" and \"不时\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 常年 (all year round).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“常年”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “chángnián” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"常年\" (all year round)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 场合 (occasion).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“场合”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “chǎnghé” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"场合\" (occasion) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 场面 (scene).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“场面”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “chǎngmiàn”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"场面\" (scene) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Time & Duration Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“不曾”和“不时”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“常年”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “bùcéng” hé “bùshí” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “chángnián” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"不曾\" and \"不时\" is very important. Many learners initially memorize only literal meanings while overlooking how \"常年\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“场合”和“场面”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “chǎnghé” hé “chǎngmiàn” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"场合\" and \"场面\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 常年?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 场合 and 场面 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 不曾 and 不时 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“不曾”和“不时”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “bùcéng” hé “bùshí” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"不曾\" and \"不时\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 常年 (all year round).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“常年”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “chángnián”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"常年\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 不曾 (bùcéng) from 不时 (bùshí) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 不曾 (bùcéng), 不时 (bùshí), 常年 (chángnián).",
+      "review": {
+        "can_do": [
+          "Use 不曾 and 不时 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 19 time & duration terms."
+        ],
+        "entry_ids": [
+          3674,
+          3681,
+          3728,
+          3735,
+          3737,
+          3819,
+          3824,
+          3864,
+          3868,
+          3869,
+          3872,
+          3874,
+          3905,
+          3912,
+          3935,
+          3978,
+          4036,
+          4050,
+          4114
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-time-calendar-1--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-time-calendar-1--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-time-calendar-1--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-time-calendar-1--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 不曾 / 不时",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-time-calendar-1--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 常年 / 场合",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-time-calendar-1--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-time-calendar-1--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-time-calendar-1--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-time-calendar-1--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-time-calendar-1--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-time-calendar-1--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-time-calendar-1--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-time-calendar-1--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-time-calendar-1--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 常年?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-time-calendar-1--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 不曾 (never) and 不时 (from time to time).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-time-calendar-1--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “never”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-time-calendar-1--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “from time to time”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-time-calendar-1--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “all year round”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

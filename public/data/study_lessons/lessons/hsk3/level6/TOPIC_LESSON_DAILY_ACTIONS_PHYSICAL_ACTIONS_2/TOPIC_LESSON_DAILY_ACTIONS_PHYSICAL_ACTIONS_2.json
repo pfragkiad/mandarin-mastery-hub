@@ -1,0 +1,1600 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-daily-actions-physical-actions-2",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Physical Actions: Part 2",
+    "subtitle": "Key vocabulary including 分散, 浮, 赶忙, 割, 拐",
+    "description": "Learn to discuss physical actions in depth using 17 advanced terms such as 分散, 浮, 赶忙.",
+    "slug": "hsk6-daily-actions-physical-actions-2"
+  },
+  "classification": {
+    "primary_topic_id": "daily-actions",
+    "topic_ids": [
+      "daily-actions"
+    ],
+    "tags": [
+      "physical",
+      "actions",
+      "processes"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "physical-actions",
+    "subtopic_ids": [
+      "physical-actions"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core physical actions terms: 分散, 浮, 赶忙, 割, 拐, 跪.",
+    "Apply 怀, 兼职, 解, 聚集, 卷, 砍 accurately in formal and conversational contexts.",
+    "Integrate 考验, 立, 淋, 迈, 灭 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "伐": "Characters:伐",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "伤": "Characters:伤",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "做": "Characters:做",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "兼": "Characters:兼",
+    "农": "Characters:农",
+    "冰": "Characters:冰",
+    "准": "Characters:准",
+    "凉": "Characters:凉",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "割": "Characters:割",
+    "加": "Characters:加",
+    "助": "Characters:助",
+    "医": "Characters:医",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "卷": "Characters:卷",
+    "厨": "Characters:厨",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "及": "Characters:及",
+    "友": "Characters:友",
+    "发": "Characters:发",
+    "受": "Characters:受",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "台": "Characters:台",
+    "右": "Characters:右",
+    "叶": "Characters:叶",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "告": "Characters:告",
+    "员": "Characters:员",
+    "周": "Characters:周",
+    "呼": "Characters:呼",
+    "和": "Characters:和",
+    "因": "Characters:因",
+    "图": "Characters:图",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "块": "Characters:块",
+    "坚": "Characters:坚",
+    "境": "Characters:境",
+    "声": "Characters:声",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "它": "Characters:它",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "寒": "Characters:寒",
+    "对": "Characters:对",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "山": "Characters:山",
+    "工": "Characters:工",
+    "左": "Characters:左",
+    "差": "Characters:差",
+    "已": "Characters:已",
+    "师": "Characters:师",
+    "希": "Characters:希",
+    "带": "Characters:带",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "并": "Characters:并",
+    "庄": "Characters:庄",
+    "度": "Characters:度",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "弯": "Characters:弯",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "志": "Characters:志",
+    "忙": "Characters:忙",
+    "忽": "Characters:忽",
+    "怀": "Characters:怀",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "手": "Characters:手",
+    "扑": "Characters:扑",
+    "把": "Characters:把",
+    "报": "Characters:报",
+    "抱": "Characters:抱",
+    "拐": "Characters:拐",
+    "择": "Characters:择",
+    "指": "Characters:指",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搜": "Characters:搜",
+    "搬": "Characters:搬",
+    "搭": "Characters:搭",
+    "效": "Characters:效",
+    "救": "Characters:救",
+    "散": "Characters:散",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "旅": "Characters:旅",
+    "无": "Characters:无",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "服": "Characters:服",
+    "望": "Characters:望",
+    "期": "Characters:期",
+    "木": "Characters:木",
+    "末": "Characters:末",
+    "村": "Characters:村",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "林": "Characters:林",
+    "果": "Characters:果",
+    "枝": "Characters:枝",
+    "枯": "Characters:枯",
+    "树": "Characters:树",
+    "核": "Characters:核",
+    "棵": "Characters:棵",
+    "楚": "Characters:楚",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "步": "Characters:步",
+    "段": "Characters:段",
+    "毯": "Characters:毯",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "河": "Characters:河",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "浮": "Characters:浮",
+    "海": "Characters:海",
+    "消": "Characters:消",
+    "淋": "Characters:淋",
+    "清": "Characters:清",
+    "湖": "Characters:湖",
+    "湿": "Characters:湿",
+    "火": "Characters:火",
+    "灭": "Characters:灭",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "熟": "Characters:熟",
+    "片": "Characters:片",
+    "牌": "Characters:牌",
+    "猫": "Characters:猫",
+    "理": "Characters:理",
+    "用": "Characters:用",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "着": "Characters:着",
+    "砍": "Characters:砍",
+    "确": "Characters:确",
+    "示": "Characters:示",
+    "积": "Characters:积",
+    "程": "Characters:程",
+    "稻": "Characters:稻",
+    "穗": "Characters:穗",
+    "突": "Characters:突",
+    "立": "Characters:立",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "箱": "Characters:箱",
+    "系": "Characters:系",
+    "索": "Characters:索",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "组": "Characters:组",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "群": "Characters:群",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "职": "Characters:职",
+    "聚": "Characters:聚",
+    "能": "Characters:能",
+    "脚": "Characters:脚",
+    "腰": "Characters:腰",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "落": "Characters:落",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "街": "Characters:街",
+    "衣": "Characters:衣",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "讲": "Characters:讲",
+    "论": "Characters:论",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谊": "Characters:谊",
+    "谨": "Characters:谨",
+    "走": "Characters:走",
+    "赶": "Characters:赶",
+    "起": "Characters:起",
+    "跑": "Characters:跑",
+    "跪": "Characters:跪",
+    "路": "Characters:路",
+    "踏": "Characters:踏",
+    "身": "Characters:身",
+    "车": "Characters:车",
+    "边": "Characters:边",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "迈": "Characters:迈",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "通": "Characters:通",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "阅": "Characters:阅",
+    "队": "Characters:队",
+    "防": "Characters:防",
+    "际": "Characters:际",
+    "院": "Characters:院",
+    "难": "Characters:难",
+    "集": "Characters:集",
+    "雨": "Characters:雨",
+    "静": "Characters:静",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "鞋": "Characters:鞋",
+    "题": "Characters:题",
+    "验": "Characters:验",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "17 HSK 6 words for physical actions.",
+      "focus": "Master register, collocation, and nuanced usage for 分散, 浮, and 赶忙."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-3987",
+          "hanzi": "分散",
+          "pinyin": "fēnsàn",
+          "meaning_en": "to scatter; to disperse; to distribute",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3987
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3987-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们分散开来并在树林中展开搜索。",
+              "pinyin": "Wǒmen fēnsàn kāi lái bìng zài shùlín zhōng zhǎnkāi sōusuǒ.",
+              "english": "We spread out and began to search through the woods.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3987-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "小组成员分散在不同的村庄。",
+              "pinyin": "Xiǎozǔ chéngyuán fēnsàn zài bùtóng de cūnzhuāng.",
+              "english": "The group members were spread across different villages.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4001",
+          "hanzi": "浮",
+          "pinyin": "fú",
+          "meaning_en": "to float; to exceed",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4001
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4001-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "木头能浮在水上。",
+              "pinyin": "Mùtou néng fú zài shuǐshàng.",
+              "english": "Wood can float on water.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4001-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "几片落叶浮在平静的湖面上。",
+              "pinyin": "Jǐ piàn luòyè fú zài píngjìng de húmiàn shàng.",
+              "english": "A few fallen leaves floated on the calm lake.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4023",
+          "hanzi": "赶忙",
+          "pinyin": "gǎnmáng",
+          "meaning_en": "to hurry; to hasten; to make haste",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4023
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4023-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他已经赶忙去医院了。",
+              "pinyin": "Tā yǐjīng gǎnmáng qù yīyuàn le.",
+              "english": "He's already hurried to the hospital.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4023-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "听见呼救声，他赶忙跑了过去。",
+              "pinyin": "Tīngjiàn hūjiù shēng, tā gǎnmáng pǎo le guòqù.",
+              "english": "Hearing a cry for help, he hurried over.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4041",
+          "hanzi": "割",
+          "pinyin": "gē",
+          "meaning_en": "to cut; to cut apart",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4041
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4041-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别割伤手指。",
+              "pinyin": "Bié gē shāng shǒuzhǐ.",
+              "english": "Don't cut your finger.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4041-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "农民弯腰割下成熟的稻穗。",
+              "pinyin": "Nóngmín wānyāo gē xià chéngshú de dàosuì.",
+              "english": "The farmer bent down to cut the ripe ears of rice.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4085",
+          "hanzi": "拐",
+          "pinyin": "guǎi",
+          "meaning_en": "to turn (a corner etc); to kidnap; to swindle",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4085
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4085-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "前面向右拐。",
+              "pinyin": "Qiánmiàn xiàng yòu guǎi.",
+              "english": "Turn right ahead.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4085-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "小路拐过山脚，通向河边。",
+              "pinyin": "Xiǎolù guǎi guò shānjiǎo, tōngxiàng hébiān.",
+              "english": "The path curved around the foot of the mountain toward the river.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4105",
+          "hanzi": "跪",
+          "pinyin": "guì",
+          "meaning_en": "to kneel",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4105
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4105-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别跪在冰凉的地上。",
+              "pinyin": "Bié guì zài bīngliáng de dìshang.",
+              "english": "Don't kneel on the cold ground.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4105-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她跪下身，为孩子系好鞋带。",
+              "pinyin": "Tā guì xiàshēn, wèi háizi xì hǎo xiédài.",
+              "english": "She knelt down to tie the child's shoelaces.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4171",
+          "hanzi": "怀",
+          "pinyin": "huái",
+          "meaning_en": "bosom; to harbor (a feeling); to carry in one's arms",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4171
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4171-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把小猫抱在怀里吧。",
+              "pinyin": "Bǎ xiǎomāo bào zài huái lǐ ba.",
+              "english": "Hold the kitten in your arms.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4171-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她怀着希望踏上了新的旅程。",
+              "pinyin": "Tā huái zhe xīwàng tàshàng le xīn de lǚchéng.",
+              "english": "She set out on a new journey full of hope.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4250",
+          "hanzi": "兼职",
+          "pinyin": "jiānzhí",
+          "meaning_en": "to hold concurrent posts",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4250
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4250-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你周末还做兼职吗？",
+              "pinyin": "Nǐ zhōumò hái zuò jiānzhí ma?",
+              "english": "Do you still work part-time at weekends?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4250-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她以前是兼职厨师，后来做了全职。",
+              "pinyin": "Tā yǐqián shì jiānzhí chúshī, hòulái zuò le quánzhí.",
+              "english": "She used to be a part time chef, then she became full time.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4292",
+          "hanzi": "解",
+          "pinyin": "jiě",
+          "meaning_en": "to divide; to break up; to split",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4292
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4292-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个结怎么解？",
+              "pinyin": "Zhège jié zěnme jiě?",
+              "english": "How do I untie this knot?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4292-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老师用图示的方法解这道题。",
+              "pinyin": "Lǎoshī yòng túshì de fāngfǎ jiě zhè dào tí.",
+              "english": "The teacher solved this problem using diagrams.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4350",
+          "hanzi": "聚集",
+          "pinyin": "jùjí",
+          "meaning_en": "to assemble; to gather",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4350
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4350-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "大家先到门口聚集吧。",
+              "pinyin": "Dàjiā xiāndào ménkǒu jùjí ba.",
+              "english": "Let's gather at the entrance first.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4350-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "人群聚集在这条街上。",
+              "pinyin": "Rénqún jùjí zài zhè tiáo jiēshang.",
+              "english": "A crowd gathered on this street.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4353",
+          "hanzi": "卷",
+          "pinyin": "juǎn",
+          "meaning_en": "to roll; to roll up; roll (of material)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun",
+            "classifier"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4353
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4353-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把海报卷起来吧。",
+              "pinyin": "Bǎ hǎibào juǎn qǐlái ba.",
+              "english": "Roll up the poster.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4353-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工人将地毯卷好后搬上车。",
+              "pinyin": "Gōngrén jiāng dìtǎn juǎn hǎo hòu bān shàngchē.",
+              "english": "The workers rolled up the carpet and loaded it onto the vehicle.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4366",
+          "hanzi": "砍",
+          "pinyin": "kǎn",
+          "meaning_en": "to chop; to cut down; to throw sth at sb",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4366
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4366-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别砍这棵树。",
+              "pinyin": "Bié kǎn zhè kē shù.",
+              "english": "Don't cut down this tree.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4366-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他砍下枯枝，清理出一条小路。",
+              "pinyin": "Tā kǎn xià kū zhī, qīnglǐ chū yī tiáo xiǎolù.",
+              "english": "He cut away the dead branches to clear a path.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4378",
+          "hanzi": "考验",
+          "pinyin": "kǎoyàn",
+          "meaning_en": "to test; to put to the test",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4378
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4378-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们的友谊受到了考验。",
+              "pinyin": "Wǒmen de yǒuyì shòudào le kǎoyàn.",
+              "english": "Our friendship was put to the test.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4378-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "严寒考验着队员们的意志。",
+              "pinyin": "Yánhán kǎoyàn zhe duìyuánmen de yìzhì.",
+              "english": "The bitter cold tested the team members' resolve.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4438",
+          "hanzi": "立",
+          "pinyin": "lì",
+          "meaning_en": "to stand; to set up; to establish",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4438
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4438-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把箱子立起来。",
+              "pinyin": "Bǎ xiāngzi lì qǐlái.",
+              "english": "Stand the box upright.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4438-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们在入口立了一块告示牌。",
+              "pinyin": "Tāmen zài rùkǒu lì le yīkuài gàoshìpái.",
+              "english": "They erected a noticeboard at the entrance.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4452",
+          "hanzi": "淋",
+          "pinyin": "lín",
+          "meaning_en": "to sprinkle; to drip; to pour",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4452
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4452-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别出去淋雨。",
+              "pinyin": "Bié chūqù lín yǔ.",
+              "english": "Don't go out and get wet in the rain.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4452-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "突来的大雨淋湿了行人的衣服。",
+              "pinyin": "Tū lái de dàyǔ lín shī le xíngrén de yīfu.",
+              "english": "The sudden downpour soaked the pedestrians' clothes.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4488",
+          "hanzi": "迈",
+          "pinyin": "mài",
+          "meaning_en": "to step; to stride",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4488
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4488-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你先迈左脚。",
+              "pinyin": "Nǐ xiān mài zuǒ jiǎo.",
+              "english": "Step with your left foot first.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4488-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他迈着坚定的步伐走向讲台。",
+              "pinyin": "Tā mài zhe jiāndìng de bùfá zǒuxiàng jiǎngtái.",
+              "english": "He walked toward the podium with determined strides.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4517",
+          "hanzi": "灭",
+          "pinyin": "miè",
+          "meaning_en": "to extinguish or put out; to go out (of a fire etc); to exterminate or wipe out",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4517
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4517-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "走前把火灭了。",
+              "pinyin": "Zǒu qián bǎ huǒ miè le.",
+              "english": "Put out the fire before leaving.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4517-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "消防队及时扑灭了大火。",
+              "pinyin": "Xiāofángduì jíshí pū miè le dàhuǒ.",
+              "english": "The fire brigade put out the blaze promptly.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 分散 (fēnsàn)",
+        "explanation": "分散 (fēnsàn) means “to scatter; to disperse; to distribute” (adjective).",
+        "example_id": "ex-3987-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 浮 (fú)",
+        "explanation": "浮 (fú) means “to float; to exceed” (verb).",
+        "example_id": "ex-4001-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-3987-1",
+      "ex-4001-1",
+      "ex-4023-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 赶忙?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 赶忙 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 分散 (to scatter) and 浮 (to float).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“分散”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“分散”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “fēnsàn” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “to scatter”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "浮",
+              "pinyin": "fú",
+              "meaning_en": "to float"
+            },
+            {
+              "id": "b",
+              "hanzi": "赶忙",
+              "pinyin": "gǎnmáng",
+              "meaning_en": "to hurry"
+            },
+            {
+              "id": "c",
+              "hanzi": "分散",
+              "pinyin": "fēnsàn",
+              "meaning_en": "to scatter"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "分散 (fēnsàn) means “to scatter”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “to float”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "赶忙",
+              "pinyin": "gǎnmáng",
+              "meaning_en": "to hurry"
+            },
+            {
+              "id": "b",
+              "hanzi": "浮",
+              "pinyin": "fú",
+              "meaning_en": "to float"
+            },
+            {
+              "id": "c",
+              "hanzi": "分散",
+              "pinyin": "fēnsàn",
+              "meaning_en": "to scatter"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "浮 (fú) means “to float”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “to hurry”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "赶忙",
+              "pinyin": "gǎnmáng",
+              "meaning_en": "to hurry"
+            },
+            {
+              "id": "b",
+              "hanzi": "分散",
+              "pinyin": "fēnsàn",
+              "meaning_en": "to scatter"
+            },
+            {
+              "id": "c",
+              "hanzi": "浮",
+              "pinyin": "fú",
+              "meaning_en": "to float"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "赶忙 (gǎnmáng) means “to hurry”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Physical Actions",
+        "context_en": "Two advanced learners review how key physical actions terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“分散”和“浮”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “fēnsàn” hé “fú”.",
+            "english": "Lately when discussing this topic, we often mention \"分散\" (to scatter) and \"浮\" (to float)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“赶忙”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “gǎnmáng”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"赶忙\" (to hurry), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“割”和“拐”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “gē” hé “guǎi” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"割\" (to cut) and \"拐\" (to turn (a corner etc)) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“跪”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “guì” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"跪\" (to kneel) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 分散 / 浮",
+          "explanation_en": "Use 在……中 / 用……来 to situate 分散 (to scatter) and 浮 (to float) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 分散 / 浮 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + fēnsàn / fú + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 分散 / 浮 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“分散”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “fēnsàn” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"分散\" (to scatter) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“浮”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “fú”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"浮\" (to float), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 赶忙 / 割",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 赶忙 and 割 across registers.",
+          "pattern_hanzi": "不仅 + 赶忙 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + gǎnmáng + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 赶忙, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“赶忙”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “gǎnmáng” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"赶忙\" (to hurry) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“割”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “gē” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"割\" (to cut) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 分散, 浮, 赶忙, 割, and 拐.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“分散”与“浮”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “fēnsàn” yǔ “fú” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"分散\" and \"浮\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 赶忙 (to hurry).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“赶忙”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “gǎnmáng” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"赶忙\" (to hurry)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 割 (to cut).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“割”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “gē” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"割\" (to cut) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 拐 (to turn (a corner etc)).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“拐”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “guǎi”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"拐\" (to turn (a corner etc)) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Physical Actions Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“分散”和“浮”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“赶忙”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “fēnsàn” hé “fú” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “gǎnmáng” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"分散\" and \"浮\" is very important. Many learners initially memorize only literal meanings while overlooking how \"赶忙\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“割”和“拐”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “gē” hé “guǎi” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"割\" and \"拐\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 赶忙?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 割 and 拐 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 分散 and 浮 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“分散”和“浮”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “fēnsàn” hé “fú” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"分散\" and \"浮\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 赶忙 (to hurry).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“赶忙”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “gǎnmáng”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"赶忙\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 分散 (fēnsàn) from 浮 (fú) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 分散 (fēnsàn), 浮 (fú), 赶忙 (gǎnmáng).",
+      "review": {
+        "can_do": [
+          "Use 分散 and 浮 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 17 physical actions terms."
+        ],
+        "entry_ids": [
+          3987,
+          4001,
+          4023,
+          4041,
+          4085,
+          4105,
+          4171,
+          4250,
+          4292,
+          4350,
+          4353,
+          4366,
+          4378,
+          4438,
+          4452,
+          4488,
+          4517
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-daily-actions-physical-actions-2--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-2--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-physical-actions-2--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-2--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 分散 / 浮",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-2--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 赶忙 / 割",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-physical-actions-2--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-2--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-physical-actions-2--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-2--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-physical-actions-2--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-2--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-2--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-physical-actions-2--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-2--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 赶忙?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-2--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 分散 (to scatter) and 浮 (to float).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-2--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “to scatter”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-2--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “to float”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-2--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “to hurry”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

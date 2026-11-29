@@ -1,0 +1,1755 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-qualities-feelings-judgments-evaluation-7",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Judgments & Evaluation: Part 7",
+    "subtitle": "Key vocabulary including 眼光, 痒, 要点, 要素, 野",
+    "description": "Learn to discuss judgments & evaluation in depth using 20 advanced terms such as 眼光, 痒, 要点.",
+    "slug": "hsk6-qualities-feelings-judgments-evaluation-7"
+  },
+  "classification": {
+    "primary_topic_id": "qualities-feelings",
+    "topic_ids": [
+      "qualities-feelings"
+    ],
+    "tags": [
+      "judgments",
+      "qualities",
+      "attitudes"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "judgments-evaluation",
+    "subtopic_ids": [
+      "judgments-evaluation"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core judgments & evaluation terms: 眼光, 痒, 要点, 要素, 野, 一贯, 一系列.",
+    "Apply 依赖, 异常, 优异, 有机, 有序, 崭新, 至关重要 accurately in formal and conversational contexts.",
+    "Integrate 中等, 周到, 助理, 自律, 足, 足以 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "业": "Characters:业",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "举": "Characters:举",
+    "么": "Characters:么",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "价": "Characters:价",
+    "任": "Characters:任",
+    "份": "Characters:份",
+    "众": "Characters:众",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "传": "Characters:传",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "依": "Characters:依",
+    "保": "Characters:保",
+    "信": "Characters:信",
+    "修": "Characters:修",
+    "值": "Characters:值",
+    "做": "Characters:做",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "光": "Characters:光",
+    "免": "Characters:免",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "养": "Characters:养",
+    "内": "Characters:内",
+    "再": "Characters:再",
+    "农": "Characters:农",
+    "冰": "Characters:冰",
+    "冷": "Characters:冷",
+    "准": "Characters:准",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "列": "Characters:列",
+    "刚": "Characters:刚",
+    "初": "Characters:初",
+    "判": "Characters:判",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "剑": "Characters:剑",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "区": "Characters:区",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "厚": "Characters:厚",
+    "参": "Characters:参",
+    "又": "Characters:又",
+    "发": "Characters:发",
+    "口": "Characters:口",
+    "古": "Characters:古",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "叮": "Characters:叮",
+    "吃": "Characters:吃",
+    "合": "Characters:合",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "呈": "Characters:呈",
+    "员": "Characters:员",
+    "呢": "Characters:呢",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "器": "Characters:器",
+    "因": "Characters:因",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "境": "Characters:境",
+    "备": "Characters:备",
+    "复": "Characters:复",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "寒": "Characters:寒",
+    "对": "Characters:对",
+    "导": "Characters:导",
+    "小": "Characters:小",
+    "尝": "Characters:尝",
+    "就": "Characters:就",
+    "居": "Characters:居",
+    "展": "Characters:展",
+    "属": "Characters:属",
+    "崭": "Characters:崭",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "庄": "Characters:庄",
+    "序": "Characters:序",
+    "度": "Characters:度",
+    "座": "Characters:座",
+    "异": "Characters:异",
+    "式": "Characters:式",
+    "引": "Characters:引",
+    "当": "Characters:当",
+    "录": "Characters:录",
+    "影": "Characters:影",
+    "很": "Characters:很",
+    "律": "Characters:律",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "总": "Characters:总",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "打": "Characters:打",
+    "扰": "Characters:扰",
+    "把": "Characters:把",
+    "护": "Characters:护",
+    "择": "Characters:择",
+    "持": "Characters:持",
+    "指": "Characters:指",
+    "据": "Characters:据",
+    "排": "Characters:排",
+    "接": "Characters:接",
+    "推": "Characters:推",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "摄": "Characters:摄",
+    "支": "Characters:支",
+    "效": "Characters:效",
+    "文": "Characters:文",
+    "断": "Characters:断",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "旗": "Characters:旗",
+    "无": "Characters:无",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "望": "Characters:望",
+    "期": "Characters:期",
+    "机": "Characters:机",
+    "村": "Characters:村",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "校": "Characters:校",
+    "核": "Characters:核",
+    "桥": "Characters:桥",
+    "植": "Characters:植",
+    "楚": "Characters:楚",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "步": "Characters:步",
+    "段": "Characters:段",
+    "比": "Characters:比",
+    "毕": "Characters:毕",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "清": "Characters:清",
+    "温": "Characters:温",
+    "源": "Characters:源",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "物": "Characters:物",
+    "特": "Characters:特",
+    "独": "Characters:独",
+    "猫": "Characters:猫",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "由": "Characters:由",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "痒": "Characters:痒",
+    "的": "Characters:的",
+    "直": "Characters:直",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "眼": "Characters:眼",
+    "着": "Characters:着",
+    "确": "Characters:确",
+    "示": "Characters:示",
+    "离": "Characters:离",
+    "种": "Characters:种",
+    "积": "Characters:积",
+    "稳": "Characters:稳",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "系": "Characters:系",
+    "素": "Characters:素",
+    "累": "Characters:累",
+    "红": "Characters:红",
+    "级": "Characters:级",
+    "线": "Characters:线",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "继": "Characters:继",
+    "绩": "Characters:绩",
+    "续": "Characters:续",
+    "考": "Characters:考",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "至": "Characters:至",
+    "致": "Characters:致",
+    "英": "Characters:英",
+    "菜": "Characters:菜",
+    "董": "Characters:董",
+    "蔬": "Characters:蔬",
+    "虑": "Characters:虑",
+    "蚊": "Characters:蚊",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "裁": "Characters:裁",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "观": "Characters:观",
+    "视": "Characters:视",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "让": "Characters:让",
+    "记": "Characters:记",
+    "讲": "Characters:讲",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "证": "Characters:证",
+    "词": "Characters:词",
+    "试": "Characters:试",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "谨": "Characters:谨",
+    "貌": "Characters:貌",
+    "贯": "Characters:贯",
+    "赖": "Characters:赖",
+    "赛": "Characters:赛",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "趣": "Characters:趣",
+    "足": "Characters:足",
+    "路": "Characters:路",
+    "车": "Characters:车",
+    "轻": "Characters:轻",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "遍": "Characters:遍",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "采": "Characters:采",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "野": "Characters:野",
+    "量": "Characters:量",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "闻": "Characters:闻",
+    "阅": "Characters:阅",
+    "队": "Characters:队",
+    "际": "Characters:际",
+    "难": "Characters:难",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "项": "Characters:项",
+    "题": "Characters:题",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "20 HSK 6 words for judgments & evaluation.",
+      "focus": "Master register, collocation, and nuanced usage for 眼光, 痒, and 要点."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-5115",
+          "hanzi": "眼光",
+          "pinyin": "yǎnguāng",
+          "meaning_en": "gaze; insight; foresight",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5115
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5115-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "她看古董的眼光很好。",
+              "pinyin": "Tā kàn gǔdǒng de yǎnguāng hěn hǎo.",
+              "english": "She has an eye for antiques.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5115-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她以独特的眼光发现了作品的价值。",
+              "pinyin": "Tā yǐ dútè de yǎnguāng fāxiàn le zuòpǐn de jiàzhí.",
+              "english": "She recognized the work's value through her distinctive insight.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5124",
+          "hanzi": "痒",
+          "pinyin": "yǎng",
+          "meaning_en": "to itch; to tickle",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5124
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5124-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这儿有点痒。",
+              "pinyin": "Zhèr yǒudiǎn yǎng.",
+              "english": "It's a little itchy here.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5124-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "蚊子叮过的地方又红又痒。",
+              "pinyin": "Wénzi dīng guò de dìfāng yòu hóng yòu yǎng.",
+              "english": "The mosquito bite was red and itchy.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5127",
+          "hanzi": "要点",
+          "pinyin": "yàodiǎn",
+          "meaning_en": "main point; essential",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5127
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5127-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你能把要点再说一遍吗？",
+              "pinyin": "Nǐ néng bǎ yàodiǎn zàishuō yībiàn ma?",
+              "english": "Could you repeat the main points?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5127-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生记录了讲座的要点。",
+              "pinyin": "Xuéshēng jìlù le jiǎngzuò de yàodiǎn.",
+              "english": "The students noted the main points of the lecture.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5129",
+          "hanzi": "要素",
+          "pinyin": "yàosù",
+          "meaning_en": "essential factor; key constituent",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5129
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5129-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个设计的关键要素是什么？",
+              "pinyin": "Zhège shèjì de guānjiàn yàosù shì shénme?",
+              "english": "What are the key elements of this design?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5129-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "光线是摄影中的重要要素。",
+              "pinyin": "Guāngxiàn shì shèyǐng zhōng de zhòngyào yàosù.",
+              "english": "Light is an important element in photography.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5131",
+          "hanzi": "野",
+          "pinyin": "yě",
+          "meaning_en": "field; plain; open space",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5131
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5131-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这只小猫还很野呢。",
+              "pinyin": "Zhè zhī xiǎomāo hái hěn yě ne.",
+              "english": "This kitten is still quite untamed.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5131-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "野生动物在保护区内自由活动。",
+              "pinyin": "Yě shēngdòng wù zài bǎohùqū nèi zìyóuhuódòng.",
+              "english": "Wild animals roam freely in the reserve.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5140",
+          "hanzi": "一贯",
+          "pinyin": "yíguàn",
+          "meaning_en": "consistent; constant; from start to finish",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5140
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5140-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你一贯都这么早到吗？",
+              "pinyin": "Nǐ yíguàn dōu zhème zǎo dào ma?",
+              "english": "Do you always arrive this early?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5140-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他一贯重视事实，不轻信传闻。",
+              "pinyin": "Tā yíguàn zhòngshì shìshí, bù qīngxìn chuánwén.",
+              "english": "He has always valued facts and avoided trusting rumors readily.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5148",
+          "hanzi": "一系列",
+          "pinyin": "yíxìliè",
+          "meaning_en": "a series of; a string of",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5148
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5148-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他刚发表一系列有趣的文章。",
+              "pinyin": "Tā gāng fābiǎo yíxìliè yǒuqù de wénzhāng.",
+              "english": "He has just published an interesting series of articles.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5148-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校推出了一系列阅读活动。",
+              "pinyin": "Xuéxiào tuīchū le yíxìliè yuèdú huódòng.",
+              "english": "The school launched a series of reading activities.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5156",
+          "hanzi": "依赖",
+          "pinyin": "yīlài",
+          "meaning_en": "to depend on; to be dependent on",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5156
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5156-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你不能总依赖别人。",
+              "pinyin": "Nǐ bùnéng zǒng yīlài biérén.",
+              "english": "You can't always depend on others.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5156-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "人们正在依赖着我们。",
+              "pinyin": "Rénmen zhèngzài yīlài zhe wǒmen.",
+              "english": "People are counting on us.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5170",
+          "hanzi": "异常",
+          "pinyin": "yìcháng",
+          "meaning_en": "unusual; abnormal; extremely; exceptionally",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "adverb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5170
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5170-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "天气异常寒冷。",
+              "pinyin": "Tiānqì yìcháng hánlěng.",
+              "english": "The weather is unusually cold.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5170-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "传感器发现设备温度异常。",
+              "pinyin": "Chuán gǎn qì fāxiàn shèbèi wēndù yìcháng.",
+              "english": "The sensor detected an abnormal equipment temperature.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5199",
+          "hanzi": "优异",
+          "pinyin": "yōuyì",
+          "meaning_en": "exceptional; outstandingly good",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5199
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5199-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他以优异的成绩毕业于剑桥大学。",
+              "pinyin": "Tā yǐ yōuyì de chéngjì bìyè yú jiànqiáodàxué.",
+              "english": "He graduated from Cambridge with honors.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5199-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她以优异的成绩完成了学业。",
+              "pinyin": "Tā yǐ yōuyì de chéngjì wánchéng le xuéyè.",
+              "english": "She completed her studies with outstanding results.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5203",
+          "hanzi": "有机",
+          "pinyin": "yǒujī",
+          "meaning_en": "organic",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5203
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5203-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这些蔬菜是有机的吗？",
+              "pinyin": "Zhèxiē shūcài shì yǒujī de ma?",
+              "english": "Are these vegetables organic?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5203-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "农场尝试采用有机种植方式。",
+              "pinyin": "Nóngchǎng chángshì cǎiyòng yǒujī zhòngzhí fāngshì.",
+              "english": "The farm tried organic growing methods.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5205",
+          "hanzi": "有序",
+          "pinyin": "yǒuxù",
+          "meaning_en": "regular; orderly; successive",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5205
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5205-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "请大家有序排队。",
+              "pinyin": "Qǐng dàjiā yǒuxù páiduì.",
+              "english": "Please line up in an orderly way.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5205-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员引导观众有序离场。",
+              "pinyin": "Gōngzuòrényuán yǐndǎo guānzhòng yǒuxù líchǎng.",
+              "english": "Staff guided the audience out in an orderly manner.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5258",
+          "hanzi": "崭新",
+          "pinyin": "zhǎnxīn",
+          "meaning_en": "brand new",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5258
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5258-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是你崭新的自行车？",
+              "pinyin": "Zhè shì nǐ zhǎnxīn de zìxíngchē?",
+              "english": "Is this your brand-new bicycle?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5258-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "修复后的村庄呈现出崭新的面貌。",
+              "pinyin": "Xiūfù hòu de cūnzhuāng chéngxiàn chū zhǎnxīn de miànmào.",
+              "english": "The restored village took on a completely new appearance.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5312",
+          "hanzi": "至关重要",
+          "pinyin": "zhìguān-zhòngyào",
+          "meaning_en": "extremely important; vital; crucial",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5312
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5312-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这一步对我们至关重要。",
+              "pinyin": "Zhè yí bù duì wǒmen zhìguānzhòngyào.",
+              "english": "This step is crucial for us.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5312-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "水源保护对当地居民至关重要。",
+              "pinyin": "Shuǐyuán bǎohù duì dāngdì jūmín zhìguānzhòngyào.",
+              "english": "Protecting the water supply is crucial for local residents.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5320",
+          "hanzi": "中等",
+          "pinyin": "zhōngděng",
+          "meaning_en": "medium",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5320
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5320-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我英文水平中等。",
+              "pinyin": "Wǒ yīngwén shuǐpíng zhōngděng.",
+              "english": "My level in English is intermediate.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5320-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这项任务的难度属于中等水平。",
+              "pinyin": "Zhè xiàng rènwu de nándù shǔyú zhōngděng shuǐpíng.",
+              "english": "This task is of moderate difficulty.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5338",
+          "hanzi": "周到",
+          "pinyin": "zhōudào",
+          "meaning_en": "thoughtful; considerate; attentive",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5338
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5338-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你考虑周到，没有打扰我们。",
+              "pinyin": "Nǐ kǎolǜ zhōudào, méiyǒu dǎrǎo wǒmen.",
+              "english": "You were considerate not to disturb us.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5338-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "你不能指望我一直考虑周到！",
+              "pinyin": "Nǐ bùnéng zhǐwàng wǒ yìzhí kǎolǜ zhōudào!",
+              "english": "You can't expect me to always think of everything!",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5352",
+          "hanzi": "助理",
+          "pinyin": "zhùlǐ",
+          "meaning_en": "assistant",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "noun"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5352
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5352-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他让我做他的助理。",
+              "pinyin": "Tā ràng wǒ zuò tā de zhùlǐ.",
+              "english": "He made me his own assistant.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5352-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "助理裁判向主裁判举旗示意比赛继续。",
+              "pinyin": "Zhùlǐ cáipàn xiàng zhǔcáipàn jǔ qí shìyì bǐsài jìxù.",
+              "english": "The assistant referee held up his flag to show the referee that the ball was still in play.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5379",
+          "hanzi": "自律",
+          "pinyin": "zìlǜ",
+          "meaning_en": "self-discipline; self-regulation; autonomy (ethics)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5379
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5379-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你是怎么做到这么自律的？",
+              "pinyin": "Nǐ shì zěnme zuòdào zhème zìlǜ de?",
+              "english": "How do you manage to be so self-disciplined?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5379-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "长期自律使她养成了稳定的学习习惯。",
+              "pinyin": "Chángqī zìlǜ shǐ tā yǎngchéng le wěndìng de xuéxí xíguàn.",
+              "english": "Long-term self-discipline helped her establish consistent study habits.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5393",
+          "hanzi": "足",
+          "pinyin": "zú",
+          "meaning_en": "sufficient; ample; fully",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "adverb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5393
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5393-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这份量很足，够吃了。",
+              "pinyin": "Zhè fènliang hěn zú, gòu chī le.",
+              "english": "This is a generous portion; it's enough to eat.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5393-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "队员们出发前做足了准备。",
+              "pinyin": "Duìyuánmen chūfā qián zuò zú le zhǔnbèi.",
+              "english": "The team members made thorough preparations before setting out.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5394",
+          "hanzi": "足以",
+          "pinyin": "zúyǐ",
+          "meaning_en": "sufficient to...; so much so that; so that",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5394
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5394-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "冰厚得足以让我在上面走路。",
+              "pinyin": "Bīng hòu de zúyǐ ràng wǒ zài shàngmiàn zǒulù.",
+              "english": "The ice was thick enough for me to walk on.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5394-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这些证据足以支持初步判断。",
+              "pinyin": "Zhèxiē zhèngjù zúyǐ zhīchí chūbù pànduàn.",
+              "english": "This evidence is sufficient to support a preliminary judgment.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 眼光 (yǎnguāng)",
+        "explanation": "眼光 (yǎnguāng) means “gaze; insight; foresight” (noun).",
+        "example_id": "ex-5115-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 痒 (yǎng)",
+        "explanation": "痒 (yǎng) means “to itch; to tickle” (adjective).",
+        "example_id": "ex-5124-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-5115-1",
+      "ex-5124-1",
+      "ex-5127-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 要点?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 要点 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 眼光 (gaze) and 痒 (to itch).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“眼光”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“眼光”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “yǎnguāng” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “gaze”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "痒",
+              "pinyin": "yǎng",
+              "meaning_en": "to itch"
+            },
+            {
+              "id": "b",
+              "hanzi": "要点",
+              "pinyin": "yàodiǎn",
+              "meaning_en": "main point"
+            },
+            {
+              "id": "c",
+              "hanzi": "眼光",
+              "pinyin": "yǎnguāng",
+              "meaning_en": "gaze"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "眼光 (yǎnguāng) means “gaze”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “to itch”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "要点",
+              "pinyin": "yàodiǎn",
+              "meaning_en": "main point"
+            },
+            {
+              "id": "b",
+              "hanzi": "痒",
+              "pinyin": "yǎng",
+              "meaning_en": "to itch"
+            },
+            {
+              "id": "c",
+              "hanzi": "眼光",
+              "pinyin": "yǎnguāng",
+              "meaning_en": "gaze"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "痒 (yǎng) means “to itch”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “main point”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "要点",
+              "pinyin": "yàodiǎn",
+              "meaning_en": "main point"
+            },
+            {
+              "id": "b",
+              "hanzi": "眼光",
+              "pinyin": "yǎnguāng",
+              "meaning_en": "gaze"
+            },
+            {
+              "id": "c",
+              "hanzi": "痒",
+              "pinyin": "yǎng",
+              "meaning_en": "to itch"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "要点 (yàodiǎn) means “main point”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Judgments & Evaluation",
+        "context_en": "Two advanced learners review how key judgments & evaluation terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“眼光”和“痒”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “yǎnguāng” hé “yǎng”.",
+            "english": "Lately when discussing this topic, we often mention \"眼光\" (gaze) and \"痒\" (to itch)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“要点”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “yàodiǎn”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"要点\" (main point), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“要素”和“野”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “yàosù” hé “yě” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"要素\" (essential factor) and \"野\" (field) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“一贯”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “yíguàn” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"一贯\" (consistent) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 眼光 / 痒",
+          "explanation_en": "Use 在……中 / 用……来 to situate 眼光 (gaze) and 痒 (to itch) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 眼光 / 痒 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + yǎnguāng / yǎng + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 眼光 / 痒 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“眼光”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “yǎnguāng” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"眼光\" (gaze) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“痒”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “yǎng”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"痒\" (to itch), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 要点 / 要素",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 要点 and 要素 across registers.",
+          "pattern_hanzi": "不仅 + 要点 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + yàodiǎn + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 要点, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“要点”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “yàodiǎn” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"要点\" (main point) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“要素”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “yàosù” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"要素\" (essential factor) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 眼光, 痒, 要点, 要素, and 野.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“眼光”与“痒”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “yǎnguāng” yǔ “yǎng” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"眼光\" and \"痒\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 要点 (main point).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“要点”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “yàodiǎn” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"要点\" (main point)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 要素 (essential factor).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“要素”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “yàosù” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"要素\" (essential factor) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 野 (field).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“野”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “yě”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"野\" (field) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Judgments & Evaluation Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“眼光”和“痒”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“要点”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “yǎnguāng” hé “yǎng” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “yàodiǎn” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"眼光\" and \"痒\" is very important. Many learners initially memorize only literal meanings while overlooking how \"要点\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“要素”和“野”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “yàosù” hé “yě” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"要素\" and \"野\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 要点?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 要素 and 野 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 眼光 and 痒 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“眼光”和“痒”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “yǎnguāng” hé “yǎng” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"眼光\" and \"痒\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 要点 (main point).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“要点”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “yàodiǎn”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"要点\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 眼光 (yǎnguāng) from 痒 (yǎng) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Watch polyphonic characters and tone accuracy in this lesson, especially 系 (xì / jì) in 一系列, 重 (zhòng / chóng) in 至关重要.",
+      "review": {
+        "can_do": [
+          "Use 眼光 and 痒 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 20 judgments & evaluation terms."
+        ],
+        "entry_ids": [
+          5115,
+          5124,
+          5127,
+          5129,
+          5131,
+          5140,
+          5148,
+          5156,
+          5170,
+          5199,
+          5203,
+          5205,
+          5258,
+          5312,
+          5320,
+          5338,
+          5352,
+          5379,
+          5393,
+          5394
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-qualities-feelings-judgments-evaluation-7--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-7--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-qualities-feelings-judgments-evaluation-7--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-7--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 眼光 / 痒",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-7--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 要点 / 要素",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-qualities-feelings-judgments-evaluation-7--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-7--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-qualities-feelings-judgments-evaluation-7--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-7--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-qualities-feelings-judgments-evaluation-7--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-7--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-7--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-qualities-feelings-judgments-evaluation-7--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-7--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 要点?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-7--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 眼光 (gaze) and 痒 (to itch).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-7--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “gaze”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-7--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “to itch”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-7--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “main point”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

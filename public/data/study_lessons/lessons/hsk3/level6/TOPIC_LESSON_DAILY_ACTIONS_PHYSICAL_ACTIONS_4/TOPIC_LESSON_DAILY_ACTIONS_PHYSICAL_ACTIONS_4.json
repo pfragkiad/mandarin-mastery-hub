@@ -1,0 +1,1563 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-daily-actions-physical-actions-4",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Physical Actions: Part 4",
+    "subtitle": "Key vocabulary including 挖, 温柔, 消灭, 歇, 携带",
+    "description": "Learn to discuss physical actions in depth using 16 advanced terms such as 挖, 温柔, 消灭.",
+    "slug": "hsk6-daily-actions-physical-actions-4"
+  },
+  "classification": {
+    "primary_topic_id": "daily-actions",
+    "topic_ids": [
+      "daily-actions"
+    ],
+    "tags": [
+      "physical",
+      "actions",
+      "processes"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "physical-actions",
+    "subtopic_ids": [
+      "everyday-routines",
+      "physical-actions"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core physical actions terms: 挖, 温柔, 消灭, 歇, 携带, 延伸.",
+    "Apply 引, 引入, 占据, 占有, 折, 中断 accurately in formal and conversational contexts.",
+    "Integrate 主张, 转, 转动, 钻 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "业": "Characters:业",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "于": "Characters:于",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "产": "Characters:产",
+    "人": "Characters:人",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "们": "Characters:们",
+    "份": "Characters:份",
+    "企": "Characters:企",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "伸": "Characters:伸",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "余": "Characters:余",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "例": "Characters:例",
+    "便": "Characters:便",
+    "保": "Characters:保",
+    "信": "Characters:信",
+    "停": "Characters:停",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "典": "Characters:典",
+    "农": "Characters:农",
+    "决": "Characters:决",
+    "准": "Characters:准",
+    "分": "Characters:分",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "区": "Characters:区",
+    "升": "Characters:升",
+    "协": "Characters:协",
+    "占": "Characters:占",
+    "却": "Characters:却",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "合": "Characters:合",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "员": "Characters:员",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "哪": "Characters:哪",
+    "商": "Characters:商",
+    "因": "Characters:因",
+    "围": "Characters:围",
+    "国": "Characters:国",
+    "圆": "Characters:圆",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坑": "Characters:坑",
+    "域": "Characters:域",
+    "堂": "Characters:堂",
+    "境": "Characters:境",
+    "声": "Characters:声",
+    "处": "Characters:处",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "奋": "Characters:奋",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "孔": "Characters:孔",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "它": "Characters:它",
+    "安": "Characters:安",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "导": "Characters:导",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "山": "Characters:山",
+    "岛": "Characters:岛",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "市": "Characters:市",
+    "带": "Characters:带",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "床": "Characters:床",
+    "底": "Characters:底",
+    "度": "Characters:度",
+    "延": "Characters:延",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "引": "Characters:引",
+    "张": "Characters:张",
+    "当": "Characters:当",
+    "彻": "Characters:彻",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "总": "Characters:总",
+    "息": "Characters:息",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "慢": "Characters:慢",
+    "慰": "Characters:慰",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "房": "Characters:房",
+    "所": "Characters:所",
+    "手": "Characters:手",
+    "把": "Characters:把",
+    "折": "Characters:折",
+    "择": "Characters:择",
+    "挖": "Characters:挖",
+    "据": "Characters:据",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "携": "Characters:携",
+    "效": "Characters:效",
+    "教": "Characters:教",
+    "整": "Characters:整",
+    "文": "Characters:文",
+    "斗": "Characters:斗",
+    "断": "Characters:断",
+    "新": "Characters:新",
+    "施": "Characters:施",
+    "旁": "Characters:旁",
+    "旅": "Characters:旅",
+    "无": "Characters:无",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "易": "Characters:易",
+    "是": "Characters:是",
+    "暂": "Characters:暂",
+    "暴": "Characters:暴",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "木": "Characters:木",
+    "权": "Characters:权",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "板": "Characters:板",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "枝": "Characters:枝",
+    "柔": "Characters:柔",
+    "查": "Characters:查",
+    "标": "Characters:标",
+    "树": "Characters:树",
+    "校": "Characters:校",
+    "核": "Characters:核",
+    "检": "Characters:检",
+    "楚": "Characters:楚",
+    "歇": "Characters:歇",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "歧": "Characters:歧",
+    "残": "Characters:残",
+    "段": "Characters:段",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "河": "Characters:河",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "消": "Characters:消",
+    "清": "Characters:清",
+    "渐": "Characters:渐",
+    "渠": "Characters:渠",
+    "温": "Characters:温",
+    "源": "Characters:源",
+    "火": "Characters:火",
+    "灭": "Characters:灭",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "燃": "Characters:燃",
+    "物": "Characters:物",
+    "狂": "Characters:狂",
+    "猫": "Characters:猫",
+    "玩": "Characters:玩",
+    "理": "Characters:理",
+    "用": "Characters:用",
+    "田": "Characters:田",
+    "电": "Characters:电",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "直": "Characters:直",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "研": "Characters:研",
+    "确": "Characters:确",
+    "积": "Characters:积",
+    "究": "Characters:究",
+    "突": "Characters:突",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "管": "Characters:管",
+    "箱": "Characters:箱",
+    "类": "Characters:类",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "纸": "Characters:纸",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "缓": "Characters:缓",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "花": "Characters:花",
+    "范": "Characters:范",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "视": "Characters:视",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "证": "Characters:证",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "课": "Characters:课",
+    "谨": "Characters:谨",
+    "资": "Characters:资",
+    "起": "Characters:起",
+    "跟": "Characters:跟",
+    "路": "Characters:路",
+    "车": "Characters:车",
+    "转": "Characters:转",
+    "轮": "Characters:轮",
+    "较": "Characters:较",
+    "辞": "Characters:辞",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "迎": "Characters:迎",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "逐": "Characters:逐",
+    "通": "Characters:通",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "钓": "Characters:钓",
+    "钻": "Characters:钻",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "防": "Characters:防",
+    "附": "Characters:附",
+    "际": "Characters:际",
+    "难": "Characters:难",
+    "雨": "Characters:雨",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "音": "Characters:音",
+    "领": "Characters:领",
+    "频": "Characters:频",
+    "题": "Characters:题",
+    "额": "Characters:额",
+    "风": "Characters:风",
+    "高": "Characters:高",
+    "鱼": "Characters:鱼"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "16 HSK 6 words for physical actions.",
+      "focus": "Master register, collocation, and nuanced usage for 挖, 温柔, and 消灭."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-4947",
+          "hanzi": "挖",
+          "pinyin": "wā",
+          "meaning_en": "to dig; to excavate; to scoop out",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4947
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4947-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们在这儿挖个坑吧。",
+              "pinyin": "Wǒmen zài zhèr wā gè kēng ba.",
+              "english": "Let's dig a hole here.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4947-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工人挖开路面检查地下管道。",
+              "pinyin": "Gōngrén wā kāilù miàn jiǎnchá dìxià guǎndào.",
+              "english": "The workers dug up the road to inspect the underground pipes.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4985",
+          "hanzi": "温柔",
+          "pinyin": "wēnróu",
+          "meaning_en": "gentle and soft; tender; sweet (commonly used to describe a girl or woman)",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "everyday-routines",
+          "subtopic_ids": [
+            "everyday-routines"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4985
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4985-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你说话的声音真温柔。",
+              "pinyin": "Nǐ shuōhuà de shēngyīn zhēn wēnróu.",
+              "english": "Your voice sounds very gentle.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4985-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她用温柔的语气安慰着孩子。",
+              "pinyin": "Tā yòng wēnróu de yǔqì ānwèi zhe háizi.",
+              "english": "She comforted the child in a gentle tone.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5049",
+          "hanzi": "消灭",
+          "pinyin": "xiāomiè",
+          "meaning_en": "to put an end to; to annihilate; to cause to perish",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5049
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5049-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他们奋斗的目标是消灭天花。",
+              "pinyin": "Tāmen fèndòu de mùbiāo shì xiāomiè tiānhuā.",
+              "english": "They are struggling with the goal of wiping out smallpox.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5049-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "消防人员彻底消灭了残余火源。",
+              "pinyin": "Xiāofáng rényuán chèdǐ xiāomiè le cányú huǒ yuán.",
+              "english": "Firefighters completely eliminated the remaining sources of fire.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5055",
+          "hanzi": "歇",
+          "pinyin": "xiē",
+          "meaning_en": "to rest; to take a break; to stop",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5055
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5055-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "累了就歇一会儿吧。",
+              "pinyin": "Lèi le jiù xiē yíhuìr ba.",
+              "english": "Rest a while if you're tired.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5055-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工人轮流歇息，保证施工安全。",
+              "pinyin": "Gōngrén lúnliú xiē xī, bǎozhèng shīgōng ānquán.",
+              "english": "Workers took turns resting to ensure construction safety.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5059",
+          "hanzi": "携带",
+          "pinyin": "xiédài",
+          "meaning_en": "to carry (on one's person); to support (old)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5059
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5059-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这电子辞典的好处就是便于携带。",
+              "pinyin": "Zhè diànzǐ cídiǎn de hǎochù jiùshì biànyú xiédài.",
+              "english": "The good thing about this electronic dictionary is that it's easy to carry.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5059-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "旅客不得携带易燃物品上车。",
+              "pinyin": "Lǚkè bùdé xiédài yìránwùpǐn shàngchē.",
+              "english": "Passengers must not bring flammable items aboard.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5104",
+          "hanzi": "延伸",
+          "pinyin": "yánshēn",
+          "meaning_en": "to extend; to stretch; to expand; to spread",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5104
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5104-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这条路一直延伸到哪儿？",
+              "pinyin": "Zhè tiáo lù yìzhí yánshēn dào nǎr?",
+              "english": "How far does this road extend?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5104-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究范围逐渐延伸到相关领域。",
+              "pinyin": "Yánjiū fànwéi zhújiàn yánshēn dào xiāngguān lǐngyù.",
+              "english": "The research gradually extended into related fields.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5178",
+          "hanzi": "引",
+          "pinyin": "yǐn",
+          "meaning_en": "to draw (e.g. a bow); to pull; to stretch sth",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5178
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5178-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你来引路，我跟着。",
+              "pinyin": "Nǐ lái yǐn lù, wǒ gēnzhe.",
+              "english": "Lead the way, and I'll follow.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5178-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "渠道把河水引入附近的农田。",
+              "pinyin": "Qúdào bǎ héshuǐ yǐn rù fùjìn de nóngtián.",
+              "english": "The channel directs river water into nearby fields.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5181",
+          "hanzi": "引入",
+          "pinyin": "yǐnrù",
+          "meaning_en": "to draw into; to pull into; to introduce",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5181
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5181-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "能把这个例子引入课堂吗？",
+              "pinyin": "Néng bǎ zhège lìzi yǐnrù kètáng ma?",
+              "english": "Could we introduce this example into the lesson?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5181-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校引入了新的教学资源。",
+              "pinyin": "Xuéxiào yǐnrù le xīn de jiàoxué zīyuán.",
+              "english": "The school introduced new teaching resources.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5260",
+          "hanzi": "占据",
+          "pinyin": "zhànjù",
+          "meaning_en": "to occupy; to hold",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5260
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5260-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这些箱子占据了整个房间。",
+              "pinyin": "Zhèxiē xiāngzi zhànjù le zhěnggè fángjiān.",
+              "english": "These boxes take up the whole room.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5260-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这类产品占据了较大的市场份额。",
+              "pinyin": "Zhèlèi chǎnpǐn zhànjù le jiàodà de shìchǎngfèn'é.",
+              "english": "These products hold a substantial market share.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5261",
+          "hanzi": "占有",
+          "pinyin": "zhànyǒu",
+          "meaning_en": "to have; to own; to hold",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5261
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5261-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别总想占有所有玩具。",
+              "pinyin": "Bié zǒng xiǎng zhànyǒu suǒyǒu wánjù.",
+              "english": "Don't always try to possess all the toys.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5261-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家企业占有当地较大的市场份额。",
+              "pinyin": "Zhè jiā qǐyè zhànyǒu dāngdì jiàodà de shìchǎngfèn'é.",
+              "english": "This company holds a large share of the local market.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5275",
+          "hanzi": "折",
+          "pinyin": "zhé",
+          "meaning_en": "to break; to fracture; to snap",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5275
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5275-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把纸对折一下。",
+              "pinyin": "Bǎ zhǐ duì zhé yíxià.",
+              "english": "Fold the paper in half.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5275-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "狂风折断了路旁的树枝。",
+              "pinyin": "Kuángfēng zhé duàn le lùpáng de shùzhī.",
+              "english": "The strong wind snapped the branches beside the road.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5321",
+          "hanzi": "中断",
+          "pinyin": "zhōngduàn",
+          "meaning_en": "to cut short; to break off; to discontinue",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5321
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5321-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "视频怎么突然中断了？",
+              "pinyin": "Shìpín zěnme tūrán zhōngduàn le?",
+              "english": "Why did the video suddenly cut out?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5321-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "暴雨导致山区通信暂时中断。",
+              "pinyin": "Bàoyǔ dǎozhì shānqū tōngxìn zànshí zhōngduàn.",
+              "english": "The heavy rain temporarily disrupted communications in the mountains.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5351",
+          "hanzi": "主张",
+          "pinyin": "zhǔzhāng",
+          "meaning_en": "to advocate; to stand for",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5351
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5351-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "中国主张钓鱼岛的主权。",
+              "pinyin": "Zhōngguó zhǔzhāng diàoyúdǎo de zhǔquán.",
+              "english": "China is an advocate for the Diaoyu Islands' sovereignty.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5351-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她主张通过协商解决分歧。",
+              "pinyin": "Tā zhǔzhāng tōngguò xiéshāng jiějué fēnqí.",
+              "english": "She advocates resolving differences through negotiation.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5369",
+          "hanzi": "转",
+          "pinyin": "zhuàn",
+          "meaning_en": "to turn; to revolve; to spin",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5369
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5369-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个轮子怎么不转了？",
+              "pinyin": "Zhège lúnzi zěnme bù zhuàn le?",
+              "english": "Why has this wheel stopped turning?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5369-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "风车迎风不停地转。",
+              "pinyin": "Fēngchē yíngfēng bù tíng de zhuàn.",
+              "english": "The windmill keeps turning in the wind.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5370",
+          "hanzi": "转动",
+          "pinyin": "zhuàndòng",
+          "meaning_en": "to rotate (about an axis); to revolve; to turn",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5370
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5370-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "她慢慢转动门把手。",
+              "pinyin": "Tā mànmàn zhuàndòng ménbǎshou.",
+              "english": "She turned the doorknob slowly.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5370-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "微风中，风车缓缓转动。",
+              "pinyin": "Wēifēng zhōng, fēngchē huǎnhuǎn zhuàndòng.",
+              "english": "The windmill turned slowly in the breeze.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5399",
+          "hanzi": "钻",
+          "pinyin": "zuān",
+          "meaning_en": "to drill; to bore; to get into",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "physical-actions",
+          "subtopic_ids": [
+            "physical-actions"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5399
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5399-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "小猫钻到床底下了。",
+              "pinyin": "Xiǎomāo zuān dào chuáng dǐxia le.",
+              "english": "The kitten crawled under the bed.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5399-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他在木板上钻了一个圆孔。",
+              "pinyin": "Tā zài mùbǎn shàng zuān le yī ge yuánkǒng.",
+              "english": "He drilled a round hole in the plank.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 挖 (wā)",
+        "explanation": "挖 (wā) means “to dig; to excavate; to scoop out” (verb).",
+        "example_id": "ex-4947-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 温柔 (wēnróu)",
+        "explanation": "温柔 (wēnróu) means “gentle and soft; tender; sweet (commonly used to describe a girl or woman)” (adjective).",
+        "example_id": "ex-4985-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-4947-1",
+      "ex-4985-1",
+      "ex-5049-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 消灭?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 消灭 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 挖 (to dig) and 温柔 (gentle and soft).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“挖”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“挖”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “wā” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “to dig”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "温柔",
+              "pinyin": "wēnróu",
+              "meaning_en": "gentle and soft"
+            },
+            {
+              "id": "b",
+              "hanzi": "消灭",
+              "pinyin": "xiāomiè",
+              "meaning_en": "to put an end to"
+            },
+            {
+              "id": "c",
+              "hanzi": "挖",
+              "pinyin": "wā",
+              "meaning_en": "to dig"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "挖 (wā) means “to dig”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “gentle and soft”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "消灭",
+              "pinyin": "xiāomiè",
+              "meaning_en": "to put an end to"
+            },
+            {
+              "id": "b",
+              "hanzi": "温柔",
+              "pinyin": "wēnróu",
+              "meaning_en": "gentle and soft"
+            },
+            {
+              "id": "c",
+              "hanzi": "挖",
+              "pinyin": "wā",
+              "meaning_en": "to dig"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "温柔 (wēnróu) means “gentle and soft”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “to put an end to”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "消灭",
+              "pinyin": "xiāomiè",
+              "meaning_en": "to put an end to"
+            },
+            {
+              "id": "b",
+              "hanzi": "挖",
+              "pinyin": "wā",
+              "meaning_en": "to dig"
+            },
+            {
+              "id": "c",
+              "hanzi": "温柔",
+              "pinyin": "wēnróu",
+              "meaning_en": "gentle and soft"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "消灭 (xiāomiè) means “to put an end to”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Physical Actions",
+        "context_en": "Two advanced learners review how key physical actions terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“挖”和“温柔”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “wā” hé “wēnróu”.",
+            "english": "Lately when discussing this topic, we often mention \"挖\" (to dig) and \"温柔\" (gentle and soft)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“消灭”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “xiāomiè”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"消灭\" (to put an end to), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“歇”和“携带”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “xiē” hé “xiédài” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"歇\" (to rest) and \"携带\" (to carry (on one's person)) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“延伸”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “yánshēn” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"延伸\" (to extend) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 挖 / 温柔",
+          "explanation_en": "Use 在……中 / 用……来 to situate 挖 (to dig) and 温柔 (gentle and soft) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 挖 / 温柔 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + wā / wēnróu + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 挖 / 温柔 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“挖”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “wā” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"挖\" (to dig) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“温柔”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “wēnróu”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"温柔\" (gentle and soft), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 消灭 / 歇",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 消灭 and 歇 across registers.",
+          "pattern_hanzi": "不仅 + 消灭 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + xiāomiè + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 消灭, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“消灭”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “xiāomiè” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"消灭\" (to put an end to) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“歇”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “xiē” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"歇\" (to rest) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 挖, 温柔, 消灭, 歇, and 携带.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“挖”与“温柔”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “wā” yǔ “wēnróu” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"挖\" and \"温柔\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 消灭 (to put an end to).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“消灭”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “xiāomiè” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"消灭\" (to put an end to)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 歇 (to rest).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“歇”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “xiē” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"歇\" (to rest) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 携带 (to carry (on one's person)).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“携带”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “xiédài”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"携带\" (to carry (on one's person)) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Physical Actions Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“挖”和“温柔”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“消灭”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “wā” hé “wēnróu” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “xiāomiè” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"挖\" and \"温柔\" is very important. Many learners initially memorize only literal meanings while overlooking how \"消灭\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“歇”和“携带”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “xiē” hé “xiédài” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"歇\" and \"携带\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 消灭?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 歇 and 携带 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 挖 and 温柔 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“挖”和“温柔”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “wā” hé “wēnróu” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"挖\" and \"温柔\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 消灭 (to put an end to).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“消灭”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “xiāomiè”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"消灭\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 挖 (wā) from 温柔 (wēnróu) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 挖 (wā), 温柔 (wēnróu), 消灭 (xiāomiè).",
+      "review": {
+        "can_do": [
+          "Use 挖 and 温柔 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 16 physical actions terms."
+        ],
+        "entry_ids": [
+          4947,
+          4985,
+          5049,
+          5055,
+          5059,
+          5104,
+          5178,
+          5181,
+          5260,
+          5261,
+          5275,
+          5321,
+          5351,
+          5369,
+          5370,
+          5399
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-daily-actions-physical-actions-4--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-4--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-physical-actions-4--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-4--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 挖 / 温柔",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-4--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 消灭 / 歇",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-physical-actions-4--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-4--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-physical-actions-4--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-4--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-physical-actions-4--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-4--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-4--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-physical-actions-4--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-4--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 消灭?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-4--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 挖 (to dig) and 温柔 (gentle and soft).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-4--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “to dig”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-4--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “gentle and soft”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-physical-actions-4--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “to put an end to”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

@@ -1,0 +1,1765 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-shopping-money-shopping-commerce-2",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Trade & Commerce: Part 2",
+    "subtitle": "Key vocabulary including 福利, 个体, 供给, 供应, 股市",
+    "description": "Learn to discuss trade & commerce in depth using 20 advanced terms such as 福利, 个体, 供给.",
+    "slug": "hsk6-shopping-money-shopping-commerce-2"
+  },
+  "classification": {
+    "primary_topic_id": "shopping-money",
+    "topic_ids": [
+      "shopping-money"
+    ],
+    "tags": [
+      "shopping",
+      "commerce",
+      "finance"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "shopping-commerce",
+    "subtopic_ids": [
+      "shopping-commerce"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core trade & commerce terms: 福利, 个体, 供给, 供应, 股市, 金子, 经商.",
+    "Apply 开设, 贸易, 配套, 清淡, 券, 人均, 商标 accurately in formal and conversational contexts.",
+    "Integrate 上市, 收购, 松, 塑造, 套餐, 同行 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "业": "Characters:业",
+    "丝": "Characters:丝",
+    "两": "Characters:两",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "习": "Characters:习",
+    "乡": "Characters:乡",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "予": "Characters:予",
+    "于": "Characters:于",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "产": "Characters:产",
+    "享": "Characters:享",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "份": "Characters:份",
+    "企": "Characters:企",
+    "休": "Characters:休",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "伴": "Characters:伴",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "供": "Characters:供",
+    "依": "Characters:依",
+    "促": "Characters:促",
+    "保": "Characters:保",
+    "修": "Characters:修",
+    "候": "Characters:候",
+    "做": "Characters:做",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "册": "Characters:册",
+    "农": "Characters:农",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "凭": "Characters:凭",
+    "分": "Characters:分",
+    "初": "Characters:初",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "券": "Characters:券",
+    "前": "Characters:前",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "助": "Characters:助",
+    "化": "Characters:化",
+    "匠": "Characters:匠",
+    "区": "Characters:区",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "厂": "Characters:厂",
+    "参": "Characters:参",
+    "反": "Characters:反",
+    "发": "Characters:发",
+    "受": "Characters:受",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "司": "Characters:司",
+    "吃": "Characters:吃",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "员": "Characters:员",
+    "呢": "Characters:呢",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "哪": "Characters:哪",
+    "商": "Characters:商",
+    "善": "Characters:善",
+    "回": "Characters:回",
+    "因": "Characters:因",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "均": "Characters:均",
+    "塑": "Characters:塑",
+    "境": "Characters:境",
+    "增": "Characters:增",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "套": "Characters:套",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "岸": "Characters:岸",
+    "差": "Characters:差",
+    "市": "Characters:市",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "库": "Characters:库",
+    "应": "Characters:应",
+    "店": "Characters:店",
+    "度": "Characters:度",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "引": "Characters:引",
+    "张": "Characters:张",
+    "当": "Characters:当",
+    "形": "Characters:形",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "惠": "Characters:惠",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "戒": "Characters:戒",
+    "或": "Characters:或",
+    "户": "Characters:户",
+    "所": "Characters:所",
+    "打": "Characters:打",
+    "扣": "Characters:扣",
+    "把": "Characters:把",
+    "投": "Characters:投",
+    "折": "Characters:折",
+    "择": "Characters:择",
+    "指": "Characters:指",
+    "接": "Characters:接",
+    "推": "Characters:推",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "收": "Characters:收",
+    "改": "Characters:改",
+    "政": "Characters:政",
+    "效": "Characters:效",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "施": "Characters:施",
+    "无": "Characters:无",
+    "日": "Characters:日",
+    "旧": "Characters:旧",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "易": "Characters:易",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "来": "Characters:来",
+    "杯": "Characters:杯",
+    "松": "Characters:松",
+    "析": "Characters:析",
+    "枚": "Characters:枚",
+    "果": "Characters:果",
+    "标": "Characters:标",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "楚": "Characters:楚",
+    "次": "Characters:次",
+    "款": "Characters:款",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "步": "Characters:步",
+    "段": "Characters:段",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "法": "Characters:法",
+    "注": "Characters:注",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "测": "Characters:测",
+    "淡": "Characters:淡",
+    "清": "Characters:清",
+    "港": "Characters:港",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "牌": "Characters:牌",
+    "物": "Characters:物",
+    "环": "Characters:环",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "研": "Characters:研",
+    "确": "Characters:确",
+    "福": "Characters:福",
+    "离": "Characters:离",
+    "积": "Characters:积",
+    "程": "Characters:程",
+    "稳": "Characters:稳",
+    "究": "Characters:究",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "策": "Characters:策",
+    "算": "Characters:算",
+    "粮": "Characters:粮",
+    "系": "Characters:系",
+    "索": "Characters:索",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "绳": "Characters:绳",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "股": "Characters:股",
+    "肯": "Characters:肯",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "船": "Characters:船",
+    "色": "Characters:色",
+    "螺": "Characters:螺",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "被": "Characters:被",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "证": "Characters:证",
+    "识": "Characters:识",
+    "词": "Characters:词",
+    "试": "Characters:试",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "课": "Characters:课",
+    "谁": "Characters:谁",
+    "谨": "Characters:谨",
+    "象": "Characters:象",
+    "购": "Characters:购",
+    "贸": "Characters:贸",
+    "资": "Characters:资",
+    "起": "Characters:起",
+    "轻": "Characters:轻",
+    "边": "Characters:边",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "退": "Characters:退",
+    "选": "Characters:选",
+    "逐": "Characters:逐",
+    "通": "Characters:通",
+    "造": "Characters:造",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "金": "Characters:金",
+    "钱": "Characters:钱",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "阅": "Characters:阅",
+    "际": "Characters:际",
+    "难": "Characters:难",
+    "非": "Characters:非",
+    "靠": "Characters:靠",
+    "面": "Characters:面",
+    "顾": "Characters:顾",
+    "顿": "Characters:顿",
+    "颗": "Characters:颗",
+    "题": "Characters:题",
+    "食": "Characters:食",
+    "餐": "Characters:餐",
+    "饭": "Characters:饭",
+    "饮": "Characters:饮",
+    "高": "Characters:高",
+    "齐": "Characters:齐"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "20 HSK 6 words for trade & commerce.",
+      "focus": "Master register, collocation, and nuanced usage for 福利, 个体, and 供给."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-4004",
+          "hanzi": "福利",
+          "pinyin": "fúlì",
+          "meaning_en": "benefit (provided by an employer or organization); (social) welfare",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4004
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4004-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你们公司的福利怎么样？",
+              "pinyin": "Nǐmen gōngsī de fúlì zěnmeyàng?",
+              "english": "What are your company's benefits like?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4004-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新政策提高了退休人员的福利。",
+              "pinyin": "Xīnzhèng cè tígāo le tuìxiū rényuán de fúlì.",
+              "english": "The new policy improved benefits for retirees.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4045",
+          "hanzi": "个体",
+          "pinyin": "gètǐ",
+          "meaning_en": "an individual; self-employed individual; small business operator (abbr. for 个体户)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4045
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4045-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "每个个体的感受都不同。",
+              "pinyin": "Měige gètǐ de gǎnshòu dōu bù tóng.",
+              "english": "Every individual feels differently.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4045-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "每个个体对环境变化的反应不同。",
+              "pinyin": "Měige gètǐ duì huánjìng biànhuà de fǎnyìng bù tóng.",
+              "english": "Each individual responds differently to environmental changes.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4065",
+          "hanzi": "供给",
+          "pinyin": "gōngjǐ",
+          "meaning_en": "to furnish; to provide",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4065
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4065-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这边的水电供给稳定吗？",
+              "pinyin": "Zhèbiān de shuǐdiàn gōngjǐ wěndìng ma?",
+              "english": "Are the water and electricity supplies stable here?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4065-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新水库改善了当地的用水供给。",
+              "pinyin": "Xīn shuǐkù gǎishàn le dāngdì de yòng shuǐ gōngjǐ.",
+              "english": "The new reservoir improved the local water supply.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4066",
+          "hanzi": "供应",
+          "pinyin": "gōngyìng",
+          "meaning_en": "to supply; to provide (goods, services etc)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4066
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4066-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这家店还供应早餐吗？",
+              "pinyin": "Zhè jiā diàn hái gōngyìng zǎocān ma?",
+              "english": "Does this shop still serve breakfast?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4066-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "农业发展有助于保证粮食供应。",
+              "pinyin": "Nóngyè fāzhǎn yǒuzhùyú bǎozhèng liángshi gōngyìng.",
+              "english": "Agricultural development helps secure the food supply.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4078",
+          "hanzi": "股市",
+          "pinyin": "gǔshì",
+          "meaning_en": "stock market",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4078
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4078-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你今天看股市了吗？",
+              "pinyin": "Nǐ jīntiān kàn gǔshì le ma?",
+              "english": "Have you checked the stock market today?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4078-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "股市的变化引起投资者关注。",
+              "pinyin": "Gǔshì de biànhuà yǐnqǐ tóuzī zhě guānzhù.",
+              "english": "Changes in the stock market attracted investors' attention.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4305",
+          "hanzi": "金子",
+          "pinyin": "jīnzi",
+          "meaning_en": "gold",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4305
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4305-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "金子比水重得多。",
+              "pinyin": "Jīnzi bǐ shuǐ zhòng de duō.",
+              "english": "Gold is far heavier than water.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4305-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "匠人用金子打造了一枚戒指。",
+              "pinyin": "Jiàngrén yòng jīnzi dǎzào le yì méi jièzhi.",
+              "english": "The craftsman made a ring from gold.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4313",
+          "hanzi": "经商",
+          "pinyin": "jīngshāng",
+          "meaning_en": "to trade; to carry out commercial activities",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4313
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4313-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你以后打算经商吗？",
+              "pinyin": "Nǐ yǐhòu dǎsuàn jīngshāng ma?",
+              "english": "Do you plan to go into business?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4313-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他年轻时离乡经商，后来回乡办学。",
+              "pinyin": "Tā niánqīng shí lí xiāng jīngshāng, hòulái huí xiāng bànxué.",
+              "english": "He left home to do business when young and later returned to establish a school.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4364",
+          "hanzi": "开设",
+          "pinyin": "kāishè",
+          "meaning_en": "to offer (goods or services); to open (for business etc)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4364
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4364-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "学校开设了哪些选修课？",
+              "pinyin": "Xuéxiào kāishè le nǎxiē xuǎnxiūkè?",
+              "english": "What elective courses does the school offer?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4364-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这所大学开设了现代文学研究课程。",
+              "pinyin": "Zhè suǒ dàxué kāishè le xiàndài wénxué yánjiū kèchéng.",
+              "english": "The university offers courses in modern literary studies.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4495",
+          "hanzi": "贸易",
+          "pinyin": "màoyì",
+          "meaning_en": "(commercial) trade",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4495
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4495-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你做过国际贸易吗？",
+              "pinyin": "Nǐ zuòguo guójì màoyì ma?",
+              "english": "Have you worked in international trade?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4495-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "港口发展促进了两地贸易。",
+              "pinyin": "Gǎngkǒu fāzhǎn cùjìn le liǎng de màoyì.",
+              "english": "The port's development promoted trade between the two regions.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4580",
+          "hanzi": "配套",
+          "pinyin": "pèitào",
+          "meaning_en": "to form a complete set",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4580
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4580-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "周边配套设施齐全吗？",
+              "pinyin": "Zhōubiān pèitào shèshī qíquán ma?",
+              "english": "Are the nearby supporting facilities complete?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4580-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新区逐步完善了学校等配套设施。",
+              "pinyin": "Xīn qū zhúbù wánshàn le xuéxiào děng pèitào shèshī.",
+              "english": "The new district gradually improved supporting facilities such as schools.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4658",
+          "hanzi": "清淡",
+          "pinyin": "qīngdàn",
+          "meaning_en": "light (of food, not greasy or strongly flavored); insipid; slack (sales)",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4658
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4658-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我早餐通常吃得很清淡。",
+              "pinyin": "Wǒ zǎocān tōngcháng chī dehěn qīngdàn.",
+              "english": "I usually have a light breakfast.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4658-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "今天想吃清淡的食物呢。",
+              "pinyin": "Jīntiān xiǎng chī qīngdàn de shíwù ne.",
+              "english": "Today I want to eat something light.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4682",
+          "hanzi": "券",
+          "pinyin": "quàn",
+          "meaning_en": "ticket; voucher; coupon",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4682
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4682-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这张券还能用吗？",
+              "pinyin": "Zhè zhāng quàn hái néng yòng ma?",
+              "english": "Can this voucher still be used?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4682-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "顾客可凭优惠券享受折扣。",
+              "pinyin": "Gùkè kě píng yōuhuì quàn xiǎngshòu zhékòu.",
+              "english": "Customers can receive a discount with a coupon.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4696",
+          "hanzi": "人均",
+          "pinyin": "rénjūn",
+          "meaning_en": "per capita; averaged per person",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4696
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4696-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这顿饭人均多少钱？",
+              "pinyin": "Zhè dùn fàn rénjūn duōshao qián?",
+              "english": "How much is this meal per person?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4696-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "该地区的人均收入逐年增长。",
+              "pinyin": "Gāi dìqū de rénjūn shōurù zhúnián zēngzhǎng.",
+              "english": "Per capita income in the region has increased year by year.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4746",
+          "hanzi": "商标",
+          "pinyin": "shāngbiāo",
+          "meaning_en": "trademark; logo",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4746
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4746-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个商标你认识吗？",
+              "pinyin": "Zhège shāngbiāo nǐ rènshi ma?",
+              "english": "Do you recognize this trademark?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4746-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "企业依法注册了产品商标。",
+              "pinyin": "Qǐyè yīfǎ zhùcè le chǎnpǐn shāngbiāo.",
+              "english": "The company legally registered its product trademark.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4750",
+          "hanzi": "上市",
+          "pinyin": "shàngshì",
+          "meaning_en": "to hit the market (of a new product); to float (a company on the stock market)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4750
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4750-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个新款什么时候上市？",
+              "pinyin": "Zhège xīnkuǎn shénme shíhou shàngshì?",
+              "english": "When will this new model go on sale?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4750-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "该产品上市前经过了多次测试。",
+              "pinyin": "Gāi chǎnpǐn shàngshì qián jīngguò le duōcì cèshì.",
+              "english": "The product underwent repeated testing before release.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4809",
+          "hanzi": "收购",
+          "pinyin": "shōugòu",
+          "meaning_en": "to purchase or acquire in bulk or at an official level (esp. by a state or organization); to acquire or take over (a company or equity); acquisition; takeover",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4809
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4809-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那家公司被谁收购了？",
+              "pinyin": "Nà jiāgōng sī bèi shéi shōugòu le?",
+              "english": "Who acquired that company?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4809-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "企业完成了对旧厂的收购。",
+              "pinyin": "Qǐyè wánchéng le duì jiùchǎng de shōugòu.",
+              "english": "The company completed its acquisition of the old factory.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4842",
+          "hanzi": "松",
+          "pinyin": "sōng",
+          "meaning_en": "loose; floss (dry, fluffy food product made from shredded, seasoned meat or fish, used as a topping or filling)",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4842
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4842-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这颗螺丝松了。",
+              "pinyin": "Zhè kē luósī sōng le.",
+              "english": "This screw is loose.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4842-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他松开绳索，将小船推向岸边。",
+              "pinyin": "Tā sōng kāi shéngsuǒ, jiāng xiǎochuán tuī xiàng ànbiān.",
+              "english": "He loosened the rope and pushed the boat toward the bank.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4846",
+          "hanzi": "塑造",
+          "pinyin": "sùzào",
+          "meaning_en": "to model; to mold; (fig.) to create (a character, a market, an image etc); (fig.) (literature) to portray (in words)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4846
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4846-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个角色是怎么塑造的？",
+              "pinyin": "Zhège juésè shì zěnme sùzào de?",
+              "english": "How was this character developed?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4846-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这一品牌注重塑造可靠的企业形象。",
+              "pinyin": "Zhè yīpǐn pái zhùzhòng sùzào kěkào de qǐyè xíngxiàng.",
+              "english": "The brand focuses on building a reliable corporate image.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4874",
+          "hanzi": "套餐",
+          "pinyin": "tàocān",
+          "meaning_en": "set meal; (fig.) product or service package (e.g. for a cell phone subscription)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4874
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4874-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我想要点当日套餐。",
+              "pinyin": "Wǒ xiǎngyào diǎn dàngrì tàocān.",
+              "english": "I'd like to buy menu of the day.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4874-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这份套餐配有一杯热饮。",
+              "pinyin": "Zhè fèn tàocān pèiyǒu yī bēi rèyǐn.",
+              "english": "This set meal comes with a hot drink.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4910",
+          "hanzi": "同行",
+          "pinyin": "tóngháng",
+          "meaning_en": "person of the same profession; of the same trade, occupation or industry",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4910
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4910-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你将伴我同行。",
+              "pinyin": "Nǐ jiāng bàn wǒ tóngháng.",
+              "english": "You are to come with me.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4910-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "几位同行对他的研究给予肯定。",
+              "pinyin": "Jǐ wèi tóngháng duì tā de yánjiū jǐyǔ kěndìng.",
+              "english": "Several colleagues in his field endorsed his research.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 福利 (fúlì)",
+        "explanation": "福利 (fúlì) means “benefit (provided by an employer or organization); (social) welfare” (noun).",
+        "example_id": "ex-4004-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 个体 (gètǐ)",
+        "explanation": "个体 (gètǐ) means “an individual; self-employed individual; small business operator (abbr. for 个体户)” (noun).",
+        "example_id": "ex-4045-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-4004-1",
+      "ex-4045-1",
+      "ex-4065-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 供给?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 供给 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 福利 (benefit (provided by an employer or organization)) and 个体 (an individual).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“福利”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“福利”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “fúlì” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “benefit (provided by an employer or organization)”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "个体",
+              "pinyin": "gètǐ",
+              "meaning_en": "an individual"
+            },
+            {
+              "id": "b",
+              "hanzi": "供给",
+              "pinyin": "gōngjǐ",
+              "meaning_en": "to furnish"
+            },
+            {
+              "id": "c",
+              "hanzi": "福利",
+              "pinyin": "fúlì",
+              "meaning_en": "benefit (provided by an employer or organization)"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "福利 (fúlì) means “benefit (provided by an employer or organization)”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “an individual”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "供给",
+              "pinyin": "gōngjǐ",
+              "meaning_en": "to furnish"
+            },
+            {
+              "id": "b",
+              "hanzi": "个体",
+              "pinyin": "gètǐ",
+              "meaning_en": "an individual"
+            },
+            {
+              "id": "c",
+              "hanzi": "福利",
+              "pinyin": "fúlì",
+              "meaning_en": "benefit (provided by an employer or organization)"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "个体 (gètǐ) means “an individual”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “to furnish”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "供给",
+              "pinyin": "gōngjǐ",
+              "meaning_en": "to furnish"
+            },
+            {
+              "id": "b",
+              "hanzi": "福利",
+              "pinyin": "fúlì",
+              "meaning_en": "benefit (provided by an employer or organization)"
+            },
+            {
+              "id": "c",
+              "hanzi": "个体",
+              "pinyin": "gètǐ",
+              "meaning_en": "an individual"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "供给 (gōngjǐ) means “to furnish”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Trade & Commerce",
+        "context_en": "Two advanced learners review how key trade & commerce terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“福利”和“个体”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “fúlì” hé “gètǐ”.",
+            "english": "Lately when discussing this topic, we often mention \"福利\" (benefit (provided by an employer or organization)) and \"个体\" (an individual)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“供给”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “gōngjǐ”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"供给\" (to furnish), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“供应”和“股市”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “gōngyìng” hé “gǔshì” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"供应\" (to supply) and \"股市\" (stock market) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“金子”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “jīnzi” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"金子\" (gold) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 福利 / 个体",
+          "explanation_en": "Use 在……中 / 用……来 to situate 福利 (benefit (provided by an employer or organization)) and 个体 (an individual) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 福利 / 个体 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + fúlì / gètǐ + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 福利 / 个体 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“福利”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “fúlì” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"福利\" (benefit (provided by an employer or organization)) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“个体”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “gètǐ”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"个体\" (an individual), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 供给 / 供应",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 供给 and 供应 across registers.",
+          "pattern_hanzi": "不仅 + 供给 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + gōngjǐ + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 供给, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“供给”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “gōngjǐ” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"供给\" (to furnish) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“供应”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “gōngyìng” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"供应\" (to supply) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 福利, 个体, 供给, 供应, and 股市.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“福利”与“个体”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “fúlì” yǔ “gètǐ” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"福利\" and \"个体\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 供给 (to furnish).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“供给”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “gōngjǐ” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"供给\" (to furnish)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 供应 (to supply).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“供应”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “gōngyìng” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"供应\" (to supply) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 股市 (stock market).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“股市”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “gǔshì”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"股市\" (stock market) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Trade & Commerce Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“福利”和“个体”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“供给”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “fúlì” hé “gètǐ” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “gōngjǐ” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"福利\" and \"个体\" is very important. Many learners initially memorize only literal meanings while overlooking how \"供给\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“供应”和“股市”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “gōngyìng” hé “gǔshì” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"供应\" and \"股市\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 供给?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 供应 and 股市 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 福利 and 个体 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“福利”和“个体”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “fúlì” hé “gètǐ” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"福利\" and \"个体\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 供给 (to furnish).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“供给”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “gōngjǐ”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"供给\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 福利 (fúlì) from 个体 (gètǐ) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Watch polyphonic characters and tone accuracy in this lesson, especially 供 (gōng / gòng) in 供给, 供 (gōng / gòng) in 供应, 行 (xíng / háng) in 同行.",
+      "review": {
+        "can_do": [
+          "Use 福利 and 个体 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 20 trade & commerce terms."
+        ],
+        "entry_ids": [
+          4004,
+          4045,
+          4065,
+          4066,
+          4078,
+          4305,
+          4313,
+          4364,
+          4495,
+          4580,
+          4658,
+          4682,
+          4696,
+          4746,
+          4750,
+          4809,
+          4842,
+          4846,
+          4874,
+          4910
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-shopping-money-shopping-commerce-2--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-2--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-shopping-money-shopping-commerce-2--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-2--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 福利 / 个体",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-2--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 供给 / 供应",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-shopping-money-shopping-commerce-2--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-2--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-shopping-money-shopping-commerce-2--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-2--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-shopping-money-shopping-commerce-2--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-2--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-2--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-shopping-money-shopping-commerce-2--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-2--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 供给?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-2--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 福利 (benefit (provided by an employer or organization)) and 个体 (an individual).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-2--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “benefit (provided by an employer or organization)”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-2--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “an individual”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-2--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “to furnish”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

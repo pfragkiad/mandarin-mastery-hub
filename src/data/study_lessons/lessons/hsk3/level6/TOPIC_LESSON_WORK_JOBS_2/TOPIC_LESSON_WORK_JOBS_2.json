@@ -1,0 +1,1450 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-work-jobs-2",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Work & Careers: Part 2",
+    "subtitle": "Key vocabulary including 规划, 集团, 勤劳, 求职, 人事",
+    "description": "Learn to discuss work & careers in depth using 15 advanced terms such as 规划, 集团, 勤劳.",
+    "slug": "hsk6-work-jobs-2"
+  },
+  "classification": {
+    "primary_topic_id": "work-jobs",
+    "topic_ids": [
+      "work-jobs"
+    ],
+    "tags": [
+      "work",
+      "careers",
+      "professions"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Recognize and use core work & careers terms: 规划, 集团, 勤劳, 求职, 人事.",
+    "Apply 上级, 师父, 首要, 下功夫, 用人 accurately in formal and conversational contexts.",
+    "Integrate 招, 职位, 职务, 职员, 职责 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "业": "Characters:业",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "乙": "Characters:乙",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "们": "Characters:们",
+    "任": "Characters:任",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "保": "Characters:保",
+    "傅": "Characters:傅",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "全": "Characters:全",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "况": "Characters:况",
+    "准": "Characters:准",
+    "分": "Characters:分",
+    "划": "Characters:划",
+    "初": "Characters:初",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "前": "Characters:前",
+    "功": "Characters:功",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "助": "Characters:助",
+    "劳": "Characters:劳",
+    "勤": "Characters:勤",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "参": "Characters:参",
+    "又": "Characters:又",
+    "及": "Characters:及",
+    "友": "Characters:友",
+    "反": "Characters:反",
+    "发": "Characters:发",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "司": "Characters:司",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "告": "Characters:告",
+    "员": "Characters:员",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "回": "Characters:回",
+    "因": "Characters:因",
+    "团": "Characters:团",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "城": "Characters:城",
+    "培": "Characters:培",
+    "基": "Characters:基",
+    "境": "Characters:境",
+    "处": "Characters:处",
+    "复": "Characters:复",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "夫": "Characters:夫",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "安": "Characters:安",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "导": "Characters:导",
+    "将": "Characters:将",
+    "就": "Characters:就",
+    "居": "Characters:居",
+    "展": "Characters:展",
+    "岗": "Characters:岗",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "已": "Characters:已",
+    "市": "Characters:市",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "店": "Characters:店",
+    "度": "Characters:度",
+    "式": "Characters:式",
+    "弟": "Characters:弟",
+    "很": "Characters:很",
+    "徒": "Characters:徒",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "思": "Characters:思",
+    "情": "Characters:情",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "手": "Characters:手",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "报": "Characters:报",
+    "担": "Characters:担",
+    "招": "Characters:招",
+    "择": "Characters:择",
+    "指": "Characters:指",
+    "按": "Characters:按",
+    "排": "Characters:排",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "援": "Characters:援",
+    "搭": "Characters:搭",
+    "支": "Characters:支",
+    "效": "Characters:效",
+    "救": "Characters:救",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "既": "Characters:既",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "期": "Characters:期",
+    "末": "Characters:末",
+    "术": "Characters:术",
+    "机": "Characters:机",
+    "来": "Characters:来",
+    "构": "Characters:构",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "核": "Characters:核",
+    "楚": "Characters:楚",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "求": "Characters:求",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "清": "Characters:清",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "熟": "Characters:熟",
+    "父": "Characters:父",
+    "现": "Characters:现",
+    "班": "Characters:班",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "甲": "Characters:甲",
+    "申": "Characters:申",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "研": "Characters:研",
+    "础": "Characters:础",
+    "确": "Characters:确",
+    "积": "Characters:积",
+    "程": "Characters:程",
+    "究": "Characters:究",
+    "立": "Characters:立",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "管": "Characters:管",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "职": "Characters:职",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "艺": "Characters:艺",
+    "获": "Characters:获",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "被": "Characters:被",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "规": "Characters:规",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "训": "Characters:训",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "诉": "Characters:诉",
+    "词": "Characters:词",
+    "诚": "Characters:诚",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "谨": "Characters:谨",
+    "负": "Characters:负",
+    "责": "Characters:责",
+    "资": "Characters:资",
+    "起": "Characters:起",
+    "达": "Characters:达",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "适": "Characters:适",
+    "选": "Characters:选",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "错": "Characters:错",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "阅": "Characters:阅",
+    "队": "Characters:队",
+    "际": "Characters:际",
+    "院": "Characters:院",
+    "障": "Characters:障",
+    "难": "Characters:难",
+    "集": "Characters:集",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "音": "Characters:音",
+    "顺": "Characters:顺",
+    "题": "Characters:题",
+    "首": "Characters:首",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "15 HSK 6 words for work & careers.",
+      "focus": "Master register, collocation, and nuanced usage for 规划, 集团, and 勤劳."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-4101",
+          "hanzi": "规划",
+          "pinyin": "guīhuà",
+          "meaning_en": "a plan; a program",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4101
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4101-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "周末行程规划好了吗？",
+              "pinyin": "Zhōumò xíngchéng guīhuà hǎo le ma?",
+              "english": "Have you planned the weekend itinerary?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4101-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "有关部门制定了长期发展规划。",
+              "pinyin": "Yǒuguān bùmén zhìdìng le chángqī fāzhǎn guīhuà.",
+              "english": "The relevant authorities established a long-term development plan.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4220",
+          "hanzi": "集团",
+          "pinyin": "jítuán",
+          "meaning_en": "group; bloc; corporation",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4220
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4220-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他在一家集团公司上班。",
+              "pinyin": "Tā zài yījiā jítuán gōngsī shàngbān.",
+              "english": "He works for a corporate group.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4220-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "该集团在多个城市设立了分支机构。",
+              "pinyin": "Gāi jítuán zài duōge chéngshì shèlì le fēnzhī jīgòu.",
+              "english": "The group established branches in several cities.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4651",
+          "hanzi": "勤劳",
+          "pinyin": "qínláo",
+          "meaning_en": "hardworking; industrious; diligent",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4651
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4651-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "勤劳的人将在生活中获得成功。",
+              "pinyin": "Qínláo de rén jiāng zài shēnghuó zhōng huòdé chénggōng.",
+              "english": "An industrious person will succeed in life.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4651-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他既诚实又勤劳，而他的弟弟正好相反。",
+              "pinyin": "Tā jì chéngshí yòu qínláo, ér tā de dìdi zhènghǎo xiāngfǎn.",
+              "english": "He is honest and hard-working, but his brother is the exact opposite.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4671",
+          "hanzi": "求职",
+          "pinyin": "qiúzhí",
+          "meaning_en": "to seek employment",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4671
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4671-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你最近求职顺利吗？",
+              "pinyin": "Nǐ zuìjìn qiúzhí shùnlì ma?",
+              "english": "How is your job search going?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4671-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "熟练的专业技能对求职很重要。",
+              "pinyin": "Shúliàn de zhuānyè jìnéng duì qiúzhí hěn zhòngyào.",
+              "english": "Strong professional skills are important when looking for a job.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4699",
+          "hanzi": "人事",
+          "pinyin": "rénshì",
+          "meaning_en": "personnel; human resources; human affairs",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4699
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4699-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "人事部门给你回复了吗？",
+              "pinyin": "Rénshì bùmén gěi nǐ huífù le ma?",
+              "english": "Has the personnel department replied to you?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4699-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "人事部门负责安排新员工培训。",
+              "pinyin": "Rénshì bùmén fùzé ānpái xīn yuángōng péixùn.",
+              "english": "The personnel department organizes training for new employees.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4748",
+          "hanzi": "上级",
+          "pinyin": "shàngjí",
+          "meaning_en": "higher authorities; superiors",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4748
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4748-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "被告会向上级法院上诉。",
+              "pinyin": "Bèigào huì xiàng shàngjí fǎyuàn shàngsù.",
+              "english": "The defendant will appeal to a higher court.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4748-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他及时向上级报告了情况。",
+              "pinyin": "Tā jíshí xiàng shàngjí bàogào le qíngkuàng.",
+              "english": "He promptly reported the situation to his superiors.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4776",
+          "hanzi": "师父",
+          "pinyin": "shīfu",
+          "meaning_en": "used for 师傅 (in Taiwan); master; qualified worker",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4776
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4776-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这位师父的手艺真不错。",
+              "pinyin": "Zhè wèi shīfu de shǒuyì zhēn búcuò.",
+              "english": "This master craftsperson's skill is really impressive.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4776-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "徒弟按照师父的指导反复练习。",
+              "pinyin": "Túdì ànzhào shīfu de zhǐdǎo fǎnfù liànxí.",
+              "english": "The apprentice practiced repeatedly under the master's guidance.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4815",
+          "hanzi": "首要",
+          "pinyin": "shǒuyào",
+          "meaning_en": "the most important; of chief importance",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4815
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4815-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "现在的首要任务是什么？",
+              "pinyin": "Xiànzài de shǒuyào rènwu shì shénme?",
+              "english": "What's the top priority now?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4815-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "保障居民安全是救援的首要任务。",
+              "pinyin": "Bǎozhàng jūmín ānquán shì jiùyuán de shǒuyào rènwu.",
+              "english": "Ensuring residents' safety is the rescue operation's top priority.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5014",
+          "hanzi": "下功夫",
+          "pinyin": "xià gōngfu",
+          "meaning_en": "to devote effort; to work hard",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5014
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5014-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "发音还得多下功夫。",
+              "pinyin": "Fāyīn hái děi duō xià gōngfu.",
+              "english": "You still need to work harder on pronunciation.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5014-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他在基础研究上下功夫，积累了大量资料。",
+              "pinyin": "Tā zài jīchǔ yánjiū shàng xià gōngfu, jīlěi le dàliàng zīliào.",
+              "english": "He devoted considerable effort to basic research and gathered extensive materials.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5195",
+          "hanzi": "用人",
+          "pinyin": "yòngrén",
+          "meaning_en": "to employ people; to select and use personnel",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5195
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5195-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这家公司用人有什么要求？",
+              "pinyin": "Zhè jiā gōngsī yòngrén yǒu shénme yāoqiú?",
+              "english": "What requirements does this company have for its hires?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5195-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "合理用人是团队高效运作的关键。",
+              "pinyin": "Hélǐ yòngrén shì tuánduì gāoxiào yùnzuò de guānjiàn.",
+              "english": "Using staff effectively is key to efficient teamwork.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5269",
+          "hanzi": "招",
+          "pinyin": "zhāo",
+          "meaning_en": "to recruit; to provoke; to beckon",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5269
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5269-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他们店里还招人吗？",
+              "pinyin": "Tāmen diàn lǐ hái zhāo rén ma?",
+              "english": "Is their shop still hiring?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5269-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她向远处的朋友招了招手。",
+              "pinyin": "Tā xiàng yuǎnchù de péngyou zhāo le zhāo shǒu.",
+              "english": "She waved to her friend in the distance.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5302",
+          "hanzi": "职位",
+          "pinyin": "zhíwèi",
+          "meaning_en": "position; post; job",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5302
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5302-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你认为他适合这个职位吗？",
+              "pinyin": "Nǐ rènwéi tā shìhé zhège zhíwèi ma?",
+              "english": "Do you think he is good for the position?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5302-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他申请了一个技术管理职位。",
+              "pinyin": "Tā shēnqǐng le yī ge jìshù guǎnlǐ zhíwèi.",
+              "english": "He applied for a technical-management position.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5303",
+          "hanzi": "职务",
+          "pinyin": "zhíwù",
+          "meaning_en": "post; position; job",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5303
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5303-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你担任什么职务？",
+              "pinyin": "Nǐ dānrèn shénme zhíwù?",
+              "english": "What position do you hold?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5303-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她在机构中担任管理职务。",
+              "pinyin": "Tā zài jīgòu zhōng dānrèn guǎnlǐ zhíwù.",
+              "english": "She holds a management position in the organization.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5304",
+          "hanzi": "职员",
+          "pinyin": "zhíyuán",
+          "meaning_en": "office worker; staff member",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5304
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5304-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我是个职员。",
+              "pinyin": "Wǒ shì gè zhíyuán.",
+              "english": "I'm an office worker.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5304-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新职员参加了上岗前的培训。",
+              "pinyin": "Xīn zhíyuán cānjiā le shàng gǎng qián de péixùn.",
+              "english": "The new employee attended training before starting work.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5305",
+          "hanzi": "职责",
+          "pinyin": "zhízé",
+          "meaning_en": "duty; responsibility; obligation",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "work-jobs",
+          "topic_ids": [
+            "work-jobs"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5305
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5305-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的主要职责是什么？",
+              "pinyin": "Nǐ de zhǔyào zhízé shì shénme?",
+              "english": "What are your main responsibilities?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5305-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "合同中甲方与乙方的职责已明确规定。",
+              "pinyin": "Hétóng zhōng jiǎfāng yǔ yǐfāng de zhízé yǐ míngquè guīdìng.",
+              "english": "The contract clearly specifies the responsibilities of Party A and Party B.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 规划 (guīhuà)",
+        "explanation": "规划 (guīhuà) means “a plan; a program” (noun).",
+        "example_id": "ex-4101-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 集团 (jítuán)",
+        "explanation": "集团 (jítuán) means “group; bloc; corporation” (noun).",
+        "example_id": "ex-4220-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-4101-1",
+      "ex-4220-1",
+      "ex-4651-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 勤劳?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 勤劳 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 规划 (a plan) and 集团 (group).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“规划”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“规划”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “guīhuà” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “a plan”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "集团",
+              "pinyin": "jítuán",
+              "meaning_en": "group"
+            },
+            {
+              "id": "b",
+              "hanzi": "勤劳",
+              "pinyin": "qínláo",
+              "meaning_en": "hardworking"
+            },
+            {
+              "id": "c",
+              "hanzi": "规划",
+              "pinyin": "guīhuà",
+              "meaning_en": "a plan"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "规划 (guīhuà) means “a plan”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “group”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "勤劳",
+              "pinyin": "qínláo",
+              "meaning_en": "hardworking"
+            },
+            {
+              "id": "b",
+              "hanzi": "集团",
+              "pinyin": "jítuán",
+              "meaning_en": "group"
+            },
+            {
+              "id": "c",
+              "hanzi": "规划",
+              "pinyin": "guīhuà",
+              "meaning_en": "a plan"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "集团 (jítuán) means “group”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “hardworking”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "勤劳",
+              "pinyin": "qínláo",
+              "meaning_en": "hardworking"
+            },
+            {
+              "id": "b",
+              "hanzi": "规划",
+              "pinyin": "guīhuà",
+              "meaning_en": "a plan"
+            },
+            {
+              "id": "c",
+              "hanzi": "集团",
+              "pinyin": "jítuán",
+              "meaning_en": "group"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "勤劳 (qínláo) means “hardworking”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Work & Careers",
+        "context_en": "Two advanced learners review how key work & careers terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“规划”和“集团”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “guīhuà” hé “jítuán”.",
+            "english": "Lately when discussing this topic, we often mention \"规划\" (a plan) and \"集团\" (group)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“勤劳”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “qínláo”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"勤劳\" (hardworking), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“求职”和“人事”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “qiúzhí” hé “rénshì” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"求职\" (to seek employment) and \"人事\" (personnel) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“上级”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “shàngjí” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"上级\" (higher authorities) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 规划 / 集团",
+          "explanation_en": "Use 在……中 / 用……来 to situate 规划 (a plan) and 集团 (group) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 规划 / 集团 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + guīhuà / jítuán + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 规划 / 集团 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“规划”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “guīhuà” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"规划\" (a plan) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“集团”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “jítuán”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"集团\" (group), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 勤劳 / 求职",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 勤劳 and 求职 across registers.",
+          "pattern_hanzi": "不仅 + 勤劳 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + qínláo + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 勤劳, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“勤劳”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “qínláo” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"勤劳\" (hardworking) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“求职”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “qiúzhí” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"求职\" (to seek employment) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 规划, 集团, 勤劳, 求职, and 人事.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“规划”与“集团”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “guīhuà” yǔ “jítuán” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"规划\" and \"集团\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 勤劳 (hardworking).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“勤劳”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “qínláo” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"勤劳\" (hardworking)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 求职 (to seek employment).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“求职”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “qiúzhí” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"求职\" (to seek employment) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 人事 (personnel).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“人事”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “rénshì”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"人事\" (personnel) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Work & Careers Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“规划”和“集团”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“勤劳”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “guīhuà” hé “jítuán” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “qínláo” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"规划\" and \"集团\" is very important. Many learners initially memorize only literal meanings while overlooking how \"勤劳\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“求职”和“人事”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “qiúzhí” hé “rénshì” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"求职\" and \"人事\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 勤劳?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 求职 and 人事 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 规划 and 集团 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“规划”和“集团”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “guīhuà” hé “jítuán” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"规划\" and \"集团\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 勤劳 (hardworking).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“勤劳”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “qínláo”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"勤劳\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 规划 (guīhuà) from 集团 (jítuán) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 规划 (guīhuà), 集团 (jítuán), 勤劳 (qínláo).",
+      "review": {
+        "can_do": [
+          "Use 规划 and 集团 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 15 work & careers terms."
+        ],
+        "entry_ids": [
+          4101,
+          4220,
+          4651,
+          4671,
+          4699,
+          4748,
+          4776,
+          4815,
+          5014,
+          5195,
+          5269,
+          5302,
+          5303,
+          5304,
+          5305
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-work-jobs-2--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-work-jobs-2--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-work-jobs-2--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-work-jobs-2--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 规划 / 集团",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-work-jobs-2--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 勤劳 / 求职",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-work-jobs-2--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-work-jobs-2--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-work-jobs-2--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-work-jobs-2--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-work-jobs-2--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-work-jobs-2--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-work-jobs-2--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-work-jobs-2--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-work-jobs-2--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 勤劳?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-work-jobs-2--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 规划 (a plan) and 集团 (group).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-work-jobs-2--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “a plan”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-work-jobs-2--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “group”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-work-jobs-2--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “hardworking”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

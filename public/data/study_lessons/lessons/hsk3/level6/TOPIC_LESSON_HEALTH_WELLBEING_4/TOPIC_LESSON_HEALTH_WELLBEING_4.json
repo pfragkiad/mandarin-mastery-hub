@@ -1,0 +1,1662 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-health-wellbeing-4",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Health & Wellbeing: Part 4",
+    "subtitle": "Key vocabulary including 伤员, 身心, 神经, 视力, 手臂",
+    "description": "Learn to discuss health & wellbeing in depth using 19 advanced terms such as 伤员, 身心, 神经.",
+    "slug": "hsk6-health-wellbeing-4"
+  },
+  "classification": {
+    "primary_topic_id": "health-wellbeing",
+    "topic_ids": [
+      "health-wellbeing"
+    ],
+    "tags": [
+      "health",
+      "medicine",
+      "wellbeing"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Recognize and use core health & wellbeing terms: 伤员, 身心, 神经, 视力, 手臂, 寿命, 死亡.",
+    "Apply 损坏, 损伤, 吐, 吐, 吞, 外科, 味觉 accurately in formal and conversational contexts.",
+    "Integrate 洗漱, 细菌, 消毒, 心脏, 胸 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "两": "Characters:两",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "乎": "Characters:乎",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "些": "Characters:些",
+    "亡": "Characters:亡",
+    "交": "Characters:交",
+    "亲": "Characters:亲",
+    "人": "Characters:人",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "伤": "Characters:伤",
+    "伸": "Characters:伸",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "倍": "Characters:倍",
+    "倒": "Characters:倒",
+    "假": "Characters:假",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "公": "Characters:公",
+    "共": "Characters:共",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "再": "Characters:再",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "刚": "Characters:刚",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "加": "Characters:加",
+    "助": "Characters:助",
+    "区": "Characters:区",
+    "医": "Characters:医",
+    "十": "Characters:十",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "受": "Characters:受",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吐": "Characters:吐",
+    "吗": "Characters:吗",
+    "吞": "Characters:吞",
+    "吧": "Characters:吧",
+    "吸": "Characters:吸",
+    "呕": "Characters:呕",
+    "员": "Characters:员",
+    "味": "Characters:味",
+    "呼": "Characters:呼",
+    "命": "Characters:命",
+    "和": "Characters:和",
+    "喂": "Characters:喂",
+    "嘴": "Characters:嘴",
+    "器": "Characters:器",
+    "嚼": "Characters:嚼",
+    "因": "Characters:因",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坏": "Characters:坏",
+    "域": "Characters:域",
+    "境": "Characters:境",
+    "处": "Characters:处",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "夜": "Characters:夜",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "头": "Characters:头",
+    "女": "Characters:女",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "存": "Characters:存",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "它": "Characters:它",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "官": "Characters:官",
+    "实": "Characters:实",
+    "宠": "Characters:宠",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "寿": "Characters:寿",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "度": "Characters:度",
+    "延": "Characters:延",
+    "式": "Characters:式",
+    "很": "Characters:很",
+    "律": "Characters:律",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "思": "Characters:思",
+    "息": "Characters:息",
+    "患": "Characters:患",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "把": "Characters:把",
+    "抓": "Characters:抓",
+    "护": "Characters:护",
+    "抱": "Characters:抱",
+    "择": "Characters:择",
+    "拿": "Characters:拿",
+    "损": "Characters:损",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "放": "Characters:放",
+    "故": "Characters:故",
+    "效": "Characters:效",
+    "救": "Characters:救",
+    "文": "Characters:文",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "晕": "Characters:晕",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "机": "Characters:机",
+    "来": "Characters:来",
+    "松": "Characters:松",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "染": "Characters:染",
+    "查": "Characters:查",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "桶": "Characters:桶",
+    "检": "Characters:检",
+    "楚": "Characters:楚",
+    "止": "Characters:止",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "步": "Characters:步",
+    "死": "Characters:死",
+    "段": "Characters:段",
+    "每": "Characters:每",
+    "毒": "Characters:毒",
+    "比": "Characters:比",
+    "毕": "Characters:毕",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "污": "Characters:污",
+    "治": "Characters:治",
+    "法": "Characters:法",
+    "洗": "Characters:洗",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "消": "Characters:消",
+    "深": "Characters:深",
+    "清": "Characters:清",
+    "漱": "Characters:漱",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "父": "Characters:父",
+    "物": "Characters:物",
+    "狗": "Characters:狗",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "男": "Characters:男",
+    "画": "Characters:画",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "病": "Characters:病",
+    "的": "Characters:的",
+    "直": "Characters:直",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "睡": "Characters:睡",
+    "确": "Characters:确",
+    "碎": "Characters:碎",
+    "神": "Characters:神",
+    "种": "Characters:种",
+    "科": "Characters:科",
+    "积": "Characters:积",
+    "程": "Characters:程",
+    "章": "Characters:章",
+    "笔": "Characters:笔",
+    "等": "Characters:等",
+    "箱": "Characters:箱",
+    "系": "Characters:系",
+    "紧": "Characters:紧",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "绷": "Characters:绷",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "联": "Characters:联",
+    "胸": "Characters:胸",
+    "能": "Characters:能",
+    "脏": "Characters:脏",
+    "脑": "Characters:脑",
+    "臂": "Characters:臂",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "舌": "Characters:舌",
+    "色": "Characters:色",
+    "菌": "Characters:菌",
+    "虫": "Characters:虫",
+    "血": "Characters:血",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "被": "Characters:被",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "规": "Characters:规",
+    "视": "Characters:视",
+    "觉": "Characters:觉",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "让": "Characters:让",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谨": "Characters:谨",
+    "货": "Characters:货",
+    "起": "Characters:起",
+    "跟": "Characters:跟",
+    "身": "Characters:身",
+    "车": "Characters:车",
+    "轻": "Characters:轻",
+    "输": "Characters:输",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "连": "Characters:连",
+    "送": "Characters:送",
+    "选": "Characters:选",
+    "通": "Characters:通",
+    "造": "Characters:造",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "阅": "Characters:阅",
+    "际": "Characters:际",
+    "院": "Characters:院",
+    "难": "Characters:难",
+    "需": "Characters:需",
+    "静": "Characters:静",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "颈": "Characters:颈",
+    "题": "Characters:题",
+    "颚": "Characters:颚",
+    "马": "Characters:马",
+    "骨": "Characters:骨",
+    "高": "Characters:高",
+    "鬼": "Characters:鬼",
+    "鱼": "Characters:鱼",
+    "鹿": "Characters:鹿",
+    "黑": "Characters:黑"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "19 HSK 6 words for health & wellbeing.",
+      "focus": "Master register, collocation, and nuanced usage for 伤员, 身心, and 神经."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-4745",
+          "hanzi": "伤员",
+          "pinyin": "shāngyuán",
+          "meaning_en": "wounded person",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4745
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4745-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "伤员都送到医院了吗？",
+              "pinyin": "Shāngyuán dōu sòng dào yīyuàn le ma?",
+              "english": "Have all the injured been taken to hospital?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4745-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医护人员连夜救治伤员。",
+              "pinyin": "Yīhùrényuán liányè jiùzhì shāngyuán.",
+              "english": "Medical staff worked through the night treating the injured.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4763",
+          "hanzi": "身心",
+          "pinyin": "shēnxīn",
+          "meaning_en": "body and mind; mental and physical",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4763
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4763-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个假期让我身心放松。",
+              "pinyin": "Zhège jiàqī ràng wǒ shēnxīn fàngsōng.",
+              "english": "This holiday has relaxed me in body and mind.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4763-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "规律的作息有助于身心放松。",
+              "pinyin": "Guīlǜ de zuòxī yǒuzhùyú shēnxīn fàngsōng.",
+              "english": "A regular daily routine helps the body and mind relax.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4766",
+          "hanzi": "神经",
+          "pinyin": "shénjīng",
+          "meaning_en": "nerve; nerves; mental state",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4766
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4766-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "最近太累，我神经一直绷得很紧。",
+              "pinyin": "Zuìjìn tài lèi, wǒ shénjīng yìzhí bēng de hěn jǐn.",
+              "english": "I've been so tired lately that my nerves are constantly on edge.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4766-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医生检查了受伤部位的神经。",
+              "pinyin": "Yīshēng jiǎnchá le shòushāng bùwèi de shénjīng.",
+              "english": "The doctor examined the nerves in the injured area.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4804",
+          "hanzi": "视力",
+          "pinyin": "shìlì",
+          "meaning_en": "eyesight; visual acuity",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4804
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4804-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这些天我的视力正在变差。",
+              "pinyin": "Zhèxiē tiān wǒ de shìlì zhèngzài biàn chà.",
+              "english": "My vision is getting worse these days.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4804-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医生为学生检查了视力。",
+              "pinyin": "Yīshēng wèi xuéshēng jiǎnchá le shìlì.",
+              "english": "The doctor tested the students' eyesight.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4812",
+          "hanzi": "手臂",
+          "pinyin": "shǒubì",
+          "meaning_en": "arm (from shoulder to wrist); (fig.) assistant; helper",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4812
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4812-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "在他倒下前我抓住了他的手臂。",
+              "pinyin": "Zài tā dǎoxià qián wǒ zhuāzhù le tā de shǒubì.",
+              "english": "I caught him by the arm before he could fall.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4812-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他伸长了手臂为了能拿到书。",
+              "pinyin": "Tā shēncháng le shǒubì wèile néng nádào shū.",
+              "english": "He stretched out his arm to take the book.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4816",
+          "hanzi": "寿命",
+          "pinyin": "shòumìng",
+          "meaning_en": "life span; life expectancy; lifetime (of a machine)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4816
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4816-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "合理地喂狗可以延长宠物寿命。",
+              "pinyin": "Hélǐ de wèi gǒu kěyǐ yáncháng chǒngwù shòumìng.",
+              "english": "If you feed your dog properly, you can increase his lifespan.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4816-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "女人通常比男人寿命长。",
+              "pinyin": "Nǚrén tōngcháng bǐ nánrén shòumìng zhǎng.",
+              "english": "Women usually live longer than men.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4841",
+          "hanzi": "死亡",
+          "pinyin": "sǐwáng",
+          "meaning_en": "to die",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4841
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4841-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们常把黑色跟死亡联系起来。",
+              "pinyin": "Wǒmen cháng bǎ hēisè gēn sǐwáng liánxì qǐlái.",
+              "english": "We often associate black with death.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4841-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "事故造成了两人死亡。",
+              "pinyin": "Shìgù zàochéng le liǎngrén sǐwáng.",
+              "english": "The accident caused two deaths.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4852",
+          "hanzi": "损坏",
+          "pinyin": "sǔnhuài",
+          "meaning_en": "to damage; to injure",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4852
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4852-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个箱子在运输中损坏了。",
+              "pinyin": "Zhège xiāngzi zài yùnshū zhōng sǔnhuài le.",
+              "english": "This box was damaged during transport.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4852-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "不同程度的损坏需要不同的处理方式。",
+              "pinyin": "Bù tóng chéngdù de sǔnhuài xūyào bù tóng de chǔlǐ fāngshì.",
+              "english": "Different degrees of damage require different responses.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4853",
+          "hanzi": "损伤",
+          "pinyin": "sǔnshāng",
+          "meaning_en": "to harm; to damage; to injure",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4853
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4853-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "脑损伤是先天的。",
+              "pinyin": "Nǎo sǔnshāng shì xiāntiān de.",
+              "english": "The brain damage was congenital.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4853-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "运输过程中，部分货物受到损伤。",
+              "pinyin": "Yùnshū guòchéng zhōng, bùfen huòwù shòudào sǔnshāng.",
+              "english": "Some goods were damaged during transport.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4934",
+          "hanzi": "吐",
+          "pinyin": "tǔ",
+          "meaning_en": "to spit; to send out (silk from a silkworm, bolls from cotton flowers etc); to say",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4934
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4934-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把嘴里的骨头吐出来。",
+              "pinyin": "Bǎ zuǐlǐ de gǔtou tǔ chūlái.",
+              "english": "Spit out the bone in your mouth.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4934-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他轻轻吐出一口气，放下了画笔。",
+              "pinyin": "Tā qīngqīng tǔ chū yìkǒuqì, fàngxià le huàbǐ.",
+              "english": "He gently exhaled and put down his brush.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4935",
+          "hanzi": "吐",
+          "pinyin": "tù",
+          "meaning_en": "to vomit; to throw up",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4935
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4935-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你刚才是不是吐了？",
+              "pinyin": "Nǐ gāngcái shìbushì tù le?",
+              "english": "Did you just vomit?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4935-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "患者因晕车而呕吐不止。",
+              "pinyin": "Huànzhě yīn yùnchē ér ǒu tù bùzhǐ.",
+              "english": "The patient kept vomiting because of motion sickness.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4943",
+          "hanzi": "吞",
+          "pinyin": "tūn",
+          "meaning_en": "to swallow; to take",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4943
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4943-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "先嚼碎了再吞。",
+              "pinyin": "Xiān jué suì le zài tūn.",
+              "english": "Chew it up before swallowing.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4943-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "小鱼一口吞下了水面上的虫子。",
+              "pinyin": "Xiǎo yú yīkǒu tūn xià le shuǐmiàn shàng de chóngzi.",
+              "english": "The little fish swallowed the insect on the water in one gulp.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4954",
+          "hanzi": "外科",
+          "pinyin": "wàikē",
+          "meaning_en": "surgery (branch of medicine)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4954
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4954-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我父亲是一名外科专家。",
+              "pinyin": "Wǒ fùqīn shì yī míng wàikē zhuānjiā.",
+              "english": "My father is an expert surgeon.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4954-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她在外科接受了进一步检查。",
+              "pinyin": "Tā zài wàikē jiēshòu le jìnyíbù jiǎnchá.",
+              "english": "She underwent further examination in the surgical department.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4982",
+          "hanzi": "味觉",
+          "pinyin": "wèijué",
+          "meaning_en": "sense of taste; gustation",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4982
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4982-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "吸血鬼有味觉吗？",
+              "pinyin": "Xīxuèguǐ yǒu wèijué ma?",
+              "english": "Do vampires have a sense of taste?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4982-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "舌头和上颚都是味觉器官。",
+              "pinyin": "Shétou hé shàng è dōu shì wèijué qìguān.",
+              "english": "The tongue and the palate are the taste organs.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5005",
+          "hanzi": "洗漱",
+          "pinyin": "xǐshù",
+          "meaning_en": "to wash the face and rinse the mouth",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5005
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5005-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我先去洗漱一下。",
+              "pinyin": "Wǒ xiān qù xǐshù yíxià.",
+              "english": "I'll go wash up first.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5005-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "洗漱完毕后，孩子们安静地入睡了。",
+              "pinyin": "Xǐshù wánbì hòu, háizimen ānjìng de rùshuì le.",
+              "english": "After washing up, the children quietly went to sleep.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5011",
+          "hanzi": "细菌",
+          "pinyin": "xìjūn",
+          "meaning_en": "bacterium; germ",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5011
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5011-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这种细菌能在水里生存吗？",
+              "pinyin": "Zhè zhǒng xìjūn néng zài shuǐ lǐ shēngcún ma?",
+              "english": "Can this kind of bacterium survive in water?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5011-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "手机如同马桶一样被细菌污染。",
+              "pinyin": "Shǒujī rútóng mǎtǒng yíyàng bèi xìjūn wūrǎn.",
+              "english": "A cell phone is as contaminated with bacteria as a toilet is.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5046",
+          "hanzi": "消毒",
+          "pinyin": "xiāodú",
+          "meaning_en": "to disinfect; to sterilize",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5046
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5046-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个伤口消毒了吗？",
+              "pinyin": "Zhège shāngkǒu xiāodú le ma?",
+              "english": "Has this wound been disinfected?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5046-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员每天对公共区域进行消毒。",
+              "pinyin": "Gōngzuòrényuán měitiān duì gōnggòng qūyù jìnxíng xiāodú.",
+              "english": "Staff disinfect the public areas daily.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5066",
+          "hanzi": "心脏",
+          "pinyin": "xīnzàng",
+          "meaning_en": "heart",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5066
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5066-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你有心脏病。",
+              "pinyin": "Nǐ yǒu xīnzàng bìng.",
+              "english": "You have heart disease.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5066-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "长颈鹿的心脏几乎比人的心脏重三十倍。",
+              "pinyin": "Chángjǐnglù de xīnzàng jīhū bǐ rén de xīnzàng zhòng sānshí bèi.",
+              "english": "A giraffe's heart is nearly thirty times heavier than a human's.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5080",
+          "hanzi": "胸",
+          "pinyin": "xiōng",
+          "meaning_en": "chest; bosom; heart",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5080
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5080-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "深呼吸，让胸放松。",
+              "pinyin": "Shēnhūxī, ràng xiōng fàngsōng.",
+              "english": "Take a deep breath and relax your chest.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5080-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他把书紧紧抱在胸前。",
+              "pinyin": "Tā bǎ shū jǐnjǐn bào zài xiōng qián.",
+              "english": "He held the book tightly against his chest.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 伤员 (shāngyuán)",
+        "explanation": "伤员 (shāngyuán) means “wounded person” (noun).",
+        "example_id": "ex-4745-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 身心 (shēnxīn)",
+        "explanation": "身心 (shēnxīn) means “body and mind; mental and physical” (noun).",
+        "example_id": "ex-4763-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-4745-1",
+      "ex-4763-1",
+      "ex-4766-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 神经?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 神经 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 伤员 (wounded person) and 身心 (body and mind).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“伤员”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“伤员”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “shāngyuán” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “wounded person”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "身心",
+              "pinyin": "shēnxīn",
+              "meaning_en": "body and mind"
+            },
+            {
+              "id": "b",
+              "hanzi": "神经",
+              "pinyin": "shénjīng",
+              "meaning_en": "nerve"
+            },
+            {
+              "id": "c",
+              "hanzi": "伤员",
+              "pinyin": "shāngyuán",
+              "meaning_en": "wounded person"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "伤员 (shāngyuán) means “wounded person”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “body and mind”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "神经",
+              "pinyin": "shénjīng",
+              "meaning_en": "nerve"
+            },
+            {
+              "id": "b",
+              "hanzi": "身心",
+              "pinyin": "shēnxīn",
+              "meaning_en": "body and mind"
+            },
+            {
+              "id": "c",
+              "hanzi": "伤员",
+              "pinyin": "shāngyuán",
+              "meaning_en": "wounded person"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "身心 (shēnxīn) means “body and mind”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “nerve”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "神经",
+              "pinyin": "shénjīng",
+              "meaning_en": "nerve"
+            },
+            {
+              "id": "b",
+              "hanzi": "伤员",
+              "pinyin": "shāngyuán",
+              "meaning_en": "wounded person"
+            },
+            {
+              "id": "c",
+              "hanzi": "身心",
+              "pinyin": "shēnxīn",
+              "meaning_en": "body and mind"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "神经 (shénjīng) means “nerve”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Health & Wellbeing",
+        "context_en": "Two advanced learners review how key health & wellbeing terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“伤员”和“身心”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “shāngyuán” hé “shēnxīn”.",
+            "english": "Lately when discussing this topic, we often mention \"伤员\" (wounded person) and \"身心\" (body and mind)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“神经”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “shénjīng”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"神经\" (nerve), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“视力”和“手臂”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “shìlì” hé “shǒubì” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"视力\" (eyesight) and \"手臂\" (arm (from shoulder to wrist)) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“寿命”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “shòumìng” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"寿命\" (life span) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 伤员 / 身心",
+          "explanation_en": "Use 在……中 / 用……来 to situate 伤员 (wounded person) and 身心 (body and mind) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 伤员 / 身心 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + shāngyuán / shēnxīn + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 伤员 / 身心 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“伤员”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “shāngyuán” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"伤员\" (wounded person) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“身心”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “shēnxīn”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"身心\" (body and mind), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 神经 / 视力",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 神经 and 视力 across registers.",
+          "pattern_hanzi": "不仅 + 神经 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + shénjīng + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 神经, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“神经”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “shénjīng” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"神经\" (nerve) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“视力”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “shìlì” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"视力\" (eyesight) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 伤员, 身心, 神经, 视力, and 手臂.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“伤员”与“身心”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “shāngyuán” yǔ “shēnxīn” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"伤员\" and \"身心\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 神经 (nerve).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“神经”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “shénjīng” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"神经\" (nerve)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 视力 (eyesight).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“视力”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “shìlì” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"视力\" (eyesight) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 手臂 (arm (from shoulder to wrist)).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“手臂”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “shǒubì”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"手臂\" (arm (from shoulder to wrist)) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Health & Wellbeing Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“伤员”和“身心”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“神经”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “shāngyuán” hé “shēnxīn” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “shénjīng” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"伤员\" and \"身心\" is very important. Many learners initially memorize only literal meanings while overlooking how \"神经\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“视力”和“手臂”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “shìlì” hé “shǒubì” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"视力\" and \"手臂\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 神经?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 视力 and 手臂 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 伤员 and 身心 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“伤员”和“身心”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “shāngyuán” hé “shēnxīn” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"伤员\" and \"身心\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 神经 (nerve).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“神经”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “shénjīng”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"神经\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 伤员 (shāngyuán) from 身心 (shēnxīn) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 伤员 (shāngyuán), 身心 (shēnxīn), 神经 (shénjīng).",
+      "review": {
+        "can_do": [
+          "Use 伤员 and 身心 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 19 health & wellbeing terms."
+        ],
+        "entry_ids": [
+          4745,
+          4763,
+          4766,
+          4804,
+          4812,
+          4816,
+          4841,
+          4852,
+          4853,
+          4934,
+          4935,
+          4943,
+          4954,
+          4982,
+          5005,
+          5011,
+          5046,
+          5066,
+          5080
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-health-wellbeing-4--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-health-wellbeing-4--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-health-wellbeing-4--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-health-wellbeing-4--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 伤员 / 身心",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-health-wellbeing-4--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 神经 / 视力",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-health-wellbeing-4--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-health-wellbeing-4--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-health-wellbeing-4--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-health-wellbeing-4--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-health-wellbeing-4--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-health-wellbeing-4--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-health-wellbeing-4--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-health-wellbeing-4--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-health-wellbeing-4--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 神经?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-health-wellbeing-4--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 伤员 (wounded person) and 身心 (body and mind).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-health-wellbeing-4--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “wounded person”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-health-wellbeing-4--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “body and mind”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-health-wellbeing-4--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “nerve”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

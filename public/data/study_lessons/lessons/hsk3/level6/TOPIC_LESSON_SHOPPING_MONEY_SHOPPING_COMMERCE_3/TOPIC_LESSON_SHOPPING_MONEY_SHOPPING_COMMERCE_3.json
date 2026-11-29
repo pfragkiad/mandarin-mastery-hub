@@ -1,0 +1,1712 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-shopping-money-shopping-commerce-3",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Trade & Commerce: Part 3",
+    "subtitle": "Key vocabulary including 铜牌, 推销, 下单, 下线, 新兴",
+    "description": "Learn to discuss trade & commerce in depth using 19 advanced terms such as 铜牌, 推销, 下单.",
+    "slug": "hsk6-shopping-money-shopping-commerce-3"
+  },
+  "classification": {
+    "primary_topic_id": "shopping-money",
+    "topic_ids": [
+      "shopping-money"
+    ],
+    "tags": [
+      "shopping",
+      "commerce",
+      "finance"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "shopping-commerce",
+    "subtopic_ids": [
+      "shopping-commerce"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core trade & commerce terms: 铜牌, 推销, 下单, 下线, 新兴, 性价比, 业.",
+    "Apply 隐私, 原材料, 原料, 运营, 占比, 账单, 招待 accurately in formal and conversational contexts.",
+    "Integrate 珍珠, 制品, 珠宝, 转让, 资产 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "万": "Characters:万",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "业": "Characters:业",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "乏": "Characters:乏",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "产": "Characters:产",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "仔": "Characters:仔",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "们": "Characters:们",
+    "价": "Characters:价",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "传": "Characters:传",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "供": "Characters:供",
+    "依": "Characters:依",
+    "便": "Characters:便",
+    "保": "Characters:保",
+    "候": "Characters:候",
+    "像": "Characters:像",
+    "元": "Characters:元",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "公": "Characters:公",
+    "共": "Characters:共",
+    "关": "Characters:关",
+    "兴": "Characters:兴",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "准": "Characters:准",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "前": "Characters:前",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "助": "Characters:助",
+    "勤": "Characters:勤",
+    "匠": "Characters:匠",
+    "升": "Characters:升",
+    "单": "Characters:单",
+    "占": "Characters:占",
+    "却": "Characters:却",
+    "厂": "Characters:厂",
+    "原": "Characters:原",
+    "参": "Characters:参",
+    "双": "Characters:双",
+    "发": "Characters:发",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "司": "Characters:司",
+    "合": "Characters:合",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "吸": "Characters:吸",
+    "员": "Characters:员",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "器": "Characters:器",
+    "因": "Characters:因",
+    "国": "Characters:国",
+    "土": "Characters:土",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "塑": "Characters:塑",
+    "境": "Characters:境",
+    "士": "Characters:士",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "女": "Characters:女",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "始": "Characters:始",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "宝": "Characters:宝",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "岗": "Characters:岗",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "已": "Characters:已",
+    "市": "Characters:市",
+    "布": "Characters:布",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "应": "Characters:应",
+    "店": "Characters:店",
+    "度": "Characters:度",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "引": "Characters:引",
+    "张": "Characters:张",
+    "当": "Characters:当",
+    "录": "Characters:录",
+    "待": "Characters:待",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "快": "Characters:快",
+    "忽": "Characters:忽",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "性": "Characters:性",
+    "情": "Characters:情",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "批": "Characters:批",
+    "把": "Characters:把",
+    "投": "Characters:投",
+    "护": "Characters:护",
+    "招": "Characters:招",
+    "择": "Characters:择",
+    "接": "Characters:接",
+    "推": "Characters:推",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "效": "Characters:效",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "旅": "Characters:旅",
+    "无": "Characters:无",
+    "日": "Characters:日",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "替": "Characters:替",
+    "最": "Characters:最",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "机": "Characters:机",
+    "权": "Characters:权",
+    "材": "Characters:材",
+    "束": "Characters:束",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "枚": "Characters:枚",
+    "果": "Characters:果",
+    "查": "Characters:查",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "格": "Characters:格",
+    "检": "Characters:检",
+    "楚": "Characters:楚",
+    "次": "Characters:次",
+    "款": "Characters:款",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "法": "Characters:法",
+    "注": "Characters:注",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "消": "Characters:消",
+    "清": "Characters:清",
+    "游": "Characters:游",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "牌": "Characters:牌",
+    "牙": "Characters:牙",
+    "现": "Characters:现",
+    "珍": "Characters:珍",
+    "珠": "Characters:珠",
+    "理": "Characters:理",
+    "用": "Characters:用",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "白": "Characters:白",
+    "百": "Characters:百",
+    "的": "Characters:的",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "短": "Characters:短",
+    "确": "Characters:确",
+    "示": "Characters:示",
+    "票": "Characters:票",
+    "私": "Characters:私",
+    "种": "Characters:种",
+    "积": "Characters:积",
+    "程": "Characters:程",
+    "章": "Characters:章",
+    "竹": "Characters:竹",
+    "笑": "Characters:笑",
+    "等": "Characters:等",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "线": "Characters:线",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "统": "Characters:统",
+    "续": "Characters:续",
+    "缩": "Characters:缩",
+    "缺": "Characters:缺",
+    "美": "Characters:美",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "节": "Characters:节",
+    "获": "Characters:获",
+    "营": "Characters:营",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "视": "Characters:视",
+    "览": "Characters:览",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "订": "Characters:订",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "让": "Characters:让",
+    "记": "Characters:记",
+    "许": "Characters:许",
+    "论": "Characters:论",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "询": "Characters:询",
+    "详": "Characters:详",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "课": "Characters:课",
+    "谢": "Characters:谢",
+    "谨": "Characters:谨",
+    "账": "Characters:账",
+    "质": "Characters:质",
+    "费": "Characters:费",
+    "资": "Characters:资",
+    "赛": "Characters:赛",
+    "起": "Characters:起",
+    "超": "Characters:超",
+    "越": "Characters:越",
+    "路": "Characters:路",
+    "转": "Characters:转",
+    "轻": "Characters:轻",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "送": "Characters:送",
+    "选": "Characters:选",
+    "逐": "Characters:逐",
+    "通": "Characters:通",
+    "速": "Characters:速",
+    "造": "Characters:造",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "铜": "Characters:铜",
+    "销": "Characters:销",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "际": "Characters:际",
+    "陆": "Characters:陆",
+    "隐": "Characters:隐",
+    "难": "Characters:难",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "顾": "Characters:顾",
+    "题": "Characters:题",
+    "首": "Characters:首",
+    "高": "Characters:高",
+    "齿": "Characters:齿"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "19 HSK 6 words for trade & commerce.",
+      "focus": "Master register, collocation, and nuanced usage for 铜牌, 推销, and 下单."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-4913",
+          "hanzi": "铜牌",
+          "pinyin": "tóngpái",
+          "meaning_en": "bronze medal; bronze plaque bearing a business name or logo etc",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4913
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4913-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "现在我开始发铜牌。",
+              "pinyin": "Xiànzài wǒ kāishǐ fā tóngpái.",
+              "english": "Now I am starting to issue copper medals.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4913-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她首次参赛便获得了一枚铜牌。",
+              "pinyin": "Tā shǒucì cānsài biàn huòdé le yì méi tóngpái.",
+              "english": "She won a bronze medal on her first entry in the competition.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4940",
+          "hanzi": "推销",
+          "pinyin": "tuīxiāo",
+          "meaning_en": "to market; to sell",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4940
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4940-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这位女士是不是推销员？",
+              "pinyin": "Zhèwèi nǚshì shìbushì tuīxiāo yuán?",
+              "english": "Is this lady a saleswoman?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4940-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "推销员经常是语速快的人。",
+              "pinyin": "Tuīxiāo yuán jīngcháng shì yǔsù kuài de rén.",
+              "english": "Salesmen are usually fast talkers.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5013",
+          "hanzi": "下单",
+          "pinyin": "xiàdān",
+          "meaning_en": "to place an order; to order",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5013
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5013-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你已经下单了吗？",
+              "pinyin": "Nǐ yǐjīng xiàdān le ma?",
+              "english": "Have you placed the order?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5013-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "顾客下单后可查询配送进度。",
+              "pinyin": "Gùkè xiàdān hòu kě cháxún pèisòng jìndù.",
+              "english": "Customers can track delivery progress after ordering.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5015",
+          "hanzi": "下线",
+          "pinyin": "xiàxiàn",
+          "meaning_en": "to go offline; (of a product) to roll off the assembly line",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5015
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5015-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "服务器下线了。",
+              "pinyin": "Fúwùqì xiàxiàn le.",
+              "english": "The server was down.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5015-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "课程结束后，学员陆续下线。",
+              "pinyin": "Kèchéng jiéshù hòu, xuéyuán lùxù xiàxiàn.",
+              "english": "The trainees logged off one after another when the course ended.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5070",
+          "hanzi": "新兴",
+          "pinyin": "xīnxīng",
+          "meaning_en": "(of markets, industries, infectious diseases etc) rising; emerging; in the ascendant",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5070
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5070-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "中国是一个新兴市场。",
+              "pinyin": "Zhōngguó shì yīge xīnxīng shìchǎng.",
+              "english": "China is an emerging market.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5070-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新兴产业吸引了大量年轻人才。",
+              "pinyin": "Xīnxīng chǎnyè xīyǐn le dàliàng niánqīngrén cái.",
+              "english": "Emerging industries attracted many talented young people.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5078",
+          "hanzi": "性价比",
+          "pinyin": "xìngjiàbǐ",
+          "meaning_en": "cost-performance ratio",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5078
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5078-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这款手机性价比怎么样？",
+              "pinyin": "Zhè kuǎn shǒujī xìngjiàbǐ zěnmeyàng?",
+              "english": "Is this phone good value for money?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5078-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "消费者越来越重视产品的性价比。",
+              "pinyin": "Xiāofèizhě yuèláiyuè zhòngshì chǎnpǐn de xìngjiàbǐ.",
+              "english": "Consumers increasingly value products' cost-performance ratio.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5134",
+          "hanzi": "业",
+          "pinyin": "yè",
+          "meaning_en": "-industry; -business; -occupation (suffix)",
+          "primary_pos_id": "suffix",
+          "pos_ids": [
+            "suffix"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5134
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5134-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你想进入旅游业吗？",
+              "pinyin": "Nǐ xiǎng jìnrù lǚyóu yè ma?",
+              "english": "Do you want to enter the tourism industry?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5134-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "当地服务业提供了大量就业岗位。",
+              "pinyin": "Dāngdì fúwù yè tígōng le dàliàng jiù yè gǎngwèi.",
+              "english": "The local service industry provides many jobs.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5184",
+          "hanzi": "隐私",
+          "pinyin": "yǐnsī",
+          "meaning_en": "secrets; private business; privacy",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5184
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5184-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "个人隐私就是一个笑话。",
+              "pinyin": "Gèrén yǐnsī jiùshì yīge xiàohua.",
+              "english": "Personal privacy is a joke.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5184-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公布资料前应注意保护隐私。",
+              "pinyin": "Gōngbù zīliào qián yīng zhùyì bǎohù yǐnsī.",
+              "english": "Privacy should be protected before publishing the materials.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5219",
+          "hanzi": "原材料",
+          "pinyin": "yuáncáiliào",
+          "meaning_en": "raw and semifinished materials",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5219
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5219-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "日本缺乏原材料。",
+              "pinyin": "Rìběn quēfá yuáncáiliào.",
+              "english": "Japan is lacking in raw materials.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5219-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工厂严格检查每批原材料。",
+              "pinyin": "Gōngchǎng yángé jiǎnchá měi pī yuáncáiliào.",
+              "english": "The factory rigorously inspects each batch of raw materials.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5221",
+          "hanzi": "原料",
+          "pinyin": "yuánliào",
+          "meaning_en": "raw material",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5221
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5221-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "塑料代替了许多传统的原料。",
+              "pinyin": "Sùliào dàitì le xǔduō chuántǒng de yuánliào.",
+              "english": "Plastics have taken the place of many conventional materials.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5221-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工厂对每批原料进行质量检查。",
+              "pinyin": "Gōngchǎng duì měi pī yuánliào jìnxíng zhìliàngjiǎnchá.",
+              "english": "The factory checks the quality of every batch of raw materials.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5236",
+          "hanzi": "运营",
+          "pinyin": "yùnyíng",
+          "meaning_en": "to be in operation; to do business; (of train, bus etc) to be in service",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5236
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5236-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这条线路什么时候开始运营？",
+              "pinyin": "Zhè tiáo xiànlù shénme shíhou kāishǐ yùnyíng?",
+              "english": "When will this route begin operating?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5236-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新线路投入运营后缩短了通勤时间。",
+              "pinyin": "Xīn xiànlù tóurù yùnyíng hòu suōduǎn le tōngqín shíjiān.",
+              "english": "The new route shortened commuting times after entering service.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5259",
+          "hanzi": "占比",
+          "pinyin": "zhànbǐ",
+          "meaning_en": "proportion; percentage",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5259
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5259-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "线上订单占比多少？",
+              "pinyin": "Xiànshàng dìngdān zhànbǐ duōshao?",
+              "english": "What proportion of orders are online?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5259-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公共交通出行的占比逐年提高。",
+              "pinyin": "Gōnggòngjiāotōng chūxíng de zhànbǐ zhúnián tígāo.",
+              "english": "The share of journeys made by public transport has increased yearly.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5267",
+          "hanzi": "账单",
+          "pinyin": "zhàngdān",
+          "meaning_en": "bill",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5267
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5267-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我认为你要看账单。",
+              "pinyin": "Wǒ rènwéi nǐ yàokàn zhàngdān.",
+              "english": "I guess you want to see the bill.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5267-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她仔细核对了本月的账单。",
+              "pinyin": "Tā zǐxì hé duì le běn yuè de zhàngdān.",
+              "english": "She carefully checked this month's bill.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5270",
+          "hanzi": "招待",
+          "pinyin": "zhāodài",
+          "meaning_en": "to hold a reception; to offer hospitality; to entertain (guests); to serve (customers)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5270
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5270-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "谢谢你这么热情地招待我。",
+              "pinyin": "Xièxie nǐ zhème rèqíng de zhāodài wǒ.",
+              "english": "Thank you for welcoming me so warmly.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5270-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "主人热情地招待了远道而来的客人。",
+              "pinyin": "Zhǔrén rèqíng de zhāodài le yuǎndào'érlái de kèrén.",
+              "english": "The host warmly welcomed the guests who had traveled from afar.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5277",
+          "hanzi": "珍珠",
+          "pinyin": "zhēnzhū",
+          "meaning_en": "pearl; (fig.) teardrop; tear",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5277
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5277-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这些珍珠是真的，不是人造的。",
+              "pinyin": "Zhèxiē zhēnzhū shì zhēnde, bùshi rénzào de.",
+              "english": "These pearls are genuine, not artificial.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5277-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他的牙齿白得像珍珠一样。",
+              "pinyin": "Tā de yáchǐ bái de xiàng zhēnzhū yíyàng.",
+              "english": "His teeth are white like a pearl.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5315",
+          "hanzi": "制品",
+          "pinyin": "zhìpǐn",
+          "meaning_en": "products; goods",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5315
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5315-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这些都是手工制品吗？",
+              "pinyin": "Zhèxiē dōu shì shǒugōng zhìpǐn ma?",
+              "english": "Are all these products handmade?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5315-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "展览展示了多种竹制品。",
+              "pinyin": "Zhǎnlǎn zhǎnshì le duōzhǒng zhú zhìpǐn.",
+              "english": "The exhibition displayed various bamboo products.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5341",
+          "hanzi": "珠宝",
+          "pinyin": "zhūbǎo",
+          "meaning_en": "pearls; jewels; precious stones",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5341
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5341-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "她正在一家珠宝店买珠宝。",
+              "pinyin": "Tā zhèngzài yījiā zhūbǎo diàn mǎi zhūbǎo.",
+              "english": "She's buying jewellery at a jeweller's.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5341-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工匠仔细检查珠宝的细节。",
+              "pinyin": "Gōngjiàng zǐxì jiǎnchá zhūbǎo de xìjié.",
+              "english": "The craftsman carefully inspected the jewelry's details.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5366",
+          "hanzi": "转让",
+          "pinyin": "zhuǎnràng",
+          "meaning_en": "to transfer (ownership, rights etc)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5366
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5366-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这张票能转让吗？",
+              "pinyin": "Zhè zhāng piào néng zhuǎnràng ma?",
+              "english": "Can this ticket be transferred?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5366-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "双方依法办理了土地使用权转让。",
+              "pinyin": "Shuāngfāng yīfǎ bànlǐ le tǔdì shǐyòngquán zhuǎnràng.",
+              "english": "Both parties transferred the land-use rights in accordance with the law.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5376",
+          "hanzi": "资产",
+          "pinyin": "zīchǎn",
+          "meaning_en": "property; assets",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "shopping-commerce",
+          "subtopic_ids": [
+            "shopping-commerce"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5376
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5376-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他有超过一百万美元的资产。",
+              "pinyin": "Tā yǒu chāoguò yī bǎiwàn měiyuán de zīchǎn.",
+              "english": "He has over a million dollars in assets.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5376-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "清单详细记录了公司的资产。",
+              "pinyin": "Qīngdān xiángxì jìlù le gōngsī de zīchǎn.",
+              "english": "The list recorded the company's assets in detail.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 铜牌 (tóngpái)",
+        "explanation": "铜牌 (tóngpái) means “bronze medal; bronze plaque bearing a business name or logo etc” (noun).",
+        "example_id": "ex-4913-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 推销 (tuīxiāo)",
+        "explanation": "推销 (tuīxiāo) means “to market; to sell” (verb).",
+        "example_id": "ex-4940-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-4913-1",
+      "ex-4940-1",
+      "ex-5013-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 下单?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 下单 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 铜牌 (bronze medal) and 推销 (to market).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“铜牌”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“铜牌”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “tóngpái” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “bronze medal”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "推销",
+              "pinyin": "tuīxiāo",
+              "meaning_en": "to market"
+            },
+            {
+              "id": "b",
+              "hanzi": "下单",
+              "pinyin": "xiàdān",
+              "meaning_en": "to place an order"
+            },
+            {
+              "id": "c",
+              "hanzi": "铜牌",
+              "pinyin": "tóngpái",
+              "meaning_en": "bronze medal"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "铜牌 (tóngpái) means “bronze medal”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “to market”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "下单",
+              "pinyin": "xiàdān",
+              "meaning_en": "to place an order"
+            },
+            {
+              "id": "b",
+              "hanzi": "推销",
+              "pinyin": "tuīxiāo",
+              "meaning_en": "to market"
+            },
+            {
+              "id": "c",
+              "hanzi": "铜牌",
+              "pinyin": "tóngpái",
+              "meaning_en": "bronze medal"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "推销 (tuīxiāo) means “to market”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “to place an order”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "下单",
+              "pinyin": "xiàdān",
+              "meaning_en": "to place an order"
+            },
+            {
+              "id": "b",
+              "hanzi": "铜牌",
+              "pinyin": "tóngpái",
+              "meaning_en": "bronze medal"
+            },
+            {
+              "id": "c",
+              "hanzi": "推销",
+              "pinyin": "tuīxiāo",
+              "meaning_en": "to market"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "下单 (xiàdān) means “to place an order”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Trade & Commerce",
+        "context_en": "Two advanced learners review how key trade & commerce terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“铜牌”和“推销”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “tóngpái” hé “tuīxiāo”.",
+            "english": "Lately when discussing this topic, we often mention \"铜牌\" (bronze medal) and \"推销\" (to market)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“下单”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “xiàdān”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"下单\" (to place an order), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“下线”和“新兴”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “xiàxiàn” hé “xīnxīng” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"下线\" (to go offline) and \"新兴\" ((of markets) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“性价比”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “xìngjiàbǐ” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"性价比\" (cost-performance ratio) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 铜牌 / 推销",
+          "explanation_en": "Use 在……中 / 用……来 to situate 铜牌 (bronze medal) and 推销 (to market) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 铜牌 / 推销 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + tóngpái / tuīxiāo + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 铜牌 / 推销 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“铜牌”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “tóngpái” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"铜牌\" (bronze medal) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“推销”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “tuīxiāo”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"推销\" (to market), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 下单 / 下线",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 下单 and 下线 across registers.",
+          "pattern_hanzi": "不仅 + 下单 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + xiàdān + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 下单, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“下单”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “xiàdān” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"下单\" (to place an order) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“下线”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “xiàxiàn” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"下线\" (to go offline) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 铜牌, 推销, 下单, 下线, and 新兴.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“铜牌”与“推销”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “tóngpái” yǔ “tuīxiāo” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"铜牌\" and \"推销\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 下单 (to place an order).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“下单”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “xiàdān” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"下单\" (to place an order)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 下线 (to go offline).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“下线”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “xiàxiàn” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"下线\" (to go offline) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 新兴 ((of markets).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“新兴”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “xīnxīng”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"新兴\" ((of markets) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Trade & Commerce Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“铜牌”和“推销”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“下单”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “tóngpái” hé “tuīxiāo” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “xiàdān” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"铜牌\" and \"推销\" is very important. Many learners initially memorize only literal meanings while overlooking how \"下单\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“下线”和“新兴”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “xiàxiàn” hé “xīnxīng” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"下线\" and \"新兴\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 下单?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 下线 and 新兴 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 铜牌 and 推销 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“铜牌”和“推销”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “tóngpái” hé “tuīxiāo” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"铜牌\" and \"推销\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 下单 (to place an order).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“下单”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “xiàdān”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"下单\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 铜牌 (tóngpái) from 推销 (tuīxiāo) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 铜牌 (tóngpái), 推销 (tuīxiāo), 下单 (xiàdān).",
+      "review": {
+        "can_do": [
+          "Use 铜牌 and 推销 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 19 trade & commerce terms."
+        ],
+        "entry_ids": [
+          4913,
+          4940,
+          5013,
+          5015,
+          5070,
+          5078,
+          5134,
+          5184,
+          5219,
+          5221,
+          5236,
+          5259,
+          5267,
+          5270,
+          5277,
+          5315,
+          5341,
+          5366,
+          5376
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-shopping-money-shopping-commerce-3--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-3--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-shopping-money-shopping-commerce-3--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-3--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 铜牌 / 推销",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-3--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 下单 / 下线",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-shopping-money-shopping-commerce-3--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-3--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-shopping-money-shopping-commerce-3--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-3--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-shopping-money-shopping-commerce-3--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-3--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-3--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-shopping-money-shopping-commerce-3--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-3--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 下单?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-3--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 铜牌 (bronze medal) and 推销 (to market).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-3--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “bronze medal”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-3--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “to market”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-shopping-money-shopping-commerce-3--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “to place an order”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

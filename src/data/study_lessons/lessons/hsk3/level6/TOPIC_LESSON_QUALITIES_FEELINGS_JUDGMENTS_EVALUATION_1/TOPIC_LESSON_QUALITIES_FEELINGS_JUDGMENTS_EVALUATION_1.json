@@ -1,0 +1,1836 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-qualities-feelings-judgments-evaluation-1",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Judgments & Evaluation: Part 1",
+    "subtitle": "Key vocabulary including 白白, 被动, 便捷, 薄弱, 超越",
+    "description": "Learn to discuss judgments & evaluation in depth using 21 advanced terms such as 白白, 被动, 便捷.",
+    "slug": "hsk6-qualities-feelings-judgments-evaluation-1"
+  },
+  "classification": {
+    "primary_topic_id": "qualities-feelings",
+    "topic_ids": [
+      "qualities-feelings"
+    ],
+    "tags": [
+      "judgments",
+      "qualities",
+      "attitudes"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "judgments-evaluation",
+    "subtopic_ids": [
+      "judgments-evaluation"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core judgments & evaluation terms: 白白, 被动, 便捷, 薄弱, 超越, 潮湿, 沉重.",
+    "Apply 冲动, 抽象, 出名, 初步, 纯, 脆, 大致 accurately in formal and conversational contexts.",
+    "Integrate 单纯, 单调, 低碳, 地道, 多才多艺, 多元, 恶劣 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "两": "Characters:两",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "乏": "Characters:乏",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "仍": "Characters:仍",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "任": "Characters:任",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "位": "Characters:位",
+    "低": "Characters:低",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "供": "Characters:供",
+    "便": "Characters:便",
+    "信": "Characters:信",
+    "候": "Characters:候",
+    "倦": "Characters:倦",
+    "元": "Characters:元",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "兼": "Characters:兼",
+    "再": "Characters:再",
+    "冰": "Characters:冰",
+    "冲": "Characters:冲",
+    "准": "Characters:准",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "初": "Characters:初",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "刻": "Characters:刻",
+    "前": "Characters:前",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "劣": "Characters:劣",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "励": "Characters:励",
+    "化": "Characters:化",
+    "区": "Characters:区",
+    "医": "Characters:医",
+    "十": "Characters:十",
+    "升": "Characters:升",
+    "单": "Characters:单",
+    "却": "Characters:却",
+    "压": "Characters:压",
+    "厌": "Characters:厌",
+    "参": "Characters:参",
+    "又": "Characters:又",
+    "发": "Characters:发",
+    "变": "Characters:变",
+    "叙": "Characters:叙",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "员": "Characters:员",
+    "呢": "Characters:呢",
+    "和": "Characters:和",
+    "咖": "Characters:咖",
+    "响": "Characters:响",
+    "唱": "Characters:唱",
+    "啡": "Characters:啡",
+    "善": "Characters:善",
+    "喜": "Characters:喜",
+    "喝": "Characters:喝",
+    "回": "Characters:回",
+    "因": "Characters:因",
+    "图": "Characters:图",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坐": "Characters:坐",
+    "城": "Characters:城",
+    "基": "Characters:基",
+    "境": "Characters:境",
+    "声": "Characters:声",
+    "备": "Characters:备",
+    "夏": "Characters:夏",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "完": "Characters:完",
+    "实": "Characters:实",
+    "室": "Characters:室",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "导": "Characters:导",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "局": "Characters:局",
+    "居": "Characters:居",
+    "展": "Characters:展",
+    "属": "Characters:属",
+    "差": "Characters:差",
+    "己": "Characters:己",
+    "市": "Characters:市",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "干": "Characters:干",
+    "平": "Characters:平",
+    "度": "Characters:度",
+    "延": "Characters:延",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "弱": "Characters:弱",
+    "录": "Characters:录",
+    "影": "Characters:影",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忙": "Characters:忙",
+    "念": "Characters:念",
+    "忽": "Characters:忽",
+    "思": "Characters:思",
+    "性": "Characters:性",
+    "总": "Characters:总",
+    "恶": "Characters:恶",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "房": "Characters:房",
+    "所": "Characters:所",
+    "才": "Characters:才",
+    "把": "Characters:把",
+    "抽": "Characters:抽",
+    "择": "Characters:择",
+    "挺": "Characters:挺",
+    "据": "Characters:据",
+    "捷": "Characters:捷",
+    "接": "Characters:接",
+    "控": "Characters:控",
+    "描": "Characters:描",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "摆": "Characters:摆",
+    "效": "Characters:效",
+    "教": "Characters:教",
+    "数": "Characters:数",
+    "文": "Characters:文",
+    "断": "Characters:断",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "日": "Characters:日",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "期": "Characters:期",
+    "木": "Characters:木",
+    "本": "Characters:本",
+    "机": "Characters:机",
+    "来": "Characters:来",
+    "板": "Characters:板",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "查": "Characters:查",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "根": "Characters:根",
+    "案": "Characters:案",
+    "检": "Characters:检",
+    "棉": "Characters:棉",
+    "楚": "Characters:楚",
+    "概": "Characters:概",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "歌": "Characters:歌",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "步": "Characters:步",
+    "段": "Characters:段",
+    "比": "Characters:比",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "沉": "Characters:沉",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "清": "Characters:清",
+    "渐": "Characters:渐",
+    "湿": "Characters:湿",
+    "源": "Characters:源",
+    "演": "Characters:演",
+    "潮": "Characters:潮",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "现": "Characters:现",
+    "班": "Characters:班",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "由": "Characters:由",
+    "画": "Characters:画",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "疗": "Characters:疗",
+    "病": "Characters:病",
+    "白": "Characters:白",
+    "的": "Characters:的",
+    "益": "Characters:益",
+    "目": "Characters:目",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "础": "Characters:础",
+    "确": "Characters:确",
+    "碎": "Characters:碎",
+    "碳": "Characters:碳",
+    "积": "Characters:积",
+    "立": "Characters:立",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "纪": "Characters:纪",
+    "纯": "Characters:纯",
+    "线": "Characters:线",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "续": "Characters:续",
+    "缺": "Characters:缺",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "脆": "Characters:脆",
+    "脚": "Characters:脚",
+    "脱": "Characters:脱",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "舞": "Characters:舞",
+    "艺": "Characters:艺",
+    "若": "Characters:若",
+    "茶": "Characters:茶",
+    "落": "Characters:落",
+    "薄": "Characters:薄",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "被": "Characters:被",
+    "裂": "Characters:裂",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "言": "Characters:言",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "诊": "Characters:诊",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "调": "Characters:调",
+    "谨": "Characters:谨",
+    "象": "Characters:象",
+    "质": "Characters:质",
+    "资": "Characters:资",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "超": "Characters:超",
+    "越": "Characters:越",
+    "跳": "Characters:跳",
+    "车": "Characters:车",
+    "较": "Characters:较",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "迈": "Characters:迈",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "连": "Characters:连",
+    "述": "Characters:述",
+    "选": "Characters:选",
+    "逐": "Characters:逐",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "释": "Characters:释",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "铁": "Characters:铁",
+    "错": "Characters:错",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "闷": "Characters:闷",
+    "阅": "Characters:阅",
+    "际": "Characters:际",
+    "降": "Characters:降",
+    "难": "Characters:难",
+    "雨": "Characters:雨",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "项": "Characters:项",
+    "预": "Characters:预",
+    "题": "Characters:题",
+    "飞": "Characters:飞",
+    "餐": "Characters:餐",
+    "饼": "Characters:饼",
+    "验": "Characters:验",
+    "骑": "Characters:骑",
+    "高": "Characters:高",
+    "鬼": "Characters:鬼",
+    "魔": "Characters:魔",
+    "鼓": "Characters:鼓"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "21 HSK 6 words for judgments & evaluation.",
+      "focus": "Master register, collocation, and nuanced usage for 白白, 被动, and 便捷."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-3606",
+          "hanzi": "白白",
+          "pinyin": "báibái",
+          "meaning_en": "in vain; for nothing",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3606
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3606-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我白白等了两个小时。",
+              "pinyin": "Wǒ báibái děng le liǎng gè xiǎoshí.",
+              "english": "I waited two hours for nothing.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3606-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "若缺乏准备，再好的机会也可能白白错过。",
+              "pinyin": "Ruò quēfá zhǔnbèi, zài hǎo de jīhuì yě kěnéng báibái cuòguò.",
+              "english": "Without preparation, even an excellent opportunity may be missed in vain.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3642",
+          "hanzi": "被动",
+          "pinyin": "bèidòng",
+          "meaning_en": "passive; inactive",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3642
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3642-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你别总这么被动。",
+              "pinyin": "Nǐ bié zǒng zhème bèidòng.",
+              "english": "Don't be so passive all the time.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3642-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他逐渐摆脱了被动的局面。",
+              "pinyin": "Tā zhújiàn bǎituō le bèidòng de júmiàn.",
+              "english": "He gradually escaped his passive position.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3658",
+          "hanzi": "便捷",
+          "pinyin": "biànjié",
+          "meaning_en": "convenient; efficient",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3658
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3658-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "坐地铁比开车更便捷。",
+              "pinyin": "Zuò dìtiě bǐ kāichē gèng biànjié.",
+              "english": "Taking the subway is more convenient than driving.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3658-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "线上服务为居民提供了更加便捷的办事方式。",
+              "pinyin": "Xiànshàng fúwù wèi jūmín tígōng le gèngjiā biànjié de bànshì fāngshì.",
+              "english": "Online services have provided residents with a more convenient way to handle administrative tasks.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3666",
+          "hanzi": "薄弱",
+          "pinyin": "bóruò",
+          "meaning_en": "weak; insufficient",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3666
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3666-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他的数学基础比较薄弱。",
+              "pinyin": "Tā de shùxué jīchǔ bǐjiào bóruò.",
+              "english": "His foundation in mathematics is relatively weak.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3666-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "调查发现，部分地区的医疗资源仍较为薄弱。",
+              "pinyin": "Diàochá fāxiàn, bùfen dìqū de yīliáo zīyuán réng jiàowéi bóruò.",
+              "english": "The survey found that medical resources remain inadequate in some areas.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3741",
+          "hanzi": "超越",
+          "pinyin": "chāoyuè",
+          "meaning_en": "to surpass; to exceed; to transcend",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3741
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3741-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你又超越自己的纪录了！",
+              "pinyin": "Nǐ yòu chāoyuè zìjǐ de jìlù le!",
+              "english": "You've beaten your own record again!",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3741-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她的表现超越了大家的预期。",
+              "pinyin": "Tā de biǎoxiàn chāoyuè le dàjiā de yùqī.",
+              "english": "Her performance exceeded everyone's expectations.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3745",
+          "hanzi": "潮湿",
+          "pinyin": "cháoshī",
+          "meaning_en": "damp; moist",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3745
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3745-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "夏天总是闷热而又潮湿。",
+              "pinyin": "Xiàtiān zǒngshì mēnrè ér yòu cháoshī.",
+              "english": "Summer is always hot and humid.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3745-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "连续降雨使地下室变得潮湿。",
+              "pinyin": "Liánxù jiàngyǔ shǐ dìxià shì biàn de cháoshī.",
+              "english": "Continuous rain made the basement damp.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3750",
+          "hanzi": "沉重",
+          "pinyin": "chénzhòng",
+          "meaning_en": "heavy; hard; serious",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3750
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3750-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "她的脚步沉重地落在木地板上。",
+              "pinyin": "Tā de jiǎobù chénzhòng de luò zài mù dìbǎn shàng.",
+              "english": "Her footsteps fell ponderously on the wooden floor.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3750-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他迈着沉重的脚步走出病房。",
+              "pinyin": "Tā mài zhe chénzhòng de jiǎobù zǒuchū bìngfáng.",
+              "english": "He left the hospital room with heavy steps.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3773",
+          "hanzi": "冲动",
+          "pinyin": "chōngdòng",
+          "meaning_en": "impulse; urge",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3773
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3773-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "冲动是魔鬼。",
+              "pinyin": "Chōngdòng shì móguǐ.",
+              "english": "Impulsiveness is the devil.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3773-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他压下心中的冲动，没有立刻回信。",
+              "pinyin": "Tā yā xià xīnzhōng de chōngdòng, méiyǒu lìkè huíxìn.",
+              "english": "He resisted the impulse to reply immediately.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3781",
+          "hanzi": "抽象",
+          "pinyin": "chōuxiàng",
+          "meaning_en": "abstract; abstraction",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3781
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3781-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个描述太抽象了。",
+              "pinyin": "Zhège miáoshù tài chōuxiàng le.",
+              "english": "This description is too abstract.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3781-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "教师用图画解释抽象的概念。",
+              "pinyin": "Jiàoshī yòng túhuà jiěshì chōuxiàng de gàiniàn.",
+              "english": "The teacher used pictures to explain abstract concepts.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3787",
+          "hanzi": "出名",
+          "pinyin": "chūmíng",
+          "meaning_en": "well-known for sth",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3787
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3787-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我小的时候从没想过自己会出名。",
+              "pinyin": "Wǒ xiǎode shíhou cóngméi xiǎng guò zìjǐ huì chūmíng.",
+              "english": "When I was growing up, I never imagined that I would become famous.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3787-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "那个意大利作家在日本不太出名。",
+              "pinyin": "Nàge yìdàlì zuòjiā zài rìběn bù tài chūmíng.",
+              "english": "That Italian author is little known in Japan.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3792",
+          "hanzi": "初步",
+          "pinyin": "chūbù",
+          "meaning_en": "initial; preliminary",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3792
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3792-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是我的初步想法。",
+              "pinyin": "Zhè shì wǒ de chūbù xiǎngfǎ.",
+              "english": "This is my initial idea.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3792-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医生根据检查结果作出了初步诊断。",
+              "pinyin": "Yīshēng gēnjù jiǎnchá jiéguǒ zuòchū le chūbù zhěnduàn.",
+              "english": "The doctor made a preliminary diagnosis based on the test results.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3817",
+          "hanzi": "纯",
+          "pinyin": "chún",
+          "meaning_en": "pure; simple; unmixed",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "adverb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3817
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3817-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是纯棉的吗？",
+              "pinyin": "Zhè shì chún mián de ma?",
+              "english": "Is this pure cotton?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3817-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这次活动纯属公益性质。",
+              "pinyin": "Zhè cì huódòng chún shǔ gōngyì xìngzhì.",
+              "english": "This event is entirely charitable.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3827",
+          "hanzi": "脆",
+          "pinyin": "cuì",
+          "meaning_en": "brittle; fragile; crisp",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3827
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3827-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这饼干真脆。",
+              "pinyin": "Zhè bǐnggān zhēn cuì.",
+              "english": "These biscuits are really crisp.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3827-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "薄冰发出清脆的碎裂声。",
+              "pinyin": "Báo bīng fāchū qīng cuì de suìliè shēng.",
+              "english": "The thin ice cracked with a crisp sound.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3854",
+          "hanzi": "大致",
+          "pinyin": "dàzhì",
+          "meaning_en": "more or less; roughly; approximately",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "adverb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3854
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3854-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个项目我大致了解。",
+              "pinyin": "Zhège xiàngmù wǒ dàzhì liǎojiě.",
+              "english": "I know about this project for the most part.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3854-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我不喜欢茶，所以我早餐大致上都喝咖啡。",
+              "pinyin": "Wǒ bù xǐhuan chá, suǒyǐ wǒ zǎocān dàzhì shàngdū hē kāfēi.",
+              "english": "I do not like tea, so I generally drink coffee for breakfast.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3862",
+          "hanzi": "单纯",
+          "pinyin": "dānchún",
+          "meaning_en": "simple; pure; unsophisticated",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3862
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3862-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我只是单纯想帮忙。",
+              "pinyin": "Wǒ zhǐshì dānchún xiǎng bāngmáng.",
+              "english": "I simply wanted to help.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3862-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "实验控制了变量，使比较更加单纯。",
+              "pinyin": "Shíyàn kòngzhì le biànliàng, shǐ bǐjiào gèngjiā dānchún.",
+              "english": "The experiment controlled the variables to simplify the comparison.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3863",
+          "hanzi": "单调",
+          "pinyin": "dāndiào",
+          "meaning_en": "monotonous",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3863
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3863-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我厌倦了现在单调的生活。",
+              "pinyin": "Wǒ yànjuàn le xiànzài dāndiào de shēnghuó.",
+              "english": "I am tired of my monotonous life.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3863-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "作者用不同句式避免叙述单调。",
+              "pinyin": "Zuòzhě yòng bù tóng jùshì bìmiǎn xùshù dāndiào.",
+              "english": "The author varied sentence structures to avoid monotonous narration.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3887",
+          "hanzi": "低碳",
+          "pinyin": "dītàn",
+          "meaning_en": "(attributive) low-carbon; low-carb (diet)",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3887
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3887-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "骑车上班更低碳。",
+              "pinyin": "Qíchē shàngbān gèng dītàn.",
+              "english": "Cycling to work has a lower carbon footprint.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3887-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "城市鼓励居民选择低碳出行方式。",
+              "pinyin": "Chéngshì gǔlì jūmín xuǎnzé dītàn chūxíng fāngshì.",
+              "english": "The city encourages residents to choose low-carbon transport.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3891",
+          "hanzi": "地道",
+          "pinyin": "dìdao",
+          "meaning_en": "authentic; idiomatic; genuine",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3891
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3891-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这样说是不是更加地道呢？",
+              "pinyin": "Zhèyàng shuō shìbushì gèngjiā dìdao ne?",
+              "english": "Is it more idiomatic if I say it like this?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3891-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她的方言说得十分地道。",
+              "pinyin": "Tā de fāngyán shuō de shífēn dìdao.",
+              "english": "She spoke the dialect very authentically.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3936",
+          "hanzi": "多才多艺",
+          "pinyin": "duōcái-duōyì",
+          "meaning_en": "multitalented",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3936
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3936-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "她唱歌跳舞都行，真多才多艺。",
+              "pinyin": "Tā chànggē tiàowǔ dōu xíng, zhēn duōcái duōyì.",
+              "english": "She can sing and dance; she's really versatile.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3936-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这位多才多艺的演员兼任导演。",
+              "pinyin": "Zhèwèi duōcái duōyì de yǎnyuán jiānrèn dǎoyǎn.",
+              "english": "This versatile actor also works as a director.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3940",
+          "hanzi": "多元",
+          "pinyin": "duōyuán",
+          "meaning_en": "poly-; multi-; multielement",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3940
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3940-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里的文化挺多元的。",
+              "pinyin": "Zhèlǐ de wénhuà tǐng duōyuán de.",
+              "english": "The culture here is quite diverse.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3940-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "多元的意见有助于完善方案。",
+              "pinyin": "Duōyuán de yìjiàn yǒuzhùyú wánshàn fāng’àn.",
+              "english": "Diverse opinions help improve the plan.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3945",
+          "hanzi": "恶劣",
+          "pinyin": "èliè",
+          "meaning_en": "vile; nasty; of very poor quality",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3945
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3945-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "由于天气恶劣，飞机延误了。",
+              "pinyin": "Yóuyú tiānqì èliè, fēijī yánwù le.",
+              "english": "The plane was late due to bad weather.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3945-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "恶劣天气可能影响飞机的正常飞行。",
+              "pinyin": "Èliè tiānqì kěnéng yǐngxiǎng fēijī de zhèngcháng fēixíng.",
+              "english": "Bad weather may affect normal flight operations.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 白白 (báibái)",
+        "explanation": "白白 (báibái) means “in vain; for nothing” (adverb).",
+        "example_id": "ex-3606-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 被动 (bèidòng)",
+        "explanation": "被动 (bèidòng) means “passive; inactive” (adjective).",
+        "example_id": "ex-3642-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-3606-1",
+      "ex-3642-1",
+      "ex-3658-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 便捷?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 便捷 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 白白 (in vain) and 被动 (passive).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“白白”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“白白”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “báibái” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “in vain”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "被动",
+              "pinyin": "bèidòng",
+              "meaning_en": "passive"
+            },
+            {
+              "id": "b",
+              "hanzi": "便捷",
+              "pinyin": "biànjié",
+              "meaning_en": "convenient"
+            },
+            {
+              "id": "c",
+              "hanzi": "白白",
+              "pinyin": "báibái",
+              "meaning_en": "in vain"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "白白 (báibái) means “in vain”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “passive”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "便捷",
+              "pinyin": "biànjié",
+              "meaning_en": "convenient"
+            },
+            {
+              "id": "b",
+              "hanzi": "被动",
+              "pinyin": "bèidòng",
+              "meaning_en": "passive"
+            },
+            {
+              "id": "c",
+              "hanzi": "白白",
+              "pinyin": "báibái",
+              "meaning_en": "in vain"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "被动 (bèidòng) means “passive”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “convenient”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "便捷",
+              "pinyin": "biànjié",
+              "meaning_en": "convenient"
+            },
+            {
+              "id": "b",
+              "hanzi": "白白",
+              "pinyin": "báibái",
+              "meaning_en": "in vain"
+            },
+            {
+              "id": "c",
+              "hanzi": "被动",
+              "pinyin": "bèidòng",
+              "meaning_en": "passive"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "便捷 (biànjié) means “convenient”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Judgments & Evaluation",
+        "context_en": "Two advanced learners review how key judgments & evaluation terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“白白”和“被动”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “báibái” hé “bèidòng”.",
+            "english": "Lately when discussing this topic, we often mention \"白白\" (in vain) and \"被动\" (passive)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“便捷”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “biànjié”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"便捷\" (convenient), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“薄弱”和“超越”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “bóruò” hé “chāoyuè” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"薄弱\" (weak) and \"超越\" (to surpass) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“潮湿”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “cháoshī” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"潮湿\" (damp) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 白白 / 被动",
+          "explanation_en": "Use 在……中 / 用……来 to situate 白白 (in vain) and 被动 (passive) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 白白 / 被动 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + báibái / bèidòng + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 白白 / 被动 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“白白”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “báibái” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"白白\" (in vain) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“被动”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “bèidòng”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"被动\" (passive), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 便捷 / 薄弱",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 便捷 and 薄弱 across registers.",
+          "pattern_hanzi": "不仅 + 便捷 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + biànjié + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 便捷, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“便捷”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “biànjié” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"便捷\" (convenient) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“薄弱”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “bóruò” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"薄弱\" (weak) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 白白, 被动, 便捷, 薄弱, and 超越.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“白白”与“被动”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “báibái” yǔ “bèidòng” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"白白\" and \"被动\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 便捷 (convenient).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“便捷”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “biànjié” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"便捷\" (convenient)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 薄弱 (weak).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“薄弱”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “bóruò” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"薄弱\" (weak) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 超越 (to surpass).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“超越”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “chāoyuè”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"超越\" (to surpass) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Judgments & Evaluation Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“白白”和“被动”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“便捷”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “báibái” hé “bèidòng” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “biànjié” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"白白\" and \"被动\" is very important. Many learners initially memorize only literal meanings while overlooking how \"便捷\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“薄弱”和“超越”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “bóruò” hé “chāoyuè” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"薄弱\" and \"超越\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 便捷?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 薄弱 and 超越 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 白白 and 被动 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“白白”和“被动”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “báibái” hé “bèidòng” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"白白\" and \"被动\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 便捷 (convenient).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“便捷”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “biànjié”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"便捷\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 白白 (báibái) from 被动 (bèidòng) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Watch polyphonic characters and tone accuracy in this lesson, especially 重 (zhòng / chóng) in 沉重, 调 (tiáo / diào) in 单调.",
+      "review": {
+        "can_do": [
+          "Use 白白 and 被动 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 21 judgments & evaluation terms."
+        ],
+        "entry_ids": [
+          3606,
+          3642,
+          3658,
+          3666,
+          3741,
+          3745,
+          3750,
+          3773,
+          3781,
+          3787,
+          3792,
+          3817,
+          3827,
+          3854,
+          3862,
+          3863,
+          3887,
+          3891,
+          3936,
+          3940,
+          3945
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-qualities-feelings-judgments-evaluation-1--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-1--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-qualities-feelings-judgments-evaluation-1--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-1--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 白白 / 被动",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-1--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 便捷 / 薄弱",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-qualities-feelings-judgments-evaluation-1--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-1--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-qualities-feelings-judgments-evaluation-1--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-1--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-qualities-feelings-judgments-evaluation-1--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-1--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-1--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-qualities-feelings-judgments-evaluation-1--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-1--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 便捷?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-1--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 白白 (in vain) and 被动 (passive).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-1--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “in vain”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-1--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “passive”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-1--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “convenient”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

@@ -1,0 +1,1501 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-food-drink-2",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Food & Cuisine: Part 2",
+    "subtitle": "Key vocabulary including 清醒, 食欲, 薯片, 汤圆, 糖果",
+    "description": "Learn to discuss food & cuisine in depth using 16 advanced terms such as 清醒, 食欲, 薯片.",
+    "slug": "hsk6-food-drink-2"
+  },
+  "classification": {
+    "primary_topic_id": "food-drink",
+    "topic_ids": [
+      "food-drink"
+    ],
+    "tags": [
+      "food",
+      "dining",
+      "cuisine"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Recognize and use core food & cuisine terms: 清醒, 食欲, 薯片, 汤圆, 糖果, 烫.",
+    "Apply 胃口, 香肠, 小麦, 宴会, 饮用水, 用餐 accurately in formal and conversational contexts.",
+    "Integrate 欲望, 元宵, 粥, 粽子 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "亏": "Characters:亏",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "们": "Characters:们",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "低": "Characters:低",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "元": "Characters:元",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "准": "Characters:准",
+    "凉": "Characters:凉",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "切": "Characters:切",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "包": "Characters:包",
+    "升": "Characters:升",
+    "午": "Characters:午",
+    "却": "Characters:却",
+    "厅": "Characters:厅",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "受": "Characters:受",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "吃": "Characters:吃",
+    "合": "Characters:合",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "员": "Characters:员",
+    "味": "Characters:味",
+    "和": "Characters:和",
+    "咸": "Characters:咸",
+    "哪": "Characters:哪",
+    "商": "Characters:商",
+    "喜": "Characters:喜",
+    "喝": "Characters:喝",
+    "回": "Characters:回",
+    "因": "Characters:因",
+    "围": "Characters:围",
+    "圆": "Characters:圆",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坐": "Characters:坐",
+    "境": "Characters:境",
+    "增": "Characters:增",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "始": "Characters:始",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "它": "Characters:它",
+    "完": "Characters:完",
+    "宜": "Characters:宜",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "宴": "Characters:宴",
+    "宵": "Characters:宵",
+    "家": "Characters:家",
+    "宾": "Characters:宾",
+    "对": "Characters:对",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "居": "Characters:居",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "店": "Characters:店",
+    "度": "Characters:度",
+    "庭": "Characters:庭",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "强": "Characters:强",
+    "当": "Characters:当",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "思": "Characters:思",
+    "情": "Characters:情",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "户": "Characters:户",
+    "打": "Characters:打",
+    "把": "Characters:把",
+    "择": "Characters:择",
+    "接": "Characters:接",
+    "推": "Characters:推",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "放": "Characters:放",
+    "效": "Characters:效",
+    "散": "Characters:散",
+    "整": "Characters:整",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "新": "Characters:新",
+    "旅": "Characters:旅",
+    "无": "Characters:无",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "望": "Characters:望",
+    "期": "Characters:期",
+    "束": "Characters:束",
+    "来": "Characters:来",
+    "杯": "Characters:杯",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "核": "Characters:核",
+    "楚": "Characters:楚",
+    "欢": "Characters:欢",
+    "欲": "Characters:欲",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "汤": "Characters:汤",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "洗": "Characters:洗",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "淡": "Characters:淡",
+    "混": "Characters:混",
+    "清": "Characters:清",
+    "渐": "Characters:渐",
+    "温": "Characters:温",
+    "滑": "Characters:滑",
+    "灵": "Characters:灵",
+    "灾": "Characters:灾",
+    "点": "Characters:点",
+    "烈": "Characters:烈",
+    "烫": "Characters:烫",
+    "然": "Characters:然",
+    "熟": "Characters:熟",
+    "爱": "Characters:爱",
+    "片": "Characters:片",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "甜": "Characters:甜",
+    "用": "Characters:用",
+    "田": "Characters:田",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "盐": "Characters:盐",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "着": "Characters:着",
+    "确": "Characters:确",
+    "碗": "Characters:碗",
+    "离": "Characters:离",
+    "种": "Characters:种",
+    "积": "Characters:积",
+    "空": "Characters:空",
+    "章": "Characters:章",
+    "端": "Characters:端",
+    "等": "Characters:等",
+    "算": "Characters:算",
+    "米": "Characters:米",
+    "粥": "Characters:粥",
+    "粽": "Characters:粽",
+    "糖": "Characters:糖",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "续": "Characters:续",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "肠": "Characters:肠",
+    "胃": "Characters:胃",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "节": "Characters:节",
+    "薯": "Characters:薯",
+    "虾": "Characters:虾",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谈": "Characters:谈",
+    "谨": "Characters:谨",
+    "起": "Characters:起",
+    "辨": "Characters:辨",
+    "达": "Characters:达",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "适": "Characters:适",
+    "选": "Characters:选",
+    "逐": "Characters:逐",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "醒": "Characters:醒",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "野": "Characters:野",
+    "金": "Characters:金",
+    "锅": "Characters:锅",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "阅": "Characters:阅",
+    "际": "Characters:际",
+    "陆": "Characters:陆",
+    "院": "Characters:院",
+    "难": "Characters:难",
+    "雪": "Characters:雪",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "题": "Characters:题",
+    "食": "Characters:食",
+    "餐": "Characters:餐",
+    "饮": "Characters:饮",
+    "馅": "Characters:馅",
+    "香": "Characters:香",
+    "高": "Characters:高",
+    "鲜": "Characters:鲜",
+    "麦": "Characters:麦",
+    "黄": "Characters:黄",
+    "龙": "Characters:龙"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "16 HSK 6 words for food & cuisine.",
+      "focus": "Master register, collocation, and nuanced usage for 清醒, 食欲, and 薯片."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-4664",
+          "hanzi": "清醒",
+          "pinyin": "qīngxǐng",
+          "meaning_en": "clear-headed; sober; awake",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4664
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4664-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我当时非常清醒。",
+              "pinyin": "Wǒ dāngshí fēicháng qīngxǐng.",
+              "english": "I was as sober as a judge.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4664-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "清凉的空气使他逐渐清醒。",
+              "pinyin": "Qīngliáng de kōngqì shǐ tā zhújiàn qīngxǐng.",
+              "english": "The cool air gradually made him more alert.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4794",
+          "hanzi": "食欲",
+          "pinyin": "shíyù",
+          "meaning_en": "appetite",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4794
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4794-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "看见新鲜龙虾，我有了食欲。",
+              "pinyin": "Kànjiàn xīnxiān lóngxiā, wǒ yǒule shíyù.",
+              "english": "Seeing the fresh lobster made me hungry.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4794-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "滑完雪后，我发现我食欲大增。",
+              "pinyin": "Huá wán xuě hòu, wǒ fāxiàn wǒ shíyù dà zēng.",
+              "english": "After skiing, I find that I have a voracious appetite.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4825",
+          "hanzi": "薯片",
+          "pinyin": "shǔpiàn",
+          "meaning_en": "fried potato chips",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4825
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4825-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我不该把一整包薯片都吃完的。",
+              "pinyin": "Wǒ bùgāi bǎ yī zhěng bāo shǔpiàn dōu chīwán de.",
+              "english": "I shouldn't have eaten the whole bag of potato chips.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4825-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "商店推出了低盐口味的薯片。",
+              "pinyin": "Shāngdiàn tuīchū le dī yán kǒuwèi de shǔpiàn.",
+              "english": "The shop introduced low-salt potato chips.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4866",
+          "hanzi": "汤圆",
+          "pinyin": "tāngyuán",
+          "meaning_en": "boiled or deep-fried balls of glutinous rice flour, usually eaten during Lantern Festival",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4866
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4866-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喜欢什么馅的汤圆？",
+              "pinyin": "Nǐ xǐhuan shénme xiàn de tāngyuán?",
+              "english": "What filling do you like in tangyuan?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4866-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "元宵节时，一家人围坐着吃汤圆。",
+              "pinyin": "Yuánxiāojié shí, yījiārén wéizuò zhe chī tāngyuán.",
+              "english": "At the Lantern Festival, the family gathered to eat tangyuan.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4867",
+          "hanzi": "糖果",
+          "pinyin": "tángguǒ",
+          "meaning_en": "candy",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4867
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4867-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我不喜欢这种糖果。",
+              "pinyin": "Wǒ bù xǐhuan zhèzhǒng tángguǒ.",
+              "english": "I don't like these sweets.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4867-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她将糖果分给参加活动的孩子。",
+              "pinyin": "Tā jiāng tángguǒ fēngěi cānjiā huódòng de háizi.",
+              "english": "She distributed sweets to the children taking part in the activity.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4868",
+          "hanzi": "烫",
+          "pinyin": "tàng",
+          "meaning_en": "to scald; to burn (by scalding); to blanch (cooking)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adjective"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4868
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4868-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "小心，碗很烫。",
+              "pinyin": "Xiǎoxīn, wǎn hěn tàng.",
+              "english": "Careful, the bowl is very hot.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4868-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她用温度适宜的水烫洗了杯子。",
+              "pinyin": "Tā yòng wēndù shìyí de shuǐ tàng xǐ le bēizi.",
+              "english": "She rinsed the cups with appropriately hot water.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4983",
+          "hanzi": "胃口",
+          "pinyin": "wèikǒu",
+          "meaning_en": "appetite; liking",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4983
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4983-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "多亏你我胃口都没了。",
+              "pinyin": "Duōkuī nǐwǒ wèikǒu dōu méile.",
+              "english": "Thanks to you I've lost my appetite.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4983-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "旅行回来后，他的胃口很好。",
+              "pinyin": "Lǚxíng huílái hòu, tā de wèikǒu hěn hǎo.",
+              "english": "His appetite was good after returning from the trip.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5039",
+          "hanzi": "香肠",
+          "pinyin": "xiāngcháng",
+          "meaning_en": "sausage",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5039
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5039-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "面包里要放香肠吗？",
+              "pinyin": "Miànbāo lǐ yào fàng xiāngcháng ma?",
+              "english": "Would you like sausage in the bread?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5039-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他把香肠切片，放入锅中。",
+              "pinyin": "Tā bǎ xiāngcháng qiēpiàn, fàngrù guō zhōng.",
+              "english": "He sliced the sausage and put it in the pan.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5050",
+          "hanzi": "小麦",
+          "pinyin": "xiǎomài",
+          "meaning_en": "wheat",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5050
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5050-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你能辨别小麦和大麦吗？",
+              "pinyin": "Nǐ néng biànbié xiǎomài hé dàmài ma?",
+              "english": "Can you tell wheat from barley?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5050-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "小麦成熟后，田野一片金黄。",
+              "pinyin": "Xiǎomài chéngshú hòu, tiányě yí piàn jīnhuáng.",
+              "english": "The fields turned golden when the wheat ripened.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5118",
+          "hanzi": "宴会",
+          "pinyin": "yànhuì",
+          "meaning_en": "banquet; feast; dinner party",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5118
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5118-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "宴会几点开始？",
+              "pinyin": "Yànhuì jǐdiǎn kāishǐ?",
+              "english": "When does the banquet begin?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5118-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "宴会结束后，来宾陆续离开。",
+              "pinyin": "Yànhuì jiéshù hòu, láibīn lùxù líkāi.",
+              "english": "Guests left one after another after the banquet.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5182",
+          "hanzi": "饮用水",
+          "pinyin": "yǐnyòngshuǐ",
+          "meaning_en": "drinking water; potable water",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5182
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5182-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里有饮用水吗？",
+              "pinyin": "Zhèlǐ yǒu yǐnyòngshuǐ ma?",
+              "english": "Is drinking water available here?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5182-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员向受灾居民发放了饮用水。",
+              "pinyin": "Gōngzuòrényuán xiàng shòuzāi jūmín fāfàng le yǐnyòngshuǐ.",
+              "english": "Staff distributed drinking water to disaster victims.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5192",
+          "hanzi": "用餐",
+          "pinyin": "yòngcān",
+          "meaning_en": "to eat a meal",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5192
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5192-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你打算在哪里用餐？",
+              "pinyin": "Nǐ dǎsuàn zài nǎlǐ yòngcān?",
+              "english": "Where are you planning to eat?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5192-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "客人可在庭院中的餐厅用餐。",
+              "pinyin": "Kèrén kě zài tíngyuàn zhōng de cāntīng yòngcān.",
+              "english": "Guests can dine in the courtyard restaurant.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5214",
+          "hanzi": "欲望",
+          "pinyin": "yùwàng",
+          "meaning_en": "desire; longing; appetite; craving",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5214
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5214-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我没有强烈的欲望去学习。",
+              "pinyin": "Wǒ méiyǒu qiángliè de yùwàng qù xuéxí.",
+              "english": "I don't feel like studying.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5214-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "不要把欲望和爱情混为一谈。",
+              "pinyin": "Búyào bǎ yùwàng hé àiqíng hùnwéiyītán.",
+              "english": "Don't confuse desire with love.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5216",
+          "hanzi": "元宵",
+          "pinyin": "yuánxiāo",
+          "meaning_en": "Lantern Festival; night of the 15th of the first lunar month; sticky rice dumplings",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5216
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5216-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "元宵是甜的吗？",
+              "pinyin": "Yuánxiāo shì tián de ma?",
+              "english": "Are yuanxiao sweet?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5216-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "店里推出了多种馅料的元宵。",
+              "pinyin": "Diàn lǐ tuīchū le duōzhǒng xiànliào de yuánxiāo.",
+              "english": "The shop introduced yuanxiao with a variety of fillings.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5340",
+          "hanzi": "粥",
+          "pinyin": "zhōu",
+          "meaning_en": "congee; gruel; porridge",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5340
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5340-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "早上喝点粥吧。",
+              "pinyin": "Zǎoshang hē diǎn zhōu ba.",
+              "english": "Have some porridge this morning.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5340-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "锅里的粥散发出淡淡的米香。",
+              "pinyin": "Guō lǐ de zhōu sànfā chū dàndàn de mǐ xiāng.",
+              "english": "The porridge in the pot gave off a delicate rice aroma.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5391",
+          "hanzi": "粽子",
+          "pinyin": "zòngzi",
+          "meaning_en": "glutinous rice and choice of filling wrapped in leaves and steamed or boiled",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5391
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5391-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喜欢甜粽子还是咸粽子？",
+              "pinyin": "Nǐ xǐhuan tián zòngzi háishi xián zòngzi?",
+              "english": "Do you prefer sweet or savory zongzi?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5391-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "端午节前，家家户户开始包粽子。",
+              "pinyin": "Duānwǔjié qián, jiājiāhùhù kāishǐ bāo zòngzi.",
+              "english": "Before the Dragon Boat Festival, households began wrapping zongzi.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 清醒 (qīngxǐng)",
+        "explanation": "清醒 (qīngxǐng) means “clear-headed; sober; awake” (adjective).",
+        "example_id": "ex-4664-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 食欲 (shíyù)",
+        "explanation": "食欲 (shíyù) means “appetite” (noun).",
+        "example_id": "ex-4794-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-4664-1",
+      "ex-4794-1",
+      "ex-4825-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 薯片?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 薯片 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 清醒 (clear-headed) and 食欲 (appetite).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“清醒”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“清醒”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “qīngxǐng” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “clear-headed”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "食欲",
+              "pinyin": "shíyù",
+              "meaning_en": "appetite"
+            },
+            {
+              "id": "b",
+              "hanzi": "薯片",
+              "pinyin": "shǔpiàn",
+              "meaning_en": "fried potato chips"
+            },
+            {
+              "id": "c",
+              "hanzi": "清醒",
+              "pinyin": "qīngxǐng",
+              "meaning_en": "clear-headed"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "清醒 (qīngxǐng) means “clear-headed”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “appetite”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "薯片",
+              "pinyin": "shǔpiàn",
+              "meaning_en": "fried potato chips"
+            },
+            {
+              "id": "b",
+              "hanzi": "食欲",
+              "pinyin": "shíyù",
+              "meaning_en": "appetite"
+            },
+            {
+              "id": "c",
+              "hanzi": "清醒",
+              "pinyin": "qīngxǐng",
+              "meaning_en": "clear-headed"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "食欲 (shíyù) means “appetite”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “fried potato chips”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "薯片",
+              "pinyin": "shǔpiàn",
+              "meaning_en": "fried potato chips"
+            },
+            {
+              "id": "b",
+              "hanzi": "清醒",
+              "pinyin": "qīngxǐng",
+              "meaning_en": "clear-headed"
+            },
+            {
+              "id": "c",
+              "hanzi": "食欲",
+              "pinyin": "shíyù",
+              "meaning_en": "appetite"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "薯片 (shǔpiàn) means “fried potato chips”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Food & Cuisine",
+        "context_en": "Two advanced learners review how key food & cuisine terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“清醒”和“食欲”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “qīngxǐng” hé “shíyù”.",
+            "english": "Lately when discussing this topic, we often mention \"清醒\" (clear-headed) and \"食欲\" (appetite)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“薯片”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “shǔpiàn”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"薯片\" (fried potato chips), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“汤圆”和“糖果”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “tāngyuán” hé “tángguǒ” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"汤圆\" (boiled or deep-fried balls of glutinous rice flour) and \"糖果\" (candy) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“烫”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “tàng” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"烫\" (to scald) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 清醒 / 食欲",
+          "explanation_en": "Use 在……中 / 用……来 to situate 清醒 (clear-headed) and 食欲 (appetite) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 清醒 / 食欲 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + qīngxǐng / shíyù + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 清醒 / 食欲 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“清醒”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “qīngxǐng” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"清醒\" (clear-headed) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“食欲”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “shíyù”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"食欲\" (appetite), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 薯片 / 汤圆",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 薯片 and 汤圆 across registers.",
+          "pattern_hanzi": "不仅 + 薯片 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + shǔpiàn + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 薯片, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“薯片”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “shǔpiàn” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"薯片\" (fried potato chips) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“汤圆”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “tāngyuán” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"汤圆\" (boiled or deep-fried balls of glutinous rice flour) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 清醒, 食欲, 薯片, 汤圆, and 糖果.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“清醒”与“食欲”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “qīngxǐng” yǔ “shíyù” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"清醒\" and \"食欲\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 薯片 (fried potato chips).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“薯片”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “shǔpiàn” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"薯片\" (fried potato chips)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 汤圆 (boiled or deep-fried balls of glutinous rice flour).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“汤圆”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “tāngyuán” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"汤圆\" (boiled or deep-fried balls of glutinous rice flour) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 糖果 (candy).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“糖果”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “tángguǒ”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"糖果\" (candy) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Food & Cuisine Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“清醒”和“食欲”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“薯片”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “qīngxǐng” hé “shíyù” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “shǔpiàn” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"清醒\" and \"食欲\" is very important. Many learners initially memorize only literal meanings while overlooking how \"薯片\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“汤圆”和“糖果”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “tāngyuán” hé “tángguǒ” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"汤圆\" and \"糖果\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 薯片?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 汤圆 and 糖果 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 清醒 and 食欲 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“清醒”和“食欲”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “qīngxǐng” hé “shíyù” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"清醒\" and \"食欲\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 薯片 (fried potato chips).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“薯片”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “shǔpiàn”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"薯片\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 清醒 (qīngxǐng) from 食欲 (shíyù) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 清醒 (qīngxǐng), 食欲 (shíyù), 薯片 (shǔpiàn).",
+      "review": {
+        "can_do": [
+          "Use 清醒 and 食欲 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 16 food & cuisine terms."
+        ],
+        "entry_ids": [
+          4664,
+          4794,
+          4825,
+          4866,
+          4867,
+          4868,
+          4983,
+          5039,
+          5050,
+          5118,
+          5182,
+          5192,
+          5214,
+          5216,
+          5340,
+          5391
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-food-drink-2--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-food-drink-2--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-food-drink-2--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-food-drink-2--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 清醒 / 食欲",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-food-drink-2--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 薯片 / 汤圆",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-food-drink-2--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-food-drink-2--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-food-drink-2--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-food-drink-2--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-food-drink-2--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-food-drink-2--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-food-drink-2--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-food-drink-2--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-food-drink-2--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 薯片?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-food-drink-2--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 清醒 (clear-headed) and 食欲 (appetite).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-food-drink-2--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “clear-headed”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-food-drink-2--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “appetite”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-food-drink-2--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “fried potato chips”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

@@ -1,0 +1,1544 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-qualities-feelings-emotions-attitudes-4",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Emotions & Attitudes: Part 4",
+    "subtitle": "Key vocabulary including 顽强, 为难, 无所谓, 细致, 吓",
+    "description": "Learn to discuss emotions & attitudes in depth using 16 advanced terms such as 顽强, 为难, 无所谓.",
+    "slug": "hsk6-qualities-feelings-emotions-attitudes-4"
+  },
+  "classification": {
+    "primary_topic_id": "qualities-feelings",
+    "topic_ids": [
+      "qualities-feelings"
+    ],
+    "tags": [
+      "emotions",
+      "qualities",
+      "attitudes"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "emotions-attitudes",
+    "subtopic_ids": [
+      "emotions-attitudes"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core emotions & attitudes terms: 顽强, 为难, 无所谓, 细致, 吓, 向往.",
+    "Apply 心疼, 心愿, 信赖, 勇于, 用心, 圆满 accurately in formal and conversational contexts.",
+    "Integrate 炸, 主管, 专用, 自豪 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "业": "Characters:业",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "习": "Characters:习",
+    "乡": "Characters:乡",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "交": "Characters:交",
+    "亲": "Characters:亲",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "仓": "Characters:仓",
+    "他": "Characters:他",
+    "们": "Characters:们",
+    "任": "Characters:任",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "伤": "Characters:伤",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "信": "Characters:信",
+    "做": "Characters:做",
+    "像": "Characters:像",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "准": "Characters:准",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "划": "Characters:划",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "勇": "Characters:勇",
+    "区": "Characters:区",
+    "医": "Characters:医",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "参": "Characters:参",
+    "又": "Characters:又",
+    "双": "Characters:双",
+    "发": "Characters:发",
+    "受": "Characters:受",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吓": "Characters:吓",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "命": "Characters:命",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "哪": "Characters:哪",
+    "因": "Characters:因",
+    "团": "Characters:团",
+    "圆": "Characters:圆",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坚": "Characters:坚",
+    "域": "Characters:域",
+    "境": "Characters:境",
+    "声": "Characters:声",
+    "处": "Characters:处",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "存": "Characters:存",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "宁": "Characters:宁",
+    "它": "Characters:它",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "察": "Characters:察",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "岩": "Characters:岩",
+    "巨": "Characters:巨",
+    "差": "Characters:差",
+    "己": "Characters:己",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "并": "Characters:并",
+    "库": "Characters:库",
+    "度": "Characters:度",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "强": "Characters:强",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "志": "Characters:志",
+    "忽": "Characters:忽",
+    "怀": "Characters:怀",
+    "思": "Characters:思",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "愿": "Characters:愿",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "户": "Characters:户",
+    "所": "Characters:所",
+    "手": "Characters:手",
+    "把": "Characters:把",
+    "择": "Characters:择",
+    "探": "Characters:探",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "支": "Characters:支",
+    "放": "Characters:放",
+    "故": "Characters:故",
+    "效": "Characters:效",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "既": "Characters:既",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "未": "Characters:未",
+    "机": "Characters:机",
+    "村": "Characters:村",
+    "束": "Characters:束",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "查": "Characters:查",
+    "树": "Characters:树",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "检": "Characters:检",
+    "楚": "Characters:楚",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "死": "Characters:死",
+    "段": "Characters:段",
+    "母": "Characters:母",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "清": "Characters:清",
+    "满": "Characters:满",
+    "灵": "Characters:灵",
+    "炸": "Characters:炸",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "爆": "Characters:爆",
+    "爸": "Characters:爸",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "疼": "Characters:疼",
+    "的": "Characters:的",
+    "直": "Characters:直",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "知": "Characters:知",
+    "石": "Characters:石",
+    "研": "Characters:研",
+    "破": "Characters:破",
+    "硬": "Characters:硬",
+    "确": "Characters:确",
+    "种": "Characters:种",
+    "积": "Characters:积",
+    "究": "Characters:究",
+    "突": "Characters:突",
+    "章": "Characters:章",
+    "童": "Characters:童",
+    "笔": "Characters:笔",
+    "等": "Characters:等",
+    "算": "Characters:算",
+    "管": "Characters:管",
+    "系": "Characters:系",
+    "索": "Characters:索",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "终": "Characters:终",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "缝": "Characters:缝",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "色": "Characters:色",
+    "药": "Characters:药",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "被": "Characters:被",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "观": "Characters:观",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "让": "Characters:让",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "词": "Characters:词",
+    "诗": "Characters:诗",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谓": "Characters:谓",
+    "谨": "Characters:谨",
+    "豪": "Characters:豪",
+    "赖": "Characters:赖",
+    "赛": "Characters:赛",
+    "起": "Characters:起",
+    "越": "Characters:越",
+    "躲": "Characters:躲",
+    "达": "Characters:达",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "阅": "Characters:阅",
+    "队": "Characters:队",
+    "际": "Characters:际",
+    "难": "Characters:难",
+    "雷": "Characters:雷",
+    "静": "Characters:静",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "顽": "Characters:顽",
+    "领": "Characters:领",
+    "题": "Characters:题",
+    "颜": "Characters:颜",
+    "首": "Characters:首",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "16 HSK 6 words for emotions & attitudes.",
+      "focus": "Master register, collocation, and nuanced usage for 顽强, 为难, and 无所谓."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-4958",
+          "hanzi": "顽强",
+          "pinyin": "wánqiáng",
+          "meaning_en": "tenacious; hard to defeat",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4958
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4958-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "小树的生命力真顽强。",
+              "pinyin": "Xiǎoshù de shēngmìnglì zhēn wánqiáng.",
+              "english": "This little tree is remarkably resilient.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4958-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "顽强的意志帮助她完成了比赛。",
+              "pinyin": "Wánqiáng de yìzhì bāngzhù tā wánchéng le bǐsài.",
+              "english": "Her tenacious determination helped her finish the competition.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4968",
+          "hanzi": "为难",
+          "pinyin": "wéinán",
+          "meaning_en": "to feel embarrassed or awkward; to make things difficult (for someone); to find things difficult (to do or manage)",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4968
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4968-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你这样让我很为难。",
+              "pinyin": "Nǐ zhèyàng ràng wǒ hěn wéinán.",
+              "english": "You're putting me in a difficult position.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4968-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他没有故意为难新来的同事。",
+              "pinyin": "Tā méiyǒu gùyì wéinán xīnlái de tóngshì.",
+              "english": "He did not deliberately make things difficult for his new colleague.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4996",
+          "hanzi": "无所谓",
+          "pinyin": "wúsuǒwèi",
+          "meaning_en": "to be indifferent",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4996
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4996-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "颜色无所谓，给我一支笔就行了。",
+              "pinyin": "Yánsè wúsuǒwèi, gěi wǒ yī zhī bǐ jiù xíng le.",
+              "english": "I don't care what color ink, just bring me a pen.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4996-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他对比赛的结果并非无所谓。",
+              "pinyin": "Tā duì bǐsài de jiéguǒ bìngfēi wúsuǒwèi.",
+              "english": "He was not indifferent to the match's outcome.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5012",
+          "hanzi": "细致",
+          "pinyin": "xìzhì",
+          "meaning_en": "delicate; fine; careful",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5012
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5012-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你观察得真细致。",
+              "pinyin": "Nǐ guānchá de zhēn xìzhì.",
+              "english": "You observe things very carefully.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5012-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她细致地检查了每一处接缝。",
+              "pinyin": "Tā xìzhì de jiǎnchá le měi yí chù jiēfèng.",
+              "english": "She carefully inspected every joint.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5017",
+          "hanzi": "吓",
+          "pinyin": "xià",
+          "meaning_en": "to frighten; to scare",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5017
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5017-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别突然出声吓我。",
+              "pinyin": "Bié tūrán chūshēng xià wǒ.",
+              "english": "Don't startle me by making a sudden noise.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5017-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "巨大的雷声吓得孩子躲进母亲怀里。",
+              "pinyin": "Jùdà de léishēng xià de háizi duǒ jìn mǔqīn huáilǐ.",
+              "english": "The loud thunder frightened the child into their mother's arms.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5041",
+          "hanzi": "向往",
+          "pinyin": "xiàngwǎng",
+          "meaning_en": "to yearn for; to look forward to",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5041
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5041-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你最向往哪种生活？",
+              "pinyin": "Nǐ zuì xiàngwǎng nǎ zhǒng shēnghuó?",
+              "english": "What kind of life do you most long for?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5041-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他一直向往宁静的乡村生活。",
+              "pinyin": "Tā yìzhí xiàngwǎng níngjìng de xiāngcūn shēnghuó.",
+              "english": "He has always longed for a peaceful life in the countryside.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5064",
+          "hanzi": "心疼",
+          "pinyin": "xīnténg",
+          "meaning_en": "to love dearly; to feel sorry for sb; to regret",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5064
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5064-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "看你这么累，我真心疼。",
+              "pinyin": "Kàn nǐ zhème lèi, wǒ zhēn xīnténg.",
+              "english": "It hurts to see you so tired.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5064-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "母亲心疼地看着孩子受伤的手。",
+              "pinyin": "Mǔqīn xīnténg de kàn zhe háizi shòushāng de shǒu.",
+              "english": "The mother looked at the child's injured hand with tender concern.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5065",
+          "hanzi": "心愿",
+          "pinyin": "xīnyuàn",
+          "meaning_en": "cherished desire; dream; craving",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5065
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5065-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "太好了，死前心愿又完成了一样。",
+              "pinyin": "Tàihǎole, sǐ qián xīnyuàn yòu wánchéng le yíyàng.",
+              "english": "Well, I can cross that off my bucket list.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5065-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她终于实现了多年的心愿。",
+              "pinyin": "Tā zhōngyú shíxiàn le duōnián de xīnyuàn.",
+              "english": "She finally fulfilled a wish she had held for years.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5073",
+          "hanzi": "信赖",
+          "pinyin": "xìnlài",
+          "meaning_en": "to trust; to have confidence in; to have faith in",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5073
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5073-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你要不要成为可信赖用户？",
+              "pinyin": "Nǐ yàobù yào chéngwéi kě xìnlài yònghù?",
+              "english": "Would you like to become a trusted user?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5073-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "信赖域的算法越来越常用。",
+              "pinyin": "Xìnlài yù de suànfǎ yuèláiyuè cháng yòng.",
+              "english": "The use of trust-region algorithms is becoming more and more frequent.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5190",
+          "hanzi": "勇于",
+          "pinyin": "yǒngyú",
+          "meaning_en": "to dare to; to be brave enough to",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5190
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5190-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你要勇于说出想法。",
+              "pinyin": "Nǐ yào yǒngyú shuōchū xiǎngfǎ.",
+              "english": "You should dare to express your ideas.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5190-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究团队勇于探索未知领域。",
+              "pinyin": "Yánjiū tuánduì yǒngyú tànsuǒ wèizhī lǐngyù.",
+              "english": "The research team boldly explored unknown fields.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5196",
+          "hanzi": "用心",
+          "pinyin": "yòngxīn",
+          "meaning_en": "motive; intention; careful",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5196
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5196-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你做得很用心。",
+              "pinyin": "Nǐ zuò dehěn yòngxīn.",
+              "english": "You've put real care into this.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5196-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学生们用心学习了很多首诗。",
+              "pinyin": "Xuéshēng men yòngxīn xuéxí le hěn duō shǒu shī.",
+              "english": "The students learned many poems by heart.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5224",
+          "hanzi": "圆满",
+          "pinyin": "yuánmǎn",
+          "meaning_en": "satisfactory; consummate; perfect",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5224
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5224-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "活动圆满结束了吗？",
+              "pinyin": "Huódòng yuánmǎn jiéshù le ma?",
+              "english": "Did the event conclude successfully?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5224-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "双方圆满完成了既定任务。",
+              "pinyin": "Shuāngfāng yuánmǎn wánchéng le jìdìng rènwu.",
+              "english": "Both sides successfully completed the agreed tasks.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5255",
+          "hanzi": "炸",
+          "pinyin": "zhà",
+          "meaning_en": "to burst; to explode; to blow up; to bomb; (coll.) to fly into a rage",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5255
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5255-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "远处好像有什么炸了。",
+              "pinyin": "Yuǎnchù hǎoxiàng yǒu shénme zhà le.",
+              "english": "Something seems to have exploded in the distance.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5255-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "爆破作业炸开了坚硬的岩石。",
+              "pinyin": "Bàopò zuòyè zhà kāi le jiānyìng de yánshí.",
+              "english": "The blasting operation broke open the hard rock.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5347",
+          "hanzi": "主管",
+          "pinyin": "zhǔguǎn",
+          "meaning_en": "in charge; responsible for; person in charge",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5347
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5347-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "不是的，他是我们的业务主管。",
+              "pinyin": "Bùshi de, tā shì wǒmen de yèwù zhǔguǎn.",
+              "english": "No, he's our business manager.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5347-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "爸爸说他明年就要被升为部门主管了。",
+              "pinyin": "Bàba shuō tā míngnián jiùyào bèi shēng wèi bùmén zhǔguǎn le.",
+              "english": "Dad said he'd be promoted to section manager next year.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5361",
+          "hanzi": "专用",
+          "pinyin": "zhuānyòng",
+          "meaning_en": "special; dedicated",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5361
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5361-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是给儿童专用的吗？",
+              "pinyin": "Zhè shì gěi értóng zhuānyòng de ma?",
+              "english": "Is this specifically for children?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5361-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "仓库划出了存放药品的专用区域。",
+              "pinyin": "Cāngkù huà chū le cúnfàng yàopǐn de zhuānyòng qūyù.",
+              "english": "The warehouse designated an area specifically for storing medicines.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5377",
+          "hanzi": "自豪",
+          "pinyin": "zìháo",
+          "meaning_en": "proud (of one's achievements etc)",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "emotions-attitudes",
+          "subtopic_ids": [
+            "emotions-attitudes"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5377
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5377-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "给我机会来让你为我感到自豪。",
+              "pinyin": "Gěi wǒ jīhuì lái ràng nǐ wèi wǒ gǎndào zìháo.",
+              "english": "Give me a chance to make you proud of me.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5377-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她为自己的儿子成为医生而自豪。",
+              "pinyin": "Tā wèi zìjǐ de érzi chéngwéi yīshēng ér zìháo.",
+              "english": "She is proud that her son has become a doctor.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 顽强 (wánqiáng)",
+        "explanation": "顽强 (wánqiáng) means “tenacious; hard to defeat” (adjective).",
+        "example_id": "ex-4958-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 为难 (wéinán)",
+        "explanation": "为难 (wéinán) means “to feel embarrassed or awkward; to make things difficult (for someone); to find things difficult (to do or manage)” (adjective).",
+        "example_id": "ex-4968-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-4958-1",
+      "ex-4968-1",
+      "ex-4996-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 无所谓?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 无所谓 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 顽强 (tenacious) and 为难 (to feel embarrassed or awkward).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“顽强”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“顽强”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “wánqiáng” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “tenacious”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "为难",
+              "pinyin": "wéinán",
+              "meaning_en": "to feel embarrassed or awkward"
+            },
+            {
+              "id": "b",
+              "hanzi": "无所谓",
+              "pinyin": "wúsuǒwèi",
+              "meaning_en": "to be indifferent"
+            },
+            {
+              "id": "c",
+              "hanzi": "顽强",
+              "pinyin": "wánqiáng",
+              "meaning_en": "tenacious"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "顽强 (wánqiáng) means “tenacious”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “to feel embarrassed or awkward”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "无所谓",
+              "pinyin": "wúsuǒwèi",
+              "meaning_en": "to be indifferent"
+            },
+            {
+              "id": "b",
+              "hanzi": "为难",
+              "pinyin": "wéinán",
+              "meaning_en": "to feel embarrassed or awkward"
+            },
+            {
+              "id": "c",
+              "hanzi": "顽强",
+              "pinyin": "wánqiáng",
+              "meaning_en": "tenacious"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "为难 (wéinán) means “to feel embarrassed or awkward”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “to be indifferent”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "无所谓",
+              "pinyin": "wúsuǒwèi",
+              "meaning_en": "to be indifferent"
+            },
+            {
+              "id": "b",
+              "hanzi": "顽强",
+              "pinyin": "wánqiáng",
+              "meaning_en": "tenacious"
+            },
+            {
+              "id": "c",
+              "hanzi": "为难",
+              "pinyin": "wéinán",
+              "meaning_en": "to feel embarrassed or awkward"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "无所谓 (wúsuǒwèi) means “to be indifferent”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Emotions & Attitudes",
+        "context_en": "Two advanced learners review how key emotions & attitudes terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“顽强”和“为难”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “wánqiáng” hé “wéinán”.",
+            "english": "Lately when discussing this topic, we often mention \"顽强\" (tenacious) and \"为难\" (to feel embarrassed or awkward)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“无所谓”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “wúsuǒwèi”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"无所谓\" (to be indifferent), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“细致”和“吓”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “xìzhì” hé “xià” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"细致\" (delicate) and \"吓\" (to frighten) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“向往”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “xiàngwǎng” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"向往\" (to yearn for) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 顽强 / 为难",
+          "explanation_en": "Use 在……中 / 用……来 to situate 顽强 (tenacious) and 为难 (to feel embarrassed or awkward) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 顽强 / 为难 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + wánqiáng / wéinán + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 顽强 / 为难 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“顽强”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “wánqiáng” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"顽强\" (tenacious) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“为难”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “wéinán”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"为难\" (to feel embarrassed or awkward), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 无所谓 / 细致",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 无所谓 and 细致 across registers.",
+          "pattern_hanzi": "不仅 + 无所谓 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + wúsuǒwèi + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 无所谓, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“无所谓”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “wúsuǒwèi” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"无所谓\" (to be indifferent) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“细致”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “xìzhì” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"细致\" (delicate) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 顽强, 为难, 无所谓, 细致, and 吓.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“顽强”与“为难”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “wánqiáng” yǔ “wéinán” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"顽强\" and \"为难\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 无所谓 (to be indifferent).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“无所谓”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “wúsuǒwèi” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"无所谓\" (to be indifferent)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 细致 (delicate).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“细致”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “xìzhì” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"细致\" (delicate) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 吓 (to frighten).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“吓”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “xià”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"吓\" (to frighten) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Emotions & Attitudes Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“顽强”和“为难”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“无所谓”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “wánqiáng” hé “wéinán” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “wúsuǒwèi” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"顽强\" and \"为难\" is very important. Many learners initially memorize only literal meanings while overlooking how \"无所谓\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“细致”和“吓”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “xìzhì” hé “xià” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"细致\" and \"吓\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 无所谓?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 细致 and 吓 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 顽强 and 为难 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“顽强”和“为难”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “wánqiáng” hé “wéinán” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"顽强\" and \"为难\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 无所谓 (to be indifferent).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“无所谓”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “wúsuǒwèi”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"无所谓\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 顽强 (wánqiáng) from 为难 (wéinán) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Watch polyphonic characters and tone accuracy in this lesson, especially 为 (wèi / wéi) in 为难.",
+      "review": {
+        "can_do": [
+          "Use 顽强 and 为难 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 16 emotions & attitudes terms."
+        ],
+        "entry_ids": [
+          4958,
+          4968,
+          4996,
+          5012,
+          5017,
+          5041,
+          5064,
+          5065,
+          5073,
+          5190,
+          5196,
+          5224,
+          5255,
+          5347,
+          5361,
+          5377
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-qualities-feelings-emotions-attitudes-4--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-emotions-attitudes-4--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-qualities-feelings-emotions-attitudes-4--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-emotions-attitudes-4--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 顽强 / 为难",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-emotions-attitudes-4--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 无所谓 / 细致",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-qualities-feelings-emotions-attitudes-4--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-emotions-attitudes-4--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-qualities-feelings-emotions-attitudes-4--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-emotions-attitudes-4--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-qualities-feelings-emotions-attitudes-4--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-emotions-attitudes-4--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-emotions-attitudes-4--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-qualities-feelings-emotions-attitudes-4--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-emotions-attitudes-4--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 无所谓?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-emotions-attitudes-4--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 顽强 (tenacious) and 为难 (to feel embarrassed or awkward).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-emotions-attitudes-4--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “tenacious”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-emotions-attitudes-4--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “to feel embarrassed or awkward”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-emotions-attitudes-4--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “to be indifferent”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

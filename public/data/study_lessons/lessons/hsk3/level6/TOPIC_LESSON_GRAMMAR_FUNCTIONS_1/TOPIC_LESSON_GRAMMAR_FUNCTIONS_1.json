@@ -1,0 +1,1782 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-grammar-functions-1",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Grammar & Discourse: Part 1",
+    "subtitle": "Key vocabulary including 比方, 不成, 不料, 不至于, 趁",
+    "description": "Learn to discuss grammar & discourse in depth using 21 advanced terms such as 比方, 不成, 不料.",
+    "slug": "hsk6-grammar-functions-1"
+  },
+  "classification": {
+    "primary_topic_id": "grammar-functions",
+    "topic_ids": [
+      "grammar-functions"
+    ],
+    "tags": [
+      "grammar",
+      "connectors",
+      "syntax"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Recognize and use core grammar & discourse terms: 比方, 不成, 不料, 不至于, 趁, 除非, 大幅.",
+    "Apply 当场, 当面, 倒是, 得以, 毫不, 毫无, 嘿 accurately in formal and conversational contexts.",
+    "Integrate 即便, 较为, 进而, 就算, 啦, 嘛, 明明 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "业": "Characters:业",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "举": "Characters:举",
+    "乘": "Characters:乘",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "亏": "Characters:亏",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "价": "Characters:价",
+    "任": "Characters:任",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "但": "Characters:但",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "便": "Characters:便",
+    "保": "Characters:保",
+    "修": "Characters:修",
+    "倒": "Characters:倒",
+    "做": "Characters:做",
+    "停": "Characters:停",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "公": "Characters:公",
+    "共": "Characters:共",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "冰": "Characters:冰",
+    "准": "Characters:准",
+    "减": "Characters:减",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "列": "Characters:列",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "劣": "Characters:劣",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "化": "Characters:化",
+    "区": "Characters:区",
+    "升": "Characters:升",
+    "卖": "Characters:卖",
+    "即": "Characters:即",
+    "却": "Characters:却",
+    "压": "Characters:压",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "及": "Characters:及",
+    "双": "Characters:双",
+    "发": "Characters:发",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "古": "Characters:古",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "吃": "Characters:吃",
+    "合": "Characters:合",
+    "后": "Characters:后",
+    "吧": "Characters:吧",
+    "员": "Characters:员",
+    "呢": "Characters:呢",
+    "和": "Characters:和",
+    "响": "Characters:响",
+    "哪": "Characters:哪",
+    "商": "Characters:商",
+    "啊": "Characters:啊",
+    "啦": "Characters:啦",
+    "喝": "Characters:喝",
+    "嘛": "Characters:嘛",
+    "嘿": "Characters:嘿",
+    "因": "Characters:因",
+    "困": "Characters:困",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "基": "Characters:基",
+    "境": "Characters:境",
+    "增": "Characters:增",
+    "声": "Characters:声",
+    "处": "Characters:处",
+    "备": "Characters:备",
+    "复": "Characters:复",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "它": "Characters:它",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "密": "Characters:密",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "居": "Characters:居",
+    "屋": "Characters:屋",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "己": "Characters:己",
+    "已": "Characters:已",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "幅": "Characters:幅",
+    "平": "Characters:平",
+    "店": "Characters:店",
+    "度": "Characters:度",
+    "开": "Characters:开",
+    "弃": "Characters:弃",
+    "式": "Characters:式",
+    "当": "Characters:当",
+    "影": "Characters:影",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "快": "Characters:快",
+    "忽": "Characters:忽",
+    "怕": "Characters:怕",
+    "思": "Characters:思",
+    "急": "Characters:急",
+    "恐": "Characters:恐",
+    "恶": "Characters:恶",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "惹": "Characters:惹",
+    "意": "Characters:意",
+    "慢": "Characters:慢",
+    "懂": "Characters:懂",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "手": "Characters:手",
+    "才": "Characters:才",
+    "找": "Characters:找",
+    "把": "Characters:把",
+    "担": "Characters:担",
+    "拒": "Characters:拒",
+    "招": "Characters:招",
+    "择": "Characters:择",
+    "持": "Characters:持",
+    "换": "Characters:换",
+    "据": "Characters:据",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搬": "Characters:搬",
+    "搭": "Characters:搭",
+    "支": "Characters:支",
+    "放": "Characters:放",
+    "故": "Characters:故",
+    "效": "Characters:效",
+    "数": "Characters:数",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "景": "Characters:景",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "来": "Characters:来",
+    "松": "Characters:松",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "染": "Characters:染",
+    "核": "Characters:核",
+    "格": "Characters:格",
+    "案": "Characters:案",
+    "楚": "Characters:楚",
+    "次": "Characters:次",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "比": "Characters:比",
+    "毫": "Characters:毫",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "污": "Characters:污",
+    "汤": "Characters:汤",
+    "没": "Characters:没",
+    "河": "Characters:河",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "济": "Characters:济",
+    "涨": "Characters:涨",
+    "清": "Characters:清",
+    "温": "Characters:温",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "犹": "Characters:犹",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "画": "Characters:画",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "疑": "Characters:疑",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "着": "Characters:着",
+    "知": "Characters:知",
+    "短": "Characters:短",
+    "码": "Characters:码",
+    "确": "Characters:确",
+    "离": "Characters:离",
+    "积": "Characters:积",
+    "稳": "Characters:稳",
+    "突": "Characters:突",
+    "站": "Characters:站",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "答": "Characters:答",
+    "算": "Characters:算",
+    "粮": "Characters:粮",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "终": "Characters:终",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "绝": "Characters:绝",
+    "缩": "Characters:缩",
+    "缺": "Characters:缺",
+    "美": "Characters:美",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "耐": "Characters:耐",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "至": "Characters:至",
+    "致": "Characters:致",
+    "虽": "Characters:虽",
+    "融": "Characters:融",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "袋": "Characters:袋",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "觉": "Characters:觉",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "词": "Characters:词",
+    "试": "Characters:试",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谈": "Characters:谈",
+    "谨": "Characters:谨",
+    "豫": "Characters:豫",
+    "费": "Characters:费",
+    "资": "Characters:资",
+    "赶": "Characters:赶",
+    "起": "Characters:起",
+    "趁": "Characters:趁",
+    "路": "Characters:路",
+    "车": "Characters:车",
+    "较": "Characters:较",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "适": "Characters:适",
+    "选": "Characters:选",
+    "途": "Characters:途",
+    "通": "Characters:通",
+    "遇": "Characters:遇",
+    "道": "Characters:道",
+    "遥": "Characters:遥",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "释": "Characters:释",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "金": "Characters:金",
+    "错": "Characters:错",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "际": "Characters:际",
+    "降": "Characters:降",
+    "除": "Characters:除",
+    "陪": "Characters:陪",
+    "难": "Characters:难",
+    "雨": "Characters:雨",
+    "雪": "Characters:雪",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "顶": "Characters:顶",
+    "项": "Characters:项",
+    "题": "Characters:题",
+    "风": "Characters:风",
+    "食": "Characters:食",
+    "饭": "Characters:饭",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "21 HSK 6 words for grammar & discourse.",
+      "focus": "Master register, collocation, and nuanced usage for 比方, 不成, and 不料."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-3649",
+          "hanzi": "比方",
+          "pinyin": "bǐfang",
+          "meaning_en": "for instance; for example",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3649
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3649-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "比方说，你可以先试一个月。",
+              "pinyin": "Bǐfang shuō, nǐ kěyǐ xiān shì yí ge yuè.",
+              "english": "For example, you could try it for a month first.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3649-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "比方说，公共交通的发展有助于减少污染。",
+              "pinyin": "Bǐfang shuō, gōnggòng jiāotōng de fāzhǎn yǒuzhùyú jiǎnshǎo wūrǎn.",
+              "english": "For example, developing public transport can help reduce pollution.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3675",
+          "hanzi": "不成",
+          "pinyin": "bùchéng",
+          "meaning_en": "cannot be; won't do; unsuccessful",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adjective",
+            "particle"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3675
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3675-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这事我一个人办不成。",
+              "pinyin": "Zhè shì wǒ yí ge rén bàn bùchéng.",
+              "english": "I can't get this done on my own.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3675-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "如果缺少必要的资金支持，项目恐怕不成。",
+              "pinyin": "Rúguǒ quēshǎo bìyào de zījīn zhīchí, xiàngmù kǒngpà bùchéng.",
+              "english": "Without the necessary financial support, the project is unlikely to succeed.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3679",
+          "hanzi": "不料",
+          "pinyin": "búliào",
+          "meaning_en": "unexpectedly; to one's surprise",
+          "primary_pos_id": "conjunction",
+          "pos_ids": [
+            "conjunction"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3679
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3679-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我去找他，不料他搬家了。",
+              "pinyin": "Wǒ qù zhǎo tā, búliào tā bānjiā le.",
+              "english": "I went to see him, but unexpectedly he had moved.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3679-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他赶到车站，不料列车已离开。",
+              "pinyin": "Tā gǎndào chēzhàn, búliào lièchē yǐ líkāi.",
+              "english": "He reached the station, only to find that the train had left.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3687",
+          "hanzi": "不至于",
+          "pinyin": "búzhìyú",
+          "meaning_en": "not to the extent of; unlikely to",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3687
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3687-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别担心，他不至于生气吧？",
+              "pinyin": "Bié dānxīn, tā búzhìyú shēngqì ba?",
+              "english": "Don't worry; surely he won't get that angry?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3687-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "价格虽有上涨，但还不至于影响基本生活。",
+              "pinyin": "Jiàgé suī yǒu shàngzhǎng, dàn hái búzhìyú yǐngxiǎng jīběn shēnghuó.",
+              "english": "Prices have risen, but not enough to affect basic living needs.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3751",
+          "hanzi": "趁",
+          "pinyin": "chèn",
+          "meaning_en": "to avail oneself of; to take advantage of",
+          "primary_pos_id": "preposition",
+          "pos_ids": [
+            "preposition"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3751
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3751-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "趁汤还热，快喝吧。",
+              "pinyin": "Chèn tāng hái rè, kuài hē ba.",
+              "english": "Drink the soup while it's still hot.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3751-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工人趁雨停后修复了屋顶。",
+              "pinyin": "Gōngrén chèn yǔ tíng hòu xiūfù le wūdǐng.",
+              "english": "The workers repaired the roof during a break in the rain.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3795",
+          "hanzi": "除非",
+          "pinyin": "chúfēi",
+          "meaning_en": "only if (..., or otherwise, ...); only when; only in the case that",
+          "primary_pos_id": "conjunction",
+          "pos_ids": [
+            "conjunction"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3795
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3795-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "除非雨停了，我们才会出去。",
+              "pinyin": "Chúfēi yǔ tíng le, wǒmen cái huì chūqù.",
+              "english": "We won't go out unless it stops raining.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3795-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "除非天气恶劣，活动照常举行。",
+              "pinyin": "Chúfēi tiānqì èliè, huódòng zhàocháng jǔxíng.",
+              "english": "The event will go ahead unless the weather is severe.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3849",
+          "hanzi": "大幅",
+          "pinyin": "dàfú",
+          "meaning_en": "large-format (picture, banner, photo etc); substantially; by a wide margin",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3849
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3849-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这家店的价格大幅下降了。",
+              "pinyin": "Zhè jiā diàn de jiàgé dàfú xiàjiàng le.",
+              "english": "Prices at this shop have fallen sharply.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3849-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新的工具大幅缩短了数据处理时间。",
+              "pinyin": "Xīn de gōngjù dàfú suōduǎn le shùjùchǔlǐ shíjiān.",
+              "english": "The new tool significantly reduced data-processing time.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3867",
+          "hanzi": "当场",
+          "pinyin": "dāngchǎng",
+          "meaning_en": "at the scene; on the spot",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3867
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3867-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我当场就拒绝了。",
+              "pinyin": "Wǒ dāngchǎng jiù jùjué le.",
+              "english": "I refused on the spot.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3867-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员当场解答了居民的疑问。",
+              "pinyin": "Gōngzuòrényuán dāngchǎng jiědá le jūmín de yíwèn.",
+              "english": "Staff answered residents' questions on the spot.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3871",
+          "hanzi": "当面",
+          "pinyin": "dāngmiàn",
+          "meaning_en": "in sb's presence",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3871
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3871-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这件事最好当面谈。",
+              "pinyin": "Zhè jiàn shì zuìhǎo dāngmiàn tán.",
+              "english": "It's best to discuss this in person.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3871-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "双方代表当面交换了意见。",
+              "pinyin": "Shuāngfāng dàibiǎo dāngmiàn jiāohuàn le yìjiàn.",
+              "english": "Representatives of both sides exchanged views in person.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3880",
+          "hanzi": "倒是",
+          "pinyin": "dàoshì",
+          "meaning_en": "contrary to what one might expect; actually; contrariwise",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3880
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3880-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我倒是觉得这个办法不错。",
+              "pinyin": "Wǒ dàoshì juéde zhège bànfǎ búcuò.",
+              "english": "I actually think this approach is quite good.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3880-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "路途虽然遥远，风景倒是优美。",
+              "pinyin": "Lùtú suīrán yáoyuǎn, fēngjǐng dàoshì yōuměi.",
+              "english": "Although the journey was long, the scenery was beautiful.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3883",
+          "hanzi": "得以",
+          "pinyin": "déyǐ",
+          "meaning_en": "able to; so that sb can; enabling",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3883
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3883-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "多亏你，我才得以及时赶到。",
+              "pinyin": "Duōkuī nǐ, wǒ cái déyǐ jíshí gǎndào.",
+              "english": "Thanks to you, I was able to arrive in time.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3883-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "经过修复，古画得以重新展出。",
+              "pinyin": "Jīngguò xiūfù, gǔhuà déyǐ chóngxīn zhǎnchū.",
+              "english": "After restoration, the old painting could be exhibited again.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4127",
+          "hanzi": "毫不",
+          "pinyin": "háo bù",
+          "meaning_en": "hardly; not in the least; not at all",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4127
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4127-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们毫不费力地想出了密码。",
+              "pinyin": "Wǒmen háo bù fèilì de xiǎngchū le mìmǎ.",
+              "english": "We easily figured out the password.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4127-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他毫不犹豫地把自己的车卖了。",
+              "pinyin": "Tā háo bù yóuyù de bǎ zìjǐ de chē mài le.",
+              "english": "Without the slightest hesitation, he sold his own car.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4130",
+          "hanzi": "毫无",
+          "pinyin": "háo wú",
+          "meaning_en": "not in the least; to completely lack",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4130
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4130-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "看到这些作业，我毫无压力。",
+              "pinyin": "Kàndào zhèxiē zuòyè, wǒ háo wú yālì.",
+              "english": "Seeing those tasks, I did not feel the burden.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4130-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他对这次突如其来的变故毫无准备。",
+              "pinyin": "Tā duì zhè cì tūrúqílái de biàngù háo wú zhǔnbèi.",
+              "english": "He was wholly unprepared for this unexpected turn of events.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4143",
+          "hanzi": "嘿",
+          "pinyin": "hēi",
+          "meaning_en": "hey",
+          "primary_pos_id": "interjection",
+          "pos_ids": [
+            "interjection"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4143
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4143-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "嘿，等等我！",
+              "pinyin": "Hēi, děngděng wǒ!",
+              "english": "Hey, wait for me!",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4143-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "嘿的一声，他举起了那袋粮食。",
+              "pinyin": "Hēi de yīshēng, tā jǔqǐ le nà dài liángshi.",
+              "english": "With a heave, he lifted the sack of grain.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4217",
+          "hanzi": "即便",
+          "pinyin": "jíbiàn",
+          "meaning_en": "even if; even though; right away",
+          "primary_pos_id": "conjunction",
+          "pos_ids": [
+            "conjunction"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4217
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4217-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "即便是小孩子也能做到呢。",
+              "pinyin": "Jíbiàn shì xiǎoháizi yě néng zuòdào ne.",
+              "english": "Even a child can do it.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4217-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "即便遇到困难，她也没有放弃。",
+              "pinyin": "Jíbiàn yùdào kùnnan, tā yě méiyǒu fàngqì.",
+              "english": "She did not give up even when she encountered difficulties.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4279",
+          "hanzi": "较为",
+          "pinyin": "jiàowéi",
+          "meaning_en": "comparatively; relatively; fairly",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4279
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4279-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "哪个办法较为合适？",
+              "pinyin": "Nǎge bànfǎ jiàowéi héshì?",
+              "english": "Which approach is more suitable?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4279-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "该地区经济保持了较为稳定的增长。",
+              "pinyin": "Gāi dìqūjīngjì bǎochí le jiàowéi wěndìng de zēngzhǎng.",
+              "english": "The region's economy has maintained relatively stable growth.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4308",
+          "hanzi": "进而",
+          "pinyin": "jìn’ér",
+          "meaning_en": "and then; and thereby; and in turn",
+          "primary_pos_id": "conjunction",
+          "pos_ids": [
+            "conjunction"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4308
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4308-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你先看懂，进而才能解释。",
+              "pinyin": "Nǐ xiān kàndǒng, jìn’ér cáinéng jiěshì.",
+              "english": "Understand it first; then you can explain it.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4308-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "气温升高使冰雪融化，进而影响河流水量。",
+              "pinyin": "Qìwēn shēnggāo shǐ bīngxuě rónghuà, jìn’ér yǐngxiǎng héliú shuǐliàng.",
+              "english": "Rising temperatures melt snow and ice, which then affects river flows.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4339",
+          "hanzi": "就算",
+          "pinyin": "jiùsuàn",
+          "meaning_en": "(coll.) even if",
+          "primary_pos_id": "conjunction",
+          "pos_ids": [
+            "conjunction"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4339
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4339-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你就算不想做，也一定要做。",
+              "pinyin": "Nǐ jiùsuàn bùxiǎng zuò, yě yídìng yào zuò.",
+              "english": "You must do it even if you don't want to.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4339-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "就算没有人陪我，我也要去看这部电影。",
+              "pinyin": "Jiùsuàn méiyǒu rén péi wǒ, wǒ yě yào qù kàn zhè bù diànyǐng.",
+              "english": "Even if no one goes with me, I still want to see this movie.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4412",
+          "hanzi": "啦",
+          "pinyin": "la",
+          "meaning_en": "sentence-final particle, contraction of 了啊, indicating exclamation; particle placed after each item in a list of examples",
+          "primary_pos_id": "particle",
+          "pos_ids": [
+            "particle"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4412
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4412-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "饭做好啦，快来吃。",
+              "pinyin": "Fàn zuò hǎo la, kuài lái chī.",
+              "english": "Dinner's ready; come and eat.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4412-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "车终于到啦，乘客们松了一口气。",
+              "pinyin": "Chē zhōngyú dào la, chéngkè men sōng le yìkǒuqì.",
+              "english": "The bus had finally arrived, and the passengers breathed a sigh of relief.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4486",
+          "hanzi": "嘛",
+          "pinyin": "ma",
+          "meaning_en": "modal particle indicating that sth is obvious; particle indicating a pause for emphasis",
+          "primary_pos_id": "particle",
+          "pos_ids": [
+            "particle"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4486
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4486-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "慢慢来嘛，别着急。",
+              "pinyin": "Mànmànlái ma, bié zháojí.",
+              "english": "Take your time; there's no rush.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4486-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "遇到问题就商量嘛，他耐心地说。",
+              "pinyin": "Yùdào wèntí jiù shāngliang ma, tā nàixīn de shuō.",
+              "english": "When there's a problem, let's discuss it, he said patiently.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4528",
+          "hanzi": "明明",
+          "pinyin": "míngmíng",
+          "meaning_en": "obviously; plainly; undoubtedly",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "grammar-functions",
+          "topic_ids": [
+            "grammar-functions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4528
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4528-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我明明没招惹任何人。",
+              "pinyin": "Wǒ míngmíng méi zhāorě rènhé rén.",
+              "english": "I didn't ask to be abused.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4528-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他明明知道答案，却没有举手。",
+              "pinyin": "Tā míngmíng zhīdào dá'àn, què méiyǒu jǔshǒu.",
+              "english": "He clearly knew the answer but did not raise his hand.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 比方 (bǐfang)",
+        "explanation": "比方 (bǐfang) means “for instance; for example” (verb).",
+        "example_id": "ex-3649-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 不成 (bùchéng)",
+        "explanation": "不成 (bùchéng) means “cannot be; won't do; unsuccessful” (verb).",
+        "example_id": "ex-3675-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-3649-1",
+      "ex-3675-1",
+      "ex-3679-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 不料?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 不料 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 比方 (for instance) and 不成 (cannot be).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“比方”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“比方”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “bǐfang” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “for instance”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "不成",
+              "pinyin": "bùchéng",
+              "meaning_en": "cannot be"
+            },
+            {
+              "id": "b",
+              "hanzi": "不料",
+              "pinyin": "búliào",
+              "meaning_en": "unexpectedly"
+            },
+            {
+              "id": "c",
+              "hanzi": "比方",
+              "pinyin": "bǐfang",
+              "meaning_en": "for instance"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "比方 (bǐfang) means “for instance”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “cannot be”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "不料",
+              "pinyin": "búliào",
+              "meaning_en": "unexpectedly"
+            },
+            {
+              "id": "b",
+              "hanzi": "不成",
+              "pinyin": "bùchéng",
+              "meaning_en": "cannot be"
+            },
+            {
+              "id": "c",
+              "hanzi": "比方",
+              "pinyin": "bǐfang",
+              "meaning_en": "for instance"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "不成 (bùchéng) means “cannot be”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “unexpectedly”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "不料",
+              "pinyin": "búliào",
+              "meaning_en": "unexpectedly"
+            },
+            {
+              "id": "b",
+              "hanzi": "比方",
+              "pinyin": "bǐfang",
+              "meaning_en": "for instance"
+            },
+            {
+              "id": "c",
+              "hanzi": "不成",
+              "pinyin": "bùchéng",
+              "meaning_en": "cannot be"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "不料 (búliào) means “unexpectedly”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Grammar & Discourse",
+        "context_en": "Two advanced learners review how key grammar & discourse terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“比方”和“不成”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “bǐfang” hé “bùchéng”.",
+            "english": "Lately when discussing this topic, we often mention \"比方\" (for instance) and \"不成\" (cannot be)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“不料”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “búliào”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"不料\" (unexpectedly), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“不至于”和“趁”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “búzhìyú” hé “chèn” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"不至于\" (not to the extent of) and \"趁\" (to avail oneself of) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“除非”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “chúfēi” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"除非\" (only if (..., or otherwise, ...)) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 比方 / 不成",
+          "explanation_en": "Use 在……中 / 用……来 to situate 比方 (for instance) and 不成 (cannot be) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 比方 / 不成 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + bǐfang / bùchéng + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 比方 / 不成 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“比方”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “bǐfang” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"比方\" (for instance) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“不成”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “bùchéng”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"不成\" (cannot be), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 不料 / 不至于",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 不料 and 不至于 across registers.",
+          "pattern_hanzi": "不仅 + 不料 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + búliào + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 不料, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“不料”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “búliào” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"不料\" (unexpectedly) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“不至于”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “búzhìyú” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"不至于\" (not to the extent of) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 比方, 不成, 不料, 不至于, and 趁.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“比方”与“不成”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “bǐfang” yǔ “bùchéng” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"比方\" and \"不成\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 不料 (unexpectedly).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“不料”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “búliào” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"不料\" (unexpectedly)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 不至于 (not to the extent of).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“不至于”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “búzhìyú” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"不至于\" (not to the extent of) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 趁 (to avail oneself of).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“趁”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “chèn”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"趁\" (to avail oneself of) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Grammar & Discourse Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“比方”和“不成”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“不料”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “bǐfang” hé “bùchéng” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “búliào” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"比方\" and \"不成\" is very important. Many learners initially memorize only literal meanings while overlooking how \"不料\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“不至于”和“趁”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “búzhìyú” hé “chèn” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"不至于\" and \"趁\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 不料?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 不至于 and 趁 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 比方 and 不成 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“比方”和“不成”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “bǐfang” hé “bùchéng” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"比方\" and \"不成\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 不料 (unexpectedly).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“不料”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “búliào”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"不料\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 比方 (bǐfang) from 不成 (bùchéng) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Watch polyphonic characters and tone accuracy in this lesson, especially 得 (dé / de / děi) in 得以, 为 (wèi / wéi) in 较为.",
+      "review": {
+        "can_do": [
+          "Use 比方 and 不成 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 21 grammar & discourse terms."
+        ],
+        "entry_ids": [
+          3649,
+          3675,
+          3679,
+          3687,
+          3751,
+          3795,
+          3849,
+          3867,
+          3871,
+          3880,
+          3883,
+          4127,
+          4130,
+          4143,
+          4217,
+          4279,
+          4308,
+          4339,
+          4412,
+          4486,
+          4528
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-grammar-functions-1--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-grammar-functions-1--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-grammar-functions-1--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-grammar-functions-1--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 比方 / 不成",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-grammar-functions-1--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 不料 / 不至于",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-grammar-functions-1--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-grammar-functions-1--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-grammar-functions-1--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-grammar-functions-1--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-grammar-functions-1--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-grammar-functions-1--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-grammar-functions-1--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-grammar-functions-1--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-grammar-functions-1--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 不料?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-grammar-functions-1--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 比方 (for instance) and 不成 (cannot be).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-grammar-functions-1--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “for instance”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-grammar-functions-1--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “cannot be”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-grammar-functions-1--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “unexpectedly”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

@@ -1,0 +1,1711 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-numbers-quantities-3",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Numbers & Quantities: Part 3",
+    "subtitle": "Key vocabulary including 平方米, 扇, 升, 十足, 使劲",
+    "description": "Learn to discuss numbers & quantities in depth using 20 advanced terms such as 平方米, 扇, 升.",
+    "slug": "hsk6-numbers-quantities-3"
+  },
+  "classification": {
+    "primary_topic_id": "numbers-quantities",
+    "topic_ids": [
+      "numbers-quantities"
+    ],
+    "tags": [
+      "quantities",
+      "measures",
+      "data"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Recognize and use core numbers & quantities terms: 平方米, 扇, 升, 十足, 使劲, 数目, 艘.",
+    "Apply 天下, 限度, 限于, 相差, 样, 一身, 一一 accurately in formal and conversational contexts.",
+    "Integrate 涌现, 杂, 章, 株, 诸多, 总计 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "两": "Characters:两",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "五": "Characters:五",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "介": "Characters:介",
+    "仍": "Characters:仍",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "份": "Characters:份",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "俩": "Characters:俩",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "再": "Characters:再",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "加": "Characters:加",
+    "助": "Characters:助",
+    "劲": "Characters:劲",
+    "十": "Characters:十",
+    "千": "Characters:千",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "卷": "Characters:卷",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "受": "Characters:受",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "合": "Characters:合",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "员": "Characters:员",
+    "呢": "Characters:呢",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "品": "Characters:品",
+    "啄": "Characters:啄",
+    "器": "Characters:器",
+    "回": "Characters:回",
+    "因": "Characters:因",
+    "园": "Characters:园",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "域": "Characters:域",
+    "基": "Characters:基",
+    "境": "Characters:境",
+    "增": "Characters:增",
+    "士": "Characters:士",
+    "声": "Characters:声",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "头": "Characters:头",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "姓": "Characters:姓",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "安": "Characters:安",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "宾": "Characters:宾",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "居": "Characters:居",
+    "屋": "Characters:屋",
+    "展": "Characters:展",
+    "岁": "Characters:岁",
+    "工": "Characters:工",
+    "巧": "Characters:巧",
+    "差": "Characters:差",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "干": "Characters:干",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "幼": "Characters:幼",
+    "度": "Characters:度",
+    "庭": "Characters:庭",
+    "开": "Characters:开",
+    "弄": "Characters:弄",
+    "式": "Characters:式",
+    "当": "Characters:当",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "总": "Characters:总",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "扇": "Characters:扇",
+    "手": "Characters:手",
+    "打": "Characters:打",
+    "批": "Characters:批",
+    "把": "Characters:把",
+    "择": "Characters:择",
+    "按": "Characters:按",
+    "接": "Characters:接",
+    "推": "Characters:推",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "援": "Characters:援",
+    "搭": "Characters:搭",
+    "摆": "Characters:摆",
+    "收": "Characters:收",
+    "效": "Characters:效",
+    "救": "Characters:救",
+    "数": "Characters:数",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "朝": "Characters:朝",
+    "期": "Characters:期",
+    "木": "Characters:木",
+    "本": "Characters:本",
+    "杂": "Characters:杂",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "查": "Characters:查",
+    "标": "Characters:标",
+    "树": "Characters:树",
+    "校": "Characters:校",
+    "株": "Characters:株",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "桌": "Characters:桌",
+    "植": "Characters:植",
+    "楚": "Characters:楚",
+    "模": "Characters:模",
+    "次": "Characters:次",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "法": "Characters:法",
+    "泥": "Characters:泥",
+    "洁": "Characters:洁",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "浇": "Characters:浇",
+    "测": "Characters:测",
+    "海": "Characters:海",
+    "涌": "Characters:涌",
+    "液": "Characters:液",
+    "淋": "Characters:淋",
+    "清": "Characters:清",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "物": "Characters:物",
+    "特": "Characters:特",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "由": "Characters:由",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "癖": "Characters:癖",
+    "百": "Characters:百",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "着": "Characters:着",
+    "知": "Characters:知",
+    "研": "Characters:研",
+    "确": "Characters:确",
+    "秀": "Characters:秀",
+    "积": "Characters:积",
+    "究": "Characters:究",
+    "窗": "Characters:窗",
+    "章": "Characters:章",
+    "第": "Characters:第",
+    "等": "Characters:等",
+    "算": "Characters:算",
+    "箱": "Characters:箱",
+    "米": "Characters:米",
+    "系": "Characters:系",
+    "素": "Characters:素",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "绅": "Characters:绅",
+    "细": "Characters:细",
+    "终": "Characters:终",
+    "绍": "Characters:绍",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "绿": "Characters:绿",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "船": "Characters:船",
+    "艘": "Characters:艘",
+    "色": "Characters:色",
+    "苗": "Characters:苗",
+    "草": "Characters:草",
+    "菜": "Characters:菜",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "装": "Characters:装",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "规": "Characters:规",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "词": "Characters:词",
+    "诗": "Characters:诗",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "诸": "Characters:诸",
+    "读": "Characters:读",
+    "调": "Characters:调",
+    "谨": "Characters:谨",
+    "资": "Characters:资",
+    "赛": "Characters:赛",
+    "走": "Characters:走",
+    "赶": "Characters:赶",
+    "起": "Characters:起",
+    "足": "Characters:足",
+    "身": "Characters:身",
+    "轻": "Characters:轻",
+    "较": "Characters:较",
+    "达": "Characters:达",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "邻": "Characters:邻",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "金": "Characters:金",
+    "钱": "Characters:钱",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "闻": "Characters:闻",
+    "阅": "Characters:阅",
+    "际": "Characters:际",
+    "限": "Characters:限",
+    "院": "Characters:院",
+    "除": "Characters:除",
+    "难": "Characters:难",
+    "雨": "Characters:雨",
+    "静": "Characters:静",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "音": "Characters:音",
+    "项": "Characters:项",
+    "预": "Characters:预",
+    "题": "Characters:题",
+    "额": "Characters:额",
+    "驶": "Characters:驶",
+    "验": "Characters:验",
+    "高": "Characters:高",
+    "鸟": "Characters:鸟"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "20 HSK 6 words for numbers & quantities.",
+      "focus": "Master register, collocation, and nuanced usage for 平方米, 扇, and 升."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-4600",
+          "hanzi": "平方米",
+          "pinyin": "píngfāngmǐ",
+          "meaning_en": "square meter",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4600
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4600-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这间屋子有多少平方米？",
+              "pinyin": "Zhè jiān wūzi yǒu duōshao píngfāngmǐ?",
+              "english": "How many square meters is this room?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4600-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新增绿地面积达五千平方米。",
+              "pinyin": "Xīnzēng lǜdì miànjī dá wǔ qiān píngfāngmǐ.",
+              "english": "The new green space covers five thousand square meters.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4742",
+          "hanzi": "扇",
+          "pinyin": "shàn",
+          "meaning_en": "classifier for doors, windows etc",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4742
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4742-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把那扇窗打开吧。",
+              "pinyin": "Bǎ nà shàn chuāng dǎkāi ba.",
+              "english": "Open that window.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4742-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "一扇木窗朝着安静的庭院。",
+              "pinyin": "Yí shàn mùchuāng cháo zhe ānjìng de tíngyuàn.",
+              "english": "A wooden window faced the quiet courtyard.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4769",
+          "hanzi": "升",
+          "pinyin": "shēng",
+          "meaning_en": "liter (unit of volume)",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4769
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4769-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "再加一升水。",
+              "pinyin": "Zài jiā yī shēng shuǐ.",
+              "english": "Add another liter of water.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4769-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个容器最多能装五升液体。",
+              "pinyin": "Zhège róngqì zuìduō néng zhuāng wǔ shēng yètǐ.",
+              "english": "This container holds up to five liters of liquid.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4781",
+          "hanzi": "十足",
+          "pinyin": "shízú",
+          "meaning_en": "ample; complete; hundred percent",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4781
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4781-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我的邻居是个十足的洁癖。",
+              "pinyin": "Wǒ de línjū shì gè shízú de jiépǐ.",
+              "english": "My neighbor's a real mysophobe.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4781-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他看上去是一个十足的绅士。",
+              "pinyin": "Tā kànshangqu shì yīge shízú de shēnshì.",
+              "english": "He looks every inch a gentleman.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4795",
+          "hanzi": "使劲",
+          "pinyin": "shǐjìn",
+          "meaning_en": "to exert all one's strength",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4795
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4795-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "再使劲一点，就推开了。",
+              "pinyin": "Zài shǐjìn yì diǎn, jiù tuīkāi le.",
+              "english": "Push a little harder and it'll open.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4795-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "啄木鸟正在使劲地啄树干。",
+              "pinyin": "Zhuómùniǎo zhèngzài shǐjìn de zhuó shùgàn.",
+              "english": "The woodpecker is pecking the tree trunk vigorously.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4828",
+          "hanzi": "数目",
+          "pinyin": "shùmù",
+          "meaning_en": "amount; number",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4828
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4828-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "数目是不是不对？",
+              "pinyin": "Shùmù shìbushì bùduì?",
+              "english": "Is the number wrong?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4828-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员核对了箱子的数目。",
+              "pinyin": "Gōngzuòrényuán héduì le xiāngzi de shùmù.",
+              "english": "Staff checked the number of boxes.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4844",
+          "hanzi": "艘",
+          "pinyin": "sōu",
+          "meaning_en": "classifier for ships",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4844
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4844-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那艘船开走了吗？",
+              "pinyin": "Nà sōu chuán kāizǒu le ma?",
+              "english": "Has that ship left?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4844-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "两艘救援船驶向事发海域。",
+              "pinyin": "Liǎng sōu jiùyuán chuán shǐxiàng shì fā hǎiyù.",
+              "english": "Two rescue vessels headed toward the waters where the incident occurred.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4891",
+          "hanzi": "天下",
+          "pinyin": "tiānxià",
+          "meaning_en": "land under heaven; the whole world; the whole of China",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4891
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4891-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "天下还有这么巧的事！",
+              "pinyin": "Tiānxià háiyǒu zhème qiǎo de shì!",
+              "english": "What an extraordinary coincidence in this world!",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4891-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这位诗人的作品闻名天下。",
+              "pinyin": "Zhèwèi shīrén de zuòpǐn wénmíng tiānxià.",
+              "english": "This poet's works are known throughout the world.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5029",
+          "hanzi": "限度",
+          "pinyin": "xiàndù",
+          "meaning_en": "limit",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5029
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5029-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我知道我的限度。",
+              "pinyin": "Wǒ zhīdào wǒ de xiàndù.",
+              "english": "I know my limitations.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5029-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "人的体力终究有一定限度。",
+              "pinyin": "Rén de tǐlì zhōngjiū yǒu yídìng xiàndù.",
+              "english": "Human physical strength ultimately has its limits.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5030",
+          "hanzi": "限于",
+          "pinyin": "xiànyú",
+          "meaning_en": "to be limited to; to be confined to",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5030
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5030-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "名额只限于本校学生吗？",
+              "pinyin": "Míng’é zhǐ xiànyú běn xiào xuéshēng ma?",
+              "english": "Are places limited to students at this school?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5030-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "由于资金限于现有预算，项目规模较小。",
+              "pinyin": "Yóuyú zījīn xiànyú xiànyǒu yùsuàn, xiàngmù guīmó jiào xiǎo.",
+              "english": "The project is small because funding is limited to the existing budget.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5034",
+          "hanzi": "相差",
+          "pinyin": "xiāngchà",
+          "meaning_en": "to differ",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5034
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5034-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "咱俩相差几岁？",
+              "pinyin": "Zánliǎ xiāngchà jǐsuì?",
+              "english": "How many years apart are we?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5034-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "两个样本的测量结果相差很小。",
+              "pinyin": "Liǎng gè yàngběn de cèliáng jiéguǒ xiāngchà hěn xiǎo.",
+              "english": "The measurements of the two samples differed only slightly.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5125",
+          "hanzi": "样",
+          "pinyin": "yàng",
+          "meaning_en": "classifier: kind, type",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5125
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5125-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这两样我都想买。",
+              "pinyin": "Zhè liǎng yàng wǒ dōu xiǎng mǎi.",
+              "english": "I'd like to buy both of these things.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5125-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "桌上摆着三样当地的特色点心。",
+              "pinyin": "Zhuō shàng bǎi zhe sān yàng dāngdì de tèsè diǎnxin.",
+              "english": "Three kinds of local specialty pastries were set on the table.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5145",
+          "hanzi": "一身",
+          "pinyin": "yìshēn",
+          "meaning_en": "whole body; from head to toe; single person",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5145
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5145-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你怎么弄得一身都是泥？",
+              "pinyin": "Nǐ zěnme nòng de yìshēn dōu shì ní?",
+              "english": "How did you get covered in mud?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5145-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他淋了一身雨，仍然按时赶到。",
+              "pinyin": "Tā lín le yìshēn yǔ, réngrán ànshí gǎndào.",
+              "english": "He was drenched in the rain but still arrived on time.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5150",
+          "hanzi": "一一",
+          "pinyin": "yīyī",
+          "meaning_en": "one by one; one after another",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5150
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5150-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这些问题我们一一讨论吧。",
+              "pinyin": "Zhèxiē wèntí wǒmen yīyī tǎolùn ba.",
+              "english": "Let's discuss these questions one by one.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5150-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员一一核对了来宾的姓名。",
+              "pinyin": "Gōngzuòrényuán yīyī héduì le láibīn de xìngmíng.",
+              "english": "Staff checked the guests' names one by one.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5191",
+          "hanzi": "涌现",
+          "pinyin": "yǒngxiàn",
+          "meaning_en": "to emerge in large numbers; to spring up; to emerge prominently",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5191
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5191-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "最近涌现了不少新作品。",
+              "pinyin": "Zuìjìn yǒngxiàn le bùshǎo xīnzuò pǐn.",
+              "english": "Many new works have appeared recently.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5191-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "比赛中涌现出一批优秀的年轻选手。",
+              "pinyin": "Bǐsài zhōng yǒngxiàn chū yī pī yōuxiù de niánqīng xuǎnshǒu.",
+              "english": "A group of outstanding young contestants emerged during the competition.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5238",
+          "hanzi": "杂",
+          "pinyin": "zá",
+          "meaning_en": "mixed; miscellaneous; various",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5238
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5238-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里的声音太杂了。",
+              "pinyin": "Zhèlǐ de shēngyīn tài zá le.",
+              "english": "There's too much mixed noise here.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5238-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他清除了菜园里的杂草。",
+              "pinyin": "Tā qīngchú le càiyuán lǐ de zá cǎo.",
+              "english": "He removed the weeds from the vegetable garden.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5265",
+          "hanzi": "章",
+          "pinyin": "zhāng",
+          "meaning_en": "chapter; section; clause",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5265
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5265-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你读到第几章了？",
+              "pinyin": "Nǐ dú dào dì jǐ zhāng le?",
+              "english": "Which chapter have you reached?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5265-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "本章介绍实验的基本方法。",
+              "pinyin": "Běn zhāng jièshào shíyàn de jīběn fāngfǎ.",
+              "english": "This chapter introduces the basic experimental methods.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5342",
+          "hanzi": "株",
+          "pinyin": "zhū",
+          "meaning_en": "classifier for trees or plants",
+          "primary_pos_id": "classifier",
+          "pos_ids": [
+            "classifier"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5342
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5342-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这株植物要每天浇水吗？",
+              "pinyin": "Zhè zhū zhíwù yào měitiān jiāoshuǐ ma?",
+              "english": "Does this plant need watering every day?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5342-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究人员标记了每一株幼苗。",
+              "pinyin": "Yánjiū rényuán biāojì le měi yī zhū yòumiáo.",
+              "english": "The researchers labeled every seedling.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5343",
+          "hanzi": "诸多",
+          "pinyin": "zhūduō",
+          "meaning_en": "(used for abstract things) a good deal, a lot of",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5343
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5343-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这件事还有诸多问题呢。",
+              "pinyin": "Zhè jiàn shì háiyǒu zhūduō wèntí ne.",
+              "english": "There are still many issues with this matter.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5343-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究受到资金不足等诸多因素的限制。",
+              "pinyin": "Yánjiū shòudào zījīn bùzú děng zhūduō yīnsù de xiànzhì.",
+              "english": "The research was limited by many factors, including insufficient funding.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5388",
+          "hanzi": "总计",
+          "pinyin": "zǒngjì",
+          "meaning_en": "(grand) total",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "numbers-quantities",
+          "topic_ids": [
+            "numbers-quantities"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5388
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5388-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这些总计多少钱？",
+              "pinyin": "Zhèxiē zǒngjì duōshao qián?",
+              "english": "How much do these cost in total?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5388-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "本次调查总计收回了五百份问卷。",
+              "pinyin": "Běn cì diàochá zǒngjì shōuhuí le wǔ bǎi fèn wènjuàn.",
+              "english": "The survey collected a total of five hundred questionnaires.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 平方米 (píngfāngmǐ)",
+        "explanation": "平方米 (píngfāngmǐ) means “square meter” (classifier).",
+        "example_id": "ex-4600-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 扇 (shàn)",
+        "explanation": "扇 (shàn) means “classifier for doors, windows etc” (classifier).",
+        "example_id": "ex-4742-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-4600-1",
+      "ex-4742-1",
+      "ex-4769-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 升?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 升 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 平方米 (square meter) and 扇 (classifier for doors, windows etc).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“平方米”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“平方米”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “píngfāngmǐ” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “square meter”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "扇",
+              "pinyin": "shàn",
+              "meaning_en": "classifier for doors, windows etc"
+            },
+            {
+              "id": "b",
+              "hanzi": "升",
+              "pinyin": "shēng",
+              "meaning_en": "liter (unit of volume)"
+            },
+            {
+              "id": "c",
+              "hanzi": "平方米",
+              "pinyin": "píngfāngmǐ",
+              "meaning_en": "square meter"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "平方米 (píngfāngmǐ) means “square meter”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “classifier for doors, windows etc”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "升",
+              "pinyin": "shēng",
+              "meaning_en": "liter (unit of volume)"
+            },
+            {
+              "id": "b",
+              "hanzi": "扇",
+              "pinyin": "shàn",
+              "meaning_en": "classifier for doors, windows etc"
+            },
+            {
+              "id": "c",
+              "hanzi": "平方米",
+              "pinyin": "píngfāngmǐ",
+              "meaning_en": "square meter"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "扇 (shàn) means “classifier for doors, windows etc”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “liter (unit of volume)”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "升",
+              "pinyin": "shēng",
+              "meaning_en": "liter (unit of volume)"
+            },
+            {
+              "id": "b",
+              "hanzi": "平方米",
+              "pinyin": "píngfāngmǐ",
+              "meaning_en": "square meter"
+            },
+            {
+              "id": "c",
+              "hanzi": "扇",
+              "pinyin": "shàn",
+              "meaning_en": "classifier for doors, windows etc"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "升 (shēng) means “liter (unit of volume)”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Numbers & Quantities",
+        "context_en": "Two advanced learners review how key numbers & quantities terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“平方米”和“扇”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “píngfāngmǐ” hé “shàn”.",
+            "english": "Lately when discussing this topic, we often mention \"平方米\" (square meter) and \"扇\" (classifier for doors, windows etc)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“升”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “shēng”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"升\" (liter (unit of volume)), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“十足”和“使劲”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “shízú” hé “shǐjìn” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"十足\" (ample) and \"使劲\" (to exert all one's strength) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“数目”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “shùmù” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"数目\" (amount) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 平方米 / 扇",
+          "explanation_en": "Use 在……中 / 用……来 to situate 平方米 (square meter) and 扇 (classifier for doors, windows etc) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 平方米 / 扇 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + píngfāngmǐ / shàn + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 平方米 / 扇 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“平方米”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “píngfāngmǐ” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"平方米\" (square meter) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“扇”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “shàn”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"扇\" (classifier for doors, windows etc), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 升 / 十足",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 升 and 十足 across registers.",
+          "pattern_hanzi": "不仅 + 升 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + shēng + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 升, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“升”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “shēng” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"升\" (liter (unit of volume)) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“十足”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “shízú” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"十足\" (ample) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 平方米, 扇, 升, 十足, and 使劲.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“平方米”与“扇”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “píngfāngmǐ” yǔ “shàn” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"平方米\" and \"扇\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 升 (liter (unit of volume)).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“升”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “shēng” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"升\" (liter (unit of volume))."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 十足 (ample).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“十足”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “shízú” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"十足\" (ample) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 使劲 (to exert all one's strength).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“使劲”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “shǐjìn”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"使劲\" (to exert all one's strength) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Numbers & Quantities Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“平方米”和“扇”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“升”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “píngfāngmǐ” hé “shàn” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “shēng” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"平方米\" and \"扇\" is very important. Many learners initially memorize only literal meanings while overlooking how \"升\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“十足”和“使劲”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “shízú” hé “shǐjìn” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"十足\" and \"使劲\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 升?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 十足 and 使劲 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 平方米 and 扇 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“平方米”和“扇”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “píngfāngmǐ” hé “shàn” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"平方米\" and \"扇\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 升 (liter (unit of volume)).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“升”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “shēng”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"升\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 平方米 (píngfāngmǐ) from 扇 (shàn) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Watch polyphonic characters and tone accuracy in this lesson, especially 数 (shù / shǔ) in 数目.",
+      "review": {
+        "can_do": [
+          "Use 平方米 and 扇 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 20 numbers & quantities terms."
+        ],
+        "entry_ids": [
+          4600,
+          4742,
+          4769,
+          4781,
+          4795,
+          4828,
+          4844,
+          4891,
+          5029,
+          5030,
+          5034,
+          5125,
+          5145,
+          5150,
+          5191,
+          5238,
+          5265,
+          5342,
+          5343,
+          5388
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-numbers-quantities-3--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-numbers-quantities-3--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-numbers-quantities-3--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-numbers-quantities-3--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 平方米 / 扇",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-numbers-quantities-3--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 升 / 十足",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-numbers-quantities-3--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-numbers-quantities-3--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-numbers-quantities-3--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-numbers-quantities-3--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-numbers-quantities-3--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-numbers-quantities-3--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-numbers-quantities-3--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-numbers-quantities-3--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-numbers-quantities-3--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 升?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-numbers-quantities-3--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 平方米 (square meter) and 扇 (classifier for doors, windows etc).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-numbers-quantities-3--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “square meter”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-numbers-quantities-3--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “classifier for doors, windows etc”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-numbers-quantities-3--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “liter (unit of volume)”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

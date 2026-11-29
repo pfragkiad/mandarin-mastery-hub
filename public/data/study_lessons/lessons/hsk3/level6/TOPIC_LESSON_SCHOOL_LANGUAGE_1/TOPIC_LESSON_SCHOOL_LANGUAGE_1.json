@@ -1,0 +1,1658 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-school-language-1",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Education & Language: Part 1",
+    "subtitle": "Key vocabulary including 案例, 必修, 编写, 补课, 补习",
+    "description": "Learn to discuss education & language in depth using 19 advanced terms such as 案例, 必修, 编写.",
+    "slug": "hsk6-school-language-1"
+  },
+  "classification": {
+    "primary_topic_id": "school-language",
+    "topic_ids": [
+      "school-language"
+    ],
+    "tags": [
+      "education",
+      "study",
+      "language"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Recognize and use core education & language terms: 案例, 必修, 编写, 补课, 补习, 布置, 初等.",
+    "Apply 传授, 导师, 得知, 方言, 辅导, 附件, 高等 accurately in formal and conversational contexts.",
+    "Integrate 稿件, 稿子, 好学, 讲解, 解答 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "业": "Characters:业",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "举": "Characters:举",
+    "么": "Characters:么",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "二": "Characters:二",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "介": "Characters:介",
+    "从": "Characters:从",
+    "仔": "Characters:仔",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "份": "Characters:份",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "传": "Characters:传",
+    "伦": "Characters:伦",
+    "位": "Characters:位",
+    "低": "Characters:低",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "例": "Characters:例",
+    "保": "Characters:保",
+    "信": "Characters:信",
+    "修": "Characters:修",
+    "倒": "Characters:倒",
+    "假": "Characters:假",
+    "傅": "Characters:傅",
+    "先": "Characters:先",
+    "克": "Characters:克",
+    "免": "Characters:免",
+    "共": "Characters:共",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "写": "Characters:写",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "划": "Characters:划",
+    "列": "Characters:列",
+    "初": "Characters:初",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "加": "Characters:加",
+    "助": "Characters:助",
+    "勤": "Characters:勤",
+    "区": "Characters:区",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "历": "Characters:历",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "及": "Characters:及",
+    "发": "Characters:发",
+    "受": "Characters:受",
+    "口": "Characters:口",
+    "古": "Characters:古",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "史": "Characters:史",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "告": "Characters:告",
+    "和": "Characters:和",
+    "喜": "Characters:喜",
+    "因": "Characters:因",
+    "困": "Characters:困",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坏": "Characters:坏",
+    "基": "Characters:基",
+    "塔": "Characters:塔",
+    "境": "Characters:境",
+    "备": "Characters:备",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "奋": "Characters:奋",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "实": "Characters:实",
+    "审": "Characters:审",
+    "客": "Characters:客",
+    "室": "Characters:室",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "导": "Characters:导",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "居": "Characters:居",
+    "展": "Characters:展",
+    "差": "Characters:差",
+    "己": "Characters:己",
+    "已": "Characters:已",
+    "布": "Characters:布",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "并": "Characters:并",
+    "应": "Characters:应",
+    "度": "Characters:度",
+    "式": "Characters:式",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "德": "Characters:德",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忘": "Characters:忘",
+    "念": "Characters:念",
+    "忽": "Characters:忽",
+    "思": "Characters:思",
+    "息": "Characters:息",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "所": "Characters:所",
+    "手": "Characters:手",
+    "把": "Characters:把",
+    "投": "Characters:投",
+    "报": "Characters:报",
+    "择": "Characters:择",
+    "指": "Characters:指",
+    "授": "Characters:授",
+    "排": "Characters:排",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "撒": "Characters:撒",
+    "擅": "Characters:擅",
+    "改": "Characters:改",
+    "放": "Characters:放",
+    "效": "Characters:效",
+    "教": "Characters:教",
+    "数": "Characters:数",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "材": "Characters:材",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "校": "Characters:校",
+    "核": "Characters:核",
+    "案": "Characters:案",
+    "楚": "Characters:楚",
+    "概": "Characters:概",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "死": "Characters:死",
+    "段": "Characters:段",
+    "毕": "Characters:毕",
+    "毫": "Characters:毫",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "消": "Characters:消",
+    "深": "Characters:深",
+    "清": "Characters:清",
+    "游": "Characters:游",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "爱": "Characters:爱",
+    "特": "Characters:特",
+    "独": "Characters:独",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "由": "Characters:由",
+    "申": "Characters:申",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "知": "Characters:知",
+    "研": "Characters:研",
+    "础": "Characters:础",
+    "确": "Characters:确",
+    "科": "Characters:科",
+    "积": "Characters:积",
+    "程": "Characters:程",
+    "稿": "Characters:稿",
+    "究": "Characters:究",
+    "立": "Characters:立",
+    "章": "Characters:章",
+    "第": "Characters:第",
+    "等": "Characters:等",
+    "答": "Characters:答",
+    "篇": "Characters:篇",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "绍": "Characters:绍",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "编": "Characters:编",
+    "缺": "Characters:缺",
+    "置": "Characters:置",
+    "群": "Characters:群",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "育": "Characters:育",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "艺": "Characters:艺",
+    "英": "Characters:英",
+    "衔": "Characters:衔",
+    "补": "Characters:补",
+    "表": "Characters:表",
+    "被": "Characters:被",
+    "装": "Characters:装",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "视": "Characters:视",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "言": "Characters:言",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "议": "Characters:议",
+    "讯": "Characters:讯",
+    "记": "Characters:记",
+    "讲": "Characters:讲",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "课": "Characters:课",
+    "谁": "Characters:谁",
+    "谨": "Characters:谨",
+    "起": "Characters:起",
+    "辅": "Characters:辅",
+    "辑": "Characters:辑",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "逊": "Characters:逊",
+    "逐": "Characters:逐",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "邮": "Characters:邮",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "阅": "Characters:阅",
+    "附": "Characters:附",
+    "际": "Characters:际",
+    "难": "Characters:难",
+    "青": "Characters:青",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "须": "Characters:须",
+    "题": "Characters:题",
+    "验": "Characters:验",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "19 HSK 6 words for education & language.",
+      "focus": "Master register, collocation, and nuanced usage for 案例, 必修, and 编写."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-3603",
+          "hanzi": "案例",
+          "pinyin": "ànlì",
+          "meaning_en": "case; example",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3603
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3603-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你能举个案例吗？",
+              "pinyin": "Nǐ néng jǔ gè ànlì ma?",
+              "english": "Could you give an example case?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3603-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这份报告分析了三个真实案例。",
+              "pinyin": "Zhè fèn bàogào fēnxī le sān gè zhēnshí ànlì.",
+              "english": "This report analyzes three real cases.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3651",
+          "hanzi": "必修",
+          "pinyin": "bìxiū",
+          "meaning_en": "required; compulsory (course)",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3651
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3651-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是必修课，不能不去。",
+              "pinyin": "Zhè shì bìxiū kè, bù néng bú qù.",
+              "english": "This is a required class; you have to attend.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3651-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "该课程被列为所有新生的必修科目。",
+              "pinyin": "Gāi kèchéng bèi liè wèi suǒyǒu xīnshēng de bìxiū kēmù.",
+              "english": "The course is listed as compulsory for all incoming students.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3656",
+          "hanzi": "编写",
+          "pinyin": "biānxiě",
+          "meaning_en": "to compile and write",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3656
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3656-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "她正在编写一本教材。",
+              "pinyin": "Tā zhèngzài biānxiě yì běn jiàocái.",
+              "english": "She's writing a textbook.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3656-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "教师共同编写了这本教材。",
+              "pinyin": "Jiàoshī gòngtóng biānxiě le zhè běn jiàocái.",
+              "english": "The teachers wrote this textbook together.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3669",
+          "hanzi": "补课",
+          "pinyin": "bǔkè",
+          "meaning_en": "to make up missed classes",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3669
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3669-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我明天要去补课。",
+              "pinyin": "Wǒ míngtiān yào qù bǔkè.",
+              "english": "I have to attend a make-up class tomorrow.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3669-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校为缺课的学生安排了补课。",
+              "pinyin": "Xuéxiào wèi quēkè de xuéshēng ānpái le bǔkè.",
+              "english": "The school arranged extra lessons for students who had missed classes.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3671",
+          "hanzi": "补习",
+          "pinyin": "bǔxí",
+          "meaning_en": "to take remedial classes; tutor",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3671
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3671-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "她放学后还要补习英语。",
+              "pinyin": "Tā fàngxué hòu hái yào bǔxí Yīngyǔ.",
+              "english": "She has extra English lessons after school.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3671-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "部分学生利用假期补习基础课程。",
+              "pinyin": "Bùfen xuéshēng lìyòng jiàqī bǔxí jīchǔ kèchéng.",
+              "english": "Some students use the holidays to take remedial classes in core subjects.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3689",
+          "hanzi": "布置",
+          "pinyin": "bùzhì",
+          "meaning_en": "to arrange; assign; decorate",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3689
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3689-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "老师布置了什么作业？",
+              "pinyin": "Lǎoshī bùzhì le shénme zuòyè?",
+              "english": "What homework did the teacher assign?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3689-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "会议室已提前布置完毕，相关设备也已安装。",
+              "pinyin": "Huìyì shì yǐ tíqián bùzhì wánbì, xiāngguān shèbèi yě yǐ ānzhuāng.",
+              "english": "The meeting room had been arranged in advance, and the relevant equipment installed.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3793",
+          "hanzi": "初等",
+          "pinyin": "chūděng",
+          "meaning_en": "elementary (i.e. easy)",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3793
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3793-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你学过初等数学吗？",
+              "pinyin": "Nǐ xué guò chūděng shùxué ma?",
+              "english": "Have you studied elementary mathematics?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3793-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "本书介绍初等几何的基本概念。",
+              "pinyin": "Běn shū jièshào chūděng jǐhé de jīběngàiniàn.",
+              "english": "This book introduces the basic concepts of elementary geometry.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3805",
+          "hanzi": "传授",
+          "pinyin": "chuánshòu",
+          "meaning_en": "to impart; to pass on; to teach",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3805
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3805-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这门手艺是谁传授的？",
+              "pinyin": "Zhè mén shǒuyì shì shuí chuánshòu de?",
+              "english": "Who taught you this craft?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3805-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "师傅毫无保留地传授了自己的经验。",
+              "pinyin": "Shīfu háowúbǎoliú de chuánshòu le zìjǐ de jīngyàn.",
+              "english": "The master passed on his experience without reservation.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3876",
+          "hanzi": "导师",
+          "pinyin": "dǎoshī",
+          "meaning_en": "tutor; teacher; academic advisor",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3876
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3876-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他是数学系的导师。",
+              "pinyin": "Tā shì shùxué xì de dǎoshī.",
+              "english": "He is a tutor for the math department.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3876-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "导师指导学生修改研究计划。",
+              "pinyin": "Dǎoshī zhǐdǎo xuéshēng xiūgǎi yánjiū jìhuà.",
+              "english": "The supervisor guided the student in revising the research plan.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3884",
+          "hanzi": "得知",
+          "pinyin": "dézhī",
+          "meaning_en": "to find out; to learn of",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3884
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3884-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我是倒数第二个得知这个坏消息的。",
+              "pinyin": "Wǒ shì dàoshù dì'èr gè dézhī zhège huài xiāoxi de.",
+              "english": "I was the second to last person to hear the bad news.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3884-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她读了信，由此得知他的死讯。",
+              "pinyin": "Tā dú le xìn, yóu cǐ dézhī tā de sǐxùn.",
+              "english": "She read the letter, and so she came to learn that he was dead.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3971",
+          "hanzi": "方言",
+          "pinyin": "fāngyán",
+          "meaning_en": "topolect; dialect",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3971
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3971-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你认为这是语言还是方言？",
+              "pinyin": "Nǐ rènwéi zhè shì yǔyán háishi fāngyán?",
+              "english": "Do you think this is a language or a dialect?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3971-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "德伦特方言是低地撒克逊地区的一个方言群。",
+              "pinyin": "Délúntè fāngyán shì dīdì sākèxùn dìqū de yīge fāngyán qún.",
+              "english": "Drents is a group of variants of the Low Saxon regional language.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4005",
+          "hanzi": "辅导",
+          "pinyin": "fǔdǎo",
+          "meaning_en": "to guide; to mentor; to counsel; to coach; to tutor",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4005
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4005-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你能辅导我的数学吗？",
+              "pinyin": "Nǐ néng fǔdǎo wǒ de shùxué ma?",
+              "english": "Can you tutor me in mathematics?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4005-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校为新生安排了课后辅导。",
+              "pinyin": "Xuéxiào wèi xīnshēng ānpái le kè hòu fǔdǎo.",
+              "english": "The school arranged after-school tutoring for new students.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4008",
+          "hanzi": "附件",
+          "pinyin": "fùjiàn",
+          "meaning_en": "appendix (in a document); enclosure (accompanying a document); (email) attachment",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4008
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4008-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别忘了看邮件附件。",
+              "pinyin": "Bié wàng le kàn yóujiàn fùjiàn.",
+              "english": "Don't forget to look at the email attachment.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4008-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "申请表及相关附件须一并提交。",
+              "pinyin": "Shēnqǐngbiǎo jí xiāngguān fùjiàn xū yībìng tíjiāo.",
+              "english": "The application form and its attachments must be submitted together.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4032",
+          "hanzi": "高等",
+          "pinyin": "gāoděng",
+          "meaning_en": "high-level; higher (animals, education etc); advanced (math etc)",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4032
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4032-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你想接受高等教育吗？",
+              "pinyin": "Nǐ xiǎng jiēshòu gāoděng jiàoyù ma?",
+              "english": "Do you want to pursue higher education?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4032-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "高等教育应重视学生的独立思考。",
+              "pinyin": "Gāoděng jiàoyù yīng zhòngshì xuéshēng de dúlì sīkǎo.",
+              "english": "Higher education should value students' independent thinking.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4039",
+          "hanzi": "稿件",
+          "pinyin": "gǎojiàn",
+          "meaning_en": "piece of writing submitted for publication; manuscript; article",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4039
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4039-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "稿件改完了吗？",
+              "pinyin": "Gǎojiàn gǎi wánle ma?",
+              "english": "Have you finished revising the manuscript?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4039-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "编辑仔细审阅了投稿者的稿件。",
+              "pinyin": "Biānjí zǐxì shěnyuè le tóugǎo zhě de gǎojiàn.",
+              "english": "The editor carefully reviewed the contributor's manuscript.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4040",
+          "hanzi": "稿子",
+          "pinyin": "gǎozi",
+          "meaning_en": "draft of a document; script; manuscript",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4040
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4040-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "稿子写完可以给我看看吗？",
+              "pinyin": "Gǎozi xiě wán kěyǐ gěi wǒ kànkàn ma?",
+              "english": "May I see your draft when it's finished?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4040-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "编辑认真修改了这篇稿子。",
+              "pinyin": "Biānjí rènzhēn xiūgǎi le zhè piān gǎozi.",
+              "english": "The editor carefully revised the manuscript.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4136",
+          "hanzi": "好学",
+          "pinyin": "hàoxué",
+          "meaning_en": "eager to study; studious; erudite",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4136
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4136-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他从小就好学。",
+              "pinyin": "Tā cóngxiǎo jiù hàoxué.",
+              "english": "He has loved learning since childhood.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4136-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这位勤奋好学的青年深受老师喜爱。",
+              "pinyin": "Zhèwèi qínfèn hàoxué de qīngnián shēnshòu lǎoshī xǐ’ài.",
+              "english": "This diligent, eager-to-learn young person was well liked by the teachers.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4265",
+          "hanzi": "讲解",
+          "pinyin": "jiǎngjiě",
+          "meaning_en": "to explain",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4265
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4265-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "给他讲解一下你的困境。",
+              "pinyin": "Gěi tā jiǎngjiě yíxià nǐ de kùnjìng.",
+              "english": "Explain to him the difficult situation you are in.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4265-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "导游为游客讲解古塔的历史。",
+              "pinyin": "Dǎoyóu wèi yóukè jiǎngjiě gǔtǎ de lìshǐ.",
+              "english": "The guide explained the ancient tower's history to the visitors.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4293",
+          "hanzi": "解答",
+          "pinyin": "jiědá",
+          "meaning_en": "to solve (a problem); to resolve (a difficulty); to provide an answer",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "school-language",
+          "topic_ids": [
+            "school-language"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4293
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4293-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他擅长解答数学难题。",
+              "pinyin": "Tā shàncháng jiědá shùxué nántí.",
+              "english": "He is good at solving complicated mathematical problems.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4293-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "专家逐一解答了居民提出的问题。",
+              "pinyin": "Zhuānjiā zhúyī jiědá le jūmín tíchū de wèntí.",
+              "english": "Experts answered the residents' questions one by one.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 案例 (ànlì)",
+        "explanation": "案例 (ànlì) means “case; example” (noun).",
+        "example_id": "ex-3603-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 必修 (bìxiū)",
+        "explanation": "必修 (bìxiū) means “required; compulsory (course)” (adjective).",
+        "example_id": "ex-3651-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-3603-1",
+      "ex-3651-1",
+      "ex-3656-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 编写?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 编写 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 案例 (case) and 必修 (required).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“案例”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“案例”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “ànlì” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “case”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "必修",
+              "pinyin": "bìxiū",
+              "meaning_en": "required"
+            },
+            {
+              "id": "b",
+              "hanzi": "编写",
+              "pinyin": "biānxiě",
+              "meaning_en": "to compile and write"
+            },
+            {
+              "id": "c",
+              "hanzi": "案例",
+              "pinyin": "ànlì",
+              "meaning_en": "case"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "案例 (ànlì) means “case”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “required”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "编写",
+              "pinyin": "biānxiě",
+              "meaning_en": "to compile and write"
+            },
+            {
+              "id": "b",
+              "hanzi": "必修",
+              "pinyin": "bìxiū",
+              "meaning_en": "required"
+            },
+            {
+              "id": "c",
+              "hanzi": "案例",
+              "pinyin": "ànlì",
+              "meaning_en": "case"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "必修 (bìxiū) means “required”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “to compile and write”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "编写",
+              "pinyin": "biānxiě",
+              "meaning_en": "to compile and write"
+            },
+            {
+              "id": "b",
+              "hanzi": "案例",
+              "pinyin": "ànlì",
+              "meaning_en": "case"
+            },
+            {
+              "id": "c",
+              "hanzi": "必修",
+              "pinyin": "bìxiū",
+              "meaning_en": "required"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "编写 (biānxiě) means “to compile and write”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Education & Language",
+        "context_en": "Two advanced learners review how key education & language terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“案例”和“必修”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “ànlì” hé “bìxiū”.",
+            "english": "Lately when discussing this topic, we often mention \"案例\" (case) and \"必修\" (required)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“编写”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “biānxiě”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"编写\" (to compile and write), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“补课”和“补习”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “bǔkè” hé “bǔxí” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"补课\" (to make up missed classes) and \"补习\" (to take remedial classes) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“布置”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “bùzhì” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"布置\" (to arrange) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 案例 / 必修",
+          "explanation_en": "Use 在……中 / 用……来 to situate 案例 (case) and 必修 (required) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 案例 / 必修 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + ànlì / bìxiū + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 案例 / 必修 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“案例”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “ànlì” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"案例\" (case) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“必修”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “bìxiū”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"必修\" (required), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 编写 / 补课",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 编写 and 补课 across registers.",
+          "pattern_hanzi": "不仅 + 编写 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + biānxiě + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 编写, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“编写”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “biānxiě” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"编写\" (to compile and write) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“补课”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “bǔkè” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"补课\" (to make up missed classes) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 案例, 必修, 编写, 补课, and 补习.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“案例”与“必修”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “ànlì” yǔ “bìxiū” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"案例\" and \"必修\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 编写 (to compile and write).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“编写”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “biānxiě” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"编写\" (to compile and write)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 补课 (to make up missed classes).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“补课”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “bǔkè” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"补课\" (to make up missed classes) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 补习 (to take remedial classes).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“补习”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “bǔxí”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"补习\" (to take remedial classes) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Education & Language Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“案例”和“必修”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“编写”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “ànlì” hé “bìxiū” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “biānxiě” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"案例\" and \"必修\" is very important. Many learners initially memorize only literal meanings while overlooking how \"编写\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“补课”和“补习”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “bǔkè” hé “bǔxí” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"补课\" and \"补习\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 编写?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 补课 and 补习 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 案例 and 必修 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“案例”和“必修”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “ànlì” hé “bìxiū” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"案例\" and \"必修\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 编写 (to compile and write).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“编写”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “biānxiě”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"编写\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 案例 (ànlì) from 必修 (bìxiū) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Watch polyphonic characters and tone accuracy in this lesson, especially 传 (chuán / zhuàn) in 传授, 得 (dé / de / děi) in 得知.",
+      "review": {
+        "can_do": [
+          "Use 案例 and 必修 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 19 education & language terms."
+        ],
+        "entry_ids": [
+          3603,
+          3651,
+          3656,
+          3669,
+          3671,
+          3689,
+          3793,
+          3805,
+          3876,
+          3884,
+          3971,
+          4005,
+          4008,
+          4032,
+          4039,
+          4040,
+          4136,
+          4265,
+          4293
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-school-language-1--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-school-language-1--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-school-language-1--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-school-language-1--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 案例 / 必修",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-school-language-1--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 编写 / 补课",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-school-language-1--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-school-language-1--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-school-language-1--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-school-language-1--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-school-language-1--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-school-language-1--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-school-language-1--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-school-language-1--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-school-language-1--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 编写?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-school-language-1--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 案例 (case) and 必修 (required).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-school-language-1--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “case”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-school-language-1--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “required”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-school-language-1--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “to compile and write”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

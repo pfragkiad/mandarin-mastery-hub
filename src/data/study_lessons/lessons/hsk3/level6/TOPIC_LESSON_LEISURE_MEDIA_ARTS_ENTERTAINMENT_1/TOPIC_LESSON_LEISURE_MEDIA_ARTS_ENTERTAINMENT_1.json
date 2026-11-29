@@ -1,0 +1,1700 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-leisure-media-arts-entertainment-1",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Arts & Culture: Part 1",
+    "subtitle": "Key vocabulary including 扮演, 悲剧, 场次, 场景, 创意",
+    "description": "Learn to discuss arts & culture in depth using 19 advanced terms such as 扮演, 悲剧, 场次.",
+    "slug": "hsk6-leisure-media-arts-entertainment-1"
+  },
+  "classification": {
+    "primary_topic_id": "leisure-media",
+    "topic_ids": [
+      "leisure-media"
+    ],
+    "tags": [
+      "arts",
+      "media",
+      "culture"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "arts-entertainment",
+    "subtopic_ids": [
+      "arts-entertainment"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core arts & culture terms: 扮演, 悲剧, 场次, 场景, 创意, 动漫, 夺取.",
+    "Apply 改编, 歌唱, 技艺, 奖品, 节奏, 结尾, 竞赛 accurately in formal and conversational contexts.",
+    "Integrate 镜头, 俱乐部, 剧本, 录制, 漫画 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "世": "Characters:世",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "举": "Characters:举",
+    "么": "Characters:么",
+    "乐": "Characters:乐",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "令": "Characters:令",
+    "们": "Characters:们",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "传": "Characters:传",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "信": "Characters:信",
+    "俱": "Characters:俱",
+    "偶": "Characters:偶",
+    "像": "Characters:像",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "全": "Characters:全",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "再": "Characters:再",
+    "写": "Characters:写",
+    "军": "Characters:军",
+    "冠": "Characters:冠",
+    "决": "Characters:决",
+    "准": "Characters:准",
+    "分": "Characters:分",
+    "创": "Characters:创",
+    "初": "Characters:初",
+    "利": "Characters:利",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "前": "Characters:前",
+    "剧": "Characters:剧",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "医": "Characters:医",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "历": "Characters:历",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "古": "Characters:古",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "台": "Characters:台",
+    "史": "Characters:史",
+    "各": "Characters:各",
+    "合": "Characters:合",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "吸": "Characters:吸",
+    "员": "Characters:员",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "哪": "Characters:哪",
+    "唱": "Characters:唱",
+    "喜": "Characters:喜",
+    "器": "Characters:器",
+    "回": "Characters:回",
+    "因": "Characters:因",
+    "图": "Characters:图",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "城": "Characters:城",
+    "境": "Characters:境",
+    "增": "Characters:增",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "夺": "Characters:夺",
+    "奏": "Characters:奏",
+    "奖": "Characters:奖",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "姆": "Characters:姆",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "它": "Characters:它",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "导": "Characters:导",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "尔": "Characters:尔",
+    "就": "Characters:就",
+    "尾": "Characters:尾",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "市": "Characters:市",
+    "布": "Characters:布",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "应": "Characters:应",
+    "度": "Characters:度",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "引": "Characters:引",
+    "归": "Characters:归",
+    "录": "Characters:录",
+    "影": "Characters:影",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "快": "Characters:快",
+    "忽": "Characters:忽",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "悦": "Characters:悦",
+    "悲": "Characters:悲",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "戏": "Characters:戏",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "扮": "Characters:扮",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "抖": "Characters:抖",
+    "报": "Characters:报",
+    "拍": "Characters:拍",
+    "择": "Characters:择",
+    "据": "Characters:据",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "改": "Characters:改",
+    "放": "Characters:放",
+    "故": "Characters:故",
+    "效": "Characters:效",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "无": "Characters:无",
+    "日": "Characters:日",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "映": "Characters:映",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "晨": "Characters:晨",
+    "景": "Characters:景",
+    "曲": "Characters:曲",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "根": "Characters:根",
+    "案": "Characters:案",
+    "楚": "Characters:楚",
+    "次": "Characters:次",
+    "歌": "Characters:歌",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "每": "Characters:每",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "汤": "Characters:汤",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "清": "Characters:清",
+    "渐": "Characters:渐",
+    "演": "Characters:演",
+    "漫": "Characters:漫",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "片": "Characters:片",
+    "物": "Characters:物",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "由": "Characters:由",
+    "电": "Characters:电",
+    "画": "Characters:画",
+    "界": "Characters:界",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "痛": "Characters:痛",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "短": "Characters:短",
+    "确": "Characters:确",
+    "碰": "Characters:碰",
+    "示": "Characters:示",
+    "积": "Characters:积",
+    "窗": "Characters:窗",
+    "竞": "Characters:竞",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "篇": "Characters:篇",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "终": "Characters:终",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "统": "Characters:统",
+    "编": "Characters:编",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "胜": "Characters:胜",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "艺": "Characters:艺",
+    "节": "Characters:节",
+    "获": "Characters:获",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "视": "Characters:视",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谨": "Characters:谨",
+    "赛": "Characters:赛",
+    "起": "Characters:起",
+    "轻": "Characters:轻",
+    "载": "Characters:载",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "逐": "Characters:逐",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "键": "Characters:键",
+    "镜": "Characters:镜",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "队": "Characters:队",
+    "际": "Characters:际",
+    "院": "Characters:院",
+    "难": "Characters:难",
+    "集": "Characters:集",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "音": "Characters:音",
+    "领": "Characters:领",
+    "频": "Characters:频",
+    "题": "Characters:题",
+    "首": "Characters:首",
+    "高": "Characters:高",
+    "鸟": "Characters:鸟"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "19 HSK 6 words for arts & culture.",
+      "focus": "Master register, collocation, and nuanced usage for 扮演, 悲剧, and 场次."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-3618",
+          "hanzi": "扮演",
+          "pinyin": "bànyǎn",
+          "meaning_en": "to play a role; portray",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3618
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3618-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "她在电影里扮演医生。",
+              "pinyin": "Tā zài diànyǐng lǐ bànyǎn yīshēng.",
+              "english": "She plays a doctor in the movie.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3618-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "该演员在新剧中扮演一位历史人物。",
+              "pinyin": "Gāi yǎnyuán zài xīn jù zhōng bànyǎn yí wèi lìshǐ rénwù.",
+              "english": "The actor portrays a historical figure in the new drama.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3635",
+          "hanzi": "悲剧",
+          "pinyin": "bēijù",
+          "meaning_en": "tragedy; tragic drama",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3635
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3635-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这部电影是悲剧还是喜剧？",
+              "pinyin": "Zhè bù diànyǐng shì bēijù háishi xǐ jù?",
+              "english": "Is this film a tragedy or a comedy?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3635-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这场意外最终演变成了一场令人痛心的悲剧。",
+              "pinyin": "Zhè chǎng yìwài zuìzhōng yǎnbiàn chéng le yì chǎng lìng rén tòngxīn de bēijù.",
+              "english": "The accident ultimately turned into a heartbreaking tragedy.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3732",
+          "hanzi": "场次",
+          "pinyin": "chǎngcì",
+          "meaning_en": "the number of showings of a movie, play etc; screening; performance",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3732
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3732-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你买的是哪个场次？",
+              "pinyin": "Nǐ mǎi de shì nǎge chǎngcì?",
+              "english": "Which screening did you buy tickets for?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3732-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "影院增加了晚间放映的场次。",
+              "pinyin": "Yǐngyuàn zēngjiā le wǎnjiān fàngyìng de chǎngcì.",
+              "english": "The cinema added more evening screenings.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3736",
+          "hanzi": "场景",
+          "pinyin": "chǎngjǐng",
+          "meaning_en": "scene; setting; scenario",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3736
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3736-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个场景我好像见过。",
+              "pinyin": "Zhège chǎngjǐng wǒ hǎoxiàng jiàn guò.",
+              "english": "This scene looks familiar.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3736-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "电影重现了古代集市的场景。",
+              "pinyin": "Diànyǐng chóngxiàn le gǔdài jíshì de chǎngjǐng.",
+              "english": "The film recreated a scene from an ancient market.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3815",
+          "hanzi": "创意",
+          "pinyin": "chuàngyì",
+          "meaning_en": "creative; creativity",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3815
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3815-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个设计很有创意。",
+              "pinyin": "Zhège shèjì hěn yǒu chuàngyì.",
+              "english": "This design is very creative.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3815-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "设计将传统图案与现代创意相结合。",
+              "pinyin": "Shèjì jiāng chuántǒng tú’àn yǔ xiàndài chuàngyì xiāng jiéhé.",
+              "english": "The design combines traditional patterns with modern creativity.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3918",
+          "hanzi": "动漫",
+          "pinyin": "dòngmàn",
+          "meaning_en": "cartoons and comics; anime and manga; cartoon (animated movie)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3918
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3918-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这首曲子，是动漫主题曲吗？",
+              "pinyin": "Zhè shǒu qǔzi, shì dòngmàn zhǔtíqǔ ma?",
+              "english": "Is this an anime theme song?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3918-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "日本动漫在全世界都很流行。",
+              "pinyin": "Rìběn dòngmàn zài quánshìjiè dōu hěn liúxíng.",
+              "english": "Japanese manga and anime are popular around the world.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3942",
+          "hanzi": "夺取",
+          "pinyin": "duóqǔ",
+          "meaning_en": "to seize; to capture; to wrest control of",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3942
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3942-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你们有信心夺取冠军吗？",
+              "pinyin": "Nǐmen yǒu xìnxīn duóqǔ guànjūn ma?",
+              "english": "Are you confident of winning the championship?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3942-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "主队夺取了决赛的胜利。",
+              "pinyin": "Zhǔduì duóqǔ le juésài de shènglì.",
+              "english": "The home team won the final.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4014",
+          "hanzi": "改编",
+          "pinyin": "gǎibiān",
+          "meaning_en": "to adapt; to rearrange; to revise",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4014
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4014-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这电影是从小说改编的吗？",
+              "pinyin": "Zhè diànyǐng shì cóngxiǎo shuō gǎibiān de ma?",
+              "english": "Was this film adapted from a novel?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4014-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "剧本根据真实故事改编。",
+              "pinyin": "Jùběn gēnjù zhēnshí gùshi gǎibiān.",
+              "english": "The screenplay was adapted from a true story.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4042",
+          "hanzi": "歌唱",
+          "pinyin": "gēchàng",
+          "meaning_en": "to sing",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4042
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4042-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我能听见鸟在窗外歌唱。",
+              "pinyin": "Wǒ néng tīngjiàn niǎo zài chuāng wài gēchàng.",
+              "english": "I could hear birds singing outside my window.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4042-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "孩子们用歌唱表达节日的喜悦。",
+              "pinyin": "Háizimen yòng gēchàng biǎodá jiérì de xǐyuè.",
+              "english": "The children expressed their festive joy through singing.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4224",
+          "hanzi": "技艺",
+          "pinyin": "jìyì",
+          "meaning_en": "skill; art",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4224
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4224-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这门技艺难学吗？",
+              "pinyin": "Zhè mén jìyì nán xué ma?",
+              "english": "Is this craft difficult to learn?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4224-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这一技艺由上一代传给了年轻人。",
+              "pinyin": "Zhè yī jìyì yóu shàng yídài chuángěi le niánqīngrén.",
+              "english": "The craft was passed down from one generation to the next.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4267",
+          "hanzi": "奖品",
+          "pinyin": "jiǎngpǐn",
+          "meaning_en": "award; prize",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4267
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4267-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "奖品归他。",
+              "pinyin": "Jiǎngpǐn guī tā.",
+              "english": "The prize went to him.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4267-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "获奖学生在台上领取了奖品。",
+              "pinyin": "Huòjiǎng xuéshēng zàitái shàng lǐngqǔ le jiǎngpǐn.",
+              "english": "The winning student received the prize on stage.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4287",
+          "hanzi": "节奏",
+          "pinyin": "jiézòu",
+          "meaning_en": "rhythm; tempo; musical pulse",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4287
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4287-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这首歌的节奏真快。",
+              "pinyin": "Zhè shǒu gē de jiézòu zhēn kuài.",
+              "english": "This song has a really fast beat.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4287-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "城市生活的节奏逐渐加快。",
+              "pinyin": "Chéngshì shēnghuó de jiézòu zhújiàn jiākuài.",
+              "english": "The pace of city life gradually quickened.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4289",
+          "hanzi": "结尾",
+          "pinyin": "jiéwěi",
+          "meaning_en": "to wind up",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4289
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4289-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "故事的结尾怎么样？",
+              "pinyin": "Gùshi de jiéwěi zěnmeyàng?",
+              "english": "How does the story end?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4289-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "作者在结尾回应了开篇的问题。",
+              "pinyin": "Zuòzhě zài jiéwěi huíyìng le kāipiān de wèntí.",
+              "english": "The author addressed the opening question at the end.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4328",
+          "hanzi": "竞赛",
+          "pinyin": "jìngsài",
+          "meaning_en": "to compete; to race",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4328
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4328-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你报名参加竞赛了吗？",
+              "pinyin": "Nǐ bàomíng cānjiā jìngsài le ma?",
+              "english": "Have you signed up for the competition?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4328-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这场竞赛吸引了各校学生。",
+              "pinyin": "Zhè chǎng jìngsài xīyǐn le gè xiào xuéshēng.",
+              "english": "This competition attracted students from different schools.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4329",
+          "hanzi": "镜头",
+          "pinyin": "jìngtóu",
+          "meaning_en": "camera lens; camera shot (in a movie etc); scene",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4329
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4329-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个镜头能再拍一次吗？",
+              "pinyin": "Zhège jìngtóu néng zài pāi yí cì ma?",
+              "english": "Can we film this shot again?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4329-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "导演用一个长镜头展示了城市的清晨。",
+              "pinyin": "Dǎoyǎn yòng yīge zhǎng jìngtóu zhǎnshì le chéngshì de qīngchén.",
+              "english": "The director showed the city at dawn in a single long take.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4347",
+          "hanzi": "俱乐部",
+          "pinyin": "jùlèbù",
+          "meaning_en": "(loanword) club (the organization or its premises)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4347
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4347-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我偶尔会在俱乐部碰到他。",
+              "pinyin": "Wǒ ǒu’ěr huì zài jùlèbù pèngdào tā.",
+              "english": "Sometimes I see him at the club.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4347-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家俱乐部每周举办一次读书活动。",
+              "pinyin": "Zhè jiā jùlèbù měizhōu jǔbàn yīcì dúshū huódòng.",
+              "english": "This club holds a reading activity every week.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4348",
+          "hanzi": "剧本",
+          "pinyin": "jùběn",
+          "meaning_en": "script; screenplay; scenario; libretto",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4348
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4348-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你看过这部戏的剧本吗？",
+              "pinyin": "Nǐ kànguo zhè bù xì de jùběn ma?",
+              "english": "Have you read the script for this play?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4348-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她根据短篇小说改写了剧本。",
+              "pinyin": "Tā gēnjù duǎn piān xiǎoshuō gǎixiě le jùběn.",
+              "english": "She adapted the script from a short story.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4465",
+          "hanzi": "录制",
+          "pinyin": "lùzhì",
+          "meaning_en": "to record (video or audio)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4465
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4465-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "汤姆为抖音录制视频。",
+              "pinyin": "Tāngmǔ wèi dǒuyīn lùzhì shìpín.",
+              "english": "Tom makes TikTok videos.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4465-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员正在录制节目的片头。",
+              "pinyin": "Gōngzuòrényuán zhèngzài lùzhì jiémù de piàntóu.",
+              "english": "Staff are recording the program's opening sequence.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4491",
+          "hanzi": "漫画",
+          "pinyin": "mànhuà",
+          "meaning_en": "comics; cartoon; caricature",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4491
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4491-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我写的漫画下载器本周日就发布。",
+              "pinyin": "Wǒ xiě de mànhuà xiàzài qì běn zhōurì jiù fābù.",
+              "english": "The comic downloader that I wrote will be released this Sunday.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4491-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "很多人学日语是为了看漫画。",
+              "pinyin": "hěn duō rén xué rìyǔ shì wèile kàn mànhuà.",
+              "english": "Many people study Japanese so they can read manga.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 扮演 (bànyǎn)",
+        "explanation": "扮演 (bànyǎn) means “to play a role; portray” (verb).",
+        "example_id": "ex-3618-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 悲剧 (bēijù)",
+        "explanation": "悲剧 (bēijù) means “tragedy; tragic drama” (noun).",
+        "example_id": "ex-3635-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-3618-1",
+      "ex-3635-1",
+      "ex-3732-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 场次?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 场次 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 扮演 (to play a role) and 悲剧 (tragedy).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“扮演”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“扮演”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “bànyǎn” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “to play a role”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "悲剧",
+              "pinyin": "bēijù",
+              "meaning_en": "tragedy"
+            },
+            {
+              "id": "b",
+              "hanzi": "场次",
+              "pinyin": "chǎngcì",
+              "meaning_en": "the number of showings of a movie, play etc"
+            },
+            {
+              "id": "c",
+              "hanzi": "扮演",
+              "pinyin": "bànyǎn",
+              "meaning_en": "to play a role"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "扮演 (bànyǎn) means “to play a role”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “tragedy”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "场次",
+              "pinyin": "chǎngcì",
+              "meaning_en": "the number of showings of a movie, play etc"
+            },
+            {
+              "id": "b",
+              "hanzi": "悲剧",
+              "pinyin": "bēijù",
+              "meaning_en": "tragedy"
+            },
+            {
+              "id": "c",
+              "hanzi": "扮演",
+              "pinyin": "bànyǎn",
+              "meaning_en": "to play a role"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "悲剧 (bēijù) means “tragedy”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “the number of showings of a movie, play etc”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "场次",
+              "pinyin": "chǎngcì",
+              "meaning_en": "the number of showings of a movie, play etc"
+            },
+            {
+              "id": "b",
+              "hanzi": "扮演",
+              "pinyin": "bànyǎn",
+              "meaning_en": "to play a role"
+            },
+            {
+              "id": "c",
+              "hanzi": "悲剧",
+              "pinyin": "bēijù",
+              "meaning_en": "tragedy"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "场次 (chǎngcì) means “the number of showings of a movie, play etc”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Arts & Culture",
+        "context_en": "Two advanced learners review how key arts & culture terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“扮演”和“悲剧”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “bànyǎn” hé “bēijù”.",
+            "english": "Lately when discussing this topic, we often mention \"扮演\" (to play a role) and \"悲剧\" (tragedy)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“场次”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “chǎngcì”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"场次\" (the number of showings of a movie, play etc), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“场景”和“创意”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “chǎngjǐng” hé “chuàngyì” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"场景\" (scene) and \"创意\" (creative) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“动漫”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “dòngmàn” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"动漫\" (cartoons and comics) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 扮演 / 悲剧",
+          "explanation_en": "Use 在……中 / 用……来 to situate 扮演 (to play a role) and 悲剧 (tragedy) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 扮演 / 悲剧 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + bànyǎn / bēijù + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 扮演 / 悲剧 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“扮演”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “bànyǎn” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"扮演\" (to play a role) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“悲剧”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “bēijù”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"悲剧\" (tragedy), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 场次 / 场景",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 场次 and 场景 across registers.",
+          "pattern_hanzi": "不仅 + 场次 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + chǎngcì + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 场次, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“场次”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “chǎngcì” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"场次\" (the number of showings of a movie, play etc) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“场景”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “chǎngjǐng” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"场景\" (scene) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 扮演, 悲剧, 场次, 场景, and 创意.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“扮演”与“悲剧”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “bànyǎn” yǔ “bēijù” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"扮演\" and \"悲剧\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 场次 (the number of showings of a movie, play etc).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“场次”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “chǎngcì” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"场次\" (the number of showings of a movie, play etc)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 场景 (scene).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“场景”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “chǎngjǐng” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"场景\" (scene) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 创意 (creative).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“创意”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “chuàngyì”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"创意\" (creative) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Arts & Culture Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“扮演”和“悲剧”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“场次”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “bànyǎn” hé “bēijù” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “chǎngcì” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"扮演\" and \"悲剧\" is very important. Many learners initially memorize only literal meanings while overlooking how \"场次\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“场景”和“创意”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “chǎngjǐng” hé “chuàngyì” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"场景\" and \"创意\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 场次?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 场景 and 创意 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 扮演 and 悲剧 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“扮演”和“悲剧”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “bànyǎn” hé “bēijù” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"扮演\" and \"悲剧\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 场次 (the number of showings of a movie, play etc).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“场次”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “chǎngcì”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"场次\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 扮演 (bànyǎn) from 悲剧 (bēijù) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 扮演 (bànyǎn), 悲剧 (bēijù), 场次 (chǎngcì).",
+      "review": {
+        "can_do": [
+          "Use 扮演 and 悲剧 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 19 arts & culture terms."
+        ],
+        "entry_ids": [
+          3618,
+          3635,
+          3732,
+          3736,
+          3815,
+          3918,
+          3942,
+          4014,
+          4042,
+          4224,
+          4267,
+          4287,
+          4289,
+          4328,
+          4329,
+          4347,
+          4348,
+          4465,
+          4491
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-leisure-media-arts-entertainment-1--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-1--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-leisure-media-arts-entertainment-1--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-1--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 扮演 / 悲剧",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-1--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 场次 / 场景",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-leisure-media-arts-entertainment-1--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-1--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-leisure-media-arts-entertainment-1--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-1--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-leisure-media-arts-entertainment-1--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-1--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-1--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-leisure-media-arts-entertainment-1--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-1--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 场次?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-1--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 扮演 (to play a role) and 悲剧 (tragedy).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-1--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “to play a role”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-1--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “tragedy”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-1--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “the number of showings of a movie, play etc”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

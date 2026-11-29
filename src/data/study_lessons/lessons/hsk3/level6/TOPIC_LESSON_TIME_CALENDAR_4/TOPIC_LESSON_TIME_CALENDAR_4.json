@@ -1,0 +1,1601 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-time-calendar-4",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Time & Duration: Part 4",
+    "subtitle": "Key vocabulary including 夏令营, 先前, 心灵, 兴起, 眼看",
+    "description": "Learn to discuss time & duration in depth using 18 advanced terms such as 夏令营, 先前, 心灵.",
+    "slug": "hsk6-time-calendar-4"
+  },
+  "classification": {
+    "primary_topic_id": "time-calendar",
+    "topic_ids": [
+      "time-calendar"
+    ],
+    "tags": [
+      "time",
+      "chronology",
+      "schedule"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Recognize and use core time & duration terms: 夏令营, 先前, 心灵, 兴起, 眼看, 一辈子.",
+    "Apply 一口气, 一时, 一向, 一再, 以往, 原本 accurately in formal and conversational contexts.",
+    "Integrate 原先, 再三, 中旬, 钟头, 周期, 总算 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "丰": "Characters:丰",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "乐": "Characters:乐",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "于": "Characters:于",
+    "五": "Characters:五",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "令": "Characters:令",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "众": "Characters:众",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "但": "Characters:但",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "候": "Characters:候",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "八": "Characters:八",
+    "关": "Characters:关",
+    "兴": "Characters:兴",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "再": "Characters:再",
+    "准": "Characters:准",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "划": "Characters:划",
+    "初": "Characters:初",
+    "判": "Characters:判",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "劝": "Characters:劝",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "升": "Characters:升",
+    "单": "Characters:单",
+    "却": "Characters:却",
+    "历": "Characters:历",
+    "原": "Characters:原",
+    "参": "Characters:参",
+    "反": "Characters:反",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "受": "Characters:受",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "告": "Characters:告",
+    "员": "Characters:员",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "哪": "Characters:哪",
+    "回": "Characters:回",
+    "因": "Characters:因",
+    "团": "Characters:团",
+    "困": "Characters:困",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "境": "Characters:境",
+    "复": "Characters:复",
+    "夏": "Characters:夏",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "女": "Characters:女",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "委": "Characters:委",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "富": "Characters:富",
+    "对": "Characters:对",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "屈": "Characters:屈",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "应": "Characters:应",
+    "度": "Characters:度",
+    "式": "Characters:式",
+    "当": "Characters:当",
+    "录": "Characters:录",
+    "形": "Characters:形",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "思": "Characters:思",
+    "总": "Characters:总",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "户": "Characters:户",
+    "找": "Characters:找",
+    "把": "Characters:把",
+    "投": "Characters:投",
+    "择": "Characters:择",
+    "排": "Characters:排",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "援": "Characters:援",
+    "搭": "Characters:搭",
+    "改": "Characters:改",
+    "效": "Characters:效",
+    "救": "Characters:救",
+    "教": "Characters:教",
+    "整": "Characters:整",
+    "文": "Characters:文",
+    "断": "Characters:断",
+    "新": "Characters:新",
+    "无": "Characters:无",
+    "早": "Characters:早",
+    "旬": "Characters:旬",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "星": "Characters:星",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "术": "Characters:术",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "查": "Characters:查",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "植": "Characters:植",
+    "楚": "Characters:楚",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "步": "Characters:步",
+    "段": "Characters:段",
+    "每": "Characters:每",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "注": "Characters:注",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "浪": "Characters:浪",
+    "深": "Characters:深",
+    "清": "Characters:清",
+    "渐": "Characters:渐",
+    "游": "Characters:游",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "物": "Characters:物",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "申": "Characters:申",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "眼": "Characters:眼",
+    "睡": "Characters:睡",
+    "知": "Characters:知",
+    "研": "Characters:研",
+    "确": "Characters:确",
+    "种": "Characters:种",
+    "积": "Characters:积",
+    "程": "Characters:程",
+    "究": "Characters:究",
+    "突": "Characters:突",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "算": "Characters:算",
+    "精": "Characters:精",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "绊": "Characters:绊",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "罪": "Characters:罪",
+    "群": "Characters:群",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "育": "Characters:育",
+    "胆": "Characters:胆",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "艺": "Characters:艺",
+    "节": "Characters:节",
+    "营": "Characters:营",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "被": "Characters:被",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "观": "Characters:观",
+    "视": "Characters:视",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "触": "Characters:触",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "让": "Characters:让",
+    "记": "Characters:记",
+    "讲": "Characters:讲",
+    "论": "Characters:论",
+    "词": "Characters:词",
+    "试": "Characters:试",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "调": "Characters:调",
+    "谨": "Characters:谨",
+    "赢": "Characters:赢",
+    "起": "Characters:起",
+    "跑": "Characters:跑",
+    "辈": "Characters:辈",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "逐": "Characters:逐",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "醒": "Characters:醒",
+    "采": "Characters:采",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "钟": "Characters:钟",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "阅": "Characters:阅",
+    "队": "Characters:队",
+    "际": "Characters:际",
+    "难": "Characters:难",
+    "静": "Characters:静",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "音": "Characters:音",
+    "顾": "Characters:顾",
+    "题": "Characters:题",
+    "验": "Characters:验",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "18 HSK 6 words for time & duration.",
+      "focus": "Master register, collocation, and nuanced usage for 夏令营, 先前, and 心灵."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-5018",
+          "hanzi": "夏令营",
+          "pinyin": "xiàlìngyíng",
+          "meaning_en": "summer camp",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5018
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5018-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你想参加夏令营吗？",
+              "pinyin": "Nǐ xiǎng cānjiā xiàlìngyíng ma?",
+              "english": "Would you like to join the summer camp?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5018-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "夏令营安排了丰富的户外活动。",
+              "pinyin": "Xiàlìngyíng ānpái le fēngfù de hùwài huódòng.",
+              "english": "The summer camp arranged a wide range of outdoor activities.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5019",
+          "hanzi": "先前",
+          "pinyin": "xiānqián",
+          "meaning_en": "before; previously",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5019
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5019-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "先前不是这样说的吧？",
+              "pinyin": "Xiānqián bùshi zhèyàng shuō de ba?",
+              "english": "That isn't what was said before, is it?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5019-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "调查结果与先前的判断一致。",
+              "pinyin": "Diàochájiéguǒ yǔ xiānqián de pànduàn yízhì.",
+              "english": "The findings matched the earlier assessment.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5062",
+          "hanzi": "心灵",
+          "pinyin": "xīnlíng",
+          "meaning_en": "bright; smart; quick-witted",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5062
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5062-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "音乐能让我的心灵平静。",
+              "pinyin": "Yīnyuè néng ràng wǒ de xīnlíng píngjìng.",
+              "english": "Music brings peace to my mind.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5062-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这段经历深深触动了她的心灵。",
+              "pinyin": "Zhè duàn jīnglì shēnshēn chùdòng le tā de xīnlíng.",
+              "english": "This experience touched her deeply.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5075",
+          "hanzi": "兴起",
+          "pinyin": "xīngqǐ",
+          "meaning_en": "to rise; to spring up; to burgeon",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5075
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5075-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这种运动什么时候兴起的？",
+              "pinyin": "Zhèzhǒng yùndòng shénmeshíhou xīngqǐ de?",
+              "english": "When did this sport become popular?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5075-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这种艺术形式在当地逐渐兴起。",
+              "pinyin": "Zhèzhǒng yìshù xíngshì zài dāngdì zhújiàn xīngqǐ.",
+              "english": "This art form gradually gained popularity locally.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5116",
+          "hanzi": "眼看",
+          "pinyin": "yǎnkàn",
+          "meaning_en": "soon; in a moment",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb",
+            "verb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5116
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5116-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我不能眼看你受委屈。",
+              "pinyin": "Wǒ bùnéng yǎnkàn nǐ shòu wěiqu.",
+              "english": "I can't stand by and watch you being treated unfairly.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5116-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "救援人员不能眼看群众被困而不采取行动。",
+              "pinyin": "Jiùyuán rényuán bùnéng yǎnkàn qúnzhòng bèikùn ér bù cǎiqǔxíngdòng.",
+              "english": "Rescuers cannot stand by without acting while people remain trapped.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5136",
+          "hanzi": "一辈子",
+          "pinyin": "yíbèizi",
+          "meaning_en": "(for) a lifetime",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5136
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5136-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我一辈子都是个流浪者。",
+              "pinyin": "Wǒ yíbèizi dōu shì gè liúlàngzhě.",
+              "english": "I'm a nomad for life.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5136-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他把一辈子的精力投入教育。",
+              "pinyin": "Tā bǎ yíbèizi de jīnglì tóurù jiàoyù.",
+              "english": "He devoted a lifetime of energy to education.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5141",
+          "hanzi": "一口气",
+          "pinyin": "yìkǒuqì",
+          "meaning_en": "in one go; without stopping",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5141
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5141-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你能一口气跑完吗？",
+              "pinyin": "Nǐ néng yìkǒuqì pǎo wán ma?",
+              "english": "Can you run the whole distance without stopping?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5141-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他一口气读完了这本小说。",
+              "pinyin": "Tā yìkǒuqì dú wánle zhè běn xiǎoshuō.",
+              "english": "He read the entire novel in one sitting.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5146",
+          "hanzi": "一时",
+          "pinyin": "yìshí",
+          "meaning_en": "a period of time; a while; for a short while",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adverb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5146
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5146-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我一时想不起来了。",
+              "pinyin": "Wǒ yìshí xiǎng bù qǐlái le.",
+              "english": "I can't remember it just now.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5146-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "突然出现的问题让大家一时不知如何应对。",
+              "pinyin": "Tūrán chūxiàn de wèntí ràng dàjiā yìshí bùzhī rúhé yìngduì.",
+              "english": "The unexpected problem briefly left everyone unsure how to respond.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5149",
+          "hanzi": "一向",
+          "pinyin": "yíxiàng",
+          "meaning_en": "a period of time in the recent past; (indicating a period of time up to the present) all along; the whole time",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5149
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5149-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我一向都早睡早起。",
+              "pinyin": "Wǒ yíxiàng dōu zǎoshuìzǎoqǐ.",
+              "english": "I make it a rule to keep early hours.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5149-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她一向重视工作中的细节。",
+              "pinyin": "Tā yíxiàng zhòngshì gōngzuò zhōng de xìjié.",
+              "english": "She has always valued attention to detail at work.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5151",
+          "hanzi": "一再",
+          "pinyin": "yízài",
+          "meaning_en": "repeatedly",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5151
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5151-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他不顾我们的一再劝告。",
+              "pinyin": "Tā búgù wǒmen de yízài quàngào.",
+              "english": "He ignored all of our warnings.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5151-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员一再提醒游客注意安全。",
+              "pinyin": "Gōngzuòrényuán yízài tíxǐng yóukè zhùyì ānquán.",
+              "english": "Staff repeatedly reminded visitors to stay safe.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5167",
+          "hanzi": "以往",
+          "pinyin": "yǐwǎng",
+          "meaning_en": "in the past; formerly",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5167
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5167-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今年将会不同以往吗？",
+              "pinyin": "Jīnnián jiānghuì bù tóng yǐwǎng ma?",
+              "english": "Will this year be different?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5167-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她大胆提出了与以往不同的观点。",
+              "pinyin": "Tā dàdǎn tíchū le yǔ yǐwǎng bù tóng de guāndiǎn.",
+              "english": "She boldly proposed a view different from previous ones.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5218",
+          "hanzi": "原本",
+          "pinyin": "yuánběn",
+          "meaning_en": "originally; the original; original copy; original version",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5218
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5218-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "要不是被绊了一下，我原本能赢的。",
+              "pinyin": "Yàobúshì bèi bàn le yíxià, wǒ yuánběn néng yíng de.",
+              "english": "I would've won if I hadn't tripped.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5218-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新发现改变了原本的计划。",
+              "pinyin": "Xīn fāxiàn gǎibiàn le yuánběn de jìhuà.",
+              "english": "The new discovery changed the original plan.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5223",
+          "hanzi": "原先",
+          "pinyin": "yuánxiān",
+          "meaning_en": "originally; original; former",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5223
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5223-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你原先住哪儿？",
+              "pinyin": "Nǐ yuánxiān zhù nǎr?",
+              "english": "Where did you live before?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5223-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新发现改变了研究者原先的判断。",
+              "pinyin": "Xīn fāxiàn gǎibiàn le yánjiūzhě yuánxiān de pànduàn.",
+              "english": "The new discovery changed the researchers' earlier assessment.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5243",
+          "hanzi": "再三",
+          "pinyin": "zàisān",
+          "meaning_en": "over and over again; again and again",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5243
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5243-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我再三申明无罪，但是没人听我讲。",
+              "pinyin": "Wǒ zàisān shēnmíng wúzuì, dànshì méi rén tīng wǒ jiǎng.",
+              "english": "I keep saying that I'm innocent, but no one will listen.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5243-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员再三核对了名单。",
+              "pinyin": "Gōngzuòrényuán zàisān héduì le míngdān.",
+              "english": "Staff checked the list repeatedly.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5322",
+          "hanzi": "中旬",
+          "pinyin": "zhōngxún",
+          "meaning_en": "middle third of a month",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5322
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5322-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你下个月中旬回来吗？",
+              "pinyin": "Nǐ xià ge yuè zhōngxún huílái ma?",
+              "english": "Are you returning in the middle of next month?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5322-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工程计划于本月中旬完成。",
+              "pinyin": "Gōngchéng jìhuà yú běnyuè zhōngxún wánchéng.",
+              "english": "The project is scheduled for completion in the middle of this month.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5326",
+          "hanzi": "钟头",
+          "pinyin": "zhōngtóu",
+          "meaning_en": "(coll.) hour",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5326
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5326-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我女儿每天睡八个钟头。",
+              "pinyin": "Wǒ nǚ'ér měitiān shuì bā gè zhōngtóu.",
+              "english": "My daughter sleeps eight hours a day.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5326-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "队员们步行了整整三个钟头。",
+              "pinyin": "Duìyuánmen bùxíng le zhěngzhěng sān ge zhōngtóu.",
+              "english": "The team members walked for three full hours.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5339",
+          "hanzi": "周期",
+          "pinyin": "zhōuqī",
+          "meaning_en": "period; cycle",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5339
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5339-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个过程的周期有多长？",
+              "pinyin": "Zhège guòchéng de zhōuqī yǒu duō zhǎng?",
+              "english": "How long is this process's cycle?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5339-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究记录了植物的生长周期。",
+              "pinyin": "Yánjiū jìlù le zhíwù de shēngzhǎng zhōuqī.",
+              "english": "The study recorded the plant's growth cycle.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5390",
+          "hanzi": "总算",
+          "pinyin": "zǒngsuàn",
+          "meaning_en": "at long last; finally; on the whole",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "time-calendar",
+          "topic_ids": [
+            "time-calendar"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5390
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5390-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "总算到星期五了。",
+              "pinyin": "Zǒngsuàn dào xīngqīwǔ le.",
+              "english": "Finally, it's Friday.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5390-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "经过反复试验，团队总算找到了原因。",
+              "pinyin": "Jīngguò fǎnfù shìyàn, tuánduì zǒngsuàn zhǎodào le yuányīn.",
+              "english": "After repeated experiments, the team finally found the cause.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 夏令营 (xiàlìngyíng)",
+        "explanation": "夏令营 (xiàlìngyíng) means “summer camp” (noun).",
+        "example_id": "ex-5018-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 先前 (xiānqián)",
+        "explanation": "先前 (xiānqián) means “before; previously” (noun).",
+        "example_id": "ex-5019-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-5018-1",
+      "ex-5019-1",
+      "ex-5062-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 心灵?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 心灵 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 夏令营 (summer camp) and 先前 (before).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“夏令营”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“夏令营”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “xiàlìngyíng” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “summer camp”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "先前",
+              "pinyin": "xiānqián",
+              "meaning_en": "before"
+            },
+            {
+              "id": "b",
+              "hanzi": "心灵",
+              "pinyin": "xīnlíng",
+              "meaning_en": "bright"
+            },
+            {
+              "id": "c",
+              "hanzi": "夏令营",
+              "pinyin": "xiàlìngyíng",
+              "meaning_en": "summer camp"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "夏令营 (xiàlìngyíng) means “summer camp”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “before”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "心灵",
+              "pinyin": "xīnlíng",
+              "meaning_en": "bright"
+            },
+            {
+              "id": "b",
+              "hanzi": "先前",
+              "pinyin": "xiānqián",
+              "meaning_en": "before"
+            },
+            {
+              "id": "c",
+              "hanzi": "夏令营",
+              "pinyin": "xiàlìngyíng",
+              "meaning_en": "summer camp"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "先前 (xiānqián) means “before”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “bright”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "心灵",
+              "pinyin": "xīnlíng",
+              "meaning_en": "bright"
+            },
+            {
+              "id": "b",
+              "hanzi": "夏令营",
+              "pinyin": "xiàlìngyíng",
+              "meaning_en": "summer camp"
+            },
+            {
+              "id": "c",
+              "hanzi": "先前",
+              "pinyin": "xiānqián",
+              "meaning_en": "before"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "心灵 (xīnlíng) means “bright”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Time & Duration",
+        "context_en": "Two advanced learners review how key time & duration terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“夏令营”和“先前”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “xiàlìngyíng” hé “xiānqián”.",
+            "english": "Lately when discussing this topic, we often mention \"夏令营\" (summer camp) and \"先前\" (before)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“心灵”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “xīnlíng”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"心灵\" (bright), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“兴起”和“眼看”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “xīngqǐ” hé “yǎnkàn” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"兴起\" (to rise) and \"眼看\" (soon) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“一辈子”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “yíbèizi” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"一辈子\" ((for) a lifetime) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 夏令营 / 先前",
+          "explanation_en": "Use 在……中 / 用……来 to situate 夏令营 (summer camp) and 先前 (before) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 夏令营 / 先前 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + xiàlìngyíng / xiānqián + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 夏令营 / 先前 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“夏令营”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “xiàlìngyíng” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"夏令营\" (summer camp) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“先前”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “xiānqián”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"先前\" (before), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 心灵 / 兴起",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 心灵 and 兴起 across registers.",
+          "pattern_hanzi": "不仅 + 心灵 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + xīnlíng + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 心灵, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“心灵”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “xīnlíng” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"心灵\" (bright) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“兴起”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “xīngqǐ” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"兴起\" (to rise) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 夏令营, 先前, 心灵, 兴起, and 眼看.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“夏令营”与“先前”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “xiàlìngyíng” yǔ “xiānqián” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"夏令营\" and \"先前\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 心灵 (bright).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“心灵”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “xīnlíng” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"心灵\" (bright)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 兴起 (to rise).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“兴起”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “xīngqǐ” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"兴起\" (to rise) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 眼看 (soon).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“眼看”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “yǎnkàn”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"眼看\" (soon) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Time & Duration Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“夏令营”和“先前”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“心灵”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “xiàlìngyíng” hé “xiānqián” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “xīnlíng” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"夏令营\" and \"先前\" is very important. Many learners initially memorize only literal meanings while overlooking how \"心灵\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“兴起”和“眼看”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “xīngqǐ” hé “yǎnkàn” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"兴起\" and \"眼看\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 心灵?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 兴起 and 眼看 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 夏令营 and 先前 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“夏令营”和“先前”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “xiàlìngyíng” hé “xiānqián” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"夏令营\" and \"先前\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 心灵 (bright).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“心灵”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “xīnlíng”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"心灵\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 夏令营 (xiàlìngyíng) from 先前 (xiānqián) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 夏令营 (xiàlìngyíng), 先前 (xiānqián), 心灵 (xīnlíng).",
+      "review": {
+        "can_do": [
+          "Use 夏令营 and 先前 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 18 time & duration terms."
+        ],
+        "entry_ids": [
+          5018,
+          5019,
+          5062,
+          5075,
+          5116,
+          5136,
+          5141,
+          5146,
+          5149,
+          5151,
+          5167,
+          5218,
+          5223,
+          5243,
+          5322,
+          5326,
+          5339,
+          5390
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-time-calendar-4--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-time-calendar-4--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-time-calendar-4--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-time-calendar-4--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 夏令营 / 先前",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-time-calendar-4--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 心灵 / 兴起",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-time-calendar-4--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-time-calendar-4--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-time-calendar-4--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-time-calendar-4--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-time-calendar-4--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-time-calendar-4--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-time-calendar-4--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-time-calendar-4--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-time-calendar-4--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 心灵?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-time-calendar-4--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 夏令营 (summer camp) and 先前 (before).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-time-calendar-4--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “summer camp”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-time-calendar-4--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “before”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-time-calendar-4--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “bright”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

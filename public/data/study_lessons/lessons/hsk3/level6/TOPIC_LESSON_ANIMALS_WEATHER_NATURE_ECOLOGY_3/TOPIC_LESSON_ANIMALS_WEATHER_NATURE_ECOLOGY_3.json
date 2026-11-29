@@ -1,0 +1,1624 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-animals-weather-nature-ecology-3",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Nature & Ecology: Part 3",
+    "subtitle": "Key vocabulary including 狮子, 水稻, 水库, 台风, 天然",
+    "description": "Learn to discuss nature & ecology in depth using 17 advanced terms such as 狮子, 水稻, 水库.",
+    "slug": "hsk6-animals-weather-nature-ecology-3"
+  },
+  "classification": {
+    "primary_topic_id": "animals-weather",
+    "topic_ids": [
+      "animals-weather"
+    ],
+    "tags": [
+      "nature",
+      "ecology",
+      "weather"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "nature-ecology",
+    "subtopic_ids": [
+      "nature-ecology"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core nature & ecology terms: 狮子, 水稻, 水库, 台风, 天然, 土壤.",
+    "Apply 万物, 乌龟, 污水, 野外, 月光, 月球 accurately in formal and conversational contexts.",
+    "Integrate 灾, 灾害, 灾难, 枝, 庄稼 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "万": "Characters:万",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "乌": "Characters:乌",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "争": "Characters:争",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "互": "Characters:互",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "伸": "Characters:伸",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "供": "Characters:供",
+    "做": "Characters:做",
+    "像": "Characters:像",
+    "儿": "Characters:儿",
+    "充": "Characters:充",
+    "先": "Characters:先",
+    "光": "Characters:光",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "农": "Characters:农",
+    "冲": "Characters:冲",
+    "准": "Characters:准",
+    "减": "Characters:减",
+    "分": "Characters:分",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "升": "Characters:升",
+    "协": "Characters:协",
+    "卧": "Characters:卧",
+    "卫": "Characters:卫",
+    "却": "Characters:却",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "合": "Characters:合",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "吸": "Characters:吸",
+    "吹": "Characters:吹",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "哪": "Characters:哪",
+    "回": "Characters:回",
+    "因": "Characters:因",
+    "土": "Characters:土",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "块": "Characters:块",
+    "境": "Characters:境",
+    "壤": "Characters:壤",
+    "处": "Characters:处",
+    "备": "Characters:备",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "夜": "Characters:夜",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "失": "Characters:失",
+    "头": "Characters:头",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "始": "Characters:始",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "实": "Characters:实",
+    "害": "Characters:害",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "屋": "Characters:屋",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "帝": "Characters:帝",
+    "带": "Characters:带",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "庄": "Characters:庄",
+    "库": "Characters:库",
+    "应": "Characters:应",
+    "度": "Characters:度",
+    "座": "Characters:座",
+    "建": "Characters:建",
+    "式": "Characters:式",
+    "当": "Characters:当",
+    "形": "Characters:形",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "思": "Characters:思",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "慢": "Characters:慢",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "才": "Characters:才",
+    "把": "Characters:把",
+    "择": "Characters:择",
+    "损": "Characters:损",
+    "掌": "Characters:掌",
+    "排": "Characters:排",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "插": "Characters:插",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "收": "Characters:收",
+    "效": "Characters:效",
+    "文": "Characters:文",
+    "斗": "Characters:斗",
+    "料": "Characters:料",
+    "新": "Characters:新",
+    "无": "Characters:无",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "星": "Characters:星",
+    "春": "Characters:春",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "木": "Characters:木",
+    "机": "Characters:机",
+    "杀": "Characters:杀",
+    "村": "Characters:村",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "枝": "Characters:枝",
+    "查": "Characters:查",
+    "树": "Characters:树",
+    "核": "Characters:核",
+    "根": "Characters:根",
+    "梦": "Characters:梦",
+    "植": "Characters:植",
+    "楚": "Characters:楚",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "死": "Characters:死",
+    "段": "Characters:段",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "池": "Characters:池",
+    "污": "Characters:污",
+    "沐": "Characters:沐",
+    "没": "Characters:没",
+    "河": "Characters:河",
+    "沿": "Characters:沿",
+    "泊": "Characters:泊",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "浴": "Characters:浴",
+    "消": "Characters:消",
+    "添": "Characters:添",
+    "清": "Characters:清",
+    "湖": "Characters:湖",
+    "溉": "Characters:溉",
+    "漆": "Characters:漆",
+    "演": "Characters:演",
+    "灌": "Characters:灌",
+    "灵": "Characters:灵",
+    "灾": "Characters:灾",
+    "点": "Characters:点",
+    "焕": "Characters:焕",
+    "然": "Characters:然",
+    "爬": "Characters:爬",
+    "爸": "Characters:爸",
+    "物": "Characters:物",
+    "狮": "Characters:狮",
+    "现": "Characters:现",
+    "班": "Characters:班",
+    "球": "Characters:球",
+    "理": "Characters:理",
+    "瓶": "Characters:瓶",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "田": "Characters:田",
+    "由": "Characters:由",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "皂": "Characters:皂",
+    "的": "Characters:的",
+    "直": "Characters:直",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "着": "Characters:着",
+    "确": "Characters:确",
+    "祸": "Characters:祸",
+    "种": "Characters:种",
+    "积": "Characters:积",
+    "稻": "Characters:稻",
+    "稼": "Characters:稼",
+    "突": "Characters:突",
+    "窗": "Characters:窗",
+    "立": "Characters:立",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "简": "Characters:简",
+    "米": "Characters:米",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "终": "Characters:终",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "续": "Characters:续",
+    "缓": "Characters:缓",
+    "罪": "Characters:罪",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "肥": "Characters:肥",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "航": "Characters:航",
+    "花": "Characters:花",
+    "荫": "Characters:荫",
+    "营": "Characters:营",
+    "萨": "Characters:萨",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "被": "Characters:被",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "调": "Characters:调",
+    "谨": "Characters:谨",
+    "象": "Characters:象",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "足": "Characters:足",
+    "轻": "Characters:轻",
+    "边": "Characters:边",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "连": "Characters:连",
+    "选": "Characters:选",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "野": "Characters:野",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "阅": "Characters:阅",
+    "队": "Characters:队",
+    "际": "Characters:际",
+    "降": "Characters:降",
+    "难": "Characters:难",
+    "雨": "Characters:雨",
+    "露": "Characters:露",
+    "静": "Characters:静",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "须": "Characters:须",
+    "颗": "Characters:颗",
+    "题": "Characters:题",
+    "风": "Characters:风",
+    "食": "Characters:食",
+    "首": "Characters:首",
+    "香": "Characters:香",
+    "高": "Characters:高",
+    "魁": "Characters:魁",
+    "黑": "Characters:黑",
+    "齐": "Characters:齐",
+    "龟": "Characters:龟"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "17 HSK 6 words for nature & ecology.",
+      "focus": "Master register, collocation, and nuanced usage for 狮子, 水稻, and 水库."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-4779",
+          "hanzi": "狮子",
+          "pinyin": "shīzi",
+          "meaning_en": "lion",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4779
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4779-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "狮子为了得到食物相互争斗。",
+              "pinyin": "Shīzi wèile dédào shíwù xiānghù zhēngdòu.",
+              "english": "The lions fought with each other to get food.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4779-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "狮子静静地卧在树荫下。",
+              "pinyin": "Shīzi jìng jìng de wò zài shù yīn xià.",
+              "english": "The lion lay quietly in the shade.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4833",
+          "hanzi": "水稻",
+          "pinyin": "shuǐdào",
+          "meaning_en": "rice; paddy",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4833
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4833-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我爸种水稻。",
+              "pinyin": "Wǒ bà zhǒng shuǐdào.",
+              "english": "My father grows rice.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4833-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "当地农民主要种植水稻。",
+              "pinyin": "Dāngdì nóngmín zhǔyào zhòngzhí shuǐdào.",
+              "english": "Local farmers mainly grow rice.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4834",
+          "hanzi": "水库",
+          "pinyin": "shuǐkù",
+          "meaning_en": "reservoir",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4834
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4834-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "水库现在还能去吗？",
+              "pinyin": "Shuǐkù xiànzài hái néng qù ma?",
+              "english": "Can we still visit the reservoir?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4834-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "水库为周边农田提供灌溉用水。",
+              "pinyin": "Shuǐkù wèi zhōubiān nóngtián tígōng guàngài yòng shuǐ.",
+              "english": "The reservoir supplies irrigation water to nearby fields.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4857",
+          "hanzi": "台风",
+          "pinyin": "táifēng",
+          "meaning_en": "stage presence, poise",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4857
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4857-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我做梦也没想到那儿会有台风。",
+              "pinyin": "Wǒ zuòmèng yě méixiǎngdào nàr huì yǒu táifēng.",
+              "english": "I never dreamed that there would be a typhoon.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4857-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "由于台风原因，很多航班被取消了。",
+              "pinyin": "Yóuyú táifēng yuányīn, hěn duō hángbān bèi qǔxiāo le.",
+              "english": "Many flights were canceled, owing to the typhoon.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4888",
+          "hanzi": "天然",
+          "pinyin": "tiānrán",
+          "meaning_en": "natural",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4888
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4888-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这块肥皂里添加了天然香料。",
+              "pinyin": "Zhè kuài féizào lǐ tiānjiā le tiānrán xiāngliào.",
+              "english": "This soap is infused with natural fragrances.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4888-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这座湖泊是天然形成的。",
+              "pinyin": "Zhè zuò húpō shì tiānrán xíngchéng de.",
+              "english": "This lake formed naturally.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4933",
+          "hanzi": "土壤",
+          "pinyin": "tǔrǎng",
+          "meaning_en": "soil",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4933
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4933-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "土壤被雨水冲走了。",
+              "pinyin": "Tǔrǎng bèi yǔshuǐ chōngzǒu le.",
+              "english": "The rain washed away the soil.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4933-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "植物的根可以从土壤中吸收水分。",
+              "pinyin": "Zhíwù de gēn kěyǐ cóng tǔrǎng zhōng xīshōu shuǐfèn.",
+              "english": "Plant roots absorb water from the soil.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4959",
+          "hanzi": "万物",
+          "pinyin": "wànwù",
+          "meaning_en": "all things; all that exists",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4959
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4959-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "万事万物都在上帝掌握之中。",
+              "pinyin": "Wànshì wànwù dōu zài shàngdì zhǎngwò zhīzhōng.",
+              "english": "All things are in the hands of God.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4959-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "春回大地，万物重新焕发生机。",
+              "pinyin": "Chūn huí dàdì, wànwù chóngxīn huànfā shēngjī.",
+              "english": "With spring's return, all living things came to life again.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4994",
+          "hanzi": "乌龟",
+          "pinyin": "wūguī",
+          "meaning_en": "tortoise; cuckold",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4994
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4994-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这只乌龟多大了？",
+              "pinyin": "Zhè zhī wūguī duōdà le?",
+              "english": "How old is this turtle?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4994-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "乌龟沿着池边缓慢爬行。",
+              "pinyin": "Wūguī yán zhe chíbiān huǎnmàn páxíng.",
+              "english": "The turtle crawled slowly along the pond's edge.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4995",
+          "hanzi": "污水",
+          "pinyin": "wūshuǐ",
+          "meaning_en": "sewage",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4995
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4995-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这些污水排到哪里？",
+              "pinyin": "Zhèxiē wūshuǐ pái dào nǎlǐ?",
+              "english": "Where does this wastewater go?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4995-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "污水经过处理后才排入河道。",
+              "pinyin": "Wūshuǐ jīngguò chǔlǐ hòu cái páirù hédào.",
+              "english": "The wastewater is treated before being discharged into the river.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5133",
+          "hanzi": "野外",
+          "pinyin": "yěwài",
+          "meaning_en": "countryside; areas outside the city",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5133
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5133-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "野外露营要带什么？",
+              "pinyin": "Yěwài lùyíng yào dài shénme?",
+              "english": "What should we take camping outdoors?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5133-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "调查队在野外连续工作了一周。",
+              "pinyin": "Diàochá duì zài yěwài liánxù gōngzuò le yīzhōu.",
+              "english": "The survey team worked in the field for a week.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5229",
+          "hanzi": "月光",
+          "pinyin": "yuèguāng",
+          "meaning_en": "moonlight",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5229
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5229-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那是个漆黑的没有月光的夜晚。",
+              "pinyin": "Nàshi gè qīhēi de méiyǒu yuèguāng de yèwǎn.",
+              "english": "It was a dark night, with no moon.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5229-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "小木屋沐浴在月光之中。",
+              "pinyin": "Xiǎo mù wū mùyù zài yuèguāng zhīzhōng.",
+              "english": "The little cabin was bathed in moonlight.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5230",
+          "hanzi": "月球",
+          "pinyin": "yuèqiú",
+          "meaning_en": "the moon",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5230
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5230-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你可以想象在月球上行走吗？",
+              "pinyin": "Nǐ kěyǐ xiǎngxiàng zài yuèqiú shàngxíng zǒu ma?",
+              "english": "Can you imagine walking on the moon?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5230-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "月球不是一颗行星，而是地球的一颗卫星。",
+              "pinyin": "Yuèqiú bùshi yī kē xíngxīng, érshì dìqiú de yī kē wèixīng.",
+              "english": "The Moon isn't a planet, but a satellite of the Earth.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5239",
+          "hanzi": "灾",
+          "pinyin": "zāi",
+          "meaning_en": "disaster; calamity",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5239
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5239-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这场灾来得太突然。",
+              "pinyin": "Zhè chǎng zāi láide tài tūrán.",
+              "english": "This disaster came so suddenly.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5239-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "村民齐心协力，减轻了灾害损失。",
+              "pinyin": "Cūnmín qíxīnxiélì, jiǎnqīng le zāi hài sǔnshī.",
+              "english": "The villagers worked together to reduce disaster losses.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5240",
+          "hanzi": "灾害",
+          "pinyin": "zāihài",
+          "meaning_en": "calamity; disaster",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5240
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5240-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们必须始终为灾害做好准备。",
+              "pinyin": "Wǒmen bìxū shǐzhōng wèi zāihài zuò hǎo zhǔnbèi.",
+              "english": "We must always be prepared for disasters.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5240-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "当地建立了应对灾害的机制。",
+              "pinyin": "Dāngdì jiànlì le yìngduì zāihài de jīzhì.",
+              "english": "The region established a system for responding to disasters.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5241",
+          "hanzi": "灾难",
+          "pinyin": "zāinàn",
+          "meaning_en": "disaster; catastrophe",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5241
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5241-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "萨米的表演简直是灾难。",
+              "pinyin": "Sà mǐ de biǎoyǎn jiǎnzhí shì zāinàn.",
+              "english": "Sami's show was a disaster.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5241-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "听起来好像他是这场灾难的罪魁祸首。",
+              "pinyin": "Tīngqilai hǎoxiàng tā shì zhè chǎng zāinàn de zuìkuíhuòshǒu.",
+              "english": "It sounds as if he were to blame for the disaster.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5298",
+          "hanzi": "枝",
+          "pinyin": "zhī",
+          "meaning_en": "branch",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "classifier"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5298
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5298-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这枝花能插在瓶里吗？",
+              "pinyin": "Zhè zhī huā néng chā zài píng lǐ ma?",
+              "english": "Can we put this flower stem in the vase?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5298-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "春风吹动了伸向窗前的树枝。",
+              "pinyin": "Chūnfēng chuī dòng le shēn xiàng chuāng qián de shù zhī.",
+              "english": "The spring breeze stirred the branches reaching toward the window.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5371",
+          "hanzi": "庄稼",
+          "pinyin": "zhuāngjia",
+          "meaning_en": "farm crop",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "animals-weather",
+          "topic_ids": [
+            "animals-weather"
+          ],
+          "primary_subtopic_id": "nature-ecology",
+          "subtopic_ids": [
+            "nature-ecology"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5371
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5371-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "它也会杀死庄稼。",
+              "pinyin": "Tā yě huì shāsǐ zhuāngjia.",
+              "english": "It can also kill crops.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5371-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "连续降雨使庄稼得到充足的水分。",
+              "pinyin": "Liánxù jiàngyǔ shǐ zhuāngjia dédào chōngzú de shuǐfèn.",
+              "english": "Continuous rain supplied the crops with ample water.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 狮子 (shīzi)",
+        "explanation": "狮子 (shīzi) means “lion” (noun).",
+        "example_id": "ex-4779-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 水稻 (shuǐdào)",
+        "explanation": "水稻 (shuǐdào) means “rice; paddy” (noun).",
+        "example_id": "ex-4833-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-4779-1",
+      "ex-4833-1",
+      "ex-4834-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 水库?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 水库 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 狮子 (lion) and 水稻 (rice).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“狮子”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“狮子”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “shīzi” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “lion”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "水稻",
+              "pinyin": "shuǐdào",
+              "meaning_en": "rice"
+            },
+            {
+              "id": "b",
+              "hanzi": "水库",
+              "pinyin": "shuǐkù",
+              "meaning_en": "reservoir"
+            },
+            {
+              "id": "c",
+              "hanzi": "狮子",
+              "pinyin": "shīzi",
+              "meaning_en": "lion"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "狮子 (shīzi) means “lion”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “rice”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "水库",
+              "pinyin": "shuǐkù",
+              "meaning_en": "reservoir"
+            },
+            {
+              "id": "b",
+              "hanzi": "水稻",
+              "pinyin": "shuǐdào",
+              "meaning_en": "rice"
+            },
+            {
+              "id": "c",
+              "hanzi": "狮子",
+              "pinyin": "shīzi",
+              "meaning_en": "lion"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "水稻 (shuǐdào) means “rice”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “reservoir”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "水库",
+              "pinyin": "shuǐkù",
+              "meaning_en": "reservoir"
+            },
+            {
+              "id": "b",
+              "hanzi": "狮子",
+              "pinyin": "shīzi",
+              "meaning_en": "lion"
+            },
+            {
+              "id": "c",
+              "hanzi": "水稻",
+              "pinyin": "shuǐdào",
+              "meaning_en": "rice"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "水库 (shuǐkù) means “reservoir”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Nature & Ecology",
+        "context_en": "Two advanced learners review how key nature & ecology terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“狮子”和“水稻”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “shīzi” hé “shuǐdào”.",
+            "english": "Lately when discussing this topic, we often mention \"狮子\" (lion) and \"水稻\" (rice)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“水库”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “shuǐkù”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"水库\" (reservoir), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“台风”和“天然”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “táifēng” hé “tiānrán” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"台风\" (stage presence, poise) and \"天然\" (natural) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“土壤”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “tǔrǎng” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"土壤\" (soil) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 狮子 / 水稻",
+          "explanation_en": "Use 在……中 / 用……来 to situate 狮子 (lion) and 水稻 (rice) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 狮子 / 水稻 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + shīzi / shuǐdào + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 狮子 / 水稻 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“狮子”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “shīzi” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"狮子\" (lion) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“水稻”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “shuǐdào”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"水稻\" (rice), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 水库 / 台风",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 水库 and 台风 across registers.",
+          "pattern_hanzi": "不仅 + 水库 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + shuǐkù + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 水库, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“水库”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “shuǐkù” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"水库\" (reservoir) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“台风”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “táifēng” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"台风\" (stage presence, poise) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 狮子, 水稻, 水库, 台风, and 天然.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“狮子”与“水稻”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “shīzi” yǔ “shuǐdào” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"狮子\" and \"水稻\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 水库 (reservoir).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“水库”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “shuǐkù” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"水库\" (reservoir)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 台风 (stage presence, poise).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“台风”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “táifēng” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"台风\" (stage presence, poise) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 天然 (natural).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“天然”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “tiānrán”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"天然\" (natural) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Nature & Ecology Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“狮子”和“水稻”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“水库”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “shīzi” hé “shuǐdào” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “shuǐkù” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"狮子\" and \"水稻\" is very important. Many learners initially memorize only literal meanings while overlooking how \"水库\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“台风”和“天然”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “táifēng” hé “tiānrán” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"台风\" and \"天然\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 水库?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 台风 and 天然 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 狮子 and 水稻 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“狮子”和“水稻”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “shīzi” hé “shuǐdào” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"狮子\" and \"水稻\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 水库 (reservoir).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“水库”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “shuǐkù”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"水库\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 狮子 (shīzi) from 水稻 (shuǐdào) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 狮子 (shīzi), 水稻 (shuǐdào), 水库 (shuǐkù).",
+      "review": {
+        "can_do": [
+          "Use 狮子 and 水稻 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 17 nature & ecology terms."
+        ],
+        "entry_ids": [
+          4779,
+          4833,
+          4834,
+          4857,
+          4888,
+          4933,
+          4959,
+          4994,
+          4995,
+          5133,
+          5229,
+          5230,
+          5239,
+          5240,
+          5241,
+          5298,
+          5371
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-animals-weather-nature-ecology-3--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-animals-weather-nature-ecology-3--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-animals-weather-nature-ecology-3--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-animals-weather-nature-ecology-3--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 狮子 / 水稻",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-animals-weather-nature-ecology-3--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 水库 / 台风",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-animals-weather-nature-ecology-3--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-animals-weather-nature-ecology-3--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-animals-weather-nature-ecology-3--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-animals-weather-nature-ecology-3--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-animals-weather-nature-ecology-3--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-animals-weather-nature-ecology-3--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-animals-weather-nature-ecology-3--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-animals-weather-nature-ecology-3--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-animals-weather-nature-ecology-3--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 水库?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-animals-weather-nature-ecology-3--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 狮子 (lion) and 水稻 (rice).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-animals-weather-nature-ecology-3--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “lion”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-animals-weather-nature-ecology-3--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “rice”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-animals-weather-nature-ecology-3--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “reservoir”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

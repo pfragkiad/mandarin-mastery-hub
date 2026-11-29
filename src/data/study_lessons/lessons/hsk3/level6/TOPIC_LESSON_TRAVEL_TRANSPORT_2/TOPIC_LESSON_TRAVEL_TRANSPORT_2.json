@@ -1,0 +1,1560 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-travel-transport-2",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Travel & Transport: Part 2",
+    "subtitle": "Key vocabulary including 旅途, 轮船, 轮子, 落地, 码头",
+    "description": "Learn to discuss travel & transport in depth using 17 advanced terms such as 旅途, 轮船, 轮子.",
+    "slug": "hsk6-travel-transport-2"
+  },
+  "classification": {
+    "primary_topic_id": "travel-transport",
+    "topic_ids": [
+      "travel-transport"
+    ],
+    "tags": [
+      "travel",
+      "transport",
+      "journeys"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Recognize and use core travel & transport terms: 旅途, 轮船, 轮子, 落地, 码头, 摩托车.",
+    "Apply 培育, 桥梁, 入境, 刹车, 时速, 输送 accurately in formal and conversational contexts.",
+    "Integrate 托运, 一帆风顺, 游人, 运送, 运行 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "业": "Characters:业",
+    "两": "Characters:两",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "久": "Characters:久",
+    "么": "Characters:么",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "仍": "Characters:仍",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "修": "Characters:修",
+    "借": "Characters:借",
+    "做": "Characters:做",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "列": "Characters:列",
+    "创": "Characters:创",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "刹": "Characters:刹",
+    "前": "Characters:前",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "助": "Characters:助",
+    "升": "Characters:升",
+    "卡": "Characters:卡",
+    "即": "Characters:即",
+    "却": "Characters:却",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "受": "Characters:受",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "各": "Characters:各",
+    "合": "Characters:合",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "和": "Characters:和",
+    "响": "Characters:响",
+    "嘎": "Characters:嘎",
+    "因": "Characters:因",
+    "团": "Characters:团",
+    "圈": "Characters:圈",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坏": "Characters:坏",
+    "坐": "Characters:坐",
+    "坚": "Characters:坚",
+    "培": "Characters:培",
+    "境": "Characters:境",
+    "备": "Characters:备",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "屏": "Characters:屏",
+    "展": "Characters:展",
+    "山": "Characters:山",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "已": "Characters:已",
+    "帆": "Characters:帆",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "幕": "Characters:幕",
+    "干": "Characters:干",
+    "平": "Characters:平",
+    "并": "Characters:并",
+    "庄": "Characters:庄",
+    "应": "Characters:应",
+    "度": "Characters:度",
+    "座": "Characters:座",
+    "式": "Characters:式",
+    "当": "Characters:当",
+    "录": "Characters:录",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "快": "Characters:快",
+    "忽": "Characters:忽",
+    "态": "Characters:态",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "惯": "Characters:惯",
+    "愉": "Characters:愉",
+    "意": "Characters:意",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "手": "Characters:手",
+    "托": "Characters:托",
+    "把": "Characters:把",
+    "抵": "Characters:抵",
+    "择": "Characters:择",
+    "持": "Characters:持",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "援": "Characters:援",
+    "搭": "Characters:搭",
+    "摩": "Characters:摩",
+    "撞": "Characters:撞",
+    "效": "Characters:效",
+    "救": "Characters:救",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "旅": "Characters:旅",
+    "无": "Characters:无",
+    "旱": "Characters:旱",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "春": "Characters:春",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "机": "Characters:机",
+    "李": "Characters:李",
+    "村": "Characters:村",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "柜": "Characters:柜",
+    "查": "Characters:查",
+    "核": "Characters:核",
+    "桥": "Characters:桥",
+    "梁": "Characters:梁",
+    "检": "Characters:检",
+    "楚": "Characters:楚",
+    "次": "Characters:次",
+    "欣": "Characters:欣",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "每": "Characters:每",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "河": "Characters:河",
+    "沿": "Characters:沿",
+    "法": "Characters:法",
+    "泥": "Characters:泥",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "海": "Characters:海",
+    "清": "Characters:清",
+    "港": "Characters:港",
+    "游": "Characters:游",
+    "湖": "Characters:湖",
+    "满": "Characters:满",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "物": "Characters:物",
+    "状": "Characters:状",
+    "理": "Characters:理",
+    "用": "Characters:用",
+    "由": "Characters:由",
+    "电": "Characters:电",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "痕": "Characters:痕",
+    "百": "Characters:百",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "着": "Characters:着",
+    "码": "Characters:码",
+    "研": "Characters:研",
+    "确": "Characters:确",
+    "示": "Characters:示",
+    "祝": "Characters:祝",
+    "种": "Characters:种",
+    "积": "Characters:积",
+    "程": "Characters:程",
+    "究": "Characters:究",
+    "立": "Characters:立",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "管": "Characters:管",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "育": "Characters:育",
+    "能": "Characters:能",
+    "脑": "Characters:脑",
+    "脚": "Characters:脚",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "船": "Characters:船",
+    "色": "Characters:色",
+    "花": "Characters:花",
+    "落": "Characters:落",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谨": "Characters:谨",
+    "货": "Characters:货",
+    "资": "Characters:资",
+    "赏": "Characters:赏",
+    "起": "Characters:起",
+    "路": "Characters:路",
+    "车": "Characters:车",
+    "轮": "Characters:轮",
+    "载": "Characters:载",
+    "输": "Characters:输",
+    "边": "Characters:边",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "迹": "Characters:迹",
+    "送": "Characters:送",
+    "适": "Characters:适",
+    "选": "Characters:选",
+    "途": "Characters:途",
+    "通": "Characters:通",
+    "速": "Characters:速",
+    "道": "Characters:道",
+    "遛": "Characters:遛",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "阅": "Characters:阅",
+    "队": "Characters:队",
+    "际": "Characters:际",
+    "难": "Characters:难",
+    "雨": "Characters:雨",
+    "需": "Characters:需",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "项": "Characters:项",
+    "顺": "Characters:顺",
+    "题": "Characters:题",
+    "风": "Characters:风",
+    "飞": "Characters:飞",
+    "驶": "Characters:驶",
+    "骑": "Characters:骑",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "17 HSK 6 words for travel & transport.",
+      "focus": "Master register, collocation, and nuanced usage for 旅途, 轮船, and 轮子."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-4471",
+          "hanzi": "旅途",
+          "pinyin": "lǚtú",
+          "meaning_en": "journey; trip",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4471
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4471-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "祝你旅途愉快。",
+              "pinyin": "Zhù nǐ lǚtú yúkuài.",
+              "english": "I wish you a good trip.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4471-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这次旅途下了三场雨。",
+              "pinyin": "Zhè cì lǚtú xià le sān chǎng yǔ.",
+              "english": "It rained three times during the trip.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4476",
+          "hanzi": "轮船",
+          "pinyin": "lúnchuán",
+          "meaning_en": "steamship; steamer; steamboat",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4476
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4476-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你坐过轮船吗？",
+              "pinyin": "Nǐ zuò guò lúnchuán ma?",
+              "english": "Have you ever traveled on a steamship?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4476-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "满载旅客的轮船驶入港口。",
+              "pinyin": "Mǎnzài lǚkè de lúnchuán shǐrù gǎngkǒu.",
+              "english": "The passenger-filled ship sailed into the harbor.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4479",
+          "hanzi": "轮子",
+          "pinyin": "lúnzi",
+          "meaning_en": "wheel; (derog.) Falun Gong practitioner",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4479
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4479-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "坏的轮子会嘎嘎响很久。",
+              "pinyin": "Huài de lúnzi huì gāgā xiǎng hěn jiǔ.",
+              "english": "Bad wheels will squeal a lot.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4479-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "自行车的轮子在泥地上留下了痕迹。",
+              "pinyin": "Zìxíngchē de lúnzi zài ní dìshang liúxia le hénjì.",
+              "english": "The bicycle's wheels left marks in the mud.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4481",
+          "hanzi": "落地",
+          "pinyin": "luòdì",
+          "meaning_en": "to fall to the ground; to be set on the ground; to reach to the ground; (of a baby) to be born; (of a plane) to land",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4481
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4481-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "飞机几点落地？",
+              "pinyin": "Fēijī jǐdiǎn luòdì?",
+              "english": "What time does the plane land?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4481-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新的合作项目已在当地落地。",
+              "pinyin": "Xīn de hézuò xiàngmù yǐ zài dāngdì luòdì.",
+              "english": "The new collaborative project has been implemented locally.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4484",
+          "hanzi": "码头",
+          "pinyin": "mǎtóu",
+          "meaning_en": "wharf; dock; quay; pier",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4484
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4484-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们在码头见吧。",
+              "pinyin": "Wǒmen zài mǎtóu jiàn ba.",
+              "english": "Let's meet at the pier.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4484-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "货物抵达码头后立即接受检查。",
+              "pinyin": "Huòwù dǐdá mǎtóu hòu lìjí jiēshòu jiǎnchá.",
+              "english": "The goods were inspected immediately after reaching the dock.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4535",
+          "hanzi": "摩托车",
+          "pinyin": "mótuōchē",
+          "meaning_en": "(loanword) motorbike; motorcycle",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4535
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4535-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他可以借我的摩托车几天。",
+              "pinyin": "Tā kěyǐ jiè wǒ de mótuōchē jǐtiān.",
+              "english": "He can borrow my moped for a few days.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4535-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "你可以骑上我的摩托车去遛一圈。",
+              "pinyin": "Nǐ kěyǐ qí shàng wǒ de mótuōchē qù liú yī quān.",
+              "english": "You can have a ride on my motorcycle.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4576",
+          "hanzi": "培育",
+          "pinyin": "péiyù",
+          "meaning_en": "to train; to breed",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4576
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4576-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这花是你培育的吗？",
+              "pinyin": "Zhè huā shì nǐ péiyù de ma?",
+              "english": "Did you grow this flower?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4576-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究团队培育了适应干旱的新种子。",
+              "pinyin": "Yánjiū tuánduì péiyù le shìyìng gānhàn de xīn zhǒngzi.",
+              "english": "The research team developed new seeds adapted to drought.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4645",
+          "hanzi": "桥梁",
+          "pinyin": "qiáoliáng",
+          "meaning_en": "bridge (lit. and fig.)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4645
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4645-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "河上那座桥梁修好了吗？",
+              "pinyin": "Hé shàng nà zuò qiáoliáng xiū hǎo le ma?",
+              "english": "Has that bridge over the river been repaired?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4645-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工程师记录了桥梁的长度。",
+              "pinyin": "Gōngchéngshī jìlù le qiáoliáng de chángdù.",
+              "english": "The engineer recorded the length of the bridge.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4719",
+          "hanzi": "入境",
+          "pinyin": "rùjìng",
+          "meaning_en": "to enter a country",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4719
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4719-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "入境时需要出示什么？",
+              "pinyin": "Rùjìng shí xūyào chūshì shénme?",
+              "english": "What must I show when entering the country?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4719-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "旅客入境时需要经过海关。",
+              "pinyin": "Lǚkè rùjìng shí xūyào jīngguò hǎiguān.",
+              "english": "Travelers must pass through customs when entering the country.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4734",
+          "hanzi": "刹车",
+          "pinyin": "shāchē",
+          "meaning_en": "to brake (when driving); to stop; to switch off",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4734
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4734-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "出发前检查一下刹车。",
+              "pinyin": "Chūfā qián jiǎnchá yíxià shāchē.",
+              "english": "Check the brakes before setting off.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4734-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他撞车是因为有人在刹车上做了手脚。",
+              "pinyin": "Tā zhuàngchē shì yīnwèi yǒurén zài shāchē shàng zuò le shǒujiǎo.",
+              "english": "He crashed his car because someone tampered with the brakes.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4786",
+          "hanzi": "时速",
+          "pinyin": "shísù",
+          "meaning_en": "speed per hour",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4786
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4786-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这车时速能到多少？",
+              "pinyin": "Zhè chē shísù néng dào duōshao?",
+              "english": "What speed can this car reach?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4786-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "列车以每小时两百公里的时速运行。",
+              "pinyin": "Lièchē yǐ měi xiǎoshí liǎng bǎi gōnglǐ de shísù yùnxíng.",
+              "english": "The train travels at two hundred kilometers per hour.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4823",
+          "hanzi": "输送",
+          "pinyin": "shūsòng",
+          "meaning_en": "to transport; to convey; to deliver",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4823
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4823-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "水是怎么输送上来的？",
+              "pinyin": "Shuǐ shì zěnme shūsòng shànglái de?",
+              "english": "How is the water delivered up here?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4823-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "管道将清水输送到各个村庄。",
+              "pinyin": "Guǎndào jiāng qīngshuǐ shūsòng dào gègè cūnzhuāng.",
+              "english": "Pipelines deliver clean water to the villages.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4944",
+          "hanzi": "托运",
+          "pinyin": "tuōyùn",
+          "meaning_en": "to consign (goods); to check through (baggage)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4944
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4944-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个行李需要托运吗？",
+              "pinyin": "Zhège xíngli xūyào tuōyùn ma?",
+              "english": "Does this bag need to be checked in?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4944-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "旅客在柜台办理了行李托运。",
+              "pinyin": "Lǚkè zài guìtái bànlǐ le xíngli tuōyùn.",
+              "english": "The traveler checked in their luggage at the counter.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5139",
+          "hanzi": "一帆风顺",
+          "pinyin": "yìfān-fēngshùn",
+          "meaning_en": "propitious wind throughout the journey (idiom); plain sailing; to go smoothly",
+          "primary_pos_id": "fixed-expression",
+          "pos_ids": [
+            "fixed-expression"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5139
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5139-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "祝你今后一帆风顺！",
+              "pinyin": "Zhù nǐ jīnhòu yìfānfēngshùn!",
+              "english": "May everything go smoothly for you in the future!",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5139-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "创业过程并非一帆风顺，她仍坚持了下来。",
+              "pinyin": "Chuàngyè guòchéng bìngfēi yìfān fēngshùn, tā réng jiānchí le xiàlái.",
+              "english": "Starting the business was far from smooth sailing, but she persevered.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5202",
+          "hanzi": "游人",
+          "pinyin": "yóurén",
+          "meaning_en": "a tourist",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5202
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5202-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里平时游人多吗？",
+              "pinyin": "Zhèlǐ píngshí yóurén duō ma?",
+              "english": "Are there usually many visitors here?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5202-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "游人沿着湖边小路欣赏春色。",
+              "pinyin": "Yóurén yánzhe húbiān xiǎolù xīnshǎng chūnsè.",
+              "english": "Visitors admired the spring scenery along the lakeside path.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5234",
+          "hanzi": "运送",
+          "pinyin": "yùnsòng",
+          "meaning_en": "to transport; to carry",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5234
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5234-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "如今很多的货物都由飞机运送。",
+              "pinyin": "Rújīn hěn duō de huòwù dōu yóu fēijī yùnsòng.",
+              "english": "Many goods are now transported by air.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5234-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "卡车将救援物资运送到山村。",
+              "pinyin": "Kǎchē jiāng jiùyuán wùzī yùnsòng dào shāncūn.",
+              "english": "Trucks transported relief supplies to the mountain village.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5235",
+          "hanzi": "运行",
+          "pinyin": "yùnxíng",
+          "meaning_en": "(of celestial bodies etc) to move along one's course; (fig.) to function; to be in operation; (of a train service etc) to operate; to run",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "travel-transport",
+          "topic_ids": [
+            "travel-transport"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5235
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5235-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的新电脑运行得好吗？",
+              "pinyin": "Nǐ de xīn diànnǎo yùnxíng de hǎo ma?",
+              "english": "Does your new computer run well?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5235-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "设备运行状态可以通过屏幕查看。",
+              "pinyin": "Shèbèi yùnxíng zhuàngtài kěyǐ tōngguò píngmù chákàn.",
+              "english": "The device's operating status can be viewed on screen.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 旅途 (lǚtú)",
+        "explanation": "旅途 (lǚtú) means “journey; trip” (noun).",
+        "example_id": "ex-4471-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 轮船 (lúnchuán)",
+        "explanation": "轮船 (lúnchuán) means “steamship; steamer; steamboat” (noun).",
+        "example_id": "ex-4476-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-4471-1",
+      "ex-4476-1",
+      "ex-4479-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 轮子?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 轮子 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 旅途 (journey) and 轮船 (steamship).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“旅途”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“旅途”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “lǚtú” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “journey”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "轮船",
+              "pinyin": "lúnchuán",
+              "meaning_en": "steamship"
+            },
+            {
+              "id": "b",
+              "hanzi": "轮子",
+              "pinyin": "lúnzi",
+              "meaning_en": "wheel"
+            },
+            {
+              "id": "c",
+              "hanzi": "旅途",
+              "pinyin": "lǚtú",
+              "meaning_en": "journey"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "旅途 (lǚtú) means “journey”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “steamship”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "轮子",
+              "pinyin": "lúnzi",
+              "meaning_en": "wheel"
+            },
+            {
+              "id": "b",
+              "hanzi": "轮船",
+              "pinyin": "lúnchuán",
+              "meaning_en": "steamship"
+            },
+            {
+              "id": "c",
+              "hanzi": "旅途",
+              "pinyin": "lǚtú",
+              "meaning_en": "journey"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "轮船 (lúnchuán) means “steamship”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “wheel”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "轮子",
+              "pinyin": "lúnzi",
+              "meaning_en": "wheel"
+            },
+            {
+              "id": "b",
+              "hanzi": "旅途",
+              "pinyin": "lǚtú",
+              "meaning_en": "journey"
+            },
+            {
+              "id": "c",
+              "hanzi": "轮船",
+              "pinyin": "lúnchuán",
+              "meaning_en": "steamship"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "轮子 (lúnzi) means “wheel”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Travel & Transport",
+        "context_en": "Two advanced learners review how key travel & transport terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“旅途”和“轮船”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “lǚtú” hé “lúnchuán”.",
+            "english": "Lately when discussing this topic, we often mention \"旅途\" (journey) and \"轮船\" (steamship)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“轮子”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “lúnzi”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"轮子\" (wheel), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“落地”和“码头”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “luòdì” hé “mǎtóu” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"落地\" (to fall to the ground) and \"码头\" (wharf) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“摩托车”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “mótuōchē” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"摩托车\" ((loanword) motorbike) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 旅途 / 轮船",
+          "explanation_en": "Use 在……中 / 用……来 to situate 旅途 (journey) and 轮船 (steamship) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 旅途 / 轮船 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + lǚtú / lúnchuán + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 旅途 / 轮船 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“旅途”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “lǚtú” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"旅途\" (journey) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“轮船”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “lúnchuán”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"轮船\" (steamship), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 轮子 / 落地",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 轮子 and 落地 across registers.",
+          "pattern_hanzi": "不仅 + 轮子 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + lúnzi + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 轮子, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“轮子”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “lúnzi” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"轮子\" (wheel) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“落地”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “luòdì” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"落地\" (to fall to the ground) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 旅途, 轮船, 轮子, 落地, and 码头.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“旅途”与“轮船”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “lǚtú” yǔ “lúnchuán” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"旅途\" and \"轮船\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 轮子 (wheel).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“轮子”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “lúnzi” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"轮子\" (wheel)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 落地 (to fall to the ground).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“落地”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “luòdì” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"落地\" (to fall to the ground) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 码头 (wharf).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“码头”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “mǎtóu”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"码头\" (wharf) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Travel & Transport Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“旅途”和“轮船”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“轮子”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “lǚtú” hé “lúnchuán” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “lúnzi” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"旅途\" and \"轮船\" is very important. Many learners initially memorize only literal meanings while overlooking how \"轮子\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“落地”和“码头”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “luòdì” hé “mǎtóu” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"落地\" and \"码头\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 轮子?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 落地 and 码头 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 旅途 and 轮船 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“旅途”和“轮船”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “lǚtú” hé “lúnchuán” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"旅途\" and \"轮船\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 轮子 (wheel).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“轮子”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “lúnzi”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"轮子\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 旅途 (lǚtú) from 轮船 (lúnchuán) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Watch polyphonic characters and tone accuracy in this lesson, especially 行 (xíng / háng) in 运行.",
+      "review": {
+        "can_do": [
+          "Use 旅途 and 轮船 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 17 travel & transport terms."
+        ],
+        "entry_ids": [
+          4471,
+          4476,
+          4479,
+          4481,
+          4484,
+          4535,
+          4576,
+          4645,
+          4719,
+          4734,
+          4786,
+          4823,
+          4944,
+          5139,
+          5202,
+          5234,
+          5235
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-travel-transport-2--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-travel-transport-2--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-travel-transport-2--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-travel-transport-2--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 旅途 / 轮船",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-travel-transport-2--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 轮子 / 落地",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-travel-transport-2--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-travel-transport-2--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-travel-transport-2--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-travel-transport-2--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-travel-transport-2--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-travel-transport-2--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-travel-transport-2--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-travel-transport-2--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-travel-transport-2--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 轮子?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-travel-transport-2--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 旅途 (journey) and 轮船 (steamship).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-travel-transport-2--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “journey”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-travel-transport-2--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “steamship”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-travel-transport-2--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “wheel”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

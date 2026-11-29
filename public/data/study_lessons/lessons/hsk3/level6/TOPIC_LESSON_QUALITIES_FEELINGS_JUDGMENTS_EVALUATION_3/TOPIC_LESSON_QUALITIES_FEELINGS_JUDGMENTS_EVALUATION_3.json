@@ -1,0 +1,1755 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-qualities-feelings-judgments-evaluation-3",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Judgments & Evaluation: Part 3",
+    "subtitle": "Key vocabulary including 活力, 活跃, 吉祥, 寂寞, 坚硬",
+    "description": "Learn to discuss judgments & evaluation in depth using 20 advanced terms such as 活力, 活跃, 吉祥.",
+    "slug": "hsk6-qualities-feelings-judgments-evaluation-3"
+  },
+  "classification": {
+    "primary_topic_id": "qualities-feelings",
+    "topic_ids": [
+      "qualities-feelings"
+    ],
+    "tags": [
+      "judgments",
+      "qualities",
+      "attitudes"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "judgments-evaluation",
+    "subtopic_ids": [
+      "judgments-evaluation"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core judgments & evaluation terms: 活力, 活跃, 吉祥, 寂寞, 坚硬, 艰难, 艰辛.",
+    "Apply 间接, 健全, 结实, 精确, 精通, 精心, 精准 accurately in formal and conversational contexts.",
+    "Integrate 井, 剧烈, 均匀, 看重, 可怜, 可行 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "业": "Characters:业",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "临": "Characters:临",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "于": "Characters:于",
+    "井": "Characters:井",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "亲": "Characters:亲",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "仍": "Characters:仍",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "份": "Characters:份",
+    "企": "Characters:企",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "但": "Characters:但",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "供": "Characters:供",
+    "依": "Characters:依",
+    "保": "Characters:保",
+    "信": "Characters:信",
+    "健": "Characters:健",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "全": "Characters:全",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "养": "Characters:养",
+    "再": "Characters:再",
+    "写": "Characters:写",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "切": "Characters:切",
+    "划": "Characters:划",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "前": "Characters:前",
+    "剧": "Characters:剧",
+    "割": "Characters:割",
+    "力": "Characters:力",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "匀": "Characters:匀",
+    "化": "Characters:化",
+    "十": "Characters:十",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "历": "Characters:历",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "合": "Characters:合",
+    "吉": "Characters:吉",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "员": "Characters:员",
+    "和": "Characters:和",
+    "哪": "Characters:哪",
+    "善": "Characters:善",
+    "因": "Characters:因",
+    "团": "Characters:团",
+    "国": "Characters:国",
+    "图": "Characters:图",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "均": "Characters:均",
+    "坚": "Characters:坚",
+    "坛": "Characters:坛",
+    "境": "Characters:境",
+    "墙": "Characters:墙",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "头": "Characters:头",
+    "套": "Characters:套",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "婚": "Characters:婚",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "寂": "Characters:寂",
+    "寞": "Characters:寞",
+    "对": "Characters:对",
+    "导": "Characters:导",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "层": "Characters:层",
+    "展": "Characters:展",
+    "山": "Characters:山",
+    "岩": "Characters:岩",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "带": "Characters:带",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "干": "Characters:干",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "度": "Characters:度",
+    "座": "Characters:座",
+    "式": "Characters:式",
+    "征": "Characters:征",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "怜": "Characters:怜",
+    "思": "Characters:思",
+    "性": "Characters:性",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "慢": "Characters:慢",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "手": "Characters:手",
+    "打": "Characters:打",
+    "扮": "Characters:扮",
+    "把": "Characters:把",
+    "拌": "Characters:拌",
+    "择": "Characters:择",
+    "挑": "Characters:挑",
+    "据": "Characters:据",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搅": "Characters:搅",
+    "搭": "Characters:搭",
+    "改": "Characters:改",
+    "效": "Characters:效",
+    "数": "Characters:数",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "旅": "Characters:旅",
+    "无": "Characters:无",
+    "时": "Characters:时",
+    "昆": "Characters:昆",
+    "明": "Characters:明",
+    "春": "Characters:春",
+    "是": "Characters:是",
+    "暴": "Characters:暴",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "村": "Characters:村",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "校": "Characters:校",
+    "核": "Characters:核",
+    "案": "Characters:案",
+    "桥": "Characters:桥",
+    "楚": "Characters:楚",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "步": "Characters:步",
+    "段": "Characters:段",
+    "母": "Characters:母",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "浪": "Characters:浪",
+    "海": "Characters:海",
+    "清": "Characters:清",
+    "游": "Characters:游",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "烈": "Characters:烈",
+    "然": "Characters:然",
+    "物": "Characters:物",
+    "狗": "Characters:狗",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "由": "Characters:由",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "番": "Characters:番",
+    "的": "Characters:的",
+    "皮": "Characters:皮",
+    "盖": "Characters:盖",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "知": "Characters:知",
+    "石": "Characters:石",
+    "研": "Characters:研",
+    "硬": "Characters:硬",
+    "确": "Characters:确",
+    "礼": "Characters:礼",
+    "祥": "Characters:祥",
+    "种": "Characters:种",
+    "积": "Characters:积",
+    "究": "Characters:究",
+    "窗": "Characters:窗",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "管": "Characters:管",
+    "精": "Characters:精",
+    "糊": "Characters:糊",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "终": "Characters:终",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "统": "Characters:统",
+    "置": "Characters:置",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "航": "Characters:航",
+    "艰": "Characters:艰",
+    "获": "Characters:获",
+    "虫": "Characters:虫",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "装": "Characters:装",
+    "要": "Characters:要",
+    "覆": "Characters:覆",
+    "见": "Characters:见",
+    "觉": "Characters:觉",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "言": "Characters:言",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "让": "Characters:让",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谨": "Characters:谨",
+    "象": "Characters:象",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "越": "Characters:越",
+    "跃": "Characters:跃",
+    "跑": "Characters:跑",
+    "路": "Characters:路",
+    "辛": "Characters:辛",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "逐": "Characters:逐",
+    "通": "Characters:通",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "键": "Characters:键",
+    "镇": "Characters:镇",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "际": "Characters:际",
+    "难": "Characters:难",
+    "雨": "Characters:雨",
+    "青": "Characters:青",
+    "非": "Characters:非",
+    "靠": "Characters:靠",
+    "面": "Characters:面",
+    "项": "Characters:项",
+    "题": "Characters:题",
+    "颜": "Characters:颜",
+    "风": "Characters:风",
+    "食": "Characters:食",
+    "饮": "Characters:饮",
+    "饰": "Characters:饰",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "20 HSK 6 words for judgments & evaluation.",
+      "focus": "Master register, collocation, and nuanced usage for 活力, 活跃, and 吉祥."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-4196",
+          "hanzi": "活力",
+          "pinyin": "huólì",
+          "meaning_en": "energy; vitality; vigor",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4196
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4196-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他是由跑步保养青春的活力。",
+              "pinyin": "Tā shì yóu pǎobù bǎoyǎng qīngchūn de huólì.",
+              "english": "He keeps his youth by jogging.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4196-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "春天为小镇带来了新的活力。",
+              "pinyin": "Chūntiān wèi xiǎozhèn dàilái le xīn de huólì.",
+              "english": "Spring brought fresh vitality to the town.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4197",
+          "hanzi": "活跃",
+          "pinyin": "huóyuè",
+          "meaning_en": "active; lively",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4197
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4197-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我母亲很活跃。",
+              "pinyin": "Wǒ mǔqīn hěn huóyuè.",
+              "english": "My mother is active.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4197-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这位作家仍然活跃在文坛。",
+              "pinyin": "Zhè wèi zuòjiā réngrán huóyuè zài wéntán.",
+              "english": "This writer remains active in literary circles.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4214",
+          "hanzi": "吉祥",
+          "pinyin": "jíxiáng",
+          "meaning_en": "lucky; auspicious; propitious",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4214
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4214-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这图案象征吉祥吗？",
+              "pinyin": "Zhè tú’àn xiàngzhēng jíxiáng ma?",
+              "english": "Does this pattern symbolize good fortune?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4214-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "人们用吉祥的图案装饰门窗。",
+              "pinyin": "Rénmen yòng jíxiáng de tú’àn zhuāngshì ménchuāng.",
+              "english": "People decorated doors and windows with auspicious designs.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4227",
+          "hanzi": "寂寞",
+          "pinyin": "jìmò",
+          "meaning_en": "lonely; lonesome; (of a place) quiet",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4227
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4227-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我一个人在家有点寂寞。",
+              "pinyin": "Wǒ yīgèrén zàijiā yǒudiǎn jìmò.",
+              "english": "I feel a little lonely at home by myself.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4227-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "写信让她不再感到寂寞。",
+              "pinyin": "Xiěxìn ràng tā búzài gǎndào jìmò.",
+              "english": "Writing letters stopped her from feeling lonely.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4244",
+          "hanzi": "坚硬",
+          "pinyin": "jiānyìng",
+          "meaning_en": "hard; solid",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4244
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4244-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "昆虫有一层坚硬的表皮。",
+              "pinyin": "Kūnchóng yǒu yīcéng jiānyìng de biǎopí.",
+              "english": "Insects have a hard skin.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4244-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这种坚硬的岩石很难切割。",
+              "pinyin": "Zhèzhǒng jiānyìng de yánshí hěn nán qiēgē.",
+              "english": "This hard rock is difficult to cut.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4246",
+          "hanzi": "艰难",
+          "pinyin": "jiānnán",
+          "meaning_en": "difficult; arduous; hard",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4246
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4246-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我想让她干这项艰难的工作。",
+              "pinyin": "Wǒ xiǎng ràng tā gàn zhè xiàng jiānnán de gōngzuò.",
+              "english": "I want to leave this difficult job to her.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4246-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们走过了一段艰难的山路。",
+              "pinyin": "Tāmen zǒu guò le yí duàn jiānnán de shānlù.",
+              "english": "They traveled along a difficult stretch of mountain path.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4247",
+          "hanzi": "艰辛",
+          "pinyin": "jiānxīn",
+          "meaning_en": "hardships; arduous; difficult",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4247
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4247-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这一路太艰辛了。",
+              "pinyin": "Zhè yílù tài jiānxīn le.",
+              "english": "This journey has been so hard.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4247-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他经历艰辛，终于完成了研究。",
+              "pinyin": "Tā jīnglì jiānxīn, zhōngyú wánchéng le yánjiū.",
+              "english": "He endured many hardships and finally completed the research.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4258",
+          "hanzi": "间接",
+          "pinyin": "jiànjiē",
+          "meaning_en": "indirectly; indirect",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4258
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4258-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你是间接听说的吗？",
+              "pinyin": "Nǐ shì jiànjiē tīngshuō de ma?",
+              "english": "Did you hear about it indirectly?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4258-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "道路改善间接带动了旅游发展。",
+              "pinyin": "Dàolù gǎishàn jiànjiē dàidòng le lǚyóu fāzhǎn.",
+              "english": "Improved roads indirectly boosted tourism development.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4261",
+          "hanzi": "健全",
+          "pinyin": "jiànquán",
+          "meaning_en": "robust; sound",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4261
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4261-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这套制度还不够健全。",
+              "pinyin": "Zhè tào zhìdù hái búgòu jiànquán.",
+              "english": "This system is not yet fully developed.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4261-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校逐步健全了安全管理制度。",
+              "pinyin": "Xuéxiào zhúbù jiànquán le ānquán guǎnlǐ zhìdù.",
+              "english": "The school gradually improved its safety-management system.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4283",
+          "hanzi": "结实",
+          "pinyin": "jiēshi",
+          "meaning_en": "rugged; sturdy; strong",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4283
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4283-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "加水，和成一个结实的面团。",
+              "pinyin": "Jiā shuǐ, hé chéng yīge jiēshi de miàntuán.",
+              "english": "Add water and mix to a firm dough.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4283-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "十年以后，这座桥依然很结实。",
+              "pinyin": "Shí nián yǐhòu, zhè zuò qiáo yīrán hěn jiēshi.",
+              "english": "Ten years later, the bridge is still sturdy.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4317",
+          "hanzi": "精确",
+          "pinyin": "jīngquè",
+          "meaning_en": "accurate; precise",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4317
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4317-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个数字精确到哪一位？",
+              "pinyin": "Zhège shùzì jīngquè dào nǎ yí wèi?",
+              "english": "To which decimal place is this number accurate?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4317-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "精确性在数学中很重要。",
+              "pinyin": "Jīngquè xìng zài shùxué zhōng hěn zhòngyào.",
+              "english": "Precision is important in math.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4318",
+          "hanzi": "精通",
+          "pinyin": "jīngtōng",
+          "meaning_en": "to be proficient in; to master (a subject)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4318
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4318-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你精通哪几门外语？",
+              "pinyin": "Nǐ jīngtōng nǎ jǐ mén wàiyǔ?",
+              "english": "Which foreign languages are you proficient in?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4318-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "那个语言学家精通几个中国方言。",
+              "pinyin": "Nàge yǔyánxuéjiā jīngtōng jǐge Zhōngguó fāngyán.",
+              "english": "The linguist is fluent in several Chinese dialects.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4319",
+          "hanzi": "精心",
+          "pinyin": "jīngxīn",
+          "meaning_en": "with utmost care; fine; meticulous",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4319
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4319-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这份礼物是我精心挑选的。",
+              "pinyin": "Zhè fèn lǐwù shì wǒ jīngxīn tiāoxuǎn de.",
+              "english": "I chose this gift with great care.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4319-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她精心打扮了一番后出门参加婚礼。",
+              "pinyin": "Tā jīngxīn dǎban le yī fān hòu chūmén cānjiā hūnlǐ.",
+              "english": "She dressed up carefully before leaving for the wedding.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4321",
+          "hanzi": "精准",
+          "pinyin": "jīngzhǔn",
+          "meaning_en": "accurate; exact; precise",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4321
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4321-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我的手表很精准。",
+              "pinyin": "Wǒ de shǒubiǎo hěn jīngzhǔn.",
+              "english": "My watch is very precise.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4321-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "导航系统提供了精准的位置数据。",
+              "pinyin": "Dǎoháng xìtǒng tígōng le jīngzhǔn de wèizhì shùjù.",
+              "english": "The navigation system provided precise location data.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4322",
+          "hanzi": "井",
+          "pinyin": "jǐng",
+          "meaning_en": "a well; neat; orderly",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4322
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4322-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这口井还有水吗？",
+              "pinyin": "Zhè kǒu jǐng háiyǒu shuǐ ma?",
+              "english": "Does this well still have water?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4322-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "村民依靠这口井获取饮用水。",
+              "pinyin": "Cūnmín yīkào zhè kǒu jǐng huòqǔ yǐnyòngshuǐ.",
+              "english": "The villagers rely on this well for drinking water.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4349",
+          "hanzi": "剧烈",
+          "pinyin": "jùliè",
+          "meaning_en": "violent; acute; severe; fierce",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4349
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4349-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "运动别太剧烈，慢慢来。",
+              "pinyin": "Yùndòng bié tài jùliè, màn màn lái.",
+              "english": "Don't exercise too vigorously; take it slowly.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4349-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "暴风雨来临时，海面发生剧烈变化。",
+              "pinyin": "Bàofēngyǔ láilín shí, hǎimiàn fāshēng jùliè biànhuà.",
+              "english": "The sea changed violently as the storm approached.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4359",
+          "hanzi": "均匀",
+          "pinyin": "jūnyún",
+          "meaning_en": "even; well-distributed; homogeneous",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4359
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4359-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把面糊搅拌均匀。",
+              "pinyin": "Bǎ miànhu jiǎobàn jūnyún.",
+              "english": "Stir the batter evenly.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4359-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "颜料均匀地覆盖在墙面上。",
+              "pinyin": "Yánliào jūnyún de fùgài zài qiángmiàn shàng.",
+              "english": "The paint covered the wall evenly.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4373",
+          "hanzi": "看重",
+          "pinyin": "kànzhòng",
+          "meaning_en": "to regard as important; to value",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4373
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4373-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我知道有些人看重我的工作。",
+              "pinyin": "Wǒ zhīdào yǒuxiērén kànzhòng wǒ de gōngzuò.",
+              "english": "I know that some people value my work.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4373-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "企业越来越看重员工的合作能力。",
+              "pinyin": "Qǐyè yuèláiyuè kànzhòng yuángōng de hézuò nénglì.",
+              "english": "Companies increasingly value employees' ability to work together.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4384",
+          "hanzi": "可怜",
+          "pinyin": "kělián",
+          "meaning_en": "pitiful; pathetic",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4384
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4384-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你为什么这么可怜？",
+              "pinyin": "Nǐ wèi shénme zhème kělián?",
+              "english": "Why are you so unfortunate?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4384-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他把食物分给了可怜的流浪狗。",
+              "pinyin": "Tā bǎ shíwù fēngěi le kělián de liú làng gǒu.",
+              "english": "He shared his food with the poor stray dog.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4385",
+          "hanzi": "可行",
+          "pinyin": "kěxíng",
+          "meaning_en": "feasible",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "qualities-feelings",
+          "topic_ids": [
+            "qualities-feelings"
+          ],
+          "primary_subtopic_id": "judgments-evaluation",
+          "subtopic_ids": [
+            "judgments-evaluation"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4385
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4385-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你觉得这个方案可行吗？",
+              "pinyin": "Nǐ juéde zhège fāng'àn kěxíng ma?",
+              "english": "Do you think this plan is feasible?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4385-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她认为计划很好，但不可行。",
+              "pinyin": "Tā rènwéi jìhuà hěn hǎo, dàn bù kěxíng.",
+              "english": "She thought the plan was fine but impractical.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 活力 (huólì)",
+        "explanation": "活力 (huólì) means “energy; vitality; vigor” (noun).",
+        "example_id": "ex-4196-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 活跃 (huóyuè)",
+        "explanation": "活跃 (huóyuè) means “active; lively” (adjective).",
+        "example_id": "ex-4197-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-4196-1",
+      "ex-4197-1",
+      "ex-4214-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 吉祥?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 吉祥 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 活力 (energy) and 活跃 (active).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“活力”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“活力”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “huólì” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “energy”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "活跃",
+              "pinyin": "huóyuè",
+              "meaning_en": "active"
+            },
+            {
+              "id": "b",
+              "hanzi": "吉祥",
+              "pinyin": "jíxiáng",
+              "meaning_en": "lucky"
+            },
+            {
+              "id": "c",
+              "hanzi": "活力",
+              "pinyin": "huólì",
+              "meaning_en": "energy"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "活力 (huólì) means “energy”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “active”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "吉祥",
+              "pinyin": "jíxiáng",
+              "meaning_en": "lucky"
+            },
+            {
+              "id": "b",
+              "hanzi": "活跃",
+              "pinyin": "huóyuè",
+              "meaning_en": "active"
+            },
+            {
+              "id": "c",
+              "hanzi": "活力",
+              "pinyin": "huólì",
+              "meaning_en": "energy"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "活跃 (huóyuè) means “active”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “lucky”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "吉祥",
+              "pinyin": "jíxiáng",
+              "meaning_en": "lucky"
+            },
+            {
+              "id": "b",
+              "hanzi": "活力",
+              "pinyin": "huólì",
+              "meaning_en": "energy"
+            },
+            {
+              "id": "c",
+              "hanzi": "活跃",
+              "pinyin": "huóyuè",
+              "meaning_en": "active"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "吉祥 (jíxiáng) means “lucky”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Judgments & Evaluation",
+        "context_en": "Two advanced learners review how key judgments & evaluation terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“活力”和“活跃”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “huólì” hé “huóyuè”.",
+            "english": "Lately when discussing this topic, we often mention \"活力\" (energy) and \"活跃\" (active)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“吉祥”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “jíxiáng”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"吉祥\" (lucky), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“寂寞”和“坚硬”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “jìmò” hé “jiānyìng” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"寂寞\" (lonely) and \"坚硬\" (hard) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“艰难”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “jiānnán” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"艰难\" (difficult) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 活力 / 活跃",
+          "explanation_en": "Use 在……中 / 用……来 to situate 活力 (energy) and 活跃 (active) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 活力 / 活跃 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + huólì / huóyuè + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 活力 / 活跃 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“活力”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “huólì” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"活力\" (energy) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“活跃”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “huóyuè”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"活跃\" (active), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 吉祥 / 寂寞",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 吉祥 and 寂寞 across registers.",
+          "pattern_hanzi": "不仅 + 吉祥 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + jíxiáng + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 吉祥, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“吉祥”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “jíxiáng” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"吉祥\" (lucky) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“寂寞”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “jìmò” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"寂寞\" (lonely) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 活力, 活跃, 吉祥, 寂寞, and 坚硬.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“活力”与“活跃”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “huólì” yǔ “huóyuè” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"活力\" and \"活跃\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 吉祥 (lucky).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“吉祥”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “jíxiáng” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"吉祥\" (lucky)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 寂寞 (lonely).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“寂寞”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “jìmò” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"寂寞\" (lonely) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 坚硬 (hard).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“坚硬”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “jiānyìng”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"坚硬\" (hard) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Judgments & Evaluation Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“活力”和“活跃”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“吉祥”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “huólì” hé “huóyuè” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “jíxiáng” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"活力\" and \"活跃\" is very important. Many learners initially memorize only literal meanings while overlooking how \"吉祥\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“寂寞”和“坚硬”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “jìmò” hé “jiānyìng” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"寂寞\" and \"坚硬\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 吉祥?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 寂寞 and 坚硬 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 活力 and 活跃 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“活力”和“活跃”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “huólì” hé “huóyuè” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"活力\" and \"活跃\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 吉祥 (lucky).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“吉祥”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “jíxiáng”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"吉祥\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 活力 (huólì) from 活跃 (huóyuè) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Watch polyphonic characters and tone accuracy in this lesson, especially 重 (zhòng / chóng) in 看重, 行 (xíng / háng) in 可行.",
+      "review": {
+        "can_do": [
+          "Use 活力 and 活跃 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 20 judgments & evaluation terms."
+        ],
+        "entry_ids": [
+          4196,
+          4197,
+          4214,
+          4227,
+          4244,
+          4246,
+          4247,
+          4258,
+          4261,
+          4283,
+          4317,
+          4318,
+          4319,
+          4321,
+          4322,
+          4349,
+          4359,
+          4373,
+          4384,
+          4385
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-qualities-feelings-judgments-evaluation-3--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-3--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-qualities-feelings-judgments-evaluation-3--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-3--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 活力 / 活跃",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-3--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 吉祥 / 寂寞",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-qualities-feelings-judgments-evaluation-3--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-3--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-qualities-feelings-judgments-evaluation-3--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-3--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-qualities-feelings-judgments-evaluation-3--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-3--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-3--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-qualities-feelings-judgments-evaluation-3--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-3--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 吉祥?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-3--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 活力 (energy) and 活跃 (active).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-3--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “energy”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-3--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “active”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-qualities-feelings-judgments-evaluation-3--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “lucky”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

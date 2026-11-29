@@ -1,0 +1,1654 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-leisure-media-arts-entertainment-2",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Arts & Culture: Part 2",
+    "subtitle": "Key vocabulary including 美观, 民歌, 模特儿, 偶像, 捧",
+    "description": "Learn to discuss arts & culture in depth using 18 advanced terms such as 美观, 民歌, 模特儿.",
+    "slug": "hsk6-leisure-media-arts-entertainment-2"
+  },
+  "classification": {
+    "primary_topic_id": "leisure-media",
+    "topic_ids": [
+      "leisure-media"
+    ],
+    "tags": [
+      "arts",
+      "media",
+      "culture"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "arts-entertainment",
+    "subtopic_ids": [
+      "arts-entertainment"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core arts & culture terms: 美观, 民歌, 模特儿, 偶像, 捧, 频道.",
+    "Apply 恰恰, 情节, 曲, 热度, 射, 射击 accurately in formal and conversational contexts.",
+    "Integrate 审美, 书画, 题材, 跳水, 童话, 推行 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "乡": "Characters:乡",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "云": "Characters:云",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "仙": "Characters:仙",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "传": "Characters:传",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "停": "Characters:停",
+    "偶": "Characters:偶",
+    "像": "Characters:像",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "光": "Characters:光",
+    "免": "Characters:免",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "兼": "Characters:兼",
+    "准": "Characters:准",
+    "凉": "Characters:凉",
+    "凑": "Characters:凑",
+    "出": "Characters:出",
+    "击": "Characters:击",
+    "分": "Characters:分",
+    "刚": "Characters:刚",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "努": "Characters:努",
+    "化": "Characters:化",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "厅": "Characters:厅",
+    "参": "Characters:参",
+    "双": "Characters:双",
+    "发": "Characters:发",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "叫": "Characters:叫",
+    "司": "Characters:司",
+    "合": "Characters:合",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "呢": "Characters:呢",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "响": "Characters:响",
+    "唱": "Characters:唱",
+    "啊": "Characters:啊",
+    "喜": "Characters:喜",
+    "回": "Characters:回",
+    "因": "Characters:因",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "境": "Characters:境",
+    "声": "Characters:声",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "始": "Characters:始",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "存": "Characters:存",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "它": "Characters:它",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "审": "Characters:审",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "射": "Characters:射",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "层": "Characters:层",
+    "展": "Characters:展",
+    "差": "Characters:差",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "度": "Characters:度",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "影": "Characters:影",
+    "很": "Characters:很",
+    "律": "Characters:律",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "思": "Characters:思",
+    "恰": "Characters:恰",
+    "悠": "Characters:悠",
+    "情": "Characters:情",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "懂": "Characters:懂",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "户": "Characters:户",
+    "手": "Characters:手",
+    "打": "Characters:打",
+    "扬": "Characters:扬",
+    "找": "Characters:找",
+    "把": "Characters:把",
+    "择": "Characters:择",
+    "挥": "Characters:挥",
+    "换": "Characters:换",
+    "捧": "Characters:捧",
+    "掉": "Characters:掉",
+    "接": "Characters:接",
+    "推": "Characters:推",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "摆": "Characters:摆",
+    "播": "Characters:播",
+    "支": "Characters:支",
+    "收": "Characters:收",
+    "故": "Characters:故",
+    "效": "Characters:效",
+    "教": "Characters:教",
+    "数": "Characters:数",
+    "文": "Characters:文",
+    "断": "Characters:断",
+    "新": "Characters:新",
+    "旋": "Characters:旋",
+    "无": "Characters:无",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "普": "Characters:普",
+    "曲": "Characters:曲",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "术": "Characters:术",
+    "材": "Characters:材",
+    "村": "Characters:村",
+    "束": "Characters:束",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "楚": "Characters:楚",
+    "模": "Characters:模",
+    "欢": "Characters:欢",
+    "歌": "Characters:歌",
+    "止": "Characters:止",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "没": "Characters:没",
+    "泉": "Characters:泉",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "清": "Characters:清",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "特": "Characters:特",
+    "球": "Characters:球",
+    "理": "Characters:理",
+    "琴": "Characters:琴",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "画": "Characters:画",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "百": "Characters:百",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "着": "Characters:着",
+    "确": "Characters:确",
+    "示": "Characters:示",
+    "神": "Characters:神",
+    "积": "Characters:积",
+    "稳": "Characters:稳",
+    "空": "Characters:空",
+    "窗": "Characters:窗",
+    "章": "Characters:章",
+    "童": "Characters:童",
+    "等": "Characters:等",
+    "答": "Characters:答",
+    "策": "Characters:策",
+    "管": "Characters:管",
+    "系": "Characters:系",
+    "紧": "Characters:紧",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "美": "Characters:美",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "育": "Characters:育",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "艺": "Characters:艺",
+    "节": "Characters:节",
+    "花": "Characters:花",
+    "荡": "Characters:荡",
+    "藏": "Characters:藏",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "观": "Characters:观",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "许": "Characters:许",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "证": "Characters:证",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谁": "Characters:谁",
+    "谨": "Characters:谨",
+    "象": "Characters:象",
+    "赛": "Characters:赛",
+    "起": "Characters:起",
+    "跳": "Characters:跳",
+    "轻": "Characters:轻",
+    "达": "Characters:达",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "通": "Characters:通",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "阳": "Characters:阳",
+    "际": "Characters:际",
+    "随": "Characters:随",
+    "难": "Characters:难",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "顾": "Characters:顾",
+    "频": "Characters:频",
+    "题": "Characters:题",
+    "馆": "Characters:馆",
+    "首": "Characters:首",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "18 HSK 6 words for arts & culture.",
+      "focus": "Master register, collocation, and nuanced usage for 美观, 民歌, and 模特儿."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-4499",
+          "hanzi": "美观",
+          "pinyin": "měiguān",
+          "meaning_en": "pleasing to the eye; beautiful; artistic",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4499
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4499-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这样摆更美观吧？",
+              "pinyin": "Zhèyàng bǎi gèng měiguān ba?",
+              "english": "Doesn't it look better arranged this way?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4499-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新设计兼顾了实用与美观。",
+              "pinyin": "Xīn shèjì jiāngù le shíyòng yǔ měiguān.",
+              "english": "The new design balanced practicality with visual appeal.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4518",
+          "hanzi": "民歌",
+          "pinyin": "míngē",
+          "meaning_en": "folk song",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4518
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4518-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你会唱这里的民歌吗？",
+              "pinyin": "Nǐ huì chàng zhèlǐ de míngē ma?",
+              "english": "Can you sing the local folk songs?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4518-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这首民歌流传了数百年。",
+              "pinyin": "Zhè shǒu míngē liúchuán le shùbǎi nián.",
+              "english": "This folk song has been passed down for hundreds of years.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4533",
+          "hanzi": "模特儿",
+          "pinyin": "mótèr",
+          "meaning_en": "(fashion) model (loanword)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4533
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4533-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "她以前是模特儿吗？",
+              "pinyin": "Tā yǐqián shì mótèr ma?",
+              "english": "Was she a model before?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4533-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "模特儿展示了设计师的新作品。",
+              "pinyin": "Mótèr zhǎnshì le shèjìshī de xīnzuò pǐn.",
+              "english": "The model presented the designer's new creations.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4565",
+          "hanzi": "偶像",
+          "pinyin": "ǒuxiàng",
+          "meaning_en": "idol",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4565
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4565-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的偶像是谁？",
+              "pinyin": "Nǐ de ǒuxiàng shì shéi?",
+              "english": "Who is your idol?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4565-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她的努力使她成为许多年轻人的偶像。",
+              "pinyin": "Tā de nǔlì shǐ tā chéngwéi xǔduō niánqīngrén de ǒuxiàng.",
+              "english": "Her efforts made her an idol to many young people.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4582",
+          "hanzi": "捧",
+          "pinyin": "pěng",
+          "meaning_en": "to hold or offer with both hands; to sing the praises of",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "classifier"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4582
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4582-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "帮我捧着这束花。",
+              "pinyin": "Bāng wǒ pěng zhe zhè shù huā.",
+              "english": "Hold this bouquet for me.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4582-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她双手捧起清凉的泉水。",
+              "pinyin": "Tā shuāngshǒu pěng qǐ qīngliáng de quánshuǐ.",
+              "english": "She cupped the cool spring water in both hands.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4593",
+          "hanzi": "频道",
+          "pinyin": "píndào",
+          "meaning_en": "frequency; (television) channel",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4593
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4593-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那么你频道换掉也行啊。",
+              "pinyin": "Nàme nǐ píndào huàn diào yě xíng a.",
+              "english": "You can just switch channels.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4593-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这个频道每晚播出文化节目。",
+              "pinyin": "Zhège píndào měi wǎn bōchū wénhuà jiémù.",
+              "english": "This channel broadcasts cultural programs every evening.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4631",
+          "hanzi": "恰恰",
+          "pinyin": "qiàqià",
+          "meaning_en": "exactly; just; precisely; (loanword) cha-cha; cha-cha-cha (dance)",
+          "primary_pos_id": "adverb",
+          "pos_ids": [
+            "adverb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4631
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4631-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我正找他呢，他恰恰刚回来。",
+              "pinyin": "Wǒ zhèng zhǎo tā ne, tā qiàqià gāng huílái.",
+              "english": "I was just looking for him, and as it happens he just got back.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4631-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她的回答恰恰证明了这一点。",
+              "pinyin": "Tā de huídá qiàqià zhèngmíng le zhè yì diǎn.",
+              "english": "Her answer proved precisely this point.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4665",
+          "hanzi": "情节",
+          "pinyin": "qíngjié",
+          "meaning_en": "circumstances; plot; storyline",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4665
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4665-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这段情节我没看懂。",
+              "pinyin": "Zhè duàn qíngjié wǒ méi kàndǒng.",
+              "english": "I didn't understand this part of the plot.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4665-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "紧凑的情节推动了故事的发展。",
+              "pinyin": "Jǐncòu de qíngjié tuīdòng le gùshi de fāzhǎn.",
+              "english": "The tightly structured plot drove the story forward.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4675",
+          "hanzi": "曲",
+          "pinyin": "qǔ",
+          "meaning_en": "tune; song",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4675
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4675-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这支曲子叫什么？",
+              "pinyin": "Zhè zhī qǔ zi jiào shénme?",
+              "english": "What is this piece of music called?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4675-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "琴声响起，一曲悠扬的旋律在大厅回荡。",
+              "pinyin": "Qín shēngxiǎng qǐ, yī qǔ yōuyáng de xuánlǜ zài dàtīng huídàng.",
+              "english": "As the instrument sounded, a melodious tune echoed through the hall.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4689",
+          "hanzi": "热度",
+          "pinyin": "rèdù",
+          "meaning_en": "heat; popularity; intensity of interest",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4689
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4689-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这部电影热度还这么高。",
+              "pinyin": "Zhè bù diànyǐng rèdù hái zhème gāo.",
+              "english": "This film is still so popular.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4689-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "话题的热度随着事件进展不断上升。",
+              "pinyin": "Huàtí de rèdù suízhe shìjiàn jìnzhǎn búduàn shàngshēng.",
+              "english": "Interest in the topic kept growing as events unfolded.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4758",
+          "hanzi": "射",
+          "pinyin": "shè",
+          "meaning_en": "to shoot; to launch; to allude to",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4758
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4758-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别把球射到窗户上。",
+              "pinyin": "Bié bǎ qiú shè dào chuānghu shàng.",
+              "english": "Don't shoot the ball at the window.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4758-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "一道阳光从云层中射了下来。",
+              "pinyin": "Yídào yángguāng cóng yúncéng zhōng shè le xiàlái.",
+              "english": "A shaft of sunlight shone down through the clouds.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4759",
+          "hanzi": "射击",
+          "pinyin": "shèjī",
+          "meaning_en": "to shoot; to fire (a gun)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4759
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4759-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "停止射击。",
+              "pinyin": "Tíngzhǐ shèjī.",
+              "english": "Stop shooting.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4759-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她在射击比赛中发挥稳定。",
+              "pinyin": "Tā zài shèjī bǐsài zhōng fāhuī wěndìng.",
+              "english": "She performed consistently in the shooting competition.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4768",
+          "hanzi": "审美",
+          "pinyin": "shěnměi",
+          "meaning_en": "esthetics; appreciating the arts; taste",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4768
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4768-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们的审美不太一样。",
+              "pinyin": "Wǒmen de shěnměi bù tài yíyàng.",
+              "english": "Our tastes in beauty differ.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4768-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "艺术教育有助于提高学生的审美能力。",
+              "pinyin": "Yìshù jiàoyù yǒuzhùyú tígāo xuéshēng de shěnměi nénglì.",
+              "english": "Art education helps improve students' aesthetic judgment.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4818",
+          "hanzi": "书画",
+          "pinyin": "shūhuà",
+          "meaning_en": "painting and calligraphy",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4818
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4818-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你也喜欢书画吗？",
+              "pinyin": "Nǐ yě xǐhuan shūhuà ma?",
+              "english": "Do you enjoy calligraphy and painting too?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4818-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "展馆收藏了多位名家的书画作品。",
+              "pinyin": "Zhǎnguǎn shōucáng le duō wèi míngjiā de shūhuà zuòpǐn.",
+              "english": "The gallery holds calligraphy and paintings by several renowned artists.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4883",
+          "hanzi": "题材",
+          "pinyin": "tícái",
+          "meaning_en": "subject matter",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4883
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4883-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你想选什么题材？",
+              "pinyin": "Nǐ xiǎng xuǎn shénme tícái?",
+              "english": "What subject would you like to choose?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4883-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这部小说以乡村生活为题材。",
+              "pinyin": "Zhè bù xiǎoshuō yǐ xiāngcūn shēnghuó wèi tícái.",
+              "english": "This novel takes rural life as its subject.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4898",
+          "hanzi": "跳水",
+          "pinyin": "tiàoshuǐ",
+          "meaning_en": "to dive (into water); to commit suicide by jumping into water; (fig.) (of stock prices etc) to fall dramatically",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4898
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4898-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你看昨天的跳水比赛了吗？",
+              "pinyin": "Nǐ kàn zuótiān de tiàoshuǐ bǐsài le ma?",
+              "english": "Did you watch yesterday's diving competition?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4898-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她在跳水比赛中完成了高难度动作。",
+              "pinyin": "Tā zài tiàoshuǐ bǐsài zhōng wánchéng le gāonán dù dòngzuò.",
+              "english": "She performed a difficult maneuver in the diving competition.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4914",
+          "hanzi": "童话",
+          "pinyin": "tónghuà",
+          "meaning_en": "children's fairy tales",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4914
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4914-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "神仙只在童话里存在。",
+              "pinyin": "Shénxiān zhǐ zài tónghuà lǐ cúnzài.",
+              "english": "Fairies exist only in fairy tales.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4914-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这本童话为孩子打开想象空间。",
+              "pinyin": "Zhè běn tónghuà wèi háizi dǎkāi xiǎngxiàng kōngjiān.",
+              "english": "This fairy tale opened up a world of imagination for the child.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4941",
+          "hanzi": "推行",
+          "pinyin": "tuīxíng",
+          "meaning_en": "to implement; to carry out; to introduce (a policy, system, reform etc); to promote; to advance (the practice of an art form, the use of a language etc); to push along (a bicycle etc while walking)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4941
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4941-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "推行普通话，是中国的国策。",
+              "pinyin": "Tuīxíng pǔtōnghuà, shì Zhōngguó de guócè.",
+              "english": "Promoting Mandarin Chinese is China's national plan.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4941-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公司从下个月开始推行新的管理制度。",
+              "pinyin": "Gōngsī cóng xiàgèyuè kāishǐ tuīxíng xīn de guǎnlǐ zhìdù.",
+              "english": "The company is starting to implement the new management system from next month.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 美观 (měiguān)",
+        "explanation": "美观 (měiguān) means “pleasing to the eye; beautiful; artistic” (adjective).",
+        "example_id": "ex-4499-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 民歌 (míngē)",
+        "explanation": "民歌 (míngē) means “folk song” (noun).",
+        "example_id": "ex-4518-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-4499-1",
+      "ex-4518-1",
+      "ex-4533-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 模特儿?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 模特儿 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 美观 (pleasing to the eye) and 民歌 (folk song).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“美观”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“美观”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “měiguān” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “pleasing to the eye”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "民歌",
+              "pinyin": "míngē",
+              "meaning_en": "folk song"
+            },
+            {
+              "id": "b",
+              "hanzi": "模特儿",
+              "pinyin": "mótèr",
+              "meaning_en": "(fashion) model (loanword)"
+            },
+            {
+              "id": "c",
+              "hanzi": "美观",
+              "pinyin": "měiguān",
+              "meaning_en": "pleasing to the eye"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "美观 (měiguān) means “pleasing to the eye”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “folk song”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "模特儿",
+              "pinyin": "mótèr",
+              "meaning_en": "(fashion) model (loanword)"
+            },
+            {
+              "id": "b",
+              "hanzi": "民歌",
+              "pinyin": "míngē",
+              "meaning_en": "folk song"
+            },
+            {
+              "id": "c",
+              "hanzi": "美观",
+              "pinyin": "měiguān",
+              "meaning_en": "pleasing to the eye"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "民歌 (míngē) means “folk song”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “(fashion) model (loanword)”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "模特儿",
+              "pinyin": "mótèr",
+              "meaning_en": "(fashion) model (loanword)"
+            },
+            {
+              "id": "b",
+              "hanzi": "美观",
+              "pinyin": "měiguān",
+              "meaning_en": "pleasing to the eye"
+            },
+            {
+              "id": "c",
+              "hanzi": "民歌",
+              "pinyin": "míngē",
+              "meaning_en": "folk song"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "模特儿 (mótèr) means “(fashion) model (loanword)”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Arts & Culture",
+        "context_en": "Two advanced learners review how key arts & culture terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“美观”和“民歌”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “měiguān” hé “míngē”.",
+            "english": "Lately when discussing this topic, we often mention \"美观\" (pleasing to the eye) and \"民歌\" (folk song)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“模特儿”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “mótèr”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"模特儿\" ((fashion) model (loanword)), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“偶像”和“捧”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “ǒuxiàng” hé “pěng” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"偶像\" (idol) and \"捧\" (to hold or offer with both hands) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“频道”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “píndào” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"频道\" (frequency) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 美观 / 民歌",
+          "explanation_en": "Use 在……中 / 用……来 to situate 美观 (pleasing to the eye) and 民歌 (folk song) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 美观 / 民歌 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + měiguān / míngē + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 美观 / 民歌 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“美观”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “měiguān” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"美观\" (pleasing to the eye) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“民歌”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “míngē”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"民歌\" (folk song), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 模特儿 / 偶像",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 模特儿 and 偶像 across registers.",
+          "pattern_hanzi": "不仅 + 模特儿 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + mótèr + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 模特儿, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“模特儿”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “mótèr” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"模特儿\" ((fashion) model (loanword)) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“偶像”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “ǒuxiàng” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"偶像\" (idol) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 美观, 民歌, 模特儿, 偶像, and 捧.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“美观”与“民歌”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “měiguān” yǔ “míngē” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"美观\" and \"民歌\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 模特儿 ((fashion) model (loanword)).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“模特儿”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “mótèr” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"模特儿\" ((fashion) model (loanword))."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 偶像 (idol).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“偶像”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “ǒuxiàng” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"偶像\" (idol) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 捧 (to hold or offer with both hands).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“捧”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “pěng”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"捧\" (to hold or offer with both hands) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Arts & Culture Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“美观”和“民歌”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“模特儿”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “měiguān” hé “míngē” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “mótèr” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"美观\" and \"民歌\" is very important. Many learners initially memorize only literal meanings while overlooking how \"模特儿\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“偶像”和“捧”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “ǒuxiàng” hé “pěng” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"偶像\" and \"捧\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 模特儿?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 偶像 and 捧 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 美观 and 民歌 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“美观”和“民歌”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “měiguān” hé “míngē” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"美观\" and \"民歌\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 模特儿 ((fashion) model (loanword)).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“模特儿”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “mótèr”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"模特儿\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 美观 (měiguān) from 民歌 (míngē) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Watch polyphonic characters and tone accuracy in this lesson, especially 行 (xíng / háng) in 推行.",
+      "review": {
+        "can_do": [
+          "Use 美观 and 民歌 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 18 arts & culture terms."
+        ],
+        "entry_ids": [
+          4499,
+          4518,
+          4533,
+          4565,
+          4582,
+          4593,
+          4631,
+          4665,
+          4675,
+          4689,
+          4758,
+          4759,
+          4768,
+          4818,
+          4883,
+          4898,
+          4914,
+          4941
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-leisure-media-arts-entertainment-2--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-2--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-leisure-media-arts-entertainment-2--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-2--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 美观 / 民歌",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-2--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 模特儿 / 偶像",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-leisure-media-arts-entertainment-2--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-2--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-leisure-media-arts-entertainment-2--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-2--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-leisure-media-arts-entertainment-2--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-2--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-2--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-leisure-media-arts-entertainment-2--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-2--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 模特儿?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-2--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 美观 (pleasing to the eye) and 民歌 (folk song).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-2--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “pleasing to the eye”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-2--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “folk song”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-2--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “(fashion) model (loanword)”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

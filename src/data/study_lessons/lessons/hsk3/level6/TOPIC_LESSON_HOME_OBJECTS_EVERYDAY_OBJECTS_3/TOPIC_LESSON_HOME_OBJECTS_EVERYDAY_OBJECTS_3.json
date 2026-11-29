@@ -1,0 +1,1488 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-home-objects-everyday-objects-3",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Everyday Objects: Part 3",
+    "subtitle": "Key vocabulary including 皮, 墙壁, 热水器, 水泥, 图案",
+    "description": "Learn to discuss everyday objects in depth using 15 advanced terms such as 皮, 墙壁, 热水器.",
+    "slug": "hsk6-home-objects-everyday-objects-3"
+  },
+  "classification": {
+    "primary_topic_id": "home-objects",
+    "topic_ids": [
+      "home-objects"
+    ],
+    "tags": [
+      "everyday",
+      "objects",
+      "household"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "everyday-objects",
+    "subtopic_ids": [
+      "everyday-objects"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core everyday objects terms: 皮, 墙壁, 热水器, 水泥, 图案.",
+    "Apply 线, 扎, 照明, 针, 枕头 accurately in formal and conversational contexts.",
+    "Integrate 住宅, 砖, 自来水, 棕色, 走廊 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "两": "Characters:两",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "于": "Characters:于",
+    "交": "Characters:交",
+    "产": "Characters:产",
+    "人": "Characters:人",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "保": "Characters:保",
+    "修": "Characters:修",
+    "借": "Characters:借",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "公": "Characters:公",
+    "共": "Characters:共",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "分": "Characters:分",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "制": "Characters:制",
+    "削": "Characters:削",
+    "前": "Characters:前",
+    "剪": "Characters:剪",
+    "加": "Characters:加",
+    "助": "Characters:助",
+    "匠": "Characters:匠",
+    "医": "Characters:医",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "厚": "Characters:厚",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "合": "Characters:合",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "员": "Characters:员",
+    "和": "Characters:和",
+    "善": "Characters:善",
+    "器": "Characters:器",
+    "因": "Characters:因",
+    "图": "Characters:图",
+    "圆": "Characters:圆",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坏": "Characters:坏",
+    "块": "Characters:块",
+    "境": "Characters:境",
+    "墙": "Characters:墙",
+    "墨": "Characters:墨",
+    "壁": "Characters:壁",
+    "备": "Characters:备",
+    "复": "Characters:复",
+    "多": "Characters:多",
+    "夜": "Characters:夜",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "头": "Characters:头",
+    "套": "Characters:套",
+    "女": "Characters:女",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "孔": "Characters:孔",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "宅": "Characters:宅",
+    "安": "Characters:安",
+    "完": "Characters:完",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "山": "Characters:山",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "布": "Characters:布",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "床": "Characters:床",
+    "度": "Characters:度",
+    "廊": "Characters:廊",
+    "建": "Characters:建",
+    "式": "Characters:式",
+    "形": "Characters:形",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "思": "Characters:思",
+    "恢": "Characters:恢",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "手": "Characters:手",
+    "扎": "Characters:扎",
+    "打": "Characters:打",
+    "把": "Characters:把",
+    "拌": "Characters:拌",
+    "择": "Characters:择",
+    "拳": "Characters:拳",
+    "持": "Characters:持",
+    "换": "Characters:换",
+    "掉": "Characters:掉",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搅": "Characters:搅",
+    "搭": "Characters:搭",
+    "放": "Characters:放",
+    "效": "Characters:效",
+    "整": "Characters:整",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "施": "Characters:施",
+    "无": "Characters:无",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "村": "Characters:村",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "枕": "Characters:枕",
+    "果": "Characters:果",
+    "染": "Characters:染",
+    "柔": "Characters:柔",
+    "校": "Characters:校",
+    "核": "Characters:核",
+    "案": "Characters:案",
+    "棕": "Characters:棕",
+    "楚": "Characters:楚",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汁": "Characters:汁",
+    "求": "Characters:求",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "沿": "Characters:沿",
+    "法": "Characters:法",
+    "泥": "Characters:泥",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "测": "Characters:测",
+    "清": "Characters:清",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "热": "Characters:热",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "状": "Characters:状",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "画": "Characters:画",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "皮": "Characters:皮",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "眼": "Characters:眼",
+    "着": "Characters:着",
+    "短": "Characters:短",
+    "码": "Characters:码",
+    "砖": "Characters:砖",
+    "确": "Characters:确",
+    "离": "Characters:离",
+    "种": "Characters:种",
+    "积": "Characters:积",
+    "程": "Characters:程",
+    "穿": "Characters:穿",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "线": "Characters:线",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "维": "Characters:维",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "色": "Characters:色",
+    "苹": "Characters:苹",
+    "衔": "Characters:衔",
+    "衣": "Characters:衣",
+    "补": "Characters:补",
+    "表": "Characters:表",
+    "裁": "Characters:裁",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "让": "Characters:让",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "访": "Characters:访",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谁": "Characters:谁",
+    "谨": "Characters:谨",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "趣": "Characters:趣",
+    "路": "Characters:路",
+    "躺": "Characters:躺",
+    "软": "Characters:软",
+    "较": "Characters:较",
+    "边": "Characters:边",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "通": "Characters:通",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "采": "Characters:采",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "针": "Characters:针",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "际": "Characters:际",
+    "院": "Characters:院",
+    "难": "Characters:难",
+    "零": "Characters:零",
+    "静": "Characters:静",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "鞋": "Characters:鞋",
+    "题": "Characters:题",
+    "高": "Characters:高",
+    "黑": "Characters:黑",
+    "齐": "Characters:齐"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "15 HSK 6 words for everyday objects.",
+      "focus": "Master register, collocation, and nuanced usage for 皮, 墙壁, and 热水器."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-4585",
+          "hanzi": "皮",
+          "pinyin": "pí",
+          "meaning_en": "skin; peel; rind; outer layer; leather; hide; fur; cover; wrapping; outer covering",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4585
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4585-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "苹果皮要削掉吗？",
+              "pinyin": "Píngguǒ pí yào xuē diào ma?",
+              "english": "Should I peel the apple?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4585-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工匠用柔软的皮制成手套。",
+              "pinyin": "Gōngjiàng yòng róuruǎn de pí zhìchéng shǒutào.",
+              "english": "The craftsman made gloves from soft leather.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4643",
+          "hanzi": "墙壁",
+          "pinyin": "qiángbì",
+          "meaning_en": "wall",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4643
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4643-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他打了墙壁一拳。",
+              "pinyin": "Tā dǎ le qiángbì yī quán.",
+              "english": "He hit the wall with his fist.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4643-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工程师测量了墙壁的厚度。",
+              "pinyin": "Gōngchéngshī cèliáng le qiángbì de hòudù.",
+              "english": "The engineer measured the thickness of the wall.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4691",
+          "hanzi": "热水器",
+          "pinyin": "rèshuǐqì",
+          "meaning_en": "water heater",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4691
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4691-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "热水器是不是坏了？",
+              "pinyin": "Rèshuǐqì shìbushì huàile?",
+              "english": "Is the water heater broken?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4691-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "维修人员更换了热水器的零件。",
+              "pinyin": "Wéixiū rényuán gēnghuàn le rèshuǐqì de língjiàn.",
+              "english": "The repair technician replaced a part in the water heater.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4837",
+          "hanzi": "水泥",
+          "pinyin": "shuǐní",
+          "meaning_en": "cement",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4837
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4837-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别躺在水泥地上。",
+              "pinyin": "Bié tǎng zài shuǐní dìshang.",
+              "english": "Don't lie on the cement floor.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4837-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工人将搅拌好的水泥用于修补路面。",
+              "pinyin": "Gōngrén jiāng jiǎobàn hǎo de shuǐní yòngyú xiūbǔ lùmiàn.",
+              "english": "The workers used the mixed cement to repair the road surface.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4928",
+          "hanzi": "图案",
+          "pinyin": "tú’àn",
+          "meaning_en": "design; pattern",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4928
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4928-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "墨汁用作染料时会产生有趣的图案。",
+              "pinyin": "Mòzhī yòngzuò rǎnliào shí huì chǎnshēng yǒuqù de tú’àn.",
+              "english": "India ink produces an interesting pattern when used as a dye.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4928-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "设计师在图案中采用了圆和方两种形状。",
+              "pinyin": "Shèjìshī zài tú’àn zhōng cǎiyòng le yuán hé fāng liǎng zhǒng xíngzhuàng.",
+              "english": "The designer used both circular and square shapes in the pattern.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5031",
+          "hanzi": "线",
+          "pinyin": "xiàn",
+          "meaning_en": "thread; string; wire",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "classifier"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5031
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5031-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "针上的线太短了。",
+              "pinyin": "Zhēn shàng de xiàn tài duǎn le.",
+              "english": "The thread on the needle is too short.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5031-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她沿着画好的线裁剪布料。",
+              "pinyin": "Tā yánzhe huà hǎo de xiàn cáijiǎn bùliào.",
+              "english": "She cut the fabric along the marked line.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5254",
+          "hanzi": "扎",
+          "pinyin": "zhā",
+          "meaning_en": "to prick; to run or stick (a needle etc) into",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5254
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5254-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "小心，别扎到手。",
+              "pinyin": "Xiǎoxīn, bié zhā dàoshǒu.",
+              "english": "Careful, don't prick your hand.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5254-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她用针在布上扎了几个小孔。",
+              "pinyin": "Tā yòng zhēn zài bù shàng zhā le jǐ ge xiǎokǒng.",
+              "english": "She made a few small holes in the cloth with a needle.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5274",
+          "hanzi": "照明",
+          "pinyin": "zhàomíng",
+          "meaning_en": "to light up; to illuminate",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5274
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5274-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这条小路的照明够吗？",
+              "pinyin": "Zhè tiáo xiǎolù de zhàomíng gòu ma?",
+              "english": "Is this path sufficiently lit?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5274-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这条道路夜间照明条件较差。",
+              "pinyin": "Zhè tiáo dàolù yèjiān zhàomíng tiáojiàn jiàochà.",
+              "english": "This road has poor lighting at night.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5276",
+          "hanzi": "针",
+          "pinyin": "zhēn",
+          "meaning_en": "needle; pin; injection",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5276
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5276-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "针太细，我看不清。",
+              "pinyin": "Zhēn tài xì, wǒ kànbuqīng.",
+              "english": "The needle is too thin for me to see clearly.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5276-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她小心地把线穿过针眼。",
+              "pinyin": "Tā xiǎoxīn de bǎ xiàn chuānguò zhēn yǎn.",
+              "english": "She carefully threaded the needle.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5279",
+          "hanzi": "枕头",
+          "pinyin": "zhěntou",
+          "meaning_en": "pillow",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5279
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5279-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我借了你的枕头。",
+              "pinyin": "Wǒ jiè le nǐ de zhěntou.",
+              "english": "I borrowed your pillow.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5279-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她把柔软的枕头放在床头。",
+              "pinyin": "Tā bǎ róuruǎn de zhěntou fàng zài chuáng tóu.",
+              "english": "She placed the soft pillow at the head of the bed.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5354",
+          "hanzi": "住宅",
+          "pinyin": "zhùzhái",
+          "meaning_en": "residence; dwelling; abode",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5354
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5354-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的住宅离学校远吗？",
+              "pinyin": "Nǐ de zhùzhái lí xuéxiào yuǎn ma?",
+              "english": "Is your home far from the school?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5354-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新建住宅配备了完善的公共设施。",
+              "pinyin": "Xīnjiàn zhùzhái pèibèi le wánshàn de gōnggòngshèshī.",
+              "english": "The new housing has comprehensive public facilities.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5363",
+          "hanzi": "砖",
+          "pinyin": "zhuān",
+          "meaning_en": "brick; tile (floor or wall, not roof)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5363
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5363-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这块砖还能用吗？",
+              "pinyin": "Zhè kuài zhuān hái néng yòng ma?",
+              "english": "Can this brick still be used?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5363-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工人把砖整齐地码在墙边。",
+              "pinyin": "Gōngrén bǎ zhuān zhěngqí de mǎ zài qiáng biān.",
+              "english": "The workers stacked the bricks neatly beside the wall.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5378",
+          "hanzi": "自来水",
+          "pinyin": "zìláishuǐ",
+          "meaning_en": "running water; tap water; (Internet slang) diehard fans who promote for free; volunteer promoters",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5378
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5378-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "家里的自来水恢复了吗？",
+              "pinyin": "Jiālǐ de zìláishuǐ huīfù le ma?",
+              "english": "Is the running water back on at home?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5378-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新工程让山村通上了自来水。",
+              "pinyin": "Xīn gōngchéng ràng shāncūn tōng shàng le zìláishuǐ.",
+              "english": "The new project brought running water to the mountain village.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5386",
+          "hanzi": "棕色",
+          "pinyin": "zōngsè",
+          "meaning_en": "brown",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5386
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5386-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那个穿棕色大衣的女人是谁？",
+              "pinyin": "Nàge chuān zōngsè dàyī de nǚrén shì shéi?",
+              "english": "Who's the woman in the brown coat?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5386-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我想要棕色的鞋，不是黑色的。",
+              "pinyin": "Wǒ xiǎngyào zōngsè de xié, bùshi hēisè de.",
+              "english": "I want brown shoes, not black ones.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5392",
+          "hanzi": "走廊",
+          "pinyin": "zǒuláng",
+          "meaning_en": "corridor; aisle; hallway; passageway; veranda",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "everyday-objects",
+          "subtopic_ids": [
+            "everyday-objects"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5392
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5392-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "走廊里还有人在等你。",
+              "pinyin": "Zǒuláng lǐ háiyǒu rén zài děng nǐ.",
+              "english": "Someone is still waiting for you in the corridor.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5392-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医院要求来访者保持走廊安静。",
+              "pinyin": "Yīyuàn yāoqiú láifǎngzhě bǎochí zǒuláng ānjìng.",
+              "english": "The hospital asks visitors to keep the corridors quiet.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 皮 (pí)",
+        "explanation": "皮 (pí) means “skin; peel; rind; outer layer; leather; hide; fur; cover; wrapping; outer covering” (noun).",
+        "example_id": "ex-4585-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 墙壁 (qiángbì)",
+        "explanation": "墙壁 (qiángbì) means “wall” (noun).",
+        "example_id": "ex-4643-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-4585-1",
+      "ex-4643-1",
+      "ex-4691-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 热水器?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 热水器 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 皮 (skin) and 墙壁 (wall).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“皮”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“皮”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “pí” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “skin”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "墙壁",
+              "pinyin": "qiángbì",
+              "meaning_en": "wall"
+            },
+            {
+              "id": "b",
+              "hanzi": "热水器",
+              "pinyin": "rèshuǐqì",
+              "meaning_en": "water heater"
+            },
+            {
+              "id": "c",
+              "hanzi": "皮",
+              "pinyin": "pí",
+              "meaning_en": "skin"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "皮 (pí) means “skin”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “wall”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "热水器",
+              "pinyin": "rèshuǐqì",
+              "meaning_en": "water heater"
+            },
+            {
+              "id": "b",
+              "hanzi": "墙壁",
+              "pinyin": "qiángbì",
+              "meaning_en": "wall"
+            },
+            {
+              "id": "c",
+              "hanzi": "皮",
+              "pinyin": "pí",
+              "meaning_en": "skin"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "墙壁 (qiángbì) means “wall”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “water heater”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "热水器",
+              "pinyin": "rèshuǐqì",
+              "meaning_en": "water heater"
+            },
+            {
+              "id": "b",
+              "hanzi": "皮",
+              "pinyin": "pí",
+              "meaning_en": "skin"
+            },
+            {
+              "id": "c",
+              "hanzi": "墙壁",
+              "pinyin": "qiángbì",
+              "meaning_en": "wall"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "热水器 (rèshuǐqì) means “water heater”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Everyday Objects",
+        "context_en": "Two advanced learners review how key everyday objects terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“皮”和“墙壁”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “pí” hé “qiángbì”.",
+            "english": "Lately when discussing this topic, we often mention \"皮\" (skin) and \"墙壁\" (wall)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“热水器”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “rèshuǐqì”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"热水器\" (water heater), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“水泥”和“图案”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “shuǐní” hé “tú’àn” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"水泥\" (cement) and \"图案\" (design) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“线”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “xiàn” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"线\" (thread) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 皮 / 墙壁",
+          "explanation_en": "Use 在……中 / 用……来 to situate 皮 (skin) and 墙壁 (wall) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 皮 / 墙壁 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + pí / qiángbì + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 皮 / 墙壁 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“皮”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “pí” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"皮\" (skin) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“墙壁”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “qiángbì”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"墙壁\" (wall), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 热水器 / 水泥",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 热水器 and 水泥 across registers.",
+          "pattern_hanzi": "不仅 + 热水器 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + rèshuǐqì + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 热水器, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“热水器”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “rèshuǐqì” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"热水器\" (water heater) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“水泥”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “shuǐní” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"水泥\" (cement) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 皮, 墙壁, 热水器, 水泥, and 图案.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“皮”与“墙壁”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “pí” yǔ “qiángbì” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"皮\" and \"墙壁\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 热水器 (water heater).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“热水器”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “rèshuǐqì” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"热水器\" (water heater)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 水泥 (cement).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“水泥”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “shuǐní” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"水泥\" (cement) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 图案 (design).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“图案”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “tú’àn”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"图案\" (design) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Everyday Objects Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“皮”和“墙壁”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“热水器”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “pí” hé “qiángbì” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “rèshuǐqì” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"皮\" and \"墙壁\" is very important. Many learners initially memorize only literal meanings while overlooking how \"热水器\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“水泥”和“图案”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “shuǐní” hé “tú’àn” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"水泥\" and \"图案\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 热水器?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 水泥 and 图案 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 皮 and 墙壁 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“皮”和“墙壁”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “pí” hé “qiángbì” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"皮\" and \"墙壁\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 热水器 (water heater).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“热水器”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “rèshuǐqì”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"热水器\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 皮 (pí) from 墙壁 (qiángbì) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 皮 (pí), 墙壁 (qiángbì), 热水器 (rèshuǐqì).",
+      "review": {
+        "can_do": [
+          "Use 皮 and 墙壁 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 15 everyday objects terms."
+        ],
+        "entry_ids": [
+          4585,
+          4643,
+          4691,
+          4837,
+          4928,
+          5031,
+          5254,
+          5274,
+          5276,
+          5279,
+          5354,
+          5363,
+          5378,
+          5386,
+          5392
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-home-objects-everyday-objects-3--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-home-objects-everyday-objects-3--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-home-objects-everyday-objects-3--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-home-objects-everyday-objects-3--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 皮 / 墙壁",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-home-objects-everyday-objects-3--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 热水器 / 水泥",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-home-objects-everyday-objects-3--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-home-objects-everyday-objects-3--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-home-objects-everyday-objects-3--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-home-objects-everyday-objects-3--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-home-objects-everyday-objects-3--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-home-objects-everyday-objects-3--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-home-objects-everyday-objects-3--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-home-objects-everyday-objects-3--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-home-objects-everyday-objects-3--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 热水器?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-home-objects-everyday-objects-3--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 皮 (skin) and 墙壁 (wall).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-home-objects-everyday-objects-3--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “skin”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-home-objects-everyday-objects-3--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “wall”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-home-objects-everyday-objects-3--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “water heater”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

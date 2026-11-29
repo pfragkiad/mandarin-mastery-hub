@@ -1,0 +1,1557 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-society-government-law-society-community-3",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Society & Community: Part 3",
+    "subtitle": "Key vocabulary including 民众, 民主, 命令, 贫困, 千家万户",
+    "description": "Learn to discuss society & community in depth using 16 advanced terms such as 民众, 民主, 命令.",
+    "slug": "hsk6-society-government-law-society-community-3"
+  },
+  "classification": {
+    "primary_topic_id": "society-government-law",
+    "topic_ids": [
+      "society-government-law"
+    ],
+    "tags": [
+      "society",
+      "law",
+      "governance"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "society-community",
+    "subtopic_ids": [
+      "society-community"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core society & community terms: 民众, 民主, 命令, 贫困, 千家万户, 圈.",
+    "Apply 权力, 群众, 融合, 伤亡, 社, 神 accurately in formal and conversational contexts.",
+    "Integrate 受灾, 团结, 团体, 外交 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "万": "Characters:万",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "东": "Characters:东",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "之": "Characters:之",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "争": "Characters:争",
+    "亡": "Characters:亡",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "令": "Characters:令",
+    "们": "Characters:们",
+    "仰": "Characters:仰",
+    "任": "Characters:任",
+    "众": "Characters:众",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "传": "Characters:传",
+    "伤": "Characters:伤",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "供": "Characters:供",
+    "依": "Characters:依",
+    "信": "Characters:信",
+    "做": "Characters:做",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "农": "Characters:农",
+    "决": "Characters:决",
+    "准": "Characters:准",
+    "减": "Characters:减",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "切": "Characters:切",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "刻": "Characters:刻",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "助": "Characters:助",
+    "化": "Characters:化",
+    "千": "Characters:千",
+    "升": "Characters:升",
+    "即": "Characters:即",
+    "却": "Characters:却",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "及": "Characters:及",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "受": "Characters:受",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "员": "Characters:员",
+    "命": "Characters:命",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "品": "Characters:品",
+    "因": "Characters:因",
+    "团": "Characters:团",
+    "困": "Characters:困",
+    "围": "Characters:围",
+    "国": "Characters:国",
+    "图": "Characters:图",
+    "圈": "Characters:圈",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "基": "Characters:基",
+    "境": "Characters:境",
+    "外": "Characters:外",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "奉": "Characters:奉",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "它": "Characters:它",
+    "官": "Characters:官",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "将": "Characters:将",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "层": "Characters:层",
+    "居": "Characters:居",
+    "屋": "Characters:屋",
+    "展": "Characters:展",
+    "差": "Characters:差",
+    "带": "Characters:带",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "广": "Characters:广",
+    "应": "Characters:应",
+    "庙": "Characters:庙",
+    "度": "Characters:度",
+    "座": "Characters:座",
+    "庭": "Characters:庭",
+    "建": "Characters:建",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "强": "Characters:强",
+    "当": "Characters:当",
+    "形": "Characters:形",
+    "影": "Characters:影",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "息": "Characters:息",
+    "情": "Characters:情",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "戏": "Characters:戏",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "户": "Characters:户",
+    "房": "Characters:房",
+    "执": "Characters:执",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "投": "Characters:投",
+    "择": "Characters:择",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "援": "Characters:援",
+    "搭": "Characters:搭",
+    "摄": "Characters:摄",
+    "播": "Characters:播",
+    "效": "Characters:效",
+    "敌": "Characters:敌",
+    "救": "Characters:救",
+    "散": "Characters:散",
+    "文": "Characters:文",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "术": "Characters:术",
+    "权": "Characters:权",
+    "村": "Characters:村",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "案": "Characters:案",
+    "楚": "Characters:楚",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "泛": "Characters:泛",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "消": "Characters:消",
+    "深": "Characters:深",
+    "清": "Characters:清",
+    "游": "Characters:游",
+    "灵": "Characters:灵",
+    "灾": "Characters:灾",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "版": "Characters:版",
+    "猜": "Characters:猜",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "疏": "Characters:疏",
+    "的": "Characters:的",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "着": "Characters:着",
+    "确": "Characters:确",
+    "碍": "Characters:碍",
+    "社": "Characters:社",
+    "神": "Characters:神",
+    "票": "Characters:票",
+    "离": "Characters:离",
+    "积": "Characters:积",
+    "立": "Characters:立",
+    "章": "Characters:章",
+    "童": "Characters:童",
+    "等": "Characters:等",
+    "答": "Characters:答",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "统": "Characters:统",
+    "群": "Characters:群",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "职": "Characters:职",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "融": "Characters:融",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "警": "Characters:警",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "议": "Characters:议",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谋": "Characters:谋",
+    "谨": "Characters:谨",
+    "贫": "Characters:贫",
+    "起": "Characters:起",
+    "身": "Characters:身",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "送": "Characters:送",
+    "选": "Characters:选",
+    "通": "Characters:通",
+    "遍": "Characters:遍",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "队": "Characters:队",
+    "际": "Characters:际",
+    "难": "Characters:难",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "题": "Characters:题",
+    "食": "Characters:食",
+    "馆": "Characters:馆",
+    "驻": "Characters:驻",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "16 HSK 6 words for society & community.",
+      "focus": "Master register, collocation, and nuanced usage for 民众, 民主, and 命令."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-4522",
+          "hanzi": "民众",
+          "pinyin": "mínzhòng",
+          "meaning_en": "the populace; the masses; the common people",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4522
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4522-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "民众有什么意见？",
+              "pinyin": "Mínzhòng yǒu shénme yìjiàn?",
+              "english": "What do members of the public think?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4522-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "有关部门广泛听取民众的建议。",
+              "pinyin": "Yǒuguān bùmén guǎngfàn tīngqǔ mínzhòng de jiànyì.",
+              "english": "The authorities sought suggestions widely from the public.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4523",
+          "hanzi": "民主",
+          "pinyin": "mínzhǔ",
+          "meaning_en": "democracy; democratic",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4523
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4523-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们相信民主。",
+              "pinyin": "Wǒmen xiāngxìn mínzhǔ.",
+              "english": "We believe in democracy.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4523-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "居民通过投票参与基层民主建设。",
+              "pinyin": "Jūmín tōngguò tóupiào cānyù jīcéng mínzhǔ jiànshè.",
+              "english": "Residents participated in grassroots democracy through voting.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4529",
+          "hanzi": "命令",
+          "pinyin": "mìnglìng",
+          "meaning_en": "order; command",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4529
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4529-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他命令我立刻离开这个房间。",
+              "pinyin": "Tā mìnglìng wǒ lìkè líkāi zhège fángjiān.",
+              "english": "He ordered me to leave the room immediately.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4529-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "救援队接到命令后立即出发。",
+              "pinyin": "Jiùyuánduì jiēdào mìnglìng hòu lìjí chūfā.",
+              "english": "The rescue team set out immediately after receiving the order.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4592",
+          "hanzi": "贫困",
+          "pinyin": "pínkùn",
+          "meaning_en": "impoverished; poverty",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4592
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4592-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他怎么在这样的贫困中谋生？",
+              "pinyin": "Tā zěnme zài zhèyàng de pínkùn zhōng móushēng?",
+              "english": "How did he make his living in such poverty?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4592-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我也是从农村出来的，对贫困有着切身感受。",
+              "pinyin": "Wǒ yě shì cóng nóngcūn chūlái de, duì pínkùn yǒuzhe qièshēn gǎnshòu.",
+              "english": "I also come from the countryside, so I have a first-hand understanding of poverty.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4632",
+          "hanzi": "千家万户",
+          "pinyin": "qiānjiā-wànhù",
+          "meaning_en": "every family (idiom)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4632
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4632-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这消息都传遍千家万户了。",
+              "pinyin": "Zhè xiāoxi dōu chuánbiàn qiānjiā wànhù le.",
+              "english": "The news has reached households everywhere.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4632-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "广播把消息传送到千家万户。",
+              "pinyin": "Guǎngbō bǎ xiāoxi chuánsòng dào qiānjiā wànhù.",
+              "english": "The broadcast carried the news into countless homes.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4679",
+          "hanzi": "圈",
+          "pinyin": "quān",
+          "meaning_en": "circle; ring; loop; (fig.) social circle; niche group; community; fandom",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4679
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4679-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把正确答案圈出来。",
+              "pinyin": "Bǎ zhèngquè dá’àn quān chūlái.",
+              "english": "Circle the correct answer.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4679-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "孩子们围成一圈做游戏。",
+              "pinyin": "Háizimen wéi chéng yī quān zuò yóuxì.",
+              "english": "The children formed a circle to play a game.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4680",
+          "hanzi": "权力",
+          "pinyin": "quánlì",
+          "meaning_en": "power; authority",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4680
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4680-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "权力之争，非我即敌。",
+              "pinyin": "Quánlì zhī zhēng, fēi wǒ jí dí.",
+              "english": "Everyone who isn't us is an enemy.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4680-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公职人员应当依法行使权力。",
+              "pinyin": "Gōng zhí rényuán yīngdāng yīfǎ xíng shǐ quánlì.",
+              "english": "Public officials should exercise their authority in accordance with the law.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4685",
+          "hanzi": "群众",
+          "pinyin": "qúnzhòng",
+          "meaning_en": "mass; multitude; the masses",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4685
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4685-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "群众妨碍了警员执行任务。",
+              "pinyin": "Qúnzhòng fáng’ài le jǐngyuán zhíxíng rènwu.",
+              "english": "The crowd obstructed the police in the discharge of their duties.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4685-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "有关部门认真听取了群众的意见。",
+              "pinyin": "Yǒuguān bùmén rènzhēn tīngqǔ le qúnzhòng de yìjiàn.",
+              "english": "The authorities carefully listened to the public's views.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4715",
+          "hanzi": "融合",
+          "pinyin": "rónghé",
+          "meaning_en": "to be in harmony with (nature); to harmonize with; to fit in",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4715
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4715-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "东西方文化在这个国家融合。",
+              "pinyin": "Dōngxīfāngwénhuà zài zhège guójiā rónghé.",
+              "english": "Cultures of the East and the West meet together in this country.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4715-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "设计融合了传统文化与现代技术。",
+              "pinyin": "Shèjì rónghé le chuántǒng wénhuà yǔ xiàndài jìshù.",
+              "english": "The design combines traditional culture with modern technology.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4744",
+          "hanzi": "伤亡",
+          "pinyin": "shāngwáng",
+          "meaning_en": "casualties; injuries and deaths",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4744
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4744-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "有没有人员伤亡？",
+              "pinyin": "Yǒuméiyǒu rényuán shāngwáng?",
+              "english": "Were there any casualties?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4744-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "及时疏散减少了人员伤亡。",
+              "pinyin": "Jíshí shūsàn jiǎnshǎo le rényuán shāngwáng.",
+              "english": "Timely evacuation reduced casualties.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4757",
+          "hanzi": "社",
+          "pinyin": "shè",
+          "meaning_en": "(bound form) society; organization; agency; (old) god of the land",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4757
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4757-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你参加摄影社了吗？",
+              "pinyin": "Nǐ cānjiā shèyǐng shè le ma?",
+              "english": "Have you joined the photography club?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4757-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家出版社专门出版儿童图书。",
+              "pinyin": "Zhè jiā chūbǎn shè zhuānmén chūbǎn értóng túshū.",
+              "english": "This publishing house specializes in children's books.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4765",
+          "hanzi": "神",
+          "pinyin": "shén",
+          "meaning_en": "god; deity; supernatural; magical; mysterious; spirit; mind; energy",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4765
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4765-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你猜得真神！",
+              "pinyin": "Nǐ cāi de zhēn shén!",
+              "english": "You're amazingly good at guessing!",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4765-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这座庙里供奉着当地人信仰的神。",
+              "pinyin": "Zhè zuò miào lǐ gòngfèng zhe dāngdì rén xìnyǎng de shén.",
+              "english": "This temple houses a deity worshipped by local people.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4817",
+          "hanzi": "受灾",
+          "pinyin": "shòuzāi",
+          "meaning_en": "to be hit by a natural calamity",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4817
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4817-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你老家的房屋受灾了吗？",
+              "pinyin": "Nǐ lǎojiā de fángwū shòuzāi le ma?",
+              "english": "Was your hometown's housing affected by the disaster?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4817-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "居民对受灾家庭表达了深切同情。",
+              "pinyin": "Jūmín duì shòuzāi jiātíng biǎodá le shēnqiè tóngqíng.",
+              "english": "Residents expressed deep sympathy for families affected by the disaster.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4936",
+          "hanzi": "团结",
+          "pinyin": "tuánjié",
+          "meaning_en": "to unite",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adjective"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4936
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4936-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "咱们团结起来一起解决。",
+              "pinyin": "Zánmen tuánjié qǐlái yìqǐ jiějué.",
+              "english": "Let's work together to solve it.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4936-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "团结合作能够形成更强大的力量。",
+              "pinyin": "Tuánjié hézuò nénggòu xíngchéng gèng qiángdà de lìliàng.",
+              "english": "Unity and cooperation can create greater strength.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4937",
+          "hanzi": "团体",
+          "pinyin": "tuántǐ",
+          "meaning_en": "group; organization; team",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4937
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4937-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那个团体为难民们提供食品供给。",
+              "pinyin": "Nàge tuántǐ wéinán mín men tígōng shípǐn gōngjǐ.",
+              "english": "The organization furnished the refugees with food.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4937-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "带孩子团体去图书馆一点问题都没有。",
+              "pinyin": "Dàiháizi tuántǐ qù túshūguǎn yīdiǎn wèntí dōu méiyǒu.",
+              "english": "Taking the group of children to the library was no problem.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4952",
+          "hanzi": "外交",
+          "pinyin": "wàijiāo",
+          "meaning_en": "diplomacy; diplomatic; foreign affairs",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "society-community",
+          "subtopic_ids": [
+            "society-community"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4952
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4952-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你应该做一个外交官。",
+              "pinyin": "Nǐ yīnggāi zuò yīge wàijiāo guān.",
+              "english": "You should be a diplomat.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4952-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他将要成为中国驻法国大使馆的外交官。",
+              "pinyin": "Tā jiāngyào chéngwéi Zhōngguó zhù fǎguó dàshǐguǎn de wàijiāo guān.",
+              "english": "He is about to become a diplomat at the Chinese Embassy in France.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 民众 (mínzhòng)",
+        "explanation": "民众 (mínzhòng) means “the populace; the masses; the common people” (noun).",
+        "example_id": "ex-4522-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 民主 (mínzhǔ)",
+        "explanation": "民主 (mínzhǔ) means “democracy; democratic” (noun).",
+        "example_id": "ex-4523-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-4522-1",
+      "ex-4523-1",
+      "ex-4529-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 命令?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 命令 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 民众 (the populace) and 民主 (democracy).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“民众”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“民众”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “mínzhòng” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “the populace”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "民主",
+              "pinyin": "mínzhǔ",
+              "meaning_en": "democracy"
+            },
+            {
+              "id": "b",
+              "hanzi": "命令",
+              "pinyin": "mìnglìng",
+              "meaning_en": "order"
+            },
+            {
+              "id": "c",
+              "hanzi": "民众",
+              "pinyin": "mínzhòng",
+              "meaning_en": "the populace"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "民众 (mínzhòng) means “the populace”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “democracy”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "命令",
+              "pinyin": "mìnglìng",
+              "meaning_en": "order"
+            },
+            {
+              "id": "b",
+              "hanzi": "民主",
+              "pinyin": "mínzhǔ",
+              "meaning_en": "democracy"
+            },
+            {
+              "id": "c",
+              "hanzi": "民众",
+              "pinyin": "mínzhòng",
+              "meaning_en": "the populace"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "民主 (mínzhǔ) means “democracy”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “order”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "命令",
+              "pinyin": "mìnglìng",
+              "meaning_en": "order"
+            },
+            {
+              "id": "b",
+              "hanzi": "民众",
+              "pinyin": "mínzhòng",
+              "meaning_en": "the populace"
+            },
+            {
+              "id": "c",
+              "hanzi": "民主",
+              "pinyin": "mínzhǔ",
+              "meaning_en": "democracy"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "命令 (mìnglìng) means “order”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Society & Community",
+        "context_en": "Two advanced learners review how key society & community terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“民众”和“民主”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “mínzhòng” hé “mínzhǔ”.",
+            "english": "Lately when discussing this topic, we often mention \"民众\" (the populace) and \"民主\" (democracy)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“命令”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “mìnglìng”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"命令\" (order), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“贫困”和“千家万户”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “pínkùn” hé “qiānjiā-wànhù” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"贫困\" (impoverished) and \"千家万户\" (every family (idiom)) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“圈”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “quān” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"圈\" (circle) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 民众 / 民主",
+          "explanation_en": "Use 在……中 / 用……来 to situate 民众 (the populace) and 民主 (democracy) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 民众 / 民主 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + mínzhòng / mínzhǔ + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 民众 / 民主 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“民众”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “mínzhòng” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"民众\" (the populace) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“民主”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “mínzhǔ”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"民主\" (democracy), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 命令 / 贫困",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 命令 and 贫困 across registers.",
+          "pattern_hanzi": "不仅 + 命令 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + mìnglìng + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 命令, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“命令”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “mìnglìng” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"命令\" (order) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“贫困”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “pínkùn” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"贫困\" (impoverished) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 民众, 民主, 命令, 贫困, and 千家万户.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“民众”与“民主”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “mínzhòng” yǔ “mínzhǔ” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"民众\" and \"民主\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 命令 (order).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“命令”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “mìnglìng” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"命令\" (order)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 贫困 (impoverished).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“贫困”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “pínkùn” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"贫困\" (impoverished) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 千家万户 (every family (idiom)).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“千家万户”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “qiānjiā-wànhù”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"千家万户\" (every family (idiom)) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Society & Community Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“民众”和“民主”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“命令”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “mínzhòng” hé “mínzhǔ” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “mìnglìng” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"民众\" and \"民主\" is very important. Many learners initially memorize only literal meanings while overlooking how \"命令\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“贫困”和“千家万户”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “pínkùn” hé “qiānjiā-wànhù” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"贫困\" and \"千家万户\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 命令?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 贫困 and 千家万户 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 民众 and 民主 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“民众”和“民主”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “mínzhòng” hé “mínzhǔ” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"民众\" and \"民主\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 命令 (order).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“命令”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “mìnglìng”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"命令\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 民众 (mínzhòng) from 民主 (mínzhǔ) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 民众 (mínzhòng), 民主 (mínzhǔ), 命令 (mìnglìng).",
+      "review": {
+        "can_do": [
+          "Use 民众 and 民主 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 16 society & community terms."
+        ],
+        "entry_ids": [
+          4522,
+          4523,
+          4529,
+          4592,
+          4632,
+          4679,
+          4680,
+          4685,
+          4715,
+          4744,
+          4757,
+          4765,
+          4817,
+          4936,
+          4937,
+          4952
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-society-government-law-society-community-3--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-society-community-3--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-society-government-law-society-community-3--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-society-community-3--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 民众 / 民主",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-society-community-3--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 命令 / 贫困",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-society-government-law-society-community-3--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-society-community-3--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-society-government-law-society-community-3--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-society-community-3--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-society-government-law-society-community-3--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-society-community-3--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-society-community-3--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-society-government-law-society-community-3--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-society-community-3--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 命令?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-society-community-3--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 民众 (the populace) and 民主 (democracy).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-society-community-3--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “the populace”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-society-community-3--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “democracy”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-society-community-3--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “order”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

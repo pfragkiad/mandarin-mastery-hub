@@ -1,0 +1,1676 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-health-wellbeing-3",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Health & Wellbeing: Part 3",
+    "subtitle": "Key vocabulary including 颈椎, 康复, 渴望, 口腔, 轮椅",
+    "description": "Learn to discuss health & wellbeing in depth using 19 advanced terms such as 颈椎, 康复, 渴望.",
+    "slug": "hsk6-health-wellbeing-3"
+  },
+  "classification": {
+    "primary_topic_id": "health-wellbeing",
+    "topic_ids": [
+      "health-wellbeing"
+    ],
+    "tags": [
+      "health",
+      "medicine",
+      "wellbeing"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Recognize and use core health & wellbeing terms: 颈椎, 康复, 渴望, 口腔, 轮椅, 盲人, 眉毛.",
+    "Apply 免疫, 面部, 脑袋, 脑子, 内科, 排放, 疲劳 accurately in formal and conversational contexts.",
+    "Integrate 瞧, 青春期, 染, 嗓子, 伤口 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "也": "Characters:也",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "乱": "Characters:乱",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "亲": "Characters:亲",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "仔": "Characters:仔",
+    "他": "Characters:他",
+    "们": "Characters:们",
+    "任": "Characters:任",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "伤": "Characters:伤",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "便": "Characters:便",
+    "保": "Characters:保",
+    "俯": "Characters:俯",
+    "借": "Characters:借",
+    "做": "Characters:做",
+    "像": "Characters:像",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "全": "Characters:全",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "内": "Characters:内",
+    "军": "Characters:军",
+    "冠": "Characters:冠",
+    "况": "Characters:况",
+    "准": "Characters:准",
+    "减": "Characters:减",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "加": "Characters:加",
+    "助": "Characters:助",
+    "劳": "Characters:劳",
+    "势": "Characters:势",
+    "匠": "Characters:匠",
+    "医": "Characters:医",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "厌": "Characters:厌",
+    "参": "Characters:参",
+    "又": "Characters:又",
+    "反": "Characters:反",
+    "发": "Characters:发",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "合": "Characters:合",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "员": "Characters:员",
+    "呢": "Characters:呢",
+    "和": "Characters:和",
+    "哪": "Characters:哪",
+    "嗓": "Characters:嗓",
+    "因": "Characters:因",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坚": "Characters:坚",
+    "坡": "Characters:坡",
+    "境": "Characters:境",
+    "复": "Characters:复",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "姿": "Characters:姿",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "存": "Characters:存",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "它": "Characters:它",
+    "安": "Characters:安",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "对": "Characters:对",
+    "导": "Characters:导",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "布": "Characters:布",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "废": "Characters:废",
+    "度": "Characters:度",
+    "康": "Characters:康",
+    "建": "Characters:建",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "引": "Characters:引",
+    "形": "Characters:形",
+    "影": "Characters:影",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "志": "Characters:志",
+    "快": "Characters:快",
+    "忽": "Characters:忽",
+    "思": "Characters:思",
+    "患": "Characters:患",
+    "情": "Characters:情",
+    "惫": "Characters:惫",
+    "惯": "Characters:惯",
+    "愈": "Characters:愈",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "愿": "Characters:愿",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "把": "Characters:把",
+    "护": "Characters:护",
+    "择": "Characters:择",
+    "持": "Characters:持",
+    "按": "Characters:按",
+    "损": "Characters:损",
+    "排": "Characters:排",
+    "探": "Characters:探",
+    "接": "Characters:接",
+    "描": "Characters:描",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "放": "Characters:放",
+    "效": "Characters:效",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "易": "Characters:易",
+    "春": "Characters:春",
+    "是": "Characters:是",
+    "显": "Characters:显",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "服": "Characters:服",
+    "望": "Characters:望",
+    "期": "Characters:期",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "林": "Characters:林",
+    "果": "Characters:果",
+    "染": "Characters:染",
+    "查": "Characters:查",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "检": "Characters:检",
+    "椅": "Characters:椅",
+    "植": "Characters:植",
+    "椎": "Characters:椎",
+    "楚": "Characters:楚",
+    "止": "Characters:止",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "毛": "Characters:毛",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "汽": "Characters:汽",
+    "油": "Characters:油",
+    "法": "Characters:法",
+    "洁": "Characters:洁",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "浓": "Characters:浓",
+    "清": "Characters:清",
+    "渐": "Characters:渐",
+    "渴": "Characters:渴",
+    "演": "Characters:演",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "父": "Characters:父",
+    "物": "Characters:物",
+    "独": "Characters:独",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "画": "Characters:画",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "疫": "Characters:疫",
+    "疲": "Characters:疲",
+    "的": "Characters:的",
+    "盲": "Characters:盲",
+    "直": "Characters:直",
+    "相": "Characters:相",
+    "眉": "Characters:眉",
+    "看": "Characters:看",
+    "眼": "Characters:眼",
+    "着": "Characters:着",
+    "睛": "Characters:睛",
+    "睫": "Characters:睫",
+    "瞧": "Characters:瞧",
+    "知": "Characters:知",
+    "石": "Characters:石",
+    "研": "Characters:研",
+    "确": "Characters:确",
+    "示": "Characters:示",
+    "种": "Characters:种",
+    "科": "Characters:科",
+    "积": "Characters:积",
+    "究": "Characters:究",
+    "立": "Characters:立",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "系": "Characters:系",
+    "索": "Characters:索",
+    "累": "Characters:累",
+    "约": "Characters:约",
+    "级": "Characters:级",
+    "纹": "Characters:纹",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "终": "Characters:终",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "绘": "Characters:绘",
+    "统": "Characters:统",
+    "续": "Characters:续",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "聪": "Characters:聪",
+    "能": "Characters:能",
+    "脑": "Characters:脑",
+    "腔": "Characters:腔",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "舒": "Characters:舒",
+    "色": "Characters:色",
+    "花": "Characters:花",
+    "蓝": "Characters:蓝",
+    "血": "Characters:血",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "袋": "Characters:袋",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "觉": "Characters:觉",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "让": "Characters:让",
+    "记": "Characters:记",
+    "讲": "Characters:讲",
+    "论": "Characters:论",
+    "识": "Characters:识",
+    "诊": "Characters:诊",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谨": "Characters:谨",
+    "起": "Characters:起",
+    "路": "Characters:路",
+    "跳": "Characters:跳",
+    "身": "Characters:身",
+    "车": "Characters:车",
+    "轮": "Characters:轮",
+    "辆": "Characters:辆",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "连": "Characters:连",
+    "选": "Characters:选",
+    "逐": "Characters:逐",
+    "通": "Characters:通",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "际": "Characters:际",
+    "院": "Characters:院",
+    "难": "Characters:难",
+    "青": "Characters:青",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "预": "Characters:预",
+    "颈": "Characters:颈",
+    "题": "Characters:题",
+    "颜": "Characters:颜",
+    "高": "Characters:高",
+    "黑": "Characters:黑"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "19 HSK 6 words for health & wellbeing.",
+      "focus": "Master register, collocation, and nuanced usage for 颈椎, 康复, and 渴望."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-4323",
+          "hanzi": "颈椎",
+          "pinyin": "jǐngzhuī",
+          "meaning_en": "cervical vertebra; the seven cervical vertebrae in the neck of humans and most mammals",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4323
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4323-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你是不是颈椎不舒服？",
+              "pinyin": "Nǐ shìbushì jǐngzhuī bùshūfu?",
+              "english": "Is your neck bothering you?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4323-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "影像显示患者的颈椎存在损伤。",
+              "pinyin": "Yǐngxiàng xiǎnshì huànzhě de jǐngzhuī cúnzài sǔnshāng.",
+              "english": "The images showed damage to the patient's cervical spine.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4374",
+          "hanzi": "康复",
+          "pinyin": "kāngfù",
+          "meaning_en": "to recuperate; to recover (health); to convalesce",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4374
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4374-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我的父亲很快就会康复。",
+              "pinyin": "Wǒ de fùqīn hěn kuài jiù huì kāngfù.",
+              "english": "My father will recover soon.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4374-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "康复期间，她坚持定期复查。",
+              "pinyin": "Kāngfù qījiān, tā jiānchí dìngqī fùchá.",
+              "english": "During recovery, she continued attending regular follow-up examinations.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4386",
+          "hanzi": "渴望",
+          "pinyin": "kěwàng",
+          "meaning_en": "to thirst for; to long for",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4386
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4386-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我对于上大学有一种渴望。",
+              "pinyin": "Wǒ duìyú shàng dàxué yǒu yīzhǒng kěwàng.",
+              "english": "I feel a yearning for the university.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4386-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "大家都渴望知道前冠军得主发生了什么。",
+              "pinyin": "Dàjiā dōu kěwàng zhīdào qiánguān jūn dézhǔ fāshēng le shénme.",
+              "english": "Everyone is anxious to know what has become of the former champion.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4395",
+          "hanzi": "口腔",
+          "pinyin": "kǒuqiāng",
+          "meaning_en": "oral cavity",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4395
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4395-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "口腔检查要预约吗？",
+              "pinyin": "Kǒuqiāng jiǎnchá yào yùyuē ma?",
+              "english": "Do I need an appointment for an oral examination?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4395-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医生检查了患者的口腔情况。",
+              "pinyin": "Yīshēng jiǎnchá le huànzhě de kǒuqiāng qíngkuàng.",
+              "english": "The doctor examined the patient's mouth.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4478",
+          "hanzi": "轮椅",
+          "pinyin": "lúnyǐ",
+          "meaning_en": "wheelchair",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4478
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4478-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里能借轮椅吗？",
+              "pinyin": "Zhèlǐ néng jiè lúnyǐ ma?",
+              "english": "Can we borrow a wheelchair here?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4478-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新建坡道方便轮椅使用者通行。",
+              "pinyin": "Xīnjiàn pōdào fāngbiàn lúnyǐ shǐyòngzhě tōngxíng.",
+              "english": "The new ramp provides access for wheelchair users.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4492",
+          "hanzi": "盲人",
+          "pinyin": "mángrén",
+          "meaning_en": "blind person",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4492
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4492-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我不认识任何一个盲人。",
+              "pinyin": "Wǒ bù rènshi rènhé yīge mángrén.",
+              "english": "I don't know any blind men.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4492-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "志愿者引导盲人安全通过路口。",
+              "pinyin": "Zhìyuànzhě yǐndǎo mángrén ānquán tōngguò lùkǒu.",
+              "english": "Volunteers guided blind people safely across the intersection.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4496",
+          "hanzi": "眉毛",
+          "pinyin": "méimao",
+          "meaning_en": "eyebrow",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4496
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4496-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我讨厌我的眉毛。",
+              "pinyin": "Wǒ tǎoyàn wǒ de méimao.",
+              "english": "I hate my eyebrows.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4496-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "小林的眉毛长得浓，眼睛又大，睫毛很长。",
+              "pinyin": "Xiǎolín de méimao zhǎngde nóng, yǎnjing yòu dà, jiémáo hěn zhǎng.",
+              "english": "Xiaolin's eyebrows are thick, his eyes are big, and his eyelashes are long.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4509",
+          "hanzi": "免疫",
+          "pinyin": "miǎnyì",
+          "meaning_en": "immunity (to disease)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4509
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4509-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你了解人体的免疫系统吗？",
+              "pinyin": "Nǐ liǎojiě réntǐ de miǎnyì xìtǒng ma?",
+              "english": "Do you know about the human immune system?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4509-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究人员正在探索人体免疫系统的作用。",
+              "pinyin": "Yánjiū rényuán zhèngzài tànsuǒ réntǐ miǎnyì xìtǒng de zuòyòng.",
+              "english": "Researchers are investigating the role of the human immune system.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4511",
+          "hanzi": "面部",
+          "pinyin": "miànbù",
+          "meaning_en": "face; facial area",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4511
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4511-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "做检查前要清洁面部吗？",
+              "pinyin": "Zuò jiǎnchá qián yào qīngjié miànbù ma?",
+              "english": "Should I clean my face before the examination?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4511-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "画家细致地描绘了人物的面部表情。",
+              "pinyin": "Huàjiā xìzhì de miáohuì le rénwù de miànbù biǎoqíng.",
+              "english": "The painter carefully depicted the subject's facial expression.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4547",
+          "hanzi": "脑袋",
+          "pinyin": "nǎodai",
+          "meaning_en": "head; skull; brains",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4547
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4547-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "为什么你的脑袋那么聪明呢？",
+              "pinyin": "Wèi shénme nǐ de nǎodai nàme cōngmíng ne?",
+              "english": "Why are you so smart?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4547-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这几天我脑袋里的事情太多了。",
+              "pinyin": "Zhèjǐtiān wǒ nǎodai lǐ de shìqing tài duō le.",
+              "english": "I have too many things on my mind these days.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4548",
+          "hanzi": "脑子",
+          "pinyin": "nǎozi",
+          "meaning_en": "brains; mind",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4548
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4548-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我现在脑子里有点乱。",
+              "pinyin": "Wǒ xiànzài nǎozi lǐ yǒudiǎn luàn.",
+              "english": "My mind is a bit confused right now.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4548-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "反复出现的问题一直留在他的脑子里。",
+              "pinyin": "Fǎnfù chūxiàn de wèntí yìzhí liú zài tā de nǎozi lǐ.",
+              "english": "The recurring problem remained on his mind.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4550",
+          "hanzi": "内科",
+          "pinyin": "nèikē",
+          "meaning_en": "internal medicine; general medicine",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4550
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4550-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "内科门诊在哪儿？",
+              "pinyin": "Nèikē ménzhěn zài nǎr?",
+              "english": "Where is the internal medicine clinic?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4550-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她在医院内科工作多年。",
+              "pinyin": "Tā zài yīyuàn nèikē gōngzuò duōnián.",
+              "english": "She has worked in the hospital's internal medicine department for years.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4567",
+          "hanzi": "排放",
+          "pinyin": "páifàng",
+          "meaning_en": "to arrange in order; to emit; to discharge (exhaust gas, waste water etc); (of animals) to ovulate; to discharge semen",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4567
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4567-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这些废气能直接排放吗？",
+              "pinyin": "Zhèxiē fèiqì néng zhíjiē páifàng ma?",
+              "english": "Can these waste gases be discharged directly?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4567-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "使用汽油的车辆会排放废气。",
+              "pinyin": "Shǐyòng qìyóu de chēliàng huì páifàng fèiqì.",
+              "english": "Gasoline-powered vehicles emit exhaust gases.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4586",
+          "hanzi": "疲劳",
+          "pinyin": "píláo",
+          "meaning_en": "fatigue; wearily; weariness",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4586
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4586-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我的眼睛很容易疲劳。",
+              "pinyin": "Wǒ de yǎnjing hěn róngyì píláo.",
+              "english": "My eyes get tired very easily.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4586-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "保持正确姿势有助于减少身体疲劳。",
+              "pinyin": "Bǎochí zhèngquè zīshì yǒuzhùyú jiǎnshǎo shēntǐ píláo.",
+              "english": "Good posture helps reduce physical fatigue.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4646",
+          "hanzi": "瞧",
+          "pinyin": "qiáo",
+          "meaning_en": "to look at; to see; to see (a doctor)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4646
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4646-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你瞧，花开了。",
+              "pinyin": "Nǐ qiáo, huā kāi le.",
+              "english": "Look, the flowers have opened.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4646-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他俯下身，仔细瞧着石头上的纹路。",
+              "pinyin": "Tā fǔ xiàshēn, zǐxì qiáo zhe shítou shàng de wénlù.",
+              "english": "He bent down and examined the patterns on the stone.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4653",
+          "hanzi": "青春期",
+          "pinyin": "qīngchūnqī",
+          "meaning_en": "puberty; adolescence",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4653
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4653-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你青春期也这样吗？",
+              "pinyin": "Nǐ qīngchūnqī yě zhèyàng ma?",
+              "english": "Were you like this during adolescence too?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4653-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "青春期的孩子逐渐形成独立意识。",
+              "pinyin": "Qīngchūnqī de háizi zhújiàn xíngchéng dúlì yìshí.",
+              "english": "Children gradually develop a sense of independence during adolescence.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4687",
+          "hanzi": "染",
+          "pinyin": "rǎn",
+          "meaning_en": "to dye; to catch (a disease); to acquire (bad habits etc)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4687
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4687-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你把头发染黑了？",
+              "pinyin": "Nǐ bǎtóu fā rǎn hēi le?",
+              "english": "You dyed your hair black?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4687-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工匠用植物颜料将布染成蓝色。",
+              "pinyin": "Gōngjiàng yòng zhíwù yánliào jiāng bù rǎn chéng lánsè.",
+              "english": "The craftsman dyed the cloth blue using plant-based pigments.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4730",
+          "hanzi": "嗓子",
+          "pinyin": "sǎngzi",
+          "meaning_en": "throat; voice",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4730
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4730-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我感觉心都跳到嗓子眼里了。",
+              "pinyin": "Wǒ gǎnjué xīn dōu tiào dào sǎngzi yǎn lǐ le.",
+              "english": "My heart is in my mouth.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4730-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "连续演讲让她的嗓子有些疲惫。",
+              "pinyin": "Liánxù yǎnjiǎng ràng tā de sǎngzi yǒuxiē píbèi.",
+              "english": "Speaking continuously left her voice a little tired.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4743",
+          "hanzi": "伤口",
+          "pinyin": "shāngkǒu",
+          "meaning_en": "wound; cut",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "health-wellbeing",
+          "topic_ids": [
+            "health-wellbeing"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4743
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4743-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的伤口愈合了吗？",
+              "pinyin": "Nǐ de shāngkǒu yùhé le ma?",
+              "english": "Has your wound healed?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4743-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "医护人员按住伤口，终于止住了血。",
+              "pinyin": "Yīhùrényuán àn zhù shāngkǒu, zhōngyú zhǐ zhù le xuè.",
+              "english": "The medical staff pressed on the wound and finally stopped the bleeding.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 颈椎 (jǐngzhuī)",
+        "explanation": "颈椎 (jǐngzhuī) means “cervical vertebra; the seven cervical vertebrae in the neck of humans and most mammals” (noun).",
+        "example_id": "ex-4323-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 康复 (kāngfù)",
+        "explanation": "康复 (kāngfù) means “to recuperate; to recover (health); to convalesce” (verb).",
+        "example_id": "ex-4374-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-4323-1",
+      "ex-4374-1",
+      "ex-4386-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 渴望?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 渴望 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 颈椎 (cervical vertebra) and 康复 (to recuperate).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“颈椎”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“颈椎”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “jǐngzhuī” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “cervical vertebra”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "康复",
+              "pinyin": "kāngfù",
+              "meaning_en": "to recuperate"
+            },
+            {
+              "id": "b",
+              "hanzi": "渴望",
+              "pinyin": "kěwàng",
+              "meaning_en": "to thirst for"
+            },
+            {
+              "id": "c",
+              "hanzi": "颈椎",
+              "pinyin": "jǐngzhuī",
+              "meaning_en": "cervical vertebra"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "颈椎 (jǐngzhuī) means “cervical vertebra”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “to recuperate”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "渴望",
+              "pinyin": "kěwàng",
+              "meaning_en": "to thirst for"
+            },
+            {
+              "id": "b",
+              "hanzi": "康复",
+              "pinyin": "kāngfù",
+              "meaning_en": "to recuperate"
+            },
+            {
+              "id": "c",
+              "hanzi": "颈椎",
+              "pinyin": "jǐngzhuī",
+              "meaning_en": "cervical vertebra"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "康复 (kāngfù) means “to recuperate”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “to thirst for”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "渴望",
+              "pinyin": "kěwàng",
+              "meaning_en": "to thirst for"
+            },
+            {
+              "id": "b",
+              "hanzi": "颈椎",
+              "pinyin": "jǐngzhuī",
+              "meaning_en": "cervical vertebra"
+            },
+            {
+              "id": "c",
+              "hanzi": "康复",
+              "pinyin": "kāngfù",
+              "meaning_en": "to recuperate"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "渴望 (kěwàng) means “to thirst for”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Health & Wellbeing",
+        "context_en": "Two advanced learners review how key health & wellbeing terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“颈椎”和“康复”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “jǐngzhuī” hé “kāngfù”.",
+            "english": "Lately when discussing this topic, we often mention \"颈椎\" (cervical vertebra) and \"康复\" (to recuperate)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“渴望”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “kěwàng”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"渴望\" (to thirst for), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“口腔”和“轮椅”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “kǒuqiāng” hé “lúnyǐ” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"口腔\" (oral cavity) and \"轮椅\" (wheelchair) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“盲人”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “mángrén” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"盲人\" (blind person) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 颈椎 / 康复",
+          "explanation_en": "Use 在……中 / 用……来 to situate 颈椎 (cervical vertebra) and 康复 (to recuperate) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 颈椎 / 康复 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + jǐngzhuī / kāngfù + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 颈椎 / 康复 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“颈椎”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “jǐngzhuī” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"颈椎\" (cervical vertebra) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“康复”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “kāngfù”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"康复\" (to recuperate), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 渴望 / 口腔",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 渴望 and 口腔 across registers.",
+          "pattern_hanzi": "不仅 + 渴望 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + kěwàng + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 渴望, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“渴望”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “kěwàng” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"渴望\" (to thirst for) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“口腔”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “kǒuqiāng” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"口腔\" (oral cavity) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 颈椎, 康复, 渴望, 口腔, and 轮椅.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“颈椎”与“康复”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “jǐngzhuī” yǔ “kāngfù” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"颈椎\" and \"康复\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 渴望 (to thirst for).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“渴望”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “kěwàng” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"渴望\" (to thirst for)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 口腔 (oral cavity).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“口腔”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “kǒuqiāng” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"口腔\" (oral cavity) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 轮椅 (wheelchair).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“轮椅”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “lúnyǐ”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"轮椅\" (wheelchair) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Health & Wellbeing Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“颈椎”和“康复”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“渴望”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “jǐngzhuī” hé “kāngfù” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “kěwàng” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"颈椎\" and \"康复\" is very important. Many learners initially memorize only literal meanings while overlooking how \"渴望\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“口腔”和“轮椅”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “kǒuqiāng” hé “lúnyǐ” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"口腔\" and \"轮椅\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 渴望?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 口腔 and 轮椅 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 颈椎 and 康复 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“颈椎”和“康复”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “jǐngzhuī” hé “kāngfù” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"颈椎\" and \"康复\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 渴望 (to thirst for).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“渴望”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “kěwàng”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"渴望\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 颈椎 (jǐngzhuī) from 康复 (kāngfù) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 颈椎 (jǐngzhuī), 康复 (kāngfù), 渴望 (kěwàng).",
+      "review": {
+        "can_do": [
+          "Use 颈椎 and 康复 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 19 health & wellbeing terms."
+        ],
+        "entry_ids": [
+          4323,
+          4374,
+          4386,
+          4395,
+          4478,
+          4492,
+          4496,
+          4509,
+          4511,
+          4547,
+          4548,
+          4550,
+          4567,
+          4586,
+          4646,
+          4653,
+          4687,
+          4730,
+          4743
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-health-wellbeing-3--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-health-wellbeing-3--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-health-wellbeing-3--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-health-wellbeing-3--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 颈椎 / 康复",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-health-wellbeing-3--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 渴望 / 口腔",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-health-wellbeing-3--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-health-wellbeing-3--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-health-wellbeing-3--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-health-wellbeing-3--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-health-wellbeing-3--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-health-wellbeing-3--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-health-wellbeing-3--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-health-wellbeing-3--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-health-wellbeing-3--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 渴望?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-health-wellbeing-3--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 颈椎 (cervical vertebra) and 康复 (to recuperate).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-health-wellbeing-3--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “cervical vertebra”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-health-wellbeing-3--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “to recuperate”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-health-wellbeing-3--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “to thirst for”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

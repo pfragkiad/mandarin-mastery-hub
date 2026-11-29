@@ -1,0 +1,1633 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-leisure-media-arts-entertainment-3",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Arts & Culture: Part 3",
+    "subtitle": "Key vocabulary including 文物, 文献, 文艺, 喜剧, 戏曲",
+    "description": "Learn to discuss arts & culture in depth using 18 advanced terms such as 文物, 文献, 文艺.",
+    "slug": "hsk6-leisure-media-arts-entertainment-3"
+  },
+  "classification": {
+    "primary_topic_id": "leisure-media",
+    "topic_ids": [
+      "leisure-media"
+    ],
+    "tags": [
+      "arts",
+      "media",
+      "culture"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "arts-entertainment",
+    "subtopic_ids": [
+      "arts-entertainment"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core arts & culture terms: 文物, 文献, 文艺, 喜剧, 戏曲, 相声.",
+    "Apply 新媒体, 演奏, 仪器, 艺人, 乐器, 乐曲 accurately in formal and conversational contexts.",
+    "Integrate 造型, 主播, 主角, 主流, 主演, 字幕 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "两": "Characters:两",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "乐": "Characters:乐",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "产": "Characters:产",
+    "人": "Characters:人",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "介": "Characters:介",
+    "从": "Characters:从",
+    "仔": "Characters:仔",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "仪": "Characters:仪",
+    "们": "Characters:们",
+    "众": "Characters:众",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "传": "Characters:传",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "修": "Characters:修",
+    "做": "Characters:做",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "典": "Characters:典",
+    "准": "Characters:准",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "创": "Characters:创",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "剧": "Characters:剧",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "化": "Characters:化",
+    "区": "Characters:区",
+    "升": "Characters:升",
+    "博": "Characters:博",
+    "却": "Characters:却",
+    "厅": "Characters:厅",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "台": "Characters:台",
+    "合": "Characters:合",
+    "吉": "Characters:吉",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "听": "Characters:听",
+    "告": "Characters:告",
+    "员": "Characters:员",
+    "和": "Characters:和",
+    "咖": "Characters:咖",
+    "品": "Characters:品",
+    "哪": "Characters:哪",
+    "啡": "Characters:啡",
+    "喜": "Characters:喜",
+    "器": "Characters:器",
+    "回": "Characters:回",
+    "因": "Characters:因",
+    "团": "Characters:团",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "型": "Characters:型",
+    "塑": "Characters:塑",
+    "境": "Characters:境",
+    "声": "Characters:声",
+    "复": "Characters:复",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "奏": "Characters:奏",
+    "女": "Characters:女",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "媒": "Characters:媒",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "它": "Characters:它",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "市": "Characters:市",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "幕": "Characters:幕",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "庆": "Characters:庆",
+    "度": "Characters:度",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "影": "Characters:影",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "悠": "Characters:悠",
+    "情": "Characters:情",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "戏": "Characters:戏",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "打": "Characters:打",
+    "扬": "Characters:扬",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "拍": "Characters:拍",
+    "择": "Characters:择",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "播": "Characters:播",
+    "效": "Characters:效",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "景": "Characters:景",
+    "曲": "Characters:曲",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "查": "Characters:查",
+    "校": "Characters:校",
+    "核": "Characters:核",
+    "楚": "Characters:楚",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "死": "Characters:死",
+    "段": "Characters:段",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "清": "Characters:清",
+    "渐": "Characters:渐",
+    "演": "Characters:演",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "片": "Characters:片",
+    "物": "Characters:物",
+    "特": "Characters:特",
+    "献": "Characters:献",
+    "现": "Characters:现",
+    "理": "Characters:理",
+    "用": "Characters:用",
+    "电": "Characters:电",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "研": "Characters:研",
+    "确": "Characters:确",
+    "示": "Characters:示",
+    "社": "Characters:社",
+    "积": "Characters:积",
+    "究": "Characters:究",
+    "章": "Characters:章",
+    "第": "Characters:第",
+    "等": "Characters:等",
+    "算": "Characters:算",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "组": "Characters:组",
+    "细": "Characters:细",
+    "织": "Characters:织",
+    "终": "Characters:终",
+    "绍": "Characters:绍",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "统": "Characters:统",
+    "美": "Characters:美",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "艺": "Characters:艺",
+    "节": "Characters:节",
+    "英": "Characters:英",
+    "荡": "Characters:荡",
+    "获": "Characters:获",
+    "衔": "Characters:衔",
+    "街": "Characters:街",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "观": "Characters:观",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "评": "Characters:评",
+    "识": "Characters:识",
+    "词": "Characters:词",
+    "试": "Characters:试",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "谁": "Characters:谁",
+    "谨": "Characters:谨",
+    "起": "Characters:起",
+    "轮": "Characters:轮",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "逐": "Characters:逐",
+    "通": "Characters:通",
+    "造": "Characters:造",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "邀": "Characters:邀",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "际": "Characters:际",
+    "难": "Characters:难",
+    "集": "Characters:集",
+    "雕": "Characters:雕",
+    "青": "Characters:青",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "题": "Characters:题",
+    "馆": "Characters:馆",
+    "首": "Characters:首",
+    "高": "Characters:高",
+    "鸣": "Characters:鸣"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "18 HSK 6 words for arts & culture.",
+      "focus": "Master register, collocation, and nuanced usage for 文物, 文献, and 文艺."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-4990",
+          "hanzi": "文物",
+          "pinyin": "wénwù",
+          "meaning_en": "cultural relic; historical relic",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4990
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4990-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这些文物能拍照吗？",
+              "pinyin": "Zhèxiē wénwù néng pāizhào ma?",
+              "english": "May we photograph these cultural artifacts?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4990-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "修复后的文物重新向公众展出。",
+              "pinyin": "Xiūfù hòu de wénwù chóngxīn xiàng gōngzhòng zhǎnchū.",
+              "english": "The restored artifacts were put on public display again.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4991",
+          "hanzi": "文献",
+          "pinyin": "wénxiàn",
+          "meaning_en": "reference material (used in scholarly study)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4991
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4991-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这些文献在哪里能查到？",
+              "pinyin": "Zhèxiē wénxiàn zài nǎlǐ néngchá dào?",
+              "english": "Where can I find these documents?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4991-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学者仔细核对了相关文献。",
+              "pinyin": "Xuézhě zǐxì hé duì le xiāngguān wénxiàn.",
+              "english": "The scholar carefully checked the relevant documents.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4992",
+          "hanzi": "文艺",
+          "pinyin": "wényì",
+          "meaning_en": "literature and art",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4992
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4992-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "她是文艺青年。",
+              "pinyin": "Tā shì wényì qīngnián.",
+              "english": "She is a young artist.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4992-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "社区组织了一场文艺演出。",
+              "pinyin": "Shèqū zǔzhī le yī chǎng wényì yǎnchū.",
+              "english": "The community organized an arts performance.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5006",
+          "hanzi": "喜剧",
+          "pinyin": "xǐjù",
+          "meaning_en": "a comedy",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5006
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5006-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们看个喜剧吧。",
+              "pinyin": "Wǒmen kàn gè xǐjù ba.",
+              "english": "Let's watch a comedy.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5006-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "咖啡师们该创造一个情景喜剧。",
+              "pinyin": "Kāfēishī men gāi chuàngzào yīge qíngjǐng xǐjù.",
+              "english": "Baristas need to make a sitcom.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5008",
+          "hanzi": "戏曲",
+          "pinyin": "xìqǔ",
+          "meaning_en": "Chinese opera",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5008
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5008-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喜欢看戏曲吗？",
+              "pinyin": "Nǐ xǐhuan kàn xìqǔ ma?",
+              "english": "Do you enjoy traditional Chinese opera?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5008-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校邀请演员介绍地方戏曲。",
+              "pinyin": "Xuéxiào yāoqǐng yǎnyuán jièshào dìfāng xìqǔ.",
+              "english": "The school invited performers to introduce local traditional opera.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5043",
+          "hanzi": "相声",
+          "pinyin": "xiàngsheng",
+          "meaning_en": "comic dialogue; sketch; crosstalk",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5043
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5043-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "今晚一起听相声吧。",
+              "pinyin": "Jīnwǎn yìqǐ tīng xiàngsheng ba.",
+              "english": "Let's listen to crosstalk tonight.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5043-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "两位演员表演了一段传统相声。",
+              "pinyin": "Liǎng wèi yǎnyuán biǎoyǎn le yī duàn chuántǒng xiàngsheng.",
+              "english": "The two performers presented a traditional crosstalk routine.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5068",
+          "hanzi": "新媒体",
+          "pinyin": "xīnméitǐ",
+          "meaning_en": "new media (digital media, as contrasted with traditional media)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5068
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5068-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你从事新媒体工作吗？",
+              "pinyin": "Nǐ cóngshì xīnméitǐ gōngzuò ma?",
+              "english": "Do you work in new media?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5068-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "博物馆通过新媒体传播地方文化。",
+              "pinyin": "Bówùguǎn tōngguò xīnméitǐ chuánbō dìfāng wénhuà.",
+              "english": "The museum promotes local culture through new media.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5117",
+          "hanzi": "演奏",
+          "pinyin": "yǎnzòu",
+          "meaning_en": "to perform on a musical instrument",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5117
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5117-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我要为你演奏一首奏鸣曲。",
+              "pinyin": "Wǒ yào wèi nǐ yǎnzòu yī shǒu zòumíngqǔ.",
+              "english": "I'll play a sonata for you.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5117-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "乐团演奏了多首经典作品。",
+              "pinyin": "Yuètuán yǎnzòu le duō shǒu jīngdiǎn zuòpǐn.",
+              "english": "The orchestra performed several classic works.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5157",
+          "hanzi": "仪器",
+          "pinyin": "yíqì",
+          "meaning_en": "instrument; apparatus",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5157
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5157-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这台仪器怎么使用？",
+              "pinyin": "Zhè tái yíqì zěnme shǐyòng?",
+              "english": "How is this instrument used?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5157-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究人员重新校准了仪器。",
+              "pinyin": "Yánjiū rényuán chóngxīn jiàozhǔn le yíqì.",
+              "english": "The researchers recalibrated the instrument.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5168",
+          "hanzi": "艺人",
+          "pinyin": "yìrén",
+          "meaning_en": "entertainer; performing artist; artisan; craftsman",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5168
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5168-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你认识那位街头艺人吗？",
+              "pinyin": "Nǐ rènshi nà wèi jiētóu yìrén ma?",
+              "english": "Do you know that street performer?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5168-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "民间艺人在集市上展示传统技艺。",
+              "pinyin": "Mínjiān yìrén zài jíshì shàng zhǎnshì chuántǒng jìyì.",
+              "english": "Folk performers demonstrated traditional skills at the market.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5231",
+          "hanzi": "乐器",
+          "pinyin": "yuèqì",
+          "meaning_en": "musical instrument",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5231
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5231-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我最喜欢的乐器是电吉他。",
+              "pinyin": "Wǒ zuì xǐhuan de yuèqì shì diànjítā.",
+              "english": "My favourite musical instrument is the electric guitar.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5231-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "孩子们轮流试奏不同的乐器。",
+              "pinyin": "Háizimen lúnliú shìzòu bùtóng de yuèqì.",
+              "english": "The children took turns trying different musical instruments.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5232",
+          "hanzi": "乐曲",
+          "pinyin": "yuèqǔ",
+          "meaning_en": "musical composition",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5232
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5232-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你会演奏这首乐曲吗？",
+              "pinyin": "Nǐ huìyǎn zòu zhè shǒu yuèqǔ ma?",
+              "english": "Can you play this piece of music?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5232-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "悠扬的乐曲在大厅中回荡。",
+              "pinyin": "Yōuyáng de yuèqǔ zài dàtīng zhōng huídàng.",
+              "english": "Melodious music echoed through the hall.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5251",
+          "hanzi": "造型",
+          "pinyin": "zàoxíng",
+          "meaning_en": "to model; to shape",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5251
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5251-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你喜欢这个造型吗？",
+              "pinyin": "Nǐ xǐhuan zhège zàoxíng ma?",
+              "english": "Do you like this design?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5251-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "雕塑的造型体现了流动的美感。",
+              "pinyin": "Diāosù de zàoxíng tǐxiàn le liúdòng de měigǎn.",
+              "english": "The sculpture's form conveys a sense of flowing beauty.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5345",
+          "hanzi": "主播",
+          "pinyin": "zhǔbō",
+          "meaning_en": "(news) anchor; (program) host; (Internet) streamer",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5345
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5345-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这位主播你认识吗？",
+              "pinyin": "Zhèwèi zhǔbō nǐ rènshi ma?",
+              "english": "Do you know this livestream host?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5345-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "主播向观众介绍了产品的特点。",
+              "pinyin": "Zhǔbō xiàng guānzhòng jièshào le chǎnpǐn de tèdiǎn.",
+              "english": "The livestream host explained the product's features to viewers.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5348",
+          "hanzi": "主角",
+          "pinyin": "zhǔjué",
+          "meaning_en": "leading role; lead; protagonist",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5348
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5348-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这次校庆时，他将第一次做主角。",
+              "pinyin": "Zhè cì xiàoqìng shí, tā jiāng dìyīcì zuò zhǔjué.",
+              "english": "He will play the leading role for the first time in the next school festival.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5348-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "小说以女主角的死告终。",
+              "pinyin": "Xiǎoshuō yǐ nǚ zhǔjué de sǐ gàozhōng.",
+              "english": "The novel ends with the heroine's death.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5349",
+          "hanzi": "主流",
+          "pinyin": "zhǔliú",
+          "meaning_en": "mainstream; main trend",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5349
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5349-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个看法算主流吗？",
+              "pinyin": "Zhège kànfǎ suàn zhǔliú ma?",
+              "english": "Is this view mainstream?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5349-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "节能产品逐渐成为市场主流。",
+              "pinyin": "Jiénéng chǎnpǐn zhújiàn chéngwéi shìchǎng zhǔliú.",
+              "english": "Energy-saving products gradually became mainstream in the market.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5350",
+          "hanzi": "主演",
+          "pinyin": "zhǔyǎn",
+          "meaning_en": "to play the leading role; to star",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5350
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5350-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这部电影是谁主演的？",
+              "pinyin": "Zhè bù diànyǐng shì shéi zhǔyǎn de?",
+              "english": "Who stars in this film?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5350-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她首次主演的电影获得了好评。",
+              "pinyin": "Tā shǒucì zhǔyǎn de diànyǐng huòdé le hǎopíng.",
+              "english": "The first film she starred in received favorable reviews.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5385",
+          "hanzi": "字幕",
+          "pinyin": "zìmù",
+          "meaning_en": "subtitles; captions (of a movie etc)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "leisure-media",
+          "topic_ids": [
+            "leisure-media"
+          ],
+          "primary_subtopic_id": "arts-entertainment",
+          "subtopic_ids": [
+            "arts-entertainment"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5385
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5385-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你把字幕打开吧。",
+              "pinyin": "Nǐ bǎ zìmù dǎkāi ba.",
+              "english": "Turn on the subtitles.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5385-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "影片配有中英文字幕。",
+              "pinyin": "Yǐngpiàn pèiyǒu zhōngyīng wén zìmù.",
+              "english": "The film has Chinese and English subtitles.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 文物 (wénwù)",
+        "explanation": "文物 (wénwù) means “cultural relic; historical relic” (noun).",
+        "example_id": "ex-4990-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 文献 (wénxiàn)",
+        "explanation": "文献 (wénxiàn) means “reference material (used in scholarly study)” (noun).",
+        "example_id": "ex-4991-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-4990-1",
+      "ex-4991-1",
+      "ex-4992-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 文艺?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 文艺 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 文物 (cultural relic) and 文献 (reference material (used in scholarly study)).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“文物”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“文物”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “wénwù” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “cultural relic”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "文献",
+              "pinyin": "wénxiàn",
+              "meaning_en": "reference material (used in scholarly study)"
+            },
+            {
+              "id": "b",
+              "hanzi": "文艺",
+              "pinyin": "wényì",
+              "meaning_en": "literature and art"
+            },
+            {
+              "id": "c",
+              "hanzi": "文物",
+              "pinyin": "wénwù",
+              "meaning_en": "cultural relic"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "文物 (wénwù) means “cultural relic”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “reference material (used in scholarly study)”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "文艺",
+              "pinyin": "wényì",
+              "meaning_en": "literature and art"
+            },
+            {
+              "id": "b",
+              "hanzi": "文献",
+              "pinyin": "wénxiàn",
+              "meaning_en": "reference material (used in scholarly study)"
+            },
+            {
+              "id": "c",
+              "hanzi": "文物",
+              "pinyin": "wénwù",
+              "meaning_en": "cultural relic"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "文献 (wénxiàn) means “reference material (used in scholarly study)”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “literature and art”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "文艺",
+              "pinyin": "wényì",
+              "meaning_en": "literature and art"
+            },
+            {
+              "id": "b",
+              "hanzi": "文物",
+              "pinyin": "wénwù",
+              "meaning_en": "cultural relic"
+            },
+            {
+              "id": "c",
+              "hanzi": "文献",
+              "pinyin": "wénxiàn",
+              "meaning_en": "reference material (used in scholarly study)"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "文艺 (wényì) means “literature and art”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Arts & Culture",
+        "context_en": "Two advanced learners review how key arts & culture terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“文物”和“文献”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “wénwù” hé “wénxiàn”.",
+            "english": "Lately when discussing this topic, we often mention \"文物\" (cultural relic) and \"文献\" (reference material (used in scholarly study))."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“文艺”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “wényì”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"文艺\" (literature and art), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“喜剧”和“戏曲”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “xǐjù” hé “xìqǔ” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"喜剧\" (a comedy) and \"戏曲\" (Chinese opera) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“相声”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “xiàngsheng” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"相声\" (comic dialogue) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 文物 / 文献",
+          "explanation_en": "Use 在……中 / 用……来 to situate 文物 (cultural relic) and 文献 (reference material (used in scholarly study)) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 文物 / 文献 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + wénwù / wénxiàn + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 文物 / 文献 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“文物”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “wénwù” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"文物\" (cultural relic) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“文献”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “wénxiàn”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"文献\" (reference material (used in scholarly study)), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 文艺 / 喜剧",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 文艺 and 喜剧 across registers.",
+          "pattern_hanzi": "不仅 + 文艺 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + wényì + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 文艺, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“文艺”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “wényì” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"文艺\" (literature and art) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“喜剧”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “xǐjù” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"喜剧\" (a comedy) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 文物, 文献, 文艺, 喜剧, and 戏曲.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“文物”与“文献”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “wénwù” yǔ “wénxiàn” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"文物\" and \"文献\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 文艺 (literature and art).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“文艺”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “wényì” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"文艺\" (literature and art)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 喜剧 (a comedy).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“喜剧”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “xǐjù” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"喜剧\" (a comedy) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 戏曲 (Chinese opera).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“戏曲”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “xìqǔ”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"戏曲\" (Chinese opera) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Arts & Culture Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“文物”和“文献”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“文艺”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “wénwù” hé “wénxiàn” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “wényì” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"文物\" and \"文献\" is very important. Many learners initially memorize only literal meanings while overlooking how \"文艺\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“喜剧”和“戏曲”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “xǐjù” hé “xìqǔ” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"喜剧\" and \"戏曲\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 文艺?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 喜剧 and 戏曲 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 文物 and 文献 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“文物”和“文献”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “wénwù” hé “wénxiàn” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"文物\" and \"文献\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 文艺 (literature and art).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“文艺”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “wényì”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"文艺\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 文物 (wénwù) from 文献 (wénxiàn) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 文物 (wénwù), 文献 (wénxiàn), 文艺 (wényì).",
+      "review": {
+        "can_do": [
+          "Use 文物 and 文献 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 18 arts & culture terms."
+        ],
+        "entry_ids": [
+          4990,
+          4991,
+          4992,
+          5006,
+          5008,
+          5043,
+          5068,
+          5117,
+          5157,
+          5168,
+          5231,
+          5232,
+          5251,
+          5345,
+          5348,
+          5349,
+          5350,
+          5385
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-leisure-media-arts-entertainment-3--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-3--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-leisure-media-arts-entertainment-3--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-3--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 文物 / 文献",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-3--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 文艺 / 喜剧",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-leisure-media-arts-entertainment-3--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-3--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-leisure-media-arts-entertainment-3--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-3--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-leisure-media-arts-entertainment-3--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-3--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-3--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-leisure-media-arts-entertainment-3--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-3--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 文艺?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-3--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 文物 (cultural relic) and 文献 (reference material (used in scholarly study)).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-3--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “cultural relic”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-3--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “reference material (used in scholarly study)”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-leisure-media-arts-entertainment-3--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “literature and art”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

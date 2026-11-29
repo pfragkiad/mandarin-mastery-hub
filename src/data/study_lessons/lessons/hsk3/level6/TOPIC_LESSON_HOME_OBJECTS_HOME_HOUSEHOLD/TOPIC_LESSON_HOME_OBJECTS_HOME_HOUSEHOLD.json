@@ -1,0 +1,1118 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-home-objects-home-household",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Home & Household",
+    "subtitle": "Key vocabulary including 常温, 隔壁, 家园, 建筑物, 角落",
+    "description": "Learn to discuss home & household in depth using 8 advanced terms such as 常温, 隔壁, 家园.",
+    "slug": "hsk6-home-objects-home-household"
+  },
+  "classification": {
+    "primary_topic_id": "home-objects",
+    "topic_ids": [
+      "home-objects"
+    ],
+    "tags": [
+      "home",
+      "objects",
+      "household"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "home-household",
+    "subtopic_ids": [
+      "home-household"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core home & household terms: 常温, 隔壁, 家园.",
+    "Apply 建筑物, 角落, 空闲 accurately in formal and conversational contexts.",
+    "Integrate 浴室, 园林 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "交": "Characters:交",
+    "亲": "Characters:亲",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "侦": "Characters:侦",
+    "保": "Characters:保",
+    "修": "Characters:修",
+    "做": "Characters:做",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "共": "Characters:共",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "准": "Characters:准",
+    "分": "Characters:分",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "加": "Characters:加",
+    "助": "Characters:助",
+    "努": "Characters:努",
+    "升": "Characters:升",
+    "单": "Characters:单",
+    "却": "Characters:却",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "受": "Characters:受",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "啜": "Characters:啜",
+    "喜": "Characters:喜",
+    "回": "Characters:回",
+    "因": "Characters:因",
+    "园": "Characters:园",
+    "图": "Characters:图",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "境": "Characters:境",
+    "壁": "Characters:壁",
+    "复": "Characters:复",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "夫": "Characters:夫",
+    "失": "Characters:失",
+    "头": "Characters:头",
+    "女": "Characters:女",
+    "奶": "Characters:奶",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妇": "Characters:妇",
+    "妙": "Characters:妙",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "存": "Characters:存",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "它": "Characters:它",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "室": "Characters:室",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "山": "Characters:山",
+    "巧": "Characters:巧",
+    "差": "Characters:差",
+    "带": "Characters:带",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "度": "Characters:度",
+    "座": "Characters:座",
+    "建": "Characters:建",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "德": "Characters:德",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "思": "Characters:思",
+    "您": "Characters:您",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "房": "Characters:房",
+    "把": "Characters:把",
+    "择": "Characters:择",
+    "持": "Characters:持",
+    "探": "Characters:探",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "放": "Characters:放",
+    "效": "Characters:效",
+    "教": "Characters:教",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "无": "Characters:无",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "期": "Characters:期",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "林": "Characters:林",
+    "果": "Characters:果",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "楚": "Characters:楚",
+    "欢": "Characters:欢",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "法": "Characters:法",
+    "泣": "Characters:泣",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "浴": "Characters:浴",
+    "清": "Characters:清",
+    "温": "Characters:温",
+    "灵": "Characters:灵",
+    "灾": "Characters:灾",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "父": "Characters:父",
+    "牛": "Characters:牛",
+    "物": "Characters:物",
+    "理": "Characters:理",
+    "用": "Characters:用",
+    "男": "Characters:男",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "石": "Characters:石",
+    "确": "Characters:确",
+    "积": "Characters:积",
+    "稳": "Characters:稳",
+    "空": "Characters:空",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "筑": "Characters:筑",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "艾": "Characters:艾",
+    "落": "Characters:落",
+    "蒙": "Characters:蒙",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "许": "Characters:许",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谨": "Characters:谨",
+    "起": "Characters:起",
+    "躲": "Characters:躲",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "闲": "Characters:闲",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "际": "Characters:际",
+    "隔": "Characters:隔",
+    "难": "Characters:难",
+    "震": "Characters:震",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "题": "Characters:题",
+    "馆": "Characters:馆",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "8 HSK 6 words for home & household.",
+      "focus": "Master register, collocation, and nuanced usage for 常温, 隔壁, and 家园."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-3729",
+          "hanzi": "常温",
+          "pinyin": "chángwēn",
+          "meaning_en": "room temperature; ordinary temperatures",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "home-household",
+          "subtopic_ids": [
+            "home-household"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3729
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3729-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这牛奶能常温保存吗？",
+              "pinyin": "Zhè niúnǎi néng chángwēn bǎocún ma?",
+              "english": "Can this milk be stored at room temperature?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3729-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "样品在常温条件下保持稳定。",
+              "pinyin": "Yàngpǐn zài chángwēn tiáojiàn xià bǎochí wěndìng.",
+              "english": "The sample remained stable at room temperature.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4044",
+          "hanzi": "隔壁",
+          "pinyin": "gébì",
+          "meaning_en": "next door; neighbor",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "home-household",
+          "subtopic_ids": [
+            "home-household"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4044
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4044-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那对夫妇住在隔壁。",
+              "pinyin": "Nà duì fūfù zhù zài gébì.",
+              "english": "That couple lives next door.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4044-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "住在隔壁的男孩常常很晚回来。",
+              "pinyin": "Zhù zài gébì de nánhái chángcháng hěn wǎn huílái.",
+              "english": "The boy who lives next door often comes home late.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4237",
+          "hanzi": "家园",
+          "pinyin": "jiāyuán",
+          "meaning_en": "home; homeland",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "home-household",
+          "subtopic_ids": [
+            "home-household"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4237
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4237-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "地震过后，许多人都失去了家园。",
+              "pinyin": "Dìzhèn guòhòu, xǔduō rén dōu shīqù le jiāyuán.",
+              "english": "Many lost their homes after the earthquake.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4237-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "大家共同努力，重建受灾后的家园。",
+              "pinyin": "Dàjiā gòngtóng nǔlì, chóngjiàn shòuzāi hòu de jiāyuán.",
+              "english": "Everyone worked together to rebuild their homes after the disaster.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4259",
+          "hanzi": "建筑物",
+          "pinyin": "jiànzhùwù",
+          "meaning_en": "building; structure; edifice",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "home-household",
+          "subtopic_ids": [
+            "home-household"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4259
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4259-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那座建筑物是图书馆吗？",
+              "pinyin": "Nà zuò jiànzhùwù shì túshūguǎn ma?",
+              "english": "Is that building a library?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4259-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这座建筑物经过修复后重新开放。",
+              "pinyin": "Zhè zuò jiànzhùwù jīngguò xiūfù hòu chóngxīn kāifàng.",
+              "english": "This building reopened after restoration.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4277",
+          "hanzi": "角落",
+          "pinyin": "jiǎoluò",
+          "meaning_en": "corner (of a room, courtyard etc); (fig.) remote spot; nook",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "home-household",
+          "subtopic_ids": [
+            "home-household"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4277
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4277-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "艾德蒙多躲在浴室的角落。",
+              "pinyin": "Ài dé méng duō duǒ zài yùshì de jiǎoluò.",
+              "english": "Edmundo hid in the back corner of the bathroom.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4277-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "女孩在教室的角落啜泣。",
+              "pinyin": "Nǚhái zàijiào shì de jiǎoluò chuòqì.",
+              "english": "The girl was sobbing in the corner of the schoolroom.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4392",
+          "hanzi": "空闲",
+          "pinyin": "kòngxián",
+          "meaning_en": "leisure; spare time; (of a person) free; unoccupied; (of equipment, rooms etc) unused; idle; vacant",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "home-household",
+          "subtopic_ids": [
+            "home-household"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4392
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4392-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "您空闲时间喜欢做什么？",
+              "pinyin": "Nín kòngxián shíjiān xǐhuan zuò shénme?",
+              "english": "What do you like to do in your free time?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4392-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "父亲常常在空闲时间读侦探小说。",
+              "pinyin": "Fùqīn chángcháng zài kòngxián shíjiān dú zhēntàn xiǎoshuō.",
+              "english": "Father would often read detective stories in his spare time.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5210",
+          "hanzi": "浴室",
+          "pinyin": "yùshì",
+          "meaning_en": "bathroom; shower room; bathhouse",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "home-household",
+          "subtopic_ids": [
+            "home-household"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5210
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5210-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我用浴室的体重计量了体重。",
+              "pinyin": "Wǒ yòng yùshì de tǐzhòngjì liàng le tǐzhòng.",
+              "english": "I weighed myself on the bathroom scales.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5210-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "我要一个带浴室的单人房。",
+              "pinyin": "Wǒ yào yīge dài yùshì de dānrén fáng.",
+              "english": "A single room with bath, please.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5217",
+          "hanzi": "园林",
+          "pinyin": "yuánlín",
+          "meaning_en": "gardens; park; landscape garden",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "home-objects",
+          "topic_ids": [
+            "home-objects"
+          ],
+          "primary_subtopic_id": "home-household",
+          "subtopic_ids": [
+            "home-household"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5217
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5217-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你想学园林设计吗？",
+              "pinyin": "Nǐ xiǎng xué yuánlín shèjì ma?",
+              "english": "Do you want to study landscape design?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5217-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这座园林巧妙地结合了山石与流水。",
+              "pinyin": "Zhè zuò yuánlín qiǎomiào de jiéhé le shān shí yǔ liúshuǐ.",
+              "english": "This garden skillfully combines rocks and flowing water.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 常温 (chángwēn)",
+        "explanation": "常温 (chángwēn) means “room temperature; ordinary temperatures” (noun).",
+        "example_id": "ex-3729-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 隔壁 (gébì)",
+        "explanation": "隔壁 (gébì) means “next door; neighbor” (noun).",
+        "example_id": "ex-4044-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-3729-1",
+      "ex-4044-1",
+      "ex-4237-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 家园?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 家园 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 常温 (room temperature) and 隔壁 (next door).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“常温”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“常温”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “chángwēn” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “room temperature”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "隔壁",
+              "pinyin": "gébì",
+              "meaning_en": "next door"
+            },
+            {
+              "id": "b",
+              "hanzi": "家园",
+              "pinyin": "jiāyuán",
+              "meaning_en": "home"
+            },
+            {
+              "id": "c",
+              "hanzi": "常温",
+              "pinyin": "chángwēn",
+              "meaning_en": "room temperature"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "常温 (chángwēn) means “room temperature”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “next door”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "家园",
+              "pinyin": "jiāyuán",
+              "meaning_en": "home"
+            },
+            {
+              "id": "b",
+              "hanzi": "隔壁",
+              "pinyin": "gébì",
+              "meaning_en": "next door"
+            },
+            {
+              "id": "c",
+              "hanzi": "常温",
+              "pinyin": "chángwēn",
+              "meaning_en": "room temperature"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "隔壁 (gébì) means “next door”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “home”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "家园",
+              "pinyin": "jiāyuán",
+              "meaning_en": "home"
+            },
+            {
+              "id": "b",
+              "hanzi": "常温",
+              "pinyin": "chángwēn",
+              "meaning_en": "room temperature"
+            },
+            {
+              "id": "c",
+              "hanzi": "隔壁",
+              "pinyin": "gébì",
+              "meaning_en": "next door"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "家园 (jiāyuán) means “home”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Home & Household",
+        "context_en": "Two advanced learners review how key home & household terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“常温”和“隔壁”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “chángwēn” hé “gébì”.",
+            "english": "Lately when discussing this topic, we often mention \"常温\" (room temperature) and \"隔壁\" (next door)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“家园”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “jiāyuán”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"家园\" (home), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“建筑物”和“角落”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “jiànzhùwù” hé “jiǎoluò” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"建筑物\" (building) and \"角落\" (corner (of a room, courtyard etc)) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“空闲”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “kòngxián” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"空闲\" (leisure) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 常温 / 隔壁",
+          "explanation_en": "Use 在……中 / 用……来 to situate 常温 (room temperature) and 隔壁 (next door) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 常温 / 隔壁 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + chángwēn / gébì + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 常温 / 隔壁 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“常温”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “chángwēn” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"常温\" (room temperature) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“隔壁”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “gébì”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"隔壁\" (next door), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 家园 / 建筑物",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 家园 and 建筑物 across registers.",
+          "pattern_hanzi": "不仅 + 家园 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + jiāyuán + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 家园, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“家园”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “jiāyuán” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"家园\" (home) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“建筑物”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “jiànzhùwù” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"建筑物\" (building) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 常温, 隔壁, 家园, 建筑物, and 角落.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“常温”与“隔壁”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “chángwēn” yǔ “gébì” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"常温\" and \"隔壁\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 家园 (home).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“家园”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “jiāyuán” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"家园\" (home)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 建筑物 (building).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“建筑物”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “jiànzhùwù” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"建筑物\" (building) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 角落 (corner (of a room, courtyard etc)).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“角落”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “jiǎoluò”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"角落\" (corner (of a room, courtyard etc)) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Home & Household Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“常温”和“隔壁”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“家园”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “chángwēn” hé “gébì” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “jiāyuán” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"常温\" and \"隔壁\" is very important. Many learners initially memorize only literal meanings while overlooking how \"家园\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“建筑物”和“角落”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “jiànzhùwù” hé “jiǎoluò” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"建筑物\" and \"角落\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 家园?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 建筑物 and 角落 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 常温 and 隔壁 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“常温”和“隔壁”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “chángwēn” hé “gébì” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"常温\" and \"隔壁\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 家园 (home).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“家园”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “jiāyuán”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"家园\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 常温 (chángwēn) from 隔壁 (gébì) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 常温 (chángwēn), 隔壁 (gébì), 家园 (jiāyuán).",
+      "review": {
+        "can_do": [
+          "Use 常温 and 隔壁 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 8 home & household terms."
+        ],
+        "entry_ids": [
+          3729,
+          4044,
+          4237,
+          4259,
+          4277,
+          4392,
+          5210,
+          5217
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-home-objects-home-household--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-home-objects-home-household--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-home-objects-home-household--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-home-objects-home-household--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 常温 / 隔壁",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-home-objects-home-household--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 家园 / 建筑物",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-home-objects-home-household--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-home-objects-home-household--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-home-objects-home-household--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-home-objects-home-household--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-home-objects-home-household--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-home-objects-home-household--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-home-objects-home-household--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-home-objects-home-household--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-home-objects-home-household--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 家园?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-home-objects-home-household--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 常温 (room temperature) and 隔壁 (next door).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-home-objects-home-household--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “room temperature”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-home-objects-home-household--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “next door”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-home-objects-home-household--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “home”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

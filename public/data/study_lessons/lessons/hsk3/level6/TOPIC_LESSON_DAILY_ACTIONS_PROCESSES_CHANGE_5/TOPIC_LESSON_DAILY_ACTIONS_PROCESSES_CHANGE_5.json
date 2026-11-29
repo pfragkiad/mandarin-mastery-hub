@@ -1,0 +1,1744 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-daily-actions-processes-change-5",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Processes & Change: Part 5",
+    "subtitle": "Key vocabulary including 结, 结果, 接连, 节能, 截止",
+    "description": "Learn to discuss processes & change in depth using 20 advanced terms such as 结, 结果, 接连.",
+    "slug": "hsk6-daily-actions-processes-change-5"
+  },
+  "classification": {
+    "primary_topic_id": "daily-actions",
+    "topic_ids": [
+      "daily-actions"
+    ],
+    "tags": [
+      "actions",
+      "processes",
+      "events"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "processes-change",
+    "subtopic_ids": [
+      "processes-change"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core processes & change terms: 结, 结果, 接连, 节能, 截止, 解读, 解放.",
+    "Apply 借助, 进度, 进化, 进展, 纠正, 救援, 捐赠 accurately in formal and conversational contexts.",
+    "Integrate 决策, 开创, 开头, 看不起, 看待, 看好 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "业": "Characters:业",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "五": "Characters:五",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "亲": "Characters:亲",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "介": "Characters:介",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "仪": "Characters:仪",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "信": "Characters:信",
+    "借": "Characters:借",
+    "偏": "Characters:偏",
+    "先": "Characters:先",
+    "克": "Characters:克",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "内": "Characters:内",
+    "写": "Characters:写",
+    "决": "Characters:决",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "划": "Characters:划",
+    "创": "Characters:创",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "劳": "Characters:劳",
+    "化": "Characters:化",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "友": "Characters:友",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "受": "Characters:受",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "司": "Characters:司",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "名": "Characters:名",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "员": "Characters:员",
+    "周": "Characters:周",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "响": "Characters:响",
+    "哪": "Characters:哪",
+    "器": "Characters:器",
+    "因": "Characters:因",
+    "图": "Characters:图",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "境": "Characters:境",
+    "备": "Characters:备",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "失": "Characters:失",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "始": "Characters:始",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "察": "Characters:察",
+    "对": "Characters:对",
+    "寻": "Characters:寻",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "尼": "Characters:尼",
+    "展": "Characters:展",
+    "岛": "Characters:岛",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "己": "Characters:己",
+    "已": "Characters:已",
+    "带": "Characters:带",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "庄": "Characters:庄",
+    "度": "Characters:度",
+    "建": "Characters:建",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "影": "Characters:影",
+    "待": "Characters:待",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "截": "Characters:截",
+    "批": "Characters:批",
+    "找": "Characters:找",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "报": "Characters:报",
+    "择": "Characters:择",
+    "捐": "Characters:捐",
+    "换": "Characters:换",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "援": "Characters:援",
+    "搭": "Characters:搭",
+    "支": "Characters:支",
+    "收": "Characters:收",
+    "放": "Characters:放",
+    "故": "Characters:故",
+    "效": "Characters:效",
+    "救": "Characters:救",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "断": "Characters:断",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "日": "Characters:日",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "景": "Characters:景",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "术": "Characters:术",
+    "材": "Characters:材",
+    "村": "Characters:村",
+    "来": "Characters:来",
+    "极": "Characters:极",
+    "构": "Characters:构",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "树": "Characters:树",
+    "校": "Characters:校",
+    "核": "Characters:核",
+    "桃": "Characters:桃",
+    "案": "Characters:案",
+    "棵": "Characters:棵",
+    "楚": "Characters:楚",
+    "次": "Characters:次",
+    "止": "Characters:止",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "求": "Characters:求",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "清": "Characters:清",
+    "游": "Characters:游",
+    "灯": "Characters:灯",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "照": "Characters:照",
+    "爱": "Characters:爱",
+    "爸": "Characters:爸",
+    "物": "Characters:物",
+    "现": "Characters:现",
+    "球": "Characters:球",
+    "理": "Characters:理",
+    "用": "Characters:用",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "着": "Characters:着",
+    "研": "Characters:研",
+    "确": "Characters:确",
+    "种": "Characters:种",
+    "积": "Characters:积",
+    "程": "Characters:程",
+    "究": "Characters:究",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "策": "Characters:策",
+    "精": "Characters:精",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "繁": "Characters:繁",
+    "纠": "Characters:纠",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "组": "Characters:组",
+    "细": "Characters:细",
+    "终": "Characters:终",
+    "绍": "Characters:绍",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "节": "Characters:节",
+    "董": "Characters:董",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "观": "Characters:观",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "议": "Characters:议",
+    "记": "Characters:记",
+    "讲": "Characters:讲",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "读": "Characters:读",
+    "谨": "Characters:谨",
+    "赠": "Characters:赠",
+    "起": "Characters:起",
+    "趋": "Characters:趋",
+    "路": "Characters:路",
+    "踪": "Characters:踪",
+    "车": "Characters:车",
+    "软": "Characters:软",
+    "辆": "Characters:辆",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "连": "Characters:连",
+    "选": "Characters:选",
+    "通": "Characters:通",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "金": "Characters:金",
+    "错": "Characters:错",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "阅": "Characters:阅",
+    "队": "Characters:队",
+    "际": "Characters:际",
+    "难": "Characters:难",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "项": "Characters:项",
+    "题": "Characters:题",
+    "驶": "Characters:驶",
+    "高": "Characters:高",
+    "龟": "Characters:龟"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "20 HSK 6 words for processes & change.",
+      "focus": "Master register, collocation, and nuanced usage for 结, 结果, and 接连."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-4281",
+          "hanzi": "结",
+          "pinyin": "jiē",
+          "meaning_en": "(of a plant) to produce (fruit or seeds)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4281
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4281-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "树上结了好多果子。",
+              "pinyin": "Shù shàng jiē le hǎoduō guǒzi.",
+              "english": "The tree has borne lots of fruit.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4281-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "经过精心照料，果树终于结出了果实。",
+              "pinyin": "Jīngguò jīngxīn zhàoliào, guǒshù zhōngyú jiē chū le guǒshí.",
+              "english": "After careful tending, the fruit tree finally bore fruit.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4282",
+          "hanzi": "结果",
+          "pinyin": "jiēguǒ",
+          "meaning_en": "to bear fruit",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4282
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4282-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "桃树今年结果了吗？",
+              "pinyin": "Táoshù jīnnián jiēguǒ le ma?",
+              "english": "Did the peach tree bear fruit this year?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4282-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这棵果树去年开始结果。",
+              "pinyin": "Zhè kē guǒshù qùnián kāishǐ jiēguǒ.",
+              "english": "This fruit tree began bearing fruit last year.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4284",
+          "hanzi": "接连",
+          "pinyin": "jiēlián",
+          "meaning_en": "on end; in a row; in succession",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adverb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4284
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4284-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "怎么接连出了这么多事？",
+              "pinyin": "Zěnme jiēlián chū le zhème duōshì?",
+              "english": "Why have so many things happened one after another?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4284-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "几辆救援车接连驶入村庄。",
+              "pinyin": "Jǐ liàng jiùyuán chē jiēlián shǐrù cūnzhuāng.",
+              "english": "Several rescue vehicles entered the village in succession.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4286",
+          "hanzi": "节能",
+          "pinyin": "jiénéng",
+          "meaning_en": "to conserve energy; to minimize energy consumption",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4286
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4286-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "换这种灯更节能。",
+              "pinyin": "Huàn zhèzhǒng dēng gèng jiénéng.",
+              "english": "Switching to this kind of light saves more energy.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4286-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公司通过了新的节能方案。",
+              "pinyin": "Gōngsī tōngguò le xīn de jiénéng fāng’àn.",
+              "english": "The company approved a new energy-saving plan.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4290",
+          "hanzi": "截止",
+          "pinyin": "jiézhǐ",
+          "meaning_en": "to end; to close",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4290
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4290-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "交作业的截止日期是下周一。",
+              "pinyin": "Jiāo zuòyè de jiézhǐ rìqī shì xiàzhōu yī.",
+              "english": "The homework is due next Monday.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4290-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "报名将在本周五截止。",
+              "pinyin": "Bàomíng jiāng zài běn zhōuwǔ jiézhǐ.",
+              "english": "Registration closes this Friday.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4294",
+          "hanzi": "解读",
+          "pinyin": "jiědú",
+          "meaning_en": "to decipher; to decode; to interpret",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4294
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4294-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你怎么解读这段话？",
+              "pinyin": "Nǐ zěnme jiědú zhè duàn huà?",
+              "english": "How do you interpret this passage?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4294-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学者从不同角度解读这部作品。",
+              "pinyin": "Xuézhě cóng bù tóng jiǎodù jiědú zhè bù zuòpǐn.",
+              "english": "Scholars interpret this work from different perspectives.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4295",
+          "hanzi": "解放",
+          "pinyin": "jiěfàng",
+          "meaning_en": "to liberate; to emancipate",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4295
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4295-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "解放龟岛！",
+              "pinyin": "Jiěfàng guī dǎo!",
+              "english": "Free Turtle Island!",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4295-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "新设备把工人从繁重的劳动中解放出来。",
+              "pinyin": "Xīn shèbèi bǎ gōngrén cóng fánzhòng de láodòng zhōng jiěfàng chūlái.",
+              "english": "The new equipment freed workers from heavy physical labor.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4299",
+          "hanzi": "借助",
+          "pinyin": "jièzhù",
+          "meaning_en": "to draw support from",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4299
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4299-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们得借助地图找路。",
+              "pinyin": "Wǒmen de jièzhù dìtú zhǎo lù.",
+              "english": "We need a map to find our way.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4299-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "研究人员借助仪器观察微小结构。",
+              "pinyin": "Yánjiū rényuán jièzhù yíqì guānchá wēixiǎo jiégòu.",
+              "english": "Researchers used instruments to observe tiny structures.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4307",
+          "hanzi": "进度",
+          "pinyin": "jìndù",
+          "meaning_en": "rate of progress",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4307
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4307-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个事件极大影响了项目进度。",
+              "pinyin": "Zhège shìjiàn jídà yǐngxiǎng le xiàngmù jìndù.",
+              "english": "This incident has made a great impact on the progress of the project.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4307-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "项目进度已达到计划要求。",
+              "pinyin": "Xiàngmù jìndù yǐ dádào jìhuà yāoqiú.",
+              "english": "The project's progress has met the planned requirements.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4309",
+          "hanzi": "进化",
+          "pinyin": "jìnhuà",
+          "meaning_en": "to evolve (biologically, technologically etc); evolution",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4309
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4309-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "软件正在不断进化。",
+              "pinyin": "Ruǎnjiàn zhèngzài búduàn jìnhuà.",
+              "english": "Software is constantly evolving.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4309-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这本书介绍了动物进化的过程。",
+              "pinyin": "Zhè běn shū jièshào le dòngwù jìnhuà de guòchéng.",
+              "english": "This book describes the process of animal evolution.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4310",
+          "hanzi": "进展",
+          "pinyin": "jìnzhǎn",
+          "meaning_en": "to make headway; to make progress",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4310
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4310-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我还没有取得那么大的进展。",
+              "pinyin": "Wǒ hái méiyǒu qǔdé nàme dà de jìnzhǎn.",
+              "english": "I haven't made much progress.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4310-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "本次研究取得了重大进展。",
+              "pinyin": "Běn cì yánjiū qǔdé le zhòngdà jìnzhǎn.",
+              "english": "The study achieved major progress.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4331",
+          "hanzi": "纠正",
+          "pinyin": "jiūzhèng",
+          "meaning_en": "to correct; to make right",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4331
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4331-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你确认那是可纠正的错误吗？",
+              "pinyin": "Nǐ quèrèn nàshi kě jiūzhèng de cuòwù ma?",
+              "english": "Can you confirm that it is a correctable error?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4331-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "如果你发现错误，那就请你纠正它。",
+              "pinyin": "Rúguǒ nǐ fāxiàn cuòwù, nà jiù qǐng nǐ jiūzhèng tā.",
+              "english": "If you see a mistake, then please correct it.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4335",
+          "hanzi": "救援",
+          "pinyin": "jiùyuán",
+          "meaning_en": "to save; to support; to help",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4335
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4335-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们组一支救援队吧。",
+              "pinyin": "Wǒmen zǔ yī zhī jiùyuán duì ba.",
+              "english": "Let's organize a search party.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4335-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "救援人员正在寻找失踪的游客。",
+              "pinyin": "Jiùyuán rényuán zhèngzài xúnzhǎo shīzōng de yóukè.",
+              "english": "Rescue workers are searching for a missing tourist.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4352",
+          "hanzi": "捐赠",
+          "pinyin": "juānzèng",
+          "meaning_en": "to contribute (as a gift); to donate",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4352
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4352-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "接受现金捐赠。",
+              "pinyin": "Jiēshòu xiànjīn juānzèng.",
+              "english": "Cash donations will be accepted.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4352-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "学校收到了一批捐赠的图书。",
+              "pinyin": "Xuéxiào shōudào le yī pī juānzèng de túshū.",
+              "english": "The school received a donation of books.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4355",
+          "hanzi": "决策",
+          "pinyin": "juécè",
+          "meaning_en": "to determine policy",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4355
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4355-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我想成为决策的人。",
+              "pinyin": "Wǒ xiǎng chéngwéi juécè de rén.",
+              "english": "I want to be the one who decides.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4355-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他参加了董事会的一些决策会议。",
+              "pinyin": "Tā cānjiā le dǒngshìhuì de yìxiē juécè huìyì.",
+              "english": "He sat in on some of the board's policy-making meetings.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4361",
+          "hanzi": "开创",
+          "pinyin": "kāichuàng",
+          "meaning_en": "to initiate; to start; to found",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4361
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4361-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你想开创自己的事业吗？",
+              "pinyin": "Nǐ xiǎng kāichuàng zìjǐ de shìyè ma?",
+              "english": "Do you want to establish your own business?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4361-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这项成果开创了研究的新方向。",
+              "pinyin": "Zhè xiàng chéngguǒ kāichuàng le yánjiū de xīn fāngxiàng.",
+              "english": "This achievement opened a new direction for research.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4365",
+          "hanzi": "开头",
+          "pinyin": "kāitóu",
+          "meaning_en": "to start",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4365
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4365-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "故事开头讲了什么？",
+              "pinyin": "Gùshi kāitóu jiǎng le shénme?",
+              "english": "What happened at the beginning of the story?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4365-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她在信的开头写下了“亲爱的朋友”。",
+              "pinyin": "Tā zài xìn de kāitóu xiěxià le “qīn’ài de péngyou”.",
+              "english": "She began her letter with the words “Dear friend.”",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4367",
+          "hanzi": "看不起",
+          "pinyin": "kànbuqǐ",
+          "meaning_en": "to look down upon; to despise",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4367
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4367-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你看不起尼克对吧？",
+              "pinyin": "Nǐ kànbuqǐ níkè duì ba?",
+              "english": "You despise Nick, don't you?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4367-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "就是因为他不成材他爸看不起他。",
+              "pinyin": "Jiùshì yīnwèi tā bùchéngcái tā bà kànbuqǐ tā.",
+              "english": "It's just that because he hasn't made something of himself, his father won't look at him.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4368",
+          "hanzi": "看待",
+          "pinyin": "kàndài",
+          "meaning_en": "to look upon; to regard",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4368
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4368-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你怎么看待这个建议？",
+              "pinyin": "Nǐ zěnme kàndài zhège jiànyì?",
+              "english": "What do you think of this suggestion?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4368-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "人们趋向于带着偏见看待他人。",
+              "pinyin": "Rénmen qūxiàng yú dài zhe piānjiàn kàndài tārén.",
+              "english": "People tend to look at others with bias.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4370",
+          "hanzi": "看好",
+          "pinyin": "kànhǎo",
+          "meaning_en": "to regard as having good prospects",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4370
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4370-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你看好哪支球队？",
+              "pinyin": "Nǐ kànhǎo nǎ zhī qiúduì?",
+              "english": "Which team do you fancy to do well?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4370-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "业内专家看好这项技术的前景。",
+              "pinyin": "Yènèi zhuānjiā kànhǎo zhè xiàng jìshù de qiánjǐng.",
+              "english": "Industry experts are optimistic about this technology's prospects.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 结 (jiē)",
+        "explanation": "结 (jiē) means “(of a plant) to produce (fruit or seeds)” (verb).",
+        "example_id": "ex-4281-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 结果 (jiēguǒ)",
+        "explanation": "结果 (jiēguǒ) means “to bear fruit” (verb).",
+        "example_id": "ex-4282-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-4281-1",
+      "ex-4282-1",
+      "ex-4284-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 接连?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 接连 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 结 ((of a plant) to produce (fruit or seeds)) and 结果 (to bear fruit).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“结”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“结”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “jiē” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “(of a plant) to produce (fruit or seeds)”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "结果",
+              "pinyin": "jiēguǒ",
+              "meaning_en": "to bear fruit"
+            },
+            {
+              "id": "b",
+              "hanzi": "接连",
+              "pinyin": "jiēlián",
+              "meaning_en": "on end"
+            },
+            {
+              "id": "c",
+              "hanzi": "结",
+              "pinyin": "jiē",
+              "meaning_en": "(of a plant) to produce (fruit or seeds)"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "结 (jiē) means “(of a plant) to produce (fruit or seeds)”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “to bear fruit”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "接连",
+              "pinyin": "jiēlián",
+              "meaning_en": "on end"
+            },
+            {
+              "id": "b",
+              "hanzi": "结果",
+              "pinyin": "jiēguǒ",
+              "meaning_en": "to bear fruit"
+            },
+            {
+              "id": "c",
+              "hanzi": "结",
+              "pinyin": "jiē",
+              "meaning_en": "(of a plant) to produce (fruit or seeds)"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "结果 (jiēguǒ) means “to bear fruit”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “on end”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "接连",
+              "pinyin": "jiēlián",
+              "meaning_en": "on end"
+            },
+            {
+              "id": "b",
+              "hanzi": "结",
+              "pinyin": "jiē",
+              "meaning_en": "(of a plant) to produce (fruit or seeds)"
+            },
+            {
+              "id": "c",
+              "hanzi": "结果",
+              "pinyin": "jiēguǒ",
+              "meaning_en": "to bear fruit"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "接连 (jiēlián) means “on end”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Processes & Change",
+        "context_en": "Two advanced learners review how key processes & change terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“结”和“结果”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “jiē” hé “jiēguǒ”.",
+            "english": "Lately when discussing this topic, we often mention \"结\" ((of a plant) to produce (fruit or seeds)) and \"结果\" (to bear fruit)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“接连”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “jiēlián”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"接连\" (on end), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“节能”和“截止”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “jiénéng” hé “jiézhǐ” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"节能\" (to conserve energy) and \"截止\" (to end) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“解读”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “jiědú” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"解读\" (to decipher) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 结 / 结果",
+          "explanation_en": "Use 在……中 / 用……来 to situate 结 ((of a plant) to produce (fruit or seeds)) and 结果 (to bear fruit) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 结 / 结果 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + jiē / jiēguǒ + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 结 / 结果 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“结”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “jiē” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"结\" ((of a plant) to produce (fruit or seeds)) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“结果”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “jiēguǒ”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"结果\" (to bear fruit), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 接连 / 节能",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 接连 and 节能 across registers.",
+          "pattern_hanzi": "不仅 + 接连 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + jiēlián + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 接连, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“接连”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “jiēlián” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"接连\" (on end) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“节能”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “jiénéng” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"节能\" (to conserve energy) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 结, 结果, 接连, 节能, and 截止.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“结”与“结果”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “jiē” yǔ “jiēguǒ” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"结\" and \"结果\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 接连 (on end).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“接连”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “jiēlián” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"接连\" (on end)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 节能 (to conserve energy).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“节能”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “jiénéng” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"节能\" (to conserve energy) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 截止 (to end).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“截止”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “jiézhǐ”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"截止\" (to end) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Processes & Change Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“结”和“结果”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“接连”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “jiē” hé “jiēguǒ” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “jiēlián” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"结\" and \"结果\" is very important. Many learners initially memorize only literal meanings while overlooking how \"接连\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“节能”和“截止”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “jiénéng” hé “jiézhǐ” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"节能\" and \"截止\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 接连?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 节能 and 截止 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 结 and 结果 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“结”和“结果”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “jiē” hé “jiēguǒ” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"结\" and \"结果\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 接连 (on end).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“接连”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “jiēlián”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"接连\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 结 (jiē) from 结果 (jiēguǒ) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 结 (jiē), 结果 (jiēguǒ), 接连 (jiēlián).",
+      "review": {
+        "can_do": [
+          "Use 结 and 结果 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 20 processes & change terms."
+        ],
+        "entry_ids": [
+          4281,
+          4282,
+          4284,
+          4286,
+          4290,
+          4294,
+          4295,
+          4299,
+          4307,
+          4309,
+          4310,
+          4331,
+          4335,
+          4352,
+          4355,
+          4361,
+          4365,
+          4367,
+          4368,
+          4370
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-daily-actions-processes-change-5--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-5--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-processes-change-5--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-5--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 结 / 结果",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-5--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 接连 / 节能",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-processes-change-5--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-5--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-processes-change-5--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-5--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-processes-change-5--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-5--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-5--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-processes-change-5--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-5--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 接连?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-5--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 结 ((of a plant) to produce (fruit or seeds)) and 结果 (to bear fruit).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-5--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “(of a plant) to produce (fruit or seeds)”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-5--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “to bear fruit”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-5--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “on end”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

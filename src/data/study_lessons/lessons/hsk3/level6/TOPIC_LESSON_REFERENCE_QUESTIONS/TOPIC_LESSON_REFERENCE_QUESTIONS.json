@@ -1,0 +1,989 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-reference-questions",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Reference & Questions",
+    "subtitle": "Key vocabulary including 本身, 大伙儿, 该, 后者, 前者",
+    "description": "Learn to discuss reference & questions in depth using 6 advanced terms such as 本身, 大伙儿, 该.",
+    "slug": "hsk6-reference-questions"
+  },
+  "classification": {
+    "primary_topic_id": "reference-questions",
+    "topic_ids": [
+      "reference-questions"
+    ],
+    "tags": [
+      "reference",
+      "pronouns",
+      "discourse"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Recognize and use core reference & questions terms: 本身, 大伙儿.",
+    "Apply 该, 后者 accurately in formal and conversational contexts.",
+    "Integrate 前者, 自我 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "两": "Characters:两",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "优": "Characters:优",
+    "伙": "Characters:伙",
+    "会": "Characters:会",
+    "但": "Characters:但",
+    "低": "Characters:低",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "使": "Characters:使",
+    "修": "Characters:修",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "兴": "Characters:兴",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "准": "Characters:准",
+    "分": "Characters:分",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "加": "Characters:加",
+    "助": "Characters:助",
+    "升": "Characters:升",
+    "协": "Characters:协",
+    "却": "Characters:却",
+    "参": "Characters:参",
+    "反": "Characters:反",
+    "发": "Characters:发",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "司": "Characters:司",
+    "合": "Characters:合",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "和": "Characters:和",
+    "哪": "Characters:哪",
+    "因": "Characters:因",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坐": "Characters:坐",
+    "境": "Characters:境",
+    "复": "Characters:复",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "就": "Characters:就",
+    "屋": "Characters:屋",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "已": "Characters:已",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "并": "Characters:并",
+    "度": "Characters:度",
+    "式": "Characters:式",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "志": "Characters:志",
+    "忽": "Characters:忽",
+    "怀": "Characters:怀",
+    "思": "Characters:思",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "批": "Characters:批",
+    "把": "Characters:把",
+    "择": "Characters:择",
+    "指": "Characters:指",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "效": "Characters:效",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "杂": "Characters:杂",
+    "材": "Characters:材",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "标": "Characters:标",
+    "核": "Characters:核",
+    "案": "Characters:案",
+    "楚": "Characters:楚",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "比": "Characters:比",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "法": "Characters:法",
+    "洁": "Characters:洁",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "深": "Characters:深",
+    "清": "Characters:清",
+    "渐": "Characters:渐",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "玩": "Characters:玩",
+    "理": "Characters:理",
+    "用": "Characters:用",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "疑": "Characters:疑",
+    "的": "Characters:的",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "确": "Characters:确",
+    "种": "Characters:种",
+    "积": "Characters:积",
+    "章": "Characters:章",
+    "第": "Characters:第",
+    "等": "Characters:等",
+    "简": "Characters:简",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "聪": "Characters:聪",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "获": "Characters:获",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "识": "Characters:识",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谨": "Characters:谨",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "路": "Characters:路",
+    "身": "Characters:身",
+    "车": "Characters:车",
+    "轻": "Characters:轻",
+    "较": "Characters:较",
+    "达": "Characters:达",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "逐": "Characters:逐",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "邮": "Characters:邮",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "阅": "Characters:阅",
+    "际": "Characters:际",
+    "难": "Characters:难",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "顶": "Characters:顶",
+    "项": "Characters:项",
+    "题": "Characters:题",
+    "高": "Characters:高",
+    "齐": "Characters:齐"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "6 HSK 6 words for reference & questions.",
+      "focus": "Master register, collocation, and nuanced usage for 本身, 大伙儿, and 该."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-3646",
+          "hanzi": "本身",
+          "pinyin": "běnshēn",
+          "meaning_en": "itself; oneself",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "primary_topic_id": "reference-questions",
+          "topic_ids": [
+            "reference-questions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3646
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3646-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "问题本身并不复杂。",
+              "pinyin": "Wèntí běnshēn bìng bú fùzá.",
+              "english": "The problem itself isn't complicated.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3646-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这项工作本身并不复杂。",
+              "pinyin": "Zhè xiàng gōngzuò běnshēn bìng bú fùzá.",
+              "english": "This work itself is not complicated.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3850",
+          "hanzi": "大伙儿",
+          "pinyin": "dàhuǒr",
+          "meaning_en": "everyone; everybody (colloquial)",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "primary_topic_id": "reference-questions",
+          "topic_ids": [
+            "reference-questions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3850
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3850-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "大伙儿玩得高兴吗？",
+              "pinyin": "Dàhuǒr wán de gāoxìng ma?",
+              "english": "Are you guys having fun?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3850-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "大伙儿齐心协力修好了屋顶。",
+              "pinyin": "Dàhuǒr qíxīnxiélì xiūhǎo le wūdǐng.",
+              "english": "Everyone worked together to repair the roof.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4013",
+          "hanzi": "该",
+          "pinyin": "gāi",
+          "meaning_en": "that; the aforementioned",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "primary_topic_id": "reference-questions",
+          "topic_ids": [
+            "reference-questions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4013
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4013-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "邮件里的“该公司”指哪家？",
+              "pinyin": "Yóujiàn lǐ de “gāi gōngsī” zhǐ nǎ jiā?",
+              "english": "Which company does “that company” in the email refer to?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4013-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "该方案已获得正式批准。",
+              "pinyin": "Gāi fāng’àn yǐ huòdé zhèngshì pīzhǔn.",
+              "english": "The proposal has received official approval.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4155",
+          "hanzi": "后者",
+          "pinyin": "hòuzhě",
+          "meaning_en": "the latter",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "reference-questions",
+          "topic_ids": [
+            "reference-questions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4155
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4155-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "坐车还是走路，我选后者。",
+              "pinyin": "Zuòchē háishi zǒulù, wǒ xuǎn hòuzhě.",
+              "english": "Between taking a vehicle and walking, I choose the latter.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4155-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "两种方案相比，后者成本较低。",
+              "pinyin": "Liǎng zhǒng fāng'àn xiāngbǐ, hòuzhě chéngběn jiào dī.",
+              "english": "Of the two plans, the latter costs less.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4638",
+          "hanzi": "前者",
+          "pinyin": "qiánzhě",
+          "meaning_en": "the former (i.e. the one mentioned first)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "reference-questions",
+          "topic_ids": [
+            "reference-questions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4638
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4638-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "两者都可以，但是前者更简洁。",
+              "pinyin": "Liǎngzhě dōu kěyǐ, dànshì qiánzhě gèng jiǎnjié.",
+              "english": "Either one is fine, but the former is more concise.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4638-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "两种材料相比，前者更轻。",
+              "pinyin": "Liǎng zhǒng cáiliào xiāngbǐ, qiánzhě gèng qīng.",
+              "english": "Of the two materials, the former is lighter.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5381",
+          "hanzi": "自我",
+          "pinyin": "zìwǒ",
+          "meaning_en": "the self; oneself; self-; (psychology) ego",
+          "primary_pos_id": "pronoun",
+          "pos_ids": [
+            "pronoun"
+          ],
+          "primary_topic_id": "reference-questions",
+          "topic_ids": [
+            "reference-questions"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5381
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5381-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "自我怀疑是聪明的第一标志。",
+              "pinyin": "Zìwǒ huáiyí shì cōngmíng de dìyī biāozhì.",
+              "english": "To have doubts about oneself is the first sign of intelligence.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5381-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他在反思中逐渐加深了自我认识。",
+              "pinyin": "Tā zài fǎnsī zhōng zhújiàn jiāshēn le zìwǒ rènshi.",
+              "english": "Through reflection, he gradually developed greater self-understanding.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 本身 (běnshēn)",
+        "explanation": "本身 (běnshēn) means “itself; oneself” (pronoun).",
+        "example_id": "ex-3646-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 大伙儿 (dàhuǒr)",
+        "explanation": "大伙儿 (dàhuǒr) means “everyone; everybody (colloquial)” (pronoun).",
+        "example_id": "ex-3850-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-3646-1",
+      "ex-3850-1",
+      "ex-4013-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 该?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 该 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 本身 (itself) and 大伙儿 (everyone).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“本身”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“本身”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “běnshēn” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “itself”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "大伙儿",
+              "pinyin": "dàhuǒr",
+              "meaning_en": "everyone"
+            },
+            {
+              "id": "b",
+              "hanzi": "该",
+              "pinyin": "gāi",
+              "meaning_en": "that"
+            },
+            {
+              "id": "c",
+              "hanzi": "本身",
+              "pinyin": "běnshēn",
+              "meaning_en": "itself"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "本身 (běnshēn) means “itself”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “everyone”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "该",
+              "pinyin": "gāi",
+              "meaning_en": "that"
+            },
+            {
+              "id": "b",
+              "hanzi": "大伙儿",
+              "pinyin": "dàhuǒr",
+              "meaning_en": "everyone"
+            },
+            {
+              "id": "c",
+              "hanzi": "本身",
+              "pinyin": "běnshēn",
+              "meaning_en": "itself"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "大伙儿 (dàhuǒr) means “everyone”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “that”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "该",
+              "pinyin": "gāi",
+              "meaning_en": "that"
+            },
+            {
+              "id": "b",
+              "hanzi": "本身",
+              "pinyin": "běnshēn",
+              "meaning_en": "itself"
+            },
+            {
+              "id": "c",
+              "hanzi": "大伙儿",
+              "pinyin": "dàhuǒr",
+              "meaning_en": "everyone"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "该 (gāi) means “that”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Reference & Questions",
+        "context_en": "Two advanced learners review how key reference & questions terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“本身”和“大伙儿”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “běnshēn” hé “dàhuǒr”.",
+            "english": "Lately when discussing this topic, we often mention \"本身\" (itself) and \"大伙儿\" (everyone)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“该”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “gāi”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"该\" (that), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“后者”和“前者”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “hòuzhě” hé “qiánzhě” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"后者\" (the latter) and \"前者\" (the former (i.e. the one mentioned first)) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“自我”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “zìwǒ” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"自我\" (the self) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 本身 / 大伙儿",
+          "explanation_en": "Use 在……中 / 用……来 to situate 本身 (itself) and 大伙儿 (everyone) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 本身 / 大伙儿 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + běnshēn / dàhuǒr + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 本身 / 大伙儿 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“本身”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “běnshēn” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"本身\" (itself) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“大伙儿”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “dàhuǒr”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"大伙儿\" (everyone), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 该 / 后者",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 该 and 后者 across registers.",
+          "pattern_hanzi": "不仅 + 该 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + gāi + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 该, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“该”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “gāi” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"该\" (that) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“后者”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “hòuzhě” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"后者\" (the latter) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 本身, 大伙儿, 该, 后者, and 前者.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“本身”与“大伙儿”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “běnshēn” yǔ “dàhuǒr” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"本身\" and \"大伙儿\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 该 (that).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“该”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “gāi” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"该\" (that)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 后者 (the latter).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“后者”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “hòuzhě” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"后者\" (the latter) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 前者 (the former (i.e. the one mentioned first)).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“前者”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “qiánzhě”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"前者\" (the former (i.e. the one mentioned first)) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Reference & Questions Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“本身”和“大伙儿”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“该”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “běnshēn” hé “dàhuǒr” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “gāi” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"本身\" and \"大伙儿\" is very important. Many learners initially memorize only literal meanings while overlooking how \"该\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“后者”和“前者”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “hòuzhě” hé “qiánzhě” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"后者\" and \"前者\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 该?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 后者 and 前者 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 本身 and 大伙儿 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“本身”和“大伙儿”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “běnshēn” hé “dàhuǒr” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"本身\" and \"大伙儿\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 该 (that).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“该”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “gāi”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"该\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 本身 (běnshēn) from 大伙儿 (dàhuǒr) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 本身 (běnshēn), 大伙儿 (dàhuǒr), 该 (gāi).",
+      "review": {
+        "can_do": [
+          "Use 本身 and 大伙儿 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 6 reference & questions terms."
+        ],
+        "entry_ids": [
+          3646,
+          3850,
+          4013,
+          4155,
+          4638,
+          5381
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-reference-questions--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-reference-questions--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-reference-questions--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-reference-questions--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 本身 / 大伙儿",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-reference-questions--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 该 / 后者",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-reference-questions--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-reference-questions--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-reference-questions--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-reference-questions--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-reference-questions--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-reference-questions--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-reference-questions--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-reference-questions--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-reference-questions--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 该?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-reference-questions--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 本身 (itself) and 大伙儿 (everyone).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-reference-questions--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “itself”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-reference-questions--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “everyone”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-reference-questions--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “that”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

@@ -1,0 +1,1822 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-daily-actions-processes-change-2",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Processes & Change: Part 2",
+    "subtitle": "Key vocabulary including 创办, 创建, 创立, 垂直, 刺",
+    "description": "Learn to discuss processes & change in depth using 21 advanced terms such as 创办, 创建, 创立.",
+    "slug": "hsk6-daily-actions-processes-change-2"
+  },
+  "classification": {
+    "primary_topic_id": "daily-actions",
+    "topic_ids": [
+      "daily-actions"
+    ],
+    "tags": [
+      "actions",
+      "processes",
+      "events"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "processes-change",
+    "subtopic_ids": [
+      "processes-change"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core processes & change terms: 创办, 创建, 创立, 垂直, 刺, 匆匆, 匆忙.",
+    "Apply 打动, 打架, 打交道, 打造, 带领, 待, 诞生 accurately in formal and conversational contexts.",
+    "Integrate 当选, 得了, 抵达, 点燃, 订婚, 逗, 对接 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "世": "Characters:世",
+    "两": "Characters:两",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "乔": "Characters:乔",
+    "习": "Characters:习",
+    "乡": "Characters:乡",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "争": "Characters:争",
+    "事": "Characters:事",
+    "于": "Characters:于",
+    "互": "Characters:互",
+    "亡": "Characters:亡",
+    "交": "Characters:交",
+    "享": "Characters:享",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "任": "Characters:任",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "信": "Characters:信",
+    "俩": "Characters:俩",
+    "候": "Characters:候",
+    "像": "Characters:像",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "共": "Characters:共",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "再": "Characters:再",
+    "准": "Characters:准",
+    "分": "Characters:分",
+    "创": "Characters:创",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "刺": "Characters:刺",
+    "前": "Characters:前",
+    "力": "Characters:力",
+    "劝": "Characters:劝",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "努": "Characters:努",
+    "匆": "Characters:匆",
+    "十": "Characters:十",
+    "升": "Characters:升",
+    "协": "Characters:协",
+    "博": "Characters:博",
+    "却": "Characters:却",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "又": "Characters:又",
+    "发": "Characters:发",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "史": "Characters:史",
+    "吃": "Characters:吃",
+    "合": "Characters:合",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "员": "Characters:员",
+    "呢": "Characters:呢",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "喜": "Characters:喜",
+    "因": "Characters:因",
+    "团": "Characters:团",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "垂": "Characters:垂",
+    "堂": "Characters:堂",
+    "境": "Characters:境",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "央": "Characters:央",
+    "头": "Characters:头",
+    "夹": "Characters:夹",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "妹": "Characters:妹",
+    "姊": "Characters:姊",
+    "始": "Characters:始",
+    "姐": "Characters:姐",
+    "婚": "Characters:婚",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "它": "Characters:它",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "宣": "Characters:宣",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "密": "Characters:密",
+    "对": "Characters:对",
+    "导": "Characters:导",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "尖": "Characters:尖",
+    "就": "Characters:就",
+    "尺": "Characters:尺",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "布": "Characters:布",
+    "带": "Characters:带",
+    "席": "Characters:席",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "广": "Characters:广",
+    "库": "Characters:库",
+    "应": "Characters:应",
+    "店": "Characters:店",
+    "度": "Characters:度",
+    "建": "Characters:建",
+    "式": "Characters:式",
+    "当": "Characters:当",
+    "往": "Characters:往",
+    "待": "Characters:待",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "志": "Characters:志",
+    "忙": "Characters:忙",
+    "忽": "Characters:忽",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "总": "Characters:总",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "愿": "Characters:愿",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "所": "Characters:所",
+    "打": "Characters:打",
+    "把": "Characters:把",
+    "抵": "Characters:抵",
+    "择": "Characters:择",
+    "据": "Characters:据",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "效": "Characters:效",
+    "散": "Characters:散",
+    "数": "Characters:数",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "斯": "Characters:斯",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "旅": "Characters:旅",
+    "无": "Characters:无",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "易": "Characters:易",
+    "昨": "Characters:昨",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "末": "Characters:末",
+    "村": "Characters:村",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "杰": "Characters:杰",
+    "析": "Characters:析",
+    "林": "Characters:林",
+    "果": "Characters:果",
+    "枝": "Characters:枝",
+    "架": "Characters:架",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "森": "Characters:森",
+    "楚": "Characters:楚",
+    "次": "Characters:次",
+    "欢": "Characters:欢",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "步": "Characters:步",
+    "死": "Characters:死",
+    "段": "Characters:段",
+    "毕": "Characters:毕",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "法": "Characters:法",
+    "泛": "Characters:泛",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "测": "Characters:测",
+    "清": "Characters:清",
+    "游": "Characters:游",
+    "滑": "Characters:滑",
+    "演": "Characters:演",
+    "火": "Characters:火",
+    "灵": "Characters:灵",
+    "炬": "Characters:炬",
+    "点": "Characters:点",
+    "烛": "Characters:烛",
+    "然": "Characters:然",
+    "燃": "Characters:燃",
+    "牌": "Characters:牌",
+    "物": "Characters:物",
+    "特": "Characters:特",
+    "狗": "Characters:狗",
+    "玫": "Characters:玫",
+    "现": "Characters:现",
+    "球": "Characters:球",
+    "理": "Characters:理",
+    "瑰": "Characters:瑰",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "由": "Characters:由",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "直": "Characters:直",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "破": "Characters:破",
+    "确": "Characters:确",
+    "票": "Characters:票",
+    "积": "Characters:积",
+    "穿": "Characters:穿",
+    "立": "Characters:立",
+    "站": "Characters:站",
+    "竟": "Characters:竟",
+    "章": "Characters:章",
+    "笑": "Characters:笑",
+    "等": "Characters:等",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "纪": "Characters:纪",
+    "纳": "Characters:纳",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "终": "Characters:终",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "统": "Characters:统",
+    "网": "Characters:网",
+    "罗": "Characters:罗",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "联": "Characters:联",
+    "肩": "Characters:肩",
+    "能": "Characters:能",
+    "膀": "Characters:膀",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "色": "Characters:色",
+    "蜡": "Characters:蜡",
+    "衔": "Characters:衔",
+    "衣": "Characters:衣",
+    "表": "Characters:表",
+    "袖": "Characters:袖",
+    "被": "Characters:被",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "观": "Characters:观",
+    "觉": "Characters:觉",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "订": "Characters:订",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "词": "Characters:词",
+    "诚": "Characters:诚",
+    "话": "Characters:话",
+    "诞": "Characters:诞",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谁": "Characters:谁",
+    "谨": "Characters:谨",
+    "资": "Characters:资",
+    "赢": "Characters:赢",
+    "走": "Characters:走",
+    "赶": "Characters:赶",
+    "起": "Characters:起",
+    "跟": "Characters:跟",
+    "车": "Characters:车",
+    "轻": "Characters:轻",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "迟": "Characters:迟",
+    "选": "Characters:选",
+    "逗": "Characters:逗",
+    "造": "Characters:造",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "金": "Characters:金",
+    "钟": "Characters:钟",
+    "锐": "Characters:锐",
+    "错": "Characters:错",
+    "键": "Characters:键",
+    "镇": "Characters:镇",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "阅": "Characters:阅",
+    "队": "Characters:队",
+    "际": "Characters:际",
+    "难": "Characters:难",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "领": "Characters:领",
+    "题": "Characters:题",
+    "馆": "Characters:馆",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "21 HSK 6 words for processes & change.",
+      "focus": "Master register, collocation, and nuanced usage for 创办, 创建, and 创立."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-3812",
+          "hanzi": "创办",
+          "pinyin": "chuàngbàn",
+          "meaning_en": "to establish; to found",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3812
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3812-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这所学校是谁创办的？",
+              "pinyin": "Zhè suǒ xuéxiào shì shuí chuàngbàn de?",
+              "english": "Who founded this school?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3812-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她创办了一所乡村学校。",
+              "pinyin": "Tā chuàngbàn le yī suǒ xiāngcūn xuéxiào.",
+              "english": "She founded a rural school.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3813",
+          "hanzi": "创建",
+          "pinyin": "chuàngjiàn",
+          "meaning_en": "to found; to establish",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3813
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3813-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你创建好新文件夹了吗？",
+              "pinyin": "Nǐ chuàngjiàn hǎo xīn wénjiàn jiā le ma?",
+              "english": "Have you created the new folder?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3813-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "团队创建了共享资料库。",
+              "pinyin": "Tuánduì chuàngjiàn le gòngxiǎng zīliàokù.",
+              "english": "The team created a shared resource database.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3814",
+          "hanzi": "创立",
+          "pinyin": "chuànglì",
+          "meaning_en": "to establish; to set up; to found",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3814
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3814-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这家老店是什么时候创立的？",
+              "pinyin": "Zhè jiā lǎodiàn shì shénme shíhou chuànglì de?",
+              "english": "When was this old shop founded?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3814-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这家书店创立于上世纪末。",
+              "pinyin": "Zhè jiā shūdiàn chuànglì yú shàng shìjì mò.",
+              "english": "This bookshop was founded at the end of the last century.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3816",
+          "hanzi": "垂直",
+          "pinyin": "chuízhí",
+          "meaning_en": "perpendicular; vertical",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3816
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3816-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "垂直的金发滑过她的肩膀。",
+              "pinyin": "Chuízhí de jīnfà huá guò tā de jiānbǎng.",
+              "english": "Straight golden hair slides over her shoulder.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3816-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "测量时应使尺子与地面垂直。",
+              "pinyin": "Cèliáng shí yīng shǐ chǐzi yǔ dìmiàn chuízhí.",
+              "english": "The ruler should be perpendicular to the ground when measuring.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3821",
+          "hanzi": "刺",
+          "pinyin": "cì",
+          "meaning_en": "to prick; to pierce; to stab",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3821
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3821-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "小心，玫瑰有刺。",
+              "pinyin": "Xiǎoxīn, méigui yǒu cì.",
+              "english": "Careful, roses have thorns.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3821-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "尖锐的枝条刺破了他的衣袖。",
+              "pinyin": "Jiānruì de zhītiáo cì pò le tā de yīxiù.",
+              "english": "A sharp branch pierced his sleeve.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3822",
+          "hanzi": "匆匆",
+          "pinyin": "cōngcōng",
+          "meaning_en": "hurriedly",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3822
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3822-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你怎么又匆匆走了？",
+              "pinyin": "Nǐ zěnme yòu cōngcōng zǒu le?",
+              "english": "Why have you left in a hurry again?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3822-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "为了不错过火车，他匆匆赶往了车站。",
+              "pinyin": "Wèile búcuò guòhuǒ chē, tā cōngcōng gǎnwǎng le chēzhàn.",
+              "english": "He hurried to the station so he wouldn't miss the train.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3823",
+          "hanzi": "匆忙",
+          "pinyin": "cōngmáng",
+          "meaning_en": "hasty; hurried",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3823
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3823-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们匆忙地去火车站了。",
+              "pinyin": "Wǒmen cōngmáng de qùhuǒ chēzhàn le.",
+              "english": "We hurried to the train station.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3823-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "以前，我散步的时候感觉有点匆忙。",
+              "pinyin": "Yǐqián, wǒ sànbù de shíhou gǎnjué yǒudiǎn cōngmáng.",
+              "english": "While walking, I used to feel somewhat in a hurry.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3836",
+          "hanzi": "打动",
+          "pinyin": "dǎdòng",
+          "meaning_en": "to move (to pity)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3836
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3836-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我可不像你一样容易被打动。",
+              "pinyin": "Wǒ kěbu xiàng nǐ yíyàng róngyì bèi dǎdòng.",
+              "english": "I'm not as easily impressed as you are.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3836-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他的演说打动了我们。",
+              "pinyin": "Tā de yǎnshuō dǎdòng le wǒmen.",
+              "english": "His speech moved us.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3838",
+          "hanzi": "打架",
+          "pinyin": "dǎjià",
+          "meaning_en": "to fight; to scuffle; to come to blows",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3838
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3838-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你们为什么老打架？",
+              "pinyin": "Nǐmen wèi shénme lǎo dǎjià?",
+              "english": "Why do you guys always fight?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3838-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "乔纳森吃牌了，因为与对方球员打架。",
+              "pinyin": "Qiáonàsēn chī pái le, yīnwèi yǔ duìfāng qiúyuán dǎjià.",
+              "english": "Jonathan was booked because he got into a fight with a player on the other team.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3839",
+          "hanzi": "打交道",
+          "pinyin": "dǎ jiāodao",
+          "meaning_en": "to come into contact with; to have dealings",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3839
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3839-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我不喜欢跟人打交道。",
+              "pinyin": "Wǒ bù xǐhuan gēnrén dǎ jiāodao.",
+              "english": "I don't like to socialize.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3839-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他们俩工作上联系多，经常打交道。",
+              "pinyin": "Tāmen liǎ gōngzuò shàng liánxì duō, jīngcháng dǎ jiāodao.",
+              "english": "Those two communicate a lot with each other at work, often rubbing shoulders.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3842",
+          "hanzi": "打造",
+          "pinyin": "dǎzào",
+          "meaning_en": "to forge (metal); (fig.) to create; to build; to develop",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3842
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3842-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你想打造什么样的团队？",
+              "pinyin": "Nǐ xiǎng dǎzào shénme yàng de tuánduì?",
+              "english": "What kind of team do you want to build?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3842-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "小镇正努力打造特色旅游品牌。",
+              "pinyin": "Xiǎozhèn zhèng nǔlì dǎzào tèsè lǚyóu pǐnpái.",
+              "english": "The town is working to build a distinctive tourism brand.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3858",
+          "hanzi": "带领",
+          "pinyin": "dàilǐng",
+          "meaning_en": "to guide; to lead",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3858
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3858-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这次由谁带领大家参观？",
+              "pinyin": "Zhè cì yóu shuí dàilǐng dàjiā cānguān?",
+              "english": "Who will lead our tour this time?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3858-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "向导带领游客穿过森林。",
+              "pinyin": "Xiàngdǎo dàilǐng yóukè chuānguò sēnlín.",
+              "english": "The guide led the visitors through the forest.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3860",
+          "hanzi": "待",
+          "pinyin": "dài",
+          "meaning_en": "to treat; to deal with; to await",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3860
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3860-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你待人总是这么客气。",
+              "pinyin": "Nǐ dài rén zǒngshì zhème kèqi.",
+              "english": "You're always so courteous to others.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3860-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她始终以诚相待，赢得了信任。",
+              "pinyin": "Tā shǐzhōng yǐ chéng xiāng dài, yíngdé le xìnrèn.",
+              "english": "She always treated others sincerely and earned their trust.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3865",
+          "hanzi": "诞生",
+          "pinyin": "dànshēng",
+          "meaning_en": "to be born",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3865
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3865-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们是为了死亡而诞生的。",
+              "pinyin": "Wǒmen shì wèile sǐwáng ér dànshēng de.",
+              "english": "We were born to die.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3865-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "互联网的广泛应用使新一代的年轻人诞生了。",
+              "pinyin": "Hùliánwǎng de guǎngfàn yìngyòng shǐ xīnyīdài de niánqīngrén dànshēng le.",
+              "english": "The proliferation of Internet usage has given birth to a new generation of young people.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3873",
+          "hanzi": "当选",
+          "pinyin": "dāngxuǎn",
+          "meaning_en": "to be elected; to be selected",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3873
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3873-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "谁将当选主席呢？",
+              "pinyin": "Shéi jiāng dāngxuǎn zhǔxí ne?",
+              "english": "Who'll be elected chairman?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3873-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她以多数票当选为协会主席。",
+              "pinyin": "Tā yǐ duōshù piào dāngxuǎn wèi xiéhuì zhǔxí.",
+              "english": "She was elected association president by a majority vote.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3882",
+          "hanzi": "得了",
+          "pinyin": "déle",
+          "meaning_en": "enough; leave it at that; just do it (at the end of a suggestion)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "particle"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3882
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3882-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别争了，就这样得了。",
+              "pinyin": "Bié zhēng le, jiù zhèyàng déle.",
+              "english": "Stop arguing; let's leave it at that.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3882-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她劝大家别再等了，先走得了。",
+              "pinyin": "Tā quàn dàjiā bié zài děng le, xiān zǒu déle.",
+              "english": "She urged everyone to stop waiting and simply leave first.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3889",
+          "hanzi": "抵达",
+          "pinyin": "dǐdá",
+          "meaning_en": "to arrive; to reach (a destination)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3889
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3889-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们走了十分钟就抵达了博物馆。",
+              "pinyin": "Wǒmen zǒu le shífēn zhōng jiù dǐdá le bówùguǎn.",
+              "english": "After ten minutes' walk we came to the museum.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3889-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "为什么要准时抵达，毕竟大家都迟到。",
+              "pinyin": "Wèi shénme yào zhǔnshí dǐdá, bìjìng dàjiā dōu chídào.",
+              "english": "What's the point of showing up on time if everyone else shows up late?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3899",
+          "hanzi": "点燃",
+          "pinyin": "diǎnrán",
+          "meaning_en": "to ignite; to set on fire",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3899
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3899-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "先把蜡烛点燃吧。",
+              "pinyin": "Xiān bǎ làzhú diǎnrán ba.",
+              "english": "Light the candle first.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3899-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "志愿者点燃了广场中央的火炬。",
+              "pinyin": "Zhìyuànzhě diǎnrán le guǎngchǎng zhōngyāng de huǒjù.",
+              "english": "Volunteers lit the torch in the center of the square.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3910",
+          "hanzi": "订婚",
+          "pinyin": "dìnghūn",
+          "meaning_en": "to get engaged",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3910
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3910-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他和我的堂姊妹订婚了。",
+              "pinyin": "Tā hé wǒ de tángzǐmèi dìnghūn le.",
+              "english": "He got engaged to my cousin.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3910-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "罗杰斯先生和史密斯小姐昨天宣布订婚。",
+              "pinyin": "Luójiésī xiānsheng hé shǐmìsī xiǎojiě zuótiān xuānbù dìnghūn.",
+              "english": "The engagement of Mr Rogers and Miss Smith was announced yesterday.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3923",
+          "hanzi": "逗",
+          "pinyin": "dòu",
+          "meaning_en": "to tease (playfully); to entice; (coll.) to joke; to stay; to sojourn",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adjective"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3923
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3923-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你又在逗我吧？",
+              "pinyin": "Nǐ yòu zài dòu wǒ ba?",
+              "english": "You're teasing me again, aren't you?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3923-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "小狗的动作逗得孩子们直笑。",
+              "pinyin": "Xiǎogǒu de dòngzuò dòu de háizimen zhí xiào.",
+              "english": "The puppy's movements made the children laugh.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3930",
+          "hanzi": "对接",
+          "pinyin": "duìjiē",
+          "meaning_en": "to join up; to dock",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "daily-actions",
+          "topic_ids": [
+            "daily-actions"
+          ],
+          "primary_subtopic_id": "processes-change",
+          "subtopic_ids": [
+            "processes-change"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3930
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3930-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这件事你跟谁对接？",
+              "pinyin": "Zhè jiàn shì nǐ gēn shéi duìjiē?",
+              "english": "Who are you coordinating with on this?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3930-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "两个系统实现了数据对接。",
+              "pinyin": "Liǎng gè xìtǒng shíxiàn le shùjù duìjiē.",
+              "english": "The two systems established a data connection.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 创办 (chuàngbàn)",
+        "explanation": "创办 (chuàngbàn) means “to establish; to found” (verb).",
+        "example_id": "ex-3812-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 创建 (chuàngjiàn)",
+        "explanation": "创建 (chuàngjiàn) means “to found; to establish” (verb).",
+        "example_id": "ex-3813-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-3812-1",
+      "ex-3813-1",
+      "ex-3814-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 创立?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 创立 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 创办 (to establish) and 创建 (to found).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“创办”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“创办”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “chuàngbàn” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “to establish”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "创建",
+              "pinyin": "chuàngjiàn",
+              "meaning_en": "to found"
+            },
+            {
+              "id": "b",
+              "hanzi": "创立",
+              "pinyin": "chuànglì",
+              "meaning_en": "to establish"
+            },
+            {
+              "id": "c",
+              "hanzi": "创办",
+              "pinyin": "chuàngbàn",
+              "meaning_en": "to establish"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "创办 (chuàngbàn) means “to establish”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “to found”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "创立",
+              "pinyin": "chuànglì",
+              "meaning_en": "to establish"
+            },
+            {
+              "id": "b",
+              "hanzi": "创建",
+              "pinyin": "chuàngjiàn",
+              "meaning_en": "to found"
+            },
+            {
+              "id": "c",
+              "hanzi": "创办",
+              "pinyin": "chuàngbàn",
+              "meaning_en": "to establish"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "创建 (chuàngjiàn) means “to found”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “to establish”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "创立",
+              "pinyin": "chuànglì",
+              "meaning_en": "to establish"
+            },
+            {
+              "id": "b",
+              "hanzi": "创办",
+              "pinyin": "chuàngbàn",
+              "meaning_en": "to establish"
+            },
+            {
+              "id": "c",
+              "hanzi": "创建",
+              "pinyin": "chuàngjiàn",
+              "meaning_en": "to found"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "创立 (chuànglì) means “to establish”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Processes & Change",
+        "context_en": "Two advanced learners review how key processes & change terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“创办”和“创建”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “chuàngbàn” hé “chuàngjiàn”.",
+            "english": "Lately when discussing this topic, we often mention \"创办\" (to establish) and \"创建\" (to found)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“创立”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “chuànglì”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"创立\" (to establish), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“垂直”和“刺”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “chuízhí” hé “cì” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"垂直\" (perpendicular) and \"刺\" (to prick) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“匆匆”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “cōngcōng” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"匆匆\" (hurriedly) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 创办 / 创建",
+          "explanation_en": "Use 在……中 / 用……来 to situate 创办 (to establish) and 创建 (to found) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 创办 / 创建 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + chuàngbàn / chuàngjiàn + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 创办 / 创建 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“创办”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “chuàngbàn” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"创办\" (to establish) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“创建”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “chuàngjiàn”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"创建\" (to found), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 创立 / 垂直",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 创立 and 垂直 across registers.",
+          "pattern_hanzi": "不仅 + 创立 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + chuànglì + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 创立, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“创立”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “chuànglì” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"创立\" (to establish) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“垂直”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “chuízhí” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"垂直\" (perpendicular) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 创办, 创建, 创立, 垂直, and 刺.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“创办”与“创建”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “chuàngbàn” yǔ “chuàngjiàn” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"创办\" and \"创建\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 创立 (to establish).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“创立”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “chuànglì” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"创立\" (to establish)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 垂直 (perpendicular).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“垂直”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “chuízhí” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"垂直\" (perpendicular) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 刺 (to prick).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“刺”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “cì”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"刺\" (to prick) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Processes & Change Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“创办”和“创建”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“创立”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “chuàngbàn” hé “chuàngjiàn” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “chuànglì” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"创办\" and \"创建\" is very important. Many learners initially memorize only literal meanings while overlooking how \"创立\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“垂直”和“刺”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “chuízhí” hé “cì” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"垂直\" and \"刺\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 创立?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 垂直 and 刺 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 创办 and 创建 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“创办”和“创建”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “chuàngbàn” hé “chuàngjiàn” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"创办\" and \"创建\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 创立 (to establish).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“创立”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “chuànglì”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"创立\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 创办 (chuàngbàn) from 创建 (chuàngjiàn) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Watch polyphonic characters and tone accuracy in this lesson, especially 得 (dé / de / děi) in 得了.",
+      "review": {
+        "can_do": [
+          "Use 创办 and 创建 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 21 processes & change terms."
+        ],
+        "entry_ids": [
+          3812,
+          3813,
+          3814,
+          3816,
+          3821,
+          3822,
+          3823,
+          3836,
+          3838,
+          3839,
+          3842,
+          3858,
+          3860,
+          3865,
+          3873,
+          3882,
+          3889,
+          3899,
+          3910,
+          3923,
+          3930
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-daily-actions-processes-change-2--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-2--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-processes-change-2--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-2--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 创办 / 创建",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-2--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 创立 / 垂直",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-processes-change-2--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-2--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-processes-change-2--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-2--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-processes-change-2--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-2--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-2--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-daily-actions-processes-change-2--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-2--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 创立?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-2--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 创办 (to establish) and 创建 (to found).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-2--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “to establish”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-2--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “to found”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-daily-actions-processes-change-2--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “to establish”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

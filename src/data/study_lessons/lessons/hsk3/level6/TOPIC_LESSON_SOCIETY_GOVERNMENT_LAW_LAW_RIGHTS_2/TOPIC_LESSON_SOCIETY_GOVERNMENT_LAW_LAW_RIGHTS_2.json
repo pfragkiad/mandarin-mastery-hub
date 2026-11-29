@@ -1,0 +1,1341 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-society-government-law-law-rights-2",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Law & Rights: Part 2",
+    "subtitle": "Key vocabulary including 宫, 扣, 牢, 清洗, 杀",
+    "description": "Learn to discuss law & rights in depth using 12 advanced terms such as 宫, 扣, 牢.",
+    "slug": "hsk6-society-government-law-law-rights-2"
+  },
+  "classification": {
+    "primary_topic_id": "society-government-law",
+    "topic_ids": [
+      "society-government-law"
+    ],
+    "tags": [
+      "society",
+      "law",
+      "governance"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "law-rights",
+    "subtopic_ids": [
+      "law-rights"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core law & rights terms: 宫, 扣, 牢, 清洗.",
+    "Apply 杀, 释放, 天真, 偷 accurately in formal and conversational contexts.",
+    "Integrate 小偷儿, 修复, 正义, 罪 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "义": "Characters:义",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "们": "Characters:们",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "俘": "Characters:俘",
+    "保": "Characters:保",
+    "修": "Characters:修",
+    "偷": "Characters:偷",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "关": "Characters:关",
+    "兵": "Characters:兵",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "准": "Characters:准",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "剧": "Characters:剧",
+    "力": "Characters:力",
+    "功": "Characters:功",
+    "加": "Characters:加",
+    "助": "Characters:助",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "压": "Characters:压",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "发": "Characters:发",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "合": "Characters:合",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "告": "Characters:告",
+    "员": "Characters:员",
+    "和": "Characters:和",
+    "哪": "Characters:哪",
+    "因": "Characters:因",
+    "固": "Characters:固",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "坏": "Characters:坏",
+    "基": "Characters:基",
+    "境": "Characters:境",
+    "士": "Characters:士",
+    "复": "Characters:复",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "它": "Characters:它",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "宫": "Characters:宫",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "对": "Characters:对",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "就": "Characters:就",
+    "居": "Characters:居",
+    "屋": "Characters:屋",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "幸": "Characters:幸",
+    "底": "Characters:底",
+    "度": "Characters:度",
+    "座": "Characters:座",
+    "建": "Characters:建",
+    "式": "Characters:式",
+    "往": "Characters:往",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "战": "Characters:战",
+    "扣": "Characters:扣",
+    "把": "Characters:把",
+    "押": "Characters:押",
+    "拒": "Characters:拒",
+    "择": "Characters:择",
+    "持": "Characters:持",
+    "据": "Characters:据",
+    "掉": "Characters:掉",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "放": "Characters:放",
+    "故": "Characters:故",
+    "效": "Characters:效",
+    "救": "Characters:救",
+    "教": "Characters:教",
+    "整": "Characters:整",
+    "文": "Characters:文",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "旧": "Characters:旧",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "晚": "Characters:晚",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "服": "Characters:服",
+    "期": "Characters:期",
+    "杀": "Characters:杀",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "染": "Characters:染",
+    "核": "Characters:核",
+    "根": "Characters:根",
+    "桌": "Characters:桌",
+    "楚": "Characters:楚",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "死": "Characters:死",
+    "段": "Characters:段",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "油": "Characters:油",
+    "沾": "Characters:沾",
+    "法": "Characters:法",
+    "洗": "Characters:洗",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "清": "Characters:清",
+    "渍": "Characters:渍",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "牢": "Characters:牢",
+    "物": "Characters:物",
+    "犯": "Characters:犯",
+    "王": "Characters:王",
+    "理": "Characters:理",
+    "瓶": "Characters:瓶",
+    "用": "Characters:用",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "盆": "Characters:盆",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "确": "Characters:确",
+    "礼": "Characters:礼",
+    "福": "Characters:福",
+    "积": "Characters:积",
+    "稳": "Characters:稳",
+    "章": "Characters:章",
+    "笑": "Characters:笑",
+    "等": "Characters:等",
+    "筑": "Characters:筑",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "绝": "Characters:绝",
+    "统": "Characters:统",
+    "续": "Characters:续",
+    "绳": "Characters:绳",
+    "维": "Characters:维",
+    "罪": "Characters:罪",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "育": "Characters:育",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "花": "Characters:花",
+    "获": "Characters:获",
+    "菜": "Characters:菜",
+    "蔬": "Characters:蔬",
+    "虏": "Characters:虏",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "衣": "Characters:衣",
+    "表": "Characters:表",
+    "被": "Characters:被",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "证": "Characters:证",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "谁": "Characters:谁",
+    "谨": "Characters:谨",
+    "费": "Characters:费",
+    "起": "Characters:起",
+    "跑": "Characters:跑",
+    "路": "Characters:路",
+    "车": "Characters:车",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "进": "Characters:进",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "通": "Characters:通",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "邻": "Characters:邻",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "释": "Characters:释",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "金": "Characters:金",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "阅": "Characters:阅",
+    "际": "Characters:际",
+    "院": "Characters:院",
+    "除": "Characters:除",
+    "障": "Characters:障",
+    "难": "Characters:难",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "顶": "Characters:顶",
+    "题": "Characters:题",
+    "高": "Characters:高",
+    "鸟": "Characters:鸟"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "12 HSK 6 words for law & rights.",
+      "focus": "Master register, collocation, and nuanced usage for 宫, 扣, and 牢."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-4067",
+          "hanzi": "宫",
+          "pinyin": "gōng",
+          "meaning_en": "palace; temple; castration (as corporal punishment)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4067
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4067-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这座宫还能进去吗？",
+              "pinyin": "Zhè zuò gōng hái néng jìnqù ma?",
+              "english": "Can we still enter this palace?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4067-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "旧宫的屋顶经过了修复。",
+              "pinyin": "Jiù gōng de wūdǐng jīngguò le xiūfù.",
+              "english": "The old palace's roof was restored.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4397",
+          "hanzi": "扣",
+          "pinyin": "kòu",
+          "meaning_en": "to fasten; to button; to arrest",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4397
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4397-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把扣子扣好。",
+              "pinyin": "Bǎ kòu zi kòu hǎo.",
+              "english": "Fasten your buttons.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4397-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员从押金中扣除了维修费。",
+              "pinyin": "Gōngzuòrényuán cóng yājīn zhōng kòu chúle wéixiū fèi.",
+              "english": "Staff deducted the repair cost from the deposit.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4423",
+          "hanzi": "牢",
+          "pinyin": "láo",
+          "meaning_en": "(literary) pen; fold (for livestock); prison; jail; firm; secure; fast",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4423
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4423-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把绳子系牢一点。",
+              "pinyin": "Bǎ shéngzi xì láo yīdiǎn.",
+              "english": "Tie the rope more securely.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4423-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "牢固的地基保证了建筑的稳定。",
+              "pinyin": "Láo gù de dìjī bǎozhèng le jiànzhù de wěndìng.",
+              "english": "The solid foundation ensured the building's stability.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4663",
+          "hanzi": "清洗",
+          "pinyin": "qīngxǐ",
+          "meaning_en": "to wash; to rinse; to clean; (fig.) to purge; to get rid of (corrupt individuals etc)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4663
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4663-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "衣服沾上油渍怎么清洗？",
+              "pinyin": "Yīfu zhān shàng yóuzì zěnme qīngxǐ?",
+              "english": "How do you clean oil stains off clothes?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4663-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她在盆里放了些水，用来清洗蔬菜。",
+              "pinyin": "Tā zài pén lǐ fàng le xiē shuǐ, yònglái qīngxǐ shūcài.",
+              "english": "She put water in a basin to wash vegetables.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4733",
+          "hanzi": "杀",
+          "pinyin": "shā",
+          "meaning_en": "to kill; to slay; to murder; to attack; to weaken; to reduce; (dialect) to smart",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4733
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4733-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个故事里谁杀了国王？",
+              "pinyin": "Zhège gùshi lǐ shéi shā le guówáng?",
+              "english": "Who killed the king in this story?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4733-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "剧中的士兵拒绝杀死俘虏。",
+              "pinyin": "Jù zhōng de shìbīng jùjué shāsǐ fúlǔ.",
+              "english": "The soldier in the play refused to kill the prisoner.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4807",
+          "hanzi": "释放",
+          "pinyin": "shìfàng",
+          "meaning_en": "to release (a prisoner); to set free; to release (energy, gas, resources); to express (emotions, goodwill, intentions)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4807
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4807-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你用什么方式释放压力？",
+              "pinyin": "Nǐ yòng shénme fāngshì shìfàng yālì?",
+              "english": "How do you relieve stress?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4807-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员将获救的鸟释放。",
+              "pinyin": "Gōngzuò rényuán jiāng huòjiù de niǎo shìfàng.",
+              "english": "Staff released the rescued bird.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4892",
+          "hanzi": "天真",
+          "pinyin": "tiānzhēn",
+          "meaning_en": "naive; innocent; artless",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4892
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4892-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你别太天真了。",
+              "pinyin": "Nǐ bié tài tiānzhēn le.",
+              "english": "Don't be so naive.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4892-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "孩子天真的笑容感染了在场的人。",
+              "pinyin": "Háizi tiānzhēn de xiàoróng gǎnrǎn le zàichǎng de rén.",
+              "english": "The child's innocent smile touched everyone present.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4916",
+          "hanzi": "偷",
+          "pinyin": "tōu",
+          "meaning_en": "to steal",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "adverb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4916
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4916-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "谁偷了我的自行车？",
+              "pinyin": "Shéi tōu le wǒ de zìxíngchē?",
+              "english": "Who stole my bicycle?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4916-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他偷偷把礼物放在桌上。",
+              "pinyin": "Tā tōu tōu bǎ lǐwù fàng zài zhuō shàng.",
+              "english": "He quietly left the gift on the table.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5052",
+          "hanzi": "小偷儿",
+          "pinyin": "xiǎotōur",
+          "meaning_en": "thief (colloquial, with erhua)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5052
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5052-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那个小偷儿往哪儿跑了？",
+              "pinyin": "Nàge xiǎotōur wǎng nǎr pǎo le?",
+              "english": "Which way did that thief run?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5052-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "邻居认出了偷车的小偷儿。",
+              "pinyin": "Línjū rènchū le tōu chē de xiǎotōur.",
+              "english": "The neighbor recognized the thief who had stolen the bicycle.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5082",
+          "hanzi": "修复",
+          "pinyin": "xiūfù",
+          "meaning_en": "to restore; to renovate; (computing) to repair (a corrupted file etc)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5082
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5082-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个坏掉的花瓶无法修复了。",
+              "pinyin": "Zhège huàidiào de huāpíng wúfǎ xiūfù le.",
+              "english": "This broken vase can't be repaired.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5082-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "系统故障的修复工作持续了一整个晚上。",
+              "pinyin": "Xìtǒng gùzhàng de xiūfù gōngzuò chíxù le yī zhěnggè wǎnshang.",
+              "english": "The repair for the system malfunction lasted for an entire night.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5290",
+          "hanzi": "正义",
+          "pinyin": "zhèngyì",
+          "meaning_en": "justice; righteousness; just; righteous; (in the titles of traditional commentaries) correct interpretation",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "adjective"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5290
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5290-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我为正义而战。",
+              "pinyin": "Wǒ wèi zhèngyì ér zhàn.",
+              "english": "I fight in the cause of justice.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5290-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "教育是通往幸福、和平、正义与成功的道路。",
+              "pinyin": "Jiàoyù shì tōngwǎng xìngfú, hépíng, zhèngyì yǔ chénggōng de dàolù.",
+              "english": "Education is the path to happiness, peace, righteousness, and success.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5400",
+          "hanzi": "罪",
+          "pinyin": "zuì",
+          "meaning_en": "guilt; crime; fault",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "society-government-law",
+          "topic_ids": [
+            "society-government-law"
+          ],
+          "primary_subtopic_id": "law-rights",
+          "subtopic_ids": [
+            "law-rights"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5400
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5400-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他到底犯了什么罪？",
+              "pinyin": "Tā dàodǐ fàn le shénme zuì?",
+              "english": "What crime did he actually commit?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5400-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "法院根据证据认定了被告的罪。",
+              "pinyin": "Fǎyuàn gēnjù zhèngjù rèndìng le bèigào de zuì.",
+              "english": "The court determined the defendant's crime on the basis of evidence.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 宫 (gōng)",
+        "explanation": "宫 (gōng) means “palace; temple; castration (as corporal punishment)” (noun).",
+        "example_id": "ex-4067-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 扣 (kòu)",
+        "explanation": "扣 (kòu) means “to fasten; to button; to arrest” (verb).",
+        "example_id": "ex-4397-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-4067-1",
+      "ex-4397-1",
+      "ex-4423-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 牢?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 牢 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 宫 (palace) and 扣 (to fasten).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“宫”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“宫”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “gōng” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “palace”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "扣",
+              "pinyin": "kòu",
+              "meaning_en": "to fasten"
+            },
+            {
+              "id": "b",
+              "hanzi": "牢",
+              "pinyin": "láo",
+              "meaning_en": "(literary) pen"
+            },
+            {
+              "id": "c",
+              "hanzi": "宫",
+              "pinyin": "gōng",
+              "meaning_en": "palace"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "宫 (gōng) means “palace”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “to fasten”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "牢",
+              "pinyin": "láo",
+              "meaning_en": "(literary) pen"
+            },
+            {
+              "id": "b",
+              "hanzi": "扣",
+              "pinyin": "kòu",
+              "meaning_en": "to fasten"
+            },
+            {
+              "id": "c",
+              "hanzi": "宫",
+              "pinyin": "gōng",
+              "meaning_en": "palace"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "扣 (kòu) means “to fasten”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “(literary) pen”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "牢",
+              "pinyin": "láo",
+              "meaning_en": "(literary) pen"
+            },
+            {
+              "id": "b",
+              "hanzi": "宫",
+              "pinyin": "gōng",
+              "meaning_en": "palace"
+            },
+            {
+              "id": "c",
+              "hanzi": "扣",
+              "pinyin": "kòu",
+              "meaning_en": "to fasten"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "牢 (láo) means “(literary) pen”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Law & Rights",
+        "context_en": "Two advanced learners review how key law & rights terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“宫”和“扣”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “gōng” hé “kòu”.",
+            "english": "Lately when discussing this topic, we often mention \"宫\" (palace) and \"扣\" (to fasten)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“牢”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “láo”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"牢\" ((literary) pen), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“清洗”和“杀”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “qīngxǐ” hé “shā” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"清洗\" (to wash) and \"杀\" (to kill) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“释放”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “shìfàng” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"释放\" (to release (a prisoner)) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 宫 / 扣",
+          "explanation_en": "Use 在……中 / 用……来 to situate 宫 (palace) and 扣 (to fasten) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 宫 / 扣 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + gōng / kòu + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 宫 / 扣 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“宫”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “gōng” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"宫\" (palace) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“扣”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “kòu”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"扣\" (to fasten), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 牢 / 清洗",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 牢 and 清洗 across registers.",
+          "pattern_hanzi": "不仅 + 牢 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + láo + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 牢, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“牢”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “láo” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"牢\" ((literary) pen) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“清洗”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “qīngxǐ” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"清洗\" (to wash) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 宫, 扣, 牢, 清洗, and 杀.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“宫”与“扣”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “gōng” yǔ “kòu” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"宫\" and \"扣\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 牢 ((literary) pen).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“牢”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “láo” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"牢\" ((literary) pen)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 清洗 (to wash).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“清洗”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “qīngxǐ” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"清洗\" (to wash) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 杀 (to kill).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“杀”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “shā”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"杀\" (to kill) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Law & Rights Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“宫”和“扣”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“牢”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “gōng” hé “kòu” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “láo” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"宫\" and \"扣\" is very important. Many learners initially memorize only literal meanings while overlooking how \"牢\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“清洗”和“杀”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “qīngxǐ” hé “shā” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"清洗\" and \"杀\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 牢?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 清洗 and 杀 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 宫 and 扣 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“宫”和“扣”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “gōng” hé “kòu” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"宫\" and \"扣\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 牢 ((literary) pen).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“牢”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “láo”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"牢\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 宫 (gōng) from 扣 (kòu) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 宫 (gōng), 扣 (kòu), 牢 (láo).",
+      "review": {
+        "can_do": [
+          "Use 宫 and 扣 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 12 law & rights terms."
+        ],
+        "entry_ids": [
+          4067,
+          4397,
+          4423,
+          4663,
+          4733,
+          4807,
+          4892,
+          4916,
+          5052,
+          5082,
+          5290,
+          5400
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-society-government-law-law-rights-2--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-law-rights-2--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-society-government-law-law-rights-2--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-law-rights-2--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 宫 / 扣",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-law-rights-2--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 牢 / 清洗",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-society-government-law-law-rights-2--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-law-rights-2--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-society-government-law-law-rights-2--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-law-rights-2--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-society-government-law-law-rights-2--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-law-rights-2--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-law-rights-2--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-society-government-law-law-rights-2--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-society-government-law-law-rights-2--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 牢?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-law-rights-2--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 宫 (palace) and 扣 (to fasten).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-law-rights-2--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “palace”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-law-rights-2--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “to fasten”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-society-government-law-law-rights-2--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “(literary) pen”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

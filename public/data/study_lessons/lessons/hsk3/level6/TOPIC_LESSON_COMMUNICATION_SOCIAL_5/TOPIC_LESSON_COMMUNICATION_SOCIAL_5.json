@@ -1,0 +1,1614 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-communication-social-5",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Communication & Social: Part 5",
+    "subtitle": "Key vocabulary including 相应, 笑容, 叙述, 研讨, 议论",
+    "description": "Learn to discuss communication & social in depth using 18 advanced terms such as 相应, 笑容, 叙述.",
+    "slug": "hsk6-communication-social-5"
+  },
+  "classification": {
+    "primary_topic_id": "communication-social",
+    "topic_ids": [
+      "communication-social"
+    ],
+    "tags": [
+      "communication",
+      "discourse",
+      "social"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Recognize and use core communication & social terms: 相应, 笑容, 叙述, 研讨, 议论, 影子.",
+    "Apply 与其, 赞赏, 赞同, 争吵, 争论, 争议 accurately in formal and conversational contexts.",
+    "Integrate 征求, 指责, 质疑, 祝愿, 转交, 自言自语 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "么": "Characters:么",
+    "乐": "Characters:乐",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "争": "Characters:争",
+    "事": "Characters:事",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "仍": "Characters:仍",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "保": "Characters:保",
+    "信": "Characters:信",
+    "俩": "Characters:俩",
+    "做": "Characters:做",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "公": "Characters:公",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "再": "Characters:再",
+    "决": "Characters:决",
+    "准": "Characters:准",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "划": "Characters:划",
+    "则": "Characters:则",
+    "初": "Characters:初",
+    "判": "Characters:判",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "勇": "Characters:勇",
+    "化": "Characters:化",
+    "升": "Characters:升",
+    "午": "Characters:午",
+    "却": "Characters:却",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "又": "Characters:又",
+    "双": "Characters:双",
+    "反": "Characters:反",
+    "发": "Characters:发",
+    "受": "Characters:受",
+    "变": "Characters:变",
+    "叙": "Characters:叙",
+    "叠": "Characters:叠",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "司": "Characters:司",
+    "吃": "Characters:吃",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "向": "Characters:向",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "吵": "Characters:吵",
+    "吸": "Characters:吸",
+    "员": "Characters:员",
+    "和": "Characters:和",
+    "喜": "Characters:喜",
+    "因": "Characters:因",
+    "团": "Characters:团",
+    "围": "Characters:围",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "境": "Characters:境",
+    "复": "Characters:复",
+    "夕": "Characters:夕",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "它": "Characters:它",
+    "守": "Characters:守",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "对": "Characters:对",
+    "寻": "Characters:寻",
+    "封": "Characters:封",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "已": "Characters:已",
+    "市": "Characters:市",
+    "布": "Characters:布",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "干": "Characters:干",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "广": "Characters:广",
+    "序": "Characters:序",
+    "应": "Characters:应",
+    "度": "Characters:度",
+    "康": "Characters:康",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "引": "Characters:引",
+    "影": "Characters:影",
+    "征": "Characters:征",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "忽": "Characters:忽",
+    "态": "Characters:态",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "性": "Characters:性",
+    "总": "Characters:总",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "愿": "Characters:愿",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "才": "Characters:才",
+    "找": "Characters:找",
+    "把": "Characters:把",
+    "护": "Characters:护",
+    "拉": "Characters:拉",
+    "择": "Characters:择",
+    "指": "Characters:指",
+    "按": "Characters:按",
+    "挚": "Characters:挚",
+    "据": "Characters:据",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "收": "Characters:收",
+    "故": "Characters:故",
+    "效": "Characters:效",
+    "数": "Characters:数",
+    "整": "Characters:整",
+    "文": "Characters:文",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "旁": "Characters:旁",
+    "无": "Characters:无",
+    "日": "Characters:日",
+    "早": "Characters:早",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "树": "Characters:树",
+    "核": "Characters:核",
+    "根": "Characters:根",
+    "楚": "Characters:楚",
+    "欢": "Characters:欢",
+    "止": "Characters:止",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "比": "Characters:比",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "求": "Characters:求",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "没": "Characters:没",
+    "法": "Characters:法",
+    "泛": "Characters:泛",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "浪": "Characters:浪",
+    "清": "Characters:清",
+    "灵": "Characters:灵",
+    "灿": "Characters:灿",
+    "点": "Characters:点",
+    "烂": "Characters:烂",
+    "烦": "Characters:烦",
+    "然": "Characters:然",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "疑": "Characters:疑",
+    "的": "Characters:的",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "研": "Characters:研",
+    "确": "Characters:确",
+    "祝": "Characters:祝",
+    "积": "Characters:积",
+    "章": "Characters:章",
+    "笑": "Characters:笑",
+    "等": "Characters:等",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "绕": "Characters:绕",
+    "给": "Characters:给",
+    "罚": "Characters:罚",
+    "翻": "Characters:翻",
+    "老": "Characters:老",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "背": "Characters:背",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "被": "Characters:被",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "观": "Characters:观",
+    "规": "Characters:规",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "言": "Characters:言",
+    "计": "Characters:计",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "议": "Characters:议",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "词": "Characters:词",
+    "诚": "Characters:诚",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "详": "Characters:详",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "诺": "Characters:诺",
+    "读": "Characters:读",
+    "调": "Characters:调",
+    "谨": "Characters:谨",
+    "负": "Characters:负",
+    "责": "Characters:责",
+    "质": "Characters:质",
+    "费": "Characters:费",
+    "赏": "Characters:赏",
+    "赛": "Characters:赛",
+    "赞": "Characters:赞",
+    "起": "Characters:起",
+    "转": "Characters:转",
+    "轻": "Characters:轻",
+    "边": "Characters:边",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "述": "Characters:述",
+    "选": "Characters:选",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "阅": "Characters:阅",
+    "队": "Characters:队",
+    "阳": "Characters:阳",
+    "阻": "Characters:阻",
+    "际": "Characters:际",
+    "难": "Characters:难",
+    "非": "Characters:非",
+    "靠": "Characters:靠",
+    "面": "Characters:面",
+    "音": "Characters:音",
+    "项": "Characters:项",
+    "顺": "Characters:顺",
+    "题": "Characters:题",
+    "饭": "Characters:饭",
+    "验": "Characters:验",
+    "高": "Characters:高",
+    "麻": "Characters:麻"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "18 HSK 6 words for communication & social.",
+      "focus": "Master register, collocation, and nuanced usage for 相应, 笑容, and 叙述."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-5038",
+          "hanzi": "相应",
+          "pinyin": "xiāngyìng",
+          "meaning_en": "to correspond; to agree (among the part)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5038
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5038-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们应该了解相应的规则。",
+              "pinyin": "Wǒmen yīnggāi liǎojiě xiāngyìng de guīzé.",
+              "english": "We are supposed to know the rules.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5038-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公司已根据市场变化作出相应调整。",
+              "pinyin": "Gōngsī yǐ gēnjù shìchǎng biànhuà zuòchū xiāngyìng tiáozhěng.",
+              "english": "The company has made corresponding adjustments in response to market changes.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5053",
+          "hanzi": "笑容",
+          "pinyin": "xiàoróng",
+          "meaning_en": "smile; smiling expression",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5053
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5053-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你今天的笑容真灿烂。",
+              "pinyin": "Nǐ jīntiān de xiàoróng zhēn cànlàn.",
+              "english": "You have a radiant smile today.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5053-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他被她的笑容吸引住了。",
+              "pinyin": "Tā bèi tā de xiàoróng xīyǐn zhù le.",
+              "english": "He was attracted by her smile.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5085",
+          "hanzi": "叙述",
+          "pinyin": "xùshù",
+          "meaning_en": "to relate (a story or information); to tell or talk about; to recount",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5085
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5085-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "详细叙述一下这起事故吧。",
+              "pinyin": "Xiángxì xùshù yíxià zhè qǐ shìgù ba.",
+              "english": "Describe that accident in detail.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5085-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她按时间顺序叙述了经过。",
+              "pinyin": "Tā àn shíjiān shùnxù xùshù le jīngguò.",
+              "english": "She recounted the events in chronological order.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5114",
+          "hanzi": "研讨",
+          "pinyin": "yántǎo",
+          "meaning_en": "discussion",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5114
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5114-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "下午的研讨你参加吗？",
+              "pinyin": "Xiàwǔ de yántǎo nǐ cānjiā ma?",
+              "english": "Are you joining this afternoon's seminar?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5114-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "专家围绕生态保护展开研讨。",
+              "pinyin": "Zhuānjiā wéirào shēngtài bǎohù zhǎnkāi yántǎo.",
+              "english": "Experts held discussions on ecological protection.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5169",
+          "hanzi": "议论",
+          "pinyin": "yìlùn",
+          "meaning_en": "to comment; to talk about; to discuss",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5169
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5169-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我不喜欢别人在背后议论我。",
+              "pinyin": "Wǒ bù xǐhuan biérén zài bèihòu yìlùn wǒ.",
+              "english": "I don't like people talking about me behind my back.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5169-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这项新规定公布后引发了广泛议论。",
+              "pinyin": "Zhè xiàng xīn guīdìng gōngbù hòu yǐnfā le guǎngfàn yìlùn.",
+              "english": "After the new regulation was announced, it sparked widespread discussion.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5188",
+          "hanzi": "影子",
+          "pinyin": "yǐngzi",
+          "meaning_en": "shadow; reflection; (fig.) hint",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5188
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5188-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他们俩的影子重叠在一起。",
+              "pinyin": "Tāmen liǎ de yǐngzi chóngdié zàiyīqǐ.",
+              "english": "Their two shadows overlap.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5188-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "夕阳把树的影子拉得很长。",
+              "pinyin": "Xīyáng bǎ shù de yǐngzi lā de hěn cháng.",
+              "english": "The setting sun stretched the tree's shadow far across the ground.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5208",
+          "hanzi": "与其",
+          "pinyin": "yǔqí",
+          "meaning_en": "rather than... (used in expressions of the form 与其 + {verb1} + 不如 + {verb2} \"rather than {verb1}, better to {verb2}\")",
+          "primary_pos_id": "conjunction",
+          "pos_ids": [
+            "conjunction"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5208
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5208-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "与其在这儿干等，不如先去吃饭。",
+              "pinyin": "Yǔqí zài zhèr gānděng, bùrú xiān qù chīfàn.",
+              "english": "Rather than waiting around here, we might as well go eat first.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5208-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "与其反复争论，不如先做实验。",
+              "pinyin": "Yǔqí fǎnfù zhēnglùn, bùrú xiān zuò shíyàn.",
+              "english": "It is better to carry out an experiment than to argue repeatedly.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5246",
+          "hanzi": "赞赏",
+          "pinyin": "zànshǎng",
+          "meaning_en": "to admire; to praise; to appreciate",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5246
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5246-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我很赞赏你的勇气。",
+              "pinyin": "Wǒ hěn zànshǎng nǐ de yǒngqì.",
+              "english": "I really admire your courage.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5246-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这位年轻音乐家很有才，受到大家的赞赏。",
+              "pinyin": "Zhèwèi niánqīng yīnyuèjiā hěn yǒu cái, shòudào dàjiā de zànshǎng.",
+              "english": "The young musician is talented and widely admired.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5247",
+          "hanzi": "赞同",
+          "pinyin": "zàntóng",
+          "meaning_en": "to approve of; to agree with (an opinion, action etc); to endorse",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5247
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5247-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "在这件事上，我无法赞同你。",
+              "pinyin": "Zài zhè jiàn shì shàng, wǒ wúfǎ zàntóng nǐ.",
+              "english": "I cannot agree with you on the matter.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5247-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "那就是我不赞同你的计划的原因。",
+              "pinyin": "Nà jiùshì wǒ bù zàntóng nǐ de jìhuà de yuányīn.",
+              "english": "That's why I don't approve of your plan.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5282",
+          "hanzi": "争吵",
+          "pinyin": "zhēngchǎo",
+          "meaning_en": "to quarrel",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5282
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5282-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们的对话总是以争吵收场。",
+              "pinyin": "Wǒmen de duìhuà zǒngshì yǐ zhēngchǎo shōuchǎng.",
+              "english": "Our conversation always ends in a quarrel.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5282-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他在仅仅是在一旁旁观，而没有去阻止争吵。",
+              "pinyin": "Tā zài jǐnjǐn shì zài yīpáng pángguān, ér méiyǒu qù zǔzhǐ zhēngchǎo.",
+              "english": "He just looked on and didn't stop the quarrel.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5284",
+          "hanzi": "争论",
+          "pinyin": "zhēnglùn",
+          "meaning_en": "to argue; to debate; to contend",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5284
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5284-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们别再浪费时间争论了。",
+              "pinyin": "Wǒmen bié zài làngfèi shíjiān zhēnglùn le.",
+              "english": "Let's not waste time arguing about it.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5284-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "和他争论这件事得不出结果。",
+              "pinyin": "Hé tā zhēnglùn zhè jiàn shì dé bu chū jiéguǒ.",
+              "english": "It is no use arguing with him about it.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5285",
+          "hanzi": "争议",
+          "pinyin": "zhēngyì",
+          "meaning_en": "to dispute",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5285
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5285-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你的结论具有高度争议性。",
+              "pinyin": "Nǐ de jiélùn jùyǒu gāodù zhēngyì xìng.",
+              "english": "Your conclusion is highly arguable.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5285-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "双方对比赛判罚仍有争议。",
+              "pinyin": "Shuāngfāng duì bǐsài pànfá réng yǒu zhēngyì.",
+              "english": "The two sides still disagree over the refereeing decision.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5286",
+          "hanzi": "征求",
+          "pinyin": "zhēngqiú",
+          "meaning_en": "to solicit; to seek; to request (opinions, feedback etc)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5286
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5286-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你应该向他征求意见。",
+              "pinyin": "Nǐ yīnggāi xiàng tā zhēngqiú yìjiàn.",
+              "english": "You ought to ask him for advice.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5286-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "团队征求了多位专家的意见。",
+              "pinyin": "Tuánduì zhēngqiú le duō wèi zhuānjiā de yìjiàn.",
+              "english": "The team sought the opinions of several experts.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5311",
+          "hanzi": "指责",
+          "pinyin": "zhǐzé",
+          "meaning_en": "to criticize; to find fault with; to denounce",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5311
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5311-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他们指责我没有信守诺言。",
+              "pinyin": "Tāmen zhǐzé wǒ méiyǒu xìnshǒu nuòyán.",
+              "english": "They accused me of having broken my promise.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5311-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她没有指责同事，而是主动寻找解决办法。",
+              "pinyin": "Tā méiyǒu zhǐzé tóngshì, érshì zhǔdòng xúnzhǎo jiějuébànfǎ.",
+              "english": "She sought a solution rather than blaming her colleague.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5316",
+          "hanzi": "质疑",
+          "pinyin": "zhìyí",
+          "meaning_en": "to call into question; to challenge (the truth or validity of)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5316
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5316-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你为什么质疑这个结果？",
+              "pinyin": "Nǐ wèishénme zhìyí zhège jiéguǒ?",
+              "english": "Why do you question this result?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5316-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "专家对数据的可靠性提出了质疑。",
+              "pinyin": "Zhuānjiā duìshù jù de kěkàoxìng tíchū le zhìyí.",
+              "english": "Experts questioned the reliability of the data.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5356",
+          "hanzi": "祝愿",
+          "pinyin": "zhùyuàn",
+          "meaning_en": "to wish",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5356
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5356-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我们都祝愿你早日康复。",
+              "pinyin": "Wǒmen dōu zhùyuàn nǐ zǎorìkāngfù.",
+              "english": "We all wish you a speedy recovery.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5356-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "孩子们向老师表达了诚挚的祝愿。",
+              "pinyin": "Háizimen xiàng lǎoshī biǎodá le chéngzhì de zhùyuàn.",
+              "english": "The children expressed sincere good wishes to their teacher.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5365",
+          "hanzi": "转交",
+          "pinyin": "zhuǎnjiāo",
+          "meaning_en": "to pass on to sb; to carry and give to sb else",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5365
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5365-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "麻烦把这封信转交给她。",
+              "pinyin": "Máfan bǎ zhè fēngxìn zhuǎnjiāo gěi tā.",
+              "english": "Please pass this letter on to her.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5365-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员把信件转交给了负责人。",
+              "pinyin": "Gōngzuòrényuán bǎ xìnjiàn zhuǎnjiāo gěi le fùzérén.",
+              "english": "Staff passed the letter to the person in charge.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-5382",
+          "hanzi": "自言自语",
+          "pinyin": "zìyán-zìyǔ",
+          "meaning_en": "(idiom) to talk to oneself; to think aloud; to soliloquize",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "communication-social",
+          "topic_ids": [
+            "communication-social"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 5382
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-5382-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你怎么又在自言自语？",
+              "pinyin": "Nǐ zěnme yòu zài zìyánzìyǔ?",
+              "english": "Why are you talking to yourself again?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-5382-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "老人一边翻书，一边自言自语。",
+              "pinyin": "Lǎorén yìbiān fānshū, yìbiān zìyánzìyǔ.",
+              "english": "The elderly man talked to himself while turning the pages.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 相应 (xiāngyìng)",
+        "explanation": "相应 (xiāngyìng) means “to correspond; to agree (among the part)” (verb).",
+        "example_id": "ex-5038-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 笑容 (xiàoróng)",
+        "explanation": "笑容 (xiàoróng) means “smile; smiling expression” (noun).",
+        "example_id": "ex-5053-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-5038-1",
+      "ex-5053-1",
+      "ex-5085-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 叙述?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 叙述 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 相应 (to correspond) and 笑容 (smile).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“相应”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“相应”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “xiāngyìng” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “to correspond”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "笑容",
+              "pinyin": "xiàoróng",
+              "meaning_en": "smile"
+            },
+            {
+              "id": "b",
+              "hanzi": "叙述",
+              "pinyin": "xùshù",
+              "meaning_en": "to relate (a story or information)"
+            },
+            {
+              "id": "c",
+              "hanzi": "相应",
+              "pinyin": "xiāngyìng",
+              "meaning_en": "to correspond"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "相应 (xiāngyìng) means “to correspond”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “smile”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "叙述",
+              "pinyin": "xùshù",
+              "meaning_en": "to relate (a story or information)"
+            },
+            {
+              "id": "b",
+              "hanzi": "笑容",
+              "pinyin": "xiàoróng",
+              "meaning_en": "smile"
+            },
+            {
+              "id": "c",
+              "hanzi": "相应",
+              "pinyin": "xiāngyìng",
+              "meaning_en": "to correspond"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "笑容 (xiàoróng) means “smile”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “to relate (a story or information)”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "叙述",
+              "pinyin": "xùshù",
+              "meaning_en": "to relate (a story or information)"
+            },
+            {
+              "id": "b",
+              "hanzi": "相应",
+              "pinyin": "xiāngyìng",
+              "meaning_en": "to correspond"
+            },
+            {
+              "id": "c",
+              "hanzi": "笑容",
+              "pinyin": "xiàoróng",
+              "meaning_en": "smile"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "叙述 (xùshù) means “to relate (a story or information)”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Communication & Social",
+        "context_en": "Two advanced learners review how key communication & social terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“相应”和“笑容”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “xiāngyìng” hé “xiàoróng”.",
+            "english": "Lately when discussing this topic, we often mention \"相应\" (to correspond) and \"笑容\" (smile)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“叙述”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “xùshù”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"叙述\" (to relate (a story or information)), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“研讨”和“议论”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “yántǎo” hé “yìlùn” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"研讨\" (discussion) and \"议论\" (to comment) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“影子”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “yǐngzi” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"影子\" (shadow) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 相应 / 笑容",
+          "explanation_en": "Use 在……中 / 用……来 to situate 相应 (to correspond) and 笑容 (smile) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 相应 / 笑容 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + xiāngyìng / xiàoróng + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 相应 / 笑容 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“相应”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “xiāngyìng” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"相应\" (to correspond) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“笑容”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “xiàoróng”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"笑容\" (smile), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 叙述 / 研讨",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 叙述 and 研讨 across registers.",
+          "pattern_hanzi": "不仅 + 叙述 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + xùshù + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 叙述, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“叙述”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “xùshù” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"叙述\" (to relate (a story or information)) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“研讨”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “yántǎo” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"研讨\" (discussion) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 相应, 笑容, 叙述, 研讨, and 议论.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“相应”与“笑容”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “xiāngyìng” yǔ “xiàoróng” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"相应\" and \"笑容\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 叙述 (to relate (a story or information)).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“叙述”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “xùshù” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"叙述\" (to relate (a story or information))."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 研讨 (discussion).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“研讨”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “yántǎo” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"研讨\" (discussion) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 议论 (to comment).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“议论”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “yìlùn”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"议论\" (to comment) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Communication & Social Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“相应”和“笑容”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“叙述”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “xiāngyìng” hé “xiàoróng” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “xùshù” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"相应\" and \"笑容\" is very important. Many learners initially memorize only literal meanings while overlooking how \"叙述\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“研讨”和“议论”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “yántǎo” hé “yìlùn” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"研讨\" and \"议论\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 叙述?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 研讨 and 议论 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 相应 and 笑容 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“相应”和“笑容”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “xiāngyìng” hé “xiàoróng” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"相应\" and \"笑容\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 叙述 (to relate (a story or information)).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“叙述”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “xùshù”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"叙述\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 相应 (xiāngyìng) from 笑容 (xiàoróng) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 相应 (xiāngyìng), 笑容 (xiàoróng), 叙述 (xùshù).",
+      "review": {
+        "can_do": [
+          "Use 相应 and 笑容 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 18 communication & social terms."
+        ],
+        "entry_ids": [
+          5038,
+          5053,
+          5085,
+          5114,
+          5169,
+          5188,
+          5208,
+          5246,
+          5247,
+          5282,
+          5284,
+          5285,
+          5286,
+          5311,
+          5316,
+          5356,
+          5365,
+          5382
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-communication-social-5--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-communication-social-5--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-communication-social-5--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-communication-social-5--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 相应 / 笑容",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-communication-social-5--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 叙述 / 研讨",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-communication-social-5--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-communication-social-5--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-communication-social-5--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-communication-social-5--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-communication-social-5--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-communication-social-5--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-communication-social-5--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-communication-social-5--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-communication-social-5--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 叙述?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-communication-social-5--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 相应 (to correspond) and 笑容 (smile).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-communication-social-5--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “to correspond”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-communication-social-5--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “smile”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-communication-social-5--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “to relate (a story or information)”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

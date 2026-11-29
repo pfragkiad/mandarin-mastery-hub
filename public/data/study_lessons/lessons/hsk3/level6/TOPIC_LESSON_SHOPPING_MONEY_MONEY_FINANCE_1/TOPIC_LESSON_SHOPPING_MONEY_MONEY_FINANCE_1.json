@@ -1,0 +1,1827 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-shopping-money-money-finance-1",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Money & Finance: Part 1",
+    "subtitle": "Key vocabulary including 补偿, 财产, 财富, 财务, 财物",
+    "description": "Learn to discuss money & finance in depth using 21 advanced terms such as 补偿, 财产, 财富.",
+    "slug": "hsk6-shopping-money-money-finance-1"
+  },
+  "classification": {
+    "primary_topic_id": "shopping-money",
+    "topic_ids": [
+      "shopping-money"
+    ],
+    "tags": [
+      "money",
+      "commerce",
+      "finance"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": "money-finance",
+    "subtopic_ids": [
+      "money-finance"
+    ]
+  },
+  "learning_objectives": [
+    "Recognize and use core money & finance terms: 补偿, 财产, 财富, 财务, 财物, 炒股, 充实.",
+    "Apply 出入, 储蓄, 代价, 贷款, 倒闭, 房价, 股票 accurately in formal and conversational contexts.",
+    "Integrate 汇, 汇款, 货币, 基金, 金额, 金钱, 金融 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "万": "Characters:万",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "业": "Characters:业",
+    "东": "Characters:东",
+    "两": "Characters:两",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "丰": "Characters:丰",
+    "为": "Characters:为",
+    "么": "Characters:么",
+    "乘": "Characters:乘",
+    "习": "Characters:习",
+    "乡": "Characters:乡",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "予": "Characters:予",
+    "于": "Characters:于",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "产": "Characters:产",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "代": "Characters:代",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "价": "Characters:价",
+    "企": "Characters:企",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "供": "Characters:供",
+    "依": "Characters:依",
+    "便": "Characters:便",
+    "保": "Characters:保",
+    "信": "Characters:信",
+    "修": "Characters:修",
+    "倒": "Characters:倒",
+    "健": "Characters:健",
+    "偿": "Characters:偿",
+    "储": "Characters:储",
+    "元": "Characters:元",
+    "充": "Characters:充",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "公": "Characters:公",
+    "共": "Characters:共",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "内": "Characters:内",
+    "再": "Characters:再",
+    "况": "Characters:况",
+    "准": "Characters:准",
+    "几": "Characters:几",
+    "出": "Characters:出",
+    "分": "Characters:分",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "前": "Characters:前",
+    "办": "Characters:办",
+    "加": "Characters:加",
+    "务": "Characters:务",
+    "动": "Characters:动",
+    "助": "Characters:助",
+    "势": "Characters:势",
+    "化": "Characters:化",
+    "升": "Characters:升",
+    "却": "Characters:却",
+    "原": "Characters:原",
+    "去": "Characters:去",
+    "参": "Characters:参",
+    "又": "Characters:又",
+    "友": "Characters:友",
+    "发": "Characters:发",
+    "取": "Characters:取",
+    "受": "Characters:受",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "司": "Characters:司",
+    "合": "Characters:合",
+    "同": "Characters:同",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "告": "Characters:告",
+    "和": "Characters:和",
+    "响": "Characters:响",
+    "善": "Characters:善",
+    "因": "Characters:因",
+    "国": "Characters:国",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "型": "Characters:型",
+    "基": "Characters:基",
+    "境": "Characters:境",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "太": "Characters:太",
+    "失": "Characters:失",
+    "头": "Characters:头",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妥": "Characters:妥",
+    "妨": "Characters:妨",
+    "始": "Characters:始",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "存": "Characters:存",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "完": "Characters:完",
+    "定": "Characters:定",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "富": "Characters:富",
+    "对": "Characters:对",
+    "将": "Characters:将",
+    "小": "Characters:小",
+    "少": "Characters:少",
+    "就": "Characters:就",
+    "展": "Characters:展",
+    "山": "Characters:山",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "己": "Characters:己",
+    "已": "Characters:已",
+    "币": "Characters:币",
+    "布": "Characters:布",
+    "帐": "Characters:帐",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "底": "Characters:底",
+    "度": "Characters:度",
+    "康": "Characters:康",
+    "建": "Characters:建",
+    "开": "Characters:开",
+    "式": "Characters:式",
+    "影": "Characters:影",
+    "很": "Characters:很",
+    "律": "Characters:律",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "快": "Characters:快",
+    "忽": "Characters:忽",
+    "思": "Characters:思",
+    "总": "Characters:总",
+    "息": "Characters:息",
+    "情": "Characters:情",
+    "惯": "Characters:惯",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "户": "Characters:户",
+    "房": "Characters:房",
+    "承": "Characters:承",
+    "技": "Characters:技",
+    "把": "Characters:把",
+    "投": "Characters:投",
+    "护": "Characters:护",
+    "报": "Characters:报",
+    "择": "Characters:择",
+    "按": "Characters:按",
+    "捕": "Characters:捕",
+    "损": "Characters:损",
+    "接": "Characters:接",
+    "推": "Characters:推",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "支": "Characters:支",
+    "收": "Characters:收",
+    "效": "Characters:效",
+    "文": "Characters:文",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "日": "Characters:日",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "机": "Characters:机",
+    "权": "Characters:权",
+    "村": "Characters:村",
+    "条": "Characters:条",
+    "来": "Characters:来",
+    "构": "Characters:构",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "校": "Characters:校",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "楚": "Characters:楚",
+    "欠": "Characters:欠",
+    "次": "Characters:次",
+    "款": "Characters:款",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "民": "Characters:民",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "没": "Characters:没",
+    "河": "Characters:河",
+    "法": "Characters:法",
+    "注": "Characters:注",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "涨": "Characters:涨",
+    "清": "Characters:清",
+    "溪": "Characters:溪",
+    "滥": "Characters:滥",
+    "灵": "Characters:灵",
+    "炒": "Characters:炒",
+    "点": "Characters:点",
+    "然": "Characters:然",
+    "物": "Characters:物",
+    "牲": "Characters:牲",
+    "牺": "Characters:牺",
+    "理": "Characters:理",
+    "用": "Characters:用",
+    "由": "Characters:由",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "目": "Characters:目",
+    "盲": "Characters:盲",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "知": "Characters:知",
+    "确": "Characters:确",
+    "社": "Characters:社",
+    "票": "Characters:票",
+    "私": "Characters:私",
+    "积": "Characters:积",
+    "程": "Characters:程",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "管": "Characters:管",
+    "系": "Characters:系",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "美": "Characters:美",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "股": "Characters:股",
+    "能": "Characters:能",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "蓄": "Characters:蓄",
+    "融": "Characters:融",
+    "行": "Characters:行",
+    "衔": "Characters:衔",
+    "补": "Characters:补",
+    "表": "Characters:表",
+    "被": "Characters:被",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "规": "Characters:规",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "警": "Characters:警",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "设": "Characters:设",
+    "识": "Characters:识",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "该": "Characters:该",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "诺": "Characters:诺",
+    "读": "Characters:读",
+    "课": "Characters:课",
+    "谁": "Characters:谁",
+    "谨": "Characters:谨",
+    "谷": "Characters:谷",
+    "负": "Characters:负",
+    "财": "Characters:财",
+    "责": "Characters:责",
+    "账": "Characters:账",
+    "货": "Characters:货",
+    "贷": "Characters:贷",
+    "资": "Characters:资",
+    "走": "Characters:走",
+    "起": "Characters:起",
+    "超": "Characters:超",
+    "践": "Characters:践",
+    "车": "Characters:车",
+    "辆": "Characters:辆",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "选": "Characters:选",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "醒": "Characters:醒",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "金": "Characters:金",
+    "钱": "Characters:钱",
+    "银": "Characters:银",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "门": "Characters:门",
+    "闭": "Characters:闭",
+    "问": "Characters:问",
+    "阅": "Characters:阅",
+    "际": "Characters:际",
+    "难": "Characters:难",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "项": "Characters:项",
+    "题": "Characters:题",
+    "额": "Characters:额",
+    "餐": "Characters:餐",
+    "馆": "Characters:馆",
+    "高": "Characters:高"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "21 HSK 6 words for money & finance.",
+      "focus": "Master register, collocation, and nuanced usage for 补偿, 财产, and 财富."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-3668",
+          "hanzi": "补偿",
+          "pinyin": "bǔcháng",
+          "meaning_en": "to compensate; make amends",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3668
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3668-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这次损失，我们会按规定补偿。",
+              "pinyin": "Zhè cì sǔnshī, wǒmen huì àn guīdìng bǔcháng.",
+              "english": "We'll compensate for this loss according to the rules.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3668-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公司承诺对受影响的客户给予合理补偿。",
+              "pinyin": "Gōngsī chéngnuò duì shòu yǐngxiǎng de kèhù jǐyǔ hélǐ bǔcháng.",
+              "english": "The company promised reasonable compensation to affected customers.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3697",
+          "hanzi": "财产",
+          "pinyin": "cáichǎn",
+          "meaning_en": "property; possessions",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3697
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3697-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这些都是他的个人财产。",
+              "pinyin": "Zhèxiē dōu shì tā de gèrén cáichǎn.",
+              "english": "These are all his personal possessions.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3697-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "法律保护公民依法取得的私人财产。",
+              "pinyin": "Fǎlǜ bǎohù gōngmín yīfǎ qǔdé de sīrén cáichǎn.",
+              "english": "The law protects private property legally acquired by citizens.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3698",
+          "hanzi": "财富",
+          "pinyin": "cáifù",
+          "meaning_en": "wealth; riches",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3698
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3698-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他认为健康比财富重要。",
+              "pinyin": "Tā rènwéi jiànkāng bǐ cáifù zhòngyào.",
+              "english": "He thinks health is more important than wealth.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3698-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "知识和技能同样是推动社会发展的重要财富。",
+              "pinyin": "Zhīshi hé jìnéng tóngyàng shì tuīdòng shèhuì fāzhǎn de zhòngyào cáifù.",
+              "english": "Knowledge and skills are also valuable assets driving social development.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3699",
+          "hanzi": "财务",
+          "pinyin": "cáiwù",
+          "meaning_en": "financial affairs; finance department",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3699
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3699-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "公司的财务由谁负责？",
+              "pinyin": "Gōngsī de cáiwù yóu shéi fùzé?",
+              "english": "Who's in charge of the company's finances?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3699-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "财务部门将于月底公布年度支出情况。",
+              "pinyin": "Cáiwù bùmén jiāng yú yuèdǐ gōngbù niándù zhīchū qíngkuàng.",
+              "english": "The finance department will publish the annual expenditure figures at the end of the month.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3700",
+          "hanzi": "财物",
+          "pinyin": "cáiwù",
+          "meaning_en": "money and valuables; property",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3700
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3700-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "出门时要保管好财物。",
+              "pinyin": "Chūmén shí yào bǎoguǎn hǎo cáiwù.",
+              "english": "Keep your valuables safe when you go out.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3700-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "警方提醒乘客妥善保管个人财物。",
+              "pinyin": "Jǐngfāng tíxǐng chéngkè tuǒshàn bǎoguǎn gèrén cáiwù.",
+              "english": "Police reminded passengers to safeguard their personal belongings.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3747",
+          "hanzi": "炒股",
+          "pinyin": "chǎogǔ",
+          "meaning_en": "(coll.) to speculate in stocks",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3747
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3747-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你开始学炒股了吗？",
+              "pinyin": "Nǐ kāishǐ xué chǎogǔ le ma?",
+              "english": "Have you started learning to trade stocks?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3747-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他因盲目炒股损失了积蓄。",
+              "pinyin": "Tā yīn mángmù chǎogǔ sǔnshī le jīxù.",
+              "english": "He lost his savings through reckless stock speculation.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3776",
+          "hanzi": "充实",
+          "pinyin": "chōngshí",
+          "meaning_en": "rich; full; substantial",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective",
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3776
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3776-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "最近实习很充实，学了不少东西。",
+              "pinyin": "Zuìjìn shíxí hěn chōngshí, xué le bùshǎo dōngxi.",
+              "english": "My internship has been fulfilling lately; I've learned a lot.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3776-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "丰富的实践使课程内容更加充实。",
+              "pinyin": "Fēngfù de shíjiàn shǐ kèchéng nèiróng gèngjiā chōngshí.",
+              "english": "Extensive practical work enriched the course content.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3788",
+          "hanzi": "出入",
+          "pinyin": "chūrù",
+          "meaning_en": "entrance and exit; expenditure and income; discrepancy",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3788
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3788-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里出入方便吗？",
+              "pinyin": "Zhèlǐ chūrù fāngbiàn ma?",
+              "english": "Is it easy to get in and out here?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3788-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他有权出入美国大使馆。",
+              "pinyin": "Tā yǒuquán chūrù měiguó dàshǐguǎn.",
+              "english": "He has access to the American Embassy.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3798",
+          "hanzi": "储蓄",
+          "pinyin": "chǔxù",
+          "meaning_en": "to save money (in a bank)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3798
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3798-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我想开个储蓄帐户。",
+              "pinyin": "Wǒ xiǎngkāi gè chǔxù zhànghù.",
+              "english": "I'd like to open a savings account.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3798-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她每月将部分收入存入储蓄账户。",
+              "pinyin": "Tā měiyuè jiāng bùfen shōurù cúnrù chǔxù zhànghù.",
+              "english": "She deposits part of her income in a savings account each month.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3856",
+          "hanzi": "代价",
+          "pinyin": "dàijià",
+          "meaning_en": "price; cost; consideration (in share dealing)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3856
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3856-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "修好这辆车代价太大了。",
+              "pinyin": "Xiūhǎo zhè liàng chē dàijià tài dà le.",
+              "english": "Repairing this car would cost too much.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3856-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他以牺牲自己的健康为代价完成了这项工作。",
+              "pinyin": "Tā yǐ xīshēng zìjǐ de jiànkāng wèi dàijià wánchéng le zhè xiàng gōngzuò.",
+              "english": "He did it at the expense of his health.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3859",
+          "hanzi": "贷款",
+          "pinyin": "dàikuǎn",
+          "meaning_en": "to provide a loan (e.g. bank); to raise a loan (from e.g. a bank)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3859
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3859-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你可以从银行贷款。",
+              "pinyin": "Nǐ kěyǐ cóng yínháng dàikuǎn.",
+              "english": "You can get a loan from a bank.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3859-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "他欠银行的贷款还没有还清。",
+              "pinyin": "Tā qiàn yínháng de dàikuǎn hái méiyǒu huánqīng.",
+              "english": "He has not yet repaid the loan he owes the bank.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3878",
+          "hanzi": "倒闭",
+          "pinyin": "dǎobì",
+          "meaning_en": "to go bankrupt; to close down",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3878
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3878-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "那家餐馆已经倒闭了？",
+              "pinyin": "Nà jiā cānguǎn yǐjīng dǎobì le?",
+              "english": "Has that restaurant already closed down?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3878-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "公司很快就要倒闭了。",
+              "pinyin": "Gōngsī hěn kuài jiùyào dǎobì le.",
+              "english": "The company will soon go bankrupt.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3974",
+          "hanzi": "房价",
+          "pinyin": "fángjià",
+          "meaning_en": "house price; cost of housing",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3974
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3974-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里的房价又涨了吗？",
+              "pinyin": "Zhèlǐ de fángjià yòu zhǎng le ma?",
+              "english": "Have housing prices here risen again?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3974-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "报告分析了近年的房价变化。",
+              "pinyin": "Bàogào fēnxī le jìnnián de fángjià biànhuà.",
+              "english": "The report analyzes changes in housing prices in recent years.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4077",
+          "hanzi": "股票",
+          "pinyin": "gǔpiào",
+          "meaning_en": "share certificate; stock (finance)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4077
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4077-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你买过这家公司的股票吗？",
+              "pinyin": "Nǐ mǎiguo zhè jiā gōngsī de gǔpiào ma?",
+              "english": "Have you bought shares in this company?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4077-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "投资者关注这只股票的走势。",
+              "pinyin": "Tóuzī zhě guānzhù zhè zhī gǔpiào de zǒushì.",
+              "english": "Investors watched the trend in this stock's price.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4187",
+          "hanzi": "汇",
+          "pinyin": "huì",
+          "meaning_en": "(bound form) (of water) to converge; to flow together; (bound form) to gather together; to combine; to remit; to transfer money (through a bank or post office)",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4187
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4187-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "钱汇过去了吗？",
+              "pinyin": "Qián huì guòqù le ma?",
+              "english": "Has the money been transferred?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4187-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "几条小溪在山谷中汇成河流。",
+              "pinyin": "Jǐ tiáo xiǎoxī zài shāngǔ zhōng huì chéng héliú.",
+              "english": "Several streams converge into a river in the valley.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4189",
+          "hanzi": "汇款",
+          "pinyin": "huìkuǎn",
+          "meaning_en": "to remit money",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb",
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4189
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4189-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你收到我的汇款了吗？",
+              "pinyin": "Nǐ shōudào wǒ de huìkuǎn le ma?",
+              "english": "Have you received my transfer?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4189-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "请核对收款信息后再办理汇款。",
+              "pinyin": "Qǐng héduì shōukuǎn xìnxī hòu zài bànlǐ huìkuǎn.",
+              "english": "Please verify the recipient's details before making the transfer.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4200",
+          "hanzi": "货币",
+          "pinyin": "huòbì",
+          "meaning_en": "currency; monetary; money",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4200
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4200-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是什么国家的货币？",
+              "pinyin": "Zhè shì shénme guójiā de huòbì?",
+              "english": "Which country's currency is this?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4200-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "不同国家使用不同的货币。",
+              "pinyin": "Bù tóng guójiā shǐyòng bù tóng de huòbì.",
+              "english": "Different countries use different currencies.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4209",
+          "hanzi": "基金",
+          "pinyin": "jījīn",
+          "meaning_en": "fund",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4209
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4209-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "他因滥用公共基金而被捕。",
+              "pinyin": "Tā yīn lànyòng gōnggòng jījīn ér bèibǔ.",
+              "english": "He was arrested for abusing public funds.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4209-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这项基金资助乡村学校建设。",
+              "pinyin": "Zhè xiàng jījīn zīzhù xiāngcūn xuéxiào jiànshè.",
+              "english": "This fund supports the construction of rural schools.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4300",
+          "hanzi": "金额",
+          "pinyin": "jīn’é",
+          "meaning_en": "sum of money; amount of money",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4300
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4300-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "总金额达到了两万日元。",
+              "pinyin": "Zǒng jīn’é dádào le liǎng wàn rìyuán.",
+              "english": "The sum came to over 20,000 yen.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4300-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "该项目的成本超了原定金额。",
+              "pinyin": "Gāi xiàngmù de chéngběn chāo le yuándìng jīn’é.",
+              "english": "The project's cost exceeded the original amount.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4302",
+          "hanzi": "金钱",
+          "pinyin": "jīnqián",
+          "meaning_en": "money; currency",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4302
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4302-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我知道金钱不是万能的。",
+              "pinyin": "Wǒ zhīdào jīnqián bùshi wànnéng de.",
+              "english": "I know that money isn't everything.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4302-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她失去了她的金钱，她的家人，她的朋友。",
+              "pinyin": "Tā shīqù le tā de jīnqián, tā de jiārén, tā de péngyou.",
+              "english": "She lost her money, her family, her friends.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4303",
+          "hanzi": "金融",
+          "pinyin": "jīnróng",
+          "meaning_en": "banking; finance; financial",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "shopping-money",
+          "topic_ids": [
+            "shopping-money"
+          ],
+          "primary_subtopic_id": "money-finance",
+          "subtopic_ids": [
+            "money-finance"
+          ],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4303
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4303-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你学的是金融吗？",
+              "pinyin": "Nǐ xué de shì jīnróng ma?",
+              "english": "Do you study finance?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4303-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "金融机构为小型企业提供贷款。",
+              "pinyin": "Jīnróng jīgòu wèi xiǎoxíngqǐyè tígōng dàikuǎn.",
+              "english": "Financial institutions provide loans to small businesses.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 补偿 (bǔcháng)",
+        "explanation": "补偿 (bǔcháng) means “to compensate; make amends” (verb).",
+        "example_id": "ex-3668-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 财产 (cáichǎn)",
+        "explanation": "财产 (cáichǎn) means “property; possessions” (noun).",
+        "example_id": "ex-3697-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-3668-1",
+      "ex-3697-1",
+      "ex-3698-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 财富?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 财富 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 补偿 (to compensate) and 财产 (property).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“补偿”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“补偿”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “bǔcháng” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “to compensate”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "财产",
+              "pinyin": "cáichǎn",
+              "meaning_en": "property"
+            },
+            {
+              "id": "b",
+              "hanzi": "财富",
+              "pinyin": "cáifù",
+              "meaning_en": "wealth"
+            },
+            {
+              "id": "c",
+              "hanzi": "补偿",
+              "pinyin": "bǔcháng",
+              "meaning_en": "to compensate"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "补偿 (bǔcháng) means “to compensate”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “property”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "财富",
+              "pinyin": "cáifù",
+              "meaning_en": "wealth"
+            },
+            {
+              "id": "b",
+              "hanzi": "财产",
+              "pinyin": "cáichǎn",
+              "meaning_en": "property"
+            },
+            {
+              "id": "c",
+              "hanzi": "补偿",
+              "pinyin": "bǔcháng",
+              "meaning_en": "to compensate"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "财产 (cáichǎn) means “property”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “wealth”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "财富",
+              "pinyin": "cáifù",
+              "meaning_en": "wealth"
+            },
+            {
+              "id": "b",
+              "hanzi": "补偿",
+              "pinyin": "bǔcháng",
+              "meaning_en": "to compensate"
+            },
+            {
+              "id": "c",
+              "hanzi": "财产",
+              "pinyin": "cáichǎn",
+              "meaning_en": "property"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "财富 (cáifù) means “wealth”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Money & Finance",
+        "context_en": "Two advanced learners review how key money & finance terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“补偿”和“财产”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “bǔcháng” hé “cáichǎn”.",
+            "english": "Lately when discussing this topic, we often mention \"补偿\" (to compensate) and \"财产\" (property)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“财富”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “cáifù”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"财富\" (wealth), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“财务”和“财物”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “cáiwù” hé “cáiwù” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"财务\" (financial affairs) and \"财物\" (money and valuables) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“炒股”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “chǎogǔ” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"炒股\" ((coll.) to speculate in stocks) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 补偿 / 财产",
+          "explanation_en": "Use 在……中 / 用……来 to situate 补偿 (to compensate) and 财产 (property) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 补偿 / 财产 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + bǔcháng / cáichǎn + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 补偿 / 财产 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“补偿”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “bǔcháng” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"补偿\" (to compensate) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“财产”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “cáichǎn”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"财产\" (property), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 财富 / 财务",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 财富 and 财务 across registers.",
+          "pattern_hanzi": "不仅 + 财富 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + cáifù + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 财富, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“财富”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “cáifù” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"财富\" (wealth) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“财务”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “cáiwù” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"财务\" (financial affairs) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 补偿, 财产, 财富, 财务, and 财物.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“补偿”与“财产”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “bǔcháng” yǔ “cáichǎn” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"补偿\" and \"财产\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 财富 (wealth).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“财富”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “cáifù” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"财富\" (wealth)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 财务 (financial affairs).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“财务”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “cáiwù” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"财务\" (financial affairs) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 财物 (money and valuables).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“财物”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “cáiwù”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"财物\" (money and valuables) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Money & Finance Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“补偿”和“财产”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“财富”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “bǔcháng” hé “cáichǎn” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “cáifù” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"补偿\" and \"财产\" is very important. Many learners initially memorize only literal meanings while overlooking how \"财富\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“财务”和“财物”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “cáiwù” hé “cáiwù” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"财务\" and \"财物\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 财富?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 财务 and 财物 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 补偿 and 财产 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“补偿”和“财产”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “bǔcháng” hé “cáichǎn” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"补偿\" and \"财产\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 财富 (wealth).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“财富”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “cáifù”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"财富\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 补偿 (bǔcháng) from 财产 (cáichǎn) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 补偿 (bǔcháng), 财产 (cáichǎn), 财富 (cáifù).",
+      "review": {
+        "can_do": [
+          "Use 补偿 and 财产 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 21 money & finance terms."
+        ],
+        "entry_ids": [
+          3668,
+          3697,
+          3698,
+          3699,
+          3700,
+          3747,
+          3776,
+          3788,
+          3798,
+          3856,
+          3859,
+          3878,
+          3974,
+          4077,
+          4187,
+          4189,
+          4200,
+          4209,
+          4300,
+          4302,
+          4303
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-shopping-money-money-finance-1--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-shopping-money-money-finance-1--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-shopping-money-money-finance-1--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-shopping-money-money-finance-1--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 补偿 / 财产",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-shopping-money-money-finance-1--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 财富 / 财务",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-shopping-money-money-finance-1--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-shopping-money-money-finance-1--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-shopping-money-money-finance-1--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-shopping-money-money-finance-1--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-shopping-money-money-finance-1--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-shopping-money-money-finance-1--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-shopping-money-money-finance-1--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-shopping-money-money-finance-1--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-shopping-money-money-finance-1--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 财富?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-shopping-money-money-finance-1--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 补偿 (to compensate) and 财产 (property).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-shopping-money-money-finance-1--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “to compensate”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-shopping-money-money-finance-1--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “property”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-shopping-money-money-finance-1--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “wealth”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}

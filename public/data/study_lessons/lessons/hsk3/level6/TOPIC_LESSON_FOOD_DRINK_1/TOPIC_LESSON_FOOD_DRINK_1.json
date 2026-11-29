@@ -1,0 +1,1505 @@
+{
+  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "lesson_id": "topic-hsk6-food-drink-1",
+  "lesson_type": "topic_vocabulary",
+  "lesson": {
+    "title": "Food & Cuisine: Part 1",
+    "subtitle": "Key vocabulary including 变质, 醋, 花生, 酱, 酱油",
+    "description": "Learn to discuss food & cuisine in depth using 16 advanced terms such as 变质, 醋, 花生.",
+    "slug": "hsk6-food-drink-1"
+  },
+  "classification": {
+    "primary_topic_id": "food-drink",
+    "topic_ids": [
+      "food-drink"
+    ],
+    "tags": [
+      "food",
+      "dining",
+      "cuisine"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Recognize and use core food & cuisine terms: 变质, 醋, 花生, 酱, 酱油, 酒精.",
+    "Apply 酒水, 可口, 口感, 酷, 辣椒, 烂 accurately in formal and conversational contexts.",
+    "Integrate 理, 面粉, 奶粉, 品尝 into extended explanations and discussions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.4.0",
+    "audience": "HSK 3.0 Level 6 learners with Level 1-5 foundations",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "与": "Characters:与",
+    "专": "Characters:专",
+    "且": "Characters:且",
+    "严": "Characters:严",
+    "个": "Characters:个",
+    "中": "Characters:中",
+    "为": "Characters:为",
+    "久": "Characters:久",
+    "么": "Characters:么",
+    "习": "Characters:习",
+    "书": "Characters:书",
+    "了": "Characters:了",
+    "些": "Characters:些",
+    "交": "Characters:交",
+    "人": "Characters:人",
+    "什": "Characters:什",
+    "仅": "Characters:仅",
+    "今": "Characters:今",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "以": "Characters:以",
+    "们": "Characters:们",
+    "众": "Characters:众",
+    "优": "Characters:优",
+    "会": "Characters:会",
+    "位": "Characters:位",
+    "低": "Characters:低",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "何": "Characters:何",
+    "作": "Characters:作",
+    "你": "Characters:你",
+    "使": "Characters:使",
+    "供": "Characters:供",
+    "保": "Characters:保",
+    "倒": "Characters:倒",
+    "做": "Characters:做",
+    "储": "Characters:储",
+    "儿": "Characters:儿",
+    "先": "Characters:先",
+    "免": "Characters:免",
+    "入": "Characters:入",
+    "全": "Characters:全",
+    "关": "Characters:关",
+    "其": "Characters:其",
+    "具": "Characters:具",
+    "准": "Characters:准",
+    "分": "Characters:分",
+    "切": "Characters:切",
+    "初": "Characters:初",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "刷": "Characters:刷",
+    "前": "Characters:前",
+    "加": "Characters:加",
+    "助": "Characters:助",
+    "包": "Characters:包",
+    "升": "Characters:升",
+    "单": "Characters:单",
+    "却": "Characters:却",
+    "厨": "Characters:厨",
+    "参": "Characters:参",
+    "及": "Characters:及",
+    "发": "Characters:发",
+    "变": "Characters:变",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "吃": "Characters:吃",
+    "合": "Characters:合",
+    "后": "Characters:后",
+    "吗": "Characters:吗",
+    "吧": "Characters:吧",
+    "含": "Characters:含",
+    "吸": "Characters:吸",
+    "员": "Characters:员",
+    "味": "Characters:味",
+    "和": "Characters:和",
+    "品": "Characters:品",
+    "哪": "Characters:哪",
+    "因": "Characters:因",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "堂": "Characters:堂",
+    "境": "Characters:境",
+    "增": "Characters:增",
+    "备": "Characters:备",
+    "多": "Characters:多",
+    "够": "Characters:够",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "头": "Characters:头",
+    "奶": "Characters:奶",
+    "她": "Characters:她",
+    "好": "Characters:好",
+    "如": "Characters:如",
+    "妨": "Characters:妨",
+    "子": "Characters:子",
+    "字": "Characters:字",
+    "存": "Characters:存",
+    "学": "Characters:学",
+    "它": "Characters:它",
+    "实": "Characters:实",
+    "客": "Characters:客",
+    "宴": "Characters:宴",
+    "家": "Characters:家",
+    "对": "Characters:对",
+    "少": "Characters:少",
+    "尝": "Characters:尝",
+    "就": "Characters:就",
+    "层": "Characters:层",
+    "展": "Characters:展",
+    "工": "Characters:工",
+    "差": "Characters:差",
+    "师": "Characters:师",
+    "帮": "Characters:帮",
+    "常": "Characters:常",
+    "干": "Characters:干",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "度": "Characters:度",
+    "式": "Characters:式",
+    "引": "Characters:引",
+    "当": "Characters:当",
+    "形": "Characters:形",
+    "很": "Characters:很",
+    "得": "Characters:得",
+    "微": "Characters:微",
+    "心": "Characters:心",
+    "必": "Characters:必",
+    "快": "Characters:快",
+    "忽": "Characters:忽",
+    "怎": "Characters:怎",
+    "思": "Characters:思",
+    "您": "Characters:您",
+    "惯": "Characters:惯",
+    "意": "Characters:意",
+    "感": "Characters:感",
+    "慢": "Characters:慢",
+    "我": "Characters:我",
+    "或": "Characters:或",
+    "手": "Characters:手",
+    "打": "Characters:打",
+    "扮": "Characters:扮",
+    "把": "Characters:把",
+    "择": "Characters:择",
+    "接": "Characters:接",
+    "提": "Characters:提",
+    "握": "Characters:握",
+    "搭": "Characters:搭",
+    "放": "Characters:放",
+    "效": "Characters:效",
+    "敏": "Characters:敏",
+    "文": "Characters:文",
+    "料": "Characters:料",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "无": "Characters:无",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "更": "Characters:更",
+    "最": "Characters:最",
+    "有": "Characters:有",
+    "期": "Characters:期",
+    "来": "Characters:来",
+    "析": "Characters:析",
+    "果": "Characters:果",
+    "标": "Characters:标",
+    "样": "Characters:样",
+    "核": "Characters:核",
+    "椒": "Characters:椒",
+    "楚": "Characters:楚",
+    "歌": "Characters:歌",
+    "正": "Characters:正",
+    "此": "Characters:此",
+    "段": "Characters:段",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汇": "Characters:汇",
+    "汉": "Characters:汉",
+    "汤": "Characters:汤",
+    "油": "Characters:油",
+    "法": "Characters:法",
+    "泡": "Characters:泡",
+    "注": "Characters:注",
+    "活": "Characters:活",
+    "流": "Characters:流",
+    "混": "Characters:混",
+    "添": "Characters:添",
+    "清": "Characters:清",
+    "温": "Characters:温",
+    "灵": "Characters:灵",
+    "点": "Characters:点",
+    "烂": "Characters:烂",
+    "烘": "Characters:烘",
+    "烤": "Characters:烤",
+    "焙": "Characters:焙",
+    "然": "Characters:然",
+    "牛": "Characters:牛",
+    "理": "Characters:理",
+    "生": "Characters:生",
+    "用": "Characters:用",
+    "留": "Characters:留",
+    "略": "Characters:略",
+    "的": "Characters:的",
+    "相": "Characters:相",
+    "看": "Characters:看",
+    "真": "Characters:真",
+    "确": "Characters:确",
+    "碎": "Characters:碎",
+    "碗": "Characters:碗",
+    "种": "Characters:种",
+    "积": "Characters:积",
+    "章": "Characters:章",
+    "等": "Characters:等",
+    "米": "Characters:米",
+    "粉": "Characters:粉",
+    "精": "Characters:精",
+    "糕": "Characters:糕",
+    "系": "Characters:系",
+    "索": "Characters:索",
+    "累": "Characters:累",
+    "级": "Characters:级",
+    "线": "Characters:线",
+    "练": "Characters:练",
+    "细": "Characters:细",
+    "经": "Characters:经",
+    "结": "Characters:结",
+    "给": "Characters:给",
+    "续": "Characters:续",
+    "者": "Characters:者",
+    "而": "Characters:而",
+    "耐": "Characters:耐",
+    "肉": "Characters:肉",
+    "肴": "Characters:肴",
+    "能": "Characters:能",
+    "脆": "Characters:脆",
+    "腐": "Characters:腐",
+    "自": "Characters:自",
+    "致": "Characters:致",
+    "花": "Characters:花",
+    "若": "Characters:若",
+    "苹": "Characters:苹",
+    "茶": "Characters:茶",
+    "菜": "Characters:菜",
+    "蛋": "Characters:蛋",
+    "衔": "Characters:衔",
+    "表": "Characters:表",
+    "装": "Characters:装",
+    "要": "Characters:要",
+    "见": "Characters:见",
+    "观": "Characters:观",
+    "角": "Characters:角",
+    "解": "Characters:解",
+    "认": "Characters:认",
+    "讨": "Characters:讨",
+    "记": "Characters:记",
+    "论": "Characters:论",
+    "词": "Characters:词",
+    "话": "Characters:话",
+    "语": "Characters:语",
+    "误": "Characters:误",
+    "说": "Characters:说",
+    "读": "Characters:读",
+    "调": "Characters:调",
+    "谨": "Characters:谨",
+    "象": "Characters:象",
+    "质": "Characters:质",
+    "起": "Characters:起",
+    "身": "Characters:身",
+    "轻": "Characters:轻",
+    "辣": "Characters:辣",
+    "达": "Characters:达",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "远": "Characters:远",
+    "连": "Characters:连",
+    "适": "Characters:适",
+    "选": "Characters:选",
+    "道": "Characters:道",
+    "避": "Characters:避",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "配": "Characters:配",
+    "酒": "Characters:酒",
+    "酥": "Characters:酥",
+    "酱": "Characters:酱",
+    "酷": "Characters:酷",
+    "醋": "Characters:醋",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "锅": "Characters:锅",
+    "键": "Characters:键",
+    "长": "Characters:长",
+    "问": "Characters:问",
+    "阅": "Characters:阅",
+    "际": "Characters:际",
+    "降": "Characters:降",
+    "难": "Characters:难",
+    "雨": "Characters:雨",
+    "非": "Characters:非",
+    "面": "Characters:面",
+    "题": "Characters:题",
+    "风": "Characters:风",
+    "食": "Characters:食",
+    "饭": "Characters:饭",
+    "饮": "Characters:饮",
+    "饼": "Characters:饼",
+    "高": "Characters:高",
+    "鸡": "Characters:鸡"
+  },
+  "sections": {
+    "overview": {
+      "topic_description": "16 HSK 6 words for food & cuisine.",
+      "focus": "Master register, collocation, and nuanced usage for 变质, 醋, and 花生."
+    },
+    "vocabulary": {
+      "items": [
+        {
+          "id": "w-3657",
+          "hanzi": "变质",
+          "pinyin": "biànzhì",
+          "meaning_en": "to spoil; deteriorate",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3657
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3657-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "牛奶放久了会变质。",
+              "pinyin": "Niúnǎi fàng jiǔ le huì biànzhì.",
+              "english": "Milk spoils if you leave it too long.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3657-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "食品若储存不当，可能提前变质。",
+              "pinyin": "Shípǐn ruò chǔ cún bùdàng, kěnéng tíqián biànzhì.",
+              "english": "Food may spoil prematurely if stored improperly.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-3826",
+          "hanzi": "醋",
+          "pinyin": "cù",
+          "meaning_en": "vinegar; jealousy (in love rivalry)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 3826
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-3826-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "面里要加醋吗？",
+              "pinyin": "Miàn lǐ yào jiā cù ma?",
+              "english": "Would you like vinegar in your noodles?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-3826-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "适量的醋能增添菜肴的风味。",
+              "pinyin": "Shìliàng de cù néng zēngtiān càiyáo de fēngwèi.",
+              "english": "A little vinegar can enhance a dish's flavor.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4162",
+          "hanzi": "花生",
+          "pinyin": "huāshēng",
+          "meaning_en": "peanut",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4162
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4162-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "我对花生过敏。",
+              "pinyin": "Wǒ duì huāshēng guòmǐn.",
+              "english": "I'm allergic to peanuts.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4162-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "包装清楚标注了食品含有花生。",
+              "pinyin": "Bāozhuāng qīngchu biāozhù le shípǐn hányǒu huāshēng.",
+              "english": "The packaging clearly stated that the food contained peanuts.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4268",
+          "hanzi": "酱",
+          "pinyin": "jiàng",
+          "meaning_en": "thick paste of fermented soybean; marinated in soy paste; paste",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4268
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4268-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这是什么酱？",
+              "pinyin": "Zhè shì shénme jiàng?",
+              "english": "What sauce is this?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4268-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "厨师在烤肉上刷了一层酱。",
+              "pinyin": "Chúshī zài kǎoròu shàng shuā le yīcéng jiàng.",
+              "english": "The chef brushed a layer of sauce onto the grilled meat.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4269",
+          "hanzi": "酱油",
+          "pinyin": "jiàngyóu",
+          "meaning_en": "soy sauce",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4269
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4269-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "把米饭和鸡蛋及酱油混一下。",
+              "pinyin": "Bǎ mǐfàn hé jīdàn jí jiàngyóu hùnyī xià.",
+              "english": "Mix the rice, egg and soy sauce.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4269-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她在汤中加入少量酱油调味。",
+              "pinyin": "Tā zài tāng zhōng jiārù shǎoliàng jiàngyóu tiáowèi.",
+              "english": "She added a little soy sauce to season the soup.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4332",
+          "hanzi": "酒精",
+          "pinyin": "jiǔjīng",
+          "meaning_en": "(coll.) ethanol; ethyl alcohol",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4332
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4332-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个饮料含酒精吗？",
+              "pinyin": "Zhège yǐnliào hán jiǔjīng ma?",
+              "english": "Does this drink contain alcohol?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4332-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "工作人员核对了酒精含量。",
+              "pinyin": "Gōngzuò rényuán hé duì le jiǔjīng hánliàng.",
+              "english": "Staff checked the alcohol content.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4333",
+          "hanzi": "酒水",
+          "pinyin": "jiǔshuǐ",
+          "meaning_en": "alcoholic and non-alcoholic beverages (e.g. on a menu)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4333
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4333-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这里的酒水单能给我看看吗？",
+              "pinyin": "Zhèlǐ de jiǔshuǐ dānnéng gěi wǒ kànkàn ma?",
+              "english": "May I see the drinks menu here?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4333-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "宴会提供多种酒水和饮料。",
+              "pinyin": "Yànhuì tígōng duōzhǒng jiǔshuǐ hé yǐnliào.",
+              "english": "The banquet offers a variety of alcoholic and nonalcoholic drinks.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4383",
+          "hanzi": "可口",
+          "pinyin": "kěkǒu",
+          "meaning_en": "tasty; to taste good",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4383
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4383-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这些点心真可口。",
+              "pinyin": "Zhèxiē diǎnxin zhēn kěkǒu.",
+              "english": "These snacks are delicious.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4383-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "食堂为师生准备了可口的饭菜。",
+              "pinyin": "Shítáng wéishī shēng zhǔnbèi le kěkǒu de fàncài.",
+              "english": "The cafeteria prepared tasty meals for teachers and students.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4393",
+          "hanzi": "口感",
+          "pinyin": "kǒugǎn",
+          "meaning_en": "mouthfeel; texture (of food)",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4393
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4393-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个面包口感怎么样？",
+              "pinyin": "Zhège miànbāo kǒugǎn zěnmeyàng?",
+              "english": "What's the texture of this bread like?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4393-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "低温烘焙保留了饼干酥脆的口感。",
+              "pinyin": "Dīwēn hōngbèi bǎoliú le bǐnggān sūcuì de kǒugǎn.",
+              "english": "Low-temperature baking preserved the biscuits' crisp texture.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4399",
+          "hanzi": "酷",
+          "pinyin": "kù",
+          "meaning_en": "ruthless; strong (e.g. of wine); (loanword) cool",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4399
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4399-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "你这身打扮真酷。",
+              "pinyin": "Nǐ zhè shēn dǎban zhēn kù.",
+              "english": "Your outfit looks really cool.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4399-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "这位歌手以酷的形象吸引了年轻观众。",
+              "pinyin": "Zhèwèi gēshǒu yǐ kù de xíngxiàng xīyǐn le niánqīng guānzhòng.",
+              "english": "The singer's cool image attracted young audiences.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4411",
+          "hanzi": "辣椒",
+          "pinyin": "làjiāo",
+          "meaning_en": "hot pepper; chili",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4411
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4411-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "您吃不吃辣椒？",
+              "pinyin": "Nín chī bù chī làjiāo?",
+              "english": "Do you want pepper on it?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4411-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "厨师切碎辣椒后加入锅中。",
+              "pinyin": "Chúshī qiēsuì làjiāo hòujiā rù guō zhōng.",
+              "english": "The chef chopped the chili peppers and added them to the pot.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4419",
+          "hanzi": "烂",
+          "pinyin": "làn",
+          "meaning_en": "soft; mushy; well-cooked and soft; rotten",
+          "primary_pos_id": "adjective",
+          "pos_ids": [
+            "adjective"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4419
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4419-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "这个苹果烂了。",
+              "pinyin": "Zhège píngguǒ làn le.",
+              "english": "This apple has gone rotten.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4419-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "连续降雨使部分果实腐烂。",
+              "pinyin": "Liánxù jiàngyǔ shǐ bùfen guǒshí fǔ làn.",
+              "english": "Continuous rain caused some of the fruit to rot.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4430",
+          "hanzi": "理",
+          "pinyin": "lǐ",
+          "meaning_en": "texture; grain (of wood); inner essence",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun",
+            "verb"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4430
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4430-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "别理他，先吃饭。",
+              "pinyin": "Bié lǐ tā, xiān chīfàn.",
+              "english": "Ignore him and eat first.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4430-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她耐心地理清了全部线索。",
+              "pinyin": "Tā nàixīn dìlǐ qīng le quánbù xiànsuǒ.",
+              "english": "She patiently sorted out all the clues.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4512",
+          "hanzi": "面粉",
+          "pinyin": "miànfěn",
+          "meaning_en": "flour",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4512
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4512-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "做这个蛋糕要多少面粉？",
+              "pinyin": "Zuò zhège dàngāo yào duōshao miànfěn?",
+              "english": "How much flour does this cake need?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4512-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "她把面粉慢慢倒入碗中。",
+              "pinyin": "Tā bǎ miànfěn mànmàn dàorù wǎn zhōng.",
+              "english": "She slowly poured the flour into the bowl.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4542",
+          "hanzi": "奶粉",
+          "pinyin": "nǎifěn",
+          "meaning_en": "powdered milk",
+          "primary_pos_id": "noun",
+          "pos_ids": [
+            "noun"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4542
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4542-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "奶粉放在哪儿了？",
+              "pinyin": "Nǎifěn fàng zài nǎr le?",
+              "english": "Where did you put the powdered milk?",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4542-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "包装注明了奶粉的保存方法。",
+              "pinyin": "Bāozhuāng zhùmíng le nǎifěn de bǎocún fāngfǎ.",
+              "english": "The packaging states how to store the powdered milk.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        },
+        {
+          "id": "w-4596",
+          "hanzi": "品尝",
+          "pinyin": "pǐncháng",
+          "meaning_en": "to have a taste of; to sample",
+          "primary_pos_id": "verb",
+          "pos_ids": [
+            "verb"
+          ],
+          "primary_topic_id": "food-drink",
+          "topic_ids": [
+            "food-drink"
+          ],
+          "primary_subtopic_id": null,
+          "subtopic_ids": [],
+          "learning_role": "introduced",
+          "syllabus_refs": [
+            {
+              "curriculum_id": "hsk3-2025",
+              "entry_id": 4596
+            }
+          ],
+          "examples": [
+            {
+              "id": "ex-4596-1",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "hanzi": "快来品尝一下我做的点心。",
+              "pinyin": "Kuài lái pǐncháng yíxià wǒ zuò de diǎnxin.",
+              "english": "Come taste the pastries I made.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            },
+            {
+              "id": "ex-4596-2",
+              "style": "written",
+              "register": "plain_written",
+              "hanzi": "客人细细品尝新泡好的茶。",
+              "pinyin": "Kèrén xìxì pǐncháng xīnpào hǎo de chá.",
+              "english": "The guest carefully tasted the freshly brewed tea.",
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+            }
+          ]
+        }
+      ],
+      "related_entries": []
+    },
+    "grammar_points": [
+      {
+        "id": "gp-1",
+        "title": "Using 变质 (biànzhì)",
+        "explanation": "变质 (biànzhì) means “to spoil; deteriorate” (verb).",
+        "example_id": "ex-3657-1"
+      },
+      {
+        "id": "gp-2",
+        "title": "Using 醋 (cù)",
+        "explanation": "醋 (cù) means “vinegar; jealousy (in love rivalry)” (noun).",
+        "example_id": "ex-3826-1"
+      }
+    ],
+    "featured_example_ids": [
+      "ex-3657-1",
+      "ex-3826-1",
+      "ex-4162-1"
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "applied-reading",
+          "kind": "comprehension",
+          "prompt": "What do many learners overlook when they first study words like 花生?",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "They often memorize only literal meanings and overlook how the word collocates in specific contexts.",
+          "explanation": "Paragraph 1 notes that learners often overlook how 花生 collocates in specific contexts."
+        },
+        {
+          "id": "applied-production",
+          "kind": "production",
+          "prompt": "Write a natural sentence using 变质 (to spoil) and 醋 (vinegar).",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "在正式讨论里，人们常用“变质”来说明核心问题。",
+          "explanation": "Sample: 在正式讨论里，人们常用“变质”来说明核心问题。 (Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “biànzhì” lái shuōmíng héxīn wèntí.)"
+        },
+        {
+          "id": "recall-1",
+          "kind": "selection",
+          "prompt": "Which item means “to spoil”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "醋",
+              "pinyin": "cù",
+              "meaning_en": "vinegar"
+            },
+            {
+              "id": "b",
+              "hanzi": "花生",
+              "pinyin": "huāshēng",
+              "meaning_en": "peanut"
+            },
+            {
+              "id": "c",
+              "hanzi": "变质",
+              "pinyin": "biànzhì",
+              "meaning_en": "to spoil"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "变质 (biànzhì) means “to spoil”."
+        },
+        {
+          "id": "recall-2",
+          "kind": "selection",
+          "prompt": "Which item means “vinegar”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "花生",
+              "pinyin": "huāshēng",
+              "meaning_en": "peanut"
+            },
+            {
+              "id": "b",
+              "hanzi": "醋",
+              "pinyin": "cù",
+              "meaning_en": "vinegar"
+            },
+            {
+              "id": "c",
+              "hanzi": "变质",
+              "pinyin": "biànzhì",
+              "meaning_en": "to spoil"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "醋 (cù) means “vinegar”."
+        },
+        {
+          "id": "recall-3",
+          "kind": "selection",
+          "prompt": "Which item means “peanut”?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "花生",
+              "pinyin": "huāshēng",
+              "meaning_en": "peanut"
+            },
+            {
+              "id": "b",
+              "hanzi": "变质",
+              "pinyin": "biànzhì",
+              "meaning_en": "to spoil"
+            },
+            {
+              "id": "c",
+              "hanzi": "醋",
+              "pinyin": "cù",
+              "meaning_en": "vinegar"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "花生 (huāshēng) means “peanut”."
+        }
+      ]
+    },
+    "teaching_plan": {
+      "dialogue": {
+        "title": "Discussing Food & Cuisine",
+        "context_en": "Two advanced learners review how key food & cuisine terms appear in natural discussion.",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "最近我们讨论这个专题时，经常提到“变质”和“醋”。",
+            "pinyin": "Zuìjìn wǒmen tǎolùn zhège zhuāntí shí, jīngcháng tí dào “biànzhì” hé “cù”.",
+            "english": "Lately when discussing this topic, we often mention \"变质\" (to spoil) and \"醋\" (vinegar)."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "确实如此，如果不了解“花生”，就很难把握其中的重点。",
+            "pinyin": "Quèshí rúcǐ, rúguǒ bù liǎojiě “huāshēng”, jiù hěn nán bǎwò qízhōng de zhòngdiǎn.",
+            "english": "Indeed, without understanding \"花生\" (peanut), it is hard to grasp the key point."
+          },
+          {
+            "speaker": "A",
+            "hanzi": "在实际表达中，把“酱”和“酱油”结合起来会更地道。",
+            "pinyin": "Zài shíjì biǎodá zhōng, bǎ “jiàng” hé “jiàngyóu” jiéhé qǐlái huì gèng dìdào.",
+            "english": "In real expression, combining \"酱\" (thick paste of fermented soybean) and \"酱油\" (soy sauce) sounds more natural."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好，那我们多结合具体语境，练习使用“酒精”等词语吧。",
+            "pinyin": "Hǎo, nà wǒmen duō jiéhé jùtǐ yǔjìng, liànxí shǐyòng “jiǔjīng” děng cíyǔ ba.",
+            "english": "Great, let us practice using \"酒精\" ((coll.) ethanol) and related terms in concrete contexts."
+          }
+        ]
+      },
+      "patterns": [
+        {
+          "id": "pattern-1",
+          "title": "Framing key concepts: 变质 / 醋",
+          "explanation_en": "Use 在……中 / 用……来 to situate 变质 (to spoil) and 醋 (vinegar) in formal explanation.",
+          "pattern_hanzi": "在 + <Context> + 中，用 + 变质 / 醋 + 来 + <Verb>",
+          "pattern_pinyin": "zài + <Context> + zhōng, yòng + biànzhì / cù + lái + <Verb>",
+          "pattern_pseudo_translation": "in + <Context>, use + 变质 / 醋 + to + <Verb>",
+          "examples": [
+            {
+              "hanzi": "在正式讨论里，人们常用“变质”来说明核心问题。",
+              "pinyin": "Zài zhèngshì tǎolùn lǐ, rénmen cháng yòng “biànzhì” lái shuōmíng héxīn wèntí.",
+              "english": "In formal discussions, people often use \"变质\" (to spoil) to explain the core issue."
+            },
+            {
+              "hanzi": "只要准确理解“醋”，这段话的意思就很清楚了。",
+              "pinyin": "Zhǐyào zhǔnquè lǐjiě “cù”, zhè duàn huà de yìsi jiù hěn qīngchu le.",
+              "english": "As long as you accurately understand \"醋\" (vinegar), this passage becomes clear."
+            }
+          ]
+        },
+        {
+          "id": "pattern-2",
+          "title": "Evaluating & contrasting: 花生 / 酱",
+          "explanation_en": "Use 不仅……而且…… and 无论……都…… to highlight the role of 花生 and 酱 across registers.",
+          "pattern_hanzi": "不仅 + 花生 + ，而且 + <Clause> ； 无论 + <A> + 还是 + <B> + 都 + <Result>",
+          "pattern_pinyin": "bùjǐn + huāshēng + , érqiě + <Clause> ; wúlùn + <A> + háishi + <B> + dōu + <Result>",
+          "pattern_pseudo_translation": "not only + 花生, but also + <Clause>; whether + <A> + or + <B> + always + <Result>",
+          "examples": [
+            {
+              "hanzi": "从这个角度看，“花生”不仅常见，而且表达效果很好。",
+              "pinyin": "Cóng zhège jiǎodù kàn, “huāshēng” bùjǐn chángjiàn, érqiě biǎodá xiàoguǒ hěn hǎo.",
+              "english": "From this perspective, \"花生\" (peanut) is not only common but also expressive."
+            },
+            {
+              "hanzi": "无论口头还是书面，灵活运用“酱”都能提升表达水平。",
+              "pinyin": "Wúlùn kǒutóu háishi shūmiàn, línghuó yùnyòng “jiàng” dōu néng tíshēng biǎodá shuǐpíng.",
+              "english": "Whether spoken or written, using \"酱\" (thick paste of fermented soybean) flexibly elevates your expression."
+            }
+          ]
+        }
+      ],
+      "guided_building": {
+        "instruction_en": "Practice using 变质, 醋, 花生, 酱, and 酱油.",
+        "model": {
+          "hanzi": "在今天的交流中，我们重点分析了“变质”与“醋”的关系。",
+          "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “biànzhì” yǔ “cù” de guānxi.",
+          "english": "In today’s exchange, we focused on analyzing the relationship between \"变质\" and \"醋\"."
+        },
+        "substitutions": [
+          {
+            "id": "sub-1",
+            "cue_en": "Replace the focus with 花生 (peanut).",
+            "model_answer": {
+              "hanzi": "在今天的交流中，我们重点分析了“花生”的实际作用。",
+              "pinyin": "Zài jīntiān de jiāoliú zhōng, wǒmen zhòngdiǎn fēnxī le “huāshēng” de shíjì zuòyòng.",
+              "english": "In today’s exchange, we focused on analyzing the practical role of \"花生\" (peanut)."
+            }
+          },
+          {
+            "id": "sub-2",
+            "cue_en": "State everyone’s consensus about 酱 (thick paste of fermented soybean).",
+            "model_answer": {
+              "hanzi": "大家一致认为，“酱”对长远发展非常关键。",
+              "pinyin": "Dàjiā yízhì rènwéi, “jiàng” duì chángyuǎn fāzhǎn fēicháng guānjiàn.",
+              "english": "Everyone agreed that \"酱\" (thick paste of fermented soybean) is crucial for long-term development."
+            }
+          },
+          {
+            "id": "sub-3",
+            "cue_en": "Express a condition using 酱油 (soy sauce).",
+            "model_answer": {
+              "hanzi": "如果能够合理把握“酱油”，就能避免不必要的误解。",
+              "pinyin": "Rúguǒ nénggòu hélǐ bǎwò “jiàngyóu”, jiù néng bìmiǎn bù bìyào de wùjiě.",
+              "english": "If we can handle \"酱油\" (soy sauce) appropriately, we can avoid unnecessary misunderstandings."
+            }
+          }
+        ]
+      },
+      "reading": {
+        "title": "Mastering Food & Cuisine Vocabulary in Context",
+        "paragraphs": [
+          {
+            "hanzi": "在学习汉语高级词汇时，理解“变质”和“醋”的细微差别非常重要。很多学习者最初只记住字面意思，却忽略了“花生”在具体语境中的搭配习惯。",
+            "pinyin": "Zài xuéxí Hànyǔ gāojí cíhuì shí, lǐjiě “biànzhì” hé “cù” de xìwēi chābié fēicháng zhòngyào. Hěnduō xuéxízhě zuìchū zhǐ jìzhù zìmiàn yìsi, què hūlüè le “huāshēng” zài jùtǐ yǔjìng zhōng de dāpèi xíguàn.",
+            "english": "When learning advanced Chinese vocabulary, understanding the subtle differences between \"变质\" and \"醋\" is very important. Many learners initially memorize only literal meanings while overlooking how \"花生\" collocates in specific contexts."
+          },
+          {
+            "hanzi": "因此，阅读文章或参与讨论时，不妨留意“酱”和“酱油”是如何衔接前后句子的。长期积累下来，表达自然会更加准确、得体。",
+            "pinyin": "Yīncǐ, yuèdú wénzhāng huò cānyù tǎolùn shí, bùfáng liúyì “jiàng” hé “jiàngyóu” shì rúhé xiánjiē qiánhòu jùzi de. Chángqī jīlěi xiàlái, biǎodá zìrán huì gèngjiā zhǔnquè, détǐ.",
+            "english": "Therefore, when reading articles or joining discussions, pay attention to how \"酱\" and \"酱油\" connect preceding and following sentences. Over time, your expression will naturally become more accurate and appropriate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "read-1",
+            "prompt_en": "What do many learners overlook when they first study words like 花生?",
+            "answer_en": "They often memorize only literal meanings and overlook how the word collocates in specific contexts."
+          },
+          {
+            "id": "read-2",
+            "prompt_en": "What should learners pay attention to when encountering 酱 and 酱油 in reading or discussion?",
+            "answer_en": "How they link preceding and following sentences so expression becomes more accurate and appropriate."
+          }
+        ]
+      },
+      "speaking_tasks": [
+        {
+          "id": "speak-1",
+          "scenario_en": "Explain in 1-2 sentences why 变质 and 醋 are useful in this topic.",
+          "model_answer": {
+            "hanzi": "我认为在相关讨论中，“变质”和“醋”最能帮助我们把问题说清楚。",
+            "pinyin": "Wǒ rènwéi zài xiāngguān tǎolùn zhōng, “biànzhì” hé “cù” zuì néng bāngzhù wǒmen bǎ wèntí shuō qīngchu.",
+            "english": "I think in relevant discussions, \"变质\" and \"醋\" best help us explain the issue clearly."
+          }
+        },
+        {
+          "id": "speak-2",
+          "scenario_en": "Give a formal opinion using 花生 (peanut).",
+          "model_answer": {
+            "hanzi": "如果要在正式场合表达看法，我会优先选择“花生”，因为它的语气更加严谨。",
+            "pinyin": "Rúguǒ yào zài zhèngshì chǎnghé biǎodá kànfǎ, wǒ huì yōuxiān xuǎnzé “huāshēng”, yīnwèi tā de yǔqì gèngjiā yánjǐn.",
+            "english": "If I need to express an opinion on a formal occasion, I would choose \"花生\" first because its tone is more rigorous."
+          }
+        }
+      ],
+      "common_pitfall": "At HSK Level 6, pay attention to register and collocation: distinguish 变质 (biànzhì) from 醋 (cù) by checking whether the context is formal written prose or everyday speech.",
+      "pronunciation_focus": "Maintain clear tone contours across multi-syllable compounds such as 变质 (biànzhì), 醋 (cù), 花生 (huāshēng).",
+      "review": {
+        "can_do": [
+          "Use 变质 and 醋 accurately in formal and spoken contexts.",
+          "Distinguish collocations and registers across 16 food & cuisine terms."
+        ],
+        "entry_ids": [
+          3657,
+          3826,
+          4162,
+          4268,
+          4269,
+          4332,
+          4333,
+          4383,
+          4393,
+          4399,
+          4411,
+          4419,
+          4430,
+          4512,
+          4542,
+          4596
+        ]
+      },
+      "vocabulary_display": "reference_only"
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "topic-hsk6-food-drink-1--section--dialogue",
+        "section_key": "dialogue",
+        "title": "Conversation",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-food-drink-1--dialogue",
+            "kind": "section",
+            "label": "Understand the model conversation",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-food-drink-1--section--patterns",
+        "section_key": "patterns",
+        "title": "Grammar & usage patterns",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-food-drink-1--pattern-pattern-1",
+            "kind": "section",
+            "label": "Understand: Framing key concepts: 变质 / 醋",
+            "optional": false,
+            "target_id": "pattern-1"
+          },
+          {
+            "id": "topic-hsk6-food-drink-1--pattern-pattern-2",
+            "kind": "section",
+            "label": "Understand: Evaluating & contrasting: 花生 / 酱",
+            "optional": false,
+            "target_id": "pattern-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-food-drink-1--section--guided_building",
+        "section_key": "guided_building",
+        "title": "Guided sentence building",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-food-drink-1--guided",
+            "kind": "section",
+            "label": "Practice building sentences from the model",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-food-drink-1--section--reading",
+        "section_key": "reading",
+        "title": "Reading",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-food-drink-1--reading",
+            "kind": "section",
+            "label": "Read the passage and check your understanding",
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-food-drink-1--section--speaking_tasks",
+        "section_key": "speaking_tasks",
+        "title": "Speaking",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-food-drink-1--speaking-speak-1",
+            "kind": "section",
+            "label": "Speak aloud: task 1",
+            "optional": false,
+            "target_id": "speak-1"
+          },
+          {
+            "id": "topic-hsk6-food-drink-1--speaking-speak-2",
+            "kind": "section",
+            "label": "Speak aloud: task 2",
+            "optional": false,
+            "target_id": "speak-2"
+          }
+        ]
+      },
+      {
+        "id": "topic-hsk6-food-drink-1--section--practice",
+        "section_key": "practice",
+        "title": "Check your understanding",
+        "checkpoints": [
+          {
+            "id": "topic-hsk6-food-drink-1--practice-applied-reading",
+            "kind": "practice",
+            "label": "What do many learners overlook when they first study words like 花生?",
+            "optional": false,
+            "target_id": "applied-reading"
+          },
+          {
+            "id": "topic-hsk6-food-drink-1--practice-applied-production",
+            "kind": "practice",
+            "label": "Write a natural sentence using 变质 (to spoil) and 醋 (vinegar).",
+            "optional": false,
+            "target_id": "applied-production"
+          },
+          {
+            "id": "topic-hsk6-food-drink-1--practice-recall-1",
+            "kind": "practice",
+            "label": "Which item means “to spoil”?",
+            "optional": true,
+            "target_id": "recall-1"
+          },
+          {
+            "id": "topic-hsk6-food-drink-1--practice-recall-2",
+            "kind": "practice",
+            "label": "Which item means “vinegar”?",
+            "optional": true,
+            "target_id": "recall-2"
+          },
+          {
+            "id": "topic-hsk6-food-drink-1--practice-recall-3",
+            "kind": "practice",
+            "label": "Which item means “peanut”?",
+            "optional": true,
+            "target_id": "recall-3"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 20
+}
