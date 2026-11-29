@@ -48,6 +48,9 @@ const Ctx = stableContext<HintsContext | null>('lessonHints', null);
 export const useLessonHints = () => useContext(Ctx);
 
 const HAN_CHAR = /^\p{Script=Han}$/u;
+// Only one quick-card popup may be open across the whole page, even when
+// nested/sibling LessonHintsProviders (detail heading + In a word) coexist.
+let activeHintClose: (() => void) | null = null;
 
 export function LessonHintsProvider({ enabled, backLabel = 'Lesson', characterRefs, children }: { enabled: boolean; backLabel?: string; characterRefs?: Record<string, string> | undefined; children: ReactNode }) {
   const { items } = useWorkspace();
@@ -55,10 +58,16 @@ export function LessonHintsProvider({ enabled, backLabel = 'Lesson', characterRe
   const anchorRef = useRef<HTMLElement | null>(null);
   // Shared words-first rule (use-sentence-words.ts), identical to detail-card sentences.
   const { wordFor, wordsFor, wordsMatching } = useSentenceWords();
-  const close = useCallback(() => setState(null), []);
-  const open = useCallback((el: HTMLElement, glyph: string, word: HintWord | null) => {
-    setState(current => current?.el === el ? null : { el, glyph, word });
+  const close = useCallback(() => {
+    if (activeHintClose === close) activeHintClose = null;
+    setState(null);
   }, []);
+  const open = useCallback((el: HTMLElement, glyph: string, word: HintWord | null) => {
+    if (activeHintClose && activeHintClose !== close) activeHintClose();
+    activeHintClose = close;
+    setState(current => current?.el === el ? null : { el, glyph, word });
+  }, [close]);
+  useEffect(() => () => { if (activeHintClose === close) activeHintClose = null; }, [close]);
   // Mark the open character (ring stays while its card is open).
   useEffect(() => {
     if (!state) return;
