@@ -8,7 +8,7 @@ import { isLastShownFace, nextFaceView, type Face, type FaceView } from '@/lib/f
  * group `label`, and `size`: 'toolbar' (the grid tools row, the lesson sidebar and the phone
  * bottom sheets — one look, sized per Compact/Comfortable like the row's outline buttons) or
  * 'sheet' (legacy full width with 42px touch targets, kept for any sheet that wants it).
- * Each surface keeps its own saved choice; only the control and its rules are shared.
+ * All surfaces read and write the same root preferences; navigation cannot restore local copies.
  * The last shown face cannot be switched off (nextFaceView), so a page never goes blank; its
  * button stays focusable and says why in its title.
  */
@@ -36,7 +36,7 @@ export function FaceToggles({ view, onChange, label, size = 'sheet' }: { view: F
  * FaceToggles in lessons and the grids. Inputs: `checked`, `onChange`, `size`: 'toolbar'
  * (switch + one-line label, no frame — the grid tools row and the lesson sidebar share it)
  * or 'sheet' (a phone sheet row: label left, switch right, as in the other sheet rows).
- * Each surface keeps its own saved switch (lessons `lessonHints`, grids `gridHints`).
+ * All surfaces share the universal `gridHints` preference.
  * "Glyph", not "character": the ring also lands on components and radicals, which are not
  * characters. The label names the payoff (a quick card opens), not the gesture, because the
  * switch also decides whether a tapped glyph reveals its other records (character / component / radical).

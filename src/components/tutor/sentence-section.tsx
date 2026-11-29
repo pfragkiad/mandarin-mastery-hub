@@ -145,7 +145,7 @@ export function TileExamplesLink({ hanzi }: { hanzi: string }) {
 /**
  * Detail-card headings, sentences and example grids get the same quick-card popups as the
  * Glyphs/Vocabulary grids (governed by the remembered `gridHints` "Glyph quick cards"
- * switch, absent = off), independent of the lessons-only `lessonHints` preference. Inside a
+ * switch, absent = off), shared with lessons. Inside a
  * lesson (a provider already above) nothing is added, so there is never a second popup.
  * Word/phrase detail cards wrap their whole content in it (word-card.tsx) so the heading's
  * characters and the sentences share that one popup.

@@ -22,7 +22,7 @@ import { UsageLabel } from './usage-label';
  * card, and — when the clicked character sits inside a recorded word — that exact word).
  *
  * - LessonHintsProvider (lesson-page.tsx) owns the one shared popup and the on/off state
- *   (the remembered `lessonHints` preference, toggled live from the lesson's side column).
+ *   (the universal `gridHints` preference, toggled live from the lesson's side column).
  *   A single Popover is anchored to whichever character was clicked (virtual anchor), so
  *   hundreds of characters never each mount their own popup. The open character is marked
  *   with data-hint-active directly on its element, so opening/closing never re-renders text.
