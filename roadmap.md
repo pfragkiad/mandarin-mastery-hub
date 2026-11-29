@@ -1,3 +1,7 @@
+# Show all wait cursor
+- [x] Share one wait-cursor policy so the "Show all …" skeleton spells show the hourglass, and reuse it in the filter forms.
+- [x] Hook and grid tests pass; live preview showed `cursor: wait` while the placeholder was on screen and `auto` after the list mounted, with no page errors.
+
 # Multi-character quick-card HSK pills
 - [x] Reuse the shared word-to-hint adapter so every containing word retains its recorded HSK identity.
 - [x] Regression-test the real grid-card quick card and verify 大家 in the preview.

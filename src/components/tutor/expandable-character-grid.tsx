@@ -2,6 +2,7 @@ import { useEffect, useId, useLayoutEffect, useRef, useState, useTransition, typ
 import { ChevronDown, Search } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { exampleSearchMatches } from '@/lib/example-search';
+import { useWaitCursor } from './use-wait-cursor';
 
 /** Measure the border-box height needed to display up to `maxRows` rendered
  * grid rows inside `element`, so expanding on small screens reserves a readable
@@ -84,6 +85,9 @@ export function ExpandableCharacterGrid({ cards, initialCount, totalCount = card
   const canExpand = cards.length > initialCount;
   const searching = expanded && canExpand && searchTexts !== undefined;
   const loadingMore = !expanded && isPending;
+  // The skeleton cards say "examples are coming"; the hourglass says the same thing
+  // to the pointer, using the shared wait-cursor policy the filter forms already use.
+  useWaitCursor(loadingMore);
   const shown = expanded ? cards.filter((_, index) => !searching || exampleSearchMatches(searchTexts?.[index] ?? '', query)) : cards.slice(0, initialCount);
   useEffect(() => {
     if (defaultExpanded && canExpand) setExpanded(true);

@@ -75,6 +75,16 @@ describe('Expandable character examples', () => {
     expect(grid).not.toHaveClass('is-scrollable');
   });
 
+  it('leaves no wait cursor behind once the expanded list has mounted', () => {
+    const cards = ['一', '二', '三'].map(glyph => <a key={glyph} href={`/vocabulary?word=${glyph}`}>{glyph}</a>);
+    const { unmount } = render(<ExpandableCharacterGrid cards={cards} initialCount={2}/>);
+    fireEvent.click(screen.getByRole('button', { name: 'Show all 3' }));
+    expect(screen.getByRole('link', { name: '三' })).toBeInTheDocument();
+    // The transition has settled, so the hourglass the pending spell borrowed is gone.
+    expect([...document.head.querySelectorAll('style')].some(style => style.textContent?.includes('cursor: wait'))).toBe(false);
+    unmount();
+  });
+
   it('reserves at least three card rows on small detail sheets instead of shrinking the grid', () => {
     const cards = Array.from({ length: 8 }, (_, i) => <a key={i} href={`/vocabulary?word=w${i}`}>word {i}</a>);
     render(

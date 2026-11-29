@@ -1,4 +1,5 @@
 import { createContext, useContext, useEffect, useRef, useState, useTransition, type KeyboardEvent, type ReactNode, type SetStateAction } from 'react';
+import { useWaitCursor } from './use-wait-cursor';
 import { Check, Search, X, SlidersHorizontal, RotateCcw } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTitle } from '@/components/ui/sheet';
@@ -54,17 +55,6 @@ export function useDraftFilters<T extends object>(applied: T) {
   useEffect(() => { setDraft(JSON.parse(key) as T); }, [key]);
   const patch = (next: Partial<T>) => setDraft(previous => ({ ...previous, ...next }));
   return { draft, patch, setDraft };
-}
-
-/** Full-screen wait cursor while an expensive filter update settles. */
-function useWaitCursor(pending: boolean) {
-  useEffect(() => {
-    if (!pending) return;
-    const style = document.createElement('style');
-    style.textContent = '* { cursor: wait !important; }';
-    document.head.appendChild(style);
-    return () => style.remove();
-  }, [pending]);
 }
 
 export function FilterForm({ children, onApply, onReset, onClear, count, changed, active, autoApply = false, showCount = true, resetLabel, clearPlacement = 'actions' }: { children: ReactNode; onApply: () => void; onReset: () => void; onClear: () => void; count: number; changed: boolean; active: boolean; autoApply?: boolean; showCount?: boolean; resetLabel?: string; clearPlacement?: FilterClearPlacement }) {
