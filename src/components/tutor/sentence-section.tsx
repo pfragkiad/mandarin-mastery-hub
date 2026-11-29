@@ -143,9 +143,9 @@ export function TileExamplesLink({ hanzi }: { hanzi: string }) {
 }
 
 /**
- * Detail-card sentences get the same quick-card popups as lessons (one shared
- * LessonHintsProvider, same remembered "Glyph quick cards" switch, absent = on), so tapping
- * a character in "In a phrase" opens its mini card with the containing word. Inside a
+ * Detail-card headings, sentences and example grids get the same quick-card popups as the
+ * Glyphs/Vocabulary grids (governed by the remembered `gridHints` "Glyph quick cards"
+ * switch, absent = off), independent of the lessons-only `lessonHints` preference. Inside a
  * lesson (a provider already above) nothing is added, so there is never a second popup.
  * Word/phrase detail cards wrap their whole content in it (word-card.tsx) so the heading's
  * characters and the sentences share that one popup.
@@ -154,5 +154,5 @@ export function SentenceHints({ backLabel, children }: { backLabel: string; chil
   const parent = useLessonHints();
   const { preferences } = useWorkspace();
   if (parent) return <>{children}</>;
-  return <LessonHintsProvider enabled={preferences.lessonHints !== false} backLabel={backLabel}>{children}</LessonHintsProvider>;
+  return <LessonHintsProvider enabled={preferences.gridHints === true} backLabel={backLabel}>{children}</LessonHintsProvider>;
 }
