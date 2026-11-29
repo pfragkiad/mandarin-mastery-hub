@@ -1027,7 +1027,12 @@ def main():
 
     curr_doc = json.loads((LESSONS / 'curricula/HSK3_2025_LEVEL1.json').read_bytes())
     curr_doc['sections'] = [s for s in curr_doc['sections'] if s.get('section_id') != 'hsk3-level-6']
-    curr_doc['title'] = 'HSK 3.0 (2025) — Levels 1–6 Learning Path'
+    curr_doc['title'] = 'HSK 3.0 (2025-11) — Levels 1–6 Learning Path'
+    curr_doc['description'] = (
+        'Practise foundational to advanced Mandarin through complete thematic lessons covering '
+        'all 300 Level 1, 200 Level 2, 500 Level 3, 1,000 Level 4, 1,600 Level 5 and 1,800 Level 6 '
+        'vocabulary entries, with conversations, grammar, reading, speaking and progress checkpoints.'
+    )
     l6_units = []
     for seq_idx, t_id in enumerate(UNIT_ORDER, 1):
         title, _ = TOPIC_META[t_id]

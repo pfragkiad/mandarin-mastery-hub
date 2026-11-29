@@ -1,12 +1,12 @@
 {
   "schema_version": "mandarin-curriculum/3.0.0",
   "curriculum_id": "hsk3-2025",
-  "title": "HSK 3.0 (2025) — Levels 1–6 Learning Path",
+  "title": "HSK 3.0 (2025-11) — Levels 1–6 Learning Path",
   "kind": "syllabus",
   "language": "zh-CN",
   "edition": "2025-11",
   "status": "draft",
-  "description": "Practise foundational Mandarin through complete thematic lessons covering all 300 Level 1, 200 Level 2, 500 Level 3, 1,000 Level 4 and 1,600 Level 5 vocabulary entries, with conversations, grammar, reading, speaking and progress checkpoints.",
+  "description": "Practise foundational to advanced Mandarin through complete thematic lessons covering all 300 Level 1, 200 Level 2, 500 Level 3, 1,000 Level 4, 1,600 Level 5 and 1,800 Level 6 vocabulary entries, with conversations, grammar, reading, speaking and progress checkpoints.",
   "course_topics": [
     {
       "id": "numbers-quantities",
