@@ -240,7 +240,7 @@ export function GlyphUsageExamples({ entry, kind, familyGlyph }: { entry: Librar
   });
   if (hskExample) sentenceExamples.push(<div className="glyph-usage-example" key="lesson">
       <SentenceExample heading="" sentence={hskExample.sentence} pinyin={hskExample.pinyin} translation={hskExample.translation}/>
-      <p className="detail-footnote">Source: <Link to="/lessons/$lessonId" params={{ lessonId: hskExample.source.lessonId }}>{hskExample.source.collection} · {hskExample.source.title}</Link>{hskExample.source.status === 'draft' && ' · Draft lesson example'}</p>
+      <p className="detail-footnote">Source: <Link to="/lessons/$lessonId" params={{ lessonId: hskExample.source.lessonId }} title={`Click to open lesson ${hskExample.source.title}`}>{hskExample.source.collection} · {hskExample.source.title}</Link>{hskExample.source.status === 'draft' && ' · Draft lesson example'}</p>
     </div>);
   if (tatoeba) sentenceExamples.push(<div className="glyph-usage-example" key={tatoeba.id}>
       {/* Pinyin is our own, built per character from recorded catalogue readings

@@ -1,6 +1,7 @@
 import { orderLibrary, newShuffleSeed, type LibrarySort as Sort } from '@/lib/library-order';
 import { LibrarySort } from './library-sort';
 import { MeaningText } from './meaning-text';
+import { openDetailsHint } from '@/lib/tile-hints';
 import { revealToFaceView } from '@/lib/face-view';
 import { cardMnemonic, mnemonicFor } from '@/lib/mnemonics';
 import { MnemonicPreview, TileMnemonicButton, type MnemonicChoice, type MnemonicFacts, type MnemonicFamily } from './mnemonic';
@@ -221,7 +222,7 @@ export function CharacterDetails({ entry: input, kind, variant }: { entry: Libra
       const identity = radicalIdentity(entry.hanzi).radicals.find(radical => radical.glyph === noteRadical);
       const destination = libraryDestination(noteRadical, preferences.includeTraditional);
       return <span className="facts-radical">{destination
-        ? <Button asChild variant="ghost" className="decomposition-glyph is-radical"><Link to="/characters" search={destination} resetScroll={false} aria-label={identity ? `Open Kangxi radical ${identity.number}` : `Open radical ${noteRadical}`}><strong lang="zh-CN">{noteRadical}</strong></Link></Button>
+        ? <Button asChild variant="ghost" className="decomposition-glyph is-radical"><Link to="/characters" search={destination} resetScroll={false} title={openDetailsHint(noteRadical, destination.tab)} aria-label={identity ? `Open Kangxi radical ${identity.number}` : `Open radical ${noteRadical}`}><strong lang="zh-CN">{noteRadical}</strong></Link></Button>
         : <strong lang="zh-CN" className="decomposition-glyph decomposition-glyph-static is-radical">{noteRadical}</strong>}</span>;
     }
     return (info.canonicalRadical?.number ?? kangxiNumber) ? <span className="word-hsk-id radical-tag">Radical #{kangxiNumber}</span> : null;
@@ -237,7 +238,7 @@ export function CharacterDetails({ entry: input, kind, variant }: { entry: Libra
     return <div><dt>Name</dt><dd><SentenceHints backLabel={entry.hanzi}><span className="pinyin-character-glyphs word-example-glyphs">{[...name].map((glyph, index) => {
       const destination = libraryDestination(glyph, preferences.includeTraditional);
       return <SoundExampleGlyph key={index} glyph={glyph} fallback={destination
-        ? <Button asChild variant="ghost" className="decomposition-glyph"><Link to="/characters" search={destination} resetScroll={false} aria-label={`Open the record for ${glyph}`}><strong lang="zh-CN">{glyph}</strong></Link></Button>
+        ? <Button asChild variant="ghost" className="decomposition-glyph"><Link to="/characters" search={destination} resetScroll={false} title={openDetailsHint(glyph, destination.tab)} aria-label={`Open the record for ${glyph}`}><strong lang="zh-CN">{glyph}</strong></Link></Button>
         : <strong lang="zh-CN" className="decomposition-glyph decomposition-glyph-static">{glyph}</strong>}/>;
     })}</span></SentenceHints></dd></div>;
   })();
