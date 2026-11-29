@@ -16,20 +16,31 @@ export function detailSheetWidth(width: number, viewport: number): number {
   return Math.round(Math.min(available, Math.max(Math.min(360, available), width)));
 }
 
+/** Clamp an adjustable window's height to the available viewport. */
+export function detailSheetHeight(height: number, viewport: number): number {
+  const available = Math.max(0, viewport - 32);
+  return Math.round(Math.min(available, Math.max(Math.min(280, available), height)));
+}
+
 /** Shared display-only resize state. Dragging writes a CSS variable directly so
- * record content stays mounted; only release saves the preferred width. Browser
+ * record content stays mounted; only release saves the preferred size. Browser
  * storage is restored after hydration, and CSS caps it on smaller screens. */
-export function useDetailSheetResize(storageKey = 'tutor-detail-width') {
+export function useDetailSheetResize(storageKey = 'tutor-detail-width', heightStorageKey?: string) {
   const sheet = useRef<HTMLDivElement>(null);
-  const drag = useRef<{ x: number; width: number } | null>(null);
+  const drag = useRef<{ x: number; y: number; width: number; height: number; heightFactor: number } | null>(null);
   const [width, setWidth] = useState<number | null>(null);
+  const [height, setHeight] = useState<number | null>(null);
   useEffect(() => {
     try {
       const stored = Number(localStorage.getItem(storageKey));
       if (Number.isFinite(stored) && stored >= 360) setWidth(stored);
+      if (heightStorageKey) {
+        const storedHeight = Number(localStorage.getItem(heightStorageKey));
+        if (Number.isFinite(storedHeight) && storedHeight >= 280) setHeight(storedHeight);
+      }
     } catch { /* display storage is optional */ }
-  }, [storageKey]);
-  const save = (next: number | null) => {
+  }, [storageKey, heightStorageKey]);
+  const saveWidth = (next: number | null) => {
     setWidth(next);
     if (next === null) sheet.current?.style.removeProperty('--detail-sheet-width');
     try {
@@ -37,41 +48,76 @@ export function useDetailSheetResize(storageKey = 'tutor-detail-width') {
       else localStorage.setItem(storageKey, String(next));
     } catch { /* keep the current window usable without storage */ }
   };
-  const apply = (next: number) => {
+  const saveHeight = (next: number | null) => {
+    if (!heightStorageKey) return;
+    setHeight(next);
+    if (next === null) sheet.current?.style.removeProperty('--detail-sheet-height');
+    try {
+      if (next === null) localStorage.removeItem(heightStorageKey);
+      else localStorage.setItem(heightStorageKey, String(next));
+    } catch { /* keep the current window usable without storage */ }
+  };
+  const applyWidth = (next: number) => {
     const clamped = detailSheetWidth(next, window.innerWidth);
     sheet.current?.style.setProperty('--detail-sheet-width', `${clamped}px`);
     return clamped;
   };
-  return { sheet, width, reset: () => save(null),
+  const applyHeight = (next: number) => {
+    const clamped = detailSheetHeight(next, window.innerHeight);
+    sheet.current?.style.setProperty('--detail-sheet-height', `${clamped}px`);
+    return clamped;
+  };
+  const style = width === null && height === null ? undefined : {
+    ...(width === null ? {} : { ['--detail-sheet-width' as string]: `${width}px` }),
+    ...(height === null ? {} : { ['--detail-sheet-height' as string]: `${height}px` }),
+  };
+  return { sheet, width, height, style, reset: () => { saveWidth(null); saveHeight(null); },
     start: (event: React.PointerEvent<HTMLButtonElement>) => {
       if (event.button !== 0 || !sheet.current) return;
       event.preventDefault();
-      drag.current = { x: event.clientX, width: sheet.current.getBoundingClientRect().width };
+      const rect = sheet.current.getBoundingClientRect();
+      // Centred dialogs grow symmetrically from the middle (2x); top-anchored expanded dialogs grow downward (1x).
+      const topAnchored = sheet.current.classList.contains('global-search-expanded');
+      drag.current = { x: event.clientX, y: event.clientY, width: rect.width, height: rect.height, heightFactor: topAnchored ? 1 : 2 };
       event.currentTarget.setPointerCapture(event.pointerId);
     },
     move: (event: React.PointerEvent<HTMLButtonElement>) => {
-      if (drag.current) apply(drag.current.width + 2 * (event.clientX - drag.current.x));
+      if (!drag.current) return;
+      applyWidth(drag.current.width + 2 * (event.clientX - drag.current.x));
+      if (heightStorageKey) applyHeight(drag.current.height + drag.current.heightFactor * (event.clientY - drag.current.y));
     },
     end: (event: React.PointerEvent<HTMLButtonElement>) => {
       if (!drag.current) return;
-      save(apply(drag.current.width + 2 * (event.clientX - drag.current.x)));
+      saveWidth(applyWidth(drag.current.width + 2 * (event.clientX - drag.current.x)));
+      if (heightStorageKey) saveHeight(applyHeight(drag.current.height + drag.current.heightFactor * (event.clientY - drag.current.y)));
       drag.current = null;
       if (event.currentTarget.hasPointerCapture(event.pointerId)) event.currentTarget.releasePointerCapture(event.pointerId);
     },
     key: (event: React.KeyboardEvent<HTMLButtonElement>) => {
       if (!sheet.current) return;
-      if (event.key === 'Home') { event.preventDefault(); save(null); return; }
-      if (!['ArrowLeft', 'ArrowRight', 'End'].includes(event.key)) return;
-      event.preventDefault();
-      const next = event.key === 'End' ? window.innerWidth : sheet.current.getBoundingClientRect().width + (event.key === 'ArrowRight' ? 32 : -32);
-      save(apply(next));
+      if (event.key === 'Home') { event.preventDefault(); saveWidth(null); saveHeight(null); return; }
+      if (event.key === 'End') {
+        event.preventDefault();
+        saveWidth(applyWidth(window.innerWidth));
+        if (heightStorageKey) saveHeight(applyHeight(window.innerHeight));
+        return;
+      }
+      if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+        event.preventDefault();
+        saveWidth(applyWidth(sheet.current.getBoundingClientRect().width + (event.key === 'ArrowRight' ? 32 : -32)));
+        return;
+      }
+      if (heightStorageKey && (event.key === 'ArrowUp' || event.key === 'ArrowDown')) {
+        event.preventDefault();
+        saveHeight(applyHeight(sheet.current.getBoundingClientRect().height + (event.key === 'ArrowDown' ? 32 : -32)));
+      }
     },
   };
 }
 
-/** Identical width control for every reference window; receives the shared resize state. */
-export function DetailSheetResizeHandle({ resize, label = 'Resize detail window' }: { resize: ReturnType<typeof useDetailSheetResize>; label?: string }) {
-  return <Button variant="ghost" size="icon" className="writer-resize-handle detail-sheet-resize" role="slider" aria-label={label} aria-orientation="horizontal" aria-valuemin={360} aria-valuenow={resize.width ?? undefined} title="Drag to resize · double-click to reset" onPointerDown={resize.start} onPointerMove={resize.move} onPointerUp={resize.end} onPointerCancel={resize.end} onDoubleClick={resize.reset} onKeyDown={resize.key}><GripVertical aria-hidden="true"/></Button>;
+/** Shared resize control for reference and search windows; `corner` switches to a bottom-right 2D grip. */
+export function DetailSheetResizeHandle({ resize, label = 'Resize detail window', corner = false }: { resize: ReturnType<typeof useDetailSheetResize>; label?: string; corner?: boolean }) {
+  return <Button variant="ghost" size="icon" className={`writer-resize-handle ${corner ? 'detail-sheet-resize-corner' : 'detail-sheet-resize'}`} role="slider" aria-label={label} aria-orientation={corner ? undefined : 'horizontal'} aria-valuemin={360} aria-valuenow={resize.width ?? undefined} title="Drag to resize · double-click to reset" onPointerDown={resize.start} onPointerMove={resize.move} onPointerUp={resize.end} onPointerCancel={resize.end} onDoubleClick={resize.reset} onKeyDown={resize.key}>{corner ? <svg aria-hidden="true" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"><path d="M10.5 3.5L3.5 10.5M10.5 7.5L7.5 10.5"/></svg> : <GripVertical aria-hidden="true"/>}</Button>;
 }
 
 /** True below the width where the library's side detail column stacks under the cards. */
