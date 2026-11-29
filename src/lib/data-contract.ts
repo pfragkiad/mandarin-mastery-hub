@@ -51,24 +51,71 @@ export const categoryName = (name: string) => name.replace(/^\d+\s+/, '');
 const index: { categories: Category[]; parts: string[]; entryOrder?: string[] } = vocabularyIndex;
 export const vocabularyData = { categories: index.categories, entries: [] as Entry[] };
 
+const LEVEL_PARTS: Record<string, string[]> = {
+  'HSK 3.0 · 1': ['level-1.json'],
+  'HSK 3.0 · 2': ['level-2.json'],
+  'HSK 3.0 · 3': ['level-3.json'],
+  'HSK 3.0 · 4': ['level-4.json'],
+  'HSK 3.0 · 5': ['level-5.json'],
+  'HSK 3.0 · 6': ['level-6-part-1.json', 'level-6-part-2.json'],
+  'HSK 3.0 · 7–9': ['level-7-part-1.json', 'level-7-part-2.json', 'level-7-part-3.json'],
+  'Unclassified': ['unlevelled.json'],
+};
+export const ALL_VOCABULARY_LEVELS = Object.keys(LEVEL_PARTS);
+
+export function vocabularyPartsForLevels(levels?: readonly string[]): string[] {
+  if (!levels?.length || levels.includes('All levels')) return index.parts;
+  const wanted = new Set(levels.flatMap(l => LEVEL_PARTS[l] ?? []));
+  return wanted.size ? index.parts.filter(p => wanted.has(p)) : index.parts;
+}
+
+const loadedParts = new Map<string, Entry[]>();
+const pendingParts = new Map<string, Promise<Entry[]>>();
+
+function loadPart(name: string): Promise<Entry[]> {
+  const cached = loadedParts.get(name);
+  if (cached) return Promise.resolve(cached);
+  let pending = pendingParts.get(name);
+  if (!pending) {
+    const isVitest = Boolean(import.meta.env?.['VITEST']);
+    pending = (async () => {
+      let data: Entry[];
+      if (isVitest) {
+        const { readFile } = await import('node:fs/promises');
+        const { resolve } = await import('node:path');
+        data = JSON.parse(await readFile(resolve(process.cwd(), 'src/data/vocabulary', name), 'utf8')) as Entry[];
+      } else {
+        const res = await fetch(`/data/vocabulary/${name}`);
+        if (!res.ok) throw new Error(`Vocabulary part missing: ${name} (${res.status})`);
+        data = await res.json() as Entry[];
+      }
+      loadedParts.set(name, data);
+      return data;
+    })().catch(err => {
+      pendingParts.delete(name);
+      throw err;
+    });
+    pendingParts.set(name, pending);
+  }
+  return pending;
+}
+
 /** The vocabulary is stored split by HSK level (public/data/vocabulary/level-N.json, synced
  *  from src/data/vocabulary/ by scripts/sync-public-data.py). Loaded via static CDN fetch()
- *  so Vite/Nitro never bundles 45+ MB of vocabulary JSONs into the Cloudflare Worker. */
-export async function loadVocabularyData(): Promise<{ categories: Category[]; entries: Entry[] }> {
-  const isVitest = Boolean(import.meta.env?.['VITEST']);
-  const loaded = await Promise.all(index.parts.map(async name => {
-    if (isVitest) {
-      const { readFile } = await import('node:fs/promises');
-      const { resolve } = await import('node:path');
-      return JSON.parse(await readFile(resolve(process.cwd(), 'src/data/vocabulary', name), 'utf8')) as Entry[];
-    }
-    const res = await fetch(`/data/vocabulary/${name}`);
-    if (!res.ok) throw new Error(`Vocabulary part missing: ${name} (${res.status})`);
-    return res.json() as Promise<Entry[]>;
-  }));
-  const ordered = orderVocabularyEntries(loaded.flat(), index.entryOrder);
+ *  per requested level (or all levels when omitted) so Vite/Nitro never bundles 45+ MB into
+ *  the Cloudflare Worker and level-filtered views only download their own level files. */
+export async function loadVocabularyData(levels?: readonly string[]): Promise<{ categories: Category[]; entries: Entry[]; allLoaded: boolean }> {
+  const partsToLoad = vocabularyPartsForLevels(levels);
+  await Promise.all(partsToLoad.map(loadPart));
+  const allLoaded = index.parts.every(p => loadedParts.has(p));
+  const combined = index.parts.flatMap(p => loadedParts.get(p) ?? []);
+  const ordered = allLoaded ? orderVocabularyEntries(combined, index.entryOrder) : combined;
   vocabularyData.entries.splice(0, vocabularyData.entries.length, ...ordered);
-  return vocabularyData;
+  return { categories: index.categories, entries: vocabularyData.entries, allLoaded };
+}
+
+if (import.meta.env?.['VITEST']) {
+  await loadVocabularyData();
 }
 
 export function orderVocabularyEntries(entries: Entry[], order?: string[]): Entry[] {

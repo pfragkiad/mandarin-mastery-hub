@@ -34,7 +34,7 @@ import { wordInk } from '@/lib/card-ink';
 import { SentenceExample } from './sentence-example';
 import { LessonHintsGate, LessonHintsProvider } from './lesson-hints';
 import { Switch } from '@/components/ui/switch';
-import { useEnsureVocabulary, useWorkspace } from './workspace';
+import { useWorkspace } from './workspace';
 import { displayDescription, displaySubtitle, displayTags } from '@/lib/lesson-header-copy';
 
 /**
@@ -142,8 +142,11 @@ function useActiveSection(ids: string[]) {
   return active;
 }
 
+const LESSON_VOCAB_LEVELS = ['HSK 3.0 · 1', 'HSK 3.0 · 2', 'HSK 3.0 · 3', 'HSK 3.0 · 4', 'HSK 3.0 · 5'] as const;
+
 export function LessonPage({ lesson, priority, onPriority }: { lesson: LessonDocument; priority: 'A' | 'B' | 'C' | undefined; onPriority: (value: 'A' | 'B' | 'C' | undefined) => void }) {
-  useEnsureVocabulary();
+  const { ensureVocabulary } = useWorkspace();
+  useEffect(() => { ensureVocabulary?.(LESSON_VOCAB_LEVELS); }, [ensureVocabulary]);
   const { summary, sections: S, headword, intro } = lesson;
   // Progress. Core v3.3 lessons record their own checkpoints (lesson.progress): the page maps
   // each to the question/reveal/speaking task it targets, or to a "Mark as done" tick, through

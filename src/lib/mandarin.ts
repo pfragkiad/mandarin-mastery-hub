@@ -1,7 +1,8 @@
 import type { CharacterScript } from "./learning-preferences";
 import { pinyinReadingMatches } from "./pinyin-tones";
 import { speakTts, SLOW_RATE, NORMAL_RATE, type AudioAttachment } from "./audio";
-import { entryToWord, categoryName, loadVocabularyData, sentencePhraseEntries, phraseStyle, PHRASE_STYLES, vocabularyData, type Entry } from "./data-contract";
+import { ALL_VOCABULARY_LEVELS, entryToWord, categoryName, loadVocabularyData, sentencePhraseEntries, phraseStyle, PHRASE_STYLES, vocabularyData, vocabularyPartsForLevels, type Entry } from "./data-contract";
+export { ALL_VOCABULARY_LEVELS };
 export type Word = {
   id: string;
   hanzi: string;
@@ -113,28 +114,44 @@ export function loadVocabularySummary(): Promise<VocabularySummary> {
   return pendingSummary;
 }
 
-/** Lazily load and cache the base vocabulary entries (words + standalone phrases),
+const loadedPartWords = new Set<string>();
+function rebuildWordCollections(categories: { name: string }[]) {
+  const loadedCollections = categories
+    .map((c) => categoryName(c.name))
+    .filter((name) => words.some((w) => wordCollections(w).includes(name)))
+    .filter((name, index, names) => names.indexOf(name) === index)
+    .sort((a, b) => a.localeCompare(b));
+  collections.splice(0, collections.length, ...loadedCollections);
+}
+
+/** Lazily load and cache vocabulary entries (all levels, or only the requested HSK levels),
  *  deferring the 16k derived sentence phrases until Phrases / Flashcards (Phrases) opens. */
-export function loadVocabulary(): Promise<Word[]> {
-  if (vocabularyLoaded) return Promise.resolve(words);
-  if (!pendingVocabulary) {
-    pendingVocabulary = loadVocabularyData().then(({ categories, entries }) => {
-      const loaded = entries.map((e) => entryToWord(e, categories));
-      words.splice(0, words.length, ...loaded);
-      const loadedCollections = categories
-        .map((c) => categoryName(c.name))
-        .filter((name) => words.some((w) => wordCollections(w).includes(name)))
-        .filter((name, index, names) => names.indexOf(name) === index)
-        .sort((a, b) => a.localeCompare(b));
-      collections.splice(0, collections.length, ...loadedCollections);
-      vocabularyLoaded = true;
-      return words;
-    }).catch((err) => {
+export function loadVocabulary(levels?: readonly string[]): Promise<Word[]> {
+  const parts = vocabularyPartsForLevels(levels);
+  if (vocabularyLoaded || (parts.length > 0 && parts.every(p => loadedPartWords.has(p)))) {
+    return Promise.resolve(words);
+  }
+  const load = (!levels?.length || levels.includes('All levels')) && pendingVocabulary
+    ? pendingVocabulary
+    : loadVocabularyData(levels).then(({ categories, entries, allLoaded }) => {
+        const loaded = entries.map((e) => entryToWord(e, categories));
+        if (sentencePhrasesLoaded) {
+          loaded.push(...sentencePhraseEntries(entries).map((e) => entryToWord(e, categories)));
+        }
+        words.splice(0, words.length, ...loaded);
+        for (const p of parts) loadedPartWords.add(p);
+        rebuildWordCollections(categories);
+        if (allLoaded) vocabularyLoaded = true;
+        return words;
+      });
+  if (!levels?.length || levels.includes('All levels')) {
+    pendingVocabulary = load.catch((err) => {
       pendingVocabulary = null;
       throw err;
     });
+    return pendingVocabulary;
   }
-  return pendingVocabulary;
+  return load;
 }
 
 /** Lazily derive and append sentencePhraseEntries (~16k phrases) on top of base vocabulary. */

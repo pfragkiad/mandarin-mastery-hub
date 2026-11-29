@@ -21,7 +21,7 @@ import { glyphDecomposition, glyphIndex, glyphScript, libraryEntries, type Libra
 import { pureComponentForm } from '@/lib/glyph-presentation';
 import { catalog, playCharacter, characterRecording, characterAudioRequest } from '@/lib/catalog-store';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
-import { useEnsureVocabulary, useWorkspace } from './workspace';
+import { useWorkspace } from './workspace';
 import { referenceCatalog, radicalVariantFallback, radicalVariantMeaning, type ReferenceKind } from '@/lib/character-library';
 import { PracticeSheet } from './practice-sheet';
 import type HanziWriter from 'hanzi-writer';
@@ -1004,8 +1004,8 @@ export function StrokesPage({ initialCharacter = '我', focus = 0, family, varia
   // characters that have no handwriting data, keeping only drawable Hanzi tiles.
   const hanChars = isWord ? rawChars.filter(ch => /\p{Script=Han}/u.test(ch)) : rawChars;
   const wordChars = hanChars.length > 0 ? hanChars : rawChars;
-  useEnsureVocabulary();
-  const { preferences, vocabularyVersion } = useWorkspace();
+  const { preferences, vocabularyVersion, ensureVocabulary } = useWorkspace();
+  useEffect(() => { ensureVocabulary?.(); }, [ensureVocabulary]);
   const wordFact = useMemo(() => isWord ? words.find(w => w.hanzi === initialCharacter) : undefined, [isWord, initialCharacter, vocabularyVersion]);
   const navigate = useNavigate();
   const character = wordChars[focus] ?? wordChars[0] ?? '我';

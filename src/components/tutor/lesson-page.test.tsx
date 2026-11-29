@@ -112,7 +112,7 @@ describe('LessonPage', () => {
       });
       unmount();
     }
-    expect(total).toBe(92 + 70 + 43 + 11);
+    expect(total).toBe(92 + 70 + 43 + 11 + 120 + 168);
   }, 60_000);
 
   it('the pseudo-translation keeps <slots> visible and fixed Mandarin bold', async () => {

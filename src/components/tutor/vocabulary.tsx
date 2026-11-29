@@ -12,9 +12,9 @@ import { FilterSelect } from './filter-select';
 import { TopicSelect } from './topic-select';
 import { FrequencyRangeControl } from './game-controls';
 import { parseRankRange, rankRangeLabel } from '@/lib/rank-range';
-import { useEnsureVocabulary, useWorkspace } from './workspace';
+import { useWorkspace } from './workspace';
 import { WordCard, WordDetailContent } from './word-card';
-import { collections, filterWords, vocabularyFacetOptions, vocabularyKind } from '@/lib/mandarin';
+import { ALL_VOCABULARY_LEVELS, collections, filterWords, isSentencePhrasesLoaded, isVocabularyLoaded, parseSelectedLevels, vocabularyFacetOptions, vocabularyKind } from '@/lib/mandarin';
 import { ALL_IDIOM_BANDS, filterIdioms, loadIdioms, type IdiomDataset } from '@/lib/idioms';
 import { ALL_SUBTOPICS, inSubtopic, subtopicById, subtopicOptions } from '@/lib/vocabulary-subtopics';
 import { matchesPhraseStyle } from '@/lib/data-contract';
@@ -43,10 +43,12 @@ type Filters = { sort?: Sort | undefined; seed?: number | undefined; q?: string;
 const ADD_WORD_ENABLED = false;
 
 export function VocabularyPage({ initialQuery = '', initialWordId = '', tab, page, sort = 'rank', seed = 1, collection = 'All collections', subtopic = ALL_SUBTOPICS, level = 'All levels', status = 'All words', py = undefined, pos = 'All types', style = 'All styles', band = ALL_IDIOM_BANDS, bandUpTo = undefined, onWordOpen, onPageChange, onFiltersChange }: { initialQuery?: string; initialWordId?: string; sort?: Sort | undefined; seed?: number | undefined; tab?: 'word' | 'idiom' | 'phrase'; page?: number; collection?: string; subtopic?: string; level?: string; status?: string; py?: 'pinyin' | 'exact' | undefined; pos?: string; style?: string; band?: string; bandUpTo?: '1' | undefined; onWordOpen?: (id: string | null, page?: number) => void; onPageChange?: (page: number) => void; onFiltersChange?: (filters: Filters, replace?: boolean) => void } = {}) {
-  useEnsureVocabulary();
-  const { items, saved, addWord, preferences, ensureSentencePhrases } = useWorkspace();
+  const wantedLevels = !initialWordId && tab !== 'phrase' && level !== 'All levels' ? parseSelectedLevels(level) : undefined;
+  const wantedKey = wantedLevels?.join(',') ?? '';
+  const { items, saved, addWord, preferences, ensureVocabulary, ensureSentencePhrases, vocabularySummary } = useWorkspace();
+  useEffect(() => { ensureVocabulary?.(wantedLevels); }, [ensureVocabulary, wantedKey]);
   useEffect(() => {
-    if (tab === 'phrase' || initialWordId.startsWith('sentence-')) ensureSentencePhrases();
+    if (tab === 'phrase' || initialWordId.startsWith('sentence-')) ensureSentencePhrases?.();
   }, [tab, initialWordId, ensureSentencePhrases]);
   const detailLoading = useDetailLoading();
   const query = initialQuery;
@@ -86,10 +88,10 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', tab, pag
   // The Words/Idioms/Phrases switch lives in the header (section-picker.tsx); hand it the
   // shown tab (a linked phrase/idiom may open without `tab` in the URL) and all counts.
   const kindCounts = useMemo(() => ({
-    word: { count: items.filter(w => vocabularyKind(w) === 'word').length },
+    word: { count: isVocabularyLoaded() ? items.filter(w => vocabularyKind(w) === 'word').length : (vocabularySummary?.wordCount ?? items.filter(w => vocabularyKind(w) === 'word').length) },
     idiom: { count: idiomsState?.dataset.total ?? 8519 },
-    phrase: { count: items.filter(w => vocabularyKind(w) === 'phrase').length },
-  }), [items, idiomsState]);
+    phrase: { count: isSentencePhrasesLoaded() ? items.filter(w => vocabularyKind(w) === 'phrase').length : (vocabularySummary?.phraseCount ?? items.filter(w => vocabularyKind(w) === 'phrase').length) },
+  }), [items, idiomsState, vocabularySummary]);
   usePublishSections('vocabulary', kindCounts, { active: kind });
   // The title must stay on one line at every width; the hook lowers its font size as needed.
   const titleRef = useRef<HTMLHeadingElement>(null);
@@ -171,7 +173,7 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', tab, pag
       const subtopics = subtopicOptions(filterWords(facetBase, '', 'All collections', draft.level || 'All levels', 'All words', [], false, draft.pos || 'All types').filter(w => matchesPhraseStyle(w.entry, kind === 'phrase' ? draft.style || facetStyle : 'All styles')), 'All collections', draftSubtopic);
       return <>
       <TopicSelect topics={topicFacets.collections} subtopics={subtopics} collection={draftTopic} subtopic={draftSubtopic} onChange={patch}/>
-      <FilterSelect ariaLabel="HSK level" value={draft.level || 'All levels'} onValueChange={level => patch({ level })} items={[{ value: 'All levels', label: 'All levels' }, ...facets.levels.map(l => ({ value: l, label: l }))]} />
+      <FilterSelect ariaLabel="HSK level" value={draft.level || 'All levels'} onValueChange={level => patch({ level })} items={[{ value: 'All levels', label: 'All levels' }, ...(isVocabularyLoaded() ? facets.levels : ALL_VOCABULARY_LEVELS).map(l => ({ value: l, label: l }))]} />
       <FilterSelect ariaLabel="Part of speech" value={draft.pos || 'All types'} onValueChange={pos => patch({ pos })} items={[{ value: 'All types', label: 'All types' }, ...facets.pos.map(p => ({ value: p, label: p }))]} />
       {kind === 'phrase' && <FilterSelect ariaLabel="Sentence style" value={draft.style || 'All styles'} onValueChange={style => patch({ style })} items={[{ value: 'All styles', label: 'All styles' }, ...facets.styles.map(s => ({ value: s, label: s }))]} />}
     </>; }}>{({ draft, patch }) => <>

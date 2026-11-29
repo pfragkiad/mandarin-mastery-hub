@@ -1,4 +1,4 @@
-import { useMemo, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { openDetailsHint, practiceHint } from '@/lib/tile-hints';
 import { FilterSelect } from './filter-select';
 import { Link } from "@tanstack/react-router";
@@ -34,7 +34,7 @@ import { MeaningText } from "./meaning-text";
 import { characterAudioRequest } from "@/lib/catalog-store";
 import { ROUND_SIZES, mixedRound } from "@/lib/pinyin-round";
 import { DrawingBoard } from "./drawing-board";
-import { useEnsureVocabulary, useWorkspace } from "./workspace";
+import { useWorkspace } from "./workspace";
 import { useDrawingSession } from "./drawing-session";
 
 const deckSizes = ROUND_SIZES; // shared with every game
@@ -45,8 +45,10 @@ export function DrawingGamePage({
   search: DrawingSearch;
   onSearch: (search: DrawingSearch) => void;
 }) {
-  useEnsureVocabulary();
-  const { items, catalogVersion, preferences, saved, toggleSaved } = useWorkspace();
+  const { items, catalogVersion, preferences, saved, toggleSaved, ensureVocabulary } = useWorkspace();
+  const wantedLevels = !search.course && !search.lesson && search.kind === 'Words' && search.level && search.level !== 'All levels' ? parseSelectedLevels(search.level) : undefined;
+  const wantedKey = wantedLevels?.join(',') ?? '';
+  useEffect(() => { ensureVocabulary?.(wantedLevels); }, [ensureVocabulary, wantedKey]);
   const kind = search.kind ?? "Characters";
   const appliedFilters: DrawingSearch = {
     kind,
