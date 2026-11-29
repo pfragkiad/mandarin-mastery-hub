@@ -1887,16 +1887,18 @@ html[data-display-size='comfortable'] .source-info-popover > p { font-size: 13px
 .catalog-detail .catalog-detail-title { margin-bottom: 0; }
 .catalog-detail .word-detail-actions { margin: 14px 0 20px; }
 .catalog-detail .catalog-facts { padding-top: 20px; }
-.detail-sheet { position: fixed; z-index: 50; top: 24px; left: 50%; transform: translateX(-50%); --detail-sheet-default-width: 720px; --detail-example-min-width: 220px; --detail-sentence-min-width: 360px; width: min(var(--detail-sheet-width, var(--detail-sheet-default-width)), calc(100% - 32px)); max-height: calc(100dvh - 48px); padding: 0; display: flex; flex-direction: column; border: 1px solid var(--border); background: var(--card); color: var(--foreground); box-shadow: var(--shadow-soft); border-radius: var(--form-radius); gap: 0; overflow: hidden; }
+.detail-sheet { position: fixed; z-index: 50; top: 24px; left: 50%; transform: translateX(-50%); --detail-sheet-default-width: 720px; --detail-example-min-width: 220px; --detail-sentence-min-width: 360px; width: min(var(--detail-sheet-width, var(--detail-sheet-default-width)), calc(100% - 32px)); max-height: calc(100dvh - 48px); padding: 0; display: flex; flex-direction: column; border: 1px solid var(--border); background: var(--card); color: var(--foreground); box-shadow: var(--shadow-soft); border-radius: var(--form-radius); gap: 0; overflow: visible; }
 /* Reuse the writing-square grip's appearance; the window stays centred, so a
-   right-edge drag changes both sides equally. The hit target never covers text. */
-:is(.detail-sheet, .global-search) .detail-sheet-resize { right: 1px; bottom: 50%; width: 12px; height: 40px; cursor: ew-resize; border: 0; box-shadow: none; background: transparent; color: var(--muted-foreground); }
-:is(.detail-sheet, .global-search) .detail-sheet-resize:hover, :is(.detail-sheet, .global-search) .detail-sheet-resize:focus-visible { transform: none; color: var(--primary); }
+   right-edge drag changes both sides equally. Sitting just outside the right
+   border keeps the grip clear of .detail-sheet-body's vertical scrollbar while
+   staying inside the sheet's 16px viewport margin. */
+:is(.detail-sheet, .global-search) .detail-sheet-resize { right: -14px; top: 50%; bottom: auto; transform: translateY(-50%); width: 14px; height: 48px; cursor: ew-resize; border: 0; box-shadow: none; background: transparent; color: var(--muted-foreground); }
+:is(.detail-sheet, .global-search) .detail-sheet-resize:hover, :is(.detail-sheet, .global-search) .detail-sheet-resize:focus-visible { transform: translateY(-50%); color: var(--primary); }
 :is(.detail-sheet, .global-search) .detail-sheet-resize svg { width: 12px; height: 20px; }
 .global-search .detail-sheet-resize-corner { right: 4px; bottom: 4px; width: 20px; height: 20px; cursor: nwse-resize; border: 0; box-shadow: none; background: transparent; color: var(--muted-foreground); }
 .global-search .detail-sheet-resize-corner:hover, .global-search .detail-sheet-resize-corner:focus-visible { transform: none; color: var(--primary); }
 .global-search .detail-sheet-resize-corner svg { width: 12px; height: 12px; }
-.detail-sheet-bar { position: relative; display: flex; align-items: center; justify-content: space-between; padding: 8px 12px; flex-shrink: 0; border-bottom: 1px solid var(--border); }
+.detail-sheet-bar { position: relative; display: flex; align-items: center; justify-content: space-between; padding: 8px 12px; flex-shrink: 0; border-bottom: 1px solid var(--border); border-top-left-radius: inherit; border-top-right-radius: inherit; }
 .detail-sheet-bar { display: grid; grid-template-columns: 1fr auto 1fr; }
 .detail-sheet-start { display: flex; justify-content: flex-start; min-width: 0; }
 /* Pinned to the last column so the close X stays top-right even when the middle
@@ -1923,7 +1925,7 @@ html[data-display-size='comfortable'] .source-info-popover > p { font-size: 13px
 /* No scroll trap here, on any device: the modal already locks the page behind
    (Radix remove-scroll), so `contain` could never protect the grid — it only
    blocked the pan that a zoomed reader needs to reach the header X. */
-.detail-sheet-body { min-height: 0; overflow-y: auto; padding: 20px 24px 24px; overscroll-behavior: auto; }
+.detail-sheet-body { min-height: 0; overflow-y: auto; padding: 20px 24px 24px; overscroll-behavior: auto; border-bottom-left-radius: inherit; border-bottom-right-radius: inherit; }
 .detail-sheet .catalog-detail { border: 0; padding: 0; position: static; }
 /* Bottom Close: mirrors the top-bar X so a long card never needs a scroll back up. */
 /* Deliberately not gated by (pointer: coarse): pinch/trackpad zoom happens on
