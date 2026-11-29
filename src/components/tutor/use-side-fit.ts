@@ -43,7 +43,7 @@ import { useLayoutEffect, type DependencyList, type RefObject } from 'react';
 export type SideFitOptions = {
   /** Before stacking, also try the pinyin and translation together a few pixels smaller. */
   shrinkText?: boolean;
-  /** Stack visual rows in libraries, or the entire detail-example grid, when one card stacks. */
+  /** Stack visual rows together (in libraries and detail-example grids) when one card in the row stacks. */
   rowSync?: boolean;
   /** Custom natural-layout measurement for small example bodies; true means stacked. */
   fit?: (el: HTMLElement) => boolean;
@@ -179,11 +179,9 @@ function flushRows() {
     const cards = Array.from(rowCards).filter(c => c.el.isConnected && gridOf(c.el) === grid);
     const own = new Map(cards.map(c => [c, fitSelf(c)] as const));
     const natural = cards.map(c => ({ top: rowKey(c), stacked: own.get(c) ?? false }));
-    // Detail examples share one layout across every visible row. Main library
-    // grids retain their existing per-row policy; each grid is measured separately.
-    const stacked = grid.matches('.expandable-character-grid')
-      ? synchronizedGridStacks(natural)
-      : synchronizedRowStacks(natural);
+    // Every grid (libraries and detail-example grids alike) synchronizes stacking
+    // per visual row so a tall card in one row does not force other rows to stack.
+    const stacked = synchronizedRowStacks(natural);
     for (const [index, c] of cards.entries()) {
       if (!own.get(c) && stacked[index]) { c.el.dataset['stacked'] = ''; resetTextFonts(c.el); }
     }
@@ -191,13 +189,7 @@ function flushRows() {
   }
 }
 
-/** Detail-grid decision, recomputed from the currently mounted cards after expansion/collapse. */
-export function synchronizedGridStacks(cards: readonly { stacked: boolean }[]): boolean[] {
-  const stacked = cards.some(card => card.stacked);
-  return cards.map(() => stacked);
-}
-
-/** Library row decision: only visual companions inherit a stacked layout. */
+/** Row decision: only visual companions in the same row inherit a stacked layout. */
 export function synchronizedRowStacks(cards: readonly { top: number; stacked: boolean }[]): boolean[] {
   const rows = new Set(cards.filter(card => card.stacked).map(card => Math.round(card.top)));
   return cards.map(card => rows.has(Math.round(card.top)));
@@ -205,7 +197,7 @@ export function synchronizedRowStacks(cards: readonly { top: number; stacked: bo
 
 /** Cards of one visual row share their top edge (rounded against sub-pixel layout). */
 function rowKey(card: FitCard): number {
-  return Math.round((card.el.closest('.word-card, .glyph-usage-example') ?? card.el).getBoundingClientRect().top);
+  return Math.round((card.el.closest('.word-card, .glyph-usage-example, .glyph-parent-card') ?? card.el).getBoundingClientRect().top);
 }
 
 /** At most this share of the view's own size is taken off pinyin + translation to keep the side layout. */
