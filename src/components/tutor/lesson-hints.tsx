@@ -170,9 +170,9 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
   // catalogVersion: the catalogue loads lazily; recompute once it arrives.
   // eslint-disable-next-line react-hooks/exhaustive-deps
   const allHints = useMemo(() => lessonGlyphHints(glyph, preferences.includeTraditional), [glyph, preferences.includeTraditional, catalogVersion]);
-  // When a character has multiple single-character word entries (e.g. 地 de + 地 dì),
-  // list each as its own "As a word" small card instead of hiding ambiguous headwords.
-  const matchingWords = !word ? (hints?.wordsMatching(glyph) ?? []) : [];
+  // List every exact single-character word entry (whether one like 我 or multiple like 地)
+  // as its own "As a word" small card below, with its HSK pill and translation.
+  const matchingWords = !word || (Array.from(word.hanzi).length === 1 && word.hanzi === glyph) ? (hints?.wordsMatching(glyph) ?? (word ? [word] : [])) : [];
   // A one-character word that is itself a sourced radical (八) wears the same gold as its
   // Words card (card-ink.ts wordInk); other words keep the link colouring. Traditional
   // words are left to the row's own colour, so nothing new is implied for them.
@@ -191,7 +191,6 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
           八 is gold whichever record the popup describes. */}
       <span lang="zh-CN" className={`lesson-hint-glyph${traditional ? ' traditional-character' : ''} ${headInk}`.trim()}>{glyph}</span>
       <div className="lesson-hint-reading">
-        {wordLeads && <span className="lesson-hint-word-label">Word</span>}
         {(traditional || hint?.radicalNumber) && <span className="lesson-hint-pills">
           {traditional && <span className="lesson-hint-pill is-traditional">Traditional</span>}
           {hint?.radicalNumber && <span className="lesson-hint-pill is-radical">Radical #{hint.radicalNumber}</span>}
@@ -205,15 +204,14 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
               {/* Speaker stays outside the link so listening never navigates. */}
               {word.pinyin && <ExamplePronunciation request={{ text: word.hanzi, reading: word.pinyin, audio: word.audio ?? null }} label={word.hanzi}/>}
             </span>
-            {word.meaning && <p className="lesson-hint-meaning"><MeaningText text={word.meaning}/></p>}
+            {facts && <p className="lesson-hint-facts">{facts}</p>}
           </>
           : <>
             {hint?.pinyin ? (isMultiReading(hint.pinyin)
               ? <span className="lesson-hint-pinyin"><MultiReadingSpeakers spoken={hint.spoken} reading={hint.pinyin} variant="example"/></span>
               : <span className="lesson-hint-pinyin"><span className="pinyin">{hint.pinyin}</span><GlyphReadingSpeaker spoken={hint.spoken} reading={hint.pinyin} variant="example"/></span>)
               : hint?.componentName ? <span className="lesson-hint-pinyin"><span className="pinyin">Name · {hint.componentName}</span></span> : null}
-            {hint ? <p className="lesson-hint-meaning"><MeaningText text={hint.meaning}/></p>
-              : <p className="lesson-hint-meaning is-absent">{catalogVersion ? 'No Glyphs card for this character yet.' : 'Loading…'}</p>}
+            {!hint && <p className="lesson-hint-meaning is-absent">{catalogVersion ? 'No Glyphs card for this character yet.' : 'Loading…'}</p>}
             {facts && <p className="lesson-hint-facts">{facts}</p>}
           </>}
       </div>
