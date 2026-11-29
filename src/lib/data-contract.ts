@@ -41,6 +41,11 @@ export type Page<T> = { items: T[]; total: number; page: number; pageSize: numbe
 /** Alternative translations of one record are joined with "; " everywhere (vocabulary words,
  *  glyph cards, Practice), matching the glyph sources' own sense separator. */
 export const TRANSLATION_SEPARATOR = '; ';
+/** HSK level as display text. The HSK 3.0 standard stores the advanced band as the single number
+ *  7 while naming it "7-9", so every pill, badge and course chip that prints a level calls this
+ *  instead of interpolating the number. The collection dropdown's own levelLabel keeps its
+ *  en-dash form ("HSK 3.0 · 7–9"); these compact chips use the plain hyphen. */
+export const formatHskLevel = (level: number | null | undefined) => (level == null ? '' : level === 7 ? '7-9' : String(level));
 export const levelLabel = (e: Pick<Entry, 'hskLevel' | 'hskVersion'>) => (e.hskLevel && e.hskVersion ? `HSK ${e.hskVersion} · ${e.hskLevel === 7 ? '7–9' : e.hskLevel}` : 'Unclassified');
 export const posLabel = (pos: string | null) => pos?.trim() || 'Unspecified';
 

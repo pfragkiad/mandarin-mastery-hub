@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { entryToWord, fixtureEntries, fixtureCategories, posLabel, levelLabel, vocabularyData, orderVocabularyEntries, orderExamples, sentencePhraseEntries, phraseStyle, matchesPhraseStyle, alignSentenceEnding, examplePinyin } from './data-contract';
+import { entryToWord, fixtureEntries, fixtureCategories, posLabel, levelLabel, formatHskLevel, vocabularyData, orderVocabularyEntries, orderExamples, sentencePhraseEntries, phraseStyle, matchesPhraseStyle, alignSentenceEnding, examplePinyin } from './data-contract';
 import type { Example } from './data-contract';
 describe('Entry adapter', () => {
   const w = entryToWord(fixtureEntries[0]!, fixtureCategories);
@@ -83,5 +83,19 @@ describe('alignSentenceEnding (translation ends with the pinyin terminal mark)',
     expect(example.english).toBe('Could you look it up for me?');
     expect(alignSentenceEnding(examplePinyin(example), example.english)).toBe('Could you look it up for me.');
     expect(example.english).toBe('Could you look it up for me?');
+  });
+});
+
+// HSK 3.0 records the advanced band as the single number 7 while naming it "7-9": the stored value
+// stays an integer for sorting and comparisons, and every chip that prints a level calls this.
+describe('formatHskLevel', () => {
+  it('names the advanced band 7-9 and leaves other levels as their own number', () => {
+    expect(formatHskLevel(7)).toBe('7-9');
+    expect(formatHskLevel(1)).toBe('1');
+    expect(formatHskLevel(6)).toBe('6');
+  });
+  it('prints nothing when no level is recorded', () => {
+    expect(formatHskLevel(null)).toBe('');
+    expect(formatHskLevel(undefined)).toBe('');
   });
 });

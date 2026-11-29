@@ -1,4 +1,5 @@
 import { wordHskPill } from './word-identity-pills';
+import { formatHskLevel } from '@/lib/data-contract';
 import { LessonFitGrid } from './lesson-fit-grid';
 import { createContext, useContext, useEffect, useLayoutEffect, useRef, useState, type MouseEvent, type ReactNode, type RefObject } from 'react';
 import { lessonState, type LessonProgressEntry, markLessonCompleted, markLessonOpened, markQuestionAnswered, resetLesson, resetLessonTasks, restoreLesson, snapshotLesson, unmarkCheckpoint, useLessonProgress } from '@/lib/lesson-progress';
@@ -793,7 +794,7 @@ function TopicSentence({ example: e }: { example: TopicExample }) {
 /** A topic-lesson word: linked headword with the record's recording, its HSK entry number
  *  (shown only when the record matched), part of speech, and its recorded example sentences. */
 function TopicWordCard({ item, record }: { item: TopicVocabItem; record: Word | null }) {
-  const hsk = record?.entry?.hskLevel && record.entry.hsk_index ? `HSK ${record.entry.hskLevel} · #${record.entry.hsk_index}` : '';
+  const hsk = record?.entry?.hskLevel && record.entry.hsk_index ? `HSK ${formatHskLevel(record.entry.hskLevel)} · #${record.entry.hsk_index}` : '';
   return <div className="lesson-card lesson-topic-word">
     <div className="lesson-card-top"><span className="lesson-register">{item.primary_pos_id.replace(/[-_]/g, ' ')}</span>{hsk && <span className="lesson-register is-hsk">{hsk}</span>}</div>
     <LessonWord hanzi={item.hanzi} pinyin={item.pinyin} meaning={item.meaning_en} record={record}/>

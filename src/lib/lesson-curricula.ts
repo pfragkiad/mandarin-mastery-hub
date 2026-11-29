@@ -17,6 +17,7 @@
  * lessons teach this exact HSK word) import this module.
  */
 import { DISABLED_LESSON_HSK_LEVELS, SYLLABUS_VERSION, isSyllabusRecord, syllabusIndexForReference, lessonSummaries, lessonSummary, type LessonSummary, type SyllabusRecordFields } from './lessons';
+import { formatHskLevel } from './data-contract';
 
 /** Syllabus edition each course teaches, by course (curriculum) ID. The HSK 3.0 levels are
  *  one course (hsk3-2025) whose sections are the levels (Level 1, Level 2, …) and teach the
@@ -163,7 +164,7 @@ export function lessonCoursePills(lessonId: string, all: Course[] = courses): { 
     const hsk = COURSE_SYLLABUS[course.id] != null;
     const namedLevel = section.title.match(/^HSK\s+(?:\d+\.\d+\s+)?Level\s+(\d+)\b/i)?.[1];
     const level = hsk ? section.level ?? (namedLevel ? Number(namedLevel) : null) : null;
-    const label = hsk && level != null ? `HSK L${level}` : course.id === 'conversational-mandarin' ? 'Conversational' : course.title;
+    const label = hsk && level != null ? `HSK L${formatHskLevel(level)}` : course.id === 'conversational-mandarin' ? 'Conversational' : course.title;
     const key = `${course.id}:${hsk ? section.id : ''}`;
     if (seen.has(key)) return [];
     seen.add(key);
