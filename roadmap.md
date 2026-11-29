@@ -1,5 +1,10 @@
 # Roadmap
 
+## Proxy-address lesson loading
+- [x] Resolve preview server asset requests using the internal host/protocol rather than the forwarded public address; keep published URLs unchanged.
+- [x] Reproduced the reported HSK 5 lesson's 500 with forwarded proxy headers; the same request now returns 200. Browser-verified that lesson and a character lesson with proxy headers and reloads, no page errors; 34 regression tests pass and preview build OK.
+- [x] Rule: every lesson opens from any link or refresh in the preview and published site. Read course/topic/search cards, Continue, Previous/Next/finish, character/word detail links, flashcards and glyph-example source links: all use the same repaired route. Search background reads share the helper and run after browser mount; no lesson database functions or scheduled jobs exist. Source records, preferences and permissions remain unchanged.
+
 ## Lesson direct-visit loading
 - [x] Resolve lazy lesson asset URLs against the current request during server rendering; preserve browser lazy loading and source files.
 - [x] Verified direct lesson visit, reload and list navigation without page errors; 55 loading/search/course tests and three representative lesson-page tests pass, preview build OK. The full lesson-page suite exceeded its existing memory limit; the bounded representative run passed.
