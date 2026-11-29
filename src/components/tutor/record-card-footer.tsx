@@ -87,21 +87,21 @@ export function RecordCardFooter({ metadata, hanzi, bookmarked, onBookmark, prac
   if (comfortable) {
     const openDetails = onDetails ?? onOpen;
     return <div className="word-card-bottom" ref={footerRef}><span>{metadata}</span><div className="daily-hero-actions card-labelled-actions">
-      {openDetails && <Button variant="outline" size="sm" className="card-details-action" aria-label={`Open details for ${hanzi}`} onClick={openDetails}><DetailsIcon aria-hidden="true"/>Details</Button>}
-      <Button asChild variant="outline" size="sm" className="card-practice-action"><Link to="/strokes" search={{ ...target, mode: 'trace' }} aria-label={`Trace ${hanzi}`}><PracticeIcon aria-hidden="true"/>Trace</Link></Button>
+      {openDetails && <Button variant="outline" size="sm" className="card-details-action" title={`Open details for ${hanzi}`} aria-label={`Open details for ${hanzi}`} onClick={openDetails}><DetailsIcon aria-hidden="true"/>Details</Button>}
+      <Button asChild variant="outline" size="sm" className="card-practice-action"><Link to="/strokes" search={{ ...target, mode: 'trace' }} title={`Trace ${hanzi}`} aria-label={`Trace ${hanzi}`}><PracticeIcon aria-hidden="true"/>Trace</Link></Button>
       {/* Recall and the bookmark wrap as one unit: when the row is too narrow, Recall moves
           down with the bookmark, so the bookmark never sits alone on a second line. */}
       <span className="card-actions-tail">
-        <Button asChild variant="outline" size="sm" className="card-expert-action"><Link to="/strokes" search={{ ...target, mode: 'recall' }} aria-label={`Recall ${hanzi}`}><ExpertPracticeIcon aria-hidden="true"/>Recall</Link></Button>
+        <Button asChild variant="outline" size="sm" className="card-expert-action"><Link to="/strokes" search={{ ...target, mode: 'recall' }} title={`Recall ${hanzi}`} aria-label={`Recall ${hanzi}`}><ExpertPracticeIcon aria-hidden="true"/>Recall</Link></Button>
         {/* A plain toggle icon (no button frame), like every other bookmark; filled when saved. */}
         <Button variant="ghost" size="sm" className="card-bookmark-action card-bookmark-icon" title={bookmarkHint(bookmarked)} aria-label={bookmarkLabel(bookmarked, hanzi)} aria-pressed={bookmarked} onClick={onBookmark}><Bookmark className={bookmarked ? 'bookmark-saved' : ''} aria-hidden="true"/></Button>
       </span>
     </div></div>;
   }
   return <div className="word-card-bottom" ref={footerRef}><span>{metadata}</span><div className="word-actions card-footer-actions">
-    {onDetails && <Button variant="outline" size="sm" className="card-details-action" aria-label={`Open details for ${hanzi}`} onClick={onDetails}><DetailsIcon aria-hidden="true"/>Details</Button>}
-    <Button asChild variant="outline" size="sm" className="card-practice-action"><Link to="/strokes" search={{ ...target, mode: 'trace' }} aria-label={`Trace ${hanzi}`}><PracticeIcon aria-hidden="true"/>Trace</Link></Button>
-    <Button asChild variant="outline" size="sm" className="card-expert-action"><Link to="/strokes" search={{ ...target, mode: 'recall' }} aria-label={`Recall ${hanzi}`}><ExpertPracticeIcon aria-hidden="true"/>Recall</Link></Button>
+    {onDetails && <Button variant="outline" size="sm" className="card-details-action" title={`Open details for ${hanzi}`} aria-label={`Open details for ${hanzi}`} onClick={onDetails}><DetailsIcon aria-hidden="true"/>Details</Button>}
+    <Button asChild variant="outline" size="sm" className="card-practice-action"><Link to="/strokes" search={{ ...target, mode: 'trace' }} title={`Trace ${hanzi}`} aria-label={`Trace ${hanzi}`}><PracticeIcon aria-hidden="true"/>Trace</Link></Button>
+    <Button asChild variant="outline" size="sm" className="card-expert-action"><Link to="/strokes" search={{ ...target, mode: 'recall' }} title={`Recall ${hanzi}`} aria-label={`Recall ${hanzi}`}><ExpertPracticeIcon aria-hidden="true"/>Recall</Link></Button>
   </div><Button variant="ghost" size="icon" className="card-bookmark-action card-footer-bookmark" title={bookmarkHint(bookmarked)} aria-label={bookmarkLabel(bookmarked, hanzi)} aria-pressed={bookmarked} onClick={onBookmark}><Bookmark className={bookmarked ? 'bookmark-saved' : ''}/></Button></div>;
 }
 
@@ -119,8 +119,8 @@ export function RecordCardFooter({ metadata, hanzi, bookmarked, onBookmark, prac
  */
 export function DetailRecordActions({ practice, hanzi, bookmarked, onBookmark, onNavigate, similar, internetSearch }: { practice: PracticeSearch; hanzi: string; bookmarked: boolean; onBookmark: () => void; onNavigate?: () => void; similar?: string | undefined; internetSearch?: { name: string; url: string } | undefined }) {
   return <div className="word-detail-actions">
-    <Button asChild variant="outline" size="sm" className="card-practice-action"><Link to="/strokes" search={{ ...practice, mode: 'trace' }} aria-label={`Trace ${hanzi}`} onClick={onNavigate}><PracticeIcon aria-hidden="true"/>Trace</Link></Button>
-    <Button asChild variant="outline" size="sm" className="card-expert-action"><Link to="/strokes" search={{ ...practice, mode: 'recall' }} aria-label={`Recall ${hanzi}`} onClick={onNavigate}><ExpertPracticeIcon aria-hidden="true"/>Recall</Link></Button>
+    <Button asChild variant="outline" size="sm" className="card-practice-action"><Link to="/strokes" search={{ ...practice, mode: 'trace' }} title={`Trace ${hanzi}`} aria-label={`Trace ${hanzi}`} onClick={onNavigate}><PracticeIcon aria-hidden="true"/>Trace</Link></Button>
+    <Button asChild variant="outline" size="sm" className="card-expert-action"><Link to="/strokes" search={{ ...practice, mode: 'recall' }} title={`Recall ${hanzi}`} aria-label={`Recall ${hanzi}`} onClick={onNavigate}><ExpertPracticeIcon aria-hidden="true"/>Recall</Link></Button>
     {similar && <Button asChild variant="outline" size="sm" className="detail-similar-action"><Link to="/finder" search={{ similar }} title={`Hanzi finder · glyphs whose recorded strokes look like ${similar}`} onClick={onNavigate}><PenLine aria-hidden="true"/>Find similar</Link></Button>}
     {internetSearch && <Button asChild variant="outline" size="sm" className="detail-internet-action"><a href={internetSearch.url} target="_blank" rel="noopener noreferrer" title={`Search ${internetSearch.name} for example phrases with ${hanzi} (opens in a new window)`}><ArrowUpRight aria-hidden="true"/>Search on the internet</a></Button>}
     <Button variant="outline" size="sm" className="detail-bookmark-action" title={bookmarkHint(bookmarked)} aria-label={bookmarkLabel(bookmarked, hanzi)} aria-pressed={bookmarked} onClick={onBookmark}><Bookmark aria-hidden="true" className={bookmarked ? 'bookmark-saved' : ''}/>{bookmarked ? 'Bookmarked' : 'Bookmark'}</Button>

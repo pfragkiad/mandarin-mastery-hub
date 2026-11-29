@@ -19,7 +19,7 @@ export function CharacterLessonsSection({ recordId, hanzi }: { recordId: string;
   if (!lessons.length) return null;
   return <section className="glyph-usage-section lesson-links-section" aria-label="Lessons">
     <h3 className="eyebrow"><BookText size={13} aria-hidden="true"/>LESSONS</h3>
-    <ul className="lesson-links">{lessons.map(l => <li key={l.id}><Link to="/lessons/$lessonId" params={{ lessonId: l.id }} className="lesson-link">
+    <ul className="lesson-links">{lessons.map(l => <li key={l.id}><Link to="/lessons/$lessonId" params={{ lessonId: l.id }} className="lesson-link" title={`Open lesson: ${l.title}`}>
       <BookText size={15} aria-hidden="true"/><span><strong>{l.title}</strong>{l.subtitle && <small>{l.subtitle}</small>}</span>
     </Link></li>)}</ul>
   </section>;
@@ -50,7 +50,7 @@ export function WordLessonsSection({ word }: { word: Word }) {
   if (!lessons.length) return null;
   return <section className="glyph-usage-section lesson-links-section" aria-label="Lessons">
     <h3 className="eyebrow"><BookText size={13} aria-hidden="true"/>LESSONS</h3>
-    <ul className="lesson-links">{lessons.map(p => <li key={p.placement.id}><Link to="/lessons/$lessonId" params={{ lessonId: p.placement.lesson.id }} className="lesson-link">
+    <ul className="lesson-links">{lessons.map(p => <li key={p.placement.id}><Link to="/lessons/$lessonId" params={{ lessonId: p.placement.lesson.id }} className="lesson-link" title={`Open lesson: ${p.placement.lesson.title}`}>
       <BookText size={15} aria-hidden="true"/><span><strong>{p.placement.lesson.title}</strong>{p.placement.lesson.subtitle && <small>{p.placement.lesson.subtitle}</small>}<small>{p.section.title} · Lesson {p.index} of {p.total}{p.introduced ? '' : ' · review'}</small></span>
     </Link></li>)}</ul>
   </section>;

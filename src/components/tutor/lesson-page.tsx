@@ -574,7 +574,7 @@ export function LessonPage({ lesson, priority, onPriority }: { lesson: LessonDoc
     {/* Back link + course position share one block: on narrow pages they flow as one line
         (back left, course/lesson number right) with Previous/Next below (CSS .lesson-top). */}
     <div className="lesson-top">
-      <Link to="/lessons" className="lesson-back"><ArrowLeft size={14} aria-hidden="true"/>All lessons</Link>
+      <Link to="/lessons" className="lesson-back" title="Back to all lessons"><ArrowLeft size={14} aria-hidden="true"/>All lessons</Link>
       {positions.map(p => <CoursePosition key={p.placement.id} position={p} lessonTitle={summary.title}/>)}
     </div>
     <header className={`lesson-hero${headword ? ' has-headword' : ''}`}>
@@ -643,12 +643,12 @@ function CoursePosition({ position: p, lessonTitle }: { position: LessonPosition
   return <nav className="lesson-course-position" aria-label={`${p.course.title}: position`}>
     <div className="lesson-course-where">
       <Library size={14} aria-hidden="true"/>
-      <span><Link to="/lessons">{p.section.title}</Link>{unit && <span className="lesson-course-unit"> · {unit}</span>} · <strong>Lesson {p.index} of {p.total}</strong></span>
+      <span><Link to="/lessons" title={`Browse ${p.section.title} in all lessons`}>{p.section.title}</Link>{unit && <span className="lesson-course-unit"> · {unit}</span>} · <strong>Lesson {p.index} of {p.total}</strong></span>
     </div>
-    {before.length > 0 && <p className="lesson-course-after">Before this: {before.map((s, i) => <span key={s.id}>{i > 0 && ', '}<Link to="/lessons/$lessonId" params={{ lessonId: s.id }}>{s.title}</Link></span>)}</p>}
+    {before.length > 0 && <p className="lesson-course-after">Before this: {before.map((s, i) => <span key={s.id}>{i > 0 && ', '}<Link to="/lessons/$lessonId" params={{ lessonId: s.id }} title={`Open prerequisite lesson: ${s.title}`}>{s.title}</Link></span>)}</p>}
     <div className="lesson-course-steps">
-      {p.previous ? <Link to="/lessons/$lessonId" params={{ lessonId: p.previous.id }} className="lesson-course-step"><ArrowLeft size={14} aria-hidden="true"/><span><small>Previous:</small> {p.previous.title}</span></Link> : <span/>}
-      {p.next && <Link to="/lessons/$lessonId" params={{ lessonId: p.next.id }} className="lesson-course-step is-next"><span><small>Next:</small> {p.next.title}</span><ArrowRight size={14} aria-hidden="true"/></Link>}
+      {p.previous ? <Link to="/lessons/$lessonId" params={{ lessonId: p.previous.id }} className="lesson-course-step" title={`Open previous lesson: ${p.previous.title}`}><ArrowLeft size={14} aria-hidden="true"/><span><small>Previous:</small> {p.previous.title}</span></Link> : <span/>}
+      {p.next && <Link to="/lessons/$lessonId" params={{ lessonId: p.next.id }} className="lesson-course-step is-next" title={`Open next lesson: ${p.next.title}`}><span><small>Next:</small> {p.next.title}</span><ArrowRight size={14} aria-hidden="true"/></Link>}
     </div>
   </nav>;
 }
@@ -750,7 +750,7 @@ function LessonFinish({ entry, total, onComplete, onReset, next }: { entry: Less
     {done ? <>
       <p className="lesson-finish-title"><CheckCircle2 aria-hidden="true"/>Lesson complete</p>
       <div className="lesson-finish-actions is-stacked">
-        {next && <Link to="/lessons/$lessonId" params={{ lessonId: next.id }} className="lesson-finish-next">Next: {next.title}<ArrowRight size={14} aria-hidden="true"/></Link>}
+        {next && <Link to="/lessons/$lessonId" params={{ lessonId: next.id }} className="lesson-finish-next" title={`Open next lesson: ${next.title}`}>Next: {next.title}<ArrowRight size={14} aria-hidden="true"/></Link>}
         <ResetProgressButton label="Practice this lesson again" {...resetCopy(entry?.total || total)} onReset={onReset}/>
       </div>
     </> : <>

@@ -59,7 +59,7 @@ export function SoundDiscoveryTile({ open = false, onToggle = () => {} }: { open
   const comfortable = preferences.libraryView === 'list';
   const header = (
   <div className="discovery-tile-top discovery-card-top">
-    <Link to="/pinyin" className="discovery-tile-heading" aria-label="Open the Pinyin sound chart">
+    <Link to="/pinyin" className="discovery-tile-heading" title="Open the Pinyin sound chart" aria-label="Open the Pinyin sound chart">
       <span className="stat-icon" aria-hidden="true"><Volume2/></span>
       <span className="discovery-tile-count">
         <strong>Sounds<ChevronRight aria-hidden="true"/></strong>
@@ -79,7 +79,7 @@ export function SoundDiscoveryTile({ open = false, onToggle = () => {} }: { open
     <DiscoveryRowChevron/>
   </div>
   );
-  const details = syllable && <Button asChild variant="outline" size="sm" className="card-details-action"><Link to="/pinyin" search={{ s: syllable.base }} aria-label={`Open ${syllable.base} in the sound chart`}><DetailsIcon aria-hidden="true"/>Details</Link></Button>;
+  const details = syllable && <Button asChild variant="outline" size="sm" className="card-details-action"><Link to="/pinyin" search={{ s: syllable.base }} title={`Open ${syllable.base} in the sound chart`} aria-label={`Open ${syllable.base} in the sound chart`}><DetailsIcon aria-hidden="true"/>Details</Link></Button>;
 
   return (
     <section ref={sectionRef} className={`discovery-tile discovery-sound${open ? ' is-open' : ''}${lineTones ? ' has-line-tones' : ''}`} aria-label={`Sounds: ${count ?? '…'} recordings`}>
@@ -111,7 +111,7 @@ export function SoundDiscoveryTile({ open = false, onToggle = () => {} }: { open
               <Volume2 />
             </Button>
           </div>
-          <Link to="/pinyin" search={{ s: syllable.base }} className="overview-record-link" aria-label={`Open ${syllable.base} in the sound chart`}>
+          <Link to="/pinyin" search={{ s: syllable.base }} className="overview-record-link" title={`Open ${syllable.base} in the sound chart`} aria-label={`Open ${syllable.base} in the sound chart`}>
             <strong className="discovery-sound-syllable">{syllable.base}</strong>
           </Link>
           <div className="discovery-sound-tones" role="group" aria-label={`Tones of ${syllable.base}`}>
@@ -123,7 +123,7 @@ export function SoundDiscoveryTile({ open = false, onToggle = () => {} }: { open
       )}
       {/* Same labelled Details button as the other random cards (shared .daily-hero-actions); opens this syllable's Sound chart card. */}
       {syllable && <div className="daily-hero-actions discovery-tile-actions">
-        <Button asChild variant="outline" size="sm"><Link to="/pinyin" search={{ s: syllable.base }}><DetailsIcon aria-hidden="true"/>Details</Link></Button>
+        <Button asChild variant="outline" size="sm"><Link to="/pinyin" search={{ s: syllable.base }} title={`Open ${syllable.base} in the sound chart`}><DetailsIcon aria-hidden="true"/>Details</Link></Button>
       </div>}
       {player.error && <p className="library-note" role="status">{player.error}</p>}
       </div>

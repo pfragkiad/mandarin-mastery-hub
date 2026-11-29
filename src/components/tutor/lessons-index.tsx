@@ -150,7 +150,7 @@ function ContinueCard({ progress }: { progress: LessonProgressMap }) {
   if (!lesson || !id) return null;
   const entry = progress[id]!;
   const { fraction } = lessonState(entry);
-  return <Link to="/lessons/$lessonId" params={{ lessonId: id }} className="lesson-continue">
+  return <Link to="/lessons/$lessonId" params={{ lessonId: id }} className="lesson-continue" title={`Continue lesson: ${lesson.title}`}>
     <LessonGlyph lesson={lesson}/>
     <span className="lesson-continue-copy">
       <small>Continue where you left off{entry.total ? ` · ${entry.answered.length} of ${entry.total} tasks` : ''}</small>
@@ -320,7 +320,7 @@ export function LessonCard({ lesson, number, after = [], onTag, activeTag, extra
   // Topic browsing mixes levels; course browsing already supplies the surrounding headings.
   const coursePills = showCourse ? lessonCoursePills(lesson.id) : [];
   return <div className={`lesson-index-item is-${state}${upNext ? ' is-next' : ''}${dim ? ' is-dim' : ''}`}>
-    <Link to="/lessons/$lessonId" params={{ lessonId: lesson.id }} className="lesson-index-card">
+    <Link to="/lessons/$lessonId" params={{ lessonId: lesson.id }} className="lesson-index-card" title={`Open lesson: ${lesson.title}`}>
       <LessonGlyph lesson={lesson} number={number}/>
       <span className="lesson-index-copy">
         <span className="lesson-index-meta">{number ? `Lesson ${number}` : kindLabel[lesson.kind]}{lesson.headword?.pinyin && <> · <span className="pinyin">{lesson.headword.pinyin}</span></>}{stateLabel && <> · <span className="lesson-state">{stateLabel}</span></>}</span>

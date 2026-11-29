@@ -221,7 +221,7 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
   // show .discovery-tile-body as the open row's detail (styles.css "Start random rows").
   const header = (
   <div className="discovery-tile-top discovery-card-top">
-    <Link to={browseTo} search={browseSearch} className="discovery-tile-heading" aria-label={`Browse ${meta.label.toLowerCase()}`}>
+    <Link to={browseTo} search={browseSearch} className="discovery-tile-heading" title={`Browse ${meta.label.toLowerCase()}`} aria-label={`Browse ${meta.label.toLowerCase()}`}>
       <span className="stat-icon" aria-hidden="true"><meta.icon/></span>
       <span className="discovery-tile-count">
         <strong>{meta.label}<ChevronRight aria-hidden="true"/></strong>
@@ -282,9 +282,9 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
       )}
       {/* Same labelled Details + Practice pair as the character of the day (shared .daily-hero-actions). */}
       {record && recordLink && hanzi && <div className="daily-hero-actions discovery-tile-actions">
-        <Button asChild variant="outline" size="sm"><Link to={recordLink.to} search={recordLink.search}><DetailsIcon aria-hidden="true"/>Details</Link></Button>
-        <Button asChild variant="outline" size="sm"><Link to="/strokes" search={{ character: hanzi, mode: 'trace' }}><PracticeIcon aria-hidden="true"/>Trace</Link></Button>
-        <Button asChild variant="outline" size="sm"><Link to="/strokes" search={{ character: hanzi, mode: 'recall' }}><ExpertPracticeIcon aria-hidden="true"/>Recall</Link></Button>
+        <Button asChild variant="outline" size="sm"><Link to={recordLink.to} search={recordLink.search} title={`Open details for ${hanzi}`}><DetailsIcon aria-hidden="true"/>Details</Link></Button>
+        <Button asChild variant="outline" size="sm"><Link to="/strokes" search={{ character: hanzi, mode: 'trace' }} title={`Trace ${hanzi}`}><PracticeIcon aria-hidden="true"/>Trace</Link></Button>
+        <Button asChild variant="outline" size="sm"><Link to="/strokes" search={{ character: hanzi, mode: 'recall' }} title={`Recall ${hanzi}`}><ExpertPracticeIcon aria-hidden="true"/>Recall</Link></Button>
       </div>}
       {audioError && <p className="library-note" role="status">{audioError}</p>}
       </div>
