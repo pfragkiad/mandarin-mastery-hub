@@ -142,7 +142,7 @@ function useActiveSection(ids: string[]) {
   return active;
 }
 
-const LESSON_VOCAB_LEVELS = ['HSK 3.0 · 1', 'HSK 3.0 · 2', 'HSK 3.0 · 3', 'HSK 3.0 · 4', 'HSK 3.0 · 5'] as const;
+const LESSON_VOCAB_LEVELS = ['HSK 3.0 · 1', 'HSK 3.0 · 2', 'HSK 3.0 · 3', 'HSK 3.0 · 4', 'HSK 3.0 · 5', 'HSK 3.0 · 6'] as const;
 
 export function LessonPage({ lesson, priority, onPriority }: { lesson: LessonDocument; priority: 'A' | 'B' | 'C' | undefined; onPriority: (value: 'A' | 'B' | 'C' | undefined) => void }) {
   const { ensureVocabulary } = useWorkspace();
