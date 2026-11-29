@@ -1,5 +1,10 @@
 # Roadmap
 
+## Consistent detail example cards
+- [x] Unify Hanzi sizing in word, character and component detail grids; remove word examples' larger library-tile sizing and narrow-only size override.
+- [x] Match gaps, padding, alignment, metadata text sizes and header clearance across those cards; component grids share the same column sizing.
+- [x] Browser-verified identical 32px/46px Compact and 44px/64px Comfortable glyph/box sizes, padding and gaps across all four sections at 1454px and 390px, with no page errors. Shared grid/tab tests pass and preview build OK.
+
 ## Radical detail examples
 - [x] Include the exact Character record first with the shared self-record border.
 - [x] Add In a component using recorded radical assignments and exact-form source checks; preserve original Components IDs and metadata.

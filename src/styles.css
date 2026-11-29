@@ -2354,7 +2354,7 @@ html[data-display-size='comfortable'] .detail-sheet .kangxi-identity-card .examp
 }
 /* Detail columns follow the actual resized window, not a two-column ceiling.
    Phrase/idiom lists wrap on their own floor (--detail-sentence-min-width) above. */
-:is(.detail-sheet, .detail-examples) :is(section[aria-label='In a word'], section[aria-label='In a character']) .glyph-usage-parents:not(.example-list) { grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--detail-example-min-width)), 1fr)); }
+:is(.detail-sheet, .detail-examples) :is(section[aria-label='In a word'], section[aria-label='In a character'], section[aria-label='In a component']) .glyph-usage-parents:not(.example-list) { grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--detail-example-min-width)), 1fr)); }
 .etymology-standalone-note {
   display: flex;
   align-items: center;
@@ -2364,6 +2364,12 @@ html[data-display-size='comfortable'] .detail-sheet .kangxi-identity-card .examp
 :is(.detail-sheet, .pinyin-characters) :is(.glyph-parent-card, .kangxi-identity-card) > .glyph-usage-reference {
   align-items: flex-start;
 }
+/* Every small In a… card shares header clearance and tile-to-text spacing;
+   HSK pills and rank labels cannot give otherwise identical cards different gaps. */
+.detail-sheet .glyph-parent-card > .example-card-meta { min-height: calc(var(--card-head-line) + 2 * var(--card-pill-pad-y) + 2px); }
+.detail-sheet .glyph-parent-card > .example-card-meta :is(.component-reuse-label, .word-hsk-id) { font-size: var(--card-head-size); line-height: var(--card-head-line); letter-spacing: 0; }
+.detail-sheet .glyph-parent-card > .example-card-meta .word-hsk-id { padding-block: var(--card-pill-pad-y); }
+.detail-sheet .glyph-parent-card > .glyph-usage-reference { gap: var(--grid-card-inner-gap); }
 @media (max-width: 600px) {
   :is(.detail-sheet, .pinyin-characters) .glyph-usage-parents { grid-template-columns: 1fr; }
 }
@@ -2575,6 +2581,7 @@ html[data-display-size='comfortable'] :is(.eyebrow, .sidebar-label, .breadcrumbs
 /* The floating reference uses the same readable scale across all library kinds.
    Shared square boxes enlarge examples, source checks and both breakdown types
    together; only recorded multi-character boxes may grow wider. */
+:root { --reference-glyph-box-size: 46px; --reference-glyph-size: 32px; }
 html[data-display-size='comfortable'] { --reference-glyph-box-size: 64px; --reference-glyph-size: 44px; }
 html[data-display-size='comfortable'] :is(.detail-sheet, .practice-page-content, .pinyin-characters) .decomposition-glyph { width: var(--reference-glyph-box-size); height: var(--reference-glyph-box-size); }
 html[data-display-size='comfortable'] :is(.detail-sheet, .practice-page-content, .pinyin-characters) .decomposition-glyph strong { font-size: var(--reference-glyph-size); }
@@ -2916,8 +2923,7 @@ html[data-display-size='comfortable'] .practice-intro .practice-meaning:has(> .p
 .word-grid:not(.library-list-view) .word-card.headword-card .catalog-source-icon { position: static; display: block; width: 13px; height: 13px; color: var(--primary); }
 /* Compact word headwords get the same thin box as Compact glyph tiles (.tile-form:
    1.34em square, same radius); longer words widen it on one line. */
-.word-grid:not(.library-list-view):not(.vocab-phrase-grid) .word-card .word-hanzi-tile,
-.pinyin-character-glyphs.word-example-glyphs { display: inline-flex; align-items: center; justify-content: center; min-width: 1.34em; height: 1.34em; padding: 0 calc(.17em - 1px); line-height: 1; border: 1px solid var(--border); border-radius: var(--form-radius); box-sizing: border-box; white-space: nowrap; }
+.word-grid:not(.library-list-view):not(.vocab-phrase-grid) .word-card .word-hanzi-tile { display: inline-flex; align-items: center; justify-content: center; min-width: 1.34em; height: 1.34em; padding: 0 calc(.17em - 1px); line-height: 1; border: 1px solid var(--border); border-radius: var(--form-radius); box-sizing: border-box; white-space: nowrap; }
 .word-card .word-hanzi-forms { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 6px; max-width: 100%; }
 .catalog-detail-glyph-row > .idiom-traditional-glyph { font-family: var(--font-hanzi); font-weight: 400; }
 .library-list-view .word-card.comfortable-word-card .card-top-meta { display: inline; margin-left: -3px; font-size: 12px; letter-spacing: 0; color: var(--muted-foreground); }
@@ -2929,8 +2935,7 @@ html[data-display-size='comfortable'] .practice-intro .practice-meaning:has(> .p
    matching the glyph cards' hanzi tile (same minimum size and radius); long phrases
    simply widen or wrap inside it. The part of speech after "WORD ·" is fainter than
    the dot so it doesn't read as part of the WORD label. */
-.library-list-view .word-card .word-hanzi-tile,
-html[data-display-size='comfortable'] .pinyin-character-glyphs.word-example-glyphs { display: inline-flex; align-items: center; justify-content: center; min-width: 82px; min-height: 82px; padding: 10px; line-height: 1; border: 1px solid var(--border); border-radius: var(--form-radius); box-sizing: border-box; }
+.library-list-view .word-card .word-hanzi-tile { display: inline-flex; align-items: center; justify-content: center; min-width: 82px; min-height: 82px; padding: 10px; line-height: 1; border: 1px solid var(--border); border-radius: var(--form-radius); box-sizing: border-box; }
 .library-list-view .word-card .card-top-pos { color: color-mix(in oklab, var(--muted-foreground) 70%, transparent); }
 /* Phrases stack their headword under the pinyin; the box hugs the characters instead of spanning the card. */
 .library-list-view.vocab-phrase-grid .word-card .word-hanzi-tile { align-self: flex-start; width: fit-content; max-width: 100%; }
@@ -3134,16 +3139,15 @@ html[data-display-size='comfortable'] .pinyin-character-glyphs.word-example-glyp
 /* A grouped row (simplified + traditional with the same meaning) shows one box per form. */
 .pinyin-character { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; align-items: center; padding: 2px; color: var(--foreground); }
 .pinyin-character-glyphs { display: flex; gap: 6px; }
-/* Word examples share one outer form box; exact character hint targets stay separate
-   inside it. Other sound tiles and decomposition boxes retain their own borders. */
-.detail-sheet .pinyin-character-glyphs.word-example-glyphs { gap: 0; flex-shrink: 0; font-family: var(--font-hanzi); font-size: 36px; }
-html[data-display-size='comfortable'] .pinyin-character-glyphs.word-example-glyphs { height: 82px; font-size: var(--tile-size, 60px); }
+/* Small word examples use the same reference scale as character/component examples,
+   not the larger library-card scale. Whole-word boxes may widen; exact character
+   hint targets remain separate inside. Long-word fitting can only reduce this scale. */
+.detail-sheet .pinyin-character-glyphs.word-example-glyphs { display: inline-flex; align-items: center; justify-content: center; gap: 0; flex-shrink: 0; min-width: var(--reference-glyph-box-size); height: var(--reference-glyph-box-size); padding: 0 calc((var(--reference-glyph-box-size) - var(--reference-glyph-size)) / 2 - 1px); border: 1px solid var(--border); border-radius: var(--form-radius); box-sizing: border-box; white-space: nowrap; line-height: 1; font-family: var(--font-hanzi); font-size: min(var(--tile-size, var(--reference-glyph-size)), var(--reference-glyph-size)); }
 .detail-sheet .word-example-glyphs .decomposition-glyph.decomposition-glyph { width: 1em; min-width: 0; height: 1em; padding: 0; border: 0; border-radius: 0; font-size: inherit; }
 .detail-sheet .word-example-glyphs .decomposition-glyph.decomposition-glyph strong { font-size: inherit; }
 /* Exact character hints remain clickable, but these glyphs present a Vocabulary word,
    not a decomposition: never inherit the shared character-link green. */
 .detail-sheet .word-example-glyphs .decomposition-glyph:not(.traditional-character) strong { color: var(--foreground); }
-@media(max-width:580px) { html:not([data-display-size='comfortable']) .detail-sheet .word-example-glyphs { font-size: 30px; } }
 /* Override the boxed-tile inset without clearing the shared frame's centre anchor. */
 .word-example-glyphs .decomposition-glyph.lesson-hint-char::before { inset: 50% auto auto 50%; width: var(--glyph-hint-frame-size); height: var(--glyph-hint-frame-size); transform: translate(-50%, -50%); }
 .word-example-glyphs .decomposition-glyph:is(:hover, :focus-visible) { border-color: transparent; }
