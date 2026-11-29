@@ -1,10 +1,30 @@
 import { act, cleanup, render } from '@testing-library/react';
 import { afterEach, expect, it, vi } from 'vitest';
-import { words, type Word } from '@/lib/mandarin';
+import { getVocabularySummary, isVocabularyLoaded, words, type Word } from '@/lib/mandarin';
 import { WorkspaceProvider, useWorkspace } from './workspace';
 
 vi.mock('@/lib/catalog-store', () => ({ loadCatalog: () => Promise.resolve(), catalog: { version: 1 } }));
-afterEach(cleanup);
+vi.mock('@/lib/mandarin', async importOriginal => {
+  const actual = await importOriginal<typeof import('@/lib/mandarin')>();
+  return { ...actual, isVocabularyLoaded: vi.fn(() => true), getVocabularySummary: vi.fn(() => null) };
+});
+afterEach(() => { cleanup(); vi.mocked(isVocabularyLoaded).mockReturnValue(true); vi.mocked(getVocabularySummary).mockReturnValue(null); });
+
+it('shows all 300 loaded records rather than the 20 Start seeds before all levels are loaded', async () => {
+  const original = [...words];
+  const loaded = original.filter(word => word.entry?.entryKind === 'word').slice(0, 300);
+  expect(loaded).toHaveLength(300);
+  vi.mocked(isVocabularyLoaded).mockReturnValue(false);
+  vi.mocked(getVocabularySummary).mockReturnValue({ wordCount: original.length, phraseCount: 0, seedWords: loaded.slice(0, 20) });
+  words.splice(0, words.length, ...loaded);
+  let workspace: ReturnType<typeof useWorkspace> | undefined;
+  function Probe() { workspace = useWorkspace(); return null; }
+  try {
+    await act(async () => { render(<WorkspaceProvider><Probe /></WorkspaceProvider>); });
+    expect(workspace?.items).toHaveLength(300);
+    expect(workspace?.items.map(word => word.id)).toEqual(loaded.map(word => word.id));
+  } finally { words.splice(0, words.length, ...original); }
+});
 
 it('replaces a stale disputed 了 recording with the current exact import without losing session words', async () => {
   const index = words.findIndex(word => word.id === '4acf54bb-a35e-41cf-8844-51c11d4af89f');

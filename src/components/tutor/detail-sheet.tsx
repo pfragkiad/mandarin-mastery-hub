@@ -25,11 +25,16 @@ export function detailSheetHeight(height: number, viewport: number): number {
 /** Shared display-only resize state. Dragging writes a CSS variable directly so
  * record content stays mounted; only release saves the preferred size. Browser
  * storage is restored after hydration, and CSS caps it on smaller screens. */
-export function useDetailSheetResize(storageKey = 'tutor-detail-width', heightStorageKey?: string) {
+export function useDetailSheetResize(storageKey = 'tutor-detail-width', heightStorageKey?: string, expanded = false) {
   const sheet = useRef<HTMLDivElement>(null);
   const drag = useRef<{ x: number; y: number; width: number; height: number; heightFactor: number } | null>(null);
   const [width, setWidth] = useState<number | null>(null);
   const [height, setHeight] = useState<number | null>(null);
+  // Expanded search has its own temporary dimensions: saved compact sizes must
+  // never defeat Show all, and returning to Compact restores the user's size.
+  const [expandedWidth, setExpandedWidth] = useState<number | null>(null);
+  const [expandedHeight, setExpandedHeight] = useState<number | null>(null);
+  useEffect(() => { setExpandedWidth(null); setExpandedHeight(null); }, [expanded]);
   useEffect(() => {
     try {
       const stored = Number(localStorage.getItem(storageKey));
@@ -41,6 +46,11 @@ export function useDetailSheetResize(storageKey = 'tutor-detail-width', heightSt
     } catch { /* display storage is optional */ }
   }, [storageKey, heightStorageKey]);
   const saveWidth = (next: number | null) => {
+    if (expanded) {
+      setExpandedWidth(next);
+      if (next === null) sheet.current?.style.removeProperty('--detail-sheet-width');
+      return;
+    }
     setWidth(next);
     if (next === null) sheet.current?.style.removeProperty('--detail-sheet-width');
     try {
@@ -50,6 +60,11 @@ export function useDetailSheetResize(storageKey = 'tutor-detail-width', heightSt
   };
   const saveHeight = (next: number | null) => {
     if (!heightStorageKey) return;
+    if (expanded) {
+      setExpandedHeight(next);
+      if (next === null) sheet.current?.style.removeProperty('--detail-sheet-height');
+      return;
+    }
     setHeight(next);
     if (next === null) sheet.current?.style.removeProperty('--detail-sheet-height');
     try {
@@ -67,11 +82,13 @@ export function useDetailSheetResize(storageKey = 'tutor-detail-width', heightSt
     sheet.current?.style.setProperty('--detail-sheet-height', `${clamped}px`);
     return clamped;
   };
-  const style = width === null && height === null ? undefined : {
-    ...(width === null ? {} : { ['--detail-sheet-width' as string]: `${width}px` }),
-    ...(height === null ? {} : { ['--detail-sheet-height' as string]: `${height}px` }),
+  const activeWidth = expanded ? expandedWidth : width;
+  const activeHeight = expanded ? expandedHeight : height;
+  const style = activeWidth === null && activeHeight === null ? undefined : {
+    ...(activeWidth === null ? {} : { ['--detail-sheet-width' as string]: `${activeWidth}px` }),
+    ...(activeHeight === null ? {} : { ['--detail-sheet-height' as string]: `${activeHeight}px` }),
   };
-  return { sheet, width, height, style, reset: () => { saveWidth(null); saveHeight(null); },
+  return { sheet, width: activeWidth, height: activeHeight, style, reset: () => { saveWidth(null); saveHeight(null); },
     start: (event: React.PointerEvent<HTMLButtonElement>) => {
       if (event.button !== 0 || !sheet.current) return;
       event.preventDefault();

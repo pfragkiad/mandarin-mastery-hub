@@ -127,13 +127,31 @@ export function listeningTip(e: TonePairExample): string {
   return 'Listen once, pause, then say the whole word. Play each dictionary sound below to compare the syllables on their own.';
 }
 
+let authored: Promise<TonePairData> | null = null;
+function loadAuthoredTonePairs(): Promise<TonePairData> {
+  authored ??= import('@/data/pinyin/tone-pairs.json').then(m => m.default as unknown as TonePairData)
+    .catch(error => { authored = null; throw error; });
+  return authored;
+}
+
+/** Card links need only their exact word and the shared authored labels, never
+ * all vocabulary levels. Reuse the full bank's adapter so identities agree. */
+export async function loadTonePairForWord(word: import('./mandarin').Word): Promise<TonePairExample | null> {
+  const [data, syllables, adapter] = await Promise.all([
+    loadAuthoredTonePairs(), import('./pinyin-guide').then(m => m.loadSyllableInventory()), import('./tone-pair-vocabulary'),
+  ]);
+  return adapter.enrichTonePairs(data, [word], syllables).examples.find(e =>
+    e.inPairMatrix && e.vocabularyEntryId === word.id && e.headword === word.hanzi &&
+    e.sourceReading === word.pinyin && e.audio.url === word.audio?.url) ?? null;
+}
+
 let loading: Promise<TonePairData> | null = null;
 /** Lazily load the sidecar; a failed load can be retried. */
 export function loadTonePairs(): Promise<TonePairData> {
   loading ??= Promise.all([
-    import('@/data/pinyin/tone-pairs.json'), import('./mandarin').then(m => m.loadVocabulary()),
+    loadAuthoredTonePairs(), import('./mandarin').then(m => m.loadVocabulary()),
     import('./pinyin-guide').then(m => m.loadSyllableInventory()), import('./tone-pair-vocabulary'),
-  ]).then(([m, vocabularyWords, syllables, adapter]) => adapter.enrichTonePairs(m.default as unknown as TonePairData, vocabularyWords, syllables))
+  ]).then(([data, vocabularyWords, syllables, adapter]) => adapter.enrichTonePairs(data, vocabularyWords, syllables))
     .catch(error => { loading = null; throw error; });
   return loading;
 }

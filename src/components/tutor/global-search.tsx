@@ -27,8 +27,8 @@ import { useWorkspace } from './workspace';
 export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChange: (open: boolean) => void }) {
   const navigate = useNavigate();
   const { preferences, items, catalogVersion, vocabularySearchWords, ensureVocabularySearch } = useWorkspace();
-  const resize = useDetailSheetResize('tutor-search-width', 'tutor-search-height');
   const [expanded, setExpanded] = useState(false);
+  const resize = useDetailSheetResize('tutor-search-width', 'tutor-search-height', expanded);
   useEffect(() => {
     if (open) ensureVocabularySearch();
     else setExpanded(false);

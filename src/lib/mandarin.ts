@@ -37,6 +37,8 @@ export const matchesTopic = (word: Word, topic: string): boolean =>
 export const collections: string[] = [];
 
 let vocabularyLoaded = false;
+let vocabularyRevision = 0;
+export const getVocabularyRevision = () => vocabularyRevision;
 let pendingVocabulary: Promise<Word[]> | null = null;
 let sentencePhrasesLoaded = false;
 let pendingSentencePhrases: Promise<Word[]> | null = null;
@@ -139,6 +141,7 @@ export function loadVocabulary(levels?: readonly string[]): Promise<Word[]> {
           loaded.push(...sentencePhraseEntries(entries).map((e) => entryToWord(e, categories)));
         }
         words.splice(0, words.length, ...loaded);
+        vocabularyRevision += 1;
         for (const p of parts) loadedPartWords.add(p);
         rebuildWordCollections(categories);
         if (allLoaded) vocabularyLoaded = true;
@@ -162,6 +165,7 @@ export function loadSentencePhrases(): Promise<Word[]> {
       if (!sentencePhrasesLoaded) {
         const phrases = sentencePhraseEntries(vocabularyData.entries).map((e) => entryToWord(e, vocabularyData.categories));
         words.push(...phrases);
+        vocabularyRevision += 1;
         const loadedCollections = vocabularyData.categories
           .map((c) => categoryName(c.name))
           .filter((name) => words.some((w) => wordCollections(w).includes(name)))

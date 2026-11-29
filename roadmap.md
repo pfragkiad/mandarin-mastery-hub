@@ -1,5 +1,10 @@
 # Roadmap
 
+## Search expansion and partial vocabulary loading
+- [x] Make Show all results expand despite remembered manual window dimensions, preserving compact dimensions; live check: 610×700 → 1040×1471 → 610×700.
+- [x] Show loaded vocabulary parts instead of Start seeds and refresh vocabulary-led meanings as parts arrive; card sound links resolve only their own word instead of downloading every level.
+- [x] Verify level-filtered Vocabulary shows all 300 Level 1 records while requesting only level-1.json; 34 focused tests plus 19 detail-sheet tests pass, live Search and Vocabulary have no page errors and preview build is clean.
+
 ## Topic lesson level pills
 - [x] Show recorded HSK L1–L4 pills at the bottom of By topic cards; Conversational never receives an HSK assignment. Verified exact lesson opening, pills and no overflow at 1416/390px; 21 curriculum tests pass and preview build is clean.
 
