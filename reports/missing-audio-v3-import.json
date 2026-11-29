@@ -1,0 +1,2709 @@
+{
+  "mode": "write",
+  "totalPackageEntries": 266,
+  "selected": 232,
+  "held": 34,
+  "attached": 232,
+  "reusedExisting": 2,
+  "pendingUploads": 0,
+  "attachedByLevel": {
+    "2": 3,
+    "3": 3,
+    "4": 7,
+    "5": 18,
+    "6": 17,
+    "7": 184
+  },
+  "attachedByReason": {
+    "exact_shtooka_reading": 4,
+    "neutral_tone_shtooka_reading": 37,
+    "sandhi_shtooka_reading": 3,
+    "untagged_unique_word": 188
+  },
+  "selectedRows": [
+    {
+      "entryId": "9e17c9c8-617f-41b5-895b-5747594ea276",
+      "hskLevel": 2,
+      "hskIndex": 356,
+      "headword": "后面",
+      "reading": "hòumiàn",
+      "clipId": "caen:c28c447ad30b433c8d832cbcf39c17de9d803625",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "bfee13b6-a376-48dc-8995-e74f4d53dfae",
+      "hskLevel": 2,
+      "hskIndex": 459,
+      "headword": "下面",
+      "reading": "xiàmiàn",
+      "clipId": "caen:dbd269064d3ca706d32e6f8383976c342c9f9add",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "2478e118-7ace-4d33-950b-83ff078be538",
+      "hskLevel": 2,
+      "hskIndex": 473,
+      "headword": "已经",
+      "reading": "yǐjīng",
+      "clipId": "caen:59aca4e50c4f6b0fdd933b4987cf05b5ee84ffa0",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "eb1008bd-4a31-50ff-8849-f409d9402e12",
+      "hskLevel": 3,
+      "hskIndex": 730,
+      "headword": "看来",
+      "reading": "kànlái",
+      "clipId": "caen:397d5dbd54263d6c84d87cd44c1faa466bf51660",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "04570f57-d2de-5566-8f0f-29af72e8e5ec",
+      "hskLevel": 3,
+      "hskIndex": 839,
+      "headword": "受到",
+      "reading": "shòudào",
+      "clipId": "commons:1d7992e65f11",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "671b3d0e-d1f8-59b3-b08c-ec7070ba8a9e",
+      "hskLevel": 3,
+      "hskIndex": 902,
+      "headword": "心里",
+      "reading": "xīnlǐ",
+      "clipId": "caen:eb8fb0a0d4f90882f0b4ff736383f9da174b0c12",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "ec0992a6-35ad-59bb-8ea7-04e2b67efd92",
+      "hskLevel": 4,
+      "hskIndex": 1200,
+      "headword": "费用",
+      "reading": "fèiyong",
+      "clipId": "caen:1c6c5ca80230c16ddff4d07cff3744a95a337232",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "800458e6-37a6-5474-862c-ba073fa22ed2",
+      "hskLevel": 4,
+      "hskIndex": 1304,
+      "headword": "坏处",
+      "reading": "huàichù",
+      "clipId": "caen:03375551c5c8bb7d0d34f17b0bb576420e65e65c",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "9d4f7534-a5de-55fc-8b2e-211647ffe53f",
+      "hskLevel": 4,
+      "hskIndex": 1347,
+      "headword": "价钱",
+      "reading": "jiàqián",
+      "clipId": "caen:3a2618303b6de62e00bf0b137c50203a21794e35",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "a416353d-c876-52e9-b079-a8623c84c867",
+      "hskLevel": 4,
+      "hskIndex": 1458,
+      "headword": "老是",
+      "reading": "lǎoshì",
+      "clipId": "caen:ee70aac6e36033291f8cb17f51971424d76080eb",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "8c774fc7-ea01-51dd-a57d-455441efb224",
+      "hskLevel": 4,
+      "hskIndex": 1640,
+      "headword": "摄氏度",
+      "reading": "shèshìdù",
+      "clipId": "commons:afd99ff2259f",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "9fdc742e-6d7b-5027-8834-ee8644981655",
+      "hskLevel": 4,
+      "hskIndex": 1688,
+      "headword": "熟",
+      "reading": "shú/shóu",
+      "clipId": "caen:5ad1ccb6c92ff335322365bc802298a2a5750b81",
+      "matchReason": "exact_shtooka_reading"
+    },
+    {
+      "entryId": "43150a2f-db74-50f4-acb5-7c29ac73715c",
+      "hskLevel": 4,
+      "hskIndex": 1699,
+      "headword": "说法",
+      "reading": "shuōfǎ",
+      "clipId": "caen:743d9417928140409eeb3890def38c1497e13edf",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "3a950c94-53e4-5a6c-8d7b-249e67c2168a",
+      "hskLevel": 5,
+      "hskIndex": 2108,
+      "headword": "长处",
+      "reading": "chángchù",
+      "clipId": "caen:a91a50bc1ddbaa189c86a37856535a144a580304",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "30ba29ed-12d5-521c-b1ec-e78118d07400",
+      "hskLevel": 5,
+      "hskIndex": 2245,
+      "headword": "当地",
+      "reading": "dāngdì",
+      "clipId": "caen:5e45ebb198fc4fd36523073c3bb416ac13a92d72",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "558f5d15-b626-55af-84f3-9f36887b5ce5",
+      "hskLevel": 5,
+      "hskIndex": 2301,
+      "headword": "短处",
+      "reading": "duǎnchù",
+      "clipId": "caen:a90506e7899188f063fdc1e42fa8435637ff831e",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "be1f580a-e108-56c4-ba3c-7a29047ae1e8",
+      "hskLevel": 5,
+      "hskIndex": 2401,
+      "headword": "各行各业",
+      "reading": "gèháng-gèyè",
+      "clipId": "caen:ee9061fe1945a3b71f75b4f728acb96e7b0e5528",
+      "matchReason": "exact_shtooka_reading"
+    },
+    {
+      "entryId": "db107463-2ac0-5dae-a90a-777e1ac91c4a",
+      "hskLevel": 5,
+      "hskIndex": 2477,
+      "headword": "合同",
+      "reading": "hétóng",
+      "clipId": "caen:bd3c2598a4f4732147c2b3edbef14fe3804bad62",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "d8ed6780-f039-5d5a-962b-b2fa6c68b672",
+      "hskLevel": 5,
+      "hskIndex": 2505,
+      "headword": "黄瓜",
+      "reading": "huángguā",
+      "clipId": "caen:6deb5b06a49906e7cb5f7f79c71d41bc2b59d777",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "89675cda-481b-5aae-b640-b9b3529880a3",
+      "hskLevel": 5,
+      "hskIndex": 2625,
+      "headword": "精神",
+      "reading": "jīngshen",
+      "clipId": "caen:e786775aad05a0585010847427f5279c867ed764",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "07f82741-68c3-5a4c-8753-dc6e07185feb",
+      "hskLevel": 5,
+      "hskIndex": 2674,
+      "headword": "口袋",
+      "reading": "kǒudai",
+      "clipId": "caen:b7670ebf9e6b7c59882833e5ab0bc410aeb7bb74",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "f7963a07-495b-55a6-8ff4-b5276f2a0ae6",
+      "hskLevel": 5,
+      "hskIndex": 2705,
+      "headword": "力量",
+      "reading": "lìliàng",
+      "clipId": "caen:c19f058b9b8006a788e7538084e09fde511efa4b",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "7e977d5a-80a0-5f4e-8971-c6e40c2b5d57",
+      "hskLevel": 5,
+      "hskIndex": 2747,
+      "headword": "逻辑",
+      "reading": "luójí",
+      "clipId": "caen:253209c4c11242d81c55d5f91ece16932a820f25",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "5a62ac30-dd57-5793-a3da-b510abd3f417",
+      "hskLevel": 5,
+      "hskIndex": 2749,
+      "headword": "买卖",
+      "reading": "mǎimai",
+      "clipId": "caen:e0e756d5261af0f2369f3b81f7ebc50de7c43393",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "15a32af0-cb3e-52c6-9328-455f17507c6b",
+      "hskLevel": 5,
+      "hskIndex": 2753,
+      "headword": "毛病",
+      "reading": "máobìng",
+      "clipId": "caen:5bc4e34084574b168e649339154636485ce1a25e",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "e6dc9993-529b-5297-a1a0-b09f5a24efa7",
+      "hskLevel": 5,
+      "hskIndex": 2768,
+      "headword": "面积",
+      "reading": "miànjī",
+      "clipId": "caen:b313f45c059f9e3defc2647d40499d38813acf93",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "21ddfa89-f4c1-51c9-9ba5-cc4629675287",
+      "hskLevel": 5,
+      "hskIndex": 2981,
+      "headword": "身份",
+      "reading": "shēnfèn",
+      "clipId": "caen:2edcc24d288c31ba72c7cd6d6ce0911fd5e6ec67",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "a0a949ec-7f04-54d4-a9a9-8e8db459e8ef",
+      "hskLevel": 5,
+      "hskIndex": 3196,
+      "headword": "位置",
+      "reading": "wèizhì",
+      "clipId": "caen:040f1f205408c4557892b5487495186a52e07024",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "2c8df22f-ad6f-51ce-839e-c170cbd5d4a1",
+      "hskLevel": 5,
+      "hskIndex": 3254,
+      "headword": "响声",
+      "reading": "xiǎngshēng",
+      "clipId": "caen:21524ee246bd7b5b46670d7f3cfd2d0dad72ef08",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "d253341a-750b-5aee-a05f-c4662aa8ec33",
+      "hskLevel": 5,
+      "hskIndex": 3341,
+      "headword": "要不是",
+      "reading": "yàobúshì",
+      "clipId": "caen:fa90451f4df6f84e33254531a6078a4adee60cd9",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "988c61aa-a68a-5b41-b183-3b112668940e",
+      "hskLevel": 5,
+      "hskIndex": 3350,
+      "headword": "一路顺风",
+      "reading": "yílù-shùnfēng",
+      "clipId": "caen:969af3b6a7960f965f162e62e6d17c57c4823b06",
+      "matchReason": "sandhi_shtooka_reading"
+    },
+    {
+      "entryId": "edc41a35-878d-5c4c-a09d-acca411bfad6",
+      "hskLevel": 6,
+      "hskIndex": 3758,
+      "headword": "成千上万",
+      "reading": "chéngqiān-shàngwàn",
+      "clipId": "caen:374c57c40f2113876ad77a3052d9ac6bcbab8e7e",
+      "matchReason": "exact_shtooka_reading"
+    },
+    {
+      "entryId": "0ad4b123-44b3-5f35-a407-9235004b60fa",
+      "hskLevel": 6,
+      "hskIndex": 3839,
+      "headword": "打交道",
+      "reading": "dǎ jiāodao",
+      "clipId": "caen:d818299127f16473ee8767a8cd8e71530b745a2a",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "67fabf65-98a8-5df3-bd51-ae78cf87edb3",
+      "hskLevel": 6,
+      "hskIndex": 3891,
+      "headword": "地道",
+      "reading": "dìdao",
+      "clipId": "caen:02e1db731f74d0ed92a6a417ef7c928e51288e27",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "0a20dacf-f41a-5a05-b405-b64e973d1209",
+      "hskLevel": 6,
+      "hskIndex": 4008,
+      "headword": "附件",
+      "reading": "fùjiàn",
+      "clipId": "commons:3e2d27e02591",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "ecd3543f-3003-5214-8351-521efd590d16",
+      "hskLevel": 6,
+      "hskIndex": 4280,
+      "headword": "教训",
+      "reading": "jiàoxùn",
+      "clipId": "caen:beb88f063f4ce1cb4d24206a7aa187a7002ba216",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "b16185db-08de-5fd0-831d-b3eedec0f311",
+      "hskLevel": 6,
+      "hskIndex": 4312,
+      "headword": "近视",
+      "reading": "jìnshì",
+      "clipId": "caen:b6c89f9bbd55bde9fe2c81ba82140755bf5ee367",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "417868c1-a241-5b66-a18c-8b9c6d6aaa19",
+      "hskLevel": 6,
+      "hskIndex": 4323,
+      "headword": "颈椎",
+      "reading": "jǐngzhuī",
+      "clipId": "commons:b1f55455dd00",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "46695afd-30e7-556f-8fb6-37e28fb9141a",
+      "hskLevel": 6,
+      "hskIndex": 4578,
+      "headword": "佩服",
+      "reading": "pèifú",
+      "clipId": "caen:4508ab6fa9071ca2375aecc849bd4c7bc0513097",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "b6393fc3-6284-5c01-ab05-e7d7dec3fe73",
+      "hskLevel": 6,
+      "hskIndex": 4915,
+      "headword": "痛快",
+      "reading": "tòngkuài",
+      "clipId": "caen:bfb1265171c63b10add5fb303bf7232cdf966a59",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "14c28164-70c7-5bc2-a2bb-7264901eccb2",
+      "hskLevel": 6,
+      "hskIndex": 4931,
+      "headword": "徒弟",
+      "reading": "túdì",
+      "clipId": "caen:0723e41897b5eb1fe5aa6cf49054054f14562b0b",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "5c097aed-a909-5689-b835-5d34fe1ef940",
+      "hskLevel": 6,
+      "hskIndex": 5004,
+      "headword": "媳妇",
+      "reading": "xífu",
+      "clipId": "caen:575e8ca459df77810ea01f8bf50fe3eb9fd2a386",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "4c118e5a-51be-5b2c-ab6d-33f16dd3284c",
+      "hskLevel": 6,
+      "hskIndex": 5139,
+      "headword": "一帆风顺",
+      "reading": "yìfān-fēngshùn",
+      "clipId": "caen:cae722c6db1759714e7c514ce5701b5f5be55c03",
+      "matchReason": "sandhi_shtooka_reading"
+    },
+    {
+      "entryId": "fb60d1f3-29d5-52f9-affb-790767996522",
+      "hskLevel": 6,
+      "hskIndex": 5145,
+      "headword": "一身",
+      "reading": "yìshēn",
+      "clipId": "caen:396d9ed36a452b9271ff1f7bfda6258ad6321022",
+      "matchReason": "sandhi_shtooka_reading"
+    },
+    {
+      "entryId": "fe511a48-8d35-5407-b662-d8eef1633c25",
+      "hskLevel": 6,
+      "hskIndex": 5193,
+      "headword": "用处",
+      "reading": "yòngchù",
+      "clipId": "caen:bf32fcf3d20ef628be88811786af430f42a8835b",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "30de71d0-a767-53a6-961e-50f50297ba5d",
+      "hskLevel": 6,
+      "hskIndex": 5195,
+      "headword": "用人",
+      "reading": "yòngrén",
+      "clipId": "caen:6e9da440ebdab7c6f3fc54d729079da94f49b37f",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "fad143d0-f7b7-5754-9e3f-6925a0d37600",
+      "hskLevel": 6,
+      "hskIndex": 5338,
+      "headword": "周到",
+      "reading": "zhōudào",
+      "clipId": "caen:235fbcfb9173ca023370c307cb1394405d49595c",
+      "matchReason": "neutral_tone_shtooka_reading"
+    },
+    {
+      "entryId": "bd81c8ce-38c0-5052-882b-16c2fd6ef893",
+      "hskLevel": 6,
+      "hskIndex": 5382,
+      "headword": "自言自语",
+      "reading": "zìyán-zìyǔ",
+      "clipId": "caen:591ad83ce24056f70f2b4889aa2ee46eb32e1cf2",
+      "matchReason": "exact_shtooka_reading"
+    },
+    {
+      "entryId": "6b1eaad8-427c-5196-a4fc-27a16ca95f63",
+      "hskLevel": 7,
+      "hskIndex": 5406,
+      "headword": "癌症",
+      "reading": "áizhèng",
+      "clipId": "congcong:cmn-206b0a00.mp3",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "c727d8f5-d37a-5c56-952f-71830a10c1ca",
+      "hskLevel": 7,
+      "hskIndex": 5413,
+      "headword": "暧昧",
+      "reading": "àimèi",
+      "clipId": "commons:685177b3c2dd",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "418f435d-af6e-5e35-9cf4-927d3fccd826",
+      "hskLevel": 7,
+      "hskIndex": 5466,
+      "headword": "拜托",
+      "reading": "bàituō",
+      "clipId": "commons:369dbce1047e",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "82289891-0adc-5c3e-92f7-bef259834b6e",
+      "hskLevel": 7,
+      "hskIndex": 5496,
+      "headword": "包庇",
+      "reading": "bāobì",
+      "clipId": "commons:905f80a70c78",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "c8e98e35-a13e-5a29-a088-218583d82ba8",
+      "hskLevel": 7,
+      "hskIndex": 5506,
+      "headword": "饱经沧桑",
+      "reading": "bǎojīng-cāngsāng",
+      "clipId": "commons:924795f645a5",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "c07b75e6-89d7-5394-ac4d-fd3759f9d944",
+      "hskLevel": 7,
+      "hskIndex": 5533,
+      "headword": "曝光",
+      "reading": "bàoguāng",
+      "clipId": "commons:53957bd2643e",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "2640219f-2bf7-57bb-9012-0ba7475c4e87",
+      "hskLevel": 7,
+      "hskIndex": 5546,
+      "headword": "备份",
+      "reading": "bèifèn",
+      "clipId": "commons:0c2254a5fb21",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "a79b26ca-7e30-599b-a48c-71920b8955d1",
+      "hskLevel": 7,
+      "hskIndex": 5548,
+      "headword": "备忘录",
+      "reading": "bèiwànglù",
+      "clipId": "commons:97b4749af5e9",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "52b77ffc-5f45-5aac-b32b-afd4c3ddfe0a",
+      "hskLevel": 7,
+      "hskIndex": 5572,
+      "headword": "迸发",
+      "reading": "bèngfā",
+      "clipId": "commons:163f06d42a7a",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "44b6ffb5-eb04-5672-8c11-9d11c7057722",
+      "hskLevel": 7,
+      "hskIndex": 5613,
+      "headword": "变故",
+      "reading": "biàngù",
+      "clipId": "commons:f802fd337013",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "fe384a79-8c71-5290-84c6-5eee87d8fb76",
+      "hskLevel": 7,
+      "hskIndex": 5624,
+      "headword": "辨认",
+      "reading": "biànrèn",
+      "clipId": "commons:d3db861e96db",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "db8ec46d-31cf-562e-b5f3-fe0fa5d6865c",
+      "hskLevel": 7,
+      "hskIndex": 5635,
+      "headword": "标记",
+      "reading": "biāojì",
+      "clipId": "commons:05c948d2689c",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "c99b6c43-176f-5d67-9962-bd9ec597416f",
+      "hskLevel": 7,
+      "hskIndex": 5651,
+      "headword": "别墅",
+      "reading": "biéshù",
+      "clipId": "commons:7982160a5867",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "cf844684-06c9-566c-95db-46099026c6f0",
+      "hskLevel": 7,
+      "hskIndex": 5653,
+      "headword": "别致",
+      "reading": "biézhì",
+      "clipId": "commons:ee7932d00b82",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "c2704fc9-63cd-5c3d-8156-b31051e00f79",
+      "hskLevel": 7,
+      "hskIndex": 5659,
+      "headword": "冰雹",
+      "reading": "bīngbáo",
+      "clipId": "commons:46f6387d063b",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "8b4beecb-8897-5f29-bb4d-0d7b9312c624",
+      "hskLevel": 7,
+      "hskIndex": 5688,
+      "headword": "博大精深",
+      "reading": "bódà-jīngshēn",
+      "clipId": "commons:2652c99d93c4",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "28822e5e-3bf0-5a9a-8f98-d50143458a49",
+      "hskLevel": 7,
+      "hskIndex": 5698,
+      "headword": "哺乳",
+      "reading": "bǔrǔ",
+      "clipId": "commons:a9a2de425bc7",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "323f158f-1c18-56d8-9dd2-0488f67e2f76",
+      "hskLevel": 7,
+      "hskIndex": 5720,
+      "headword": "不可思议",
+      "reading": "bùkě-sīyì",
+      "clipId": "commons:436d757aa73d",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "182e0126-8359-5416-aac2-4c42bbd5a248",
+      "hskLevel": 7,
+      "hskIndex": 5777,
+      "headword": "残留",
+      "reading": "cánliú",
+      "clipId": "commons:43aba96b9b9a",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "a47846f7-aa6f-5ee2-ad91-577cd9404e56",
+      "hskLevel": 7,
+      "hskIndex": 5799,
+      "headword": "嘈杂",
+      "reading": "cáozá",
+      "clipId": "commons:2b19dfc5180b",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "756dcf6e-9431-5272-9796-e38708e1ce6e",
+      "hskLevel": 7,
+      "hskIndex": 5853,
+      "headword": "倡导",
+      "reading": "chàngdǎo",
+      "clipId": "commons:56823f94c3e4",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "257d99b9-dd2d-5ba7-b8de-0a9194df5740",
+      "hskLevel": 7,
+      "hskIndex": 5860,
+      "headword": "巢穴",
+      "reading": "cháoxué",
+      "clipId": "commons:dc8a577e7bf7",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "b2fcda01-f20b-5dfd-a198-470353bbdc27",
+      "hskLevel": 7,
+      "hskIndex": 5918,
+      "headword": "迟钝",
+      "reading": "chídùn",
+      "clipId": "commons:778f7042b6b9",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "e5afc7f3-d880-584c-9545-667bc2b67eac",
+      "hskLevel": 7,
+      "hskIndex": 6020,
+      "headword": "穿越",
+      "reading": "chuānyuè",
+      "clipId": "commons:53527a9c5542",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "cda622cb-42a6-508f-94f6-145c0d6082cf",
+      "hskLevel": 7,
+      "hskIndex": 6056,
+      "headword": "慈善",
+      "reading": "císhàn",
+      "clipId": "commons:68a42713e145",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "391a666c-3304-5bf1-bb65-d33fa5961038",
+      "hskLevel": 7,
+      "hskIndex": 6084,
+      "headword": "粗糙",
+      "reading": "cūcāo",
+      "clipId": "commons:4a60d79e6889",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "9eb81627-413d-506b-b7a3-a158595d25fe",
+      "hskLevel": 7,
+      "hskIndex": 6110,
+      "headword": "搭档",
+      "reading": "dādàng",
+      "clipId": "commons:9c63430fe371",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "140169c5-8cf5-58be-af42-494acca093ce",
+      "hskLevel": 7,
+      "hskIndex": 6113,
+      "headword": "答辩",
+      "reading": "dábiàn",
+      "clipId": "commons:80f715229a31",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "cda9aa1c-a79a-5aef-972f-7853fab79a6c",
+      "hskLevel": 7,
+      "hskIndex": 6125,
+      "headword": "打喷嚏",
+      "reading": "dǎ pēntì",
+      "clipId": "commons:5c5d8556f491",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "5c36115d-6dd7-5324-875e-f2b05195d4fc",
+      "hskLevel": 7,
+      "hskIndex": 6128,
+      "headword": "大不了",
+      "reading": "dàbuliǎo",
+      "clipId": "commons:83862c1e0ac7",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "0ddba6d4-d2be-5fb3-9963-07d93dec7018",
+      "hskLevel": 7,
+      "hskIndex": 6172,
+      "headword": "胆小鬼",
+      "reading": "dǎnxiǎoguǐ",
+      "clipId": "commons:0b64ee9d73a2",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "481bc83d-e68b-548b-b9f5-7c11b79775bc",
+      "hskLevel": 7,
+      "hskIndex": 6196,
+      "headword": "导向",
+      "reading": "dǎoxiàng",
+      "clipId": "commons:01eed5ef565a",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "b53ecfa1-99a1-56da-8326-267d0e61c98d",
+      "hskLevel": 7,
+      "hskIndex": 6239,
+      "headword": "堤坝",
+      "reading": "dībà",
+      "clipId": "commons:99576aaf9223",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "68f8823d-7353-5623-afaf-69ccc4c5edba",
+      "hskLevel": 7,
+      "hskIndex": 6263,
+      "headword": "地狱",
+      "reading": "dìyù",
+      "clipId": "congcong:cmn-3673aba6.mp3",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "d24b05b7-bd51-580e-9728-ebd9f6c67e04",
+      "hskLevel": 7,
+      "hskIndex": 6329,
+      "headword": "丢三落四",
+      "reading": "diūsān-làsì",
+      "clipId": "commons:1fcfe2dd8be2",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "09ae4d0e-e43d-5523-9325-5c35f029a0cd",
+      "hskLevel": 7,
+      "hskIndex": 6332,
+      "headword": "东张西望",
+      "reading": "dōngzhāng-xīwàng",
+      "clipId": "commons:3efa423ee483",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "c0859db4-30e5-5fff-ab1b-c4e8931a3fdf",
+      "hskLevel": 7,
+      "hskIndex": 6427,
+      "headword": "恩怨",
+      "reading": "ēnyuàn",
+      "clipId": "commons:6c42d487ab93",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "5d73c1b8-e3ad-51d9-bfc1-8424c4293e64",
+      "hskLevel": 7,
+      "hskIndex": 6433,
+      "headword": "发呆",
+      "reading": "fādāi",
+      "clipId": "commons:43aae0c746aa",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "bd307ed7-6987-5723-9e7f-3cb3ec27f7b9",
+      "hskLevel": 7,
+      "hskIndex": 6524,
+      "headword": "飞禽走兽",
+      "reading": "fēiqín-zǒushòu",
+      "clipId": "commons:8d280317c204",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "e6ffa15d-9f55-5b10-b98e-4cb36ea6ca77",
+      "hskLevel": 7,
+      "hskIndex": 6580,
+      "headword": "丰盛",
+      "reading": "fēngshèng",
+      "clipId": "commons:15c643e562a0",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "c4f9feef-1ee6-5835-9056-1ac67e0df029",
+      "hskLevel": 7,
+      "hskIndex": 6640,
+      "headword": "抚摸",
+      "reading": "fǔmō",
+      "clipId": "commons:33c5abc2b1c3",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "5c9011ec-ae72-527f-8875-4320fa8242d0",
+      "hskLevel": 7,
+      "hskIndex": 6644,
+      "headword": "俯视",
+      "reading": "fǔshì",
+      "clipId": "commons:584e94068a2b",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "ff83797f-bb46-5646-9bb3-d2a50768aacc",
+      "hskLevel": 7,
+      "hskIndex": 6673,
+      "headword": "腹泻",
+      "reading": "fùxiè",
+      "clipId": "commons:ca528b2d93be",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "7635ac9f-84e4-573e-ad69-2c70703c1292",
+      "hskLevel": 7,
+      "hskIndex": 6750,
+      "headword": "各抒己见",
+      "reading": "gèshū-jǐjiàn",
+      "clipId": "commons:1ae811c3cae0",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "b8307c91-051f-5d7c-a12c-c12390b454ce",
+      "hskLevel": 7,
+      "hskIndex": 6833,
+      "headword": "古董",
+      "reading": "gǔdǒng",
+      "clipId": "commons:cd35a8951238",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "4307e422-7dcd-5f3f-908d-3173cef7d678",
+      "hskLevel": 7,
+      "hskIndex": 6871,
+      "headword": "拐杖",
+      "reading": "guǎizhàng",
+      "clipId": "commons:197b556e1129",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "18947e86-1324-5e49-b9d5-757924712bed",
+      "hskLevel": 7,
+      "hskIndex": 6911,
+      "headword": "光盘",
+      "reading": "guāngpán",
+      "clipId": "commons:29ae1dce1c59",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "3dae0fcb-6ad9-5c89-8246-8d27bc53f7b9",
+      "hskLevel": 7,
+      "hskIndex": 6968,
+      "headword": "海滩",
+      "reading": "hǎitān",
+      "clipId": "congcong:cmn-2c096856.mp3",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "fd8ce4e1-4e72-5378-9d6d-df553867b1fd",
+      "hskLevel": 7,
+      "hskIndex": 7084,
+      "headword": "后顾之忧",
+      "reading": "hòugùzhīyōu",
+      "clipId": "commons:be9bcb83a643",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "783b564c-9a08-5b83-afd1-2c7353bb0538",
+      "hskLevel": 7,
+      "hskIndex": 7094,
+      "headword": "呼唤",
+      "reading": "hūhuàn",
+      "clipId": "commons:29098b66f067",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "4d280fc0-6060-5801-9373-9d6d2a85a532",
+      "hskLevel": 7,
+      "hskIndex": 7107,
+      "headword": "湖泊",
+      "reading": "húpō",
+      "clipId": "commons:a94ba3b15263",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "84c6c550-4e9b-5248-ba68-bc3b23d84936",
+      "hskLevel": 7,
+      "hskIndex": 7124,
+      "headword": "华裔",
+      "reading": "huáyì",
+      "clipId": "commons:d566a17ea66e",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "24d16254-db77-59fa-a0c3-2d80c61b8467",
+      "hskLevel": 7,
+      "hskIndex": 7209,
+      "headword": "荤",
+      "reading": "hūn",
+      "clipId": "commons:ee1bc0661097",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "7bab66fb-64b9-54a6-8aaf-7cee1a1716c4",
+      "hskLevel": 7,
+      "hskIndex": 7275,
+      "headword": "急功近利",
+      "reading": "jígōng-jìnlì",
+      "clipId": "commons:613ba4f43eaf",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "27feb46c-edf5-5467-a0e4-383a077904e2",
+      "hskLevel": 7,
+      "hskIndex": 7326,
+      "headword": "佳肴",
+      "reading": "jiāyáo",
+      "clipId": "commons:2babb100cb1f",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "bd553d94-1f6c-5a97-bc52-6175da9d59b1",
+      "hskLevel": 7,
+      "hskIndex": 7396,
+      "headword": "见义勇为",
+      "reading": "jiànyì-yǒngwéi",
+      "clipId": "commons:fbe6c7b07347",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "7e647747-249d-5251-a92b-bce7be992f92",
+      "hskLevel": 7,
+      "hskIndex": 7398,
+      "headword": "间谍",
+      "reading": "jiàndié",
+      "clipId": "commons:fe287f80b952",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "dd4d7184-d679-5be6-af9b-b0a1c88ae91c",
+      "hskLevel": 7,
+      "hskIndex": 7417,
+      "headword": "僵硬",
+      "reading": "jiāngyìng",
+      "clipId": "commons:1accfe9a54c6",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "5f585f72-f735-53cd-b42b-d4421f145b50",
+      "hskLevel": 7,
+      "hskIndex": 7420,
+      "headword": "奖赏",
+      "reading": "jiǎngshǎng",
+      "clipId": "commons:9326e50d245c",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "7fb74e34-037e-5693-98f7-c29f48cb028c",
+      "hskLevel": 7,
+      "hskIndex": 7448,
+      "headword": "侥幸",
+      "reading": "jiǎoxìng",
+      "clipId": "commons:d7d671f19a72",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "18171e4d-2306-50ac-ad4b-4591fdfa4c52",
+      "hskLevel": 7,
+      "hskIndex": 7501,
+      "headword": "竭尽全力",
+      "reading": "jiéjìn-quánlì",
+      "clipId": "commons:87f66757715b",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "8e0e3af9-0976-50cd-9445-01a325d29b56",
+      "hskLevel": 7,
+      "hskIndex": 7509,
+      "headword": "解体",
+      "reading": "jiětǐ",
+      "clipId": "commons:c34d01ec1779",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "2facdcc0-5b95-5968-9522-5db6987b7b0e",
+      "hskLevel": 7,
+      "hskIndex": 7648,
+      "headword": "咀嚼",
+      "reading": "jǔjué",
+      "clipId": "commons:ead44b07c56c",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "bd393fde-3ff4-5e05-a9ad-ad9e237b0fd8",
+      "hskLevel": 7,
+      "hskIndex": 7649,
+      "headword": "沮丧",
+      "reading": "jǔsàng",
+      "clipId": "commons:d5af14d39d65",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "8a7ed71a-2595-5b89-9117-bb03090cdaee",
+      "hskLevel": 7,
+      "hskIndex": 7657,
+      "headword": "举足轻重",
+      "reading": "jǔzú-qīngzhòng",
+      "clipId": "commons:3b277d60d272",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "e908dc8d-d150-5b67-8194-25704c8be29f",
+      "hskLevel": 7,
+      "hskIndex": 7681,
+      "headword": "倔强",
+      "reading": "juéjiàng",
+      "clipId": "commons:44753eaabbfa",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "ad41a2a6-4822-5b42-8293-e5a62b59f8e0",
+      "hskLevel": 7,
+      "hskIndex": 7689,
+      "headword": "君子",
+      "reading": "jūnzǐ",
+      "clipId": "commons:cb7fb2b28de1",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "d0a98024-9749-533c-90b4-5083a14470f8",
+      "hskLevel": 7,
+      "hskIndex": 7695,
+      "headword": "卡通",
+      "reading": "kǎtōng",
+      "clipId": "commons:1302ded1272b",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "e48f5d57-a852-5909-a5f7-2e5360b49e8d",
+      "hskLevel": 7,
+      "hskIndex": 7726,
+      "headword": "侃侃而谈",
+      "reading": "kǎnkǎn’értán",
+      "clipId": "commons:0ed5118c8a93",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "9c91f18c-2bce-5635-8440-a0c8f1c06d12",
+      "hskLevel": 7,
+      "hskIndex": 7738,
+      "headword": "靠拢",
+      "reading": "kàolǒng",
+      "clipId": "commons:7f3953d7889f",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "4606ca17-7cbf-55ca-abfe-c36391a1f667",
+      "hskLevel": 7,
+      "hskIndex": 7755,
+      "headword": "克制",
+      "reading": "kèzhì",
+      "clipId": "commons:31f1ec0e666a",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "3f2aee81-367d-5910-b6de-2746e113ef5f",
+      "hskLevel": 7,
+      "hskIndex": 7756,
+      "headword": "刻不容缓",
+      "reading": "kèbùrónghuǎn",
+      "clipId": "commons:c6b82ab0dcdb",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "96dd9626-9da5-5543-914e-a8ef2db38986",
+      "hskLevel": 7,
+      "hskIndex": 7779,
+      "headword": "恐吓",
+      "reading": "kǒnghè",
+      "clipId": "commons:fba8625adec1",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "9085435d-116d-526a-9786-c668cd0a9439",
+      "hskLevel": 7,
+      "hskIndex": 7797,
+      "headword": "口音",
+      "reading": "kǒuyīn",
+      "clipId": "commons:0e28e715f8e1",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "5c26035c-f414-5a1d-866e-9be0151fb8c6",
+      "hskLevel": 7,
+      "hskIndex": 7806,
+      "headword": "哭泣",
+      "reading": "kūqì",
+      "clipId": "commons:134c73268b88",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "76a4ebb0-0e5b-5602-a25c-04f7e48c6754",
+      "hskLevel": 7,
+      "hskIndex": 7832,
+      "headword": "宽容",
+      "reading": "kuānróng",
+      "clipId": "commons:ed45b4916899",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "00821d0b-ad93-556b-bde5-bd9ed80d265e",
+      "hskLevel": 7,
+      "hskIndex": 7895,
+      "headword": "唠叨",
+      "reading": "láodao",
+      "clipId": "commons:20e474daa7c2",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "cbd20d75-7e58-5194-a360-827fef942f56",
+      "hskLevel": 7,
+      "hskIndex": 7915,
+      "headword": "冷酷",
+      "reading": "lěngkù",
+      "clipId": "commons:52006d745fb7",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "784cdeb3-b06b-5ed5-a128-1a83d7edb359",
+      "hskLevel": 7,
+      "hskIndex": 7916,
+      "headword": "冷落",
+      "reading": "lěngluò",
+      "clipId": "commons:0f9fb0cca593",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "7c6d4f39-8704-5615-9cff-ab4e709cfdb8",
+      "hskLevel": 7,
+      "hskIndex": 7938,
+      "headword": "理智",
+      "reading": "lǐzhì",
+      "clipId": "commons:9e13aca50e43",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "de3704b1-138b-558e-9919-bb0b6c6a70ff",
+      "hskLevel": 7,
+      "hskIndex": 7959,
+      "headword": "利害",
+      "reading": "lìhài",
+      "clipId": "commons:969969bcd13b",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "afc6b16a-1fc3-534a-8d08-2840e26df539",
+      "hskLevel": 7,
+      "hskIndex": 7972,
+      "headword": "帘子",
+      "reading": "liánzi",
+      "clipId": "congcong:cmn-eb87e2a7.mp3",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "cdeea8fb-373b-573a-a1c0-538aa7280bbb",
+      "hskLevel": 7,
+      "hskIndex": 7986,
+      "headword": "良心",
+      "reading": "liángxīn",
+      "clipId": "commons:37397c98c82a",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "0f4efffe-38e0-5fa4-ae4c-4765880cd5e5",
+      "hskLevel": 7,
+      "hskIndex": 8023,
+      "headword": "吝啬",
+      "reading": "lìnsè",
+      "clipId": "commons:0b5b9e775ce1",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "9e4decfa-cac9-5689-9a3a-02af89f34a6c",
+      "hskLevel": 7,
+      "hskIndex": 8025,
+      "headword": "灵感",
+      "reading": "línggǎn",
+      "clipId": "commons:429f7ac9ddf2",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "7f5ebd87-7016-593f-a64e-aa4091175460",
+      "hskLevel": 7,
+      "hskIndex": 8105,
+      "headword": "轮胎",
+      "reading": "lúntāi",
+      "clipId": "commons:7accb95bd397",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "6e03f3b9-0371-5719-86d6-c0295fb8dc6a",
+      "hskLevel": 7,
+      "hskIndex": 8108,
+      "headword": "啰唆",
+      "reading": "luōsuo",
+      "clipId": "commons:944e267dd7ce",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "e1617d70-85a9-5e61-8080-c6f6620f2551",
+      "hskLevel": 7,
+      "hskIndex": 8132,
+      "headword": "埋伏",
+      "reading": "máifú",
+      "clipId": "commons:a3183b4e9fe1",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "b2ecc00d-2459-5b09-94cb-66891214651e",
+      "hskLevel": 7,
+      "hskIndex": 8135,
+      "headword": "埋葬",
+      "reading": "máizàng",
+      "clipId": "commons:45d72789deba",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "80f936e7-304d-5a5a-b527-df4154cc6ac7",
+      "hskLevel": 7,
+      "hskIndex": 8153,
+      "headword": "冒充",
+      "reading": "màochōng",
+      "clipId": "commons:4cadfbcec108",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "3a2e4e25-6996-541f-958f-bf9959bf09e2",
+      "hskLevel": 7,
+      "hskIndex": 8154,
+      "headword": "冒犯",
+      "reading": "màofàn",
+      "clipId": "commons:251e81c2d8e2",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "816267d5-b7a6-5ee3-b6b0-a2f9243e35b8",
+      "hskLevel": 7,
+      "hskIndex": 8219,
+      "headword": "苗条",
+      "reading": "miáotiao",
+      "clipId": "commons:2fe13b0e02df",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "8b623214-2283-5044-a6c8-c709f1695384",
+      "hskLevel": 7,
+      "hskIndex": 8221,
+      "headword": "瞄准",
+      "reading": "miáozhǔn",
+      "clipId": "commons:e8278dbcfe37",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "9550eedc-539b-5762-aa4d-d74a2d7d4e6b",
+      "hskLevel": 7,
+      "hskIndex": 8249,
+      "headword": "明智",
+      "reading": "míngzhì",
+      "clipId": "commons:61815fcd88d9",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "df15d8f7-0138-5ff4-8846-4f74ee029c6e",
+      "hskLevel": 7,
+      "hskIndex": 8295,
+      "headword": "沐浴",
+      "reading": "mùyù",
+      "clipId": "commons:ea98b8df6f43",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "83dc2a71-1d81-55c4-b53a-5706349d417d",
+      "hskLevel": 7,
+      "hskIndex": 8304,
+      "headword": "拿手",
+      "reading": "náshǒu",
+      "clipId": "commons:a7faf88c9457",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "4c495c18-d766-5274-8774-26d1be607686",
+      "hskLevel": 7,
+      "hskIndex": 8312,
+      "headword": "奶酪",
+      "reading": "nǎilào",
+      "clipId": "congcong:cmn-a151e7e5.mp3",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "73b01ede-f64f-5659-8d58-cff8104e1d2c",
+      "hskLevel": 7,
+      "hskIndex": 8318,
+      "headword": "南辕北辙",
+      "reading": "nányuán-běizhé",
+      "clipId": "commons:67a8756110b7",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "45fb102b-5f35-512a-a70b-39f7a9f6fc06",
+      "hskLevel": 7,
+      "hskIndex": 8327,
+      "headword": "挠",
+      "reading": "náo",
+      "clipId": "commons:3aaf9850ba88",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "4c9f4a85-adad-5fb8-92b9-0b481207853b",
+      "hskLevel": 7,
+      "hskIndex": 8351,
+      "headword": "逆行",
+      "reading": "nìxíng",
+      "clipId": "commons:abc667ac8cd2",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "f1770279-8bb2-5ca8-bf96-b635c42ee78e",
+      "hskLevel": 7,
+      "hskIndex": 8374,
+      "headword": "凝聚",
+      "reading": "níngjù",
+      "clipId": "commons:7c6ec7b6859c",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "602a967c-41e8-5892-9860-609841f6e07d",
+      "hskLevel": 7,
+      "hskIndex": 8385,
+      "headword": "农历",
+      "reading": "nónglì",
+      "clipId": "commons:ed23d93772e4",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "07c47050-948b-5716-be5b-84c6bac6cb16",
+      "hskLevel": 7,
+      "hskIndex": 8395,
+      "headword": "虐待",
+      "reading": "nüèdài",
+      "clipId": "commons:4b29c8626a3f",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "93f7b9f2-6da3-5a16-be91-a8b7f16cca39",
+      "hskLevel": 7,
+      "hskIndex": 8519,
+      "headword": "迫不及待",
+      "reading": "pòbùjídài",
+      "clipId": "commons:95933e23beac",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "b7107acf-b345-544a-b36c-3227831cd6ba",
+      "hskLevel": 7,
+      "hskIndex": 8547,
+      "headword": "齐心协力",
+      "reading": "qíxīn-xiélì",
+      "clipId": "commons:08affb9901a1",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "451e6fd9-7ecb-5fe5-a06f-c435f847983d",
+      "hskLevel": 7,
+      "hskIndex": 8556,
+      "headword": "乞丐",
+      "reading": "qǐgài",
+      "clipId": "commons:10a065929e53",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "007bb3c1-9270-5775-9057-a31cb8eedff8",
+      "hskLevel": 7,
+      "hskIndex": 8563,
+      "headword": "启蒙",
+      "reading": "qǐméng",
+      "clipId": "commons:bc6cb11629e9",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "59ff0014-7a42-55fe-a83d-d76766f82f17",
+      "hskLevel": 7,
+      "hskIndex": 8581,
+      "headword": "气色",
+      "reading": "qìsè",
+      "clipId": "commons:d134e7325c34",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "cf6dfd1d-b657-5ebd-824d-f71de5180024",
+      "hskLevel": 7,
+      "hskIndex": 8634,
+      "headword": "潜水",
+      "reading": "qiánshuǐ",
+      "clipId": "commons:8f02671a14c1",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "17836788-7ab8-533c-99cd-99991f40d7c3",
+      "hskLevel": 7,
+      "hskIndex": 8748,
+      "headword": "取缔",
+      "reading": "qǔdì",
+      "clipId": "commons:967b30143d6f",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "3dc390f8-6446-5643-ab52-7bc3dfedd250",
+      "hskLevel": 7,
+      "hskIndex": 8803,
+      "headword": "人道",
+      "reading": "réndào",
+      "clipId": "commons:4ed4188e667e",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "6ecac289-6d2b-5064-be22-d760e2ed1c5c",
+      "hskLevel": 7,
+      "hskIndex": 8828,
+      "headword": "任重道远",
+      "reading": "rènzhòng-dàoyuǎn",
+      "clipId": "commons:05c42d51c4cf",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "c486f53c-072a-524b-8c5f-6a35f179171a",
+      "hskLevel": 7,
+      "hskIndex": 8886,
+      "headword": "骚扰",
+      "reading": "sāorǎo",
+      "clipId": "commons:706ecf165a18",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "e88bcea8-c20c-51d1-b896-a6ee0bad4bc8",
+      "hskLevel": 7,
+      "hskIndex": 8940,
+      "headword": "上瘾",
+      "reading": "shàngyǐn",
+      "clipId": "commons:1dae1333e535",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "133a9ccb-65b7-562a-8984-c7df62c60548",
+      "hskLevel": 7,
+      "hskIndex": 8983,
+      "headword": "深情厚谊",
+      "reading": "shēnqíng-hòuyì",
+      "clipId": "commons:cb7cfd3bed02",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "d738964c-b41b-5685-bfca-83e3088627cb",
+      "hskLevel": 7,
+      "hskIndex": 9138,
+      "headword": "守护",
+      "reading": "shǒuhù",
+      "clipId": "commons:92b4af314580",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "b85356da-8a57-5cfa-8ede-b3144c4afd2d",
+      "hskLevel": 7,
+      "hskIndex": 9146,
+      "headword": "首饰",
+      "reading": "shǒushì",
+      "clipId": "commons:fd15c2ce6d26",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "1e144a89-a36b-5bde-bec9-691943f7fb8d",
+      "hskLevel": 7,
+      "hskIndex": 9159,
+      "headword": "受罪",
+      "reading": "shòuzuì",
+      "clipId": "commons:af4eff5dfcca",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "17999439-5254-523c-aa18-110b40bd66cf",
+      "hskLevel": 7,
+      "hskIndex": 9174,
+      "headword": "疏远",
+      "reading": "shūyuǎn",
+      "clipId": "commons:ad7c5afa6952",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "6ef73597-17ad-5313-aeb6-7bf78ec5e440",
+      "hskLevel": 7,
+      "hskIndex": 9190,
+      "headword": "数码",
+      "reading": "shùmǎ",
+      "clipId": "commons:0ac8319d35e5",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "42a1b0e7-cedb-56ba-b8d9-93810c18e139",
+      "hskLevel": 7,
+      "hskIndex": 9204,
+      "headword": "双胞胎",
+      "reading": "shuāngbāotāi",
+      "clipId": "commons:a033bbf99dcc",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "763d46fa-31e8-5e5a-a456-63663417696d",
+      "hskLevel": 7,
+      "hskIndex": 9246,
+      "headword": "丝绸",
+      "reading": "sīchóu",
+      "clipId": "commons:ad4b1f385091",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "77a333dc-a0be-569c-96ff-7dc74f083ce6",
+      "hskLevel": 7,
+      "hskIndex": 9265,
+      "headword": "寺庙",
+      "reading": "sìmiào",
+      "clipId": "commons:6ec5b5caaeb0",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "86e236d1-2c69-5903-b712-e70941acc0fb",
+      "hskLevel": 7,
+      "hskIndex": 9297,
+      "headword": "素食",
+      "reading": "sùshí",
+      "clipId": "commons:4cc19cec1143",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "c2e51ec2-51f6-5905-8231-8b5d2090137c",
+      "hskLevel": 7,
+      "hskIndex": 9336,
+      "headword": "贪婪",
+      "reading": "tānlán",
+      "clipId": "commons:ce30c93988e2",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "538ca319-1fd0-5df7-b612-8621d2d3be91",
+      "hskLevel": 7,
+      "hskIndex": 9348,
+      "headword": "坦率",
+      "reading": "tǎnshuài",
+      "clipId": "commons:a9f0890e7e10",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "b25a21a3-5da4-5eec-b586-8ab3147cf732",
+      "hskLevel": 7,
+      "hskIndex": 9374,
+      "headword": "讨好",
+      "reading": "tǎohǎo",
+      "clipId": "commons:2d48a2ba2db8",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "b930a71c-e977-5fd5-8129-050969af5396",
+      "hskLevel": 7,
+      "hskIndex": 9382,
+      "headword": "疼爱",
+      "reading": "téngài",
+      "clipId": "commons:0573cc901c8b",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "02306249-d245-573a-8b28-8d381d222d42",
+      "hskLevel": 7,
+      "hskIndex": 9395,
+      "headword": "体裁",
+      "reading": "tǐcái",
+      "clipId": "commons:302daaff349b",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "5b07c0bf-f9c3-548a-b618-075d04eba173",
+      "hskLevel": 7,
+      "hskIndex": 9412,
+      "headword": "天赋",
+      "reading": "tiānfù",
+      "clipId": "commons:41cd4fe99d24",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "5f8ac8f1-33dd-5f5c-a09e-e6a296af8f6f",
+      "hskLevel": 7,
+      "hskIndex": 9413,
+      "headword": "天花板",
+      "reading": "tiānhuābǎn",
+      "clipId": "congcong:cmn-fc4d41ba.mp3",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "4cfe6f43-806b-5ac4-8ea7-56e054d7f681",
+      "hskLevel": 7,
+      "hskIndex": 9415,
+      "headword": "天伦之乐",
+      "reading": "tiānlúnzhīlè",
+      "clipId": "commons:6a9ee1e60a82",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "67aaa100-d5a0-5295-aade-51bfe270fac0",
+      "hskLevel": 7,
+      "hskIndex": 9431,
+      "headword": "舔",
+      "reading": "tiǎn",
+      "clipId": "commons:4a1646306d0a",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "93eef906-36d1-56e7-99ee-2b422b08e96a",
+      "hskLevel": 7,
+      "hskIndex": 9432,
+      "headword": "挑剔",
+      "reading": "tiāoti",
+      "clipId": "commons:5b8f0df61090",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "c56be8f8-a339-5e14-a0dd-d418400b26a5",
+      "hskLevel": 7,
+      "hskIndex": 9469,
+      "headword": "通缉",
+      "reading": "tōngjī",
+      "clipId": "commons:e02c664de3f4",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "217b6da4-f1fa-53a2-8420-1e6e136613c6",
+      "hskLevel": 7,
+      "hskIndex": 9545,
+      "headword": "吞吞吐吐",
+      "reading": "tūntūntǔtǔ",
+      "clipId": "commons:268af78036bc",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "de1e6105-d10f-5b8c-81b1-15f0806f64bb",
+      "hskLevel": 7,
+      "hskIndex": 9565,
+      "headword": "唾弃",
+      "reading": "tuòqì",
+      "clipId": "commons:f6168119af7c",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "820c2004-ad31-5ac9-ae87-cf2f4fd17723",
+      "hskLevel": 7,
+      "hskIndex": 9579,
+      "headword": "外向",
+      "reading": "wàixiàng",
+      "clipId": "commons:0779db13cfa6",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "1a412509-f670-522a-9ebd-d442c98ce949",
+      "hskLevel": 7,
+      "hskIndex": 9595,
+      "headword": "挽回",
+      "reading": "wǎnhuí",
+      "clipId": "commons:421f32c85a23",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "724d3ebf-857f-5242-b2c8-0975d205847a",
+      "hskLevel": 7,
+      "hskIndex": 9643,
+      "headword": "唯独",
+      "reading": "wéidú",
+      "clipId": "commons:55bbdcf80558",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "cd6c08f3-6e8d-5a33-86b9-c560ae66095e",
+      "hskLevel": 7,
+      "hskIndex": 9710,
+      "headword": "无辜",
+      "reading": "wúgū",
+      "clipId": "commons:2afbc1bcc494",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "8418b3d1-9964-51cd-8864-190bb7e3aea3",
+      "hskLevel": 7,
+      "hskIndex": 9720,
+      "headword": "无赖",
+      "reading": "wúlài",
+      "clipId": "commons:8b7ba265eaaa",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "bf02e92e-621e-55c9-9bbb-05eef2701e95",
+      "hskLevel": 7,
+      "hskIndex": 9737,
+      "headword": "无忧无虑",
+      "reading": "wúyōu-wúlǜ",
+      "clipId": "commons:f570b00ccbf6",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "a730907f-b8aa-569e-a4f9-da97fe844088",
+      "hskLevel": 7,
+      "hskIndex": 9755,
+      "headword": "物美价廉",
+      "reading": "wùměi-jiàlián",
+      "clipId": "commons:9c1bfa8a2938",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "d8f0469a-12ca-55b5-a624-3d5d35ef02e3",
+      "hskLevel": 7,
+      "hskIndex": 9763,
+      "headword": "夕阳",
+      "reading": "xīyáng",
+      "clipId": "commons:a80bfae461aa",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "a4d023dd-8479-5c5b-89e2-3e301b6a3eaf",
+      "hskLevel": 7,
+      "hskIndex": 9794,
+      "headword": "喜闻乐见",
+      "reading": "xǐwén-lèjiàn",
+      "clipId": "commons:89e6078b7dd7",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "7ff2ac4c-d9f7-55cf-a6a4-adef8aa8840f",
+      "hskLevel": 7,
+      "hskIndex": 9817,
+      "headword": "下属",
+      "reading": "xiàshǔ",
+      "clipId": "commons:26e8cab152de",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "74930c13-20bb-5d2e-a031-4fefb11759fb",
+      "hskLevel": 7,
+      "hskIndex": 9860,
+      "headword": "陷阱",
+      "reading": "xiànjǐng",
+      "clipId": "commons:773c7f6a40ac",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "65bffadd-79f2-54ab-b45a-0348593fc24e",
+      "hskLevel": 7,
+      "hskIndex": 9877,
+      "headword": "镶嵌",
+      "reading": "xiāngqiàn",
+      "clipId": "commons:ae514d5ae165",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "1583e75b-79a6-5929-99a4-743ff733cbe8",
+      "hskLevel": 7,
+      "hskIndex": 9956,
+      "headword": "欣慰",
+      "reading": "xīnwèi",
+      "clipId": "commons:94f259f6d78e",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "cf1a526a-72b1-5e37-a16f-bef940e2b9bc",
+      "hskLevel": 7,
+      "hskIndex": 9973,
+      "headword": "兴隆",
+      "reading": "xīnglóng",
+      "clipId": "commons:0a58a1c402c1",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "228bdfa5-75b2-52fe-900f-c53813ee3048",
+      "hskLevel": 7,
+      "hskIndex": 9997,
+      "headword": "性感",
+      "reading": "xìnggǎn",
+      "clipId": "commons:47f75d96e384",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "615c27dc-18eb-5b8f-9ceb-78f80df1e9f3",
+      "hskLevel": 7,
+      "hskIndex": 10006,
+      "headword": "凶手",
+      "reading": "xiōngshǒu",
+      "clipId": "commons:17eaf5983721",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "bda7fc66-f496-559d-8d8c-ce41614a9897",
+      "hskLevel": 7,
+      "hskIndex": 10031,
+      "headword": "嗅觉",
+      "reading": "xiùjué",
+      "clipId": "commons:471afa8bbe9f",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "9c251a51-768f-540c-9e03-9aa3fca9fbd1",
+      "hskLevel": 7,
+      "hskIndex": 10062,
+      "headword": "喧哗",
+      "reading": "xuānhuá",
+      "clipId": "commons:8551e70ced14",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "07b1ec6d-1b6c-5b1b-9285-5173a0d08496",
+      "hskLevel": 7,
+      "hskIndex": 10069,
+      "headword": "悬殊",
+      "reading": "xuánshū",
+      "clipId": "commons:4a53bcfb48ae",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "b6872eb4-67d3-5777-acbd-985bf0832632",
+      "hskLevel": 7,
+      "hskIndex": 10077,
+      "headword": "炫耀",
+      "reading": "xuànyào",
+      "clipId": "commons:acecd9fe7c4d",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "30ef1858-f5d2-5366-8090-faeb80def533",
+      "hskLevel": 7,
+      "hskIndex": 10110,
+      "headword": "压榨",
+      "reading": "yāzhà",
+      "clipId": "commons:37f1df844051",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "262b2941-5ccb-54c8-9cdd-f9dfcf2795e5",
+      "hskLevel": 7,
+      "hskIndex": 10114,
+      "headword": "鸦雀无声",
+      "reading": "yāquè-wúshēng",
+      "clipId": "commons:42eeb734aec9",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "d0396730-76c0-542b-987d-240fc1d7f6e9",
+      "hskLevel": 7,
+      "hskIndex": 10154,
+      "headword": "演绎",
+      "reading": "yǎnyì",
+      "clipId": "commons:4a998ec0ad56",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "2fef0009-9eb3-55c7-9acc-b3e56d7e04af",
+      "hskLevel": 7,
+      "hskIndex": 10218,
+      "headword": "一举两得",
+      "reading": "yìjǔ-liǎngdé",
+      "clipId": "commons:5ada5c72158a",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "07cf3af8-dd57-556f-971e-d0c7e89c7e0b",
+      "hskLevel": 7,
+      "hskIndex": 10225,
+      "headword": "一目了然",
+      "reading": "yímù-liǎorán",
+      "clipId": "commons:326866190a0b",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "6125986d-16d8-53ec-a8a0-331005b43459",
+      "hskLevel": 7,
+      "hskIndex": 10228,
+      "headword": "一如既往",
+      "reading": "yìrú-jìwǎng",
+      "clipId": "commons:0a48b2791791",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "e9aebf65-9ee1-506a-abd0-33befcb3904b",
+      "hskLevel": 7,
+      "hskIndex": 10232,
+      "headword": "一丝不苟",
+      "reading": "yìsī-bùgǒu",
+      "clipId": "commons:b4f70d25141f",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "e3464ba6-3848-52eb-aed5-f4e2b0aa066c",
+      "hskLevel": 7,
+      "hskIndex": 10254,
+      "headword": "依托",
+      "reading": "yītuō",
+      "clipId": "commons:0baa4ec75243",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "9cdb58c3-3f93-54cc-93d2-c582383cafb7",
+      "hskLevel": 7,
+      "hskIndex": 10318,
+      "headword": "引擎",
+      "reading": "yǐnqíng",
+      "clipId": "commons:3049ab412d0d",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "8c6f38d9-0126-5152-b829-51147bb95810",
+      "hskLevel": 7,
+      "hskIndex": 10359,
+      "headword": "永恒",
+      "reading": "yǒnghéng",
+      "clipId": "commons:417f45fb5ca1",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "01f3770e-e44a-53a8-829d-8529ef334864",
+      "hskLevel": 7,
+      "hskIndex": 10365,
+      "headword": "优胜劣汰",
+      "reading": "yōushèng-liètài",
+      "clipId": "commons:9b8c6f334703",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "5afbbdd1-fd95-5acd-86f5-49688f3b43ee",
+      "hskLevel": 7,
+      "hskIndex": 10409,
+      "headword": "与日俱增",
+      "reading": "yǔrì-jùzēng",
+      "clipId": "commons:4d3307b9dc2b",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "29100f52-b79c-54a8-9045-1560c0048be4",
+      "hskLevel": 7,
+      "hskIndex": 10464,
+      "headword": "乐谱",
+      "reading": "yuèpǔ",
+      "clipId": "commons:31f3ce024b19",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "08242ade-dd51-51ba-b8b6-2bcd8d64d90e",
+      "hskLevel": 7,
+      "hskIndex": 10477,
+      "headword": "运河",
+      "reading": "yùnhé",
+      "clipId": "congcong:cmn-4df6c433.mp3",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "d7745dcf-e5d1-5f7c-8253-2b8da9641a6c",
+      "hskLevel": 7,
+      "hskIndex": 10495,
+      "headword": "再接再厉",
+      "reading": "zàijiē-zàilì",
+      "clipId": "commons:3f4a1e5a7c97",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "4c29ce44-9343-5527-8f56-7d6e75063c13",
+      "hskLevel": 7,
+      "hskIndex": 10543,
+      "headword": "债券",
+      "reading": "zhàiquàn",
+      "clipId": "commons:7012f032fb1d",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "f68c7f13-6ab6-5879-9628-bc44cd0dd7c3",
+      "hskLevel": 7,
+      "hskIndex": 10573,
+      "headword": "帐篷",
+      "reading": "zhàngpeng",
+      "clipId": "commons:5bfefb355bb2",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "1d9d5e41-ad6a-55f4-a8fe-198c173050bc",
+      "hskLevel": 7,
+      "hskIndex": 10585,
+      "headword": "着迷",
+      "reading": "zháomí",
+      "clipId": "commons:4dbdd676cd99",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "1c84514d-ff5e-554a-bff7-ce28dc8269a7",
+      "hskLevel": 7,
+      "hskIndex": 10634,
+      "headword": "震撼",
+      "reading": "zhènhàn",
+      "clipId": "commons:3c45c2b0409b",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "14fa2f0e-8fec-559f-8b73-1cee2000a4e2",
+      "hskLevel": 7,
+      "hskIndex": 10675,
+      "headword": "之际",
+      "reading": "zhījì",
+      "clipId": "commons:01887654faeb",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "bc4fba9e-05a4-5a5a-ae2b-8bc316d57306",
+      "hskLevel": 7,
+      "hskIndex": 10677,
+      "headword": "支流",
+      "reading": "zhīliú",
+      "clipId": "commons:a8a32ec1a82c",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "dcad6995-4a42-58fb-950e-e24b6c20c6ff",
+      "hskLevel": 7,
+      "hskIndex": 10746,
+      "headword": "智商",
+      "reading": "zhìshāng",
+      "clipId": "commons:5cbce23b44fc",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "b65a32ed-a1f8-5878-a69f-52e060ec9f93",
+      "hskLevel": 7,
+      "hskIndex": 10877,
+      "headword": "坠",
+      "reading": "zhuì",
+      "clipId": "commons:8f7d20f39971",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "86a7aff5-1ca1-5dd5-be60-32c04613715c",
+      "hskLevel": 7,
+      "hskIndex": 10960,
+      "headword": "租赁",
+      "reading": "zūlìn",
+      "clipId": "commons:faba2364e370",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "0cb333b7-7f18-53c1-acab-278b72cd43f8",
+      "hskLevel": 7,
+      "hskIndex": 10986,
+      "headword": "作弊",
+      "reading": "zuòbì",
+      "clipId": "commons:0476b22ffea8",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "dac5cac7-7751-520b-9a11-cb37cb1616ca",
+      "hskLevel": 7,
+      "hskIndex": 10994,
+      "headword": "作息",
+      "reading": "zuòxī",
+      "clipId": "commons:04ffa1a91cce",
+      "matchReason": "untagged_unique_word"
+    },
+    {
+      "entryId": "2cf167d7-85ad-50e0-9c27-6d606e273e2f",
+      "hskLevel": 7,
+      "hskIndex": 11000,
+      "headword": "做主",
+      "reading": "zuòzhǔ",
+      "clipId": "commons:96df72484dc2",
+      "matchReason": "untagged_unique_word"
+    }
+  ],
+  "heldRows": [
+    {
+      "entryId": "0830a46d-4f09-5ebc-a682-04a211572d37",
+      "hskLevel": 3,
+      "hskIndex": 559,
+      "entryKind": "word",
+      "headword": "成绩",
+      "reading": "chéngjì",
+      "status": "matched_candidate",
+      "clipIds": [
+        "caen:b1b394cea851ac1ce3102c5c93e056526d3131bf",
+        "balm-hsk1:cmn-2385cd83.mp3"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": [
+        "chéngjī",
+        "chéngjī"
+      ]
+    },
+    {
+      "entryId": "91c84838-e29e-5dde-9092-504d062666b9",
+      "hskLevel": 3,
+      "hskIndex": 678,
+      "entryKind": "word",
+      "headword": "还",
+      "reading": "huán",
+      "status": "matched_candidate",
+      "clipIds": [
+        "caen:6a1b21fc54bea7685df6f3e978bede817aca3a75",
+        "congcong:cmn-c539f10b.mp3",
+        "balm-hsk1:cmn-3dd7c67f.mp3",
+        "balm-hsk1:cmn-d1fd7ab6.mp3",
+        "commons:3ede92ca707c",
+        "commons:14d94e3b57b5",
+        "commons:4aca07d72731"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": [
+        "huàn",
+        "hái",
+        "huàn"
+      ]
+    },
+    {
+      "entryId": "a237a77f-1151-58df-aaad-b6a37356db7b",
+      "hskLevel": 4,
+      "hskIndex": 1020,
+      "entryKind": "word",
+      "headword": "背",
+      "reading": "bēi",
+      "status": "matched_candidate",
+      "clipIds": [
+        "caen:3a7371a3a89b0488d17b04487619e9b84dcae921",
+        "commons:0da48191f9c6"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": [
+        "bèi"
+      ]
+    },
+    {
+      "entryId": "252fb2f2-3563-5593-8b95-50c3a8189ac1",
+      "hskLevel": 4,
+      "hskIndex": 1021,
+      "entryKind": "word",
+      "headword": "背包",
+      "reading": "bēibāo",
+      "status": "matched_candidate",
+      "clipIds": [
+        "caen:d4f3ea3ca11c2db0c87e00b1fece7c741b9f24e6",
+        "congcong:cmn-bfd1492e.mp3"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": [
+        "bèibāo"
+      ]
+    },
+    {
+      "entryId": "6da96fee-3f2b-5713-a00a-196646ab8629",
+      "hskLevel": 4,
+      "hskIndex": 1130,
+      "entryKind": "word",
+      "headword": "待",
+      "reading": "dāi",
+      "status": "matched_candidate",
+      "clipIds": [
+        "caen:3ac4e7a6c25966d4b9baa6e04787964f6fd604a5"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": [
+        "dài"
+      ]
+    },
+    {
+      "entryId": "ea6d3aad-23e1-5dc7-b91a-059aa7e3e5d1",
+      "hskLevel": 4,
+      "hskIndex": 1220,
+      "entryKind": "word",
+      "headword": "干",
+      "reading": "gān",
+      "status": "matched_candidate",
+      "clipIds": [
+        "caen:fc2aa3d148222510cfe9d768e336785cf474668d",
+        "balm-hsk1:cmn-bc297470.mp3",
+        "commons:b2ec173757db"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": [
+        "gàn",
+        "gàn"
+      ]
+    },
+    {
+      "entryId": "58d83241-e73a-5d95-8348-78ffe8408d1e",
+      "hskLevel": 4,
+      "hskIndex": 1439,
+      "entryKind": "word",
+      "headword": "空",
+      "reading": "kòng",
+      "status": "matched_candidate",
+      "clipIds": [
+        "caen:0e5208e552079c89ed52bab0d93af1e7868e2c67",
+        "congcong:cmn-079d4205.mp3",
+        "commons:ab9a6e4feae0"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": [
+        "kōng"
+      ]
+    },
+    {
+      "entryId": "fb1f70a5-1b3f-521b-b957-37ac97d8f077",
+      "hskLevel": 4,
+      "hskIndex": 1534,
+      "entryKind": "word",
+      "headword": "嗯",
+      "reading": "ǹg",
+      "status": "matched_candidate",
+      "clipIds": [
+        "caen:69fc99b8dd7f8ce946fe56c280763cda5bd377f5",
+        "balm-hsk1:cmn-91802df3.mp3"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": [
+        "ng",
+        "ng"
+      ]
+    },
+    {
+      "entryId": "a403c3b6-3793-52e6-95e3-6d76c0445321",
+      "hskLevel": 4,
+      "hskIndex": 1692,
+      "entryKind": "word",
+      "headword": "数",
+      "reading": "shù",
+      "status": "matched_candidate",
+      "clipIds": [
+        "caen:7a14ed451d51208ea7644d18c78241cced79090b",
+        "balm-hsk1:cmn-0af1155b.mp3"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": [
+        "shǔ",
+        "shǔ"
+      ]
+    },
+    {
+      "entryId": "cb8dc161-580d-5600-a2a4-8f50539e92b4",
+      "hskLevel": 4,
+      "hskIndex": 1924,
+      "entryKind": "word",
+      "headword": "着",
+      "reading": "zháo",
+      "status": "matched_candidate",
+      "clipIds": [
+        "balm-hsk1:cmn-22ddc428.mp3"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": [
+        "zhe"
+      ]
+    },
+    {
+      "entryId": "7f64a5f6-cb4a-5e82-8809-875640994e31",
+      "hskLevel": 4,
+      "hskIndex": 1959,
+      "entryKind": "word",
+      "headword": "种",
+      "reading": "zhòng",
+      "status": "matched_candidate",
+      "clipIds": [
+        "caen:d044f71be6e56b069a45d336dbb18d72507bb4ee",
+        "balm-hsk1:cmn-8fac2214.mp3",
+        "commons:34f903a9459e",
+        "commons:2e537ddb3987"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": [
+        "zhǒng",
+        "zhǒng"
+      ]
+    },
+    {
+      "entryId": "164b4084-348c-5027-b40c-0cb33a8f14eb",
+      "hskLevel": 5,
+      "hskIndex": 2003,
+      "entryKind": "word",
+      "headword": "唉",
+      "reading": "ài",
+      "status": "matched_candidate",
+      "clipIds": [
+        "caen:0a10425c34e840f398a3ee40bc37a6388cb68052"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": [
+        "āi"
+      ]
+    },
+    {
+      "entryId": "6d5b4cdb-e94d-5e7b-b794-b766d61b8088",
+      "hskLevel": 5,
+      "hskIndex": 2179,
+      "entryKind": "word",
+      "headword": "处",
+      "reading": "chǔ",
+      "status": "matched_candidate",
+      "clipIds": [
+        "caen:2b49ee26b99f108cd0a70b9fcd6f29a6b0138bf0"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": [
+        "chù"
+      ]
+    },
+    {
+      "entryId": "1bb4d13a-214e-5f12-9f1d-7fdc38b409e2",
+      "hskLevel": 5,
+      "hskIndex": 2250,
+      "entryKind": "word",
+      "headword": "当",
+      "reading": "dàng",
+      "status": "matched_candidate",
+      "clipIds": [
+        "caen:d20baf646bb630a80eb3d22d3589f98ed7b7c98f",
+        "balm-hsk1:cmn-5f151152.mp3",
+        "commons:b3719a8a423a",
+        "commons:22fbb8b457cd"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": [
+        "dāng",
+        "dāng"
+      ]
+    },
+    {
+      "entryId": "a986ed7e-3eca-5511-86ce-030c14b89b6c",
+      "hskLevel": 5,
+      "hskIndex": 2467,
+      "entryKind": "word",
+      "headword": "行",
+      "reading": "háng",
+      "status": "matched_candidate",
+      "clipIds": [
+        "balm-hsk1:cmn-1d48c3f8.mp3",
+        "commons:eef56e2cc4ab",
+        "commons:3bced4c0ff3a"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": [
+        "xíng"
+      ]
+    },
+    {
+      "entryId": "84fe6dca-39fd-5431-a04d-0608e5984b92",
+      "hskLevel": 5,
+      "hskIndex": 2472,
+      "entryKind": "word",
+      "headword": "好",
+      "reading": "hào",
+      "status": "matched_candidate",
+      "clipIds": [
+        "caen:6075388de1a637673572bb4c8e078f4b1a35e00b",
+        "congcong:cmn-36c84cc4.mp3",
+        "balm-hsk1:cmn-ce6bb12f.mp3",
+        "commons:bc015e57b216",
+        "commons:1727f03c984e",
+        "commons:0b9adcc0db5c"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": [
+        "hǎo",
+        "hǎo"
+      ]
+    },
+    {
+      "entryId": "7da287a0-b1bf-582b-b612-12406b4b1458",
+      "hskLevel": 5,
+      "hskIndex": 2495,
+      "entryKind": "word",
+      "headword": "划",
+      "reading": "huá",
+      "status": "matched_candidate",
+      "clipIds": [
+        "caen:85b857b0b5848bdfbd6f8bd61f38885f20a82c1a"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": [
+        "huà"
+      ]
+    },
+    {
+      "entryId": "1e88b27f-2844-5387-a4ae-4c4fb584c7a1",
+      "hskLevel": 5,
+      "hskIndex": 2549,
+      "entryKind": "word",
+      "headword": "系",
+      "reading": "jì",
+      "status": "matched_candidate",
+      "clipIds": [
+        "balm-hsk1:cmn-6545e2a1.mp3",
+        "commons:d8dab180d30e",
+        "commons:bd43896b2977",
+        "commons:c1f5fea43889"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": [
+        "xì"
+      ]
+    },
+    {
+      "entryId": "3a7d1340-9422-5fae-b84b-4781d6e23d88",
+      "hskLevel": 5,
+      "hskIndex": 2608,
+      "entryKind": "word",
+      "headword": "尽量",
+      "reading": "jǐnliàng",
+      "status": "matched_candidate",
+      "clipIds": [
+        "caen:c4e2c74fdcd2b2c46d4cbe4639f8dbbec91c9ef6"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": [
+        "jìnliàng"
+      ]
+    },
+    {
+      "entryId": "5425d473-821b-5639-8ab8-2ed1686e21ba",
+      "hskLevel": 5,
+      "hskIndex": 2616,
+      "entryKind": "word",
+      "headword": "进一步",
+      "reading": "jìnyíbù",
+      "status": "matched_candidate",
+      "clipIds": [
+        "caen:2b8630266de967d574b4a0252e100f114663fbec"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": [
+        "jìnyībù"
+      ]
+    },
+    {
+      "entryId": "58066796-f5fb-5e90-bdd2-df429be8e6f4",
+      "hskLevel": 5,
+      "hskIndex": 2657,
+      "entryKind": "word",
+      "headword": "看",
+      "reading": "kān",
+      "status": "matched_candidate",
+      "clipIds": [
+        "caen:11c35ea068260a53a75c0a318ed63d2e4157a18b",
+        "balm-hsk1:cmn-0a2a8ceb.mp3",
+        "commons:56d88770516f",
+        "commons:506c584d8e8c",
+        "commons:5111082d4141"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": [
+        "kàn",
+        "kàn"
+      ]
+    },
+    {
+      "entryId": "a7547fab-7367-5754-89c3-03ccff8cfa3f",
+      "hskLevel": 5,
+      "hskIndex": 2719,
+      "entryKind": "word",
+      "headword": "量",
+      "reading": "liàng",
+      "status": "matched_candidate",
+      "clipIds": [
+        "caen:679dac6d64f910153dcab1d955342cda73a96e6c"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": [
+        "liáng"
+      ]
+    },
+    {
+      "entryId": "30e76835-81da-51f8-b8b3-2248593b48ca",
+      "hskLevel": 5,
+      "hskIndex": 3460,
+      "entryKind": "word",
+      "headword": "炸",
+      "reading": "zhá",
+      "status": "matched_candidate",
+      "clipIds": [
+        "caen:8cbb3d1a36739f791d70ce469e454661fbb78229"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": [
+        "zhà"
+      ]
+    },
+    {
+      "entryId": "8185cc3f-d32c-5b8f-b6b9-bf8892e6f13a",
+      "hskLevel": 6,
+      "hskIndex": 3663,
+      "entryKind": "word",
+      "headword": "播种",
+      "reading": "bōzhǒng",
+      "status": "matched_candidate",
+      "clipIds": [
+        "caen:88df0c0a11b5aedf23e2627383eeaa86862d431d"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": [
+        "bōzhòng"
+      ]
+    },
+    {
+      "entryId": "2eac4d30-81ba-5f19-bfaa-8622cb8ae3ff",
+      "hskLevel": 6,
+      "hskIndex": 3779,
+      "entryKind": "word",
+      "headword": "冲",
+      "reading": "chòng",
+      "status": "matched_candidate",
+      "clipIds": [
+        "caen:0f6ab70609c9489c15dbd529013e0d7e861cc89f"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": [
+        "chōng"
+      ]
+    },
+    {
+      "entryId": "f2aae32d-8f6c-5db5-afb5-16e0f75ebe97",
+      "hskLevel": 6,
+      "hskIndex": 4281,
+      "entryKind": "word",
+      "headword": "结",
+      "reading": "jiē",
+      "status": "matched_candidate",
+      "clipIds": [
+        "caen:c4a6a4f2e997afde65dea6eb04ec0c541f9d4707"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": [
+        "jié"
+      ]
+    },
+    {
+      "entryId": "f9866bdf-6931-5502-8136-2843cd575856",
+      "hskLevel": 6,
+      "hskIndex": 4282,
+      "entryKind": "word",
+      "headword": "结果",
+      "reading": "jiēguǒ",
+      "status": "matched_candidate",
+      "clipIds": [
+        "caen:79089218a5328019d55db4f1467703b71555e8f8",
+        "balm-hsk1:cmn-20c1a2db.mp3",
+        "commons:22a2b7da7055",
+        "commons:def9d46b0387"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": [
+        "jiéguǒ",
+        "jiéguǒ"
+      ]
+    },
+    {
+      "entryId": "b1b666d5-7b57-51aa-9068-98c573014199",
+      "hskLevel": 6,
+      "hskIndex": 4354,
+      "entryKind": "word",
+      "headword": "卷",
+      "reading": "juàn",
+      "status": "matched_candidate",
+      "clipIds": [
+        "caen:9d8f00d8fbdbb6dc844cdb2e8ff516fe218d82b9",
+        "commons:1b72aaca9e51"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": [
+        "juǎn"
+      ]
+    },
+    {
+      "entryId": "40418782-3954-5bfc-be0e-18f1674b6825",
+      "hskLevel": 6,
+      "hskIndex": 4410,
+      "entryKind": "word",
+      "headword": "落",
+      "reading": "là",
+      "status": "matched_candidate",
+      "clipIds": [
+        "commons:4da87fdef74e"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": []
+    },
+    {
+      "entryId": "0799972c-d9b1-5ef5-94bc-76dc773dc057",
+      "hskLevel": 6,
+      "hskIndex": 4723,
+      "entryKind": "word",
+      "headword": "撒",
+      "reading": "sǎ",
+      "status": "matched_candidate",
+      "clipIds": [
+        "caen:1fae3fd53043a85aa94938a9584b00d2235fb49c"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": [
+        "sā"
+      ]
+    },
+    {
+      "entryId": "6d251e5a-ae20-5f74-bccd-d1af2177e0d5",
+      "hskLevel": 6,
+      "hskIndex": 4726,
+      "entryKind": "word",
+      "headword": "散",
+      "reading": "sǎn",
+      "status": "matched_candidate",
+      "clipIds": [
+        "caen:4a70b5c6e40d0794d429495f5d794098200a584e"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": [
+        "sàn"
+      ]
+    },
+    {
+      "entryId": "59a58c66-95e9-5d08-8d6e-0d15c4447fdf",
+      "hskLevel": 6,
+      "hskIndex": 4934,
+      "entryKind": "word",
+      "headword": "吐",
+      "reading": "tǔ",
+      "status": "matched_candidate",
+      "clipIds": [
+        "caen:74af13f2ebaa1a2ea055f6ab575dc549f5918be3",
+        "commons:0d08088ba157"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": [
+        "tù"
+      ]
+    },
+    {
+      "entryId": "f8188f75-4620-5db4-a1f2-8d73ef241956",
+      "hskLevel": 6,
+      "hskIndex": 5328,
+      "entryKind": "word",
+      "headword": "中",
+      "reading": "zhòng",
+      "status": "matched_candidate",
+      "clipIds": [
+        "caen:985a7d992085a57fa2f7265030d77fbacc0d7a7d",
+        "balm-hsk1:cmn-53e75a27.mp3",
+        "commons:5f607e9ec5f7"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": [
+        "zhōng",
+        "zhōng"
+      ]
+    },
+    {
+      "entryId": "1a6e1761-5628-5605-8d9c-64d18476355e",
+      "hskLevel": 7,
+      "hskIndex": 8955,
+      "entryKind": "word",
+      "headword": "折",
+      "reading": "shé",
+      "status": "matched_candidate",
+      "clipIds": [
+        "commons:5d7311ea93d6"
+      ],
+      "holdReason": "polyphone_or_tone_mismatch",
+      "taggedReadings": []
+    }
+  ]
+}
