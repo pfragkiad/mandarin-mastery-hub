@@ -1,4 +1,4 @@
-import { useEffect, useId, useLayoutEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
+import { useEffect, useId, useLayoutEffect, useRef, useState, useTransition, type CSSProperties, type ReactNode } from 'react';
 import { ChevronDown, Search } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { exampleSearchMatches } from '@/lib/example-search';
@@ -43,6 +43,7 @@ function measureRowFloor(element: HTMLElement, maxRows = 3): number {
  * other example grids keep their existing behaviour. */
 export function ExpandableCharacterGrid({ cards, initialCount, totalCount = cards.length, defaultExpanded = false, selectedKey, animateSelection = false, layout = 'grid', label = 'All character examples', searchTexts }: { cards: ReactNode[]; initialCount: number; totalCount?: number; defaultExpanded?: boolean; selectedKey?: string; animateSelection?: boolean; layout?: 'grid' | 'list'; label?: string; searchTexts?: string[] }) {
   const [expanded, setExpanded] = useState(defaultExpanded);
+  const [isPending, startTransition] = useTransition();
   // Opt-in phrase/idiom search is local to this expanded list, never a library filter.
   const [query, setQuery] = useState('');
   const grid = useRef<HTMLDivElement>(null);
@@ -82,6 +83,7 @@ export function ExpandableCharacterGrid({ cards, initialCount, totalCount = card
   }, [animateSelection, selectedKey, expanded]);
   const canExpand = cards.length > initialCount;
   const searching = expanded && canExpand && searchTexts !== undefined;
+  const loadingMore = !expanded && isPending;
   const shown = expanded ? cards.filter((_, index) => !searching || exampleSearchMatches(searchTexts?.[index] ?? '', query)) : cards.slice(0, initialCount);
   useEffect(() => {
     if (defaultExpanded && canExpand) setExpanded(true);
@@ -147,17 +149,44 @@ export function ExpandableCharacterGrid({ cards, initialCount, totalCount = card
   }, [expanded, availableHeight, query, shown.length, layout]);
   return <>
     {searching && <div className="example-results-toolbar"><span className="catalog-results-count" aria-live="polite">{shown.length.toLocaleString('en-US')} matches</span><div className="search-field"><Search aria-hidden="true"/><input type="search" aria-label={`Search ${label.toLowerCase()}`} placeholder="Hanzi, pinyin, English…" value={query} onChange={event => { setQuery(event.target.value); if (grid.current) grid.current.scrollTop = 0; }}/></div></div>}
-    <div ref={grid} id={id} style={expanded && availableHeight !== undefined ? { '--character-grid-available-height': `${availableHeight}px` } as CSSProperties : undefined} className={`glyph-usage-parents expandable-character-grid${layout === 'list' ? ' example-list' : ''}${expanded ? ' is-expanded' : ''}${expanded && scrollable ? ' is-scrollable' : ''}`} tabIndex={expanded ? 0 : undefined} role={expanded ? 'region' : undefined} aria-label={expanded ? label : undefined}>
+    <div ref={grid} id={id} style={expanded && availableHeight !== undefined ? { '--character-grid-available-height': `${availableHeight}px` } as CSSProperties : undefined} className={`glyph-usage-parents expandable-character-grid${layout === 'list' ? ' example-list' : ''}${expanded ? ' is-expanded' : ''}${expanded && scrollable ? ' is-scrollable' : ''}`} tabIndex={expanded ? 0 : undefined} role={expanded ? 'region' : undefined} aria-label={expanded ? label : undefined} aria-busy={loadingMore || undefined}>
       {shown.length ? shown : <p className="library-note">No matching examples.</p>}
+      {loadingMore && Array.from({ length: layout === 'list' ? 2 : 3 }, (_, i) => (
+        layout === 'list'
+          ? <div className="glyph-usage-example section-placeholder-card" key={`placeholder-${i}`} aria-hidden="true">
+              <span className="section-placeholder-block" style={{ width: '24%', height: 8 }}/>
+              <span className="section-placeholder-block" style={{ width: `${64 - i * 10}%`, height: 18 }}/>
+              <span className="section-placeholder-block" style={{ width: `${52 - i * 6}%` }}/>
+              <span className="section-placeholder-block" style={{ width: `${78 - i * 12}%` }}/>
+            </div>
+          : <div className="glyph-parent-card section-placeholder-card" key={`placeholder-${i}`} aria-hidden="true">
+              <span className="section-placeholder-block" style={{ width: '34%', height: 8 }}/>
+              <div className="section-placeholder-row">
+                <span className="section-placeholder-block section-placeholder-tile"/>
+                <span className="section-placeholder-lines">
+                  <span className="section-placeholder-block" style={{ width: '44%' }}/>
+                  <span className="section-placeholder-block" style={{ width: `${78 - i * 10}%` }}/>
+                </span>
+              </div>
+            </div>
+      ))}
     </div>
+    {loadingMore && <span className="sr-only" role="status">Loading all {totalCount} examples…</span>}
     {/* While a search filter is typed the collapse control is noise: emptying the box
         brings it back, so the filter row owns the screen on its own. */}
-    {canExpand && !query && <Button type="button" variant="ghost" size="sm" className={`more-examples-toggle${expanded ? ' is-open' : ''}`} aria-expanded={expanded} aria-controls={id} onClick={() => {
-      if (expanded && grid.current) grid.current.scrollTop = 0;
+    {canExpand && !query && <Button type="button" variant="ghost" size="sm" className={`more-examples-toggle${expanded ? ' is-open' : ''}`} aria-expanded={expanded} aria-controls={id} aria-busy={loadingMore || undefined} disabled={loadingMore} onClick={() => {
+      if (expanded) {
+        if (grid.current) grid.current.scrollTop = 0;
+        setExpanded(false);
+        setQuery('');
+        return;
+      }
       // Ask a Decomposition/Etymology drawer in this card to collapse for the expansion.
-      if (!expanded) grid.current?.dispatchEvent(new Event('character-grid-expand', { bubbles: true }));
-      setExpanded(value => !value);
-      setQuery('');
+      grid.current?.dispatchEvent(new Event('character-grid-expand', { bubbles: true }));
+      startTransition(() => {
+        setExpanded(true);
+        setQuery('');
+      });
     }}>
       <ChevronDown className="more-examples-icon" aria-hidden="true"/>{expanded ? 'Show fewer' : `Show all ${totalCount}`}
     </Button>}
