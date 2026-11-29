@@ -13,6 +13,7 @@ import { useWorkspace } from './workspace';
 import { GlyphReadingSpeaker, MultiReadingSpeakers, isMultiReading } from './reading-speakers';
 import { ExamplePronunciation } from './example-pronunciation';
 import { MeaningText } from './meaning-text';
+import { UsageLabel } from './usage-label';
 
 /**
  * Lesson character hints: every hanzi on a lesson page draws a thin ring on hover and,
@@ -39,9 +40,9 @@ import { MeaningText } from './meaning-text';
  * closing it (Esc, ×, outside click) returns focus to the character without scrolling.
  */
 
-export type HintWord = { hanzi: string; pinyin: string; meaning: string; search: { tab: 'word' | 'idiom' | 'phrase'; word: string }; audio: Word['audio'] };
+export type HintWord = { hanzi: string; pinyin: string; meaning: string; search: { tab: 'word' | 'idiom' | 'phrase'; word: string }; audio: Word['audio']; hsk?: { label: string; title: string } | null };
 type OpenState = { el: HTMLElement; glyph: string; word: HintWord | null };
-type HintsContext = { enabled: boolean; backLabel: string; open: (el: HTMLElement, glyph: string, word: HintWord | null) => void; wordFor: (hanzi: string) => HintWord | null; wordsFor: (text: string, wholeFirst?: boolean, exclude?: string) => (HintWord | null)[]; refFor: (glyph: string) => string | null };
+type HintsContext = { enabled: boolean; backLabel: string; open: (el: HTMLElement, glyph: string, word: HintWord | null) => void; wordFor: (hanzi: string) => HintWord | null; wordsFor: (text: string, wholeFirst?: boolean, exclude?: string) => (HintWord | null)[]; wordsMatching: (hanzi: string) => HintWord[]; refFor: (glyph: string) => string | null };
 
 const Ctx = stableContext<HintsContext | null>('lessonHints', null);
 export const useLessonHints = () => useContext(Ctx);
@@ -53,7 +54,7 @@ export function LessonHintsProvider({ enabled, backLabel = 'Lesson', characterRe
   const [state, setState] = useState<OpenState | null>(null);
   const anchorRef = useRef<HTMLElement | null>(null);
   // Shared words-first rule (use-sentence-words.ts), identical to detail-card sentences.
-  const { wordFor, wordsFor } = useSentenceWords();
+  const { wordFor, wordsFor, wordsMatching } = useSentenceWords();
   const close = useCallback(() => setState(null), []);
   const open = useCallback((el: HTMLElement, glyph: string, word: HintWord | null) => {
     setState(current => current?.el === el ? null : { el, glyph, word });
@@ -69,7 +70,7 @@ export function LessonHintsProvider({ enabled, backLabel = 'Lesson', characterRe
   useEffect(() => { if (!enabled) setState(null); }, [enabled]);
   // The lesson's recorded catalog_character_refs: an exact record ID per character, or null.
   const refFor = useCallback((glyph: string) => characterRefs?.[glyph] ?? null, [characterRefs]);
-  const value = useMemo(() => ({ enabled, backLabel, open, wordFor, wordsFor, refFor }), [enabled, backLabel, open, wordFor, wordsFor, refFor]);
+  const value = useMemo(() => ({ enabled, backLabel, open, wordFor, wordsFor, wordsMatching, refFor }), [enabled, backLabel, open, wordFor, wordsFor, wordsMatching, refFor]);
   return <Ctx.Provider value={value}>
     {children}
     <Popover open={Boolean(state)} onOpenChange={next => { if (!next) close(); }}>
@@ -163,11 +164,15 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [glyph, preferences.includeTraditional, catalogVersion, hints]);
   const traditional = hint?.script === 'Traditional';
-  const facts = hint ? [hint.rank ? `Rank #${hint.rank}` : null, hint.strokes ? `${hint.strokes} ${hint.strokes === 1 ? 'stroke' : 'strokes'}` : null].filter(Boolean).join(' · ') : '';
+  // Rank moves onto each glyph small card's label row below; the top head keeps only strokes.
+  const facts = hint?.strokes ? `${hint.strokes} ${hint.strokes === 1 ? 'stroke' : 'strokes'}` : '';
   // Every exact record for this written form (八: character + component + radical).
   // catalogVersion: the catalogue loads lazily; recompute once it arrives.
   // eslint-disable-next-line react-hooks/exhaustive-deps
   const allHints = useMemo(() => lessonGlyphHints(glyph, preferences.includeTraditional), [glyph, preferences.includeTraditional, catalogVersion]);
+  // When a character has multiple single-character word entries (e.g. 地 de + 地 dì),
+  // list each as its own "As a word" small card instead of hiding ambiguous headwords.
+  const matchingWords = !word ? (hints?.wordsMatching(glyph) ?? []) : [];
   // A one-character word that is itself a sourced radical (八) wears the same gold as its
   // Words card (card-ink.ts wordInk); other words keep the link colouring. Traditional
   // words are left to the row's own colour, so nothing new is implied for them.
@@ -218,7 +223,7 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
           sibling control above it (styles.css .lesson-hint-word-target): listening to the
           containing word never opens the Vocabulary card, and clicking anywhere else still does. */}
       <Link to="/vocabulary" search={word.search} className="lesson-hint-word-target" title={`Open the word ${word.hanzi}`} aria-label={`Open the word ${word.hanzi}`} onClick={rememberReturn}/>
-      <span className="lesson-hint-word-label">In the word</span>
+      <span className="lesson-hint-word-label"><span>In the word</span>{word.hsk && <span className="word-hsk-id hsk-level-pill" title={word.hsk.title}>{word.hsk.label}</span>}</span>
       {/* The card's navigation mark, top-right like every other small card's (see styles.css). */}
       <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ArrowUpRight/></span>
       <span className="lesson-hint-word-row">
@@ -227,6 +232,19 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
       </span>
       {word.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={word.meaning}/></span>}
     </div>}
+    {matchingWords.map(entry => {
+      const entryInk = wordInk({ hanzi: entry.hanzi }) === 'card-ink-radical' ? 'card-ink-radical' : '';
+      return <div key={entry.search.word} className="lesson-hint-word">
+        <Link to="/vocabulary" search={entry.search} className="lesson-hint-word-target" title={`Open the word ${entry.hanzi}`} aria-label={`Open the word ${entry.hanzi}`} onClick={rememberReturn}/>
+        <span className="lesson-hint-word-label"><span>As a word</span>{entry.hsk && <span className="word-hsk-id hsk-level-pill" title={entry.hsk.title}>{entry.hsk.label}</span>}</span>
+        <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ArrowUpRight/></span>
+        <span className="lesson-hint-word-row">
+          <span lang="zh-CN" className={`lesson-hint-word-hanzi ${entryInk}`.trim()}>{entry.hanzi}</span><span className="pinyin">{entry.pinyin}</span>
+          {entry.pinyin && <ExamplePronunciation request={{ text: entry.hanzi, reading: entry.pinyin, audio: entry.audio ?? null }} label={entry.hanzi}/>}
+        </span>
+        {entry.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={entry.meaning}/></span>}
+      </div>;
+    })}
     {allHints.map(row => {
       // Each kind row carries its own reading and translation, except a
       // field that is exactly the same text as the word row's — 一 as a character keeps
@@ -252,7 +270,7 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
         {/* One invisible link under the whole card keeps the card a single navigation target,
             so the speaker beside the pinyin is a sibling control, never a nested one. */}
         <Link to="/characters" search={row.search} className="lesson-hint-word-target" title={rowLabel} aria-label={rowLabel} onClick={rememberReturn}/>
-        <span className="lesson-hint-word-label">{kindLabel(row.kind)}</span>
+        <span className="lesson-hint-word-label"><span>{kindLabel(row.kind)}</span>{row.rank != null && <UsageLabel rank={row.rank} kind={row.kind} compact/>}</span>
         {/* The card's navigation mark, top-right like every other small card's (see styles.css). */}
         <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ArrowUpRight/></span>
         <span className="lesson-hint-word-row">

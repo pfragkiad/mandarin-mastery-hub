@@ -1,6 +1,7 @@
 import { useCallback, useMemo } from 'react';
 import { vocabularyKind, type Word } from '@/lib/mandarin';
 import { segmentLessonExpression } from '@/lib/lesson-segments';
+import { wordHskPill } from './word-identity-pills';
 import { useWorkspace } from './workspace';
 
 /**
@@ -14,7 +15,11 @@ import { useWorkspace } from './workspace';
  * (我有八本书。) still groups by the words inside it, not as one block.
  * Ambiguous headwords never match, so no identity is guessed; presentation only.
  */
-export type SentenceWord = { hanzi: string; pinyin: string; meaning: string; search: { tab: 'word' | 'idiom' | 'phrase'; word: string }; audio: Word['audio'] };
+export type SentenceWord = { hanzi: string; pinyin: string; meaning: string; search: { tab: 'word' | 'idiom' | 'phrase'; word: string }; audio: Word['audio']; hsk?: { label: string; title: string } | null };
+
+function toSentenceWord(w: Word): SentenceWord {
+  return { hanzi: w.hanzi, pinyin: w.pinyin, meaning: w.meaning, search: { tab: vocabularyKind(w), word: w.id }, audio: w.audio ?? null, hsk: wordHskPill(w) };
+}
 
 export function useSentenceWords() {
   const { items } = useWorkspace();
@@ -23,10 +28,22 @@ export function useSentenceWords() {
     for (const w of items) map.set(w.hanzi, map.has(w.hanzi) ? null : w);
     return map;
   }, [items]);
+  const allByHanzi = useMemo(() => {
+    const map = new Map<string, Word[]>();
+    for (const w of items) {
+      const list = map.get(w.hanzi);
+      if (list) list.push(w);
+      else map.set(w.hanzi, [w]);
+    }
+    return map;
+  }, [items]);
   const wordFor = useCallback((hanzi: string): SentenceWord | null => {
     const w = words.get(hanzi);
-    return w ? { hanzi: w.hanzi, pinyin: w.pinyin, meaning: w.meaning, search: { tab: vocabularyKind(w), word: w.id }, audio: w.audio ?? null } : null;
+    return w ? toSentenceWord(w) : null;
   }, [words]);
+  const wordsMatching = useCallback((hanzi: string): SentenceWord[] => {
+    return (allByHanzi.get(hanzi) ?? []).map(toSentenceWord);
+  }, [allByHanzi]);
   // `exclude` (optional): one headword never matched — a phrase's own heading is split into
   // the words it contains instead of matching itself as one block.
   const wordsFor = useCallback((text: string, wholeFirst = true, exclude?: string): (SentenceWord | null)[] => {
@@ -39,5 +56,5 @@ export function useSentenceWords() {
     }
     return out;
   }, [wordFor, words]);
-  return { wordFor, wordsFor };
+  return { wordFor, wordsFor, wordsMatching };
 }

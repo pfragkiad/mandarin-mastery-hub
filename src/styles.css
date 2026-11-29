@@ -4554,7 +4554,7 @@ html[data-display-size='comfortable'] .lesson-hints-toggle.is-toolbar strong { f
 html[data-display-size='comfortable'] .lesson-hint-word { padding-right: 38px; }
 html[data-display-size='comfortable'] .lesson-hint-word > .lesson-hint-word-arrow { top: 7px; right: 8px; width: 26px; height: 26px; }
 html[data-display-size='comfortable'] .lesson-hint-word > .lesson-hint-word-arrow svg { width: 15px; height: 15px; }
-.lesson-hint-word-label { font-size: 11px; color: var(--muted-foreground); }
+.lesson-hint-word-label { display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 11px; color: var(--muted-foreground); }
 .lesson-hint-word-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .lesson-hint-word-link { align-items: baseline; gap: 8px; border-radius: var(--control-radius); }
 .lesson-hint-word-link svg { align-self: center; }
