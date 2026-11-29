@@ -2253,6 +2253,8 @@ html :is(.game-setup, .game-range-popover) .game-range-done[data-ui-button]:hove
 
 /* Details keep their space while a selected record is opening. */
 .detail-loading-boundary { position: relative; min-width: 0; }
+.detail-loading-placeholder { position: absolute; inset: 0; z-index: 1; overflow: hidden; background: var(--card); border-radius: var(--control-radius); }
+.detail-loading-placeholder > .section-placeholder { min-height: 100%; }
 
 /* The reference row closes the detail window: label left, actions right, on the
    same section rhythm as every other section (16px above the divider, 14px below it). */

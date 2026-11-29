@@ -1,3 +1,8 @@
+# Detail loading placeholders
+- [x] Reuse animated section skeletons for example-tab changes and internal record links, including the radical link.
+- [x] Preserve the current card's dimensions and scroll beneath feedback; keep existing lazy-source placeholders.
+- [x] All 29 focused tests pass; live phrase/idiom switches and exact radical navigation showed animated feedback and settled correctly with no page errors; preview build OK.
+
 # Universal detail-card wrapping
 - [x] Centralize two-line side-layout policy for all detail example cards and Kangxi identities.
 - [x] Keep stacking and equal heights per visual row; preserve full translations and independent audio.

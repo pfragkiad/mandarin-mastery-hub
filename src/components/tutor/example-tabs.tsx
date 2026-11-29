@@ -4,9 +4,10 @@ import { ChevronDown, ChevronUp, type LucideIcon } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { stableContext } from '@/lib/stable-context';
 import { exampleTabSearch, type ExampleTab } from '@/lib/detail-example-tabs';
+import { DetailLoading, useDetailLoading } from './detail-loading';
 
 type Section = { id: ExampleTab; label: string; icon: LucideIcon; hasContent: boolean };
-type ExampleContext = { active: ExampleTab | undefined; panelId: string; register: (section: Section) => () => void };
+type ExampleContext = { active: ExampleTab | undefined; panelId: string; register: (section: Section) => () => void; loading: ReturnType<typeof useDetailLoading> };
 const Context = stableContext<ExampleContext | null>('detailExampleTabs', null);
 const order: ExampleTab[] = ['character', 'component', 'word', 'phrase', 'idiom'];
 /** Layout observers re-arm after a previously hidden example body mounts. */
@@ -19,6 +20,7 @@ export const useExampleTab = () => useContext(Context)?.active;
 export function ExampleTabs({ children, hideEmptyWordPhrase = false }: { children: ReactNode; hideEmptyWordPhrase?: boolean }) {
   const search = useSearch({ strict: false });
   const navigate = useNavigate();
+  const loading = useDetailLoading();
   const selected = exampleTabSearch(search.examples);
   const [sections, setSections] = useState<Section[]>([]);
   const panelId = `example-drawer-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
@@ -32,8 +34,14 @@ export function ExampleTabs({ children, hideEmptyWordPhrase = false }: { childre
   const visibleSections = emptyPair ? sections.filter(section => section.id !== 'word' && section.id !== 'phrase') : sections;
   const chosen = visibleSections.find(section => section.id === selected)?.id ?? visibleSections[0]?.id;
   const active = selected === 'off' ? undefined : chosen;
-  const value = useMemo(() => ({ active, panelId, register }), [active, panelId, register]);
-  const select = (next: ExampleTab | 'off') => { void navigate({ to: '.', search: prev => ({ ...prev, examples: next }), resetScroll: false }); };
+  const value = useMemo(() => ({ active, panelId, register, loading }), [active, panelId, register, loading]);
+  // Show feedback before the URL update mounts and measures a potentially large
+  // phrase/idiom list. Collapse needs no placeholder because no content is loading.
+  const select = (next: ExampleTab | 'off') => {
+    const action = () => navigate({ to: '.', search: prev => ({ ...prev, examples: next }), resetScroll: false });
+    if (next === 'off') void action();
+    else void loading.run('', action);
+  };
   return <Context.Provider value={value}>
     {visibleSections.length > 0 && <div className={`stroke-guide example-tabs${active ? ' is-open' : ''}`}>
       <div className="stroke-tabs">
@@ -62,6 +70,6 @@ export function ExampleSection({ id, label, icon: Icon, available = true, hasCon
   if (!available || (context && context.active !== id)) return null;
   return <section ref={sectionRef} className={`${className}${context ? ' stroke-drawer example-tab-panel' : ''}`} aria-label={label} {...(context ? { id: context.panelId, role: 'tabpanel', 'aria-labelledby': `${context.panelId}-${id}` } : {})}>
     {!context && <h3 className="eyebrow"><Icon size={13} aria-hidden="true"/>{label.toUpperCase()}</h3>}
-    {children}
+    {context ? <DetailLoading loading={context.loading}>{children}</DetailLoading> : children}
   </section>;
 }
