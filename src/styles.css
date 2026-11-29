@@ -4527,7 +4527,7 @@ html[data-display-size='comfortable'] .lesson-hints-toggle.is-toolbar strong { f
 .lesson-hint-meaning { font-size: 14px; line-height: 1.45; margin: 0; overflow-wrap: anywhere; }
 .lesson-hint-meaning.is-absent { color: var(--muted-foreground); }
 .lesson-hint-facts { font-size: 12px; color: var(--muted-foreground); margin: 0; }
-.lesson-hint-word { position: relative; display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border: 1px solid transparent; border-radius: var(--control-radius); background: var(--secondary); color: var(--foreground); cursor: pointer; text-decoration: none; transition: border-color .12s ease; }
+.lesson-hint-word { position: relative; display: flex; flex-direction: column; gap: 2px; padding: 10px 32px 10px 12px; border: 1px solid transparent; border-radius: var(--control-radius); background: var(--secondary); color: var(--foreground); cursor: pointer; text-decoration: none; transition: border-color .12s ease; }
 .lesson-hint-word:is(:hover, :focus-visible) { border-color: var(--glyph-hint-ink); outline: none; }
 /* Each small card is one navigation target: an invisible link laid under the whole card,
    the same pattern as .word-strip-select and .tone-matrix-cell-trigger. The card's text sits
@@ -4537,6 +4537,21 @@ html[data-display-size='comfortable'] .lesson-hints-toggle.is-toolbar strong { f
 .lesson-hint-word > :not(.lesson-hint-word-target) { position: relative; z-index: 1; pointer-events: none; }
 .lesson-hint-word .example-listen { pointer-events: auto; }
 .lesson-hint-word:has(.lesson-hint-word-target:focus-visible) { border-color: var(--glyph-hint-ink); outline: none; }
+/* Each small card marks where it goes with the shared detail arrow (.detail-arrow-link),
+   pinned to the card's top-right corner — the same corner the detail sheets' small grid cards
+   use (.example-card-meta > .detail-arrow-link) — instead of beside the reading's speaker.
+   It is decoration only: the whole card is one link (.lesson-hint-word-target), so the mark
+   never takes pointer events and the card keeps a single accessible name. The card's own
+   right padding (above) keeps a long reading or translation clear of it.
+   These rules sit after `.lesson-hint-word > :not(.lesson-hint-word-target)` (same
+   specificity) so the arrow's absolute placement wins over that rule's `position: relative`. */
+.lesson-hint-word > .lesson-hint-word-arrow { position: absolute; top: 5px; right: 6px; width: 22px; height: 22px; opacity: .5; }
+.lesson-hint-word > .lesson-hint-word-arrow svg { width: 13px; height: 13px; }
+.lesson-hint-word:is(:hover, :focus-visible) > .lesson-hint-word-arrow,
+.lesson-hint-word:has(.lesson-hint-word-target:focus-visible) > .lesson-hint-word-arrow { opacity: 1; }
+html[data-display-size='comfortable'] .lesson-hint-word { padding-right: 38px; }
+html[data-display-size='comfortable'] .lesson-hint-word > .lesson-hint-word-arrow { top: 7px; right: 8px; width: 26px; height: 26px; }
+html[data-display-size='comfortable'] .lesson-hint-word > .lesson-hint-word-arrow svg { width: 15px; height: 15px; }
 .lesson-hint-word-label { font-size: 11px; color: var(--muted-foreground); }
 .lesson-hint-word-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .lesson-hint-word-link { align-items: baseline; gap: 8px; border-radius: var(--control-radius); }

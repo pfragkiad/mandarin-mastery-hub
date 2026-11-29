@@ -134,7 +134,10 @@ export function HintGlyphs({ text, focusable = true, wordHanzi }: { text: string
  *  word or glyph record in the URL) still links to that exact destination.
  *  Small cards are one navigation target each (an invisible link under the whole card,
  *  styles.css .lesson-hint-word-target) and carry the reading's own speaker beside the
- *  pinyin, so hearing a record never navigates.
+ *  pinyin, so hearing a record never navigates. The card's own destination is marked by
+ *  the shared detail arrow at its top-right corner (styles.css .lesson-hint-word-arrow),
+ *  never beside the speaker: the arrow is decoration under the card link, so the speaker
+ *  stays the only control inside the card.
  *  Kind rows show their own pinyin and translation unless that exact text
  *  already appears in the word entry. A one-character word (我) is the head entry itself;
  *  glyph rank/strokes then sit on the row of the record they belong to. */
@@ -190,7 +193,7 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
             <span className="lesson-hint-pinyin">
               {wordIsCurrent
                 ? <span className="pinyin">{word.pinyin}</span>
-                : <Link to="/vocabulary" search={word.search} className="detail-arrow-link lesson-hint-word-link" title={openDetailsHint(word.hanzi, 'word')} aria-label={openDetailsHint(word.hanzi, 'word')} onClick={rememberReturn}><span className="pinyin">{word.pinyin}</span><ArrowUpRight size={13} aria-hidden="true"/></Link>}
+                : <Link to="/vocabulary" search={word.search} className="detail-arrow-link lesson-hint-word-link" title={openDetailsHint(word.hanzi, 'word')} aria-label={openDetailsHint(word.hanzi, 'word')} onClick={rememberReturn}><span className="pinyin">{word.pinyin}</span></Link>}
               {/* Speaker stays outside the link so listening never navigates. */}
               {word.pinyin && <ExamplePronunciation request={{ text: word.hanzi, reading: word.pinyin, audio: word.audio ?? null }} label={word.hanzi}/>}
             </span>
@@ -213,6 +216,8 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
           containing word never opens the Vocabulary card, and clicking anywhere else still does. */}
       <Link to="/vocabulary" search={word.search} className="lesson-hint-word-target" title={`Open the word ${word.hanzi}`} aria-label={`Open the word ${word.hanzi}`} onClick={rememberReturn}/>
       <span className="lesson-hint-word-label">In the word</span>
+      {/* The card's navigation mark, top-right like every other small card's (see styles.css). */}
+      <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ArrowUpRight/></span>
       <span className="lesson-hint-word-row">
         <span lang="zh-CN" className={`lesson-hint-word-hanzi ${wordHanziInk}`.trim()}>{word.hanzi}</span><span className="pinyin">{word.pinyin}</span>
         {word.pinyin && <ExamplePronunciation request={{ text: word.hanzi, reading: word.pinyin, audio: word.audio ?? null }} label={word.hanzi}/>}
@@ -245,6 +250,8 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
             so the speaker beside the pinyin is a sibling control, never a nested one. */}
         <Link to="/characters" search={row.search} className="lesson-hint-word-target" title={rowLabel} aria-label={rowLabel} onClick={rememberReturn}/>
         <span className="lesson-hint-word-label">{kindLabel(row.kind)}</span>
+        {/* The card's navigation mark, top-right like every other small card's (see styles.css). */}
+        <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ArrowUpRight/></span>
         <span className="lesson-hint-word-row">
           {glyphEl}{inlineReading}
         </span>
