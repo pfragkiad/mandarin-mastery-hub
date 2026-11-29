@@ -55,9 +55,9 @@ def fetch(url):
 
 
 def reading(value):
-    # Only orthographic spacing/apostrophes/case are ignored. Tones remain exact,
+    # Only orthographic spacing/hyphens/apostrophes/case are ignored. Tones remain exact,
     # including neutral tone: guo must never inherit the recording for guò.
-    return re.sub(r"[\s'’]", '', unicodedata.normalize('NFC', value).lower())
+    return re.sub(r"[\s\-'’]", '', unicodedata.normalize('NFC', value).lower())
 
 
 def source_index(raw):
