@@ -99,9 +99,9 @@ export function RecordCardFooter({ metadata, hanzi, bookmarked, onBookmark, prac
       <Button asChild variant="outline" size="sm" className="card-practice-action"><Link to="/strokes" search={{ ...target, mode: 'trace' }} title={`Trace ${hanzi}`} aria-label={`Trace ${hanzi}`}><PracticeIcon aria-hidden="true"/>Trace</Link></Button>
       {/* Recall and the bookmark wrap as one unit: when the row is too narrow, Recall moves
           down with the bookmark, so the bookmark never sits alone on a second line. */}
-      {internetSearch && <WebSearchAction source={internetSearch} hanzi={hanzi}/>}
       <span className="card-actions-tail">
         <Button asChild variant="outline" size="sm" className="card-expert-action"><Link to="/strokes" search={{ ...target, mode: 'recall' }} title={`Recall ${hanzi}`} aria-label={`Recall ${hanzi}`}><ExpertPracticeIcon aria-hidden="true"/>Recall</Link></Button>
+        {internetSearch && <WebSearchAction source={internetSearch} hanzi={hanzi}/>}
         {/* A plain toggle icon (no button frame), like every other bookmark; filled when saved. */}
         <Button variant="ghost" size="sm" className="card-bookmark-action card-bookmark-icon" title={bookmarkHint(bookmarked)} aria-label={bookmarkLabel(bookmarked, hanzi)} aria-pressed={bookmarked} onClick={onBookmark}><Bookmark className={bookmarked ? 'bookmark-saved' : ''} aria-hidden="true"/></Button>
       </span>
