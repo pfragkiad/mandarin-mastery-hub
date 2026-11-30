@@ -23,6 +23,10 @@
 
 # Roadmap
 
+## Library rail icon alignment
+- [x] Centre the indicator-icon group on the arrow/bookmark axis and start it at the card's Hanzi top.
+- [x] Browser-checked Compact and Comfortable with 2 and 3 indicators at desktop and phone widths, plus the list view: icon-group top equals the Hanzi top and all three icons share one vertical centre (282/269/319px), with no overlap and no page errors.
+
 ## Consistent detail example cards
 - [x] Unify Hanzi sizing in word, character and component detail grids; remove word examples' larger library-tile sizing and narrow-only size override.
 - [x] Match gaps, padding, alignment, metadata text sizes and header clearance across those cards; component grids share the same column sizing.

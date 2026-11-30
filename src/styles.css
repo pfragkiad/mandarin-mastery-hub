@@ -406,6 +406,12 @@ article.word-card { touch-action: manipulation; }
 }
 :root { --background: oklch(.985 .005 135); --foreground: oklch(.29 .035 160); --card: oklch(1 0 0); --primary: oklch(.37 .063 163); --primary-foreground: oklch(.99 .005 140); --secondary: oklch(.947 .018 140); --muted: oklch(.963 .009 135); --muted-foreground: oklch(.48 .017 155); --accent: oklch(.925 .025 145); --destructive: oklch(.55 .16 30); --border: oklch(.914 .012 140); --terracotta: oklch(.49 .082 43); --reveal-ring: oklch(.52 .1 158); --rank-gold: oklch(.58 .125 90); --expert-gold: oklch(.7 .15 85); --sidebar-bg: oklch(.975 .01 135); --banner-ink: oklch(.28 .041 158); --overlay: oklch(.2 .03 160 / .5); --shadow-soft: 0 4px 18px oklch(.3 .03 160 / .035); --shadow-search: 0 2px 14px oklch(.2 0 0 / .12); --shadow-popover: 0 10px 30px oklch(.2 0 0 / .16); --banner-surface: oklch(.947 .018 140); --banner-accent: oklch(.49 .082 43); --hsk-id: oklch(.52 .09 65); --hsk-level: oklch(.52 .19 28); --phrase-style: oklch(.3 0 0); --experimental: oklch(.55 .12 80); --traditional: oklch(.46 .16 305); --sound-link: oklch(.55 .1 200); --writer-outline: oklch(.78 .012 140); --game-panel-width: 1040px; --game-round-panel-width: 820px; color-scheme: light; }
 :root { --component-card-ink: oklch(.52 .006 160); }
+/* One neutral ink for every top-right "open this record" arrow — library card rails, small grid
+   cards inside detail sheets, hint popups, the Practice header and the flashcard answer. The
+   arrow only says "this goes somewhere", so it never wears an identity colour (green Simplified,
+   gold radical, purple Traditional) or the external-search purple. It tracks --foreground, so the
+   dark theme gets the same arrow in near-white without a second rule. */
+:root { --record-arrow-ink: var(--foreground); }
 @layer base { * { border-color: var(--border); } body { margin: 0; background: var(--background); color: var(--foreground); font-family: var(--font-sans); font-size: 14px; letter-spacing: 0; } button,a,input,select { -webkit-tap-highlight-color: transparent; } button,a { touch-action: manipulation; } button { cursor: pointer; } h1,h2,h3,p { margin: 0; } a { text-decoration: none; } input,select { font: inherit; } :focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; } }
 .workspace { --sidebar-width: 238px; min-height: 100vh; }
 .workspace.is-collapsed { --sidebar-width: 80px; }
@@ -543,9 +549,10 @@ html .workspace.is-collapsed .help-link svg:last-child { display: none; }
 .flash-face > .flash-hint { font-size: 10px; color: var(--muted-foreground); letter-spacing: 1px; position: absolute; bottom: 14px; }
 @media(max-width:580px) { .flash-word { font-size: 23px; } .flash-face.back .flash-pinyin { font-size: 23px; } .flash-face { padding-inline: 20px; } }
 .flash-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-/* Details link in the answer side's top-right corner, clickable above the flip area. */
-.flash-face.back > .flash-details { position: absolute; top: 10px; right: 10px; pointer-events: auto; gap: 6px; color: var(--muted-foreground); }
-.flash-face.back > .flash-details:hover { background: transparent; color: var(--primary); }
+/* Details link in the answer side's top-right corner, clickable above the flip area. It wears the
+   shared record-arrow ink like every other top-right navigation arrow, so it stays neutral. */
+.flash-face.back > .flash-details { position: absolute; top: 10px; right: 10px; pointer-events: auto; gap: 6px; color: var(--record-arrow-ink); }
+.flash-face.back > .flash-details:hover { background: transparent; color: var(--record-arrow-ink); }
 /* Lessons teaching the card's exact record: small accent links under the answer, clickable above the flip area. */
 .flash-face.back > .flash-lessons { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 10px; max-width: 100%; }
 .flash-lesson-link { pointer-events: auto; display: inline-flex; align-items: center; gap: 6px; min-width: 0; padding: 3px 8px; border-radius: 999px; font-size: 13px; color: var(--primary); text-decoration: none; transition: background .2s; }
@@ -3505,10 +3512,11 @@ html[data-display-size='comfortable'] .practice-translation-line .practice-trans
 /* "Write <glyph>" with the details icon right beside it (practice-header.tsx). */
 .practice-title-row { display: flex; align-items: center; gap: 6px 12px; min-width: 0; }
 .practice-title-row > .practice-title { min-width: 0; }
-/* Shared top-right / inline detail-card arrow links: no hover background fill, highlight the arrow only. */
-.detail-arrow-link { display: inline-flex; align-items: center; justify-content: center; background: transparent; color: var(--primary); text-decoration: none; opacity: 0.78; transition: color 140ms ease, opacity 140ms ease; }
-.detail-arrow-link:hover, .detail-arrow-link:focus-visible { background: transparent; color: var(--primary); opacity: 1; outline: none; }
-.practice-details-link { flex-shrink: 0; width: 40px; height: 40px; border-radius: 999px; color: var(--muted-foreground); opacity: 1; }
+/* Shared top-right / inline detail-card arrow links: no hover background fill, and the neutral
+   record-arrow ink (never the green link colour) so every top-right arrow reads the same. */
+.detail-arrow-link { display: inline-flex; align-items: center; justify-content: center; background: transparent; color: var(--record-arrow-ink); text-decoration: none; opacity: 0.78; transition: color 140ms ease, opacity 140ms ease; }
+.detail-arrow-link:hover, .detail-arrow-link:focus-visible { background: transparent; color: var(--record-arrow-ink); opacity: 1; outline: none; }
+.practice-details-link { flex-shrink: 0; width: 40px; height: 40px; border-radius: 999px; color: var(--record-arrow-ink); opacity: 1; }
 .practice-details-link svg { width: 24px; height: 24px; }
 .practice-details-link:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
 html[data-display-size='comfortable'] .practice-details-link { width: 44px; height: 44px; }
@@ -3767,20 +3775,15 @@ html .search-field .search-language .search-toggle.on { position: relative; righ
 html[data-display-size='comfortable'] .search-field:has(.search-trailing) input { padding-right: 176px; }
 html[data-display-size='comfortable'] .search-field:has(.search-trailing .search-language + .search-toggle) input { padding-right: 250px; }
 
-/* Card corner indicators (T "In a character", sentence, decomposition) line up with the
-   visible action icons in the bottom row, not with their larger hit boxes: each icon sits
-   centred in a 22–40px button, so the indicator row is pulled in by the gap between the
-   card's content edge and the last action icon's right edge in that layout. */
-.catalog-card .catalog-card-indicators { margin-right: 6.5px; }
-.word-grid .word-card.headword-card .catalog-card-indicators { margin-right: 10.5px; }
-@media (max-width: 580px) {
-  .catalog-card .catalog-card-indicators, .word-grid .word-card.headword-card .catalog-card-indicators { margin-right: 5px; }
-}
+/* Card corner indicators live in the card's right side rail (record-card-footer.tsx), which owns
+   their placement: the rail centres them on the same axis as the details arrow and the bookmark,
+   and use-rail-hanzi-top.ts starts the column at the Hanzi's top. The old header-row margins that
+   pulled the row in to line up with the bottom action icons are retired — they only shifted the
+   rail's icons off that axis. */
 /* Comfortable cards (every width, Glyphs and Vocabulary): the indicators line up with the
    bottom-right bookmark — a 40px box with a 19px icon, so the icon sits (40 − 19) / 2 =
    10.5px in. Glyph indicator slots widen to the 17px icon so the box edge is the icon edge. */
 .library-list-view .catalog-card .catalog-card-indicators > span { width: 17px; flex-basis: 17px; }
-:is(.word-grid, .catalog-entry-grid).library-list-view .word-card .catalog-card-indicators { margin-right: 10.5px; }
 
 /* Header section switcher (section-picker.tsx): on Glyphs, Vocabulary and the games
    the breadcrumb's last step is a dropdown button ("Components ▾") replacing the
@@ -4914,25 +4917,27 @@ html[data-display-size='comfortable'] .word-card[data-card-foot-step] .word-card
 .radical-pill-short { display: none; }
 .word-card .word-level-wrap[data-radical-short] .radical-pill-full { display: none; }
 
-/* Unified library card right side rail: prominent foreground top-right open arrow,
-   vertical indicator icons above, and the bookmark icon aligned at the bottom. */
+/* Unified library card right side rail: prominent top-right open arrow in the shared
+   record-arrow ink, the indicator icons whose column starts at the card's Hanzi top, and the
+   bookmark at the bottom corner. The indicator offset (--rail-indicator-gap) is measured by
+   use-rail-hanzi-top.ts, because the Hanzi sits below a header row and a reading line whose
+   heights change with the record; the measured gap is clamped so the group never rises into the
+   arrow or sits on the bookmark. */
 .word-card.has-side-rail { display: grid; grid-template-columns: minmax(0, 1fr) auto; }
 .word-card.has-side-rail > :not(.card-side-rail) { grid-column: 1; }
 .word-card.has-side-rail > .word-card-top { padding-right: 6px; }
 .word-card.has-side-rail > .word-open { padding-right: 6px; }
 .word-card.has-side-rail > .word-card-bottom { margin-right: 6px; }
 .card-side-rail { grid-column: 2; grid-row: 1 / -1; display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 8px; padding: var(--grid-card-edge-gap) 10px var(--grid-card-edge-gap) 0; }
-.card-side-rail-bottom { display: flex; flex-direction: column; align-items: center; gap: 8px; margin-top: auto; }
-.card-side-rail .catalog-card-indicators { display: flex; flex-direction: column; align-items: center; gap: 7px; margin: 0; min-height: 0; }
+.card-side-rail .catalog-card-indicators { display: flex; flex-direction: column; align-items: center; gap: 8px; margin: var(--rail-indicator-gap, 0px) 0 0; min-height: 0; }
 .card-side-rail .catalog-card-indicators > span { display: grid; place-items: center; width: 22px; height: 18px; flex: none; }
-.card-open-arrow { width: 26px; height: 26px; padding: 0; color: var(--foreground); opacity: .9; }
+.card-open-arrow { width: 26px; height: 26px; padding: 0; color: var(--record-arrow-ink); opacity: .9; }
 .card-open-arrow svg { width: 17px; height: 17px; stroke-width: 2.2; }
-.card-open-arrow:hover, .card-open-arrow:focus-visible { color: var(--foreground); opacity: 1; background: color-mix(in oklch, var(--foreground) 10%, transparent); }
-.card-rail-bookmark { width: 26px; height: 26px; padding: 0; color: var(--muted-foreground); }
+.card-open-arrow:hover, .card-open-arrow:focus-visible { color: var(--record-arrow-ink); opacity: 1; background: color-mix(in oklch, var(--record-arrow-ink) 10%, transparent); }
+.card-rail-bookmark { width: 26px; height: 26px; padding: 0; margin-top: auto; color: var(--muted-foreground); }
 .card-rail-bookmark svg { width: 14px; height: 14px; }
 .card-rail-bookmark:hover, .card-rail-bookmark:focus-visible { color: var(--foreground); }
 html[data-display-size='comfortable'] .card-side-rail { padding-right: 14px; gap: 10px; }
-html[data-display-size='comfortable'] .card-side-rail-bottom { gap: 10px; }
 html[data-display-size='comfortable'] .card-side-rail .catalog-card-indicators { gap: 8px; }
 html[data-display-size='comfortable'] .card-side-rail .catalog-card-indicators > span { width: 28px; height: 20px; }
 html[data-display-size='comfortable'] .card-open-arrow { width: 32px; height: 32px; }

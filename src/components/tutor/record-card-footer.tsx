@@ -1,5 +1,7 @@
 import { ArrowUpRight, Bookmark, PenLine } from 'lucide-react';
+import { useRef } from 'react';
 import { ExpertPracticeIcon, PracticeIcon } from './practice-icons';
+import { useRailHanziTop } from './use-rail-hanzi-top';
 import { Link } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
 import type { PracticeMode } from '@/lib/practice-mode';
@@ -66,9 +68,11 @@ export function TileBookmark({ hanzi, bookmarked, onBookmark }: { hanzi: string;
 
 /**
  * Right-hand vertical rail shared by Glyphs and Vocabulary library cards:
- * - Top: prominent foreground (white in dark mode) up-right arrow to open details.
- * - Bottom: optional vertical stack of source/lesson/phrase indicator icons, directly above
- *   and aligned with the bookmark toggle at the bottom corner.
+ * - Top: prominent up-right arrow to open details, wearing the shared record-arrow ink
+ *   (styles.css --record-arrow-ink) so it matches every other top-right navigation arrow.
+ * - Middle: the source/lesson/phrase indicator icons, whose column starts exactly at the card's
+ *   Hanzi top (use-rail-hanzi-top.ts) and is centred on the same axis as the arrow and bookmark.
+ * - Bottom: the bookmark toggle in the card's bottom corner.
  */
 export function CardSideRail({ hanzi, bookmarked, onBookmark, onOpenDetails, indicators }: {
   hanzi: string;
@@ -77,12 +81,14 @@ export function CardSideRail({ hanzi, bookmarked, onBookmark, onOpenDetails, ind
   onOpenDetails: () => void;
   indicators?: ReactNode;
 }) {
-  return <div className="card-side-rail">
+  const railRef = useRef<HTMLDivElement | null>(null);
+  // The indicator column's offset from the Hanzi's top is measured per card, so the icons read as
+  // the Hanzi's own annotations instead of a block parked above the bookmark.
+  useRailHanziTop(railRef, [hanzi, indicators]);
+  return <div className="card-side-rail" ref={railRef}>
     <Button variant="ghost" size="icon" className="card-open-arrow" title={`Open details for ${hanzi}`} aria-label={`Open details for ${hanzi}`} onClick={onOpenDetails}><ArrowUpRight aria-hidden="true"/></Button>
-    <div className="card-side-rail-bottom">
-      {indicators && <span className="catalog-card-indicators">{indicators}</span>}
-      <Button variant="ghost" size="icon" className="card-bookmark-action card-rail-bookmark" title={bookmarkHint(bookmarked)} aria-label={bookmarkLabel(bookmarked, hanzi)} aria-pressed={bookmarked} onClick={onBookmark}><Bookmark className={bookmarked ? 'bookmark-saved' : ''} aria-hidden="true"/></Button>
-    </div>
+    {indicators && <span className="catalog-card-indicators">{indicators}</span>}
+    <Button variant="ghost" size="icon" className="card-bookmark-action card-rail-bookmark" title={bookmarkHint(bookmarked)} aria-label={bookmarkLabel(bookmarked, hanzi)} aria-pressed={bookmarked} onClick={onBookmark}><Bookmark className={bookmarked ? 'bookmark-saved' : ''} aria-hidden="true"/></Button>
   </div>;
 }
 
