@@ -1,7 +1,38 @@
-import { useEffect, useId, useLayoutEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
+import { useEffect, useId, useLayoutEffect, useRef, useState, useTransition, type CSSProperties, type ReactNode } from 'react';
 import { ChevronDown, Search } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { exampleSearchMatches } from '@/lib/example-search';
+import { useWaitCursor } from './use-wait-cursor';
+
+/** Measure the border-box height needed to display up to `maxRows` rendered
+ * grid rows inside `element`, so expanding on small screens reserves a readable
+ * 3-row scroll window instead of shrinking the detail sheet. */
+function measureRowFloor(element: HTMLElement, maxRows = 3): number {
+  const children = Array.from(element.children).filter((node): node is HTMLElement => node instanceof HTMLElement);
+  if (!children.length) return 0;
+  const rows: { top: number; bottom: number }[] = [];
+  for (const child of children) {
+    const top = child.offsetTop;
+    const bottom = top + child.offsetHeight;
+    if (bottom <= top) continue;
+    const last = rows[rows.length - 1];
+    if (last && Math.abs(top - last.top) <= 2) {
+      if (bottom > last.bottom) last.bottom = bottom;
+    } else {
+      if (rows.length >= maxRows) break;
+      rows.push({ top, bottom });
+    }
+  }
+  const first = rows[0];
+  const last = rows[rows.length - 1];
+  if (!first || !last) return 0;
+  const style = getComputedStyle(element);
+  const chrome = (Number.parseFloat(style.paddingTop) || 0)
+    + (Number.parseFloat(style.paddingBottom) || 0)
+    + (Number.parseFloat(style.borderTopWidth) || 0)
+    + (Number.parseFloat(style.borderBottomWidth) || 0);
+  return Math.ceil(last.bottom - first.top + chrome);
+}
 
 /** Shared detail-card parent grid. Inputs keep exact rendered records and source order;
  * local expansion reveals all rows; the grid uses the window's available screen-height
@@ -13,6 +44,7 @@ import { exampleSearchMatches } from '@/lib/example-search';
  * other example grids keep their existing behaviour. */
 export function ExpandableCharacterGrid({ cards, initialCount, totalCount = cards.length, defaultExpanded = false, selectedKey, animateSelection = false, layout = 'grid', label = 'All character examples', searchTexts }: { cards: ReactNode[]; initialCount: number; totalCount?: number; defaultExpanded?: boolean; selectedKey?: string; animateSelection?: boolean; layout?: 'grid' | 'list'; label?: string; searchTexts?: string[] }) {
   const [expanded, setExpanded] = useState(defaultExpanded);
+  const [isPending, startTransition] = useTransition();
   // Opt-in phrase/idiom search is local to this expanded list, never a library filter.
   const [query, setQuery] = useState('');
   const grid = useRef<HTMLDivElement>(null);
@@ -52,11 +84,15 @@ export function ExpandableCharacterGrid({ cards, initialCount, totalCount = card
   }, [animateSelection, selectedKey, expanded]);
   const canExpand = cards.length > initialCount;
   const searching = expanded && canExpand && searchTexts !== undefined;
+  const loadingMore = !expanded && isPending;
+  // The skeleton cards say "examples are coming"; the hourglass says the same thing
+  // to the pointer, using the shared wait-cursor policy the filter forms already use.
+  useWaitCursor(loadingMore);
   const shown = expanded ? cards.filter((_, index) => !searching || exampleSearchMatches(searchTexts?.[index] ?? '', query)) : cards.slice(0, initialCount);
   useEffect(() => {
     if (defaultExpanded && canExpand) setExpanded(true);
   }, [defaultExpanded, canExpand]);
-  useEffect(() => {
+  useLayoutEffect(() => {
     const element = grid.current;
     if (!expanded || !element) return;
     const body = element.closest<HTMLElement>('.detail-sheet-body');
@@ -76,7 +112,8 @@ export function ExpandableCharacterGrid({ cards, initialCount, totalCount = card
       } else {
         height -= element.nextElementSibling?.getBoundingClientRect().height ?? 0;
       }
-      if (Number.isFinite(height)) setAvailableHeight(Math.max(120, Math.floor(height)));
+      const floor = Math.max(120, measureRowFloor(element, 3));
+      if (Number.isFinite(height)) setAvailableHeight(Math.max(floor, Math.floor(height)));
     };
     measure();
     const observer = typeof ResizeObserver === 'undefined' ? undefined : new ResizeObserver(measure);
@@ -116,17 +153,44 @@ export function ExpandableCharacterGrid({ cards, initialCount, totalCount = card
   }, [expanded, availableHeight, query, shown.length, layout]);
   return <>
     {searching && <div className="example-results-toolbar"><span className="catalog-results-count" aria-live="polite">{shown.length.toLocaleString('en-US')} matches</span><div className="search-field"><Search aria-hidden="true"/><input type="search" aria-label={`Search ${label.toLowerCase()}`} placeholder="Hanzi, pinyin, English…" value={query} onChange={event => { setQuery(event.target.value); if (grid.current) grid.current.scrollTop = 0; }}/></div></div>}
-    <div ref={grid} id={id} style={expanded && availableHeight !== undefined ? { '--character-grid-available-height': `${availableHeight}px` } as CSSProperties : undefined} className={`glyph-usage-parents expandable-character-grid${layout === 'list' ? ' example-list' : ''}${expanded ? ' is-expanded' : ''}${expanded && scrollable ? ' is-scrollable' : ''}`} tabIndex={expanded ? 0 : undefined} role={expanded ? 'region' : undefined} aria-label={expanded ? label : undefined}>
+    <div ref={grid} id={id} style={expanded && availableHeight !== undefined ? { '--character-grid-available-height': `${availableHeight}px` } as CSSProperties : undefined} className={`glyph-usage-parents expandable-character-grid${layout === 'list' ? ' example-list' : ''}${expanded ? ' is-expanded' : ''}${expanded && scrollable ? ' is-scrollable' : ''}`} tabIndex={expanded ? 0 : undefined} role={expanded ? 'region' : undefined} aria-label={expanded ? label : undefined} aria-busy={loadingMore || undefined}>
       {shown.length ? shown : <p className="library-note">No matching examples.</p>}
+      {loadingMore && Array.from({ length: layout === 'list' ? 2 : 3 }, (_, i) => (
+        layout === 'list'
+          ? <div className="glyph-usage-example section-placeholder-card" key={`placeholder-${i}`} aria-hidden="true">
+              <span className="section-placeholder-block" style={{ width: '24%', height: 8 }}/>
+              <span className="section-placeholder-block" style={{ width: `${64 - i * 10}%`, height: 18 }}/>
+              <span className="section-placeholder-block" style={{ width: `${52 - i * 6}%` }}/>
+              <span className="section-placeholder-block" style={{ width: `${78 - i * 12}%` }}/>
+            </div>
+          : <div className="glyph-parent-card section-placeholder-card" key={`placeholder-${i}`} aria-hidden="true">
+              <span className="section-placeholder-block" style={{ width: '34%', height: 8 }}/>
+              <div className="section-placeholder-row">
+                <span className="section-placeholder-block section-placeholder-tile"/>
+                <span className="section-placeholder-lines">
+                  <span className="section-placeholder-block" style={{ width: '44%' }}/>
+                  <span className="section-placeholder-block" style={{ width: `${78 - i * 10}%` }}/>
+                </span>
+              </div>
+            </div>
+      ))}
     </div>
+    {loadingMore && <span className="sr-only" role="status">Loading all {totalCount} examples…</span>}
     {/* While a search filter is typed the collapse control is noise: emptying the box
         brings it back, so the filter row owns the screen on its own. */}
-    {canExpand && !query && <Button type="button" variant="ghost" size="sm" className={`more-examples-toggle${expanded ? ' is-open' : ''}`} aria-expanded={expanded} aria-controls={id} onClick={() => {
-      if (expanded && grid.current) grid.current.scrollTop = 0;
+    {canExpand && !query && <Button type="button" variant="ghost" size="sm" className={`more-examples-toggle${expanded ? ' is-open' : ''}`} aria-expanded={expanded} aria-controls={id} aria-busy={loadingMore || undefined} disabled={loadingMore} onClick={() => {
+      if (expanded) {
+        if (grid.current) grid.current.scrollTop = 0;
+        setExpanded(false);
+        setQuery('');
+        return;
+      }
       // Ask a Decomposition/Etymology drawer in this card to collapse for the expansion.
-      if (!expanded) grid.current?.dispatchEvent(new Event('character-grid-expand', { bubbles: true }));
-      setExpanded(value => !value);
-      setQuery('');
+      grid.current?.dispatchEvent(new Event('character-grid-expand', { bubbles: true }));
+      startTransition(() => {
+        setExpanded(true);
+        setQuery('');
+      });
     }}>
       <ChevronDown className="more-examples-icon" aria-hidden="true"/>{expanded ? 'Show fewer' : `Show all ${totalCount}`}
     </Button>}

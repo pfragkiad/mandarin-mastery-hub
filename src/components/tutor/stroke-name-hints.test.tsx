@@ -23,7 +23,7 @@ vi.mock('@/lib/character-enrichment', async importOriginal => ({
   loadRecord: async () => null,
 }));
 
-const preferences = { includeTraditional: false, pinyin: true, slow: false, lessonHints: undefined as boolean | undefined };
+const preferences = { includeTraditional: false, pinyin: true, slow: false, gridHints: true as boolean | undefined, lessonHints: undefined as boolean | undefined };
 vi.mock('./workspace', () => ({
   useWorkspace: () => ({
     items: [], saved: [], toggleSaved: () => {},
@@ -33,7 +33,31 @@ vi.mock('./workspace', () => ({
 }));
 
 beforeAll(() => hydrateCatalog(readCatalog()));
-afterEach(() => { cleanup(); preferences.lessonHints = undefined; });
+afterEach(() => { cleanup(); preferences.gridHints = true; preferences.lessonHints = undefined; });
+
+describe('Single-glyph detail heading quick cards', () => {
+  const entry: LibraryEntry = { id: 'Characters:天', hanzi: '天', pinyin: 'tiān', meaning: 'sky', note: '' };
+
+  it.each(['Characters', 'Components', 'Radicals'] as const)('opens the exact glyph hint from a %s heading', kind => {
+    render(<CharacterDetails entry={entry} kind={kind}/>);
+    fireEvent.click(screen.getByRole('button', { name: '天: quick card' }));
+    expect(screen.getByText('As a character')).toBeVisible();
+    expect(screen.getByText('As a component')).toBeVisible();
+    fireEvent.click(screen.getByRole('button', { name: 'Close' }));
+    expect(screen.queryByText('As a character')).toBeNull();
+  });
+
+  it('follows the grids Glyph quick cards switch and ignores lessonHints', () => {
+    preferences.gridHints = true;
+    preferences.lessonHints = false;
+    render(<CharacterDetails entry={entry} kind="Characters"/>);
+    expect(screen.getByRole('button', { name: '天: quick card' })).toBeVisible();
+    cleanup();
+    preferences.gridHints = false;
+    render(<CharacterDetails entry={entry} kind="Characters"/>);
+    expect(screen.queryByRole('button', { name: '天: quick card' })).toBeNull();
+  });
+});
 
 /** The real recorded stroke row for ㇌ (name 横撇弯钩), presented exactly as the library builds it. */
 function strokeDetails(): HTMLElement {
@@ -70,7 +94,7 @@ describe('Stroke name quick cards', () => {
   });
 
   it('keeps the exact per-character record link when quick cards are switched off', () => {
-    preferences.lessonHints = false;
+    preferences.gridHints = false;
     const container = strokeDetails();
     const box = container.querySelector('.word-example-glyphs') as HTMLElement;
     expect(box.querySelectorAll('.lesson-hint-char')).toHaveLength(0);

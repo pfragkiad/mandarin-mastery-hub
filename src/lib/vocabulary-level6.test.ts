@@ -54,8 +54,8 @@ describe('Level 6 imported vocabulary', () => {
       }
     }
     expect(level6.flatMap(e => e.examples)).toHaveLength(3600);
-    // 1,313 originals + 65 first-round reviews + 13 source/transcription-screened sandhi clips.
-    expect(level6.filter(e => e.audio).length).toBe(1391);
+    // 1,313 originals + 65 first-round reviews + 13 second-round sandhi + 17 third-round global missing-audio clips.
+    expect(level6.filter(e => e.audio).length).toBe(1408);
     const review = JSON.parse(readFileSync('importer/data/missing-audio/listening-review.json', 'utf8'));
     const clips = JSON.parse(readFileSync('importer/data/missing-audio/manifest.json', 'utf8')).clips;
     const reviewed = review.words.filter((row: { hskLevel: number }) => row.hskLevel === 6);

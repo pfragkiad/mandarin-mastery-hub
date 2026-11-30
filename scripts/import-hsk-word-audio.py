@@ -36,7 +36,8 @@ INPUT = base.INPUT
 VOCABULARY = base.VOCABULARY
 # Per-level inputs: manifest and upload map live beside the shared Shtooka index.
 LEVELS = {3: ('hsk3_level3_1.1.4.json', 500), 4: ('hsk3_level4_1.1.3.json', 1000),
-          5: ('hsk3_level5_1.0.7.json', 1600), 6: ('hsk3_level6_1.0.1.json', 1800)}
+          5: ('hsk3_level5_1.0.7.json', 1600), 6: ('hsk3_level6_1.0.1.json', 1800),
+          7: ('hsk3_level7-9_0.1.0.json', 5600)}
 LEVEL = SIZE = MANIFEST = HANDOFF = UPLOAD_MAP = None
 
 

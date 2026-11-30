@@ -1,9 +1,10 @@
 import { wordHskPill } from './word-identity-pills';
+import { formatHskLevel } from '@/lib/data-contract';
 import { LessonFitGrid } from './lesson-fit-grid';
 import { createContext, useContext, useEffect, useLayoutEffect, useRef, useState, type MouseEvent, type ReactNode, type RefObject } from 'react';
 import { lessonState, type LessonProgressEntry, markLessonCompleted, markLessonOpened, markQuestionAnswered, resetLesson, resetLessonTasks, restoreLesson, snapshotLesson, unmarkCheckpoint, useLessonProgress } from '@/lib/lesson-progress';
 import { toast } from 'sonner';
-import { restoredFaceView } from '@/lib/face-view';
+import { faceViewToReveal, revealToFaceView } from '@/lib/face-view';
 import { blurredPieceAt, REVEALED_ATTR } from '@/lib/lesson-reveal';
 import { CharacterHintsToggle } from './face-toggles';
 import { PhoneLessonBar, SidebarProgress, StudyToggles, type ProgressNumbers, type SectionLink, type StudyView } from './lesson-controls';
@@ -44,10 +45,10 @@ import { displayDescription, displaySubtitle, displayTags } from '@/lib/lesson-h
  *
  * Inputs: `lesson` — the loaded document; `priority` / `onPriority` — the URL-backed
  * vocabulary priority filter (A/B/C or all). The Hanzi · Pinyin · EN buttons (shared FaceToggles)
- * are the remembered `lessonFaces` preference, apart from the grids' own; hidden pieces blur and
+ * read the universal `cardReveal` preference shared with the grids; hidden pieces blur and
  * clear one at a time on click (revealClick). Local state: each practice card's revealed answer
  * (reset when the page is left). The
- * "Glyph quick cards" side switch is the remembered `lessonHints` preference (absent = on);
+ * "Glyph quick cards" side switch reads the universal `gridHints` preference (absent = off);
  * it drives LessonHintsProvider live (lesson-hints.tsx).
  *
  * Narrow layout (the page's own width ≤ 680px, the same threshold as its container
@@ -202,12 +203,12 @@ export function LessonPage({ lesson, priority, onPriority }: { lesson: LessonDoc
     else void navigate({ to: '/lessons', search: summary.primaryCategory ? { view: 'topic', category: summary.primaryCategory.id } : { view: 'topic' } });
   };
   const { preferences, setPreferences, items } = useWorkspace();
-  // Hanzi · Pinyin · EN (shared FaceToggles), remembered as the lesson's own choice, apart from
-  // the grids' Hide setting. Hidden faces blur until hovered or focused: "translations" covers
+  // Hanzi · Pinyin · EN read shared root preferences on every render, including navigation.
+  // Hidden faces blur until clicked: "translations" covers
   // English renderings of Chinese (sentence translations, word/term meanings) while instructions
   // and explanations stay readable; "hanzi" covers recorded Chinese lines and terms, not hanzi
   // quoted inside English prose.
-  const faces = restoredFaceView(preferences.lessonFaces);
+  const faces = revealToFaceView(preferences.cardReveal);
   const hidePinyin = !faces.pinyin, hideTranslations = !faces.translations, hideHanzi = !faces.hanzi;
   const topic = lesson.topic;
   // Exact Vocabulary records for this topic lesson's words (HSK entry number + headword).
@@ -215,7 +216,7 @@ export function LessonPage({ lesson, priority, onPriority }: { lesson: LessonDoc
   const positions = positionsOf(summary.id);
   const pageRef = useRef<HTMLDivElement>(null);
   const narrow = useNarrowLesson(pageRef);
-  const hintsOn = preferences.lessonHints !== false;
+  const hintsOn = preferences.gridHints === true;
   const learnerExtensions = (S.extensions?.items ?? []).filter(item => item.visibility === 'learner' && item.blocks.length > 0);
   // A hint card's "Open full card" records its own Back step; start clean here so
   // a stale step from an earlier window never offers a wrong Back (as Practice does).
@@ -531,7 +532,8 @@ export function LessonPage({ lesson, priority, onPriority }: { lesson: LessonDoc
   const setStudyView = (next: StudyView) => {
     // A new choice starts clean: pieces revealed under the previous one blur again.
     pageRef.current?.querySelectorAll(`[${REVEALED_ATTR}]`).forEach(el => el.removeAttribute(REVEALED_ATTR));
-    setPreferences({ ...preferences, lessonFaces: next });
+    const cardReveal = faceViewToReveal(next);
+    if (cardReveal) setPreferences({ ...preferences, cardReveal });
   };
   // Click-to-reveal (capture phase, before hints or links see the click): a click on a blurred
   // piece only clears that piece. A click on a revealed piece blurs it back unless it landed on
@@ -549,7 +551,7 @@ export function LessonPage({ lesson, priority, onPriority }: { lesson: LessonDoc
     if (target.closest('a, button, [role="button"], input, label')) return;
     piece.removeAttribute(REVEALED_ATTR);
   };
-  const setHints = (on: boolean) => setPreferences({ ...preferences, lessonHints: on });
+  const setHints = (on: boolean) => setPreferences({ ...preferences, gridHints: on });
   // Phone Sections sheet: open the collapsed section, then scroll to it once the sheet has closed.
   const jumpTo = (id: string) => {
     setOpenIds(current => current.has(id) ? current : new Set([...current, id]));
@@ -574,7 +576,7 @@ export function LessonPage({ lesson, priority, onPriority }: { lesson: LessonDoc
     {/* Back link + course position share one block: on narrow pages they flow as one line
         (back left, course/lesson number right) with Previous/Next below (CSS .lesson-top). */}
     <div className="lesson-top">
-      <Link to="/lessons" className="lesson-back"><ArrowLeft size={14} aria-hidden="true"/>All lessons</Link>
+      <Link to="/lessons" className="lesson-back" title="Back to all lessons"><ArrowLeft size={14} aria-hidden="true"/>All lessons</Link>
       {positions.map(p => <CoursePosition key={p.placement.id} position={p} lessonTitle={summary.title}/>)}
     </div>
     <header className={`lesson-hero${headword ? ' has-headword' : ''}`}>
@@ -643,12 +645,12 @@ function CoursePosition({ position: p, lessonTitle }: { position: LessonPosition
   return <nav className="lesson-course-position" aria-label={`${p.course.title}: position`}>
     <div className="lesson-course-where">
       <Library size={14} aria-hidden="true"/>
-      <span><Link to="/lessons">{p.section.title}</Link>{unit && <span className="lesson-course-unit"> · {unit}</span>} · <strong>Lesson {p.index} of {p.total}</strong></span>
+      <span><Link to="/lessons" title={`Browse ${p.section.title} in all lessons`}>{p.section.title}</Link>{unit && <span className="lesson-course-unit"> · {unit}</span>} · <strong>Lesson {p.index} of {p.total}</strong></span>
     </div>
-    {before.length > 0 && <p className="lesson-course-after">Before this: {before.map((s, i) => <span key={s.id}>{i > 0 && ', '}<Link to="/lessons/$lessonId" params={{ lessonId: s.id }}>{s.title}</Link></span>)}</p>}
+    {before.length > 0 && <p className="lesson-course-after">Before this: {before.map((s, i) => <span key={s.id}>{i > 0 && ', '}<Link to="/lessons/$lessonId" params={{ lessonId: s.id }} title={`Open prerequisite lesson: ${s.title}`}>{s.title}</Link></span>)}</p>}
     <div className="lesson-course-steps">
-      {p.previous ? <Link to="/lessons/$lessonId" params={{ lessonId: p.previous.id }} className="lesson-course-step"><ArrowLeft size={14} aria-hidden="true"/><span><small>Previous:</small> {p.previous.title}</span></Link> : <span/>}
-      {p.next && <Link to="/lessons/$lessonId" params={{ lessonId: p.next.id }} className="lesson-course-step is-next"><span><small>Next:</small> {p.next.title}</span><ArrowRight size={14} aria-hidden="true"/></Link>}
+      {p.previous ? <Link to="/lessons/$lessonId" params={{ lessonId: p.previous.id }} className="lesson-course-step" title={`Open previous lesson: ${p.previous.title}`}><ArrowLeft size={14} aria-hidden="true"/><span><small>Previous:</small> {p.previous.title}</span></Link> : <span/>}
+      {p.next && <Link to="/lessons/$lessonId" params={{ lessonId: p.next.id }} className="lesson-course-step is-next" title={`Open next lesson: ${p.next.title}`}><span><small>Next:</small> {p.next.title}</span><ArrowRight size={14} aria-hidden="true"/></Link>}
     </div>
   </nav>;
 }
@@ -750,7 +752,7 @@ function LessonFinish({ entry, total, onComplete, onReset, next }: { entry: Less
     {done ? <>
       <p className="lesson-finish-title"><CheckCircle2 aria-hidden="true"/>Lesson complete</p>
       <div className="lesson-finish-actions is-stacked">
-        {next && <Link to="/lessons/$lessonId" params={{ lessonId: next.id }} className="lesson-finish-next">Next: {next.title}<ArrowRight size={14} aria-hidden="true"/></Link>}
+        {next && <Link to="/lessons/$lessonId" params={{ lessonId: next.id }} className="lesson-finish-next" title={`Open next lesson: ${next.title}`}>Next: {next.title}<ArrowRight size={14} aria-hidden="true"/></Link>}
         <ResetProgressButton label="Practice this lesson again" {...resetCopy(entry?.total || total)} onReset={onReset}/>
       </div>
     </> : <>
@@ -793,7 +795,7 @@ function TopicSentence({ example: e }: { example: TopicExample }) {
 /** A topic-lesson word: linked headword with the record's recording, its HSK entry number
  *  (shown only when the record matched), part of speech, and its recorded example sentences. */
 function TopicWordCard({ item, record }: { item: TopicVocabItem; record: Word | null }) {
-  const hsk = record?.entry?.hskLevel && record.entry.hsk_index ? `HSK ${record.entry.hskLevel} · #${record.entry.hsk_index}` : '';
+  const hsk = record?.entry?.hskLevel && record.entry.hsk_index ? `HSK ${formatHskLevel(record.entry.hskLevel)} · #${record.entry.hsk_index}` : '';
   return <div className="lesson-card lesson-topic-word">
     <div className="lesson-card-top"><span className="lesson-register">{item.primary_pos_id.replace(/[-_]/g, ' ')}</span>{hsk && <span className="lesson-register is-hsk">{hsk}</span>}</div>
     <LessonWord hanzi={item.hanzi} pinyin={item.pinyin} meaning={item.meaning_en} record={record}/>

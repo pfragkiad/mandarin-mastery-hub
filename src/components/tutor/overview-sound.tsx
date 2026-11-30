@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { Link } from '@tanstack/react-router';
-import { ChevronRight, Shuffle, Volume2 } from 'lucide-react';
+import { ArrowUpRight, ChevronRight, Shuffle, Volume2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { DetailsIcon } from './practice-icons';
 import { useWorkspace } from './workspace';
@@ -59,13 +59,18 @@ export function SoundDiscoveryTile({ open = false, onToggle = () => {} }: { open
   const comfortable = preferences.libraryView === 'list';
   const header = (
   <div className="discovery-tile-top discovery-card-top">
-    <Link to="/pinyin" className="discovery-tile-heading" aria-label="Open the Pinyin sound chart">
+    <Link to="/pinyin" className="discovery-tile-heading" title="Open the Pinyin sound chart" aria-label="Open the Pinyin sound chart">
       <span className="stat-icon" aria-hidden="true"><Volume2/></span>
       <span className="discovery-tile-count">
         <strong>Sounds<ChevronRight aria-hidden="true"/></strong>
         <span>{count === null ? '—' : count.toLocaleString('en-US')}</span>
       </span>
     </Link>
+    {/* The shuffle leads the row beside its section link, which keeps the card's top-right
+        corner free for the shared open-details arrow. */}
+    <Button variant="ghost" size="icon" className="discovery-shuffle" title="Show another random sound" aria-label="Show another random sound" onClick={shuffle} disabled={!syllable}>
+      <Shuffle />
+    </Button>
     <DiscoveryRowToggle open={open} onToggle={onToggle} controls="discovery-body-sound" icon={<Volume2/>} label="Sounds" count={count}
       pick={syllable ? <span className="discovery-row-syllable">{syllable.base}</span> : failed ? 'Sounds could not load' : 'Loading sounds…'}
       line={syllable && !lineTones ? <span className="discovery-row-meaning">{countText}</span> : undefined}
@@ -73,13 +78,13 @@ export function SoundDiscoveryTile({ open = false, onToggle = () => {} }: { open
         <Button variant="ghost" size="icon" aria-label={`Play every recorded tone of ${syllable.base}`} title="Play all tones · Recording" tabIndex={lineTones ? undefined : -1} onClick={player.sequencing ? player.stop : playAll}><Volume2/></Button>
         {toneButtons('discovery-sound-tone')}
       </span> : undefined}/>
-    <Button variant="ghost" size="icon" title="Show another random sound" aria-label="Show another random sound" onClick={shuffle} disabled={!syllable}>
-      <Shuffle />
-    </Button>
+    {/* Top-right navigation arrow: the shared .card-open-arrow ink, opening this syllable in the
+        Sound chart exactly like the library cards' open-details arrow. */}
+    {syllable ? <Button asChild variant="ghost" size="icon" className="card-open-arrow"><Link to="/pinyin" search={{ s: syllable.base }} title={`Open ${syllable.base} in the sound chart`} aria-label={`Open ${syllable.base} in the sound chart`}><ArrowUpRight aria-hidden="true"/></Link></Button> : null}
     <DiscoveryRowChevron/>
   </div>
   );
-  const details = syllable && <Button asChild variant="outline" size="sm" className="card-details-action"><Link to="/pinyin" search={{ s: syllable.base }} aria-label={`Open ${syllable.base} in the sound chart`}><DetailsIcon aria-hidden="true"/>Details</Link></Button>;
+  const details = syllable && <Button asChild variant="outline" size="sm" className="card-details-action"><Link to="/pinyin" search={{ s: syllable.base }} title={`Open ${syllable.base} in the sound chart`} aria-label={`Open ${syllable.base} in the sound chart`}><DetailsIcon aria-hidden="true"/>Details</Link></Button>;
 
   return (
     <section ref={sectionRef} className={`discovery-tile discovery-sound${open ? ' is-open' : ''}${lineTones ? ' has-line-tones' : ''}`} aria-label={`Sounds: ${count ?? '…'} recordings`}>
@@ -111,7 +116,7 @@ export function SoundDiscoveryTile({ open = false, onToggle = () => {} }: { open
               <Volume2 />
             </Button>
           </div>
-          <Link to="/pinyin" search={{ s: syllable.base }} className="overview-record-link" aria-label={`Open ${syllable.base} in the sound chart`}>
+          <Link to="/pinyin" search={{ s: syllable.base }} className="overview-record-link" title={`Open ${syllable.base} in the sound chart`} aria-label={`Open ${syllable.base} in the sound chart`}>
             <strong className="discovery-sound-syllable">{syllable.base}</strong>
           </Link>
           <div className="discovery-sound-tones" role="group" aria-label={`Tones of ${syllable.base}`}>
@@ -123,7 +128,7 @@ export function SoundDiscoveryTile({ open = false, onToggle = () => {} }: { open
       )}
       {/* Same labelled Details button as the other random cards (shared .daily-hero-actions); opens this syllable's Sound chart card. */}
       {syllable && <div className="daily-hero-actions discovery-tile-actions">
-        <Button asChild variant="outline" size="sm"><Link to="/pinyin" search={{ s: syllable.base }}><DetailsIcon aria-hidden="true"/>Details</Link></Button>
+        <Button asChild variant="outline" size="sm"><Link to="/pinyin" search={{ s: syllable.base }} title={`Open ${syllable.base} in the sound chart`}><DetailsIcon aria-hidden="true"/>Details</Link></Button>
       </div>}
       {player.error && <p className="library-note" role="status">{player.error}</p>}
       </div>

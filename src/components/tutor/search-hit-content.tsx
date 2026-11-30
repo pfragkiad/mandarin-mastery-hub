@@ -1,4 +1,5 @@
 import { vocabularyKind } from '@/lib/mandarin';
+import { formatHskLevel } from '@/lib/data-contract';
 import type { SearchHit } from '@/lib/site-search';
 import { InlineReadingMeanings } from './reading-meanings';
 
@@ -16,7 +17,7 @@ export function SearchHitContent({ hit }: { hit: SearchHit }) {
   return <>
     {/* Badges come first so float:right pins them on line 1 while hanzi, pinyin and meaning flow inline beside and below them. */}
     <span className="search-hit-badges">
-      {hskLevel != null && <span className="word-hsk-id hsk-level-pill" title="HSK 3.0 level in the syllabus">HSK {hskLevel}</span>}
+      {hskLevel != null && <span className="word-hsk-id hsk-level-pill" title="HSK 3.0 level in the syllabus">HSK {formatHskLevel(hskLevel)}</span>}
       {traditional && <span className="word-hsk-id traditional-pill">Traditional</span>}
       <span className="hit-kind">{hit.kind === 'Word' ? vocabularyKind(hit.word) : hit.kind}</span>
     </span>

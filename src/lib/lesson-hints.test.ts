@@ -1,5 +1,18 @@
 import { describe, expect, it } from 'vitest';
-import { lessonGlyphHint, lessonGlyphHintById, lessonGlyphHints } from './lesson-hints';
+import { commonHintTranslation, lessonGlyphHint, lessonGlyphHintById, lessonGlyphHints } from './lesson-hints';
+
+describe('commonHintTranslation', () => {
+  it('returns one shared translation only when every small card has exactly the same text', () => {
+    expect(commonHintTranslation(['half', 'half', 'half'])).toBe('half');
+  });
+  it('fails closed for different, missing, empty or whitespace-different translations', () => {
+    expect(commonHintTranslation(['half', 'one half'])).toBeNull();
+    expect(commonHintTranslation(['half', undefined])).toBeNull();
+    expect(commonHintTranslation(['half', ''])).toBeNull();
+    expect(commonHintTranslation(['half', 'half '])).toBeNull();
+    expect(commonHintTranslation([])).toBeNull();
+  });
+});
 
 describe('lessonGlyphHint', () => {
   it('uses the exact Characters record before a radical card of the same form', () => {

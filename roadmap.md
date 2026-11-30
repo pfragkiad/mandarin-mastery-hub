@@ -1,4 +1,61 @@
+# Quick-card equal heights and wrapping
+- [x] Make every small card in one quick-card popup the same height.
+- [x] Keep translation beside pinyin + audio when it fits; move the whole text block below Hanzi otherwise through the shared detail-example policy.
+- [x] Left-align every label, Hanzi and facts line like the other small grid cards; verify 百 explicitly.
+- [x] All 22 focused tests pass; browser-verified 半 and 百 at desktop/390px, plus long 剂 stacking, with no overflow or page errors and a clean preview build.
+
+# Quick-card translations and form etymology markers
+- [x] Show one common quick-card heading translation only when every small card records exactly the same text; always retain each card's own pinyin and translation.
+- [x] Show the Characters grid etymology marker when any displayed script form owns exact-headword notes, including a Traditional-only entry.
+- [x] Forty focused tests pass; live preview verified 半 (shared half + three complete cards) and 来／來 (Traditional-owned marker), with no page errors and a clean build.
+
+# Start card header arrow
+- [x] Put the shared open-details arrow in every Start card's top-right corner and move the shuffle beside its section link on the left.
+- [x] Compact/Comfortable desktop and phone rows verified: arrow 26px/32px at the card's right edge (13px/21px in), shuffle 44px at the row's far left on phones, row toggle still opens, no overflow and no page errors; 8 focused tests pass.
+
+# Show all wait cursor
+- [x] Share one wait-cursor policy so the "Show all …" skeleton spells show the hourglass, and reuse it in the filter forms.
+- [x] Hook and grid tests pass; live preview showed `cursor: wait` while the placeholder was on screen and `auto` after the list mounted, with no page errors.
+
+# Multi-character quick-card HSK pills
+- [x] Reuse the shared word-to-hint adapter so every containing word retains its recorded HSK identity.
+- [x] Regression-test the real grid-card quick card and verify 大家 in the preview.
+
+# Hanzi copy and search whitespace
+- [x] Copy selected boxed Hanzi without layout line breaks; preserve mixed prose and editable text.
+- [x] Normalize pasted/search Hanzi whitespace with one shared policy, preserving pinyin/English spacing.
+- [x] All 79 focused tests pass; browser verified copying 有的放矢 from the actual card and pasting blank-line-separated Hanzi into Search everything finds the entry. No page errors; preview build OK.
+
+# Detail loading placeholders
+- [x] Reuse animated section skeletons for example-tab changes and internal record links, including the radical link.
+- [x] Preserve the current card's dimensions and scroll beneath feedback; keep existing lazy-source placeholders.
+- [x] All 29 focused tests pass; live phrase/idiom switches and exact radical navigation showed animated feedback and settled correctly with no page errors; preview build OK.
+
+# Universal detail-card wrapping
+- [x] Centralize two-line side-layout policy for all detail example cards and Kangxi identities.
+- [x] Keep stacking and equal heights per visual row; preserve full translations and independent audio.
+- [x] Verified the supplied idiom stacked with full-width translation in Compact/Comfortable and at 390px; checked character/component/phrase/idiom sections and Show all/fewer with no page errors. All 45 focused tests pass; preview build OK.
+
 # Roadmap
+
+## Library rail icon alignment
+- [x] Centre the indicator-icon group on the arrow/bookmark axis and start it at the card's Hanzi top.
+- [x] Browser-checked Compact and Comfortable with 2 and 3 indicators at desktop and phone widths, plus the list view: icon-group top equals the Hanzi top and all three icons share one vertical centre (282/269/319px), with no overlap and no page errors.
+
+## Consistent detail example cards
+- [x] Unify Hanzi sizing in word, character and component detail grids; remove word examples' larger library-tile sizing and narrow-only size override.
+- [x] Match gaps, padding, alignment, metadata text sizes and header clearance across those cards; component grids share the same column sizing.
+- [x] Browser-verified identical 32px/46px Compact and 44px/64px Comfortable glyph/box sizes, padding and gaps across all four sections at 1454px and 390px, with no page errors. Shared grid/tab tests pass and preview build OK.
+
+## Radical detail examples
+- [x] Include the exact Character record first with the shared self-record border.
+- [x] Add In a component using recorded radical assignments and exact-form source checks; preserve original Components IDs and metadata.
+- [x] Passed 28 focused tests; browser-verified 一 first and highlighted in both tabs, exact Components navigation, direct-tab restoration and 390px layout with no page errors. Preview build OK.
+
+## Exact-form detail examples
+- [x] Put every eligible same-single-glyph Word record first, with the shared highlighted border; preserve other HSK order.
+- [x] Add existing exact Character records first to Components' In a character grid, with that same border; keep parent source relationships and other rank order unchanged. Owner confirmed changing self-exclusion for these exact-form references.
+- [x] Passed 34 focused tests; verified both 地 word records first and highlighted, 口 Character first despite rank #212, exact record navigation and narrow layouts.
 
 ## Proxy-address lesson loading
 - [x] Resolve preview server asset requests using the internal host/protocol rather than the forwarded public address; keep published URLs unchanged.
@@ -430,3 +487,8 @@
 ## Tone changes matches Tone pairs
 - [x] Use the same floating, resizable detail window, tone header and expanded selected-word card for Tone changes.
 - [x] Verify rule navigation, exact-word selection and 一定 recording playback, Close to rules, 390px/1600px layout and resizing; 42 tests pass and preview build is clean.
+
+## Web action placement and labels
+- [x] Move purple grid web links into shared action rows; rename detail web/finder actions and make detail bookmarks icon-only.
+- [x] Update the corresponding Preferences label and explanation.
+- [x] Verify cards and preference behavior at wide and narrow widths; card action tests pass.

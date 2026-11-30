@@ -1,4 +1,4 @@
-import { act, fireEvent, render, screen } from '@testing-library/react';
+import { act, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { Puzzle, Quote } from 'lucide-react';
 import { ExampleSection, ExampleTabs } from './example-tabs';
@@ -14,11 +14,12 @@ const fixture = (idiomAvailable = true) => <ExampleTabs>
 </ExampleTabs>;
 
 describe('Detail example selection', () => {
-  it('renders only the chosen section and preserves the owning exact record on tab navigation', () => {
+  it('renders only the chosen section and preserves the owning exact record on tab navigation', async () => {
     const { rerender } = render(fixture());
     expect(screen.getByRole('link', { name: 'word destination' })).toHaveAttribute('href', '/vocabulary?word=exact-word');
     expect(screen.queryByRole('link', { name: 'phrase destination' })).toBeNull();
     fireEvent.click(screen.getByRole('tab', { name: 'In a phrase' }));
+    await waitFor(() => expect(state.navigate).toHaveBeenCalled());
     const call = state.navigate.mock.calls[0]?.[0] as { search: (prev: typeof state.search) => typeof state.search } | undefined;
     if (!call) throw new Error('Tab navigation did not run');
     expect(call.search(state.search)).toEqual({ id: 'Characters:的', examples: 'phrase' });

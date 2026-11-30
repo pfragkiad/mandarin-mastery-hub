@@ -1,6 +1,11 @@
+import { RECALL_HINT_AFTER_MISSES, type PracticeMode } from './practice-mode';
+
 // Accuracy for handwriting practice: each stroke starts at 100% and loses 25% per mistake (floor 0%).
+// In Recall, once a stroke reaches RECALL_HINT_AFTER_MISSES (3) failed attempts and the hint is shown,
+// that stroke scores 0%.
 export const MISTAKE_PENALTY = 25;
-export function strokeScore(mistakes: number): number {
+export function strokeScore(mistakes: number, mode?: PracticeMode): number {
+  if (mode === 'recall' && mistakes >= RECALL_HINT_AFTER_MISSES) return 0;
   return Math.max(0, 100 - MISTAKE_PENALTY * Math.max(0, mistakes));
 }
 // Whole-character score is the rounded average of the scored strokes.

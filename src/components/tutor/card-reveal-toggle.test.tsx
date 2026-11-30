@@ -1,4 +1,4 @@
-// Verifies the grids' Hanzi · Pinyin · EN buttons (shared FaceToggles) write the grids' own
+// Verifies the Hanzi · Pinyin · EN buttons write the universal
 // cardReveal preference, that the last shown face cannot be switched off, that the phone
 // Study sheet and chip use the same rules, that keyboard shortcuts flip or jump the same
 // values, and that the grid container gets the class the stylesheet keys its hiding rules on.
@@ -24,7 +24,7 @@ beforeEach(() => {
 const face = (name: 'Hanzi' | 'Pinyin' | 'EN') => screen.getByRole('button', { name: new RegExp(`^(汉|pīn)?\\s*${name}$`) });
 
 describe('grid Glyph quick cards switch', () => {
-  it('starts off and turns on only the grids\' own hints, never the lessons\'', () => {
+  it('starts off and updates the universal quick-card preference', () => {
     render(<CardRevealToggle/>);
     const sw = screen.getByRole('switch', { name: 'Glyph quick cards' });
     expect(sw.getAttribute('aria-checked')).toBe('false');
@@ -59,7 +59,7 @@ describe('grid Hanzi · Pinyin · EN buttons', () => {
     expect(face('EN').getAttribute('aria-disabled')).toBe('true');
   });
 
-  it('never touches the lessons\' own saved choice', () => {
+  it('writes the universal face preference instead of legacy lesson fields', () => {
     render(<CardRevealToggle/>);
     fireEvent.click(face('Hanzi'));
     expect(preferences.lessonFaces).toBeUndefined();

@@ -1,6 +1,8 @@
 import { act, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { expect, it, vi } from 'vitest';
 import { DetailLoading, useDetailLoading } from './detail-loading';
+const router = vi.hoisted(() => ({ navigate: vi.fn() }));
+vi.mock('@tanstack/react-router', () => ({ useNavigate: () => router.navigate }));
 
 it('selects the exact card before navigation and keeps the current detail visible until the new one commits', async () => {
   let finish: (() => void) | undefined;
@@ -15,11 +17,27 @@ it('selects the exact card before navigation and keeps the current detail visibl
   const boundary = document.querySelector('.detail-loading-boundary');
   expect(boundary).toHaveAttribute('aria-busy', 'true');
   expect(screen.getByText('Details')).toBeInTheDocument();
-  expect(screen.queryByRole('status')).not.toBeInTheDocument();
+  expect(screen.getByText('Loading details…')).toBeInTheDocument();
   expect(navigate).not.toHaveBeenCalled();
   await waitFor(() => expect(navigate).toHaveBeenCalledOnce());
   await act(async () => { finish?.(); });
   await waitFor(() => expect(boundary).toHaveAttribute('aria-busy', 'false'));
   expect(screen.getByText('Details')).toBeInTheDocument();
+  expect(screen.queryByText('Loading details…')).not.toBeInTheDocument();
   expect([...document.head.querySelectorAll('style')].some(style => style.textContent?.includes('cursor: wait'))).toBe(false);
+});
+
+it('awaits exact internal record navigation and clears busy state after it resolves', async () => {
+  let finish: (() => void) | undefined;
+  router.navigate.mockImplementationOnce(() => new Promise<void>(resolve => { finish = resolve; }));
+  function Example() {
+    const loading = useDetailLoading();
+    return <DetailLoading loading={loading}><a href="/characters?tab=Radicals&id=Radicals%3A%E7%99%BD">Radical</a></DetailLoading>;
+  }
+  const { container } = render(<Example/>);
+  fireEvent.click(screen.getByRole('link', { name: 'Radical' }));
+  expect(container.firstChild).toHaveAttribute('aria-busy', 'true');
+  await waitFor(() => expect(router.navigate).toHaveBeenCalledWith({ href: '/characters?tab=Radicals&id=Radicals%3A%E7%99%BD' }));
+  await act(async () => { finish?.(); });
+  await waitFor(() => expect(container.firstChild).toHaveAttribute('aria-busy', 'false'));
 });

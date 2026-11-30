@@ -17,10 +17,12 @@ describe('Existing glyph usage', () => {
     const rows = ['爱好', '爱情', '可爱', '热爱', '亲爱', '爱人', '爱心'].map(text => word(text, ''));
     expect(characterWords('爱', rows).map(row => row.id)).toEqual(rows.map(row => row.id));
   });
-  it('excludes single-character words, phrase/idiom entries and sentence-only matches', () => {
-    const rows = [word('爱', ''), { ...word('爱你', ''), entryKind: 'phrase' as const },
+  it('includes single-character words only with an HSK index, and excludes phrase/idiom entries and sentence-only matches', () => {
+    const hskSingle = { ...word('爱', ''), id: '爱-hsk', hskId: 12 };
+    const nonHskSingle = word('爱', '');
+    const rows = [hskSingle, nonHskSingle, { ...word('爱你', ''), entryKind: 'phrase' as const },
       { ...word('爱不释手', ''), entryKind: 'idiom' as const }, word('喜欢', '我爱你'), word('爱好', '')];
-    expect(characterWords('爱', rows).map(row => row.id)).toEqual(['爱好']);
+    expect(characterWords('爱', rows).map(row => row.id)).toEqual(['爱-hsk', '爱好']);
   });
   it('keeps exact forms and distinct word IDs without duplicate records', () => {
     const first = word('爱好', '');

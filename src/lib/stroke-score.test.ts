@@ -4,6 +4,12 @@ import { characterScore, completionWord, finishedResult, mistakeNote, strokeColo
 describe('stroke accuracy', () => {
   it('a stroke with no mistakes scores 100%', () => expect(strokeScore(0)).toBe(100));
   it('each mistake costs 25% and never goes below 0%', () => { expect(strokeScore(1)).toBe(75); expect(strokeScore(5)).toBe(0); });
+  it('Recall scores 0% once 3 failed attempts trigger the stroke hint, while Trace keeps 25% at 3 mistakes', () => {
+    expect(strokeScore(2, 'recall')).toBe(50);
+    expect(strokeScore(3, 'recall')).toBe(0);
+    expect(strokeScore(4, 'recall')).toBe(0);
+    expect(strokeScore(3, 'trace')).toBe(25);
+  });
   it('character score averages stroke scores', () => expect(characterScore([100, 75, 50])).toBe(75));
   it('a finished character with drawn strokes reports its total accuracy', () => expect(finishedResult([100, null, 50], [0, null, 2])).toEqual({ kind: 'score', percent: 75, mistakes: 2 }));
   it('mistakes on strokes that were not hand-drawn are not counted', () => expect(finishedResult([100, null], [1, 3])).toEqual({ kind: 'score', percent: 100, mistakes: 1 }));

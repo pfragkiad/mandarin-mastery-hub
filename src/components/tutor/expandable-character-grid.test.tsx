@@ -74,4 +74,38 @@ describe('Expandable character examples', () => {
     fireEvent(window, new Event('resize'));
     expect(grid).not.toHaveClass('is-scrollable');
   });
+
+  it('leaves no wait cursor behind once the expanded list has mounted', () => {
+    const cards = ['一', '二', '三'].map(glyph => <a key={glyph} href={`/vocabulary?word=${glyph}`}>{glyph}</a>);
+    const { unmount } = render(<ExpandableCharacterGrid cards={cards} initialCount={2}/>);
+    fireEvent.click(screen.getByRole('button', { name: 'Show all 3' }));
+    expect(screen.getByRole('link', { name: '三' })).toBeInTheDocument();
+    // The transition has settled, so the hourglass the pending spell borrowed is gone.
+    expect([...document.head.querySelectorAll('style')].some(style => style.textContent?.includes('cursor: wait'))).toBe(false);
+    unmount();
+  });
+
+  it('reserves at least three card rows on small detail sheets instead of shrinking the grid', () => {
+    const cards = Array.from({ length: 8 }, (_, i) => <a key={i} href={`/vocabulary?word=w${i}`}>word {i}</a>);
+    render(
+      <div className="detail-sheet" style={{ maxHeight: '500px' }}>
+        <div className="detail-sheet-body">
+          <ExpandableCharacterGrid cards={cards} initialCount={6}/>
+        </div>
+      </div>
+    );
+    fireEvent.click(screen.getByRole('button', { name: 'Show all 8' }));
+    const grid = screen.getByRole('region', { name: 'All character examples' });
+    // Simulate 4 rows of 2 cards (100px tall, 12px row gap) inside a short detail sheet
+    // where remaining space without outer scrolling would be < 150px.
+    Array.from(grid.children).forEach((child, index) => {
+      const row = Math.floor(index / 2);
+      Object.defineProperty(child, 'offsetTop', { configurable: true, value: row * 112 });
+      Object.defineProperty(child, 'offsetHeight', { configurable: true, value: 100 });
+    });
+    fireEvent(window, new Event('resize'));
+    // 3 rows = 3 * 100 + 2 * 12 = 324px minimum.
+    const available = Number.parseFloat(grid.style.getPropertyValue('--character-grid-available-height'));
+    expect(available).toBeGreaterThanOrEqual(324);
+  });
 });

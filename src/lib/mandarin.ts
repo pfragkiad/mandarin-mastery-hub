@@ -1,4 +1,5 @@
 import type { CharacterScript } from "./learning-preferences";
+import { normalizeHanziWhitespace } from './hanzi-whitespace';
 import { pinyinReadingMatches } from "./pinyin-tones";
 import { speakTts, SLOW_RATE, NORMAL_RATE, type AudioAttachment } from "./audio";
 import { ALL_VOCABULARY_LEVELS, entryToWord, categoryName, loadVocabularyData, sentencePhraseEntries, phraseStyle, PHRASE_STYLES, vocabularyData, vocabularyPartsForLevels, type Entry } from "./data-contract";
@@ -234,6 +235,7 @@ export function filterWords(
       .normalize("NFD")
       .replace(/[\u0300-\u036f]/g, "")
       .toLowerCase();
+  query = normalizeHanziWhitespace(query);
   const q = normalize(query.trim());
   // Plain mode keeps the free-text match and adds the same pinyin fallback as
   // global search, so tone-number input ("shi4") still finds 是 (shì).

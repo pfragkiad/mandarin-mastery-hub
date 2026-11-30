@@ -9,15 +9,18 @@ import { breakdownDisplayGlyph, radicalIdentity } from './radical-identities';
 
 export type GlyphUsage = { word: Word; sentence: boolean; matchedGlyph: string };
 
-/** All exact multi-character Word headwords containing this character. Preserve
- * source order and record identities; sentences, phrases and script substitutes
- * never create matches, and this collection has no example-count limit. */
+/** All exact Word headwords containing this character, including single-character
+ * word entries only when they carry an HSK index (`hskId`) so HSK single-character
+ * entries remain identifiable. Preserve source order and record identities;
+ * sentences, phrases and script substitutes never create matches, and this
+ * collection has no example-count limit. */
 export function characterWords(glyph: string, items: Word[], includeTraditional = false): Word[] {
   if (Array.from(glyph).length !== 1) return [];
   const seen = new Set<string>();
   return items.filter(word => {
     if (vocabularyKind(word) !== 'word' || !includeScript(word.script, includeTraditional)
-      || Array.from(word.hanzi).length < 2 || !word.hanzi.includes(glyph) || seen.has(word.id)) return false;
+      || (Array.from(word.hanzi).length < 2 && word.hskId == null)
+      || !word.hanzi.includes(glyph) || seen.has(word.id)) return false;
     seen.add(word.id);
     return true;
   });

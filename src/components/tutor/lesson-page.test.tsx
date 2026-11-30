@@ -2,6 +2,8 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { LessonPage } from './lesson-page';
 import { lessonSummaries, loadLesson } from '@/lib/lessons';
+import { CardRevealToggle } from './card-reveal-toggle';
+import type { Preferences } from '@/lib/learning-preferences';
 import { readProgress } from '@/lib/lesson-progress';
 
 const router = vi.hoisted(() => ({ navigate: vi.fn() }));
@@ -9,14 +11,51 @@ vi.mock('@tanstack/react-router', () => ({
   useNavigate: () => router.navigate,
   Link: ({ children, className, to }: { children?: React.ReactNode; className?: string; to?: string }) => <a className={className} data-to={to}>{children}</a>,
 }));
-const prefs = vi.hoisted(() => ({ lessonHints: undefined as boolean | undefined, lessonFaces: undefined as { hanzi: boolean; pinyin: boolean; translations: boolean } | undefined, items: [] as unknown[] }));
+const prefs = vi.hoisted(() => ({ gridHints: true, cardReveal: 'all' as Preferences['cardReveal'], items: [] as unknown[] }));
 vi.mock('./workspace', () => ({
-  useWorkspace: () => ({ items: prefs.items, saved: [], preferences: { includeTraditional: false, pinyin: true, slow: false, lessonHints: prefs.lessonHints, lessonFaces: prefs.lessonFaces }, setPreferences: () => {}, catalogVersion: 0, theme: 'light' }),
+  useWorkspace: () => ({ items: prefs.items, saved: [], preferences: { includeTraditional: false, pinyin: true, slow: false, gridHints: prefs.gridHints, cardReveal: prefs.cardReveal }, setPreferences: (next: Preferences) => { prefs.gridHints = next.gridHints === true; prefs.cardReveal = next.cardReveal; }, catalogVersion: 0, theme: 'light' }),
 }));
 vi.mock('./use-pronunciation-availability', () => ({ usePronunciationAvailability: () => true }));
-afterEach(() => { cleanup(); prefs.lessonHints = undefined; prefs.lessonFaces = undefined; prefs.items = []; });
+afterEach(() => { cleanup(); prefs.gridHints = true; prefs.cardReveal = 'all'; prefs.items = []; });
 
 describe('LessonPage', () => {
+  it('shares the latest face values between pages and lessons after navigation', async () => {
+    const lesson = await loadLesson('char-6B21');
+    if (!lesson) throw new Error('Missing lesson fixture');
+    render(<CardRevealToggle/>);
+    fireEvent.click(screen.getByRole('button', { name: /Hanzi$/ }));
+    expect(prefs.cardReveal).toBe('hanzi');
+    cleanup();
+    render(<LessonPage lesson={lesson} priority={undefined} onPriority={() => {}}/>);
+    const hanzi = screen.getAllByRole('button', { name: /Hanzi$/ })[0];
+    if (!hanzi) throw new Error('Missing lesson Hanzi control');
+    expect(hanzi.getAttribute('aria-pressed')).toBe('false');
+    fireEvent.click(hanzi);
+    expect(prefs.cardReveal).toBe('all');
+    cleanup();
+    render(<CardRevealToggle/>);
+    expect(screen.getByRole('button', { name: /Hanzi$/ }).getAttribute('aria-pressed')).toBe('true');
+  });
+
+  it('shares the latest Glyph quick cards value between pages and lessons', async () => {
+    const lesson = await loadLesson('char-6B21');
+    if (!lesson) throw new Error('Missing lesson fixture');
+    prefs.gridHints = false;
+    render(<CardRevealToggle/>);
+    fireEvent.click(screen.getByRole('switch', { name: 'Glyph quick cards' }));
+    expect(prefs.gridHints).toBe(true);
+    cleanup();
+    render(<LessonPage lesson={lesson} priority={undefined} onPriority={() => {}}/>);
+    const hints = screen.getAllByRole('switch', { name: 'Glyph quick cards' })[0];
+    if (!hints) throw new Error('Missing lesson quick cards control');
+    expect(hints.getAttribute('aria-checked')).toBe('true');
+    fireEvent.click(hints);
+    expect(prefs.gridHints).toBe(false);
+    cleanup();
+    render(<CardRevealToggle/>);
+    expect(screen.getByRole('switch', { name: 'Glyph quick cards' }).getAttribute('aria-checked')).toBe('false');
+  });
+
   it.each(lessonSummaries.map(s => s.id))('renders lesson %s from its JSON', async id => {
     const lesson = (await loadLesson(id))!;
     const { container } = render(<LessonPage lesson={lesson} priority={undefined} onPriority={() => {}}/>);
@@ -73,7 +112,7 @@ describe('LessonPage', () => {
   });
 
   it('a hidden face blurs, and a click reveals only that piece without opening its hint card', async () => {
-    prefs.lessonFaces = { hanzi: false, pinyin: true, translations: true };
+    prefs.cardReveal = 'hanzi';
     const lesson = (await loadLesson('convm-greetings-politeness'))!;
     const { container } = render(<LessonPage lesson={lesson} priority={undefined} onPriority={() => {}}/>);
     expect(container.querySelector('.lesson-page')!.classList.contains('lesson-hide-hanzi')).toBe(true);
@@ -86,7 +125,7 @@ describe('LessonPage', () => {
   });
 
   it('a revealed piece blurs back when its non-interactive part is clicked', async () => {
-    prefs.lessonFaces = { hanzi: true, pinyin: false, translations: true };
+    prefs.cardReveal = 'pinyin';
     const lesson = (await loadLesson('convm-greetings-politeness'))!;
     const { container } = render(<LessonPage lesson={lesson} priority={undefined} onPriority={() => {}}/>);
     const pinyin = container.querySelector('.lesson-pattern-line .pinyin')!;
@@ -244,7 +283,7 @@ describe('LessonPage', () => {
     expect(headword.querySelectorAll('[data-lesson-hint]')).toHaveLength(Array.from(lesson.headword!.hanzi).length);
     expect(on.container.querySelector('.lesson-example [data-lesson-hint]')).not.toBeNull();
     cleanup();
-    prefs.lessonHints = false;
+    prefs.gridHints = false;
     const off = render(<LessonPage lesson={lesson} priority={undefined} onPriority={() => {}}/>);
     expect(off.container.querySelector('[data-lesson-hint]')).toBeNull();
     expect(off.container.querySelector('.lesson-main a.lesson-hanzi, .lesson-example a.sentence-char')).toBeNull();

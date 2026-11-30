@@ -1,4 +1,6 @@
 import { useMemo, useSyncExternalStore, type ReactNode } from 'react';
+import { useNavigate } from '@tanstack/react-router';
+import { SectionPlaceholder } from './section-placeholder';
 
 const painted = () => new Promise<void>(resolve => requestAnimationFrame(() => requestAnimationFrame(() => resolve())));
 
@@ -19,7 +21,7 @@ export function useDetailLoading() {
         const cards = [...document.querySelectorAll<HTMLElement>('.library-page .word-card')];
         // Give immediate feedback without rerendering the expensive results owner;
         // the eventual URL-backed selection remains the authoritative state.
-        cards.forEach(card => card.classList.toggle('is-selected', card.dataset['entryId'] === id));
+        if (id) cards.forEach(card => card.classList.toggle('is-selected', card.dataset['entryId'] === id));
         const cursor = document.createElement('style');
         cursor.textContent = '* { cursor: wait !important; }';
         document.head.appendChild(cursor);
@@ -41,9 +43,26 @@ export function useDetailLoading() {
 
 /**
  * Keeps the current detail visible while the next one loads; the reference
- * content switches as a whole once the new record commits — no placeholder.
+ * content switches as a whole once the new record commits. An overlaid shared
+ * skeleton preserves the old content's height and scroll position while waiting.
+ * Internal record links also yield a paint before navigation; modified clicks and
+ * external/other-page links keep their native behavior.
  */
 export function DetailLoading({ loading, children }: { loading: ReturnType<typeof useDetailLoading>; children: ReactNode }) {
+  const navigate = useNavigate();
   const busy = useSyncExternalStore(loading.subscribe, loading.snapshot, () => false);
-  return <div className="detail-loading-boundary" aria-busy={busy}>{children}</div>;
+  return <div className="detail-loading-boundary" aria-busy={busy} onClickCapture={event => {
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const link = (event.target as Element).closest<HTMLAnchorElement>('a[href]');
+    if (!link || link.target === '_blank' || link.hasAttribute('download')) return;
+    const url = new URL(link.href, window.location.href);
+    if (url.origin !== window.location.origin || !['/characters', '/vocabulary'].includes(url.pathname)) return;
+    const id = url.searchParams.get('id') ?? url.searchParams.get('word');
+    if (!id || url.href === window.location.href) return;
+    event.preventDefault();
+    void loading.run(id, () => navigate({ href: url.pathname + url.search }));
+  }}>
+    {children}
+    {busy && <div className="detail-loading-placeholder"><SectionPlaceholder heading={null} label="Details" shape="cards" rows={3}/></div>}
+  </div>;
 }

@@ -1,6 +1,6 @@
 import type { Word } from '@/lib/mandarin';
 import { vocabularyKind } from '@/lib/mandarin';
-import { phraseStyle } from '@/lib/data-contract';
+import { formatHskLevel, phraseStyle } from '@/lib/data-contract';
 import { wordRadicalNumber } from '@/lib/card-ink';
 import { RadicalPill } from './radical-pill';
 import { UsageLabel } from './usage-label';
@@ -49,7 +49,7 @@ export function wordHskPill(word: Word): { label: string; title: string } | null
   if (kind !== 'word' && kind !== 'phrase') return word.hskId != null ? { label: `ID ${word.hskId}`, title: 'Official ID in the HSK 3.0 syllabus' } : null;
   const level = word.entry?.hskLevel ?? null;
   if (level == null && word.hskId == null) return null;
-  const label = `HSK${level != null ? ` L${level}` : ''}${word.hskId != null ? `${level != null ? '/' : ' '}#${word.hskId}` : ''}`;
+  const label = `HSK${level != null ? ` L${formatHskLevel(level)}` : ''}${word.hskId != null ? `${level != null ? '/' : ' '}#${word.hskId}` : ''}`;
   const from = word.entry?.sentenceSource?.hskFromWord ?? null;
   const title = from ? `HSK 3.0 level and ID recorded for ${from}, the word this sentence comes from` : 'HSK 3.0 level / official ID in the syllabus';
   return { label, title };

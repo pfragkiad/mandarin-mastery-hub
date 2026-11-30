@@ -8,7 +8,7 @@ import type { FlashcardFilters } from './flashcards';
 
 export function LibraryPlayMenu({ flashcards, drawing }: { flashcards?: Partial<FlashcardFilters> | undefined; drawing: DrawingSearch }) {
   return <DropdownMenu><DropdownMenuTrigger asChild><Button variant="outline" size="sm"><Play/>Play<ChevronDown/></Button></DropdownMenuTrigger><DropdownMenuContent align="start">
-    <DropdownMenuItem asChild><Link to="/flashcards" search={flashcards ?? {}}><FlashcardsIcon/>Flashcards</Link></DropdownMenuItem>
-    <DropdownMenuItem asChild><Link to="/drawing" search={drawing}><Brush/>Drawing game</Link></DropdownMenuItem>
+    <DropdownMenuItem asChild><Link to="/flashcards" search={flashcards ?? {}} title="Practice these items with flashcards"><FlashcardsIcon/>Flashcards</Link></DropdownMenuItem>
+    <DropdownMenuItem asChild><Link to="/drawing" search={drawing} title="Practice drawing these items"><Brush/>Drawing game</Link></DropdownMenuItem>
   </DropdownMenuContent></DropdownMenu>;
 }

@@ -8,6 +8,7 @@ import { cardMeaning, cardReadingSplit } from './glyph-presentation';
 import { characterMeaning } from './vocabulary-meaning';
 import { pinyinReadingMatches } from './pinyin-tones';
 import { componentFormMeaning } from './component-form-references';
+import { normalizeHanziWhitespace } from './hanzi-whitespace';
 
 const normalize = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
@@ -77,6 +78,7 @@ export const startSearchMode = (query: string, language: 'pinyin' | 'english', e
   containsHanzi(query) ? 'hanzi' : language === 'english' ? 'english' : exact ? 'exact' : 'pinyin';
 
 export function searchAll(items: Word[], query: string, includeTraditional = false, limit = 20, pinyinMode: SearchMode = 'any'): SearchHit[] {
+  query = normalizeHanziWhitespace(query);
   const q = normalize(query.trim());
   if (!q) return [];
   // In pinyin modes the hanzi/meaning free text is dropped so only readings decide.

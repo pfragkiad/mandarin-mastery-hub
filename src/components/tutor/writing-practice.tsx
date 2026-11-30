@@ -43,11 +43,12 @@ import { useCharacterEnrichment, RecordedDecomposition } from './character-enric
 import { ComponentPronunciation } from './component-pronunciation';
 import { isHanziChar } from '@/lib/sentence-align';
 import { SentenceHints } from './sentence-section';
-import { HintChar, useLessonHints, type HintWord } from './lesson-hints';
+import { HintChar, useLessonHints } from './lesson-hints';
 import { usePhrasePairing } from './phrase-pairing';
 import { GlyphReadingSpeaker, MultiReadingSpeakers, isMultiReading } from './reading-speakers';
 import { usePerfectCelebration } from './perfect-celebration';
 import { shownGlyph } from '@/lib/radical-display-glyph';
+import { toSentenceWord } from './use-sentence-words';
 
 type StrokeInfo = { path: string; name: string; pinyin: string; direction: string; ambiguous?: boolean; estimated?: boolean };
 
@@ -789,7 +790,7 @@ export function WritingPractice({ decomposition = null, character, onStrokeCount
         if (animationRun.current !== run) return;
         speakStrokeName(strokeNum);
         tracePos.current = strokeNum + 1;
-        const score = strokeScore(mistakesOnStroke);
+        const score = strokeScore(mistakesOnStroke, mode);
         setScores(prev => { const next = [...prev]; next[strokeNum] = score; return next; });
         setMistakes(prev => { const next = [...prev]; next[strokeNum] = mistakesOnStroke; return next; });
         setActiveStroke(strokeNum + 1 < strokes.length ? strokeNum + 1 : null);
@@ -1231,7 +1232,7 @@ function WordCharacterStrip({ characters, focus, hideGlyphs, mode, progress, onS
 function PracticeTitleGlyphs({ text, word, pairing, isWord }: { text: string; word: (typeof words)[number] | undefined; pairing: ReturnType<typeof usePhrasePairing>; isWord: boolean }) {
   const hints = useLessonHints();
   const phrase = word ? vocabularyKind(word) === 'phrase' || vocabularyKind(word) === 'idiom' : isWord;
-  const own: HintWord | null = word ? { hanzi: word.hanzi, pinyin: word.pinyin, meaning: word.meaning, search: { tab: vocabularyKind(word), word: word.id }, audio: word.audio ?? null } : null;
+  const own = word ? toSentenceWord(word) : null;
   const contexts = useMemo(() => (hints?.enabled && phrase ? hints.wordsFor(text, false, text) : null), [hints, phrase, text]);
   const chars = Array.from(text);
   if (!isWord) return hints?.enabled && isHanziChar(text) ? <HintChar glyph={text} word={own}/> : <>{text}</>;

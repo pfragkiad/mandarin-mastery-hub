@@ -9,4 +9,11 @@ describe('wordHskPill', () => {
     expect(baba).toBeDefined();
     expect(wordHskPill(baba!)?.label).toBe(`HSK L1/#${baba!.hskId}`);
   });
+  // HSK 3.0 records the advanced band as the single number 7 while naming it "7-9", so the pill
+  // must never print a bare "L7"; data-contract's formatHskLevel owns that mapping.
+  it('names the advanced band L7-9', () => {
+    const seven = words.find(w => w.entry?.hskLevel === 7 && w.hskId != null);
+    expect(seven).toBeDefined();
+    expect(wordHskPill(seven!)?.label).toBe(`HSK L7-9/#${seven!.hskId}`);
+  });
 });

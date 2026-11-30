@@ -6,6 +6,14 @@ import * as frequency from './usage-frequency';
 afterEach(() => vi.restoreAllMocks());
 
 describe('Header search across the library', () => {
+  it('finds the supplied idiom with pasted blank lines or spaces', () => {
+    const word = { id: 'copied-idiom', hanzi: '有的放矢', pinyin: 'yǒudì-fàngshǐ', meaning: 'have a clear objective', translation: '', type: 'idiom', collection: 'test', level: '7', sentence: '', entryKind: 'word' as const };
+    for (const query of ['有\n\n的\n\n放\n\n矢', '有 的 放 矢']) {
+      expect(searchAll([word], query)).toContainEqual({ kind: 'Word', word });
+      expect(searchAll([word], query, false, 20, 'hanzi')).toContainEqual({ kind: 'Word', word });
+      expect(searchAll([word], query, false, 20, 'pinyin')).toEqual([]);
+    }
+  });
   it('retains Traditional metadata on the exact lion search result', () => {
     const hit = searchAll([], '獅', true).find(hit => hit.kind !== 'Word' && hit.hanzi === '獅');
     expect(hit?.kind !== 'Word' ? hit?.script : undefined).toBe('Traditional');
