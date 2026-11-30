@@ -90,6 +90,12 @@ export function hasOwnEtymologyText(index: EtymologyIndex, recordId: string, gly
   return recordId.startsWith('Characters:') && record?.glyph === glyph && record.status === 'exact-headword';
 }
 
+/** A grouped grid card advertises notes when any exact form it displays owns source text.
+ * Each form keeps its own catalogue ID and glyph check; no text or identity moves between forms. */
+export function hasAnyOwnEtymologyText(index: EtymologyIndex, records: readonly { recordId: string; glyph: string }[]) {
+  return records.some(record => hasOwnEtymologyText(index, record.recordId, record.glyph));
+}
+
 /** Pure status → display decision for one shard character (exported for tests). */
 export function etymologyView(index: EtymologyIndex, request: EtymologyRequest, character: EtymologyCharacter): EtymologyView | null {
   const target = etymologyTarget(index, request);

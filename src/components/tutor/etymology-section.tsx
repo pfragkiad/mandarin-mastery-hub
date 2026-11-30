@@ -10,7 +10,7 @@ import { HowellEntry, HowellKeyInfo } from './howell-entry';
 import { useWorkspace } from './workspace';
 import { glyphScript, libraryDestination } from '@/lib/character-library';
 import { openDetailsHint } from '@/lib/tile-hints';
-import { hasOwnEtymologyText, inheritableCounterpart, loadEtymologyIndex, resolveEtymology, type EtymologyEntry, type EtymologyIndex, type EtymologyRequest, type EtymologyView, type RelatedForm } from '@/lib/etymology';
+import { hasAnyOwnEtymologyText, inheritableCounterpart, loadEtymologyIndex, resolveEtymology, type EtymologyEntry, type EtymologyIndex, type EtymologyRequest, type EtymologyView, type RelatedForm } from '@/lib/etymology';
 
 /**
  * Etymology tab content of a glyph detail card (Characters, Components, Radicals and radical
@@ -307,10 +307,11 @@ export function EtymologyPanel({ view, headless = false }: { view: EtymologyView
 
 // The index once loaded, so cards mounted later (paging, Start shuffles) mark at once.
 let loadedIndex: EtymologyIndex | null = null;
-/** Scroll marker on a Characters grid card that has its own etymology text (owner's choice:
- *  the book stays the Lessons marker). Loads the shared index lazily after mount; nothing
- *  shows while loading or if it fails. Inputs: the card's exact record ID and hanzi. */
-export function EtymologyIndicator({ recordId, hanzi }: { recordId: string; hanzi: string }) {
+/** Scroll marker on a Characters grid card when any displayed script form owns etymology
+ * text (owner's choice: the book stays the Lessons marker). Loads the shared index lazily
+ * after mount; nothing shows while loading or if it fails. Inputs are exact record IDs and
+ * glyphs: the card head plus its other displayed forms, never inferred canonical identities. */
+export function EtymologyIndicator({ recordId, hanzi, relatedRecords = [] }: { recordId: string; hanzi: string; relatedRecords?: readonly { recordId: string; glyph: string }[] }) {
   const [index, setIndex] = useState<EtymologyIndex | null>(null);
   const current = index ?? loadedIndex;
   useEffect(() => {
@@ -319,6 +320,6 @@ export function EtymologyIndicator({ recordId, hanzi }: { recordId: string; hanz
     loadEtymologyIndex().then(result => { loadedIndex = result; if (live) setIndex(result); }).catch(() => { /* no marker */ });
     return () => { live = false; };
   }, [current]);
-  if (!current || !hasOwnEtymologyText(current, recordId, hanzi)) return null;
+  if (!current || !hasAnyOwnEtymologyText(current, [{ recordId, glyph: hanzi }, ...relatedRecords])) return null;
   return <span title="Etymology notes available"><History className="catalog-source-icon" aria-label="Etymology notes available"/></span>;
 }

@@ -26,7 +26,10 @@ vi.mock('@tanstack/react-router', () => ({
 }));
 vi.mock('./workspace', () => ({
   useWorkspace: () => ({
-    items: [{ id: 'jintian', hanzi: '今天', pinyin: 'jīntiān', meaning: 'today', collection: 'Time', level: 'Level 1', audio: { url: 'https://example.com/jintian.mp3', source: 'Test', license: 'Test' } }],
+    items: [
+      { id: 'jintian', hanzi: '今天', pinyin: 'jīntiān', meaning: 'today', collection: 'Time', level: 'Level 1', audio: { url: 'https://example.com/jintian.mp3', source: 'Test', license: 'Test' } },
+      { id: 'ban', hanzi: '半', pinyin: 'bàn', meaning: 'half', collection: 'Numbers', level: 'Level 1', hskLevel: 1, hsk_index: 7, audio: null },
+    ],
     saved: [], toggleSaved: () => {},
     preferences: { includeTraditional: false, pinyin: true, slow: false },
     catalogVersion: 1, theme: 'light',
@@ -46,8 +49,8 @@ vi.mock('@/lib/catalog-store', async importOriginal => ({
 
 hydrateCatalog(readCatalog());
 
-function openPopupFor(hanzi: string) {
-  render(<LessonHintsProvider enabled backLabel="Lesson"><HintGlyphs text="今天"/></LessonHintsProvider>);
+function openPopupFor(hanzi: string, text = '今天') {
+  render(<LessonHintsProvider enabled backLabel="Lesson"><HintGlyphs text={text}/></LessonHintsProvider>);
   // The hint target is a span carrying role="button" and its own "…: quick card" name.
   fireEvent.click(screen.getByRole('button', { name: `${hanzi}: quick card` }));
   return document.querySelector<HTMLElement>('.lesson-hint-card')!;
@@ -61,6 +64,22 @@ function wordRow(card: HTMLElement, label: string) {
 afterEach(cleanup);
 
 describe('quick-card speakers', () => {
+  it('shares 半’s exact translation in the heading and keeps pinyin plus translation on every small card', () => {
+    const card = openPopupFor('半', '半');
+    expect(card.querySelector('.lesson-hint-common-meaning')?.textContent).toBe('half');
+    const rows = Array.from(card.querySelectorAll<HTMLElement>('.lesson-hint-word'));
+    expect(rows.map(row => row.querySelector('.lesson-hint-word-label > span:first-child')?.textContent)).toEqual(['As a word', 'As a character', 'As a component']);
+    for (const row of rows) {
+      expect(row.querySelector('.pinyin')?.textContent).toBe('bàn');
+      expect(row.querySelector('.lesson-hint-word-meaning')?.textContent).toBe('half');
+    }
+  });
+
+  it('does not add a shared heading when the small-card translations differ', () => {
+    const card = openPopupFor('今');
+    expect(card.querySelector('.lesson-hint-common-meaning')).toBeNull();
+  });
+
   it('puts a speaker beside every reading a small card prints', () => {
     const card = openPopupFor('今');
     const rows = Array.from(card.querySelectorAll<HTMLElement>('.lesson-hint-word'));

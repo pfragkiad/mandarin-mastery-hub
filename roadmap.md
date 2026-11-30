@@ -1,3 +1,8 @@
+# Quick-card translations and form etymology markers
+- [x] Show one common quick-card heading translation only when every small card records exactly the same text; always retain each card's own pinyin and translation.
+- [x] Show the Characters grid etymology marker when any displayed script form owns exact-headword notes, including a Traditional-only entry.
+- [x] Forty focused tests pass; live preview verified 半 (shared half + three complete cards) and 来／來 (Traditional-owned marker), with no page errors and a clean build.
+
 # Start card header arrow
 - [x] Put the shared open-details arrow in every Start card's top-right corner and move the shuffle beside its section link on the left.
 - [x] Compact/Comfortable desktop and phone rows verified: arrow 26px/32px at the card's right edge (13px/21px in), shuffle 44px at the row's far left on phones, row toggle still opens, no overflow and no page errors; 8 focused tests pass.

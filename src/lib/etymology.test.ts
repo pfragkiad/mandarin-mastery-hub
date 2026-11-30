@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { createHash, webcrypto } from 'node:crypto';
-import { etymologyTarget, etymologyView, hasOwnEtymologyText, inheritableCounterpart, howellSegments, validateEtymologyTranslations, type EtymologyIndex, type EtymologyRequest, type EtymologyCharacter, type EtymologyEntry } from './etymology';
+import { etymologyTarget, etymologyView, hasAnyOwnEtymologyText, hasOwnEtymologyText, inheritableCounterpart, howellSegments, validateEtymologyTranslations, type EtymologyIndex, type EtymologyRequest, type EtymologyCharacter, type EtymologyEntry } from './etymology';
 
 // Real generated data, read from disk like the browser would fetch it.
 const dir = 'public/data/etymology/';
@@ -88,8 +88,15 @@ describe('grid scroll marker', () => {
     expect(without).toBeDefined();
     if (without) expect(hasOwnEtymologyText(index, without[0], without[1].glyph)).toBe(false);
   });
+  it('marks 来 / 來 when only the displayed Traditional form owns notes', () => {
+    const simplified = { recordId: 'Characters:来', glyph: '来' };
+    const traditional = { recordId: 'Characters:來', glyph: '來' };
+    expect(hasAnyOwnEtymologyText(index, [simplified])).toBe(false);
+    expect(hasAnyOwnEtymologyText(index, [simplified, traditional])).toBe(true);
+  });
   it('never marks a record whose glyph disagrees with the index', () => {
     expect(hasOwnEtymologyText(index, 'Characters:古', '口')).toBe(false);
+    expect(hasAnyOwnEtymologyText(index, [{ recordId: 'Characters:古', glyph: '口' }, { recordId: 'Characters:来', glyph: '来' }])).toBe(false);
   });
 });
 
