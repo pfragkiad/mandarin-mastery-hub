@@ -3422,9 +3422,13 @@ html:not(.dark) { --examples-link: oklch(.48 .18 278); }
 .examples-link.is-tile { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 18px; height: 18px; margin-left: -4.5px; border-radius: var(--control-radius); color: var(--examples-link); cursor: pointer; transition: color .15s ease, background .15s ease; }
 .examples-link.is-tile svg { width: 12px; height: 12px; }
 .examples-link.is-tile:hover, .examples-link.is-tile:focus-visible { background: color-mix(in oklch, var(--examples-link) 16%, transparent); outline: none; }
-/* Detail-card "Search on the internet" button: shares the blueish-purple --examples-link colour with the card ↗ link so external actions read together and stand apart from internal actions. */
-.word-detail-actions .detail-internet-action { color: var(--examples-link); border-color: color-mix(in oklch, var(--examples-link) 45%, transparent); }
-.word-detail-actions .detail-internet-action:hover, .word-detail-actions .detail-internet-action:focus-visible { color: var(--examples-link); background: color-mix(in oklch, var(--examples-link) 14%, transparent); border-color: color-mix(in oklch, var(--examples-link) 70%, transparent); }
+/* Grid Web and detail Web search actions share the external-link token.
+   The extra action may wrap at the one-column floor, never squeeze its icon into text. */
+.library-page .word-card .card-labelled-actions:has(.detail-internet-action) { flex-wrap: wrap; }
+.library-page .word-card .card-labelled-actions:has(.detail-internet-action) > [data-ui-button] { flex-shrink: 0; }
+.word-detail-actions .detail-bookmark-action { width: 40px; padding-inline: 0; flex: none; }
+:is(.word-detail-actions, .word-card-bottom) .detail-internet-action { color: var(--examples-link); border-color: color-mix(in oklch, var(--examples-link) 45%, transparent); }
+:is(.word-detail-actions, .word-card-bottom) .detail-internet-action:hover, :is(.word-detail-actions, .word-card-bottom) .detail-internet-action:focus-visible { color: var(--examples-link); background: color-mix(in oklch, var(--examples-link) 14%, transparent); border-color: color-mix(in oklch, var(--examples-link) 70%, transparent); }
 .library-list-view .examples-link.is-tile { width: 30px; height: 30px; margin-left: -8px; }
 .library-list-view .examples-link.is-tile svg { width: 18px; height: 18px; }
 .library-list-view .sound-chart-link.is-tile { width: 30px; height: 30px; margin-left: -8px; }

@@ -32,5 +32,6 @@ it('detail panels offer Trace, Recall and a Bookmark toggle for the exact form',
   screen.getByRole('button', { name: 'Bookmark ⺮' }).click();
   expect(toggle).toHaveBeenCalledTimes(1);
   rerender(<DetailRecordActions practice={{ character: '⺮' }} hanzi="⺮" bookmarked onBookmark={toggle}/>);
-  expect(screen.getByRole('button', { name: 'Remove bookmark ⺮' })).toHaveTextContent('Bookmarked');
+  screen.getByRole('button', { name: 'Remove bookmark ⺮' }).click();
+  expect(toggle).toHaveBeenCalledTimes(2);
 });

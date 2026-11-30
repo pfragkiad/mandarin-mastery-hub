@@ -468,3 +468,8 @@
 ## Tone changes matches Tone pairs
 - [x] Use the same floating, resizable detail window, tone header and expanded selected-word card for Tone changes.
 - [x] Verify rule navigation, exact-word selection and 一定 recording playback, Close to rules, 390px/1600px layout and resizing; 42 tests pass and preview build is clean.
+
+## Web action placement and labels
+- [x] Move purple grid web links into shared action rows; rename detail web/finder actions and make detail bookmarks icon-only.
+- [x] Update the corresponding Preferences label and explanation.
+- [x] Verify cards and preference behavior at wide and narrow widths; card action tests pass.

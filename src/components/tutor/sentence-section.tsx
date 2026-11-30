@@ -1,6 +1,5 @@
-import { useLayoutEffect, useRef, type ReactNode, type SyntheticEvent } from 'react';
-import { ArrowUpRight, Quote } from 'lucide-react';
-import { externalExampleSources } from '@/lib/external-examples';
+import { useLayoutEffect, useRef, type ReactNode } from 'react';
+import { Quote } from 'lucide-react';
 import { LessonHintsProvider, useLessonHints } from './lesson-hints';
 import { useWorkspace } from './workspace';
 import { ExampleSection, useExampleTab } from './example-tabs';
@@ -16,7 +15,7 @@ import { synchronizedRowStacks } from './use-side-fit';
  * recorded examples, or nothing. With no recorded example the section still shows
  * (tab/label + absent note). The shared examples drawer owns the tab heading;
  * all recorded examples remain in the bounded Show all scroller. The external
- * search ("Search on the internet") sits in the card's action row (DetailRecordActions),
+ * search ("Web search") sits in the card's action row (DetailRecordActions),
  * beside Trace/Recall/Bookmark, as a plain new-window link.
  */
 /** Shared measured section layout for phrase and idiom examples; content changes re-arm it. */
@@ -105,28 +104,6 @@ export function ExampleCardMeta({ identity, topic, link }: { identity?: ReactNod
  */
 export function MoreExamples({ examples, initialCount = 1 }: { examples: ReactNode[]; initialCount?: number }) {
   return <ExpandableCharacterGrid cards={examples} searchTexts={examples.map(exampleSearchText)} initialCount={initialCount} layout="list" label="All phrase examples"/>;
-}
-
-/** External-search icon shared by the cards' "Examples" button and the detail action row's
- *  "Search on the internet" link: the familiar up-right arrow that says "opens outside the app". */
-export function ExternalExamplesIcon() {
-  return <ArrowUpRight className="find-examples-icon" aria-hidden="true"/>;
-}
-
-/**
- * Card-face "examples" icon beside the pinyin speaker (Characters and Words cards only).
- * The card face is itself a <button>, so a real <a> would be invalid markup: like the
- * tile speaker and Sound chart link, this is a role="link" span that swallows activation
- * (the card neither opens nor reveals) and opens the external search in a new window.
- * Input: the exact hanzi searched.
- */
-export function TileExamplesLink({ hanzi }: { hanzi: string }) {
-  const source = externalExampleSources(hanzi)[0];
-  if (!source) return null;
-  const label = `Find example sentences for ${hanzi} on ${source.name} (opens in a new window)`;
-  const open = (event: SyntheticEvent) => { event.stopPropagation(); event.preventDefault(); window.open(source.url, '_blank', 'noopener,noreferrer'); };
-  return <span role="link" tabIndex={0} className="examples-link is-tile" aria-label={label} title={label}
-    onClick={open} onKeyDown={event => { if (event.key === 'Enter') open(event); }}><ExternalExamplesIcon/></span>;
 }
 
 /**
