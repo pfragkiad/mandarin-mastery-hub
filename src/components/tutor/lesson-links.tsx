@@ -17,8 +17,8 @@ import type { Word } from '@/lib/mandarin';
 export function CharacterLessonsSection({ recordId, hanzi }: { recordId: string; hanzi: string }) {
   const lessons = characterLessons(recordId, hanzi);
   if (!lessons.length) return null;
-  return <section className="glyph-usage-section lesson-links-section" aria-label="Lessons">
-    <h3 className="eyebrow"><BookText size={13} aria-hidden="true"/>LESSONS</h3>
+  return <section className="glyph-usage-section lesson-links-section" aria-label="In a lesson">
+    <h3 className="eyebrow"><BookText size={13} aria-hidden="true"/>IN A LESSON</h3>
     <ul className="lesson-links">{lessons.map(l => <li key={l.id}><Link to="/lessons/$lessonId" params={{ lessonId: l.id }} className="lesson-link" title={`Open lesson: ${l.title}`}>
       <BookText size={15} aria-hidden="true"/><span><strong>{l.title}</strong>{l.subtitle && <small>{l.subtitle}</small>}</span>
     </Link></li>)}</ul>
@@ -48,8 +48,8 @@ export const wordLessonCount = (word: Word) => wordLessons(word).length;
 export function WordLessonsSection({ word }: { word: Word }) {
   const lessons = wordLessons(word);
   if (!lessons.length) return null;
-  return <section className="glyph-usage-section lesson-links-section" aria-label="Lessons">
-    <h3 className="eyebrow"><BookText size={13} aria-hidden="true"/>LESSONS</h3>
+  return <section className="glyph-usage-section lesson-links-section" aria-label="In a lesson">
+    <h3 className="eyebrow"><BookText size={13} aria-hidden="true"/>IN A LESSON</h3>
     <ul className="lesson-links">{lessons.map(p => <li key={p.placement.id}><Link to="/lessons/$lessonId" params={{ lessonId: p.placement.lesson.id }} className="lesson-link" title={`Open lesson: ${p.placement.lesson.title}`}>
       <BookText size={15} aria-hidden="true"/><span><strong>{p.placement.lesson.title}</strong>{p.placement.lesson.subtitle && <small>{p.placement.lesson.subtitle}</small>}<small>{p.section.title} · Lesson {p.index} of {p.total}{p.introduced ? '' : ' · review'}</small></span>
     </Link></li>)}</ul>

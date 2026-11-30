@@ -269,9 +269,6 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
           : <><span className="pinyin">{row.pinyin}</span><GlyphReadingSpeaker spoken={row.spoken} reading={row.pinyin} variant="example"/></>)
         : showName ? <span className="pinyin">Name · {row.componentName}</span> : null;
       const glyphEl = <span lang="zh-CN" className={`lesson-hint-word-hanzi ${row.ink}`.trim()}>{row.glyph}</span>;
-      // With the word in the head, rank and stroke count (glyph facts, never word facts)
-      // move to the row of the record they were read from.
-      const rowFacts = wordLeads && row.id === hint?.id ? facts : '';
       const rowLabel = `Open the ${row.kind === 'Components' ? 'component' : row.kind === 'Radicals' ? 'radical' : 'character'} ${row.glyph}`;
       return <div key={row.id} className="lesson-hint-word">
         {/* One invisible link under the whole card keeps the card a single navigation target,
@@ -284,7 +281,6 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
           {glyphEl}{inlineReading}
         </span>
         {showMeaning && <span className="lesson-hint-word-meaning"><MeaningText text={row.meaning}/></span>}
-        {rowFacts && <span className="lesson-hint-facts">{rowFacts}</span>}
       </div>;
     })}
   </div>;

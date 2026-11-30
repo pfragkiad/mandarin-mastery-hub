@@ -4522,7 +4522,7 @@ a.lesson-word-link { text-decoration: none; }
 html[data-display-size='comfortable'] .lesson-hints-toggle.is-toolbar { height: 40px; }
 html[data-display-size='comfortable'] .lesson-hints-toggle.is-toolbar strong { font-size: var(--ui-control-size); }
 /* The quick card: a light, rounded floating card on the solid card surface (text behind never shows through). */
-.lesson-hint-card.lesson-hint-card { width: min(400px, calc(100vw - 24px)); padding: 0; border-radius: var(--form-radius); border: 1px solid color-mix(in oklab, var(--border) 80%, var(--primary) 20%); background: var(--card); box-shadow: var(--shadow-popover); outline: none; }
+.lesson-hint-card.lesson-hint-card { width: max-content; min-width: min(320px, calc(100vw - 24px)); max-width: min(480px, calc(100vw - 24px)); padding: 0; border-radius: var(--form-radius); border: 1px solid color-mix(in oklab, var(--border) 80%, var(--primary) 20%); background: var(--card); box-shadow: var(--shadow-popover); outline: none; }
 .lesson-hint-body { position: relative; display: flex; flex-direction: column; gap: 12px; padding: 16px 16px 14px; }
 .lesson-hint-close { position: absolute; top: 8px; right: 8px; width: 26px; height: 26px; display: grid; place-items: center; border-radius: 999px; border: 0; background: transparent; color: var(--muted-foreground); cursor: pointer; }
 .lesson-hint-close:hover, .lesson-hint-close:focus-visible { color: var(--foreground); background: color-mix(in oklch, var(--primary) 10%, transparent); outline: none; }
@@ -4913,6 +4913,32 @@ html[data-display-size='comfortable'] .word-card[data-card-foot-step] .word-card
    detail titles that reuse RadicalPill outside a measured library row. */
 .radical-pill-short { display: none; }
 .word-card .word-level-wrap[data-radical-short] .radical-pill-full { display: none; }
+
+/* Unified library card right side rail: prominent foreground top-right open arrow,
+   vertical indicator icons above, and the bookmark icon aligned at the bottom. */
+.word-card.has-side-rail { display: grid; grid-template-columns: minmax(0, 1fr) auto; }
+.word-card.has-side-rail > :not(.card-side-rail) { grid-column: 1; }
+.word-card.has-side-rail > .word-card-top { padding-right: 6px; }
+.word-card.has-side-rail > .word-open { padding-right: 6px; }
+.word-card.has-side-rail > .word-card-bottom { margin-right: 6px; }
+.card-side-rail { grid-column: 2; grid-row: 1 / -1; display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 8px; padding: var(--grid-card-edge-gap) 10px var(--grid-card-edge-gap) 0; }
+.card-side-rail-bottom { display: flex; flex-direction: column; align-items: center; gap: 8px; margin-top: auto; }
+.card-side-rail .catalog-card-indicators { display: flex; flex-direction: column; align-items: center; gap: 7px; margin: 0; min-height: 0; }
+.card-side-rail .catalog-card-indicators > span { display: grid; place-items: center; width: 22px; height: 18px; flex: none; }
+.card-open-arrow { width: 26px; height: 26px; padding: 0; color: var(--foreground); opacity: .9; }
+.card-open-arrow svg { width: 17px; height: 17px; stroke-width: 2.2; }
+.card-open-arrow:hover, .card-open-arrow:focus-visible { color: var(--foreground); opacity: 1; background: color-mix(in oklch, var(--foreground) 10%, transparent); }
+.card-rail-bookmark { width: 26px; height: 26px; padding: 0; color: var(--muted-foreground); }
+.card-rail-bookmark svg { width: 14px; height: 14px; }
+.card-rail-bookmark:hover, .card-rail-bookmark:focus-visible { color: var(--foreground); }
+html[data-display-size='comfortable'] .card-side-rail { padding-right: 14px; gap: 10px; }
+html[data-display-size='comfortable'] .card-side-rail-bottom { gap: 10px; }
+html[data-display-size='comfortable'] .card-side-rail .catalog-card-indicators { gap: 8px; }
+html[data-display-size='comfortable'] .card-side-rail .catalog-card-indicators > span { width: 28px; height: 20px; }
+html[data-display-size='comfortable'] .card-open-arrow { width: 32px; height: 32px; }
+html[data-display-size='comfortable'] .card-open-arrow svg { width: 20px; height: 20px; }
+html[data-display-size='comfortable'] .card-rail-bookmark { width: 32px; height: 32px; }
+html[data-display-size='comfortable'] .card-rail-bookmark svg { width: 18px; height: 18px; }
 .word-card .word-level-wrap[data-radical-short] .radical-pill-short { display: inline; }
 
 /* Comfortable libraries (Glyphs, Words, Phrases): from 700px up, two cards per row, and a

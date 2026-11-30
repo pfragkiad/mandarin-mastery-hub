@@ -1,5 +1,5 @@
 import { ArrowUpRight, Bookmark, PenLine } from 'lucide-react';
-import { DetailsIcon, ExpertPracticeIcon, PracticeIcon } from './practice-icons';
+import { ExpertPracticeIcon, PracticeIcon } from './practice-icons';
 import { Link } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
 import type { PracticeMode } from '@/lib/practice-mode';
@@ -65,37 +65,48 @@ export function TileBookmark({ hanzi, bookmarked, onBookmark }: { hanzi: string;
 }
 
 /**
- * Card footer shared by Glyphs and Vocabulary cards.
- * - Compact: icon actions (Details only in Hide modes, Trace, Recall) left-aligned,
- *   with the bookmark as a separate icon pushed to the row's right end.
- * - Comfortable (`comfortable`): one row of labelled Details / Trace / Recall buttons,
- *   the same trio as Start's random cards (shared .daily-hero-actions), then the bookmark
- *   as an unlabelled icon button at the row's right end, as tall as the labelled buttons.
- *   Recall and the bookmark share one non-wrapping group, so a narrow card wraps as
- *   "Details Trace / Recall … bookmark" and never leaves the bookmark alone on a line.
- *   Both modes keep the bookmark at the far right so its spot is predictable. Details uses
- *   `onDetails` when the card is in a Hide mode, otherwise `onOpen` (the face's own open).
+ * Right-hand vertical rail shared by Glyphs and Vocabulary library cards:
+ * - Top: prominent foreground (white in dark mode) up-right arrow to open details.
+ * - Bottom: optional vertical stack of source/lesson/phrase indicator icons, directly above
+ *   and aligned with the bookmark toggle at the bottom corner.
  */
-export function RecordCardFooter({ metadata, hanzi, bookmarked, onBookmark, practice, onDetails, comfortable = false, onOpen, footerRef, internetSearch }: {
+export function CardSideRail({ hanzi, bookmarked, onBookmark, onOpenDetails, indicators }: {
+  hanzi: string;
+  bookmarked: boolean;
+  onBookmark: () => void;
+  onOpenDetails: () => void;
+  indicators?: ReactNode;
+}) {
+  return <div className="card-side-rail">
+    <Button variant="ghost" size="icon" className="card-open-arrow" title={`Open details for ${hanzi}`} aria-label={`Open details for ${hanzi}`} onClick={onOpenDetails}><ArrowUpRight aria-hidden="true"/></Button>
+    <div className="card-side-rail-bottom">
+      {indicators && <span className="catalog-card-indicators">{indicators}</span>}
+      <Button variant="ghost" size="icon" className="card-bookmark-action card-rail-bookmark" title={bookmarkHint(bookmarked)} aria-label={bookmarkLabel(bookmarked, hanzi)} aria-pressed={bookmarked} onClick={onBookmark}><Bookmark className={bookmarked ? 'bookmark-saved' : ''} aria-hidden="true"/></Button>
+    </div>
+  </div>;
+}
+
+/**
+ * Card footer shared by Glyphs and Vocabulary cards: Trace, Recall and optional Web actions.
+ * Library cards place the bookmark in CardSideRail (`hideBookmark`); Start's random cards
+ * keep the bookmark at the right end of this row.
+ */
+export function RecordCardFooter({ metadata, hanzi, bookmarked, onBookmark, practice, comfortable = false, footerRef, internetSearch, hideBookmark = false }: {
   internetSearch?: WebSearchSource | undefined;
   metadata: ReactNode;
   hanzi: string;
   bookmarked: boolean;
   onBookmark: () => void;
   practice?: PracticeSearch;
-  /** Hide modes only: opens the detail panel directly, without revealing the card first. */
-  onDetails?: () => void;
   comfortable?: boolean;
-  /** Comfortable only: what the card face does when no Hide mode applies (opens details). */
-  onOpen?: () => void;
   /** Library cards pass the row's ref so the button row can measure its own wrap (use-card-footer-fit.ts). */
   footerRef?: RefObject<HTMLDivElement | null>;
+  /** True when the card renders CardSideRail, which owns the bookmark toggle. */
+  hideBookmark?: boolean;
 }) {
   const target = practice ?? { character: hanzi };
   if (comfortable) {
-    const openDetails = onDetails ?? onOpen;
     return <div className="word-card-bottom" ref={footerRef}><span>{metadata}</span><div className="daily-hero-actions card-labelled-actions">
-      {openDetails && <Button variant="outline" size="sm" className="card-details-action" title={`Open details for ${hanzi}`} aria-label={`Open details for ${hanzi}`} onClick={openDetails}><DetailsIcon aria-hidden="true"/>Details</Button>}
       <Button asChild variant="outline" size="sm" className="card-practice-action"><Link to="/strokes" search={{ ...target, mode: 'trace' }} title={`Trace ${hanzi}`} aria-label={`Trace ${hanzi}`}><PracticeIcon aria-hidden="true"/>Trace</Link></Button>
       {/* Recall and the bookmark wrap as one unit: when the row is too narrow, Recall moves
           down with the bookmark, so the bookmark never sits alone on a second line. */}
@@ -103,16 +114,15 @@ export function RecordCardFooter({ metadata, hanzi, bookmarked, onBookmark, prac
         <Button asChild variant="outline" size="sm" className="card-expert-action"><Link to="/strokes" search={{ ...target, mode: 'recall' }} title={`Recall ${hanzi}`} aria-label={`Recall ${hanzi}`}><ExpertPracticeIcon aria-hidden="true"/>Recall</Link></Button>
         {internetSearch && <WebSearchAction source={internetSearch} hanzi={hanzi}/>}
         {/* A plain toggle icon (no button frame), like every other bookmark; filled when saved. */}
-        <Button variant="ghost" size="sm" className="card-bookmark-action card-bookmark-icon" title={bookmarkHint(bookmarked)} aria-label={bookmarkLabel(bookmarked, hanzi)} aria-pressed={bookmarked} onClick={onBookmark}><Bookmark className={bookmarked ? 'bookmark-saved' : ''} aria-hidden="true"/></Button>
+        {!hideBookmark && <Button variant="ghost" size="sm" className="card-bookmark-action card-bookmark-icon" title={bookmarkHint(bookmarked)} aria-label={bookmarkLabel(bookmarked, hanzi)} aria-pressed={bookmarked} onClick={onBookmark}><Bookmark className={bookmarked ? 'bookmark-saved' : ''} aria-hidden="true"/></Button>}
       </span>
     </div></div>;
   }
   return <div className="word-card-bottom" ref={footerRef}><span>{metadata}</span><div className="word-actions card-footer-actions">
-    {onDetails && <Button variant="outline" size="sm" className="card-details-action" title={`Open details for ${hanzi}`} aria-label={`Open details for ${hanzi}`} onClick={onDetails}><DetailsIcon aria-hidden="true"/>Details</Button>}
     <Button asChild variant="outline" size="sm" className="card-practice-action"><Link to="/strokes" search={{ ...target, mode: 'trace' }} title={`Trace ${hanzi}`} aria-label={`Trace ${hanzi}`}><PracticeIcon aria-hidden="true"/>Trace</Link></Button>
     <Button asChild variant="outline" size="sm" className="card-expert-action"><Link to="/strokes" search={{ ...target, mode: 'recall' }} title={`Recall ${hanzi}`} aria-label={`Recall ${hanzi}`}><ExpertPracticeIcon aria-hidden="true"/>Recall</Link></Button>
     {internetSearch && <WebSearchAction source={internetSearch} hanzi={hanzi}/>}
-  </div><Button variant="ghost" size="icon" className="card-bookmark-action card-footer-bookmark" title={bookmarkHint(bookmarked)} aria-label={bookmarkLabel(bookmarked, hanzi)} aria-pressed={bookmarked} onClick={onBookmark}><Bookmark className={bookmarked ? 'bookmark-saved' : ''}/></Button></div>;
+  </div>{!hideBookmark && <Button variant="ghost" size="icon" className="card-bookmark-action card-footer-bookmark" title={bookmarkHint(bookmarked)} aria-label={bookmarkLabel(bookmarked, hanzi)} aria-pressed={bookmarked} onClick={onBookmark}><Bookmark className={bookmarked ? 'bookmark-saved' : ''}/></Button>}</div>;
 }
 
 /**
