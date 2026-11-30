@@ -1,3 +1,9 @@
+# Quick-card equal heights and wrapping
+- [x] Make every small card in one quick-card popup the same height.
+- [x] Keep translation beside pinyin + audio when it fits; move the whole text block below Hanzi otherwise through the shared detail-example policy.
+- [x] Left-align every label, Hanzi and facts line like the other small grid cards; verify 百 explicitly.
+- [x] All 22 focused tests pass; browser-verified 半 and 百 at desktop/390px, plus long 剂 stacking, with no overflow or page errors and a clean preview build.
+
 # Quick-card translations and form etymology markers
 - [x] Show one common quick-card heading translation only when every small card records exactly the same text; always retain each card's own pinyin and translation.
 - [x] Show the Characters grid etymology marker when any displayed script form owns exact-headword notes, including a Traditional-only entry.

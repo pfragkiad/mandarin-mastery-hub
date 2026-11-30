@@ -20,4 +20,9 @@ describe('universal detail example policy', () => {
   it('recognizes naturally wrapped facts as stacked', () => {
     expect(detailExampleShouldStack({ ...fits, below: true })).toBe(true);
   });
+  it('keeps a quick-card translation beside its reading only on that same single line', () => {
+    expect(detailExampleShouldStack({ ...fits, meaningLines: 1, maxMeaningLines: 1 })).toBe(false);
+    expect(detailExampleShouldStack({ ...fits, meaningLines: 2, maxMeaningLines: 1 })).toBe(true);
+    expect(detailExampleShouldStack({ ...fits, meaningLines: 1, maxMeaningLines: 1, meaningWrapped: true })).toBe(true);
+  });
 });

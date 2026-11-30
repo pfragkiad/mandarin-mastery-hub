@@ -14,6 +14,7 @@ import { GlyphReadingSpeaker, MultiReadingSpeakers, isMultiReading } from './rea
 import { ExamplePronunciation } from './example-pronunciation';
 import { MeaningText } from './meaning-text';
 import { UsageLabel } from './usage-label';
+import { DetailExampleReference } from './detail-example-reference';
 
 /**
  * Lesson character hints: every hanzi on a lesson page draws a thin ring on hover and,
@@ -229,55 +230,68 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
         {facts && <p className="lesson-hint-facts">{facts}</p>}
       </div>
     </div>
-    {word && !wordLeads && <div className="lesson-hint-word">
-      {/* The card's own navigation sits under the whole card, so the word's speaker is a
-          sibling control above it (styles.css .lesson-hint-word-target): listening to the
-          containing word never opens the Vocabulary card, and clicking anywhere else still does. */}
-      <Link to="/vocabulary" search={word.search} className="lesson-hint-word-target" title={`Open the word ${word.hanzi}`} aria-label={`Open the word ${word.hanzi}`} onClick={rememberReturn}/>
-      <span className="lesson-hint-word-label"><span>In the word</span>{word.hsk && <span className="word-hsk-id hsk-level-pill" title={word.hsk.title}>{word.hsk.label}</span>}</span>
-      {/* The card's navigation mark, top-right like every other small card's (see styles.css). */}
-      <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ArrowUpRight/></span>
-      <span className="lesson-hint-word-row">
-        <span lang="zh-CN" className={`lesson-hint-word-hanzi ${wordHanziInk}`.trim()}>{word.hanzi}</span><span className="pinyin">{word.pinyin}</span>
-        {word.pinyin && <ExamplePronunciation request={{ text: word.hanzi, reading: word.pinyin, audio: word.audio ?? null }} label={word.hanzi}/>}
-      </span>
-      {word.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={word.meaning}/></span>}
-    </div>}
-    {matchingWords.map(entry => {
-      const entryInk = wordInk({ hanzi: entry.hanzi }) === 'card-ink-radical' ? 'card-ink-radical' : '';
-      return <div key={entry.search.word} className="lesson-hint-word">
-        <Link to="/vocabulary" search={entry.search} className="lesson-hint-word-target" title={`Open the word ${entry.hanzi}`} aria-label={`Open the word ${entry.hanzi}`} onClick={rememberReturn}/>
-        <span className="lesson-hint-word-label"><span>As a word</span>{entry.hsk && <span className="word-hsk-id hsk-level-pill" title={entry.hsk.title}>{entry.hsk.label}</span>}</span>
-        <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ArrowUpRight/></span>
-        <span className="lesson-hint-word-row">
-          <span lang="zh-CN" className={`lesson-hint-word-hanzi ${entryInk}`.trim()}>{entry.hanzi}</span><span className="pinyin">{entry.pinyin}</span>
-          {entry.pinyin && <ExamplePronunciation request={{ text: entry.hanzi, reading: entry.pinyin, audio: entry.audio ?? null }} label={entry.hanzi}/>}
-        </span>
-        {entry.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={entry.meaning}/></span>}
-      </div>;
-    })}
-    {allHints.map(row => {
-      // Each kind row always carries its own recorded reading and translation, including
-      // exact repetitions of the word row. A pure component's recorded name replaces pinyin.
-      const inlineReading = row.pinyin
-        ? (isMultiReading(row.pinyin)
-          ? <MultiReadingSpeakers spoken={row.spoken} reading={row.pinyin} variant="example"/>
-          : <><span className="pinyin">{row.pinyin}</span><GlyphReadingSpeaker spoken={row.spoken} reading={row.pinyin} variant="example"/></>)
-        : row.componentName ? <span className="pinyin">Name · {row.componentName}</span> : null;
-      const glyphEl = <span lang="zh-CN" className={`lesson-hint-word-hanzi ${row.ink}`.trim()}>{row.glyph}</span>;
-      const rowLabel = `Open the ${row.kind === 'Components' ? 'component' : row.kind === 'Radicals' ? 'radical' : 'character'} ${row.glyph}`;
-      return <div key={row.id} className="lesson-hint-word">
-        {/* One invisible link under the whole card keeps the card a single navigation target,
-            so the speaker beside the pinyin is a sibling control, never a nested one. */}
-        <Link to="/characters" search={row.search} className="lesson-hint-word-target" title={rowLabel} aria-label={rowLabel} onClick={rememberReturn}/>
-        <span className="lesson-hint-word-label"><span>{kindLabel(row.kind)}</span>{row.rank != null && <UsageLabel rank={row.rank} kind={row.kind} compact/>}</span>
+    <div className="lesson-hint-records">
+      {word && !wordLeads && <DetailExampleReference className="lesson-hint-word">
+        {/* The card's own navigation sits under the whole card, so the word's speaker is a
+            sibling control above it (styles.css .lesson-hint-word-target): listening to the
+            containing word never opens the Vocabulary card, and clicking anywhere else still does. */}
+        <Link to="/vocabulary" search={word.search} className="lesson-hint-word-target" title={`Open the word ${word.hanzi}`} aria-label={`Open the word ${word.hanzi}`} onClick={rememberReturn}/>
+        <span className="lesson-hint-word-label"><span>In the word</span>{word.hsk && <span className="word-hsk-id hsk-level-pill" title={word.hsk.title}>{word.hsk.label}</span>}</span>
         {/* The card's navigation mark, top-right like every other small card's (see styles.css). */}
         <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ArrowUpRight/></span>
         <span className="lesson-hint-word-row">
-          {glyphEl}{inlineReading}
+          <span lang="zh-CN" className={`lesson-hint-word-hanzi ${wordHanziInk}`.trim()}>{word.hanzi}</span>
+          <span className="lesson-hint-word-facts">
+            <span className="lesson-hint-word-pronunciation"><span className="pinyin">{word.pinyin}</span>
+              {word.pinyin && <ExamplePronunciation request={{ text: word.hanzi, reading: word.pinyin, audio: word.audio ?? null }} label={word.hanzi}/>}
+            </span>
+            {word.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={word.meaning}/></span>}
+          </span>
         </span>
-        {row.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={row.meaning}/></span>}
-      </div>;
-    })}
+      </DetailExampleReference>}
+      {matchingWords.map(entry => {
+        const entryInk = wordInk({ hanzi: entry.hanzi }) === 'card-ink-radical' ? 'card-ink-radical' : '';
+        return <DetailExampleReference key={entry.search.word} className="lesson-hint-word">
+          <Link to="/vocabulary" search={entry.search} className="lesson-hint-word-target" title={`Open the word ${entry.hanzi}`} aria-label={`Open the word ${entry.hanzi}`} onClick={rememberReturn}/>
+          <span className="lesson-hint-word-label"><span>As a word</span>{entry.hsk && <span className="word-hsk-id hsk-level-pill" title={entry.hsk.title}>{entry.hsk.label}</span>}</span>
+          <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ArrowUpRight/></span>
+          <span className="lesson-hint-word-row">
+            <span lang="zh-CN" className={`lesson-hint-word-hanzi ${entryInk}`.trim()}>{entry.hanzi}</span>
+            <span className="lesson-hint-word-facts">
+              <span className="lesson-hint-word-pronunciation"><span className="pinyin">{entry.pinyin}</span>
+                {entry.pinyin && <ExamplePronunciation request={{ text: entry.hanzi, reading: entry.pinyin, audio: entry.audio ?? null }} label={entry.hanzi}/>}
+              </span>
+              {entry.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={entry.meaning}/></span>}
+            </span>
+          </span>
+        </DetailExampleReference>;
+      })}
+      {allHints.map(row => {
+        // Each kind row always carries its own recorded reading and translation, including
+        // exact repetitions of the word row. A pure component's recorded name replaces pinyin.
+        const inlineReading = row.pinyin
+          ? (isMultiReading(row.pinyin)
+            ? <MultiReadingSpeakers spoken={row.spoken} reading={row.pinyin} variant="example"/>
+            : <><span className="pinyin">{row.pinyin}</span><GlyphReadingSpeaker spoken={row.spoken} reading={row.pinyin} variant="example"/></>)
+          : row.componentName ? <span className="pinyin">Name · {row.componentName}</span> : null;
+        const glyphEl = <span lang="zh-CN" className={`lesson-hint-word-hanzi ${row.ink}`.trim()}>{row.glyph}</span>;
+        const rowLabel = `Open the ${row.kind === 'Components' ? 'component' : row.kind === 'Radicals' ? 'radical' : 'character'} ${row.glyph}`;
+        return <DetailExampleReference key={row.id} className="lesson-hint-word">
+          {/* One invisible link under the whole card keeps the card a single navigation target,
+              so the speaker beside the pinyin is a sibling control, never a nested one. */}
+          <Link to="/characters" search={row.search} className="lesson-hint-word-target" title={rowLabel} aria-label={rowLabel} onClick={rememberReturn}/>
+          <span className="lesson-hint-word-label"><span>{kindLabel(row.kind)}</span>{row.rank != null && <UsageLabel rank={row.rank} kind={row.kind} compact/>}</span>
+          {/* The card's navigation mark, top-right like every other small card's (see styles.css). */}
+          <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ArrowUpRight/></span>
+          <span className="lesson-hint-word-row">
+            {glyphEl}
+            <span className="lesson-hint-word-facts">
+              <span className="lesson-hint-word-pronunciation">{inlineReading}</span>
+              {row.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={row.meaning}/></span>}
+            </span>
+          </span>
+        </DetailExampleReference>;
+      })}
+    </div>
   </div>;
 }

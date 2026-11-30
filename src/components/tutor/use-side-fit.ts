@@ -161,7 +161,7 @@ function sharedObserver(): ResizeObserver | null {
  * holding glyph and word cards side by side, and they sync across it like library cards.
  */
 function gridOf(el: HTMLElement): Element {
-  return el.closest('.overview-discovery-row') ?? el.closest('.expandable-character-grid') ?? el.closest('.kangxi-identity-rows') ?? el.closest('.word-card')?.parentElement ?? el;
+  return el.closest('.overview-discovery-row') ?? el.closest('.expandable-character-grid') ?? el.closest('.kangxi-identity-rows') ?? el.closest('.lesson-hint-records') ?? el.closest('.word-card')?.parentElement ?? el;
 }
 
 function scheduleRow(card: FitCard) {
