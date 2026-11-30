@@ -1278,6 +1278,13 @@ html[data-display-size='comfortable'] .kangxi-identity-rows { margin-top: 8px; }
 .discovery-tile { border: 1px solid var(--border); border-radius: var(--form-radius); background: var(--card); padding: 14px 16px; min-width: 0; display: grid; grid-row: span 5; grid-template-rows: subgrid; row-gap: 8px; }
 .discovery-tile-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .discovery-tile-top > button { width: 28px; height: 28px; flex-shrink: 0; }
+/* Start card header: the section link and its shuffle lead the left side, and the shared
+   open-details arrow (.card-open-arrow, --record-arrow-ink) sits in the card's top-right corner
+   at the library card's own size — never the discovery row's larger button box. */
+.discovery-card-top { justify-content: flex-start; }
+.discovery-card-top > .card-open-arrow { margin-left: auto; width: 26px; height: 26px; padding: 0; }
+html[data-display-size='comfortable'] .discovery-card-top > .card-open-arrow { width: 32px; height: 32px; }
+html[data-display-size='comfortable'] .discovery-card-top > .card-open-arrow svg { width: 20px; height: 20px; }
 .discovery-tile-heading { display: flex; align-items: center; gap: 10px; min-width: 0; color: var(--foreground); }
 .discovery-tile-heading .stat-icon { width: 34px; height: 34px; font-size: 20px; transition: background-color .2s ease, transform .2s ease; }
 /* Start random cards wear the sidebar's section icons (section-icons.ts); size the
@@ -4125,8 +4132,11 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-radical.
   .discovery-row-syllable { font-family: var(--font-display); }
   .discovery-row-hanzi:is(.is-traditional,.card-ink-radical,.card-ink-character,.card-ink-component) { color: var(--card-ink); }
   .discovery-row-pick-text { display: flex; align-items: center; flex: 0 0 auto; max-width: 100%; min-height: var(--pick-h); }
-  :is(html, html[data-display-size]) .overview-discovery-row .discovery-tile-top > button:not(.discovery-row-toggle) { position: relative; width: 44px; height: 44px; border: 1px solid var(--border); border-radius: 50%; }
-  :is(html, html[data-display-size]) .overview-discovery-row .discovery-tile-top > button:not(.discovery-row-toggle) svg { width: 18px; height: 18px; }
+  :is(html, html[data-display-size]) .overview-discovery-row .discovery-tile-top > button:not(.discovery-row-toggle):not(.card-open-arrow) { position: relative; width: 44px; height: 44px; border: 1px solid var(--border); border-radius: 50%; }
+  :is(html, html[data-display-size]) .overview-discovery-row .discovery-tile-top > button:not(.discovery-row-toggle):not(.card-open-arrow) svg { width: 18px; height: 18px; }
+  /* The open-details arrow keeps its own square ghost look on phone rows: no circle border,
+     and a box a little larger than the desktop card's so it stays an easy target. */
+  :is(html, html[data-display-size]) .overview-discovery-row .discovery-card-top > .card-open-arrow { width: 34px; height: 34px; }
   /* The closed-row listen button (Preferences → Start random rows → Pinyin + audio) sits right after the pinyin. */
   .discovery-row-audio { display: inline-flex; flex-shrink: 0; pointer-events: auto; }
   :is(html, html[data-display-size]) .overview-discovery-row .discovery-row-audio > button { width: 28px; height: 28px; }
@@ -4160,8 +4170,9 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-radical.
   html[data-display-size='comfortable'] .discovery-row-name > strong { font-size: 19px; }
   html[data-display-size='comfortable'] .discovery-row-name > span { font-size: var(--ui-label-size); }
   html[data-display-size='comfortable'] .discovery-row-pick { --pick-h: 32px; --pick-hanzi: 24px; font-size: 16px; }
-  html[data-display-size='comfortable'] .overview-discovery-row .discovery-tile-top > button:not(.discovery-row-toggle) { width: 50px; height: 50px; }
-  html[data-display-size='comfortable'] .overview-discovery-row .discovery-tile-top > button:not(.discovery-row-toggle) svg { width: 20px; height: 20px; }
+  html[data-display-size='comfortable'] .overview-discovery-row .discovery-tile-top > button:not(.discovery-row-toggle):not(.card-open-arrow) { width: 50px; height: 50px; }
+  html[data-display-size='comfortable'] .overview-discovery-row .discovery-tile-top > button:not(.discovery-row-toggle):not(.card-open-arrow) svg { width: 20px; height: 20px; }
+  html[data-display-size='comfortable'] .overview-discovery-row .discovery-card-top > .card-open-arrow { width: 40px; height: 40px; }
   html[data-display-size='comfortable'] .discovery-row-chevron { width: 20px; height: 20px; }
   html[data-display-size='comfortable'] .overview-discovery-row .discovery-row-audio > button { width: 32px; height: 32px; }
   html[data-display-size='comfortable'] .overview-discovery-row .discovery-row-audio > button svg { width: 18px; height: 18px; }
@@ -4961,8 +4972,9 @@ html[data-display-size='comfortable'] .card-rail-bookmark svg { width: 18px; hei
    Wider screens (>700px): each Start card IS a Glyphs/Words/Phrases grid card (CatalogTile /
    WordCard inside the same .library-page + grid wrappers), so body, side fit, footer buttons,
    wrapping and bookmark placement follow the library rules in both display sizes. Only the
-   header differs: the section link + shuffle row (.discovery-card-top) replaces the rank/pill
-   row, with the library top row's own padding. The wrappers become one-card grids that fill
+   header differs: the section link + shuffle lead the left and the shared open-details arrow
+   (.card-open-arrow) sits at the right end (.discovery-card-top), replacing the rank/pill row,
+   with the library top row's own padding. The wrappers become one-card grids that fill
    their Start grid cell, and the card stretches so footers line up across a row.
    Phones (≤700px): the card flattens to just that header row (the collapsible Start row) and the
    section's .discovery-tile-body shows the open row's detail, as before. */

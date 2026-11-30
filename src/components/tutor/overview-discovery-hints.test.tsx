@@ -41,3 +41,20 @@ describe('Start grid character hints', () => {
     expect(row?.querySelector('.hsk-level-pill')?.textContent).toBe('HSK L1/#147');
   });
 });
+
+describe('Start card header navigation', () => {
+  it('keeps the shuffle beside the section link and puts the shared open-details arrow at the right end', () => {
+    render(<DiscoveryTile category="word"/>);
+    const top = document.querySelector<HTMLElement>('.discovery-card-top');
+    const shuffle = screen.getByRole('button', { name: 'Show another random word' });
+    const arrow = screen.getByRole('button', { name: 'Open details for 你好' });
+    expect(top).not.toBeNull();
+    const buttons = Array.from(top!.querySelectorAll<HTMLElement>('button'));
+    // The shuffle leads the row next to its section link; the arrow is the header's last control.
+    expect(buttons.indexOf(shuffle)).toBeLessThan(buttons.indexOf(arrow));
+    expect(buttons.indexOf(arrow)).toBe(buttons.length - 1);
+    expect(arrow.className).toContain('card-open-arrow');
+    fireEvent.click(arrow);
+    expect(navigate).toHaveBeenCalled();
+  });
+});

@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { Link } from '@tanstack/react-router';
-import { ChevronRight, Shuffle, Volume2 } from 'lucide-react';
+import { ArrowUpRight, ChevronRight, Shuffle, Volume2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { DetailsIcon } from './practice-icons';
 import { useWorkspace } from './workspace';
@@ -66,6 +66,11 @@ export function SoundDiscoveryTile({ open = false, onToggle = () => {} }: { open
         <span>{count === null ? '—' : count.toLocaleString('en-US')}</span>
       </span>
     </Link>
+    {/* The shuffle leads the row beside its section link, which keeps the card's top-right
+        corner free for the shared open-details arrow. */}
+    <Button variant="ghost" size="icon" className="discovery-shuffle" title="Show another random sound" aria-label="Show another random sound" onClick={shuffle} disabled={!syllable}>
+      <Shuffle />
+    </Button>
     <DiscoveryRowToggle open={open} onToggle={onToggle} controls="discovery-body-sound" icon={<Volume2/>} label="Sounds" count={count}
       pick={syllable ? <span className="discovery-row-syllable">{syllable.base}</span> : failed ? 'Sounds could not load' : 'Loading sounds…'}
       line={syllable && !lineTones ? <span className="discovery-row-meaning">{countText}</span> : undefined}
@@ -73,9 +78,9 @@ export function SoundDiscoveryTile({ open = false, onToggle = () => {} }: { open
         <Button variant="ghost" size="icon" aria-label={`Play every recorded tone of ${syllable.base}`} title="Play all tones · Recording" tabIndex={lineTones ? undefined : -1} onClick={player.sequencing ? player.stop : playAll}><Volume2/></Button>
         {toneButtons('discovery-sound-tone')}
       </span> : undefined}/>
-    <Button variant="ghost" size="icon" title="Show another random sound" aria-label="Show another random sound" onClick={shuffle} disabled={!syllable}>
-      <Shuffle />
-    </Button>
+    {/* Top-right navigation arrow: the shared .card-open-arrow ink, opening this syllable in the
+        Sound chart exactly like the library cards' open-details arrow. */}
+    {syllable ? <Button asChild variant="ghost" size="icon" className="card-open-arrow"><Link to="/pinyin" search={{ s: syllable.base }} title={`Open ${syllable.base} in the sound chart`} aria-label={`Open ${syllable.base} in the sound chart`}><ArrowUpRight aria-hidden="true"/></Link></Button> : null}
     <DiscoveryRowChevron/>
   </div>
   );

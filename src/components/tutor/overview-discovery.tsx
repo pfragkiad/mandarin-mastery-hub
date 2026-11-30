@@ -5,7 +5,7 @@ import { CatalogTile } from './characters-page';
 import { WordCard } from './word-card';
 import { LessonHintsProvider } from './lesson-hints';
 import { openDetailsHint } from '@/lib/tile-hints';
-import { Bookmark, ChevronDown, ChevronRight, Shuffle, Volume2 } from 'lucide-react';
+import { ArrowUpRight, Bookmark, ChevronDown, ChevronRight, Shuffle, Volume2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useWorkspace } from './workspace';
 import { isVocabularyLoaded, vocabularyKind, type Word } from '@/lib/mandarin';
@@ -216,9 +216,15 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
   const rowPinyin = rowLine === 'pinyin' && preferences.pinyin && pinyin !== '—';
 
   // Wider screens: the exact Glyphs/Vocabulary grid card (body, footer, fit rules) inside the same
-  // library wrappers the grids use, with this row (section link, phone toggle, shuffle) as its
-  // header instead of the rank/pill row. Phones (≤700px) flatten the card to just this row and
-  // show .discovery-tile-body as the open row's detail (styles.css "Start random rows").
+  // library wrappers the grids use, with this row (section link + shuffle on the left, shared
+  // open-details arrow on the right) as its header instead of the rank/pill row. Phones (≤700px)
+  // flatten the card to just this row and show .discovery-tile-body as the open row's detail
+  // (styles.css "Start random rows").
+  const comfortable = preferences.libraryView === 'list';
+  const openRecord = () => {
+    if (word) void navigate({ to: '/vocabulary', search: overviewWordDestination(word) });
+    else if (entry) void navigate({ to: '/characters', search: overviewCharacterDestination(entry, entries, preferences.includeTraditional, category as LibraryKind) });
+  };
   const header = (
   <div className="discovery-tile-top discovery-card-top">
     <Link to={browseTo} search={browseSearch} className="discovery-tile-heading" title={`Browse ${meta.label.toLowerCase()}`} aria-label={`Browse ${meta.label.toLowerCase()}`}>
@@ -228,21 +234,21 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
         <span>{count === null ? '—' : count.toLocaleString('en-US')}</span>
       </span>
     </Link>
+    {/* The shuffle leads the row beside its section link, which keeps the card's top-right
+        corner free for the shared open-details arrow. */}
+    <Button variant="ghost" size="icon" className="discovery-shuffle" title={`Show another random ${meta.label.toLowerCase().replace(/s$/, '')}`} aria-label={`Show another random ${meta.label.toLowerCase().replace(/s$/, '')}`} onClick={shuffle} disabled={!record}>
+      <Shuffle />
+    </Button>
     <DiscoveryRowToggle open={open} onToggle={onToggle} controls={bodyId} icon={<meta.icon/>} label={meta.label} count={count}
       pick={record ? <span lang="zh-CN" className={`discovery-row-hanzi${ink ? ` ${ink}` : ''}`} style={{ '--pick-chars': Array.from(hanzi ?? '').length || 1 } as React.CSSProperties}>{hanzi}</span> : `Loading ${meta.label.toLowerCase()}…`}
       line={record ? (rowPinyin ? <span className="discovery-row-meaning discovery-row-pinyin">{pinyin}</span> : preferences.meaning && <span className="discovery-row-meaning">{readingSplit ? <InlineReadingMeanings items={readingSplit}/> : meaning}</span>) : undefined}
       lineAction={rowPinyin && record ? <span className="discovery-row-audio"><DiscoveryAudio word={word} entry={entry} slow={preferences.slow} onError={setAudioError}/></span> : undefined}/>
-    <Button variant="ghost" size="icon" title={`Show another random ${meta.label.toLowerCase().replace(/s$/, '')}`} aria-label={`Show another random ${meta.label.toLowerCase().replace(/s$/, '')}`} onClick={shuffle} disabled={!record}>
-      <Shuffle />
-    </Button>
+    {/* Top-right navigation arrow: the shared .card-open-arrow ink (styles.css), opening this
+        record's details exactly like the library card rail's arrow. */}
+    {record && hanzi ? <Button variant="ghost" size="icon" className="card-open-arrow" title={`Open details for ${hanzi}`} aria-label={`Open details for ${hanzi}`} onClick={openRecord}><ArrowUpRight aria-hidden="true"/></Button> : null}
     <DiscoveryRowChevron/>
   </div>
   );
-  const comfortable = preferences.libraryView === 'list';
-  const openRecord = () => {
-    if (word) void navigate({ to: '/vocabulary', search: overviewWordDestination(word) });
-    else if (entry) void navigate({ to: '/characters', search: overviewCharacterDestination(entry, entries, preferences.includeTraditional, category as LibraryKind) });
-  };
 
   return (
     <section className={`discovery-tile${open ? ' is-open' : ''}`} aria-label={`${meta.label}: ${count ?? '…'} records`}>

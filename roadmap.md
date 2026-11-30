@@ -1,3 +1,7 @@
+# Start card header arrow
+- [x] Put the shared open-details arrow in every Start card's top-right corner and move the shuffle beside its section link on the left.
+- [x] Compact/Comfortable desktop and phone rows verified: arrow 26px/32px at the card's right edge (13px/21px in), shuffle 44px at the row's far left on phones, row toggle still opens, no overflow and no page errors; 8 focused tests pass.
+
 # Show all wait cursor
 - [x] Share one wait-cursor policy so the "Show all …" skeleton spells show the hourglass, and reuse it in the filter forms.
 - [x] Hook and grid tests pass; live preview showed `cursor: wait` while the placeholder was on screen and `auto` after the list mounted, with no page errors.
