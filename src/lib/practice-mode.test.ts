@@ -9,7 +9,7 @@ describe('practice modes', () => {
     expect(practiceMode('other')).toBe('trace');
     expect(practiceMode('watch')).toBe('trace');
   });
-  it('Recall never supplies an outline or automatic quiz hint', () => {
-    expect(practiceModeOptions('recall')).toEqual({ showOutline: false, showHintAfterMisses: false, highlightOnComplete: false });
+  it('Recall hides the outline and shows a hint after 3 failed attempts', () => {
+    expect(practiceModeOptions('recall')).toEqual({ showOutline: false, showHintAfterMisses: 3, highlightOnComplete: false });
   });
 });

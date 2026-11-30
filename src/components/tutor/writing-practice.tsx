@@ -790,7 +790,7 @@ export function WritingPractice({ decomposition = null, character, onStrokeCount
         if (animationRun.current !== run) return;
         speakStrokeName(strokeNum);
         tracePos.current = strokeNum + 1;
-        const score = strokeScore(mistakesOnStroke);
+        const score = strokeScore(mistakesOnStroke, mode);
         setScores(prev => { const next = [...prev]; next[strokeNum] = score; return next; });
         setMistakes(prev => { const next = [...prev]; next[strokeNum] = mistakesOnStroke; return next; });
         setActiveStroke(strokeNum + 1 < strokes.length ? strokeNum + 1 : null);

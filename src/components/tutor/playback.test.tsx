@@ -147,7 +147,7 @@ it.each(['trace', 'recall'] as const)('global Reset restarts %s with cleared sco
   act(() => fake.quiz.mock.calls[0]?.[0].onCorrectStroke({ strokeNum: 0, mistakesOnStroke: 2 }));
   fireEvent.click(screen.getByRole('button', { name: 'Reset character' }));
   expect(fake.quiz).toHaveBeenCalledTimes(2);
-  expect(fake.quiz.mock.calls[1]?.[0].showHintAfterMisses).toBe(mode === 'recall' ? false : 2);
+  expect(fake.quiz.mock.calls[1]?.[0].showHintAfterMisses).toBe(mode === 'recall' ? 3 : 2);
 });
 
 it.each(['trace', 'recall'] as const)('a completed %s round keeps the drawing and re-arms only on the next drag', async mode => {
@@ -173,7 +173,7 @@ it.each(['trace', 'recall'] as const)('single-stroke Reset restarts %s practice'
   await waitFor(() => expect(fake.quiz).toHaveBeenCalledTimes(1));
   fireEvent.click(screen.getByRole('button', { name: 'Reset stroke' }));
   expect(fake.quiz).toHaveBeenCalledTimes(2);
-  expect(fake.quiz.mock.calls[1]?.[0].showHintAfterMisses).toBe(mode === 'recall' ? false : 2);
+  expect(fake.quiz.mock.calls[1]?.[0].showHintAfterMisses).toBe(mode === 'recall' ? 3 : 2);
 });
 
 describe('matched practice stroke speech', () => {
@@ -221,12 +221,14 @@ describe('matched practice stroke speech', () => {
   });
 });
 
-it('Recall starts without outline, component overlays or automatic hints', async () => {
+it('Recall starts without outline or component overlays, shows a hint after 3 misses, and grades that stroke 0%', async () => {
   const { container } = render(<WritingPractice character="我" mode="recall" component={{ glyph: '扌', path: [0], strokeIndices: [0, 1], noncontiguous: false, standaloneFit: 'fits-current-geometry-guards', standaloneReuseAllowed: true }}/>);
   await waitFor(() => expect(fake.quiz).toHaveBeenCalled());
   expect(fake.hideOutline).toHaveBeenCalledWith({ duration: 0 });
-  expect(fake.quiz.mock.calls[0]?.[0].showHintAfterMisses).toBe(false);
+  expect(fake.quiz.mock.calls[0]?.[0].showHintAfterMisses).toBe(3);
   expect(container.querySelector('.component-stroke-overlay')).toBeNull();
+  act(() => fake.quiz.mock.calls[0]?.[0].onCorrectStroke({ strokeNum: 0, mistakesOnStroke: 3 }));
+  expect(screen.getByText(/Stroke 1:/)).toHaveTextContent('Stroke 1: 0% accuracy.');
   const guide = container.querySelector('.stroke-guide');
   expect(guide).not.toBeNull();
   // Recall starts with the drawer collapsed, even though Strokes was open in Trace.
