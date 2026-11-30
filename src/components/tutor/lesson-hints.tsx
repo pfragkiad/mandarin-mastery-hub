@@ -4,7 +4,7 @@ import { Link, useLocation } from '@tanstack/react-router';
 import { ArrowUpRight, X } from 'lucide-react';
 import { Popover, PopoverAnchor, PopoverContent } from '@/components/ui/popover';
 import { detailTrail, historyEntry } from '@/lib/detail-trail';
-import { commonHintTranslation, lessonGlyphHint, lessonGlyphHintById, lessonGlyphHints } from '@/lib/lesson-hints';
+import { lessonGlyphHint, lessonGlyphHintById, lessonGlyphHints } from '@/lib/lesson-hints';
 import { vocabularyKind, type Word } from '@/lib/mandarin';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { wordInk } from '@/lib/card-ink';
@@ -150,8 +150,9 @@ export function HintGlyphs({ text, focusable = true, wordHanzi }: { text: string
  *  never beside the speaker: the arrow is decoration under the card link, so the speaker
  *  stays the only control inside the card.
  *  Every small card shows its own recorded pinyin and translation, even when another card
- *  repeats them. Only an exact, non-empty translation shared by every small card also appears
- *  once in the popup heading (commonHintTranslation); no normalized or partial match qualifies.
+ *  repeats them. The heading never repeats a translation (owner rule 2026-11-30): the cards
+ *  below are the only place a meaning appears, so the head carries the reading, pills and
+ *  stroke count only.
  *  A one-character word (我) is the head entry itself; glyph rank/strokes sit on their own row. */
 function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | null; onClose: () => void }) {
   const { preferences, catalogVersion, ensureVocabulary } = useWorkspace();
@@ -195,13 +196,6 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
   // "In the word" row, since the head then describes a different record than the word.
   const wordLeads = word != null && Array.from(word.hanzi).length === 1 && word.hanzi === glyph;
   const headInk = wordLeads && wordHanziInk ? wordHanziInk : hint?.ink ?? '';
-  // The heading repeats a translation only when every small card below has exactly the
-  // same non-empty recorded string. The cards themselves always retain their own text.
-  const sharedMeaning = commonHintTranslation([
-    ...(!wordLeads && word ? [word.meaning] : []),
-    ...matchingWords.map(entry => entry.meaning),
-    ...allHints.map(row => row.meaning),
-  ]);
   return <div className="lesson-hint-body">
     <button type="button" className="lesson-hint-close" aria-label="Close" onClick={onClose}><X size={14} aria-hidden="true"/></button>
     <div className="lesson-hint-head">
@@ -226,7 +220,6 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
             : <span className="lesson-hint-pinyin"><span className="pinyin">{hint.pinyin}</span><GlyphReadingSpeaker spoken={hint.spoken} reading={hint.pinyin} variant="example"/></span>)
             : hint?.componentName ? <span className="lesson-hint-pinyin"><span className="pinyin">Name · {hint.componentName}</span></span> : null}
         {!hint && <p className="lesson-hint-meaning is-absent">{catalogVersion ? 'No Glyphs card for this character yet.' : 'Loading…'}</p>}
-        {sharedMeaning && <p className="lesson-hint-meaning lesson-hint-common-meaning"><MeaningText text={sharedMeaning}/></p>}
         {facts && <p className="lesson-hint-facts">{facts}</p>}
       </div>
     </div>

@@ -20,13 +20,6 @@ import type { CharacterScript } from './learning-preferences';
  * Unlike libraryDestination, no canonical-identity link or look-alike stands in, so the
  * card never shows another glyph's reading or meaning.
  */
-/** One shared popup-heading translation only when every displayed small card records the
- * exact same non-empty string. Missing text and even whitespace differences fail closed. */
-export function commonHintTranslation(meanings: readonly (string | null | undefined)[]): string | null {
-  const first = meanings[0];
-  return first && meanings.every(meaning => meaning === first) ? first : null;
-}
-
 export type LessonGlyphHint = {
   glyph: string; kind: LibraryKind; id: string;
   /** Lexical reading(s) as recorded ("gān / gàn" keeps its separator); '' when none. */

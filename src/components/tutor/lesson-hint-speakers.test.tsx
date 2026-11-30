@@ -64,9 +64,12 @@ function wordRow(card: HTMLElement, label: string) {
 afterEach(cleanup);
 
 describe('quick-card speakers', () => {
-  it('shares 半’s exact translation in the heading and keeps pinyin plus translation on every small card', () => {
+  // Owner rule (2026-11-30): the heading never repeats a translation, even when every
+  // small card below records the exact same text — the cards are the only meaning line.
+  it('keeps pinyin plus translation on every small card and shows no translation in the heading', () => {
     const card = openPopupFor('半', '半');
-    expect(card.querySelector('.lesson-hint-common-meaning')?.textContent).toBe('half');
+    expect(card.querySelector('.lesson-hint-common-meaning')).toBeNull();
+    expect(card.querySelector('.lesson-hint-head .lesson-hint-meaning')).toBeNull();
     const rows = Array.from(card.querySelectorAll<HTMLElement>('.lesson-hint-word'));
     expect(rows.map(row => row.querySelector('.lesson-hint-word-label > span:first-child')?.textContent)).toEqual(['As a word', 'As a character', 'As a component']);
     for (const row of rows) {
@@ -75,9 +78,10 @@ describe('quick-card speakers', () => {
     }
   });
 
-  it('does not add a shared heading when the small-card translations differ', () => {
+  it('keeps the heading translation-free when the small-card translations differ', () => {
     const card = openPopupFor('今');
     expect(card.querySelector('.lesson-hint-common-meaning')).toBeNull();
+    expect(card.querySelector('.lesson-hint-head .lesson-hint-meaning')).toBeNull();
   });
 
   it('puts a speaker beside every reading a small card prints', () => {
