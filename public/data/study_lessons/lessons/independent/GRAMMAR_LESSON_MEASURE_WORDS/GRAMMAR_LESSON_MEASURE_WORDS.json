@@ -1,0 +1,3020 @@
+{
+  "schema_version": "mandarin-general-lesson/3.4.0",
+  "lesson_id": "grammar-measure-words",
+  "lesson_type": "grammar",
+  "lesson": {
+    "title": "Mandarin Measure Words (量词)",
+    "subtitle": "245 essential to specialized classifiers and HSK 1–9 measurement units",
+    "description": "Learn to pair numbers and demonstratives with 245 Mandarin classifiers and measurement units across everyday, intermediate, and formal HSK 1–9 registers.",
+    "slug": "measure-words-liangci"
+  },
+  "classification": {
+    "primary_topic_id": "numbers-quantities",
+    "topic_ids": [
+      "numbers-quantities",
+      "grammar-functions"
+    ],
+    "tags": [
+      "measure-words",
+      "classifiers",
+      "quantities"
+    ],
+    "course_topic_refs": [],
+    "primary_subtopic_id": null,
+    "subtopic_ids": []
+  },
+  "learning_objectives": [
+    "Combine numerals and demonstratives with classifiers using 数字 + 量词 + 名词 and 两 vs. 二.",
+    "Distinguish high-frequency pairs such as 双 vs. 只, 次 vs. 遍, and 张 vs. 本 in context.",
+    "Reference all 245 practical classifiers and measurement units from P1 essential to P5 specialized and HSK 1–9 additions."
+  ],
+  "metadata": {
+    "status": "draft",
+    "template_version": "3.3.0",
+    "audience": "All HSK levels (Levels 1–6 reference)",
+    "language": "zh-CN",
+    "date_reviewed": null
+  },
+  "catalog_character_refs": {
+    "一": "Characters:一",
+    "万": "Characters:万",
+    "三": "Characters:三",
+    "上": "Characters:上",
+    "下": "Characters:下",
+    "不": "Characters:不",
+    "丛": "Characters:丛",
+    "东": "Characters:东",
+    "丝": "Characters:丝",
+    "两": "Characters:两",
+    "个": "Characters:个",
+    "串": "Characters:串",
+    "丸": "Characters:丸",
+    "乐": "Characters:乐",
+    "乘": "Characters:乘",
+    "也": "Characters:也",
+    "书": "Characters:书",
+    "买": "Characters:买",
+    "了": "Characters:了",
+    "事": "Characters:事",
+    "二": "Characters:二",
+    "五": "Characters:五",
+    "井": "Characters:井",
+    "些": "Characters:些",
+    "亩": "Characters:亩",
+    "京": "Characters:京",
+    "人": "Characters:人",
+    "从": "Characters:从",
+    "他": "Characters:他",
+    "们": "Characters:们",
+    "件": "Characters:件",
+    "任": "Characters:任",
+    "份": "Characters:份",
+    "伙": "Characters:伙",
+    "会": "Characters:会",
+    "伞": "Characters:伞",
+    "位": "Characters:位",
+    "住": "Characters:住",
+    "体": "Characters:体",
+    "佛": "Characters:佛",
+    "你": "Characters:你",
+    "例": "Characters:例",
+    "信": "Characters:信",
+    "俩": "Characters:俩",
+    "倆": "Characters:倆",
+    "個": "Characters:個",
+    "倍": "Characters:倍",
+    "像": "Characters:像",
+    "元": "Characters:元",
+    "光": "Characters:光",
+    "克": "Characters:克",
+    "兩": "Characters:兩",
+    "八": "Characters:八",
+    "公": "Characters:公",
+    "共": "Characters:共",
+    "兵": "Characters:兵",
+    "具": "Characters:具",
+    "内": "Characters:内",
+    "冊": "Characters:冊",
+    "册": "Characters:册",
+    "再": "Characters:再",
+    "几": "Characters:几",
+    "刀": "Characters:刀",
+    "分": "Characters:分",
+    "列": "Characters:列",
+    "则": "Characters:则",
+    "别": "Characters:别",
+    "到": "Characters:到",
+    "刻": "Characters:刻",
+    "剂": "Characters:剂",
+    "則": "Characters:則",
+    "剑": "Characters:剑",
+    "剧": "Characters:剧",
+    "副": "Characters:副",
+    "劑": "Characters:劑",
+    "力": "Characters:力",
+    "务": "Characters:务",
+    "努": "Characters:努",
+    "勺": "Characters:勺",
+    "包": "Characters:包",
+    "北": "Characters:北",
+    "匹": "Characters:匹",
+    "医": "Characters:医",
+    "十": "Characters:十",
+    "千": "Characters:千",
+    "升": "Characters:升",
+    "单": "Characters:单",
+    "卷": "Characters:卷",
+    "厅": "Characters:厅",
+    "厘": "Characters:厘",
+    "厢": "Characters:厢",
+    "去": "Characters:去",
+    "友": "Characters:友",
+    "双": "Characters:双",
+    "发": "Characters:发",
+    "叠": "Characters:叠",
+    "叢": "Characters:叢",
+    "口": "Characters:口",
+    "句": "Characters:句",
+    "只": "Characters:只",
+    "可": "Characters:可",
+    "台": "Characters:台",
+    "号": "Characters:号",
+    "司": "Characters:司",
+    "名": "Characters:名",
+    "吗": "Characters:吗",
+    "吨": "Characters:吨",
+    "员": "Characters:员",
+    "周": "Characters:周",
+    "味": "Characters:味",
+    "和": "Characters:和",
+    "咱": "Characters:咱",
+    "員": "Characters:員",
+    "喝": "Characters:喝",
+    "單": "Characters:單",
+    "噸": "Characters:噸",
+    "回": "Characters:回",
+    "团": "Characters:团",
+    "图": "Characters:图",
+    "團": "Characters:團",
+    "土": "Characters:土",
+    "在": "Characters:在",
+    "地": "Characters:地",
+    "场": "Characters:场",
+    "块": "Characters:块",
+    "堂": "Characters:堂",
+    "堆": "Characters:堆",
+    "場": "Characters:場",
+    "堵": "Characters:堵",
+    "塊": "Characters:塊",
+    "墙": "Characters:墙",
+    "士": "Characters:士",
+    "声": "Characters:声",
+    "壶": "Characters:壶",
+    "壺": "Characters:壺",
+    "夜": "Characters:夜",
+    "大": "Characters:大",
+    "天": "Characters:天",
+    "夫": "Characters:夫",
+    "头": "Characters:头",
+    "套": "Characters:套",
+    "奥": "Characters:奥",
+    "奶": "Characters:奶",
+    "好": "Characters:好",
+    "妻": "Characters:妻",
+    "子": "Characters:子",
+    "孔": "Characters:孔",
+    "字": "Characters:字",
+    "学": "Characters:学",
+    "孩": "Characters:孩",
+    "宗": "Characters:宗",
+    "客": "Characters:客",
+    "家": "Characters:家",
+    "容": "Characters:容",
+    "寸": "Characters:寸",
+    "对": "Characters:对",
+    "封": "Characters:封",
+    "将": "Characters:将",
+    "尊": "Characters:尊",
+    "對": "Characters:對",
+    "小": "Characters:小",
+    "尸": "Characters:尸",
+    "尺": "Characters:尺",
+    "尾": "Characters:尾",
+    "尿": "Characters:尿",
+    "局": "Characters:局",
+    "层": "Characters:层",
+    "屆": "Characters:屆",
+    "届": "Characters:届",
+    "層": "Characters:層",
+    "山": "Characters:山",
+    "岁": "Characters:岁",
+    "峰": "Characters:峰",
+    "币": "Characters:币",
+    "布": "Characters:布",
+    "师": "Characters:师",
+    "希": "Characters:希",
+    "席": "Characters:席",
+    "帮": "Characters:帮",
+    "帽": "Characters:帽",
+    "幅": "Characters:幅",
+    "幕": "Characters:幕",
+    "幢": "Characters:幢",
+    "幫": "Characters:幫",
+    "干": "Characters:干",
+    "平": "Characters:平",
+    "年": "Characters:年",
+    "床": "Characters:床",
+    "店": "Characters:店",
+    "度": "Characters:度",
+    "座": "Characters:座",
+    "张": "Characters:张",
+    "弯": "Characters:弯",
+    "張": "Characters:張",
+    "弹": "Characters:弹",
+    "彎": "Characters:彎",
+    "影": "Characters:影",
+    "很": "Characters:很",
+    "志": "Characters:志",
+    "息": "Characters:息",
+    "您": "Characters:您",
+    "想": "Characters:想",
+    "意": "Characters:意",
+    "戏": "Characters:戏",
+    "成": "Characters:成",
+    "我": "Characters:我",
+    "截": "Characters:截",
+    "戶": "Characters:戶",
+    "户": "Characters:户",
+    "房": "Characters:房",
+    "所": "Characters:所",
+    "扇": "Characters:扇",
+    "手": "Characters:手",
+    "扎": "Characters:扎",
+    "打": "Characters:打",
+    "批": "Characters:批",
+    "找": "Characters:找",
+    "把": "Characters:把",
+    "折": "Characters:折",
+    "抹": "Characters:抹",
+    "担": "Characters:担",
+    "拨": "Characters:拨",
+    "拳": "Characters:拳",
+    "捆": "Characters:捆",
+    "捧": "Characters:捧",
+    "据": "Characters:据",
+    "排": "Characters:排",
+    "掬": "Characters:掬",
+    "摄": "Characters:摄",
+    "摊": "Characters:摊",
+    "摞": "Characters:摞",
+    "撥": "Characters:撥",
+    "撮": "Characters:撮",
+    "擔": "Characters:擔",
+    "攝": "Characters:攝",
+    "攤": "Characters:攤",
+    "支": "Characters:支",
+    "收": "Characters:收",
+    "故": "Characters:故",
+    "数": "Characters:数",
+    "文": "Characters:文",
+    "斤": "Characters:斤",
+    "新": "Characters:新",
+    "方": "Characters:方",
+    "旁": "Characters:旁",
+    "旅": "Characters:旅",
+    "日": "Characters:日",
+    "旬": "Characters:旬",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "星": "Characters:星",
+    "是": "Characters:是",
+    "時": "Characters:時",
+    "月": "Characters:月",
+    "有": "Characters:有",
+    "朋": "Characters:朋",
+    "服": "Characters:服",
+    "望": "Characters:望",
+    "期": "Characters:期",
+    "本": "Characters:本",
+    "朵": "Characters:朵",
+    "机": "Characters:机",
+    "杂": "Characters:杂",
+    "杆": "Characters:杆",
+    "束": "Characters:束",
+    "条": "Characters:条",
+    "杯": "Characters:杯",
+    "枚": "Characters:枚",
+    "果": "Characters:果",
+    "枝": "Characters:枝",
+    "枪": "Characters:枪",
+    "架": "Characters:架",
+    "柄": "Characters:柄",
+    "柴": "Characters:柴",
+    "栋": "Characters:栋",
+    "树": "Characters:树",
+    "校": "Characters:校",
+    "株": "Characters:株",
+    "样": "Characters:样",
+    "根": "Characters:根",
+    "案": "Characters:案",
+    "桌": "Characters:桌",
+    "桥": "Characters:桥",
+    "桩": "Characters:桩",
+    "桶": "Characters:桶",
+    "條": "Characters:條",
+    "棋": "Characters:棋",
+    "棟": "Characters:棟",
+    "棵": "Characters:棵",
+    "楼": "Characters:楼",
+    "樁": "Characters:樁",
+    "樣": "Characters:樣",
+    "次": "Characters:次",
+    "款": "Characters:款",
+    "歌": "Characters:歌",
+    "步": "Characters:步",
+    "歲": "Characters:歲",
+    "段": "Characters:段",
+    "每": "Characters:每",
+    "比": "Characters:比",
+    "毛": "Characters:毛",
+    "毫": "Characters:毫",
+    "氏": "Characters:氏",
+    "气": "Characters:气",
+    "水": "Characters:水",
+    "汗": "Characters:汗",
+    "汤": "Characters:汤",
+    "沓": "Characters:沓",
+    "河": "Characters:河",
+    "泡": "Characters:泡",
+    "波": "Characters:波",
+    "洞": "Characters:洞",
+    "派": "Characters:派",
+    "消": "Characters:消",
+    "清": "Characters:清",
+    "游": "Characters:游",
+    "滴": "Characters:滴",
+    "火": "Characters:火",
+    "灯": "Characters:灯",
+    "炒": "Characters:炒",
+    "点": "Characters:点",
+    "片": "Characters:片",
+    "版": "Characters:版",
+    "牙": "Characters:牙",
+    "牛": "Characters:牛",
+    "狗": "Characters:狗",
+    "猪": "Characters:猪",
+    "猫": "Characters:猫",
+    "玩": "Characters:玩",
+    "玫": "Characters:玫",
+    "环": "Characters:环",
+    "班": "Characters:班",
+    "球": "Characters:球",
+    "瑰": "Characters:瑰",
+    "環": "Characters:環",
+    "瓣": "Characters:瓣",
+    "瓶": "Characters:瓶",
+    "生": "Characters:生",
+    "电": "Characters:电",
+    "画": "Characters:画",
+    "畝": "Characters:畝",
+    "番": "Characters:番",
+    "畫": "Characters:畫",
+    "疊": "Characters:疊",
+    "病": "Characters:病",
+    "發": "Characters:發",
+    "百": "Characters:百",
+    "的": "Characters:的",
+    "盆": "Characters:盆",
+    "盏": "Characters:盏",
+    "盐": "Characters:盐",
+    "盒": "Characters:盒",
+    "盘": "Characters:盘",
+    "盞": "Characters:盞",
+    "盤": "Characters:盤",
+    "看": "Characters:看",
+    "眼": "Characters:眼",
+    "码": "Characters:码",
+    "硬": "Characters:硬",
+    "碗": "Characters:碗",
+    "碟": "Characters:碟",
+    "碼": "Characters:碼",
+    "磅": "Characters:磅",
+    "票": "Characters:票",
+    "种": "Characters:种",
+    "科": "Characters:科",
+    "秒": "Characters:秒",
+    "種": "Characters:種",
+    "窑": "Characters:窑",
+    "窝": "Characters:窝",
+    "窩": "Characters:窩",
+    "立": "Characters:立",
+    "章": "Characters:章",
+    "笔": "Characters:笔",
+    "第": "Characters:第",
+    "筆": "Characters:筆",
+    "筒": "Characters:筒",
+    "筷": "Characters:筷",
+    "管": "Characters:管",
+    "箱": "Characters:箱",
+    "節": "Characters:節",
+    "篇": "Characters:篇",
+    "篮": "Characters:篮",
+    "籃": "Characters:籃",
+    "米": "Characters:米",
+    "类": "Characters:类",
+    "粒": "Characters:粒",
+    "糕": "Characters:糕",
+    "糖": "Characters:糖",
+    "級": "Characters:級",
+    "組": "Characters:組",
+    "絲": "Characters:絲",
+    "綹": "Characters:綹",
+    "線": "Characters:線",
+    "縷": "Characters:縷",
+    "红": "Characters:红",
+    "级": "Characters:级",
+    "纸": "Characters:纸",
+    "线": "Characters:线",
+    "组": "Characters:组",
+    "给": "Characters:给",
+    "绳": "Characters:绳",
+    "绺": "Characters:绺",
+    "缕": "Characters:缕",
+    "罐": "Characters:罐",
+    "群": "Characters:群",
+    "羽": "Characters:羽",
+    "老": "Characters:老",
+    "考": "Characters:考",
+    "耳": "Characters:耳",
+    "聲": "Characters:聲",
+    "肚": "Characters:肚",
+    "股": "Characters:股",
+    "胎": "Characters:胎",
+    "脑": "Characters:脑",
+    "脚": "Characters:脚",
+    "脸": "Characters:脸",
+    "腳": "Characters:腳",
+    "膏": "Characters:膏",
+    "臉": "Characters:臉",
+    "船": "Characters:船",
+    "艘": "Characters:艘",
+    "色": "Characters:色",
+    "节": "Characters:节",
+    "花": "Characters:花",
+    "英": "Characters:英",
+    "苹": "Characters:苹",
+    "茶": "Characters:茶",
+    "药": "Characters:药",
+    "菜": "Characters:菜",
+    "萄": "Characters:萄",
+    "葡": "Characters:葡",
+    "蒜": "Characters:蒜",
+    "蕉": "Characters:蕉",
+    "號": "Characters:號",
+    "蛋": "Characters:蛋",
+    "行": "Characters:行",
+    "衣": "Characters:衣",
+    "袈": "Characters:袈",
+    "袋": "Characters:袋",
+    "被": "Characters:被",
+    "袭": "Characters:袭",
+    "裙": "Characters:裙",
+    "裟": "Characters:裟",
+    "裡": "Characters:裡",
+    "襲": "Characters:襲",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "视": "Characters:视",
+    "角": "Characters:角",
+    "記": "Characters:記",
+    "订": "Characters:订",
+    "记": "Characters:记",
+    "词": "Characters:词",
+    "试": "Characters:试",
+    "话": "Characters:话",
+    "说": "Characters:说",
+    "请": "Characters:请",
+    "课": "Characters:课",
+    "谢": "Characters:谢",
+    "象": "Characters:象",
+    "貼": "Characters:貼",
+    "货": "Characters:货",
+    "贴": "Characters:贴",
+    "贵": "Characters:贵",
+    "赛": "Characters:赛",
+    "起": "Characters:起",
+    "趟": "Characters:趟",
+    "路": "Characters:路",
+    "身": "Characters:身",
+    "車": "Characters:車",
+    "輛": "Characters:輛",
+    "輪": "Characters:輪",
+    "车": "Characters:车",
+    "轮": "Characters:轮",
+    "轿": "Characters:轿",
+    "辆": "Characters:辆",
+    "边": "Characters:边",
+    "过": "Characters:过",
+    "运": "Characters:运",
+    "近": "Characters:近",
+    "还": "Characters:还",
+    "这": "Characters:这",
+    "通": "Characters:通",
+    "遍": "Characters:遍",
+    "道": "Characters:道",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "里": "Characters:里",
+    "重": "Characters:重",
+    "量": "Characters:量",
+    "鍋": "Characters:鍋",
+    "鐘": "Characters:鐘",
+    "钟": "Characters:钟",
+    "钱": "Characters:钱",
+    "锅": "Characters:锅",
+    "错": "Characters:错",
+    "镜": "Characters:镜",
+    "长": "Characters:长",
+    "門": "Characters:門",
+    "間": "Characters:間",
+    "门": "Characters:门",
+    "问": "Characters:问",
+    "间": "Characters:间",
+    "闻": "Characters:闻",
+    "队": "Characters:队",
+    "阳": "Characters:阳",
+    "阵": "Characters:阵",
+    "阶": "Characters:阶",
+    "附": "Characters:附",
+    "院": "Characters:院",
+    "陣": "Characters:陣",
+    "隊": "Characters:隊",
+    "隻": "Characters:隻",
+    "集": "Characters:集",
+    "雙": "Characters:雙",
+    "雨": "Characters:雨",
+    "需": "Characters:需",
+    "面": "Characters:面",
+    "鞋": "Characters:鞋",
+    "頁": "Characters:頁",
+    "頂": "Characters:頂",
+    "頃": "Characters:頃",
+    "項": "Characters:項",
+    "頓": "Characters:頓",
+    "領": "Characters:領",
+    "頭": "Characters:頭",
+    "顆": "Characters:顆",
+    "類": "Characters:類",
+    "页": "Characters:页",
+    "顶": "Characters:顶",
+    "顷": "Characters:顷",
+    "项": "Characters:项",
+    "顿": "Characters:顿",
+    "领": "Characters:领",
+    "颗": "Characters:颗",
+    "题": "Characters:题",
+    "风": "Characters:风",
+    "飞": "Characters:飞",
+    "餐": "Characters:餐",
+    "饭": "Characters:饭",
+    "饼": "Characters:饼",
+    "首": "Characters:首",
+    "香": "Characters:香",
+    "馬": "Characters:馬",
+    "駕": "Characters:駕",
+    "马": "Characters:马",
+    "驼": "Characters:驼",
+    "驾": "Characters:驾",
+    "骆": "Characters:骆",
+    "鱼": "Characters:鱼",
+    "鸡": "Characters:鸡",
+    "點": "Characters:點"
+  },
+  "sections": {
+    "blocks": [
+      {
+        "id": "b-intro",
+        "kind": "explanation",
+        "text": "Mandarin nouns require a measure word (量词 liàngcí) after numbers or demonstratives: 数字 + 量词 + 名词. Use 两 (liǎng) before most classifiers rather than 二 (èr), while ordinals use 二 (e.g. 第二次 dì èr cì, the second time). This reference covers 245 classifiers and measurement units from essential everyday usage to advanced, specialized, and HSK 1–9 registers."
+      },
+      {
+        "id": "b-dialogue",
+        "kind": "dialogue",
+        "title": "Ordering, Shopping & Comparing Classifiers",
+        "turns": [
+          {
+            "speaker": "A",
+            "hanzi": "请问，我想买两本书、一张地图和一支笔。",
+            "pinyin": "Qǐngwèn, wǒ xiǎng mǎi liǎng běn shū, yì zhāng dìtú hé yì zhī bǐ.",
+            "english": "Excuse me, I’d like to buy two books, a map, and a pen."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "好的，一共五十八元。您还要别的吗？",
+            "pinyin": "Hǎo de, yígòng wǔshíbā yuán. Nín hái yào biéde ma?",
+            "english": "Sure, that’s 58 yuan in total. Would you like anything else?"
+          },
+          {
+            "speaker": "A",
+            "hanzi": "旁边那家餐厅，我想点一碗面、一盘菜和一杯茶。",
+            "pinyin": "Pángbiān nà jiā cāntīng, wǒ xiǎng diǎn yì wǎn miàn, yì pán cài hé yì bēi chá.",
+            "english": "At that restaurant next door, I’d like to order a bowl of noodles, a plate of food, and a cup of tea."
+          },
+          {
+            "speaker": "B",
+            "hanzi": "那家店不错，我也去过两次，每次都从头到尾看一遍菜单。",
+            "pinyin": "Nà jiā diàn búcuò, wǒ yě qùguo liǎng cì, měi cì dōu cóngtóu dàowěi kàn yí biàn càidān.",
+            "english": "That shop is great; I’ve been there twice too, and each time I read through the menu from start to finish."
+          }
+        ]
+      },
+      {
+        "id": "gp-structure",
+        "kind": "grammar_pattern",
+        "pattern_hanzi": "数字 / 这 / 那 / 几 + 量词 + 名词",
+        "pattern_pinyin": "shùzì / zhè / nà / jǐ + liàngcí + míngcí",
+        "pattern_pseudo_translation": "<number / this / that / how many> + <classifier> + <noun>",
+        "function_en": "Combine a numeral or demonstrative with a classifier before a noun; use 两 (liǎng) instead of 二 (èr) before classifiers.",
+        "example": {
+          "id": "ex-mw-1",
+          "hanzi": "你有几本书？我买了两本书。",
+          "pinyin": "Nǐ yǒu jǐ běn shū? Wǒ mǎi le liǎng běn shū.",
+          "english": "How many books do you have? I bought two books.",
+          "teaching_note": "Ordinals still use 二 (èr): 第二次 (dì èr cì, the second time)."
+        }
+      },
+      {
+        "id": "gp-pair-vs-single",
+        "kind": "grammar_pattern",
+        "pattern_hanzi": "一双 + <Pair> …… 一只 + <Single>",
+        "pattern_pinyin": "yì shuāng + <Pair> …… yì zhī + <Single>",
+        "pattern_pseudo_translation": "a pair of + <Pair> ... a single + <Single>",
+        "function_en": "Use 双 (shuāng) for matched pairs and 只 (zhī) for one individual item of a pair.",
+        "example": {
+          "id": "ex-mw-2",
+          "hanzi": "我买了一双鞋，可是找不到一只鞋了。",
+          "pinyin": "Wǒ mǎi le yì shuāng xié, kěshì zhǎo bu dào yì zhī xié le.",
+          "english": "I bought a pair of shoes, but now I cannot find one shoe.",
+          "teaching_note": "Pairs vs. individual items."
+        }
+      },
+      {
+        "id": "gp-ci-vs-bian",
+        "kind": "grammar_pattern",
+        "pattern_hanzi": "V + <N> + 次 …… V + <N> + 遍",
+        "pattern_pinyin": "V + <N> + cì …… V + <N> + biàn",
+        "pattern_pseudo_translation": "<Verb> + <N> + times (occurrences) ... <Verb> + <N> + times through",
+        "function_en": "Contrast 次 (cì, number of occurrences) with 遍 (biàn, complete repetitions from beginning to end).",
+        "example": {
+          "id": "ex-mw-3",
+          "hanzi": "我看过这部电影三次，每次都从头到尾看一遍。",
+          "pinyin": "Wǒ kànguo zhè bù diànyǐng sān cì, měi cì dōu cóngtóu dàowěi kàn yí biàn.",
+          "english": "I have watched this film three times, each time from beginning to end.",
+          "teaching_note": "Occurrences vs. complete repetitions."
+        }
+      },
+      {
+        "id": "gp-flat-vs-bound",
+        "kind": "grammar_pattern",
+        "pattern_hanzi": "一张 + <Flat> + 和 + 一本 + <Bound>",
+        "pattern_pinyin": "yì zhāng + <Flat> + hé + yì běn + <Bound>",
+        "pattern_pseudo_translation": "a sheet of + <Flat> + and + a bound + <Bound>",
+        "function_en": "Contrast 张 (zhāng, flat surfaces/sheets) with 本 (běn, bound publications).",
+        "example": {
+          "id": "ex-mw-4",
+          "hanzi": "请给我一张纸和一本笔记本。",
+          "pinyin": "Qǐng gěi wǒ yì zhāng zhǐ hé yì běn bǐjìběn.",
+          "english": "Please give me a sheet of paper and a notebook.",
+          "teaching_note": "Flat surfaces vs. bound volumes."
+        }
+      },
+      {
+        "id": "gp-travel-containers",
+        "kind": "grammar_pattern",
+        "pattern_hanzi": "一间 + 房 / 两张 + 票 / 一斤 + <Weight>",
+        "pattern_pinyin": "yì jiān + fáng / liǎng zhāng + piào / yì jīn + <Weight>",
+        "pattern_pseudo_translation": "a room / two tickets / 500 g of + <Item>",
+        "function_en": "Combine travel, dining, and shopping classifiers with containers and measurement units.",
+        "example": {
+          "id": "ex-mw-5",
+          "hanzi": "我想买一斤苹果和两瓶水。",
+          "pinyin": "Wǒ xiǎng mǎi yì jīn píngguǒ hé liǎng píng shuǐ.",
+          "english": "I would like to buy 500 grams of apples and two bottles of water.",
+          "teaching_note": "Standard measurement unit (斤 = 500 g in mainland China) + container (瓶)."
+        }
+      },
+      {
+        "id": "rs-p1-essential",
+        "kind": "review_set",
+        "items": [
+          {
+            "expression_id": "mw-001",
+            "hanzi": "个",
+            "pinyin": "gè",
+            "meaning_en": "general classifier",
+            "usage_label": "P1 · Essential",
+            "usage_note": "#001 · Trad: 個 · 一个人 (yí ge rén) — a person · 我有一个问题。(Wǒ yǒu yí ge wèntí.) — I have a question."
+          },
+          {
+            "expression_id": "mw-002",
+            "hanzi": "本",
+            "pinyin": "běn",
+            "meaning_en": "bound publications",
+            "usage_label": "P1 · Essential",
+            "usage_note": "#002 · 一本书 (yì běn shū) — a book · 我买了两本书。(Wǒ mǎi le liǎng běn shū.) — I bought two books."
+          },
+          {
+            "expression_id": "mw-003",
+            "hanzi": "张",
+            "pinyin": "zhāng",
+            "meaning_en": "flat objects and surfaces",
+            "usage_label": "P1 · Essential",
+            "usage_note": "#003 · Trad: 張 · 一张票 (yì zhāng piào) — a ticket · 请给我两张票。(Qǐng gěi wǒ liǎng zhāng piào.) — Two tickets, please."
+          },
+          {
+            "expression_id": "mw-004",
+            "hanzi": "只",
+            "pinyin": "zhī",
+            "meaning_en": "animals and single members of pairs",
+            "usage_label": "P1 · Essential",
+            "usage_note": "#004 · Trad: 隻 · 一只猫 (yì zhī māo) — a cat · 我家有两只猫。(Wǒ jiā yǒu liǎng zhī māo.) — We have two cats at home."
+          },
+          {
+            "expression_id": "mw-005",
+            "hanzi": "杯",
+            "pinyin": "bēi",
+            "meaning_en": "cupfuls",
+            "usage_label": "P1 · Essential",
+            "usage_note": "#005 · 一杯水 (yì bēi shuǐ) — a glass of water · 我想喝一杯茶。(Wǒ xiǎng hē yì bēi chá.) — I’d like a cup of tea."
+          },
+          {
+            "expression_id": "mw-006",
+            "hanzi": "件",
+            "pinyin": "jiàn",
+            "meaning_en": "clothing, matters, items",
+            "usage_label": "P1 · Essential",
+            "usage_note": "#006 · 一件衣服 (yí jiàn yīfu) — an item of clothing · 这件衣服很贵。(Zhè jiàn yīfu hěn guì.) — This garment is expensive."
+          },
+          {
+            "expression_id": "mw-007",
+            "hanzi": "次",
+            "pinyin": "cì",
+            "meaning_en": "occurrences",
+            "usage_label": "P1 · Essential",
+            "usage_note": "#007 · 两次 (liǎng cì) — twice · 我去过北京两次。(Wǒ qùguo Běijīng liǎng cì.) — I’ve been to Beijing twice."
+          },
+          {
+            "expression_id": "mw-008",
+            "hanzi": "条",
+            "pinyin": "tiáo",
+            "meaning_en": "long objects, roads, fish, messages",
+            "usage_label": "P1 · Essential",
+            "usage_note": "#008 · Trad: 條 · 一条鱼 (yì tiáo yú) — a fish · 我收到了一条消息。(Wǒ shōudào le yì tiáo xiāoxi.) — I received a message."
+          },
+          {
+            "expression_id": "mw-009",
+            "hanzi": "位",
+            "pinyin": "wèi",
+            "meaning_en": "people, respectfully",
+            "usage_label": "P1 · Essential",
+            "usage_note": "#009 · 一位老师 (yí wèi lǎoshī) — a teacher · 我们有三位客人。(Wǒmen yǒu sān wèi kèrén.) — We have three guests."
+          },
+          {
+            "expression_id": "mw-010",
+            "hanzi": "瓶",
+            "pinyin": "píng",
+            "meaning_en": "bottlefuls",
+            "usage_label": "P1 · Essential",
+            "usage_note": "#010 · 一瓶水 (yì píng shuǐ) — a bottle of water · 请买两瓶牛奶。(Qǐng mǎi liǎng píng niúnǎi.) — Please buy two bottles of milk."
+          },
+          {
+            "expression_id": "mw-011",
+            "hanzi": "辆",
+            "pinyin": "liàng",
+            "meaning_en": "wheeled vehicles",
+            "usage_label": "P1 · Essential",
+            "usage_note": "#011 · Trad: 輛 · 一辆车 (yí liàng chē) — a car · 他买了一辆新车。(Tā mǎi le yí liàng xīn chē.) — He bought a new car."
+          },
+          {
+            "expression_id": "mw-012",
+            "hanzi": "家",
+            "pinyin": "jiā",
+            "meaning_en": "businesses and households",
+            "usage_label": "P1 · Essential",
+            "usage_note": "#012 · 一家餐厅 (yì jiā cāntīng) — a restaurant · 附近有一家医院。(Fùjìn yǒu yì jiā yīyuàn.) — There is a hospital nearby."
+          },
+          {
+            "expression_id": "mw-013",
+            "hanzi": "双",
+            "pinyin": "shuāng",
+            "meaning_en": "matched pairs",
+            "usage_label": "P1 · Essential",
+            "usage_note": "#013 · Trad: 雙 · 一双鞋 (yì shuāng xié) — a pair of shoes · 我需要一双筷子。(Wǒ xūyào yì shuāng kuàizi.) — I need a pair of chopsticks."
+          },
+          {
+            "expression_id": "mw-014",
+            "hanzi": "块",
+            "pinyin": "kuài",
+            "meaning_en": "pieces, chunks, colloquial yuan",
+            "usage_label": "P1 · Essential",
+            "usage_note": "#014 · Trad: 塊 · 一块蛋糕 (yí kuài dàngāo) — a piece of cake · 这个五块钱。(Zhège wǔ kuài qián.) — This costs five yuan."
+          },
+          {
+            "expression_id": "mw-015",
+            "hanzi": "些",
+            "pinyin": "xiē",
+            "meaning_en": "indefinite plural quantity",
+            "usage_label": "P1 · Essential",
+            "usage_note": "#015 · 一些水果 (yì xiē shuǐguǒ) — some fruit · 我买了一些水果。(Wǒ mǎi le yì xiē shuǐguǒ.) — I bought some fruit."
+          },
+          {
+            "expression_id": "mw-016",
+            "hanzi": "点",
+            "pinyin": "diǎn",
+            "meaning_en": "small indefinite quantity",
+            "usage_label": "P1 · Essential",
+            "usage_note": "#016 · Trad: 點 · 一点水 (yì diǎn shuǐ) — a little water · 我想喝一点水。(Wǒ xiǎng hē yì diǎn shuǐ.) — I’d like a little water."
+          },
+          {
+            "expression_id": "mw-017",
+            "hanzi": "碗",
+            "pinyin": "wǎn",
+            "meaning_en": "bowlfuls",
+            "usage_label": "P1 · Essential",
+            "usage_note": "#017 · 一碗饭 (yì wǎn fàn) — a bowl of rice · 我要一碗面。(Wǒ yào yì wǎn miàn.) — I’d like a bowl of noodles."
+          },
+          {
+            "expression_id": "mw-018",
+            "hanzi": "支",
+            "pinyin": "zhī",
+            "meaning_en": "pens, slender objects, teams",
+            "usage_label": "P1 · Essential",
+            "usage_note": "#018 · 一支笔 (yì zhī bǐ) — a pen · 你有一支笔吗？(Nǐ yǒu yì zhī bǐ ma?) — Do you have a pen?"
+          },
+          {
+            "expression_id": "mw-019",
+            "hanzi": "把",
+            "pinyin": "bǎ",
+            "meaning_en": "handled objects and handfuls",
+            "usage_label": "P1 · Essential",
+            "usage_note": "#019 · 一把伞 (yì bǎ sǎn) — an umbrella · 门口有一把伞。(Ménkǒu yǒu yì bǎ sǎn.) — There is an umbrella by the door."
+          },
+          {
+            "expression_id": "mw-020",
+            "hanzi": "种",
+            "pinyin": "zhǒng",
+            "meaning_en": "kinds and types",
+            "usage_label": "P1 · Essential",
+            "usage_note": "#020 · Trad: 種 · 一种水果 (yì zhǒng shuǐguǒ) — a kind of fruit · 这里有三种茶。(Zhèlǐ yǒu sān zhǒng chá.) — There are three kinds of tea here."
+          },
+          {
+            "expression_id": "mw-021",
+            "hanzi": "份",
+            "pinyin": "fèn",
+            "meaning_en": "portions, copies, documents",
+            "usage_label": "P1 · Essential",
+            "usage_note": "#021 · 一份菜单 (yí fèn càidān) — a menu · 我要一份炒饭。(Wǒ yào yí fèn chǎofàn.) — I’d like one serving of fried rice."
+          },
+          {
+            "expression_id": "mw-022",
+            "hanzi": "台",
+            "pinyin": "tái",
+            "meaning_en": "machines and devices",
+            "usage_label": "P1 · Essential",
+            "usage_note": "#022 · 一台电脑 (yì tái diànnǎo) — a computer · 公司买了两台电脑。(Gōngsī mǎi le liǎng tái diànnǎo.) — The company bought two computers."
+          },
+          {
+            "expression_id": "mw-023",
+            "hanzi": "间",
+            "pinyin": "jiān",
+            "meaning_en": "rooms",
+            "usage_label": "P1 · Essential",
+            "usage_note": "#023 · Trad: 間 · 一间房 (yì jiān fáng) — a room · 我们订了一间房。(Wǒmen dìng le yì jiān fáng.) — We booked a room."
+          },
+          {
+            "expression_id": "mw-024",
+            "hanzi": "层",
+            "pinyin": "céng",
+            "meaning_en": "layers and floors",
+            "usage_label": "P1 · Essential",
+            "usage_note": "#024 · Trad: 層 · 三层楼 (sān céng lóu) — three floors · 这栋楼有五层。(Zhè dòng lóu yǒu wǔ céng.) — This building has five floors."
+          },
+          {
+            "expression_id": "mw-025",
+            "hanzi": "遍",
+            "pinyin": "biàn",
+            "meaning_en": "complete repetitions",
+            "usage_label": "P1 · Essential",
+            "usage_note": "#025 · 一遍 (yí biàn) — once through · 请再说一遍。(Qǐng zài shuō yí biàn.) — Please say it again."
+          },
+          {
+            "expression_id": "mw-026",
+            "hanzi": "所",
+            "pinyin": "suǒ",
+            "meaning_en": "institutions",
+            "usage_label": "P1 · Essential",
+            "usage_note": "#026 · 一所学校 (yì suǒ xuéxiào) — a school · 附近有一所大学。(Fùjìn yǒu yì suǒ dàxué.) — There is a university nearby."
+          },
+          {
+            "expression_id": "mw-027",
+            "hanzi": "座",
+            "pinyin": "zuò",
+            "meaning_en": "large fixed structures and mountains",
+            "usage_label": "P1 · Essential",
+            "usage_note": "#027 · 一座山 (yí zuò shān) — a mountain · 河上有一座桥。(Hé shàng yǒu yí zuò qiáo.) — There is a bridge over the river."
+          },
+          {
+            "expression_id": "mw-028",
+            "hanzi": "口",
+            "pinyin": "kǒu",
+            "meaning_en": "household members, mouthfuls",
+            "usage_label": "P1 · Essential",
+            "usage_note": "#028 · 三口人 (sān kǒu rén) — three family members · 我家有三口人。(Wǒ jiā yǒu sān kǒu rén.) — There are three people in my family."
+          },
+          {
+            "expression_id": "mw-029",
+            "hanzi": "群",
+            "pinyin": "qún",
+            "meaning_en": "groups and crowds",
+            "usage_label": "P1 · Essential",
+            "usage_note": "#029 · 一群孩子 (yì qún háizi) — a group of children · 一群孩子在玩。(Yì qún háizi zài wán.) — A group of children is playing."
+          },
+          {
+            "expression_id": "mw-030",
+            "hanzi": "段",
+            "pinyin": "duàn",
+            "meaning_en": "sections, intervals",
+            "usage_label": "P1 · Essential",
+            "usage_note": "#030 · 一段时间 (yí duàn shíjiān) — a period of time · 我在这里住了一段时间。(Wǒ zài zhèlǐ zhù le yí duàn shíjiān.) — I lived here for a while."
+          }
+        ]
+      },
+      {
+        "id": "rs-p2-common",
+        "kind": "review_set",
+        "items": [
+          {
+            "expression_id": "mw-031",
+            "hanzi": "封",
+            "pinyin": "fēng",
+            "meaning_en": "letters",
+            "usage_label": "P2 · Common",
+            "usage_note": "#031 · 一封信 (yì fēng xìn) — a letter"
+          },
+          {
+            "expression_id": "mw-032",
+            "hanzi": "句",
+            "pinyin": "jù",
+            "meaning_en": "sentences and utterances",
+            "usage_label": "P2 · Common",
+            "usage_note": "#032 · 一句话 (yí jù huà) — a sentence"
+          },
+          {
+            "expression_id": "mw-033",
+            "hanzi": "首",
+            "pinyin": "shǒu",
+            "meaning_en": "songs and poems",
+            "usage_label": "P2 · Common",
+            "usage_note": "#033 · 一首歌 (yì shǒu gē) — a song"
+          },
+          {
+            "expression_id": "mw-034",
+            "hanzi": "部",
+            "pinyin": "bù",
+            "meaning_en": "films, books, devices",
+            "usage_label": "P2 · Common",
+            "usage_note": "#034 · 一部电影 (yí bù diànyǐng) — a film"
+          },
+          {
+            "expression_id": "mw-035",
+            "hanzi": "场",
+            "pinyin": "chǎng",
+            "meaning_en": "events, performances, matches",
+            "usage_label": "P2 · Common",
+            "usage_note": "#035 · Trad: 場 · 一场比赛 (yì chǎng bǐsài) — a match"
+          },
+          {
+            "expression_id": "mw-036",
+            "hanzi": "顿",
+            "pinyin": "dùn",
+            "meaning_en": "meals and scoldings",
+            "usage_label": "P2 · Common",
+            "usage_note": "#036 · Trad: 頓 · 一顿饭 (yí dùn fàn) — a meal"
+          },
+          {
+            "expression_id": "mw-037",
+            "hanzi": "套",
+            "pinyin": "tào",
+            "meaning_en": "sets and suites",
+            "usage_label": "P2 · Common",
+            "usage_note": "#037 · 一套衣服 (yí tào yīfu) — a set of clothes"
+          },
+          {
+            "expression_id": "mw-038",
+            "hanzi": "对",
+            "pinyin": "duì",
+            "meaning_en": "pairs, couples",
+            "usage_label": "P2 · Common",
+            "usage_note": "#038 · Trad: 對 · 一对夫妻 (yí duì fūqī) — a married couple"
+          },
+          {
+            "expression_id": "mw-039",
+            "hanzi": "盒",
+            "pinyin": "hé",
+            "meaning_en": "boxfuls",
+            "usage_label": "P2 · Common",
+            "usage_note": "#039 · 一盒鸡蛋 (yì hé jīdàn) — a box of eggs"
+          },
+          {
+            "expression_id": "mw-040",
+            "hanzi": "包",
+            "pinyin": "bāo",
+            "meaning_en": "packages",
+            "usage_label": "P2 · Common",
+            "usage_note": "#040 · 一包饼干 (yì bāo bǐnggān) — a packet of biscuits"
+          },
+          {
+            "expression_id": "mw-041",
+            "hanzi": "袋",
+            "pinyin": "dài",
+            "meaning_en": "bagfuls",
+            "usage_label": "P2 · Common",
+            "usage_note": "#041 · 一袋米 (yí dài mǐ) — a bag of rice"
+          },
+          {
+            "expression_id": "mw-042",
+            "hanzi": "盘",
+            "pinyin": "pán",
+            "meaning_en": "platefuls",
+            "usage_label": "P2 · Common",
+            "usage_note": "#042 · Trad: 盤 · 一盘菜 (yì pán cài) — a plate of food"
+          },
+          {
+            "expression_id": "mw-043",
+            "hanzi": "片",
+            "pinyin": "piàn",
+            "meaning_en": "slices, flat pieces, expanses",
+            "usage_label": "P2 · Common",
+            "usage_note": "#043 · 一片面包 (yí piàn miànbāo) — a slice of bread"
+          },
+          {
+            "expression_id": "mw-044",
+            "hanzi": "颗",
+            "pinyin": "kē",
+            "meaning_en": "small rounded objects",
+            "usage_label": "P2 · Common",
+            "usage_note": "#044 · Trad: 顆 · 一颗糖 (yì kē táng) — a candy"
+          },
+          {
+            "expression_id": "mw-045",
+            "hanzi": "粒",
+            "pinyin": "lì",
+            "meaning_en": "small grains",
+            "usage_label": "P2 · Common",
+            "usage_note": "#045 · 一粒米 (yí lì mǐ) — a grain of rice"
+          },
+          {
+            "expression_id": "mw-046",
+            "hanzi": "根",
+            "pinyin": "gēn",
+            "meaning_en": "slender objects",
+            "usage_label": "P2 · Common",
+            "usage_note": "#046 · 一根香蕉 (yì gēn xiāngjiāo) — a banana"
+          },
+          {
+            "expression_id": "mw-047",
+            "hanzi": "棵",
+            "pinyin": "kē",
+            "meaning_en": "plants and trees",
+            "usage_label": "P2 · Common",
+            "usage_note": "#047 · 一棵树 (yì kē shù) — a tree"
+          },
+          {
+            "expression_id": "mw-048",
+            "hanzi": "朵",
+            "pinyin": "duǒ",
+            "meaning_en": "flowers and clouds",
+            "usage_label": "P2 · Common",
+            "usage_note": "#048 · 一朵花 (yì duǒ huā) — a flower"
+          },
+          {
+            "expression_id": "mw-049",
+            "hanzi": "头",
+            "pinyin": "tóu",
+            "meaning_en": "large livestock",
+            "usage_label": "P2 · Common",
+            "usage_note": "#049 · Trad: 頭 · 一头牛 (yì tóu niú) — a cow"
+          },
+          {
+            "expression_id": "mw-050",
+            "hanzi": "匹",
+            "pinyin": "pǐ",
+            "meaning_en": "horses and bolts of cloth",
+            "usage_label": "P2 · Common",
+            "usage_note": "#050 · 一匹马 (yì pǐ mǎ) — a horse"
+          },
+          {
+            "expression_id": "mw-051",
+            "hanzi": "架",
+            "pinyin": "jià",
+            "meaning_en": "aircraft and some machines",
+            "usage_label": "P2 · Common",
+            "usage_note": "#051 · 一架飞机 (yí jià fēijī) — an airplane"
+          },
+          {
+            "expression_id": "mw-052",
+            "hanzi": "艘",
+            "pinyin": "sōu",
+            "meaning_en": "ships and boats",
+            "usage_label": "P2 · Common",
+            "usage_note": "#052 · 一艘船 (yì sōu chuán) — a ship"
+          },
+          {
+            "expression_id": "mw-053",
+            "hanzi": "栋",
+            "pinyin": "dòng",
+            "meaning_en": "buildings",
+            "usage_label": "P2 · Common",
+            "usage_note": "#053 · Trad: 棟 · 一栋楼 (yí dòng lóu) — a building"
+          },
+          {
+            "expression_id": "mw-054",
+            "hanzi": "幢",
+            "pinyin": "zhuàng",
+            "meaning_en": "buildings",
+            "usage_label": "P2 · Common",
+            "usage_note": "#054 · 一幢房子 (yí zhuàng fángzi) — a house"
+          },
+          {
+            "expression_id": "mw-055",
+            "hanzi": "扇",
+            "pinyin": "shàn",
+            "meaning_en": "doors and windows",
+            "usage_label": "P2 · Common",
+            "usage_note": "#055 · 一扇门 (yí shàn mén) — a door"
+          },
+          {
+            "expression_id": "mw-056",
+            "hanzi": "面",
+            "pinyin": "miàn",
+            "meaning_en": "mirrors, flags, walls",
+            "usage_label": "P2 · Common",
+            "usage_note": "#056 · 一面镜子 (yí miàn jìngzi) — a mirror"
+          },
+          {
+            "expression_id": "mw-057",
+            "hanzi": "顶",
+            "pinyin": "dǐng",
+            "meaning_en": "hats and tents",
+            "usage_label": "P2 · Common",
+            "usage_note": "#057 · Trad: 頂 · 一顶帽子 (yì dǐng màozi) — a hat"
+          },
+          {
+            "expression_id": "mw-058",
+            "hanzi": "床",
+            "pinyin": "chuáng",
+            "meaning_en": "quilts and blankets",
+            "usage_label": "P2 · Common",
+            "usage_note": "#058 · 一床被子 (yì chuáng bèizi) — a quilt"
+          },
+          {
+            "expression_id": "mw-059",
+            "hanzi": "盏",
+            "pinyin": "zhǎn",
+            "meaning_en": "lamps",
+            "usage_label": "P2 · Common",
+            "usage_note": "#059 · Trad: 盞 · 一盏灯 (yì zhǎn dēng) — a lamp"
+          },
+          {
+            "expression_id": "mw-060",
+            "hanzi": "幅",
+            "pinyin": "fú",
+            "meaning_en": "paintings and pictures",
+            "usage_label": "P2 · Common",
+            "usage_note": "#060 · 一幅画 (yì fú huà) — a painting"
+          },
+          {
+            "expression_id": "mw-061",
+            "hanzi": "篇",
+            "pinyin": "piān",
+            "meaning_en": "articles and essays",
+            "usage_label": "P2 · Common",
+            "usage_note": "#061 · 一篇文章 (yì piān wénzhāng) — an article"
+          },
+          {
+            "expression_id": "mw-062",
+            "hanzi": "页",
+            "pinyin": "yè",
+            "meaning_en": "pages",
+            "usage_label": "P2 · Common",
+            "usage_note": "#062 · Trad: 頁 · 一页纸 (yí yè zhǐ) — a page"
+          },
+          {
+            "expression_id": "mw-063",
+            "hanzi": "行",
+            "pinyin": "háng",
+            "meaning_en": "rows and lines",
+            "usage_label": "P2 · Common",
+            "usage_note": "#063 · 一行字 (yì háng zì) — a line of characters"
+          },
+          {
+            "expression_id": "mw-064",
+            "hanzi": "字",
+            "pinyin": "zì",
+            "meaning_en": "written characters (counting unit)",
+            "usage_label": "P2 · Common",
+            "usage_note": "#064 · 三个字 (sān ge zì) — three characters"
+          },
+          {
+            "expression_id": "mw-065",
+            "hanzi": "节",
+            "pinyin": "jié",
+            "meaning_en": "lessons, sections",
+            "usage_label": "P2 · Common",
+            "usage_note": "#065 · Trad: 節 · 一节课 (yì jié kè) — a class period"
+          },
+          {
+            "expression_id": "mw-066",
+            "hanzi": "堂",
+            "pinyin": "táng",
+            "meaning_en": "classes",
+            "usage_label": "P2 · Common",
+            "usage_note": "#066 · 一堂课 (yì táng kè) — a lesson"
+          },
+          {
+            "expression_id": "mw-067",
+            "hanzi": "门",
+            "pinyin": "mén",
+            "meaning_en": "subjects, courses",
+            "usage_label": "P2 · Common",
+            "usage_note": "#067 · Trad: 門 · 一门课 (yì mén kè) — a course"
+          },
+          {
+            "expression_id": "mw-068",
+            "hanzi": "科",
+            "pinyin": "kē",
+            "meaning_en": "academic subjects",
+            "usage_label": "P2 · Common",
+            "usage_note": "#068 · 一科考试 (yì kē kǎoshì) — an exam in one subject"
+          },
+          {
+            "expression_id": "mw-069",
+            "hanzi": "项",
+            "pinyin": "xiàng",
+            "meaning_en": "tasks, projects, enumerated items",
+            "usage_label": "P2 · Common",
+            "usage_note": "#069 · Trad: 項 · 一项任务 (yí xiàng rènwu) — a task"
+          },
+          {
+            "expression_id": "mw-070",
+            "hanzi": "笔",
+            "pinyin": "bǐ",
+            "meaning_en": "transactions and sums",
+            "usage_label": "P2 · Common",
+            "usage_note": "#070 · Trad: 筆 · 一笔钱 (yì bǐ qián) — a sum of money"
+          }
+        ]
+      },
+      {
+        "id": "rs-p3-intermediate",
+        "kind": "review_set",
+        "items": [
+          {
+            "expression_id": "mw-071",
+            "hanzi": "名",
+            "pinyin": "míng",
+            "meaning_en": "people in formal counts",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#071 · 一名学生 (yì míng xuésheng) — a student"
+          },
+          {
+            "expression_id": "mw-072",
+            "hanzi": "员",
+            "pinyin": "yuán",
+            "meaning_en": "certain personnel, literary",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#072 · Trad: 員 · 一员大将 (yì yuán dàjiàng) — a senior general"
+          },
+          {
+            "expression_id": "mw-073",
+            "hanzi": "队",
+            "pinyin": "duì",
+            "meaning_en": "organized groups",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#073 · Trad: 隊 · 一队士兵 (yí duì shìbīng) — a squad of soldiers"
+          },
+          {
+            "expression_id": "mw-074",
+            "hanzi": "组",
+            "pinyin": "zǔ",
+            "meaning_en": "sets and groups",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#074 · Trad: 組 · 一组数据 (yì zǔ shùjù) — a set of data"
+          },
+          {
+            "expression_id": "mw-075",
+            "hanzi": "批",
+            "pinyin": "pī",
+            "meaning_en": "batches",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#075 · 一批货 (yì pī huò) — a batch of goods"
+          },
+          {
+            "expression_id": "mw-076",
+            "hanzi": "排",
+            "pinyin": "pái",
+            "meaning_en": "rows",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#076 · 一排树 (yì pái shù) — a row of trees"
+          },
+          {
+            "expression_id": "mw-077",
+            "hanzi": "列",
+            "pinyin": "liè",
+            "meaning_en": "trains, columns",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#077 · 一列火车 (yí liè huǒchē) — a train"
+          },
+          {
+            "expression_id": "mw-078",
+            "hanzi": "班",
+            "pinyin": "bān",
+            "meaning_en": "scheduled services, groups",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#078 · 一班飞机 (yì bān fēijī) — a scheduled flight"
+          },
+          {
+            "expression_id": "mw-079",
+            "hanzi": "趟",
+            "pinyin": "tàng",
+            "meaning_en": "trips",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#079 · 一趟旅行 (yí tàng lǚxíng) — a trip"
+          },
+          {
+            "expression_id": "mw-080",
+            "hanzi": "回",
+            "pinyin": "huí",
+            "meaning_en": "occasions, narrative chapters",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#080 · 一回 (yì huí) — one occasion"
+          },
+          {
+            "expression_id": "mw-081",
+            "hanzi": "下",
+            "pinyin": "xià",
+            "meaning_en": "brief actions",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#081 · 一下 (yí xià) — once briefly"
+          },
+          {
+            "expression_id": "mw-082",
+            "hanzi": "声",
+            "pinyin": "shēng",
+            "meaning_en": "sounds and utterances",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#082 · Trad: 聲 · 一声谢谢 (yì shēng xièxie) — a word of thanks"
+          },
+          {
+            "expression_id": "mw-083",
+            "hanzi": "眼",
+            "pinyin": "yǎn",
+            "meaning_en": "glances",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#083 · 一眼 (yì yǎn) — a glance"
+          },
+          {
+            "expression_id": "mw-084",
+            "hanzi": "刀",
+            "pinyin": "dāo",
+            "meaning_en": "cuts, strokes of a knife",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#084 · 一刀 (yì dāo) — one cut"
+          },
+          {
+            "expression_id": "mw-085",
+            "hanzi": "拳",
+            "pinyin": "quán",
+            "meaning_en": "punches",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#085 · 一拳 (yì quán) — one punch"
+          },
+          {
+            "expression_id": "mw-086",
+            "hanzi": "脚",
+            "pinyin": "jiǎo",
+            "meaning_en": "kicks",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#086 · Trad: 腳 · 一脚 (yì jiǎo) — one kick"
+          },
+          {
+            "expression_id": "mw-087",
+            "hanzi": "步",
+            "pinyin": "bù",
+            "meaning_en": "steps",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#087 · 一步 (yí bù) — one step"
+          },
+          {
+            "expression_id": "mw-088",
+            "hanzi": "轮",
+            "pinyin": "lún",
+            "meaning_en": "rounds",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#088 · Trad: 輪 · 一轮比赛 (yì lún bǐsài) — a round of competition"
+          },
+          {
+            "expression_id": "mw-089",
+            "hanzi": "番",
+            "pinyin": "fān",
+            "meaning_en": "extended actions or efforts",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#089 · 一番努力 (yì fān nǔlì) — a sustained effort"
+          },
+          {
+            "expression_id": "mw-090",
+            "hanzi": "阵",
+            "pinyin": "zhèn",
+            "meaning_en": "bursts, spells",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#090 · Trad: 陣 · 一阵风 (yí zhèn fēng) — a gust of wind"
+          },
+          {
+            "expression_id": "mw-091",
+            "hanzi": "场",
+            "pinyin": "cháng",
+            "meaning_en": "spells of rain, illness, experiences",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#091 · Trad: 場 · 一场雨 (yì cháng yǔ) — a spell of rain"
+          },
+          {
+            "expression_id": "mw-092",
+            "hanzi": "股",
+            "pinyin": "gǔ",
+            "meaning_en": "streams, forces, smells",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#092 · 一股香味 (yì gǔ xiāngwèi) — a waft of fragrance"
+          },
+          {
+            "expression_id": "mw-093",
+            "hanzi": "道",
+            "pinyin": "dào",
+            "meaning_en": "dishes, questions, lines, barriers",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#093 · 一道菜 (yí dào cài) — a dish"
+          },
+          {
+            "expression_id": "mw-094",
+            "hanzi": "则",
+            "pinyin": "zé",
+            "meaning_en": "news items, notices",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#094 · Trad: 則 · 一则新闻 (yì zé xīnwén) — a news item"
+          },
+          {
+            "expression_id": "mw-095",
+            "hanzi": "款",
+            "pinyin": "kuǎn",
+            "meaning_en": "models and designs",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#095 · 一款手机 (yì kuǎn shǒujī) — a phone model"
+          },
+          {
+            "expression_id": "mw-096",
+            "hanzi": "类",
+            "pinyin": "lèi",
+            "meaning_en": "categories",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#096 · Trad: 類 · 一类问题 (yí lèi wèntí) — a category of problems"
+          },
+          {
+            "expression_id": "mw-097",
+            "hanzi": "样",
+            "pinyin": "yàng",
+            "meaning_en": "kinds of things",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#097 · Trad: 樣 · 一样东西 (yí yàng dōngxi) — one thing"
+          },
+          {
+            "expression_id": "mw-098",
+            "hanzi": "笔",
+            "pinyin": "bǐ",
+            "meaning_en": "strokes in writing",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#098 · Trad: 筆 · 一笔 (yì bǐ) — one stroke"
+          },
+          {
+            "expression_id": "mw-099",
+            "hanzi": "画",
+            "pinyin": "huà",
+            "meaning_en": "strokes in character writing",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#099 · Trad: 畫 · 三画 (sān huà) — three strokes"
+          },
+          {
+            "expression_id": "mw-100",
+            "hanzi": "卷",
+            "pinyin": "juǎn",
+            "meaning_en": "rolls",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#100 · 一卷纸 (yì juǎn zhǐ) — a roll of paper"
+          },
+          {
+            "expression_id": "mw-101",
+            "hanzi": "册",
+            "pinyin": "cè",
+            "meaning_en": "volumes",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#101 · Trad: 冊 · 一册书 (yì cè shū) — a volume"
+          },
+          {
+            "expression_id": "mw-102",
+            "hanzi": "卷",
+            "pinyin": "juàn",
+            "meaning_en": "volumes, scrolls",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#102 · 第一卷 (dì yī juàn) — volume one"
+          },
+          {
+            "expression_id": "mw-103",
+            "hanzi": "章",
+            "pinyin": "zhāng",
+            "meaning_en": "chapters",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#103 · 一章内容 (yì zhāng nèiróng) — a chapter of content"
+          },
+          {
+            "expression_id": "mw-104",
+            "hanzi": "集",
+            "pinyin": "jí",
+            "meaning_en": "episodes",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#104 · 一集电视剧 (yì jí diànshìjù) — an episode of a TV series"
+          },
+          {
+            "expression_id": "mw-105",
+            "hanzi": "期",
+            "pinyin": "qī",
+            "meaning_en": "issues, installments",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#105 · 一期杂志 (yì qī zázhì) — an issue of a magazine"
+          },
+          {
+            "expression_id": "mw-106",
+            "hanzi": "届",
+            "pinyin": "jiè",
+            "meaning_en": "editions, cohorts",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#106 · Trad: 屆 · 一届奥运会 (yí jiè Àoyùnhuì) — an edition of the Olympics"
+          },
+          {
+            "expression_id": "mw-107",
+            "hanzi": "串",
+            "pinyin": "chuàn",
+            "meaning_en": "strings, skewers",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#107 · 一串葡萄 (yí chuàn pútao) — a bunch of grapes"
+          },
+          {
+            "expression_id": "mw-108",
+            "hanzi": "束",
+            "pinyin": "shù",
+            "meaning_en": "bundles, bouquets, beams",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#108 · 一束花 (yí shù huā) — a bouquet"
+          },
+          {
+            "expression_id": "mw-109",
+            "hanzi": "扎",
+            "pinyin": "zā",
+            "meaning_en": "bundles",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#109 · 一扎纸 (yì zā zhǐ) — a bundle of paper"
+          },
+          {
+            "expression_id": "mw-110",
+            "hanzi": "捆",
+            "pinyin": "kǔn",
+            "meaning_en": "tied bundles",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#110 · 一捆柴 (yì kǔn chái) — a bundle of firewood"
+          },
+          {
+            "expression_id": "mw-111",
+            "hanzi": "堆",
+            "pinyin": "duī",
+            "meaning_en": "heaps",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#111 · 一堆书 (yì duī shū) — a pile of books"
+          },
+          {
+            "expression_id": "mw-112",
+            "hanzi": "摞",
+            "pinyin": "luò",
+            "meaning_en": "stacks",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#112 · 一摞书 (yí luò shū) — a stack of books"
+          },
+          {
+            "expression_id": "mw-113",
+            "hanzi": "叠",
+            "pinyin": "dié",
+            "meaning_en": "stacks of flat things",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#113 · Trad: 疊 · 一叠纸 (yì dié zhǐ) — a stack of paper"
+          },
+          {
+            "expression_id": "mw-114",
+            "hanzi": "打",
+            "pinyin": "dá",
+            "meaning_en": "dozens",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#114 · 一打鸡蛋 (yì dá jīdàn) — a dozen eggs"
+          },
+          {
+            "expression_id": "mw-115",
+            "hanzi": "箱",
+            "pinyin": "xiāng",
+            "meaning_en": "boxfuls, crates",
+            "usage_label": "P3 · Intermediate",
+            "usage_note": "#115 · 一箱苹果 (yì xiāng píngguǒ) — a crate of apples"
+          }
+        ]
+      },
+      {
+        "id": "rs-p4-specialized",
+        "kind": "review_set",
+        "items": [
+          {
+            "expression_id": "mw-116",
+            "hanzi": "桶",
+            "pinyin": "tǒng",
+            "meaning_en": "bucketfuls",
+            "usage_label": "P4 · Specialized",
+            "usage_note": "#116 · 一桶水 (yì tǒng shuǐ) — a bucket of water"
+          },
+          {
+            "expression_id": "mw-117",
+            "hanzi": "壶",
+            "pinyin": "hú",
+            "meaning_en": "potfuls",
+            "usage_label": "P4 · Specialized",
+            "usage_note": "#117 · Trad: 壺 · 一壶茶 (yì hú chá) — a pot of tea"
+          },
+          {
+            "expression_id": "mw-118",
+            "hanzi": "锅",
+            "pinyin": "guō",
+            "meaning_en": "potfuls of cooked food",
+            "usage_label": "P4 · Specialized",
+            "usage_note": "#118 · Trad: 鍋 · 一锅汤 (yì guō tāng) — a pot of soup"
+          },
+          {
+            "expression_id": "mw-119",
+            "hanzi": "盆",
+            "pinyin": "pén",
+            "meaning_en": "basinfuls, potted plants",
+            "usage_label": "P4 · Specialized",
+            "usage_note": "#119 · 一盆花 (yì pén huā) — a pot of flowers"
+          },
+          {
+            "expression_id": "mw-120",
+            "hanzi": "勺",
+            "pinyin": "sháo",
+            "meaning_en": "spoonfuls",
+            "usage_label": "P4 · Specialized",
+            "usage_note": "#120 · 一勺糖 (yì sháo táng) — a spoonful of sugar"
+          },
+          {
+            "expression_id": "mw-121",
+            "hanzi": "滴",
+            "pinyin": "dī",
+            "meaning_en": "drops",
+            "usage_label": "P4 · Specialized",
+            "usage_note": "#121 · 一滴水 (yì dī shuǐ) — a drop of water"
+          },
+          {
+            "expression_id": "mw-122",
+            "hanzi": "罐",
+            "pinyin": "guàn",
+            "meaning_en": "canfuls, jars",
+            "usage_label": "P4 · Specialized",
+            "usage_note": "#122 · 一罐可乐 (yí guàn kělè) — a can of cola"
+          },
+          {
+            "expression_id": "mw-123",
+            "hanzi": "筒",
+            "pinyin": "tǒng",
+            "meaning_en": "cylindrical containers",
+            "usage_label": "P4 · Specialized",
+            "usage_note": "#123 · 一筒羽毛球 (yì tǒng yǔmáoqiú) — a tube of shuttlecocks"
+          },
+          {
+            "expression_id": "mw-124",
+            "hanzi": "篮",
+            "pinyin": "lán",
+            "meaning_en": "basketfuls",
+            "usage_label": "P4 · Specialized",
+            "usage_note": "#124 · Trad: 籃 · 一篮水果 (yì lán shuǐguǒ) — a basket of fruit"
+          },
+          {
+            "expression_id": "mw-125",
+            "hanzi": "碟",
+            "pinyin": "dié",
+            "meaning_en": "small platefuls",
+            "usage_label": "P4 · Specialized",
+            "usage_note": "#125 · 一碟花生 (yì dié huāshēng) — a small plate of peanuts"
+          },
+          {
+            "expression_id": "mw-126",
+            "hanzi": "桌",
+            "pinyin": "zhuō",
+            "meaning_en": "tablefuls",
+            "usage_label": "P4 · Specialized",
+            "usage_note": "#126 · 一桌菜 (yì zhuō cài) — a tableful of dishes"
+          },
+          {
+            "expression_id": "mw-127",
+            "hanzi": "车",
+            "pinyin": "chē",
+            "meaning_en": "vehicle loads",
+            "usage_label": "P4 · Specialized",
+            "usage_note": "#127 · Trad: 車 · 一车货 (yì chē huò) — a truckload of goods"
+          },
+          {
+            "expression_id": "mw-128",
+            "hanzi": "身",
+            "pinyin": "shēn",
+            "meaning_en": "outfits, bodily coverage",
+            "usage_label": "P4 · Specialized",
+            "usage_note": "#128 · 一身衣服 (yì shēn yīfu) — an outfit"
+          },
+          {
+            "expression_id": "mw-129",
+            "hanzi": "脸",
+            "pinyin": "liǎn",
+            "meaning_en": "facefuls, temporary measure",
+            "usage_label": "P4 · Specialized",
+            "usage_note": "#129 · Trad: 臉 · 一脸汗 (yì liǎn hàn) — a face covered in sweat"
+          },
+          {
+            "expression_id": "mw-130",
+            "hanzi": "手",
+            "pinyin": "shǒu",
+            "meaning_en": "skill, handwriting",
+            "usage_label": "P4 · Specialized",
+            "usage_note": "#130 · 一手好字 (yì shǒu hǎo zì) — fine handwriting"
+          },
+          {
+            "expression_id": "mw-131",
+            "hanzi": "肚子",
+            "pinyin": "dùzi",
+            "meaning_en": "temporary measure of feelings",
+            "usage_label": "P4 · Specialized",
+            "usage_note": "#131 · 一肚子气 (yí dùzi qì) — a bellyful of anger"
+          },
+          {
+            "expression_id": "mw-132",
+            "hanzi": "截",
+            "pinyin": "jié",
+            "meaning_en": "cut-off lengths",
+            "usage_label": "P4 · Specialized",
+            "usage_note": "#132 · 一截绳子 (yì jié shéngzi) — a length of rope"
+          },
+          {
+            "expression_id": "mw-133",
+            "hanzi": "节",
+            "pinyin": "jié",
+            "meaning_en": "sections, railway carriages",
+            "usage_label": "P4 · Specialized",
+            "usage_note": "#133 · Trad: 節 · 一节车厢 (yì jié chēxiāng) — a railway carriage"
+          },
+          {
+            "expression_id": "mw-134",
+            "hanzi": "枝",
+            "pinyin": "zhī",
+            "meaning_en": "branches, cut flowers",
+            "usage_label": "P4 · Specialized",
+            "usage_note": "#134 · 一枝玫瑰 (yì zhī méigui) — a rose"
+          },
+          {
+            "expression_id": "mw-135",
+            "hanzi": "杆",
+            "pinyin": "gǎn",
+            "meaning_en": "long-shafted implements",
+            "usage_label": "P4 · Specialized",
+            "usage_note": "#135 · 一杆枪 (yì gǎn qiāng) — a gun"
+          },
+          {
+            "expression_id": "mw-136",
+            "hanzi": "柄",
+            "pinyin": "bǐng",
+            "meaning_en": "handled implements",
+            "usage_label": "P4 · Specialized",
+            "usage_note": "#136 · 一柄剑 (yì bǐng jiàn) — a sword"
+          },
+          {
+            "expression_id": "mw-137",
+            "hanzi": "枚",
+            "pinyin": "méi",
+            "meaning_en": "coins, medals, small objects",
+            "usage_label": "P4 · Specialized",
+            "usage_note": "#137 · 一枚硬币 (yì méi yìngbì) — a coin"
+          },
+          {
+            "expression_id": "mw-138",
+            "hanzi": "丸",
+            "pinyin": "wán",
+            "meaning_en": "pills, small balls",
+            "usage_label": "P4 · Specialized",
+            "usage_note": "#138 · 一丸药 (yì wán yào) — a medicinal pill"
+          },
+          {
+            "expression_id": "mw-139",
+            "hanzi": "瓣",
+            "pinyin": "bàn",
+            "meaning_en": "segments, cloves",
+            "usage_label": "P4 · Specialized",
+            "usage_note": "#139 · 一瓣蒜 (yí bàn suàn) — a clove of garlic"
+          },
+          {
+            "expression_id": "mw-140",
+            "hanzi": "绺",
+            "pinyin": "liǔ",
+            "meaning_en": "locks or strands",
+            "usage_label": "P4 · Specialized",
+            "usage_note": "#140 · Trad: 綹 · 一绺头发 (yì liǔ tóufa) — a lock of hair"
+          },
+          {
+            "expression_id": "mw-141",
+            "hanzi": "缕",
+            "pinyin": "lǚ",
+            "meaning_en": "fine strands, wisps",
+            "usage_label": "P4 · Specialized",
+            "usage_note": "#141 · Trad: 縷 · 一缕阳光 (yì lǚ yángguāng) — a ray of sunlight"
+          },
+          {
+            "expression_id": "mw-142",
+            "hanzi": "丝",
+            "pinyin": "sī",
+            "meaning_en": "traces, threads",
+            "usage_label": "P4 · Specialized",
+            "usage_note": "#142 · Trad: 絲 · 一丝希望 (yì sī xīwàng) — a glimmer of hope"
+          },
+          {
+            "expression_id": "mw-143",
+            "hanzi": "抹",
+            "pinyin": "mǒ",
+            "meaning_en": "streaks or touches of color",
+            "usage_label": "P4 · Specialized",
+            "usage_note": "#143 · 一抹红色 (yì mǒ hóngsè) — a touch of red"
+          },
+          {
+            "expression_id": "mw-144",
+            "hanzi": "轮",
+            "pinyin": "lún",
+            "meaning_en": "round celestial objects",
+            "usage_label": "P4 · Specialized",
+            "usage_note": "#144 · Trad: 輪 · 一轮明月 (yì lún míngyuè) — a bright moon"
+          },
+          {
+            "expression_id": "mw-145",
+            "hanzi": "弯",
+            "pinyin": "wān",
+            "meaning_en": "crescent shapes",
+            "usage_label": "P4 · Specialized",
+            "usage_note": "#145 · Trad: 彎 · 一弯新月 (yì wān xīnyuè) — a crescent moon"
+          }
+        ]
+      },
+      {
+        "id": "rs-p5-advanced",
+        "kind": "review_set",
+        "items": [
+          {
+            "expression_id": "mw-146",
+            "hanzi": "眼",
+            "pinyin": "yǎn",
+            "meaning_en": "wells and springs",
+            "usage_label": "P5 · Advanced",
+            "usage_note": "#146 · 一眼井 (yì yǎn jǐng) — a well"
+          },
+          {
+            "expression_id": "mw-147",
+            "hanzi": "孔",
+            "pinyin": "kǒng",
+            "meaning_en": "cave dwellings, apertures",
+            "usage_label": "P5 · Advanced",
+            "usage_note": "#147 · 一孔窑洞 (yì kǒng yáodòng) — a cave dwelling"
+          },
+          {
+            "expression_id": "mw-148",
+            "hanzi": "尊",
+            "pinyin": "zūn",
+            "meaning_en": "statues",
+            "usage_label": "P5 · Advanced",
+            "usage_note": "#148 · 一尊佛像 (yì zūn fóxiàng) — a Buddha statue"
+          },
+          {
+            "expression_id": "mw-149",
+            "hanzi": "具",
+            "pinyin": "jù",
+            "meaning_en": "bodies, apparatus",
+            "usage_label": "P5 · Advanced",
+            "usage_note": "#149 · 一具尸体 (yí jù shītǐ) — a corpse"
+          },
+          {
+            "expression_id": "mw-150",
+            "hanzi": "副",
+            "pinyin": "fù",
+            "meaning_en": "paired sets, expressions",
+            "usage_label": "P5 · Advanced",
+            "usage_note": "#150 · 一副眼镜 (yí fù yǎnjìng) — a pair of glasses"
+          },
+          {
+            "expression_id": "mw-151",
+            "hanzi": "袭",
+            "pinyin": "xí",
+            "meaning_en": "robes, literary",
+            "usage_label": "P5 · Advanced",
+            "usage_note": "#151 · Trad: 襲 · 一袭长裙 (yì xí chángqún) — a long dress"
+          },
+          {
+            "expression_id": "mw-152",
+            "hanzi": "领",
+            "pinyin": "lǐng",
+            "meaning_en": "robes, historical",
+            "usage_label": "P5 · Advanced",
+            "usage_note": "#152 · Trad: 領 · 一领袈裟 (yì lǐng jiāshā) — a Buddhist robe"
+          },
+          {
+            "expression_id": "mw-153",
+            "hanzi": "乘",
+            "pinyin": "shèng",
+            "meaning_en": "sedan chairs, historical",
+            "usage_label": "P5 · Advanced",
+            "usage_note": "#153 · 一乘轿子 (yí shèng jiàozi) — a sedan chair"
+          },
+          {
+            "expression_id": "mw-154",
+            "hanzi": "尾",
+            "pinyin": "wěi",
+            "meaning_en": "fish, formal or literary",
+            "usage_label": "P5 · Advanced",
+            "usage_note": "#154 · 一尾鱼 (yì wěi yú) — a fish"
+          },
+          {
+            "expression_id": "mw-155",
+            "hanzi": "峰",
+            "pinyin": "fēng",
+            "meaning_en": "camels, specialized",
+            "usage_label": "P5 · Advanced",
+            "usage_note": "#155 · 一峰骆驼 (yì fēng luòtuo) — a camel"
+          },
+          {
+            "expression_id": "mw-156",
+            "hanzi": "窝",
+            "pinyin": "wō",
+            "meaning_en": "litters",
+            "usage_label": "P5 · Advanced",
+            "usage_note": "#156 · Trad: 窩 · 一窝小狗 (yì wō xiǎogǒu) — a litter of puppies"
+          },
+          {
+            "expression_id": "mw-157",
+            "hanzi": "胎",
+            "pinyin": "tāi",
+            "meaning_en": "pregnancies, litters",
+            "usage_label": "P5 · Advanced",
+            "usage_note": "#157 · 一胎小猪 (yì tāi xiǎozhū) — a litter of piglets"
+          },
+          {
+            "expression_id": "mw-158",
+            "hanzi": "帮",
+            "pinyin": "bāng",
+            "meaning_en": "informal groups",
+            "usage_label": "P5 · Advanced",
+            "usage_note": "#158 · Trad: 幫 · 一帮朋友 (yì bāng péngyou) — a bunch of friends"
+          },
+          {
+            "expression_id": "mw-159",
+            "hanzi": "伙",
+            "pinyin": "huǒ",
+            "meaning_en": "groups of people",
+            "usage_label": "P5 · Advanced",
+            "usage_note": "#159 · 一伙人 (yì huǒ rén) — a group of people"
+          },
+          {
+            "expression_id": "mw-160",
+            "hanzi": "拨",
+            "pinyin": "bō",
+            "meaning_en": "successive groups",
+            "usage_label": "P5 · Advanced",
+            "usage_note": "#160 · Trad: 撥 · 一拨客人 (yì bō kèrén) — a group of guests"
+          },
+          {
+            "expression_id": "mw-161",
+            "hanzi": "波",
+            "pinyin": "bō",
+            "meaning_en": "waves of events or people",
+            "usage_label": "P5 · Advanced",
+            "usage_note": "#161 · 一波游客 (yì bō yóukè) — a wave of tourists"
+          },
+          {
+            "expression_id": "mw-162",
+            "hanzi": "宗",
+            "pinyin": "zōng",
+            "meaning_en": "cases, transactions",
+            "usage_label": "P5 · Advanced",
+            "usage_note": "#162 · 一宗案件 (yì zōng ànjiàn) — a legal case"
+          },
+          {
+            "expression_id": "mw-163",
+            "hanzi": "桩",
+            "pinyin": "zhuāng",
+            "meaning_en": "matters, cases",
+            "usage_label": "P5 · Advanced",
+            "usage_note": "#163 · Trad: 樁 · 一桩案子 (yì zhuāng ànzi) — a case"
+          },
+          {
+            "expression_id": "mw-164",
+            "hanzi": "起",
+            "pinyin": "qǐ",
+            "meaning_en": "incidents",
+            "usage_label": "P5 · Advanced",
+            "usage_note": "#164 · 一起事故 (yì qǐ shìgù) — an accident"
+          },
+          {
+            "expression_id": "mw-165",
+            "hanzi": "例",
+            "pinyin": "lì",
+            "meaning_en": "cases, examples",
+            "usage_label": "P5 · Advanced",
+            "usage_note": "#165 · 一例病例 (yí lì bìnglì) — one medical case"
+          },
+          {
+            "expression_id": "mw-166",
+            "hanzi": "通",
+            "pinyin": "tōng",
+            "meaning_en": "telephone calls, extended actions",
+            "usage_label": "P5 · Advanced",
+            "usage_note": "#166 · 一通电话 (yì tōng diànhuà) — a telephone call"
+          },
+          {
+            "expression_id": "mw-167",
+            "hanzi": "记",
+            "pinyin": "jì",
+            "meaning_en": "strikes, shots",
+            "usage_label": "P5 · Advanced",
+            "usage_note": "#167 · Trad: 記 · 一记耳光 (yí jì ěrguāng) — a slap"
+          },
+          {
+            "expression_id": "mw-168",
+            "hanzi": "发",
+            "pinyin": "fā",
+            "meaning_en": "rounds of ammunition",
+            "usage_label": "P5 · Advanced",
+            "usage_note": "#168 · Trad: 發 · 一发子弹 (yì fā zǐdàn) — a round of ammunition"
+          },
+          {
+            "expression_id": "mw-169",
+            "hanzi": "剂",
+            "pinyin": "jì",
+            "meaning_en": "doses of medicine",
+            "usage_label": "P5 · Advanced",
+            "usage_note": "#169 · Trad: 劑 · 一剂药 (yí jì yào) — a dose of medicine"
+          },
+          {
+            "expression_id": "mw-170",
+            "hanzi": "服",
+            "pinyin": "fù",
+            "meaning_en": "doses of traditional medicine",
+            "usage_label": "P5 · Advanced",
+            "usage_note": "#170 · 一服药 (yì fù yào) — a dose of medicine"
+          },
+          {
+            "expression_id": "mw-171",
+            "hanzi": "贴",
+            "pinyin": "tiē",
+            "meaning_en": "medicinal patches",
+            "usage_label": "P5 · Advanced",
+            "usage_note": "#171 · Trad: 貼 · 一贴膏药 (yì tiē gāoyao) — a medicinal plaster"
+          },
+          {
+            "expression_id": "mw-172",
+            "hanzi": "泡",
+            "pinyin": "pāo",
+            "meaning_en": "urination, colloquial",
+            "usage_label": "P5 · Advanced",
+            "usage_note": "#172 · 一泡尿 (yì pāo niào) — a urination"
+          },
+          {
+            "expression_id": "mw-173",
+            "hanzi": "撮",
+            "pinyin": "cuō",
+            "meaning_en": "pinches",
+            "usage_label": "P5 · Advanced",
+            "usage_note": "#173 · 一撮盐 (yì cuō yán) — a pinch of salt"
+          },
+          {
+            "expression_id": "mw-174",
+            "hanzi": "捧",
+            "pinyin": "pěng",
+            "meaning_en": "double handfuls",
+            "usage_label": "P5 · Advanced",
+            "usage_note": "#174 · 一捧水 (yì pěng shuǐ) — a double handful of water"
+          },
+          {
+            "expression_id": "mw-175",
+            "hanzi": "掬",
+            "pinyin": "jū",
+            "meaning_en": "handfuls, literary",
+            "usage_label": "P5 · Advanced",
+            "usage_note": "#175 · 一掬清水 (yì jū qīngshuǐ) — a handful of clear water"
+          },
+          {
+            "expression_id": "mw-176",
+            "hanzi": "沓",
+            "pinyin": "dá",
+            "meaning_en": "stacks of papers",
+            "usage_label": "P5 · Advanced",
+            "usage_note": "#176 · 一沓文件 (yì dá wénjiàn) — a stack of documents"
+          }
+        ]
+      },
+      {
+        "id": "rs-units",
+        "kind": "review_set",
+        "items": [
+          {
+            "expression_id": "mw-177",
+            "hanzi": "斤",
+            "pinyin": "jīn",
+            "meaning_en": "500 grams in mainland China",
+            "usage_label": "Measurement unit",
+            "usage_note": "#177 · 一斤苹果 (yì jīn píngguǒ) — 500 g of apples"
+          },
+          {
+            "expression_id": "mw-178",
+            "hanzi": "公斤",
+            "pinyin": "gōngjīn",
+            "meaning_en": "kilogram",
+            "usage_label": "Measurement unit",
+            "usage_note": "#178 · 一公斤米 (yì gōngjīn mǐ) — a kilogram of rice"
+          },
+          {
+            "expression_id": "mw-179",
+            "hanzi": "克",
+            "pinyin": "kè",
+            "meaning_en": "gram",
+            "usage_label": "Measurement unit",
+            "usage_note": "#179 · 五克盐 (wǔ kè yán) — five grams of salt"
+          },
+          {
+            "expression_id": "mw-180",
+            "hanzi": "吨",
+            "pinyin": "dūn",
+            "meaning_en": "metric tonne",
+            "usage_label": "Measurement unit",
+            "usage_note": "#180 · Trad: 噸 · 一吨货 (yì dūn huò) — a tonne of goods"
+          },
+          {
+            "expression_id": "mw-181",
+            "hanzi": "两",
+            "pinyin": "liǎng",
+            "meaning_en": "50 grams in mainland China",
+            "usage_label": "Measurement unit",
+            "usage_note": "#181 · Trad: 兩 · 二两面 (èr liǎng miàn) — 100 g of noodles"
+          },
+          {
+            "expression_id": "mw-182",
+            "hanzi": "升",
+            "pinyin": "shēng",
+            "meaning_en": "litre",
+            "usage_label": "Measurement unit",
+            "usage_note": "#182 · 一升水 (yì shēng shuǐ) — a litre of water"
+          },
+          {
+            "expression_id": "mw-183",
+            "hanzi": "毫升",
+            "pinyin": "háoshēng",
+            "meaning_en": "millilitre",
+            "usage_label": "Measurement unit",
+            "usage_note": "#183 · 五十毫升水 (wǔshí háoshēng shuǐ) — 50 mL of water"
+          },
+          {
+            "expression_id": "mw-184",
+            "hanzi": "米",
+            "pinyin": "mǐ",
+            "meaning_en": "metre",
+            "usage_label": "Measurement unit",
+            "usage_note": "#184 · 两米布 (liǎng mǐ bù) — two metres of cloth"
+          },
+          {
+            "expression_id": "mw-185",
+            "hanzi": "厘米",
+            "pinyin": "límǐ",
+            "meaning_en": "centimetre",
+            "usage_label": "Measurement unit",
+            "usage_note": "#185 · 十厘米 (shí límǐ) — ten centimetres"
+          },
+          {
+            "expression_id": "mw-186",
+            "hanzi": "毫米",
+            "pinyin": "háomǐ",
+            "meaning_en": "millimetre",
+            "usage_label": "Measurement unit",
+            "usage_note": "#186 · 五毫米 (wǔ háomǐ) — five millimetres"
+          },
+          {
+            "expression_id": "mw-187",
+            "hanzi": "公里",
+            "pinyin": "gōnglǐ",
+            "meaning_en": "kilometre",
+            "usage_label": "Measurement unit",
+            "usage_note": "#187 · 三公里 (sān gōnglǐ) — three kilometres"
+          },
+          {
+            "expression_id": "mw-188",
+            "hanzi": "里",
+            "pinyin": "lǐ",
+            "meaning_en": "Chinese distance unit, 500 m in mainland China",
+            "usage_label": "Measurement unit",
+            "usage_note": "#188 · Trad: 裡 · 十里路 (shí lǐ lù) — five kilometres of road"
+          },
+          {
+            "expression_id": "mw-189",
+            "hanzi": "尺",
+            "pinyin": "chǐ",
+            "meaning_en": "traditional length unit",
+            "usage_label": "Measurement unit",
+            "usage_note": "#189 · 一尺布 (yì chǐ bù) — one chi of cloth"
+          },
+          {
+            "expression_id": "mw-190",
+            "hanzi": "寸",
+            "pinyin": "cùn",
+            "meaning_en": "traditional length unit",
+            "usage_label": "Measurement unit",
+            "usage_note": "#190 · 一寸 (yí cùn) — one cun"
+          },
+          {
+            "expression_id": "mw-191",
+            "hanzi": "英寸",
+            "pinyin": "yīngcùn",
+            "meaning_en": "inch",
+            "usage_label": "Measurement unit",
+            "usage_note": "#191 · 十英寸 (shí yīngcùn) — ten inches"
+          },
+          {
+            "expression_id": "mw-192",
+            "hanzi": "平方米",
+            "pinyin": "píngfāngmǐ",
+            "meaning_en": "square metre",
+            "usage_label": "Measurement unit",
+            "usage_note": "#192 · 十平方米 (shí píngfāngmǐ) — ten square metres"
+          },
+          {
+            "expression_id": "mw-193",
+            "hanzi": "公顷",
+            "pinyin": "gōngqǐng",
+            "meaning_en": "hectare",
+            "usage_label": "Measurement unit",
+            "usage_note": "#193 · Trad: 公頃 · 一公顷土地 (yì gōngqǐng tǔdì) — a hectare of land"
+          },
+          {
+            "expression_id": "mw-194",
+            "hanzi": "亩",
+            "pinyin": "mǔ",
+            "meaning_en": "Chinese land area unit",
+            "usage_label": "Measurement unit",
+            "usage_note": "#194 · Trad: 畝 · 一亩地 (yì mǔ dì) — one mu of land"
+          },
+          {
+            "expression_id": "mw-195",
+            "hanzi": "度",
+            "pinyin": "dù",
+            "meaning_en": "degrees, colloquially kWh for electricity",
+            "usage_label": "Measurement unit",
+            "usage_note": "#195 · 三十度 (sānshí dù) — thirty degrees"
+          },
+          {
+            "expression_id": "mw-196",
+            "hanzi": "元",
+            "pinyin": "yuán",
+            "meaning_en": "yuan",
+            "usage_label": "Measurement unit",
+            "usage_note": "#196 · 十元 (shí yuán) — ten yuan"
+          },
+          {
+            "expression_id": "mw-197",
+            "hanzi": "角",
+            "pinyin": "jiǎo",
+            "meaning_en": "one tenth of a yuan",
+            "usage_label": "Measurement unit",
+            "usage_note": "#197 · 五角 (wǔ jiǎo) — half a yuan"
+          },
+          {
+            "expression_id": "mw-198",
+            "hanzi": "毛",
+            "pinyin": "máo",
+            "meaning_en": "colloquial tenth of a yuan",
+            "usage_label": "Measurement unit",
+            "usage_note": "#198 · 五毛钱 (wǔ máo qián) — half a yuan"
+          },
+          {
+            "expression_id": "mw-199",
+            "hanzi": "分",
+            "pinyin": "fēn",
+            "meaning_en": "cent, minute in time expressions, score",
+            "usage_label": "Measurement unit",
+            "usage_note": "#199 · 五分 (wǔ fēn) — five cents or points, depending on context"
+          },
+          {
+            "expression_id": "mw-200",
+            "hanzi": "秒",
+            "pinyin": "miǎo",
+            "meaning_en": "second",
+            "usage_label": "Measurement unit",
+            "usage_note": "#200 · 十秒 (shí miǎo) — ten seconds"
+          },
+          {
+            "expression_id": "mw-201",
+            "hanzi": "分钟",
+            "pinyin": "fēnzhōng",
+            "meaning_en": "minute",
+            "usage_label": "Measurement unit",
+            "usage_note": "#201 · Trad: 分鐘 · 五分钟 (wǔ fēnzhōng) — five minutes"
+          },
+          {
+            "expression_id": "mw-202",
+            "hanzi": "小时",
+            "pinyin": "xiǎoshí",
+            "meaning_en": "hour",
+            "usage_label": "Measurement unit",
+            "usage_note": "#202 · Trad: 小時 · 两小时 (liǎng xiǎoshí) — two hours"
+          },
+          {
+            "expression_id": "mw-203",
+            "hanzi": "天",
+            "pinyin": "tiān",
+            "meaning_en": "day",
+            "usage_label": "Measurement unit",
+            "usage_note": "#203 · 三天 (sān tiān) — three days"
+          },
+          {
+            "expression_id": "mw-204",
+            "hanzi": "日",
+            "pinyin": "rì",
+            "meaning_en": "day, formal",
+            "usage_label": "Measurement unit",
+            "usage_note": "#204 · 三日 (sān rì) — three days"
+          },
+          {
+            "expression_id": "mw-205",
+            "hanzi": "周",
+            "pinyin": "zhōu",
+            "meaning_en": "week",
+            "usage_label": "Measurement unit",
+            "usage_note": "#205 · 两周 (liǎng zhōu) — two weeks"
+          },
+          {
+            "expression_id": "mw-206",
+            "hanzi": "星期",
+            "pinyin": "xīngqī",
+            "meaning_en": "week, often with 个",
+            "usage_label": "Measurement unit",
+            "usage_note": "#206 · 两个星期 (liǎng ge xīngqī) — two weeks"
+          },
+          {
+            "expression_id": "mw-207",
+            "hanzi": "月",
+            "pinyin": "yuè",
+            "meaning_en": "month in compounds; normally 个 for duration",
+            "usage_label": "Measurement unit",
+            "usage_note": "#207 · 三个月 (sān ge yuè) — three months"
+          },
+          {
+            "expression_id": "mw-208",
+            "hanzi": "年",
+            "pinyin": "nián",
+            "meaning_en": "year",
+            "usage_label": "Measurement unit",
+            "usage_note": "#208 · 两年 (liǎng nián) — two years"
+          },
+          {
+            "expression_id": "mw-209",
+            "hanzi": "岁",
+            "pinyin": "suì",
+            "meaning_en": "years of age",
+            "usage_label": "Measurement unit",
+            "usage_note": "#209 · Trad: 歲 · 十岁 (shí suì) — ten years old"
+          },
+          {
+            "expression_id": "mw-210",
+            "hanzi": "倍",
+            "pinyin": "bèi",
+            "meaning_en": "multiples",
+            "usage_label": "Measurement unit",
+            "usage_note": "#210 · 三倍 (sān bèi) — three times as much"
+          },
+          {
+            "expression_id": "mw-211",
+            "hanzi": "成",
+            "pinyin": "chéng",
+            "meaning_en": "tenths, proportions",
+            "usage_label": "Measurement unit",
+            "usage_note": "#211 · 三成 (sān chéng) — thirty percent"
+          },
+          {
+            "expression_id": "mw-212",
+            "hanzi": "折",
+            "pinyin": "zhé",
+            "meaning_en": "discount in tenths of original price",
+            "usage_label": "Measurement unit",
+            "usage_note": "#212 · 八折 (bā zhé) — twenty percent off"
+          }
+        ]
+      },
+      {
+        "id": "rs-hsk-additional",
+        "kind": "review_set",
+        "items": [
+          {
+            "expression_id": "mw-213",
+            "hanzi": "号",
+            "pinyin": "hào",
+            "meaning_en": "number, size, date (HSK 1)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#213 · Trad: 號 · 三号楼 (sān hào lóu) — Building 3"
+          },
+          {
+            "expression_id": "mw-214",
+            "hanzi": "时",
+            "pinyin": "shí",
+            "meaning_en": "hour in formal time (HSK 2)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#214 · Trad: 時 · 三时 (sān shí) — three o’clock (formal)"
+          },
+          {
+            "expression_id": "mw-215",
+            "hanzi": "刻",
+            "pinyin": "kè",
+            "meaning_en": "quarter of an hour (HSK 3)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#215 · 一刻钟 (yí kè zhōng) — fifteen minutes"
+          },
+          {
+            "expression_id": "mw-216",
+            "hanzi": "管",
+            "pinyin": "guǎn",
+            "meaning_en": "tube-shaped items (HSK 4)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#216 · 一管牙膏 (yì guǎn yágāo) — a tube of toothpaste"
+          },
+          {
+            "expression_id": "mw-217",
+            "hanzi": "俩",
+            "pinyin": "liǎ",
+            "meaning_en": "two people/items together, fusion of 两个 (HSK 4)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#217 · Trad: 倆 · 咱俩 (zán liǎ) — the two of us"
+          },
+          {
+            "expression_id": "mw-218",
+            "hanzi": "千克",
+            "pinyin": "qiānkè",
+            "meaning_en": "kilogram (HSK 4)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#218 · 五千克 (wǔ qiānkè) — five kilograms"
+          },
+          {
+            "expression_id": "mw-219",
+            "hanzi": "摄氏度",
+            "pinyin": "shèshìdù",
+            "meaning_en": "degrees Celsius (HSK 4)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#219 · Trad: 攝氏度 · 二十摄氏度 (èrshí shèshìdù) — twenty degrees Celsius"
+          },
+          {
+            "expression_id": "mw-220",
+            "hanzi": "夜",
+            "pinyin": "yè",
+            "meaning_en": "nights (HSK 4)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#220 · 一夜 (yí yè) — one night"
+          },
+          {
+            "expression_id": "mw-221",
+            "hanzi": "单",
+            "pinyin": "dān",
+            "meaning_en": "orders, sheets, bills (HSK 5)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#221 · Trad: 單 · 一单生意 (yì dān shēngyi) — a business order"
+          },
+          {
+            "expression_id": "mw-222",
+            "hanzi": "堵",
+            "pinyin": "dǔ",
+            "meaning_en": "walls (HSK 5)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#222 · 一堵墙 (yì dǔ qiáng) — a wall"
+          },
+          {
+            "expression_id": "mw-223",
+            "hanzi": "级",
+            "pinyin": "jí",
+            "meaning_en": "levels, grades, steps (HSK 5)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#223 · Trad: 級 · 一级台阶 (yì jí táijiē) — one step"
+          },
+          {
+            "expression_id": "mw-224",
+            "hanzi": "派",
+            "pinyin": "pài",
+            "meaning_en": "schools of thought, scenes (HSK 5)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#224 · 一派新气象 (yí pài xīn qìxiàng) — a vibrant new scene"
+          },
+          {
+            "expression_id": "mw-225",
+            "hanzi": "团",
+            "pinyin": "tuán",
+            "meaning_en": "balls, lumps, clouds (HSK 5)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#225 · Trad: 團 · 一团火 (yì tuán huǒ) — a ball of fire"
+          },
+          {
+            "expression_id": "mw-226",
+            "hanzi": "版",
+            "pinyin": "bǎn",
+            "meaning_en": "editions, printings (HSK 6)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#226 · 第一版 (dì yī bǎn) — first edition"
+          },
+          {
+            "expression_id": "mw-227",
+            "hanzi": "户",
+            "pinyin": "hù",
+            "meaning_en": "households, families (HSK 6)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#227 · Trad: 戶 · 一户人家 (yì hù rénjiā) — a household"
+          },
+          {
+            "expression_id": "mw-228",
+            "hanzi": "环",
+            "pinyin": "huán",
+            "meaning_en": "links, rings, rounds (HSK 6)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#228 · Trad: 環 · 重要一环 (zhòngyào yì huán) — an important link"
+          },
+          {
+            "expression_id": "mw-229",
+            "hanzi": "局",
+            "pinyin": "jú",
+            "meaning_en": "games, matches, rounds (HSK 6)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#229 · 一局棋 (yì jú qí) — a game of chess"
+          },
+          {
+            "expression_id": "mw-230",
+            "hanzi": "平方",
+            "pinyin": "píngfāng",
+            "meaning_en": "square, area unit (HSK 6)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#230 · 十平方 (shí píngfāng) — ten square metres (colloquial)"
+          },
+          {
+            "expression_id": "mw-231",
+            "hanzi": "线",
+            "pinyin": "xiàn",
+            "meaning_en": "rays, threads, slim hope (HSK 6)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#231 · Trad: 線 · 一线希望 (yí xiàn xīwàng) — a ray of hope"
+          },
+          {
+            "expression_id": "mw-232",
+            "hanzi": "株",
+            "pinyin": "zhū",
+            "meaning_en": "trees, plants (HSK 6)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#232 · 一株树 (yì zhū shù) — a tree"
+          },
+          {
+            "expression_id": "mw-233",
+            "hanzi": "磅",
+            "pinyin": "bàng",
+            "meaning_en": "pound, weight unit (HSK 7–9)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#233 · 五磅 (wǔ bàng) — five pounds"
+          },
+          {
+            "expression_id": "mw-234",
+            "hanzi": "丛",
+            "pinyin": "cóng",
+            "meaning_en": "clusters, clumps of plants (HSK 7–9)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#234 · Trad: 叢 · 一丛花 (yì cóng huā) — a cluster of flowers"
+          },
+          {
+            "expression_id": "mw-235",
+            "hanzi": "担",
+            "pinyin": "dàn",
+            "meaning_en": "shoulder-pole loads (HSK 7–9)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#235 · Trad: 擔 · 一担水 (yí dàn shuǐ) — a carrying-pole load of water"
+          },
+          {
+            "expression_id": "mw-236",
+            "hanzi": "驾",
+            "pinyin": "jià",
+            "meaning_en": "horse-drawn carriages (HSK 7–9)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#236 · Trad: 駕 · 一驾马车 (yí jià mǎchē) — a horse-drawn carriage"
+          },
+          {
+            "expression_id": "mw-237",
+            "hanzi": "立方",
+            "pinyin": "lìfāng",
+            "meaning_en": "cubic metre, colloquial (HSK 7–9)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#237 · 十立方 (shí lìfāng) — ten cubic metres"
+          },
+          {
+            "expression_id": "mw-238",
+            "hanzi": "立方米",
+            "pinyin": "lìfāngmǐ",
+            "meaning_en": "cubic metre (HSK 7–9)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#238 · 十立方米 (shí lìfāngmǐ) — ten cubic metres"
+          },
+          {
+            "expression_id": "mw-239",
+            "hanzi": "马力",
+            "pinyin": "mǎlì",
+            "meaning_en": "horsepower (HSK 7–9)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#239 · Trad: 馬力 · 一百马力 (yìbǎi mǎlì) — one hundred horsepower"
+          },
+          {
+            "expression_id": "mw-240",
+            "hanzi": "码",
+            "pinyin": "mǎ",
+            "meaning_en": "yard, length unit (HSK 7–9)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#240 · Trad: 碼 · 十码 (shí mǎ) — ten yards"
+          },
+          {
+            "expression_id": "mw-241",
+            "hanzi": "幕",
+            "pinyin": "mù",
+            "meaning_en": "acts of a play, scenes (HSK 7–9)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#241 · 一幕戏 (yí mù xì) — an act of a play"
+          },
+          {
+            "expression_id": "mw-242",
+            "hanzi": "人次",
+            "pinyin": "réncì",
+            "meaning_en": "person-times, visits (HSK 7–9)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#242 · 一百万人次 (yìbǎiwàn réncì) — one million visits"
+          },
+          {
+            "expression_id": "mw-243",
+            "hanzi": "摊",
+            "pinyin": "tān",
+            "meaning_en": "puddles, piles, stalls (HSK 7–9)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#243 · Trad: 攤 · 一摊水 (yì tān shuǐ) — a puddle of water"
+          },
+          {
+            "expression_id": "mw-244",
+            "hanzi": "席",
+            "pinyin": "xí",
+            "meaning_en": "banquets, talks/speeches (HSK 7–9)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#244 · 一席话 (yì xí huà) — a conversation / heart-to-heart talk"
+          },
+          {
+            "expression_id": "mw-245",
+            "hanzi": "旬",
+            "pinyin": "xún",
+            "meaning_en": "ten-day period of a month (HSK 7–9)",
+            "usage_label": "HSK 1–9 · Additional",
+            "usage_note": "#245 · 上旬 (shàngxún) — first ten days of a month"
+          }
+        ]
+      },
+      {
+        "id": "b-study-notes",
+        "kind": "explanation",
+        "text": "Study notes: Learn classifiers with noun combinations rather than isolated English glosses. The generic 个 (gè) is common, but cannot replace every classifier naturally. Regional usage and register vary."
+      }
+    ],
+    "practice": {
+      "enabled": true,
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "selection",
+          "prompt": "Which number form is used before most classifiers (e.g. “two books”)?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "两",
+              "pinyin": "liǎng",
+              "meaning_en": "two (before classifiers)"
+            },
+            {
+              "id": "b",
+              "hanzi": "二",
+              "pinyin": "èr",
+              "meaning_en": "two (counting / ordinals)"
+            },
+            {
+              "id": "c",
+              "hanzi": "双",
+              "pinyin": "shuāng",
+              "meaning_en": "pair"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "Use 两 (liǎng) before most classifiers: 两本书 (liǎng běn shū). Ordinals use 二: 第二次 (dì èr cì)."
+        },
+        {
+          "id": "q2",
+          "kind": "selection",
+          "prompt": "Which classifier measures complete repetitions from beginning to end?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "次",
+              "pinyin": "cì",
+              "meaning_en": "occurrences"
+            },
+            {
+              "id": "b",
+              "hanzi": "遍",
+              "pinyin": "biàn",
+              "meaning_en": "complete repetitions"
+            },
+            {
+              "id": "c",
+              "hanzi": "下",
+              "pinyin": "xià",
+              "meaning_en": "brief actions"
+            }
+          ],
+          "correct_choice_ids": [
+            "b"
+          ],
+          "explanation": "遍 (biàn) emphasizes doing an action completely from start to finish (e.g. 请再说一遍)."
+        },
+        {
+          "id": "q3",
+          "kind": "selection",
+          "prompt": "Which classifier is used for one single shoe when the pair is separated?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "双",
+              "pinyin": "shuāng",
+              "meaning_en": "matched pairs"
+            },
+            {
+              "id": "b",
+              "hanzi": "条",
+              "pinyin": "tiáo",
+              "meaning_en": "long objects"
+            },
+            {
+              "id": "c",
+              "hanzi": "只",
+              "pinyin": "zhī",
+              "meaning_en": "animals and single members of pairs"
+            }
+          ],
+          "correct_choice_ids": [
+            "c"
+          ],
+          "explanation": "一双鞋 is a pair of shoes; 一只鞋 is a single shoe."
+        },
+        {
+          "id": "q4",
+          "kind": "selection",
+          "prompt": "Which classifier is used for flat objects like tickets or sheets of paper?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "张",
+              "pinyin": "zhāng",
+              "meaning_en": "flat objects and surfaces"
+            },
+            {
+              "id": "b",
+              "hanzi": "本",
+              "pinyin": "běn",
+              "meaning_en": "bound publications"
+            },
+            {
+              "id": "c",
+              "hanzi": "件",
+              "pinyin": "jiàn",
+              "meaning_en": "clothing, matters, items"
+            }
+          ],
+          "correct_choice_ids": [
+            "a"
+          ],
+          "explanation": "一张票 (a ticket) and 一张纸 (a sheet of paper) use 张 (zhāng)."
+        },
+        {
+          "id": "q5",
+          "kind": "production",
+          "prompt": "Translate into Mandarin: “I would like to buy 500 grams of apples and two bottles of water.”",
+          "choices": [],
+          "correct_choice_ids": [],
+          "answer": "我想买一斤苹果和两瓶水。",
+          "explanation": "Wǒ xiǎng mǎi yì jīn píngguǒ hé liǎng píng shuǐ."
+        }
+      ]
+    }
+  },
+  "progress": {
+    "tracking_mode": "checkpoints",
+    "sections": [
+      {
+        "id": "grammar-measure-words--section--grammar",
+        "section_key": "grammar",
+        "title": "Grammar & contrasts",
+        "checkpoints": [
+          {
+            "id": "grammar-measure-words--b-intro",
+            "kind": "section",
+            "label": "Read the classifier structure overview",
+            "optional": false,
+            "target_id": "b-intro"
+          },
+          {
+            "id": "grammar-measure-words--b-dialogue",
+            "kind": "section",
+            "label": "Read the model conversation",
+            "optional": false,
+            "target_id": "b-dialogue"
+          },
+          {
+            "id": "grammar-measure-words--gp-structure",
+            "kind": "section",
+            "label": "Understand 数字 + 量词 + 名词 and 两 vs. 二",
+            "optional": false,
+            "target_id": "gp-structure"
+          },
+          {
+            "id": "grammar-measure-words--gp-pair-vs-single",
+            "kind": "section",
+            "label": "Contrast 双 (pair) and 只 (single)",
+            "optional": false,
+            "target_id": "gp-pair-vs-single"
+          },
+          {
+            "id": "grammar-measure-words--gp-ci-vs-bian",
+            "kind": "section",
+            "label": "Contrast 次 (occurrences) and 遍 (complete repetitions)",
+            "optional": false,
+            "target_id": "gp-ci-vs-bian"
+          },
+          {
+            "id": "grammar-measure-words--gp-flat-vs-bound",
+            "kind": "section",
+            "label": "Contrast 张 (flat) and 本 (bound)",
+            "optional": false,
+            "target_id": "gp-flat-vs-bound"
+          },
+          {
+            "id": "grammar-measure-words--gp-travel-containers",
+            "kind": "section",
+            "label": "Combine containers and measurement units",
+            "optional": false,
+            "target_id": "gp-travel-containers"
+          }
+        ]
+      },
+      {
+        "id": "grammar-measure-words--section--inventory",
+        "section_key": "inventory",
+        "title": "245 Measure Words Inventory",
+        "checkpoints": [
+          {
+            "id": "grammar-measure-words--rs-p1-essential",
+            "kind": "section",
+            "label": "Review P1 · Essential (30 entries)",
+            "optional": true,
+            "target_id": "rs-p1-essential"
+          },
+          {
+            "id": "grammar-measure-words--rs-p2-common",
+            "kind": "section",
+            "label": "Review P2 · Common (40 entries)",
+            "optional": true,
+            "target_id": "rs-p2-common"
+          },
+          {
+            "id": "grammar-measure-words--rs-p3-intermediate",
+            "kind": "section",
+            "label": "Review P3 · Intermediate (45 entries)",
+            "optional": true,
+            "target_id": "rs-p3-intermediate"
+          },
+          {
+            "id": "grammar-measure-words--rs-p4-specialized",
+            "kind": "section",
+            "label": "Review P4 · Specialized (30 entries)",
+            "optional": true,
+            "target_id": "rs-p4-specialized"
+          },
+          {
+            "id": "grammar-measure-words--rs-p5-advanced",
+            "kind": "section",
+            "label": "Review P5 · Advanced (31 entries)",
+            "optional": true,
+            "target_id": "rs-p5-advanced"
+          },
+          {
+            "id": "grammar-measure-words--rs-units",
+            "kind": "section",
+            "label": "Review Measurement unit (36 entries)",
+            "optional": true,
+            "target_id": "rs-units"
+          },
+          {
+            "id": "grammar-measure-words--rs-hsk-additional",
+            "kind": "section",
+            "label": "Review HSK 1–9 · Additional (33 entries)",
+            "optional": true,
+            "target_id": "rs-hsk-additional"
+          }
+        ]
+      },
+      {
+        "id": "grammar-measure-words--section--notes",
+        "section_key": "notes",
+        "title": "Study notes",
+        "checkpoints": [
+          {
+            "id": "grammar-measure-words--b-study-notes",
+            "kind": "section",
+            "label": "Review study notes",
+            "optional": true,
+            "target_id": "b-study-notes"
+          }
+        ]
+      },
+      {
+        "id": "grammar-measure-words--section--practice",
+        "section_key": "practice",
+        "title": "Practice",
+        "checkpoints": [
+          {
+            "id": "grammar-measure-words--practice-q1",
+            "kind": "practice",
+            "label": "Which number form is used before most classifiers (e.g. “two books”)?",
+            "optional": false,
+            "target_id": "q1"
+          },
+          {
+            "id": "grammar-measure-words--practice-q2",
+            "kind": "practice",
+            "label": "Which classifier measures complete repetitions from beginning to end?",
+            "optional": false,
+            "target_id": "q2"
+          },
+          {
+            "id": "grammar-measure-words--practice-q3",
+            "kind": "practice",
+            "label": "Which classifier is used for one single shoe when the pair is separated?",
+            "optional": false,
+            "target_id": "q3"
+          },
+          {
+            "id": "grammar-measure-words--practice-q4",
+            "kind": "practice",
+            "label": "Which classifier is used for flat objects like tickets or sheets of paper?",
+            "optional": false,
+            "target_id": "q4"
+          },
+          {
+            "id": "grammar-measure-words--practice-q5",
+            "kind": "practice",
+            "label": "Translate into Mandarin: “I would like to buy 500 grams of apples and two bottles of water.”",
+            "optional": false,
+            "target_id": "q5"
+          }
+        ]
+      }
+    ]
+  },
+  "estimated_minutes": 45
+}

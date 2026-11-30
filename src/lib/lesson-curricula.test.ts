@@ -36,8 +36,8 @@ describe('HSK 3.0 Level 1 course', () => {
     for (const unit of hsk.sections[0]!.units) expect(unit.placements.map(p => p.sequence)).toEqual([...unit.placements.map(p => p.sequence)].sort((a, b) => a - b));
     expect(hsk.sections[0]!.units.map(u => u.sequence)).toEqual([...hsk.sections[0]!.units.map(u => u.sequence)].sort((a, b) => a - b));
   });
-  it('keeps 次 and 以 as independent lessons', () => {
-    expect(projectIndependentLessons.map(s => s.id).sort()).toEqual(['char-4EE5', 'char-6B21']);
+  it('keeps 次, 以, and the measure-words lesson as independent lessons', () => {
+    expect(projectIndependentLessons.map(s => s.id).sort()).toEqual(['char-4EE5', 'char-6B21', 'grammar-measure-words']);
   });
   it('gives a lesson its number, previous and next inside its level', () => {
     const flat = sectionPlacements(courses.find(c => c.id === 'hsk3-2025')!.sections[0]!);
