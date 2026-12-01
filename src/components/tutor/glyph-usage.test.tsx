@@ -190,17 +190,17 @@ describe('Absent-record notes', () => {
     expect(screen.getByRole('heading', { level: 3, name: 'IN A PHRASE' })).toBeInTheDocument();
     expect(await screen.findByText('No recorded example phrase yet.')).toBeInTheDocument();
     // The external search is no longer in the section head: it lives in the card's action row.
-    expect(screen.queryByRole('link', { name: /Search on the internet/ })).toBeNull();
+    expect(screen.queryByRole('link', { name: /Web search/ })).toBeNull();
   });
 
-  it('hides "Search on the internet" in the detail action row when external links are off, and shows it when enabled', () => {
+  it('hides "Web search" in the detail action row when external links are off, and shows it when enabled', () => {
     const he: LibraryEntry = { id: 'Characters:和', hanzi: '和', pinyin: 'hé', meaning: 'harmony; and', note: '8 strokes' };
     const first = render(<CharacterDetails entry={he} kind="Characters" />);
-    expect(screen.queryByRole('link', { name: /Search on the internet/ })).toBeNull();
+    expect(screen.queryByRole('link', { name: /Web search/ })).toBeNull();
     first.unmount();
     workspaceState.cardExamplesLinks = true;
     const { container } = render(<CharacterDetails entry={he} kind="Characters" />);
-    const link = screen.getByRole('link', { name: /Search on the internet/ });
+    const link = screen.getByRole('link', { name: /Web search/ });
     expect(decodeURI(link.getAttribute('href') ?? '')).toBe('https://www.purpleculture.net/sample-sentences/?word=和');
     expect(link).toHaveAttribute('target', '_blank');
     expect(link.getAttribute('rel')).toContain('noopener');

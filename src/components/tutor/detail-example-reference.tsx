@@ -11,9 +11,23 @@ export function detailExampleShouldStack({ pinyinLines, meaningLines, overflow, 
   return pinyinLines > 1 || meaningLines > maxMeaningLines || meaningWrapped || overflow || below || audioWrapped;
 }
 
+/** Where a small card's facts block ends up once its natural single line cannot hold
+ *  pinyin + audio + translation. Quick cards keep the reading on the Hanzi's own line and
+ *  move only the translation below (owner rule 2026-12-01: "allow pinyin and audio icon
+ *  same line with the hanzi to save space"); every other card moves the whole block below
+ *  the Hanzi, and a quick card whose reading itself no longer fits beside the Hanzi does
+ *  the same, so nothing is ever cut. */
+export function detailExampleStackedLayout({ hintCard, hasMeaning, readingFits }: {
+  hintCard: boolean; hasMeaning: boolean; readingFits: boolean;
+}): 'meaning-below' | 'stacked' {
+  return hintCard && hasMeaning && readingFits ? 'meaning-below' : 'stacked';
+}
+
 /** Measure the natural flex layout, trying the existing small font budget before stacking.
  * Both sentence cards and tile/facts cards use this function. Failed shrink attempts are
- * discarded, leaving the full-width stacked translation at its normal readable size. */
+ * discarded, leaving the full-width stacked translation at its normal readable size.
+ * Quick cards get one more tier before the whole block stacks: the reading stays with the
+ * Hanzi and only the translation moves below (detailExampleStackedLayout). */
 export function fitDetailExample(el: HTMLElement): boolean {
   const hintCard = el.classList.contains('lesson-hint-word');
   const facts = el.querySelector<HTMLElement>(':scope > .glyph-usage-facts, :scope > .sentence-reading, :scope > .lesson-hint-word-row > .lesson-hint-word-facts');
@@ -24,15 +38,17 @@ export function fitDetailExample(el: HTMLElement): boolean {
   const text = [...pinyin, ...(meaning ? [meaning] : [])];
   const reset = () => text.forEach(node => node.style.removeProperty('font-size'));
   delete el.dataset['stacked'];
+  delete el.dataset['meaningBelow'];
   reset();
+  /** A speaker that wrapped underneath its own reading. */
+  const audioWrapped = () => Array.from(facts.querySelectorAll<HTMLElement>('.example-listen, .catalog-detail-pinyin-row button')).some(audio => {
+    const row = audio.closest('.example-pinyin-row, .sentence-pinyin, .lesson-hint-word-pronunciation, .multi-reading-part, .catalog-detail-reading');
+    const reading = row?.querySelector<HTMLElement>('.pinyin, :scope > span:first-child');
+    return reading ? audio.getBoundingClientRect().top >= reading.getBoundingClientRect().bottom - 1 : false;
+  });
   const needsStack = () => {
     const tileBox = tile.getBoundingClientRect();
     const factsBox = facts.getBoundingClientRect();
-    const audioWrapped = Array.from(facts.querySelectorAll<HTMLElement>('.example-listen, .catalog-detail-pinyin-row button')).some(audio => {
-      const row = audio.closest('.example-pinyin-row, .sentence-pinyin, .lesson-hint-word-pronunciation, .multi-reading-part, .catalog-detail-reading');
-      const reading = row?.querySelector<HTMLElement>('.pinyin, :scope > span:first-child');
-      return reading ? audio.getBoundingClientRect().top >= reading.getBoundingClientRect().bottom - 1 : false;
-    });
     // Quick cards allow one shared reading/translation line, not a wrapped second line
     // beside the Hanzi. When that line cannot fit, CSS moves the complete facts block below.
     const meaningBox = meaning?.getBoundingClientRect();
@@ -42,7 +58,7 @@ export function fitDetailExample(el: HTMLElement): boolean {
       meaningLines: meaning ? lineCount(meaning) : 0,
       overflow: el.scrollWidth > el.clientWidth + 1 || facts.scrollWidth > facts.clientWidth + 1,
       below: tileBox.height > 0 && factsBox.top >= tileBox.bottom - 1,
-      audioWrapped,
+      audioWrapped: audioWrapped(),
       meaningWrapped,
       ...(hintCard ? { maxMeaningLines: 1 } : {}),
     });
@@ -55,6 +71,28 @@ export function fitDetailExample(el: HTMLElement): boolean {
     if (!needsStack()) return false;
   }
   reset();
+  // Quick-card tier: keep the reading (pinyin + speaker) on the Hanzi's own line and move
+  // only the translation below, so a long meaning costs one line instead of two. The
+  // reading is measured inside that layout, since the translation still in the way is what
+  // made the single line fail; when the reading itself no longer fits beside the Hanzi,
+  // the whole block stacks instead and nothing is cut.
+  const reading = facts.querySelector<HTMLElement>('.lesson-hint-word-pronunciation');
+  let readingFits = false;
+  if (hintCard && meaning && reading) {
+    el.dataset['meaningBelow'] = '';
+    const tileBox = tile.getBoundingClientRect();
+    const readingBox = reading.getBoundingClientRect();
+    const tops = pinyin.map(node => node.getBoundingClientRect().top);
+    const lineBox = (parseFloat(getComputedStyle(reading).fontSize) || 14) * 0.9;
+    readingFits = readingBox.width > 0
+      && pinyin.every(node => lineCount(node) <= 1)
+      && (tops.length < 2 || Math.max(...tops) - Math.min(...tops) <= lineBox)
+      && !audioWrapped()
+      && !(tileBox.height > 0 && readingBox.top >= tileBox.bottom - 1)
+      && el.scrollWidth <= el.clientWidth + 1;
+    if (!readingFits) delete el.dataset['meaningBelow'];
+  }
+  if (detailExampleStackedLayout({ hintCard, hasMeaning: meaning != null, readingFits }) !== 'stacked') return true;
   el.dataset['stacked'] = '';
   return true;
 }

@@ -4598,6 +4598,22 @@ html[data-display-size='comfortable'] .lesson-hint-word > .lesson-hint-word-arro
    block below Hanzi when pinyin + audio + translation cannot share one uncut line. */
 .lesson-hint-word[data-stacked] .lesson-hint-word-row { grid-template-columns: minmax(0, 1fr); align-items: start; }
 .lesson-hint-word[data-stacked] .lesson-hint-word-facts { width: 100%; }
+/* Quick-card tier (fitDetailExample sets data-meaning-below): the reading — pinyin and its
+   speaker — keeps the Hanzi's own line and only the translation drops to a full-width line
+   of its own, so a long HSK 7-9 meaning costs one line instead of two. display:contents on
+   the facts block lets its two children become items of the row's grid, which is how the
+   translation can span underneath the Hanzi as well. */
+.lesson-hint-word[data-meaning-below] .lesson-hint-word-row {
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-rows: auto auto;
+  grid-template-areas: "hanzi reading" "meaning meaning";
+  gap: 2px 8px;
+  align-items: start;
+}
+.lesson-hint-word[data-meaning-below] .lesson-hint-word-facts { display: contents; }
+.lesson-hint-word[data-meaning-below] .lesson-hint-word-hanzi { grid-area: hanzi; }
+.lesson-hint-word[data-meaning-below] .lesson-hint-word-pronunciation { grid-area: reading; min-width: 0; }
+.lesson-hint-word[data-meaning-below] .lesson-hint-word-meaning { grid-area: meaning; }
 .lesson-hint-word-link { align-items: baseline; gap: 8px; border-radius: var(--control-radius); }
 .lesson-hint-word-link svg { align-self: center; }
 .lesson-hint-word-hanzi { font-family: var(--font-hanzi); font-size: 22px; line-height: 1.2; border-radius: var(--control-radius); padding: 0 2px; }

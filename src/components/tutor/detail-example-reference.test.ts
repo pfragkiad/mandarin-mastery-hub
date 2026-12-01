@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { detailExampleShouldStack } from './detail-example-reference';
+import { detailExampleShouldStack, detailExampleStackedLayout } from './detail-example-reference';
 
 const fits = { pinyinLines: 1, meaningLines: 2, overflow: false, below: false, audioWrapped: false };
 describe('universal detail example policy', () => {
@@ -24,5 +24,20 @@ describe('universal detail example policy', () => {
     expect(detailExampleShouldStack({ ...fits, meaningLines: 1, maxMeaningLines: 1 })).toBe(false);
     expect(detailExampleShouldStack({ ...fits, meaningLines: 2, maxMeaningLines: 1 })).toBe(true);
     expect(detailExampleShouldStack({ ...fits, meaningLines: 1, maxMeaningLines: 1, meaningWrapped: true })).toBe(true);
+  });
+});
+
+describe('quick-card stacked layout choice', () => {
+  it('keeps pinyin and audio on the Hanzi line and moves only the translation below', () => {
+    expect(detailExampleStackedLayout({ hintCard: true, hasMeaning: true, readingFits: true })).toBe('meaning-below');
+  });
+  it('stacks the whole block when the reading itself no longer fits beside the Hanzi', () => {
+    expect(detailExampleStackedLayout({ hintCard: true, hasMeaning: true, readingFits: false })).toBe('stacked');
+  });
+  it('stacks the whole block when there is no translation to move below', () => {
+    expect(detailExampleStackedLayout({ hintCard: true, hasMeaning: false, readingFits: true })).toBe('stacked');
+  });
+  it('leaves every other small card moving the whole facts block below the Hanzi', () => {
+    expect(detailExampleStackedLayout({ hintCard: false, hasMeaning: true, readingFits: true })).toBe('stacked');
   });
 });
