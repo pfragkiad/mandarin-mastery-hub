@@ -1,3 +1,6 @@
+# Traditional phrase source alignment
+- [x] Removed the source marker's legacy Hanzi-heading offset inside the pinyin accessory group; browser-verified Hanzi beside the reading column, left-aligned translation and a vertically centred (i), with no page errors and a clean build.
+
 # Character phrase example identity row
 - [x] Match the Traditional example note placement to word details: (i) stays on the pinyin line without a tall empty header.
 - [x] Put each phrase example's recorded HSK pill at the far right of that same pinyin line, preserving wrapping and audio; 22 focused tests and desktop/phone browser checks pass.

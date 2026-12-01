@@ -2426,6 +2426,10 @@ html[data-display-size='comfortable'] .detail-sheet .kangxi-identity-card .examp
    from the pill it belongs to (two auto margins would split the gap instead). */
 .sentence-pinyin .sentence-card-tail { flex: none; margin-left: auto; display: inline-flex; align-items: center; gap: 6px; }
 .sentence-pinyin .sentence-card-tail .sentence-style-pill { margin-left: 0; }
+/* The standalone source marker's 15px offset belongs beside a large Hanzi heading.
+   Inside this accessory group it would drop the (i) below the pinyin and inflate the
+   row, so the group's normal flex centring owns its alignment instead. */
+.sentence-pinyin .sentence-card-tail .sentence-source-marker { margin-top: 0; }
 .detail-sheet .sentence-section .glyph-usage-example > .sentence > .sentence-reading > .sentence-pinyin { align-self: stretch; }
 .detail-sheet .sentence-section .glyph-usage-example > .sentence > .sentence-reading {
   flex: 1 1 200px;
