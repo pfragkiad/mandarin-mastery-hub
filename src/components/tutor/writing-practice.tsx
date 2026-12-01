@@ -918,10 +918,12 @@ export function WritingPractice({ decomposition = null, character, onStrokeCount
     if (mode === 'recall') return;
     // Trace uses the same native prefix continuation as an individual tile;
     // the group's final exact index decides the next stroke, including unknown groups.
+    // Clicking an already-completed group deselects it back to the stroke before it.
     if (mode === 'trace') {
       if (!instance || !group?.strokeIndices.length) return;
       setGroupSelection({ character, id: '' });
-      quiz(Math.max(...group.strokeIndices) + 1);
+      const selectedNow = group.strokeIndices.every(i => i < tracePrefix || scores[i] != null);
+      quiz(selectedNow ? Math.min(...group.strokeIndices) : Math.max(...group.strokeIndices) + 1);
       return;
     }
     setGroupSelection({ character, id });
