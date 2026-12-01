@@ -3520,6 +3520,8 @@ html[data-display-size='comfortable'] .practice-translation-line .practice-trans
 .catalog-detail-title.is-practice .catalog-detail-identity-row { display: flex; align-items: center; gap: 12px; width: 100%; min-width: 0; margin-bottom: 8px; }
 .catalog-detail-title.is-practice .catalog-detail-identity-row > .catalog-detail-pills { margin-left: 0; }
 .catalog-detail-title.is-practice .catalog-detail-identity-row > :last-child { margin-left: auto; }
+html .catalog-detail-title.is-practice .catalog-detail-identity-row :is(.component-reuse-label, .word-hsk-id, .word-hsk-id.traditional-pill, .practice-kind) { font-size: var(--card-head-size); line-height: var(--card-head-line); letter-spacing: 0; }
+html .catalog-detail-title.is-practice .catalog-detail-identity-row :is(.word-hsk-id, .word-hsk-id.traditional-pill, .practice-kind) { padding: var(--card-pill-pad-y) var(--card-pill-pad-x); }
 /* Keep the shared .glyph-usage-reference 12px gap and neutral heading ink (overriding
    .catalog-detail-glyph-row's 6px icon gap and .glyph-usage-reference's link-primary hover). */
 .catalog-detail-title.is-practice .detail-example-reference { gap: 12px; color: inherit; }
