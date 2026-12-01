@@ -29,8 +29,8 @@ import type { CharactersSearch } from './characters-page';
 // component's tiles only offer forms that exist as Components records, ranked by the
 // component-exposure scope rather than character frequency.
 // `layout="switch"` is Practice's header form switch: wide tiles with the glyph beside its
-// form label and stroke count, no rank (Practice shows no ranks). `hideGlyph` (Recall)
-// keeps each tile's label and strokes but blanks the hanzi so the answer never shows.
+// form label and stroke count, no rank (Practice shows no ranks). `hideGlyph` (Recall) keeps
+// each tile's label and strokes but blurs the hanzi past reading so the answer never shows.
 export type ScriptFormKind = 'Characters' | 'Components';
 /** Library records of `kind` for each form in the glyph's script group (forms without a record drop out). */
 export function scriptFormRecords(glyph: string, kind: ScriptFormKind = 'Characters') {
@@ -101,10 +101,12 @@ export function useScriptFormsSourceNote(glyph: string, kind: ScriptFormKind) {
   return <ScriptFormsNote forms={forms} family={kind === 'Components' ? componentFamilyGroup(glyph) : undefined}/>;
 }
 
-/** Hanzi of a form-switch tile. In Recall the glyph is replaced by an empty box of the
- *  same size (screen readers still hear the tile's label), so the tile row never shifts. */
+/** Hanzi of a form-switch tile. In Recall the glyph stays on its tile but carries the same
+ *  heavy blur as the practice hero (.form-switch-glyph.is-blurred), so no outline can be
+ *  implied; the tile keeps the glyph's own box, so the row never shifts, and screen readers
+ *  still hear the tile's label. */
 export function FormSwitchGlyph({ glyph, hidden }: { glyph: string; hidden: boolean }) {
-  return hidden ? <strong className="form-switch-blank" aria-hidden="true"/> : <strong lang="zh-CN">{glyph}</strong>;
+  return hidden ? <strong lang="zh-CN" className="form-switch-glyph is-blurred" aria-hidden="true">{glyph}</strong> : <strong lang="zh-CN">{glyph}</strong>;
 }
 
 /** Learner-facing provenance for simplified ↔ traditional links: the upstream dataset, never our data file name. */

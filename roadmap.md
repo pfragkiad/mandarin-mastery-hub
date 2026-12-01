@@ -498,3 +498,4 @@
 - [x] Reuse the record heading and existing exact-form selector without changing writing rules.
 - [x] Verify Trace, Recall, form changes and return navigation at wide and narrow widths; 107 focused tests pass, exact 买/買 switching, playback/Pause, decomposition and Close to the originating card verified.
 - [x] Recall keeps the hero Hanzi on the page but blurred past reading (same blur ratio as hidden grid-card faces, so no outline can be implied); form tiles stay blank. 85 practice tests pass; single-character and word headings checked at wide and narrow widths.
+- [x] Recall's form-switch tiles blur their hanzi with the same ratio as the hero (owner choice: blur them too), keeping labels, stroke counts and tile geometry; word-strip tiles stay blank. Focused tests and live preview checked.

@@ -3596,7 +3596,10 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch .radical-form-cho
 .form-switch-text { display: flex; flex-direction: column; align-items: flex-start; gap: 1px; text-align: left; min-width: 0; }
 html :is(.practice-header, .catalog-detail-forms, .related-forms) .form-switch-text b { font-size: 16px; font-weight: 500; line-height: 1.3; color: var(--foreground); }
 html :is(.practice-header, .catalog-detail-forms, .related-forms) .form-switch-text small { font-size: 13px; line-height: 1.3; color: var(--muted-foreground); text-align: left; }
-.form-switch-blank { display: inline-block; width: 34px; height: 34px; border: 1px dashed var(--border); border-radius: var(--control-radius); }
+/* Recall: the form-switch glyph keeps its ink but takes the practice hero's heavy blur ratio
+   (.37em — the same ratio hidden grid-card faces use), so a tile never implies the answer
+   while the row keeps the visible form's own geometry. */
+.form-switch .form-switch-glyph.is-blurred { display: inline-block; filter: blur(.37em) opacity(.75); pointer-events: none; user-select: none; }
 .form-switch .association-notes { margin-top: 10px; }
 
 /* Word practice: character strip under the mode tabs (WordCharacterStrip). Each tile
@@ -3613,9 +3616,6 @@ html :is(.practice-header, .catalog-detail-forms, .related-forms) .form-switch-t
 .word-strip-tile:hover, .word-strip-tile:focus-visible { border-color: color-mix(in oklab, var(--card-ink, var(--primary)) 55%, transparent); }
 .word-strip-tile.is-selected { border-color: var(--card-ink, var(--primary)); background: color-mix(in oklab, var(--card-ink, var(--primary)) 10%, var(--card)); }
 .word-strip-glyph { font-size: 38px; line-height: 1.15; color: var(--card-ink, inherit); }
-/* The Recall box is near-square so the drawn stroke count inside it has breathing room. */
-.word-strip-glyph.form-switch-blank { display: flex; align-items: center; justify-content: center; width: 46px; height: 44px; }
-html[data-display-size='comfortable'] .word-strip-glyph.form-switch-blank { width: 52px; height: 50px; }
 /* Stroke progress shown where a hidden hanzi would be (Recall's blank boxes). */
 .tile-count { font-size: 16px; line-height: 1; color: var(--muted-foreground); font-variant-numeric: tabular-nums; }
 html[data-display-size='comfortable'] .tile-count { font-size: 18px; }

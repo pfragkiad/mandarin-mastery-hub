@@ -185,12 +185,19 @@ describe('character practice sections by mode', () => {
     expect(screen.getByRole('heading', { name: 'Write 乙' })).toBeInTheDocument();
   });
 
-  it('keeps the radical form tiles in recall with their hanzi blanked, and no detail card', () => {
+  it('keeps the radical form tiles in recall with their hanzi blurred past reading, and no detail card', () => {
     hydrateCatalog(catalogData, undefined, familyFile);
     render(<StrokesPage initialCharacter="冂" mode="recall"/>);
     const group = screen.getByRole('group', { name: 'Forms of Kangxi radical 17' });
-    expect(group.querySelectorAll('strong.form-switch-blank').length).toBeGreaterThan(0);
-    expect(group.textContent).not.toContain('冂');
+    const blurred = Array.from(group.querySelectorAll('strong.form-switch-glyph.is-blurred'));
+    expect(blurred.length).toBeGreaterThan(0);
+    // The blurred copy carries the real glyph so the tile keeps the visible form's box, but it
+    // is hidden from assistive tech and takes no pointer/selection (styles.css
+    // .form-switch .form-switch-glyph.is-blurred).
+    blurred.forEach(tile => {
+      expect(tile).toHaveAttribute('aria-hidden', 'true');
+      expect(tile).toHaveAttribute('lang', 'zh-CN');
+    });
     // Recall keeps the radical's breakdown tab in place but unusable, like characters.
     expect(decompositionPill()).toBeDisabled();
     expect(screen.queryByText('Hanzi graphical structure')).toBeNull();

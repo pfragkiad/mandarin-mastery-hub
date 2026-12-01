@@ -21,7 +21,8 @@ export type PracticeDetails = { to: '/characters'; search: CharactersSearch } | 
 // Inputs: exact glyph/interactive glyph content, recorded reading and meaning, identity
 // pills and the shared form selector. Only Print has a local menu; the outer sheet
 // owns Back/Close. Recall keeps the hero on the page but blurs it past reading (see
-// .practice-title-glyph.is-blurred) while keeping reading and meaning; the form tiles stay blank.
+// .practice-title-glyph.is-blurred) while keeping reading and meaning; the form tiles blur
+// with the same ratio (see FormSwitchGlyph).
 export function PracticeHeader({ glyph, glyphNode, glyphClassName = '', hideGlyph = false, reading, meaning, pills, forms, onPrint, printDisabled = false, after, details }: { details?: PracticeDetails | undefined; glyph: string; glyphNode?: ReactNode; glyphClassName?: string; hideGlyph?: boolean; reading: ReactNode; meaning: ReactNode; pills?: ReactNode; forms?: ReactNode; onPrint: () => void; printDisabled?: boolean; after?: ReactNode }) {
   return <header className={`practice-header${forms ? ' has-forms' : ''}`}>
     <div className="practice-header-top">

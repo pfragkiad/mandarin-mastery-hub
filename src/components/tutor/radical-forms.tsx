@@ -20,7 +20,7 @@ import type { PracticeMode } from '@/lib/practice-mode';
 // family heading to its Kangxi ID and the information note generic across families.
 // Practice passes its active mode so changing the exact form does not reset to Watch.
 // `layout="switch"` / `hideGlyph` match ScriptForms: Practice's header form switch, with the
-// hanzi blanked in Recall.
+// hanzi blurred past reading in Recall.
 // Reviewed abstract radical symbols get a formatted StandInHint card instead of the plain title
 // hint: font relics (⺴) also draw their stand-in shape (冗) with a "Unicode variant" label, while
 // borrowed-outline symbols (⺪ ⺷ ⻊) keep their own glyph and usual label; links, keys and aria
