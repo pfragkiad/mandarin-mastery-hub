@@ -8,6 +8,8 @@ import { Button } from '@/components/ui/button';
 import { HintBody, SourceInfo } from './source-info';
 import { HowellEntry, HowellKeyInfo } from './howell-entry';
 import { useWorkspace } from './workspace';
+import { HintChar } from './lesson-hints';
+import { SentenceHints } from './sentence-section';
 import { glyphScript, libraryDestination } from '@/lib/character-library';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { hasAnyOwnEtymologyText, inheritableCounterpart, loadEtymologyIndex, resolveEtymology, type EtymologyEntry, type EtymologyIndex, type EtymologyRequest, type EtymologyView, type RelatedForm } from '@/lib/etymology';
@@ -218,6 +220,7 @@ export function EtymologyRecordLink({ id, glyph }: { id: string; glyph: string }
   const destination = libraryDestination(glyph, preferences.includeTraditional);
   const search = destination && destination.id === id ? destination : { tab, id };
   const hint = openDetailsHint(glyph, tab);
+  if (preferences.gridHints === true) return <SentenceHints backLabel={glyph}><HintChar glyph={glyph} className={`decomposition-glyph${glyphScript(glyph) === 'Traditional' ? ' traditional-character' : ''}${glyphRadicalLinks(glyph).length ? ' is-radical' : ''}`}><strong lang="zh-CN">{glyph}</strong></HintChar></SentenceHints>;
   return <Button asChild variant="ghost" className={`decomposition-glyph${glyphScript(glyph) === 'Traditional' ? ' traditional-character' : ''}${glyphRadicalLinks(glyph).length ? ' is-radical' : ''}`}><Link to="/characters" search={search} resetScroll={false} onClick={event => { if (event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) requestDetailTab('etymology'); }} title={hint} aria-label={hint}><strong lang="zh-CN">{glyph}</strong></Link></Button>;
 }
 

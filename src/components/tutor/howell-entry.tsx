@@ -11,6 +11,8 @@ import { openDetailsHint } from '@/lib/tile-hints';
 import { useWorkspace } from './workspace';
 import { requestDetailTab } from '@/lib/detail-tab-memory';
 import { GlyphReadingSpeaker, MultiReadingSpeakers, isMultiReading } from './reading-speakers';
+import { HintChar, useLessonHints } from './lesson-hints';
+import { SentenceHints } from './sentence-section';
 
 /**
  * Howell's interpretation inside the Etymology tab, laid out by the visual roles of
@@ -35,7 +37,7 @@ import { GlyphReadingSpeaker, MultiReadingSpeakers, isMultiReading } from './rea
  */
 export function HowellEntry({ text, selfGlyph }: { text: string; selfGlyph: string }) {
   const { blocks } = useMemo(() => howellPresentation(text), [text]);
-  return <div className="howell">
+  return <SentenceHints backLabel={selfGlyph}><div className="howell">
     {blocks.map((block, i) => {
       if (block.kind === 'gap') return null;
       if (block.kind === 'context') return <p key={i} className="howell-context"><HowellInline text={block.text} selfGlyph={selfGlyph}/></p>;
@@ -55,7 +57,7 @@ export function HowellEntry({ text, selfGlyph }: { text: string; selfGlyph: stri
         </li>)}</ol>
       </div>;
     })}
-  </div>;
+  </div></SentenceHints>;
 }
 
 /** The symbol key as an (i) popover, placed beside the "author interpretation" label in the
@@ -113,6 +115,7 @@ function HowellInline({ text, selfGlyph }: { text: string; selfGlyph: string }) 
  *  right after the tile it was written after. */
 function HowellGlyph({ glyph, self, marked }: { glyph: string; self: boolean; marked: boolean }) {
   const { preferences, catalogVersion } = useWorkspace();
+  const hints = useLessonHints();
   const record = useMemo(() => {
     const hint = lessonGlyphHint(glyph, preferences.includeTraditional);
     if (!hint) return null;
@@ -126,7 +129,11 @@ function HowellGlyph({ glyph, self, marked }: { glyph: string; self: boolean; ma
   }, [glyph, preferences.includeTraditional, catalogVersion]);
   const tileClass = `howell-glyph ${record?.ink ?? ''}${self ? ' is-self' : ''}`;
   const label = record ? openDetailsHint(glyph, record.hint.kind) : glyph;
-  const tile = record && !self
+  // Reuse the page's quick-card provider, including self tiles. With hints off,
+  // preserve the existing exact-record link and its Etymology destination.
+  const tile = record && hints?.enabled
+    ? <HintChar glyph={glyph} className={tileClass}/>
+    : record && !self
     ? <Link to="/characters" search={record.search} resetScroll={false} onClick={event => { if (event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) requestDetailTab('etymology'); }} className={tileClass} title={label} aria-label={label} lang="zh-CN">{glyph}</Link>
     : <span className={tileClass} lang="zh-CN">{glyph}</span>;
   const pinyin = record?.hint.pinyin;

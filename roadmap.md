@@ -504,3 +504,7 @@
 
 ## Practice grid navigator
 - [x] Reuse the detail navigator for grid-opened Trace/Recall, preserving filtered order, mode and exact variants; verified Characters Trace/Recall, refresh, vocabulary on a narrow screen, Close and direct arrival. 49 focused tests pass.
+
+## Etymology tile quick cards
+- [x] Reuse universal Glyph quick cards for Howell and related-form tiles; retain exact-record navigation when disabled.
+- [x] Verify popup opening in place, disabled navigation, and existing etymology tests; 冓 opens without changing the URL or leaving 再's detail card.
