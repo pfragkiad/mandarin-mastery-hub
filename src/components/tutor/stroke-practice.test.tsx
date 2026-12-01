@@ -37,7 +37,9 @@ describe('stroke practice pronunciation', () => {
     render(<StrokePractice glyph="㇐" />);
     const button = screen.getByRole('button', { name: 'Listen to 横' });
     expect(button).toHaveClass('practice-listen');
-    expect(button.closest('.practice-reading-line')).not.toBeNull();
+    // The shared record heading owns the reading line (RecordDetailTitle `pinyinContent`),
+    // so the speaker sits inside the heading's reading group beside the pinyin.
+    expect(button.closest('.catalog-detail-reading')).not.toBeNull();
     expect(screen.queryByRole('button', { name: 'Listen to ㇐' })).toBeNull();
   });
 });
@@ -61,5 +63,13 @@ describe('stroke practice heading', () => {
     render(<StrokePractice glyph="㇐" mode="recall" />);
     expect(visibleGlyphs(screen.getByRole('heading', { name: 'Write ㇐' }))).toEqual([]);
     expect(screen.getByText('héng')).toBeInTheDocument();
+  });
+
+  it('keeps the stroke form on the page but blurred past reading in recall', () => {
+    render(<StrokePractice glyph="㇐" mode="recall" />);
+    // Recall no longer blanks the hero: the real glyph stays and carries the blur class
+    // (styles.css .practice-title-glyph.is-blurred), so no outline can be implied from it.
+    expect(document.querySelector('.catalog-detail-glyph-row .practice-title-glyph.is-blurred')?.textContent).toBe('㇐');
+    expect(document.querySelector('.catalog-detail-glyph-row .practice-title-glyph:not(.is-blurred)')).toBeNull();
   });
 });

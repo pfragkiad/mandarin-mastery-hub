@@ -3529,6 +3529,11 @@ html[data-display-size='comfortable'] .practice-translation-line .practice-trans
 html[data-display-size='comfortable'] .practice-details-link { width: 44px; height: 44px; }
 html[data-display-size='comfortable'] .practice-details-link svg { width: 28px; height: 28px; }
 .practice-title-glyph { color: var(--card-ink, inherit); }
+/* Recall keeps the hero character on the page but past reading: hidden grid-card faces blur
+   16px on 43px ink (~.37em), so the hero takes the same blur in em and a 64px character
+   smears proportionally — no outline can be implied from the blob. The blurred copy is
+   decoration only: no selection, no pointer, and the sr-only heading still names it. */
+.practice-title-glyph.is-blurred { filter: blur(.37em) opacity(.75); pointer-events: none; user-select: none; }
 .practice-title-glyph.traditional-character { color: var(--traditional); }
 /* Radical + Traditional forms use the merged identity ink, like their form tiles. */
 html .practice-title-glyph.is-radical.is-traditional { color: var(--trad-radical); }

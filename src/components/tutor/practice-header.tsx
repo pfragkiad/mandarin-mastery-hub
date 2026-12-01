@@ -20,7 +20,8 @@ export type PracticeDetails = { to: '/characters'; search: CharactersSearch } | 
 // The outer DetailSheet owns Back/Close; RecordDetailTitle owns hero, reading and selector.
 // Inputs: exact glyph/interactive glyph content, recorded reading and meaning, identity
 // pills and the shared form selector. Only Print has a local menu; the outer sheet
-// owns Back/Close. Recall blanks the hero and forms while keeping reading and meaning.
+// owns Back/Close. Recall keeps the hero on the page but blurs it past reading (see
+// .practice-title-glyph.is-blurred) while keeping reading and meaning; the form tiles stay blank.
 export function PracticeHeader({ glyph, glyphNode, glyphClassName = '', hideGlyph = false, reading, meaning, pills, forms, onPrint, printDisabled = false, after, details }: { details?: PracticeDetails | undefined; glyph: string; glyphNode?: ReactNode; glyphClassName?: string; hideGlyph?: boolean; reading: ReactNode; meaning: ReactNode; pills?: ReactNode; forms?: ReactNode; onPrint: () => void; printDisabled?: boolean; after?: ReactNode }) {
   return <header className={`practice-header${forms ? ' has-forms' : ''}`}>
     <div className="practice-header-top">
@@ -36,7 +37,7 @@ export function PracticeHeader({ glyph, glyphNode, glyphClassName = '', hideGlyp
         Write-heading layout. Recall retains an empty glyph box, never the answer. */}
     <h1 className="practice-title sr-only">Write{' '}<span className={`practice-title-glyph${hideGlyph ? ' sr-only' : ''}`}>{glyph}</span></h1>
     <RecordDetailTitle hanzi={glyph}
-      glyphContent={hideGlyph ? <span aria-hidden="true">?</span> : <span className="practice-title-glyph">{glyphNode ?? glyph}</span>}
+      glyphContent={hideGlyph ? <span className="practice-title-glyph is-blurred" aria-hidden="true">{glyphNode ?? glyph}</span> : <span className="practice-title-glyph">{glyphNode ?? glyph}</span>}
       glyphClassName={hideGlyph ? '' : glyphClassName}
       pinyinContent={reading}
       {...(typeof meaning === 'string' ? { meaning } : { meaningContent: <h2>{meaning}</h2> })}

@@ -497,3 +497,4 @@
 - [x] Move writing into the shared resizable detail window with origin-aware Close/Back.
 - [x] Reuse the record heading and existing exact-form selector without changing writing rules.
 - [x] Verify Trace, Recall, form changes and return navigation at wide and narrow widths; 107 focused tests pass, exact 买/買 switching, playback/Pause, decomposition and Close to the originating card verified.
+- [x] Recall keeps the hero Hanzi on the page but blurred past reading (same blur ratio as hidden grid-card faces, so no outline can be implied); form tiles stay blank. 85 practice tests pass; single-character and word headings checked at wide and narrow widths.
