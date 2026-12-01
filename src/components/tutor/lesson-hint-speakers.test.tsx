@@ -8,9 +8,11 @@
 // The popup's cards are navigation targets, so the speaker is a sibling control above an
 // invisible card link rather than a control nested inside an anchor (see .lesson-hint-word-target).
 
-import { afterEach, describe, expect, it, vi } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
 import { HintGlyphs, LessonHintsProvider } from './lesson-hints';
+import { ShuowenSection } from './etymology-section';
+import type { EtymologyEntry } from '@/lib/etymology';
 import * as audio from '@/lib/audio';
 import * as catalogStore from '@/lib/catalog-store';
 import { hydrateCatalog } from '@/lib/catalog-store';
@@ -62,6 +64,41 @@ function wordRow(card: HTMLElement, label: string) {
 }
 
 afterEach(cleanup);
+
+const shuowenEntry: EtymologyEntry = {
+  id: 'shuowen:hint-test', sourceId: 'shuowen', headword: '今',
+  contentKind: 'historical-dictionary', language: 'lzh', text: '今，今天也。',
+  reviewStatus: 'unreviewed-source-material', sourceUrl: 'https://example.test/shuowen',
+  translation: {
+    language: 'en', text: 'From 今.', method: 'ai-generated',
+    reviewStatus: 'unreviewed-ai-draft', uncertain: false, sourceTextSha256: 'a'.repeat(64),
+  },
+};
+
+describe('Shuowen exact-character quick cards', () => {
+  beforeEach(() => localStorage.removeItem('tutor.etymology.classicalOpen'));
+  it('opens modern exact records from English and original Chinese without changing the source text', () => {
+    render(<LessonHintsProvider enabled backLabel="今"><ShuowenSection entries={[shuowenEntry]}/></LessonHintsProvider>);
+    fireEvent.click(screen.getByRole('button', { name: '今: quick card' }));
+    expect(document.querySelector('.lesson-hint-card')).not.toBeNull();
+    fireEvent.keyDown(window, { key: 'Escape' });
+    fireEvent.click(screen.getByRole('button', { name: /Original Classical Chinese/ }));
+    const original = document.querySelector('.etymology-classical');
+    expect(original?.textContent).toBe('今，今天也。');
+    if (!(original instanceof HTMLElement)) throw new Error('Missing original Chinese');
+    fireEvent.click(within(original).getByRole('button', { name: '天: quick card' }));
+    const card = document.querySelector<HTMLElement>('.lesson-hint-card');
+    expect(Array.from(card?.querySelectorAll('a[data-search]') ?? []).some(link => link.getAttribute('data-search')?.includes('Characters:天'))).toBe(true);
+    expect(original.textContent).toBe(shuowenEntry.text);
+  });
+
+  it('leaves Shuowen prose unchanged and noninteractive when quick cards are disabled', () => {
+    render(<LessonHintsProvider enabled={false} backLabel="今"><ShuowenSection entries={[shuowenEntry]}/></LessonHintsProvider>);
+    fireEvent.click(screen.getByRole('button', { name: /Original Classical Chinese/ }));
+    expect(document.querySelector('.etymology-classical')?.textContent).toBe(shuowenEntry.text);
+    expect(screen.queryByRole('button', { name: /quick card/ })).toBeNull();
+  });
+});
 
 describe('quick-card speakers', () => {
   // Owner rule (2026-11-30): the heading never repeats a translation, even when every
