@@ -24,7 +24,7 @@ vi.mock('hanzi-writer', () => ({ default: { create: writer.create } }));
 vi.mock('./workspace', () => ({
   useWorkspace: () => ({
     items: [], saved: [], toggleSaved: () => {},
-    preferences: { includeTraditional: false, pinyin: true, slow: false },
+    preferences: { includeTraditional: false, pinyin: true, slow: false, gridHints: true },
     catalogVersion: 1, theme: 'light',
   }),
 }));
@@ -177,12 +177,6 @@ describe('character practice sections by mode', () => {
     hydrateCatalog(catalogData, undefined, familyFile);
     render(<StrokesPage initialCharacter="乙" mode="watch"/>);
     expect(document.querySelector('.practice-pills .word-hsk-id:not(.traditional-pill)')?.textContent).toBe('Radical #5');
-  });
-
-  it('offers a Back action that returns to the card selection', () => {
-    hydrateCatalog(catalogData, undefined, familyFile);
-    render(<StrokesPage initialCharacter="学" mode="watch"/>);
-    expect(screen.getByRole('button', { name: 'Back' })).toBeInTheDocument();
   });
 
   it('shows the heading with the hanzi only, without the Kangxi suffix', () => {

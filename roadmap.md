@@ -492,3 +492,8 @@
 - [x] Move purple grid web links into shared action rows; rename detail web/finder actions and make detail bookmarks icon-only.
 - [x] Update the corresponding Preferences label and explanation.
 - [x] Verify cards and preference behavior at wide and narrow widths; card action tests pass.
+
+## Trace and Recall detail window
+- [x] Move writing into the shared resizable detail window with origin-aware Close/Back.
+- [x] Reuse the record heading and existing exact-form selector without changing writing rules.
+- [x] Verify Trace, Recall, form changes and return navigation at wide and narrow widths; 107 focused tests pass, exact 买/買 switching, playback/Pause, decomposition and Close to the originating card verified.

@@ -1,14 +1,14 @@
-import { useEffect, useState, type ReactNode } from 'react';
-import { Link, useNavigate } from '@tanstack/react-router';
-import { ArrowLeft, MoreHorizontal, Printer } from 'lucide-react';
+import { type ReactNode } from 'react';
+import { Link } from '@tanstack/react-router';
+import { MoreHorizontal, Printer } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from '@/components/ui/dropdown-menu';
-import { focusEntryCard, originLabel, practiceOrigin } from '@/lib/practice-return';
 import { detailTrail } from '@/lib/detail-trail';
 import { openDetailsHint } from '@/lib/tile-hints';
 import type { CharactersSearch } from './characters-page';
 import type { VocabularySearch } from '@/routes/vocabulary';
 import { DetailsIcon } from './practice-icons';
+import { RecordDetailTitle } from './record-detail-title';
 
 /** Where the title's details link leads: the practised record's own library card — a Glyphs
  *  card (tab + exact record id, plus the family form key for a radical variant, which the
@@ -16,31 +16,15 @@ import { DetailsIcon } from './practice-icons';
  *  membership, never from shape. */
 export type PracticeDetails = { to: '/characters'; search: CharactersSearch } | { to: '/vocabulary'; search: VocabularySearch };
 
-// Practice title card, shared by character, word and stroke practice.
-// Layout: a top row with Back (named after the page Practice was opened from) and the
-// print action (a "•••" menu on phones), then "Write <glyph>" with the reading line under
-// it and, when the record has other forms, the form switch below the reading.
-// Inputs:
-// - glyph / glyphClassName: the title glyph and its identity ink (card-ink-*, is-traditional).
-// - glyphNode: optional interactive title content (hanzi ↔ pinyin hover pairing + character hints);
-//   ignored in Recall so the answer stays hidden.
-// - hideGlyph: Recall keeps the glyph only for screen readers so the answer never shows.
-// - reading: pinyin + speaker(s); meaning: the translation; pills: Radical #N / kind pills.
-// - forms: ScriptForms / RadicalForms in their "switch" layout; omitted when there is only
-//   one form, so a simplified-only record shows no tiles.
-// - after: notes shown under the reading line (e.g. an audio error).
-// - details: the practised record's library card; a details icon beside "Write <glyph>"
-//   opens it, leaving this practice page as the details window's Back step.
-// State: only Back's label, read from the session origin (practice-return.ts) after mount —
-// the server has no session storage, so reading it during render would mismatch hydration.
+// Practice detail heading, shared by character, word and stroke practice.
+// The outer DetailSheet owns Back/Close; RecordDetailTitle owns hero, reading and selector.
+// Inputs: exact glyph/interactive glyph content, recorded reading and meaning, identity
+// pills and the shared form selector. Only Print has a local menu; the outer sheet
+// owns Back/Close. Recall blanks the hero and forms while keeping reading and meaning.
 export function PracticeHeader({ glyph, glyphNode, glyphClassName = '', hideGlyph = false, reading, meaning, pills, forms, onPrint, printDisabled = false, after, details }: { details?: PracticeDetails | undefined; glyph: string; glyphNode?: ReactNode; glyphClassName?: string; hideGlyph?: boolean; reading: ReactNode; meaning: ReactNode; pills?: ReactNode; forms?: ReactNode; onPrint: () => void; printDisabled?: boolean; after?: ReactNode }) {
-  const navigate = useNavigate();
-  const [origin, setOrigin] = useState<string | null>(null);
-  useEffect(() => { setOrigin(practiceOrigin()); }, [glyph]);
-  const back = () => { const origin = practiceOrigin(); if (origin) { void navigate({ href: origin }); focusEntryCard(); } else void navigate({ to: '/characters' }); };
   return <header className={`practice-header${forms ? ' has-forms' : ''}`}>
     <div className="practice-header-top">
-      <Button variant="ghost" size="sm" className="practice-back" onClick={back}><ArrowLeft/>{originLabel(origin)}</Button>
+
       <Button variant="outline" size="sm" className="practice-print-button" disabled={printDisabled} onClick={onPrint}><Printer/>Print sheet</Button>
       {/* Phones keep the same action behind a compact overflow menu. */}
       <DropdownMenu>
@@ -48,21 +32,17 @@ export function PracticeHeader({ glyph, glyphNode, glyphClassName = '', hideGlyp
         <DropdownMenuContent align="end"><DropdownMenuItem disabled={printDisabled} onSelect={onPrint}><Printer/>Print sheet</DropdownMenuItem></DropdownMenuContent>
       </DropdownMenu>
     </div>
-    {/* Title on its own line; under it the reading block (pinyin + speaker with the pills
-        pushed right, then the translation on its own line), and the form tiles (when any)
-        on a full-width row below the reading. */}
-    <div className="practice-title-row">
-      <h1 className="practice-title">Write{' '}<span lang="zh-CN" className={`practice-title-glyph ${glyphClassName}${hideGlyph ? ' sr-only' : ''}`}>{!hideGlyph && glyphNode !== undefined ? glyphNode : glyph}</span></h1>
-      {details && <PracticeDetailsLink details={details} glyph={glyph} hideGlyph={hideGlyph}/>}
-    </div>
-    <div className="practice-header-main">
-      <div className="practice-header-text">
-        <p className="practice-reading-line"><span className="practice-reading">{reading}</span>{pills}</p>
-        <p className="practice-translation-line"><span className="practice-translation">{meaning}</span></p>
-        {after}
-      </div>
-      {forms && <div className="practice-header-forms">{forms}</div>}
-    </div>
+    {/* Reuse the record heading and selector, rather than maintaining another visible
+        Write-heading layout. Recall retains an empty glyph box, never the answer. */}
+    <h1 className="practice-title sr-only">Write{' '}<span className={`practice-title-glyph${hideGlyph ? ' sr-only' : ''}`}>{glyph}</span></h1>
+    <RecordDetailTitle hanzi={glyph}
+      glyphContent={hideGlyph ? <span aria-hidden="true">?</span> : <span className="practice-title-glyph">{glyphNode ?? glyph}</span>}
+      glyphClassName={hideGlyph ? '' : glyphClassName}
+      pinyinContent={reading}
+      {...(typeof meaning === 'string' ? { meaning } : { meaningContent: <h2>{meaning}</h2> })}
+      pill={pills} formSwitch={forms}
+      glyphAside={details ? <PracticeDetailsLink details={details} glyph={glyph} hideGlyph={hideGlyph}/> : undefined}/>
+    {after}
   </header>;
 }
 

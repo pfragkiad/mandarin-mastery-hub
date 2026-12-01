@@ -5724,3 +5724,11 @@ html[data-display-size='comfortable'] .tone-sounds-reveal.tone-sounds-reveal { h
    tiny progress/caret marks preserve their functional geometry. */
 :root { --control-radius: 12px; --form-radius: 16px; }
 .game-range-popover { border-radius: var(--form-radius); }
+
+/* Writing is a detail surface, not a nested decorative tool card. Keep the
+   existing canvas, playback controls and drawer sizing within the shared window. */
+.detail-sheet .practice-header-top { justify-content: flex-end; }
+.detail-sheet .practice-layout-single { max-width: none; }
+.detail-sheet .practice-layout-single > .writing-tool { border: 0; background: transparent; padding: 0; border-radius: 0; }
+.detail-sheet .practice-header .catalog-detail-title { margin-top: 0; }
+.detail-sheet .practice-header .practice-pills { display: contents; }

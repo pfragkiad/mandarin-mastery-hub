@@ -1016,9 +1016,7 @@ export function StrokesPage({ initialCharacter = '我', focus = 0, family, varia
   // Word practice: each character's progress by its position in the word (StrokesPage is
   // keyed by the word, so this lives exactly as long as this word's practice).
   const [wordProgress, setWordProgress] = useState<Record<number, PracticeProgress>>({});
-  // Arriving on Practice ends any details-Back trail from a previous record, so
-  // the next details window never offers a stale "Back to <glyph>" step.
-  useEffect(() => { detailTrail.clear(); }, []);
+  // The shared detail window owns the trail; do not discard the originating card.
   // Following a Decomposition part to its library card opens that record's
   // details window; remember this practice page (as the only trail step) so the
   // window's Back button returns here.
@@ -1140,7 +1138,7 @@ export function StrokesPage({ initialCharacter = '我', focus = 0, family, varia
     <SentenceHints backLabel={recall ? 'Practice' : `Practice (${isWord ? initialCharacter : character})`}>
       <PracticeHeader glyph={titleText} glyphNode={recall ? undefined : <PracticeTitleGlyphs text={titleText} word={wordFact} pairing={pairing} isWord={isWord}/>} glyphClassName={isWord ? 'card-ink-character' : `${practiceInk}${script === 'Traditional' ? ' traditional-character' : ''}`} hideGlyph={recall}
         reading={isWord ? <WordReading word={wordFact} pinyin={pairing.pinyinText} onError={setAudioError}/> : characterReading}
-        meaning={isWord ? wordFact?.meaning || <span className="meaning-missing">Word practice</span> : <>{practiceMeaning ? <MeaningText text={practiceMeaning}/> : <span className="meaning-missing">No English meaning recorded yet</span>}{fact?.word && fact.word.meaning !== info.meaning && !wordReadingShown && <span className="practice-hsk-word">HSK word{fact.word.pinyin !== info.reading ? <> (<span className="pinyin">{fact.word.pinyin}</span>)</> : null}: {fact.word.meaning}</span>}</>}
+        meaning={isWord ? wordFact?.meaning || <span className="meaning-missing">Word practice</span> : fact?.word && fact.word.meaning !== info.meaning && !wordReadingShown ? <>{practiceMeaning ? <MeaningText text={practiceMeaning}/> : <span className="meaning-missing">No English meaning recorded yet</span>}<span className="practice-hsk-word">HSK word{fact.word.pinyin !== info.reading ? <> (<span className="pinyin">{fact.word.pinyin}</span>)</> : null}: {fact.word.meaning}</span></> : practiceMeaning || <span className="meaning-missing">No English meaning recorded yet</span>}
         pills={isWord ? undefined : characterPills} forms={forms} details={details} onPrint={() => setSheet(true)}
         after={audioError ? <p role="status" className="meaning-missing">Audio isn’t available in this browser.</p> : undefined}/>
     </SentenceHints>
