@@ -5730,8 +5730,16 @@ html[data-display-size='comfortable'] .tone-sounds-reveal.tone-sounds-reveal { h
 /* Writing is a detail surface, not a nested decorative tool card. Keep the
    existing canvas, playback controls and drawer sizing within the shared window. */
 .detail-sheet .practice-layout-single { max-width: none; }
+.detail-sheet .practice-layout-single { gap: 0; }
 .detail-sheet .practice-layout-single > .writing-tool { border: 0; background: transparent; padding: 0; border-radius: 0; }
-/* Keep equal 18px rhythm above and below the Trace/Recall tabs (.practice-mode-tabs has 18px below). */
-.detail-sheet .practice-header { margin-bottom: 18px; }
+/* Follow the main detail-card gap policy (--detail-section-pad / --detail-section-gap = 14px)
+   at every section boundary: around Trace/Recall, above/below the stroke guide border,
+   between the last stroke group and the footer divider, and between that divider and actions. */
+.detail-sheet .practice-header { margin-bottom: var(--detail-section-gap); }
 .detail-sheet .practice-header .catalog-detail-title { margin-top: 0; margin-bottom: 0; }
+.detail-sheet .practice-mode-tabs { margin-bottom: var(--detail-section-gap); }
+.detail-sheet .writing-tool .writer-controls { margin-bottom: var(--detail-section-gap); }
+.detail-sheet .stroke-guide { margin-top: var(--detail-section-gap); padding-top: var(--detail-section-pad); }
+.detail-sheet .stroke-component-groups { margin-top: var(--detail-section-gap); }
+.detail-sheet .stroke-guide > .stroke-guide-strip:last-child { margin-bottom: 0; }
 .detail-sheet .practice-header .practice-pills { display: contents; }
