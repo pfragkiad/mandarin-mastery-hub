@@ -5749,10 +5749,10 @@ html[data-display-size='comfortable'] .tone-sounds-reveal.tone-sounds-reveal { h
 :root { --control-radius: 12px; --form-radius: 16px; }
 .game-range-popover { border-radius: var(--form-radius); }
 
-/* Writing is a detail surface, not a nested decorative tool card. Keep the
-   existing canvas, playback controls and drawer sizing within the shared window. */
-.detail-sheet .practice-layout-single { max-width: none; }
-.detail-sheet .practice-layout-single { gap: 0; }
+/* Writing is a detail surface, not a nested decorative tool card. Let the
+   header, writing area and stroke groups expand to fill the resized window. */
+.detail-sheet .practice-page-content .practice-layout.practice-layout-single { max-width: none; gap: 0; }
+.detail-sheet .practice-page-content:has(> .practice-layout-single) > .practice-header { max-width: none; }
 .detail-sheet .practice-layout-single > .writing-tool { border: 0; background: transparent; padding: 0; border-radius: 0; }
 /* Follow the main detail-card gap policy (--detail-section-pad / --detail-section-gap = 14px)
    at every section boundary: around Trace/Recall, above/below the stroke guide border,
