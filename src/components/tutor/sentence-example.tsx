@@ -30,7 +30,7 @@ import { SourceInfo } from './source-info';
  * On a lesson page (LessonHintsProvider) characters become lesson hint targets instead of
  * links while hints are on, and plain text while they are off; pairing works either way.
  */
-export function SentenceExample({ sentence, pinyin, translation, note, heading = 'IN A PHRASE', onNavigate, audioRequest, sourceDetails }: { sentence: string; pinyin?: string | undefined; translation?: string; note?: string | null | undefined; heading?: string; onNavigate?: () => void; audioRequest?: AudioRequest; sourceDetails?: ReactNode }) {
+export function SentenceExample({ sentence, pinyin, translation, note, heading = 'IN A PHRASE', onNavigate, audioRequest, sourceDetails, identity }: { sentence: string; pinyin?: string | undefined; translation?: string; note?: string | null | undefined; heading?: string; onNavigate?: () => void; audioRequest?: AudioRequest; sourceDetails?: ReactNode; identity?: ReactNode }) {
   const { preferences } = useWorkspace();
   const hints = useLessonHints();
   // Pairing state: the index of the hovered/focused pair, or null. Both sides
@@ -82,23 +82,18 @@ export function SentenceExample({ sentence, pinyin, translation, note, heading =
   const noteInfo = note
     ? <SourceInfo inline className="detail-footnote" label="About this sentence" align="end">{note}</SourceInfo>
     : null;
-  // The note's (i) always reads as the pill's companion: it sits immediately left of the
-  // Conversational/Written pill, on the pill's own line (the pinyin line when it exists,
-  // otherwise the header row that carries the fallback pill).
-  const headerNote = showPinyinLine ? null : noteInfo;
-
   {/* Line order follows the shared sentence pattern: hanzi first, then a row holding
       the pinyin with its speaker and the translation. The row wraps, so the translation
       shares the pinyin line only when it fits; otherwise it takes its own third line. */}
   return <div className="sentence">
-    {/* Source details keep their own header row. The style pill (Conversational/Written)
-        rides the pinyin line's far right whenever that line exists — the card has the space
-        there — and only falls back to this row when there is no pinyin line to carry it;
-        the note's (i) falls back with it, staying on the pill's left. */}
-    {(sourceDetails || headerNote || (heading && !showPinyinLine)) && <div className="sentence-card-header">
+    {/* Source/note markers, HSK identity and the style pill share the pinyin line's far
+        right. With pinyin hidden or unrecorded, the same accessories fall back to one
+        compact header; a pinyin-bearing card never grows an otherwise empty header. */}
+    {!showPinyinLine && (sourceDetails || noteInfo || identity || heading) && <div className="sentence-card-header">
       {sourceDetails}
-      {headerNote}
-      {heading && !showPinyinLine && <span className="sentence-style-pill">{heading}</span>}
+      {noteInfo}
+      {identity}
+      {heading && <span className="sentence-style-pill">{heading}</span>}
     </div>}
     <div className="sentence-hanzi-row">
     <p className="sentence-hanzi" lang="zh-CN">{Array.from(sentence).map((ch, i) => {
@@ -124,11 +119,13 @@ export function SentenceExample({ sentence, pinyin, translation, note, heading =
           {t.trailing}
         </span>)}</span> : <span>{pinyin}</span>}
         <ExamplePronunciation request={audioRequest ?? { text: sentence, reading: pinyin ?? null, audio: null }} label={`sentence ${sentence}`}/>
-        {/* The note's (i) and the style label are one unit at the line's right edge: the
-            (i) first, so it reads as the pill's companion, and the pair wraps together so
-            a narrow card never strands the (i) away from the pill it explains. */}
-        {(noteInfo || heading) && <span className="sentence-card-tail">
+        {/* Source details, the note's (i), HSK identity and style label are one unit at
+            the line's right edge. The HSK pill precedes a style pill when both exist;
+            the group wraps together so no marker is stranded on a separate header. */}
+        {(sourceDetails || noteInfo || identity || heading) && <span className="sentence-card-tail">
+          {sourceDetails}
           {noteInfo}
+          {identity}
           {heading && <span className="sentence-style-pill">{heading}</span>}
         </span>}
       </span>}

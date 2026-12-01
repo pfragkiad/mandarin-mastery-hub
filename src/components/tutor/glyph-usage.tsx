@@ -191,13 +191,13 @@ export function GlyphUsageExamples({ entry, kind, familyGlyph }: { entry: Librar
   // hide word/phrase tabs only after both exact sources settle empty. External search
   // remains in the independent action row.
   const sentenceExamples = examples.map(({ word, sentence }) => {
-    // Header line inside the card: this record's own HSK level/ID pill and its primary
-    // recorded subtopic, each shown only when recorded (wordHskPill / primarySubtopicLabel
-    // return nothing rather than a guess). Same shape as the idiom cards' rank · topic line.
+    // The recorded HSK pill rides at the pinyin line's far right, like the word detail's
+    // style pill and note marker, instead of costing a separate card header. A recorded
+    // subtopic keeps its existing quiet metadata line; neither field is ever inferred.
     const hsk = wordHskPill(word);
     return <div className="glyph-usage-example" key={word.id}>
-      <ExampleCardMeta identity={hsk && <span className="word-hsk-id hsk-level-pill" title={hsk.title}>{hsk.label}</span>} topic={primarySubtopicLabel(word)}/>
-      <SentenceExample heading="" sentence={sentence ? word.sentence : word.hanzi} pinyin={sentence ? word.sentencePinyin : word.pinyin} translation={sentence ? word.translation : word.meaning} audioRequest={sentence ? { text: word.sentence, reading: word.sentencePinyin ?? null, audio: word.entry?.examples[0]?.audio ?? null } : { ...characterAudioRequest(word.hanzi, word.pinyin), audio: word.audio ?? null }}/>
+      <ExampleCardMeta topic={primarySubtopicLabel(word)}/>
+      <SentenceExample heading="" identity={hsk && <span className="word-hsk-id hsk-level-pill" title={hsk.title}>{hsk.label}</span>} sentence={sentence ? word.sentence : word.hanzi} pinyin={sentence ? word.sentencePinyin : word.pinyin} translation={sentence ? word.translation : word.meaning} audioRequest={sentence ? { text: word.sentence, reading: word.sentencePinyin ?? null, audio: word.entry?.examples[0]?.audio ?? null } : { ...characterAudioRequest(word.hanzi, word.pinyin), audio: word.audio ?? null }}/>
     </div>;
   });
   if (hskExample) sentenceExamples.push(<div className="glyph-usage-example" key="lesson">

@@ -1,3 +1,7 @@
+# Character phrase example identity row
+- [x] Match the Traditional example note placement to word details: (i) stays on the pinyin line without a tall empty header.
+- [x] Put each phrase example's recorded HSK pill at the far right of that same pinyin line, preserving wrapping and audio; 22 focused tests and desktop/phone browser checks pass.
+
 # Quick-card equal heights and wrapping
 - [x] Make every small card in one quick-card popup the same height.
 - [x] Keep translation beside pinyin + audio when it fits; move the whole text block below Hanzi otherwise through the shared detail-example policy.

@@ -73,4 +73,19 @@ describe('Recorded sentence notes collapse behind the card (i)', () => {
     expect(container.querySelector('.source-info-trigger')).toBeNull();
     expect(container.querySelector('.sentence-note')).toBeNull();
   });
+
+  it('keeps a Traditional example source marker on the pinyin line without an empty header row', () => {
+    const container = render(<SentenceExample heading="" sentence="他愛她。" pinyin="Tā ài tā." translation="He loves her." sourceDetails={<span className="sentence-source-marker"><button aria-label="Sentence source">i</button></span>}/>).container;
+    expect(container.querySelector('.sentence-card-header')).toBeNull();
+    expect(container.querySelector('.sentence-source-marker')?.closest('.sentence-pinyin')).not.toBeNull();
+  });
+
+  it('puts the recorded HSK identity at the far right of the pinyin accessory group', () => {
+    const container = render(<SentenceExample heading="" sentence="我爱我的家。" pinyin="Wǒ ài wǒ de jiā." translation="I love my family." identity={<span className="word-hsk-id hsk-level-pill">HSK L1/#1</span>}/>).container;
+    const pill = container.querySelector('.hsk-level-pill');
+    expect(pill?.closest('.sentence-pinyin')).not.toBeNull();
+    expect(pill?.parentElement?.classList.contains('sentence-card-tail')).toBe(true);
+    expect(pill).toBe(pill?.parentElement?.lastElementChild);
+    expect(container.querySelector('.example-card-meta')).toBeNull();
+  });
 });

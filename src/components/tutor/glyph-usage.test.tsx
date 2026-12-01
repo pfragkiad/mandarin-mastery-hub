@@ -142,9 +142,9 @@ describe('Absent-record notes', () => {
     expect(loadCharacterHskExample).not.toHaveBeenCalled();
   });
 
-  it('shows the record\'s HSK index and primary subtopic in the phrase card header', () => {
+  it('puts the record\'s HSK index on the pinyin line and keeps its primary subtopic in metadata', () => {
     // Only recorded values: hskLevel/hskId come from the entry, the subtopic from its
-    // studyMetadata — the card header must echo exactly those, never an inferred label.
+    // studyMetadata — the card must echo exactly those, never an inferred label.
     workspaceState.items = [{
       id: 'recorded-word', hanzi: '中文', pinyin: 'Zhōngwén', meaning: 'Chinese', type: '', collection: '', level: '',
       sentence: '我在大学学习中文。', sentencePinyin: 'wǒ zài dàxué xuéxí Zhōngwén.', translation: 'I study Chinese at university.',
@@ -155,10 +155,13 @@ describe('Absent-record notes', () => {
     const zhong: LibraryEntry = { id: 'Characters:中', hanzi: '中', pinyin: 'zhōng', meaning: 'middle', note: '4 strokes' };
     const { container } = render(<GlyphUsageExamples entry={zhong} kind="Characters" />);
     const meta = container.querySelector('.example-card-meta');
-    expect(meta?.querySelector('.hsk-level-pill')?.textContent).toBe('HSK L1/#18');
-    // The middle dot rides with the topic label; the visible space before it is the row's flex gap.
-    expect(meta?.querySelector('.example-card-topic')?.textContent).toBe('· Arts & Entertainment');
-    // The header sits inside the same bordered card as its sentence, above it.
+    const pill = container.querySelector('.hsk-level-pill');
+    expect(pill?.textContent).toBe('HSK L1/#18');
+    expect(pill?.closest('.sentence-pinyin')).not.toBeNull();
+    expect(pill).toBe(pill?.parentElement?.lastElementChild);
+    // With the HSK pill on the pinyin line, the standalone topic needs no separator dot.
+    expect(meta?.querySelector('.example-card-topic')?.textContent).toBe('Arts & Entertainment');
+    // The topic sits inside the same bordered card as its sentence, above it.
     expect(meta?.parentElement?.className).toContain('glyph-usage-example');
     expect(meta?.nextElementSibling?.querySelector('.sentence-hanzi')?.textContent).toBe('我在大学学习中文。');
   });
