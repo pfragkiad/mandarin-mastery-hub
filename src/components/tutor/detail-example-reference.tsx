@@ -17,10 +17,10 @@ export function detailExampleShouldStack({ pinyinLines, meaningLines, overflow, 
 export function fitDetailExample(el: HTMLElement): boolean {
   const hintCard = el.classList.contains('lesson-hint-word');
   const facts = el.querySelector<HTMLElement>(':scope > .glyph-usage-facts, :scope > .sentence-reading, :scope > .lesson-hint-word-row > .lesson-hint-word-facts');
-  const tile = el.querySelector<HTMLElement>(':scope > .word-example-glyphs, :scope > .pinyin-character-glyphs, :scope > .decomposition-glyph, :scope > .sentence-hanzi-row, :scope > .lesson-hint-word-row > .lesson-hint-word-hanzi');
+  const tile = el.querySelector<HTMLElement>(':scope > .word-example-glyphs, :scope > .pinyin-character-glyphs, :scope > .decomposition-glyph, :scope > .sentence-hanzi-row, :scope > .lesson-hint-word-row > .lesson-hint-word-hanzi, :scope > strong');
   if (!facts || !tile) return false;
   const pinyin = Array.from(facts.querySelectorAll<HTMLElement>('.pinyin:not(.sentence-pinyin), .sentence-pinyin > span:first-child'));
-  const meaning = facts.querySelector<HTMLElement>('.glyph-usage-meaning, .sentence-meaning, .lesson-hint-word-meaning');
+  const meaning = facts.querySelector<HTMLElement>('.glyph-usage-meaning, .sentence-meaning, .lesson-hint-word-meaning, h2');
   const text = [...pinyin, ...(meaning ? [meaning] : [])];
   const reset = () => text.forEach(node => node.style.removeProperty('font-size'));
   delete el.dataset['stacked'];
@@ -28,8 +28,8 @@ export function fitDetailExample(el: HTMLElement): boolean {
   const needsStack = () => {
     const tileBox = tile.getBoundingClientRect();
     const factsBox = facts.getBoundingClientRect();
-    const audioWrapped = Array.from(facts.querySelectorAll<HTMLElement>('.example-listen')).some(audio => {
-      const row = audio.closest('.example-pinyin-row, .sentence-pinyin, .lesson-hint-word-pronunciation, .multi-reading-part');
+    const audioWrapped = Array.from(facts.querySelectorAll<HTMLElement>('.example-listen, .catalog-detail-pinyin-row button')).some(audio => {
+      const row = audio.closest('.example-pinyin-row, .sentence-pinyin, .lesson-hint-word-pronunciation, .multi-reading-part, .catalog-detail-reading');
       const reading = row?.querySelector<HTMLElement>('.pinyin, :scope > span:first-child');
       return reading ? audio.getBoundingClientRect().top >= reading.getBoundingClientRect().bottom - 1 : false;
     });

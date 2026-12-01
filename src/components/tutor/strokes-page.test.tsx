@@ -371,10 +371,12 @@ describe('details link beside the Practice title', () => {
     // The hero stays on the line below: the pill row carries no glyph.
     expect(identity.querySelector('strong')).toBeNull();
     expect(document.querySelector('.catalog-detail-glyph-row .practice-details-link')).toBeNull();
-    // Reading and translation live in the column beside the hero, the translation below the pinyin.
-    const text = document.querySelector('.catalog-detail-text')!;
-    expect(text.querySelector('.catalog-detail-reading')).not.toBeNull();
-    expect(text.querySelector('h2')).not.toBeNull();
+    // Reading and translation reuse the shared DetailExampleReference (.glyph-usage-facts)
+    // beside the hero, with the translation below the pinyin.
+    const ref = document.querySelector('.catalog-detail-title.is-practice .detail-example-reference')!;
+    const facts = ref.querySelector(':scope > .glyph-usage-facts')!;
+    expect(facts.querySelector('.catalog-detail-reading')).not.toBeNull();
+    expect(facts.querySelector('h2')).not.toBeNull();
   });
 });
 

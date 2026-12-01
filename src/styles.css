@@ -3523,7 +3523,11 @@ html[data-display-size='comfortable'] .practice-translation-line .practice-trans
 .catalog-detail-title.is-practice .catalog-detail-identity-row { display: flex; align-items: center; gap: 12px; width: 100%; min-width: 0; margin-bottom: 8px; }
 .catalog-detail-title.is-practice .catalog-detail-identity-row > .catalog-detail-pills { margin-left: 0; }
 .catalog-detail-title.is-practice .catalog-detail-identity-row > :last-child { margin-left: auto; }
-.catalog-detail-title.is-practice .catalog-detail-text { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; min-width: 0; flex: 1 1 240px; }
+/* Keep the shared .glyph-usage-reference 12px gap and neutral heading ink (overriding
+   .catalog-detail-glyph-row's 6px icon gap and .glyph-usage-reference's link-primary hover). */
+.catalog-detail-title.is-practice .detail-example-reference { gap: 12px; color: inherit; }
+.catalog-detail-title.is-practice .detail-example-reference:hover { color: inherit; }
+.catalog-detail-title.is-practice .glyph-usage-facts > h2 { margin-top: 0; }
 .practice-title-glyph { color: var(--card-ink, inherit); }
 /* Recall keeps the hero character on the page but past reading: hidden grid-card faces blur
    16px on 43px ink (~.37em), so the hero takes the same blur in em and a 64px character

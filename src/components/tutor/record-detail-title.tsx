@@ -1,6 +1,7 @@
 import { useRef, type CSSProperties, type ReactNode } from 'react';
 import { useMeaningPlacement } from './use-meaning-placement';
 import type { CharacterScript } from '@/lib/learning-preferences';
+import { DetailExampleReference } from './detail-example-reference';
 import { MeaningText } from './meaning-text';
 import { SourceInfo } from './source-info';
 
@@ -58,27 +59,26 @@ export function RecordDetailTitle({ hanzi, glyphContent, pinyin, meaning, script
     {pill && <span className="catalog-detail-pill">{pill}</span>}
   </span>;
   // Practice arrangement (layout="practice"): the identity pills and the details arrow share
-  // their own line above the hanzi — pills left, arrow right — and the reading with its
-  // translation sits to the right of the hanzi, the translation below the pinyin. The hero keeps
-  // the shared .catalog-detail-glyph-row (its bordered box, identity ink and sizing) and the
-  // reading keeps .catalog-detail-pinyin-row, so only the arrangement differs from a record card.
+  // their own line above the hanzi — pills left, arrow right — and the hanzi + reading/meaning
+  // reuse the shared DetailExampleReference (.glyph-usage-reference / .glyph-usage-facts) so
+  // spacing and two-line wrapping match the detail example cards everywhere else.
   if (layout === 'practice') return <div className="catalog-detail-title is-practice">
     <div className="catalog-detail-head" style={headStyle}>
       <div className="catalog-detail-identity-row">
         {pillsGroup}
         {glyphAside}
       </div>
-      <div className="catalog-detail-glyph-row">
+      <DetailExampleReference className="catalog-detail-glyph-row">
         {forms ?? <strong lang="zh-CN" className={[traditional ? 'traditional-character' : '', glyphClassName].filter(Boolean).join(' ') || undefined}>{glyphContent ?? hanzi}</strong>}
         {source && <SourceInfo inline className="detail-footnote">{source}</SourceInfo>}
-        <div className="catalog-detail-text">
+        <div className="glyph-usage-facts">
           {!readingsInMeaning && <span className="catalog-detail-pinyin-row">
             <span className="catalog-detail-reading">{pinyinContent ?? <><span className="pinyin">{pinyin || pinyinFallback}</span>{audio}{chartLink}</>}</span>
           </span>}
           {!meaningContent && <h2><MeaningText text={meaning || meaningFallback}/></h2>}
           {(meaningContent || readingsInMeaning) && (meaningContent ?? <h2><MeaningText text={meaning || meaningFallback}/></h2>)}
         </div>
-      </div>
+      </DetailExampleReference>
     </div>
     {formSwitch && <div className="catalog-detail-forms">{formSwitch}</div>}
   </div>;
