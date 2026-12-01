@@ -11,7 +11,7 @@ import { strokeSpeech } from '@/lib/stroke-names';
 import { characterRecording, playCharacter } from '@/lib/catalog-store';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { useWorkspace } from './workspace';
-import { PracticeSheet } from './practice-sheet';
+import { PracticePrintAction, PracticeSheet } from './practice-sheet';
 import { AnimationSpeedControl } from './animation-speed-control';
 import { strokeSpeed } from '@/lib/practice-speed';
 import { StrokeDirectionHints } from './stroke-direction-hints';
@@ -132,7 +132,7 @@ export function StrokePractice({ glyph, mode: selectedMode, onModeChange }: { gl
 
   if (!entry) return <p className="library-note">{catalogVersion ? 'This stroke is not in the library.' : 'Loading stroke data…'}</p>;
   const readingLine = <>{entry.pinyin ? <span className="pinyin">{entry.pinyin}</span> : <span className="pinyin">Pinyin not recorded</span>}<Button variant="ghost" size="icon" className={`practice-listen${audioAvailable ? '' : ' audio-tts-only'}`} disabled={!audioAvailable} aria-label={audioAvailable ? `Listen to ${strokeName ?? glyph}` : `No audio available for ${strokeName ?? glyph}`} title={audioAvailable ? recording ? 'Listen to pronunciation' : 'Browser speech · no recording for this stroke name' : undefined} onClick={listen}><Volume2/></Button></>;
-  return <div className="page-enter practice-page-content"><PracticeHeader glyph={glyph} details={entry ? { to: '/characters', search: { tab: 'Strokes', id: entry.id } } : undefined} hideGlyph={practiceMode === 'recall'} reading={readingLine} meaning={entry.meaning || <span className="meaning-missing">No English meaning recorded yet</span>} pills={<span className="practice-pills"><span className="practice-kind">Stroke</span></span>} onPrint={() => setSheet(true)} printDisabled={!outline} after={audioError ? <p role="status" className="meaning-missing">Audio isn’t available in this browser.</p> : undefined}/><div className="practice-layout practice-layout-single">
+  return <div className="page-enter practice-page-content"><PracticeHeader glyph={glyph} details={entry ? { to: '/characters', search: { tab: 'Strokes', id: entry.id } } : undefined} hideGlyph={practiceMode === 'recall'} reading={readingLine} meaning={entry.meaning || <span className="meaning-missing">No English meaning recorded yet</span>} pills={<span className="practice-pills"><span className="practice-kind">Stroke</span></span>} after={audioError ? <p role="status" className="meaning-missing">Audio isn’t available in this browser.</p> : undefined}/><div className="practice-layout practice-layout-single">
     {/* One centred column like character Practice: the writing card holds the canvas and the
         Play/Reset row with the Arrows switch beside them, and nothing below that row. */}
     <section className="writing-tool writing-tool-tabbed"><PracticeModeTabs mode={practiceMode} onChange={changeMode}/>
@@ -149,6 +149,9 @@ export function StrokePractice({ glyph, mode: selectedMode, onModeChange }: { gl
         </div>
       </> : <div className="record-gap"><p>No representative brush outline is recorded for this stroke yet, so it can’t be animated. None is inferred.</p></div>}
     </section>
+    {/* Footer action row: printing is an action on the record, so it sits below the writing
+        card in the shared detail action row. A stroke with no recorded outline stays disabled. */}
+    <PracticePrintAction onPrint={() => setSheet(true)} disabled={!outline}/>
     {sheet && outline && <PracticeSheet text={glyph} pinyin={entry.pinyin || undefined} meaning={entry.meaning || undefined} outlines={{ [glyph]: { strokes: [outline] } }} onClose={() => setSheet(false)}/>}
   </div></div>;
 }

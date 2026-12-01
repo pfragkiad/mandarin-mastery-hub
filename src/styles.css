@@ -1435,7 +1435,6 @@ html[data-display-size='comfortable'] .discovery-card-top > .card-open-arrow svg
 }
 
 /* Printable handwriting practice sheet */
-.practice-print-button { margin-top: 18px; }
 /* Paper roles stay light in both themes, matching the printed output. */
 :root {
   --paper: oklch(1 0 0); --paper-ink: oklch(.23 .008 155);
@@ -1872,7 +1871,6 @@ html[data-display-size='comfortable'] .source-info-popover > p { font-size: 13px
 .practice-page-content .practice-page-heading > .eyebrow { margin-bottom: 10px; }
 .practice-page-content .practice-heading-row { display: flex; flex-wrap: nowrap; justify-content: space-between; align-items: center; gap: 18px; }
 .practice-page-content .practice-heading-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; min-width: 0; }
-.practice-page-content .practice-heading-row .practice-print-button { margin-top: 0; flex-shrink: 0; }
 /* Reading card and Decomposition card match the writing card. */
 .practice-page-content .practice-intro, .practice-page-content .practice-detail { border: 1px solid var(--border); background: var(--card); border-radius: var(--form-radius); padding: 20px 24px; }
 .practice-page-content .practice-detail:empty { display: none; }
@@ -2918,13 +2916,6 @@ html[data-display-size='comfortable'] .practice-intro .practice-meaning:has(> .p
 /* Practice Expert icon crown: filled and outlined in the theme's gold. */
 .expert-crown { fill: var(--expert-gold); stroke: var(--expert-gold); }
 
-/* Print practice sheet keeps its label on one line; on phones and small screens
-   (same 760px breakpoint as the library controls) the button is hidden entirely. */
-.practice-page-content .practice-print-button { white-space: nowrap; }
-@media (max-width: 760px) {
-  .practice-page-content .practice-print-button { display: none; }
-}
-
 /* Comfortable glyph cards cap the translation at two lines with an ellipsis. The
    card's clipped-content check then sees the overflow and its hover/focus tooltip
    shows the full translation, so nothing recorded is lost. */
@@ -3496,14 +3487,11 @@ html[data-display-size='comfortable'] .discovery-record-pinyin .sound-chart-link
    the record has other forms — the form switch. The title glyph and switch tiles wear the
    shared identity ink (--card-ink: green character, gold radical, purple traditional). */
 .practice-header { border: 0; background: transparent; border-radius: 0; padding: 0; margin-bottom: 22px; min-width: 0; }
-.practice-header-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 4px; }
 .practice-header .practice-back { margin: 0 0 0 -10px; font-size: 13px; }
 .practice-header .practice-back svg { width: 15px; height: 15px; }
-.practice-header .practice-print-button { margin: 0; border-radius: 999px; height: 40px; padding: 0 18px; gap: 8px; font-size: 14px; background: var(--card); border-color: var(--border); }
-.practice-header .practice-print-button:hover:not(:disabled) { border-color: color-mix(in oklab, var(--primary) 55%, var(--border)); color: var(--primary); background: color-mix(in oklab, var(--primary) 10%, var(--card)); }
-.practice-header .practice-print-button svg { width: 16px; height: 16px; }
-.practice-more-button { display: none; }
-@media (max-width: 760px) { .practice-more-button { display: inline-flex; margin-right: -8px; color: var(--muted-foreground); } }
+/* Practice footer action row (practice-sheet.tsx PracticePrintAction): the shared detail
+   action row sits below the writing card, so it keeps its own gap from the card's border. */
+.practice-page-content .practice-footer-actions { margin: 18px 0 4px; }
 /* The reading block keeps at least ~300px beside the form tiles; when the tiles (e.g. three
    radical forms) leave less, the row wraps and the reading drops below them at full width
    instead of squeezing the translation into a one-word column. */
@@ -3523,11 +3511,19 @@ html[data-display-size='comfortable'] .practice-translation-line .practice-trans
    record-arrow ink (never the green link colour) so every top-right arrow reads the same. */
 .detail-arrow-link { display: inline-flex; align-items: center; justify-content: center; background: transparent; color: var(--record-arrow-ink); text-decoration: none; opacity: 0.78; transition: color 140ms ease, opacity 140ms ease; }
 .detail-arrow-link:hover, .detail-arrow-link:focus-visible { background: transparent; color: var(--record-arrow-ink); opacity: 1; outline: none; }
-.practice-details-link { flex-shrink: 0; width: 40px; height: 40px; border-radius: 999px; color: var(--record-arrow-ink); opacity: 1; }
-.practice-details-link svg { width: 24px; height: 24px; }
-.practice-details-link:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
-html[data-display-size='comfortable'] .practice-details-link { width: 44px; height: 44px; }
-html[data-display-size='comfortable'] .practice-details-link svg { width: 28px; height: 28px; }
+/* The details arrow beside the Practice title is the library cards' open-details arrow
+   (.card-open-arrow: shared --record-arrow-ink, same hover tint); this only keeps it from
+   shrinking inside the heading's glyph row. */
+.practice-details-link { flex-shrink: 0; }
+/* Practice heading arrangement (RecordDetailTitle layout="practice"): the identity pills and
+   the details arrow share their own line above the hanzi — pills left, arrow right — and the
+   reading with its translation sits to the right of the hanzi, the translation below the
+   pinyin. The hero keeps the shared glyph-row box and the reading keeps the shared pinyin-row
+   sizes, so only the arrangement is practice-specific. */
+.catalog-detail-title.is-practice .catalog-detail-identity-row { display: flex; align-items: center; gap: 12px; width: 100%; min-width: 0; margin-bottom: 8px; }
+.catalog-detail-title.is-practice .catalog-detail-identity-row > .catalog-detail-pills { margin-left: 0; }
+.catalog-detail-title.is-practice .catalog-detail-identity-row > :last-child { margin-left: auto; }
+.catalog-detail-title.is-practice .catalog-detail-text { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; min-width: 0; flex: 1 1 240px; }
 .practice-title-glyph { color: var(--card-ink, inherit); }
 /* Recall keeps the hero character on the page but past reading: hidden grid-card faces blur
    16px on 43px ink (~.37em), so the hero takes the same blur in em and a 64px character
@@ -5732,7 +5728,6 @@ html[data-display-size='comfortable'] .tone-sounds-reveal.tone-sounds-reveal { h
 
 /* Writing is a detail surface, not a nested decorative tool card. Keep the
    existing canvas, playback controls and drawer sizing within the shared window. */
-.detail-sheet .practice-header-top { justify-content: flex-end; }
 .detail-sheet .practice-layout-single { max-width: none; }
 .detail-sheet .practice-layout-single > .writing-tool { border: 0; background: transparent; padding: 0; border-radius: 0; }
 .detail-sheet .practice-header .catalog-detail-title { margin-top: 0; }

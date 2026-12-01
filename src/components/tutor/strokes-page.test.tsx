@@ -100,8 +100,10 @@ describe('character practice sections by mode', () => {
     const page = document.querySelector('.practice-page-content')!;
     expect(page.firstElementChild).toHaveClass('practice-header');
     const blocks = Array.from(document.querySelectorAll('.practice-layout > *'));
-    expect(blocks).toHaveLength(1);
+    // The writing card, then the footer action row that holds the printable sheet.
+    expect(blocks).toHaveLength(2);
     expect(blocks[0]).toHaveClass('writing-tool');
+    expect(blocks[1]).toHaveClass('practice-footer-actions');
     expect(document.querySelector('.practice-detail')).toBeNull();
     fireEvent.click(decompositionPill()!);
     expect(blocks[0]?.querySelector('.stroke-drawer-decomposition')?.textContent).toContain('Hanzi graphical structure');
@@ -350,6 +352,29 @@ describe('details link beside the Practice title', () => {
     hydrateCatalog(catalogData, undefined, familyFile);
     render(<StrokesPage initialCharacter="乙" family={5} variant="main" mode="trace"/>);
     expect(JSON.parse(detailsLink()!.getAttribute('data-search')!)).toEqual({ tab: 'Radicals', id: 'Radicals:乙', variant: 'main' });
+  });
+
+  it('uses the shared plain open-details arrow and keeps the print action in the footer row', () => {
+    render(<StrokesPage initialCharacter="学" mode="trace"/>);
+    expect(detailsLink()).toHaveClass('card-open-arrow');
+    const footer = document.querySelector('.practice-layout > .practice-footer-actions')!;
+    expect(footer).toHaveClass('word-detail-actions');
+    expect(footer.querySelector('button')?.textContent).toBe('Print sheet');
+    expect(document.querySelector('.practice-header .practice-print-action')).toBeNull();
+  });
+
+  it('puts the pills and the arrow on their own line above the hanzi, with the reading beside it', () => {
+    render(<StrokesPage initialCharacter="学" mode="trace"/>);
+    const identity = document.querySelector('.catalog-detail-identity-row')!;
+    expect(identity.querySelector('.catalog-detail-pills')?.textContent).toContain('Character');
+    expect(identity.querySelector('.practice-details-link')).not.toBeNull();
+    // The hero stays on the line below: the pill row carries no glyph.
+    expect(identity.querySelector('strong')).toBeNull();
+    expect(document.querySelector('.catalog-detail-glyph-row .practice-details-link')).toBeNull();
+    // Reading and translation live in the column beside the hero, the translation below the pinyin.
+    const text = document.querySelector('.catalog-detail-text')!;
+    expect(text.querySelector('.catalog-detail-reading')).not.toBeNull();
+    expect(text.querySelector('h2')).not.toBeNull();
   });
 });
 

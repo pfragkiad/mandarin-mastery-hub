@@ -90,6 +90,16 @@ function PracticeRows({ block, diagonal, pinyin, assets }: { block: PracticeBloc
   );
 }
 
+/** Footer action row of a Practice window: the printable handwriting sheet is an action on the
+ *  record, so it sits at the bottom of the practice card in the shared detail action row
+ *  (.word-detail-actions) instead of above the heading. `disabled` is reserved for a record with
+ *  nothing to print (a stroke with no recorded brush outline), never a guess. */
+export function PracticePrintAction({ onPrint, disabled = false }: { onPrint: () => void; disabled?: boolean }) {
+  return <div className="word-detail-actions practice-footer-actions">
+    <Button variant="outline" size="sm" className="practice-print-action" disabled={disabled} onClick={onPrint} title={disabled ? 'Nothing to print yet — no brush outline is recorded for this stroke' : 'Print a handwriting sheet to practise on paper'}><Printer aria-hidden="true"/>Print sheet</Button>
+  </div>;
+}
+
 /** Printable A4 handwriting sheet for a character, word or phrase. Rendered as an overlay; printing hides the app. */
 export function PracticeSheet({ text, pinyin, meaning, onClose, outlines }: { text: string; pinyin?: string | undefined; meaning?: string | undefined; onClose: () => void; outlines?: Record<string, StrokeModel> | undefined }) {
   const readings = pinyin?.trim().split(/\s+/) ?? [];

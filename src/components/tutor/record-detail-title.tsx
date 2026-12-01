@@ -8,9 +8,13 @@ import { SourceInfo } from './source-info';
  *  right), then the pinyin line, then the English meaning. Stacking keeps a long phrase from squeezing the translation
  *  into a one-letter-wide column, and the glyph scales down to fit the panel so
  *  a full sentence still reads on one line. */
-export function RecordDetailTitle({ hanzi, glyphContent, pinyin, meaning, script, audio, chartLink, pinyinContent, meaningContent, readingsInMeaning = false, pinyinFallback = 'Pinyin not recorded', meaningFallback = 'No English meaning recorded yet', forms, formSwitch, glyphClassName = '', pill, source, glyphAside }: {
+export function RecordDetailTitle({ hanzi, glyphContent, pinyin, meaning, script, audio, chartLink, pinyinContent, meaningContent, readingsInMeaning = false, pinyinFallback = 'Pinyin not recorded', meaningFallback = 'No English meaning recorded yet', forms, formSwitch, glyphClassName = '', pill, source, glyphAside, layout = 'record' }: {
   /** Shown right after the main hanzi and its source ⓘ (e.g. the memory-picture preview). */
   glyphAside?: ReactNode;
+  /** 'practice' (Practice headings) puts the identity pills and the details arrow on their own
+   *  line above the hanzi — pills left, arrow right — and the reading with its translation to
+   *  the right of the hanzi, the translation below the pinyin. */
+  layout?: 'record' | 'practice';
   /** Practice-style form switch (RadicalForms layout="switch") shown on its own row below the
    *  meaning, while the single hanzi above shows the selected form. Radical detail cards use it. */
   formSwitch?: ReactNode;
@@ -48,6 +52,36 @@ export function RecordDetailTitle({ hanzi, glyphContent, pinyin, meaning, script
   const meaningRef = useRef<HTMLHeadingElement>(null);
   const placement = useMeaningPlacement(rowRef, readingRef, meaningRef, meaning || meaningFallback);
   const headStyle = { '--detail-chars': String(hanzi.length || 1) } as CSSProperties;
+  // All header pills share one right-aligned group so Traditional sits tight against the kind pill.
+  const pillsGroup = (traditional || pill) && <span className="catalog-detail-pills">
+    {traditional && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}
+    {pill && <span className="catalog-detail-pill">{pill}</span>}
+  </span>;
+  // Practice arrangement (layout="practice"): the identity pills and the details arrow share
+  // their own line above the hanzi — pills left, arrow right — and the reading with its
+  // translation sits to the right of the hanzi, the translation below the pinyin. The hero keeps
+  // the shared .catalog-detail-glyph-row (its bordered box, identity ink and sizing) and the
+  // reading keeps .catalog-detail-pinyin-row, so only the arrangement differs from a record card.
+  if (layout === 'practice') return <div className="catalog-detail-title is-practice">
+    <div className="catalog-detail-head" style={headStyle}>
+      <div className="catalog-detail-identity-row">
+        {pillsGroup}
+        {glyphAside}
+      </div>
+      <div className="catalog-detail-glyph-row">
+        {forms ?? <strong lang="zh-CN" className={[traditional ? 'traditional-character' : '', glyphClassName].filter(Boolean).join(' ') || undefined}>{glyphContent ?? hanzi}</strong>}
+        {source && <SourceInfo inline className="detail-footnote">{source}</SourceInfo>}
+        <div className="catalog-detail-text">
+          {!readingsInMeaning && <span className="catalog-detail-pinyin-row">
+            <span className="catalog-detail-reading">{pinyinContent ?? <><span className="pinyin">{pinyin || pinyinFallback}</span>{audio}{chartLink}</>}</span>
+          </span>}
+          {!meaningContent && <h2><MeaningText text={meaning || meaningFallback}/></h2>}
+          {(meaningContent || readingsInMeaning) && (meaningContent ?? <h2><MeaningText text={meaning || meaningFallback}/></h2>)}
+        </div>
+      </div>
+    </div>
+    {formSwitch && <div className="catalog-detail-forms">{formSwitch}</div>}
+  </div>;
    return <div className="catalog-detail-title">
     <div className="catalog-detail-head" style={headStyle}>
       {/* Glyph row: the main hanzi (or form tiles) with the record's source ⓘ beside it and the
@@ -56,11 +90,7 @@ export function RecordDetailTitle({ hanzi, glyphContent, pinyin, meaning, script
         {forms ?? <strong lang="zh-CN" className={[traditional ? 'traditional-character' : '', glyphClassName].filter(Boolean).join(' ') || undefined}>{glyphContent ?? hanzi}</strong>}
         {source && <SourceInfo inline className="detail-footnote">{source}</SourceInfo>}
         {glyphAside}
-        {/* All header pills share one right-aligned group so Traditional sits tight against the kind pill. */}
-        {(traditional || pill) && <span className="catalog-detail-pills">
-          {traditional && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}
-          {pill && <span className="catalog-detail-pill">{pill}</span>}
-        </span>}
+        {pillsGroup}
       </div>
       {!readingsInMeaning && <div ref={rowRef} className="catalog-detail-pinyin-row" data-meaning={meaningContent ? undefined : placement}>
         {/* Pinyin and its audio controls form one unbreakable unit, so a speaker never wraps away from its reading. */}
