@@ -3489,9 +3489,6 @@ html[data-display-size='comfortable'] .discovery-record-pinyin .sound-chart-link
 .practice-header { border: 0; background: transparent; border-radius: 0; padding: 0; margin-bottom: 22px; min-width: 0; }
 .practice-header .practice-back { margin: 0 0 0 -10px; font-size: 13px; }
 .practice-header .practice-back svg { width: 15px; height: 15px; }
-/* Practice footer action row (practice-sheet.tsx PracticePrintAction): the shared detail
-   action row sits below the writing card, so it keeps its own gap from the card's border. */
-.practice-page-content .practice-footer-actions { margin: 18px 0 4px; }
 /* The reading block keeps at least ~300px beside the form tiles; when the tiles (e.g. three
    radical forms) leave less, the row wraps and the reading drops below them at full width
    instead of squeezing the translation into a one-word column. */
