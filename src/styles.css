@@ -5734,5 +5734,7 @@ html[data-display-size='comfortable'] .tone-sounds-reveal.tone-sounds-reveal { h
    existing canvas, playback controls and drawer sizing within the shared window. */
 .detail-sheet .practice-layout-single { max-width: none; }
 .detail-sheet .practice-layout-single > .writing-tool { border: 0; background: transparent; padding: 0; border-radius: 0; }
-.detail-sheet .practice-header .catalog-detail-title { margin-top: 0; }
+/* Keep equal 18px rhythm above and below the Trace/Recall tabs (.practice-mode-tabs has 18px below). */
+.detail-sheet .practice-header { margin-bottom: 18px; }
+.detail-sheet .practice-header .catalog-detail-title { margin-top: 0; margin-bottom: 0; }
 .detail-sheet .practice-header .practice-pills { display: contents; }
