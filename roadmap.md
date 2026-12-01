@@ -501,3 +501,6 @@
 - [x] Recall's form-switch tiles blur their hanzi with the same ratio as the hero (owner choice: blur them too), keeping labels, stroke counts and tile geometry; word-strip tiles stay blank. Focused tests and live preview checked.
 - [x] Print sheet moved out of the heading into a footer action row (the shared detail action row), and the title's details shortcut is the shared plain top-right arrow. Focused tests and live preview checked.
 - [x] Practice heading arrangement: arrow on its own line above the hanzi with the pills on that line's left; pinyin and audio to the right of the hanzi; translation below the pinyin under the shared wrap rules. 31 focused tests pass; character, stroke, Recall, phone and Comfortable checked in the live preview.
+
+## Practice grid navigator
+- [x] Reuse the detail navigator for grid-opened Trace/Recall, preserving filtered order, mode and exact variants; verified Characters Trace/Recall, refresh, vocabulary on a narrow screen, Close and direct arrival. 49 focused tests pass.

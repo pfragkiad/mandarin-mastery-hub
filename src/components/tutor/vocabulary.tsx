@@ -33,6 +33,7 @@ import { useCardPeek } from './card-peek';
 import { SourceInfo } from './source-info';
 import { usePublishSections } from '@/lib/section-switch';
 import { useOneLineTitle } from './one-line-title';
+import { usePracticeGrid } from './use-practice-grid';
 // Motivational small-caps line shared by Words and Phrases; the per-kind
 // provenance note stays in the (i) beside the title.
 const vocabularyMotto = 'WORDS BUILT FROM THE CHARACTERS YOU KNOW';
@@ -115,6 +116,7 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', tab, pag
   // exclude it; pagination uses that same pool for reference-window navigation.
   const density = useLibraryDensity(() => onPageChange?.(1));
   const paged = vocabularyPage(filtered, kind, page, initialWordId, density.size);
+  const capturePractice = usePracticeGrid(() => filtered.map(w => ({ id: w.id, hanzi: w.hanzi })), paged.size);
   const paginationProps = {
     total: filtered.length, current: paged.current, pages: paged.pages,
     range: filtered.length ? `${(paged.current - 1) * paged.size + 1}–${Math.min(paged.current * paged.size, filtered.length)}` : '0',
@@ -186,7 +188,7 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', tab, pag
       : filtered.length ? <>
       <StickyPagination key={`sticky-${kind}`} label={`Page ${paged.current} / ${paged.pages}`} current={paged.current} pages={paged.pages} onPageChange={onPageChange ?? (() => undefined)} watchRef={topPaginationRef}/>
       <CatalogPagination top innerRef={topPaginationRef} {...paginationProps} />
-      <div ref={gridRef} className={`word-grid vocab-grid ${gridKindClass} ${preferences.libraryView === 'list' ? 'list-view library-list-view' : ''}`}>{paged.entries.map(w => <WordCard word={w} key={w.id} panel initiallyOpen={w.id === initialWordId} revealed={peek.revealed.has(w.id)} {...(onWordOpen ? { open: w.id === selectedWord?.id, // Card clicks only peek in a Hide mode; the panel opens solely via the details button.
+      <div ref={gridRef} onClickCapture={capturePractice} className={`word-grid vocab-grid ${gridKindClass} ${preferences.libraryView === 'list' ? 'list-view library-list-view' : ''}`}>{paged.entries.map(w => <WordCard word={w} key={w.id} panel initiallyOpen={w.id === initialWordId} revealed={peek.revealed.has(w.id)} {...(onWordOpen ? { open: w.id === selectedWord?.id, // Card clicks only peek in a Hide mode; the panel opens solely via the details button.
         onOpenChange: next => { if (next) peek.reveal(w.id); else onWordOpen(null, paged.current); }, onDetails: () => void detailLoading.run(w.id, () => onWordOpen(w.id, paged.current)) } : {})}/>)}</div>
       <CatalogPagination {...paginationProps} />
     </> : <div className="empty-state"><BookOpen size={32}/><h3>{status === 'Saved words' ? 'A place for your favorite words.' : `No ${label} found.`}</h3><p>{status === 'Saved words' ? 'Your bookmarked vocabulary will be right here.' : 'Try another meaning, Chinese character, or pinyin.'}</p><Button variant="outline" onClick={reset}>Clear filters</Button></div>}

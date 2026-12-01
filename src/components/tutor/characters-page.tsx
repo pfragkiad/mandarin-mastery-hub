@@ -9,6 +9,7 @@ import { pronunciationAvailable, ttsAvailable } from '@/lib/audio';
 import { CharacterLessonIndicator, CharacterLessonsSection } from './lesson-links';
 import { UsageLabel } from './usage-label';
 import { DetailSheet } from './detail-sheet';
+import { usePracticeGrid } from './use-practice-grid';
 import { HintBody, SourceInfo } from '@/components/tutor/source-info';
 import { ComponentFormReference } from './component-form-reference';
 import { Fragment, memo, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
@@ -655,6 +656,9 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   // density-aware paging then reveals their exact card, including saved variants.
   const density = useLibraryDensity(() => set({ page: 1, id: '', variant: undefined }));
   const paged = libraryPage(filtered, page, density.size, savedOnly ? requestedId : cardSelectedId);
+  const capturePractice = usePracticeGrid(() => filtered.map(entry => ({ id: entry.id, hanzi: entry.hanzi,
+    ...(kind === 'Strokes' ? { stroke: entry.hanzi } : { character: entry.hanzi }),
+    ...(entry.radicalVariant && entry.kangxiIndex ? { family: entry.kangxiIndex, variant: entry.radicalVariant } : {}) })), density.size);
   // Fewer cards per row rather than wrapped Details/Trace/Recall buttons (use-footer-fit-columns.ts).
   const gridRef = useRef<HTMLDivElement>(null);
   useFooterFitColumns(gridRef, [preferences.libraryView, preferences.font, preferences.cardReveal, kind, catalogReady]);
@@ -790,7 +794,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
           <PinyinSearchInput value={draft.q} onChange={q => patch({ q })} py={draft.py} onPyChange={py => patch({ py })} ariaLabel="Search character library" placeholder="Search Chinese, pinyin or English…"/>
         </>}</DraftFilterForm>
         <LibraryTools sort={hasUsage ? <LibrarySort value={sort} onChange={next => set({ sort: next, seed: next === 'random' ? newShuffleSeed(seed) : undefined, page: 1, id: '', variant: undefined })} onReshuffle={() => set({ sort: 'random', seed: newShuffleSeed(seed), page: 1, id: '', variant: undefined })}/> : undefined} flashcards={k !== 'Strokes' ? { category: `Ref:${k.slice(0, -1)}`, ...(savedOnly ? { saved: true } : {}) } : undefined} drawing={k !== 'Strokes' ? { kind: k, ...(savedOnly ? { saved: true } : {}) } : undefined}/>
-        <div className={`catalog-workspace ${cardRevealClass(preferences.cardReveal)}`}>{/* Grid character hints (own `gridHints` switch, apart from lessons and detail cards, which sit outside this provider; disabled on Strokes). */}<LessonHintsProvider enabled={k !== 'Strokes' && preferences.gridHints === true} backLabel={k}><section className="catalog-results" aria-label={`${k} results`} aria-busy={!catalogReady}>{filtered.length > 0 && <StickyPagination key={`sticky-${k}`} label={stickyLabel} current={paged.current} pages={paged.pages} onPageChange={setPage} watchRef={topPaginationRef}/>}{filtered.length > 0 && <CatalogPagination top innerRef={topPaginationRef} {...paginationProps} totalExtra={traditionalTotalExtra} />}<div ref={gridRef} className={`catalog-entry-grid ${preferences.libraryView === 'list' ? 'library-list-view' : ''}${catalogReady ? '' : ' is-loading'}`}>{!catalogReady && <GridCardPlaceholder/>}{paged.entries.map(entry => <MemoCatalogTile key={entry.id} entry={entry} kind={k} selected={selectedBookmarkId === entry.id} onSelect={selectTile} revealed={peek.revealed.has(entry.id)} onDetails={setSelectedId}/>)}</div>{!filtered.length && catalogReady && <div className="empty-state"><Search/><h3>No matching records.</h3><Button variant="outline" onClick={clearFilters}>Clear filters</Button></div>}
+        <div className={`catalog-workspace ${cardRevealClass(preferences.cardReveal)}`}>{/* Grid character hints (own `gridHints` switch, apart from lessons and detail cards, which sit outside this provider; disabled on Strokes). */}<LessonHintsProvider enabled={k !== 'Strokes' && preferences.gridHints === true} backLabel={k}><section className="catalog-results" aria-label={`${k} results`} aria-busy={!catalogReady}>{filtered.length > 0 && <StickyPagination key={`sticky-${k}`} label={stickyLabel} current={paged.current} pages={paged.pages} onPageChange={setPage} watchRef={topPaginationRef}/>}{filtered.length > 0 && <CatalogPagination top innerRef={topPaginationRef} {...paginationProps} totalExtra={traditionalTotalExtra} />}<div ref={gridRef} onClickCapture={capturePractice} className={`catalog-entry-grid ${preferences.libraryView === 'list' ? 'library-list-view' : ''}${catalogReady ? '' : ' is-loading'}`}>{!catalogReady && <GridCardPlaceholder/>}{paged.entries.map(entry => <MemoCatalogTile key={entry.id} entry={entry} kind={k} selected={selectedBookmarkId === entry.id} onSelect={selectTile} revealed={peek.revealed.has(entry.id)} onDetails={setSelectedId}/>)}</div>{!filtered.length && catalogReady && <div className="empty-state"><Search/><h3>No matching records.</h3><Button variant="outline" onClick={clearFilters}>Clear filters</Button></div>}
           <CatalogPagination {...paginationProps} />
         </section></LessonHintsProvider></div>
       </TabsContent>)}

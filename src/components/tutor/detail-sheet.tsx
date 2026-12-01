@@ -193,8 +193,8 @@ export function closeTarget(trail: TrailStep[], openedAt: number | null, current
  * tooltip never names the wrong thing on a page whose grid holds pairs rather than records.
  * State: `openedAt`, the history index of the entry where this window first appeared.
  */
-export function DetailSheet({ open, title, label, position = -1, total = 0, neighbourLabel = 'card', previousLabel, nextLabel, neighbourKind = 'hanzi', onClose, onPrevious, onNext, children }: {
-  open: boolean; title: string; label?: string; position?: number; total?: number; neighbourLabel?: string; previousLabel?: string | undefined; nextLabel?: string | undefined; neighbourKind?: 'hanzi' | 'pinyin' | 'text'; onClose: () => void; onPrevious?: (() => void) | undefined; onNext?: (() => void) | undefined; children: ReactNode;
+export function DetailSheet({ open, title, label, position = -1, total = 0, neighbourLabel = 'card', previousLabel, nextLabel, neighbourKind = 'hanzi', listNavigation = false, onClose, onPrevious, onNext, children }: {
+  open: boolean; title: string; label?: string; position?: number; total?: number; neighbourLabel?: string; previousLabel?: string | undefined; nextLabel?: string | undefined; neighbourKind?: 'hanzi' | 'pinyin' | 'text'; /** Practice may be on another route while still navigating its originating grid. */ listNavigation?: boolean; onClose: () => void; onPrevious?: (() => void) | undefined; onNext?: (() => void) | undefined; children: ReactNode;
 }) {
   const resize = useDetailSheetResize();
   const returnFocus = useRef<HTMLElement | null>(null);
@@ -236,11 +236,11 @@ export function DetailSheet({ open, title, label, position = -1, total = 0, neig
   const [openedAt, setOpenedAt] = useState<number | null>(null);
   useEffect(() => { setOpenedAt(historyPosition().index ?? null); }, []);
   const current = openedAt === null ? undefined : historyPosition().index;
-  const target = closeTarget(trail, openedAt, current, typeof window === 'undefined' ? '' : window.location.pathname);
+  const target = listNavigation ? null : closeTarget(trail, openedAt, current, typeof window === 'undefined' ? '' : window.location.pathname);
   const close = () => {
     // Recomputed at click time from the live history entry, never a stale render.
     const now = historyPosition().index;
-    const goal = closeTarget(detailTrail.get(), openedAt, now, window.location.pathname);
+    const goal = listNavigation ? null : closeTarget(detailTrail.get(), openedAt, now, window.location.pathname);
     if (goal && now !== undefined) { window.history.go(goal.index - now); return; }
     detailTrail.clear(); onClose();
   };

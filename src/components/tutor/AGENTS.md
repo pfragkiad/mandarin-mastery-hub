@@ -116,3 +116,5 @@
 
 - Small detail example cards and Kangxi identity bodies use DetailExampleReference; sentence/idiom sections use its fitDetailExample policy (two translation lines beside Hanzi, one pinyin line with audio, otherwise stack full-width). Shared row synchronization keeps only visual row companions aligned; resize, preferences, settled fonts and Show all/fewer re-arm measurement. No source text is trimmed by this layout policy.
 - DetailLoading overlays the shared animated SectionPlaceholder while record links or example-tab navigation await their commit; preserve mounted content dimensions/scroll underneath, yield a paint before expensive navigation, and retain native modified/external-link behavior. Actual lazy sources keep their existing section placeholders until data settles.
+
+- Practice grid navigation snapshots the existing filtered library order via usePracticeGrid and keeps exact record IDs and session snapshot keys in URL search; reuse DetailSheet navigation so writing never implements its own ordering or navigator styles.

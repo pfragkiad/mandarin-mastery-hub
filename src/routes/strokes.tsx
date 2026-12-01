@@ -5,22 +5,41 @@ import { practiceMode, type PracticeMode } from '@/lib/practice-mode';
 import { pageHead } from '@/lib/mandarin';
 import { DetailSheet } from '@/components/tutor/detail-sheet';
 import { focusEntryCard, practiceOrigin } from '@/lib/practice-return';
-export const Route = createFileRoute('/strokes')({ validateSearch: (search: Record<string, unknown>): { grouping?: string; mode?: PracticeMode; character?: string; focus?: number; stroke?: string; family?: number; variant?: string } => { const focus = Number(search['focus']); return { ...(search['grouping'] === 'make-me-a-hanzi' ? { grouping: 'make-me-a-hanzi' } : {}), mode: practiceMode(search['mode']), ...(Number.isInteger(Number(search['family'])) && Number(search['family']) >= 1 && Number(search['family']) <= 214 ? { family: Number(search['family']) } : {}), ...(typeof search['variant'] === 'string' ? { variant: search['variant'] } : {}), ...(typeof search['stroke'] === 'string' && search['stroke'] ? { stroke: search['stroke'] } : {}), ...(typeof search['character'] === 'string' && search['character'] ? { character: search['character'] } : {}), ...(Number.isInteger(focus) && focus > 0 ? { focus } : {}) }; }, head: () => pageHead('Writing practice', 'Watch authentic Chinese stroke order and practice writing Mandarin characters one stroke at a time.'), component: StrokesRoute });
+import { useEffect, useState } from 'react';
+import { loadPracticeGrid, practiceGridIndex, practiceGridReturn, practiceGridSearch, type PracticeGrid } from '@/lib/practice-grid';
+import { focusRecordCard } from '@/lib/selection-scroll';
+export const Route = createFileRoute('/strokes')({ validateSearch: (search: Record<string, unknown>): { grouping?: string; mode?: PracticeMode; character?: string; focus?: number; stroke?: string; family?: number; variant?: string; grid?: string; record?: string } => { const focus = Number(search['focus']); return { ...(typeof search['grid'] === 'string' ? { grid: search['grid'] } : {}), ...(typeof search['record'] === 'string' ? { record: search['record'] } : {}), ...(search['grouping'] === 'make-me-a-hanzi' ? { grouping: 'make-me-a-hanzi' } : {}), mode: practiceMode(search['mode']), ...(Number.isInteger(Number(search['family'])) && Number(search['family']) >= 1 && Number(search['family']) <= 214 ? { family: Number(search['family']) } : {}), ...(typeof search['variant'] === 'string' ? { variant: search['variant'] } : {}), ...(typeof search['stroke'] === 'string' && search['stroke'] ? { stroke: search['stroke'] } : {}), ...(typeof search['character'] === 'string' && search['character'] ? { character: search['character'] } : {}), ...(Number.isInteger(focus) && focus > 0 ? { focus } : {}) }; }, head: () => pageHead('Writing practice', 'Watch authentic Chinese stroke order and practice writing Mandarin characters one stroke at a time.'), component: StrokesRoute });
 /** Writing remains URL-addressable, but uses the shared resizable detail window.
  * Mode/focus changes retain this mounted window and writer; Close returns to the
  * originating exact record (or Glyphs for a direct arrival), never an empty practice page. */
 function StrokesRoute() {
-  const { character, focus, stroke, family, variant, mode, grouping } = Route.useSearch();
+  const { character, focus, stroke, family, variant, mode, grouping, grid, record } = Route.useSearch();
   const navigate = Route.useNavigate();
   const onModeChange = (mode: PracticeMode) => { void navigate({ search: previous => ({ ...previous, mode }), resetScroll: false }); };
   const onGroupingSourceChange = (grouping: string) => { void navigate({ search: previous => ({ ...previous, grouping }), resetScroll: false }); };
+  const [pool, setPool] = useState<PracticeGrid | null>(null);
+  useEffect(() => { setPool(grid ? loadPracticeGrid(grid) : null); }, [grid]);
+  const index = practiceGridIndex(pool, record);
+  const step = (offset: number) => {
+    const target = pool?.records[index + offset];
+    if (!target || !grid || index < 0) return;
+    void navigate({ search: { ...practiceGridSearch(target, grid, mode ?? 'trace'), ...(grouping ? { grouping } : {}) }, resetScroll: false });
+  };
   const glyph = stroke ?? character ?? '我';
   const close = () => {
+    if (pool && index >= 0 && record) {
+      void navigate({ href: practiceGridReturn(pool, index) }); focusRecordCard(record); return;
+    }
     const origin = practiceOrigin();
     if (origin) { void navigate({ href: origin }); focusEntryCard(); }
     else void navigate({ to: '/characters' });
   };
-  return <DetailSheet open title={`Writing practice ${glyph}`} label={mode === 'recall' ? 'Recall' : glyph} onClose={close}>
+  return <DetailSheet open title={`Writing practice ${glyph}`} label={mode === 'recall' ? 'Recall' : glyph} onClose={close}
+    listNavigation={index >= 0} position={index} total={pool?.records.length ?? 0}
+    previousLabel={index > 0 ? pool?.records[index - 1]?.hanzi : undefined}
+    nextLabel={index >= 0 ? pool?.records[index + 1]?.hanzi : undefined}
+    onPrevious={index > 0 ? () => step(-1) : undefined}
+    onNext={pool && index >= 0 && index < pool.records.length - 1 ? () => step(1) : undefined}>
     {stroke ? <StrokePractice key={stroke} glyph={stroke} mode={mode} onModeChange={onModeChange}/>
       : <StrokesPage key={character ?? '我'} groupingSource={grouping ?? 'make-me-a-hanzi'} onGroupingSourceChange={onGroupingSourceChange} initialCharacter={character ?? '我'} focus={focus ?? 0} family={family} variant={variant} mode={mode} onModeChange={onModeChange}/>}
   </DetailSheet>;
