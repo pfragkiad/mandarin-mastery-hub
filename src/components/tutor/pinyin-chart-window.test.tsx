@@ -3,11 +3,13 @@
 // Inputs: a small hand-built syllable set with one syllable already selected in the URL.
 // The assertions name the window's own markup (.pinyin-sound-sheet) and the absence of a
 // docked card inside the chart layout, so a regression back to "beside the grid" fails here.
-import { cleanup, render } from '@testing-library/react';
+import { cleanup, render, screen } from '@testing-library/react';
 import { afterAll, afterEach, beforeAll, describe, expect, it, vi } from 'vitest';
 import type { ReactNode } from 'react';
 import { usePinyinPlayer } from './pinyin-shared';
 import { PinyinChart } from './pinyin-chart';
+import { backTrailSteps } from './detail-sheet';
+import { soundTrail } from '@/lib/detail-trail';
 import type { PinyinData } from '@/lib/pinyin-guide';
 
 vi.mock('@tanstack/react-router', () => ({
@@ -61,7 +63,7 @@ function Harness() {
     selected="ba" tone={1} slow={false} onSlow={() => {}} onSelect={() => {}} onTone={() => {}} onFilters={() => {}} />;
 }
 
-afterEach(() => { cleanup(); vi.clearAllMocks(); localStorage.clear(); });
+afterEach(() => { cleanup(); vi.clearAllMocks(); localStorage.clear(); soundTrail.clear(); });
 
 describe('Sound chart selected-syllable window', () => {
   it('opens the chosen syllable in the floating window even at a wide chart width', () => {
@@ -76,5 +78,25 @@ describe('Sound chart selected-syllable window', () => {
   it('never leaves a copy of the card docked inside the chart layout', () => {
     render(<Harness/>);
     expect(document.querySelector('.pinyin-chart-layout > .pinyin-player')).toBeNull();
+  });
+
+  // The window's Back is the shared details-window control: one step offers just the button,
+  // a longer chain adds the small dropdown that lists every sound back to the first one.
+  it('shows only the Back button while the card holds a single back step', () => {
+    soundTrail.push({ label: 'bā', href: 'entry-a' });
+    render(<Harness/>);
+    expect(screen.getByRole('button', { name: 'Back to bā' })).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'Show back history' })).not.toBeInTheDocument();
+  });
+
+  it('offers every earlier sound in the dropdown beside Back once the chain runs deeper', () => {
+    soundTrail.push({ label: 'bā', href: 'entry-a' });
+    soundTrail.push({ label: 'pá', href: 'entry-b' });
+    render(<Harness/>);
+    // The button names the newest step, and the dropdown beside it offers the whole chain.
+    expect(screen.getByRole('button', { name: 'Back to pá' })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Show back history' })).toBeInTheDocument();
+    // The menu's own list: every sound back to the first one, nearest first.
+    expect(backTrailSteps(soundTrail.get(), undefined).map(step => step.label)).toEqual(['pá', 'bā']);
   });
 });

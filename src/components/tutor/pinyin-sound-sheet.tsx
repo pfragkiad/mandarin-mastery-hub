@@ -3,21 +3,29 @@
 // the card's top edge never moves when a tone adds or removes its "In a character" list —
 // only its bottom grows, and the body scrolls on its own.
 // Inputs: `open`, the syllable `title`, the card's Back step (`back`, from soundTrail) with
-// `onBack`, the syllable's `position`/`total` among the cards the grid currently shows
+// `onBack`, the card's whole live back chain (`steps`, newest first, from backTrailSteps) with
+// `onJump` (a dropdown beside Back lets the learner jump straight to any earlier step, exactly
+// as in the shared details window), the syllable's `position`/`total` among the cards the grid
+// currently shows
 // (position < 0 hides the arrows), `onPrevious`/`onNext`, `onClose` and `onClosed` (runs
 // after the window has gone so the chart can focus the syllable's grid card).
 // Left/Right keys step like the arrow buttons, except inside editable controls or with
 // modifier keys, exactly like DetailSheet.
 import { useEffect, useRef, type ReactNode } from 'react';
-import { ArrowLeft, X } from 'lucide-react';
+import { ArrowLeft, ChevronDown, X } from 'lucide-react';
 import * as DialogPrimitive from '@radix-ui/react-dialog';
 import { Dialog, DialogPortal, DialogOverlay, DialogTitle, DialogDescription } from '@/components/ui/dialog';
+import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from '@/components/ui/dropdown-menu';
 import { Button } from '@/components/ui/button';
 import { DetailSheetResizeHandle, useDetailSheetResize } from './detail-sheet';
 import { DetailNeighbours } from './detail-neighbours';
+import { type TrailStep } from '@/lib/detail-trail';
 
-export function PinyinSoundSheet({ open, title, back, position, total, previousLabel, nextLabel, onBack, onPrevious, onNext, onClose, onClosed, children }: {
-  open: boolean; title: string; back?: { label: string; lang?: string | undefined } | undefined; position: number; total: number;
+export function PinyinSoundSheet({ open, title, back, steps, onJump, position, total, previousLabel, nextLabel, onBack, onPrevious, onNext, onClose, onClosed, children }: {
+  open: boolean; title: string; back?: { label: string; lang?: string | undefined } | undefined;
+  /** The live back chain, newest first; the dropdown appears only when it holds more than one step. */
+  steps?: TrailStep[] | undefined; onJump?: ((step: TrailStep) => void) | undefined;
+  position: number; total: number;
   previousLabel?: string | undefined; nextLabel?: string | undefined;
   onBack: () => void; onPrevious?: (() => void) | undefined; onNext?: (() => void) | undefined; onClose: () => void; onClosed: () => void; children: ReactNode;
 }) {
@@ -47,7 +55,23 @@ export function PinyinSoundSheet({ open, title, back, position, total, previousL
       <DialogDescription className="sr-only">Selected sound</DialogDescription>
       <div className="detail-sheet-bar">
         <div className="detail-sheet-start">
-          {back && <Button variant="ghost" size="sm" className="detail-sheet-back" title={`Back to ${back.label}`} aria-label={`Back to ${back.label}`} onClick={onBack}><ArrowLeft/><span lang={back.lang ?? 'zh-Latn-pinyin'}>{back.label}</span></Button>}
+          {/* The shared back group: the newest step as the button, and — when the chain runs
+              deeper — the same small dropdown the details window offers, so any earlier sound
+              (back to the one first opened) is one click away. */}
+          {back && <div className="detail-sheet-back-group">
+            <Button variant="ghost" size="sm" className="detail-sheet-back" title={`Back to ${back.label}`} aria-label={`Back to ${back.label}`} onClick={onBack}><ArrowLeft/><span lang={back.lang ?? 'zh-Latn-pinyin'}>{back.label}</span></Button>
+            {steps && steps.length > 1 && <DropdownMenu>
+              <DropdownMenuTrigger asChild>
+                <Button variant="ghost" size="icon" className="detail-sheet-back-menu" title="Show back history" aria-label="Show back history"><ChevronDown aria-hidden="true"/></Button>
+              </DropdownMenuTrigger>
+              <DropdownMenuContent align="start" className="detail-sheet-back-list">
+                {steps.map((step, i) => <DropdownMenuItem key={`${step.index ?? i}-${step.href}`} onSelect={() => onJump?.(step)}>
+                  <ArrowLeft className="detail-sheet-back-item-icon" aria-hidden="true"/>
+                  <span lang={step.lang ?? 'zh-Latn-pinyin'}>{step.label}</span>
+                </DropdownMenuItem>)}
+              </DropdownMenuContent>
+            </DropdownMenu>}
+          </div>}
         </div>
         {inList && <DetailNeighbours position={position} total={total} neighbourLabel="syllable" previousLabel={previousLabel} nextLabel={nextLabel} labelKind="pinyin" onPrevious={onPrevious} onNext={onNext}/>}
         <div className="detail-sheet-end">

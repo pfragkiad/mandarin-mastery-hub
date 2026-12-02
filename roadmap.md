@@ -524,3 +524,6 @@
 - [x] Reuse universal Glyph quick cards for Howell and related-form tiles; retain exact-record navigation when disabled.
 - [x] Verify popup opening in place, disabled navigation, and existing etymology tests; 冓 opens without changing the URL or leaving 再's detail card.
 - [x] Enable shared quick cards for Shuowen Hanzi in English and original/editorial Chinese; 18 focused tests pass, and 冓 opens in place from English and unchanged Classical text in 再’s card with no browser errors.
+
+## Sound chart back history
+- [x] Give the Sound chart's syllable card the same Back as the other detail cards: the newest step as the button and a small dropdown beside it listing every sound back to the one first opened, using the shared back-chain filter so overwritten or same-card entries never offer a jump. Verified ceng → cen → chen in the preview: the menu listed cén then céng, jumping straight to céng restored that sound and left no Back, and the card's Close and audio stopping were untouched; 34 focused tests pass.

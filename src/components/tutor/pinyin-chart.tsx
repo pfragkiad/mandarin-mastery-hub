@@ -15,6 +15,7 @@ import { FilterSelect, type FilterSelectItem } from './filter-select';
 import { ToneContour, sound, type PinyinPlayer } from './pinyin-shared';
 import { SyllableCharacters } from './pinyin-characters';
 import { PinyinSoundSheet } from './pinyin-sound-sheet';
+import { backTrailSteps } from './detail-sheet';
 import { SoundDetailHeading } from './sound-detail-heading';
 import { focusRecordCard, soundOrigin } from '@/lib/selection-scroll';
 import { historyEntry, historyPosition, soundTrail, visitAt } from '@/lib/detail-trail';
@@ -200,6 +201,9 @@ export function PinyinChart({ data, player, filters, selected, tone, slow, onSlo
   // centred Previous/Next — those belong only to the chart's own window.
   const detailsMode = arrival !== null;
   const trail = useSyncExternalStore(soundTrail.subscribe, soundTrail.get, soundTrail.get);
+  // The card's live back chain, newest first: the same filter the details window uses, so a
+  // step whose history entry has been overwritten (a new page after it) never offers a Back.
+  const backSteps = backTrailSteps(trail, historyPosition().index);
   // Previous/Next in the window walk the cards the grid shows, in grid order;
   // like a grid click they start a fresh Back trail.
   const ordered = useMemo(() => groups.flatMap(group => group.items), [groups]);
@@ -252,10 +256,15 @@ export function PinyinChart({ data, player, filters, selected, tone, slow, onSlo
       </section>)}
     </div>
     {/* The chosen syllable always opens in the floating window (the same top-anchored
-        modal as the Glyphs details), at every width, so the grid keeps its full width. */}
-    <PinyinSoundSheet open={Boolean(syllable)} title={syllable?.base ?? ''} back={trail.at(-1)} position={detailsMode ? -1 : position} total={detailsMode ? 0 : ordered.length}
+        modal as the Glyphs details), at every width, so the grid keeps its full width.
+        The window's Back offers the card's whole live chain (newest first), so a learner
+        who followed several "Sounds alike" links can jump straight back to any of them. */}
+    <PinyinSoundSheet open={Boolean(syllable)} title={syllable?.base ?? ''} back={backSteps[0]} steps={backSteps} position={detailsMode ? -1 : position} total={detailsMode ? 0 : ordered.length}
         previousLabel={position > 0 ? ordered[position - 1]?.base : undefined} nextLabel={position >= 0 ? ordered[position + 1]?.base : undefined}
         onBack={() => { player.stop(); window.history.back(); }}
+        // Jumping to an earlier step walks history straight to that entry, skipping the
+        // same-card entries recorded after it, exactly like the details window's Back menu.
+        onJump={target => { player.stop(); const now = historyPosition().index; if (target.index !== undefined && now !== undefined && target.index < now) { window.history.go(target.index - now); return; } window.history.back(); }}
         onPrevious={!detailsMode && position > 0 ? () => step(position - 1) : undefined} onNext={!detailsMode && position >= 0 && position < ordered.length - 1 ? () => step(position + 1) : undefined}
         // Close: stop the sound, forget the card's Back steps and deselect (URL replace);
         // once the window is gone, the syllable's grid card comes into view with focus.
