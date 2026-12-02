@@ -1,3 +1,7 @@
+# Learner-facing source credits
+- [x] Remove owner-created file credits from shared word and phrase hints everywhere, preserving genuine recording attribution and licences without changing original metadata.
+- [x] Audit hint/page text: no learner-facing Vite or router.tsx references found. Browser-verified 可以 shows only recording attribution/licence, with no page errors; 20 existing vocabulary, sentence and sound-card tests pass and preview build is clean.
+
 # Traditional phrase source alignment
 - [x] Removed the source marker's legacy Hanzi-heading offset inside the pinyin accessory group; browser-verified Hanzi beside the reading column, left-aligned translation and a vertically centred (i), with no page errors and a clean build.
 
