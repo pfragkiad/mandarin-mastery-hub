@@ -181,6 +181,18 @@ export async function loadRecord(character: string): Promise<CharacterEnrichment
   records.set(character, promise);
   return promise;
 }
+let gSourceParentsIndex: Promise<Record<string, string> | null> | null = null;
+/** Single static index of BabelStone direct-G component → parent characters, avoiding
+ * thousands of per-character enrichment fetches that browsers/CDNs drop over HTTPS. */
+export async function loadGSourceParentsIndex(): Promise<Record<string, string> | null> {
+  if (gSourceParentsIndex) return gSourceParentsIndex;
+  gSourceParentsIndex = fetch('/data/character-enrichment/g-source-parents.json').then(async response => {
+    if (!response.ok) return null;
+    const data = await response.json();
+    return data && typeof data === 'object' ? data as Record<string, string> : null;
+  }).catch(() => { gSourceParentsIndex = null; return null; });
+  return gSourceParentsIndex;
+}
 function nodeAt(root: DecompositionNode, path: number[]) {
   let node: DecompositionNode | undefined = root;
   for (const index of path) node = node?.children?.[index];

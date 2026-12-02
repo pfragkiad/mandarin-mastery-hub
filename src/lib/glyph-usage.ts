@@ -1,6 +1,6 @@
 import { radicalFamily, radicalForms } from './radical-strokes';
 import type { DecompositionNode, LibraryEntry, LibraryKind } from './character-library';
-import { gSourceDecompositions, loadRecord, type CharacterEnrichment } from './character-enrichment';
+import { gSourceDecompositions, loadGSourceParentsIndex, loadRecord, type CharacterEnrichment } from './character-enrichment';
 import { includeScript } from './learning-preferences';
 import { vocabularyKind, type Word } from './mandarin';
 import { sortByUsage } from './usage-frequency';
@@ -54,6 +54,13 @@ export async function glyphParentCharactersGSource(entry: LibraryEntry, characte
     seen.add(parent.id);
     return true;
   });
+  if (load === loadRecord) {
+    const index = await loadGSourceParentsIndex();
+    if (index) {
+      const parents = new Set(Array.from(index[entry.hanzi] ?? ''));
+      return sortByUsage(candidates.filter(parent => parents.has(parent.hanzi)), 'Characters', includeTraditional);
+    }
+  }
   const matches = await Promise.all(candidates.map(async parent => {
     const record = await load(parent.hanzi);
     const related = gSourceDecompositions(record).some(alternative => alternative.tree && containsComponent(alternative.tree, entry.hanzi));
