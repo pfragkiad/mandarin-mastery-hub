@@ -76,7 +76,7 @@ export function ScriptForms({ glyph, kind = 'Characters', destination = 'referen
           : <><strong lang="zh-CN">{entry.hanzi}</strong><span>{strokes}</span><small>{formLabel(entry.hanzi, entry.script)}{usageOrder.loaded && <> · {rank === null ? 'Unranked' : `Rank #${rank.toLocaleString('en-US')}`}</>}</small></>;
         return <Button key={entry.id} asChild variant="ghost" className={`radical-form-choice ${entry.script === 'Traditional' ? 'is-traditional' : ''} ${selected ? 'is-selected' : ''}`}>
           {destination === 'practice'
-            ? <Link to="/strokes" search={{ character: entry.hanzi, ...(mode ? { mode } : {}) }} replace resetScroll={false} aria-current={selected ? 'true' : undefined} title={practiceHint(entry.hanzi, selected)} aria-label={`${scriptName} form · ${practiceHint(entry.hanzi, selected)}`}>{content}</Link>
+            ? <Link to="/strokes" search={prev => { const { focus: _focus, family: _family, variant: _variant, ...rest } = prev as Record<string, unknown>; return { ...rest, character: entry.hanzi, ...(mode ? { mode } : {}) }; }} replace resetScroll={false} aria-current={selected ? 'true' : undefined} title={practiceHint(entry.hanzi, selected)} aria-label={`${scriptName} form · ${practiceHint(entry.hanzi, selected)}`}>{content}</Link>
             : <Link to="/characters" search={prev => { const { variant: _variant, ...rest } = prev as CharactersSearch; return { ...rest, id: entry.id }; }} replace resetScroll={false} aria-current={selected ? 'true' : undefined} title={switchFormHint(entry.hanzi, selected)} aria-label={`${scriptName} form · ${switchFormHint(entry.hanzi, selected)}`}>{content}</Link>}
         </Button>;
       })}

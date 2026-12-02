@@ -1015,7 +1015,20 @@ export function StrokesPage({ initialCharacter = '我', focus = 0, family, varia
   const wordFact = useMemo(() => isWord ? words.find(w => w.hanzi === initialCharacter) : undefined, [isWord, initialCharacter, vocabularyVersion]);
   const navigate = useNavigate();
   const character = wordChars[focus] ?? wordChars[0] ?? '我';
-  const setCharacter = (i: number) => { navigate({ to: '/strokes', search: { character: initialCharacter, mode, ...(i > 0 ? { focus: i } : {}) }, resetScroll: false }); }; // switching word characters stays in place
+  // Switching characters within the same word stays on the same card: replace the
+  // history entry and keep grid/record/grouping search state intact so Back and Close
+  // never treat another character in the word as a separate card.
+  const setCharacter = (i: number) => {
+    navigate({
+      to: '/strokes',
+      search: prev => {
+        const { focus: _focus, ...rest } = prev as Record<string, unknown>;
+        return { ...rest, character: initialCharacter, mode, ...(i > 0 ? { focus: i } : {}) };
+      },
+      replace: true,
+      resetScroll: false,
+    });
+  };
   const [sheet, setSheet] = useState(false);
   const [audioError, setAudioError] = useState(false);
   // Word practice: each character's progress by its position in the word (StrokesPage is

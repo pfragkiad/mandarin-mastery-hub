@@ -5,8 +5,8 @@ import { RadicalForms } from './radical-forms';
 
 const navigate = vi.hoisted(() => vi.fn());
 vi.mock('@tanstack/react-router', () => ({
-  Link: ({ to, search, children, replace, resetScroll: _resetScroll, ...props }: { to: string; search: Record<string, unknown>; children: React.ReactNode; replace?: boolean; resetScroll?: boolean; 'aria-label'?: string; className?: string }) =>
-    <a href={to} data-replace={replace ? 'true' : 'false'} {...props} onClick={event => { event.preventDefault(); navigate({ to, search }); }}>{children}</a>,
+  Link: ({ to, search, children, replace, resetScroll: _resetScroll, ...props }: { to: string; search: Record<string, unknown> | ((prev: Record<string, unknown>) => Record<string, unknown>); children: React.ReactNode; replace?: boolean; resetScroll?: boolean; 'aria-label'?: string; className?: string }) =>
+    <a href={to} data-replace={replace ? 'true' : 'false'} {...props} onClick={event => { event.preventDefault(); navigate({ to, search: typeof search === 'function' ? search({}) : search }); }}>{children}</a>,
 }));
 afterEach(() => { cleanup(); navigate.mockClear(); });
 

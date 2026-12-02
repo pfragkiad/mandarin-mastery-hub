@@ -5,13 +5,14 @@ import { hydrateCatalog, type CatalogData } from '@/lib/catalog-store';
 import type { RadicalStrokeFile } from '@/lib/radical-strokes';
 import * as catalogStore from '@/lib/catalog-store';
 
+const navigateSpy = vi.hoisted(() => vi.fn());
 vi.mock('@tanstack/react-router', () => ({
   // The mock keeps the classes and the selection marker the real Link gets, so tests can see
   // which form tile is the current one (the sliding frame is chosen from that tile).
   // `to`/`search` are kept as data attributes so tests can check where a link leads.
   Link: ({ children, className, to, search, 'aria-current': ariaCurrent }: { children?: React.ReactNode; className?: string; to?: string; search?: unknown; 'aria-current'?: 'page' | 'step' | 'location' | 'date' | 'time' | boolean | 'true' | 'false' }) =>
     <a className={className} aria-current={ariaCurrent} data-to={to} data-search={typeof search === 'object' ? JSON.stringify(search) : undefined}>{children}</a>,
-  useNavigate: () => () => {},
+  useNavigate: () => navigateSpy,
   useRouter: () => ({ history: { back: () => {} } }),
 }));
 // The writing card only needs a writer instance to exist; no stroke animation runs here.
@@ -403,6 +404,21 @@ describe('multi-character practice tile filtering', () => {
     unmount();
     render(<StrokesPage initialCharacter="“学，乙。”" mode="recall"/>);
     expect(document.querySelectorAll('.practice-title-glyph .lesson-hint-char')).toHaveLength(0);
+  });
+
+  it('replaces the history entry and keeps grid/record search state when switching characters in a word', () => {
+    navigateSpy.mockClear();
+    render(<StrokesPage initialCharacter="学乙" focus={0} mode="trace"/>);
+    const tiles = document.querySelectorAll<HTMLButtonElement>('.word-strip-select');
+    fireEvent.click(tiles[1]!);
+    expect(navigateSpy).toHaveBeenCalledTimes(1);
+    const call = navigateSpy.mock.calls[0]?.[0] as { to: string; replace?: boolean; resetScroll?: boolean; search: (prev: Record<string, unknown>) => Record<string, unknown> };
+    expect(call.to).toBe('/strokes');
+    expect(call.replace).toBe(true);
+    expect(call.resetScroll).toBe(false);
+    expect(call.search({ grid: 'g1', record: 'Words:学乙', grouping: 'make-me-a-hanzi' })).toEqual({
+      grid: 'g1', record: 'Words:学乙', grouping: 'make-me-a-hanzi', character: '学乙', mode: 'trace', focus: 1,
+    });
   });
 });
 
