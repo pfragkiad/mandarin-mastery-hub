@@ -4,7 +4,7 @@ import { StrokePractice } from '@/components/tutor/stroke-practice';
 import { practiceMode, type PracticeMode } from '@/lib/practice-mode';
 import { pageHead } from '@/lib/mandarin';
 import { DetailSheet } from '@/components/tutor/detail-sheet';
-import { focusEntryCard, practiceOrigin } from '@/lib/practice-return';
+import { focusEntryCard, originLabel, practiceOrigin } from '@/lib/practice-return';
 import { useEffect, useState } from 'react';
 import { loadPracticeGrid, practiceGridIndex, practiceGridReturn, practiceGridSearch, type PracticeGrid } from '@/lib/practice-grid';
 import { focusRecordCard } from '@/lib/selection-scroll';
@@ -26,6 +26,9 @@ function StrokesRoute() {
     void navigate({ search: { ...practiceGridSearch(target, grid, mode ?? 'trace'), ...(grouping ? { grouping } : {}) }, resetScroll: false });
   };
   const glyph = stroke ?? character ?? '我';
+  // Back's origin: the grid this practice was opened from, or the page remembered just
+  // before Practice (Start, a game, a lesson). Named by section, never guessed from the glyph.
+  const originHref = pool && index >= 0 && record ? practiceGridReturn(pool, index) : practiceOrigin();
   const close = () => {
     if (pool && index >= 0 && record) {
       void navigate({ href: practiceGridReturn(pool, index) }); focusRecordCard(record); return;
@@ -34,8 +37,9 @@ function StrokesRoute() {
     if (origin) { void navigate({ href: origin }); focusEntryCard(); }
     else void navigate({ to: '/characters' });
   };
-  return <DetailSheet open title={`Writing practice ${glyph}`} label={mode === 'recall' ? 'Recall' : glyph} onClose={close}
+  return <DetailSheet open title={`Writing practice ${glyph}`} label={mode === 'recall' ? 'Recall' : `Practice (${glyph})`} onClose={close}
     listNavigation={index >= 0} position={index} total={pool?.records.length ?? 0}
+    {...(originHref ? { origin: { label: originLabel(originHref) } } : {})}
     previousLabel={index > 0 ? pool?.records[index - 1]?.hanzi : undefined}
     nextLabel={index >= 0 ? pool?.records[index + 1]?.hanzi : undefined}
     onPrevious={index > 0 ? () => step(-1) : undefined}

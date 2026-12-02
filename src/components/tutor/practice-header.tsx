@@ -2,7 +2,6 @@ import { type ReactNode } from 'react';
 import { Link } from '@tanstack/react-router';
 import { ArrowUpRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { detailTrail } from '@/lib/detail-trail';
 import { openDetailsHint } from '@/lib/tile-hints';
 import type { CharactersSearch } from './characters-page';
 import type { VocabularySearch } from '@/routes/vocabulary';
@@ -41,13 +40,12 @@ export function PracticeHeader({ glyph, glyphNode, glyphClassName = '', hideGlyp
 // The details arrow beside the title: the same plain top-right open-details arrow the library
 // cards use (styles.css .card-open-arrow in the shared --record-arrow-ink), never the framed
 // square glyph. Recall names no glyph in its hint so the answer stays hidden until the learner
-// chooses to open the card. Clicking leaves this practice page as the only details-trail step,
-// so the window's Back returns here (as Decomposition links do).
+// chooses to open the card. The shared detail window records this practice page as the Back
+// step when the arrow is followed (as it does for Decomposition links).
 function PracticeDetailsLink({ details, glyph, hideGlyph }: { details: PracticeDetails; glyph: string; hideGlyph: boolean }) {
   const kind = details.to === '/vocabulary' ? (details.search.tab ?? 'word') : (details.search.tab ?? 'Characters');
   const hint = hideGlyph ? 'Click to open details' : openDetailsHint(glyph, kind);
-  const note = () => detailTrail.replace({ label: hideGlyph ? 'Practice' : `Practice (${glyph})`, href: window.location.href });
-  const common = { className: 'practice-details-link', title: hint, 'aria-label': hint, onClick: note, children: <ArrowUpRight aria-hidden="true"/> };
+  const common = { className: 'practice-details-link', title: hint, 'aria-label': hint, children: <ArrowUpRight aria-hidden="true"/> };
   return details.to === '/characters'
     ? <Button asChild variant="ghost" size="icon" className="card-open-arrow"><Link to="/characters" search={details.search} {...common}/></Button>
     : <Button asChild variant="ghost" size="icon" className="card-open-arrow"><Link to="/vocabulary" search={details.search} {...common}/></Button>;

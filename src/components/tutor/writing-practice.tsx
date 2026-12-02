@@ -1,11 +1,10 @@
 import { practiceOrigin } from '@/lib/practice-return';
-import { detailTrail } from '@/lib/detail-trail';
 import { MeaningText } from './meaning-text';
 import { ComponentFormReference } from './component-form-reference';
 import { strokeSpeed } from '@/lib/practice-speed';
 import { SourceInfo } from '@/components/tutor/source-info';
 import { characterScore, completionWord, finishedResult, mistakeNote, strokeScore, type CharacterResult } from '@/lib/stroke-score';
-import { Fragment, useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type MouseEvent as ReactMouseEvent, type PointerEvent as ReactPointerEvent, type ReactNode } from 'react';
+import { Fragment, useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type PointerEvent as ReactPointerEvent, type ReactNode } from 'react';
 import { practiceCanvasSize, PRACTICE_CANVAS_MIN, practiceProgressPicture, PRACTICE_PROGRESS_PICTURE_MIN, PRACTICE_PROGRESS_PICTURE_MAX } from '@/lib/learning-preferences';
 import { accuracyGrade, type AccuracyGrade } from '@/lib/accuracy-grade';
 import { componentInk, practiceStrokeGroups, strokeGroupAt, strokeGroupRuns, DEFAULT_GROUPING_SOURCE, type PracticeStrokeGroup } from '@/lib/practice-stroke-groups';
@@ -1034,15 +1033,9 @@ export function StrokesPage({ initialCharacter = '我', focus = 0, family, varia
   // Word practice: each character's progress by its position in the word (StrokesPage is
   // keyed by the word, so this lives exactly as long as this word's practice).
   const [wordProgress, setWordProgress] = useState<Record<number, PracticeProgress>>({});
-  // The shared detail window owns the trail; do not discard the originating card.
-  // Following a Decomposition part to its library card opens that record's
-  // details window; remember this practice page (as the only trail step) so the
-  // window's Back button returns here.
-  const noteDecompositionReturn = (event: ReactMouseEvent) => {
-    const link = event.target instanceof Element ? event.target.closest('a[href]') : null;
-    if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.button !== 0) return;
-    detailTrail.replace({ label: `Practice (${character})`, href: window.location.href });
-  };
+  // The shared detail window owns the trail: a link followed inside this page (a
+  // Decomposition part) is recorded by the window itself, so the chain back through
+  // Practice to the originating card stays intact and the Back dropdown can offer it.
   useWorkspace().catalogVersion;
   const requestedForm = family ? radicalForm(family, variant) : undefined;
   const radicalSelection = requestedForm?.character === character ? requestedForm : undefined;
@@ -1170,7 +1163,7 @@ export function StrokesPage({ initialCharacter = '我', focus = 0, family, varia
     {!isWord && !recall && <ComponentFormReference glyph={character}/>}
     {/* One centred column: the breakdown no longer has its own column but opens in the Strokes
         panel's drawer via the Decomposition pill (never for radical practice, which has none). */}
-    <div className="practice-layout practice-layout-single"><WritingPractice decomposition={decomposition && decompositionHasContent(decomposition.root, enrichment) ? { info: <SourceInfo inline className="detail-footnote decomposition-footnote">Breakdowns follow source priority · BabelStone G-source first, then the recorded Hanzi graphical structure when it differs.<br/>IDS describes graphical structure only · not verified etymology or stroke geometry.<br/>Components link to their library cards.</SourceInfo>, body: <div className="decomposition-section" onClickCapture={noteDecompositionReturn}><RecordedDecomposition character={character} tree={decomposition.root} source={decomposition.source} status={decomposition.status} record={enrichment}/></div> } : null} key={isWord ? focus : undefined} character={character} enrichment={showEnrichment ? enrichment : null} groupingSource={groupingSource} radicalSelection={radicalSelection} mode={mode} onModeChange={onModeChange} strip={strip} savedProgress={isWord ? wordProgress[focus] : undefined} onProgress={isWord ? progress => setWordProgress(prev => ({ ...prev, [focus]: progress })) : undefined} onResetAll={isWord ? () => setWordProgress({}) : undefined} progressInk={isWord ? undefined : practiceInk} reading={!isWord && info.speech && info.reading ? { spoken: info.speech, reading: info.reading, onError: message => setAudioError(Boolean(message)) } : undefined}/>
+    <div className="practice-layout practice-layout-single"><WritingPractice decomposition={decomposition && decompositionHasContent(decomposition.root, enrichment) ? { info: <SourceInfo inline className="detail-footnote decomposition-footnote">Breakdowns follow source priority · BabelStone G-source first, then the recorded Hanzi graphical structure when it differs.<br/>IDS describes graphical structure only · not verified etymology or stroke geometry.<br/>Components link to their library cards.</SourceInfo>, body: <div className="decomposition-section"><RecordedDecomposition character={character} tree={decomposition.root} source={decomposition.source} status={decomposition.status} record={enrichment}/></div> } : null} key={isWord ? focus : undefined} character={character} enrichment={showEnrichment ? enrichment : null} groupingSource={groupingSource} radicalSelection={radicalSelection} mode={mode} onModeChange={onModeChange} strip={strip} savedProgress={isWord ? wordProgress[focus] : undefined} onProgress={isWord ? progress => setWordProgress(prev => ({ ...prev, [focus]: progress })) : undefined} onResetAll={isWord ? () => setWordProgress({}) : undefined} progressInk={isWord ? undefined : practiceInk} reading={!isWord && info.speech && info.reading ? { spoken: info.speech, reading: info.reading, onError: message => setAudioError(Boolean(message)) } : undefined}/>
       {/* Footer action row: the printable sheet is an action on the record, so it sits at the
           bottom of the practice card in the shared detail action row. */}
       <PracticePrintAction onPrint={() => setSheet(true)}/>

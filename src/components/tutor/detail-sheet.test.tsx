@@ -1,6 +1,6 @@
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { DetailSheet, detailSheetWidth } from './detail-sheet';
+import { DetailSheet, backTrailSteps, detailSheetWidth } from './detail-sheet';
 import { detailTrail, recordVisit } from '@/lib/detail-trail';
 import type { ReactNode } from 'react';
 
@@ -100,6 +100,47 @@ describe('Modal detail sheet', () => {
       view.rerender(sheet('人 9-1', '亻', '?variant=9-0'));
       expect(screen.getByRole('button', { name: 'Back to 人' })).toBeInTheDocument();
     } finally {
+      detailTrail.clear();
+    }
+  });
+
+  // Practice is a detail card too: opened straight from its grid it follows no link, so
+  // the route names the arrival page through `origin` and Back offers it in one step.
+  it('offers Back to the page a window was opened from when no link was followed (Practice from its grid)', () => {
+    detailTrail.clear();
+    window.history.pushState({ __TSR_index: 4, __TSR_key: 'grid' }, '', '/characters?id=Characters:好');
+    window.history.pushState({ __TSR_index: 5, __TSR_key: 'practice' }, '', '/strokes?character=好&mode=trace');
+    const go = vi.spyOn(window.history, 'go').mockImplementation(() => {});
+    try {
+      render(<DetailSheet open title="Writing practice 好" label="Practice (好)" listNavigation origin={{ label: 'Characters' }} onClose={vi.fn()}><p>Practice</p></DetailSheet>);
+      fireEvent.click(screen.getByRole('button', { name: 'Back to Characters' }));
+      expect(go).toHaveBeenCalledWith(-1);
+      // One step only: no dropdown is offered beside it.
+      expect(screen.queryByRole('button', { name: 'Show back history' })).not.toBeInTheDocument();
+    } finally {
+      go.mockRestore();
+      detailTrail.clear();
+    }
+  });
+
+  // The dropdown beside Back lists the whole chain, nearest first, so any level can be
+  // reached directly instead of stepping back one card at a time.
+  it('lists every step of the chain so any level can be reached', () => {
+    detailTrail.clear();
+    window.history.pushState({ __TSR_index: 8, __TSR_key: 'current' }, '', '/characters?id=Characters:妈');
+    detailTrail.push({ label: 'Practice (好)', href: '/strokes?character=好&mode=trace', index: 6, key: 'k6' });
+    detailTrail.push({ label: '女', href: '/characters?id=Characters:女', index: 7, key: 'k7' });
+    const go = vi.spyOn(window.history, 'go').mockImplementation(() => {});
+    try {
+      render(<DetailSheet open title="Character details" label="妈" onClose={vi.fn()}><p>Record</p></DetailSheet>);
+      // Back lands on the nearest step in one jump.
+      fireEvent.click(screen.getByRole('button', { name: 'Back to 女' }));
+      expect(go).toHaveBeenCalledWith(-1);
+      // More than one live step: the dropdown beside Back offers every level, nearest first.
+      expect(screen.getByRole('button', { name: 'Show back history' })).toBeInTheDocument();
+      expect(backTrailSteps(detailTrail.get(), 8).map(step => step.label)).toEqual(['女', 'Practice (好)']);
+    } finally {
+      go.mockRestore();
       detailTrail.clear();
     }
   });

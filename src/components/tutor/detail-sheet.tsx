@@ -202,7 +202,8 @@ export function backTrailSteps(trail: TrailStep[], current: number | undefined):
  * Modal top-centred reference with a stationary bar:
  * - Back (only after following a link inside the window) returns to the previous details,
  *   stepping over this card's own form switches exactly like Close, so switching forms
- *   never changes where Back lands;
+ *   never changes where Back lands; `origin` gives the same control to a window opened
+ *   straight from a page (Practice from its grid), where no link was followed;
  * - "‹ 12 of 103 ›" steps to neighbour cards in the grid (not history) and resets Back;
  *   offered only when the window was opened from its grid (closeTarget null);
  * - Close behaves like Back to the page the window came from (closeTarget), except that
@@ -214,8 +215,8 @@ export function backTrailSteps(trail: TrailStep[], current: number | undefined):
  * tooltip never names the wrong thing on a page whose grid holds pairs rather than records.
  * State: `openedAt`, the history index of the entry where this window first appeared.
  */
-export function DetailSheet({ open, title, label, position = -1, total = 0, neighbourLabel = 'card', previousLabel, nextLabel, neighbourKind = 'hanzi', listNavigation = false, onClose, onPrevious, onNext, children }: {
-  open: boolean; title: string; label?: string; position?: number; total?: number; neighbourLabel?: string; previousLabel?: string | undefined; nextLabel?: string | undefined; neighbourKind?: 'hanzi' | 'pinyin' | 'text'; /** Practice may be on another route while still navigating its originating grid. */ listNavigation?: boolean; onClose: () => void; onPrevious?: (() => void) | undefined; onNext?: (() => void) | undefined; children: ReactNode;
+export function DetailSheet({ open, title, label, position = -1, total = 0, neighbourLabel = 'card', previousLabel, nextLabel, neighbourKind = 'hanzi', listNavigation = false, origin, onClose, onPrevious, onNext, children }: {
+  open: boolean; title: string; label?: string; position?: number; total?: number; neighbourLabel?: string; previousLabel?: string | undefined; nextLabel?: string | undefined; neighbourKind?: 'hanzi' | 'pinyin' | 'text'; /** Practice may be on another route while still navigating its originating grid. */ listNavigation?: boolean; /** The page this window was opened from when that arrival left no trail step (Practice opened straight from its grid): Back returns to the entry just before the window opened. */ origin?: { label: string } | undefined; onClose: () => void; onPrevious?: (() => void) | undefined; onNext?: (() => void) | undefined; children: ReactNode;
 }) {
   const resize = useDetailSheetResize();
   const returnFocus = useRef<HTMLElement | null>(null);
@@ -257,9 +258,18 @@ export function DetailSheet({ open, title, label, position = -1, total = 0, neig
   // Back's target is the newest live step that is not this card's own form switch;
   // when the chain has multiple steps, the dropdown beside Back lets the user jump
   // directly to any earlier step back to the original source.
-  const backSteps = backTrailSteps(trail, current);
-  const back = backSteps[0];
   const target = listNavigation ? null : closeTarget(trail, openedAt, current, typeof window === 'undefined' ? '' : window.location.pathname);
+  const realSteps = backTrailSteps(trail, current);
+  // A window opened straight from a page (Practice from its grid) records no trail step,
+  // so Back would be missing even though there is somewhere to return to. Offer the entry
+  // just before this window opened as one synthetic step, named by the caller, but only
+  // while the trail itself has nothing to offer: a link followed inside the window is
+  // always the nearer, better-named step.
+  const originStep: TrailStep[] = origin && realSteps.length === 0 && openedAt !== null && openedAt > 0 && current !== undefined && openedAt - 1 < current
+    ? [{ label: origin.label, href: `origin:${origin.label}`, index: openedAt - 1 }]
+    : [];
+  const backSteps = realSteps.length ? realSteps : originStep;
+  const back = backSteps[0];
   const close = () => {
     // Recomputed at click time from the live history entry, never a stale render.
     const now = historyPosition().index;
@@ -275,7 +285,9 @@ export function DetailSheet({ open, title, label, position = -1, total = 0, neig
     window.history.back();
   };
   const goBack = () => {
-    const step = backTrailSteps(detailTrail.get(), historyPosition().index)[0];
+    // The same step the button shows: the trail's newest step, or the origin page when
+    // the window was opened straight from it and no link was followed.
+    const step = backSteps[0];
     if (step) { goToStep(step); return; }
     window.history.back();
   };

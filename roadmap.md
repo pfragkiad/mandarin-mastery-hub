@@ -1,3 +1,7 @@
+# Practice back history
+- [x] Practice is a detail card too: its header keeps the shared Back with the small history dropdown, and following a link inside Practice (a Decomposition part, the title's details arrow) no longer wipes the chain, so the dropdown lists every level back to the original source.
+- [x] Opened straight from its grid, Practice offers Back to that page (named by section) in one step. Browser-verified 的: grid → "Back to Characters", decomposition link → "Back to Practice (的)", browser back keeps it, two links deep → dropdown lists 白 then Practice (的); 57 focused tests pass and the preview build is clean.
+
 # Learner-facing source credits
 - [x] Remove owner-created file credits from shared word and phrase hints everywhere, preserving genuine recording attribution and licences without changing original metadata.
 - [x] Audit hint/page text: no learner-facing Vite or router.tsx references found. Browser-verified 可以 shows only recording attribution/licence, with no page errors; 20 existing vocabulary, sentence and sound-card tests pass and preview build is clean.
