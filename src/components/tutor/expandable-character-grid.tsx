@@ -4,6 +4,10 @@ import { Button } from '@/components/ui/button';
 import { exampleSearchMatches } from '@/lib/example-search';
 import { useWaitCursor } from './use-wait-cursor';
 
+/** Number of expanded cards mounted per scroll batch so large lists (200+ examples)
+ * open immediately instead of rendering and measuring every offscreen card up front. */
+const RENDER_BATCH = 24;
+
 /** Measure the border-box height needed to display up to `maxRows` rendered
  * grid rows inside `element`, so expanding on small screens reserves a readable
  * 3-row scroll window instead of shrinking the detail sheet. */
@@ -47,6 +51,7 @@ export function ExpandableCharacterGrid({ cards, initialCount, totalCount = card
   const [isPending, startTransition] = useTransition();
   // Opt-in phrase/idiom search is local to this expanded list, never a library filter.
   const [query, setQuery] = useState('');
+  const [renderLimit, setRenderLimit] = useState(RENDER_BATCH);
   const grid = useRef<HTMLDivElement>(null);
   const [availableHeight, setAvailableHeight] = useState<number>();
   const id = useId();
@@ -89,6 +94,11 @@ export function ExpandableCharacterGrid({ cards, initialCount, totalCount = card
   // to the pointer, using the shared wait-cursor policy the filter forms already use.
   useWaitCursor(loadingMore);
   const shown = expanded ? cards.filter((_, index) => !searching || exampleSearchMatches(searchTexts?.[index] ?? '', query)) : cards.slice(0, initialCount);
+  // Progressive rendering on scroll: keep all cards mounted only when FLIP animation
+  // or deep-linked selection needs every card in the DOM immediately.
+  const progressive = expanded && !animateSelection && !selectedKey;
+  const visible = progressive && shown.length > renderLimit ? shown.slice(0, renderLimit) : shown;
+  const hasMore = visible.length < shown.length;
   useEffect(() => {
     if (defaultExpanded && canExpand) setExpanded(true);
   }, [defaultExpanded, canExpand]);
@@ -141,7 +151,15 @@ export function ExpandableCharacterGrid({ cards, initialCount, totalCount = card
   useLayoutEffect(() => {
     const element = grid.current;
     if (!expanded || !element) { setScrollable(false); return; }
-    const measure = () => setScrollable(element.scrollHeight - element.clientHeight > 1);
+    const measure = () => {
+      const overflows = element.scrollHeight - element.clientHeight > 1;
+      setScrollable(overflows || hasMore);
+      // On tall viewports where the first batch does not yet fill the scroll box,
+      // append another batch automatically so the user can always scroll to the rest.
+      if (hasMore && element.scrollHeight <= element.clientHeight + 200) {
+        setRenderLimit(limit => Math.min(shown.length, limit + RENDER_BATCH));
+      }
+    };
     measure();
     const observer = typeof ResizeObserver === 'undefined' ? undefined : new ResizeObserver(measure);
     // The box stops growing once it reaches its max-height, so watch the cards
@@ -150,11 +168,16 @@ export function ExpandableCharacterGrid({ cards, initialCount, totalCount = card
     element.querySelectorAll<HTMLElement>(':scope > *').forEach(child => observer?.observe(child));
     window.addEventListener('resize', measure);
     return () => { observer?.disconnect(); window.removeEventListener('resize', measure); };
-  }, [expanded, availableHeight, query, shown.length, layout]);
+  }, [expanded, availableHeight, query, visible.length, hasMore, shown.length, layout]);
   return <>
-    {searching && <div className="example-results-toolbar"><span className="catalog-results-count" aria-live="polite">{shown.length.toLocaleString('en-US')} matches</span><div className="search-field"><Search aria-hidden="true"/><input type="search" aria-label={`Search ${label.toLowerCase()}`} placeholder="Hanzi, pinyin, English…" value={query} onChange={event => { setQuery(event.target.value); if (grid.current) grid.current.scrollTop = 0; }}/></div></div>}
-    <div ref={grid} id={id} style={expanded && availableHeight !== undefined ? { '--character-grid-available-height': `${availableHeight}px` } as CSSProperties : undefined} className={`glyph-usage-parents expandable-character-grid${layout === 'list' ? ' example-list' : ''}${expanded ? ' is-expanded' : ''}${expanded && scrollable ? ' is-scrollable' : ''}`} tabIndex={expanded ? 0 : undefined} role={expanded ? 'region' : undefined} aria-label={expanded ? label : undefined} aria-busy={loadingMore || undefined}>
-      {shown.length ? shown : <p className="library-note">No matching examples.</p>}
+    {searching && <div className="example-results-toolbar"><span className="catalog-results-count" aria-live="polite">{shown.length.toLocaleString('en-US')} matches</span><div className="search-field"><Search aria-hidden="true"/><input type="search" aria-label={`Search ${label.toLowerCase()}`} placeholder="Hanzi, pinyin, English…" value={query} onChange={event => { setQuery(event.target.value); setRenderLimit(RENDER_BATCH); if (grid.current) grid.current.scrollTop = 0; }}/></div></div>}
+    <div ref={grid} id={id} style={expanded && availableHeight !== undefined ? { '--character-grid-available-height': `${availableHeight}px` } as CSSProperties : undefined} className={`glyph-usage-parents expandable-character-grid${layout === 'list' ? ' example-list' : ''}${expanded ? ' is-expanded' : ''}${expanded && scrollable ? ' is-scrollable' : ''}`} tabIndex={expanded ? 0 : undefined} role={expanded ? 'region' : undefined} aria-label={expanded ? label : undefined} aria-busy={loadingMore || undefined} onScroll={hasMore ? event => {
+      const el = event.currentTarget;
+      if (el.scrollTop + el.clientHeight >= el.scrollHeight - 400) {
+        setRenderLimit(limit => Math.min(shown.length, limit + RENDER_BATCH));
+      }
+    } : undefined}>
+      {visible.length ? visible : <p className="library-note">No matching examples.</p>}
       {loadingMore && Array.from({ length: layout === 'list' ? 2 : 3 }, (_, i) => (
         layout === 'list'
           ? <div className="glyph-usage-example section-placeholder-card" key={`placeholder-${i}`} aria-hidden="true">
@@ -183,6 +206,7 @@ export function ExpandableCharacterGrid({ cards, initialCount, totalCount = card
         if (grid.current) grid.current.scrollTop = 0;
         setExpanded(false);
         setQuery('');
+        setRenderLimit(RENDER_BATCH);
         return;
       }
       // Ask a Decomposition/Etymology drawer in this card to collapse for the expansion.
@@ -190,6 +214,7 @@ export function ExpandableCharacterGrid({ cards, initialCount, totalCount = card
       startTransition(() => {
         setExpanded(true);
         setQuery('');
+        setRenderLimit(RENDER_BATCH);
       });
     }}>
       <ChevronDown className="more-examples-icon" aria-hidden="true"/>{expanded ? 'Show fewer' : `Show all ${totalCount}`}

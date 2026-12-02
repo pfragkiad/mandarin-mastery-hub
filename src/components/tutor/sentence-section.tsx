@@ -29,10 +29,21 @@ export function useSentenceSectionLayout(recordKey: string, content: unknown) {
     if (!section || !section.closest('.detail-sheet')) return;
     let alive = true;
     let width = section.getBoundingClientRect().width;
-    const measure = () => {
+    // Cache own-fit results per sentence element at the current layout width so
+    // appending scroll batches only measures newly mounted cards instead of
+    // re-running synchronous layout probes across every earlier card.
+    let measuredOwn = new WeakMap<HTMLElement, boolean>();
+    const measure = (forceAll = false) => {
       if (!alive) return;
+      if (forceAll) measuredOwn = new WeakMap<HTMLElement, boolean>();
       const sentences = Array.from(section.querySelectorAll<HTMLElement>('.glyph-usage-example > .sentence'));
-      const own = sentences.map(fitDetailExample);
+      const own = sentences.map(sentence => {
+        const cached = measuredOwn.get(sentence);
+        if (cached !== undefined) return cached;
+        const stacked = fitDetailExample(sentence);
+        measuredOwn.set(sentence, stacked);
+        return stacked;
+      });
       const decisions = synchronizedRowStacks(sentences.map((sentence, index) => ({
         top: (sentence.closest('.glyph-usage-example') ?? sentence).getBoundingClientRect().top,
         stacked: own[index] ?? false,
@@ -44,27 +55,28 @@ export function useSentenceSectionLayout(recordKey: string, content: unknown) {
         }
       });
     };
-    measure();
+    const remeasureAll = () => measure(true);
+    measure(true);
     const resize = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(() => {
       const nextWidth = section.getBoundingClientRect().width;
       if (nextWidth === width) return;
       width = nextWidth;
-      measure();
+      measure(true);
     });
     resize?.observe(section);
-    const mutations = new MutationObserver(measure);
+    const mutations = new MutationObserver(() => measure(false));
     mutations.observe(section, { childList: true, subtree: true, characterData: true });
     // Display size and character style change without necessarily resizing the section.
-    const preferences = new MutationObserver(measure);
+    const preferences = new MutationObserver(remeasureAll);
     preferences.observe(document.documentElement, { attributes: true, attributeFilter: ['data-display-size', 'data-character-style'] });
-    void document.fonts?.ready.then(measure);
-    document.fonts?.addEventListener('loadingdone', measure);
+    void document.fonts?.ready.then(remeasureAll);
+    document.fonts?.addEventListener('loadingdone', remeasureAll);
     return () => {
       alive = false;
       resize?.disconnect();
       mutations.disconnect();
       preferences.disconnect();
-      document.fonts?.removeEventListener('loadingdone', measure);
+      document.fonts?.removeEventListener('loadingdone', remeasureAll);
     };
   }, [recordKey, content, activeTab]);
   return sectionRef;
