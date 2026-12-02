@@ -1,7 +1,8 @@
 import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, type ReactNode } from 'react';
-import { ArrowLeft, GripVertical, X } from 'lucide-react';
+import { ArrowLeft, ChevronDown, GripVertical, X } from 'lucide-react';
 import * as DialogPrimitive from '@radix-ui/react-dialog';
 import { Dialog, DialogPortal, DialogOverlay, DialogTitle, DialogDescription } from '@/components/ui/dialog';
+import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from '@/components/ui/dropdown-menu';
 import { Button } from '@/components/ui/button';
 import { NavigationShortcuts } from './navigation-shortcuts';
 import { DetailNeighbours } from './detail-neighbours';
@@ -178,6 +179,26 @@ export function closeTarget(trail: TrailStep[], openedAt: number | null, current
 }
 
 /**
+ * Live, relevant Back steps for the current detail-card chain (newest first).
+ * Skips same-card form switches and drops any stale entry whose history slot was
+ * overwritten by unrelated navigation, so the Back dropdown only offers steps
+ * belonging to this card's trail back to its original source.
+ */
+export function backTrailSteps(trail: TrailStep[], current: number | undefined): TrailStep[] {
+  const steps: TrailStep[] = [];
+  for (let i = trail.length - 1; i >= 0; i -= 1) {
+    const step = trail[i]!;
+    if (step.sameCard) continue;
+    if (step.index !== undefined && current !== undefined) {
+      const live = step.index < current && (step.key === undefined || visitAt(step.index)?.key === undefined || visitAt(step.index)?.key === step.key);
+      if (!live) continue;
+    }
+    steps.push(step);
+  }
+  return steps;
+}
+
+/**
  * Modal top-centred reference with a stationary bar:
  * - Back (only after following a link inside the window) returns to the previous details,
  *   stepping over this card's own form switches exactly like Close, so switching forms
@@ -200,9 +221,6 @@ export function DetailSheet({ open, title, label, position = -1, total = 0, neig
   const returnFocus = useRef<HTMLElement | null>(null);
   const body = useRef<HTMLDivElement>(null);
   const trail = useSyncExternalStore(detailTrail.subscribe, detailTrail.get, detailTrail.get);
-  // Back's target is the newest step that is not this card's own form switch: a form
-  // switch only changes the shown form, so Back must land where Close would.
-  const back = [...trail].reverse().find(step => !step.sameCard);
   // Reset the panel's scroll for a different record (below); also drop a Back step
   // once history has returned to it (our Back button or the browser's). Steps are
   // keyed by history entry, not URL: switching 亻 → 人 → 亻 by links is a new entry
@@ -236,6 +254,11 @@ export function DetailSheet({ open, title, label, position = -1, total = 0, neig
   const [openedAt, setOpenedAt] = useState<number | null>(null);
   useEffect(() => { setOpenedAt(historyPosition().index ?? null); }, []);
   const current = openedAt === null ? undefined : historyPosition().index;
+  // Back's target is the newest live step that is not this card's own form switch;
+  // when the chain has multiple steps, the dropdown beside Back lets the user jump
+  // directly to any earlier step back to the original source.
+  const backSteps = backTrailSteps(trail, current);
+  const back = backSteps[0];
   const target = listNavigation ? null : closeTarget(trail, openedAt, current, typeof window === 'undefined' ? '' : window.location.pathname);
   const close = () => {
     // Recomputed at click time from the live history entry, never a stale render.
@@ -244,12 +267,16 @@ export function DetailSheet({ open, title, label, position = -1, total = 0, neig
     if (goal && now !== undefined) { window.history.go(goal.index - now); return; }
     detailTrail.clear(); onClose();
   };
-  const goBack = () => {
+  const goToStep = (step: TrailStep) => {
     // Recomputed at click time: jump straight to the target entry so the same-card
     // form-switch entries after it are skipped, never walked through one by one.
     const now = historyPosition().index;
-    const step = [...detailTrail.get()].reverse().find(s => !s.sameCard);
-    if (step?.index !== undefined && now !== undefined && step.index < now) { window.history.go(step.index - now); return; }
+    if (step.index !== undefined && now !== undefined && step.index < now) { window.history.go(step.index - now); return; }
+    window.history.back();
+  };
+  const goBack = () => {
+    const step = backTrailSteps(detailTrail.get(), historyPosition().index)[0];
+    if (step) { goToStep(step); return; }
     window.history.back();
   };
   const fromGrid = !target;
@@ -282,7 +309,20 @@ export function DetailSheet({ open, title, label, position = -1, total = 0, neig
       <DialogDescription className="sr-only">Record details</DialogDescription>
       <div className="detail-sheet-bar">
         <div className="detail-sheet-start">
-          {back && <Button variant="ghost" size="sm" className="detail-sheet-back" title={`Back to ${back.label}`} aria-label={`Back to ${back.label}`} onClick={goBack}><ArrowLeft/><span>{back.label}</span></Button>}
+          {back && <div className="detail-sheet-back-group">
+            <Button variant="ghost" size="sm" className="detail-sheet-back" title={`Back to ${back.label}`} aria-label={`Back to ${back.label}`} onClick={goBack}><ArrowLeft/><span>{back.label}</span></Button>
+            {backSteps.length > 1 && <DropdownMenu>
+              <DropdownMenuTrigger asChild>
+                <Button variant="ghost" size="icon" className="detail-sheet-back-menu" title="Show back history" aria-label="Show back history"><ChevronDown aria-hidden="true"/></Button>
+              </DropdownMenuTrigger>
+              <DropdownMenuContent align="start" className="detail-sheet-back-list">
+                {backSteps.map((step, i) => <DropdownMenuItem key={`${step.index ?? i}-${step.href}`} onSelect={() => goToStep(step)}>
+                  <ArrowLeft className="detail-sheet-back-item-icon" aria-hidden="true"/>
+                  <span lang={step.lang}>{step.label}</span>
+                </DropdownMenuItem>)}
+              </DropdownMenuContent>
+            </DropdownMenu>}
+          </div>}
         </div>
         {inList && <DetailNeighbours position={position} total={total} neighbourLabel={neighbourLabel} previousLabel={previousLabel} nextLabel={nextLabel} labelKind={neighbourKind} onPrevious={previous} onNext={next}/>}
         <div className="detail-sheet-end">
