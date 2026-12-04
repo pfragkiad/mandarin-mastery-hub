@@ -63,10 +63,6 @@ export type ToneSoundsPatch = { pair?: string | undefined; rule?: ToneRule | und
 type SyllableChips = { data: PinyinData | null; player: PinyinPlayer; error: string; onPlay: (base: string, tone: Tone) => void };
 
 const headings: Record<ToneSoundsMode, string> = { pairs: 'Hear tones together.', changes: 'Hear tones change.' };
-const intros: Record<ToneSoundsMode, string> = {
-  pairs: 'Move from single sounds to the rhythm of real two-syllable words.',
-  changes: 'Keep the dictionary reading. Hear what changes in context.',
-};
 
 /** Coloured tone number (neutral as a dot when compact). */
 function ToneDigit({ tone, compact = false }: { tone: number; compact?: boolean }) {
@@ -195,12 +191,9 @@ export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMod
         Whole-word recordings · {data.source.speaker} · {data.source.copyright} / Shtooka<br/>
         <a href={data.source.licenseUrl} target="_blank" rel="noreferrer">{data.source.license}</a> · MP3 processing: {data.source.processingCredits}<br/>
         <a href={`${data.source.repository}/tree/${data.source.commit}`} target="_blank" rel="noreferrer">audio-cmn ({data.source.commit.slice(0, 7)})</a> · each the word card’s own recording, unchanged<br/>
-        Dictionary and expected-in-speech labels are teaching drafts, not listening-reviewed<br/>
         Syllable chips play the Sound chart’s own recordings; Slower pronunciation (Preferences) slows the same files
       </SourceInfo>}</h1>
-      <p>{intros[mode]}</p>
     </div></div>
-    <p className="tone-sounds-draft"><strong>Draft labels.</strong> Real recordings by one speaker; the tone labels still await listening review.</p>
     {failed ? <div className="record-gap pinyin-absent"><p>The tone pairs couldn’t load. <Button variant="link" size="sm" onClick={() => setAttempt(a => a + 1)}>Try again</Button></p></div>
       : !data || !row ? <p className="library-note">Loading words…</p>
       : <div className="tone-sounds-layout">
