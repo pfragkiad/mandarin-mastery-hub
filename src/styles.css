@@ -2411,9 +2411,9 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
 }
 /* Every small In a… card shares header clearance and tile-to-text spacing;
    HSK pills and rank labels cannot give otherwise identical cards different gaps. */
-.detail-sheet .glyph-parent-card > .example-card-meta { min-height: calc(var(--card-head-line) + 2 * var(--card-pill-pad-y) + 2px); }
+.detail-sheet .glyph-parent-card > .example-card-meta { min-height: calc(var(--card-pill-line) + 2 * var(--card-pill-pad-y) + 2px); }
 .detail-sheet .glyph-parent-card > .example-card-meta :is(.component-reuse-label, .word-hsk-id) { font-size: var(--card-head-size); line-height: var(--card-head-line); letter-spacing: 0; }
-.detail-sheet .glyph-parent-card > .example-card-meta .word-hsk-id { padding-block: var(--card-pill-pad-y); }
+.detail-sheet .glyph-parent-card > .example-card-meta :is(.word-hsk-id, .sentence-style-pill) { padding: var(--card-pill-pad-y) var(--card-pill-pad-x); }
 .detail-sheet .glyph-parent-card > .glyph-usage-reference { gap: var(--grid-card-inner-gap); }
 @media (max-width: 600px) {
   :is(.detail-sheet, .pinyin-characters) :is(.glyph-usage-parents, .kangxi-identity-rows) { grid-template-columns: 1fr; }
@@ -4992,7 +4992,7 @@ html :is(.word-grid, .catalog-entry-grid) .word-card.word-card.stroke-card > .wo
 html :is(.catalog-entry-grid, .vocab-grid) .word-card.word-card .word-card-top :is(.word-level-wrap, .card-top-meta, .component-reuse-label, .usage-strokes, .usage-strokes *, .card-top-pos, .word-level, .word-hsk-id, .practice-kind) { font-size: var(--card-head-size); line-height: var(--card-head-line); letter-spacing: 0; }
 html :is(.catalog-entry-grid, .vocab-grid) .word-card.word-card .word-card-top :is(.word-hsk-id, .practice-kind) { padding: var(--card-pill-pad-y) var(--card-pill-pad-x); }
 /* Pill height = line + 2 × padding + 2 × 1px border; every top row reserves exactly that. */
-html :is(.catalog-entry-grid, .vocab-grid) .word-card.word-card .word-card-top .word-level-wrap { min-height: calc(var(--card-head-line) + 2 * var(--card-pill-pad-y) + 2px); }
+html :is(.catalog-entry-grid, .vocab-grid) .word-card.word-card .word-card-top .word-level-wrap { min-height: calc(max(var(--card-head-line), var(--card-pill-line)) + 2 * var(--card-pill-pad-y) + 2px); }
 html :is(.catalog-entry-grid, .vocab-grid) .word-card.word-card .word-card-bottom :is(.card-footer-actions, .card-labelled-actions) :is(a, button) { font-size: var(--card-foot-size); }
 /* Card header font steps: the second attempt before a top row wraps (use-card-top-row-fit.ts).
    The step is written on the card element itself, so the custom property inherits into the top
@@ -5848,18 +5848,37 @@ html[data-display-size='comfortable'] .tone-sounds-reveal.tone-sounds-reveal { h
   .discovery-card-top > .discovery-record-bookmark { display: none; }
 }
 
+/* Shared card typography scale used by both main library grid cards and small detail-grid
+   cards ("In a …"), detail facts, decomposition trees, and etymology notes. Both card types
+   follow the Compact / Comfortable display-size setting through these three text roles:
+   Compact: 15px meaning / 14px pinyin / 12px pill; Comfortable: 16px / 15px / 12px. */
+:root {
+  --card-pill-size: 12px;
+  --card-pill-weight: 500;
+  --card-pill-line: 16px;
+  --card-pinyin-size: 14px;
+  --card-pinyin-line: 1.45;
+  --card-meaning-size: 15px;
+  --card-meaning-weight: 500;
+  --card-meaning-line: 1.4;
+}
+html[data-display-size='comfortable'] {
+  --card-pinyin-size: 15px;
+  --card-meaning-size: 16px;
+}
+
 /* Central detail-reference typography scale shared by small detail-grid cards ("In a …"),
    the detail facts row (stroke count, radical, rank, frequency), and decomposition trees
    (items, layout names, and pills). Change these tokens once to update all three together. */
 :root {
-  --small-card-pill-size: 12px;
-  --small-card-pill-weight: 500;
-  --small-card-pill-line: 16px;
-  --small-card-pinyin-size: 14px;
-  --small-card-pinyin-line: 1.45;
-  --small-card-meaning-size: 15px;
-  --small-card-meaning-weight: 500;
-  --small-card-meaning-line: 1.4;
+  --small-card-pill-size: var(--card-pill-size);
+  --small-card-pill-weight: var(--card-pill-weight);
+  --small-card-pill-line: var(--card-pill-line);
+  --small-card-pinyin-size: var(--card-pinyin-size);
+  --small-card-pinyin-line: var(--card-pinyin-line);
+  --small-card-meaning-size: var(--card-meaning-size);
+  --small-card-meaning-weight: var(--card-meaning-weight);
+  --small-card-meaning-line: var(--card-meaning-line);
 }
 :is(.detail-sheet, .pinyin-characters) .glyph-parent-card > .example-card-meta :is(.word-hsk-id, .component-reuse-label, .exact-glyph-label, .example-card-topic, .sentence-style-pill),
 html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-page-content) .decomposition-tree .decomposition-facts-row :is(.word-hsk-id, .practice-kind) {
@@ -5918,25 +5937,23 @@ html:is(:root, [data-display-size='comfortable']) :is(.etymology-section .etymol
   font-size: var(--small-card-meaning-size);
 }
 
-/* Central main library grid-card typography and icon scale, aligned with --small-card-*
-   so Compact and Comfortable share one set of rules and differ only through these tokens.
-   Compact scales to ~88–90% of Comfortable so pinyin stays within 1–2px of meaning, pills
-   stay quiet at 11–12px, meanings clamp to 2 lines in Compact, and the radical corner stamp
-   sits cleanly on the tile corner without overlapping the glyph. */
+/* Central main library grid-card typography and icon scale, sharing the three text-role
+   tokens (--card-meaning-*, --card-pinyin-*, --card-pill-*) with small detail cards while
+   keeping its own icon, tile and footer-button sizing per density. */
 :root {
-  --grid-card-meta-size: var(--small-card-pill-size);
-  --grid-card-meta-line: var(--small-card-pill-line);
-  --grid-card-pill-size: 11px;
-  --grid-card-pill-weight: var(--small-card-pill-weight);
-  --grid-card-pill-line: 15px;
+  --grid-card-meta-size: var(--card-pill-size);
+  --grid-card-meta-line: var(--card-pill-line);
+  --grid-card-pill-size: var(--card-pill-size);
+  --grid-card-pill-weight: var(--card-pill-weight);
+  --grid-card-pill-line: var(--card-pill-line);
   --grid-card-tile-size: 52px;
   --grid-card-hanzi-size: 32px;
   --grid-card-mark-size: 14px;
-  --grid-card-pinyin-size: var(--small-card-pinyin-size);
-  --grid-card-pinyin-line: var(--small-card-pinyin-line);
-  --grid-card-meaning-size: 14px;
-  --grid-card-meaning-weight: var(--small-card-meaning-weight);
-  --grid-card-meaning-line: var(--small-card-meaning-line);
+  --grid-card-pinyin-size: var(--card-pinyin-size);
+  --grid-card-pinyin-line: var(--card-pinyin-line);
+  --grid-card-meaning-size: var(--card-meaning-size);
+  --grid-card-meaning-weight: var(--card-meaning-weight);
+  --grid-card-meaning-line: var(--card-meaning-line);
   --grid-card-speaker-size: 15px;
   --grid-card-rail-icon-size: 16px;
   --grid-card-action-size: 13px;
@@ -5946,13 +5963,9 @@ html:is(:root, [data-display-size='comfortable']) :is(.etymology-section .etymol
 html[data-display-size='comfortable'] {
   --grid-card-meta-size: 13px;
   --grid-card-meta-line: 18px;
-  --grid-card-pill-size: var(--small-card-pill-size);
-  --grid-card-pill-line: var(--small-card-pill-line);
   --grid-card-tile-size: 64px;
   --grid-card-hanzi-size: 40px;
   --grid-card-mark-size: 15px;
-  --grid-card-pinyin-size: 15px;
-  --grid-card-meaning-size: 16px;
   --grid-card-speaker-size: 17px;
   --grid-card-rail-icon-size: 18px;
   --grid-card-action-size: 14px;
