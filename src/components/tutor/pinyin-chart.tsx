@@ -353,10 +353,6 @@ export function PinyinPlayerPanel({ data, player, syllable, tone, slow, onSlow, 
         <ToneContour tone={t} /><span lang="zh-Latn-pinyin">{toneMark(syllable.base, t)}</span><small>{t === 5 ? 'Neutral' : `Tone ${t}`}</small>
       </button>;
     })}</div>
-    <dl className="pinyin-parts">
-      <div><dt>Initial</dt><dd>{syllable.initial ?? '—'}</dd></div>
-      <div><dt>Final</dt><dd>{syllable.final}</dd></div>
-    </dl>
     <SoundPlaybackRow slow={slow} onSlow={onSlow}>
       {/* One button whose two labels share a grid cell: the hidden one still
           reserves its width, so switching Play all ⇄ Stop never resizes it. */}
@@ -365,6 +361,10 @@ export function PinyinPlayerPanel({ data, player, syllable, tone, slow, onSlow, 
         <span className={sequencePlaying ? undefined : 'is-hidden'} aria-hidden={!sequencePlaying}><Square />Stop</span>
       </Button>
     </SoundPlaybackRow>
+    <dl className="pinyin-parts">
+      <div><dt>Initial</dt><dd>{syllable.initial ?? '—'}</dd></div>
+      <div><dt>Final</dt><dd>{syllable.final}</dd></div>
+    </dl>
     {player.error && <p className="pinyin-audio-error" role="alert">{player.error}</p>}
     {syllable.note && <p className="pinyin-note">{syllable.note}</p>}
     {/* Each case is one pill with two regions: the spelling opens that sound (as before), and
