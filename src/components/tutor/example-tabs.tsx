@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button';
 import { stableContext } from '@/lib/stable-context';
 import { exampleTabSearch, type ExampleTab } from '@/lib/detail-example-tabs';
 import { DetailLoading, useDetailLoading } from './detail-loading';
+import { SectionPlaceholder } from './section-placeholder';
 
 type Section = { id: ExampleTab; label: string; icon: LucideIcon; count?: number | undefined };
 type ExampleContext = { active: ExampleTab | undefined; panelId: string; register: (section: Section) => () => void; loading: ReturnType<typeof useDetailLoading> };
@@ -30,11 +31,15 @@ export function ExampleTabs({ children }: { children: ReactNode }) {
     setSections(current => [...current.filter(item => item.id !== section.id), section].sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id)));
     return () => setSections(current => current.filter(item => item.id !== section.id));
   }, []);
+  // An absent count means that section's exact source is still loading. Do not treat it
+  // as available: otherwise an idiom can open briefly, then jump to In a word when the
+  // slower word bank arrives. Wait for every registered section before choosing any tab.
+  const waiting = selected !== 'off' && sections.length > 0 && sections.some(section => section.count === undefined);
   // Empty sections (count === 0) stay visible as disabled tabs so learners know the
   // card is complete; if every tab in the row is empty, hide the drawer arrow too.
-  const enabledSections = sections.filter(section => section.count !== 0);
+  const enabledSections = sections.filter(section => typeof section.count === 'number' && section.count > 0);
   const chosen = enabledSections.find(section => section.id === selected)?.id ?? enabledSections[0]?.id;
-  const active = selected === 'off' ? undefined : chosen;
+  const active = selected === 'off' || waiting ? undefined : chosen;
   const value = useMemo(() => ({ active, panelId, register, loading }), [active, panelId, register, loading]);
   // Show feedback before the URL update mounts and measures a potentially large
   // phrase/idiom list. Collapse needs no placeholder because no content is loading.
@@ -48,15 +53,16 @@ export function ExampleTabs({ children }: { children: ReactNode }) {
       <div className="stroke-tabs">
         <div className="stroke-tab-list" role="tablist" aria-label="Examples">
           {sections.map(({ id, label, icon: Icon, count }) => {
-            const disabled = count === 0;
+            const disabled = waiting || count === 0;
             return <span className="stroke-tab-item" key={id}>
               <Button variant="ghost" role="tab" id={`${panelId}-${id}`} className="stroke-tab" disabled={disabled} aria-disabled={disabled || undefined} aria-selected={active === id} aria-controls={active === id ? panelId : undefined} onClick={() => { if (!disabled) select(active === id ? 'off' : id); }}><Icon size={13} aria-hidden="true"/>{formatTabLabel(label, count)}</Button>
             </span>;
           })}
         </div>
-        {enabledSections.length > 0 && <Button variant="ghost" size="icon" className="stroke-tabs-collapse" aria-label={active ? 'Collapse examples' : 'Expand examples'} title={active ? 'Collapse' : 'Expand'} aria-expanded={Boolean(active)} onClick={() => { if (active) select('off'); else if (chosen) select(chosen); }}>{active ? <ChevronUp size={18} aria-hidden="true"/> : <ChevronDown size={18} aria-hidden="true"/>}</Button>}
+        {!waiting && enabledSections.length > 0 && <Button variant="ghost" size="icon" className="stroke-tabs-collapse" aria-label={active ? 'Collapse examples' : 'Expand examples'} title={active ? 'Collapse' : 'Expand'} aria-expanded={Boolean(active)} onClick={() => { if (active) select('off'); else if (chosen) select(chosen); }}>{active ? <ChevronUp size={18} aria-hidden="true"/> : <ChevronDown size={18} aria-hidden="true"/>}</Button>}
       </div>
     </div>}
+    {waiting && <SectionPlaceholder heading={null} label="Examples" shape={sections.some(section => section.id === 'phrase' || section.id === 'idiom') ? 'cards' : 'tiles'} rows={2}/>}
     {children}
   </Context.Provider>;
 }

@@ -37,13 +37,15 @@ import { toSentenceWord } from './use-sentence-words';
  * exact vocabulary links and whole-word audio independent of character hints;
  * Show all reveals every matching record inside the shared bounded scroller. */
 export function CharacterWordsSection({ entry }: { entry: LibraryEntry }) {
-  const { items, preferences, ensureVocabulary } = useWorkspace();
+  // Standalone section fixtures omit readiness and represent an already-loaded bank;
+  // the real WorkspaceProvider always supplies the exact source flags.
+  const { items, preferences, ensureVocabulary, vocabularyReady = true } = useWorkspace();
   // Character detail pages can be opened directly (or hard-refreshed) before
   // any Vocabulary screen has loaded the full word bank.
   useEffect(() => { ensureVocabulary?.(); }, [ensureVocabulary]);
   const matches = useMemo(() => exactGlyphFirst(entry.hanzi, characterWords(entry.hanzi, items, preferences.includeTraditional)), [entry.hanzi, items, preferences.includeTraditional]);
   const WordsIcon = sectionIcons.Words;
-  return <ExampleSection id="word" label="In a word" icon={WordsIcon} count={matches.length}>
+  return <ExampleSection id="word" label="In a word" icon={WordsIcon} count={vocabularyReady ? matches.length : undefined}>
     {!matches.length ? <p className="library-note">No recorded words yet.</p> : <SentenceHints backLabel={entry.hanzi}>
       <ExpandableCharacterGrid key={entry.id} initialCount={6} cards={matches.map(word => {
         const hsk = wordHskPill(word);
@@ -119,7 +121,7 @@ export function useRadicalParents(entry: LibraryEntry, kind: LibraryKind, includ
 }
 
 export function GlyphUsageExamples({ entry, kind, familyGlyph }: { entry: LibraryEntry; kind: LibraryKind; familyGlyph?: string | undefined }) {
-  const { items, preferences, catalogVersion, ensureVocabulary, ensureSentencePhrases } = useWorkspace();
+  const { items, preferences, catalogVersion, ensureVocabulary, ensureSentencePhrases, vocabularyReady = true, sentencePhrasesReady = true } = useWorkspace();
   // Load vocabulary and sentence phrases lazily when a glyph detail card opens,
   // so direct visits and hard refreshes populate "In a word" and "In a phrase".
   useEffect(() => {
@@ -128,7 +130,9 @@ export function GlyphUsageExamples({ entry, kind, familyGlyph }: { entry: Librar
   }, [ensureVocabulary, ensureSentencePhrases, kind]);
   const examples = useMemo(() => glyphUsage(entry, kind, items, libraryEntries('Characters'), preferences.includeTraditional, Infinity), [entry, kind, items, preferences.includeTraditional, catalogVersion]);
   const fallback = useFallbackExample(entry.id, kind === 'Characters', examples.length === 0);
-  const fallbackLoading = kind === 'Characters' && !fallback?.done;
+  // A record with vocabulary examples needs no HSK/Tatoeba fallback. Until both lazy
+  // vocabulary sources settle, however, its phrase count is pending rather than zero.
+  const fallbackLoading = kind === 'Characters' && (!vocabularyReady || !sentencePhrasesReady || (examples.length === 0 && !fallback?.done));
   const hskExample = fallback?.hsk;
   const tatoeba = fallback?.tatoeba && isLearningExample(fallback.tatoeba) ? fallback.tatoeba : null;
   const gSourceParents = useGSourceParents(entry, kind, preferences.includeTraditional, catalogVersion);

@@ -5,7 +5,7 @@ import { DrawingSessionProvider } from './drawing-session';
 import { FlashcardSessionProvider } from './flashcard-session';
 import { loadCatalog, catalog } from '@/lib/catalog-store';
 import { defaultPreferences, defaultTheme, restoredTheme, restoredLibraryView, includeScript, type Preferences } from '@/lib/learning-preferences';
-type Workspace = { items: Word[]; addWord: (word: Word) => void; saved: string[]; toggleSaved: (id: string) => void; preferences: Preferences; setPreferences: (value: Preferences) => void; theme: 'light' | 'dark'; setTheme: (value: 'light' | 'dark') => void; catalogVersion: number; vocabularyVersion: number; vocabularySummary: VocabularySummary | null; ensureVocabulary: (levels?: readonly string[]) => void; ensureSentencePhrases: () => void; vocabularySearchWords: Word[] | null; ensureVocabularySearch: () => void };
+type Workspace = { items: Word[]; addWord: (word: Word) => void; saved: string[]; toggleSaved: (id: string) => void; preferences: Preferences; setPreferences: (value: Preferences) => void; theme: 'light' | 'dark'; setTheme: (value: 'light' | 'dark') => void; catalogVersion: number; vocabularyVersion: number; vocabularyReady: boolean; sentencePhrasesReady: boolean; vocabularySummary: VocabularySummary | null; ensureVocabulary: (levels?: readonly string[]) => void; ensureSentencePhrases: () => void; vocabularySearchWords: Word[] | null; ensureVocabularySearch: () => void };
 /** Independently subscribed, session-only reveals survive route unmounts without
  * rerendering the entire workspace or persisting record IDs in browser storage. */
 const CardRevealsContext = stableContext<{ revealed: ReadonlySet<string>; setRevealed: Dispatch<SetStateAction<ReadonlySet<string>>> } | null>('workspace.cardReveals', null);
@@ -74,8 +74,10 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
   }, [preferences.cardReveal, preferences.rememberCardReveals]);
   // Root-level sizing also reaches dropdowns and dialogs rendered in portals.
   useEffect(() => { document.documentElement.dataset['displaySize'] = preferences.libraryView === 'list' ? 'comfortable' : 'compact'; }, [preferences.libraryView]);
-  const vocabularySearchWords = isVocabularyLoaded() ? items : searchWords ? [...searchWords, ...sessionItems].filter(w => includeScript(w.script, preferences.includeTraditional)) : null;
-  return <WorkspaceContext.Provider value={{ items: items.filter(w => includeScript(w.script, preferences.includeTraditional)), addWord: w => setSessionItems(prev => [...prev, w]), saved, toggleSaved: id => setSaved(prev => prev.includes(id) ? prev.filter(x => x !== id) : [...prev, id]), preferences, setPreferences, theme, setTheme, catalogVersion, vocabularyVersion, vocabularySummary, ensureVocabulary, ensureSentencePhrases, vocabularySearchWords, ensureVocabularySearch }}><CardRevealsContext.Provider value={{ revealed, setRevealed }}><DrawingSessionProvider><FlashcardSessionProvider>{children}</FlashcardSessionProvider></DrawingSessionProvider></CardRevealsContext.Provider></WorkspaceContext.Provider>;
+  const vocabularyReady = isVocabularyLoaded();
+  const sentencePhrasesReady = isSentencePhrasesLoaded();
+  const vocabularySearchWords = vocabularyReady ? items : searchWords ? [...searchWords, ...sessionItems].filter(w => includeScript(w.script, preferences.includeTraditional)) : null;
+  return <WorkspaceContext.Provider value={{ items: items.filter(w => includeScript(w.script, preferences.includeTraditional)), addWord: w => setSessionItems(prev => [...prev, w]), saved, toggleSaved: id => setSaved(prev => prev.includes(id) ? prev.filter(x => x !== id) : [...prev, id]), preferences, setPreferences, theme, setTheme, catalogVersion, vocabularyVersion, vocabularyReady, sentencePhrasesReady, vocabularySummary, ensureVocabulary, ensureSentencePhrases, vocabularySearchWords, ensureVocabularySearch }}><CardRevealsContext.Provider value={{ revealed, setRevealed }}><DrawingSessionProvider><FlashcardSessionProvider>{children}</FlashcardSessionProvider></DrawingSessionProvider></CardRevealsContext.Provider></WorkspaceContext.Provider>;
 }
 export function useWorkspace() { const value = useContext(WorkspaceContext); if (!value) throw new Error('WorkspaceProvider is required'); return value; }
 export function useEnsureVocabulary(levels?: readonly string[]) {

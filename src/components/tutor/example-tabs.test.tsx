@@ -8,9 +8,9 @@ const state = vi.hoisted(() => ({ search: { id: 'Characters:的', examples: unde
 vi.mock('@tanstack/react-router', () => ({ useSearch: () => state.search, useNavigate: () => state.navigate }));
 beforeEach(() => { state.search = { id: 'Characters:的', examples: undefined }; state.navigate.mockReset(); });
 const fixture = (idiomAvailable = true) => <ExampleTabs>
-  <ExampleSection id="word" label="In a word" icon={Puzzle}><a href="/vocabulary?word=exact-word">word destination</a></ExampleSection>
-  <ExampleSection id="phrase" label="In a phrase" icon={Quote}><a href="/vocabulary?word=exact-phrase">phrase destination</a></ExampleSection>
-  <ExampleSection id="idiom" label="In an idiom" icon={Quote} available={idiomAvailable}><a href="/vocabulary?word=exact-idiom">idiom destination</a></ExampleSection>
+  <ExampleSection id="word" label="In a word" icon={Puzzle} count={1}><a href="/vocabulary?word=exact-word">word destination</a></ExampleSection>
+  <ExampleSection id="phrase" label="In a phrase" icon={Quote} count={1}><a href="/vocabulary?word=exact-phrase">phrase destination</a></ExampleSection>
+  <ExampleSection id="idiom" label="In an idiom" icon={Quote} available={idiomAvailable} count={1}><a href="/vocabulary?word=exact-idiom">idiom destination</a></ExampleSection>
 </ExampleTabs>;
 
 describe('Detail example selection', () => {
@@ -18,7 +18,7 @@ describe('Detail example selection', () => {
     const { rerender } = render(fixture());
     expect(screen.getByRole('link', { name: 'word destination' })).toHaveAttribute('href', '/vocabulary?word=exact-word');
     expect(screen.queryByRole('link', { name: 'phrase destination' })).toBeNull();
-    fireEvent.click(screen.getByRole('tab', { name: 'In a phrase' }));
+    fireEvent.click(screen.getByRole('tab', { name: 'In a phrase (1)' }));
     await waitFor(() => expect(state.navigate).toHaveBeenCalled());
     const call = state.navigate.mock.calls[0]?.[0] as { search: (prev: typeof state.search) => typeof state.search } | undefined;
     if (!call) throw new Error('Tab navigation did not run');
@@ -29,6 +29,22 @@ describe('Detail example selection', () => {
     await waitFor(() => expect(screen.getByRole('link', { name: 'phrase destination' })).toHaveAttribute('href', '/vocabulary?word=exact-phrase'));
     act(() => { state.search.examples = 'word'; rerender(fixture()); });
     expect(screen.getByRole('link', { name: 'word destination' })).toBeInTheDocument();
+  });
+  it('waits for every section before choosing a tab instead of switching from idioms to words', async () => {
+    const loadingFixture = (wordCount: number | undefined) => <ExampleTabs>
+      <ExampleSection id="word" label="In a word" icon={Puzzle} count={wordCount}><a href="/vocabulary?word=exact-word">word destination</a></ExampleSection>
+      <ExampleSection id="phrase" label="In a phrase" icon={Quote} count={0}>empty phrase</ExampleSection>
+      <ExampleSection id="idiom" label="In an idiom" icon={Quote} count={2}><a href="/vocabulary?word=exact-idiom">idiom destination</a></ExampleSection>
+    </ExampleTabs>;
+    const { rerender } = render(loadingFixture(undefined));
+    await waitFor(() => expect(screen.getByRole('tab', { name: 'In an idiom (2)' })).toBeDisabled());
+    expect(screen.queryByRole('tab', { selected: true })).toBeNull();
+    expect(screen.queryByRole('link')).toBeNull();
+    expect(screen.getByLabelText('Examples', { selector: '.section-placeholder' })).toHaveAttribute('aria-busy', 'true');
+    rerender(loadingFixture(4));
+    await waitFor(() => expect(screen.getByRole('tab', { name: 'In a word (4)', selected: true })).not.toBeDisabled());
+    expect(screen.getByRole('link', { name: 'word destination' })).toBeInTheDocument();
+    expect(screen.queryByRole('link', { name: 'idiom destination' })).toBeNull();
   });
   it('restores a collapsed URL without mounting any example links', () => {
     state.search.examples = 'off';
