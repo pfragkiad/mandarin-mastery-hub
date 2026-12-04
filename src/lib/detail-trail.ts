@@ -68,6 +68,17 @@ export const detailTrail = createTrail();
  */
 export const soundTrail = createTrail();
 
+/** Carry the sound window's existing chain into linked record details. Both the
+ * window's capture handler and a portaled quick-card link can call this for the
+ * same click; record the current entry only once, without losing earlier sounds. */
+export function rememberSoundDetail(label: string) {
+  const href = historyEntry();
+  if (detailTrail.get().at(-1)?.href === href) return;
+  detailTrail.clear();
+  for (const step of soundTrail.get()) detailTrail.push(step);
+  detailTrail.push({ label, href });
+}
+
 /**
  * Identity of the current history entry for soundTrail steps: the URL plus the router's
  * entry key, so reaching the same URL again as a new entry (lai → lei → lai) is never

@@ -3,11 +3,13 @@
 // Inputs: a small hand-built syllable set with one syllable already selected in the URL.
 // The assertions name the window's own markup (.pinyin-sound-sheet) and the absence of a
 // docked card inside the chart layout, so a regression back to "beside the grid" fails here.
-import { cleanup, render, screen } from '@testing-library/react';
+import { cleanup, fireEvent, render, screen } from '@testing-library/react';
+import { createPortal } from 'react-dom';
 import { afterAll, afterEach, beforeAll, describe, expect, it, vi } from 'vitest';
 import type { ReactNode } from 'react';
 import { usePinyinPlayer } from './pinyin-shared';
 import { PinyinChart } from './pinyin-chart';
+import { PinyinSoundSheet } from './pinyin-sound-sheet';
 import { backTrailSteps } from './detail-sheet';
 import { soundTrail } from '@/lib/detail-trail';
 import type { PinyinData } from '@/lib/pinyin-guide';
@@ -66,6 +68,17 @@ function Harness() {
 afterEach(() => { cleanup(); vi.clearAllMocks(); localStorage.clear(); soundTrail.clear(); });
 
 describe('Sound chart selected-syllable window', () => {
+  it('preserves the sound return when a portaled Hanzi hint opens a record, but not a new tab', () => {
+    const leave = vi.fn();
+    render(<PinyinSoundSheet open title="ping" position={-1} total={0} onBack={() => {}} onClose={() => {}} onClosed={() => {}} onLeave={leave}>
+      {createPortal(<a href="/characters?tab=Characters&id=Characters:甹" onClick={event => event.preventDefault()}>Open 甹</a>, document.body)}
+    </PinyinSoundSheet>);
+    fireEvent.click(screen.getByText('Open 甹'), { ctrlKey: true });
+    expect(leave).not.toHaveBeenCalled();
+    fireEvent.click(screen.getByText('Open 甹'));
+    expect(leave).toHaveBeenCalledTimes(1);
+  });
+
   it('opens the chosen syllable in the floating window even at a wide chart width', () => {
     render(<Harness/>);
     // The window is open and carries the card: its heading names the chosen tone.

@@ -3,7 +3,7 @@ import { stableContext } from '@/lib/stable-context';
 import { Link, useLocation } from '@tanstack/react-router';
 import { ChevronRight, X } from 'lucide-react';
 import { Popover, PopoverAnchor, PopoverContent } from '@/components/ui/popover';
-import { detailTrail, historyEntry } from '@/lib/detail-trail';
+import { detailTrail, historyEntry, rememberSoundDetail } from '@/lib/detail-trail';
 import { lessonGlyphHint, lessonGlyphHintById, lessonGlyphHints } from '@/lib/lesson-hints';
 import { vocabularyKind, type Word } from '@/lib/mandarin';
 import { openDetailsHint } from '@/lib/tile-hints';
@@ -165,7 +165,18 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
   const wordIsCurrent = word != null && location.pathname === '/vocabulary' && currentSearch['word'] === word.search.word;
   // Leaving the lesson for a full card records one Back step (like Practice does),
   // so the details window's Back returns here. Keyed by history entry, not URL.
-  const rememberReturn = () => detailTrail.replace({ label: hints?.backLabel ?? 'Lesson', href: historyEntry() });
+  const rememberReturn = () => {
+    const label = hints?.backLabel ?? 'Lesson';
+    if (location.pathname === '/pinyin') { rememberSoundDetail(label); return; }
+    if (['/pinyin/tone-pairs', '/pinyin/tone-changes'].includes(location.pathname)) {
+      // DetailSheet already captures portaled hint links. Keep that chain rather
+      // than replacing it with a single step as a standalone lesson hint does.
+      const href = historyEntry();
+      if (detailTrail.get().at(-1)?.href !== href) detailTrail.push({ label, href });
+      return;
+    }
+    detailTrail.replace({ label, href: historyEntry() });
+  };
   // catalogVersion: the catalogue loads lazily; recompute once it arrives.
   // eslint-disable-next-line react-hooks/exhaustive-deps
   // A recorded catalog_character_refs ID names the exact record; without one the exact

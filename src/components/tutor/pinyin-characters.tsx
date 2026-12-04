@@ -16,7 +16,7 @@ import { openDetailsHint } from '@/lib/tile-hints';
 import { Link } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
 import { libraryEntries } from '@/lib/character-library';
-import { detailTrail } from '@/lib/detail-trail';
+import { rememberSoundDetail } from '@/lib/detail-trail';
 import { characterAudioRequest, readingMeaning } from '@/lib/catalog-store';
 import { toneMark, type Tone } from '@/lib/pinyin-guide';
 import { characterDestinations, groupScriptForms, radicalDestinations, radicalsFirst, syllableCharacters } from '@/lib/syllable-characters';
@@ -100,7 +100,7 @@ export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: s
           const primaryKind = radicalCard(first.hanzi) ? 'Radicals' : 'Characters';
           const primaryHint = openDetailsHint(first.hanzi, primaryKind);
           const arrow = <Link to="/characters" search={destinationFor(first)} resetScroll={false} className="detail-arrow-link small-card-target" title={primaryHint} aria-label={primaryHint}
-            onClick={() => { onLeave(); detailTrail.replace({ label: backLabel, href: window.location.href }); }}>
+            onClick={() => { onLeave(); rememberSoundDetail(backLabel); }}>
             <ChevronRight aria-hidden="true"/>
           </Link>;
           return <div key={key} className="glyph-usage-example glyph-parent-card">
@@ -121,7 +121,7 @@ export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: s
               title={openDetailsHint(entry.hanzi, kind)}
               aria-label={`${entry.hanzi}${traditional && forms.length > 1 ? ' (traditional form)' : ''}${meaning ? `, ${meaning}` : ''} · open its ${target}`}
               // The details window's Back returns to this exact sound (syllable + tone in the URL).
-              onClick={() => { onLeave(); detailTrail.replace({ label: backLabel, href: window.location.href }); }}>
+              onClick={() => { onLeave(); rememberSoundDetail(backLabel); }}>
               <strong>{entry.hanzi}</strong>
             </Link></Button>;
             return <SoundExampleGlyph key={entry.id} glyph={entry.hanzi} className={className} fallback={fallback}/>;

@@ -1,3 +1,7 @@
+# Sound-detail Back history
+- [x] Preserve Sound chart history through Hanzi hints and direct example links; restore exact tone and earlier sounds.
+- [x] Checked Tone pairs and Tone changes: keep existing Back and preserve earlier steps through portaled hints; browser-verified both returns and a three-level tone chain, with 32 related tests passing.
+
 # Tone pairs and Tone changes shared typography
 - [x] Apply shared Compact/Comfortable reading, meaning and pill roles to tone grids and details, preserving Hanzi, headings and control geometry.
 - [x] Verified both tone grids/details: meanings 15/16px, pinyin 14/15px, pills 12px with shared line height/padding; exact-example selection, wide/390px layouts and 14 regression tests pass without page errors or overflow.

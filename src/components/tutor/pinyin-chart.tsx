@@ -18,7 +18,7 @@ import { PinyinSoundSheet } from './pinyin-sound-sheet';
 import { backTrailSteps } from './detail-sheet';
 import { SoundDetailHeading } from './sound-detail-heading';
 import { focusRecordCard, soundOrigin } from '@/lib/selection-scroll';
-import { historyEntry, historyPosition, soundTrail, visitAt } from '@/lib/detail-trail';
+import { historyEntry, historyPosition, rememberSoundDetail, soundTrail, visitAt } from '@/lib/detail-trail';
 import { Search } from 'lucide-react';
 
 /** The Sound card's five fixed tone slots, in column order. */
@@ -260,6 +260,10 @@ export function PinyinChart({ data, player, filters, selected, tone, slow, onSlo
         The window's Back offers the card's whole live chain (newest first), so a learner
         who followed several "Sounds alike" links can jump straight back to any of them. */}
     <PinyinSoundSheet open={Boolean(syllable)} title={syllable?.base ?? ''} back={backSteps[0]} steps={backSteps} position={detailsMode ? -1 : position} total={detailsMode ? 0 : ordered.length}
+        onLeave={() => {
+          player.stop(); leftForCharacter = true;
+          rememberSoundDetail(syllable && tone !== null ? toneMark(syllable.base, tone) : syllable?.base ?? 'Sound chart');
+        }}
         previousLabel={position > 0 ? ordered[position - 1]?.base : undefined} nextLabel={position >= 0 ? ordered[position + 1]?.base : undefined}
         onBack={() => { player.stop(); window.history.back(); }}
         // Jumping to an earlier step walks history straight to that entry, skipping the

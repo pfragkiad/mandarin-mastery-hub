@@ -21,10 +21,12 @@ import { DetailSheetResizeHandle, useDetailSheetResize } from './detail-sheet';
 import { DetailNeighbours } from './detail-neighbours';
 import { type TrailStep } from '@/lib/detail-trail';
 
-export function PinyinSoundSheet({ open, title, back, steps, onJump, position, total, previousLabel, nextLabel, onBack, onPrevious, onNext, onClose, onClosed, children }: {
+export function PinyinSoundSheet({ open, title, back, steps, onJump, position, total, previousLabel, nextLabel, onBack, onPrevious, onNext, onClose, onClosed, onLeave, children }: {
   open: boolean; title: string; back?: { label: string; lang?: string | undefined } | undefined;
   /** The live back chain, newest first; the dropdown appears only when it holds more than one step. */
   steps?: TrailStep[] | undefined; onJump?: ((step: TrailStep) => void) | undefined;
+  /** Includes quick-card links in React portals, which bypass the example tile's handler. */
+  onLeave?: (() => void) | undefined;
   position: number; total: number;
   previousLabel?: string | undefined; nextLabel?: string | undefined;
   onBack: () => void; onPrevious?: (() => void) | undefined; onNext?: (() => void) | undefined; onClose: () => void; onClosed: () => void; children: ReactNode;
@@ -78,7 +80,14 @@ export function PinyinSoundSheet({ open, title, back, steps, onJump, position, t
           <Button variant="ghost" size="icon" className="close-x" aria-label="Close and show the syllable in the chart" title="Close" onClick={onClose}><X/></Button>
         </div>
       </div>
-      <div ref={body} className="detail-sheet-body">{children}</div>
+      <div ref={body} className="detail-sheet-body" onClickCapture={event => {
+        if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        const link = event.target instanceof Element ? event.target.closest<HTMLAnchorElement>('a[href]') : null;
+        if (!link || link.target === '_blank' || link.hasAttribute('download')) return;
+        const url = new URL(link.href, window.location.href);
+        if (url.origin !== window.location.origin || url.href === window.location.href || !['/characters', '/vocabulary', '/strokes'].includes(url.pathname)) return;
+        onLeave?.();
+      }}>{children}</div>
       <DetailSheetResizeHandle resize={resize}/>
     </DialogPrimitive.Content></DialogPortal>
   </Dialog>;

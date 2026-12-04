@@ -17,13 +17,16 @@ import * as audio from '@/lib/audio';
 import * as catalogStore from '@/lib/catalog-store';
 import { hydrateCatalog } from '@/lib/catalog-store';
 import { readCatalog } from '@/test/catalog-fixture';
+import { detailTrail, historyEntry } from '@/lib/detail-trail';
+
+const routeLocation = vi.hoisted(() => ({ pathname: '/lessons' }));
 
 vi.mock('@tanstack/react-router', () => ({
   // Links keep their destination as data attributes so a test can see which exact record the
   // card itself would open, independently of the speaker beside its reading.
   Link: ({ children, className, to, search, ...rest }: { children?: React.ReactNode; className?: string; to?: string; search?: unknown; [key: string]: unknown }) =>
     <a className={className} data-to={to} data-search={typeof search === 'object' ? JSON.stringify(search) : undefined} {...rest}>{children}</a>,
-  useLocation: () => ({ pathname: '/lessons', search: {} }),
+  useLocation: () => ({ pathname: routeLocation.pathname, search: {} }),
   useNavigate: () => () => {},
 }));
 vi.mock('./workspace', () => ({
@@ -63,7 +66,7 @@ function wordRow(card: HTMLElement, label: string) {
     .find(row => row.querySelector('.lesson-hint-word-label')?.textContent === label);
 }
 
-afterEach(cleanup);
+afterEach(() => { cleanup(); detailTrail.clear(); routeLocation.pathname = '/lessons'; });
 
 const shuowenEntry: EtymologyEntry = {
   id: 'shuowen:hint-test', sourceId: 'shuowen', headword: '今',
@@ -101,6 +104,18 @@ describe('Shuowen exact-character quick cards', () => {
 });
 
 describe('quick-card speakers', () => {
+  it.each(['/pinyin/tone-pairs', '/pinyin/tone-changes'])('keeps earlier detail history when a %s hint opens a glyph', pathname => {
+    routeLocation.pathname = pathname;
+    detailTrail.push({ label: 'Original word', href: 'earlier-word-entry' });
+    // The shared window captures this return before the popup link handles its click.
+    detailTrail.push({ label: '今天', href: historyEntry() });
+    const card = openPopupFor('今');
+    const link = card.querySelector<HTMLAnchorElement>('a[data-search*="Characters:"]');
+    if (!link) throw new Error('Missing exact character link');
+    fireEvent.click(link);
+    expect(detailTrail.get().map(step => step.label)).toEqual(['Original word', '今天']);
+  });
+
   // Owner rule (2026-11-30): the heading never repeats a translation, even when every
   // small card below records the exact same text — the cards are the only meaning line.
   it('keeps pinyin plus translation on every small card and shows no translation in the heading', () => {
