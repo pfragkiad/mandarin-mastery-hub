@@ -66,6 +66,7 @@ function PinyinShell({ mode, children }: { mode: PinyinMode; children: (ctx: Pin
       {/* Games only (like the Hanzi games' 记/写); the Sound chart keeps its plain title. */}
       {mode !== 'chart' && <span className="heading-hanzi">听<span>tīng</span></span>}
     </div>
+    {mode === 'chart' && <h2 className="pinyin-group-title">Common tone changes <span>20 pairs</span></h2>}
     <div className="pinyin-body">
       {failed === 'stale' ? <div className="record-gap pinyin-absent"><p>This page is holding an out-of-date list of recordings. <Button variant="link" size="sm" onClick={() => window.location.reload()}>Reload the page</Button></p></div>
       : failed ? <div className="record-gap pinyin-absent"><p>The pronunciation guide couldn’t load. <Button variant="link" size="sm" onClick={() => setAttempt(a => a + 1)}>Try again</Button></p></div>
