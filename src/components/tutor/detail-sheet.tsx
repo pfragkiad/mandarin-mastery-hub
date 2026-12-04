@@ -215,8 +215,8 @@ export function backTrailSteps(trail: TrailStep[], current: number | undefined):
  * tooltip never names the wrong thing on a page whose grid holds pairs rather than records.
  * State: `openedAt`, the history index of the entry where this window first appeared.
  */
-export function DetailSheet({ open, title, label, position = -1, total = 0, neighbourLabel = 'card', previousLabel, nextLabel, neighbourKind = 'hanzi', listNavigation = false, origin, onClose, onPrevious, onNext, children }: {
-  open: boolean; title: string; label?: string; position?: number; total?: number; neighbourLabel?: string; previousLabel?: string | undefined; nextLabel?: string | undefined; neighbourKind?: 'hanzi' | 'pinyin' | 'text'; /** Practice may be on another route while still navigating its originating grid. */ listNavigation?: boolean; /** The page this window was opened from when that arrival left no trail step (Practice opened straight from its grid): Back returns to the entry just before the window opened. */ origin?: { label: string } | undefined; onClose: () => void; onPrevious?: (() => void) | undefined; onNext?: (() => void) | undefined; children: ReactNode;
+export function DetailSheet({ open, title, label, position = -1, total = 0, neighbourLabel = 'card', previousLabel, nextLabel, neighbourKind = 'hanzi', listNavigation = false, origin, onBack, onClose, onPrevious, onNext, children }: {
+  open: boolean; title: string; label?: string; position?: number; total?: number; neighbourLabel?: string; previousLabel?: string | undefined; nextLabel?: string | undefined; neighbourKind?: 'hanzi' | 'pinyin' | 'text'; /** Practice may be on another route while still navigating its originating grid. */ listNavigation?: boolean; /** The page this window was opened from when that arrival left no trail step (Practice opened straight from its grid): Back returns to the entry just before the window opened. */ origin?: { label: string } | undefined; /** Restore the source card when Back leaves this window; history performs the navigation. */ onBack?: (() => void) | undefined; onClose: () => void; onPrevious?: (() => void) | undefined; onNext?: (() => void) | undefined; children: ReactNode;
 }) {
   const resize = useDetailSheetResize();
   const returnFocus = useRef<HTMLElement | null>(null);
@@ -281,7 +281,12 @@ export function DetailSheet({ open, title, label, position = -1, total = 0, neig
     // Recomputed at click time: jump straight to the target entry so the same-card
     // form-switch entries after it are skipped, never walked through one by one.
     const now = historyPosition().index;
-    if (step.index !== undefined && now !== undefined && step.index < now) { window.history.go(step.index - now); return; }
+    if (step.index !== undefined && now !== undefined && step.index < now) {
+      onBack?.();
+      window.history.go(step.index - now);
+      return;
+    }
+    onBack?.();
     window.history.back();
   };
   const goBack = () => {

@@ -29,15 +29,21 @@ function StrokesRoute() {
   // Back's origin: the grid this practice was opened from, or the page remembered just
   // before Practice (Start, a game, a lesson). Named by section, never guessed from the glyph.
   const originHref = pool && index >= 0 && record ? practiceGridReturn(pool, index) : practiceOrigin();
+  // Close performs its own navigation; Back uses browser history. Both then run the
+  // same deferred reveal/focus restoration for the exact originating grid card.
+  const restoreGridCard = () => {
+    if (pool && index >= 0 && record) focusRecordCard(record);
+    else focusEntryCard();
+  };
   const close = () => {
     if (pool && index >= 0 && record) {
-      void navigate({ href: practiceGridReturn(pool, index) }); focusRecordCard(record); return;
+      void navigate({ href: practiceGridReturn(pool, index) }); restoreGridCard(); return;
     }
     const origin = practiceOrigin();
-    if (origin) { void navigate({ href: origin }); focusEntryCard(); }
+    if (origin) { void navigate({ href: origin }); restoreGridCard(); }
     else void navigate({ to: '/characters' });
   };
-  return <DetailSheet open title={`Writing practice ${glyph}`} label={mode === 'recall' ? 'Recall' : `Practice (${glyph})`} onClose={close}
+  return <DetailSheet open title={`Writing practice ${glyph}`} label={mode === 'recall' ? 'Recall' : `Practice (${glyph})`} onBack={restoreGridCard} onClose={close}
     listNavigation={index >= 0} position={index} total={pool?.records.length ?? 0}
     {...(originHref ? { origin: { label: originLabel(originHref) } } : {})}
     previousLabel={index > 0 ? pool?.records[index - 1]?.hanzi : undefined}

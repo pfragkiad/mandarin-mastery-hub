@@ -69,6 +69,18 @@ describe('useRecordScroll', () => {
     expect(scrolled.at(-1)).toHaveAttribute('data-entry-id', 'Characters:喝');
   });
 
+  it('reveals and focuses the originating card when browser Back clears a detail selection', async () => {
+    window.history.pushState({ __TSR_index: 41 }, '', '/characters?id=Characters:水');
+    const { rerender } = render(<Harness id="Characters:水"/>);
+    const onReveal = vi.fn();
+    window.addEventListener('tutor:reveal-card', onReveal);
+    window.history.pushState({ __TSR_index: 40 }, '', '/characters');
+    rerender(<Harness id=""/>);
+    await vi.waitFor(() => expect(document.activeElement).toHaveAttribute('data-entry-id', 'Characters:水'));
+    expect((onReveal.mock.calls[0]?.[0] as CustomEvent).detail).toBe('Characters:水');
+    window.removeEventListener('tutor:reveal-card', onReveal);
+  });
+
   it('does nothing for an empty selection', () => {
     render(<Harness id="" />);
     expect(scrollIntoView).not.toHaveBeenCalled();

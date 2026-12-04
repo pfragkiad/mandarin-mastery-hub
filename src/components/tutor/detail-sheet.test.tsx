@@ -112,9 +112,11 @@ describe('Modal detail sheet', () => {
     window.history.pushState({ __TSR_index: 5, __TSR_key: 'practice' }, '', '/strokes?character=好&mode=trace');
     const go = vi.spyOn(window.history, 'go').mockImplementation(() => {});
     try {
-      render(<DetailSheet open title="Writing practice 好" label="Practice (好)" listNavigation origin={{ label: 'Characters' }} onClose={vi.fn()}><p>Practice</p></DetailSheet>);
+      const onBack = vi.fn();
+      render(<DetailSheet open title="Writing practice 好" label="Practice (好)" listNavigation origin={{ label: 'Characters' }} onBack={onBack} onClose={vi.fn()}><p>Practice</p></DetailSheet>);
       fireEvent.click(screen.getByRole('button', { name: 'Back to Characters' }));
       expect(go).toHaveBeenCalledWith(-1);
+      expect(onBack).toHaveBeenCalledTimes(1);
       // One step only: no dropdown is offered beside it.
       expect(screen.queryByRole('button', { name: 'Show back history' })).not.toBeInTheDocument();
     } finally {

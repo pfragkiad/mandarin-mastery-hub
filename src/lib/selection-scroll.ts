@@ -1,9 +1,29 @@
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
 
 /** Recheck after committed updates, including same-record selection and history.
- * Already-visible cards never move the page. */
+ * Already-visible cards never move the page. Browser Back also restores the exact
+ * card's revealed/focused state when a detail selection disappears from the URL. */
 export function useRecordScroll(id: string, ready = true) {
+  const previousId = useRef(id);
+  const previousPosition = useRef<number | undefined>(undefined);
+  const historyReturnId = useRef<string | null>(null);
   useEffect(() => {
+    // TanStack commits a history navigation before popstate listeners run. Compare its
+    // entry positions after commit: only a backwards jump restores the revealed card;
+    // clearing a selection through filters or Close keeps its existing behavior.
+    const position = (window.history.state as { __TSR_index?: unknown } | null)?.__TSR_index;
+    const currentPosition = typeof position === 'number' ? position : undefined;
+    if (!id && previousId.current && currentPosition !== undefined && previousPosition.current !== undefined && currentPosition < previousPosition.current) {
+      historyReturnId.current = previousId.current;
+    }
+    if (id) historyReturnId.current = null;
+    else if (ready && historyReturnId.current) {
+      const returnId = historyReturnId.current;
+      historyReturnId.current = null;
+      focusRecordCard(returnId);
+    }
+    previousId.current = id;
+    previousPosition.current = currentPosition;
     if (!ready || !id) return;
     const reveal = () => {
       const card = document.querySelector<HTMLElement>(`[data-entry-id="${CSS.escape(id)}"]`);
