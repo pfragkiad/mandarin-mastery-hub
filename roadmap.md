@@ -586,3 +586,6 @@
 
 # Sound card section spacing
 - [x] Use the shared detail section gap for sound detail cards and remove stacked stroke-guide margin/padding above their example tabs.
+
+# Tone detail example boundaries
+- [x] Remove the divider and its extra padding before In a word in Tone pairs and Tone changes, preserving the shared section gap.
