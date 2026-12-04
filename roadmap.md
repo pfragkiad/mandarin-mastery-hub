@@ -1,3 +1,8 @@
+# Small card chevron hit strip
+- [x] Make the small (non-hint) grid card chevron's tappable area a vertical strip: full card height, 52px wide, pinned to the right edge, with the chevron glyph itself left at 16px compact / 18px comfortable.
+- [x] Keep the card body free for scrolling and swiping; reserve the strip's width in the card's right padding so no reading, meaning or speaker sits under it.
+- [x] Verified "In a character", "In a word", Kangxi identity, Sound chart and Tone pairs cards at 989/390px in both densities: strip full height and pinned, body tap does not navigate, strip-edge tap does, hover tint tidy, no page errors; 43 tests pass.
+
 # Practice heading arrow removed
 - [x] Remove the top-right open-details arrow from the Practice heading; the sheet's Back/Close are the only way out.
 - [x] Drop the arrow's markup, its `details` plumbing in character/word/stroke practice, and its dedicated CSS; keep the pill line, reading layout and footer print action.

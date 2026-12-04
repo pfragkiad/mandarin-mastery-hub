@@ -634,10 +634,19 @@ html[data-display-size='comfortable'] .example-card-meta > .detail-arrow-link sv
 /* Pills participate in the centred header instead of overhanging it asymmetrically.
    Compact box metrics preserve clearance above the radical tile's corner stamp. */
 .example-card-meta > .word-hsk-id.word-hsk-id { margin-block: 0; line-height: 14px; padding-block: 1px; }
-/* Small grid cards navigate only through their centred right-edge chevron arrow so
-   swiping or scrolling across a list never triggers an accidental tap on the card body. */
-.glyph-usage-example:has(> .example-card-meta > .small-card-target) { position: relative; padding-right: 38px; transition: border-color .12s ease; }
-.glyph-usage-example .example-card-meta > .detail-arrow-link.small-card-target { position: absolute; right: 4px; top: 50%; transform: translateY(-50%); margin: 0; width: 32px; height: 32px; border-radius: var(--radius-control); }
+/* Small grid cards navigate only through their right-edge chevron arrow so swiping or
+   scrolling across a list never triggers an accidental tap on the card body. The reserved
+   padding keeps every reading, meaning and speaker clear of the arrow's strip below. */
+.glyph-usage-example:has(> .example-card-meta > .small-card-target) { position: relative; padding-right: 56px; transition: border-color .12s ease; }
+/* The arrow's hit area is one vertical strip pinned to the card's right edge, as tall as the
+   card itself: the link covers the whole strip so a thumb anywhere along that edge opens the
+   record, while the chevron glyph stays small (16px compact / 18px comfortable, centred by
+   .detail-arrow-link's flex centring). top/bottom: 0 spans the padding box, so the card's own
+   1px border stays outside the strip, and the right corners carry the card's radius so the
+   hover tint never overhangs the rounded box. align-self: stretch undoes the shared row rule's
+   `align-self: center` — in a grid container that would size the box to its glyph and float it
+   in the middle instead of stretching it over the whole card. */
+.glyph-usage-example .example-card-meta > .detail-arrow-link.small-card-target { position: absolute; right: 0; top: 0; bottom: 0; height: auto; transform: none; margin: 0; align-self: stretch; width: 52px; border-radius: 0 var(--form-radius) var(--form-radius) 0; }
 .glyph-usage-example .example-card-meta > .detail-arrow-link.small-card-target:hover,
 .glyph-usage-example .example-card-meta > .detail-arrow-link.small-card-target:focus-visible { background: color-mix(in oklch, var(--record-arrow-ink) 10%, transparent); }
 /* The hover/focus affordance when targeting the chevron arrow lives with the exact-glyph
@@ -5954,6 +5963,12 @@ html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-p
 :is(.detail-sheet, .pinyin-characters) .glyph-parent-card .example-card-meta > .small-card-target svg {
   width: 16px;
   height: 16px;
+}
+/* Comfortable density takes the larger end of the small-chevron range; the strip around it
+   (see .small-card-target above) is the same full-height box in both display sizes. */
+html[data-display-size='comfortable'] :is(.detail-sheet, .pinyin-characters) .glyph-parent-card .example-card-meta > .small-card-target svg {
+  width: 18px;
+  height: 18px;
 }
 
 /* The facts row (stroke count, radical, rank, corpus frequency) is read next to the
