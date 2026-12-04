@@ -7,6 +7,7 @@ import { Button } from '@/components/ui/button';
 import { NavigationShortcuts } from './navigation-shortcuts';
 import { DetailNeighbours } from './detail-neighbours';
 import { detailTrail, historyEntry, historyPosition, visitAt, type TrailStep } from '@/lib/detail-trail';
+import { beginDetailResize, cancelDetailResize, finishDetailResize } from './detail-resize';
 
 /** How long a form switch may hold the previous content height (see DetailSheet). */
 const HOLD_MS = 1500;
@@ -29,6 +30,8 @@ export function detailSheetHeight(height: number, viewport: number): number {
 export function useDetailSheetResize(storageKey = 'tutor-detail-width', heightStorageKey?: string, expanded = false) {
   const sheet = useRef<HTMLDivElement>(null);
   const drag = useRef<{ x: number; y: number; width: number; height: number; heightFactor: number } | null>(null);
+  const pointer = useRef({ x: 0, y: 0 });
+  const frame = useRef<number | null>(null);
   const [width, setWidth] = useState<number | null>(null);
   const [height, setHeight] = useState<number | null>(null);
   // Expanded search has its own temporary dimensions: saved compact sizes must
@@ -46,6 +49,10 @@ export function useDetailSheetResize(storageKey = 'tutor-detail-width', heightSt
       }
     } catch { /* display storage is optional */ }
   }, [storageKey, heightStorageKey]);
+  useEffect(() => () => {
+    if (frame.current !== null) cancelAnimationFrame(frame.current);
+    if (sheet.current) cancelDetailResize(sheet.current);
+  }, []);
   const saveWidth = (next: number | null) => {
     if (expanded) {
       setExpandedWidth(next);
@@ -97,18 +104,32 @@ export function useDetailSheetResize(storageKey = 'tutor-detail-width', heightSt
       // Centred dialogs grow symmetrically from the middle (2x); top-anchored expanded dialogs grow downward (1x).
       const topAnchored = sheet.current.classList.contains('global-search-expanded');
       drag.current = { x: event.clientX, y: event.clientY, width: rect.width, height: rect.height, heightFactor: topAnchored ? 1 : 2 };
+      beginDetailResize(sheet.current);
       event.currentTarget.setPointerCapture(event.pointerId);
     },
     move: (event: React.PointerEvent<HTMLButtonElement>) => {
       if (!drag.current) return;
-      applyWidth(drag.current.width + 2 * (event.clientX - drag.current.x));
-      if (heightStorageKey) applyHeight(drag.current.height + drag.current.heightFactor * (event.clientY - drag.current.y));
+      pointer.current = { x: event.clientX, y: event.clientY };
+      // Pointer events can arrive several times per paint. Keep only the latest
+      // position and update the centred window once in the next animation frame.
+      if (frame.current !== null) return;
+      frame.current = requestAnimationFrame(() => {
+        frame.current = null;
+        const current = drag.current;
+        if (!current) return;
+        applyWidth(current.width + 2 * (pointer.current.x - current.x));
+        if (heightStorageKey) applyHeight(current.height + current.heightFactor * (pointer.current.y - current.y));
+      });
     },
     end: (event: React.PointerEvent<HTMLButtonElement>) => {
-      if (!drag.current) return;
-      saveWidth(applyWidth(drag.current.width + 2 * (event.clientX - drag.current.x)));
-      if (heightStorageKey) saveHeight(applyHeight(drag.current.height + drag.current.heightFactor * (event.clientY - drag.current.y)));
+      const current = drag.current;
+      if (!current) return;
+      if (frame.current !== null) { cancelAnimationFrame(frame.current); frame.current = null; }
       drag.current = null;
+      saveWidth(applyWidth(current.width + 2 * (event.clientX - current.x)));
+      if (heightStorageKey) saveHeight(applyHeight(current.height + current.heightFactor * (event.clientY - current.y)));
+      // Restore the real cards and measure only this settled size.
+      if (sheet.current) finishDetailResize(sheet.current);
       if (event.currentTarget.hasPointerCapture(event.pointerId)) event.currentTarget.releasePointerCapture(event.pointerId);
     },
     key: (event: React.KeyboardEvent<HTMLButtonElement>) => {

@@ -1,3 +1,8 @@
+# Efficient detail-window resizing
+- [x] Show the existing lightweight example-grid skeleton while the resize handle is dragged; calculate and paint the real grid only after mouse-up.
+- [x] Coalesce pointer movement to animation frames and defer card text measurement, expanded-grid state and React updates until release.
+- [x] Verified the same drag dropped from 3,761 to 52 card geometry reads (98.6% fewer); exact content, wider/narrower rows, phrase and expanded grids, remembered width and no-overflow behavior all pass. 63 focused tests pass, preview build OK.
+
 # Small card chevron hit strip
 - [x] Make the small (non-hint) grid card chevron's tappable area a vertical strip: full card height, 52px wide, pinned to the right edge, with the chevron glyph itself left at 16px compact / 18px comfortable.
 - [x] Keep the card body free for scrolling and swiping; reserve the strip's width in the card's right padding so no reading, meaning or speaker sits under it.

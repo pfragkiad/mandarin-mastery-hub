@@ -5397,6 +5397,24 @@ html[data-display-size='comfortable'] .detail-sheet .section-placeholder-tile { 
 .section-placeholder-cards { display: grid; gap: var(--grid-card-inner-gap); }
 .section-placeholder-card { display: grid; gap: 9px; padding: var(--grid-card-pad); border: 1px solid var(--border); border-radius: var(--card-radius); }
 .section-placeholder-card:nth-child(2) .section-placeholder-block { animation-delay: .15s; }
+/* Pointer resizing keeps the grid's measured height but replaces every real card with
+   this existing skeleton style. Only the placeholder participates in layout until
+   release; detail-resize.ts then restores and measures the settled grid once. */
+.resize-grid-placeholder { display: none; }
+:is(.detail-sheet, .global-search)[data-detail-resizing] .expandable-character-grid {
+  grid-template-columns: minmax(0, 1fr);
+  height: var(--detail-resize-height, 120px);
+  min-height: 0;
+  max-height: none;
+  overflow: hidden;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  animation: none;
+  scrollbar-gutter: auto;
+}
+:is(.detail-sheet, .global-search)[data-detail-resizing] .expandable-character-grid > :not(.resize-grid-placeholder) { display: none !important; }
+:is(.detail-sheet, .global-search)[data-detail-resizing] .expandable-character-grid > .resize-grid-placeholder { display: grid; align-content: center; height: 100%; }
 .section-placeholder .section-placeholder-row:nth-child(2) .section-placeholder-block { animation-delay: .15s; }
 .section-placeholder .section-placeholder-row:nth-child(3) .section-placeholder-block { animation-delay: .3s; }
 @keyframes section-placeholder-pulse { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }

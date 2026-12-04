@@ -7,6 +7,7 @@ import { ExpandableCharacterGrid } from './expandable-character-grid';
 import { exampleSearchText } from '@/lib/example-search';
 import { fitDetailExample } from './detail-example-reference';
 import { synchronizedRowStacks } from './use-side-fit';
+import { detailResizeActive, onDetailResizeEnd } from './detail-resize';
 
 /**
  * The shared "In a phrase" section of word and character detail cards.
@@ -34,7 +35,7 @@ export function useSentenceSectionLayout(recordKey: string, content: unknown) {
     // re-running synchronous layout probes across every earlier card.
     let measuredOwn = new WeakMap<HTMLElement, boolean>();
     const measure = (forceAll = false) => {
-      if (!alive) return;
+      if (!alive || detailResizeActive(section)) return;
       if (forceAll) measuredOwn = new WeakMap<HTMLElement, boolean>();
       const sentences = Array.from(section.querySelectorAll<HTMLElement>('.glyph-usage-example > .sentence'));
       const own = sentences.map(sentence => {
@@ -64,6 +65,7 @@ export function useSentenceSectionLayout(recordKey: string, content: unknown) {
       measure(true);
     });
     resize?.observe(section);
+    const stopResizeEnd = onDetailResizeEnd(section, remeasureAll);
     const mutations = new MutationObserver(() => measure(false));
     mutations.observe(section, { childList: true, subtree: true, characterData: true });
     // Display size and character style change without necessarily resizing the section.
@@ -73,6 +75,7 @@ export function useSentenceSectionLayout(recordKey: string, content: unknown) {
     document.fonts?.addEventListener('loadingdone', remeasureAll);
     return () => {
       alive = false;
+      stopResizeEnd();
       resize?.disconnect();
       mutations.disconnect();
       preferences.disconnect();

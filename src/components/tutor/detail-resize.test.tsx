@@ -1,9 +1,27 @@
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
+import { useRef } from 'react';
 import { DetailSheet } from './detail-sheet';
 import { PinyinSoundSheet } from './pinyin-sound-sheet';
+import { useSideFit } from './use-side-fit';
 
-afterEach(() => { cleanup(); localStorage.removeItem('tutor-detail-width'); vi.restoreAllMocks(); });
+const originalPointerMethods = {
+  set: HTMLElement.prototype.setPointerCapture,
+  has: HTMLElement.prototype.hasPointerCapture,
+  release: HTMLElement.prototype.releasePointerCapture,
+};
+
+afterEach(() => {
+  cleanup();
+  localStorage.removeItem('tutor-detail-width');
+  vi.restoreAllMocks();
+  vi.unstubAllGlobals();
+  Object.defineProperties(HTMLElement.prototype, {
+    setPointerCapture: { value: originalPointerMethods.set, configurable: true, writable: true },
+    hasPointerCapture: { value: originalPointerMethods.has, configurable: true, writable: true },
+    releasePointerCapture: { value: originalPointerMethods.release, configurable: true, writable: true },
+  });
+});
 
 describe.each(['record', 'sound'] as const)('%s detail width', kind => {
   const open = (next = vi.fn()) => render(kind === 'record'
@@ -29,5 +47,45 @@ describe.each(['record', 'sound'] as const)('%s detail width', kind => {
     open();
     fireEvent.doubleClick(screen.getByRole('slider', { name: 'Resize detail window' }));
     expect(localStorage.getItem('tutor-detail-width')).toBeNull();
+  });
+});
+
+describe('detail window resize measurement', () => {
+  it('defers card text fitting during a drag and refits once on release', () => {
+    const observers: ResizeObserverCallback[] = [];
+    vi.stubGlobal('ResizeObserver', class {
+      constructor(callback: ResizeObserverCallback) { observers.push(callback); }
+      observe() {}
+      unobserve() {}
+      disconnect() {}
+    });
+    Object.defineProperties(HTMLElement.prototype, {
+      setPointerCapture: { value: vi.fn(), configurable: true, writable: true },
+      hasPointerCapture: { value: vi.fn(() => false), configurable: true, writable: true },
+      releasePointerCapture: { value: vi.fn(), configurable: true, writable: true },
+    });
+    const fit = vi.fn(() => false);
+    function Probe() {
+      const ref = useRef<HTMLDivElement>(null);
+      useSideFit(ref, true, [], { fit });
+      return <div ref={ref}>Recorded example</div>;
+    }
+    render(<DetailSheet open title="Character details" onClose={vi.fn()}><Probe/></DetailSheet>);
+    expect(fit).toHaveBeenCalledTimes(1);
+    const handle = screen.getByRole('slider', { name: 'Resize detail window' });
+    const sheet = document.querySelector<HTMLElement>('.detail-sheet')!;
+    const pointerEvent = (type: string, clientX: number) => {
+      const event = new MouseEvent(type, { bubbles: true, button: 0, clientX, clientY: 300 });
+      Object.defineProperty(event, 'pointerId', { value: 1 });
+      return event;
+    };
+    fireEvent(handle, pointerEvent('pointerdown', 700));
+    expect(sheet).toHaveAttribute('data-detail-resizing');
+    fit.mockClear();
+    for (const callback of observers) callback([], {} as ResizeObserver);
+    expect(fit).not.toHaveBeenCalled();
+    fireEvent(handle, pointerEvent('pointerup', 740));
+    expect(sheet).not.toHaveAttribute('data-detail-resizing');
+    expect(fit).toHaveBeenCalledTimes(1);
   });
 });

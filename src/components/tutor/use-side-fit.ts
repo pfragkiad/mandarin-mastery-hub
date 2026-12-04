@@ -1,4 +1,5 @@
 import { useLayoutEffect, type DependencyList, type RefObject } from 'react';
+import { detailResizeActive, onDetailResizeEnd } from './detail-resize';
 
 /**
  * Side-by-side library card bodies: every Glyphs and Vocabulary card, Compact and Comfortable.
@@ -58,7 +59,7 @@ export function useSideFit(ref: RefObject<HTMLElement | null>, enabled: boolean,
     const card: FitCard = { el, shrinkText, ...(options.fit ? { fit: options.fit } : {}) };
     let alive = true;
     // Row-synced cards are laid out together per grid (see flushRows); others measure alone.
-    const measure = () => { if (!alive) return; if (rowSync) scheduleRow(card); else { fitSelf(card); finishFit(el); } };
+    const measure = () => { if (!alive || detailResizeActive(el)) return; if (rowSync) scheduleRow(card); else { fitSelf(card); finishFit(el); } };
     if (rowSync) { rowCards.add(card); sharedObserver()?.observe(el); }
     measure();
     void document.fonts?.ready.then(measure);
@@ -67,8 +68,10 @@ export function useSideFit(ref: RefObject<HTMLElement | null>, enabled: boolean,
     document.fonts?.addEventListener('loadingdone', measure);
     const observer = !rowSync && typeof ResizeObserver !== 'undefined' ? new ResizeObserver(measure) : null;
     observer?.observe(el);
+    const stopResizeEnd = onDetailResizeEnd(el, measure);
     return () => {
       alive = false;
+      stopResizeEnd();
       document.fonts?.removeEventListener('loadingdone', measure);
       observer?.disconnect();
       if (rowSync) {
@@ -149,7 +152,7 @@ function sharedObserver(): ResizeObserver | null {
   observer = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(entries => {
     for (const entry of entries) {
       const card = Array.from(rowCards).find(c => c.el === entry.target);
-      if (card) scheduleRow(card);
+      if (card && !detailResizeActive(card.el)) scheduleRow(card);
     }
   });
   return observer;
@@ -176,6 +179,7 @@ function flushRows() {
   const grids = Array.from(pendingGrids);
   pendingGrids.clear();
   for (const grid of grids) {
+    if (detailResizeActive(grid)) { pendingGrids.add(grid); continue; }
     const cards = Array.from(rowCards).filter(c => c.el.isConnected && gridOf(c.el) === grid);
     const own = new Map(cards.map(c => [c, fitSelf(c)] as const));
     const natural = cards.map(c => ({ top: rowKey(c), stacked: own.get(c) ?? false }));

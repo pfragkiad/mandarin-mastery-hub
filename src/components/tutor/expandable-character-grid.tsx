@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { exampleSearchMatches } from '@/lib/example-search';
 import { useWaitCursor } from './use-wait-cursor';
 import { useIncrementalBatch } from './incremental-list';
+import { detailResizeActive, onDetailResizeEnd } from './detail-resize';
 
 /** Measure the border-box height needed to display up to `maxRows` rendered
  * grid rows inside `element`, so expanding on small screens reserves a readable
@@ -107,6 +108,7 @@ export function ExpandableCharacterGrid({ cards, initialCount, totalCount = card
     const body = element.closest<HTMLElement>('.detail-sheet-body');
     const sheet = element.closest<HTMLElement>('.detail-sheet');
     const measure = () => {
+      if (detailResizeActive(element)) return;
       const rect = element.getBoundingClientRect();
       let height = window.innerHeight - rect.top - 24;
       if (body && sheet) {
@@ -127,8 +129,9 @@ export function ExpandableCharacterGrid({ cards, initialCount, totalCount = card
     measure();
     const observer = typeof ResizeObserver === 'undefined' ? undefined : new ResizeObserver(measure);
     observer?.observe(body ?? element.parentElement ?? element);
+    const stopResizeEnd = onDetailResizeEnd(element, measure);
     window.addEventListener('resize', measure);
-    return () => { observer?.disconnect(); window.removeEventListener('resize', measure); };
+    return () => { observer?.disconnect(); stopResizeEnd(); window.removeEventListener('resize', measure); };
   }, [expanded]);
   useEffect(() => {
     const element = grid.current;
@@ -151,6 +154,7 @@ export function ExpandableCharacterGrid({ cards, initialCount, totalCount = card
     const element = grid.current;
     if (!expanded || !element) { setScrollable(false); return; }
     const measure = () => {
+      if (detailResizeActive(element)) return;
       const overflows = element.scrollHeight - element.clientHeight > 1;
       setScrollable(overflows || batch.hasMore);
       // On tall viewports where the first batch does not yet fill the scroll box,
@@ -165,13 +169,20 @@ export function ExpandableCharacterGrid({ cards, initialCount, totalCount = card
     // themselves: filtered results, reflow and late web-font loads change the
     // content height without changing the element's own size.
     element.querySelectorAll<HTMLElement>(':scope > *').forEach(child => observer?.observe(child));
+    const stopResizeEnd = onDetailResizeEnd(element, measure);
     window.addEventListener('resize', measure);
-    return () => { observer?.disconnect(); window.removeEventListener('resize', measure); };
+    return () => { observer?.disconnect(); stopResizeEnd(); window.removeEventListener('resize', measure); };
   }, [expanded, availableHeight, query, visible.length, batch.hasMore, batch.loadMore, layout]);
   return <>
     {searching && <div className="example-results-toolbar"><span className="catalog-results-count" aria-live="polite">{shown.length.toLocaleString('en-US')} matches</span><div className="search-field"><Search aria-hidden="true"/><input type="search" aria-label={`Search ${label.toLowerCase()}`} placeholder="Hanzi, pinyin, English…" value={query} onChange={event => { setQuery(event.target.value); if (grid.current) grid.current.scrollTop = 0; }}/></div></div>}
     <div ref={grid} id={id} style={expanded && availableHeight !== undefined ? { '--character-grid-available-height': `${availableHeight}px` } as CSSProperties : undefined} className={`glyph-usage-parents expandable-character-grid${layout === 'list' ? ' example-list' : ''}${expanded ? ' is-expanded' : ''}${expanded && scrollable ? ' is-scrollable' : ''}`} tabIndex={expanded ? 0 : undefined} role={expanded ? 'region' : undefined} aria-label={expanded ? label : undefined} aria-busy={loadingMore || undefined} onScroll={batch.hasMore ? event => batch.checkScroll(event.currentTarget) : undefined}>
       {visible.length ? visible : <p className="library-note">No matching examples.</p>}
+      {/* Only shown by the shared resize CSS: one reused skeleton paints while
+          the real cards stay mounted but unlayouted until pointer release. */}
+      <div className="resize-grid-placeholder section-placeholder-card" aria-hidden="true">
+        <span className="section-placeholder-block" style={{ width: '34%', height: 8 }}/>
+        <span className="section-placeholder-block" style={{ width: '76%' }}/>
+      </div>
       {loadingMore && Array.from({ length: layout === 'list' ? 2 : 3 }, (_, i) => (
         layout === 'list'
           ? <div className="glyph-usage-example section-placeholder-card" key={`placeholder-${i}`} aria-hidden="true">
