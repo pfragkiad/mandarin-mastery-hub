@@ -1222,7 +1222,7 @@ html .global-search.global-search-expanded { --detail-sheet-default-width: 1040p
 /* The Kangxi number stays a plain label outside the character's own box, so every box keeps one size. */
 /* Identity rows reuse the "In a character" layout (.glyph-usage-reference/.glyph-usage-facts):
    tile, then reading + speaker + Radical #N, with the meaning on the line below. */
-.kangxi-identity-rows { display: grid; gap: var(--record-tile-gap); }
+.kangxi-identity-rows { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
 /* Measured from visible ink: the label's text bottom to the tile border equals the tile
    border to the divider below (~17px), so the tile itself — not its 部 pin, which rises
    above it — sits evenly; the pin still keeps ~9px clear of the label. */
@@ -2388,18 +2388,11 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
   border-radius: var(--form-radius);
   background: color-mix(in oklch, var(--secondary) 40%, transparent);
 }
-/* Identity cards hug the recorded reading/meaning rather than stretching across
-   a resized detail sheet; the available width still bounds long translations. */
-.detail-sheet .kangxi-identity-card { width: fit-content; max-width: 100%; min-width: 0; }
-.detail-sheet .kangxi-identity-rows { min-width: 0; justify-items: start; }
-/* Kangxi identity header: the library grid cards' contract — the header row is exactly as
-   tall as its own pill, so the card's edge/inner gaps are the only space above and below it.
-   The small "Radical #N" label keeps its size; only its leading shrinks to the visible ink,
-   and the shared detail arrow overhangs the row (its hit box is unchanged) instead of
-   inflating it, so the header never pushes the character tile further down. */
-.detail-sheet .kangxi-identity-card .example-card-meta > .kangxi-identity-badge.word-hsk-id { line-height: 1.3; }
-.detail-sheet .kangxi-identity-card .example-card-meta > .detail-arrow-link { margin-block: -8px; }
-html[data-display-size='comfortable'] .detail-sheet .kangxi-identity-card .example-card-meta > .detail-arrow-link { margin-block: -9px; }
+/* Kangxi identity uses the same two-column small-card grid as the detail examples.
+   Its card also carries .glyph-parent-card, so pill, reading, meaning, tile and arrow
+   metrics come from those shared rules rather than a second, drifting definition. */
+.detail-sheet .kangxi-identity-card { min-width: 0; }
+.detail-sheet .kangxi-identity-rows { min-width: 0; }
 :is(.detail-sheet, .pinyin-characters) .glyph-usage-parents {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 8px;
@@ -2423,7 +2416,7 @@ html[data-display-size='comfortable'] .detail-sheet .kangxi-identity-card .examp
 .detail-sheet .glyph-parent-card > .example-card-meta .word-hsk-id { padding-block: var(--card-pill-pad-y); }
 .detail-sheet .glyph-parent-card > .glyph-usage-reference { gap: var(--grid-card-inner-gap); }
 @media (max-width: 600px) {
-  :is(.detail-sheet, .pinyin-characters) .glyph-usage-parents { grid-template-columns: 1fr; }
+  :is(.detail-sheet, .pinyin-characters) :is(.glyph-usage-parents, .kangxi-identity-rows) { grid-template-columns: 1fr; }
 }
 .detail-sheet .sentence-section > .glyph-usage-example + .glyph-usage-example {
   margin-top: 8px;

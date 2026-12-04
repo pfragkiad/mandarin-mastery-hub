@@ -31,9 +31,9 @@ export function RadicalIdentityNote({ glyph, fallbackRadical }: { glyph: string;
       // fails closed to the recorded text); no related-character pointers on a radical.
       const record = glyphIndex()[radical.glyph];
       const meaning = record?.meaning ? cardMeaning(radical.glyph, record.pinyin, record.meaning) : undefined;
-      // Same small grid card as "In a character": Radical #N header, then the tile beside
-      // reading + speaker and the recorded meaning.
-      return <div key={radical.id} className="glyph-usage-example kangxi-identity-card">
+      // The same shared small-card contract as "In a word" and "In a character":
+      // Radical #N header, then the tile beside reading + speaker and recorded meaning.
+      return <div key={radical.id} className="glyph-usage-example glyph-parent-card kangxi-identity-card">
         <ExampleCardMeta identity={<span className="word-hsk-id kangxi-identity-badge">Radical #{radical.number}</span>} link={destination
           // The shared card-wide target opens the same radical card the tile does.
           ? <Link to="/characters" search={destination} resetScroll={false} className="detail-arrow-link small-card-target" title={openDetailsHint(radical.glyph, destination.tab)} aria-label={openDetailsHint(radical.glyph, destination.tab)}><ChevronRight aria-hidden="true"/></Link>
