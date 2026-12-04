@@ -5849,7 +5849,7 @@ html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-p
   line-height: var(--small-card-pinyin-line);
 }
 :is(.detail-sheet, .pinyin-characters) .glyph-parent-card .glyph-usage-reference .glyph-usage-meaning,
-html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-page-content) .decomposition-tree :is(.decomposition-facts .decomposition-meaning, .decomposition-layout small) {
+html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-page-content) .decomposition-tree :is(.decomposition-facts .decomposition-meaning, .decomposition-facts .decomposition-classification, .decomposition-layout small) {
   font-size: var(--small-card-meaning-size);
   font-weight: var(--small-card-meaning-weight);
   line-height: var(--small-card-meaning-line);
