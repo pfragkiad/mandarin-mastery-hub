@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { recordingFor, allSounds, randomRecordedSyllable, recordedTones, checkTyped, hasRecording, missingRecordings, matchesInitial, matchesSyllable, parsePinyin, soundAlikes, toneMark, type PinyinData } from './pinyin-guide';
+import { recordingFor, allSounds, randomRecordedSyllable, recordedTones, checkTyped, hasRecording, missingRecordings, matchesInitial, matchesSyllable, parsePinyin, soundAlikes, soundChartSummary, toneMark, type PinyinData } from './pinyin-guide';
 
 const rec = { url: '/x.mp3', ms: 900 };
 const data: PinyinData = {
@@ -106,6 +106,19 @@ describe('neutral-tone recordings', () => {
   it('keeps games and the Start card on tones 1-4', () => {
     expect(allSounds(withNeutral).some(s => s.tone === 5)).toBe(false);
     expect(recordedTones(withNeutral, withNeutral.syllables.at(-1)!)).toEqual([1]);
+  });
+});
+
+describe('sound chart summary', () => {
+  it('counts only attested syllables, exactly recorded sounds and the groups that hold them', () => {
+    // zhi/zi/ji/lü/lu: 15 tone 1-4 clips; the stale zhi5 entry in the syllable set
+    // is not a recording, so it never inflates the count.
+    expect(soundChartSummary(data)).toEqual({ syllables: 5, sounds: 15, groups: 4 });
+  });
+  it('adds a neutral word recording and its group once one exists', () => {
+    const word = { url: '/ba.mp3', ms: 800, word: '吧', reading: 'ba', entryId: 'w', hskIndex: 4, source: 'Shtooka', license: 'CC BY-SA 3.0 US', recordingKind: 'word' };
+    const withNeutral: PinyinData = { ...data, syllables: [...data.syllables, { base: 'ba', initial: 'b', final: 'a', tones: [1, 5], note: null }], recordings: { ...data.recordings, ba1: rec }, neutral: { ba5: word } };
+    expect(soundChartSummary(withNeutral)).toEqual({ syllables: 6, sounds: 17, groups: 5 });
   });
 });
 

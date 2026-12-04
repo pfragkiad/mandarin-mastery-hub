@@ -9,7 +9,7 @@
 // the shared player; the slow switch writes the global "Slower pronunciation" preference.
 import { Fragment, useEffect, useRef, useState, type ReactNode } from 'react';
 import { Button } from '@/components/ui/button';
-import { IncompletePinyinDataError, loadPinyinData, type PinyinData, type Tone } from '@/lib/pinyin-guide';
+import { IncompletePinyinDataError, loadPinyinData, soundChartSummary, type PinyinData, type Tone } from '@/lib/pinyin-guide';
 import { useWorkspace } from './workspace';
 import { SourceInfo } from './source-info';
 import { useOneLineTitle } from './one-line-title';
@@ -46,6 +46,8 @@ function PinyinShell({ mode, children }: { mode: PinyinMode; children: (ctx: Pin
   useEffect(() => { let live = true; setFailed(false); loadPinyinData().then(d => { if (live) setData(d); }, error => { if (live) { setData(null); setFailed(error instanceof IncompletePinyinDataError ? 'stale' : 'load'); } }); return () => { live = false; }; }, [attempt]);
   useEffect(() => { try { window.localStorage.removeItem(RETIRED_PROGRESS_KEY); } catch { /* storage blocked */ } }, []);
   const player = usePinyinPlayer(data, preferences.slow);
+  // Heading counts for the Sound chart's label line; null until the sidecars arrive.
+  const summary = data ? soundChartSummary(data) : null;
   // The title must stay on one line at every width; the hook lowers its font size as needed.
   const titleRef = useRef<HTMLHeadingElement>(null);
   useOneLineTitle(titleRef, headings[mode]);
@@ -66,7 +68,9 @@ function PinyinShell({ mode, children }: { mode: PinyinMode; children: (ctx: Pin
       {/* Games only (like the Hanzi games' 记/写); the Sound chart keeps its plain title. */}
       {mode !== 'chart' && <span className="heading-hanzi">听<span>tīng</span></span>}
     </div>
-    {mode === 'chart' && <h2 className="pinyin-group-title">Common tone changes <span>20 pairs</span></h2>}
+    {/* Chart only: the same label/count style the tone pages use, with numbers read
+        from the loaded inventory so the line can never drift from the grid below. */}
+    {mode === 'chart' && summary && <h2 className="pinyin-group-title">Syllables and tones <span>{summary.groups} groups · {summary.syllables} syllables · {summary.sounds.toLocaleString('en-US')} recorded sounds</span></h2>}
     <div className="pinyin-body">
       {failed === 'stale' ? <div className="record-gap pinyin-absent"><p>This page is holding an out-of-date list of recordings. <Button variant="link" size="sm" onClick={() => window.location.reload()}>Reload the page</Button></p></div>
       : failed ? <div className="record-gap pinyin-absent"><p>The pronunciation guide couldn’t load. <Button variant="link" size="sm" onClick={() => setAttempt(a => a + 1)}>Try again</Button></p></div>

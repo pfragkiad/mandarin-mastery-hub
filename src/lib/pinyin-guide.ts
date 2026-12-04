@@ -138,6 +138,18 @@ export function allSounds(data: PinyinData): PinyinSound[] {
   return sortSyllables(data.syllables).flatMap(s => s.tones.filter(t => t !== 5 && hasRecording(data, s.base, t)).map(tone => ({ id: soundId(s.base, tone), base: s.base, tone })));
 }
 
+/**
+ * Counts behind the Sound chart's heading line: syllables in the inventory, playable
+ * sounds (an attested tone with an exact recording, neutral included) and the initial
+ * groups that actually hold syllables. Everything is derived from the loaded data, so
+ * the line can never claim a number the chart does not show.
+ */
+export function soundChartSummary(data: Pick<PinyinData, 'syllables' | 'recordings' | 'neutral'>) {
+  const sounds = data.syllables.reduce((total, s) => total + s.tones.filter(t => hasRecording(data, s.base, t)).length, 0);
+  const groups = INITIAL_GROUPS.filter(g => data.syllables.some(s => g.initials.includes(s.initial))).length;
+  return { syllables: data.syllables.length, sounds, groups };
+}
+
 /** The recorded tones 1–4 of one syllable, in tone order (the Start card's chips). */
 export function recordedTones(data: Pick<PinyinData, 'recordings' | 'neutral'>, syllable: PinyinSyllable): Tone[] {
   return syllable.tones.filter(t => t !== 5 && hasRecording(data, syllable.base, t)).sort((a, b) => a - b);

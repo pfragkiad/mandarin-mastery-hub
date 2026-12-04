@@ -1,3 +1,7 @@
+# Sound chart heading label
+- [x] Put the tone pages' label/count style beneath the Sound chart title with a message about what the chart holds, read from the loaded inventory (7 groups · 407 syllables · 1,301 recorded sounds).
+- [x] Browser-verified: uppercase 10px/600 label with 12px terracotta counts, one line at 390px with no overflow, absent on quiz pages; 16 pinyin guide tests pass, build OK.
+
 # Sound-detail Back history
 - [x] Preserve Sound chart history through Hanzi hints and direct example links; restore exact tone and earlier sounds.
 - [x] Checked Tone pairs and Tone changes: keep existing Back and preserve earlier steps through portaled hints; browser-verified both returns and a three-level tone chain, with 32 related tests passing.
