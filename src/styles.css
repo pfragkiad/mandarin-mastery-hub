@@ -5850,6 +5850,30 @@ html[data-display-size='comfortable'] .tone-sounds-reveal.tone-sounds-reveal { h
   height: 16px;
 }
 
+/* The facts row (stroke count, radical, rank, corpus frequency) is read next to the
+   "In a …" cards, so it follows the same typography step: 12px medium labels and pills,
+   15px medium values. Scoped to the shared detail-card template so character, component,
+   radical and word details agree, and written with a display-size :is() so it wins over
+   the older comfortable-density overrides higher up this file. */
+html:is(:root, [data-display-size='comfortable']) .catalog-detail .catalog-facts dt {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+}
+html:is(:root, [data-display-size='comfortable']) .catalog-detail .catalog-facts dd {
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+/* Identity pills inside a value (e.g. "Radical #168") stay at the small-card pill size;
+   the rank value is text, so it keeps the 15px value size through .component-reuse-label. */
+html:is(:root, [data-display-size='comfortable']) .catalog-detail .catalog-facts dd .word-hsk-id {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+  letter-spacing: 0;
+}
+
 /* Big library grid cards: Compact scales to ~88–90% of Comfortable so pinyin stays within
    1–2px of meaning, pills stay quiet at 11–12px, meanings clamp to 2 lines in Compact,
    and the radical corner stamp sits cleanly on the tile corner without overlapping the glyph. */
