@@ -5824,22 +5824,35 @@ html[data-display-size='comfortable'] .tone-sounds-reveal.tone-sounds-reveal { h
   .discovery-card-top > .discovery-record-bookmark { display: none; }
 }
 
-/* Small detail-grid cards ("In a …"): clear step between 12px metadata, 14px pinyin,
-   and 15px medium-weight meaning. Hanzi tiles keep the shared reference sizes
-   (32px compact, 44px comfortable) — the quick-card popup rows stay smaller. */
-:is(.detail-sheet, .pinyin-characters) .glyph-parent-card > .example-card-meta :is(.word-hsk-id, .component-reuse-label, .exact-glyph-label, .example-card-topic) {
-  font-size: 12px;
-  font-weight: 500;
-  line-height: 16px;
+/* Central detail-reference typography scale shared by small detail-grid cards ("In a …"),
+   the detail facts row (stroke count, radical, rank, frequency), and decomposition trees
+   (items, layout names, and pills). Change these tokens once to update all three together. */
+:root {
+  --small-card-pill-size: 12px;
+  --small-card-pill-weight: 500;
+  --small-card-pill-line: 16px;
+  --small-card-pinyin-size: 14px;
+  --small-card-pinyin-line: 1.45;
+  --small-card-meaning-size: 15px;
+  --small-card-meaning-weight: 500;
+  --small-card-meaning-line: 1.4;
 }
-:is(.detail-sheet, .pinyin-characters) .glyph-parent-card .glyph-usage-reference .pinyin {
-  font-size: 14px;
-  line-height: 1.45;
+:is(.detail-sheet, .pinyin-characters) .glyph-parent-card > .example-card-meta :is(.word-hsk-id, .component-reuse-label, .exact-glyph-label, .example-card-topic),
+html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-page-content) .decomposition-tree .decomposition-facts-row :is(.word-hsk-id, .practice-kind) {
+  font-size: var(--small-card-pill-size);
+  font-weight: var(--small-card-pill-weight);
+  line-height: var(--small-card-pill-line);
 }
-:is(.detail-sheet, .pinyin-characters) .glyph-parent-card .glyph-usage-reference .glyph-usage-meaning {
-  font-size: 15px;
-  font-weight: 500;
-  line-height: 1.4;
+:is(.detail-sheet, .pinyin-characters) .glyph-parent-card .glyph-usage-reference .pinyin,
+html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-page-content) .decomposition-tree .decomposition-facts .pinyin {
+  font-size: var(--small-card-pinyin-size);
+  line-height: var(--small-card-pinyin-line);
+}
+:is(.detail-sheet, .pinyin-characters) .glyph-parent-card .glyph-usage-reference .glyph-usage-meaning,
+html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-page-content) .decomposition-tree :is(.decomposition-facts .decomposition-meaning, .decomposition-layout small) {
+  font-size: var(--small-card-meaning-size);
+  font-weight: var(--small-card-meaning-weight);
+  line-height: var(--small-card-meaning-line);
 }
 :is(.detail-sheet, .pinyin-characters) .glyph-parent-card .glyph-usage-reference :is(.example-listen, .decomposition-listen) svg {
   width: 16px;
@@ -5856,21 +5869,21 @@ html[data-display-size='comfortable'] .tone-sounds-reveal.tone-sounds-reveal { h
    radical and word details agree, and written with a display-size :is() so it wins over
    the older comfortable-density overrides higher up this file. */
 html:is(:root, [data-display-size='comfortable']) .catalog-detail .catalog-facts dt {
-  font-size: 12px;
-  font-weight: 500;
-  line-height: 16px;
+  font-size: var(--small-card-pill-size);
+  font-weight: var(--small-card-pill-weight);
+  line-height: var(--small-card-pill-line);
 }
 html:is(:root, [data-display-size='comfortable']) .catalog-detail .catalog-facts dd {
-  font-size: 15px;
-  font-weight: 500;
-  line-height: 1.4;
+  font-size: var(--small-card-meaning-size);
+  font-weight: var(--small-card-meaning-weight);
+  line-height: var(--small-card-meaning-line);
 }
 /* Identity pills inside a value (e.g. "Radical #168") stay at the small-card pill size;
    the rank value is text, so it keeps the 15px value size through .component-reuse-label. */
 html:is(:root, [data-display-size='comfortable']) .catalog-detail .catalog-facts dd .word-hsk-id {
-  font-size: 12px;
-  font-weight: 500;
-  line-height: 16px;
+  font-size: var(--small-card-pill-size);
+  font-weight: var(--small-card-pill-weight);
+  line-height: var(--small-card-pill-line);
   letter-spacing: 0;
 }
 
