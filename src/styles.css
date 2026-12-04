@@ -634,17 +634,14 @@ html[data-display-size='comfortable'] .example-card-meta > .detail-arrow-link sv
 /* Pills participate in the centred header instead of overhanging it asymmetrically.
    Compact box metrics preserve clearance above the radical tile's corner stamp. */
 .example-card-meta > .word-hsk-id.word-hsk-id { margin-block: 0; line-height: 14px; padding-block: 1px; }
-/* Reuse the quick-card stretched link: passive text forwards to the exact record,
-   while Hanzi hints, speakers and other inner controls stay independent above it. */
+/* Small grid cards navigate only through their centred right-edge chevron arrow so
+   swiping or scrolling across a list never triggers an accidental tap on the card body. */
 .glyph-usage-example:has(> .example-card-meta > .small-card-target) { position: relative; padding-right: 38px; transition: border-color .12s ease; }
-.glyph-usage-example .example-card-meta > .detail-arrow-link.small-card-target { position: absolute; inset: 0; margin: 0; align-self: stretch; width: auto; height: 100%; z-index: 0; border-radius: inherit; }
-.glyph-usage-example .example-card-meta > .small-card-target svg { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); }
-.glyph-usage-example:has(> .example-card-meta > .small-card-target) > .glyph-usage-reference { position: relative; z-index: 1; pointer-events: none; }
-.glyph-usage-example:has(> .example-card-meta > .small-card-target) :is(.example-card-meta > :not(.small-card-target), button, [role='button'], .glyph-usage-reference a) { position: relative; z-index: 1; }
-.glyph-usage-example:has(> .example-card-meta > .small-card-target) .example-card-meta > :not(.small-card-target) { pointer-events: none; }
-.glyph-usage-example:has(> .example-card-meta > .small-card-target) :is(button, [role='button'], .glyph-usage-reference a) { pointer-events: auto; }
-/* The hover/focus affordance that tells a learner this card is one clickable unit lives
-   with the exact-glyph identity border it has to outrank (see .is-exact-glyph below). */
+.glyph-usage-example .example-card-meta > .detail-arrow-link.small-card-target { position: absolute; right: 4px; top: 50%; transform: translateY(-50%); margin: 0; width: 32px; height: 32px; border-radius: var(--radius-control); }
+.glyph-usage-example .example-card-meta > .detail-arrow-link.small-card-target:hover,
+.glyph-usage-example .example-card-meta > .detail-arrow-link.small-card-target:focus-visible { background: color-mix(in oklch, var(--record-arrow-ink) 10%, transparent); }
+/* The hover/focus affordance when targeting the chevron arrow lives with the exact-glyph
+   identity border it has to outrank (see .is-exact-glyph below). */
 .example-card-meta .exact-glyph-label { color: var(--primary); }
 /* Metadata belongs above its example; the quieter inner rule distinguishes examples
    from the full-weight dividers between different detail sections. */
@@ -5747,8 +5744,8 @@ html .detail-sheet:has(.tone-sounds-card) { --detail-sheet-default-width: 960px;
    the identity border above so it wins there too: hovering the exact-glyph card shows the
    affordance instead of nothing, and its identity ring steps back for the moment so the
    hover reads as one clean white line (it returns as soon as the pointer leaves). */
-.glyph-usage-example:has(> .example-card-meta > .small-card-target):hover,
-.glyph-usage-example:has(> .example-card-meta > .small-card-target):has(.small-card-target:focus-visible) { border-color: var(--glyph-hint-ink); box-shadow: none; outline: none; }
+.glyph-usage-example:has(> .example-card-meta > .small-card-target:hover),
+.glyph-usage-example:has(> .example-card-meta > .small-card-target:focus-visible) { border-color: var(--glyph-hint-ink); box-shadow: none; outline: none; }
 /* Keep the group title and selected exact-word tiles together, wrapping only when needed. */
 .tone-sounds-card .pinyin-player-title { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
 .tone-sounds-example .decomposition-glyph { flex-shrink: 0; }
