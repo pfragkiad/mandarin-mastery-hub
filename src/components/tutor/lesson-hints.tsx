@@ -1,7 +1,7 @@
 import { useCallback, useContext, useEffect, useMemo, useRef, useState, type HTMLAttributes, type KeyboardEvent, type MouseEvent, type ReactNode } from 'react';
 import { stableContext } from '@/lib/stable-context';
 import { Link, useLocation } from '@tanstack/react-router';
-import { ArrowUpRight, X } from 'lucide-react';
+import { ChevronRight, X } from 'lucide-react';
 import { Popover, PopoverAnchor, PopoverContent } from '@/components/ui/popover';
 import { detailTrail, historyEntry } from '@/lib/detail-trail';
 import { lessonGlyphHint, lessonGlyphHintById, lessonGlyphHints } from '@/lib/lesson-hints';
@@ -146,7 +146,7 @@ export function HintGlyphs({ text, focusable = true, wordHanzi }: { text: string
  *  Small cards are one navigation target each (an invisible link under the whole card,
  *  styles.css .lesson-hint-word-target) and carry the reading's own speaker beside the
  *  pinyin, so hearing a record never navigates. The card's own destination is marked by
- *  the shared detail arrow at its top-right corner (styles.css .lesson-hint-word-arrow),
+ *  the shared detail arrow centred on its right edge (styles.css .lesson-hint-word-arrow),
  *  never beside the speaker: the arrow is decoration under the card link, so the speaker
  *  stays the only control inside the card.
  *  Every small card shows its own recorded pinyin and translation, even when another card
@@ -230,8 +230,8 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
             containing word never opens the Vocabulary card, and clicking anywhere else still does. */}
         <Link to="/vocabulary" search={word.search} className="lesson-hint-word-target" title={`Open the word ${word.hanzi}`} aria-label={`Open the word ${word.hanzi}`} onClick={rememberReturn}/>
         <span className="lesson-hint-word-label"><span>In the word</span>{word.hsk && <span className="word-hsk-id hsk-level-pill" title={word.hsk.title}>{word.hsk.label}</span>}</span>
-        {/* The card's navigation mark, top-right like every other small card's (see styles.css). */}
-        <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ArrowUpRight/></span>
+        {/* The card-wide link keeps this centred navigation mark decorative only. */}
+        <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ChevronRight/></span>
         <span className="lesson-hint-word-row">
           <span lang="zh-CN" className={`lesson-hint-word-hanzi ${wordHanziInk}`.trim()}>{word.hanzi}</span>
           <span className="lesson-hint-word-facts">
@@ -247,7 +247,7 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
         return <DetailExampleReference key={entry.search.word} className="lesson-hint-word">
           <Link to="/vocabulary" search={entry.search} className="lesson-hint-word-target" title={`Open the word ${entry.hanzi}`} aria-label={`Open the word ${entry.hanzi}`} onClick={rememberReturn}/>
           <span className="lesson-hint-word-label"><span>As a word</span>{entry.hsk && <span className="word-hsk-id hsk-level-pill" title={entry.hsk.title}>{entry.hsk.label}</span>}</span>
-          <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ArrowUpRight/></span>
+          <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ChevronRight/></span>
           <span className="lesson-hint-word-row">
             <span lang="zh-CN" className={`lesson-hint-word-hanzi ${entryInk}`.trim()}>{entry.hanzi}</span>
             <span className="lesson-hint-word-facts">
@@ -274,8 +274,8 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
               so the speaker beside the pinyin is a sibling control, never a nested one. */}
           <Link to="/characters" search={row.search} className="lesson-hint-word-target" title={rowLabel} aria-label={rowLabel} onClick={rememberReturn}/>
           <span className="lesson-hint-word-label"><span>{kindLabel(row.kind)}</span>{row.rank != null && <UsageLabel rank={row.rank} kind={row.kind} compact/>}</span>
-          {/* The card's navigation mark, top-right like every other small card's (see styles.css). */}
-          <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ArrowUpRight/></span>
+          {/* Same centred navigation mark as the other small reference cards. */}
+          <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ChevronRight/></span>
           <span className="lesson-hint-word-row">
             {glyphEl}
             <span className="lesson-hint-word-facts">

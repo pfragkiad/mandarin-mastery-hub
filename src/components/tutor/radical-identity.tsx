@@ -1,5 +1,5 @@
 import { SourceInfo } from '@/components/tutor/source-info';
-import { ArrowUpRight } from 'lucide-react';
+import { ChevronRight } from 'lucide-react';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { Link } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
@@ -35,8 +35,8 @@ export function RadicalIdentityNote({ glyph, fallbackRadical }: { glyph: string;
       // reading + speaker and the recorded meaning.
       return <div key={radical.id} className="glyph-usage-example kangxi-identity-card">
         <ExampleCardMeta identity={<span className="word-hsk-id kangxi-identity-badge">Radical #{radical.number}</span>} link={destination
-          // The shared top-right arrow opens the same radical card the tile does.
-          ? <Link to="/characters" search={destination} resetScroll={false} className="detail-arrow-link" title={openDetailsHint(radical.glyph, destination.tab)} aria-label={openDetailsHint(radical.glyph, destination.tab)}><ArrowUpRight aria-hidden="true"/></Link>
+          // The shared card-wide target opens the same radical card the tile does.
+          ? <Link to="/characters" search={destination} resetScroll={false} className="detail-arrow-link small-card-target" title={openDetailsHint(radical.glyph, destination.tab)} aria-label={openDetailsHint(radical.glyph, destination.tab)}><ChevronRight aria-hidden="true"/></Link>
           : undefined}/>
         <DetailExampleReference className="kangxi-identity-item">{destination
           ? <Button asChild variant="ghost" className="decomposition-glyph is-radical"><Link to="/characters" search={destination} resetScroll={false} title={openDetailsHint(radical.glyph, destination.tab)} aria-label={`Kangxi radical ${radical.number} · ${openDetailsHint(radical.glyph, destination.tab)}`}><strong lang="zh-CN">{radical.glyph}</strong></Link></Button>

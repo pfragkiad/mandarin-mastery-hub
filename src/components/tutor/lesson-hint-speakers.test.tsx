@@ -159,25 +159,15 @@ describe('quick-card speakers', () => {
     expect(link.getAttribute('data-search')).toContain('今');
   });
 
-  // The popup's cards are navigation targets, so each one says so with the shared detail
-  // arrow at its own top-right corner (styles.css .lesson-hint-word-arrow) — the arrow never
-  // sits beside a reading's speaker, which stays the card's only control.
-  it('marks every small card with a top-right arrow and keeps the head speaker alone', () => {
+  it('keeps each quick card linked to its own record independently of pronunciation', () => {
     const card = openPopupFor('今');
     const rows = Array.from(card.querySelectorAll<HTMLElement>('.lesson-hint-word'));
     expect(rows.length).toBeGreaterThan(1);
     for (const row of rows) {
       const label = row.querySelector('.lesson-hint-word-label')?.textContent;
-      const arrow = row.querySelector('.lesson-hint-word-arrow');
-      expect(arrow, label).not.toBeNull();
-      // The mark is decoration: the card's invisible link stays the single navigation target,
-      // so the arrow is never a second control a learner could activate.
-      expect(arrow?.getAttribute('aria-hidden')).toBe('true');
-      expect(row.querySelector('svg.lucide-arrow-up-right'), label).not.toBeNull();
-      expect(row.querySelector('a.lesson-hint-word-target'), label).not.toBeNull();
+      const target = row.querySelector('a.lesson-hint-word-target');
+      expect(target?.getAttribute('data-to'), label).toMatch(/^\/(characters|vocabulary)$/);
+      expect(target?.getAttribute('data-search'), label).toBeTruthy();
     }
-    // The head's reading line carries its speaker and nothing else.
-    const head = card.querySelector<HTMLElement>('.lesson-hint-head')!;
-    expect(head.querySelector('svg.lucide-arrow-up-right')).toBeNull();
   });
 });

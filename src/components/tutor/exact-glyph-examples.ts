@@ -3,11 +3,16 @@ import { includeScript } from '@/lib/learning-preferences';
 import { radicalParentCharacters, type EnrichmentLoader } from '@/lib/glyph-usage';
 import { sortByUsage } from '@/lib/usage-frequency';
 
+/** Same-form presentation is exact text equality, never a family/script alias. */
+export function isExactGlyphExample(glyph: string, candidate: string): boolean {
+  return Array.from(glyph).length === 1 && candidate === glyph;
+}
+
 /** Presentation-only stable partition: exact single-glyph records precede the
  * existing HSK/rank order without changing that order or the imported records. */
 export function exactGlyphFirst<T extends { hanzi: string }>(glyph: string, rows: readonly T[]): T[] {
   if (Array.from(glyph).length !== 1) return [...rows];
-  return [...rows.filter(row => row.hanzi === glyph), ...rows.filter(row => row.hanzi !== glyph)];
+  return [...rows.filter(row => isExactGlyphExample(glyph, row.hanzi)), ...rows.filter(row => !isExactGlyphExample(glyph, row.hanzi))];
 }
 
 /** A component or radical's standalone record is an exact-form reference, not a

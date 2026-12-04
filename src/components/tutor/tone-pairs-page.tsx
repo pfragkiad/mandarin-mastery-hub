@@ -23,7 +23,7 @@
 //   selected pair/rule visible: a shadowing aid, not a scored quiz.
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from '@tanstack/react-router';
-import { ArrowDown, ArrowUpRight, BookOpen, Play } from 'lucide-react';
+import { ArrowDown, ChevronRight, BookOpen, Play } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { playRecordingAt, stopRecording, NORMAL_RATE, SLOW_RATE, type RecordingSettle } from '@/lib/audio';
 import { words as vocabularyWords } from '@/lib/mandarin';
@@ -347,10 +347,10 @@ function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onP
       const hsk = record ? wordHskPill(record) : null;
       const own: HintWord | null = record ? toSentenceWord(record) : null;
       // Each grid card carries its own arrow to its own exact word record, never the
-      // selected row's, so the header arrow always names the card it sits in.
+      // selected row's. The shared card-wide link leaves inner listening/selection controls independent.
       const ownHint = record ? openDetailsHint(record.hanzi, 'word') : '';
       const ownLink = !hidden && record
-        ? <Link to="/vocabulary" search={{ word: record.id }} className="detail-arrow-link" title={ownHint} aria-label={ownHint}><ArrowUpRight aria-hidden="true"/></Link>
+        ? <Link to="/vocabulary" search={{ word: record.id }} className="detail-arrow-link small-card-target" title={ownHint} aria-label={ownHint}><ChevronRight aria-hidden="true"/></Link>
         : undefined;
       const coloredPinyin = example.citationSyllables.map((syl, sylIndex) => (
         <span key={sylIndex} className={`tone-pair-syllable tone-${example.citationTones[sylIndex] ?? 5}`}>{sylIndex > 0 ? ' ' : ''}{syl}</span>

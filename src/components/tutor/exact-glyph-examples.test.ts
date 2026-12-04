@@ -1,10 +1,17 @@
 import { describe, expect, it } from 'vitest';
 import type { LibraryEntry } from '@/lib/character-library';
-import { componentCharacterExamples, exactGlyphFirst, radicalComponentExamples } from './exact-glyph-examples';
+import { componentCharacterExamples, exactGlyphFirst, isExactGlyphExample, radicalComponentExamples } from './exact-glyph-examples';
 import type { CharacterEnrichment } from '@/lib/character-enrichment';
 import { exampleTabSearch } from '@/lib/detail-example-tabs';
 
 describe('Exact-glyph detail examples', () => {
+  it('recognizes only the current exact single glyph, excluding containing words and other forms', () => {
+    expect(isExactGlyphExample('的', '的')).toBe(true);
+    expect(isExactGlyphExample('的', '有的')).toBe(false);
+    expect(isExactGlyphExample('门', '門')).toBe(false);
+    expect(isExactGlyphExample('口', '囗')).toBe(false);
+    expect(isExactGlyphExample('有的', '有的')).toBe(false);
+  });
   it('puts a radical’s exact 一 Character first without adding another family form', () => {
     const row = (hanzi: string): LibraryEntry => ({ id: `Characters:${hanzi}`, hanzi, pinyin: '', meaning: '', note: '' });
     expect(componentCharacterExamples('一', [row('不'), row('三')], [row('一'), row('丨')], false).map(row => row.id)).toEqual(['Characters:一', 'Characters:不', 'Characters:三']);

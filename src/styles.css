@@ -636,6 +636,17 @@ html[data-display-size='comfortable'] .example-card-meta > .detail-arrow-link sv
 /* Pills participate in the centred header instead of overhanging it asymmetrically.
    Compact box metrics preserve clearance above the radical tile's corner stamp. */
 .example-card-meta > .word-hsk-id.word-hsk-id { margin-block: 0; line-height: 14px; padding-block: 1px; }
+/* Reuse the quick-card stretched link: passive text forwards to the exact record,
+   while Hanzi hints, speakers and other inner controls stay independent above it. */
+.glyph-usage-example:has(> .example-card-meta > .small-card-target) { position: relative; padding-right: 38px; }
+.glyph-usage-example .example-card-meta > .detail-arrow-link.small-card-target { position: absolute; inset: 0; margin: 0; align-self: stretch; width: auto; height: 100%; z-index: 0; border-radius: inherit; }
+.glyph-usage-example .example-card-meta > .small-card-target svg { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); }
+.glyph-usage-example:has(> .example-card-meta > .small-card-target) > .glyph-usage-reference { position: relative; z-index: 1; pointer-events: none; }
+.glyph-usage-example:has(> .example-card-meta > .small-card-target) :is(.example-card-meta > :not(.small-card-target), button, [role='button'], .glyph-usage-reference a) { position: relative; z-index: 1; }
+.glyph-usage-example:has(> .example-card-meta > .small-card-target) .example-card-meta > :not(.small-card-target) { pointer-events: none; }
+.glyph-usage-example:has(> .example-card-meta > .small-card-target) :is(button, [role='button'], .glyph-usage-reference a) { pointer-events: auto; }
+.glyph-usage-example:has(> .example-card-meta > .small-card-target:focus-visible) { outline: 2px solid var(--primary); outline-offset: 2px; }
+.example-card-meta .exact-glyph-label { color: var(--primary); }
 /* Metadata belongs above its example; the quieter inner rule distinguishes examples
    from the full-weight dividers between different detail sections. */
 .idiom-examples-section .glyph-usage-example { display: grid; gap: var(--detail-example-gap, 6px); margin-top: var(--detail-example-gap, 6px); }
@@ -4602,19 +4613,19 @@ html[data-display-size='comfortable'] .lesson-hints-toggle.is-toolbar strong { f
 .lesson-hint-word .example-listen { pointer-events: auto; }
 .lesson-hint-word:has(.lesson-hint-word-target:focus-visible) { border-color: var(--glyph-hint-ink); outline: none; }
 /* Each small card marks where it goes with the shared detail arrow (.detail-arrow-link),
-   pinned to the card's top-right corner — the same corner the detail sheets' small grid cards
-   use (.example-card-meta > .detail-arrow-link) — instead of beside the reading's speaker.
+   centred on the card's right edge, matching the detail sheets' small grid cards,
+   instead of beside the reading's speaker.
    It is decoration only: the whole card is one link (.lesson-hint-word-target), so the mark
    never takes pointer events and the card keeps a single accessible name. The card's own
    right padding (above) keeps a long reading or translation clear of it.
    These rules sit after `.lesson-hint-word > :not(.lesson-hint-word-target)` (same
    specificity) so the arrow's absolute placement wins over that rule's `position: relative`. */
-.lesson-hint-word > .lesson-hint-word-arrow { position: absolute; top: 5px; right: 6px; width: 22px; height: 22px; opacity: .5; }
+.lesson-hint-word > .lesson-hint-word-arrow { position: absolute; top: 50%; transform: translateY(-50%); right: 6px; width: 22px; height: 22px; opacity: .5; }
 .lesson-hint-word > .lesson-hint-word-arrow svg { width: 13px; height: 13px; }
 .lesson-hint-word:is(:hover, :focus-visible) > .lesson-hint-word-arrow,
 .lesson-hint-word:has(.lesson-hint-word-target:focus-visible) > .lesson-hint-word-arrow { opacity: 1; }
 html[data-display-size='comfortable'] .lesson-hint-word { padding-right: 38px; }
-html[data-display-size='comfortable'] .lesson-hint-word > .lesson-hint-word-arrow { top: 7px; right: 8px; width: 26px; height: 26px; }
+html[data-display-size='comfortable'] .lesson-hint-word > .lesson-hint-word-arrow { right: 8px; width: 26px; height: 26px; }
 html[data-display-size='comfortable'] .lesson-hint-word > .lesson-hint-word-arrow svg { width: 15px; height: 15px; }
 .lesson-hint-word-label { display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 11px; color: var(--muted-foreground); }
 .lesson-hint-word-row { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: start; gap: 8px; }

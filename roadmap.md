@@ -1,3 +1,7 @@
+# Small reference-card navigation
+- [x] Centre right-pointing arrows in quick cards and section grids; make section cards full-area links while preserving Hanzi hints and speakers.
+- [x] Add exact same-glyph context labels beside metadata; browser-verified Characters 的 and Components 目, independent quick cards, exact Vocabulary navigation and narrow-screen fit without page errors.
+
 # Detail-card bookmark placement
 - [x] Move entry bookmarks to the outermost right edge of shared detail headings; keep footer actions and exact saved identities unchanged.
 - [x] Verified bookmark toggling and outermost-right placement on character, word and radical details at wide/narrow widths; 12 focused tests pass, no page errors, build OK.
