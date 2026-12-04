@@ -66,8 +66,7 @@ export function SoundDiscoveryTile({ open = false, onToggle = () => {} }: { open
         <span>{count === null ? '—' : count.toLocaleString('en-US')}</span>
       </span>
     </Link>
-    {/* The shuffle leads the row beside its section link, which keeps the card's top-right
-        corner free for the shared open-details arrow. */}
+    {/* Shuffle stays beside the section link; full cards use the footer Details action. */}
     <Button variant="ghost" size="icon" className="discovery-shuffle" title="Show another random sound" aria-label="Show another random sound" onClick={shuffle} disabled={!syllable}>
       <Shuffle />
     </Button>
@@ -78,9 +77,8 @@ export function SoundDiscoveryTile({ open = false, onToggle = () => {} }: { open
         <Button variant="ghost" size="icon" aria-label={`Play every recorded tone of ${syllable.base}`} title="Play all tones · Recording" tabIndex={lineTones ? undefined : -1} onClick={player.sequencing ? player.stop : playAll}><Volume2/></Button>
         {toneButtons('discovery-sound-tone')}
       </span> : undefined}/>
-    {/* Top-right navigation arrow: the shared .card-open-arrow ink, opening this syllable in the
-        Sound chart exactly like the library cards' open-details arrow. */}
-    {syllable ? <Button asChild variant="ghost" size="icon" className="card-open-arrow"><Link to="/pinyin" search={{ s: syllable.base }} title={`Open ${syllable.base} in the sound chart`} aria-label={`Open ${syllable.base} in the sound chart`}><ArrowUpRight aria-hidden="true"/></Link></Button> : null}
+    {/* Same row-only shortcut as the other random cards: shared CSS hides it on full cards. */}
+    {syllable ? <Button asChild variant="ghost" size="icon" className="card-open-arrow discovery-record-arrow"><Link to="/pinyin" search={{ s: syllable.base }} title={`Open ${syllable.base} in the sound chart`} aria-label={`Open ${syllable.base} in the sound chart`}><ArrowUpRight aria-hidden="true"/></Link></Button> : null}
     <DiscoveryRowChevron/>
   </div>
   );
