@@ -1667,7 +1667,8 @@ p.source-note { color: var(--muted-foreground); font-size: 9px; line-height: 1.7
   .start-hero-motto { font-size: 17px; }
   .daily-greeting-hanzi { font-size: 38px; }
   .daily-greeting-en { font-size: 20px; }
-  .daily-hero-copy > p { font-size: 13px; line-height: 1.6; margin-bottom: 2px; }
+  /* Text size comes from the shared meaning role at the end of this file. */
+  .daily-hero-copy > p { margin-bottom: 2px; }
   .daily-hero-card { padding: 16px 18px; gap: 10px; }
   /* Short phones: shrink the character with the screen height (between 160px and 220px)
      so it is never cut off by the bottom tab bar. */
@@ -2619,7 +2620,9 @@ html[data-display-size='comfortable'] { --ui-label-size: 13px; --ui-control-size
    Hanzi tiles are content, not labels: linked tiles must retain the same glyph
    size as quick-card spans when hints are disabled. */
 html[data-display-size='comfortable'] [data-ui-button]:not(.stroke-tab):not(.decomposition-glyph) { font-size: var(--ui-control-size) !important; }
-html[data-display-size='comfortable'] .daily-hero-actions [data-ui-button] { min-height: 40px; height: auto; white-space: normal; text-align: center; }
+/* Height and text come from the shared footer-action role at the end of this file; this rule
+   only keeps the trio wrapping instead of overflowing when the card is narrow. */
+html[data-display-size='comfortable'] .daily-hero-actions [data-ui-button] { white-space: normal; text-align: center; }
 html[data-display-size='comfortable'] :is(.filter-select, .filter-upto-toggle, .search-field input, .form-field input, .form-field select, .practice-options select) { font-size: var(--ui-control-size); min-height: 44px; }
 html[data-display-size='comfortable'] :is(.filter-bar button, .catalog-tools-row button, .vocabulary-saved-filter button, .catalog-pagination button, .catalog-pagination input, .writer-controls button, .writer-controls a, .writer-controls-arranged button, .drawing-actions button, .drawing-board-meta button, .game-setup button, .game-ready button, .settings-row button, .word-detail-actions button, .word-detail-actions a):not([role='switch']) { font-size: var(--ui-control-size); min-height: 40px; }
 html[data-display-size='comfortable'] :is(.catalog-results-count, .catalog-tab-count, .catalog-pagination, .pagination-jump, .pagination-per-page, .form-field, .settings-row label, .practice-kind, .writer-status, .stroke-guide-top, .drawing-status, .drawing-board-meta, .drawing-rule, .flash-options, .game-setup label, .game-ready, .catalog-facts dt, .catalog-record-note, .library-note, .detail-reference-label) { font-size: var(--ui-label-size); line-height: 1.6; }
@@ -6187,3 +6190,33 @@ html:is(:root, [data-display-size='comfortable']) .overview-discovery-row :is(.d
   line-height: var(--grid-card-meta-line);
 }
 .overview-discovery-row .discovery-record-pinyin { flex-wrap: wrap; }
+
+/* The character-of-the-day hero takes the shared grid-card roles for its supporting text: the
+   eyebrow label uses the meta role and the Details/Trace/Recall trio uses the footer-action
+   role, so both follow Compact/Comfortable exactly like the library cards and Start's random
+   cards. The hero's own hanzi, reading and translation keep their large sizes — only these
+   supporting roles change here, plus the greeting's reading and the section's intro line.
+   The :is(a, button) suffix lifts this selector above the Comfortable button rule near the top
+   of the file, which otherwise forces its own !important size on every button. */
+html:is(:root, [data-display-size='comfortable']) .daily-hero-card .daily-hero-actions :is(a, button)[data-ui-button] {
+  font-size: var(--grid-card-action-size) !important;
+  height: var(--grid-card-action-height);
+  min-height: 0;
+  padding-block: 0;
+}
+html:is(:root, [data-display-size='comfortable']) .daily-hero-card .daily-hero-actions :is(a, button)[data-ui-button] svg {
+  width: var(--grid-card-action-icon-size);
+  height: var(--grid-card-action-icon-size);
+}
+html:is(:root, [data-display-size='comfortable']) .daily-hero-label {
+  font-size: var(--grid-card-meta-size);
+  line-height: var(--grid-card-meta-line);
+}
+html:is(:root, [data-display-size='comfortable']) .daily-greeting-pinyin {
+  font-size: var(--card-pinyin-size);
+  line-height: var(--card-pinyin-line);
+}
+html:is(:root, [data-display-size='comfortable']) .daily-hero-copy > p {
+  font-size: var(--card-meaning-size);
+  line-height: var(--card-meaning-line);
+}
