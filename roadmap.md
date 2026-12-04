@@ -583,3 +583,6 @@
 # Sound card section dividers
 - [x] Keep only the facts/controls boundary before the first sound-card section; never put a divider between Sounds alike and the example bank. Without Sounds alike, the bank retains the first boundary.
 - [x] Browser-verified mín: Sounds alike retains its 1px boundary, the following example section has no top border or extra padding; build OK.
+
+# Sound card section spacing
+- [x] Use the shared detail section gap for sound detail cards and remove stacked stroke-guide margin/padding above their example tabs.

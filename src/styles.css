@@ -2354,9 +2354,11 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
 .detail-sheet .catalog-detail .catalog-facts { border-bottom: 1px solid var(--border); padding-bottom: var(--detail-section-pad); }
 .detail-sheet .glyph-usage-section, .detail-sheet .decomposition-section, .detail-sheet .radical-family-section, .detail-sheet .catalog-detail .detail-tabs { border-top: 0; padding-top: 0; margin-top: var(--detail-section-gap); }
 .detail-examples .example-tab-panel.glyph-usage-section { border-top: 0; padding-top: 0; margin-top: var(--detail-section-gap); }
-/* The sound cards' own flex gap is already the section gap above the drawer, so the
-   shared stroke-guide margin must not stack a second one on top of it. */
-.detail-examples .example-tabs { margin-top: 0; }
+/* Sound cards already supply the shared section gap through their flex layout.
+   Override both stroke-guide offsets, including the more specific sheet rule,
+   so its margin and padding never stack extra gaps above the example tabs. */
+.detail-sheet .pinyin-player:is(.in-sheet, .tone-sounds-card) { gap: var(--detail-section-gap); }
+.detail-examples .example-tabs, .detail-sheet .detail-examples .example-tabs { margin-top: 0; padding-top: 0; }
 .detail-sheet .catalog-detail .catalog-facts + :not(.detail-reference-row) { margin-top: var(--detail-section-pad); }
 .detail-sheet .catalog-detail .detail-reference-row { margin-top: var(--detail-section-pad); padding-top: var(--detail-section-pad); }
 /* A trailing "Show N more examples" toggle keeps its padded click area, but that padding must not
