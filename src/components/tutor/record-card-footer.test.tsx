@@ -13,22 +13,19 @@ it('the Expert action still opens Practice in Recall', () => {
   render(<RecordCardFooter metadata="" hanzi="好" bookmarked={false} onBookmark={vi.fn()}/>);
   expect(screen.getByRole('link', { name: 'Recall 好' }).getAttribute('href')).toBe('/strokes?character=%E5%A5%BD&mode=recall');
 });
-it('Comfortable cards show labelled Trace and Recall without a Details button, and hide Bookmark when using CardSideRail', () => {
-  render(<RecordCardFooter metadata="" hanzi="好" bookmarked={false} onBookmark={vi.fn()} comfortable hideBookmark/>);
+it('full cards open their exact detail through the primary action and keep practice destinations', () => {
+  const open = vi.fn();
+  render(<RecordCardFooter metadata="" hanzi="好" bookmarked={false} onBookmark={vi.fn()} comfortable hideBookmark onDetails={open}/>);
   expect(screen.getByRole('link', { name: 'Trace 好' }).getAttribute('href')).toBe('/strokes?character=%E5%A5%BD&mode=trace');
   expect(screen.getByRole('link', { name: 'Recall 好' }).getAttribute('href')).toBe('/strokes?character=%E5%A5%BD&mode=recall');
-  expect(screen.queryByRole('button', { name: 'Open details for 好' })).toBeNull();
-  expect(screen.queryByRole('button', { name: 'Bookmark 好' })).toBeNull();
-});
-it('CardSideRail aligns the top-right open-details arrow, indicator icons and bottom bookmark', () => {
-  const open = vi.fn();
-  const toggle = vi.fn();
-  render(<CardSideRail hanzi="好" bookmarked={false} onBookmark={toggle} onOpenDetails={open} indicators={<span>ind</span>}/>);
   screen.getByRole('button', { name: 'Open details for 好' }).click();
   expect(open).toHaveBeenCalledTimes(1);
+  expect(screen.queryByRole('button', { name: 'Bookmark 好' })).toBeNull();
+});
+it('CardSideRail bookmarks without opening details', () => {
+  const toggle = vi.fn();
+  render(<CardSideRail hanzi="好" bookmarked={false} onBookmark={toggle} indicators={<span>ind</span>}/>);
   const bookmark = screen.getByRole('button', { name: 'Bookmark 好' });
-  expect(bookmark.textContent).toBe('');
-  expect(bookmark.parentElement?.lastElementChild).toBe(bookmark);
   bookmark.click();
   expect(toggle).toHaveBeenCalledTimes(1);
 });

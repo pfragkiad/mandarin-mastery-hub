@@ -3,10 +3,9 @@ import { useLayoutEffect, type DependencyList, type RefObject } from 'react';
 /**
  * Library card side rail (Glyphs, Words, Phrases): start the indicator icons at the Hanzi's top.
  *
- * Purpose: the rail is one vertical column — the top-right details arrow, the source / lesson /
- * phrase indicator icons, then the bookmark. The owner chose that the indicator column begins
- * exactly where the card's Hanzi begins (the arrow stays in the card's top-right corner and the
- * bookmark in its bottom corner), so the icons read as the Hanzi's own annotations instead of a
+ * Purpose: the rail is one vertical column — the top-right bookmark, then the source / lesson /
+ * phrase indicator icons. The footer below contains navigation. The owner chose that the indicator column begins
+ * exactly where the card's Hanzi begins (the bookmark stays in the card's top-right corner), so the icons read as the Hanzi's own annotations instead of a
  * block parked above the bookmark. CSS cannot know that offset: the Hanzi sits below a header row
  * and a reading line whose heights change with the record (wrapped pills, multi-reading speakers,
  * two-line headwords), so the offset is measured per card.
@@ -31,8 +30,8 @@ export function useRailHanziTop(ref: RefObject<HTMLElement | null>, deps: Depend
     const measure = () => {
       const hanzi = hanziOf();
       const group = rail.querySelector<HTMLElement>('.catalog-card-indicators');
-      const arrow = rail.querySelector<HTMLElement>('.card-open-arrow');
-      const bookmark = rail.querySelector<HTMLElement>('.card-rail-bookmark');
+      const arrow = rail.querySelector<HTMLElement>('.card-rail-bookmark');
+      const bookmark = card.querySelector<HTMLElement>('.word-card-bottom');
       if (!hanzi || !group || !arrow || !bookmark) { rail.style.removeProperty('--rail-indicator-gap'); return; }
       const railTop = rail.getBoundingClientRect().top;
       const margin = railIndicatorGap({

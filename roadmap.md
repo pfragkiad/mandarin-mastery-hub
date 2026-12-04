@@ -1,3 +1,7 @@
+# Prominent card Details action
+- [x] Move full-card bookmarks to the top right and use a filled Details → footer action; preserve small reference arrows.
+- [x] Replace Recall crowns with yellow brushes; 23 focused tests pass. Browser-verified exact Details navigation, bookmarks and aligned action rows on Characters, Words and Start at wide/narrow sizes without overflow or page errors.
+
 # Detail-card loading placeholder
 - [x] Replace the whole-detail sentence-card sketch with a record-shaped Hanzi, reading, meaning, facts and actions placeholder.
 - [x] Keep sentence/card placeholders unchanged in their own sections, example tabs and Show all lists; 27 focused tests pass and live 家 → 像 navigation showed the new sketch, then settled without page errors.

@@ -245,7 +245,8 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
       lineAction={rowPinyin && record ? <span className="discovery-row-audio"><DiscoveryAudio word={word} entry={entry} slow={preferences.slow} onError={setAudioError}/></span> : undefined}/>
     {/* Top-right navigation arrow: the shared .card-open-arrow ink (styles.css), opening this
         record's details exactly like the library card rail's arrow. */}
-    {record && hanzi ? <Button variant="ghost" size="icon" className="card-open-arrow" title={`Open details for ${hanzi}`} aria-label={`Open details for ${hanzi}`} onClick={openRecord}><ArrowUpRight aria-hidden="true"/></Button> : null}
+    {record && hanzi ? <Button variant="ghost" size="icon" className="card-open-arrow discovery-record-arrow" title={`Open details for ${hanzi}`} aria-label={`Open details for ${hanzi}`} onClick={openRecord}><ArrowUpRight aria-hidden="true"/></Button> : null}
+    {record && hanzi ? <Button variant="ghost" size="icon" className="card-bookmark-action card-rail-bookmark discovery-record-bookmark" title={bookmarkHint(saved.includes(record.id))} aria-label={bookmarkLabel(saved.includes(record.id), hanzi)} aria-pressed={saved.includes(record.id)} onClick={() => toggleSaved(record.id)}><Bookmark aria-hidden="true" className={saved.includes(record.id) ? 'bookmark-saved' : ''}/></Button> : null}
     <DiscoveryRowChevron/>
   </div>
   );

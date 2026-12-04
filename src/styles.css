@@ -2940,8 +2940,8 @@ html[data-display-size='comfortable'] {
 .practice-intro .practice-meaning:has(> .practice-hanzi) > .practice-translation { grid-column: 2; grid-row: 2; align-self: start; margin: 0; }
 html[data-display-size='comfortable'] .practice-intro .practice-meaning:has(> .practice-hanzi) > .practice-hanzi { width: 96px; height: 96px; font-size: 70px; }
 
-/* Practice Expert icon crown: filled and outlined in the theme's gold. */
-.expert-crown { fill: var(--expert-gold); stroke: var(--expert-gold); }
+/* Recall shares Trace's brush silhouette, differentiated only by theme yellow. */
+.recall-brush { color: var(--expert-gold); }
 
 /* Comfortable glyph cards cap the translation at two lines with an ellipsis. The
    card's clipped-content check then sees the overflow and its hover/focus tooltip
@@ -4994,14 +4994,14 @@ html[data-display-size='comfortable'] .word-card[data-card-foot-step] .word-card
 .word-card.has-side-rail > :not(.card-side-rail) { grid-column: 1; }
 .word-card.has-side-rail > .word-card-top { padding-right: 6px; }
 .word-card.has-side-rail > .word-open { padding-right: 6px; }
-.word-card.has-side-rail > .word-card-bottom { margin-right: 6px; }
-.card-side-rail { grid-column: 2; grid-row: 1 / -1; display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 8px; padding: var(--grid-card-edge-gap) 10px var(--grid-card-edge-gap) 0; }
+.word-card.has-side-rail > .word-card-bottom { grid-column: 1 / span 2; }
+.card-side-rail { grid-column: 2; grid-row: 1 / 3; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 8px; padding: var(--grid-card-edge-gap) 10px var(--grid-card-edge-gap) 0; }
 .card-side-rail .catalog-card-indicators { display: flex; flex-direction: column; align-items: center; gap: 8px; margin: var(--rail-indicator-gap, 0px) 0 0; min-height: 0; }
 .card-side-rail .catalog-card-indicators > span { display: grid; place-items: center; width: 22px; height: 18px; flex: none; }
 .card-open-arrow { width: 26px; height: 26px; padding: 0; color: var(--record-arrow-ink); opacity: .9; }
 .card-open-arrow svg { width: 17px; height: 17px; stroke-width: 2.2; }
 .card-open-arrow:hover, .card-open-arrow:focus-visible { color: var(--record-arrow-ink); opacity: 1; background: color-mix(in oklch, var(--record-arrow-ink) 10%, transparent); }
-.card-rail-bookmark { width: 26px; height: 26px; padding: 0; margin-top: auto; color: var(--muted-foreground); }
+.card-rail-bookmark { width: 26px; height: 26px; padding: 0; flex-shrink: 0; color: var(--muted-foreground); }
 .card-rail-bookmark svg { width: 14px; height: 14px; }
 .card-rail-bookmark:hover, .card-rail-bookmark:focus-visible { color: var(--foreground); }
 html[data-display-size='comfortable'] .card-side-rail { padding-right: 14px; gap: 10px; }
@@ -5788,3 +5788,15 @@ html[data-display-size='comfortable'] .tone-sounds-reveal.tone-sounds-reveal { h
 .detail-sheet .stroke-component-groups { margin-top: var(--detail-section-gap); }
 .detail-sheet .stroke-guide > .stroke-guide-strip:last-child { margin-bottom: 0; }
 .detail-sheet .practice-header .practice-pills { display: contents; }
+
+/* Primary navigation on full record cards; small reference-card arrows are unchanged. */
+.word-card-bottom :is(.card-footer-actions, .card-labelled-actions) { width: 100%; flex: 1 1 auto; min-width: 0; flex-wrap: wrap; }
+.word-card-bottom .card-details-action { margin-left: auto; background: var(--primary); color: var(--primary-foreground); border-color: var(--primary); }
+.word-card-bottom .card-details-action:hover { background: color-mix(in oklch, var(--primary) 90%, var(--foreground)); color: var(--primary-foreground); }
+@media (min-width: 701px) {
+  .discovery-card-top > .discovery-record-arrow { display: none; }
+  .discovery-card-top > .discovery-record-bookmark { margin-left: auto; }
+}
+@media (max-width: 700px) {
+  .discovery-card-top > .discovery-record-bookmark { display: none; }
+}
