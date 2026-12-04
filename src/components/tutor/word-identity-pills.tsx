@@ -35,7 +35,13 @@ export function WordIdentityPills({ word, traditional = true }: { word: Word; tr
 export function PhraseStylePill({ word }: { word: Word }) {
   const style = phraseStyle(word.entry);
   if (style === 'Unclassified') return null;
-  return <span className="word-hsk-id phrase-style-pill" title={`${style} style, as recorded with the sentence`}>{style}</span>;
+  return <SentenceStylePill style={style}/>;
+}
+
+/** One recorded style pill for phrase records and individual sentence examples.
+ * Example callers supply their own recorded style, never the parent word's. */
+export function SentenceStylePill({ style, sentence = false }: { style: 'Conversational' | 'Written'; sentence?: boolean }) {
+  return <span className={`word-hsk-id phrase-style-pill${sentence ? ' sentence-style-pill' : ''}`} title={`${style} style, as recorded with the sentence`}>{style}</span>;
 }
 
 /**

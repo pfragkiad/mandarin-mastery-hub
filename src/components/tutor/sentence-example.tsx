@@ -14,6 +14,7 @@ import { useSyllableInventory } from './use-syllable-inventory';
 import { useSentenceWords } from './use-sentence-words';
 import { SourceInfo } from './source-info';
 import { DetailExampleReference } from './detail-example-reference';
+import { SentenceStylePill } from './word-identity-pills';
 
 /**
  * One recorded example sentence: pinyin line with its speaker, the hanzi line
@@ -89,7 +90,7 @@ export function SentenceExample({ sentence, pinyin, translation, note, heading =
     ? <SourceInfo inline className="detail-footnote" label="About this sentence" align="end">{note}</SourceInfo>
     : null;
   const accessories = sourceDetails || noteInfo || identity || heading
-    ? <>{sourceDetails}{noteInfo}{identity}{heading && <span className="sentence-style-pill">{heading}</span>}</>
+    ? <>{sourceDetails}{noteInfo}{identity}{heading && (heading === 'Conversational' || heading === 'Written' ? <SentenceStylePill style={heading} sentence/> : <span className="sentence-style-pill">{heading}</span>)}</>
     : null;
   const pinyinLine = showPinyinLine ? <span className="pinyin sentence-pinyin">
     {pairing ? <span>{pairing.tokens.map((t, i) => <span key={i}>
@@ -99,9 +100,8 @@ export function SentenceExample({ sentence, pinyin, translation, note, heading =
       {t.trailing}
     </span>)}</span> : <span>{pinyin}</span>}
     <ExamplePronunciation request={audioRequest ?? { text: sentence, reading: pinyin ?? null, audio: null }} label={`sentence ${sentence}`}/>
-    {/* Source details, the note's (i), HSK identity and style label are one unit at
-        the line's right edge. Small-card identity/style pills normally live in the
-        ExampleCardMeta header instead; recorded notes and public sources remain here. */}
+    {/* Source details, the note's (i), HSK identity and recorded style stay together
+        at the reading's right edge, including on small phrase cards. */}
     {accessories && <span className="sentence-card-tail">{accessories}</span>}
   </span> : null;
   const glyphs = Array.from(sentence).map((ch, i) => {
@@ -128,8 +128,8 @@ export function SentenceExample({ sentence, pinyin, translation, note, heading =
     <div className="sentence-hanzi-row sentence-example-glyphs"><p className="sentence-hanzi" lang="zh-CN">{glyphs}</p></div>
     <span className="sentence-reading glyph-usage-facts">
       {pinyinLine}
-      {/* With no visible reading, notes/sources still stay in the facts column instead
-          of creating a tall header; identity/style pills are supplied by the card header. */}
+      {/* With no visible reading, keep recorded accessories in the facts column
+          without inventing a pronunciation line or a separate tall header. */}
       {!showPinyinLine && accessories && <span className="sentence-card-tail">{accessories}</span>}
       {translated && <span className="glyph-usage-meaning sentence-meaning"><MeaningText text={translated} sentence/></span>}
     </span>

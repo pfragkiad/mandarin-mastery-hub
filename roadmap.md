@@ -1,3 +1,10 @@
+# Phrase small-card consistency
+- [x] Check shared small-card body, typography and spacing against other example cards.
+- [x] Use the same recorded-style pill component for phrase records and sentence examples; restore sentence case, zero tracking and right-of-reading placement.
+- [x] Audited Written/Conversational, HSK, Radical/Kangxi, Traditional and plain frequency/topic/same-form labels across phrase, idiom, glyph, sound and tone example grids; retained independent semantic colours and unframed labels.
+- [x] Central small-grid pill rules now cover header and nested/reading-line pills with the same typography, padding and zero tracking; quick-card popups retain their intentionally separate scale.
+- [x] Verified Compact/Comfortable, light/dark and 989/390px phrase pills; checked Written, sourced HSK, radical, Traditional and idiom labels in real grids, plus Show all; 39 tests pass and preview build OK.
+
 # Back and X from every Start card
 - [x] Use a shared Start return trail for random glyph, word, phrase, idiom, sound, tone-pair and daily-character Details actions.
 - [x] Both Back and X return to the exact Start entry, including the same random pick and expanded row; Sound Back skips intervening tone changes.

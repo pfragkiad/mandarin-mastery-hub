@@ -2459,9 +2459,9 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
    Inside this accessory group it would drop the (i) below the pinyin and inflate the
    row, so the group's normal flex centring owns its alignment instead. */
 .sentence-pinyin .sentence-card-tail .sentence-source-marker { margin-top: 0; }
-/* Identity/style pills now live in the small-card header. Its remaining (i) source/note
-   marker belongs directly beside the reading and speaker, not alone at the far card edge. */
-.detail-sentence-example .sentence-pinyin .sentence-card-tail { margin-left: 0; }
+/* Notes alone sit beside the speaker; recorded style pills carry their note with
+   them to the reading's right edge, just like other sentence presentations. */
+.detail-sentence-example .sentence-pinyin .sentence-card-tail:not(:has(.sentence-style-pill)) { margin-left: 0; }
 .detail-sheet .sentence-section .glyph-usage-example > .sentence > .sentence-reading > .sentence-pinyin { align-self: stretch; }
 .detail-sheet .sentence-section .glyph-usage-example > .sentence > .sentence-reading {
   flex: 1 1 200px;
@@ -5911,11 +5911,30 @@ html[data-display-size='comfortable'] .detail-sheet { --detail-head-meaning-size
   --small-card-meaning-weight: var(--card-meaning-weight);
   --small-card-meaning-line: var(--card-meaning-line);
 }
+/* Recorded sentence styles use one pill scale wherever their shared component
+   appears: sentence case, no tracking, and the existing neutral theme ink. */
+html:is(:root, [data-display-size='comfortable']) :is(.sentence-style-pill, .word-hsk-id.phrase-style-pill) {
+  font-size: var(--card-pill-size);
+  font-weight: var(--card-pill-weight);
+  line-height: var(--card-pill-line);
+  padding: var(--card-pill-pad-y) var(--card-pill-pad-x);
+  letter-spacing: 0;
+  text-transform: none;
+}
 :is(.detail-sheet, .pinyin-characters) .glyph-parent-card > .example-card-meta :is(.word-hsk-id, .component-reuse-label, .exact-glyph-label, .example-card-topic, .sentence-style-pill),
+:is(.detail-sheet, .pinyin-characters) .glyph-parent-card :is(.word-hsk-id, .sentence-style-pill, .practice-kind),
 html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-page-content) .decomposition-tree .decomposition-facts-row :is(.word-hsk-id, .practice-kind) {
   font-size: var(--small-card-pill-size);
   font-weight: var(--small-card-pill-weight);
   line-height: var(--small-card-pill-line);
+  letter-spacing: 0;
+}
+/* Every actual pill in small grids uses the same dimensions, including nested
+   Radical/Traditional badges and reading-line HSK/style pills. Their semantic
+   colour rules remain independent; plain rank/topic labels stay unframed. */
+:is(.detail-sheet, .pinyin-characters) .glyph-parent-card :is(.word-hsk-id, .sentence-style-pill, .practice-kind) {
+  padding: var(--card-pill-pad-y) var(--card-pill-pad-x);
+  text-transform: none;
 }
 :is(.detail-sheet, .pinyin-characters) .glyph-parent-card .glyph-usage-reference .pinyin,
 html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-page-content) .decomposition-tree .decomposition-facts .pinyin {
