@@ -5918,93 +5918,90 @@ html:is(:root, [data-display-size='comfortable']) :is(.etymology-section .etymol
   font-size: var(--small-card-meaning-size);
 }
 
-/* Big library grid cards: Compact scales to ~88–90% of Comfortable so pinyin stays within
-   1–2px of meaning, pills stay quiet at 11–12px, meanings clamp to 2 lines in Compact,
-   and the radical corner stamp sits cleanly on the tile corner without overlapping the glyph. */
-html :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-card-top :is(.word-level-wrap, .card-top-meta, .component-reuse-label, .usage-strokes, .usage-strokes *, .card-top-pos, .word-level) {
-  font-size: 12px;
-  line-height: 16px;
+/* Central main library grid-card typography and icon scale, aligned with --small-card-*
+   so Compact and Comfortable share one set of rules and differ only through these tokens.
+   Compact scales to ~88–90% of Comfortable so pinyin stays within 1–2px of meaning, pills
+   stay quiet at 11–12px, meanings clamp to 2 lines in Compact, and the radical corner stamp
+   sits cleanly on the tile corner without overlapping the glyph. */
+:root {
+  --grid-card-meta-size: var(--small-card-pill-size);
+  --grid-card-meta-line: var(--small-card-pill-line);
+  --grid-card-pill-size: 11px;
+  --grid-card-pill-weight: var(--small-card-pill-weight);
+  --grid-card-pill-line: 15px;
+  --grid-card-tile-size: 52px;
+  --grid-card-hanzi-size: 32px;
+  --grid-card-mark-size: 14px;
+  --grid-card-pinyin-size: var(--small-card-pinyin-size);
+  --grid-card-pinyin-line: var(--small-card-pinyin-line);
+  --grid-card-meaning-size: 14px;
+  --grid-card-meaning-weight: var(--small-card-meaning-weight);
+  --grid-card-meaning-line: var(--small-card-meaning-line);
+  --grid-card-speaker-size: 15px;
+  --grid-card-rail-icon-size: 16px;
+  --grid-card-action-size: 13px;
+  --grid-card-action-height: 26px;
+  --grid-card-action-icon-size: 16px;
 }
-html :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-card-top :is(.word-hsk-id, .practice-kind) {
-  font-size: 11px;
-  font-weight: 500;
-  line-height: 15px;
+html[data-display-size='comfortable'] {
+  --grid-card-meta-size: 13px;
+  --grid-card-meta-line: 18px;
+  --grid-card-pill-size: var(--small-card-pill-size);
+  --grid-card-pill-line: var(--small-card-pill-line);
+  --grid-card-tile-size: 64px;
+  --grid-card-hanzi-size: 40px;
+  --grid-card-mark-size: 15px;
+  --grid-card-pinyin-size: 15px;
+  --grid-card-meaning-size: 16px;
+  --grid-card-speaker-size: 17px;
+  --grid-card-rail-icon-size: 18px;
+  --grid-card-action-size: 14px;
+  --grid-card-action-height: 32px;
+  --grid-card-action-icon-size: 18px;
 }
-html :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .tile-form {
-  width: 52px;
-  height: 52px;
-  font-size: 32px;
-  --traditional-mark-size: 14px;
+html:is(:root, [data-display-size='comfortable']) :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-card-top :is(.word-level-wrap, .card-top-meta, .component-reuse-label, .usage-strokes, .usage-strokes *, .card-top-pos, .word-level) {
+  font-size: var(--grid-card-meta-size);
+  line-height: var(--grid-card-meta-line);
 }
-html :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-open .pinyin {
-  font-size: 14px;
-  line-height: 1.45;
+html:is(:root, [data-display-size='comfortable']) :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-card-top :is(.word-hsk-id, .practice-kind) {
+  font-size: var(--grid-card-pill-size);
+  font-weight: var(--grid-card-pill-weight);
+  line-height: var(--grid-card-pill-line);
 }
-html :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-open :is(.word-meaning, .catalog-entry-meaning) {
-  font-size: 14px;
-  font-weight: 500;
-  line-height: 1.4;
+html:is(:root, [data-display-size='comfortable']) :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .tile-form {
+  width: var(--grid-card-tile-size);
+  height: var(--grid-card-tile-size);
+  font-size: var(--grid-card-hanzi-size);
+  --traditional-mark-size: var(--grid-card-mark-size);
+}
+html:is(:root, [data-display-size='comfortable']) :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-open .pinyin {
+  font-size: var(--grid-card-pinyin-size);
+  line-height: var(--grid-card-pinyin-line);
+}
+html:is(:root, [data-display-size='comfortable']) :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-open :is(.word-meaning, .catalog-entry-meaning) {
+  font-size: var(--grid-card-meaning-size);
+  font-weight: var(--grid-card-meaning-weight);
+  line-height: var(--grid-card-meaning-line);
   display: -webkit-box;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
   line-clamp: 2;
   overflow: hidden;
 }
-html :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-open .example-listen svg {
-  width: 15px;
-  height: 15px;
+html:is(:root, [data-display-size='comfortable']) :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-open .example-listen svg {
+  width: var(--grid-card-speaker-size);
+  height: var(--grid-card-speaker-size);
 }
-html :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .card-side-rail svg {
-  width: 16px;
-  height: 16px;
+html:is(:root, [data-display-size='comfortable']) :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .card-side-rail svg {
+  width: var(--grid-card-rail-icon-size);
+  height: var(--grid-card-rail-icon-size);
 }
-html :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-card-bottom :is(.card-footer-actions, .card-labelled-actions) :is(a, button) {
-  font-size: 13px;
-  height: 26px;
+html:is(:root, [data-display-size='comfortable']) :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-card-bottom :is(.card-footer-actions, .card-labelled-actions) :is(a, button) {
+  font-size: var(--grid-card-action-size) !important;
+  height: var(--grid-card-action-height);
   padding-block: 0;
 }
-html :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-card-bottom :is(.card-footer-actions, .card-labelled-actions) svg {
-  width: 16px;
-  height: 16px;
-}
-
-html[data-display-size='comfortable'] :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-card-top :is(.word-level-wrap, .card-top-meta, .component-reuse-label, .usage-strokes, .usage-strokes *, .card-top-pos, .word-level) {
-  font-size: 13px;
-  line-height: 18px;
-}
-html[data-display-size='comfortable'] :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-card-top :is(.word-hsk-id, .practice-kind) {
-  font-size: 12px;
-  font-weight: 500;
-  line-height: 16px;
-}
-html[data-display-size='comfortable'] :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .tile-form {
-  width: 64px;
-  height: 64px;
-  font-size: 40px;
-  --traditional-mark-size: 15px;
-}
-html[data-display-size='comfortable'] :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-open .pinyin {
-  font-size: 15px;
-  line-height: 1.45;
-}
-html[data-display-size='comfortable'] :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-open :is(.word-meaning, .catalog-entry-meaning) {
-  font-size: 16px;
-  font-weight: 500;
-  line-height: 1.4;
-}
-html[data-display-size='comfortable'] :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-open .example-listen svg {
-  width: 17px;
-  height: 17px;
-}
-html[data-display-size='comfortable'] :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .card-side-rail svg {
-  width: 18px;
-  height: 18px;
-}
-html[data-display-size='comfortable'] :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-card-bottom :is(.card-footer-actions, .card-labelled-actions) :is(a, button) {
-  font-size: 14px !important;
-  height: 32px;
-}
-html[data-display-size='comfortable'] :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-card-bottom :is(.card-footer-actions, .card-labelled-actions) svg {
-  width: 18px;
-  height: 18px;
+html:is(:root, [data-display-size='comfortable']) :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-card-bottom :is(.card-footer-actions, .card-labelled-actions) svg {
+  width: var(--grid-card-action-icon-size);
+  height: var(--grid-card-action-icon-size);
 }
