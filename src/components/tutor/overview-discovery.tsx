@@ -1,4 +1,4 @@
-import { bookmarkHint, bookmarkLabel, CardDetailsAction } from './record-card-footer';
+import { bookmarkHint, bookmarkLabel, CardDetailsAction, CardPracticeActions } from './record-card-footer';
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate } from '@tanstack/react-router';
 import { CatalogTile } from './characters-page';
@@ -16,7 +16,6 @@ import { MultiReadingSpeakers, isMultiReading } from './reading-speakers';
 import { libraryEntries, filterLibrary, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
 import { audioCandidates, playPronunciation, audioMessage } from '@/lib/audio';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
-import { ExpertPracticeIcon, PracticeIcon } from './practice-icons';
 import { SoundChartLink } from './sound-chart-link';
 import { InlineReadingMeanings, ReadingMeanings } from './reading-meanings';
 import { cardMeaning, cardReadingSplit } from '@/lib/glyph-presentation';
@@ -290,8 +289,7 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
       )}
       {/* Narrow expanded rows share the same actions as full cards, with Details last. */}
       {record && recordLink && hanzi && <div className="daily-hero-actions discovery-tile-actions">
-        <Button asChild variant="outline" size="sm"><Link to="/strokes" search={{ character: hanzi, mode: 'trace' }} title={`Trace ${hanzi}`}><PracticeIcon aria-hidden="true"/>Trace</Link></Button>
-        <Button asChild variant="outline" size="sm"><Link to="/strokes" search={{ character: hanzi, mode: 'recall' }} title={`Recall ${hanzi}`}><ExpertPracticeIcon aria-hidden="true"/>Recall</Link></Button>
+        <CardPracticeActions hanzi={hanzi}/>
         <CardDetailsAction hanzi={hanzi} onDetails={openRecord}/>
       </div>}
       {audioError && <p className="library-note" role="status">{audioError}</p>}

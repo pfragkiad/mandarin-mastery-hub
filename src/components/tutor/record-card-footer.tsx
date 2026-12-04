@@ -99,6 +99,30 @@ export function CardDetailsAction({ hanzi, onDetails, renderLink, className = ''
   return <Button asChild={Boolean(renderLink)} size="sm" className={`card-details-action ${className}`} title={`Open details for ${hanzi}`} aria-label={`Open details for ${hanzi}`} onClick={onDetails}>{renderLink ? renderLink(content) : content}</Button>;
 }
 
+/** One writing action for every card and detail panel. Callers keep exact glyph,
+ * stroke/family/variant destinations and optional return callbacks; the chosen
+ * mode, label, brush, styling and accessible name are owned here. */
+export function CardPracticeAction({ hanzi, mode, practice, onNavigate }: {
+  hanzi: string;
+  mode: 'trace' | 'recall';
+  practice?: PracticeSearch | undefined;
+  onNavigate?: (() => void) | undefined;
+}) {
+  const recall = mode === 'recall';
+  const label = recall ? 'Recall' : 'Trace';
+  const Icon = recall ? ExpertPracticeIcon : PracticeIcon;
+  return <Button asChild variant="outline" size="sm" className={recall ? 'card-expert-action' : 'card-practice-action'}><Link to="/strokes" search={{ ...(practice ?? { character: hanzi }), mode }} title={`${label} ${hanzi}`} aria-label={`${label} ${hanzi}`} onClick={onNavigate}><Icon aria-hidden="true"/>{label}</Link></Button>;
+}
+
+/** Shared adjacent Trace/Recall pair; fragments preserve each caller's action-row layout. */
+export function CardPracticeActions({ hanzi, practice, onNavigate }: {
+  hanzi: string;
+  practice?: PracticeSearch | undefined;
+  onNavigate?: (() => void) | undefined;
+}) {
+  return <><CardPracticeAction hanzi={hanzi} mode="trace" practice={practice} onNavigate={onNavigate}/><CardPracticeAction hanzi={hanzi} mode="recall" practice={practice} onNavigate={onNavigate}/></>;
+}
+
 /** Full record cards share Trace/Recall, optional Web and the primary Details action.
  * onDetails opens the exact existing record; small reference/hint cards keep their own arrows.
  * The caller owns bookmark state, and hides the footer bookmark when a top rail/header owns it. */
@@ -114,10 +138,8 @@ export function RecordCardFooter({ metadata, hanzi, bookmarked, onBookmark, prac
   hideBookmark?: boolean;
   onDetails?: () => void;
 }) {
-  const target = practice ?? { character: hanzi };
   return <div className="word-card-bottom" ref={footerRef}><span>{metadata}</span><div className={comfortable ? 'daily-hero-actions card-labelled-actions' : 'word-actions card-footer-actions'}>
-    <Button asChild variant="outline" size="sm" className="card-practice-action"><Link to="/strokes" search={{ ...target, mode: 'trace' }} title={`Trace ${hanzi}`} aria-label={`Trace ${hanzi}`}><PracticeIcon aria-hidden="true"/>Trace</Link></Button>
-    <Button asChild variant="outline" size="sm" className="card-expert-action"><Link to="/strokes" search={{ ...target, mode: 'recall' }} title={`Recall ${hanzi}`} aria-label={`Recall ${hanzi}`}><ExpertPracticeIcon aria-hidden="true"/>Recall</Link></Button>
+    <CardPracticeActions hanzi={hanzi} practice={practice}/>
     {internetSearch && <WebSearchAction source={internetSearch} hanzi={hanzi}/>}
     {onDetails && <CardDetailsAction hanzi={hanzi} onDetails={onDetails}/>}
   </div>{!hideBookmark && <Button variant="ghost" size="icon" className="card-bookmark-action card-footer-bookmark" title={bookmarkHint(bookmarked)} aria-label={bookmarkLabel(bookmarked, hanzi)} aria-pressed={bookmarked} onClick={onBookmark}><Bookmark className={bookmarked ? 'bookmark-saved' : ''}/></Button>}</div>;
@@ -137,8 +159,7 @@ export function RecordCardFooter({ metadata, hanzi, bookmarked, onBookmark, prac
  */
 export function DetailRecordActions({ practice, hanzi, onNavigate, similar, internetSearch }: { practice: PracticeSearch; hanzi: string; onNavigate?: () => void; similar?: string | undefined; internetSearch?: { name: string; url: string } | undefined }) {
   return <div className="word-detail-actions">
-    <Button asChild variant="outline" size="sm" className="card-practice-action"><Link to="/strokes" search={{ ...practice, mode: 'trace' }} title={`Trace ${hanzi}`} aria-label={`Trace ${hanzi}`} onClick={onNavigate}><PracticeIcon aria-hidden="true"/>Trace</Link></Button>
-    <Button asChild variant="outline" size="sm" className="card-expert-action"><Link to="/strokes" search={{ ...practice, mode: 'recall' }} title={`Recall ${hanzi}`} aria-label={`Recall ${hanzi}`} onClick={onNavigate}><ExpertPracticeIcon aria-hidden="true"/>Recall</Link></Button>
+    <CardPracticeActions hanzi={hanzi} practice={practice} onNavigate={onNavigate}/>
     {similar && <Button asChild variant="outline" size="sm" className="detail-similar-action"><Link to="/finder" search={{ similar }} title={`Hanzi finder · glyphs whose recorded strokes look like ${similar}`} onClick={onNavigate}><PenLine aria-hidden="true"/>Similar glyphs</Link></Button>}
     {internetSearch && <WebSearchAction source={internetSearch} hanzi={hanzi} detail/>}
   </div>;

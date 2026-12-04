@@ -1,9 +1,23 @@
 import { afterEach, expect, it, vi } from 'vitest';
 import { cleanup, render, screen } from '@testing-library/react';
-import { CardSideRail, DetailBookmark, DetailRecordActions, RecordCardFooter } from './record-card-footer';
+import { CardPracticeActions, CardSideRail, DetailBookmark, DetailRecordActions, RecordCardFooter } from './record-card-footer';
 
 vi.mock('@tanstack/react-router', () => ({ Link: ({ to, search, children, ...rest }: { to: string; search: Record<string, unknown>; children: React.ReactNode }) => <a {...rest} href={`${to}?${new URLSearchParams(Object.entries(search).map(([k, v]) => [k, String(v)]))}`}>{children}</a> }));
 afterEach(cleanup);
+
+it('shared writing actions retain the exact family-qualified variant and caller return callback', () => {
+  const leave = vi.fn();
+  render(<CardPracticeActions hanzi="⺮" practice={{ character: '⺮', family: 118, variant: 'v1' }} onNavigate={leave}/>);
+  const trace = screen.getByRole('link', { name: 'Trace ⺮' });
+  const recall = screen.getByRole('link', { name: 'Recall ⺮' });
+  expect(trace.getAttribute('href')).toBe('/strokes?character=%E2%BA%AE&family=118&variant=v1&mode=trace');
+  expect(recall.getAttribute('href')).toBe('/strokes?character=%E2%BA%AE&family=118&variant=v1&mode=recall');
+  trace.addEventListener('click', event => event.preventDefault());
+  recall.addEventListener('click', event => event.preventDefault());
+  trace.click();
+  recall.click();
+  expect(leave).toHaveBeenCalledTimes(2);
+});
 
 it('the card practice brush opens Practice in Trace', () => {
   render(<RecordCardFooter metadata="" hanzi="好" bookmarked={false} onBookmark={vi.fn()}/>);
@@ -12,6 +26,11 @@ it('the card practice brush opens Practice in Trace', () => {
 it('the Expert action still opens Practice in Recall', () => {
   render(<RecordCardFooter metadata="" hanzi="好" bookmarked={false} onBookmark={vi.fn()}/>);
   expect(screen.getByRole('link', { name: 'Recall 好' }).getAttribute('href')).toBe('/strokes?character=%E5%A5%BD&mode=recall');
+});
+it('shared writing actions retain an exact stroke target rather than substituting a character', () => {
+  render(<CardPracticeActions hanzi="㇐" practice={{ stroke: '㇐' }}/>);
+  expect(screen.getByRole('link', { name: 'Trace ㇐' }).getAttribute('href')).toBe('/strokes?stroke=%E3%87%90&mode=trace');
+  expect(screen.getByRole('link', { name: 'Recall ㇐' }).getAttribute('href')).toBe('/strokes?stroke=%E3%87%90&mode=recall');
 });
 it('full cards open their exact detail through the primary action and keep practice destinations', () => {
   const open = vi.fn();

@@ -1,3 +1,8 @@
+# Shared Trace and Recall components
+- [x] Every writing-navigation Trace/Recall action uses CardPracticeAction/CardPracticeActions, including daily character, expanded Start rows, library cards and detail panels.
+- [x] Preserve exact stroke/family/variant destinations, callbacks, mode tabs and existing layouts; record the shared-component requirement in project memory.
+- [x] All 44 focused tests pass; browser-verified daily Trace/Recall and random-card Recall in Compact/Comfortable at 989/390px, plus character-detail Trace and vocabulary-detail Recall; no page errors and preview build OK.
+
 # Random Tone pairs card
 - [x] Add a Start card showing a random recorded dictionary-tone pair and exact representative vocabulary word with its own whole-word recording.
 - [x] Reuse WordCard, shared Details/bookmarks/shuffle and single-open narrow rows; preserve exact pair/example navigation and fail closed on stale word/recording attachments.
