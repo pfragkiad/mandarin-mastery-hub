@@ -4589,10 +4589,11 @@ html[data-display-size='comfortable'] .lesson-hints-toggle.is-toolbar strong { f
 /* Hint records fit their own content in a top-aligned single column. Unlike the
    multi-column detail grids, a short hint must not inherit a longer sibling's height. */
 .lesson-hint-records { display: grid; grid-template-columns: minmax(0, 1fr); grid-auto-rows: auto; align-items: start; gap: 12px; }
-.lesson-hint-close { position: absolute; top: 8px; right: 8px; width: 26px; height: 26px; display: grid; place-items: center; border-radius: 999px; border: 0; background: transparent; color: var(--muted-foreground); cursor: pointer; }
+.lesson-hint-close { position: absolute; top: 8px; right: 8px; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 999px; border: 0; background: transparent; color: var(--muted-foreground); cursor: pointer; }
+.lesson-hint-close svg { width: 18px; height: 18px; }
 .lesson-hint-close:hover, .lesson-hint-close:focus-visible { color: var(--foreground); background: color-mix(in oklch, var(--primary) 10%, transparent); outline: none; }
-.lesson-hint-head { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 14px; align-items: start; padding-right: 22px; }
-.lesson-hint-glyph { width: 68px; height: 68px; display: grid; place-items: center; font-family: var(--font-hanzi); font-size: 46px; line-height: 1; border: 1px solid var(--border); border-radius: var(--form-radius); background: var(--card); }
+.lesson-hint-head { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 14px; align-items: center; padding-right: 28px; }
+.lesson-hint-glyph { width: 64px; height: 64px; display: grid; place-items: center; font-family: var(--font-hanzi); font-size: 36px; line-height: 1; border: 1px solid var(--border); border-radius: var(--form-radius); background: var(--card); }
 /* Popup glyph and row hanzi wear their record's identity ink (record-ink.ts): gold radicals,
    green characters, foreground components, purple traditional — linked or not (a row for the
    card you are on keeps its colour, it just isn't a link). */
@@ -4600,15 +4601,16 @@ html[data-display-size='comfortable'] .lesson-hints-toggle.is-toolbar strong { f
 .lesson-hint-word-hanzi:is(.card-ink-radical, .card-ink-character, .card-ink-component, .card-ink-substitute, .is-traditional) { color: var(--card-ink); }
 .lesson-hint-reading { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
 .lesson-hint-pills { display: flex; flex-wrap: wrap; gap: 4px; }
-.lesson-hint-pill { font-size: var(--hint-text-size); line-height: 18px; padding: 0 7px; border-radius: 999px; border: 1px solid var(--border); color: var(--muted-foreground); white-space: nowrap; }
+.lesson-hint-pill { font-size: 11px; font-weight: 500; line-height: 16px; padding: 0 7px; border-radius: 999px; border: 1px solid var(--border); color: var(--muted-foreground); white-space: nowrap; }
 .lesson-hint-pill.is-traditional { color: var(--traditional); border-color: color-mix(in oklab, var(--traditional) 40%, transparent); }
 .lesson-hint-pill.is-radical { color: var(--hsk-id); border-color: color-mix(in oklab, var(--hsk-id) 40%, transparent); }
 .lesson-hint-pinyin { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0 2px; white-space: nowrap; }
-.lesson-hint-pinyin .pinyin { font-size: var(--hint-text-size); }
-.lesson-hint-pinyin .example-listen { width: 28px; height: 28px; }
+.lesson-hint-card .lesson-hint-head .lesson-hint-pinyin .pinyin { font-size: 17px; line-height: 1.3; }
+.lesson-hint-pinyin .example-listen { width: 30px; height: 30px; }
+.lesson-hint-pinyin .example-listen svg { width: 18px; height: 18px; }
 .lesson-hint-meaning { font-size: var(--hint-text-size); line-height: var(--hint-text-line); margin: 0; overflow-wrap: anywhere; }
 .lesson-hint-meaning.is-absent { color: var(--muted-foreground); }
-.lesson-hint-facts { font-size: var(--hint-text-size); color: var(--muted-foreground); margin: 0; }
+.lesson-hint-facts { font-size: 12px; color: var(--muted-foreground); margin: 0; }
 .lesson-hint-word { position: relative; display: flex; flex-direction: column; align-items: stretch; gap: 2px; height: auto; padding: 10px 32px 10px 12px; border: 1px solid transparent; border-radius: var(--control-radius); background: var(--secondary); color: var(--foreground); cursor: pointer; text-align: left; text-decoration: none; transition: border-color .12s ease; }
 .lesson-hint-word:is(:hover, :focus-visible) { border-color: var(--glyph-hint-ink); outline: none; }
 /* Each small card is one navigation target: an invisible link laid under the whole card,
@@ -4628,16 +4630,14 @@ html[data-display-size='comfortable'] .lesson-hints-toggle.is-toolbar strong { f
    These rules sit after `.lesson-hint-word > :not(.lesson-hint-word-target)` (same
    specificity) so the arrow's absolute placement wins over that rule's `position: relative`. */
 .lesson-hint-word > .lesson-hint-word-arrow { position: absolute; top: 50%; transform: translateY(-50%); right: 6px; width: 22px; height: 22px; opacity: .5; }
-.lesson-hint-word > .lesson-hint-word-arrow svg { width: 13px; height: 13px; }
+.lesson-hint-word > .lesson-hint-word-arrow svg { width: 16px; height: 16px; }
 .lesson-hint-word:is(:hover, :focus-visible) > .lesson-hint-word-arrow,
 .lesson-hint-word:has(.lesson-hint-word-target:focus-visible) > .lesson-hint-word-arrow { opacity: 1; }
 html[data-display-size='comfortable'] .lesson-hint-word { padding-right: 38px; }
 html[data-display-size='comfortable'] .lesson-hint-word > .lesson-hint-word-arrow { right: 8px; width: 26px; height: 26px; }
-html[data-display-size='comfortable'] .lesson-hint-word > .lesson-hint-word-arrow svg { width: 15px; height: 15px; }
-.lesson-hint-word-label { display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: var(--hint-text-size); color: var(--muted-foreground); }
-/* The rank / HSK tag on a label row is text like every other line here, so it wears the
-   card's single size instead of the library cards' smaller head-pill token. */
-.lesson-hint-word-label :is(.word-hsk-id, .component-reuse-label) { font-size: var(--hint-text-size); line-height: var(--hint-text-line); letter-spacing: 0; padding: 0 7px; }
+html[data-display-size='comfortable'] .lesson-hint-word > .lesson-hint-word-arrow svg { width: 16px; height: 16px; }
+.lesson-hint-word-label { display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 12px; color: var(--muted-foreground); }
+.lesson-hint-word-label :is(.word-hsk-id, .component-reuse-label) { font-size: 11px; font-weight: 500; line-height: 16px; letter-spacing: 0; padding: 0 6px; }
 .lesson-hint-word-row { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: start; gap: 8px; }
 .lesson-hint-word-facts { display: flex; align-items: center; flex-wrap: wrap; gap: 2px 8px; min-width: 0; }
 .lesson-hint-word-pronunciation { display: inline-flex; align-items: center; flex-wrap: wrap; min-width: 0; }
@@ -4663,12 +4663,13 @@ html[data-display-size='comfortable'] .lesson-hint-word > .lesson-hint-word-arro
 .lesson-hint-word[data-meaning-below] .lesson-hint-word-meaning { grid-area: meaning; }
 .lesson-hint-word-link { align-items: baseline; gap: 8px; border-radius: var(--control-radius); }
 .lesson-hint-word-link svg { align-self: center; }
-.lesson-hint-word-hanzi { font-family: var(--font-hanzi); font-size: 22px; line-height: 1.2; border-radius: var(--control-radius); padding: 0 2px; }
-.lesson-hint-word-link .pinyin, .lesson-hint-word-row .pinyin { font-size: var(--hint-text-size); }
+.lesson-hint-word-hanzi { font-family: var(--font-hanzi); font-size: 20px; line-height: 1.2; border-radius: var(--control-radius); padding: 0 2px; }
+.lesson-hint-word-link .pinyin, .lesson-hint-word-row .pinyin { font-size: 13px; }
 /* Self-entry: the popup sits on this very card, so the row shows for completeness but is not a link. */
 .lesson-hint-word-link.is-current { color: inherit; cursor: default; }
 .lesson-hint-word-row .example-listen { width: 28px; height: 28px; }
-.lesson-hint-word-meaning { min-width: 0; font-size: var(--hint-text-size); line-height: var(--hint-text-line); overflow-wrap: anywhere; }
+.lesson-hint-word-row .example-listen svg { width: 15px; height: 15px; }
+.lesson-hint-word-meaning { min-width: 0; font-size: 13px; font-weight: 400; line-height: var(--hint-text-line); overflow-wrap: anywhere; }
 .lesson-hint-open { align-self: flex-end; display: inline-flex; align-items: center; gap: 4px; font-size: var(--hint-text-size); font-weight: 600; color: var(--primary); text-decoration: none; padding: 4px 10px; border-radius: 999px; transition: background .12s ease; }
 .lesson-hint-open:hover, .lesson-hint-open:focus-visible { background: color-mix(in oklch, var(--primary) 12%, transparent); outline: none; }
 .lesson-term { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; min-width: 0; }
@@ -5828,4 +5829,130 @@ html[data-display-size='comfortable'] .tone-sounds-reveal.tone-sounds-reveal { h
 }
 @media (max-width: 700px) {
   .discovery-card-top > .discovery-record-bookmark { display: none; }
+}
+
+/* Small detail-grid cards ("In a …"): clear step between 12px metadata, 14px pinyin,
+   and 15px medium-weight meaning, with 28px hanzi tiles stepping down for 3–4+ char words. */
+:is(.detail-sheet, .pinyin-characters) .glyph-parent-card > .example-card-meta :is(.word-hsk-id, .component-reuse-label, .exact-glyph-label, .example-card-topic) {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+}
+:is(.detail-sheet, .pinyin-characters) .glyph-parent-card .glyph-usage-reference .pinyin {
+  font-size: 14px;
+  line-height: 1.45;
+}
+:is(.detail-sheet, .pinyin-characters) .glyph-parent-card .glyph-usage-reference .glyph-usage-meaning {
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+:is(.detail-sheet, .pinyin-characters) .glyph-parent-card .glyph-usage-reference :is(.example-listen, .decomposition-listen) svg {
+  width: 16px;
+  height: 16px;
+}
+:is(.detail-sheet, .pinyin-characters) .glyph-parent-card .example-card-meta > .small-card-target svg {
+  width: 16px;
+  height: 16px;
+}
+html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .pinyin-characters) .glyph-parent-card .decomposition-glyph strong,
+html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .pinyin-characters) .glyph-parent-card .pinyin-character-glyph strong {
+  font-size: 28px;
+}
+html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .pinyin-characters) .glyph-parent-card .word-example-glyphs:has(> :nth-child(3)) .decomposition-glyph strong {
+  font-size: 24px;
+}
+html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .pinyin-characters) .glyph-parent-card .word-example-glyphs:has(> :nth-child(4)) .decomposition-glyph strong {
+  font-size: 20px;
+}
+
+/* Big library grid cards: Compact scales to ~88–90% of Comfortable so pinyin stays within
+   1–2px of meaning, pills stay quiet at 11–12px, meanings clamp to 2 lines in Compact,
+   and the radical corner stamp sits cleanly on the tile corner without overlapping the glyph. */
+html :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-card-top :is(.word-level-wrap, .card-top-meta, .component-reuse-label, .usage-strokes, .usage-strokes *, .card-top-pos, .word-level) {
+  font-size: 12px;
+  line-height: 16px;
+}
+html :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-card-top :is(.word-hsk-id, .practice-kind) {
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 15px;
+}
+html :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .tile-form {
+  width: 52px;
+  height: 52px;
+  font-size: 32px;
+  --traditional-mark-size: 14px;
+}
+html :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-open .pinyin {
+  font-size: 14px;
+  line-height: 1.45;
+}
+html :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-open :is(.word-meaning, .catalog-entry-meaning) {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+}
+html :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-open .example-listen svg {
+  width: 15px;
+  height: 15px;
+}
+html :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .card-side-rail svg {
+  width: 16px;
+  height: 16px;
+}
+html :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-card-bottom :is(.card-footer-actions, .card-labelled-actions) :is(a, button) {
+  font-size: 13px;
+  height: 26px;
+  padding-block: 0;
+}
+html :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-card-bottom :is(.card-footer-actions, .card-labelled-actions) svg {
+  width: 16px;
+  height: 16px;
+}
+
+html[data-display-size='comfortable'] :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-card-top :is(.word-level-wrap, .card-top-meta, .component-reuse-label, .usage-strokes, .usage-strokes *, .card-top-pos, .word-level) {
+  font-size: 13px;
+  line-height: 18px;
+}
+html[data-display-size='comfortable'] :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-card-top :is(.word-hsk-id, .practice-kind) {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+}
+html[data-display-size='comfortable'] :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .tile-form {
+  width: 64px;
+  height: 64px;
+  font-size: 40px;
+  --traditional-mark-size: 15px;
+}
+html[data-display-size='comfortable'] :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-open .pinyin {
+  font-size: 15px;
+  line-height: 1.45;
+}
+html[data-display-size='comfortable'] :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-open :is(.word-meaning, .catalog-entry-meaning) {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+html[data-display-size='comfortable'] :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-open .example-listen svg {
+  width: 17px;
+  height: 17px;
+}
+html[data-display-size='comfortable'] :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .card-side-rail svg {
+  width: 18px;
+  height: 18px;
+}
+html[data-display-size='comfortable'] :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-card-bottom :is(.card-footer-actions, .card-labelled-actions) :is(a, button) {
+  font-size: 14px !important;
+  height: 32px;
+}
+html[data-display-size='comfortable'] :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-card-bottom :is(.card-footer-actions, .card-labelled-actions) svg {
+  width: 18px;
+  height: 18px;
 }
