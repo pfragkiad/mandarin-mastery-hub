@@ -16,6 +16,7 @@ import { MultiReadingSpeakers, isMultiReading } from './reading-speakers';
 import { ReadingMeanings } from './reading-meanings';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { SoundChartLink } from './sound-chart-link';
+import { bookmarkHint, bookmarkLabel } from './record-card-footer';
 
 function cssColorToHex(value: string) {
   const ctx = document.createElement('canvas').getContext('2d');
@@ -84,7 +85,7 @@ export function useDailyCharacter() {
 }
 
 export function DailyCharacterHero({ children }: { children?: React.ReactNode }) {
-  const { preferences } = useWorkspace();
+  const { preferences, saved, toggleSaved } = useWorkspace();
   const { now, entry } = useDailyCharacter();
   const hello = greeting(now?.getHours() ?? 9);
   const component = entry?.decomposition?.root.children?.find(child => child.glyph && child.glyph !== entry.hanzi)?.glyph;
@@ -105,7 +106,10 @@ export function DailyCharacterHero({ children }: { children?: React.ReactNode })
     </div>
     <div className="daily-hero-card">
       {component && <span className="daily-hero-ghost" aria-hidden="true" lang="zh-CN">{component}</span>}
-      <div className="eyebrow daily-hero-label">CHARACTER OF THE DAY</div>
+      <div className="eyebrow daily-hero-label"><span>CHARACTER OF THE DAY</span>
+        {/* Use the exact Characters record ID and shared session bookmark, never the glyph text. */}
+        {entry && <Button variant="ghost" size="icon" className="card-bookmark-action card-rail-bookmark" title={bookmarkHint(saved.includes(entry.id))} aria-label={bookmarkLabel(saved.includes(entry.id), entry.hanzi)} aria-pressed={saved.includes(entry.id)} onClick={() => toggleSaved(entry.id)}><Bookmark aria-hidden="true" className={saved.includes(entry.id) ? 'bookmark-saved' : ''}/></Button>}
+      </div>
       {entry ? <>
         <DailyPinyin entry={entry} slow={preferences.slow} showPinyin={preferences.pinyin} chartLinks={preferences.soundChartLinks !== false}/>
         <StrokeReveal hanzi={entry.hanzi}/>
