@@ -5921,6 +5921,18 @@ html:is(:root, [data-display-size='comfortable']) :is(.sentence-style-pill, .wor
   letter-spacing: 0;
   text-transform: none;
 }
+/* Detail-card header identity pills (Radical #N, Character/Component, Idiom, Traditional,
+   HSK, tone labels) take the app's one shared pill role instead of the legacy 8px card-top
+   size, so the heading's top-right group reads at the same scale as the small detail cards
+   and the facts row beside it. Written with a display-size :is() and placed below the older
+   comfortable overrides so one rule covers both densities. Colours stay per pill. */
+html:is(:root, [data-display-size='comfortable']) .catalog-detail-pills :is(.word-hsk-id, .word-hsk-id.traditional-pill, .practice-kind, .kangxi-identity-badge) {
+  font-size: var(--card-pill-size);
+  font-weight: var(--card-pill-weight);
+  line-height: var(--card-pill-line);
+  letter-spacing: 0;
+  padding: var(--card-pill-pad-y) var(--card-pill-pad-x);
+}
 :is(.detail-sheet, .pinyin-characters) .glyph-parent-card > .example-card-meta :is(.word-hsk-id, .component-reuse-label, .exact-glyph-label, .example-card-topic, .sentence-style-pill),
 :is(.detail-sheet, .pinyin-characters) .glyph-parent-card :is(.word-hsk-id, .sentence-style-pill, .practice-kind),
 html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-page-content) .decomposition-tree .decomposition-facts-row :is(.word-hsk-id, .practice-kind) {

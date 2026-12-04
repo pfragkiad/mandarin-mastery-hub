@@ -1,3 +1,8 @@
+# Detail-card header pill size
+- [x] Make the detail card's top-right identity pills larger using an existing style: the shared `--card-pill-*` role (12px/500, 16px line, shared padding, zero tracking) instead of the legacy 8px card-top size.
+- [x] Cover every header pill kind (Radical #N, Character/Component, Traditional, HSK level, Idiom, Kangxi badge) in both densities; keep each pill's own colour and the Practice row's separate size.
+- [x] Verified Radical, Character and Word details in Compact/Comfortable at 989/390px: pills readable, no overlap or overflow; 34 related tests pass, preview build OK.
+
 # Phrase small-card consistency
 - [x] Check shared small-card body, typography and spacing against other example cards.
 - [x] Use the same recorded-style pill component for phrase records and sentence examples; restore sentence case, zero tracking and right-of-reading placement.
