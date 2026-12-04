@@ -5886,6 +5886,13 @@ html:is(:root, [data-display-size='comfortable']) .catalog-detail .catalog-facts
   line-height: var(--small-card-pill-line);
   letter-spacing: 0;
 }
+/* Etymology body text (Howell's note and the Shuowen English translation) reads at the same
+   size as the small-card translation, so the central token above controls it too. The
+   Classical Chinese quote keeps its larger hanzi display size, and labels, notes and pills
+   keep their own smaller sizes. */
+html:is(:root, [data-display-size='comfortable']) :is(.etymology-section .etymology-text:not(.etymology-classical), .etymology-section .howell) {
+  font-size: var(--small-card-meaning-size);
+}
 
 /* Big library grid cards: Compact scales to ~88–90% of Comfortable so pinyin stays within
    1–2px of meaning, pills stay quiet at 11–12px, meanings clamp to 2 lines in Compact,

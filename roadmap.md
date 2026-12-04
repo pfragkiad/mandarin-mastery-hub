@@ -1,3 +1,7 @@
+# Etymology body text size
+- [x] Read etymology main texts (Howell's note, Shuowen English) at the small grid cards' translation size from the central token; keep the Classical Chinese quote larger.
+- [x] Browser-verified 长: Howell body and Shuowen English 15px (same as card meanings), Classical Chinese 18px, labels/pills/notes unchanged; no clipping, build OK.
+
 # Small-card click affordance
 - [x] Give non-hint small grid cards with a full-area link the quick cards' white hover/focus border, with no second ring.
 - [x] Browser-verified 加: plain and exact-glyph cards turn oklch(1 0 0 / 0.8) on hover and keyboard focus, the identity ring returns on pointer-out, card size unchanged; 18 focused tests pass, build OK.
