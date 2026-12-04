@@ -24,8 +24,9 @@ vi.mock('./workspace', () => ({
 
 afterEach(cleanup);
 
-// Taken verbatim from the HSK 6 handoff's conversational example note.
-const NOTE = 'Individually written sense-specific sentence, not a generic POS template; pinyin is mechanically assisted and requires review.';
+// Genuine learner-facing usage note (editorial/developer notes are filtered out by learnerNote).
+const NOTE = '爱 expresses strong affection here; 家 can refer both to the home and to one’s family.';
+const EDITORIAL_NOTE = 'Revised to exemplify the headword naturally using vocabulary from HSK 3.0 Levels 1–2.';
 
 function renderSentence(props: { sentence: string; pinyin?: string; translation?: string; note?: string | null }) {
   return render(<SentenceExample heading="Conversational" onNavigate={() => {}} {...props}/>).container;
@@ -73,6 +74,15 @@ describe('Recorded sentence notes collapse behind the card (i)', () => {
     });
     expect(container.querySelector('.source-info-trigger')).toBeNull();
     expect(container.querySelector('.sentence-note')).toBeNull();
+  });
+
+  it('adds no (i) when the note is a developer or editorial process note', () => {
+    const container = renderSentence({
+      sentence: '我去年去了两次电影院。', pinyin: 'wǒ qùnián qù le liǎng cì diànyǐngyuàn.',
+      translation: 'I went to the cinema twice last year.', note: EDITORIAL_NOTE,
+    });
+    expect(container.querySelector('.source-info-trigger')).toBeNull();
+    expect(container.textContent).not.toContain(EDITORIAL_NOTE);
   });
 
   it('keeps a Traditional example source marker on the pinyin line without an empty header row', () => {

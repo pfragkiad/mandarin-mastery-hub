@@ -42,6 +42,7 @@ import { useCardFooterFit } from './use-card-footer-fit';
 import { usePhrasePairing } from './phrase-pairing';
 import { examplePinyin, orderExamples, phraseStyle } from '@/lib/data-contract';
 import { toSentenceWord } from './use-sentence-words';
+import { learnerNote } from '@/lib/learner-note';
 
 /**
  * Detail heading glyphs of a multi-character word or phrase.
@@ -140,7 +141,7 @@ export function WordDetailContent({ word, onNavigate }: { word: Word; onNavigate
       {showType && <div><dt>Part of speech</dt><dd className="catalog-record-value">{word.type}</dd></div>}
       {topics.length > 0 && <div><dt>{topics.length > 1 ? 'Topics' : 'Topic'}</dt><dd className="catalog-record-value">{topics.join(' · ')}</dd></div>}
     </dl>}
-    {word.entry?.studyMetadata?.posNote && <p className="library-note">{word.entry.studyMetadata.posNote}</p>}
+    {learnerNote(word.entry?.studyMetadata?.posNote) && <p className="library-note">{learnerNote(word.entry?.studyMetadata?.posNote)}</p>}
     {/* Words always offer the phrase tab, even with no recorded
         example; a phrase is itself a sentence, so it shows the section only when one is recorded. */}
     <ExampleTabs key={word.id}>

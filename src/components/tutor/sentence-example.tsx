@@ -15,6 +15,7 @@ import { useSentenceWords } from './use-sentence-words';
 import { SourceInfo } from './source-info';
 import { DetailExampleReference } from './detail-example-reference';
 import { SentenceStylePill } from './word-identity-pills';
+import { learnerNote } from '@/lib/learner-note';
 
 /**
  * One recorded example sentence: pinyin line with its speaker, the hanzi line
@@ -83,11 +84,11 @@ export function SentenceExample({ sentence, pinyin, translation, note, heading =
   // The pinyin line exists only when the reader shows pinyin and the record has one.
   const showPinyinLine = Boolean(preferences.pinyin && pinyin);
 
-  // The source's editorial note stays verbatim (never generated, never trimmed), but it
-  // collapses behind the shared (i) trigger in the card's header row — the same treatment
-  // sentence sources and spelling notes use — so the card body shows only the sentence.
-  const noteInfo = note
-    ? <SourceInfo inline className="detail-footnote" label="About this sentence" align="end">{note}</SourceInfo>
+  // Show only learner-facing usage notes behind the shared (i) trigger; developer and
+  // editorial process notes are suppressed so they never clutter the card.
+  const visibleNote = learnerNote(note);
+  const noteInfo = visibleNote
+    ? <SourceInfo inline className="detail-footnote" label="About this sentence" align="end">{visibleNote}</SourceInfo>
     : null;
   const accessories = sourceDetails || noteInfo || identity || heading
     ? <>{sourceDetails}{noteInfo}{identity}{heading && (heading === 'Conversational' || heading === 'Written' ? <SentenceStylePill style={heading} sentence/> : <span className="sentence-style-pill">{heading}</span>)}</>
