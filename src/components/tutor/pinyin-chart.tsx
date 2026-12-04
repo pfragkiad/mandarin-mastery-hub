@@ -102,7 +102,7 @@ let chartMounts = 0;
 let leftForCharacter = false;
 // A Back step is identified by its history entry (historyEntry), not just its URL.
 
-export function PinyinChart({ data, player, filters, selected, tone, slow, onSlow, onSelect, onTone, onFilters }: {
+export function PinyinChart({ data, player, filters, selected, tone: requestedTone, slow, onSlow, onSelect, onTone, onFilters }: {
   data: PinyinData; player: PinyinPlayer; filters: ChartFilters; selected?: string | undefined; tone: Tone | null; slow: boolean;
   onSlow: (slow: boolean) => void; onSelect: (base: string | undefined, tone?: Tone) => void; onTone: (tone: Tone | undefined) => void;
   /** `pick`: the sound the applied search names outright (see directSoundMatch), selected in the same history step. */
@@ -113,10 +113,10 @@ export function PinyinChart({ data, player, filters, selected, tone, slow, onSlo
   const groups = useMemo(() => INITIAL_GROUPS.map(group => ({ ...group, items: visible.filter(s => group.initials.includes(s.initial)) })).filter(g => g.items.length), [visible]);
   const active = Boolean(filters.q || filters.initial || filters.final);
   const syllable = selected ? findSyllable(data, selected) : undefined;
-  // The URL tone is the one the learner last chose, or null when none is chosen yet.
-  // Picking a syllable on the grid never chooses (or plays) a tone for them, so the
-  // player opens with no tone highlighted until one is clicked or keyed (1–4).
-  // Choosing a tone plays it only when it has a recording (the neutral tone never does).
+  // Resolve the default synchronously from the recorded inventory, never through a
+  // post-render effect: exact-tone links must show their associated tone on the
+  // very first card render. Selecting a default does not start audio or add history.
+  const tone = requestedTone ?? ALL_TONES.find(t => syllable?.tones.includes(t)) ?? null;
   const chooseTone = (t: Tone) => { onTone(t); if (syllable && hasRecording(data, syllable.base, t)) void player.play(sound(syllable.base, t)); };
 
   // Drop the card's Back step once history is back at it (card Back or browser Back).
@@ -302,7 +302,7 @@ export function PinyinPlayerPanel({ data, player, syllable, tone, slow, onSlow, 
   // With no tone chosen, the title is the bare syllable, "You" totals every recorded
   // tone, and sound-alikes are any syllable with at least one of those tones recorded.
   // While Play all runs, the tone being heard is the selected one; when the
-  // sequence ends nothing stays selected (Play all clears the chosen tone first).
+  // sequence ends the URL tone (or the first available default) is selected again.
   const sequenceTone = player.sequencing ? recorded.find(t => player.playing === soundId(syllable.base, t)) ?? null : null;
   // The chosen tone may be the unrecorded neutral tone: it is selectable to show its characters.
   const chosen = tone !== null && syllable.tones.includes(tone) ? tone : null;

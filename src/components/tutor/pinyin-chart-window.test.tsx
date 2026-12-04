@@ -12,7 +12,7 @@ import { PinyinChart } from './pinyin-chart';
 import { PinyinSoundSheet } from './pinyin-sound-sheet';
 import { backTrailSteps } from './detail-sheet';
 import { soundTrail } from '@/lib/detail-trail';
-import type { PinyinData } from '@/lib/pinyin-guide';
+import type { PinyinData, Tone } from '@/lib/pinyin-guide';
 
 vi.mock('@tanstack/react-router', () => ({
   Link: ({ children }: { children?: ReactNode }) => <a>{children}</a>,
@@ -48,26 +48,47 @@ afterAll(() => {
 const data: PinyinData = {
   syllables: [
     { base: 'ba', initial: 'b', final: 'a', tones: [1, 2, 3, 4], note: null },
-    { base: 'pa', initial: 'p', final: 'a', tones: [1, 2, 3, 4], note: null },
+    { base: 'pa', initial: 'p', final: 'a', tones: [2, 3, 4], note: null },
   ],
   recordings: {
     ba1: { url: 'https://cdn/ba1.mp3', ms: 400 },
     ba2: { url: 'https://cdn/ba2.mp3', ms: 400 },
-    pa1: { url: 'https://cdn/pa1.mp3', ms: 400 },
+    pa2: { url: 'https://cdn/pa2.mp3', ms: 400 },
   },
   inventorySource: { name: 'test inventory', url: 'https://example.invalid', license: 'test' },
   audioSource: { name: 'test audio', url: 'https://example.invalid', license: 'test' },
 };
 
-function Harness() {
+function Harness({ selected = 'ba', tone = 1, onTone = () => {} }: { selected?: string; tone?: Tone | null; onTone?: (tone: Tone | undefined) => void } = {}) {
   const player = usePinyinPlayer(data, false);
   return <PinyinChart data={data} player={player} filters={{ q: '', initial: '', final: '' }}
-    selected="ba" tone={1} slow={false} onSlow={() => {}} onSelect={() => {}} onTone={() => {}} onFilters={() => {}} />;
+    selected={selected} tone={tone} slow={false} onSlow={() => {}} onSelect={() => {}} onTone={onTone} onFilters={() => {}} />;
 }
 
 afterEach(() => { cleanup(); vi.clearAllMocks(); localStorage.clear(); soundTrail.clear(); });
 
 describe('Sound chart selected-syllable window', () => {
+  it('defaults to tone 1 when it is available without changing history or playing audio', () => {
+    const onTone = vi.fn();
+    render(<Harness tone={null} onTone={onTone} />);
+    expect(screen.getByRole('button', { name: '1st tone: bā' })).toHaveAttribute('aria-pressed', 'true');
+    expect(document.querySelector('.pinyin-tone-button.is-playing')).toBeNull();
+    expect(onTone).not.toHaveBeenCalled();
+  });
+
+  it('skips unavailable tone 1 and selects the first available tone 2', () => {
+    render(<Harness selected="pa" tone={null} />);
+    expect(screen.getByRole('button', { name: '2nd tone: pá' })).toHaveAttribute('aria-pressed', 'true');
+  });
+
+  it('opens an associated tone 2 directly, never selecting tone 1 first', () => {
+    const onTone = vi.fn();
+    render(<Harness tone={2} onTone={onTone} />);
+    expect(screen.getByRole('button', { name: '2nd tone: bá' })).toHaveAttribute('aria-pressed', 'true');
+    expect(screen.getByRole('button', { name: '1st tone: bā' })).toHaveAttribute('aria-pressed', 'false');
+    expect(onTone).not.toHaveBeenCalled();
+  });
+
   it('preserves the sound return when a portaled Hanzi hint opens a record, but not a new tab', () => {
     const leave = vi.fn();
     render(<PinyinSoundSheet open title="ping" position={-1} total={0} onBack={() => {}} onClose={() => {}} onClosed={() => {}} onLeave={leave}>
