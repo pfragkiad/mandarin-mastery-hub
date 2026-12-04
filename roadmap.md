@@ -1,3 +1,6 @@
+# Detail loading badges
+- [x] Keep radical and Traditional stamps beneath the shared loading cover without changing mounted state or dimensions; linked-card navigation restores correctly on wide/narrow screens, with 24 focused tests passing.
+
 # Practice back history
 - [x] Practice is a detail card too: its header keeps the shared Back with the small history dropdown, and following a link inside Practice (a Decomposition part, the title's details arrow) no longer wipes the chain, so the dropdown lists every level back to the original source.
 - [x] Opened straight from its grid, Practice offers Back to that page (named by section) in one step. Browser-verified 的: grid → "Back to Characters", decomposition link → "Back to Practice (的)", browser back keeps it, two links deep → dropdown lists 白 then Practice (的); 57 focused tests pass and the preview build is clean.

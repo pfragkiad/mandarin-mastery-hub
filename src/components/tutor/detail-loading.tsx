@@ -62,7 +62,9 @@ export function DetailLoading({ loading, children }: { loading: ReturnType<typeo
     event.preventDefault();
     void loading.run(id, () => navigate({ href: url.pathname + url.search }));
   }}>
-    {children}
+    {/* Keep every nested badge/pseudo-element in one layer below the loading cover,
+        without unmounting the current record or changing its retained dimensions. */}
+    <div className="detail-loading-content" inert={busy} aria-hidden={busy ? true : undefined}>{children}</div>
     {busy && <div className="detail-loading-placeholder"><SectionPlaceholder heading={null} label="Details" shape="cards" rows={3}/></div>}
   </div>;
 }
