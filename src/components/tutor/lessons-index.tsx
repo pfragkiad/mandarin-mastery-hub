@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link } from '@tanstack/react-router';
-import { ChevronDown, FlaskConical, Library, Search, Tags, X } from 'lucide-react';
+import { ChevronDown, ChevronRight, FlaskConical, Library, Search, Tags, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { lessonCategories, lessonSummaries, lessonSummary, type LessonSummary } from '@/lib/lessons';
@@ -304,8 +304,9 @@ function LessonGlyph({ lesson, number }: { lesson: LessonSummary; number?: numbe
 /**
  * One lesson card: glyph box, meta line (number/kind + progress state), title, subtitle,
  * then a footer pinned to the card bottom with the progress bar and up to three tags.
- * The whole card is one box so a grid row shares one height; the link covers the top
- * and tag buttons sit beside it (never nested interactive elements).
+ * The whole card is one box so a grid row shares one height; only the full-height
+ * right-edge chevron links to the lesson, leaving the body safe for scrolling.
+ * Tag buttons remain independent and outside the navigation strip.
  * Inputs: `progress` (cookie map) gives the state; `upNext` highlights the course's next lesson.
  */
 export function LessonCard({ lesson, number, after = [], onTag, activeTag, extra, progress, upNext = false, showCourse = false }: { lesson: LessonSummary; number?: number; after?: LessonSummary[]; onTag?: (tag: string) => void; activeTag?: string | undefined; extra?: React.ReactNode; progress?: LessonProgressMap; upNext?: boolean; showCourse?: boolean }) {
@@ -320,7 +321,7 @@ export function LessonCard({ lesson, number, after = [], onTag, activeTag, extra
   // Topic browsing mixes levels; course browsing already supplies the surrounding headings.
   const coursePills = showCourse ? lessonCoursePills(lesson.id) : [];
   return <div className={`lesson-index-item is-${state}${upNext ? ' is-next' : ''}${dim ? ' is-dim' : ''}`}>
-    <Link to="/lessons/$lessonId" params={{ lessonId: lesson.id }} className="lesson-index-card" title={`Open lesson: ${lesson.title}`}>
+    <div className="lesson-index-card">
       <LessonGlyph lesson={lesson} number={number}/>
       <span className="lesson-index-copy">
         <span className="lesson-index-meta">{number ? `Lesson ${number}` : kindLabel[lesson.kind]}{lesson.headword?.pinyin && <> · <span className="pinyin">{lesson.headword.pinyin}</span></>}{stateLabel && <> · <span className="lesson-state">{stateLabel}</span></>}</span>
@@ -329,7 +330,7 @@ export function LessonCard({ lesson, number, after = [], onTag, activeTag, extra
         {after.length > 0 && <small>After: {after.map(a => a.title).join(', ')}</small>}
         {extra}
       </span>
-    </Link>
+    </div>
     <div className="lesson-index-foot">
       <LessonFacts lesson={lesson} done={state === 'done' ? lesson.checkpoints.required : progress?.[lesson.id]?.answered.length}/>
       {progress && <ProgressBar fraction={fraction}/>}
@@ -340,6 +341,7 @@ export function LessonCard({ lesson, number, after = [], onTag, activeTag, extra
         {coursePills.map(pill => <span key={pill.key} className={`word-hsk-id ${pill.hsk ? 'hsk-level-pill' : 'phrase-style-pill'}`} title={pill.title}>{pill.label}</span>)}
       </div>}
     </div>
+    <Link to="/lessons/$lessonId" params={{ lessonId: lesson.id }} className="detail-arrow-link small-card-target" aria-label={`Open lesson: ${lesson.title}`} title={`Open lesson: ${lesson.title}`}><ChevronRight aria-hidden="true"/></Link>
   </div>;
 }
 
