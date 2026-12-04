@@ -1,3 +1,8 @@
+# Practice heading arrow removed
+- [x] Remove the top-right open-details arrow from the Practice heading; the sheet's Back/Close are the only way out.
+- [x] Drop the arrow's markup, its `details` plumbing in character/word/stroke practice, and its dedicated CSS; keep the pill line, reading layout and footer print action.
+- [x] Update the project note and the Practice heading memory, then verify the heading in the browser and run the Practice tests.
+
 # Detail-card header pill size
 - [x] Make the detail card's top-right identity pills larger using an existing style: the shared `--card-pill-*` role (12px/500, 16px line, shared padding, zero tracking) instead of the legacy 8px card-top size.
 - [x] Cover every header pill kind (Radical #N, Character/Component, Traditional, HSK level, Idiom, Kangxi badge) in both densities; keep each pill's own colour and the Practice row's separate size.

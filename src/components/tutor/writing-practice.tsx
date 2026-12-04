@@ -16,7 +16,7 @@ import { PracticeModeTabs } from './practice-mode-tabs';
 import { practiceModeOptions, type PracticeMode } from '@/lib/practice-mode';
 import { leniency } from '@/lib/handwriting-strictness';
 import { vocabularyKind, words } from '@/lib/mandarin';
-import { glyphDecomposition, glyphIndex, glyphScript, libraryEntries, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
+import { glyphDecomposition, glyphScript, libraryEntries, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
 import { pureComponentForm } from '@/lib/glyph-presentation';
 import { catalog, playCharacter, characterRecording, characterAudioRequest } from '@/lib/catalog-store';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
@@ -31,7 +31,7 @@ import { RadicalForms } from './radical-forms';
 import { isRadicalSubstitute } from '@/lib/radical-substitute';
 import { ScriptForms, scriptFormRecords, cardFormRecords } from './script-forms';
 import { audioCandidates, audioMessage, playPronunciation, speakTts, stopAllAudio } from '@/lib/audio';
-import { PracticeHeader, type PracticeDetails } from './practice-header';
+import { PracticeHeader } from './practice-header';
 import { UsageLabel } from './usage-label';
 import { WordIdentityPills } from './word-identity-pills';
 import { usageOrder, usageRank } from '@/lib/usage-frequency';
@@ -1131,24 +1131,6 @@ export function StrokesPage({ initialCharacter = '我', focus = 0, family, varia
   const practiceRank = usageOrder.loaded && rankEntry ? usageRank(rankEntry, rankKind, preferences.includeTraditional) : null;
   const characterPills = <span className="practice-pills">{practiceRank != null && <UsageLabel rank={practiceRank} kind={rankKind} compact/>}{traditionalPill && !forms && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}{radId ? <span className="word-hsk-id" title="Official Kangxi radical index">Radical #{radId}</span> : <span className="practice-kind">{kindLabel}</span>}</span>;
   const wordPills = wordFact ? <span className="practice-pills"><WordIdentityPills word={wordFact}/></span> : undefined;
-  // The title's details link opens the practised record's own card: the radical family card
-  // focused on the exact form (variant key) being written; otherwise the exact record in the
-  // library this form belongs to (Components for component forms, else Characters, else the
-  // glyph index's card); a word or phrase opens its Vocabulary card. Absent when no record exists.
-  const details = ((): PracticeDetails | undefined => {
-    if (isWord) return wordFact ? { to: '/vocabulary', search: { tab: vocabularyKind(wordFact), word: wordFact.id } } : undefined;
-    if (familyId) {
-      const family = radicalFamily(familyId);
-      const heading = family && libraryEntries('Radicals').find(entry => entry.kangxiIndex === familyId && entry.hanzi === family.kangxiHeading);
-      if (!heading) return undefined;
-      const key = radicalSelection?.key ?? radicalForms(character).find(match => match.family.id === familyId)?.form.key;
-      return { to: '/characters', search: { tab: 'Radicals', id: heading.id, ...(key ? { variant: key } : {}) } };
-    }
-    const kind: LibraryKind | undefined = openedFromComponents || pureComponentForm(character) ? 'Components' : undefined;
-    const exact = kind ? libraryEntries(kind).find(entry => entry.hanzi === character) : libraryEntries('Characters').find(entry => entry.hanzi === character);
-    const hit: { kind: LibraryKind; id: string } | undefined = exact ? { kind: kind ?? 'Characters', id: exact.id } : glyphIndex()[character];
-    return hit ? { to: '/characters', search: { tab: hit.kind, id: hit.id } } : undefined;
-  })();
   const strip = wordChars.length > 1 ? (focusTile: ((word: ProgressTileWord) => ReactNode) | null) => <WordCharacterStrip characters={wordChars} focus={focus} hideGlyphs={recall} mode={mode} progress={wordProgress} onSelect={setCharacter} focusTile={focusTile} onError={message => setAudioError(Boolean(message))}/> : undefined;
   const pairing = usePhrasePairing(initialCharacter, wordFact?.pinyin, isWord && !recall, true);
   const titleText = isWord ? initialCharacter : shownGlyph(character);
@@ -1157,7 +1139,7 @@ export function StrokesPage({ initialCharacter = '我', focus = 0, family, varia
       <PracticeHeader glyph={titleText} glyphNode={recall ? undefined : <PracticeTitleGlyphs text={titleText} word={wordFact} pairing={pairing} isWord={isWord}/>} glyphClassName={isWord ? 'card-ink-character' : `${practiceInk}${script === 'Traditional' ? ' traditional-character' : ''}`} hideGlyph={recall}
         reading={isWord ? <WordReading word={wordFact} pinyin={pairing.pinyinText} onError={setAudioError}/> : characterReading}
         meaning={isWord ? wordFact?.meaning || <span className="meaning-missing">Word practice</span> : fact?.word && fact.word.meaning !== info.meaning && !wordReadingShown ? <>{practiceMeaning ? <MeaningText text={practiceMeaning}/> : <span className="meaning-missing">No English meaning recorded yet</span>}<span className="practice-hsk-word">HSK word{fact.word.pinyin !== info.reading ? <> (<span className="pinyin">{fact.word.pinyin}</span>)</> : null}: {fact.word.meaning}</span></> : practiceMeaning || <span className="meaning-missing">No English meaning recorded yet</span>}
-        pills={isWord ? wordPills : characterPills} forms={forms} details={details}
+        pills={isWord ? wordPills : characterPills} forms={forms}
         after={audioError ? <p role="status" className="meaning-missing">Audio isn’t available in this browser.</p> : undefined}/>
     </SentenceHints>
     {!isWord && !recall && <ComponentFormReference glyph={character}/>}

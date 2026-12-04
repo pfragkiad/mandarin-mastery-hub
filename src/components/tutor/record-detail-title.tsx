@@ -61,8 +61,8 @@ export function RecordDetailTitle({ hanzi, glyphContent, pinyin, meaning, script
     {pill && <span className="catalog-detail-pill">{pill}</span>}
     {stateControl}
   </span>;
-  // Practice arrangement (layout="practice"): the identity pills and the details arrow share
-  // their own line above the hanzi — pills left, arrow right — and the hanzi + reading/meaning
+  // Practice arrangement (layout="practice"): the identity pills carry their own line above the
+  // hanzi, and the hanzi + reading/meaning
   // reuse the shared DetailExampleReference (.glyph-usage-reference / .glyph-usage-facts) so
   // spacing and two-line wrapping match the detail example cards everywhere else.
   if (layout === 'practice') return <div className="catalog-detail-title is-practice">

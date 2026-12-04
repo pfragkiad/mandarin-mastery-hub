@@ -3572,25 +3572,16 @@ html[data-display-size='comfortable'] .discovery-record-pinyin .sound-chart-link
 html[data-display-size='comfortable'] .practice-translation-line .practice-translation { font-size: 21px; }
 .practice-header-text { min-width: 0; }
 .practice-title { font-family: var(--font-display); font-size: 42px; line-height: 1.2; font-weight: 400; margin: 0; overflow-wrap: anywhere; }
-/* "Write <glyph>" with the details icon right beside it (practice-header.tsx). */
-.practice-title-row { display: flex; align-items: center; gap: 6px 12px; min-width: 0; }
-.practice-title-row > .practice-title { min-width: 0; }
 /* Shared top-right / inline detail-card arrow links: no hover background fill, and the neutral
    record-arrow ink (never the green link colour) so every top-right arrow reads the same. */
 .detail-arrow-link { display: inline-flex; align-items: center; justify-content: center; background: transparent; color: var(--record-arrow-ink); text-decoration: none; opacity: 0.78; transition: color 140ms ease, opacity 140ms ease; }
 .detail-arrow-link:hover, .detail-arrow-link:focus-visible { background: transparent; color: var(--record-arrow-ink); opacity: 1; outline: none; }
-/* The details arrow beside the Practice title is the library cards' open-details arrow
-   (.card-open-arrow: shared --record-arrow-ink, same hover tint); this only keeps it from
-   shrinking inside the heading's glyph row. */
-.practice-details-link { flex-shrink: 0; }
-/* Practice heading arrangement (RecordDetailTitle layout="practice"): the identity pills and
-   the details arrow share their own line above the hanzi — pills left, arrow right — and the
-   reading with its translation sits to the right of the hanzi, the translation below the
-   pinyin. The hero keeps the shared glyph-row box and the reading keeps the shared pinyin-row
-   sizes, so only the arrangement is practice-specific. */
+/* Practice heading arrangement (RecordDetailTitle layout="practice"): the identity pills
+   carry their own line above the hanzi, and the reading with its translation sits to the right
+   of the hanzi, the translation below the pinyin. The hero keeps the shared glyph-row box and
+   the reading keeps the shared pinyin-row sizes, so only the arrangement is practice-specific. */
 .catalog-detail-title.is-practice .catalog-detail-identity-row { display: flex; align-items: center; gap: 12px; width: 100%; min-width: 0; margin-bottom: 8px; }
 .catalog-detail-title.is-practice .catalog-detail-identity-row > .catalog-detail-pills { margin-left: 0; }
-.catalog-detail-title.is-practice .catalog-detail-identity-row > :last-child { margin-left: auto; }
 html .catalog-detail-title.is-practice .catalog-detail-identity-row :is(.component-reuse-label, .word-hsk-id, .word-hsk-id.traditional-pill, .practice-kind) { font-size: var(--card-head-size); line-height: var(--card-head-line); letter-spacing: 0; }
 html .catalog-detail-title.is-practice .catalog-detail-identity-row :is(.word-hsk-id, .word-hsk-id.traditional-pill, .practice-kind) { padding: var(--card-pill-pad-y) var(--card-pill-pad-x); }
 /* Keep the shared .glyph-usage-reference 12px gap and neutral heading ink (overriding

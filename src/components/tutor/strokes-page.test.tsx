@@ -339,39 +339,29 @@ describe('character practice sections by mode', () => {
   });
 });
 
-describe('details link beside the Practice title', () => {
+describe('Practice heading actions', () => {
   afterEach(() => { cleanup(); localStorage.clear(); });
-  const detailsLink = () => document.querySelector('.practice-header .practice-details-link');
 
-  it('opens the practised character’s own Characters card', () => {
+  it('carries no top-right details arrow: the sheet’s own Back/Close leave Practice', () => {
     render(<StrokesPage initialCharacter="学" mode="trace"/>);
-    expect(detailsLink()).toHaveAttribute('data-to', '/characters');
-    expect(JSON.parse(detailsLink()!.getAttribute('data-search')!)).toEqual({ tab: 'Characters', id: 'Characters:学' });
+    expect(document.querySelector('.practice-header .practice-details-link')).toBeNull();
+    expect(document.querySelector('.practice-header .card-open-arrow')).toBeNull();
   });
 
-  it('opens the radical family card focused on the exact form being written', () => {
-    hydrateCatalog(catalogData, undefined, familyFile);
-    render(<StrokesPage initialCharacter="乙" family={5} variant="main" mode="trace"/>);
-    expect(JSON.parse(detailsLink()!.getAttribute('data-search')!)).toEqual({ tab: 'Radicals', id: 'Radicals:乙', variant: 'main' });
-  });
-
-  it('uses the shared plain open-details arrow and keeps the print action in the footer row', () => {
+  it('keeps the print action in the footer row', () => {
     render(<StrokesPage initialCharacter="学" mode="trace"/>);
-    expect(detailsLink()).toHaveClass('card-open-arrow');
     const footer = document.querySelector('.practice-layout > .detail-reference-row > .practice-footer-actions')!;
     expect(footer).toHaveClass('word-detail-actions');
     expect(footer.querySelector('button')?.textContent).toBe('Print sheet');
     expect(document.querySelector('.practice-header .practice-print-action')).toBeNull();
   });
 
-  it('puts the pills and the arrow on their own line above the hanzi, with the reading beside it', () => {
+  it('puts the pills on their own line above the hanzi, with the reading beside it', () => {
     render(<StrokesPage initialCharacter="学" mode="trace"/>);
     const identity = document.querySelector('.catalog-detail-identity-row')!;
     expect(identity.querySelector('.catalog-detail-pills')?.textContent).toContain('Character');
-    expect(identity.querySelector('.practice-details-link')).not.toBeNull();
     // The hero stays on the line below: the pill row carries no glyph.
     expect(identity.querySelector('strong')).toBeNull();
-    expect(document.querySelector('.catalog-detail-glyph-row .practice-details-link')).toBeNull();
     // Reading and translation reuse the shared DetailExampleReference (.glyph-usage-facts)
     // beside the hero, with the translation below the pinyin.
     const ref = document.querySelector('.catalog-detail-title.is-practice .detail-example-reference')!;
