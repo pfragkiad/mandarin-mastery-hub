@@ -593,3 +593,7 @@
 
 # Tone detail example boundaries
 - [x] Remove the divider and its extra padding before In a word in Tone pairs and Tone changes, preserving the shared section gap.
+
+# Random-card typography
+- [x] Match Start random cards and narrow-screen expanded rows to the shared Compact/Comfortable reading, translation and pill roles, preserving larger Hanzi and existing library text-fit behavior.
+- [x] Browser-check both densities at 1280px and 390px, including every expanded row and its controls; readings use 14/15px and translations 15/16px before existing fit adjustments. All 21 related tests pass.

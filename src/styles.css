@@ -6152,3 +6152,38 @@ html:is(:root, [data-display-size='comfortable']) .tone-matrix-reading .pinyin {
      width on the shared reading size, not the desktop control padding. */
   html[data-display-size='comfortable'] .tone-matrix-cell { padding: 6px 2px; }
 }
+
+/* Start's random records use the library text roles in both their grid cards and
+   collapsed/expanded narrow rows. Keep Hanzi, section headings and action geometry
+   independent; neither the old phone rules nor list-view sizing changes these roles. */
+html:is(:root, [data-display-size='comfortable']) .overview-discovery-row :is(
+  .word-card.word-card .word-open .pinyin,
+  .discovery-record-pinyin .pinyin,
+  .discovery-row-pinyin,
+  .discovery-sound-tone
+) {
+  font-size: var(--card-pinyin-size);
+  line-height: var(--card-pinyin-line);
+}
+html:is(:root, [data-display-size='comfortable']) .overview-discovery-row :is(
+  .word-card.word-card .word-open .word-meaning,
+  .word-card.word-card .word-open .catalog-entry-meaning,
+  .discovery-tile-record .overview-record-link h2,
+  .discovery-row-meaning:not(.discovery-row-pinyin),
+  .discovery-sound-count
+) {
+  font-size: var(--card-meaning-size);
+  font-weight: var(--card-meaning-weight);
+  line-height: var(--card-meaning-line);
+}
+html:is(:root, [data-display-size='comfortable']) .overview-discovery-row .word-card.word-card :is(.word-hsk-id, .practice-kind) {
+  font-size: var(--card-pill-size);
+  font-weight: var(--card-pill-weight);
+  line-height: var(--card-pill-line);
+  padding: var(--card-pill-pad-y) var(--card-pill-pad-x);
+}
+html:is(:root, [data-display-size='comfortable']) .overview-discovery-row :is(.discovery-tile-count > span, .discovery-row-name > span) {
+  font-size: var(--grid-card-meta-size);
+  line-height: var(--grid-card-meta-line);
+}
+.overview-discovery-row .discovery-record-pinyin { flex-wrap: wrap; }
