@@ -18,6 +18,10 @@ it('selects the exact card before navigation and keeps the current detail visibl
   expect(boundary).toHaveAttribute('aria-busy', 'true');
   expect(screen.getByText('Details')).toBeInTheDocument();
   expect(screen.getByText('Loading details…')).toBeInTheDocument();
+  // The whole-card cover sketches a record, not three bordered sentence examples.
+  expect(document.querySelector('.detail-card-placeholder .detail-placeholder-glyph')).toBeInTheDocument();
+  expect(document.querySelector('.detail-card-placeholder .detail-placeholder-facts')).toBeInTheDocument();
+  expect(document.querySelector('.detail-loading-placeholder .example-list')).not.toBeInTheDocument();
   expect(navigate).not.toHaveBeenCalled();
   await waitFor(() => expect(navigate).toHaveBeenCalledOnce());
   await act(async () => { finish?.(); });
@@ -25,6 +29,22 @@ it('selects the exact card before navigation and keeps the current detail visibl
   expect(screen.getByText('Details')).toBeInTheDocument();
   expect(screen.queryByText('Loading details…')).not.toBeInTheDocument();
   expect([...document.head.querySelectorAll('style')].some(style => style.textContent?.includes('cursor: wait'))).toBe(false);
+});
+
+it('keeps the sentence-card sketch scoped to example-tab loading', async () => {
+  let finish: (() => void) | undefined;
+  function Example() {
+    const loading = useDetailLoading();
+    return <><button onClick={() => { void loading.run('', () => new Promise<void>(resolve => { finish = resolve; })); }}>Change examples</button><DetailLoading loading={loading} variant="examples"><p>Examples</p></DetailLoading></>;
+  }
+  render(<Example/>);
+  fireEvent.click(screen.getByRole('button', { name: 'Change examples' }));
+  await waitFor(() => expect(document.querySelector('.detail-loading-boundary')).toHaveAttribute('aria-busy', 'true'));
+  expect(document.querySelector('.detail-loading-placeholder .example-list')).toBeInTheDocument();
+  expect(document.querySelector('.detail-card-placeholder')).not.toBeInTheDocument();
+  await waitFor(() => expect(finish).toBeTypeOf('function'));
+  await act(async () => { finish?.(); });
+  await waitFor(() => expect(document.querySelector('.detail-loading-boundary')).toHaveAttribute('aria-busy', 'false'));
 });
 
 it('awaits exact internal record navigation and clears busy state after it resolves', async () => {

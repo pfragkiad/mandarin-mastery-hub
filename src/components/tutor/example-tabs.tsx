@@ -70,6 +70,6 @@ export function ExampleSection({ id, label, icon: Icon, available = true, hasCon
   if (!available || (context && context.active !== id)) return null;
   return <section ref={sectionRef} className={`${className}${context ? ' stroke-drawer example-tab-panel' : ''}`} aria-label={label} {...(context ? { id: context.panelId, role: 'tabpanel', 'aria-labelledby': `${context.panelId}-${id}` } : {})}>
     {!context && <h3 className="eyebrow"><Icon size={13} aria-hidden="true"/>{label.toUpperCase()}</h3>}
-    {context ? <DetailLoading loading={context.loading}>{children}</DetailLoading> : children}
+    {context ? <DetailLoading loading={context.loading} variant="examples">{children}</DetailLoading> : children}
   </section>;
 }

@@ -2276,6 +2276,20 @@ html :is(.game-setup, .game-range-popover) .game-range-done[data-ui-button]:hove
 .detail-loading-boundary[aria-busy="true"] > .detail-loading-content { visibility: hidden; }
 .detail-loading-placeholder { position: absolute; inset: 0; z-index: 1; overflow: hidden; background: var(--card); border-radius: var(--control-radius); }
 .detail-loading-placeholder > .section-placeholder { min-height: 100%; }
+/* Whole-record loading sketch: the same geometry as a detail heading/facts/footer, never
+   the bordered sentence cards used by lazy example sections. Bars share the standard pulse. */
+.detail-card-placeholder .detail-placeholder-title { margin: 0 0 14px; }
+.detail-card-placeholder .detail-placeholder-glyph { width: 64px; height: 64px; flex: none; border-radius: var(--control-radius); }
+.detail-card-placeholder .catalog-detail-pills .section-placeholder-block { border-radius: 999px; }
+.detail-card-placeholder .detail-placeholder-reading { margin-top: 4px; }
+.detail-card-placeholder .detail-placeholder-reading > :last-child { border-radius: var(--control-radius); }
+.detail-placeholder-meaning { display: grid; gap: 8px; width: min(100%, 52ch); margin-top: 8px; }
+.detail-card-placeholder .detail-placeholder-facts { margin-top: 16px; }
+.detail-card-placeholder .detail-placeholder-facts > div { display: grid; gap: 8px; }
+.detail-placeholder-section { display: grid; gap: 12px; margin-top: var(--detail-section-gap, 14px); }
+.detail-card-placeholder .detail-placeholder-actions { width: 100%; }
+.detail-placeholder-actions > .section-placeholder-block { border-radius: var(--form-radius); }
+.detail-placeholder-actions > :last-child { margin-left: auto; }
 
 /* The reference row closes the detail window: label left, actions right, on the
    same section rhythm as every other section (16px above the divider, 14px below it). */

@@ -1,6 +1,6 @@
 import { useMemo, useSyncExternalStore, type ReactNode } from 'react';
 import { useNavigate } from '@tanstack/react-router';
-import { SectionPlaceholder } from './section-placeholder';
+import { DetailCardPlaceholder, SectionPlaceholder } from './section-placeholder';
 
 const painted = () => new Promise<void>(resolve => requestAnimationFrame(() => requestAnimationFrame(() => resolve())));
 
@@ -48,7 +48,7 @@ export function useDetailLoading() {
  * Internal record links also yield a paint before navigation; modified clicks and
  * external/other-page links keep their native behavior.
  */
-export function DetailLoading({ loading, children }: { loading: ReturnType<typeof useDetailLoading>; children: ReactNode }) {
+export function DetailLoading({ loading, children, variant = 'record' }: { loading: ReturnType<typeof useDetailLoading>; children: ReactNode; variant?: 'record' | 'examples' }) {
   const navigate = useNavigate();
   const busy = useSyncExternalStore(loading.subscribe, loading.snapshot, () => false);
   return <div className="detail-loading-boundary" aria-busy={busy} onClickCapture={event => {
@@ -65,6 +65,8 @@ export function DetailLoading({ loading, children }: { loading: ReturnType<typeo
     {/* Keep every nested badge/pseudo-element in one layer below the loading cover,
         without unmounting the current record or changing its retained dimensions. */}
     <div className="detail-loading-content" inert={busy} aria-hidden={busy ? true : undefined}>{children}</div>
-    {busy && <div className="detail-loading-placeholder"><SectionPlaceholder heading={null} label="Details" shape="cards" rows={3}/></div>}
+    {busy && <div className="detail-loading-placeholder">{variant === 'record'
+      ? <DetailCardPlaceholder/>
+      : <SectionPlaceholder heading={null} label="Examples" shape="cards" rows={3}/>}</div>}
   </div>;
 }

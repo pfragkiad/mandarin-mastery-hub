@@ -38,6 +38,38 @@ export function GridCardPlaceholder() {
 }
 
 /**
+ * Whole-detail loading cover: sketches the record heading, facts, section and footer rather
+ * than reusing sentence cards. It has no record content or controls; the real, hidden detail
+ * remains mounted underneath so its dimensions and state survive the navigation.
+ */
+export function DetailCardPlaceholder() {
+  const bar = (width: number | string, height = 10) => <span className="section-placeholder-block" style={{ width, height }}/>;
+  return <div className="catalog-detail section-placeholder detail-card-placeholder" aria-label="Details" aria-busy="true">
+    <span className="sr-only">Loading details…</span>
+    <div aria-hidden="true">
+      <div className="catalog-detail-title detail-placeholder-title">
+        <div className="catalog-detail-head">
+          <div className="catalog-detail-glyph-row">
+            <span className="section-placeholder-block detail-placeholder-glyph"/>
+            <span className="catalog-detail-pills">{bar(88, 24)}</span>
+          </div>
+          <div className="catalog-detail-pinyin-row detail-placeholder-reading">{bar(112, 16)}{bar(28, 28)}</div>
+          <div className="detail-placeholder-meaning">{bar('58%', 16)}{bar('36%', 12)}</div>
+        </div>
+      </div>
+      <div className="catalog-facts detail-placeholder-facts">
+        {[74, 92, 66].map((width, index) => <div key={width}>{bar(width * 0.68, 8)}{bar(width, 13)}</div>)}
+      </div>
+      <div className="detail-placeholder-section">
+        {bar(128, 10)}
+        <div className="section-placeholder-lines">{bar('82%', 12)}{bar('61%', 12)}</div>
+      </div>
+      <div className="detail-reference-row detail-placeholder-actions">{bar(94, 36)}{bar(94, 36)}{bar(36, 36)}</div>
+    </div>
+  </div>;
+}
+
+/**
  * Loading placeholder for a lazily filled detail-card section ("In a character", Etymology).
  * Inputs: the section's real eyebrow heading (icon + label) and which shape to sketch —
  * `tiles` (glyph box + two text lines per row, like parent-character rows), `cards` (bordered
