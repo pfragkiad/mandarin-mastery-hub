@@ -3266,6 +3266,13 @@ html[data-display-size='comfortable'] .pinyin-sound-sheet { --detail-sheet-defau
 .pinyin-parts dt { font-size: 9px; letter-spacing: 1px; text-transform: uppercase; color: var(--muted-foreground); }
 .pinyin-parts dd { font-size: 13px; color: var(--foreground); }
 .pinyin-note { font-size: 12px; line-height: 1.6; color: var(--foreground); }
+/* The sections that follow the sound card's controls — "Sounds alike — compare" and the
+   "In a …" bank — open with the same hairline the detail cards' stroke/rank facts row
+   uses, so each block reads as its own section instead of running on from the playback
+   row. The card's own flex gap already separates the line from the row above it, and the
+   padding matches the Initial/Final line directly above (14px in Comfortable). */
+.pinyin-alikes, .pinyin-characters { border-top: 1px solid var(--border); padding-top: 12px; }
+html[data-display-size='comfortable'] :is(.pinyin-alikes, .pinyin-characters) { padding-top: 14px; }
 .pinyin-alikes > div:last-child { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
 /* One pill, two regions: the spelling (opens that sound) and a speaker that plays the same
    recording in place. The border lives on the wrapper so both halves read as one case. */
