@@ -6071,3 +6071,58 @@ html:is(:root, [data-display-size='comfortable']) .lesson-page.lesson-page :is(
   font-size: var(--card-pill-size);
   line-height: var(--card-pill-line);
 }
+
+/* Tone grids and their shared detail window consume the same three card text roles.
+   Keep title/Hanzi and control geometry independent; narrow matrix readings wrap
+   instead of reverting to the old 10px phone override. Quick-card popups keep their
+   own typography, so these selectors target only the tone window's actual content. */
+html:is(:root, [data-display-size='comfortable']) :is(
+  .tone-rule-copy, .tone-rule-copy strong,
+  .tone-sounds-card > .sound-detail-heading > .pinyin-player-tone,
+  .tone-sounds-card .glyph-usage-reference .glyph-usage-meaning
+) {
+  font-size: var(--card-meaning-size);
+  line-height: var(--card-meaning-line);
+}
+html:is(:root, [data-display-size='comfortable']) :is(
+  .tone-rule-copy strong, .tone-sounds-card .glyph-usage-reference .glyph-usage-meaning
+) { font-weight: var(--card-meaning-weight); }
+html:is(:root, [data-display-size='comfortable']) :is(
+  .tone-matrix-reading .pinyin, .tone-row-reading.pinyin,
+  .tone-pair-syllable-btn, .tone-sounds-card .glyph-usage-reference .pinyin
+) {
+  font-size: var(--card-pinyin-size);
+  line-height: var(--card-pinyin-line);
+}
+html:is(:root, [data-display-size='comfortable']) :is(
+  .tone-matrix-code, .tone-rule-copy small, .tone-pair-syllable-tone,
+  .tone-pair-tile > small, .tone-pair-contour-row > .eyebrow, .tone-pair-spoken-sep
+) {
+  font-size: var(--card-pill-size);
+  line-height: var(--card-pill-line);
+}
+html:is(:root, [data-display-size='comfortable']) .tone-sounds-card :is(
+  .sound-detail-heading .word-hsk-id, .tone-pair-pill,
+  .example-card-meta .word-hsk-id, .example-card-meta .sentence-style-pill
+) {
+  font-size: var(--card-pill-size);
+  font-weight: var(--card-pill-weight);
+  line-height: var(--card-pill-line);
+  padding: var(--card-pill-pad-y) var(--card-pill-pad-x);
+  letter-spacing: 0;
+}
+.tone-matrix-example { min-width: 0; }
+.tone-matrix-reading { max-width: 100%; flex-wrap: wrap; justify-content: center; }
+html:is(:root, [data-display-size='comfortable']) .tone-matrix-reading .pinyin {
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: center;
+}
+.tone-matrix-code { max-width: 100%; white-space: normal; text-align: center; }
+@container tone-sounds (max-width: 460px) {
+  /* Comfortable cells keep the same narrow inset as Compact: spend the available
+     width on the shared reading size, not the desktop control padding. */
+  html[data-display-size='comfortable'] .tone-matrix-cell { padding: 6px 2px; }
+}

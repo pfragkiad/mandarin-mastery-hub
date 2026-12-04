@@ -1,3 +1,7 @@
+# Tone pairs and Tone changes shared typography
+- [x] Apply shared Compact/Comfortable reading, meaning and pill roles to tone grids and details, preserving Hanzi, headings and control geometry.
+- [x] Verified both tone grids/details: meanings 15/16px, pinyin 14/15px, pills 12px with shared line height/padding; exact-example selection, wide/390px layouts and 14 regression tests pass without page errors or overflow.
+
 # Lesson shared typography
 - [x] Apply the shared density-aware content, reading and pill roles to lesson pages and cards without changing Hanzi, heading or quick-card hierarchy; re-fit word-card columns after density switches.
 - [x] Verified lesson-list opening and live density controls: content/meaning 15/16px, pinyin 14/15px, pills 12px with 16px line height and shared 2px 6/9px padding. Wide/390px cards and controls have no horizontal overflow or page errors; 12 focused tests pass and preview build is clean.
