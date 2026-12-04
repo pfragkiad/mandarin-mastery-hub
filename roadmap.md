@@ -1,3 +1,8 @@
+# Random Tone pairs actions and Back
+- [x] Remove Trace/Recall only from the random Tone pairs card through the shared footer option.
+- [x] Record Start as the exact return entry when opening the representative pair details.
+- [x] Verified exact pair Details → Back to Start at 989/390px, no Trace/Recall on the random pair card and unchanged daily writing actions; 14 related tests pass, no page errors and preview build OK.
+
 # Shared Trace and Recall components
 - [x] Every writing-navigation Trace/Recall action uses CardPracticeAction/CardPracticeActions, including daily character, expanded Start rows, library cards and detail panels.
 - [x] Preserve exact stroke/family/variant destinations, callbacks, mode tabs and existing layouts; record the shared-component requirement in project memory.

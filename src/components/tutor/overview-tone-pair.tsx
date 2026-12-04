@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button';
 import { words } from '@/lib/mandarin';
 import { includeScript } from '@/lib/learning-preferences';
 import { stopRecording } from '@/lib/audio';
+import { detailTrail, historyEntry } from '@/lib/detail-trail';
 import { loadTonePairs, pairLabel, type TonePairData, type TonePairExample } from '@/lib/tone-pairs';
 import { randomDiscoveryPair, recordedDiscoveryPairs } from '@/lib/overview-tone-pair';
 import { WordCard } from './word-card';
@@ -52,7 +53,10 @@ export function TonePairDiscoveryTile({ open = false, onToggle = () => {} }: { o
   const word = row ? words.find(item => item.id === row.vocabularyEntryId) : undefined;
   const count = bank ? recordedDiscoveryPairs(bank).size : null;
   const search = row ? { pair: row.pair, example: row.id } : null;
-  const openRecord = () => { if (search) void navigate({ to: '/pinyin/tone-pairs', search }); };
+  // Start is outside a detail sheet, so record its return entry explicitly before
+  // opening the exact pair/example. Shared Back/Close can then skip word changes.
+  const rememberStart = () => detailTrail.replace({ label: 'Start', href: historyEntry() });
+  const openRecord = () => { if (search) { rememberStart(); void navigate({ to: '/pinyin/tone-pairs', search }); } };
   const shuffle = () => { if (bank) setSelected(randomDiscoveryPair(bank, row?.pair)); };
   const label = row ? pairLabel(row.pair) : '';
   const comfortable = preferences.libraryView === 'list';
@@ -73,13 +77,13 @@ export function TonePairDiscoveryTile({ open = false, onToggle = () => {} }: { o
 
   return <section className={`discovery-tile discovery-tone-pair${open ? ' is-open' : ''}`} aria-label="Random tone pair">
     <LessonHintsProvider enabled backLabel="Start"><div className="library-page discovery-card-host"><div className={`word-grid vocab-grid vocab-word-grid${comfortable ? ' list-view library-list-view' : ''}`}>
-      {word ? <WordCard word={word} panel open={false} onOpenChange={next => { if (next) openRecord(); }} onDetails={openRecord} header={header}/>
+      {word ? <WordCard word={word} panel hidePractice open={false} onOpenChange={next => { if (next) openRecord(); }} onDetails={openRecord} header={header}/>
         : <article className="word-card discovery-card-loading">{header}<p className="library-note">{note}</p></article>}
     </div></div></LessonHintsProvider>
     <div className="discovery-tile-body" id="discovery-body-tone-pair">
       {word && row ? <><div className="discovery-tile-record">
         <div className="discovery-record-pinyin"><span className="discovery-sound-count">{label}</span>{preferences.pinyin && <span className="pinyin">{word.pinyin}</span>}<ExamplePronunciation request={{ text: word.hanzi, audio: row.audio }} label={word.hanzi}/></div>
-        <Link to="/pinyin/tone-pairs" search={{ pair: row.pair, example: row.id }} className="overview-record-link" title={`Open details for ${word.hanzi}`}><strong lang="zh-CN">{word.hanzi}</strong>{preferences.meaning && <h2><MeaningText text={word.meaning}/></h2>}</Link>
+        <Link to="/pinyin/tone-pairs" search={{ pair: row.pair, example: row.id }} onClick={rememberStart} className="overview-record-link" title={`Open details for ${word.hanzi}`}><strong lang="zh-CN">{word.hanzi}</strong>{preferences.meaning && <h2><MeaningText text={word.meaning}/></h2>}</Link>
       </div><div className="daily-hero-actions discovery-tile-actions"><CardDetailsAction hanzi={word.hanzi} onDetails={openRecord}/></div></> : <p className="library-note">{note}</p>}
     </div>
   </section>;

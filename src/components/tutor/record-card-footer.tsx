@@ -126,7 +126,7 @@ export function CardPracticeActions({ hanzi, practice, onNavigate }: {
 /** Full record cards share Trace/Recall, optional Web and the primary Details action.
  * onDetails opens the exact existing record; small reference/hint cards keep their own arrows.
  * The caller owns bookmark state, and hides the footer bookmark when a top rail/header owns it. */
-export function RecordCardFooter({ metadata, hanzi, bookmarked, onBookmark, practice, comfortable = false, footerRef, internetSearch, hideBookmark = false, onDetails }: {
+export function RecordCardFooter({ metadata, hanzi, bookmarked, onBookmark, practice, comfortable = false, footerRef, internetSearch, hideBookmark = false, hidePractice = false, onDetails }: {
   internetSearch?: WebSearchSource | undefined;
   metadata: ReactNode;
   hanzi: string;
@@ -136,10 +136,12 @@ export function RecordCardFooter({ metadata, hanzi, bookmarked, onBookmark, prac
   comfortable?: boolean;
   footerRef?: RefObject<HTMLDivElement | null>;
   hideBookmark?: boolean;
+  /** Listening-only cards retain this footer without offering writing navigation. */
+  hidePractice?: boolean;
   onDetails?: () => void;
 }) {
   return <div className="word-card-bottom" ref={footerRef}><span>{metadata}</span><div className={comfortable ? 'daily-hero-actions card-labelled-actions' : 'word-actions card-footer-actions'}>
-    <CardPracticeActions hanzi={hanzi} practice={practice}/>
+    {!hidePractice && <CardPracticeActions hanzi={hanzi} practice={practice}/>}
     {internetSearch && <WebSearchAction source={internetSearch} hanzi={hanzi}/>}
     {onDetails && <CardDetailsAction hanzi={hanzi} onDetails={onDetails}/>}
   </div>{!hideBookmark && <Button variant="ghost" size="icon" className="card-bookmark-action card-footer-bookmark" title={bookmarkHint(bookmarked)} aria-label={bookmarkLabel(bookmarked, hanzi)} aria-pressed={bookmarked} onClick={onBookmark}><Bookmark className={bookmarked ? 'bookmark-saved' : ''}/></Button>}</div>;
