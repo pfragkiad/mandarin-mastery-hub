@@ -1,3 +1,7 @@
+# Quick-card single text size
+- [x] Give every text line in the quick card one size (the translation's), keeping only Hanzi at its own scale.
+- [x] Browser-verified 加: pills, reading, stroke count, labels, rank/HSK tags, pinyin and translations all 13px; head glyph 46px and row hanzi 22px unchanged; no page errors, build OK.
+
 # Small reference-card navigation
 - [x] Centre right-pointing arrows in quick cards and section grids; make section cards full-area links while preserving Hanzi hints and speakers.
 - [x] Add exact same-glyph context labels beside metadata; browser-verified Characters 的 and Components 目, independent quick cards, exact Vocabulary navigation and narrow-screen fit without page errors.
