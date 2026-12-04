@@ -265,7 +265,7 @@ export function PinyinChart({ data, player, filters, selected, tone: requestedTo
           rememberSoundDetail(syllable && tone !== null ? toneMark(syllable.base, tone) : syllable?.base ?? 'Sound chart');
         }}
         previousLabel={position > 0 ? ordered[position - 1]?.base : undefined} nextLabel={position >= 0 ? ordered[position + 1]?.base : undefined}
-        onBack={() => { player.stop(); window.history.back(); }}
+        onBack={() => { player.stop(); const target = backSteps[0]; const now = historyPosition().index; if (target?.index !== undefined && now !== undefined && target.index < now) { window.history.go(target.index - now); return; } window.history.back(); }}
         // Jumping to an earlier step walks history straight to that entry, skipping the
         // same-card entries recorded after it, exactly like the details window's Back menu.
         onJump={target => { player.stop(); const now = historyPosition().index; if (target.index !== undefined && now !== undefined && target.index < now) { window.history.go(target.index - now); return; } window.history.back(); }}

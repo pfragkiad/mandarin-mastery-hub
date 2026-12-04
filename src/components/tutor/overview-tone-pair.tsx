@@ -5,7 +5,7 @@ import { Button } from '@/components/ui/button';
 import { words } from '@/lib/mandarin';
 import { includeScript } from '@/lib/learning-preferences';
 import { stopRecording } from '@/lib/audio';
-import { detailTrail, historyEntry } from '@/lib/detail-trail';
+import { historyEntry, rememberStartDetails } from '@/lib/detail-trail';
 import { loadTonePairs, pairLabel, type TonePairData, type TonePairExample } from '@/lib/tone-pairs';
 import { randomDiscoveryPair, recordedDiscoveryPairs } from '@/lib/overview-tone-pair';
 import { WordCard } from './word-card';
@@ -15,6 +15,9 @@ import { bookmarkHint, bookmarkLabel, CardDetailsAction } from './record-card-fo
 import { ExamplePronunciation } from './example-pronunciation';
 import { MeaningText } from './meaning-text';
 import { LessonHintsProvider } from './lesson-hints';
+
+// Exact example IDs are session picks per Start entry, not persisted records.
+const pairsByEntry = new Map<string, string>();
 
 /** Start's random dictionary-tone pair with an exact recorded vocabulary example.
  * Full cards are the actual WordCard, not a visual copy. State holds only the lazy
@@ -45,9 +48,10 @@ export function TonePairDiscoveryTile({ open = false, onToggle = () => {} }: { o
   }, [data, preferences.includeTraditional, vocabularyVersion]);
   useEffect(() => {
     if (!bank) return;
-    setSelected(current => current && bank.examples.some(row => row.id === current.id) ? current : randomDiscoveryPair(bank));
+    setSelected(current => current && bank.examples.some(row => row.id === current.id) ? current : bank.examples.find(row => row.id === pairsByEntry.get(historyEntry())) ?? randomDiscoveryPair(bank));
   }, [bank]);
   const row = selected && bank?.examples.some(example => example.id === selected.id) ? selected : null;
+  useEffect(() => { if (row) pairsByEntry.set(historyEntry(), row.id); }, [row?.id]);
   // Replacing the sampled word or leaving Start stops its exact recording.
   useEffect(() => row ? () => stopRecording() : undefined, [row?.id]);
   const word = row ? words.find(item => item.id === row.vocabularyEntryId) : undefined;
@@ -55,7 +59,7 @@ export function TonePairDiscoveryTile({ open = false, onToggle = () => {} }: { o
   const search = row ? { pair: row.pair, example: row.id } : null;
   // Start is outside a detail sheet, so record its return entry explicitly before
   // opening the exact pair/example. Shared Back/Close can then skip word changes.
-  const rememberStart = () => detailTrail.replace({ label: 'Start', href: historyEntry() });
+  const rememberStart = () => rememberStartDetails();
   const openRecord = () => { if (search) { rememberStart(); void navigate({ to: '/pinyin/tone-pairs', search }); } };
   const shuffle = () => { if (bank) setSelected(randomDiscoveryPair(bank, row?.pair)); };
   const label = row ? pairLabel(row.pair) : '';

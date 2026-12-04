@@ -16,6 +16,7 @@ import { ReadingMeanings } from './reading-meanings';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { SoundChartLink } from './sound-chart-link';
 import { bookmarkHint, bookmarkLabel, CardDetailsAction, CardPracticeActions } from './record-card-footer';
+import { rememberStartDetails } from '@/lib/detail-trail';
 
 function cssColorToHex(value: string) {
   const ctx = document.createElement('canvas').getContext('2d');
@@ -115,7 +116,7 @@ export function DailyCharacterHero({ children }: { children?: React.ReactNode })
         {perReading ? <ReadingMeanings className="daily-hero-meaning" items={perReading}/> : <h2 className="daily-hero-meaning" title={entry.meaning}><MeaningText text={entry.meaning}/></h2>}
         <div className="daily-hero-actions">
           <CardPracticeActions hanzi={entry.hanzi}/>
-          {destination && <CardDetailsAction hanzi={entry.hanzi} renderLink={content => <Link to="/characters" search={destination}>{content}</Link>}/>}
+          {destination && <CardDetailsAction hanzi={entry.hanzi} renderLink={content => <Link to="/characters" search={destination} onClick={() => rememberStartDetails()}>{content}</Link>}/>}
         </div>
       </> : <div className="daily-glyph is-loading" aria-hidden="true"/>}
     </div>

@@ -19,7 +19,7 @@ import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { SoundChartLink } from './sound-chart-link';
 import { InlineReadingMeanings, ReadingMeanings } from './reading-meanings';
 import { cardMeaning, cardReadingSplit } from '@/lib/glyph-presentation';
-import { historyEntry } from '@/lib/detail-trail';
+import { historyEntry, rememberStartDetails } from '@/lib/detail-trail';
 import { glyphCardInk, isRadicalGlyph } from '@/lib/card-ink';
 import { sectionIcons } from '@/lib/section-icons';
 import type { GameIcon } from './game-catalog';
@@ -222,6 +222,8 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
   // (styles.css "Start random rows").
   const comfortable = preferences.libraryView === 'list';
   const openRecord = () => {
+    if (!record) return;
+    rememberStartDetails();
     if (word) void navigate({ to: '/vocabulary', search: overviewWordDestination(word) });
     else if (entry) void navigate({ to: '/characters', search: overviewCharacterDestination(entry, entries, preferences.includeTraditional, category as LibraryKind) });
   };
@@ -279,7 +281,7 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
             {!word && entry?.pinyin && chartLinks && <SoundChartLink reading={entry.pinyin} from={entry.hanzi} variant="header"/>}</>}
             {bookmarkButton}
           </div>
-          <Link to={recordLink.to} search={recordLink.search} className={`overview-record-link${ink ? ` ${ink}` : ''}`} title={openDetailsHint(hanzi ?? '', word ? vocabularyKind(word) : category)} aria-label={openDetailsHint(hanzi ?? '', word ? vocabularyKind(word) : category)}>
+          <Link to={recordLink.to} search={recordLink.search} onClick={() => rememberStartDetails()} className={`overview-record-link${ink ? ` ${ink}` : ''}`} title={openDetailsHint(hanzi ?? '', word ? vocabularyKind(word) : category)} aria-label={openDetailsHint(hanzi ?? '', word ? vocabularyKind(word) : category)}>
             <strong lang="zh-CN" className={hanzi && hanzi.length > 2 ? 'is-long' : undefined}>{hanzi}</strong>
             {preferences.meaning && (readingSplit ? <ReadingMeanings items={readingSplit}/> : <h2 title={meaning}>{meaning}</h2>)}
           </Link>

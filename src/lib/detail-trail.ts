@@ -68,6 +68,16 @@ export const detailTrail = createTrail();
  */
 export const soundTrail = createTrail();
 
+/** Start cards open either kind of shared window without an enclosing detail
+ * capture handler. Record one exact entry for both Back and Close, never a stale
+ * trail from another visit; callers choose the window, not a new navigation rule. */
+export function rememberStartDetails(windowKind: 'record' | 'sound' = 'record') {
+  detailTrail.clear();
+  soundTrail.clear();
+  const trail = windowKind === 'sound' ? soundTrail : detailTrail;
+  trail.replace({ label: 'Start', lang: 'en', href: historyEntry() });
+}
+
 /** Carry the sound window's existing chain into linked record details. Both the
  * window's capture handler and a portaled quick-card link can call this for the
  * same click; record the current entry only once, without losing earlier sounds. */

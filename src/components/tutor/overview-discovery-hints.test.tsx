@@ -2,6 +2,7 @@ import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import type { ReactNode } from 'react';
 import { words } from '@/lib/mandarin';
+import { detailTrail, soundTrail } from '@/lib/detail-trail';
 
 // Exercise Start's real WordCard and shared hint popup with library hints off;
 // router navigation is observed so a glyph click cannot accidentally open Details.
@@ -19,7 +20,7 @@ vi.mock('./workspace', () => ({ useWorkspace: () => ({
 
 import { DiscoveryTile } from './overview-discovery';
 
-afterEach(() => { cleanup(); navigate.mockClear(); });
+afterEach(() => { cleanup(); navigate.mockClear(); detailTrail.clear(); soundTrail.clear(); });
 
 describe('Start grid character hints', () => {
   it('opens and closes a glyph quick card without navigating, even with library hints off', () => {
@@ -48,6 +49,7 @@ describe('Start card header navigation', () => {
     const actions = screen.getAllByRole('button', { name: 'Open details for 你好' });
     for (const action of actions) {
       fireEvent.click(action);
+      expect(detailTrail.get().map(step => step.label)).toEqual(['Start']);
       expect(navigate).toHaveBeenLastCalledWith(expect.objectContaining({ to: '/vocabulary', search: expect.objectContaining({ word: words.find(word => word.hanzi === '你好')?.id }) }));
     }
     expect(navigate).toHaveBeenCalledTimes(3);

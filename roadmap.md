@@ -1,3 +1,8 @@
+# Back and X from every Start card
+- [x] Use a shared Start return trail for random glyph, word, phrase, idiom, sound, tone-pair and daily-character Details actions.
+- [x] Both Back and X return to the exact Start entry, including the same random pick and expanded row; Sound Back skips intervening tone changes.
+- [x] Verified all nine card kinds with both controls at 989/390px, including changed sound tones and tone-pair examples; same picks/expanded rows restored, no page errors, 34 tests pass and preview build OK.
+
 # Random Tone pairs actions and Back
 - [x] Remove Trace/Recall only from the random Tone pairs card through the shared footer option.
 - [x] Record Start as the exact return entry when opening the representative pair details.
