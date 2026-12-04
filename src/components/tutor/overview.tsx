@@ -14,28 +14,29 @@ import { DailyCharacterHero, SavedStrip } from './overview-hero';
 import { useFooterFitColumns } from './use-footer-fit-columns';
 import { DiscoveryRowList, type DiscoveryGroup } from './overview-discovery';
 import { SoundDiscoveryTile } from './overview-sound';
+import { TonePairDiscoveryTile } from './overview-tone-pair';
 import { OverviewGames } from './overview-games';
 
 // Phone list labels follow the side menu's Learn items (names and icons from shell.tsx).
 const DISCOVERY_GROUPS: DiscoveryGroup[] = [
   { title: 'Glyphs', icon: <Library/>, categories: ['Characters', 'Components', 'Radicals'] },
   { title: 'Vocabulary', icon: <BookOpen/>, categories: ['word', 'idiom', 'phrase'] },
-  { title: 'Sound chart', icon: <AudioLines/>, categories: [], sound: true },
+  { title: 'Pinyin sounds', icon: <AudioLines/>, categories: [], sound: true, tonePair: true },
 ];
 
-const START_CARD_COLUMNS = [7, 4, 3, 2, 1] as const;
+const START_CARD_COLUMNS = [8, 4, 3, 2, 1] as const;
 
 export function OverviewPage() {
   const { items, preferences, catalogVersion } = useWorkspace();
-  // Start's six cards: 6, 3, 2 or 1 per row, dropping a step whenever a card's buttons would wrap.
+  // Eight discovery cards share the existing available-width/button-fit policy.
   const discoveryRef = useRef<HTMLElement>(null);
   useFooterFitColumns(discoveryRef, [preferences.libraryView, preferences.font], START_CARD_COLUMNS);
   return <div className="page-enter overview-page">
     {/* No search here: the header Search already covers the library. */}<DailyCharacterHero/>
     <section ref={discoveryRef} className="overview-discovery-row" aria-label="Learning library — totals and a random record per category">
-      {/* Sixth card: a random Pinyin syllable that has at least one recording. On phones the
-          six cards become collapsible rows (one open at a time) inside one panel. */}
-      <DiscoveryRowList groups={DISCOVERY_GROUPS} renderSound={(open, onToggle) => <SoundDiscoveryTile open={open} onToggle={onToggle}/>}/>
+      {/* Recorded syllables and tone pairs join the library cards; narrow rows
+          share one expansion state across all eight discoveries. */}
+      <DiscoveryRowList groups={DISCOVERY_GROUPS} renderSound={(open, onToggle) => <SoundDiscoveryTile open={open} onToggle={onToggle}/>} renderTonePair={(open, onToggle) => <TonePairDiscoveryTile open={open} onToggle={onToggle}/>}/>
     </section>
     <SavedStrip/>
     {/* All five games, grouped as Hanzi games and Pinyin games. */}

@@ -1,3 +1,8 @@
+# Random Tone pairs card
+- [x] Add a Start card showing a random recorded dictionary-tone pair and exact representative vocabulary word with its own whole-word recording.
+- [x] Reuse WordCard, shared Details/bookmarks/shuffle and single-open narrow rows; preserve exact pair/example navigation and fail closed on stale word/recording attachments.
+- [x] All 28 focused tests pass; browser-verified shuffle to a different pair, natural recording completion without navigation and exact representative Details in Compact/Comfortable at 989/390px; preview build OK.
+
 # Shared Details component everywhere
 - [x] Replace the random Sound card's duplicate Details action with the shared component.
 - [x] Audit every labelled Details action: libraries, daily character, all expanded Start rows and Flashcards now use CardDetailsAction; small reference-card arrows stay unchanged.

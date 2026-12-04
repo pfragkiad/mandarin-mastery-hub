@@ -87,8 +87,8 @@ export function DiscoveryRowToggle({ open, onToggle, controls, icon, label, coun
 /** The chevron after the shuffle button on phone rows; purely visual (the row toggle owns the click). */
 export const DiscoveryRowChevron = () => <ChevronDown className="discovery-row-chevron" aria-hidden="true"/>;
 
-/** Every Start random card, in order: the five library categories plus the Sounds card. */
-export type DiscoveryRowKey = DiscoveryCategory | 'sound';
+/** Shared expansion identities for library records, syllables and tone pairs. */
+export type DiscoveryRowKey = DiscoveryCategory | 'sound' | 'tone-pair';
 
 // Which phone row is open, remembered per history entry like the picks, so Back from
 // Details returns to the row that was open. Session memory only; new visits start collapsed.
@@ -98,17 +98,17 @@ const openByEntry = new Map<string, DiscoveryRowKey | null>();
  * Library group of the Start random rows; on phones it gets a small uppercase label like the
  * Start games groups ("Hanzi games"), named and iconed after its side-menu item.
  */
-export interface DiscoveryGroup { title: string; icon: React.ReactNode; categories: DiscoveryCategory[]; sound?: boolean }
+export interface DiscoveryGroup { title: string; icon: React.ReactNode; categories: DiscoveryCategory[]; sound?: boolean; tonePair?: boolean }
 
 /**
- * The six Start random cards. State: which phone row is expanded (one at a time, all
+ * Start random cards. State: which phone row is expanded (one at a time, all
  * collapsed by default, across every group). Wider screens ignore it — every card is shown in
  * full there, and the group wrappers are display: contents with their labels hidden, so the
- * six-card grid is unchanged; only the ≤700px compact list shows the group labels.
- * Inputs: `groups` (order of labels and rows) and `renderSound`, which draws the Sounds card
- * (kept in overview-sound.tsx) in the group marked `sound`.
+ * available-width grid is unchanged; only the compact list shows group labels.
+ * Inputs: `groups` (order of labels and rows) and renderers for syllables/tone pairs;
+ * both sound rows share the same expansion/history state as the library rows.
  */
-export function DiscoveryRowList({ groups, renderSound }: { groups: DiscoveryGroup[]; renderSound: (open: boolean, onToggle: () => void) => React.ReactNode }) {
+export function DiscoveryRowList({ groups, renderSound, renderTonePair }: { groups: DiscoveryGroup[]; renderSound: (open: boolean, onToggle: () => void) => React.ReactNode; renderTonePair?: (open: boolean, onToggle: () => void) => React.ReactNode }) {
   const [open, setOpen] = useState<DiscoveryRowKey | null>(null);
   useEffect(() => { setOpen(openByEntry.get(historyEntry()) ?? null); }, []);
   const toggle = (key: DiscoveryRowKey) => () => setOpen(current => {
@@ -121,6 +121,7 @@ export function DiscoveryRowList({ groups, renderSound }: { groups: DiscoveryGro
       <h2 className="discovery-row-group-title"><span className="overview-game-group-icon" aria-hidden="true">{group.icon}</span>{group.title}</h2>
       {group.categories.map(category => <DiscoveryTile key={category} category={category} open={open === category} onToggle={toggle(category)}/>)}
       {group.sound && renderSound(open === 'sound', toggle('sound'))}
+      {group.tonePair && renderTonePair?.(open === 'tone-pair', toggle('tone-pair'))}
     </div>)}
   </>;
 }
