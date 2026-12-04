@@ -5,6 +5,12 @@ import { DecompositionTree } from './decomposition-tree';
 import { SourceGlyphs } from './character-enrichment';
 import { playCharacter } from '@/lib/catalog-store';
 import { pronunciationAvailable } from '@/lib/audio';
+const hints = vi.hoisted(() => ({ enabled: false, open: vi.fn() }));
+vi.mock('./sentence-section', () => ({ SentenceHints: ({ children }: { children: ReactNode }) => children }));
+vi.mock('./lesson-hints', () => ({
+  useLessonHints: () => ({ enabled: hints.enabled }),
+  HintChar: ({ glyph, children, className }: { glyph: string; children: ReactNode; className: string }) => <span role="button" aria-label={`${glyph}: quick card`} className={className} onClick={() => hints.open(glyph)}>{children}</span>,
+}));
 
 vi.mock('@tanstack/react-router', () => ({
   // The real Link forwards the button's classes onto its anchor, so the box styling stays observable in tests.
@@ -83,4 +89,12 @@ describe('hanzi quoted inside a source note', () => {
     expect([...container.querySelectorAll('.source-glyph-box')].map(node => node.textContent)).toEqual(['冂', '一', '丨']);
     expect(container.textContent).toBe('⿵冂⿱一丨');
   });
+});
+
+it('opens 勿 as an exact-glyph quick card rather than choosing its Character record', () => {
+  hints.enabled = true;
+  render(<DecompositionTree node={{ glyph: '勿', position: 'left' }} owner="豕"/>);
+  fireEvent.click(screen.getByRole('button', { name: '勿: quick card' }));
+  expect(hints.open).toHaveBeenCalledWith('勿');
+  hints.enabled = false;
 });

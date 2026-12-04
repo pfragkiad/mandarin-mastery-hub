@@ -1,3 +1,6 @@
+# Decomposition glyph quick cards
+- [x] Reuse universal quick cards on decomposition tiles, preserving exact tokens, contextual identities and direct links when disabled; verified 豕 → 勿 popup offers separate Character and Component records and opens Components:勿; 21 focused tests pass.
+
 # Detail loading badges
 - [x] Keep radical and Traditional stamps beneath the shared loading cover without changing mounted state or dimensions; linked-card navigation restores correctly on wide/narrow screens, with 24 focused tests passing.
 
