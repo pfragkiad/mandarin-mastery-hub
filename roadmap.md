@@ -575,3 +575,7 @@
 
 ## Sound chart back history
 - [x] Give the Sound chart's syllable card the same Back as the other detail cards: the newest step as the button and a small dropdown beside it listing every sound back to the one first opened, using the shared back-chain filter so overwritten or same-card entries never offer a jump. Verified ceng → cen → chen in the preview: the menu listed cén then céng, jumping straight to céng restored that sound and left no Back, and the card's Close and audio stopping were untouched; 34 focused tests pass.
+
+# Sound window tone description size
+- [x] Make the sound window's tone description ("Rising") the same text role as the main detail cards' translation, from one central token pair.
+- [x] Browser-verified mín: 18px/500 Compact and 21px/500 Comfortable in the Sound chart, Tone pairs and Tone changes windows, identical to the main detail translation; 390px has no overflow, 23 sound/tone tests pass, build OK.
