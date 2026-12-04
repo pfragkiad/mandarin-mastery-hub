@@ -5825,7 +5825,8 @@ html[data-display-size='comfortable'] .tone-sounds-reveal.tone-sounds-reveal { h
 }
 
 /* Small detail-grid cards ("In a …"): clear step between 12px metadata, 14px pinyin,
-   and 15px medium-weight meaning, with 28px hanzi tiles stepping down for 3–4+ char words. */
+   and 15px medium-weight meaning. Hanzi tiles keep the shared reference sizes
+   (32px compact, 44px comfortable) — the quick-card popup rows stay smaller. */
 :is(.detail-sheet, .pinyin-characters) .glyph-parent-card > .example-card-meta :is(.word-hsk-id, .component-reuse-label, .exact-glyph-label, .example-card-topic) {
   font-size: 12px;
   font-weight: 500;
@@ -5847,16 +5848,6 @@ html[data-display-size='comfortable'] .tone-sounds-reveal.tone-sounds-reveal { h
 :is(.detail-sheet, .pinyin-characters) .glyph-parent-card .example-card-meta > .small-card-target svg {
   width: 16px;
   height: 16px;
-}
-html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .pinyin-characters) .glyph-parent-card .decomposition-glyph strong,
-html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .pinyin-characters) .glyph-parent-card .pinyin-character-glyph strong {
-  font-size: 28px;
-}
-html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .pinyin-characters) .glyph-parent-card .word-example-glyphs:has(> :nth-child(3)) .decomposition-glyph strong {
-  font-size: 24px;
-}
-html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .pinyin-characters) .glyph-parent-card .word-example-glyphs:has(> :nth-child(4)) .decomposition-glyph strong {
-  font-size: 20px;
 }
 
 /* Big library grid cards: Compact scales to ~88–90% of Comfortable so pinyin stays within
