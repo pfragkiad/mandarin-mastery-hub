@@ -2,8 +2,8 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from '@tanstack/react-router';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { vocabularyKind } from '@/lib/mandarin';
-import { Volume2, Bookmark } from 'lucide-react';
-import { DetailsIcon, ExpertPracticeIcon, PracticeIcon } from './practice-icons';
+import { Volume2, Bookmark, ArrowRight } from 'lucide-react';
+import { ExpertPracticeIcon, PracticeIcon } from './practice-icons';
 import type HanziWriter from 'hanzi-writer';
 import { Button } from '@/components/ui/button';
 import { useWorkspace } from './workspace';
@@ -111,9 +111,9 @@ export function DailyCharacterHero({ children }: { children?: React.ReactNode })
         <StrokeReveal hanzi={entry.hanzi}/>
         {perReading ? <ReadingMeanings className="daily-hero-meaning" items={perReading}/> : <h2 className="daily-hero-meaning" title={entry.meaning}><MeaningText text={entry.meaning}/></h2>}
         <div className="daily-hero-actions">
-          {destination && <Button asChild variant="outline" size="sm"><Link to="/characters" search={destination}><DetailsIcon aria-hidden="true"/>Details</Link></Button>}
           <Button asChild variant="outline" size="sm"><Link to="/strokes" search={{ character: entry.hanzi, mode: 'trace' }}><PracticeIcon aria-hidden="true"/>Trace</Link></Button>
         <Button asChild variant="outline" size="sm"><Link to="/strokes" search={{ character: entry.hanzi, mode: 'recall' }}><ExpertPracticeIcon aria-hidden="true"/>Recall</Link></Button>
+          {destination && <Button asChild size="sm" className="card-details-action"><Link to="/characters" search={destination} title={`Open details for ${entry.hanzi}`}>Details<ArrowRight aria-hidden="true"/></Link></Button>}
         </div>
       </> : <div className="daily-glyph is-loading" aria-hidden="true"/>}
     </div>

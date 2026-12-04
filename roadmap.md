@@ -1,3 +1,7 @@
+# Start card divider and daily Details
+- [x] Remove the random idiom footer divider through the shared Start card rule.
+- [x] Use the filled Details → action after Trace/Recall on Character of the day, preserving large Hanzi, reading and meaning.
+
 # Sound chart heading label
 - [x] Put the tone pages' label/count style beneath the Sound chart title with a message about what the chart holds, read from the loaded inventory (7 groups · 407 syllables · 1,301 recorded sounds).
 - [x] Browser-verified: uppercase 10px/600 label with 12px terracotta counts, one line at 390px with no overflow, absent on quiz pages; 16 pinyin guide tests pass, build OK.

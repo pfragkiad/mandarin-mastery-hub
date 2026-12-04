@@ -5096,6 +5096,8 @@ html[data-display-size='comfortable'] .card-rail-bookmark svg { width: 18px; hei
   .overview-discovery-row .discovery-card-host { flex: 1; display: flex; flex-direction: column; min-width: 0; }
   :is(html, html[data-display-size]) .overview-discovery-row .discovery-card-host > div { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; flex: 1; min-width: 0; }
   :is(html, html[data-display-size]) .overview-discovery-row .discovery-card-host .word-card { display: grid; height: 100%; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr auto; min-height: 0; }
+  /* All Start record footers share the same unbroken surface, including idioms. */
+  .overview-discovery-row .discovery-card-host .word-card-bottom { border-top: 0; }
   .overview-discovery-row .discovery-card-top { padding: 10px 12px 0 16px; }
   html[data-display-size='comfortable'] .overview-discovery-row .discovery-card-top { padding: 18px 20px 0 24px; }
   .overview-discovery-row .discovery-card-loading > .library-note { margin: 0; padding: 12px 16px; }
@@ -5856,8 +5858,8 @@ html[data-display-size='comfortable'] .tone-sounds-reveal.tone-sounds-reveal { h
 
 /* Primary navigation on full record cards; small reference-card arrows are unchanged. */
 .word-card-bottom :is(.card-footer-actions, .card-labelled-actions) { width: 100%; flex: 1 1 auto; min-width: 0; flex-wrap: wrap; }
-.word-card-bottom .card-details-action { margin-left: auto; background: var(--primary); color: var(--primary-foreground); border-color: var(--primary); }
-.word-card-bottom .card-details-action:hover { background: color-mix(in oklch, var(--primary) 90%, var(--foreground)); color: var(--primary-foreground); }
+:is(.word-card-bottom, .daily-hero-card) .card-details-action { margin-left: auto; background: var(--primary); color: var(--primary-foreground); border-color: var(--primary); }
+:is(.word-card-bottom, .daily-hero-card) .card-details-action:hover { background: color-mix(in oklch, var(--primary) 90%, var(--foreground)); color: var(--primary-foreground); }
 @media (min-width: 701px) {
   .discovery-card-top > .discovery-record-arrow { display: none; }
   .discovery-card-top > .discovery-record-bookmark { margin-left: auto; }
