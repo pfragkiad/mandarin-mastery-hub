@@ -321,7 +321,7 @@ export function CharacterDetails({ entry: input, kind, variant }: { entry: Libra
     {/* Etymology audit notes belong to radical variant cards only (below the facts), never the family's main form. */}
     {kind === 'Radicals' && form && heading.kangxiIndex && form.character !== heading.hanzi && <RadicalVariantEtymology familyId={heading.kangxiIndex} formKey={form.key} reading={fallback?.pinyin ?? info.reading}/>}
     {info.component && !fallback && <p className="catalog-record-note">{info.componentName ? `${info.componentName.text} is a component name, not a standalone character reading.` : info.characterPinyin ? 'Radical form that is also an ordinary character.' : 'No standalone character pronunciation is assigned to this form.'}</p>}
-    {kind !== 'Strokes' && <ExampleTabs key={bookmarkId} hideEmptyWordPhrase={kind === 'Characters'}>
+    {kind !== 'Strokes' && <ExampleTabs key={bookmarkId}>
       {kind === 'Characters' && <CharacterWordsSection entry={entry}/>}
       <GlyphUsageExamples entry={entry} kind={kind} familyGlyph={kind === 'Radicals' ? heading.hanzi : undefined}/>
       {kind === 'Characters' && <CharacterIdiomsSection entry={entry}/>}

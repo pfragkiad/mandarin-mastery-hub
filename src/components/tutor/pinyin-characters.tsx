@@ -66,7 +66,7 @@ export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: s
 
   // Keep tab + panel in one block, as in record details: the player's flex gap must
   // not add another boundary gap. The shared example scope also styles docked cards.
-  return <SentenceHints backLabel={backLabel}><div className="pinyin-characters detail-examples"><ExampleTabs key={`${base}:${tone}`}><ExampleSection id="character" label="In a character" icon={Puzzle}>
+  return <SentenceHints backLabel={backLabel}><div className="pinyin-characters detail-examples"><ExampleTabs key={`${base}:${tone}`}><ExampleSection id="character" label="In a character" icon={Puzzle} count={tone === null || !catalogVersion ? undefined : matches.length}>
     {tone === null ? <p className="library-note">Click a tone to see its characters.</p>
       : !catalogVersion ? <p className="library-note">Loading characters…</p>
       : !matches.length ? <p className="library-note">No character in the dictionary reads <span lang="zh-Latn-pinyin">{toneMark(base, tone)}</span>.</p>

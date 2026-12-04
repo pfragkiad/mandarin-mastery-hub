@@ -43,7 +43,7 @@ export function CharacterWordsSection({ entry }: { entry: LibraryEntry }) {
   useEffect(() => { ensureVocabulary?.(); }, [ensureVocabulary]);
   const matches = useMemo(() => exactGlyphFirst(entry.hanzi, characterWords(entry.hanzi, items, preferences.includeTraditional)), [entry.hanzi, items, preferences.includeTraditional]);
   const WordsIcon = sectionIcons.Words;
-  return <ExampleSection id="word" label="In a word" icon={WordsIcon} hasContent={matches.length > 0}>
+  return <ExampleSection id="word" label="In a word" icon={WordsIcon} count={matches.length}>
     {!matches.length ? <p className="library-note">No recorded words yet.</p> : <SentenceHints backLabel={entry.hanzi}>
       <ExpandableCharacterGrid key={entry.id} initialCount={6} cards={matches.map(word => {
         const hsk = wordHskPill(word);
@@ -180,10 +180,10 @@ export function GlyphUsageExamples({ entry, kind, familyGlyph }: { entry: Librar
       </div>;
     })}/>;
   if (kind === 'Components' || kind === 'Radicals') return <>
-    <ExampleSection id="character" label="In a character" icon={Puzzle} available={loadedParents === null || parents.length > 0}>
+    <ExampleSection id="character" label="In a character" icon={Puzzle} count={loadedParents === null ? undefined : parents.length}>
       {loadedParents === null ? <SectionPlaceholder heading={null} label="In a character" shape="tiles"/> : parentGrid(parents, 'Characters')}
     </ExampleSection>
-    {kind === 'Radicals' && <ExampleSection id="component" label="In a component" icon={sectionIcons.Components} available={componentParents === null || componentParents.length > 0}>
+    {kind === 'Radicals' && <ExampleSection id="component" label="In a component" icon={sectionIcons.Components} count={componentParents === null ? undefined : componentParents.length}>
       {componentParents === null ? <SectionPlaceholder heading={null} label="In a component" shape="tiles"/> : parentGrid(componentParents, 'Components')}
     </ExampleSection>}
   </>;
@@ -209,7 +209,7 @@ export function GlyphUsageExamples({ entry, kind, familyGlyph }: { entry: Librar
           (ownSentencePinyin), never the Tatoeba transcription. */}
       <SentenceExample heading="" sentence={tatoeba.sentence} pinyin={tatoebaReadingFor ? ownSentencePinyin(tatoeba.sentence, tatoebaReadingFor) : undefined} translation={tatoeba.translation} sourceDetails={<TatoebaSentenceSource example={tatoeba}/>}/>
     </div>);
-  return <SentenceSection hanzi={entry.hanzi} hasContent={sentenceExamples.length > 0 || fallbackLoading}>
+  return <SentenceSection hanzi={entry.hanzi} count={fallbackLoading ? undefined : sentenceExamples.length}>
     {sentenceExamples.length > 0 ? <MoreExamples key={entry.id} examples={sentenceExamples} initialCount={2}/> : fallbackLoading ? <SectionPlaceholder heading={null} label="In a phrase" shape="cards" rows={2}/> : null}
   </SentenceSection>;
 }
@@ -232,7 +232,7 @@ export function WrittenFormIdiomsSection({ entry }: { entry: { id: string; hanzi
   }, []);
   const matches = useMemo(() => (idioms ? idiomsForCharacter(idioms, entry.hanzi, entry.script, Infinity) : []), [idioms, entry.hanzi, entry.script]);
   const sectionRef = useSentenceSectionLayout(entry.id, matches);
-  return <ExampleSection id="idiom" label="In an idiom" icon={ScrollText} available={idioms === null || matches.length > 0} sectionRef={sectionRef} className="glyph-usage-section sentence-section idiom-examples-section">
+  return <ExampleSection id="idiom" label="In an idiom" icon={ScrollText} count={idioms === null ? undefined : matches.length} sectionRef={sectionRef} className="glyph-usage-section sentence-section idiom-examples-section">
     {idioms === null ? <SectionPlaceholder heading={null} label="In an idiom" shape="cards" rows={2}/> : <SentenceHints backLabel={entry.hanzi}>
       <ExpandableCharacterGrid key={entry.id} initialCount={2} layout="list" label="All idiom examples" searchTexts={matches.map(idiom => `${idiom.hanzi} ${idiom.idiomMeta?.traditional ?? ''} ${idiom.pinyin} ${idiom.meaning}`)} cards={matches.map(idiom => {
         const showTrad = entry.script === 'Traditional' && Boolean(idiom.idiomMeta?.traditional?.includes(entry.hanzi));

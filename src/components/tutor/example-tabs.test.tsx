@@ -26,7 +26,7 @@ describe('Detail example selection', () => {
     state.search.examples = 'phrase';
     rerender(fixture());
     expect(screen.queryByRole('link', { name: 'word destination' })).toBeNull();
-    expect(screen.getByRole('link', { name: 'phrase destination' })).toHaveAttribute('href', '/vocabulary?word=exact-phrase');
+    await waitFor(() => expect(screen.getByRole('link', { name: 'phrase destination' })).toHaveAttribute('href', '/vocabulary?word=exact-phrase'));
     act(() => { state.search.examples = 'word'; rerender(fixture()); });
     expect(screen.getByRole('link', { name: 'word destination' })).toBeInTheDocument();
   });
@@ -45,31 +45,28 @@ describe('Detail example selection', () => {
     expect(['character', 'word', 'phrase', 'idiom', 'off'].map(exampleTabSearch)).toEqual(['character', 'word', 'phrase', 'idiom', 'off']);
     expect(exampleTabSearch('etymology')).toBeUndefined();
   });
-  it('hides both word/phrase tabs and their empty bodies when both sources are empty', () => {
-    render(<ExampleTabs hideEmptyWordPhrase>
-      <ExampleSection id="word" label="In a word" icon={Puzzle} hasContent={false}>empty word</ExampleSection>
-      <ExampleSection id="phrase" label="In a phrase" icon={Quote} hasContent={false}>empty phrase</ExampleSection>
+  it('shows item counts in tab labels, disables (0) tabs, and hides the drawer arrow when all tabs are empty', () => {
+    render(<ExampleTabs>
+      <ExampleSection id="word" label="In a word" icon={Puzzle} count={0}>empty word</ExampleSection>
+      <ExampleSection id="phrase" label="In a phrase" icon={Quote} count={0}>empty phrase</ExampleSection>
     </ExampleTabs>);
-    expect(screen.queryByRole('tablist')).toBeNull();
+    expect(screen.getByRole('tab', { name: 'In a word (0)' })).toBeDisabled();
+    expect(screen.getByRole('tab', { name: 'In a phrase (0)' })).toBeDisabled();
+    expect(screen.queryByRole('button', { name: /examples/i })).toBeNull();
     expect(screen.queryByText('empty word')).toBeNull();
     expect(screen.queryByText('empty phrase')).toBeNull();
   });
-  it('keeps both tabs while either source has content or is still loading', () => {
-    render(<ExampleTabs hideEmptyWordPhrase>
-      <ExampleSection id="word" label="In a word" icon={Puzzle} hasContent={false}>empty word</ExampleSection>
-      <ExampleSection id="phrase" label="In a phrase" icon={Quote} hasContent>recorded phrase</ExampleSection>
-    </ExampleTabs>);
-    expect(screen.getAllByRole('tab')).toHaveLength(2);
-  });
-  it('retains an available idiom when the word/phrase pair is hidden', () => {
+  it('activates the first non-empty tab and keeps the drawer arrow when some tabs are empty', () => {
     state.search.examples = 'word';
-    render(<ExampleTabs hideEmptyWordPhrase>
-      <ExampleSection id="word" label="In a word" icon={Puzzle} hasContent={false}>empty word</ExampleSection>
-      <ExampleSection id="phrase" label="In a phrase" icon={Quote} hasContent={false}>empty phrase</ExampleSection>
-      <ExampleSection id="idiom" label="In an idiom" icon={Quote}>recorded idiom</ExampleSection>
+    render(<ExampleTabs>
+      <ExampleSection id="word" label="In a word" icon={Puzzle} count={0}>empty word</ExampleSection>
+      <ExampleSection id="phrase" label="In a phrase" icon={Quote} count={0}>empty phrase</ExampleSection>
+      <ExampleSection id="idiom" label="In an idiom" icon={Quote} count={3}>recorded idiom</ExampleSection>
     </ExampleTabs>);
-    expect(screen.getAllByRole('tab')).toHaveLength(1);
-    expect(screen.getByRole('tab', { name: 'In an idiom', selected: true })).toBeTruthy();
+    expect(screen.getByRole('tab', { name: 'In a word (0)' })).toBeDisabled();
+    expect(screen.getByRole('tab', { name: 'In a phrase (0)' })).toBeDisabled();
+    expect(screen.getByRole('tab', { name: 'In an idiom (3)', selected: true })).not.toBeDisabled();
+    expect(screen.getByRole('button', { name: 'Collapse examples' })).toBeInTheDocument();
     expect(screen.getByText('recorded idiom')).toBeTruthy();
   });
 });

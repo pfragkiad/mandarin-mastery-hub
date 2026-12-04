@@ -144,7 +144,7 @@ export function WordDetailContent({ word, onNavigate }: { word: Word; onNavigate
     {/* Words always offer the phrase tab, even with no recorded
         example; a phrase is itself a sentence, so it shows the section only when one is recorded. */}
     <ExampleTabs key={word.id}>
-    {(word.sentence || vocabularyKind(word) === 'word') && <SentenceSection hanzi={word.hanzi}>
+    {(word.sentence || vocabularyKind(word) === 'word') && <SentenceSection hanzi={word.hanzi} count={word.entry?.examples.length || (word.sentence ? 1 : 0)}>
       {/* The first conversational example is always visible (orderExamples, stable);
           further ones open from the show-more arrow. Each keeps its own exact audio and note. */}
       {word.entry?.examples.length ? <MoreExamples key={word.id} examples={orderExamples(word.entry.examples).map(example => <div className="glyph-usage-example" key={example.id}>
