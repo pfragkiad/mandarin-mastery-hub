@@ -581,5 +581,5 @@
 - [x] Browser-verified mín: 18px/500 Compact and 21px/500 Comfortable in the Sound chart, Tone pairs and Tone changes windows, identical to the main detail translation; 390px has no overflow, 23 sound/tone tests pass, build OK.
 
 # Sound card section dividers
-- [x] Put the detail cards' facts-row hairline above "Sounds alike — compare" and the "In a …" bank in the Sound chart, Tone pairs and Tone changes cards.
-- [x] Browser-verified mín, a tone pair and a tone change: one 1px line above each section (12px Compact, 14px Comfortable), no doubled lines, no overflow at 390px, build OK.
+- [x] Keep only the facts/controls boundary before the first sound-card section; never put a divider between Sounds alike and the example bank. Without Sounds alike, the bank retains the first boundary.
+- [x] Browser-verified mín: Sounds alike retains its 1px boundary, the following example section has no top border or extra padding; build OK.
