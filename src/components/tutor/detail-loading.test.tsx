@@ -61,3 +61,18 @@ it('awaits exact internal record navigation and clears busy state after it resol
   await act(async () => { finish?.(); });
   await waitFor(() => expect(container.firstChild).toHaveAttribute('aria-busy', 'false'));
 });
+
+it('preserves replace and resetScroll on form-switch links so history index and active detail tabs carry over', async () => {
+  router.navigate.mockResolvedValueOnce(undefined);
+  function Example() {
+    const loading = useDetailLoading();
+    return <DetailLoading loading={loading}><a href="/characters?tab=Characters&id=Characters%3A%E5%B9%B6" data-replace="true">并</a></DetailLoading>;
+  }
+  render(<Example/>);
+  fireEvent.click(screen.getByRole('link', { name: '并' }));
+  await waitFor(() => expect(router.navigate).toHaveBeenCalledWith({
+    href: '/characters?tab=Characters&id=Characters%3A%E5%B9%B6',
+    replace: true,
+    resetScroll: false,
+  }));
+});

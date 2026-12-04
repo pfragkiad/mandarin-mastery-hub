@@ -60,7 +60,10 @@ export function DetailLoading({ loading, children, variant = 'record' }: { loadi
     const id = url.searchParams.get('id') ?? url.searchParams.get('word');
     if (!id || url.href === window.location.href) return;
     event.preventDefault();
-    void loading.run(id, () => navigate({ href: url.pathname + url.search }));
+    // Preserve replace/resetScroll on same-card form switches (script, related, radical variants)
+    // so history index stays put and GlyphDetailTabs carries the active tab (e.g. Etymology).
+    const replace = link.dataset['replace'] === 'true';
+    void loading.run(id, () => navigate({ href: url.pathname + url.search, ...(replace ? { replace: true, resetScroll: false } : {}) }));
   }}>
     {/* Keep every nested badge/pseudo-element in one layer below the loading cover,
         without unmounting the current record or changing its retained dimensions. */}
