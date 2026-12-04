@@ -1,3 +1,7 @@
+# Detail-card bookmark placement
+- [x] Move entry bookmarks to the outermost right edge of shared detail headings; keep footer actions and exact saved identities unchanged.
+- [x] Verified bookmark toggling and outermost-right placement on character, word and radical details at wide/narrow widths; 12 focused tests pass, no page errors, build OK.
+
 # Prominent card Details action
 - [x] Move full-card bookmarks to the top right and use a filled Details → footer action; preserve small reference arrows.
 - [x] Replace Recall crowns with yellow brushes; 23 focused tests pass. Browser-verified exact Details navigation, bookmarks and aligned action rows on Characters, Words and Start at wide/narrow sizes without overflow or page errors.

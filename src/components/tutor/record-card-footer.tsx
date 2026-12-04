@@ -66,6 +66,12 @@ export function TileBookmark({ hanzi, bookmarked, onBookmark }: { hanzi: string;
   ><Bookmark className={bookmarked ? 'bookmark-saved' : ''}/></span>;
 }
 
+/** Entry-owned saved state for detail headers; callers retain the exact record/form ID
+ * and supply its current state and toggle, independent of navigation or Practice actions. */
+export function DetailBookmark({ hanzi, bookmarked, onBookmark }: { hanzi: string; bookmarked: boolean; onBookmark: () => void }) {
+  return <Button variant="ghost" size="icon" className="card-bookmark-action detail-bookmark-action" title={bookmarkHint(bookmarked)} aria-label={bookmarkLabel(bookmarked, hanzi)} aria-pressed={bookmarked} onClick={onBookmark}><Bookmark aria-hidden="true" className={bookmarked ? 'bookmark-saved' : ''}/></Button>;
+}
+
 /** State-only right rail: bookmark at the top and exact-source indicators aligned
  * with the Hanzi. Navigation belongs to the full-width footer, not this rail. */
 export function CardSideRail({ hanzi, bookmarked, onBookmark, indicators }: {
@@ -108,8 +114,8 @@ export function RecordCardFooter({ metadata, hanzi, bookmarked, onBookmark, prac
 
 /**
  * Action row of a Glyphs/Vocabulary detail panel: Trace and Recall (the same labelled
- * buttons as Comfortable cards) plus an icon-only Bookmark toggle.
- * Inputs: the Practice target, the record's hanzi, its bookmark state and toggle, and an
+ * buttons as Comfortable cards). Saved state belongs to the entry's heading instead.
+ * Inputs: the Practice target, the record's hanzi, and an
  * optional `onNavigate` (the panel closes itself before Practice opens).
  * `similar` (glyph details only, when the finder has this exact glyph's recorded
  * strokes) adds "Similar glyphs", opening the Hanzi finder with those strokes on the board.
@@ -118,12 +124,11 @@ export function RecordCardFooter({ metadata, hanzi, bookmarked, onBookmark, prac
  * (target=_blank, noopener) styled like the neighbouring buttons, marked with the same
  * up-right arrow the grid action rows use. Nothing from the external site is imported.
  */
-export function DetailRecordActions({ practice, hanzi, bookmarked, onBookmark, onNavigate, similar, internetSearch }: { practice: PracticeSearch; hanzi: string; bookmarked: boolean; onBookmark: () => void; onNavigate?: () => void; similar?: string | undefined; internetSearch?: { name: string; url: string } | undefined }) {
+export function DetailRecordActions({ practice, hanzi, onNavigate, similar, internetSearch }: { practice: PracticeSearch; hanzi: string; onNavigate?: () => void; similar?: string | undefined; internetSearch?: { name: string; url: string } | undefined }) {
   return <div className="word-detail-actions">
     <Button asChild variant="outline" size="sm" className="card-practice-action"><Link to="/strokes" search={{ ...practice, mode: 'trace' }} title={`Trace ${hanzi}`} aria-label={`Trace ${hanzi}`} onClick={onNavigate}><PracticeIcon aria-hidden="true"/>Trace</Link></Button>
     <Button asChild variant="outline" size="sm" className="card-expert-action"><Link to="/strokes" search={{ ...practice, mode: 'recall' }} title={`Recall ${hanzi}`} aria-label={`Recall ${hanzi}`} onClick={onNavigate}><ExpertPracticeIcon aria-hidden="true"/>Recall</Link></Button>
     {similar && <Button asChild variant="outline" size="sm" className="detail-similar-action"><Link to="/finder" search={{ similar }} title={`Hanzi finder · glyphs whose recorded strokes look like ${similar}`} onClick={onNavigate}><PenLine aria-hidden="true"/>Similar glyphs</Link></Button>}
     {internetSearch && <WebSearchAction source={internetSearch} hanzi={hanzi} detail/>}
-    <Button variant="outline" size="sm" className="detail-bookmark-action" title={bookmarkHint(bookmarked)} aria-label={bookmarkLabel(bookmarked, hanzi)} aria-pressed={bookmarked} onClick={onBookmark}><Bookmark aria-hidden="true" className={bookmarked ? 'bookmark-saved' : ''}/></Button>
   </div>;
 }

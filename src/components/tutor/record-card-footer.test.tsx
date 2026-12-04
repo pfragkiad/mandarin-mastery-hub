@@ -1,6 +1,6 @@
 import { afterEach, expect, it, vi } from 'vitest';
 import { cleanup, render, screen } from '@testing-library/react';
-import { CardSideRail, DetailRecordActions, RecordCardFooter } from './record-card-footer';
+import { CardSideRail, DetailBookmark, DetailRecordActions, RecordCardFooter } from './record-card-footer';
 
 vi.mock('@tanstack/react-router', () => ({ Link: ({ to, search, children, ...rest }: { to: string; search: Record<string, unknown>; children: React.ReactNode }) => <a {...rest} href={`${to}?${new URLSearchParams(Object.entries(search).map(([k, v]) => [k, String(v)]))}`}>{children}</a> }));
 afterEach(cleanup);
@@ -29,14 +29,14 @@ it('CardSideRail bookmarks without opening details', () => {
   bookmark.click();
   expect(toggle).toHaveBeenCalledTimes(1);
 });
-it('detail panels offer Trace, Recall and a Bookmark toggle for the exact form', () => {
+it('detail headers toggle the caller-owned exact-form saved state independently of practice', () => {
   const toggle = vi.fn();
-  const { rerender } = render(<DetailRecordActions practice={{ character: '⺮', family: 118, variant: 'v1' }} hanzi="⺮" bookmarked={false} onBookmark={toggle}/>);
+  const { rerender } = render(<><DetailBookmark hanzi="⺮" bookmarked={false} onBookmark={toggle}/><DetailRecordActions practice={{ character: '⺮', family: 118, variant: 'v1' }} hanzi="⺮"/></>);
   expect(screen.getByRole('link', { name: 'Trace ⺮' }).getAttribute('href')).toBe('/strokes?character=%E2%BA%AE&family=118&variant=v1&mode=trace');
   expect(screen.getByRole('link', { name: 'Recall ⺮' }).getAttribute('href')).toBe('/strokes?character=%E2%BA%AE&family=118&variant=v1&mode=recall');
   screen.getByRole('button', { name: 'Bookmark ⺮' }).click();
   expect(toggle).toHaveBeenCalledTimes(1);
-  rerender(<DetailRecordActions practice={{ character: '⺮' }} hanzi="⺮" bookmarked onBookmark={toggle}/>);
+  rerender(<><DetailBookmark hanzi="⺮" bookmarked onBookmark={toggle}/><DetailRecordActions practice={{ character: '⺮' }} hanzi="⺮"/></>);
   screen.getByRole('button', { name: 'Remove bookmark ⺮' }).click();
   expect(toggle).toHaveBeenCalledTimes(2);
 });

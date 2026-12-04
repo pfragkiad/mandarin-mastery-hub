@@ -9,7 +9,9 @@ import { SourceInfo } from './source-info';
  *  right), then the pinyin line, then the English meaning. Stacking keeps a long phrase from squeezing the translation
  *  into a one-letter-wide column, and the glyph scales down to fit the panel so
  *  a full sentence still reads on one line. */
-export function RecordDetailTitle({ hanzi, glyphContent, pinyin, meaning, script, audio, chartLink, pinyinContent, meaningContent, readingsInMeaning = false, pinyinFallback = 'Pinyin not recorded', meaningFallback = 'No English meaning recorded yet', forms, formSwitch, glyphClassName = '', pill, source, glyphAside, layout = 'record' }: {
+export function RecordDetailTitle({ hanzi, glyphContent, pinyin, meaning, script, audio, chartLink, pinyinContent, meaningContent, readingsInMeaning = false, pinyinFallback = 'Pinyin not recorded', meaningFallback = 'No English meaning recorded yet', forms, formSwitch, glyphClassName = '', pill, source, glyphAside, stateControl, layout = 'record' }: {
+  /** Entry state, e.g. its bookmark; always last in the right-aligned identity group. */
+  stateControl?: ReactNode;
   /** Shown right after the main hanzi and its source ⓘ (e.g. the memory-picture preview). */
   glyphAside?: ReactNode;
   /** 'practice' (Practice headings) puts the identity pills and the details arrow on their own
@@ -53,10 +55,11 @@ export function RecordDetailTitle({ hanzi, glyphContent, pinyin, meaning, script
   const meaningRef = useRef<HTMLHeadingElement>(null);
   const placement = useMeaningPlacement(rowRef, readingRef, meaningRef, meaning || meaningFallback);
   const headStyle = { '--detail-chars': String(hanzi.length || 1) } as CSSProperties;
-  // All header pills share one right-aligned group so Traditional sits tight against the kind pill.
-  const pillsGroup = (traditional || pill) && <span className="catalog-detail-pills">
+  // Identity and saved state share the heading's right edge, even on pill-less entries.
+  const pillsGroup = (traditional || pill || stateControl) && <span className={`catalog-detail-pills${stateControl ? ' has-state-control' : ''}`}>
     {traditional && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}
     {pill && <span className="catalog-detail-pill">{pill}</span>}
+    {stateControl}
   </span>;
   // Practice arrangement (layout="practice"): the identity pills and the details arrow share
   // their own line above the hanzi — pills left, arrow right — and the hanzi + reading/meaning

@@ -14,7 +14,7 @@ import { playPronunciation, audioCandidates, audioMessage } from '@/lib/audio';
 import { useWorkspace } from './workspace';
 import { characterAudioRequest } from '@/lib/catalog-store';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
-import { CardSideRail, CardTopMeta, DetailRecordActions, RecordCardFooter } from './record-card-footer';
+import { CardSideRail, CardTopMeta, DetailBookmark, DetailRecordActions, RecordCardFooter } from './record-card-footer';
 import { TileSpeaker } from './tile-speaker';
 import { SoundChartLink } from './sound-chart-link';
 import { TonePairLink } from './tone-pair-link';
@@ -129,7 +129,7 @@ export function WordDetailContent({ word, onNavigate }: { word: Word; onNavigate
   // One hints provider for the whole card: the heading and "In a phrase" share one popup.
   return <SentenceHints backLabel={word.hanzi}>
     {/* Owner-created file metadata stays internal; only genuine public sources and audio credits belong in this hint. */}
-    <RecordDetailTitle hanzi={word.hanzi} {...(headwordHints ? { glyphContent: <HeadwordGlyphs word={word} pairing={pairing}/> } : {})} {...(idiomTraditional ? { glyphAside: <strong lang="zh-Hant" className="traditional-character tile-stamp-traditional idiom-traditional-glyph" title="Traditional form"><HeadwordGlyphs word={word} text={idiomTraditional} pairing={pairing}/></strong> } : {})} {...(pairing.paired ? { pinyinContent: <><span className="pinyin">{pairing.pinyinText}</span>{speaker}{vocabularyKind(word) === 'word' && <TonePairLink word={word} variant="header"/>}</> } : {})} source={<>{idiom?.source ? <>{idiom.source} · </> : !word.entry ? <>Added this session · </> : null}{source}</>} {...(idiom ? { pill: <span className="practice-kind">Idiom</span> } : hasPills ? { pill: <WordIdentityPills word={word} traditional={false}/> } : {})} glyphClassName="vocabulary-hanzi" pinyin={word.pinyin} meaning={word.meaning} script={word.script} audio={speaker} chartLink={vocabularyKind(word) === 'word' ? (Array.from(word.hanzi).length === 1 ? <SoundChartLink reading={word.pinyin} from={word.hanzi} variant="header"/> : <TonePairLink word={word} variant="header"/>) : undefined}/>
+    <RecordDetailTitle stateControl={<DetailBookmark hanzi={word.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(word.id)}/>} hanzi={word.hanzi} {...(headwordHints ? { glyphContent: <HeadwordGlyphs word={word} pairing={pairing}/> } : {})} {...(idiomTraditional ? { glyphAside: <strong lang="zh-Hant" className="traditional-character tile-stamp-traditional idiom-traditional-glyph" title="Traditional form"><HeadwordGlyphs word={word} text={idiomTraditional} pairing={pairing}/></strong> } : {})} {...(pairing.paired ? { pinyinContent: <><span className="pinyin">{pairing.pinyinText}</span>{speaker}{vocabularyKind(word) === 'word' && <TonePairLink word={word} variant="header"/>}</> } : {})} source={<>{idiom?.source ? <>{idiom.source} · </> : !word.entry ? <>Added this session · </> : null}{source}</>} {...(idiom ? { pill: <span className="practice-kind">Idiom</span> } : hasPills ? { pill: <WordIdentityPills word={word} traditional={false}/> } : {})} glyphClassName="vocabulary-hanzi" pinyin={word.pinyin} meaning={word.meaning} script={word.script} audio={speaker} chartLink={vocabularyKind(word) === 'word' ? (Array.from(word.hanzi).length === 1 ? <SoundChartLink reading={word.pinyin} from={word.hanzi} variant="header"/> : <TonePairLink word={word} variant="header"/>) : undefined}/>
     {audioError && <p role="status" className="library-note">{audioError}{canTts && <> <Button variant="link" size="sm" className="h-auto p-0" onClick={() => listen(true)}>Use Browser TTS</Button></>}</p>}
     {/* Facts use the grid's and filters' names: the HSK level lives in the top-right pill, so the
         row reads Part of speech and Topic(s); only records without an HSK pill keep a Level fact. */}
@@ -160,9 +160,9 @@ export function WordDetailContent({ word, onNavigate }: { word: Word; onNavigate
         (one headed block per unique character, like the Decomposition list); phrases have none. */}
     <GlyphDetailTabs cardKey={`word-${word.id}`} etymology={etymology}
       decomposition={{ info: <VocabularyDecompositionInfo word={word}/>, body: <VocabularyDecomposition word={word} bare/> }}/>
-    {/* Bottom row: Trace/Recall left, Bookmark alone at the right (the source ⓘ sits beside the title glyph).
+    {/* Bottom row contains immediate actions only; saved state lives beside the title identity pills.
         The external example search joins the row when the "In a phrase" section above is shown and the External search links preference is enabled. */}
-    <div className="detail-reference-row"><DetailRecordActions practice={{ character: word.hanzi }} hanzi={word.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(word.id)} onNavigate={close} internetSearch={preferences.cardExamplesLinks === true && (word.sentence || vocabularyKind(word) === 'word') ? externalExampleSources(word.hanzi)[0] : undefined}/></div>
+    <div className="detail-reference-row"><DetailRecordActions practice={{ character: word.hanzi }} hanzi={word.hanzi} onNavigate={close} internetSearch={preferences.cardExamplesLinks === true && (word.sentence || vocabularyKind(word) === 'word') ? externalExampleSources(word.hanzi)[0] : undefined}/></div>
   </SentenceHints>;
 }
 
