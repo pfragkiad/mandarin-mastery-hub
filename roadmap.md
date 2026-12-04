@@ -1,3 +1,7 @@
+# Small-card click affordance
+- [x] Give non-hint small grid cards with a full-area link the quick cards' white hover/focus border, with no second ring.
+- [x] Browser-verified 加: plain and exact-glyph cards turn oklch(1 0 0 / 0.8) on hover and keyboard focus, the identity ring returns on pointer-out, card size unchanged; 18 focused tests pass, build OK.
+
 # Quick-card single text size
 - [x] Give every text line in the quick card one size (the translation's), keeping only Hanzi at its own scale.
 - [x] Browser-verified 加: pills, reading, stroke count, labels, rank/HSK tags, pinyin and translations all 13px; head glyph 46px and row hanzi 22px unchanged; no page errors, build OK.
