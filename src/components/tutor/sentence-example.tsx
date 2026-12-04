@@ -90,8 +90,14 @@ export function SentenceExample({ sentence, pinyin, translation, note, heading =
   const noteInfo = visibleNote
     ? <SourceInfo inline className="detail-footnote" label="About this sentence" align="end">{visibleNote}</SourceInfo>
     : null;
-  const accessories = sourceDetails || noteInfo || identity || heading
-    ? <>{sourceDetails}{noteInfo}{identity}{heading && (heading === 'Conversational' || heading === 'Written' ? <SentenceStylePill style={heading} sentence/> : <span className="sentence-style-pill">{heading}</span>)}</>
+  // The recorded style label has one home per card form. In the static small grid card it
+  // belongs to the caller's shared header row above the Hanzi (ExampleCardMeta), so the
+  // reading line never repeats it; the full-width sentence presentation has no header row
+  // and keeps the pill at the reading's right edge.
+  const headingLabel = smallCard || !heading ? null
+    : heading === 'Conversational' || heading === 'Written' ? <SentenceStylePill style={heading} sentence/> : <span className="sentence-style-pill">{heading}</span>;
+  const accessories = sourceDetails || noteInfo || identity || headingLabel
+    ? <>{sourceDetails}{noteInfo}{identity}{headingLabel}</>
     : null;
   const pinyinLine = showPinyinLine ? <span className="pinyin sentence-pinyin">
     {pairing ? <span>{pairing.tokens.map((t, i) => <span key={i}>

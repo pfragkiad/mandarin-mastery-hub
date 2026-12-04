@@ -13,8 +13,7 @@
 - [x] Drop the arrow's markup, its `details` plumbing in character/word/stroke practice, and its dedicated CSS; keep the pill line, reading layout and footer print action.
 - [x] Update the project note and the Practice heading memory, then verify the heading in the browser and run the Practice tests.
 
-# Detail-card header pill size
-- [x] Make the detail card's top-right identity pills larger using an existing style: the shared `--card-pill-*` role (12px/500, 16px line, shared padding, zero tracking) instead of the legacy 8px card-top size.
+# Detail-card header pill size- [x] Make the detail card's top-right identity pills larger using an existing style: the shared `--card-pill-*` role (12px/500, 16px line, shared padding, zero tracking) instead of the legacy 8px card-top size.
 - [x] Cover every header pill kind (Radical #N, Character/Component, Traditional, HSK level, Idiom, Kangxi badge) in both densities; keep each pill's own colour and the Practice row's separate size.
 - [x] Verified Radical, Character and Word details in Compact/Comfortable at 989/390px: pills readable, no overlap or overflow; 34 related tests pass, preview build OK.
 
@@ -658,3 +657,8 @@
 - [x] Put the hero's supporting text on the shared grid-card roles: the eyebrow label uses the meta role and the Details/Trace/Recall trio uses the footer-action role, so both follow Compact/Comfortable like the library and random cards. The greeting's reading and the section's intro line use the shared pinyin and meaning roles.
 - [x] Keep the hero's large hanzi, reading and translation untouched, and drop the two old overrides that fought the shared scale (the Comfortable button min-height/height and the phone intro-line font size).
 - [x] Browser-checked both densities at 1280px and 390px: label 12/13px, actions 13px/26px/16px and 14px/32px/18px, intro 15/16px, greeting reading 14/15px, while the hanzi, 24px reading and 20px meaning stay; no clipping or horizontal overflow. Build OK.
+
+# Small card sentence-style pill placement
+- [x] Move the Conversational/Written pill into the small grid card's shared header row above the Hanzi box (`ExampleCardMeta`), in the same pill form the HSK/rank labels use there; the static small card never repeats it on the reading line.
+- [x] Keep the full-width sentence presentation (no header row) unchanged, with the pill at the reading's right edge, and the note's (i) on the reading line.
+- [x] Browser-checked both recorded styles on the word detail's example cards at 989/390px in Compact and Comfortable: header row above the Hanzi box, 12px/500 shared pill form, no clipping; character detail phrase cards and the phrase grid card unchanged. 41 related tests pass.

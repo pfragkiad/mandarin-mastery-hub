@@ -29,7 +29,7 @@ import { ExampleCardMeta, MoreExamples, SentenceHints, SentenceSection } from '.
 import { HintChar, useLessonHints } from './lesson-hints';
 import { isHanziChar } from '@/lib/sentence-align';
 import { RecordDetailTitle } from './record-detail-title';
-import { WordIdentityPills, wordHskPill } from './word-identity-pills';
+import { WordIdentityPills, wordHskPill, SentenceStylePill } from './word-identity-pills';
 import { UsageLabel } from './usage-label';
 import { SourceInfo } from './source-info';
 import { formatUsagePercentage } from '@/lib/usage-frequency';
@@ -151,7 +151,10 @@ export function WordDetailContent({ word, onNavigate }: { word: Word; onNavigate
       {word.entry?.examples.length ? <MoreExamples key={word.id} examples={orderExamples(word.entry.examples).map(example => {
         const style = example.style === 'conversational' ? 'Conversational' : example.style === 'written' ? 'Written' : '';
         return <div className="glyph-usage-example glyph-parent-card detail-sentence-card" key={example.id}>
-          <SentenceExample smallCard heading={style} sentence={example.simplified} pinyin={examplePinyin(example)} translation={example.english} note={example.notes} audioRequest={{ text: example.simplified, reading: examplePinyin(example), audio: example.audio ?? null }}/>
+          {/* The recorded sentence style rides the card's shared header row above the Hanzi box,
+              the same place and pill form the HSK/rank pills use in every other small grid card. */}
+          <ExampleCardMeta identity={style ? <SentenceStylePill style={style}/> : undefined}/>
+          <SentenceExample smallCard heading="" sentence={example.simplified} pinyin={examplePinyin(example)} translation={example.english} note={example.notes} audioRequest={{ text: example.simplified, reading: examplePinyin(example), audio: example.audio ?? null }}/>
         </div>;
       })}/> : word.sentence && <div className="glyph-usage-example glyph-parent-card detail-sentence-card"><SentenceExample smallCard heading="" sentence={word.sentence} pinyin={word.sentencePinyin} translation={word.translation} audioRequest={{ text: word.sentence, reading: word.sentencePinyin ?? null, audio: null }} /></div>}
     </SentenceSection>}
