@@ -778,7 +778,7 @@ html[data-display-size='comfortable'] .find-examples-link .find-examples-icon { 
 .catalog-detail-head { container-type: inline-size; display: flex; flex-direction: column; align-items: flex-start; gap: 2px; flex: 1; min-width: 0; }
 .catalog-detail-head strong, .catalog-detail-title .overview-record-link > strong { font-size: min(64px, calc((100cqi - 32px) / var(--detail-chars, 1))); line-height: 1.3; font-weight: 400; }
 .catalog-detail-head .pinyin { font-size: 15px; }
-.catalog-detail-head h2 { font-family: var(--font-sans); font-size: 18px; font-weight: 500; margin-top: 8px; max-width: 52ch; overflow-wrap: anywhere; }
+.catalog-detail-head h2 { font-family: var(--font-sans); font-size: var(--detail-head-meaning-size); font-weight: var(--detail-head-meaning-weight); margin-top: 8px; max-width: 52ch; overflow-wrap: anywhere; }
 /* One meaning per reading (了 le / liǎo): each reading labels its own line in the pinyin colour. */
 /* One line per reading: pinyin + its own speaker in the first column, meaning in the second, so
    meanings line up even when the readings (and their controls) differ in width. */
@@ -2642,7 +2642,7 @@ html[data-display-size='comfortable'] :is(.detail-sheet, .practice-page-content)
 html[data-display-size='comfortable'] .detail-sheet { --detail-sheet-default-width: 960px; --detail-example-min-width: 300px; --detail-sentence-min-width: 440px; }
 html[data-display-size='comfortable'] .detail-examples { --detail-example-min-width: 300px; }
 html[data-display-size='comfortable'] .detail-sheet .catalog-detail-head .pinyin { font-size: 20px; line-height: 1.5; }
-html[data-display-size='comfortable'] .detail-sheet .catalog-detail-head h2 { font-size: 21px; line-height: 1.5; }
+html[data-display-size='comfortable'] .detail-sheet .catalog-detail-head h2 { line-height: 1.5; }
 html[data-display-size='comfortable'] .detail-sheet :is(.decomposition-note, .decomposition-layout small, .catalog-facts dd) { font-size: 16px; line-height: 1.6; }
 html[data-display-size='comfortable'] .detail-sheet :is(.decomposition-node > span, .catalog-facts dt, .catalog-record-note, .detail-footnote, .source-note, .glyph-usage-relation, .babelstone-component-source, .kangxi-identity-item small, .detail-sheet-position) { font-size: 13px; line-height: 1.6; }
 html[data-display-size='comfortable'] .detail-sheet .radical-form-choice > span { font-size: 14px; }
@@ -3170,6 +3170,15 @@ html[data-display-size='comfortable'] .practice-intro .practice-meaning:has(> .p
    syllable's letters, coloured like the selected tone card (grey for the neutral tone). */
 .sound-detail-heading { display: grid; gap: 10px; min-width: 0; }
 .sound-detail-heading .pinyin-player-tone { margin: 0; line-height: 1.5; }
+/* Inside a detail window the tone description ("Rising") is the same text role as the main
+   detail cards' translation, so it takes the shared header-translation tokens. The Sound
+   chart's own sidebar panel is not a detail window and keeps its compact caption. */
+.detail-sheet .sound-detail-heading .pinyin-player-tone {
+  font-size: var(--detail-head-meaning-size);
+  font-weight: var(--detail-head-meaning-weight);
+  font-family: var(--font-sans);
+  line-height: var(--detail-head-meaning-line);
+}
 .pinyin-player-title-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 8px; }
 .pinyin-player-title-row > h2 { min-width: 0; overflow-wrap: anywhere; }
 .sound-tone-pill { margin-left: auto; margin-top: 6px; color: var(--tone-ink, var(--muted-foreground)); border-color: color-mix(in oklab, var(--tone-ink, var(--muted-foreground)) 45%, transparent); white-space: nowrap; }
@@ -5867,6 +5876,18 @@ html[data-display-size='comfortable'] {
   --card-meaning-size: 16px;
 }
 
+/* Shared detail-card header translation role: the main detail cards' English meaning
+   (.catalog-detail-head h2) and a sound window's tone description ("Rising") are the same
+   text role, so they scale together from one place. The Comfortable step applies only inside
+   the resizable detail windows, exactly like the main detail cards; compact panels outside
+   them (e.g. the Sound chart's own sidebar) keep the smaller size. */
+:root {
+  --detail-head-meaning-size: 18px;
+  --detail-head-meaning-weight: 500;
+  --detail-head-meaning-line: 1.5;
+}
+html[data-display-size='comfortable'] .detail-sheet { --detail-head-meaning-size: 21px; }
+
 /* Central detail-reference typography scale shared by small detail-grid cards ("In a …"),
    the detail facts row (stroke count, radical, rank, frequency), and decomposition trees
    (items, layout names, and pills). Change these tokens once to update all three together. */
@@ -6078,7 +6099,6 @@ html:is(:root, [data-display-size='comfortable']) .lesson-page.lesson-page :is(
    own typography, so these selectors target only the tone window's actual content. */
 html:is(:root, [data-display-size='comfortable']) :is(
   .tone-rule-copy, .tone-rule-copy strong,
-  .tone-sounds-card > .sound-detail-heading > .pinyin-player-tone,
   .tone-sounds-card .glyph-usage-reference .glyph-usage-meaning
 ) {
   font-size: var(--card-meaning-size);
