@@ -549,10 +549,8 @@ html .workspace.is-collapsed .help-link svg:last-child { display: none; }
 .flash-face > .flash-hint { font-size: 10px; color: var(--muted-foreground); letter-spacing: 1px; position: absolute; bottom: 14px; }
 @media(max-width:580px) { .flash-word { font-size: 23px; } .flash-face.back .flash-pinyin { font-size: 23px; } .flash-face { padding-inline: 20px; } }
 .flash-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-/* Details link in the answer side's top-right corner, clickable above the flip area. It wears the
-   shared record-arrow ink like every other top-right navigation arrow, so it stays neutral. */
-.flash-face.back > .flash-details { position: absolute; top: 10px; right: 10px; pointer-events: auto; gap: 6px; color: var(--record-arrow-ink); }
-.flash-face.back > .flash-details:hover { background: transparent; color: var(--record-arrow-ink); }
+/* Shared Details action on the answer side, clickable above the flip area. */
+.flash-face.back > .flash-details { position: absolute; top: 10px; right: 10px; pointer-events: auto; gap: 6px; }
 /* Lessons teaching the card's exact record: small accent links under the answer, clickable above the flip area. */
 .flash-face.back > .flash-lessons { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 10px; max-width: 100%; }
 .flash-lesson-link { pointer-events: auto; display: inline-flex; align-items: center; gap: 6px; min-width: 0; padding: 3px 8px; border-radius: 999px; font-size: 13px; color: var(--primary); text-decoration: none; transition: background .2s; }
@@ -5858,8 +5856,9 @@ html[data-display-size='comfortable'] .tone-sounds-reveal.tone-sounds-reveal { h
 
 /* Primary navigation on full record cards; small reference-card arrows are unchanged. */
 .word-card-bottom :is(.card-footer-actions, .card-labelled-actions) { width: 100%; flex: 1 1 auto; min-width: 0; flex-wrap: wrap; }
-:is(.word-card-bottom, .daily-hero-card) .card-details-action { margin-left: auto; background: var(--primary); color: var(--primary-foreground); border-color: var(--primary); }
-:is(.word-card-bottom, .daily-hero-card) .card-details-action:hover { background: color-mix(in oklch, var(--primary) 90%, var(--foreground)); color: var(--primary-foreground); }
+.card-details-action { background: var(--primary); color: var(--primary-foreground); border-color: var(--primary); }
+.card-details-action:hover { background: color-mix(in oklch, var(--primary) 90%, var(--foreground)); color: var(--primary-foreground); }
+:is(.word-card-bottom, .daily-hero-actions) .card-details-action { margin-left: auto; }
 @media (min-width: 701px) {
   .discovery-card-top > .discovery-record-arrow { display: none; }
   .discovery-card-top > .discovery-record-bookmark { margin-left: auto; }

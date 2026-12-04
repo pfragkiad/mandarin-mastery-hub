@@ -2,7 +2,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { Link } from '@tanstack/react-router';
 import { ArrowUpRight, ChevronRight, Shuffle, Volume2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { DetailsIcon } from './practice-icons';
+import { CardDetailsAction } from './record-card-footer';
 import { useWorkspace } from './workspace';
 import { usePinyinPlayer, sound } from './pinyin-shared';
 import { DiscoveryRowChevron, DiscoveryRowToggle } from './overview-discovery';
@@ -82,7 +82,7 @@ export function SoundDiscoveryTile({ open = false, onToggle = () => {} }: { open
     <DiscoveryRowChevron/>
   </div>
   );
-  const details = syllable && <Button asChild variant="outline" size="sm" className="card-details-action"><Link to="/pinyin" search={{ s: syllable.base }} title={`Open ${syllable.base} in the sound chart`} aria-label={`Open ${syllable.base} in the sound chart`}><DetailsIcon aria-hidden="true"/>Details</Link></Button>;
+  const details = syllable && <CardDetailsAction hanzi={syllable.base} renderLink={content => <Link to="/pinyin" search={{ s: syllable.base }}>{content}</Link>}/>;
 
   return (
     <section ref={sectionRef} className={`discovery-tile discovery-sound${open ? ' is-open' : ''}${lineTones ? ' has-line-tones' : ''}`} aria-label={`Sounds: ${count ?? '…'} recordings`}>
@@ -124,9 +124,9 @@ export function SoundDiscoveryTile({ open = false, onToggle = () => {} }: { open
       ) : (
         <p className="library-note">{failed ? 'Sounds could not load. Reload the page to try again.' : 'Loading sounds…'}</p>
       )}
-      {/* Same labelled Details button as the other random cards (shared .daily-hero-actions); opens this syllable's Sound chart card. */}
+      {/* Both layouts use the library footer's actual Details component, not a styled copy. */}
       {syllable && <div className="daily-hero-actions discovery-tile-actions">
-        <Button asChild variant="outline" size="sm"><Link to="/pinyin" search={{ s: syllable.base }} title={`Open ${syllable.base} in the sound chart`}><DetailsIcon aria-hidden="true"/>Details</Link></Button>
+        {details}
       </div>}
       {player.error && <p className="library-note" role="status">{player.error}</p>}
       </div>

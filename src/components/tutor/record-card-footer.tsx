@@ -5,7 +5,7 @@ import { useRailHanziTop } from './use-rail-hanzi-top';
 import { Link } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
 import type { PracticeMode } from '@/lib/practice-mode';
-import type { ReactNode, RefObject, SyntheticEvent } from 'react';
+import type { ReactElement, ReactNode, RefObject, SyntheticEvent } from 'react';
 
 type WebSearchSource = { name: string; url: string };
 
@@ -88,6 +88,17 @@ export function CardSideRail({ hanzi, bookmarked, onBookmark, indicators }: {
   </div>;
 }
 
+/** Shared filled Details action for full library and discovery cards.
+ * Callers retain exact destinations/return trails via a link renderer or callback;
+ * the label, arrow and filled button are never recreated by individual pages. */
+export function CardDetailsAction({ hanzi, onDetails, renderLink, className = '' }: {
+  hanzi: string;
+  className?: string;
+} & ({ onDetails: () => void; renderLink?: never } | { renderLink: (content: ReactNode) => ReactElement; onDetails?: never })) {
+  const content = <>Details<ArrowRight aria-hidden="true"/></>;
+  return <Button asChild={Boolean(renderLink)} size="sm" className={`card-details-action ${className}`} title={`Open details for ${hanzi}`} aria-label={`Open details for ${hanzi}`} onClick={onDetails}>{renderLink ? renderLink(content) : content}</Button>;
+}
+
 /** Full record cards share Trace/Recall, optional Web and the primary Details action.
  * onDetails opens the exact existing record; small reference/hint cards keep their own arrows.
  * The caller owns bookmark state, and hides the footer bookmark when a top rail/header owns it. */
@@ -108,7 +119,7 @@ export function RecordCardFooter({ metadata, hanzi, bookmarked, onBookmark, prac
     <Button asChild variant="outline" size="sm" className="card-practice-action"><Link to="/strokes" search={{ ...target, mode: 'trace' }} title={`Trace ${hanzi}`} aria-label={`Trace ${hanzi}`}><PracticeIcon aria-hidden="true"/>Trace</Link></Button>
     <Button asChild variant="outline" size="sm" className="card-expert-action"><Link to="/strokes" search={{ ...target, mode: 'recall' }} title={`Recall ${hanzi}`} aria-label={`Recall ${hanzi}`}><ExpertPracticeIcon aria-hidden="true"/>Recall</Link></Button>
     {internetSearch && <WebSearchAction source={internetSearch} hanzi={hanzi}/>}
-    {onDetails && <Button size="sm" className="card-details-action" title={`Open details for ${hanzi}`} aria-label={`Open details for ${hanzi}`} onClick={onDetails}>Details<ArrowRight aria-hidden="true"/></Button>}
+    {onDetails && <CardDetailsAction hanzi={hanzi} onDetails={onDetails}/>}
   </div>{!hideBookmark && <Button variant="ghost" size="icon" className="card-bookmark-action card-footer-bookmark" title={bookmarkHint(bookmarked)} aria-label={bookmarkLabel(bookmarked, hanzi)} aria-pressed={bookmarked} onClick={onBookmark}><Bookmark className={bookmarked ? 'bookmark-saved' : ''}/></Button>}</div>;
 }
 

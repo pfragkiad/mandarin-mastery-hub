@@ -9,12 +9,11 @@ import { parseRankRange, rankRangeLabel } from '@/lib/rank-range';
 import { formatStrokeRangeLabel, matchesStrokeFilter } from '@/lib/stroke-range';
 import { GamePlayBar, GameResults, MissedTick, toggleSkipped, useRoundEnd } from './game-round';
 import { ExamplePronunciation } from './example-pronunciation';
-import { TileBookmark } from './record-card-footer';
+import { TileBookmark, CardDetailsAction } from './record-card-footer';
 import { ROUND_SIZES, mixedRound } from '@/lib/pinyin-round';
 import { MeaningText } from './meaning-text';
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { useFlashcardSession, type FlashCard } from './flashcard-session';
-import { DetailsIcon } from './practice-icons';
 import { detailTrail } from '@/lib/detail-trail';
 import { RotateCcw, Volume2, Check, X, Play, Target, BookText } from 'lucide-react';
 import { cardLessons, lessonCourseIds, lessonDeckGroups, lessonDeckIds, lessonDeckKind, lessonDeckTitle, type LessonDeckGroup } from '@/lib/flashcard-lessons';
@@ -353,7 +352,7 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
             <div className="flash-face back" aria-hidden={!flipped} inert={!flipped}>
               <Button variant="ghost" className="flash-face-flip" onClick={() => patch({ flipped: true })} aria-label="Card answer"/>
               {/* Only on the answer side, so opening details never gives the answer away. */}
-              <Button asChild variant="ghost" size="sm" className="flash-details"><Link {...detailsFor(card)} onClick={rememberReturn} title={`Open details for ${card.hanzi}`} aria-label={`Open details for ${card.hanzi}`}><DetailsIcon/>Details</Link></Button>
+              <CardDetailsAction hanzi={card.hanzi} className="flash-details" renderLink={content => <Link {...detailsFor(card)} onClick={rememberReturn}>{content}</Link>}/>
               <div className="flash-pinyin-row">{!card.audio && Array.from(card.hanzi).length === 1 && isMultiReading(card.pinyin) ? <MultiReadingSpeakers spoken={card.hanzi} reading={card.pinyin} variant="header" textClassName="pinyin flash-pinyin"/> : <><span className="pinyin flash-pinyin">{card.pinyin}</span><Button variant="ghost" size="icon" className={audioAvailable ? '' : 'audio-tts-only'} disabled={!audioAvailable} title={audioAvailable ? `Listen · ${source}` : undefined} aria-label={audioAvailable ? `Listen to ${card.hanzi}` : `No audio available for ${card.hanzi}`} onClick={() => playPronunciation(request, preferences.slow)}><Volume2/></Button></>}</div>
               <span className="flash-big" lang="zh-CN" style={{ '--flash-chars': Array.from(card.hanzi).length } as React.CSSProperties}>{card.hanzi}</span><span className="flash-word"><MeaningText text={card.meaning}/></span>
               {/* Lessons that teach this exact record (answer side only, like Details). */}

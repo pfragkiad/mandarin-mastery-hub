@@ -43,13 +43,13 @@ describe('Start grid character hints', () => {
 });
 
 describe('Start card header navigation', () => {
-  it('opens the same record from the full-card Details action and the collapsed-row shortcut', () => {
+  it('opens the same record from full-card Details, expanded-row Details and the collapsed-row shortcut', () => {
     render(<DiscoveryTile category="word"/>);
     const actions = screen.getAllByRole('button', { name: 'Open details for 你好' });
     for (const action of actions) {
       fireEvent.click(action);
       expect(navigate).toHaveBeenLastCalledWith(expect.objectContaining({ to: '/vocabulary', search: expect.objectContaining({ word: words.find(word => word.hanzi === '你好')?.id }) }));
     }
-    expect(navigate).toHaveBeenCalledTimes(2);
+    expect(navigate).toHaveBeenCalledTimes(3);
   });
 });

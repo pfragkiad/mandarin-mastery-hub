@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from '@tanstack/react-router';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { vocabularyKind } from '@/lib/mandarin';
-import { Volume2, Bookmark, ArrowRight } from 'lucide-react';
+import { Volume2, Bookmark } from 'lucide-react';
 import { ExpertPracticeIcon, PracticeIcon } from './practice-icons';
 import type HanziWriter from 'hanzi-writer';
 import { Button } from '@/components/ui/button';
@@ -16,7 +16,7 @@ import { MultiReadingSpeakers, isMultiReading } from './reading-speakers';
 import { ReadingMeanings } from './reading-meanings';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { SoundChartLink } from './sound-chart-link';
-import { bookmarkHint, bookmarkLabel } from './record-card-footer';
+import { bookmarkHint, bookmarkLabel, CardDetailsAction } from './record-card-footer';
 
 function cssColorToHex(value: string) {
   const ctx = document.createElement('canvas').getContext('2d');
@@ -117,7 +117,7 @@ export function DailyCharacterHero({ children }: { children?: React.ReactNode })
         <div className="daily-hero-actions">
           <Button asChild variant="outline" size="sm"><Link to="/strokes" search={{ character: entry.hanzi, mode: 'trace' }}><PracticeIcon aria-hidden="true"/>Trace</Link></Button>
         <Button asChild variant="outline" size="sm"><Link to="/strokes" search={{ character: entry.hanzi, mode: 'recall' }}><ExpertPracticeIcon aria-hidden="true"/>Recall</Link></Button>
-          {destination && <Button asChild size="sm" className="card-details-action"><Link to="/characters" search={destination} title={`Open details for ${entry.hanzi}`}>Details<ArrowRight aria-hidden="true"/></Link></Button>}
+          {destination && <CardDetailsAction hanzi={entry.hanzi} renderLink={content => <Link to="/characters" search={destination}>{content}</Link>}/>}
         </div>
       </> : <div className="daily-glyph is-loading" aria-hidden="true"/>}
     </div>

@@ -1,3 +1,8 @@
+# Shared Details component everywhere
+- [x] Replace the random Sound card's duplicate Details action with the shared component.
+- [x] Audit every labelled Details action: libraries, daily character, all expanded Start rows and Flashcards now use CardDetailsAction; small reference-card arrows stay unchanged.
+- [x] Browser-verify exact Sound navigation in both display sizes at 1093/390px, daily and Flashcards exact details at both widths, no page errors; all 49 related tests pass and preview build is clean.
+
 # Start card divider and daily Details
 - [x] Remove the random idiom footer divider through the shared Start card rule.
 - [x] Use the filled Details → action after Trace/Recall on Character of the day, preserving large Hanzi, reading and meaning.
