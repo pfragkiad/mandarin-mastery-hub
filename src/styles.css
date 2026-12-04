@@ -5848,8 +5848,8 @@ html[data-display-size='comfortable'] .tone-sounds-reveal.tone-sounds-reveal { h
   .discovery-card-top > .discovery-record-bookmark { display: none; }
 }
 
-/* Shared card typography scale used by both main library grid cards and small detail-grid
-   cards ("In a …"), detail facts, decomposition trees, and etymology notes. Both card types
+/* Shared card typography scale used by lessons, main library grid cards and small detail-grid
+   cards ("In a …"), detail facts, decomposition trees, and etymology notes. All these roles
    follow the Compact / Comfortable display-size setting through these three text roles:
    Compact: 15px meaning / 14px pinyin / 12px pill; Comfortable: 16px / 15px / 12px. */
 :root {
@@ -6017,4 +6017,57 @@ html:is(:root, [data-display-size='comfortable']) :is(.catalog-entry-grid, .voca
 html:is(:root, [data-display-size='comfortable']) :is(.catalog-entry-grid, .vocab-grid):not(.library-list-view) .word-card.word-card .word-card-bottom :is(.card-footer-actions, .card-labelled-actions) svg {
   width: var(--grid-card-action-icon-size);
   height: var(--grid-card-action-icon-size);
+}
+
+/* Lessons consume the same reading/meaning/pill roles at every available width. Prose
+   stays regular-weight for long passages; translations use the shared medium weight.
+   Keep heading/Hanzi hierarchy, quick-card typography and control geometry independent. */
+html:is(:root, [data-display-size='comfortable']) :is(.lesson-page.lesson-page, .lessons-index) {
+  font-size: var(--card-meaning-size);
+}
+html:is(:root, [data-display-size='comfortable']) :is(.lesson-page.lesson-page, .lessons-index) :is(
+  .lesson-description, .lesson-subtitle, .lesson-intro p, .lesson-objectives,
+  .lesson-lead, .lesson-note, .lesson-muted, .lesson-teaching, .lesson-caution,
+  .lesson-usage-note, .lesson-card p:not(.sentence-hanzi), .lesson-list,
+  .lesson-table, .lesson-facts dd, .lesson-answer-text, .lesson-answer-note,
+  .lesson-index-subtitle, .lesson-search-snippet
+) {
+  font-size: var(--card-meaning-size);
+  overflow-wrap: anywhere;
+}
+html:is(:root, [data-display-size='comfortable']) .lesson-page.lesson-page :is(
+  .lesson-term-meaning, .sentence-meaning, .lesson-card-title, .lesson-section h3, .lesson-subheading
+) {
+  font-size: var(--card-meaning-size);
+  font-weight: var(--card-meaning-weight);
+  line-height: var(--card-meaning-line);
+}
+html:is(:root, [data-display-size='comfortable']) :is(.lesson-page.lesson-page, .lessons-index) :is(
+  .lesson-term-reading .pinyin, .lesson-pattern-line .pinyin, .lesson-headword-reading .pinyin,
+  .lesson-facts .pinyin, .lesson-choice .pinyin, .lesson-bar-label .pinyin,
+  .lesson-card-top .pinyin, .sentence-pinyin, .lesson-index-meta .pinyin
+) {
+  font-size: var(--card-pinyin-size);
+  line-height: var(--card-pinyin-line);
+}
+html:is(:root, [data-display-size='comfortable']) :is(.lesson-page.lesson-page, .lessons-index) :is(
+  .word-hsk-id, .sentence-style-pill, .lesson-tag-chip, .lesson-chips li, .lesson-formula
+):not(:where(.lesson-hint-card *)) {
+  font-size: var(--card-pill-size);
+  font-weight: var(--card-pill-weight);
+  line-height: var(--card-pill-line);
+  padding: var(--card-pill-pad-y) var(--card-pill-pad-x);
+  letter-spacing: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+html:is(:root, [data-display-size='comfortable']) .lesson-page.lesson-page .lesson-bank-top {
+  min-height: calc(var(--card-pill-line) + 2 * var(--card-pill-pad-y) + 2px);
+}
+html:is(:root, [data-display-size='comfortable']) .lesson-page.lesson-page :is(
+  .lesson-register, .lesson-task-label, .lesson-usage-label, .lesson-answer-label,
+  .lesson-facts dt, .lesson-table th, .lesson-choice small, .lesson-mistake small
+) {
+  font-size: var(--card-pill-size);
+  line-height: var(--card-pill-line);
 }

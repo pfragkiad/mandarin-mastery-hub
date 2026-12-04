@@ -1,3 +1,7 @@
+# Lesson shared typography
+- [x] Apply the shared density-aware content, reading and pill roles to lesson pages and cards without changing Hanzi, heading or quick-card hierarchy; re-fit word-card columns after density switches.
+- [x] Verified lesson-list opening and live density controls: content/meaning 15/16px, pinyin 14/15px, pills 12px with 16px line height and shared 2px 6/9px padding. Wide/390px cards and controls have no horizontal overflow or page errors; 12 focused tests pass and preview build is clean.
+
 # Etymology body text size
 - [x] Read etymology main texts (Howell's note, Shuowen English) at the small grid cards' translation size from the central token; keep the Classical Chinese quote larger.
 - [x] Browser-verified 长: Howell body and Shuowen English 15px (same as card meanings), Classical Chinese 18px, labels/pills/notes unchanged; no clipping, build OK.
