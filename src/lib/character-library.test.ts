@@ -8,6 +8,11 @@ describe('Catalogue requirements', () => {
     expect(glyphScript('狮')).toBe('Simplified');
     expect(glyphScript('not recorded')).toBeUndefined();
   });
+  it('preserves Traditional script when a character is also a Kangxi radical heading', () => {
+    expect(glyphScript('長')).toBe('Traditional');
+    expect(glyphScript('門')).toBe('Traditional');
+    expect(glyphScript('长')).toBe('Simplified');
+  });
   it('classifies decomposition parts independently of traditional lion', () => {
     expect(glyphScript('師')).toBe('Traditional');
     expect(glyphScript('犭')).not.toBe('Traditional');
