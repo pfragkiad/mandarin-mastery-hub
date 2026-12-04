@@ -7,6 +7,7 @@ import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import type { ReactNode } from 'react';
 import { SentenceExample } from './sentence-example';
+import { LessonHintsProvider } from './lesson-hints';
 
 vi.mock('@tanstack/react-router', () => ({
   Link: ({ children }: { children?: ReactNode }) => <a>{children}</a>,
@@ -87,5 +88,32 @@ describe('Recorded sentence notes collapse behind the card (i)', () => {
     expect(pill?.parentElement?.classList.contains('sentence-card-tail')).toBe(true);
     expect(pill).toBe(pill?.parentElement?.lastElementChild);
     expect(container.querySelector('.example-card-meta')).toBeNull();
+  });
+
+  it('uses the shared static small-card body with one Hanzi border and no navigation', () => {
+    const container = render(<SentenceExample smallCard heading="" sentence="这条路长吗？" pinyin="Zhè tiáo lù cháng ma?" translation="Is this road long?"/>).container;
+    const body = container.querySelector('.detail-example-reference');
+    expect(body?.classList.contains('sentence')).toBe(true);
+    expect(body?.querySelectorAll('.sentence-example-glyphs')).toHaveLength(1);
+    expect(body?.querySelector('.sentence-example-glyphs')?.textContent).toBe('这条路长吗？');
+    expect(body?.querySelector('.sentence-reading')?.classList.contains('glyph-usage-facts')).toBe(true);
+    expect(body?.querySelector('.sentence-meaning')?.classList.contains('glyph-usage-meaning')).toBe(true);
+    expect(body?.querySelectorAll('a, button.detail-arrow-link, .lesson-hint-char')).toHaveLength(0);
+    expect(screen.getByRole('button', { name: 'Listen to sentence 这条路长吗？' })).toBeInTheDocument();
+  });
+
+  it('keeps character quick-card hints without turning the static small card into a link', () => {
+    const container = render(<LessonHintsProvider enabled backLabel="长"><SentenceExample smallCard heading="" sentence="这条路长吗？" pinyin="Zhè tiáo lù cháng ma?" translation="Is this road long?"/></LessonHintsProvider>).container;
+    expect(container.querySelectorAll('.sentence-example-glyphs [data-lesson-hint]')).toHaveLength(5);
+    expect(screen.getByRole('button', { name: '长: quick card' })).toBeInTheDocument();
+    expect(container.querySelectorAll('.detail-sentence-card a, .sentence-example-glyphs a, .detail-arrow-link')).toHaveLength(0);
+  });
+
+  it('keeps a recorded note available without adding a separate tall small-card header', () => {
+    const container = render(<SentenceExample smallCard heading="" sentence="他爱她。" pinyin="Tā ài tā." translation="He loves her." note={NOTE}/>).container;
+    expect(container.querySelector('.sentence-card-header')).toBeNull();
+    expect(container.querySelector('.source-info-trigger')?.closest('.sentence-pinyin')).not.toBeNull();
+    fireEvent.click(container.querySelector('.source-info-trigger') as HTMLElement);
+    expect(screen.getByText(NOTE)).toBeVisible();
   });
 });

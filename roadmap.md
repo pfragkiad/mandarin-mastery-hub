@@ -467,6 +467,8 @@
 - [x] Tatoeba popover: keep learner-meaningful notes (e.g. lost negative sense); hide only internal review-process chatter
 
 ## Example-section consistency
+- [x] Reuse the In a word small-card header/body and central typography for every In a phrase/In an idiom example, including word details.
+- [x] Keep phrase/idiom cards non-navigable with no arrow and one border around the complete Hanzi example; retain character quick-card hints on Hanzi. Browser-verified phrase and idiom popups without URL changes, wide/narrow/Comfortable fit and word-detail note alignment; 32 focused tests pass and the preview build is clean.
 - [x] Idioms: quieter inner divider, green internal search arrow, rank and subtopic above hanzi on the left
 - [x] External examples: label “Search on the internet”; remove internal file/review hints while retaining public Tatoeba attribution
 

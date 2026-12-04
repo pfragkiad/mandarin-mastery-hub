@@ -198,23 +198,23 @@ export function GlyphUsageExamples({ entry, kind, familyGlyph }: { entry: Librar
   // hide word/phrase tabs only after both exact sources settle empty. External search
   // remains in the independent action row.
   const sentenceExamples = examples.map(({ word, sentence }) => {
-    // The recorded HSK pill rides at the pinyin line's far right, like the word detail's
-    // style pill and note marker, instead of costing a separate card header. A recorded
-    // subtopic keeps its existing quiet metadata line; neither field is ever inferred.
+    // Phrase examples use the same small-card header and tile/facts body as In a word.
+    // The complete sentence stays inside one bordered box with no direct card/character
+    // links; its own speaker/source controls and existing Hanzi quick cards still work.
     const hsk = wordHskPill(word);
-    return <div className="glyph-usage-example" key={word.id}>
-      <ExampleCardMeta topic={primarySubtopicLabel(word)}/>
-      <SentenceExample heading="" identity={hsk && <span className="word-hsk-id hsk-level-pill" title={hsk.title}>{hsk.label}</span>} sentence={sentence ? word.sentence : word.hanzi} pinyin={sentence ? word.sentencePinyin : word.pinyin} translation={sentence ? word.translation : word.meaning} audioRequest={sentence ? { text: word.sentence, reading: word.sentencePinyin ?? null, audio: word.entry?.examples[0]?.audio ?? null } : { ...characterAudioRequest(word.hanzi, word.pinyin), audio: word.audio ?? null }}/>
+    return <div className="glyph-usage-example glyph-parent-card detail-sentence-card" key={word.id}>
+      <ExampleCardMeta identity={hsk && <span className="word-hsk-id hsk-level-pill" title={hsk.title}>{hsk.label}</span>} topic={primarySubtopicLabel(word)}/>
+      <SentenceExample smallCard heading="" sentence={sentence ? word.sentence : word.hanzi} pinyin={sentence ? word.sentencePinyin : word.pinyin} translation={sentence ? word.translation : word.meaning} audioRequest={sentence ? { text: word.sentence, reading: word.sentencePinyin ?? null, audio: word.entry?.examples[0]?.audio ?? null } : { ...characterAudioRequest(word.hanzi, word.pinyin), audio: word.audio ?? null }}/>
     </div>;
   });
-  if (hskExample) sentenceExamples.push(<div className="glyph-usage-example" key="lesson">
-      <SentenceExample heading="" sentence={hskExample.sentence} pinyin={hskExample.pinyin} translation={hskExample.translation}/>
+  if (hskExample) sentenceExamples.push(<div className="glyph-usage-example glyph-parent-card detail-sentence-card" key="lesson">
+      <SentenceExample smallCard heading="" sentence={hskExample.sentence} pinyin={hskExample.pinyin} translation={hskExample.translation}/>
       <p className="detail-footnote">Source: <Link to="/lessons/$lessonId" params={{ lessonId: hskExample.source.lessonId }} title={`Click to open lesson ${hskExample.source.title}`}>{hskExample.source.collection} · {hskExample.source.title}</Link>{hskExample.source.status === 'draft' && ' · Draft lesson example'}</p>
     </div>);
-  if (tatoeba) sentenceExamples.push(<div className="glyph-usage-example" key={tatoeba.id}>
+  if (tatoeba) sentenceExamples.push(<div className="glyph-usage-example glyph-parent-card detail-sentence-card" key={tatoeba.id}>
       {/* Pinyin is our own, built per character from recorded catalogue readings
           (ownSentencePinyin), never the Tatoeba transcription. */}
-      <SentenceExample heading="" sentence={tatoeba.sentence} pinyin={tatoebaReadingFor ? ownSentencePinyin(tatoeba.sentence, tatoebaReadingFor) : undefined} translation={tatoeba.translation} sourceDetails={<TatoebaSentenceSource example={tatoeba}/>}/>
+      <SentenceExample smallCard heading="" sentence={tatoeba.sentence} pinyin={tatoebaReadingFor ? ownSentencePinyin(tatoeba.sentence, tatoebaReadingFor) : undefined} translation={tatoeba.translation} sourceDetails={<TatoebaSentenceSource example={tatoeba}/>}/>
     </div>);
   return <SentenceSection hanzi={entry.hanzi} count={fallbackLoading ? undefined : sentenceExamples.length}>
     {sentenceExamples.length > 0 ? <MoreExamples key={entry.id} examples={sentenceExamples} initialCount={2}/> : fallbackLoading ? <SectionPlaceholder heading={null} label="In a phrase" shape="cards" rows={2}/> : null}
@@ -245,9 +245,10 @@ export function WrittenFormIdiomsSection({ entry }: { entry: { id: string; hanzi
         const showTrad = entry.script === 'Traditional' && Boolean(idiom.idiomMeta?.traditional?.includes(entry.hanzi));
         const display = showTrad ? (idiom.idiomMeta?.traditional ?? idiom.hanzi) : idiom.hanzi;
         const topicLabel = primarySubtopicLabel(idiom) ?? idiom.collection;
-        return <div className="glyph-usage-example" key={idiom.id}>
+        return <div className="glyph-usage-example glyph-parent-card detail-sentence-card" key={idiom.id}>
           <ExampleCardMeta identity={<UsageLabel rank={idiom.idiomMeta?.rank ?? null} scale="idiom" compact/>} topic={topicLabel}/>
           <SentenceExample
+            smallCard
             heading=""
             sentence={display}
             pinyin={idiom.pinyin}

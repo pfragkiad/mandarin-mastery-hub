@@ -25,7 +25,7 @@ import { WordLessonIndicator, WordLessonsSection, wordLessonCount } from './less
 import { SentenceExample } from './sentence-example';
 import { WrittenFormIdiomsSection } from './glyph-usage';
 import { externalExampleSources } from '@/lib/external-examples';
-import { MoreExamples, SentenceHints, SentenceSection } from './sentence-section';
+import { ExampleCardMeta, MoreExamples, SentenceHints, SentenceSection } from './sentence-section';
 import { HintChar, useLessonHints } from './lesson-hints';
 import { isHanziChar } from '@/lib/sentence-align';
 import { RecordDetailTitle } from './record-detail-title';
@@ -147,9 +147,13 @@ export function WordDetailContent({ word, onNavigate }: { word: Word; onNavigate
     {(word.sentence || vocabularyKind(word) === 'word') && <SentenceSection hanzi={word.hanzi} count={word.entry?.examples.length || (word.sentence ? 1 : 0)}>
       {/* The first conversational example is always visible (orderExamples, stable);
           further ones open from the show-more arrow. Each keeps its own exact audio and note. */}
-      {word.entry?.examples.length ? <MoreExamples key={word.id} examples={orderExamples(word.entry.examples).map(example => <div className="glyph-usage-example" key={example.id}>
-        <SentenceExample heading={example.style === 'conversational' ? 'Conversational' : example.style === 'written' ? 'Written' : ''} sentence={example.simplified} pinyin={examplePinyin(example)} translation={example.english} note={example.notes} onNavigate={close} audioRequest={{ text: example.simplified, reading: examplePinyin(example), audio: example.audio ?? null }}/>
-      </div>)}/> : word.sentence && <div className="glyph-usage-example"><SentenceExample heading="" sentence={word.sentence} pinyin={word.sentencePinyin} translation={word.translation} onNavigate={close} audioRequest={{ text: word.sentence, reading: word.sentencePinyin ?? null, audio: null }} /></div>}
+      {word.entry?.examples.length ? <MoreExamples key={word.id} examples={orderExamples(word.entry.examples).map(example => {
+        const style = example.style === 'conversational' ? 'Conversational' : example.style === 'written' ? 'Written' : '';
+        return <div className="glyph-usage-example glyph-parent-card detail-sentence-card" key={example.id}>
+          <ExampleCardMeta identity={style && <span className="sentence-style-pill">{style}</span>}/>
+          <SentenceExample smallCard heading="" sentence={example.simplified} pinyin={examplePinyin(example)} translation={example.english} note={example.notes} audioRequest={{ text: example.simplified, reading: examplePinyin(example), audio: example.audio ?? null }}/>
+        </div>;
+      })}/> : word.sentence && <div className="glyph-usage-example glyph-parent-card detail-sentence-card"><SentenceExample smallCard heading="" sentence={word.sentence} pinyin={word.sentencePinyin} translation={word.translation} audioRequest={{ text: word.sentence, reading: word.sentencePinyin ?? null, audio: null }} /></div>}
     </SentenceSection>}
     {vocabularyKind(word) === 'word' && <WrittenFormIdiomsSection entry={word}/>}
     </ExampleTabs>

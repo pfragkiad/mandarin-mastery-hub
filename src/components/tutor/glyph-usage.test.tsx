@@ -142,7 +142,7 @@ describe('Absent-record notes', () => {
     expect(loadCharacterHskExample).not.toHaveBeenCalled();
   });
 
-  it('puts the record\'s HSK index on the pinyin line and keeps its primary subtopic in metadata', () => {
+  it('puts the record\'s HSK index in the shared small-card header and keeps its primary subtopic beside it', () => {
     // Only recorded values: hskLevel/hskId come from the entry, the subtopic from its
     // studyMetadata — the card must echo exactly those, never an inferred label.
     workspaceState.items = [{
@@ -157,13 +157,15 @@ describe('Absent-record notes', () => {
     const meta = container.querySelector('.example-card-meta');
     const pill = container.querySelector('.hsk-level-pill');
     expect(pill?.textContent).toBe('HSK L1/#18');
-    expect(pill?.closest('.sentence-pinyin')).not.toBeNull();
-    expect(pill).toBe(pill?.parentElement?.lastElementChild);
-    // With the HSK pill on the pinyin line, the standalone topic needs no separator dot.
-    expect(meta?.querySelector('.example-card-topic')?.textContent).toBe('Arts & Entertainment');
-    // The topic sits inside the same bordered card as its sentence, above it.
-    expect(meta?.parentElement?.className).toContain('glyph-usage-example');
+    expect(pill?.closest('.example-card-meta')).toBe(meta);
+    expect(pill?.closest('.sentence-pinyin')).toBeNull();
+    expect(meta?.querySelector('.example-card-topic')?.textContent).toBe('· Arts & Entertainment');
+    // The topic and identity sit above the same static tile/facts body used by In a word.
+    expect(meta?.parentElement?.className).toContain('detail-sentence-card');
+    expect(meta?.nextElementSibling?.classList.contains('detail-example-reference')).toBe(true);
     expect(meta?.nextElementSibling?.querySelector('.sentence-hanzi')?.textContent).toBe('我在大学学习中文。');
+    expect(meta?.nextElementSibling?.querySelectorAll('a, .detail-arrow-link')).toHaveLength(0);
+    expect(meta?.nextElementSibling?.querySelectorAll('.sentence-example-glyphs')).toHaveLength(1);
   });
 
   it('omits the phrase card header when neither HSK nor subtopic is recorded', () => {
