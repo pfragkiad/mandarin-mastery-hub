@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { babelStoneDescriptionText, babelStoneLocation, babelStoneReference, resolveBabelStoneComponent } from './babelstone-components';
+import { babelStoneDescriptionText, babelStoneLocation, babelStoneReference, babelStoneReferenceChars, resolveBabelStoneComponent } from './babelstone-components';
 import { parseIdsTree } from './ids-tree';
 
 describe('BabelStone numbered component source identities', () => {
@@ -39,6 +39,14 @@ describe('BabelStone numbered component source identities', () => {
     // The location phrase never carries the note either.
     expect(babelStoneLocation('bottom right of 龜 [G source glyph]')).toBe('bottom-right');
     expect(babelStoneLocation('core of 龜 [G source glyph]')).toBe('core');
+  });
+
+  it('keeps every exact reference in source order without duplicating characters', () => {
+    expect(babelStoneReferenceChars('bottom of 廌焉舃')).toEqual(['廌', '焉', '舃']);
+    expect(babelStoneReferenceChars('top of 免象')).toEqual(['免', '象']);
+    expect(babelStoneReferenceChars('bottom of 年 [J-form of 㐄]')).toEqual(['年', '㐄']);
+    expect(babelStoneReferenceChars('top of 免免象')).toEqual(['免', '象']);
+    expect(babelStoneReferenceChars(null)).toEqual([]);
   });
 
   it('keeps the exact character named by the source as the reference', () => {

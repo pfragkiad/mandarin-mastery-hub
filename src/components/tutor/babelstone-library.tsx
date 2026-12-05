@@ -6,7 +6,6 @@ import {
   babelStoneDescriptionText,
   babelStoneId,
   babelStoneLocation,
-  babelStoneReference,
   babelStoneReferenceChars,
   loadBabelStoneComponents,
   loadBabelStoneParents,
@@ -85,13 +84,13 @@ export function filterBabelStoneItems(items: BabelStoneItem[], query: string): B
   );
 }
 
-/** Small clean hanzi box for a reference character; links to its Characters card when in the catalogue. */
+/** Exact source-reference tile. Reuse the shared quick card when enabled; otherwise
+ * retain its exact Characters link (or a static tile for an unrecorded character). */
 function ReferenceCharTile({ char, charMap }: { char: string; charMap: Map<string, LibraryEntry> }) {
   const target = charMap.get(char);
-  if (target) {
-    return <Link to="/characters" search={{ tab: 'Characters', id: target.id }} resetScroll={false} className="decomposition-glyph babelstone-ref-char" title={`Open character ${char}`}>{char}</Link>;
-  }
-  return <span className="decomposition-glyph decomposition-glyph-static babelstone-ref-char">{char}</span>;
+  return <SoundExampleGlyph glyph={char} className="babelstone-ref-char" fallback={target
+    ? <Link to="/characters" search={{ tab: 'Characters', id: target.id }} resetScroll={false} className="decomposition-glyph babelstone-ref-char" title={`Open character ${char}`}>{char}</Link>
+    : <span className="decomposition-glyph decomposition-glyph-static babelstone-ref-char">{char}</span>}/>;
 }
 
 /** Grid/list card for one BabelStone graphical component. It deliberately reuses the
@@ -107,11 +106,11 @@ export function BabelStoneCard({ item, selected, charMap, onDetails }: {
   const glyph = useBabelStoneGlyph(item.definition.codePoint);
   const detailId = babelStoneId(item.id);
   const countLabel = `${item.parents.length} ${item.parents.length === 1 ? 'character' : 'characters'}`;
-  const reference = babelStoneReference(item.definition.description);
+  const references = item.refChars;
   const tileRef = useRef<HTMLDivElement>(null);
   const rowRef = useRef<HTMLSpanElement>(null);
   const footerRef = useRef<HTMLDivElement>(null);
-  useSideFit(tileRef, true, [item.id, reference, item.definition.description, preferences.libraryView, preferences.font, preferences.includeTraditional], { shrinkText: true, rowSync: true });
+  useSideFit(tileRef, true, [item.id, references, item.definition.description, preferences.libraryView, preferences.font, preferences.includeTraditional], { shrinkText: true, rowSync: true });
   useCardTopRowFit(rowRef, false, [item.id, countLabel, preferences.libraryView, preferences.font]);
   useCardFooterFit(footerRef, [item.id, preferences.libraryView, preferences.font]);
   return <article data-entry-id={detailId} className={`word-card catalog-card babelstone-tile few-forms card-ink${selected ? ' is-selected' : ''}`}>
@@ -121,11 +120,13 @@ export function BabelStoneCard({ item, selected, charMap, onDetails }: {
     </span></div>
     <div ref={tileRef} className="word-open catalog-entry">
       <span className="word-character">
-        <span className="pinyin babelstone-reference-line" aria-label={reference ? `Reference character ${reference}` : 'No ranked reference character'}>
-          {reference
-            ? <ReferenceCharTile char={reference} charMap={charMap}/>
-            : <span className="tile-absent">No ranked reference</span>}
-        </span>
+        <SentenceHints backLabel={`BabelStone #${item.id}`}>
+          <span className="pinyin babelstone-reference-line" aria-label={references.length ? `Reference characters ${references.join(' ')}` : 'No reference character recorded'}>
+            {references.length
+              ? references.map(char => <ReferenceCharTile key={char} char={char} charMap={charMap}/>)
+              : <span className="tile-absent">No reference character recorded</span>}
+          </span>
+        </SentenceHints>
         <span className="tile-hanzi-row" style={{ '--forms-per-row': 1 } as CSSProperties}>
           <strong lang="zh-CN" className="tile-form" aria-label={`BabelStone component #${item.id}`}>
             {glyph
@@ -157,8 +158,8 @@ export function BabelStoneDetail({ componentId, definition, parents }: {
       const rb = usageRank(b, 'Characters', preferences.includeTraditional) ?? Number.MAX_SAFE_INTEGER;
       return ra - rb || a.hanzi.localeCompare(b.hanzi);
     }), [parents, charMap, preferences.includeTraditional]);
-  // Match the grid card exactly: the source description owns the reference character.
-  const reference = babelStoneReference(definition?.description ?? null);
+  // Match the grid card exactly: all source references keep their recorded order.
+  const references = babelStoneReferenceChars(definition?.description ?? null);
 
   const cards = parentEntries.map(parent => {
     const rank = usageRank(parent, 'Characters', preferences.includeTraditional);
@@ -188,9 +189,11 @@ export function BabelStoneDetail({ componentId, definition, parents }: {
       glyphContent={glyph ?? `{${componentId}}`}
       glyphClassName={`babelstone-detail-title-glyph${glyph ? ' babelstone-pua-glyph' : ''}`}
       pill={<span className="word-hsk-id babelstone-id-pill">BabelStone component</span>}
-      pinyinContent={<span className="babelstone-reference-line" aria-label={reference ? `Reference character ${reference}` : 'No reference character recorded'}>
-        {reference ? <ReferenceCharTile char={reference} charMap={charMap}/> : <span className="tile-absent">No reference character recorded</span>}
-      </span>}
+      pinyinContent={<SentenceHints backLabel={`BabelStone #${componentId}`}>
+        <span className="babelstone-reference-line" aria-label={references.length ? `Reference characters ${references.join(' ')}` : 'No reference character recorded'}>
+          {references.length ? references.map(char => <ReferenceCharTile key={char} char={char} charMap={charMap}/>) : <span className="tile-absent">No reference character recorded</span>}
+        </span>
+      </SentenceHints>}
       meaning={babelStoneLocation(definition?.description ?? null)}
       source={<>
         BabelStone IDS.TXT · 2025-06-27 · component #{componentId}
