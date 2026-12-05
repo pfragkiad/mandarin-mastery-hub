@@ -4344,7 +4344,10 @@ html[data-display-size='comfortable'] .library-page .mobile-library-filters .sea
      not add a second gap beside the selector, search, Filters, Study or results. */
   .library-page [role='tabpanel']:has(> .mobile-library-filters) { margin-top: var(--library-top-gap); row-gap: var(--library-top-gap); }
   .library-page .mobile-library-filters > form { margin-block: 0 !important; }
-  .library-page [role='tabpanel'] > .components-view-switch { margin-block: 0; }
+  /* The view switch separates two different result sets, so it keeps one extra
+     rhythm on each side: the panel's 8px gap plus its own 8px. The graphical view
+     collapses its bottom margin because the note below carries its own top margin. */
+  .library-page [role='tabpanel'] > .components-view-switch { margin-block: var(--library-top-gap); }
   .library-page [role='tabpanel']:has(> .mobile-library-filters) > :is(.catalog-workspace, .vocabulary-workspace) { margin-top: 0; }
 }
 /* One height for the saved collection and its neighbouring dropdowns: aligning
