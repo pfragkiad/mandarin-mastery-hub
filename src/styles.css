@@ -2583,6 +2583,15 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
   .catalog-pagination, html[data-display-size='comfortable'] .catalog-pagination { flex-wrap: wrap; row-gap: 2px; }
   .catalog-pagination > .catalog-pagination-left { display: contents; }
   .catalog-pagination > .catalog-pagination-summary { margin-left: auto; }
+  /* The Comfortable display size's wider bar gap (set later in this file) outranks the
+     row gap above, so a wrapped bar would drop the page-size cluster 8px below its
+     pager row. Keep the cluster tight against its row in both display sizes. */
+  html[data-display-size='comfortable'] .catalog-results .catalog-pagination { row-gap: 4px; }
+  /* The library's top bar carries its own wider 18px gap, which outranks the row
+     gap above and leaves the page-size cluster floating in a wide gap between the
+     pager row and the cards. Keep its wrapped rows tight and close its distance
+     to the grid so the cluster reads as the bar's last row, not a free line. */
+  .library-page .catalog-results > .catalog-pagination-top { row-gap: 4px; margin-bottom: 8px; }
 }
 @media (max-width: 480px) {
   /* Narrow phones drop the "Page" and "Per page" words; both groups keep their accessible names. */
