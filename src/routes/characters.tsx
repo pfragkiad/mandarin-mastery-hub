@@ -17,6 +17,7 @@ export const Route = createFileRoute('/characters')({
     const seed = shuffleSeed(search['seed']); if (seed) out.seed = seed;
     const character = str(search['character']); if (character) out.character = character;
     const tab = kindValues.find(k => k === search['tab']); if (tab) out.tab = tab;
+    if (search['view'] === 'graphical') out.view = 'graphical';
     const rawUsage = str(search['usage']);
     const usage = rawUsage && (parseRankRange(rawUsage) || (['Characters', 'Radicals', 'Components'] as const).flatMap(k => usageGroups(k)).some(group => group.value === rawUsage)) ? rawUsage : undefined;
     if (usage) out.usage = usage;

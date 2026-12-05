@@ -3,10 +3,47 @@ export type BabelStoneComponent = {
   suggestedSubstitution: string | null;
 };
 let definitions: Promise<Record<string, BabelStoneComponent>> | undefined;
+let parentsIndex: Promise<Record<string, string>> | undefined;
+const HAN_RE = /\p{Script=Han}/gu;
+
+/** Stable URL/detail identifier for a numbered BabelStone graphical component. */
+export function babelStoneId(id: number | string) { return `BabelStone:${id}`; }
+
+/** Parse a BabelStone detail identifier back to its numeric component ID, or null. */
+export function parseBabelStoneId(id?: string): number | null {
+  const match = /^BabelStone:(\d+)$/.exec(id ?? '');
+  return match ? Number(match[1]) : null;
+}
+
+/** Load all numbered BabelStone component definitions on demand. */
+export async function loadBabelStoneComponents(): Promise<Record<string, BabelStoneComponent>> {
+  definitions ??= import('@/data/babelstone-components.json').then(data => data.default.components);
+  return definitions;
+}
+
+/** Load the static index of direct-G parent characters per BabelStone component ID. */
+export async function loadBabelStoneParents(): Promise<Record<string, string>> {
+  if (parentsIndex) return parentsIndex;
+  parentsIndex = fetch('/data/character-enrichment/babelstone-parents.json').then(async response => {
+    if (!response.ok) return {};
+    const data = await response.json();
+    return data && typeof data === 'object' ? data as Record<string, string> : {};
+  }).catch(() => { parentsIndex = undefined; return {}; });
+  return parentsIndex;
+}
+
+/** Extract unique Han reference characters mentioned in a BabelStone description (e.g. "top of 免象"). */
+export function babelStoneReferenceChars(description: string | null): string[] {
+  if (!description) return [];
+  const seen = new Set<string>();
+  for (const ch of description.match(HAN_RE) ?? []) seen.add(ch);
+  return [...seen];
+}
+
 /** Keep source identifiers opaque in trees; resolve presentation independently, on demand. */
 export async function resolveBabelStoneComponent(token: string): Promise<BabelStoneComponent | null> {
   const match = /^\{(\d+)\}$/.exec(token);
   if (!match) return null;
-  definitions ??= import('@/data/babelstone-components.json').then(data => data.default.components);
-  return (await definitions)[match[1] ?? ''] ?? null;
+  const all = await loadBabelStoneComponents();
+  return all[match[1] ?? ''] ?? null;
 }

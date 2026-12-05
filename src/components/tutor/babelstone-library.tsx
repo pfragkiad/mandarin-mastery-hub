@@ -1,0 +1,198 @@
+import { useEffect, useMemo, useState } from 'react';
+import { Link } from '@tanstack/react-router';
+import { ChevronRight, Puzzle, Search } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import {
+  babelStoneId,
+  babelStoneReferenceChars,
+  loadBabelStoneComponents,
+  loadBabelStoneParents,
+  type BabelStoneComponent as ComponentDefinition,
+} from '@/lib/babelstone-components';
+import { libraryEntries, type LibraryEntry } from '@/lib/character-library';
+import { usageRank } from '@/lib/usage-frequency';
+import { characterAudioRequest } from '@/lib/catalog-store';
+import { glyphRadicalLinks } from '@/lib/glyph-presentation';
+import { openDetailsHint } from '@/lib/tile-hints';
+import { useBabelStoneGlyph } from './babelstone-component';
+import { CardDetailsAction } from './record-card-footer';
+import { ExampleCardMeta, SentenceHints } from './sentence-section';
+import { ExpandableCharacterGrid } from './expandable-character-grid';
+import { DetailExampleReference } from './detail-example-reference';
+import { SoundExampleGlyph } from './sound-example-glyph';
+import { MultiReadingSpeakers, isMultiReading } from './reading-speakers';
+import { UsageLabel } from './usage-label';
+import { ExamplePronunciation } from './example-pronunciation';
+import { SmallGridMeaning } from './small-grid-meaning';
+import { SourceInfo } from './source-info';
+import { useWorkspace } from './workspace';
+
+/** One BabelStone graphical component paired with its direct-G parent characters in the catalogue. */
+export type BabelStoneItem = {
+  id: number;
+  definition: ComponentDefinition;
+  parents: string[];
+  refChars: string[];
+};
+
+/** Load all BabelStone graphical components used in catalogue direct-G trees, sorted by usage frequency. */
+export function useBabelStoneItems() {
+  const [state, setState] = useState<{ loaded: boolean; items: BabelStoneItem[]; allById: Record<string, ComponentDefinition>; parentsById: Record<string, string> }>({
+    loaded: false, items: [], allById: {}, parentsById: {},
+  });
+  useEffect(() => {
+    let active = true;
+    void Promise.all([loadBabelStoneComponents(), loadBabelStoneParents()]).then(([allById, parentsById]) => {
+      if (!active) return;
+      const items: BabelStoneItem[] = [];
+      for (const [key, chars] of Object.entries(parentsById)) {
+        const definition = allById[key];
+        if (!definition) continue;
+        const parents = [...chars];
+        if (!parents.length) continue;
+        items.push({
+          id: definition.id,
+          definition,
+          parents,
+          refChars: babelStoneReferenceChars(definition.description),
+        });
+      }
+      items.sort((a, b) => b.parents.length - a.parents.length || a.id - b.id);
+      setState({ loaded: true, items, allById, parentsById });
+    });
+    return () => { active = false; };
+  }, []);
+  return state;
+}
+
+/** Match a BabelStone component against a search query (#N, N, description text, or parent/reference hanzi). */
+export function filterBabelStoneItems(items: BabelStoneItem[], query: string): BabelStoneItem[] {
+  const q = query.trim().toLowerCase();
+  if (!q) return items;
+  const num = q.replace(/^[#{]+|[}]+$/g, '');
+  return items.filter(item =>
+    String(item.id) === num
+    || `#${item.id}`.includes(q)
+    || (item.definition.description?.toLowerCase().includes(q) ?? false)
+    || item.parents.some(ch => ch.includes(q))
+    || item.refChars.some(ch => ch.includes(q)),
+  );
+}
+
+/** Small clean hanzi box for a reference character; links to its Characters card when in the catalogue. */
+function ReferenceCharTile({ char, charMap }: { char: string; charMap: Map<string, LibraryEntry> }) {
+  const target = charMap.get(char);
+  if (target) {
+    return <Link to="/characters" search={{ tab: 'Characters', id: target.id }} resetScroll={false} className="decomposition-glyph babelstone-ref-char" title={`Open character ${char}`}>{char}</Link>;
+  }
+  return <span className="decomposition-glyph decomposition-glyph-static babelstone-ref-char">{char}</span>;
+}
+
+/** Grid/list card for one BabelStone graphical component, reusing the shared catalog-tile shell. */
+export function BabelStoneCard({ item, selected, charMap, onDetails }: {
+  item: BabelStoneItem;
+  selected: boolean;
+  charMap: Map<string, LibraryEntry>;
+  onDetails: (id: string) => void;
+}) {
+  const glyph = useBabelStoneGlyph(item.definition.codePoint);
+  const detailId = babelStoneId(item.id);
+  const refs = item.refChars.length ? item.refChars : item.parents.slice(0, 4);
+  const countLabel = `In ${item.parents.length} ${item.parents.length === 1 ? 'character' : 'characters'}`;
+  return <div className={`word-card babelstone-tile${selected ? ' selected' : ''}`} data-record-id={detailId}>
+    <div className="babelstone-entry">
+      <div className="babelstone-tile-top">
+        <span className="usage-label babelstone-usage-count">{countLabel}</span>
+        <span className="word-hsk-id babelstone-id-pill">#{item.id}</span>
+      </div>
+      <div className="babelstone-tile-main">
+        <div className="tile-form babelstone-tile-form">
+          {glyph
+            ? <span className="babelstone-pua-glyph babelstone-card-glyph" aria-label={`BabelStone component #${item.id}`}>{glyph}</span>
+            : <span className="babelstone-component-id">{`{${item.id}}`}</span>}
+        </div>
+        <div className="babelstone-tile-body">
+          <div className="babelstone-ref-row" aria-label="Reference characters">
+            {refs.map(ch => <ReferenceCharTile key={ch} char={ch} charMap={charMap} />)}
+          </div>
+          <span className="word-meaning catalog-entry-meaning">{item.definition.description ?? 'Numbered BabelStone component'}</span>
+        </div>
+      </div>
+    </div>
+    <div className="record-card-footer">
+      <CardDetailsAction hanzi={`BabelStone component #${item.id}`} onDetails={() => onDetails(detailId)} />
+    </div>
+  </div>;
+}
+
+/** Detail sheet body for a BabelStone graphical component: header, metadata, and In-a-character grid. */
+export function BabelStoneDetail({ componentId, definition, parents }: {
+  componentId: number;
+  definition: ComponentDefinition | undefined;
+  parents: string[];
+}) {
+  const { preferences } = useWorkspace();
+  const glyph = useBabelStoneGlyph(definition?.codePoint);
+  const parentEntries = useMemo(() => {
+    const allChars = libraryEntries('Characters');
+    const byHanzi = new Map(allChars.map(e => [e.hanzi, e]));
+    return parents
+      .map(ch => byHanzi.get(ch))
+      .filter((e): e is LibraryEntry => e !== undefined && (preferences.includeTraditional || e.script !== 'Traditional'))
+      .sort((a, b) => {
+        const ra = usageRank(a, 'Characters', preferences.includeTraditional) ?? Number.MAX_SAFE_INTEGER;
+        const rb = usageRank(b, 'Characters', preferences.includeTraditional) ?? Number.MAX_SAFE_INTEGER;
+        return ra - rb || a.hanzi.localeCompare(b.hanzi);
+      });
+  }, [parents, preferences.includeTraditional]);
+
+  const cards = parentEntries.map(parent => {
+    const rank = usageRank(parent, 'Characters', preferences.includeTraditional);
+    const hint = openDetailsHint(parent.hanzi, 'Characters');
+    return <div key={parent.id} className="glyph-usage-example glyph-parent-card">
+      <ExampleCardMeta
+        identity={<><UsageLabel rank={rank} kind="Characters" compact/>{parent.script === 'Traditional' && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}</>}
+        link={<Link to="/characters" search={{ tab: 'Characters', id: parent.id }} resetScroll={false} className="detail-arrow-link small-card-target" title={hint} aria-label={hint}><ChevronRight aria-hidden="true"/></Link>}
+      />
+      <DetailExampleReference>
+        <SoundExampleGlyph glyph={parent.hanzi} className={`${parent.script === 'Traditional' ? 'traditional-character' : ''}${glyphRadicalLinks(parent.hanzi).length ? ' is-radical' : ''}`} fallback={<Button asChild variant="ghost" className={`decomposition-glyph${parent.script === 'Traditional' ? ' traditional-character' : ''}${glyphRadicalLinks(parent.hanzi).length ? ' is-radical' : ''}`}><Link to="/characters" search={{ tab: 'Characters', id: parent.id }} resetScroll={false} title={hint} aria-label={hint}><strong lang="zh-CN">{parent.hanzi}</strong></Link></Button>}/>
+        <span className="glyph-usage-facts">
+          {preferences.pinyin && parent.pinyin && <span className="glyph-usage-facts-row">
+            <span className="example-pinyin-row">{isMultiReading(parent.pinyin) ? <MultiReadingSpeakers spoken={parent.hanzi} reading={parent.pinyin} variant="example"/> : <><span className="pinyin">{parent.pinyin}</span><ExamplePronunciation request={characterAudioRequest(parent.hanzi, parent.pinyin)} label={`character ${parent.hanzi}`}/></>}</span>
+          </span>}
+          <SmallGridMeaning text={parent.meaning}/>
+        </span>
+      </DetailExampleReference>
+    </div>;
+  });
+
+  return <div className="catalog-detail babelstone-detail">
+    <div className="catalog-detail-head">
+      <div className="catalog-detail-hero">
+        <div className="catalog-detail-hanzi babelstone-detail-hanzi">
+          {glyph
+            ? <strong className="babelstone-pua-glyph" aria-label={`BabelStone component #${componentId}`}>{glyph}</strong>
+            : <span className="babelstone-component-id">{`{${componentId}}`}</span>}
+        </div>
+        <div className="catalog-detail-title">
+          <div className="catalog-detail-pills">
+            <span className="word-hsk-id babelstone-id-pill">BabelStone component #{componentId}</span>
+          </div>
+          {definition?.description && <p className="catalog-detail-meaning-note">{definition.description}</p>}
+          <div className="babelstone-detail-meta">
+            <span>BabelStone IDS.TXT · 2025-06-27</span>
+            {definition?.codePoint ? <span> · U+{definition.codePoint.toString(16).toUpperCase()}</span> : null}
+            {definition?.suggestedSubstitution ? <span> · Suggested substitution: <span className="babelstone-sub-glyph">{definition.suggestedSubstitution}</span></span> : null}
+            <SourceInfo inline className="detail-footnote">Font-specific graphical component from BabelStone IDS.TXT · no inferred pronunciation, lexical meaning or stroke order.</SourceInfo>
+          </div>
+        </div>
+      </div>
+    </div>
+    <section className="glyph-usage-section" aria-label="In a character">
+      <h3 className="babelstone-section-heading"><Puzzle aria-hidden="true" size={16}/>In a character <span className="section-count">({parentEntries.length})</span></h3>
+      {parentEntries.length > 0
+        ? <SentenceHints backLabel={`BabelStone #${componentId}`}><ExpandableCharacterGrid cards={cards} initialCount={12} totalCount={parentEntries.length} label="All characters containing this component" /></SentenceHints>
+        : <div className="empty-state"><Search/><p>No recorded catalogue characters contain this component in their direct-G breakdown.</p></div>}
+    </section>
+  </div>;
+}

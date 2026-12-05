@@ -1228,6 +1228,22 @@ html .global-search.global-search-expanded { --detail-sheet-default-width: 1040p
 .babelstone-component-id { font-family: var(--font-sans); font-size: 12px; min-width: 46px; text-align: center; flex-shrink: 0; color: var(--component-ink-0); }
 .babelstone-component-facts { display: flex; flex-direction: column; gap: 3px; }
 .babelstone-component-source { display: flex; align-items: center; gap: 6px; color: var(--muted-foreground); font-size: 10px; }
+.babelstone-glyph-link:hover, .babelstone-glyph-link:focus-visible { border-color: var(--component-ink-0); }
+.components-view-switch { margin-bottom: 12px; }
+.babelstone-tile { display: flex; flex-direction: column; justify-content: space-between; }
+.babelstone-entry { display: flex; flex-direction: column; gap: 10px; padding: 12px 14px 8px; min-width: 0; }
+.babelstone-tile-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; }
+.babelstone-tile-main { display: flex; align-items: flex-start; gap: 12px; width: 100%; }
+.babelstone-tile-form { width: 52px; height: 52px; flex-shrink: 0; }
+.babelstone-card-glyph { font-size: 34px; line-height: 1; }
+.babelstone-tile-body { display: flex; flex-direction: column; gap: 6px; min-width: 0; flex: 1; }
+.babelstone-ref-row { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; }
+.babelstone-ref-char { width: 26px; height: 26px; font-size: 16px; }
+.babelstone-id-pill { color: var(--component-ink-0); border-color: color-mix(in oklch, var(--component-ink-0) 40%, var(--border)); }
+.babelstone-detail-hanzi .babelstone-pua-glyph { font-size: 56px; line-height: 1; }
+.babelstone-detail-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin-top: 6px; font-size: 12px; color: var(--muted-foreground); }
+.babelstone-sub-glyph { color: var(--foreground); font-size: 14px; font-weight: 500; }
+.babelstone-section-heading { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted-foreground); margin: 0 0 10px; }
 .babelstone-component-source .source-info-trigger { margin-top: 0; flex-shrink: 0; }
 .decomposition-glyph strong { font-family: var(--font-hanzi); font-size: 32px; font-weight: 400; }
 /* A clickable character says so with the link colour, never an underline; the box itself stays neutral. */
