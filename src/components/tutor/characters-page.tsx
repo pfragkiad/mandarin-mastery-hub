@@ -96,6 +96,8 @@ const kindNotes: Record<LibraryKind, string> = { Characters: 'Traditional forms 
 // Motivational small-caps line shared by every tab of the Glyphs section;
 // per-tab provenance stays in the (i) beside the title (kindNotes).
 const glyphsMotto = 'STUDY THE BLOCKS · ONE CHARACTER AT A TIME';
+// One explanation for the graphical view's visible note and title information.
+const graphicalComponentsNote = 'Graphical components are non-standardized forms represented with Unicode private-use codes, not standardized Unicode characters; their IDs follow BabelStone’s component identifiers.';
 /** Strokes speak their recorded Chinese name (㇐ → 横); other glyphs speak themselves. */
 /** Hint for the purple "+N" tab count: `shared` Traditional forms folded into a
  * Simplified card, plus `standalone` Traditional records with no linked Simplified
@@ -604,7 +606,11 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   const base: CharactersSearch = { sort: search.sort, seed: search.seed, variant: search.variant, tab: kind, view: isGraphical ? 'graphical' : undefined, q: query, strokes: strokeCount, usage, page, id: selectedId, status: search.status, py: search.py, usageUpTo: search.usageUpTo, strokesUpTo: search.strokesUpTo, hideRadicals: hideRadicalsField };
   const set = (patch: CharactersSearch, replace = false) => onSearch(clean({ ...base, ...patch }), replace);
   const babelStone = useBabelStoneItems();
-  const graphicalItems = useMemo(() => filterBabelStoneItems(babelStone.items, query), [babelStone.items, query]);
+  const graphicalItems = useMemo(() => {
+    const matches = filterBabelStoneItems(babelStone.items, query);
+    const selected = babelStone.items.find(item => item.id === selectedBabelStoneId);
+    return selected && !matches.includes(selected) ? [...matches, selected] : matches;
+  }, [babelStone.items, query, selectedBabelStoneId]);
   const charByHanzi = useMemo(() => new Map(libraryEntries('Characters').map(e => [e.hanzi, e])), [catalogVersion]);
   const graphicalSheetIndex = selectedBabelStoneId !== null && isGraphical ? graphicalItems.findIndex(item => item.id === selectedBabelStoneId) : -1;
   const appliedFilters = { q: query, strokes: strokeCount, usage, py: search.py, usageUpTo: search.usageUpTo, strokesUpTo: search.strokesUpTo, hideRadicals: hideRadicalsField };
@@ -666,6 +672,14 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   // density-aware paging then reveals their exact card, including saved variants.
   const density = useLibraryDensity(() => set({ page: 1, id: '', variant: undefined }));
   const paged = libraryPage(filtered, page, density.size, savedOnly ? requestedId : cardSelectedId);
+  // Numeric BabelStone IDs use the same bounded paging and exact-selection rule.
+  const graphicalPaged = libraryPage(graphicalItems, page, density.size, selectedBabelStoneId ?? '');
+  const graphicalPaginationProps = {
+    filterKey: JSON.stringify(['graphical', query]),
+    total: graphicalItems.length, current: graphicalPaged.current, pages: graphicalPaged.pages,
+    range: graphicalItems.length ? `${(graphicalPaged.current - 1) * density.size + 1}–${Math.min(graphicalPaged.current * density.size, graphicalItems.length)}` : '0',
+    perPage: density.size, onPerPageChange: density.onPerPageChange, onPageChange: setPage,
+  };
   const capturePractice = usePracticeGrid(() => filtered.map(entry => ({ id: entry.id, hanzi: entry.hanzi,
     ...(kind === 'Strokes' ? { stroke: entry.hanzi } : { character: entry.hanzi }),
     ...(entry.radicalVariant && entry.kangxiIndex ? { family: entry.kangxiIndex, variant: entry.radicalVariant } : {}) })), density.size);
@@ -677,7 +691,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   const peek = useCardPeek(preferences.cardReveal, `${kind}|${paged.current}|${filtered.length}|${savedOnly}|${JSON.stringify(appliedFilters)}|${sort}|${seed}`, preferences.rememberCardReveals);
   // Clicks only toggle the peek in a Hide mode; the detail panel opens solely via the card's details button.
   const selectTile = (id: string) => peek.reveal(id);
-  useKeyboardPaging({ current: paged.current, pages: paged.pages, onPageChange: setPage, disabled: selectedId !== '' });
+  useKeyboardPaging({ current: isGraphical ? graphicalPaged.current : paged.current, pages: isGraphical ? graphicalPaged.pages : paged.pages, onPageChange: setPage, disabled: selectedId !== '' });
   // Sticky strip label: on ranked tabs, name the frequency ranks visible on
   // the current page against the kind's ranked total; otherwise the page number.
   // Tab counts follow the script preference: hiding Traditional removes those records from each tab.
@@ -769,7 +783,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   const selected = entries.find(entry => entry.id === selectedId);
   const selectedForm = selected?.kangxiIndex ? radicalForm(selected.kangxiIndex, search.variant) : undefined;
   const selectedBookmarkId = selected && selectedForm ? radicalVariantEntry(selected, selectedForm).id : selected ? cardSelectedId : undefined;
-  useRecordScroll(selected ? cardSelectedId : '', catalogReady);
+  useRecordScroll(isGraphical && selectedBabelStoneId !== null ? babelStoneId(selectedBabelStoneId) : selected ? cardSelectedId : '', isGraphical ? babelStone.loaded : catalogReady);
   const topPaginationRef = useRef<HTMLDivElement>(null);
   const lastPageRef = useRef<number | null>(null);
   useEffect(() => {
@@ -791,7 +805,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   // Modal arrows traverse the full filtered order, not just the visible page.
   // Store the target page with the selection so closing reveals that record.
   const stepTo = (index: number) => { const target = filtered[index]; if (target) void detailLoading.run(target.id, () => set({ ...savedGlyphDestination(target), variant: target.radicalVariant, page: Math.floor(index / density.size) + 1 })); };
-  return <div className="page-enter library-page"><div className="page-heading library-heading"><div><div className="eyebrow library-eyebrow">{catalogReady ? (kind === 'Characters' && !preferences.includeTraditional ? 'Traditional forms hidden · enable them in Preferences.' : glyphsMotto) : `Loading ${plannedCounts[kind].toLocaleString('en-US')} records…`}</div><h1 ref={titleRef}>Get to know the {kind.toLowerCase()}.<SourceInfo inline className="detail-footnote">{catalogReady ? (kind === 'Characters' && !preferences.includeTraditional ? 'Traditional forms hidden · enable them in Preferences.' : kindNotes[kind]) : `Loading ${plannedCounts[kind].toLocaleString('en-US')} records…`}</SourceInfo></h1></div><span className="heading-hanzi">汉字<span>hàn zì</span></span></div>
+  return <div className={`page-enter library-page${isGraphical ? ' graphical-components-page' : ''}`}><div className="page-heading library-heading"><div><div className="eyebrow library-eyebrow">{catalogReady ? (kind === 'Characters' && !preferences.includeTraditional ? 'Traditional forms hidden · enable them in Preferences.' : glyphsMotto) : `Loading ${plannedCounts[kind].toLocaleString('en-US')} records…`}</div><h1 ref={titleRef}>Get to know the {kind.toLowerCase()}.<SourceInfo inline className="detail-footnote">{isGraphical ? graphicalComponentsNote : catalogReady ? (kind === 'Characters' && !preferences.includeTraditional ? 'Traditional forms hidden · enable them in Preferences.' : kindNotes[kind]) : `Loading ${plannedCounts[kind].toLocaleString('en-US')} records…`}</SourceInfo></h1></div><span className="heading-hanzi">汉字<span>hàn zì</span></span></div>
     <Tabs value={kind} className="catalog-tabs">
       {kinds.map(k => <TabsContent value={k} key={k}>
         {k === 'Components' && <div className="lesson-view-switch writer-speed-options components-view-switch" role="group" aria-label="Component type">
@@ -799,15 +813,18 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
           <Button variant="ghost" size="sm" type="button" className={isGraphical ? 'active' : ''} aria-pressed={isGraphical} onClick={() => set({ view: 'graphical', page: 1, id: '', q: '', strokes: '', usage: undefined, status: undefined, hideRadicals: undefined })}>Graphical components{babelStone.loaded ? ` (${babelStone.items.length})` : ''}</Button>
         </div>}
         {k === 'Components' && isGraphical ? <>
+          <p className="library-note">{graphicalComponentsNote}</p>
           <DraftFilterForm showCount={false} searchKey="q" applied={{ q: query }} active={Boolean(query)} count={graphicalItems.length} resetLabel="Reset" onApply={draft => set({ q: draft.q, page: 1, id: '' })} onClear={() => { set({ q: '', page: 1, id: '' }); return { q: '' }; }}>{({ draft, patch }) => (
             <div className="search-field babelstone-search-field"><Search aria-hidden="true"/><input type="search" value={draft.q} onChange={e => patch({ q: e.target.value })} aria-label="Search graphical components" placeholder="Search #number, description or host character…"/></div>
           )}</DraftFilterForm>
           <div className="catalog-workspace"><section className="catalog-results" aria-label="Graphical components results" aria-busy={!babelStone.loaded}>
+            {graphicalItems.length > 0 && <CatalogPagination top innerRef={topPaginationRef} {...graphicalPaginationProps}/>}
             <div className={`catalog-entry-grid ${preferences.libraryView === 'list' ? 'library-list-view' : ''}${babelStone.loaded ? '' : ' is-loading'}`}>
               {!babelStone.loaded && <GridCardPlaceholder/>}
-              {graphicalItems.map(item => <BabelStoneCard key={item.id} item={item} selected={selectedBabelStoneId === item.id} charMap={charByHanzi} onDetails={id => set({ id })} />)}
+              {graphicalPaged.entries.map(item => <BabelStoneCard key={item.id} item={item} selected={selectedBabelStoneId === item.id} charMap={charByHanzi} onDetails={id => set({ id, page: graphicalPaged.current })} />)}
             </div>
             {!graphicalItems.length && babelStone.loaded && <div className="empty-state"><Search/><h3>No matching graphical components.</h3><Button variant="outline" onClick={() => set({ q: '', page: 1, id: '' })}>Clear filters</Button></div>}
+            <CatalogPagination {...graphicalPaginationProps}/>
           </section></div>
         </> : <>
         <DraftFilterForm showCount={false} searchKey="q" searchModeKey="py" saved={savedFilter} applied={appliedFilters} active={activeFilters} count={filtered.length} resetLabel="Reset" onApply={draft => set({ ...draft, page: 1, id: '', variant: undefined })} onClear={() => { clearFilters(); return { q: '', strokes: '', usage: undefined, py: undefined, usageUpTo: undefined, strokesUpTo: undefined, hideRadicals: undefined }; }} chips={[...(appliedFilters.usage ? [{ label: (() => { const custom = parseRankRange(appliedFilters.usage); if (custom) return `Rank ${rankRangeLabel(custom)}`; return usageUpTo ? `Rank 1–${(usageGroups(kind).find(group => group.value === appliedFilters.usage)?.max ?? 0).toLocaleString('en-US')}` : usageGroups(kind).find(group => group.value === appliedFilters.usage)?.label ?? appliedFilters.usage; })(), clear: { usage: undefined, usageUpTo: undefined } }] : []), ...(appliedFilters.strokes ? [{ label: formatStrokeRangeLabel(appliedFilters.strokes, strokesUpTo), clear: { strokes: '', strokesUpTo: undefined } }] : []), ...(hideRadicals ? [{ label: 'Radicals hidden', clear: { hideRadicals: undefined } }] : [])]} filterFields={({ draft, patch }) => <>
@@ -826,6 +843,6 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
         </>}
       </TabsContent>)}
     </Tabs>{selected && <DetailSheet open title={`Details for ${selected.hanzi} ${search.variant ?? ''}`} label={/* Back shows the exact form glyph, never its internal form key (140-1). */ selectedForm?.character ?? selected.hanzi} position={sheetIndex} total={filtered.length} previousLabel={sheetIndex > 0 ? filtered[sheetIndex - 1]?.hanzi : undefined} nextLabel={sheetIndex >= 0 ? filtered[sheetIndex + 1]?.hanzi : undefined} onClose={() => { set({ id: '', variant: undefined, page: paged.current }, true); focusRecordCard(selectedBookmarkId ?? selected.id); }} onPrevious={sheetIndex > 0 ? () => stepTo(sheetIndex - 1) : undefined} onNext={sheetIndex >= 0 && sheetIndex < filtered.length - 1 ? () => stepTo(sheetIndex + 1) : undefined}><DetailLoading loading={detailLoading}><MemoCharacterDetails key={`${selected.id}:${search.variant ?? ''}`} entry={selected} kind={kind} variant={search.variant} /></DetailLoading></DetailSheet>}
-    {selectedBabelStoneId !== null && <DetailSheet open title={`BabelStone component #${selectedBabelStoneId}`} label={`#${selectedBabelStoneId}`} position={graphicalSheetIndex} total={isGraphical ? graphicalItems.length : 0} previousLabel={graphicalSheetIndex > 0 ? `#${graphicalItems[graphicalSheetIndex - 1]?.id}` : undefined} nextLabel={graphicalSheetIndex >= 0 && graphicalSheetIndex < graphicalItems.length - 1 ? `#${graphicalItems[graphicalSheetIndex + 1]?.id}` : undefined} onClose={() => { set({ id: '' }, true); focusRecordCard(babelStoneId(selectedBabelStoneId)); }} onPrevious={graphicalSheetIndex > 0 ? () => { const prev = graphicalItems[graphicalSheetIndex - 1]; if (prev) set({ id: babelStoneId(prev.id) }); } : undefined} onNext={graphicalSheetIndex >= 0 && graphicalSheetIndex < graphicalItems.length - 1 ? () => { const next = graphicalItems[graphicalSheetIndex + 1]; if (next) set({ id: babelStoneId(next.id) }); } : undefined}><BabelStoneDetail componentId={selectedBabelStoneId} definition={babelStone.allById[String(selectedBabelStoneId)]} parents={[...(babelStone.parentsById[String(selectedBabelStoneId)] ?? '')]} /></DetailSheet>}
+    {selectedBabelStoneId !== null && <DetailSheet open title={`BabelStone component #${selectedBabelStoneId}`} label={`#${selectedBabelStoneId}`} position={graphicalSheetIndex} total={isGraphical ? graphicalItems.length : 0} previousLabel={graphicalSheetIndex > 0 ? `#${graphicalItems[graphicalSheetIndex - 1]?.id}` : undefined} nextLabel={graphicalSheetIndex >= 0 && graphicalSheetIndex < graphicalItems.length - 1 ? `#${graphicalItems[graphicalSheetIndex + 1]?.id}` : undefined} onClose={() => { set({ id: '', ...(isGraphical ? { page: graphicalPaged.current } : {}) }, true); focusRecordCard(babelStoneId(selectedBabelStoneId)); }} onPrevious={graphicalSheetIndex > 0 ? () => { const prev = graphicalItems[graphicalSheetIndex - 1]; if (prev) set({ id: babelStoneId(prev.id) }); } : undefined} onNext={graphicalSheetIndex >= 0 && graphicalSheetIndex < graphicalItems.length - 1 ? () => { const next = graphicalItems[graphicalSheetIndex + 1]; if (next) set({ id: babelStoneId(next.id) }); } : undefined}><BabelStoneDetail componentId={selectedBabelStoneId} definition={babelStone.allById[String(selectedBabelStoneId)]} parents={[...(babelStone.parentsById[String(selectedBabelStoneId)] ?? '')]} /></DetailSheet>}
   </div>;
 }

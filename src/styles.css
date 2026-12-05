@@ -1230,6 +1230,12 @@ html .global-search.global-search-expanded { --detail-sheet-default-width: 1040p
 .babelstone-component-source { display: flex; align-items: center; gap: 6px; color: var(--muted-foreground); font-size: 10px; }
 .babelstone-glyph-link:hover, .babelstone-glyph-link:focus-visible { border-color: var(--component-ink-0); }
 .components-view-switch { margin-bottom: 12px; }
+/* This view has no range controls to stabilize: use the existing library top
+   rhythm and collapse the empty action slot, as Vocabulary does. */
+.graphical-components-page .components-view-switch { margin-block: var(--library-top-gap, 16px) 0; }
+.graphical-components-page [role='tabpanel'] > .library-note { margin-block: var(--library-top-gap, 16px) 0; }
+.library-page.graphical-components-page .filter-bar.shared-filter-form { margin-block: var(--library-top-gap, 16px); }
+.graphical-components-page .shared-filter-form > .filter-submit:empty { display: none; }
 /* Graphical components use the standard catalog-card shell, body grid, typography,
    density tokens and footer. Only their reference tile is content-specific: it replaces
    the reading line because BabelStone records no lexical pronunciation. */

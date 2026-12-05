@@ -672,3 +672,8 @@
 - [x] Move the Conversational/Written pill into the small grid card's shared header row above the Hanzi box (`ExampleCardMeta`), in the same pill form the HSK/rank labels use there; the static small card never repeats it on the reading line.
 - [x] Keep the full-width sentence presentation (no header row) unchanged, with the pill at the reading's right edge, and the note's (i) on the reading line.
 - [x] Browser-checked both recorded styles on the word detail's example cards at 989/390px in Compact and Comfortable: header row above the Hanzi box, 12px/500 shared pill form, no clipping; character detail phrase cards and the phrase grid card unchanged. 41 related tests pass.
+
+# Graphical components explanation and paging
+- [x] Add the precise private-use/BabelStone explanation above search and in the Components title information.
+- [x] Reuse library page-size controls and exact-selection paging.
+- [x] Align title/search/navigation gaps with shared library spacing and verify small/wide screens.

@@ -141,7 +141,7 @@ export function filterLibrary(entries: LibraryEntry[], query: string, strokeCoun
   return kind ? sortByUsage(matched, kind, includeTraditional) : matched;
 }
 export const LIBRARY_PAGE_SIZE = 48;
-export function libraryPage(entries: LibraryEntry[], page: number, size = LIBRARY_PAGE_SIZE, selectedId = '') {
+export function libraryPage<T extends { id: string | number }>(entries: T[], page: number, size = LIBRARY_PAGE_SIZE, selectedId: string | number = '') {
   // An explicit linked record wins over a stale page number, keeping its tile
   // visible on direct links and history restoration without auto-selecting rows.
   const pages = Math.max(1, Math.ceil(entries.length / size));

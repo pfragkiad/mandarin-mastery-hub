@@ -1,8 +1,19 @@
 import { describe, expect, it } from 'vitest';
 import { babelStoneDescriptionText, babelStoneLocation, babelStoneReference, babelStoneReferenceChars, resolveBabelStoneComponent } from './babelstone-components';
 import { parseIdsTree } from './ids-tree';
+import { libraryPage } from './character-library';
 
 describe('BabelStone numbered component source identities', () => {
+  for (const size of [10, 20, 50]) {
+    it(`pages graphical components at ${size} records using their exact numeric IDs`, () => {
+      const items = Array.from({ length: 82 }, (_, index) => ({ id: index + 1 }));
+      const page = libraryPage(items, 2, size);
+      expect(page.entries).toHaveLength(Math.min(size, 82 - size));
+      expect(page.entries[0]?.id).toBe(size + 1);
+      expect(page.pages).toBe(Math.ceil(82 / size));
+      expect(libraryPage(items, 1, size, 82).entries.at(-1)?.id).toBe(82);
+    });
+  }
   it('resolves 48 to F5FC and keeps 㐄 as a substitution, not identity', async () => {
     expect(await resolveBabelStoneComponent('{48}')).toEqual({
       id: 48, description: 'bottom of 年 [J-form of 㐄]', codePoint: 0xF5FC,
