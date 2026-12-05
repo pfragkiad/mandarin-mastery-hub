@@ -1,10 +1,22 @@
 import { useEffect, useRef, useState, type ReactNode, type Ref, type RefObject } from 'react';
-import { ChevronLeft, ChevronRight, ChevronsLeft, ChevronsRight, Crosshair } from 'lucide-react';
+import { ChevronLeft, ChevronRight, ChevronsLeft, ChevronsRight, Crosshair, Shuffle } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/components/ui/dialog';
 import type { LibraryPerPage } from '@/lib/learning-preferences';
 import { NavigationShortcuts } from './navigation-shortcuts';
+
+/**
+ * A uniform page pick among 1..pages that never returns the page already open,
+ * so "Random" always lands somewhere new. `pick` is injectable so tests can pin
+ * the draw; the real caller uses Math.random.
+ */
+export function randomPage(current: number, pages: number, pick: () => number = Math.random): number {
+  if (pages <= 1) return current;
+  const open = Math.max(1, Math.min(pages, current));
+  const index = Math.min(pages - 2, Math.floor(pick() * (pages - 1)));
+  return index + 1 + (index >= open - 1 ? 1 : 0);
+}
 
 /**
  * Shared top/bottom row. Only the modal owns jump mode/value drafts; owners
@@ -90,7 +102,7 @@ export function CatalogPagination({ range, total, totalExtra, current, pages, on
       <form noValidate onSubmit={event => { event.preventDefault(); if (!valid) return; if (mode === 'rank') { const result = onRankChange?.(boundedTarget); const resolved = typeof result === 'object' ? result.rank : result; setFeedbackPage(typeof result === 'object' ? result.page : current); setNearestRank(typeof resolved === 'number' && resolved !== target && boundedTarget === target ? resolved : undefined); setJumpNotice(boundedTarget !== target && typeof resolved === 'number' ? `Clamped to #${resolved.toLocaleString('en-US')}` : ''); } else { setNearestRank(undefined); setJumpNotice(''); onPageChange(target); } setOpen(false); }}>
         <label className="catalog-jump-field">{mode === 'rank' ? 'Rank' : 'Page'}<Input key={mode} type="number" inputMode="numeric" min={min} max={max} step={1} aria-label={mode === 'rank' ? 'Jump to rank' : 'Jump to page'} value={jump} onFocus={event => event.currentTarget.select()} onChange={event => setJump(event.target.value)} required/></label>
         {/* Page mode offers direct First/Last jumps beside the number field; they navigate immediately. */}
-        {mode === 'page' && <div className="catalog-jump-ends" role="group" aria-label="Page ends"><Button type="button" variant="ghost" size="sm" aria-label="Jump to first page" disabled={current <= 1} onClick={() => { setNearestRank(undefined); setJumpNotice(''); onPageChange(1); setOpen(false); }}><ChevronsLeft aria-hidden="true"/>First</Button><Button type="button" variant="ghost" size="sm" aria-label="Jump to last page" disabled={current >= pages} onClick={() => { setNearestRank(undefined); setJumpNotice(''); onPageChange(pages); setOpen(false); }}>Last<ChevronsRight aria-hidden="true"/></Button></div>}
+        {mode === 'page' && <div className="catalog-jump-ends" role="group" aria-label="Page jumps"><Button type="button" variant="ghost" size="sm" aria-label="Jump to first page" disabled={current <= 1} onClick={() => { setNearestRank(undefined); setJumpNotice(''); onPageChange(1); setOpen(false); }}><ChevronsLeft aria-hidden="true"/>First</Button><Button type="button" variant="ghost" size="sm" aria-label="Jump to last page" disabled={current >= pages} onClick={() => { setNearestRank(undefined); setJumpNotice(''); onPageChange(pages); setOpen(false); }}>Last<ChevronsRight aria-hidden="true"/></Button>{/* Random lands on any other page of the current results; it never repeats the open one. */}<Button type="button" variant="ghost" size="sm" aria-label="Jump to a random page" title="Jump to a random page" disabled={pages <= 1} onClick={() => { setNearestRank(undefined); setJumpNotice(''); onPageChange(randomPage(current, pages)); setOpen(false); }}><Shuffle aria-hidden="true"/>Random</Button></div>}
         {mode === 'rank' && <p className="text-muted-foreground text-sm">Missing ranks jump to the nearest recorded rank.{valid && boundedTarget !== target && <span className="block" role="status">Will clamp to #{boundedTarget.toLocaleString('en-US')}.</span>}</p>}
         <Button type="submit" disabled={!valid}>Go</Button>
         {onUnrankedChange && total - (ranks?.count ?? 0) > 0 && <Button type="button" variant="ghost" className="text-primary" onClick={() => { onUnrankedChange(); setNearestRank(undefined); setJumpNotice('Jumped to first unranked record'); setOpen(false); }}>Jump to unranked</Button>}

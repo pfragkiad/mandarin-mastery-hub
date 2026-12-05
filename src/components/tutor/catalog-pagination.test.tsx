@@ -1,6 +1,6 @@
 import { fireEvent, render, screen } from '@testing-library/react';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import { CatalogPagination } from './catalog-pagination';
+import { CatalogPagination, randomPage } from './catalog-pagination';
 
 const base = { range: '81–100', total: 7427, current: 5, pages: 372, perPage: 20 as const };
 
@@ -168,5 +168,42 @@ describe('Library paging and explicit jumps', () => {
     fireEvent.click(top);
     fireEvent.click(bottom);
     expect(change.mock.calls).toEqual([[50], [10]]);
+  });
+
+  it('draws a random page among the other pages, never the open one', () => {
+    expect(randomPage(3, 5, () => 0)).toBe(1);
+    expect(randomPage(3, 5, () => 0.25)).toBe(2);
+    expect(randomPage(3, 5, () => 0.5)).toBe(4);
+    expect(randomPage(3, 5, () => 0.999)).toBe(5);
+    expect(randomPage(1, 2, () => 0.999)).toBe(2);
+    expect(randomPage(1, 1, () => 0)).toBe(1);
+    for (let step = 0; step < 200; step++) {
+      const page = randomPage(5, 372, () => step / 200);
+      expect(page).toBeGreaterThanOrEqual(1);
+      expect(page).toBeLessThanOrEqual(372);
+      expect(page).not.toBe(5);
+    }
+  });
+
+  it('jumps to a random page and closes the popup', () => {
+    const change = vi.fn();
+    render(<CatalogPagination {...base} onPageChange={change}/>);
+    fireEvent.click(screen.getByRole('button', { name: 'Go to' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Jump to a random page' }));
+    expect(change).toHaveBeenCalledOnce();
+    const [page] = change.mock.calls[0] ?? [];
+    expect(page).toBeGreaterThanOrEqual(1);
+    expect(page).toBeLessThanOrEqual(base.pages);
+    expect(page).not.toBe(base.current);
+    expect(screen.queryByRole('dialog')).toBeNull();
+  });
+
+  it('offers Random only for pages, not for rank jumps', () => {
+    render(<CatalogPagination {...base} onPageChange={vi.fn()} onRankChange={vi.fn()} ranks={{ count: 399, min: 252, max: 9206 }} currentRank={512}/>);
+    fireEvent.click(screen.getByRole('button', { name: 'Go to' }));
+    fireEvent.click(screen.getByRole('button', { name: /^Page$/ }));
+    expect(screen.getByRole('button', { name: 'Jump to a random page' })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: /^Rank$/ }));
+    expect(screen.queryByRole('button', { name: 'Jump to a random page' })).toBeNull();
   });
 });

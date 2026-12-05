@@ -2607,7 +2607,7 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
 .catalog-jump-modes { display: flex; gap: 8px; }
 .catalog-jump-field { display: grid; gap: 8px; font-size: var(--ui-label-size, 13px); }
 .catalog-jump-field input { width: 120px; max-width: 100%; }
-.catalog-jump-ends { display: flex; gap: 8px; margin-top: -8px; }
+.catalog-jump-ends { display: flex; flex-wrap: wrap; gap: 8px; margin-top: -8px; }
 .catalog-jump-ends button { padding-inline: 6px; color: var(--primary); }
 .catalog-jump-ends button:hover { background: transparent; }
 /* Library toggles participate in layout instead of overlapping the input when
