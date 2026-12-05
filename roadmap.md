@@ -677,3 +677,7 @@
 - [x] Add the precise private-use/BabelStone explanation above search and in the Components title information.
 - [x] Reuse library page-size controls and exact-selection paging.
 - [x] Align title/search/navigation gaps with shared library spacing and verify small/wide screens.
+
+## Detail navigator alignment and graphical reference labels
+- [x] Align count and neighbour labels in the shared navigator across detail cards; verified identical vertical centres for graphical IDs and character labels at 470/1280px.
+- [x] Label exact graphical component reference characters and recorded location; verified exact reference hint and Next navigation, with 40 related tests passing and clean preview build.

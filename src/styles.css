@@ -1987,8 +1987,10 @@ html[data-display-size='comfortable'] .source-info-popover > p { font-size: 13px
 .detail-sheet-back > span { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
 .detail-sheet-back:hover { background: transparent; color: var(--primary); }
 .detail-sheet-nav { display: flex; align-items: center; gap: 2px; grid-column: 2; border: 1px solid var(--border); border-radius: 999px; padding: 0 2px; }
-.detail-sheet-position { font-size: 12px; color: var(--muted-foreground); font-variant-numeric: tabular-nums; padding: 0 6px; white-space: nowrap; }
-.detail-neighbour-label { display: inline; min-width: 0; max-width: 5em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--foreground); }
+/* Equal text metrics keep the count optically centred with neighbouring labels,
+   including text identifiers; only real Hanzi labels use the handwriting font. */
+.detail-sheet-position { font-size: 12px; line-height: 1.5; color: var(--muted-foreground); font-variant-numeric: tabular-nums; padding: 0 6px; white-space: nowrap; }
+.detail-neighbour-label { display: inline; font-size: 12px; line-height: 1.5; min-width: 0; max-width: 5em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--foreground); }
 .detail-neighbour-hanzi { font-family: var(--font-hanzi); }
 .detail-neighbour-pinyin { color: var(--terracotta); }
 .detail-sheet-nav { min-width: 0; max-width: 100%; }
@@ -2102,6 +2104,7 @@ html[data-display-size='comfortable'] .source-info-popover > p { font-size: 13px
   .detail-sheet-nav button { width: 28px; height: 28px; }
   .detail-sheet-nav .detail-neighbour-button { width: auto; gap: 2px; padding-inline: 4px; }
   .detail-sheet-position { font-size: 11px; padding: 0 3px; }
+  .detail-neighbour-label { font-size: 11px; }
   .detail-sheet-end { gap: 0; }
 }
 
@@ -2700,7 +2703,7 @@ html[data-display-size='comfortable'] .detail-examples { --detail-example-min-wi
 html[data-display-size='comfortable'] .detail-sheet .catalog-detail-head .pinyin { font-size: 20px; line-height: 1.5; }
 html[data-display-size='comfortable'] .detail-sheet .catalog-detail-head :is(h2, .catalog-detail-meaning-note) { line-height: 1.5; }
 html[data-display-size='comfortable'] .detail-sheet :is(.decomposition-note, .decomposition-layout small, .catalog-facts dd) { font-size: 16px; line-height: 1.6; }
-html[data-display-size='comfortable'] .detail-sheet :is(.decomposition-node > span, .catalog-facts dt, .catalog-record-note, .detail-footnote, .source-note, .glyph-usage-relation, .babelstone-component-source, .kangxi-identity-item small, .detail-sheet-position) { font-size: 13px; line-height: 1.6; }
+html[data-display-size='comfortable'] .detail-sheet :is(.decomposition-node > span, .catalog-facts dt, .catalog-record-note, .detail-footnote, .source-note, .glyph-usage-relation, .babelstone-component-source, .kangxi-identity-item small, .detail-sheet-position, .detail-neighbour-label) { font-size: 13px; line-height: 1.6; }
 html[data-display-size='comfortable'] .detail-sheet .radical-form-choice > span { font-size: 14px; }
 html[data-display-size='comfortable'] .detail-sheet .radical-form-choice small { font-size: 12px; }
 html[data-display-size='comfortable'] .detail-sheet .radical-form-choice { height: auto; min-height: 112px; }
@@ -6065,11 +6068,12 @@ html[data-display-size='comfortable'] .lesson-link > .small-card-target svg { wi
    15px medium values. Scoped to the shared detail-card template so character, component,
    radical and word details agree, and written with a display-size :is() so it wins over
    the older comfortable-density overrides higher up this file. */
-html:is(:root, [data-display-size='comfortable']) .catalog-detail .catalog-facts dt {
+html:is(:root, [data-display-size='comfortable']) .catalog-detail :is(.catalog-facts dt, .detail-reference-label) {
   font-size: var(--small-card-pill-size);
   font-weight: var(--small-card-pill-weight);
   line-height: var(--small-card-pill-line);
 }
+.catalog-detail .detail-reference-label { color: var(--muted-foreground); font-family: var(--font-sans); }
 html:is(:root, [data-display-size='comfortable']) .catalog-detail .catalog-facts dd {
   font-size: var(--small-card-meaning-size);
   font-weight: var(--small-card-meaning-weight);

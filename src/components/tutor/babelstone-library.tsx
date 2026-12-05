@@ -191,10 +191,12 @@ export function BabelStoneDetail({ componentId, definition, parents }: {
       pill={<span className="word-hsk-id babelstone-id-pill">BabelStone component</span>}
       pinyinContent={<SentenceHints backLabel={`BabelStone #${componentId}`}>
         <span className="babelstone-reference-line" aria-label={references.length ? `Reference characters ${references.join(' ')}` : 'No reference character recorded'}>
+          <span className="detail-reference-label">{references.length === 1 ? 'Reference character:' : 'Reference characters:'}</span>
           {references.length ? references.map(char => <ReferenceCharTile key={char} char={char} charMap={charMap}/>) : <span className="tile-absent">No reference character recorded</span>}
         </span>
       </SentenceHints>}
       meaning={babelStoneLocation(definition?.description ?? null)}
+      meaningContent={<div className="babelstone-reference-line"><span className="detail-reference-label">Location in the reference:</span><h2>{babelStoneLocation(definition?.description ?? null)}</h2></div>}
       source={<>
         BabelStone IDS.TXT · 2025-06-27 · component #{componentId}
         {definition?.codePoint ? <><br/>Unicode private-use code point: U+{definition.codePoint.toString(16).toUpperCase()}</> : null}
