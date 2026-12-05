@@ -2365,7 +2365,7 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
      action line → buttons and between sections: the same gap (--detail-section-gap). */
 :is(.detail-sheet, .detail-examples) { --detail-section-gap: var(--detail-section-pad); }
 .detail-sheet .catalog-detail .catalog-facts { border-bottom: 1px solid var(--border); padding-bottom: var(--detail-section-pad); }
-.detail-sheet .glyph-usage-section, .detail-sheet .decomposition-section, .detail-sheet .radical-family-section, .detail-sheet .catalog-detail .detail-tabs { border-top: 0; padding-top: 0; margin-top: var(--detail-section-gap); }
+.detail-sheet .glyph-usage-section, .detail-sheet .decomposition-section, .detail-sheet .radical-family-section, .detail-sheet .catalog-detail .detail-tabs, .detail-sheet .catalog-detail .example-tabs { border-top: 0; padding-top: 0; margin-top: var(--detail-section-gap); }
 .detail-examples .example-tab-panel.glyph-usage-section { border-top: 0; padding-top: 0; margin-top: var(--detail-section-gap); }
 /* Sound cards already supply the shared section gap through their flex layout.
    Override both stroke-guide offsets, including the more specific sheet rule,
