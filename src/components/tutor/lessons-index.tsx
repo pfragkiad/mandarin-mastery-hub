@@ -27,7 +27,7 @@ function ExperimentalTag() {
     </PopoverTrigger>
     <PopoverContent className="source-info-popover count-hint w-auto" align="end"><HintBody>
       <strong className="count-hint-title count-hint-experimental">Experimental</strong><br/>
-      Still being built: the HSK 3.0 (2025-11) Levels 1–6 path, a Conversational Mandarin course and two character lessons so far, all still drafts awaiting review. Levels 7–9 are not in the collection yet.
+      Still being built: the HSK 3.0 (2025-11) Levels 1–6 path, a Conversational Mandarin course and independent character and grammar lessons, all still drafts awaiting review. Levels 7–9 are not in the collection yet.
     </HintBody></PopoverContent>
   </Popover>;
 }

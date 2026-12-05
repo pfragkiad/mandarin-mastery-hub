@@ -5,7 +5,7 @@ import { CatalogTile } from './characters-page';
 import { WordCard } from './word-card';
 import { LessonHintsProvider } from './lesson-hints';
 import { openDetailsHint } from '@/lib/tile-hints';
-import { ArrowUpRight, Bookmark, ChevronDown, ChevronRight, Shuffle, Volume2 } from 'lucide-react';
+import { Bookmark, ChevronRight, Shuffle, Volume2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useWorkspace } from './workspace';
 import { isVocabularyLoaded, vocabularyKind, type Word } from '@/lib/mandarin';
@@ -54,11 +54,10 @@ function isVocabulary(category: DiscoveryCategory): category is 'word' | 'idiom'
  * content: `pick` (the main hanzi or syllable), an optional secondary `line` (translation,
  * pinyin or tone count) and `lineAction` (the pinyin line's listen button). On phones each card
  * collapses to one row like the Start games: section icon, name + count, then the pick line;
- * the round shuffle button and a small chevron sit on the right. The whole row toggles: the
+ * the round shuffle button and a Show/Hide control sit on the right. The whole row toggles: the
  * toggle button (the name line) has an ::after that stretches over the row (see styles.css
  * "Start random rows"), and the icon and pick line let clicks fall through to it
- * (pointer-events: none), while the shuffle button sits above it, so the chevron is only a
- * decorative cue. The listen button lives outside the toggle button because buttons cannot nest.
+ * (pointer-events: none), while the shuffle button sits above it, so the separate Show/Hide control shares the same toggle. The listen button lives outside the toggle button because buttons cannot nest.
  *
  * Fit rule (no ellipsis): the pick is always shown whole — CSS shrinks a long hanzi to the
  * line width via `--pick-chars` (set by the caller) — while `line` + `lineAction` form one
@@ -83,8 +82,8 @@ export function DiscoveryRowToggle({ open, onToggle, controls, icon, label, coun
   </div>;
 }
 
-/** The chevron after the shuffle button on phone rows; purely visual (the row toggle owns the click). */
-export const DiscoveryRowChevron = () => <ChevronDown className="discovery-row-chevron" aria-hidden="true"/>;
+/** Explicit phone-row expansion action, sharing the name toggle's state and controlled body. */
+export const DiscoveryRowLabel = ({ open, onToggle, controls }: { open: boolean; onToggle: () => void; controls: string }) => <Button variant="ghost" size="sm" className="discovery-row-label" aria-expanded={open} aria-controls={controls} onClick={onToggle}>{open ? 'Hide' : 'Show'}</Button>;
 
 /** Shared expansion identities for library records, syllables and tone pairs. */
 export type DiscoveryRowKey = DiscoveryCategory | 'sound' | 'tone-pair';
@@ -247,9 +246,9 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
       lineAction={rowPinyin && record ? <span className="discovery-row-audio"><DiscoveryAudio word={word} entry={entry} slow={preferences.slow} onError={setAudioError}/></span> : undefined}/>
     {/* Top-right navigation arrow: the shared .card-open-arrow ink (styles.css), opening this
         record's details exactly like the library card rail's arrow. */}
-    {record && hanzi ? <Button variant="ghost" size="icon" className="card-open-arrow discovery-record-arrow" title={`Open details for ${hanzi}`} aria-label={`Open details for ${hanzi}`} onClick={openRecord}><ArrowUpRight aria-hidden="true"/></Button> : null}
+    {record && hanzi ? <Button variant="ghost" size="icon" className="card-open-arrow discovery-record-arrow" title={`Open details for ${hanzi}`} aria-label={`Open details for ${hanzi}`} onClick={openRecord}><ChevronRight aria-hidden="true"/></Button> : null}
     {record && hanzi ? <Button variant="ghost" size="icon" className="card-bookmark-action card-rail-bookmark discovery-record-bookmark" title={bookmarkHint(saved.includes(record.id))} aria-label={bookmarkLabel(saved.includes(record.id), hanzi)} aria-pressed={saved.includes(record.id)} onClick={() => toggleSaved(record.id)}><Bookmark aria-hidden="true" className={saved.includes(record.id) ? 'bookmark-saved' : ''}/></Button> : null}
-    <DiscoveryRowChevron/>
+    <DiscoveryRowLabel open={open} onToggle={onToggle} controls={bodyId}/>
   </div>
   );
 

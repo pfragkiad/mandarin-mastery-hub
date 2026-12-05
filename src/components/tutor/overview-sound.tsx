@@ -1,11 +1,11 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { Link } from '@tanstack/react-router';
-import { ArrowUpRight, ChevronRight, Shuffle, Volume2 } from 'lucide-react';
+import { ChevronRight, Shuffle, Volume2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { CardDetailsAction } from './record-card-footer';
 import { useWorkspace } from './workspace';
 import { usePinyinPlayer, sound } from './pinyin-shared';
-import { DiscoveryRowChevron, DiscoveryRowToggle } from './overview-discovery';
+import { DiscoveryRowLabel, DiscoveryRowToggle } from './overview-discovery';
 import { allSounds, loadPinyinData, randomRecordedSyllable, recordedTones, toneMark, type PinyinData, type PinyinSyllable } from '@/lib/pinyin-guide';
 import { useSideFit } from './use-side-fit';
 import { historyEntry, rememberStartDetails } from '@/lib/detail-trail';
@@ -86,8 +86,8 @@ export function SoundDiscoveryTile({ open = false, onToggle = () => {} }: { open
         {toneButtons('discovery-sound-tone')}
       </span> : undefined}/>
     {/* Same row-only shortcut as the other random cards: shared CSS hides it on full cards. */}
-    {syllable ? <Button asChild variant="ghost" size="icon" className="card-open-arrow discovery-record-arrow"><Link to="/pinyin" search={{ s: syllable.base }} onClick={rememberStart} title={`Open ${syllable.base} in the sound chart`} aria-label={`Open ${syllable.base} in the sound chart`}><ArrowUpRight aria-hidden="true"/></Link></Button> : null}
-    <DiscoveryRowChevron/>
+    {syllable ? <Button asChild variant="ghost" size="icon" className="card-open-arrow discovery-record-arrow"><Link to="/pinyin" search={{ s: syllable.base }} onClick={rememberStart} title={`Open ${syllable.base} in the sound chart`} aria-label={`Open ${syllable.base} in the sound chart`}><ChevronRight aria-hidden="true"/></Link></Button> : null}
+    <DiscoveryRowLabel open={open} onToggle={onToggle} controls="discovery-body-sound"/>
   </div>
   );
   const details = syllable && <CardDetailsAction hanzi={syllable.base} renderLink={content => <Link to="/pinyin" search={{ s: syllable.base }} onClick={rememberStart}>{content}</Link>}/>;

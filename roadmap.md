@@ -1,3 +1,8 @@
+# Current notes and clearer Start row actions
+- [x] Update Vocabulary review note and Lessons coverage note.
+- [x] Replace compact Start navigation arrows with right chevrons and expansion arrows with Show/Hide.
+- [x] Verify notes and Start row expansion/navigation on small and wide screens; keep explicit actions readable in narrow rows.
+
 # Hanzi finder as a Glyphs section
 - [x] Move "Hanzi finder" out of the Learn block into Glyphs: side-menu sub-item, header section dropdown option and phone Glyphs tab.
 - [x] Keep its own route and URL search (?scope, ?similar, ?subStrokes); never a `tab` value.

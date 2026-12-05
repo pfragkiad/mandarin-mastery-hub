@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState, type CSSProperties } from 'react';
 import { Link, useNavigate } from '@tanstack/react-router';
-import { ArrowUpRight, AudioWaveform, Bookmark, ChevronRight, Shuffle } from 'lucide-react';
+import { AudioWaveform, Bookmark, ChevronRight, Shuffle } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { words } from '@/lib/mandarin';
 import { includeScript } from '@/lib/learning-preferences';
@@ -10,7 +10,7 @@ import { loadTonePairs, pairLabel, type TonePairData, type TonePairExample } fro
 import { randomDiscoveryPair, recordedDiscoveryPairs } from '@/lib/overview-tone-pair';
 import { WordCard } from './word-card';
 import { useWorkspace } from './workspace';
-import { DiscoveryRowChevron, DiscoveryRowToggle } from './overview-discovery';
+import { DiscoveryRowLabel, DiscoveryRowToggle } from './overview-discovery';
 import { bookmarkHint, bookmarkLabel, CardDetailsAction } from './record-card-footer';
 import { ExamplePronunciation } from './example-pronunciation';
 import { MeaningText } from './meaning-text';
@@ -75,8 +75,8 @@ export function TonePairDiscoveryTile({ open = false, onToggle = () => {} }: { o
     <DiscoveryRowToggle open={open} onToggle={onToggle} controls="discovery-body-tone-pair" icon={<AudioWaveform/>} label="Tone pairs" count={count}
       pick={word ? <span lang="zh-CN" className="discovery-row-hanzi" style={{ '--pick-chars': Array.from(word.hanzi).length } as CSSProperties}>{word.hanzi}</span> : note}
       line={row ? <span className="discovery-row-meaning">{label}</span> : undefined}/>
-    {word && <Button variant="ghost" size="icon" className="card-open-arrow discovery-record-arrow" title={`Open details for ${word.hanzi}`} aria-label={`Open details for ${word.hanzi}`} onClick={openRecord}><ArrowUpRight aria-hidden="true"/></Button>}
-    {bookmark}<DiscoveryRowChevron/>
+    {word && <Button variant="ghost" size="icon" className="card-open-arrow discovery-record-arrow" title={`Open details for ${word.hanzi}`} aria-label={`Open details for ${word.hanzi}`} onClick={openRecord}><ChevronRight aria-hidden="true"/></Button>}
+    {bookmark}<DiscoveryRowLabel open={open} onToggle={onToggle} controls="discovery-body-tone-pair"/>
   </div>;
 
   return <section className={`discovery-tile discovery-tone-pair${open ? ' is-open' : ''}`} aria-label="Random tone pair">
