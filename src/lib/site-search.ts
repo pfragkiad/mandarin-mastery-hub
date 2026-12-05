@@ -4,7 +4,7 @@ import { vocabularyKind, type Word } from './mandarin';
 import { usageRank } from './usage-frequency';
 import { radicalSearchGlyphs } from './radical-identities';
 import { relatedGroup } from './character-variants';
-import { cardMeaning, cardReadingSplit } from './glyph-presentation';
+import { cardMeaning, cardReadingSplit, displayMeaning } from './glyph-presentation';
 import { characterMeaning } from './vocabulary-meaning';
 import { pinyinReadingMatches } from './pinyin-tones';
 import { componentFormMeaning } from './component-form-references';
@@ -33,7 +33,9 @@ const rowText = new WeakMap<object, RowText>();
 const rowSearchText = (row: object, hanzi: string, pinyin: string, meaning: string, note: string) => {
   // Exact reviewed variant meanings are searchable just as they are in the library.
   // A linked character's different pronunciation never enters this record's readings.
-  meaning = componentFormMeaning(hanzi, pinyin, meaning) ?? meaning;
+  // Strip trailing/leading "Kangxi radical N" index notes so free-text and English
+  // searches match the trimmed translation shown on cards, not hidden index labels.
+  meaning = displayMeaning(componentFormMeaning(hanzi, pinyin, meaning) ?? meaning);
   const glyphs = radicalSearchGlyphs(hanzi).join(' ');
   // Related characters (干 ↔ 乾 / 幹) are written forms of one recorded association set.
   const related = relatedGroup(hanzi).join(' ');

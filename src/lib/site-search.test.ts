@@ -127,4 +127,12 @@ describe('Start page search rules', () => {
     expect(searchAll([water], 'shui', false, 100, 'pinyin')).toContainEqual({ kind: 'Word', word: water });
     expect(searchAll([water], 'fruit', false, 100, 'pinyin')).not.toContainEqual({ kind: 'Word', word: water });
   });
+
+  it('does not match stripped "Kangxi radical N" notes when searching "kan"', () => {
+    const anyHits = searchAll([], 'kan', true, 500, 'any');
+    const englishHits = searchAll([], 'kan', true, 500, 'english');
+    for (const hits of [anyHits, englishHits]) {
+      expect(hits.some(hit => hit.kind !== 'Word' && (hit.hanzi === '丶' || hit.hanzi === '辵' || hit.hanzi === '言'))).toBe(false);
+    }
+  });
 });

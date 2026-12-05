@@ -3,7 +3,7 @@ import { includeScript, type CharacterScript } from './learning-preferences';
 import { kindFromId, sortByUsage, usageOrder, usageRank, usageRankMatches } from './usage-frequency';
 import { radicalIdentity, radicalSearchGlyphs } from './radical-identities';
 import { radicalFamily, radicalForms, radicalForm, radicalFormStrokeCount, type RadicalForm } from './radical-strokes';
-import { glyphPresentation, pureComponentForm } from './glyph-presentation';
+import { displayMeaning, glyphPresentation, pureComponentForm } from './glyph-presentation';
 import { pinyinReadingMatches } from './pinyin-tones';
 import { contextualVariantIdentity } from './radical-contextual-identity';
 import { relatedGroup, scriptHead } from './character-variants';
@@ -130,7 +130,7 @@ export function filterLibrary(entries: LibraryEntry[], query: string, strokeCoun
     // Context-dependent related characters (干 ↔ 乾 / 幹, from the v1.4.0 variants file) are
     // written forms of one recorded association set, so they still find each other.
     if (hanQuery) return [entry.hanzi, ...relatedGroup(entry.hanzi), ...(kind === 'Strokes' ? [entry.note ?? ''] : []), ...radicalSearchGlyphs(entry.hanzi), ...(entry.kangxiIndex ? radicalFamily(entry.kangxiIndex)?.forms.flatMap(form => [form.character, ...form.aliases]) ?? [] : [])].join(' ').includes(normalizeHanziWhitespace(query).trim());
-    return normalize([entry.hanzi, entry.pinyin, entry.meaning, entry.note, ...radicalSearchGlyphs(entry.hanzi), ...(entry.kangxiIndex ? radicalFamily(entry.kangxiIndex)?.forms.flatMap(form => [form.character, ...form.aliases]) ?? [] : [])].join(' ')).includes(q) || pinyinReadingMatches(entry.pinyin, query, false);
+    return normalize([entry.hanzi, entry.pinyin, displayMeaning(entry.meaning), entry.note, ...radicalSearchGlyphs(entry.hanzi), ...(entry.kangxiIndex ? radicalFamily(entry.kangxiIndex)?.forms.flatMap(form => [form.character, ...form.aliases]) ?? [] : [])].join(' ')).includes(q) || pinyinReadingMatches(entry.pinyin, query, false);
   };
   // "Include lower ranks" widens a rank group into rank 1..group.max (usage-frequency
   // usageRankMatches); unranked records have no rank and stay out.
