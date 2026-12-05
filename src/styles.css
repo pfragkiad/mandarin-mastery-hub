@@ -2589,9 +2589,9 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
   html[data-display-size='comfortable'] .catalog-results .catalog-pagination { row-gap: 4px; }
   /* The library's top bar carries its own wider 18px gap, which outranks the row
      gap above and leaves the page-size cluster floating in a wide gap between the
-     pager row and the cards. Keep its wrapped rows tight and close its distance
-     to the grid so the cluster reads as the bar's last row, not a free line. */
-  .library-page .catalog-results > .catalog-pagination-top { row-gap: 4px; margin-bottom: 8px; }
+     pager row and the cards. Use the same tight gap above and below the cluster
+     so it reads as the bar's last row, not a free line. */
+  .library-page .catalog-results > .catalog-pagination-top { row-gap: 4px; margin-bottom: 4px; }
 }
 @media (max-width: 480px) {
   /* Narrow phones drop the "Page" and "Per page" words; both groups keep their accessible names. */
