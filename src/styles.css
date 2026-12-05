@@ -5151,13 +5151,13 @@ html[data-display-size='comfortable'] .card-rail-bookmark svg { width: 18px; hei
 
 /* Hanzi finder (hanzi-finder.tsx): the board on the left, the first matches beside it as the same
    small tiles used below, the rest below at full width. useFinderLayout sets the board column's
-   width from the container (half, or up to 300px on narrow containers); these halves are only the
+   width from the chosen size, capped to reserve a full match tile; these halves are only the
    pre-measurement default. Column gap = SIDE_GAP, tile gap = TILE_GAP in hanzi-finder.tsx. */
 .finder-scope { margin: 0 0 18px; }
 /* The similarity cutoff switch follows the scope buttons with the same 8px gap every finder button row uses, wrapping with them. */
 .finder-scope { gap: 8px; }
 .finder-cap { display: inline-flex; flex-wrap: wrap; gap: 8px; }
-.finder-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; gap: 16px; }
+.finder-layout { --finder-tile-min: 124px; --finder-tile-gap: 10px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; gap: 16px; }
 .finder-board-column { min-width: 0; }
 .finder-board { width: 100%; margin: 0; }
 .finder-board .writing-grid { margin: 0 0 12px; background-color: var(--card); }
@@ -5183,7 +5183,7 @@ html[data-display-size='comfortable'] .card-rail-bookmark svg { width: 18px; hei
 .record-gap > p.finder-status { font-size: 16px; line-height: 1.55; color: var(--foreground); }
 /* The finder's one-line intro: short and readable (the page-heading default is a small muted caption). */
 .page-heading p.finder-intro { font-size: 15px; line-height: 1.5; color: var(--foreground); max-width: none; }
-.finder-hits { display: grid; grid-template-columns: repeat(auto-fill, minmax(124px, 1fr)); gap: 10px; }
+.finder-hits { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--finder-tile-min)), 1fr)); gap: var(--finder-tile-gap); }
 .finder-hit { position: relative; display: flex; flex-direction: column; align-items: center; min-width: 0; padding: 32px 8px 12px; border: 1px solid var(--border); border-radius: var(--control-radius); background: var(--card); color: var(--foreground); text-align: center; transition: border-color .2s; }
 .finder-hit:is(:hover, :focus-within) { border-color: var(--card-ink, var(--primary)); }
 /* The character box and the reading/meaning block are each a button opening the glyph's card (a button
@@ -5217,7 +5217,7 @@ html[data-display-size='comfortable'] .card-rail-bookmark svg { width: 18px; hei
 /* Comfortable: match tiles grow like the library cards (Compact 11px → Comfortable 15px text, about
    ×1.35), so the board's results never stay Compact-sized while every other grid is enlarged. The
    wider track keeps auto-fill dropping columns instead of squeezing the bigger tiles. */
-html[data-display-size='comfortable'] .finder-hits { grid-template-columns: repeat(auto-fill, minmax(168px, 1fr)); gap: 14px; }
+html[data-display-size='comfortable'] .finder-layout { --finder-tile-min: 168px; --finder-tile-gap: 14px; }
 html[data-display-size='comfortable'] .finder-hit { padding: 42px 10px 16px; }
 html[data-display-size='comfortable'] .finder-hit-glyph { width: 104px; height: 104px; }
 html[data-display-size='comfortable'] .finder-hit-glyph strong { font-size: 68px; }

@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from 'vitest';
 import { act, fireEvent, render, screen } from '@testing-library/react';
-import { FinderHitTile, RecordReading, finderBesideCount, finderBoardFor, finderSideColumnsFor } from './hanzi-finder';
+import { FinderHitTile, RecordReading, finderBesideCount, finderBoardFor, finderSideColumnsFor, finderResizeFor } from './hanzi-finder';
 import { WorkspaceProvider } from './workspace';
 import type { LibraryEntry } from '@/lib/character-library';
 
@@ -85,6 +85,24 @@ describe('finder layout rules', () => {
     expect(finderSideColumnsFor(100)).toBe(1);
     expect(finderSideColumnsFor(258)).toBe(2);
     expect(finderSideColumnsFor(497)).toBe(3);
+  });
+
+  it('reserves the full Comfortable tile width in a narrow container', () => {
+    const board = finderBoardFor(367, 168);
+    expect(board).toBe(183);
+    expect(367 - board - 16).toBe(168);
+    expect(finderSideColumnsFor(350, 168, 14)).toBe(2);
+  });
+
+  it('keeps a full tile beside the board even when half the row would leave too little space', () => {
+    expect(finderBoardFor(280, 168)).toBe(96);
+  });
+
+  it('caps a resized canvas at the remaining width without squeezing the match', () => {
+    expect(finderResizeFor(367, 300, 168)).toBe(183);
+    expect(finderResizeFor(367, 150, 168)).toBe(150);
+    expect(finderResizeFor(1009, 240, 168)).toBe(240);
+    expect(finderResizeFor(367, 50, 168)).toBe(120);
   });
 
   it('places full rows of tiles that fit next to the board column, at least one row', () => {

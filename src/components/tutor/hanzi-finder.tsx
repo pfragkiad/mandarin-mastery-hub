@@ -91,52 +91,66 @@ function outlineTransform(medians: StrokeGeometry['medians']): string {
 const LIVE_KEY = 'tutor-finder-live';
 // The board sits on the left and the first matches sit to its right as the same small tiles
 // used below, so results stay in view while drawing at every width. The board takes half the
-// row while that leaves a comfortable square; on narrower containers it keeps up to
-// BOARD_NARROW_MAX px and leaves at least one tile column beside it. Everything is measured on
+// row at the learner's chosen size (240px initially), capped to leave one full
+// density-specific tile column beside it. Everything is measured on
 // the finder's own container (never a device width).
 const SIDE_GAP = 16;          // board ↔ side tiles; kept in step with the CSS column gap
 const TILE_MIN = 124;         // smallest match tile; same as .finder-hits minmax(124px, 1fr)
 const TILE_GAP = 10;          // gap between tiles; same as .finder-hits gap
 const BOARD_NARROW_MAX = 300; // board size on containers too narrow for halves
 const TILE_ESTIMATE = 196;    // tile height used until a real tile has been measured
+let rememberedCanvasSize = 240;
+/** Reserve a full density-specific match track; resizing affects presentation only. */
+export function finderResizeFor(width: number, requested: number, tileMin = TILE_MIN) {
+  const max = Math.max(0, width - tileMin - SIDE_GAP);
+  return Math.round(Math.min(max, Math.max(120, requested)));
+}
 /** Board width for a container: half the row, or on narrow containers up to BOARD_NARROW_MAX
  *  while one tile column still fits beside it. Continuous in the width, so resizing never jumps. */
-export function finderBoardFor(width: number) {
+export function finderBoardFor(width: number, tileMin = TILE_MIN) {
   const half = (width - SIDE_GAP) / 2;
-  return Math.floor(Math.max(half, Math.min(width - TILE_MIN - SIDE_GAP, BOARD_NARROW_MAX)));
+  const available = Math.max(0, width - tileMin - SIDE_GAP);
+  return Math.floor(Math.min(available, Math.max(half, Math.min(available, BOARD_NARROW_MAX))));
 }
 /** How many tile columns fit in the space beside the board (at least one). */
-export function finderSideColumnsFor(sideWidth: number) {
-  return Math.max(1, Math.floor((sideWidth + TILE_GAP) / (TILE_MIN + TILE_GAP)));
+export function finderSideColumnsFor(sideWidth: number, tileMin = TILE_MIN, tileGap = TILE_GAP) {
+  return Math.max(1, Math.floor((sideWidth + tileGap) / (tileMin + tileGap)));
 }
 /** How many matches sit beside the board: full rows of tiles that fit next to the board column
  *  (at least one row), the rest continue below. */
-export function finderBesideCount(columns: number, availableHeight: number, tileHeight: number) {
-  const rows = Math.max(1, Math.floor((availableHeight + TILE_GAP) / (tileHeight + TILE_GAP)));
+export function finderBesideCount(columns: number, availableHeight: number, tileHeight: number, tileGap = TILE_GAP) {
+  const rows = Math.max(1, Math.floor((availableHeight + tileGap) / (tileHeight + tileGap)));
   return columns * rows;
 }
 type FinderLayoutState = { board: number | null; beside: number };
 /** Measures the container, the board column and a side tile (refs returned for each), and
  *  derives the board width and how many matches fit beside it. Re-measures on resize and after
- *  every render (cheap reads, state only changes when the numbers do), so new results, wrapped
- *  controls or late fonts settle without a loop: the board width depends only on the container. */
-function useFinderLayout() {
+ *  every render except during a drag (cheap reads, state only changes when the numbers do),
+ *  so results and fonts settle without a loop; the board depends on container, density and chosen size. */
+function useFinderLayout(canvasSize: number) {
   const layoutRef = useRef<HTMLDivElement>(null);
+  const resizing = useRef(false);
   const boardRef = useRef<HTMLElement>(null);
   const sideRef = useRef<HTMLDivElement>(null);
   const [state, setState] = useState<FinderLayoutState>({ board: null, beside: 4 });
   const measure = useRef(() => {});
   measure.current = () => {
+    if (resizing.current) return;
     const el = layoutRef.current, col = boardRef.current;
     const w = el?.clientWidth;
     if (!el || !col || !w) return;
-    const board = finderBoardFor(w);
-    const columns = finderSideColumnsFor(w - board - SIDE_GAP);
+    // Read the grid's density-specific track size, not a Compact-only estimate:
+    // reserving 124px for a 168px Comfortable tile pushes it outside the screen.
+    const style = getComputedStyle(el);
+    const tileMin = parseFloat(style.getPropertyValue('--finder-tile-min')) || TILE_MIN;
+    const tileGap = parseFloat(style.getPropertyValue('--finder-tile-gap')) || TILE_GAP;
+    const board = finderResizeFor(w, canvasSize, tileMin);
+    const columns = finderSideColumnsFor(w - board - SIDE_GAP, tileMin, tileGap);
     const side = sideRef.current;
     const tiles = side ? Array.from(side.children) as HTMLElement[] : [];
     const tileHeight = tiles.length ? Math.max(...tiles.map(t => t.offsetHeight)) : TILE_ESTIMATE;
     const available = side ? col.getBoundingClientRect().bottom - side.getBoundingClientRect().top : col.offsetHeight;
-    const beside = finderBesideCount(columns, available, tileHeight);
+    const beside = finderBesideCount(columns, available, tileHeight, tileGap);
     setState(prev => prev.board === board && prev.beside === beside ? prev : { board, beside });
   };
   useEffect(() => {
@@ -144,10 +158,13 @@ function useFinderLayout() {
     const ro = new ResizeObserver(() => measure.current());
     if (layoutRef.current) ro.observe(layoutRef.current);
     if (boardRef.current) ro.observe(boardRef.current);
-    return () => ro.disconnect();
+    // A density change alters the required tile width without changing the container.
+    const density = new MutationObserver(() => measure.current());
+    density.observe(document.documentElement, { attributes: true, attributeFilter: ['data-display-size'] });
+    return () => { ro.disconnect(); density.disconnect(); };
   }, []);
   useEffect(() => { measure.current(); });
-  return { layoutRef, boardRef, sideRef, ...state };
+  return { layoutRef, boardRef, sideRef, resizing, ...state };
 }
 const CAP_KEY = 'tutor-finder-cap';
 const BOARD = 300;
@@ -386,7 +403,39 @@ export function HanziFinderPage({ scope, similar, onScope, onLeaveSimilar, onSim
     detailTrail.replace({ label: 'Hanzi finder', href: window.location.href });
     navigate({ to: '/characters', search: finderDestination(hit.kind, hit.entry) });
   };
-  const { layoutRef, boardRef, sideRef, board, beside } = useFinderLayout();
+  const [canvasSize, setCanvasSize] = useState(rememberedCanvasSize);
+  const { layoutRef, boardRef, sideRef, resizing, board, beside } = useFinderLayout(canvasSize);
+  const resizeCleanup = useRef<(() => void) | null>(null);
+  useEffect(() => () => resizeCleanup.current?.(), []);
+  // Reuse Trace's corner grip and drag direction. Strokes use a fixed viewBox,
+  // so CSS scales them live without replacing the drawing or rerunning search.
+  const startCanvasResize = (event: ReactPointerEvent<HTMLButtonElement>) => {
+    const layout = layoutRef.current, col = boardRef.current;
+    if (!layout || !col || event.button !== 0) return;
+    event.preventDefault();
+    resizeCleanup.current?.();
+    resizing.current = true;
+    const start = col.clientWidth, x = event.clientX, y = event.clientY;
+    const tileMin = parseFloat(getComputedStyle(layout).getPropertyValue('--finder-tile-min')) || TILE_MIN;
+    let size = start;
+    const move = (e: PointerEvent) => {
+      size = finderResizeFor(layout.clientWidth, start + Math.max(e.clientX - x, e.clientY - y), tileMin);
+      layout.style.gridTemplateColumns = `${size}px minmax(0, 1fr)`;
+    };
+    const cleanup = () => {
+      resizing.current = false;
+      window.removeEventListener('pointermove', move);
+      window.removeEventListener('pointerup', up);
+      window.removeEventListener('pointercancel', up);
+      resizeCleanup.current = null;
+    };
+    const up = () => { cleanup(); rememberedCanvasSize = size; setCanvasSize(size); };
+    resizeCleanup.current = cleanup;
+    window.addEventListener('pointermove', move);
+    window.addEventListener('pointerup', up);
+    window.addEventListener('pointercancel', up);
+  };
+  const resetCanvasSize = () => { rememberedCanvasSize = 240; setCanvasSize(240); };
   const tile = (hit: (typeof hits)[number]) => <FinderHitTile key={hit.glyph} hit={hit} onOpen={() => open(hit)} onSimilar={() => onSimilar(hit.glyph)}/>;
   const status = loadError ? null : !index ? 'Loading stroke data…' : similar && !reference ? `${similar} has no recorded stroke data, so the finder can’t compare it. Draw it on the board instead.` : strokes.length === 0 ? 'Draw a character on the board, one stroke at a time.' : stale ? 'Press Find to compare this drawing.' : hits.length === 0 ? `No glyph matches ${cap}% or more yet. Keep drawing, or Clear and try again.` : null;
 
@@ -419,6 +468,7 @@ export function HanziFinderPage({ scope, similar, onScope, onLeaveSimilar, onSim
             {strokes.map((s, i) => isOutlined(s, i) || isPending(s, i) ? null : <path key={i} d={path(s)}/>)}
             {current && <path d={path(current)}/>}
           </svg>
+          <Button type="button" variant="ghost" size="icon" className="writer-resize-handle" title="Drag to resize · double-click to reset" aria-label="Resize finder square" onPointerDown={startCanvasResize} onDoubleClick={resetCanvasSize}><svg width="14" height="14" viewBox="0 0 12 12" aria-hidden="true"><path d="M10.5 2.5 2.5 10.5M10.5 6.5 6.5 10.5M10.5 10.5h0" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round"/></svg></Button>
         </div></div>
         <div className="finder-controls">
           <Button variant="outline" disabled={!strokes.length} title="Undo the last stroke (Ctrl/⌘Z)" onClick={() => commit(rememberedStrokes.slice(0, -1))}><Undo2/>Undo</Button>

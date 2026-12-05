@@ -1,3 +1,8 @@
+# Hanzi finder screen fit and canvas resizing
+- [x] Keep every match within the available width in Compact and Comfortable, beside the canvas and below it.
+- [x] Start with a smaller canvas and reuse Trace's corner grip for resizing without changing strokes or matches.
+- [x] Verified drawing, resize, reset and match navigation at 320/407/768/1280px in both sizes; 13 finder tests pass.
+
 # Efficient detail-window resizing
 - [x] Show the existing lightweight example-grid skeleton while the resize handle is dragged; calculate and paint the real grid only after mouse-up.
 - [x] Coalesce pointer movement to animation frames and defer card text measurement, expanded-grid state and React updates until release.
