@@ -3496,14 +3496,14 @@ html[data-display-size='comfortable'] .hint-rows { font-size: 13px; }
 /* Sound chart link beside a glyph speaker (SoundChartLink): the link colour sets it apart from the
    neutral speaker; it is cyan (--sound-link) so it never reads as a Simplified or Traditional colour. Margins are tuned so the speaker icon sits exactly midway between the last pinyin
    letter and this icon (equal visible gaps, measured on the icons, not their hit areas). */
-.sound-chart-link { position: relative; display: inline-flex; align-items: center; justify-content: center; flex: none; min-width: 36px; height: 34px; padding-inline: 5px; margin-left: 0; border-radius: var(--control-radius); color: var(--sound-link); text-decoration: none; cursor: pointer; }
+.sound-chart-link { position: relative; display: inline-flex; align-items: center; justify-content: center; flex: none; min-width: 36px; height: 34px; padding-inline: 5px; margin-left: -5.5px; border-radius: var(--control-radius); color: var(--sound-link); text-decoration: none; cursor: pointer; }
 .sound-chart-link svg { width: 16px; height: 16px; }
 /* Inline chevron right tied next to the AudioLines icon, marking that the link opens
    the Sound chart or Tone pairs detail card (unlike the in-place speaker beside it). */
 .sound-chart-link svg.sound-chart-link-arrow { width: 11px; height: 11px; margin-left: -2px; stroke-width: 2.5; }
 .sound-chart-link:hover { background: color-mix(in oklab, var(--sound-link) 12%, transparent); }
 .sound-chart-link:focus-visible { outline: 2px solid var(--sound-link); outline-offset: 1px; }
-.sound-chart-link.is-tile { min-width: 28px; height: 28px; padding-inline: 4px; margin-left: 0; margin-block: -4px; border-radius: var(--control-radius); }
+.sound-chart-link.is-tile { min-width: 28px; height: 28px; padding-inline: 4px; margin-left: -5px; margin-block: -4px; border-radius: var(--control-radius); }
 .sound-chart-link.is-tile svg { width: 11px; height: 11px; }
 .sound-chart-link.is-tile svg.sound-chart-link-arrow { width: 9px; height: 9px; margin-left: -2px; }
 /* Card-face external examples icon (Characters/Words), sized like the Sound chart link beside it
@@ -3521,18 +3521,16 @@ html:not(.dark) { --examples-link: oklch(.48 .18 278); }
 :is(.word-detail-actions, .word-card-bottom) .detail-internet-action:hover, :is(.word-detail-actions, .word-card-bottom) .detail-internet-action:focus-visible { color: var(--examples-link); background: color-mix(in oklch, var(--examples-link) 14%, transparent); border-color: color-mix(in oklch, var(--examples-link) 70%, transparent); }
 .library-list-view .examples-link.is-tile { width: 30px; height: 30px; margin-left: -8px; }
 .library-list-view .examples-link.is-tile svg { width: 18px; height: 18px; }
-.library-list-view .sound-chart-link.is-tile { min-width: 38px; height: 34px; padding-inline: 5px; margin-left: 0; margin-block: 0; }
+.library-list-view .sound-chart-link.is-tile { min-width: 38px; height: 34px; padding-inline: 5px; margin-left: -5.5px; margin-block: 0; }
 .library-list-view .sound-chart-link.is-tile svg { width: 17px; height: 17px; }
 .library-list-view .sound-chart-link.is-tile svg.sound-chart-link-arrow { width: 12px; height: 12px; margin-left: -2px; }
 
 /* Start page: the Character of the day's speaker is 40px with a 24px icon, so its Sound chart link
    matches that size; margins keep the speaker midway between the pinyin and the link. */
-.daily-hero-pinyin .sound-chart-link { min-width: 44px; height: 40px; padding-inline: 6px; border-radius: var(--control-radius); }
+.daily-hero-pinyin .sound-chart-link { min-width: 44px; height: 40px; padding-inline: 6px; margin-left: -4px; border-radius: var(--control-radius); }
 .daily-hero-pinyin .sound-chart-link svg { width: 24px; height: 24px; }
 .daily-hero-pinyin .sound-chart-link svg.sound-chart-link-arrow { width: 15px; height: 15px; margin-left: -3px; }
-.discovery-record-pinyin .sound-chart-link { margin-left: 0; }
-.daily-hero-pinyin .sound-chart-link { margin-left: 0; }
-html[data-display-size='comfortable'] .discovery-record-pinyin .sound-chart-link { min-width: 40px; height: 40px; margin-left: 0; }
+html[data-display-size='comfortable'] .discovery-record-pinyin .sound-chart-link { min-width: 40px; height: 40px; margin-left: -7.5px; }
 html[data-display-size='comfortable'] .discovery-record-pinyin .sound-chart-link svg { width: 16px; height: 16px; }
 html[data-display-size='comfortable'] .discovery-record-pinyin .sound-chart-link svg.sound-chart-link-arrow { width: 11px; height: 11px; }
 
