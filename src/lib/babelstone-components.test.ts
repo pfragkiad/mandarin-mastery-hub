@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { lowestRankedReference, resolveBabelStoneComponent } from './babelstone-components';
+import { babelStoneLocation, lowestRankedReference, resolveBabelStoneComponent } from './babelstone-components';
 import { parseIdsTree } from './ids-tree';
 
 describe('BabelStone numbered component source identities', () => {
@@ -20,6 +20,13 @@ describe('BabelStone numbered component source identities', () => {
     expect(await resolveBabelStoneComponent('{999}')).toBeNull();
     expect(await resolveBabelStoneComponent('㐄')).toBeNull();
     expect(await resolveBabelStoneComponent('?')).toBeNull();
+  });
+
+  it('uses recorded location phrases and the shared corner-label spelling', () => {
+    expect(babelStoneLocation('top of 免象')).toBe('top');
+    expect(babelStoneLocation('bottom right of 龜 [G source glyph]')).toBe('bottom-right');
+    expect(babelStoneLocation('厂 with hooked stroke')).toBe('厂 with hooked stroke');
+    expect(babelStoneLocation(null)).toBe('Location not recorded');
   });
 
   it('uses the parent with the lowest recorded rank as the reference', () => {

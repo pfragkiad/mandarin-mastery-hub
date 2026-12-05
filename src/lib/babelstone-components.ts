@@ -56,6 +56,15 @@ export function babelStoneReferenceChars(description: string | null): string[] {
   return [...seen];
 }
 
+/** Present the location phrase already recorded in a BabelStone description using the
+ * same hyphenated corner names as decomposition rows. This is presentation only: the
+ * complete source description remains available in the detail's technical information. */
+export function babelStoneLocation(description: string | null): string {
+  if (!description) return 'Location not recorded';
+  const location = /^(.+?)\s+of\s+\p{Script=Han}/u.exec(description)?.[1];
+  return (location ?? description).replace(/^(top|bottom) (left|right)$/, '$1-$2');
+}
+
 /** Keep source identifiers opaque in trees; resolve presentation independently, on demand. */
 export async function resolveBabelStoneComponent(token: string): Promise<BabelStoneComponent | null> {
   const match = /^\{(\d+)\}$/.exec(token);

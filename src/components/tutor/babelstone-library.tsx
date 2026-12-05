@@ -4,6 +4,7 @@ import { ChevronRight, Puzzle, Search } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import {
   babelStoneId,
+  babelStoneLocation,
   babelStoneReferenceChars,
   lowestRankedReference,
   loadBabelStoneComponents,
@@ -28,7 +29,7 @@ import { MultiReadingSpeakers, isMultiReading } from './reading-speakers';
 import { UsageLabel } from './usage-label';
 import { ExamplePronunciation } from './example-pronunciation';
 import { SmallGridMeaning } from './small-grid-meaning';
-import { SourceInfo } from './source-info';
+import { RecordDetailTitle } from './record-detail-title';
 import { useWorkspace } from './workspace';
 
 /** One BabelStone graphical component paired with its direct-G parent characters in the catalogue. */
@@ -152,18 +153,22 @@ export function BabelStoneDetail({ componentId, definition, parents }: {
 }) {
   const { preferences } = useWorkspace();
   const glyph = useBabelStoneGlyph(definition?.codePoint);
-  const parentEntries = useMemo(() => {
-    const allChars = libraryEntries('Characters');
-    const byHanzi = new Map(allChars.map(e => [e.hanzi, e]));
-    return parents
-      .map(ch => byHanzi.get(ch))
-      .filter((e): e is LibraryEntry => e !== undefined && (preferences.includeTraditional || e.script !== 'Traditional'))
-      .sort((a, b) => {
-        const ra = usageRank(a, 'Characters', preferences.includeTraditional) ?? Number.MAX_SAFE_INTEGER;
-        const rb = usageRank(b, 'Characters', preferences.includeTraditional) ?? Number.MAX_SAFE_INTEGER;
-        return ra - rb || a.hanzi.localeCompare(b.hanzi);
-      });
-  }, [parents, preferences.includeTraditional]);
+  const charMap = useMemo(() => new Map(libraryEntries('Characters').map(entry => [entry.hanzi, entry])), []);
+  const parentEntries = useMemo(() => parents
+    .map(ch => charMap.get(ch))
+    .filter((e): e is LibraryEntry => e !== undefined && (preferences.includeTraditional || e.script !== 'Traditional'))
+    .sort((a, b) => {
+      const ra = usageRank(a, 'Characters', preferences.includeTraditional) ?? Number.MAX_SAFE_INTEGER;
+      const rb = usageRank(b, 'Characters', preferences.includeTraditional) ?? Number.MAX_SAFE_INTEGER;
+      return ra - rb || a.hanzi.localeCompare(b.hanzi);
+    }), [parents, charMap, preferences.includeTraditional]);
+  // Match the grid card: the reference is the exact parent with the lowest recorded rank,
+  // falling back to the source description only when every parent is unranked.
+  const rankedReference = lowestRankedReference(parents, character => {
+    const entry = charMap.get(character);
+    return entry ? usageRank(entry, 'Characters', preferences.includeTraditional) : null;
+  });
+  const reference = rankedReference ?? babelStoneReferenceChars(definition?.description ?? null)[0] ?? null;
 
   const cards = parentEntries.map(parent => {
     const rank = usageRank(parent, 'Characters', preferences.includeTraditional);
@@ -186,27 +191,25 @@ export function BabelStoneDetail({ componentId, definition, parents }: {
   });
 
   return <div className="catalog-detail babelstone-detail">
-    <div className="catalog-detail-head">
-      <div className="catalog-detail-hero">
-        <div className="catalog-detail-hanzi babelstone-detail-hanzi">
-          {glyph
-            ? <strong className="babelstone-pua-glyph" aria-label={`BabelStone component #${componentId}`}>{glyph}</strong>
-            : <span className="babelstone-component-id">{`{${componentId}}`}</span>}
-        </div>
-        <div className="catalog-detail-title">
-          <div className="catalog-detail-pills">
-            <span className="word-hsk-id babelstone-id-pill">BabelStone component #{componentId}</span>
-          </div>
-          {definition?.description && <p className="catalog-detail-meaning-note">{definition.description}</p>}
-          <div className="babelstone-detail-meta">
-            <span>BabelStone IDS.TXT · 2025-06-27</span>
-            {definition?.codePoint ? <span> · U+{definition.codePoint.toString(16).toUpperCase()}</span> : null}
-            {definition?.suggestedSubstitution ? <span> · Suggested substitution: <span className="babelstone-sub-glyph">{definition.suggestedSubstitution}</span></span> : null}
-            <SourceInfo inline className="detail-footnote">Font-specific graphical component from BabelStone IDS.TXT · no inferred pronunciation, lexical meaning or stroke order.</SourceInfo>
-          </div>
-        </div>
-      </div>
-    </div>
+    {/* Reuse the standard detail heading: graphical part, top-right identity, a small
+        reference-hanzi line and its recorded location. Raw source identifiers stay in ⓘ. */}
+    <RecordDetailTitle
+      hanzi={`{${componentId}}`}
+      glyphContent={glyph ?? `{${componentId}}`}
+      glyphClassName={`babelstone-detail-title-glyph${glyph ? ' babelstone-pua-glyph' : ''}`}
+      pill={<span className="word-hsk-id babelstone-id-pill">BabelStone component</span>}
+      pinyinContent={<span className="babelstone-reference-line" aria-label={reference ? `Reference character ${reference}` : 'No reference character recorded'}>
+        {reference ? <ReferenceCharTile char={reference} charMap={charMap}/> : <span className="tile-absent">No reference character recorded</span>}
+      </span>}
+      meaning={babelStoneLocation(definition?.description ?? null)}
+      source={<>
+        BabelStone IDS.TXT · 2025-06-27 · component #{componentId}
+        {definition?.codePoint ? <><br/>Unicode private-use code point: U+{definition.codePoint.toString(16).toUpperCase()}</> : null}
+        {definition?.suggestedSubstitution ? <><br/>Suggested substitution: <span className="babelstone-sub-glyph">{definition.suggestedSubstitution}</span></> : null}
+        {definition?.description ? <><br/>Recorded description: {definition.description}</> : null}
+        <br/>Font-specific graphical component · no inferred pronunciation, lexical meaning or stroke order.
+      </>}
+    />
     <section className="glyph-usage-section" aria-label="In a character">
       <h3 className="babelstone-section-heading"><Puzzle aria-hidden="true" size={16}/>In a character <span className="section-count">({parentEntries.length})</span></h3>
       {parentEntries.length > 0
