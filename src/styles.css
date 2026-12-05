@@ -5957,7 +5957,7 @@ html:is(:root, [data-display-size='comfortable']) .catalog-detail-pills :is(.wor
 }
 :is(.detail-sheet, .pinyin-characters) .glyph-parent-card > .example-card-meta :is(.word-hsk-id, .component-reuse-label, .exact-glyph-label, .example-card-topic, .sentence-style-pill),
 :is(.detail-sheet, .pinyin-characters) .glyph-parent-card :is(.word-hsk-id, .sentence-style-pill, .practice-kind),
-html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-page-content) .decomposition-tree .decomposition-facts-row :is(.word-hsk-id, .practice-kind) {
+html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-page-content) :is(.decomposition-tree .decomposition-facts-row, .vocabulary-parts) :is(.word-hsk-id, .practice-kind, .kangxi-identity-badge) {
   font-size: var(--small-card-pill-size);
   font-weight: var(--small-card-pill-weight);
   line-height: var(--small-card-pill-line);
@@ -5966,17 +5966,18 @@ html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-p
 /* Every actual pill in small grids uses the same dimensions, including nested
    Radical/Traditional badges and reading-line HSK/style pills. Their semantic
    colour rules remain independent; plain rank/topic labels stay unframed. */
-:is(.detail-sheet, .pinyin-characters) .glyph-parent-card :is(.word-hsk-id, .sentence-style-pill, .practice-kind) {
+:is(.detail-sheet, .pinyin-characters) .glyph-parent-card :is(.word-hsk-id, .sentence-style-pill, .practice-kind),
+html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-page-content) :is(.decomposition-tree .decomposition-facts-row, .vocabulary-parts) :is(.word-hsk-id, .practice-kind, .kangxi-identity-badge) {
   padding: var(--card-pill-pad-y) var(--card-pill-pad-x);
   text-transform: none;
 }
 :is(.detail-sheet, .pinyin-characters) .glyph-parent-card .glyph-usage-reference .pinyin,
-html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-page-content) .decomposition-tree .decomposition-facts .pinyin {
+html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-page-content) :is(.decomposition-tree .decomposition-facts, .vocabulary-parts .vocabulary-part-facts) .pinyin {
   font-size: var(--small-card-pinyin-size);
   line-height: var(--small-card-pinyin-line);
 }
 :is(.detail-sheet, .pinyin-characters) .glyph-parent-card .glyph-usage-reference .glyph-usage-meaning,
-html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-page-content) .decomposition-tree :is(.decomposition-facts .decomposition-meaning, .decomposition-facts .decomposition-classification, .decomposition-layout small) {
+html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-page-content) :is(.decomposition-tree .decomposition-facts .decomposition-meaning, .decomposition-tree .decomposition-facts .decomposition-classification, .decomposition-tree .decomposition-layout small, .vocabulary-parts .vocabulary-part-facts small) {
   font-size: var(--small-card-meaning-size);
   font-weight: var(--small-card-meaning-weight);
   line-height: var(--small-card-meaning-line);
