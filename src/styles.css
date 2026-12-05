@@ -4654,6 +4654,10 @@ html[data-display-size='comfortable'] .lesson-hints-toggle.is-toolbar strong { f
    above that link and ignores pointer events, while the speaker beside the pinyin keeps its
    own — so hearing a record never navigates, and clicking anywhere else still opens it. */
 .lesson-hint-word-target { position: absolute; inset: 0; z-index: 0; border-radius: inherit; }
+/* A row whose record is the card already open renders that same full-area target as a button
+   which only hides the popup, so the UA button chrome (fill, border, padding, centred text)
+   is stripped and the card looks exactly like its linked siblings. */
+button.lesson-hint-word-target { appearance: none; background: none; border: 0; margin: 0; padding: 0; font: inherit; color: inherit; text-align: left; cursor: pointer; }
 .lesson-hint-word > :not(.lesson-hint-word-target) { position: relative; z-index: 1; pointer-events: none; }
 .lesson-hint-word .example-listen { pointer-events: auto; }
 .lesson-hint-word:has(.lesson-hint-word-target:focus-visible) { border-color: var(--glyph-hint-ink); outline: none; }

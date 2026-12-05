@@ -4,7 +4,7 @@ import { Link, useLocation } from '@tanstack/react-router';
 import { ChevronRight, X } from 'lucide-react';
 import { Popover, PopoverAnchor, PopoverContent } from '@/components/ui/popover';
 import { detailTrail, historyEntry, rememberSoundDetail } from '@/lib/detail-trail';
-import { lessonGlyphHint, lessonGlyphHintById, lessonGlyphHints } from '@/lib/lesson-hints';
+import { lessonGlyphHint, lessonGlyphHintById, lessonGlyphHints, type LessonGlyphHint } from '@/lib/lesson-hints';
 import { vocabularyKind, type Word } from '@/lib/mandarin';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { wordInk } from '@/lib/card-ink';
@@ -138,11 +138,19 @@ export function HintGlyphs({ text, focusable = true, wordHanzi }: { text: string
   return <>{out}</>;
 }
 
+/** The full-area target of a quick-card row whose record is the card already open: the same
+ *  invisible overlay a navigation link uses, but it only hides the popup. Clicking a record
+ *  that is already on screen must not push a duplicate history entry or re-open the same card. */
+function HintCloseTarget({ name, onClose }: { name: string; onClose: () => void }) {
+  const label = `Close the quick card — ${name} is already open`;
+  return <button type="button" className="lesson-hint-word-target" title={label} aria-label={label} onClick={onClose}/>;
+}
+
 /** The popup body: minimal facts for one exact record, plus the containing word.
  *  Every record that exists for the exact written form gets its own row ("As a
  *  character/component/radical", lessonGlyphHints) next to the word row, so 八 offers
  *  all three of its cards. A row that points at the card the popup sits on (the same
- *  word or glyph record in the URL) still links to that exact destination.
+ *  word or glyph record in the URL) only hides the popup: that card is already open.
  *  Small cards are one navigation target each (an invisible link under the whole card,
  *  styles.css .lesson-hint-word-target) and carry the reading's own speaker beside the
  *  pinyin, so hearing a record never navigates. The card's own destination is marked by
@@ -162,7 +170,22 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
   const hints = useLessonHints();
   const location = useLocation();
   const currentSearch = location.search as Record<string, unknown>;
-  const wordIsCurrent = word != null && location.pathname === '/vocabulary' && currentSearch['word'] === word.search.word;
+  const wordIsCurrent = (entry: HintWord) =>
+    location.pathname === '/vocabulary' && currentSearch['word'] === entry.search.word;
+  // A row whose destination is the card the detail window already shows must not navigate to a
+  // copy of itself: it only hides the popup (owner rule 2026-12-01). Comparison is by exact URL
+  // identity only — the Characters record ID, the Vocabulary record ID, or the character
+  // Practice is writing — never by shape, reading or translation, so any other record keeps
+  // its own link.
+  const glyphIsCurrent = (row: LessonGlyphHint) => {
+    // /characters: the open card's exact record ID. A family-qualified variant URL shows a
+    // different form than this row's plain destination, so that row still navigates.
+    if (location.pathname === '/characters') return !currentSearch['variant'] && currentSearch['id'] === row.id;
+    // /strokes: Practice is the detail window for the character it is writing.
+    if (location.pathname === '/strokes') return currentSearch['record'] === row.id
+      || currentSearch['character'] === row.glyph || currentSearch['stroke'] === row.glyph;
+    return false;
+  };
   // Leaving the lesson for a full card records one Back step (like Practice does),
   // so the details window's Back returns here. Keyed by history entry, not URL.
   const rememberReturn = () => {
@@ -220,7 +243,7 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
         </span>}
         {wordLeads && word
           ? <span className="lesson-hint-pinyin">
-            {wordIsCurrent
+            {word != null && wordIsCurrent(word)
               ? <span className="pinyin">{word.pinyin}</span>
               : <Link to="/vocabulary" search={word.search} className="detail-arrow-link lesson-hint-word-link" title={openDetailsHint(word.hanzi, 'word')} aria-label={openDetailsHint(word.hanzi, 'word')} onClick={rememberReturn}><span className="pinyin">{word.pinyin}</span></Link>}
             {/* Speaker stays outside the link so listening never navigates. */}
@@ -239,7 +262,9 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
         {/* The card's own navigation sits under the whole card, so the word's speaker is a
             sibling control above it (styles.css .lesson-hint-word-target): listening to the
             containing word never opens the Vocabulary card, and clicking anywhere else still does. */}
-        <Link to="/vocabulary" search={word.search} className="lesson-hint-word-target" title={`Open the word ${word.hanzi}`} aria-label={`Open the word ${word.hanzi}`} onClick={rememberReturn}/>
+        {wordIsCurrent(word)
+          ? <HintCloseTarget name={word.hanzi} onClose={onClose}/>
+          : <Link to="/vocabulary" search={word.search} className="lesson-hint-word-target" title={`Open the word ${word.hanzi}`} aria-label={`Open the word ${word.hanzi}`} onClick={rememberReturn}/>}
         <span className="lesson-hint-word-label"><span>In the word</span>{word.hsk && <span className="word-hsk-id hsk-level-pill" title={word.hsk.title}>{word.hsk.label}</span>}</span>
         {/* The card-wide link keeps this centred navigation mark decorative only. */}
         <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ChevronRight/></span>
@@ -256,7 +281,9 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
       {matchingWords.map(entry => {
         const entryInk = wordInk({ hanzi: entry.hanzi }) === 'card-ink-radical' ? 'card-ink-radical' : '';
         return <DetailExampleReference key={entry.search.word} className="lesson-hint-word">
-          <Link to="/vocabulary" search={entry.search} className="lesson-hint-word-target" title={`Open the word ${entry.hanzi}`} aria-label={`Open the word ${entry.hanzi}`} onClick={rememberReturn}/>
+          {wordIsCurrent(entry)
+            ? <HintCloseTarget name={entry.hanzi} onClose={onClose}/>
+            : <Link to="/vocabulary" search={entry.search} className="lesson-hint-word-target" title={`Open the word ${entry.hanzi}`} aria-label={`Open the word ${entry.hanzi}`} onClick={rememberReturn}/>}
           <span className="lesson-hint-word-label"><span>As a word</span>{entry.hsk && <span className="word-hsk-id hsk-level-pill" title={entry.hsk.title}>{entry.hsk.label}</span>}</span>
           <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ChevronRight/></span>
           <span className="lesson-hint-word-row">
@@ -283,7 +310,9 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
         return <DetailExampleReference key={row.id} className="lesson-hint-word">
           {/* One invisible link under the whole card keeps the card a single navigation target,
               so the speaker beside the pinyin is a sibling control, never a nested one. */}
-          <Link to="/characters" search={row.search} className="lesson-hint-word-target" title={rowLabel} aria-label={rowLabel} onClick={rememberReturn}/>
+          {glyphIsCurrent(row)
+            ? <HintCloseTarget name={row.glyph} onClose={onClose}/>
+            : <Link to="/characters" search={row.search} className="lesson-hint-word-target" title={rowLabel} aria-label={rowLabel} onClick={rememberReturn}/>}
           <span className="lesson-hint-word-label"><span>{kindLabel(row.kind)}</span>{row.rank != null && <UsageLabel rank={row.rank} kind={row.kind} compact/>}</span>
           {/* Same centred navigation mark as the other small reference cards. */}
           <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ChevronRight/></span>
