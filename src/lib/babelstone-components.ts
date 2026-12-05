@@ -46,13 +46,27 @@ export function babelStoneReference(description: string | null): string | null {
   return babelStoneReferenceChars(description)[0] ?? null;
 }
 
+/** The bracketed "… source glyph" note names the font-specific glyph the source drew
+ * from, which is technical provenance rather than something a learner reads. It is
+ * therefore hidden from the description line shown in place of a translation; the raw
+ * record is untouched and the complete note stays in the detail's technical information.
+ * Bracketed form notes (e.g. "[J-form of 㐄]") carry identity information and remain. */
+const SOURCE_GLYPH_NOTE = /\s*\[[^\]]*source glyph[^\]]*\]/gi;
+
+/** The learner-facing form of a recorded BabelStone description. */
+export function babelStoneDescriptionText(description: string | null): string {
+  if (!description) return 'Numbered BabelStone component';
+  return description.replace(SOURCE_GLYPH_NOTE, '').replace(/\s{2,}/g, ' ').trim();
+}
+
 /** Present the location phrase already recorded in a BabelStone description using the
  * same hyphenated corner names as decomposition rows. This is presentation only: the
  * complete source description remains available in the detail's technical information. */
 export function babelStoneLocation(description: string | null): string {
+  const text = babelStoneDescriptionText(description);
   if (!description) return 'Location not recorded';
-  const location = /^(.+?)\s+of\s+\p{Script=Han}/u.exec(description)?.[1];
-  return (location ?? description).replace(/^(top|bottom) (left|right)$/, '$1-$2');
+  const location = /^(.+?)\s+of\s+\p{Script=Han}/u.exec(text)?.[1];
+  return (location ?? text).replace(/^(top|bottom) (left|right)$/, '$1-$2');
 }
 
 /** Keep source identifiers opaque in trees; resolve presentation independently, on demand. */

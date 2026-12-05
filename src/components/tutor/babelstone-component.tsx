@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link } from '@tanstack/react-router';
-import { babelStoneId, resolveBabelStoneComponent, type BabelStoneComponent as ComponentDefinition } from '@/lib/babelstone-components';
+import { babelStoneDescriptionText, babelStoneId, resolveBabelStoneComponent, type BabelStoneComponent as ComponentDefinition } from '@/lib/babelstone-components';
 import { SourceInfo } from './source-info';
 
 /** Load the BabelStone Han PUA font face for a single code point, returning the rendered glyph when ready. */
@@ -40,7 +40,7 @@ export function BabelStoneComponent({ token }: { token: string }) {
       {glyph ? <strong className="babelstone-pua-glyph">{glyph}</strong> : <span className="babelstone-component-id">{token}</span>}
     </Link>
     <small className="decomposition-facts babelstone-component-facts">
-      <span className="decomposition-meaning">{definition?.description ?? 'Numbered BabelStone component'}</span>
+      <span className="decomposition-meaning">{babelStoneDescriptionText(definition?.description ?? null)}</span>
       <span className="babelstone-component-source">BabelStone component #{componentId}<SourceInfo inline className="detail-footnote">
         BabelStone IDS.TXT · 2025-06-27<br/>
         {definition?.codePoint ? <>BabelStone Han PUA · U+{definition.codePoint.toString(16).toUpperCase()}<br/></> : null}

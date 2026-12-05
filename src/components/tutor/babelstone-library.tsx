@@ -3,6 +3,7 @@ import { Link } from '@tanstack/react-router';
 import { ChevronRight, Puzzle, Search } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import {
+  babelStoneDescriptionText,
   babelStoneId,
   babelStoneLocation,
   babelStoneReference,
@@ -133,7 +134,7 @@ export function BabelStoneCard({ item, selected, charMap, onDetails }: {
           </strong>
         </span>
       </span>
-      <span className="word-meaning catalog-entry-meaning">{item.definition.description ?? 'Numbered BabelStone component'}</span>
+      <span className="word-meaning catalog-entry-meaning">{babelStoneDescriptionText(item.definition.description)}</span>
     </div>
     <RecordCardFooter metadata={countLabel} hanzi={`BabelStone component #${item.id}`} bookmarked={false} onBookmark={() => undefined} comfortable={preferences.libraryView === 'list'} footerRef={footerRef} hideBookmark hidePractice onDetails={() => onDetails(detailId)}/>
   </article>;

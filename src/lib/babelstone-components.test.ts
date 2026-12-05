@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { babelStoneLocation, babelStoneReference, resolveBabelStoneComponent } from './babelstone-components';
+import { babelStoneDescriptionText, babelStoneLocation, babelStoneReference, resolveBabelStoneComponent } from './babelstone-components';
 import { parseIdsTree } from './ids-tree';
 
 describe('BabelStone numbered component source identities', () => {
@@ -27,6 +27,18 @@ describe('BabelStone numbered component source identities', () => {
     expect(babelStoneLocation('bottom right of 龜 [G source glyph]')).toBe('bottom-right');
     expect(babelStoneLocation('厂 with hooked stroke')).toBe('厂 with hooked stroke');
     expect(babelStoneLocation(null)).toBe('Location not recorded');
+  });
+
+  it('hides the technical source-glyph note from the displayed description', () => {
+    expect(babelStoneDescriptionText('bottom right of 龜 [G source glyph]')).toBe('bottom right of 龜');
+    expect(babelStoneDescriptionText('right of 巩 [T source glyph]')).toBe('right of 巩');
+    // Form notes carry identity information, so they stay in the visible line.
+    expect(babelStoneDescriptionText('bottom of 年 [J-form of 㐄]')).toBe('bottom of 年 [J-form of 㐄]');
+    expect(babelStoneDescriptionText('之 without top stroke')).toBe('之 without top stroke');
+    expect(babelStoneDescriptionText(null)).toBe('Numbered BabelStone component');
+    // The location phrase never carries the note either.
+    expect(babelStoneLocation('bottom right of 龜 [G source glyph]')).toBe('bottom-right');
+    expect(babelStoneLocation('core of 龜 [G source glyph]')).toBe('core');
   });
 
   it('keeps the exact character named by the source as the reference', () => {
