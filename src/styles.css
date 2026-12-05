@@ -646,12 +646,16 @@ html[data-display-size='comfortable'] .example-card-meta > .detail-arrow-link sv
    hover tint never overhangs the rounded box. align-self: stretch undoes the shared row rule's
    `align-self: center` — in a grid container that would size the box to its glyph and float it
    in the middle instead of stretching it over the whole card. */
+.lesson-link > .detail-arrow-link.small-card-target,
 .lesson-index-item > .detail-arrow-link.small-card-target,
 .glyph-usage-example .example-card-meta > .detail-arrow-link.small-card-target { position: absolute; right: 0; top: 0; bottom: 0; height: auto; transform: none; margin: 0; align-self: stretch; width: 52px; border-radius: 0 var(--form-radius) var(--form-radius) 0; }
+.lesson-link > .detail-arrow-link.small-card-target { border-radius: 0 var(--control-radius) var(--control-radius) 0; }
 .glyph-usage-example .example-card-meta > .detail-arrow-link.small-card-target:hover,
 .glyph-usage-example .example-card-meta > .detail-arrow-link.small-card-target:focus-visible,
 .lesson-index-item > .detail-arrow-link.small-card-target:hover,
-.lesson-index-item > .detail-arrow-link.small-card-target:focus-visible { background: color-mix(in oklch, var(--record-arrow-ink) 10%, transparent); }
+.lesson-index-item > .detail-arrow-link.small-card-target:focus-visible,
+.lesson-link > .detail-arrow-link.small-card-target:hover,
+.lesson-link > .detail-arrow-link.small-card-target:focus-visible { background: color-mix(in oklch, var(--record-arrow-ink) 10%, transparent); }
 /* The hover/focus affordance when targeting the chevron arrow lives with the exact-glyph
    identity border it has to outrank (see .is-exact-glyph below). */
 .example-card-meta .exact-glyph-label { color: var(--primary); }
@@ -4974,12 +4978,12 @@ html[data-display-size='comfortable'] .lesson-hint-word > .lesson-hint-word-arro
 }
 /* Details card "Lessons" list (characters-page.tsx). */
 .lesson-links { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 8px; }
-.lesson-link { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border: 1px solid var(--border); border-radius: var(--control-radius); color: inherit; text-decoration: none; transition: border-color .15s; }
-.lesson-link svg { color: var(--primary); flex: none; margin-top: 2px; }
+.lesson-link { position: relative; display: flex; gap: 10px; align-items: flex-start; padding: 10px 56px 10px 12px; border: 1px solid var(--border); border-radius: var(--control-radius); color: inherit; transition: border-color .15s; }
+.lesson-link > svg { color: var(--primary); flex: none; margin-top: 2px; }
 .lesson-link span { display: grid; gap: 2px; min-width: 0; }
 .lesson-link strong { font-size: 14px; font-weight: 500; color: var(--primary); }
 .lesson-link small { font-size: 13px; color: var(--muted-foreground); line-height: 1.5; }
-.lesson-link:hover, .lesson-link:focus-visible { border-color: var(--primary); outline: none; }
+.lesson-link:has(> .small-card-target:is(:hover, :focus-visible)) { border-color: var(--primary); }
 .lesson-card .lesson-footnote { font-size: 9px; line-height: 1.6; }
 .lesson-facts .pinyin { font-size: 14px; }
 
@@ -5991,8 +5995,10 @@ html[data-display-size='comfortable'] :is(.detail-sheet, .pinyin-characters) .gl
   width: 18px;
   height: 18px;
 }
-.lesson-index-item > .small-card-target svg { width: 16px; height: 16px; }
-html[data-display-size='comfortable'] .lesson-index-item > .small-card-target svg { width: 18px; height: 18px; }
+.lesson-index-item > .small-card-target svg,
+.lesson-link > .small-card-target svg { width: 16px; height: 16px; }
+html[data-display-size='comfortable'] .lesson-index-item > .small-card-target svg,
+html[data-display-size='comfortable'] .lesson-link > .small-card-target svg { width: 18px; height: 18px; }
 
 /* The facts row (stroke count, radical, rank, corpus frequency) is read next to the
    "In a …" cards, so it follows the same typography step: 12px medium labels and pills,

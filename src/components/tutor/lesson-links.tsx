@@ -1,5 +1,5 @@
 import { Link } from '@tanstack/react-router';
-import { BookText } from 'lucide-react';
+import { BookText, ChevronRight } from 'lucide-react';
 import { characterLessons } from '@/lib/lessons';
 import { lessonsForWord } from '@/lib/lesson-curricula';
 import type { Word } from '@/lib/mandarin';
@@ -19,9 +19,10 @@ export function CharacterLessonsSection({ recordId, hanzi }: { recordId: string;
   if (!lessons.length) return null;
   return <section className="glyph-usage-section lesson-links-section" aria-label="In a lesson">
     <h3 className="eyebrow"><BookText size={13} aria-hidden="true"/>IN A LESSON ({lessons.length})</h3>
-    <ul className="lesson-links">{lessons.map(l => <li key={l.id}><Link to="/lessons/$lessonId" params={{ lessonId: l.id }} className="lesson-link" title={`Open lesson: ${l.title}`}>
+    <ul className="lesson-links">{lessons.map(l => <li key={l.id}><div className="lesson-link">
       <BookText size={15} aria-hidden="true"/><span><strong>{l.title}</strong>{l.subtitle && <small>{l.subtitle}</small>}</span>
-    </Link></li>)}</ul>
+      <Link to="/lessons/$lessonId" params={{ lessonId: l.id }} className="detail-arrow-link small-card-target" aria-label={`Open lesson: ${l.title}`} title={`Open lesson: ${l.title}`}><ChevronRight aria-hidden="true"/></Link>
+    </div></li>)}</ul>
   </section>;
 }
 
@@ -50,9 +51,10 @@ export function WordLessonsSection({ word }: { word: Word }) {
   if (!lessons.length) return null;
   return <section className="glyph-usage-section lesson-links-section" aria-label="In a lesson">
     <h3 className="eyebrow"><BookText size={13} aria-hidden="true"/>IN A LESSON ({lessons.length})</h3>
-    <ul className="lesson-links">{lessons.map(p => <li key={p.placement.id}><Link to="/lessons/$lessonId" params={{ lessonId: p.placement.lesson.id }} className="lesson-link" title={`Open lesson: ${p.placement.lesson.title}`}>
+    <ul className="lesson-links">{lessons.map(p => <li key={p.placement.id}><div className="lesson-link">
       <BookText size={15} aria-hidden="true"/><span><strong>{p.placement.lesson.title}</strong>{p.placement.lesson.subtitle && <small>{p.placement.lesson.subtitle}</small>}<small>{p.section.title} · Lesson {p.index} of {p.total}{p.introduced ? '' : ' · review'}</small></span>
-    </Link></li>)}</ul>
+      <Link to="/lessons/$lessonId" params={{ lessonId: p.placement.lesson.id }} className="detail-arrow-link small-card-target" aria-label={`Open lesson: ${p.placement.lesson.title}`} title={`Open lesson: ${p.placement.lesson.title}`}><ChevronRight aria-hidden="true"/></Link>
+    </div></li>)}</ul>
   </section>;
 }
 
