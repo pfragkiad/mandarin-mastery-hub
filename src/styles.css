@@ -1232,6 +1232,7 @@ html .global-search.global-search-expanded { --detail-sheet-default-width: 1040p
 .decomposition-glyph strong { font-family: var(--font-hanzi); font-size: 32px; font-weight: 400; }
 /* A clickable character says so with the link colour, never an underline; the box itself stays neutral. */
 .decomposition-glyph:not(.decomposition-glyph-static) strong { color: var(--primary); }
+.decomposition-node .decomposition-glyph-static:not(.decomposition-glyph-unknown):not(.traditional-character):not(.is-radical) strong { color: var(--component-ink-0); }
 .decomposition-glyph.is-component:not(.traditional-character):not(.is-radical) strong { color: var(--component-card-ink); }
 .decomposition-glyph.is-component:not(.traditional-character):not(.is-radical):not(.decomposition-glyph-static):is(:hover, :focus-visible) { border-color: var(--component-card-ink); }
 .decomposition-glyph.traditional-character strong { color: var(--traditional); }
