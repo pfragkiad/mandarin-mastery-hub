@@ -3,6 +3,8 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import { DetailSheet, backTrailSteps, detailSheetWidth } from './detail-sheet';
 import { detailTrail, recordVisit } from '@/lib/detail-trail';
 import type { ReactNode } from 'react';
+import { PinyinSoundSheet } from './pinyin-sound-sheet';
+import { SourceInfo } from './source-info';
 
 afterEach(() => { cleanup(); vi.unstubAllGlobals(); });
 
@@ -24,6 +26,41 @@ function setup() {
 }
 
 describe('Modal detail sheet', () => {
+  for (const kind of ['record', 'sound'] as const) {
+    const renderModal = (onClose: () => void) => kind === 'record'
+      ? render(<DetailSheet open title="Record details" onClose={onClose}><p>Record</p></DetailSheet>)
+      : render(<PinyinSoundSheet open title="Sound details" position={-1} total={0} onBack={vi.fn()} onClose={onClose} onClosed={vi.fn()}><p>Sound</p></PinyinSoundSheet>);
+
+    it(`${kind} details use the Close action for Escape`, () => {
+      const onClose = vi.fn();
+      renderModal(onClose);
+      fireEvent.keyDown(screen.getByRole('dialog'), { key: 'Escape' });
+      expect(onClose).toHaveBeenCalledTimes(1);
+    });
+
+    it(`${kind} details ignore outside pointer presses`, async () => {
+      const onClose = vi.fn();
+      renderModal(onClose);
+      // Radix registers its document pointer listener after the opening event.
+      await new Promise(resolve => setTimeout(resolve, 0));
+      fireEvent.pointerDown(document.body, { pointerType: 'mouse', button: 0 });
+      expect(onClose).not.toHaveBeenCalled();
+    });
+  }
+
+  it('Escape closes the open hint before closing its detail card', () => {
+    const onClose = vi.fn();
+    render(<DetailSheet open title="Record with hint" onClose={onClose}><SourceInfo className="detail-footnote">Recorded source</SourceInfo></DetailSheet>);
+    fireEvent.click(screen.getByRole('button', { name: 'Source details' }));
+    const hint = document.querySelector('.source-info-popover');
+    if (!hint) throw new Error('The source hint did not open');
+    fireEvent.keyDown(hint, { key: 'Escape' });
+    expect(document.querySelector('.source-info-popover')).toBeNull();
+    expect(onClose).not.toHaveBeenCalled();
+    fireEvent.keyDown(screen.getByRole('dialog'), { key: 'Escape' });
+    expect(onClose).toHaveBeenCalledTimes(1);
+  });
+
   it('keeps navigation available while changing records and closes only explicitly', () => {
     const onPrevious = vi.fn();
     const onNext = vi.fn();

@@ -391,12 +391,9 @@ export function DetailSheet({ open, title, label, position = -1, total = 0, neig
       style={resize.width === null ? undefined : { ['--detail-sheet-width' as string]: `${resize.width}px` }}
       onOpenAutoFocus={() => { returnFocus.current = document.activeElement instanceof HTMLElement ? document.activeElement : null; }}
       onCloseAutoFocus={event => { event.preventDefault(); if (returnFocus.current?.isConnected) returnFocus.current.focus({ preventScroll: true }); }}
-      // A click on the dimmed backdrop closes the window (via onOpenChange).
-      // Clicks inside portaled popovers/dropdowns that belong to this window
-      // (hint cards, source notes, reveal menus) or on a toast must not.
-      onInteractOutside={event => {
-        if (event.target instanceof Element && event.target.closest('[data-radix-popper-content-wrapper], [data-sonner-toaster]')) event.preventDefault();
-      }}
+      // Keep the record modal until an explicit header/navigation action. Hint
+      // popovers still manage their own dismissal without closing their owner.
+      onInteractOutside={event => event.preventDefault()}
       onKeyDown={event => handleDetailSheetKeyDown(event, { open, onPrevious: previous, onNext: next })}>
       <DialogTitle className="sr-only">{title}</DialogTitle>
       <DialogDescription className="sr-only">Record details</DialogDescription>

@@ -676,6 +676,12 @@
 - [x] Browser-check both densities at 1280px and 390px, including every expanded row and its controls; readings use 14/15px and translations 15/16px before existing fit adjustments. All 21 related tests pass.
 
 # Character-of-the-day typography
+## Explicit detail dismissal
+- [x] Keep record and sound detail cards modal when tapping outside.
+- [x] Preserve Escape as the same action as X, with existing Grid, Back and neighbour navigation.
+- [x] Verified outside taps and Escape on Strokes, Vocabulary, Sound chart and Practice; shared header navigation tests pass.
+- [x] Verified hint-first Escape in the browser and a regression test; graphical hints use the same popup.
+
 - [x] Put the hero's supporting text on the shared grid-card roles: the eyebrow label uses the meta role and the Details/Trace/Recall trio uses the footer-action role, so both follow Compact/Comfortable like the library and random cards. The greeting's reading and the section's intro line use the shared pinyin and meaning roles.
 - [x] Keep the hero's large hanzi, reading and translation untouched, and drop the two old overrides that fought the shared scale (the Comfortable button min-height/height and the phone intro-line font size).
 - [x] Browser-checked both densities at 1280px and 390px: label 12/13px, actions 13px/26px/16px and 14px/32px/18px, intro 15/16px, greeting reading 14/15px, while the hanzi, 24px reading and 20px meaning stay; no clipping or horizontal overflow. Build OK.

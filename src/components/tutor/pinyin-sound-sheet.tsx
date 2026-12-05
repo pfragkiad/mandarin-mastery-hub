@@ -36,11 +36,8 @@ export function PinyinSoundSheet({ open, title, back, steps, onJump, position, t
     <DialogPortal><DialogOverlay/><DialogPrimitive.Content className="detail-sheet pinyin-sound-sheet" ref={resize.sheet}
       style={resize.width === null ? undefined : { ['--detail-sheet-width' as string]: `${resize.width}px` }}
       onCloseAutoFocus={event => { event.preventDefault(); onClosed(); }}
-      // A click on the dimmed backdrop closes the window (via onOpenChange);
-      // clicks inside portaled popovers or on a toast must not.
-      onInteractOutside={event => {
-        if (event.target instanceof Element && event.target.closest('[data-radix-popper-content-wrapper], [data-sonner-toaster]')) event.preventDefault();
-      }}
+      // Sound details follow the record window's explicit-only dismissal rule.
+      onInteractOutside={event => event.preventDefault()}
       onKeyDown={event => handleDetailSheetKeyDown(event, { open, onPrevious, onNext })}>
       <DialogTitle className="sr-only">{title}</DialogTitle>
       <DialogDescription className="sr-only">Selected sound</DialogDescription>
