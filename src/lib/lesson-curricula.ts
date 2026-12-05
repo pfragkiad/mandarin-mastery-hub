@@ -74,7 +74,10 @@ export function buildCourse(raw: RawCurriculum, find: (id: string) => LessonSumm
       return lvl == null || !disabledHskLevels.has(lvl);
     })
     .map((s): CourseSection => ({
-    id: s.section_id ?? '', title: s.title ?? '', sequence: seq(s.sequence), level: typeof s.level_number === 'number' ? s.level_number : null, description: s.description ?? '',
+    // The recorded level: level_number when present, otherwise the section's own id/title
+    // label through sectionHskLevel — the same rule lessonCoursePills uses, so every level
+    // of a course is named, not only the ones whose manifest carries an explicit number.
+    id: s.section_id ?? '', title: s.title ?? '', sequence: seq(s.sequence), level: sectionHskLevel(s), description: s.description ?? '',
     units: (s.units ?? []).map((u): CourseUnit => ({
       id: u.unit_id ?? '', title: u.title ?? '', sequence: seq(u.sequence),
       placements: (u.placements ?? []).flatMap((p): CoursePlacement[] => {

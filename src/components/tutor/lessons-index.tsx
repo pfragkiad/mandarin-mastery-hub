@@ -165,12 +165,25 @@ function ProgressBar({ fraction }: { fraction: number }) {
   return <span className="lesson-progress" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(fraction * 100)}><span style={{ width: `${fraction * 100}%` }}/></span>;
 }
 
+/** Recorded levels as readable text: one number, a contiguous run as a range ("1–6"),
+ *  otherwise a comma list ending in "and" ("1, 2 and 5"). Presentation only — the numbers
+ *  are the course's own sections' levels, never inferred or padded. */
+export const levelRun = (levels: number[]) => {
+  const u = [...new Set(levels)].sort((a, b) => a - b);
+  if (u.length === 0) return '';
+  if (u.length === 1) return `${u[0]}`;
+  const last = u[u.length - 1]!;
+  // A gap anywhere means no single range describes the set, so list the levels instead.
+  const contiguous = u.every((v, i) => i === 0 || v === u[i - 1]! + 1);
+  return contiguous ? `${u[0]}–${last}` : `${u.slice(0, -1).join(', ')} and ${last}`;
+};
+
 /** Learner-facing caveats per course, shown behind the (i) beside the course note. */
-const courseCaveat = (c: Course) => {
+export const courseCaveat = (c: Course) => {
   if (!(c.kind.toLowerCase().includes('hsk') || c.id.startsWith('hsk'))) return 'A suggested order. Lessons can be opened in any order.';
-  // Name the levels the course's own sections record (Level 1 and Level 2 are sections of one course).
-  const levels = c.sections.flatMap(s => s.level == null ? [] : [s.level]);
-  return `A suggested order for learning the ${levels.length ? `Level ${levels.join(' and ')} ` : 'HSK '}words. It is not an official HSK sequence.`;
+  // Name every level the course's own sections record (HSK Levels 1–6 are sections of one course).
+  const run = levelRun(c.sections.flatMap(s => s.level == null ? [] : [s.level]));
+  return `A suggested order for learning the ${run ? `Level ${run} ` : 'HSK '}words. It is not an official HSK sequence.`;
 };
 
 /** By course: every course, then the lessons no course places. */
