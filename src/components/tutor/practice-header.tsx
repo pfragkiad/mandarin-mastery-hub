@@ -21,7 +21,7 @@ export function PracticeHeader({ glyph, glyphNode, glyphClassName = '', hideGlyp
       glyphClassName={hideGlyph ? '' : glyphClassName}
       pinyinContent={reading}
       {...(typeof meaning === 'string' ? { meaning } : { meaningContent: <h2>{meaning}</h2> })}
-      pill={pills} formSwitch={forms} layout="practice"/>
+      pill={pills} formSwitch={forms}/>
     {after}
   </header>;
 }

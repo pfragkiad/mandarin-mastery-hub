@@ -681,3 +681,7 @@
 ## Detail navigator alignment and graphical reference labels
 - [x] Align count and neighbour labels in the shared navigator across detail cards; verified identical vertical centres for graphical IDs and character labels at 470/1280px.
 - [x] Label exact graphical component reference characters and recorded location; verified exact reference hint and Next navigation, with 40 related tests passing and clean preview build.
+
+## Practice heading matches detail forms
+- [x] Use the common character-detail heading above Trace/Recall, preserving writing modes and Recall hiding.
+- [x] Verified 巨 and 你好 headings at 470/1280px, Trace/Recall URL switching and blurred Recall heading; eight Practice tests pass and preview build is clean.
