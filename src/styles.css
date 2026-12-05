@@ -1224,14 +1224,16 @@ html .global-search.global-search-expanded { --detail-sheet-default-width: 1040p
 /* The measured optical nudge only works on a box the transform can move, so the
    placeholder mark gets its own inline box inside the tile. */
 .decomposition-unknown-mark { display: inline-block; }
-.babelstone-pua-glyph { font-family: 'BabelStone Han PUA'; }
-.babelstone-component-id { font-family: var(--font-sans); font-size: 12px; min-width: 46px; text-align: center; flex-shrink: 0; }
+.babelstone-pua-glyph { font-family: 'BabelStone Han PUA'; color: var(--component-ink-0); }
+.babelstone-component-id { font-family: var(--font-sans); font-size: 12px; min-width: 46px; text-align: center; flex-shrink: 0; color: var(--component-ink-0); }
 .babelstone-component-facts { display: flex; flex-direction: column; gap: 3px; }
 .babelstone-component-source { display: flex; align-items: center; gap: 6px; color: var(--muted-foreground); font-size: 10px; }
 .babelstone-component-source .source-info-trigger { margin-top: 0; flex-shrink: 0; }
 .decomposition-glyph strong { font-family: var(--font-hanzi); font-size: 32px; font-weight: 400; }
 /* A clickable character says so with the link colour, never an underline; the box itself stays neutral. */
 .decomposition-glyph:not(.decomposition-glyph-static) strong { color: var(--primary); }
+.decomposition-glyph.is-component:not(.traditional-character):not(.is-radical) strong { color: var(--component-card-ink); }
+.decomposition-glyph.is-component:not(.traditional-character):not(.is-radical):not(.decomposition-glyph-static):is(:hover, :focus-visible) { border-color: var(--component-card-ink); }
 .decomposition-glyph.traditional-character strong { color: var(--traditional); }
 /* Radical parts wear the Radical #N gold on the glyph itself, not just the corner stamp;
    a traditional radical form keeps its purple ink (traditional is the more specific mark). */

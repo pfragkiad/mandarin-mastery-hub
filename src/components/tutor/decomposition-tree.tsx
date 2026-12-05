@@ -4,7 +4,7 @@ import { useRef } from 'react';
 import { Link } from '@tanstack/react-router';
 import { Columns2, Columns3, Rows2, Rows3, FlipHorizontal2, RotateCw, Layers2, Minus, Volume2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { glyphIndex, glyphScript, libraryDestination, radicalVariantFallback, type DecompositionNode } from '@/lib/character-library';
+import { glyphIndex, glyphScript, libraryDestination, libraryEntries, radicalVariantFallback, type DecompositionNode } from '@/lib/character-library';
 import { glyphPresentation } from '@/lib/glyph-presentation';
 import { characterRecording, playCharacter } from '@/lib/catalog-store';
 import { MultiReadingSpeakers, isMultiReading } from './reading-speakers';
@@ -117,7 +117,8 @@ function DecompositionNodeRow({ node, owner }: { node: DecompositionNode; owner?
   // A node resolved to a Kangxi radical (context.radicals) gets the gold 部 corner stamp
   // and ink; a traditional radical form keeps the purple 繁 mark instead (CSS decides).
   const isRadical = context.radicals.length > 0;
-  const tileClass = `decomposition-glyph${traditional ? ' traditional-character' : ''}${isRadical ? ' is-radical' : ''}`;
+  const isComponent = !isRadical && libraryEntries('Components').some(item => item.hanzi === node.glyph);
+  const tileClass = `decomposition-glyph${traditional ? ' traditional-character' : ''}${isRadical ? ' is-radical' : ''}${isComponent ? ' is-component' : ''}`;
   const glyph = (card || shared) && destination
     ? hints?.enabled
       // The popup lists each exact record; a displayed alias never replaces the

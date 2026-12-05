@@ -98,3 +98,15 @@ it('opens 勿 as an exact-glyph quick card rather than choosing its Character re
   expect(hints.open).toHaveBeenCalledWith('勿');
   hints.enabled = false;
 });
+
+it('marks pure Components parts with is-component instead of character green, while radicals keep is-radical', () => {
+  const { container: comp } = render(<DecompositionTree node={{ glyph: '戊', position: 'outer' }} owner="咸"/>);
+  const compTile = comp.querySelector('.decomposition-glyph');
+  expect(compTile?.classList.contains('is-component')).toBe(true);
+  expect(compTile?.classList.contains('is-radical')).toBe(false);
+
+  const { container: rad } = render(<DecompositionTree node={{ glyph: '口', position: 'inner' }} owner="咸"/>);
+  const radTile = rad.querySelector('.decomposition-glyph');
+  expect(radTile?.classList.contains('is-radical')).toBe(true);
+  expect(radTile?.classList.contains('is-component')).toBe(false);
+});
