@@ -112,24 +112,25 @@ describe('finder layout rules', () => {
   });
 });
 
-// The "Similar to" banner shows the reference glyph's own reading beside its tile, through
-// the same block a match tile's reading line uses (RecordReading).
+// The results heading's "Similar to <glyph>" title shows the reference glyph's own reading,
+// through the same block a match tile's reading line uses (RecordReading). The note above the
+// board never repeats it: it carries only the reference box and what the board is showing.
 describe('finder reference reading', () => {
   const sun = { id: 'radicals:日', hanzi: '日', pinyin: 'rì', meaning: 'sun; day', note: '' } as LibraryEntry;
 
-  it('shows the reference pinyin with its own speaker beside the tile', async () => {
-    render(<WorkspaceProvider><RecordReading glyph="日" kind="Radicals" entry={sun} textClassName="finder-similar-pinyin"/></WorkspaceProvider>);
+  it('shows the reference pinyin with its own speaker in the heading', async () => {
+    render(<WorkspaceProvider><RecordReading glyph="日" kind="Radicals" entry={sun} textClassName="finder-heading-pinyin"/></WorkspaceProvider>);
     await act(async () => { await new Promise(resolve => setTimeout(resolve, 0)); });
     expect(screen.getByText('rì')).toBeTruthy();
-    // The speaker is the tile speaker's role="button" span, so the banner (a <p>) never
+    // The speaker is the tile speaker's role="button" span, so the heading never
     // nests a real button inside the reference tile's button.
-    const speaker = document.querySelector<HTMLElement>('.finder-similar-pinyin .tile-speaker');
+    const speaker = document.querySelector<HTMLElement>('.finder-heading-pinyin .tile-speaker');
     if (!speaker) throw new Error('the reference reading has no speaker beside the pinyin');
     expect(speaker.getAttribute('aria-label')).toContain('日');
   });
 
   it('renders nothing when the record has no reading and no pinyin to show', async () => {
-    const { container } = render(<WorkspaceProvider><RecordReading glyph="⺁" kind="Characters" entry={{ id: 'characters:⺁', hanzi: '⺁', pinyin: '', meaning: '', note: '' } as LibraryEntry} textClassName="finder-similar-pinyin"/></WorkspaceProvider>);
+    const { container } = render(<WorkspaceProvider><RecordReading glyph="⺁" kind="Characters" entry={{ id: 'characters:⺁', hanzi: '⺁', pinyin: '', meaning: '', note: '' } as LibraryEntry} textClassName="finder-heading-pinyin"/></WorkspaceProvider>);
     await act(async () => { await new Promise(resolve => setTimeout(resolve, 0)); });
     expect(container.textContent).toBe('');
   });

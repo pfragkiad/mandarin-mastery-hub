@@ -205,7 +205,7 @@ function FinderHitGlyph({ glyph, traditional }: { glyph: string; traditional: bo
 }
 
 /** Pinyin + speaker for one exact catalogue record, shared by the match tiles and the
- *  "Similar to" reference banner so the reference reads and sounds like its own match.
+ *  results heading's "Similar to <glyph>" title so the reference reads and sounds like its own match.
  *  The audio goes through the same pipeline as the library grid cards (exact-reading
  *  recording first, then validated Mandarin TTS), and a radical variant form (⻏) inherits
  *  its family reading through radicalVariantFallback, so an unrecorded glyph never
@@ -445,15 +445,13 @@ export function HanziFinderPage({ scope, similar, onScope, onLeaveSimilar, onSim
       <GameChoices label="Search in" value={scope} options={FINDER_SCOPES.map(s => ({ value: s.key, label: s.label }))} onChange={value => onScope(value as FinderScope)}/>
       <GameChoices label="Similarity" value={String(cap)} options={FINDER_CAP_OPTIONS.map(c => ({ value: String(c), label: `${c}%+` }))} onChange={value => setCap(Number(value))}/>
     </div>
-    {/* "Find similar" banner: names the glyph whose recorded strokes are on the board and opens its card. */}
+    {/* "Find similar" note above the board: the reference glyph in its own box (the only
+        control that opens its card) and what the board is showing. The glyph's name and
+        reading appear once, in the results heading below, so this note never repeats them. */}
     {similar && <p className="finder-similar-note">
-      <span>Similar to</span>
       {similarRecord
         ? <button type="button" className={`finder-similar-glyph ${glyphCardInk(similarRecord.kind, similarRecord.entry.script, isRadicalGlyph(similarRecord.entry, similarRecord.kind))}`} title={`Open ${similar} in ${similarRecord.kind}`} onClick={() => open({ glyph: similar, score: 100, ...similarRecord })}><strong lang="zh-CN">{similar}</strong></button>
         : <strong lang="zh-CN" className="finder-similar-glyph">{similar}</strong>}
-      {/* The reference's own reading, right beside its tile: the same pinyin + speaker a
-          match tile shows, so the glyph being compared can be heard without opening it. */}
-      {similarRecord && <RecordReading glyph={similar} kind={similarRecord.kind} entry={similarRecord.entry} textClassName="finder-similar-pinyin"/>}
       <span>{reference ? 'Its recorded strokes are on the board and compared like a drawing. Draw, Undo or Clear to search your own drawing instead.' : ''}</span>
     </p>}
     {/* The board (left) and the first matches (right, as many small tiles as fit beside the board
