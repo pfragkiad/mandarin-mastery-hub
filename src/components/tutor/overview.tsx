@@ -20,7 +20,7 @@ import { OverviewGames } from './overview-games';
 // Phone list labels follow the side menu's Learn items (names and icons from shell.tsx).
 const DISCOVERY_GROUPS: DiscoveryGroup[] = [
   { title: 'Glyphs', icon: <Library/>, categories: ['Characters', 'Components', 'Radicals'] },
-  { title: 'Vocabulary', icon: <BookOpen/>, categories: ['word', 'idiom', 'phrase'] },
+  { title: 'Vocabulary', icon: <BookOpen/>, categories: ['word', 'phrase', 'idiom'] },
   { title: 'Pinyin sounds', icon: <AudioLines/>, categories: [], sound: true, tonePair: true },
 ];
 
