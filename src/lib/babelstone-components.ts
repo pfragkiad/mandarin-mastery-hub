@@ -32,6 +32,22 @@ export async function loadBabelStoneParents(): Promise<Record<string, string>> {
   return parentsIndex;
 }
 
+/** Choose the exact parent with the lowest recorded frequency rank (smallest number).
+ * Unranked parents never win by catalogue order; when no parent has a rank, this
+ * returns null rather than inventing a frequency relationship. */
+export function lowestRankedReference(parents: readonly string[], rankOf: (character: string) => number | null): string | null {
+  let reference: string | null = null;
+  let lowest = Number.POSITIVE_INFINITY;
+  for (const character of parents) {
+    const rank = rankOf(character);
+    if (rank !== null && rank < lowest) {
+      reference = character;
+      lowest = rank;
+    }
+  }
+  return reference;
+}
+
 /** Extract unique Han reference characters mentioned in a BabelStone description (e.g. "top of 免象"). */
 export function babelStoneReferenceChars(description: string | null): string[] {
   if (!description) return [];

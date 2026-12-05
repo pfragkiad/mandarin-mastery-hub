@@ -1,10 +1,11 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
 import { Link } from '@tanstack/react-router';
 import { ChevronRight, Puzzle, Search } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import {
   babelStoneId,
   babelStoneReferenceChars,
+  lowestRankedReference,
   loadBabelStoneComponents,
   loadBabelStoneParents,
   type BabelStoneComponent as ComponentDefinition,
@@ -15,8 +16,11 @@ import { characterAudioRequest } from '@/lib/catalog-store';
 import { glyphRadicalLinks } from '@/lib/glyph-presentation';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { useBabelStoneGlyph } from './babelstone-component';
-import { CardDetailsAction } from './record-card-footer';
+import { CardTopMeta, RecordCardFooter } from './record-card-footer';
 import { ExampleCardMeta, SentenceHints } from './sentence-section';
+import { useSideFit } from './use-side-fit';
+import { useCardTopRowFit } from './use-card-top-row-fit';
+import { useCardFooterFit } from './use-card-footer-fit';
 import { ExpandableCharacterGrid } from './expandable-character-grid';
 import { DetailExampleReference } from './detail-example-reference';
 import { SoundExampleGlyph } from './sound-example-glyph';
@@ -88,41 +92,56 @@ function ReferenceCharTile({ char, charMap }: { char: string; charMap: Map<strin
   return <span className="decomposition-glyph decomposition-glyph-static babelstone-ref-char">{char}</span>;
 }
 
-/** Grid/list card for one BabelStone graphical component, reusing the shared catalog-tile shell. */
+/** Grid/list card for one BabelStone graphical component. It deliberately reuses the
+ * standard catalog-card header/body/footer and all three shared fit hooks; only the reading
+ * line differs, showing the lowest-ranked exact parent because these parts have no reading. */
 export function BabelStoneCard({ item, selected, charMap, onDetails }: {
   item: BabelStoneItem;
   selected: boolean;
   charMap: Map<string, LibraryEntry>;
   onDetails: (id: string) => void;
 }) {
+  const { preferences } = useWorkspace();
   const glyph = useBabelStoneGlyph(item.definition.codePoint);
   const detailId = babelStoneId(item.id);
-  const refs = item.refChars.length ? item.refChars : item.parents.slice(0, 4);
   const countLabel = `In ${item.parents.length} ${item.parents.length === 1 ? 'character' : 'characters'}`;
-  return <div className={`word-card babelstone-tile${selected ? ' selected' : ''}`} data-record-id={detailId}>
-    <div className="babelstone-entry">
-      <div className="babelstone-tile-top">
-        <span className="usage-label babelstone-usage-count">{countLabel}</span>
-        <span className="word-hsk-id babelstone-id-pill">#{item.id}</span>
-      </div>
-      <div className="babelstone-tile-main">
-        <div className="tile-form babelstone-tile-form">
-          {glyph
-            ? <span className="babelstone-pua-glyph babelstone-card-glyph" aria-label={`BabelStone component #${item.id}`}>{glyph}</span>
-            : <span className="babelstone-component-id">{`{${item.id}}`}</span>}
-        </div>
-        <div className="babelstone-tile-body">
-          <div className="babelstone-ref-row" aria-label="Reference characters">
-            {refs.map(ch => <ReferenceCharTile key={ch} char={ch} charMap={charMap} />)}
-          </div>
-          <span className="word-meaning catalog-entry-meaning">{item.definition.description ?? 'Numbered BabelStone component'}</span>
-        </div>
-      </div>
+  const rankedReference = lowestRankedReference(item.parents, character => {
+    const entry = charMap.get(character);
+    return entry ? usageRank(entry, 'Characters', preferences.includeTraditional) : null;
+  });
+  // If every parent is unranked there is no "lowest" to choose. Keep the exact reference
+  // written in the BabelStone description instead, without presenting it as ranked.
+  const reference = rankedReference ?? item.refChars[0] ?? null;
+  const tileRef = useRef<HTMLDivElement>(null);
+  const rowRef = useRef<HTMLSpanElement>(null);
+  const footerRef = useRef<HTMLDivElement>(null);
+  useSideFit(tileRef, true, [item.id, reference, item.definition.description, preferences.libraryView, preferences.font, preferences.includeTraditional], { shrinkText: true, rowSync: true });
+  useCardTopRowFit(rowRef, false, [item.id, countLabel, preferences.libraryView, preferences.font]);
+  useCardFooterFit(footerRef, [item.id, preferences.libraryView, preferences.font]);
+  return <article data-entry-id={detailId} className={`word-card catalog-card babelstone-tile few-forms card-ink${selected ? ' is-selected' : ''}`}>
+    <div className="word-card-top"><span className="word-level-wrap" ref={rowRef}>
+      <CardTopMeta lead>{countLabel}</CardTopMeta>
+      <span className="word-hsk-id babelstone-id-pill">#{item.id}</span>
+    </span></div>
+    <div ref={tileRef} className="word-open catalog-entry">
+      <span className="word-character">
+        <span className="pinyin babelstone-reference-line" aria-label={reference ? `Reference character ${reference}` : 'No ranked reference character'}>
+          {reference
+            ? <ReferenceCharTile char={reference} charMap={charMap}/>
+            : <span className="tile-absent">No ranked reference</span>}
+        </span>
+        <span className="tile-hanzi-row" style={{ '--forms-per-row': 1 } as CSSProperties}>
+          <strong lang="zh-CN" className="tile-form" aria-label={`BabelStone component #${item.id}`}>
+            {glyph
+              ? <span className="babelstone-pua-glyph babelstone-card-glyph">{glyph}</span>
+              : <span className="babelstone-component-id">{`{${item.id}}`}</span>}
+          </strong>
+        </span>
+      </span>
+      <span className="word-meaning catalog-entry-meaning">{item.definition.description ?? 'Numbered BabelStone component'}</span>
     </div>
-    <div className="record-card-footer">
-      <CardDetailsAction hanzi={`BabelStone component #${item.id}`} onDetails={() => onDetails(detailId)} />
-    </div>
-  </div>;
+    <RecordCardFooter metadata={countLabel} hanzi={`BabelStone component #${item.id}`} bookmarked={false} onBookmark={() => undefined} comfortable={preferences.libraryView === 'list'} footerRef={footerRef} hideBookmark hidePractice onDetails={() => onDetails(detailId)}/>
+  </article>;
 }
 
 /** Detail sheet body for a BabelStone graphical component: header, metadata, and In-a-character grid. */
