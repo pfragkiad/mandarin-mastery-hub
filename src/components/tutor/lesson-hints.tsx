@@ -138,19 +138,28 @@ export function HintGlyphs({ text, focusable = true, wordHanzi }: { text: string
   return <>{out}</>;
 }
 
-/** The full-area target of a quick-card row whose record is the card already open: the same
- *  invisible overlay a navigation link uses, but it only hides the popup. Clicking a record
- *  that is already on screen must not push a duplicate history entry or re-open the same card. */
+/** The full-area target of a quick-card row whose record is the card already open. The row
+ *  never navigates to a copy of itself, so this button only hides the popup (owner rule
+ *  2026-12-05: the card is disabled and marked "Current", and clicking it closes the form). */
 function HintCloseTarget({ name, onClose }: { name: string; onClose: () => void }) {
   const label = `Close the quick card — ${name} is already open`;
   return <button type="button" className="lesson-hint-word-target" title={label} aria-label={label} onClick={onClose}/>;
+}
+
+/** The green marker on a quick-card row for the record the detail window already shows.
+ *  It reuses the popup's own pill shape (.lesson-hint-pill, the same one the Traditional and
+ *  Radical #N pills wear) in the app's character green (--primary), so "Current" never reads
+ *  as a new kind of control. */
+function CurrentMarker() {
+  return <span className="lesson-hint-pill is-current">Current</span>;
 }
 
 /** The popup body: minimal facts for one exact record, plus the containing word.
  *  Every record that exists for the exact written form gets its own row ("As a
  *  character/component/radical", lessonGlyphHints) next to the word row, so 八 offers
  *  all three of its cards. A row that points at the card the popup sits on (the same
- *  word or glyph record in the URL) only hides the popup: that card is already open.
+ *  word or glyph record in the URL) is disabled and marked "Current" instead of linking
+ *  to a copy of the card that is already open.
  *  Small cards are one navigation target each (an invisible link under the whole card,
  *  styles.css .lesson-hint-word-target) and carry the reading's own speaker beside the
  *  pinyin, so hearing a record never navigates. The card's own destination is marked by
@@ -173,10 +182,10 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
   const wordIsCurrent = (entry: HintWord) =>
     location.pathname === '/vocabulary' && currentSearch['word'] === entry.search.word;
   // A row whose destination is the card the detail window already shows must not navigate to a
-  // copy of itself: it only hides the popup (owner rule 2026-12-01). Comparison is by exact URL
-  // identity only — the Characters record ID, the Vocabulary record ID, or the character
-  // Practice is writing — never by shape, reading or translation, so any other record keeps
-  // its own link.
+  // copy of itself: it is disabled and marked "Current" (owner rule 2026-12-05). Comparison is
+  // by exact URL identity only — the Characters record ID, the Vocabulary record ID, or the
+  // character Practice is writing — never by shape, reading or translation, so any other record
+  // keeps its own link.
   const glyphIsCurrent = (row: LessonGlyphHint) => {
     // /characters: the open card's exact record ID. A family-qualified variant URL shows a
     // different form than this row's plain destination, so that row still navigates.
@@ -258,16 +267,19 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
       </div>
     </div>
     <div className="lesson-hint-records">
-      {word && !wordLeads && <DetailExampleReference className="lesson-hint-word">
+      {word && !wordLeads && <DetailExampleReference className={`lesson-hint-word${wordIsCurrent(word) ? ' is-current' : ''}`}>
         {/* The card's own navigation sits under the whole card, so the word's speaker is a
             sibling control above it (styles.css .lesson-hint-word-target): listening to the
-            containing word never opens the Vocabulary card, and clicking anywhere else still does. */}
+            containing word never opens the Vocabulary card, and clicking anywhere else still
+            does. The row for the card that is already open never navigates: it is disabled,
+            marked "Current", and clicking it only hides the popup. */}
         {wordIsCurrent(word)
           ? <HintCloseTarget name={word.hanzi} onClose={onClose}/>
           : <Link to="/vocabulary" search={word.search} className="lesson-hint-word-target" title={`Open the word ${word.hanzi}`} aria-label={`Open the word ${word.hanzi}`} onClick={rememberReturn}/>}
-        <span className="lesson-hint-word-label"><span>In the word</span>{word.hsk && <span className="word-hsk-id hsk-level-pill" title={word.hsk.title}>{word.hsk.label}</span>}</span>
-        {/* The card-wide link keeps this centred navigation mark decorative only. */}
-        <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ChevronRight/></span>
+        <span className="lesson-hint-word-label"><span>In the word</span>{word.hsk && <span className="word-hsk-id hsk-level-pill" title={word.hsk.title}>{word.hsk.label}</span>}{wordIsCurrent(word) && <CurrentMarker/>}</span>
+        {/* The card-wide link keeps this centred navigation mark decorative only; a disabled
+            row has no destination, so it shows no arrow. */}
+        {!wordIsCurrent(word) && <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ChevronRight/></span>}
         <span className="lesson-hint-word-row">
           <span lang="zh-CN" className={`lesson-hint-word-hanzi ${wordHanziInk}`.trim()}>{word.hanzi}</span>
           <span className="lesson-hint-word-facts">
@@ -280,12 +292,13 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
       </DetailExampleReference>}
       {matchingWords.map(entry => {
         const entryInk = wordInk({ hanzi: entry.hanzi }) === 'card-ink-radical' ? 'card-ink-radical' : '';
-        return <DetailExampleReference key={entry.search.word} className="lesson-hint-word">
-          {wordIsCurrent(entry)
+        const current = wordIsCurrent(entry);
+        return <DetailExampleReference key={entry.search.word} className={`lesson-hint-word${current ? ' is-current' : ''}`}>
+          {current
             ? <HintCloseTarget name={entry.hanzi} onClose={onClose}/>
             : <Link to="/vocabulary" search={entry.search} className="lesson-hint-word-target" title={`Open the word ${entry.hanzi}`} aria-label={`Open the word ${entry.hanzi}`} onClick={rememberReturn}/>}
-          <span className="lesson-hint-word-label"><span>As a word</span>{entry.hsk && <span className="word-hsk-id hsk-level-pill" title={entry.hsk.title}>{entry.hsk.label}</span>}</span>
-          <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ChevronRight/></span>
+          <span className="lesson-hint-word-label"><span>As a word</span>{entry.hsk && <span className="word-hsk-id hsk-level-pill" title={entry.hsk.title}>{entry.hsk.label}</span>}{current && <CurrentMarker/>}</span>
+          {!current && <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ChevronRight/></span>}
           <span className="lesson-hint-word-row">
             <span lang="zh-CN" className={`lesson-hint-word-hanzi ${entryInk}`.trim()}>{entry.hanzi}</span>
             <span className="lesson-hint-word-facts">
@@ -307,15 +320,18 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
           : row.componentName ? <span className="pinyin">Name · {row.componentName}</span> : null;
         const glyphEl = <span lang="zh-CN" className={`lesson-hint-word-hanzi ${row.ink}`.trim()}>{row.glyph}</span>;
         const rowLabel = `Open the ${row.kind === 'Components' ? 'component' : row.kind === 'Radicals' ? 'radical' : 'character'} ${row.glyph}`;
-        return <DetailExampleReference key={row.id} className="lesson-hint-word">
+        const current = glyphIsCurrent(row);
+        return <DetailExampleReference key={row.id} className={`lesson-hint-word${current ? ' is-current' : ''}`}>
           {/* One invisible link under the whole card keeps the card a single navigation target,
-              so the speaker beside the pinyin is a sibling control, never a nested one. */}
-          {glyphIsCurrent(row)
+              so the speaker beside the pinyin is a sibling control, never a nested one. The row
+              for the card already open never navigates: disabled, marked "Current", no arrow,
+              and clicking it only hides the popup. */}
+          {current
             ? <HintCloseTarget name={row.glyph} onClose={onClose}/>
             : <Link to="/characters" search={row.search} className="lesson-hint-word-target" title={rowLabel} aria-label={rowLabel} onClick={rememberReturn}/>}
-          <span className="lesson-hint-word-label"><span>{kindLabel(row.kind)}</span>{row.rank != null && <UsageLabel rank={row.rank} kind={row.kind} compact/>}</span>
+          <span className="lesson-hint-word-label"><span>{kindLabel(row.kind)}</span>{row.rank != null && <UsageLabel rank={row.rank} kind={row.kind} compact/>}{current && <CurrentMarker/>}</span>
           {/* Same centred navigation mark as the other small reference cards. */}
-          <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ChevronRight/></span>
+          {!current && <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ChevronRight/></span>}
           <span className="lesson-hint-word-row">
             {glyphEl}
             <span className="lesson-hint-word-facts">

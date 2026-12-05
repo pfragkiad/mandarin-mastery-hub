@@ -1,7 +1,9 @@
-// A quick card opened on a detail card offers rows for the very record already on screen
-// (要's own "As a character" row while 要's card is open). Clicking such a row must not
-// navigate to a copy of the card that is already open: it only hides the hint form.
-// Every other row keeps its exact link, and no Back step is recorded for a row that closes.
+// A quick card opened on a detail card offers a row for the very record already on screen
+// (要's own "As a character" row while 要's card is open). That row must be disabled: no
+// navigation, no destination arrow, a green "Current" marker saying why — and clicking it only
+// hides the hint form, never opening a copy of the card that is already open (owner rule
+// 2026-12-05). Every other row keeps its exact link and arrow, and no Back step is recorded for
+// a row that cannot navigate.
 //
 // The destination comparison is by exact URL identity only — the Characters record ID, the
 // Vocabulary record ID, or the character Practice is writing — so a different record is
@@ -20,7 +22,7 @@ const route = vi.hoisted(() => ({ pathname: '/lessons', search: {} as Record<str
 
 vi.mock('@tanstack/react-router', () => ({
   // Links keep their destination as data attributes so a test can see which exact record the
-  // card would open, independently of the row that only closes the popup.
+  // card would open, independently of the row that is disabled as the current one.
   Link: ({ children, className, to, search, ...rest }: { children?: React.ReactNode; className?: string; to?: string; search?: unknown; [key: string]: unknown }) =>
     <a className={className} data-to={to} data-search={typeof search === 'object' ? JSON.stringify(search) : undefined} {...rest}>{children}</a>,
   useLocation: () => ({ pathname: route.pathname, search: route.search }),
@@ -52,52 +54,71 @@ function rowByLabel(card: HTMLElement, label: string) {
     .find(row => row.querySelector('.lesson-hint-word-label > span:first-child')?.textContent === label);
 }
 
+/** The row for the record already open: disabled, marked "Current", and clicking it only
+ *  hides the popup instead of navigating. */
+function expectDisabledCurrentRow(row: HTMLElement | undefined, name: string) {
+  if (!row) throw new Error(`Missing the "${name}" row`);
+  expect(row.classList.contains('is-current')).toBe(true);
+  expect(row.querySelector('a.lesson-hint-word-target')).toBeNull();
+  expect(row.querySelector('.lesson-hint-word-arrow')).toBeNull();
+  const marker = row.querySelector('.lesson-hint-pill.is-current');
+  expect(marker?.textContent).toBe('Current');
+}
+
+/** Clicking the disabled row hides the popup, changes no URL and records no Back step. */
+function expectClickHidesForm(row: HTMLElement, hanzi: string) {
+  const close = row.querySelector<HTMLButtonElement>('button.lesson-hint-word-target');
+  expect(close?.getAttribute('aria-label')).toBe(`Close the quick card — ${hanzi} is already open`);
+  const before = window.location.href;
+  fireEvent.click(close!);
+  expect(screen.queryByRole('dialog', { name: `Quick card for ${hanzi}` })).not.toBeInTheDocument();
+  expect(window.location.href).toBe(before);
+  expect(detailTrail.get()).toEqual([]);
+}
+
 afterEach(() => { cleanup(); detailTrail.clear(); route.pathname = '/lessons'; route.search = {}; });
 
 describe('quick-card rows for the record already open', () => {
-  it('closes the popup instead of navigating when the character row is the open card', () => {
+  it('disables the character row and marks it Current on the open character card', () => {
     route.pathname = '/characters';
     route.search = { tab: 'Characters', id: 'Characters:今' };
     const card = openPopupFor('今');
     const row = rowByLabel(card, 'As a character');
-    if (!row) throw new Error('Missing the "As a character" row');
-    expect(row.querySelector('a.lesson-hint-word-target')).toBeNull();
-    const close = row.querySelector<HTMLButtonElement>('button.lesson-hint-word-target');
-    expect(close?.getAttribute('aria-label')).toBe('Close the quick card — 今 is already open');
-    fireEvent.click(close!);
-    expect(screen.queryByRole('dialog', { name: 'Quick card for 今' })).not.toBeInTheDocument();
-    // Closing a card that was already open records no Back step.
-    expect(detailTrail.get()).toEqual([]);
+    expectDisabledCurrentRow(row, 'As a character');
+    expectClickHidesForm(row!, '今');
   });
 
-  it('keeps every other row linked to its own record from the same detail card', () => {
+  it('keeps every other row linked, arrowed and unmarked from the same detail card', () => {
     route.pathname = '/characters';
     route.search = { tab: 'Characters', id: 'Characters:今' };
     const card = openPopupFor('今');
     const row = rowByLabel(card, 'In the word');
-    const link = row?.querySelector<HTMLAnchorElement>('a.lesson-hint-word-target');
+    if (!row) throw new Error('Missing the "In the word" row');
+    expect(row.classList.contains('is-current')).toBe(false);
+    expect(row.querySelector('.lesson-hint-pill.is-current')).toBeNull();
+    expect(row.querySelector('.lesson-hint-word-arrow')).not.toBeNull();
+    const link = row.querySelector<HTMLAnchorElement>('a.lesson-hint-word-target');
     expect(link?.getAttribute('data-to')).toBe('/vocabulary');
     expect(link?.getAttribute('data-search')).toContain('jintian');
   });
 
-  it('closes the popup when the word row is the open Vocabulary card', () => {
+  it('disables the word row on the open Vocabulary card and hides the form on click', () => {
     route.pathname = '/vocabulary';
     route.search = { tab: 'word', word: 'jintian' };
     const card = openPopupFor('今');
     const row = rowByLabel(card, 'In the word');
-    expect(row?.querySelector('a.lesson-hint-word-target')).toBeNull();
-    fireEvent.click(row!.querySelector('button.lesson-hint-word-target')!);
-    expect(screen.queryByRole('dialog', { name: 'Quick card for 今' })).not.toBeInTheDocument();
+    expectDisabledCurrentRow(row, 'In the word');
+    // The row names the record it stands for: the word 今天, not the clicked character.
+    expectClickHidesForm(row!, '今天');
   });
 
-  it('closes the popup when the character row is the character Practice is writing', () => {
+  it('disables the character row for the character Practice is writing', () => {
     route.pathname = '/strokes';
     route.search = { mode: 'trace', character: '今' };
     const card = openPopupFor('今');
     const row = rowByLabel(card, 'As a character');
-    expect(row?.querySelector('a.lesson-hint-word-target')).toBeNull();
-    fireEvent.click(row!.querySelector('button.lesson-hint-word-target')!);
-    expect(screen.queryByRole('dialog', { name: 'Quick card for 今' })).not.toBeInTheDocument();
+    expectDisabledCurrentRow(row, 'As a character');
+    expectClickHidesForm(row!, '今');
   });
 
   it('keeps the link when a different record is open', () => {
@@ -105,9 +126,10 @@ describe('quick-card rows for the record already open', () => {
     route.search = { tab: 'Characters', id: 'Characters:天' };
     const card = openPopupFor('今');
     const row = rowByLabel(card, 'As a character');
-    const link = row?.querySelector<HTMLAnchorElement>('a.lesson-hint-word-target');
-    expect(link?.getAttribute('data-search')).toContain('Characters:今');
-    expect(row?.querySelector('button.lesson-hint-word-target')).toBeNull();
+    if (!row) throw new Error('Missing the "As a character" row');
+    expect(row.classList.contains('is-current')).toBe(false);
+    expect(row.querySelector('.lesson-hint-pill.is-current')).toBeNull();
+    expect(row.querySelector<HTMLAnchorElement>('a.lesson-hint-word-target')?.getAttribute('data-search')).toContain('Characters:今');
   });
 
   it('keeps the link while a family-qualified variant form is open', () => {
@@ -115,7 +137,9 @@ describe('quick-card rows for the record already open', () => {
     route.search = { tab: 'Radicals', id: 'Radicals:八', variant: '八' };
     const card = openPopupFor('八', '八');
     const row = rowByLabel(card, 'As a radical');
-    expect(row?.querySelector('a.lesson-hint-word-target')?.getAttribute('data-search')).toContain('Radicals:八');
-    expect(row?.querySelector('button.lesson-hint-word-target')).toBeNull();
+    if (!row) throw new Error('Missing the "As a radical" row');
+    expect(row.classList.contains('is-current')).toBe(false);
+    expect(row.querySelector<HTMLAnchorElement>('a.lesson-hint-word-target')?.getAttribute('data-search')).toContain('Radicals:八');
+    expect(row.querySelector('.lesson-hint-pill.is-current')).toBeNull();
   });
 });

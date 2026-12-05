@@ -4640,6 +4640,9 @@ html[data-display-size='comfortable'] .lesson-hints-toggle.is-toolbar strong { f
 .lesson-hint-pill { font-size: 11px; font-weight: 500; line-height: 16px; padding: 0 7px; border-radius: 999px; border: 1px solid var(--border); color: var(--muted-foreground); white-space: nowrap; }
 .lesson-hint-pill.is-traditional { color: var(--traditional); border-color: color-mix(in oklab, var(--traditional) 40%, transparent); }
 .lesson-hint-pill.is-radical { color: var(--hsk-id); border-color: color-mix(in oklab, var(--hsk-id) 40%, transparent); }
+/* "Current": the quick-card row for the record the detail window already shows, in the app's
+   character green (--primary) — the same pill shape the Traditional and Radical #N pills use. */
+.lesson-hint-pill.is-current { color: var(--primary); border-color: color-mix(in oklab, var(--primary) 40%, transparent); }
 .lesson-hint-pinyin { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0 2px; white-space: nowrap; }
 .lesson-hint-card .lesson-hint-head .lesson-hint-pinyin .pinyin { font-size: 17px; line-height: 1.3; }
 .lesson-hint-pinyin .example-listen { width: 30px; height: 30px; }
@@ -4654,10 +4657,18 @@ html[data-display-size='comfortable'] .lesson-hints-toggle.is-toolbar strong { f
    above that link and ignores pointer events, while the speaker beside the pinyin keeps its
    own — so hearing a record never navigates, and clicking anywhere else still opens it. */
 .lesson-hint-word-target { position: absolute; inset: 0; z-index: 0; border-radius: inherit; }
-/* A row whose record is the card already open renders that same full-area target as a button
-   which only hides the popup, so the UA button chrome (fill, border, padding, centred text)
-   is stripped and the card looks exactly like its linked siblings. */
-button.lesson-hint-word-target { appearance: none; background: none; border: 0; margin: 0; padding: 0; font: inherit; color: inherit; text-align: left; cursor: pointer; }
+/* The row for the record the detail window already shows (lesson-hints.tsx): it carries no
+   navigation target at all, so it is disabled — no hover feedback, no destination arrow and a
+   muted reading/translation, while the green "Current" pill in its label row stays at full
+   strength. The recorded identity colour and the reading's own speaker remain (hearing the card
+   you are on is not navigation), and the card keeps its exact box, so every row in the popup
+   still has the same height. */
+.lesson-hint-word.is-current { cursor: default; }
+/* The disabled row's only action is hiding the popup, so the UA button chrome (fill, border,
+   padding, centred text) is stripped and the card looks exactly like its linked siblings. */
+button.lesson-hint-word-target { appearance: none; background: none; border: 0; margin: 0; padding: 0; font: inherit; color: inherit; text-align: left; cursor: default; }
+.lesson-hint-word.is-current:is(:hover, :focus-visible) { border-color: transparent; }
+.lesson-hint-word.is-current :is(.lesson-hint-word-label > span:first-child, .lesson-hint-word-hanzi, .lesson-hint-word-meaning, .pinyin) { opacity: .55; }
 .lesson-hint-word > :not(.lesson-hint-word-target) { position: relative; z-index: 1; pointer-events: none; }
 .lesson-hint-word .example-listen { pointer-events: auto; }
 .lesson-hint-word:has(.lesson-hint-word-target:focus-visible) { border-color: var(--glyph-hint-ink); outline: none; }
