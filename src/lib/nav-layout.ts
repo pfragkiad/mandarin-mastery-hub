@@ -53,7 +53,8 @@ export function phoneTabFor(path: string): PhoneTab | null {
   // Pinyin sounds: the Sound chart, Tone pairs and Tone changes share the one tab.
   if (path === '/pinyin' || path === '/pinyin/tone-pairs' || path === '/pinyin/tone-changes') return 'pinyin';
   if (path === '/pinyin/tone-quiz' || path === '/pinyin/sound-alikes' || path === '/pinyin/type-what-you-hear') return 'games';
-  // The Hanzi finder has no tab of its own: it lives in the More drawer (and Search's Draw button).
-  if (path === '/preferences' || path === '/finder') return 'more';
+  // The Hanzi finder is a Glyphs section (it matches one drawn glyph), so it lights Glyphs.
+  if (path === '/finder') return 'glyphs';
+  if (path === '/preferences') return 'more';
   return null;
 }

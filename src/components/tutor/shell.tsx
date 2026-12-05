@@ -11,7 +11,11 @@ import { useSectionStats } from '@/lib/section-switch';
 // sem `tab` abre a aba Characters) e as abas Words/Phrases do Vocabulary.
 const characterSections = ['Characters', 'Components', 'Radicals', 'Strokes'] as const;
 const vocabularySections = [{ label: 'Words', tab: 'word' }, { label: 'Idioms', tab: 'idiom' }, { label: 'Phrases', tab: 'phrase' }] as const;
-import { Grid3x3, AudioWaveform, ArrowRightLeft, LayoutGrid, BookOpen, BookText, PenLine, Settings, Gamepad2, Library, ArrowUpRight, ChevronRight, X, Search, CircleHelp, ArrowRight, Sun, Moon, AudioLines, PanelLeftClose, PanelLeftOpen, MoreHorizontal } from 'lucide-react';
+// The Hanzi finder is a Glyphs section (owner's choice, 2026-12-05): it matches one drawn
+// glyph, so it sits under Glyphs in the side menu, the header dropdown and the phone tab
+// bar. It is not a catalogue tab, so it keeps its own route and never a `tab` value.
+const finderSection = { key: 'finder', label: 'Hanzi finder', to: '/finder' } as const;
+import { Grid3x3, AudioWaveform, ArrowRightLeft, LayoutGrid, BookOpen, BookText, Settings, Gamepad2, Library, ArrowUpRight, ChevronRight, X, Search, CircleHelp, ArrowRight, Sun, Moon, AudioLines, PanelLeftClose, PanelLeftOpen, MoreHorizontal } from 'lucide-react';
 import { sectionIcons } from '@/lib/section-icons';
 import { NAV_EXPANDED_KEY, NAV_PHONE_MAX, navModeFor, navSizeFor, phoneTabFor, readNavExpanded, type NavSize, type PhoneTab } from '@/lib/nav-layout';
 import { Button } from '@/components/ui/button';
@@ -29,7 +33,7 @@ import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigge
 // small uppercase heading; the icon strip draws it as a thin line.
 // `games` marks a game family: its sub-items are that family's games, and it is
 // the current item on any of those game pages.
-type NavItem = { key: string; to: '/' | '/characters' | '/vocabulary' | GameEntry['to'] | '/pinyin' | '/lessons' | '/finder'; name: string; icon: GameIcon; games?: GameEntry[] };
+type NavItem = { key: string; to: '/' | '/characters' | '/vocabulary' | GameEntry['to'] | '/pinyin' | '/lessons'; name: string; icon: GameIcon; games?: GameEntry[] };
 // Pinyin sounds pages, in menu order; each is its own route and the header dropdown switches them.
 const pinyinSoundPages = [
   { key: 'chart', label: 'Sound chart', to: '/pinyin', icon: Grid3x3 },
@@ -38,7 +42,7 @@ const pinyinSoundPages = [
 ] as const;
 const navSections: { label: string | null; items: NavItem[] }[] = [
   { label: null, items: [{ key: 'start', to: '/', name: 'Start', icon: LayoutGrid }] },
-  { label: 'Learn', items: [{ key: 'glyphs', to: '/characters', name: 'Glyphs', icon: Library }, { key: 'vocabulary', to: '/vocabulary', name: 'Vocabulary', icon: BookOpen }, { key: 'finder', to: '/finder', name: 'Hanzi finder', icon: PenLine }, { key: 'lessons', to: '/lessons', name: 'Lessons', icon: BookText }, { key: 'pinyin', to: '/pinyin', name: 'Pinyin sounds', icon: AudioLines }] },
+  { label: 'Learn', items: [{ key: 'glyphs', to: '/characters', name: 'Glyphs', icon: Library }, { key: 'vocabulary', to: '/vocabulary', name: 'Vocabulary', icon: BookOpen }, { key: 'lessons', to: '/lessons', name: 'Lessons', icon: BookText }, { key: 'pinyin', to: '/pinyin', name: 'Pinyin sounds', icon: AudioLines }] },
   { label: 'Games', items: [
     { key: 'hanzi-games', to: HANZI_GAMES[0]!.to, name: 'Hanzi games', icon: HanziIcon, games: HANZI_GAMES },
     { key: 'pinyin-games', to: PINYIN_GAMES[0]!.to, name: 'Pinyin games', icon: PinyinGamesIcon, games: PINYIN_GAMES },
@@ -83,7 +87,7 @@ export function TutorShell({ children }: { children: React.ReactNode }) {
   // The breadcrumb (and phone title) names the exact page; inside a game, the game.
   const currentGame = [...HANZI_GAMES, ...PINYIN_GAMES].find(g => g.to === path);
   const currentSoundPage = pinyinSoundPages.find(p => p.to === path);
-  const current = currentGame?.label ?? currentSoundPage?.label ?? [...navigation, settingsItem].find(n => n.to === path)?.name ?? (path === '/strokes' ? 'Practice' : path.startsWith('/lessons/') ? 'Lessons' : 'Start');
+  const current = currentGame?.label ?? currentSoundPage?.label ?? [...navigation, settingsItem].find(n => n.to === path)?.name ?? (path === '/finder' ? finderSection.label : path === '/strokes' ? 'Practice' : path.startsWith('/lessons/') ? 'Lessons' : 'Start');
   // Header section switcher (section-picker.tsx): on Glyphs, Vocabulary and the five
   // games the breadcrumb's last step is a dropdown of that page's sections, built
   // here from the URL so its label is right on the first paint; the page only adds
@@ -92,9 +96,17 @@ export function TutorShell({ children }: { children: React.ReactNode }) {
   const savedStatus = useRouterState({ select: s => new URLSearchParams(s.location.searchStr).get('status') });
   const published = useSectionStats(path === '/characters' ? 'glyphs' : path === '/vocabulary' ? 'vocabulary' : currentGame ? 'games' : currentSoundPage ? 'pinyin-sounds' : null);
   const allGames = [...HANZI_GAMES.map(g => ({ ...g, group: 'Hanzi games' })), ...PINYIN_GAMES.map(g => ({ ...g, group: 'Pinyin games' }))];
-  const pageKey = path === '/characters' ? 'glyphs' : path === '/vocabulary' ? 'vocabulary' : currentSoundPage ? 'pinyin' : currentGame ? (HANZI_GAMES.includes(currentGame) ? 'hanzi-games' : 'pinyin-games') : null;
+  const pageKey = path === '/characters' || path === '/finder' ? 'glyphs' : path === '/vocabulary' ? 'vocabulary' : currentSoundPage ? 'pinyin' : currentGame ? (HANZI_GAMES.includes(currentGame) ? 'hanzi-games' : 'pinyin-games') : null;
+  // Glyphs' sections in menu order: the four catalogue tabs plus the Hanzi finder, which
+  // keeps its own route (never a `tab` value), so the header dropdown and the side menu's
+  // sub-items always list the same five destinations.
+  const glyphsSectionOptions: SectionOption[] = [
+    ...characterSections.map(k => ({ key: k, label: k, icon: sectionIcons[k], to: '/characters', search: { ...(k === 'Characters' ? {} : { tab: k }), ...(savedStatus === 'saved' ? { status: 'saved' } : {}) } })),
+    { key: finderSection.key, label: finderSection.label, icon: sectionIcons[finderSection.label], to: finderSection.to },
+  ];
   const picker: { parent: string; phoneParent: string; options: SectionOption[]; active: string } | null =
-    path === '/characters' ? { parent: 'Glyphs', phoneParent: 'Glyphs', active: published.active ?? (characterSections.find(k => k === charactersTab) ?? 'Characters'), options: characterSections.map(k => ({ key: k, label: k, icon: sectionIcons[k], to: '/characters', search: { ...(k === 'Characters' ? {} : { tab: k }), ...(savedStatus === 'saved' ? { status: 'saved' } : {}) } })) }
+    path === '/characters' ? { parent: 'Glyphs', phoneParent: 'Glyphs', active: published.active ?? (characterSections.find(k => k === charactersTab) ?? 'Characters'), options: glyphsSectionOptions }
+    : path === '/finder' ? { parent: 'Glyphs', phoneParent: 'Glyphs', active: finderSection.key, options: glyphsSectionOptions }
     : path === '/vocabulary' ? { parent: 'Vocabulary', phoneParent: 'Vocabulary', active: published.active ?? vocabularyTab, options: vocabularySections.map(v => ({ key: v.tab, label: v.label, icon: sectionIcons[v.label], to: '/vocabulary', search: { tab: v.tab } })) }
     : currentSoundPage ? { parent: 'Pinyin sounds', phoneParent: 'Pinyin', active: currentSoundPage.key, options: pinyinSoundPages.map(p => ({ key: p.key, label: p.label, icon: p.icon, to: p.to })) }
     : currentGame ? { parent: allGames.find(g => g.key === currentGame.key)!.group, phoneParent: 'Games', active: currentGame.key, options: allGames.map(g => ({ key: g.key, label: g.label, icon: g.icon, to: g.to, group: g.group })) }
@@ -160,13 +172,13 @@ export function TutorShell({ children }: { children: React.ReactNode }) {
       <nav aria-label="Main navigation">{navSections.map(section => <div key={section.label ?? 'start'} className="nav-section" role="group" aria-label={section.label ?? undefined}>
         {section.label && <span className="nav-section-label">{section.label}</span>}
         {section.items.map(n => {
-        const subs: NavSub[] | null = n.to === '/characters' ? characterSections.map(k => ({ key: k, label: k, to: n.to, search: k === 'Characters' ? {} : { tab: k }, active: k === (charactersTab ?? 'Characters'), icon: sectionIcons[k], cls: 'nav-sub-tab' }))
+        const subs: NavSub[] | null = n.to === '/characters' ? [...characterSections.map(k => ({ key: k, label: k, to: n.to, search: k === 'Characters' ? {} : { tab: k }, active: path !== '/finder' && k === (charactersTab ?? 'Characters'), icon: sectionIcons[k], cls: 'nav-sub-tab' })), { key: finderSection.key, label: finderSection.label, to: finderSection.to, active: path === '/finder', icon: sectionIcons[finderSection.label], cls: 'nav-sub-tab' }]
           : n.to === '/vocabulary' ? vocabularySections.map(s => ({ key: s.label, label: s.label, to: n.to, search: s.tab === 'word' ? {} : { tab: s.tab }, active: s.tab === (vocabularyTab ?? 'word'), icon: sectionIcons[s.label], cls: 'nav-sub-tab' }))
           : n.key === 'pinyin' ? pinyinSoundPages.map(p => ({ key: p.key, label: p.label, to: p.to, active: currentSoundPage?.key === p.key, icon: p.icon, cls: 'nav-sub-tab' }))
           : n.games ? n.games.map(g => ({ key: g.key, label: g.label, to: g.to, active: currentGame?.key === g.key, icon: g.icon, cls: 'nav-sub-game' }))
           : null;
         // A game family owns its own game pages; Pinyin sounds owns its three pages; Lessons owns every lesson page.
-        const selected = n.games ? Boolean(currentGame && n.games.includes(currentGame)) : n.key === 'pinyin' ? Boolean(currentSoundPage) : n.to === '/lessons' ? path === '/lessons' || path.startsWith('/lessons/') : path === n.to;
+        const selected = n.games ? Boolean(currentGame && n.games.includes(currentGame)) : n.key === 'pinyin' ? Boolean(currentSoundPage) : n.to === '/lessons' ? path === '/lessons' || path.startsWith('/lessons/') : path === n.to || (n.to === '/characters' && path === '/finder');
         return <NavGroup key={n.key} id={n.key} name={n.name} to={n.to} icon={n.icon} selected={selected} subs={subs} rail={navMode === 'rail'} onNavigate={() => setMobileOpen(false)} open={flyout === n.key} onOpenChange={open => setFlyout(current => open ? n.key : current === n.key ? null : current)}/>;
         })}</div>)}</nav>
       <div className="sidebar-bottom"><Button variant="ghost" onClick={() => setHelp(true)} className="help-link" title="About this workspace"><CircleHelp /><span>A little guidance</span><ArrowUpRight size={14}/></Button><div className="sidebar-bottom-row"><NavGroup id="settings" name={settingsItem.name} to={settingsItem.to} icon={settingsItem.icon} selected={path === settingsItem.to} subs={null} rail={navMode === 'rail'} onNavigate={() => setMobileOpen(false)} open={false} onOpenChange={() => setFlyout(null)}/>{navSize === 'wide' && (expanded

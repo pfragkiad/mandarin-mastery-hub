@@ -37,6 +37,9 @@ describe('phone tab bar', () => {
     expect(phoneTabFor('/pinyin/sound-alikes')).toBe('games');
     expect(phoneTabFor('/pinyin/type-what-you-hear')).toBe('games');
   });
+  it('the Hanzi finder is a Glyphs section, so it lights the Glyphs tab', () => {
+    expect(phoneTabFor('/finder')).toBe('glyphs');
+  });
   it('Start has its own tab, Preferences sits under More, Practice claims no tab', () => {
     expect(phoneTabFor('/')).toBe('start');
     expect(phoneTabFor('/preferences')).toBe('more');

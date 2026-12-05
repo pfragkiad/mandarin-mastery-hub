@@ -1,3 +1,8 @@
+# Hanzi finder as a Glyphs section
+- [x] Move "Hanzi finder" out of the Learn block into Glyphs: side-menu sub-item, header section dropdown option and phone Glyphs tab.
+- [x] Keep its own route and URL search (?scope, ?similar, ?subStrokes); never a `tab` value.
+- [x] Verify the menu, icon-strip flyout, phone drawer, tab bar and header dropdown on both Glyphs and the finder, and run the nav tests.
+
 # BabelStone pill naming and variant-record translations
 - [x] Name the BabelStone grid card's identity pill like the HSK pill does: "BabelStone/#<id>".
 - [x] Resolve every vocabulary record whose only recorded meaning is a "variant of …" note to the gloss recorded for the referenced form in the supplied CC-CEDICT export; keep the raw note as ⓘ source detail and fail closed when the reference is missing or ambiguous.
