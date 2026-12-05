@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { comparableCounts, decodeFinderIndex, findMatches, FINDER_MIN_SCORE, referenceDrawing, type FinderIndexFile, type FinderStroke } from './hanzi-finder';
+import { comparableCounts, decodeFinderIndex, findMatches, FINDER_CAP_OPTIONS, FINDER_MIN_SCORE, referenceDrawing, type FinderIndexFile, type FinderStroke } from './hanzi-finder';
 import { finderCoversGlyph, finderDestination, finderRecord } from './hanzi-finder-records';
 import finderMissing from '@/data/finder-missing.json';
 
@@ -42,6 +42,11 @@ describe('Hanzi finder matching', () => {
     const results = findMatches(drawingOf('林'), index);
     expect(results.every(r => r.score >= FINDER_MIN_SCORE && r.score <= 100)).toBe(true);
     expect(results.map(r => r.score)).toEqual([...results.map(r => r.score)].sort((a, b) => b - a));
+  });
+
+  it('offers 30% and starts the page at 40%', () => {
+    expect(FINDER_CAP_OPTIONS).toEqual([30, 40, 50, 60]);
+    expect(FINDER_MIN_SCORE).toBe(40);
   });
 
   it('only compares glyphs with a nearby stroke count', () => {

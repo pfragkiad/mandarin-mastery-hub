@@ -31,7 +31,7 @@ import { loadStrokeGeometry, type StrokeGeometry } from '@/lib/character-enrichm
  * State: the drawn strokes (kept in a module variable too, so opening a result
  * and coming Back shows the same drawing), the lazily loaded comparison index,
  * the remembered "Live results" switch, the remembered similarity cutoff
- * (40/50/60%, default 50) and the last searched drawing.
+ * (30/40/50/60%, default 40) and the last searched drawing.
  *
  * Tricky parts:
  * - Live on (default): every finished stroke re-runs the search after a paint,
@@ -279,7 +279,7 @@ export function HanziFinderPage({ scope, similar, onScope, onLeaveSimilar, onSim
   const [searched, setSearched] = useState<FinderStroke[]>(initial);
   useEffect(() => { try { const saved = localStorage.getItem(LIVE_KEY); if (saved !== null) setLiveState(saved === '1'); } catch { /* storage unavailable */ } }, []);
   const setLive = (value: boolean) => { setLiveState(value); try { localStorage.setItem(LIVE_KEY, value ? '1' : '0'); } catch { /* ignore */ } if (value) setSearched(strokes); };
-  // Similarity cutoff (40/50/60%), remembered like Live results; only listed matches change, never the scores.
+  // Similarity cutoff (30/40/50/60%), remembered like Live results; only listed matches change, never the scores.
   const [cap, setCapState] = useState<number>(FINDER_MIN_SCORE);
   useEffect(() => { try { const saved = Number(localStorage.getItem(CAP_KEY)); if ((FINDER_CAP_OPTIONS as readonly number[]).includes(saved)) setCapState(saved); } catch { /* storage unavailable */ } }, []);
   const setCap = (value: number) => { setCapState(value); try { localStorage.setItem(CAP_KEY, String(value)); } catch { /* ignore */ } };
