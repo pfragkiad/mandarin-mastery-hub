@@ -669,8 +669,8 @@ html[data-display-size='comfortable'] .example-card-meta > .detail-arrow-link sv
 .idiom-examples-section .glyph-usage-example > .sentence { border-top: 0; padding-top: 0; margin-top: 0; }
 .glyph-usage-reference .glyph-usage-meaning { min-width: 0; overflow-wrap: anywhere; }
 .glyph-usage-reference > a { font-size: 18px; color: var(--primary); }
-.example-pinyin-row, .sentence-pinyin:has(.example-listen) { display: flex; align-items: center; gap: 6px; }
-.example-listen { width: 26px; height: 26px; flex: none; }
+.example-pinyin-row, .sentence-pinyin:has(.example-listen) { display: flex; align-items: center; gap: 10px; }
+.example-listen { width: 32px; height: 32px; flex: none; }
 .example-listen svg { width: 14px; height: 14px; }
 .example-audio-error { font-size: 11px; color: var(--foreground); }
 .glyph-usage-reference .pinyin { font-size: 13px; }
@@ -784,7 +784,7 @@ html[data-display-size='comfortable'] .find-examples-link .find-examples-icon { 
 .catalog-source-icon { position: absolute; top: 9px; right: 9px; color: var(--primary); }
 .catalog-detail { border-left: 1px solid var(--border); padding: 0 0 24px 30px; min-width: 0; position: sticky; top: 24px; }
 .catalog-detail-title { margin: 18px 0 24px; }
-.catalog-detail-pinyin-row { display: flex; align-items: center; gap: 9px; width: 100%; min-width: 0; }
+.catalog-detail-pinyin-row { display: flex; align-items: center; gap: 10px; width: 100%; min-width: 0; }
 .catalog-detail-pinyin-row > button { flex-shrink: 0; }
 .catalog-detail-head { container-type: inline-size; display: flex; flex-direction: column; align-items: flex-start; gap: 2px; flex: 1; min-width: 0; }
 .catalog-detail-head strong, .catalog-detail-title .overview-record-link > strong { font-size: min(64px, calc((100cqi - 32px) / var(--detail-chars, 1))); line-height: 1.3; font-weight: 400; }
@@ -1193,9 +1193,9 @@ html .global-search.global-search-expanded { --detail-sheet-default-width: 1040p
 /* Card tiles: the speaker sits beside the pinyin inside the clickable tile. The tile is a
    <button>, whose UA default centres text, so a wrapping reading (long stroke names like
    "héng piě wān gōu") must be pinned left explicitly. */
-.word-character .pinyin { display: flex; align-items: center; gap: 5px; min-width: 0; text-align: left; }
+.word-character .pinyin { display: flex; align-items: center; gap: 8px; min-width: 0; text-align: left; }
 .word-character .pinyin-text { min-width: 0; }
-.tile-speaker { display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; flex: none; border-radius: var(--control-radius); color: var(--foreground); cursor: pointer; }
+.tile-speaker { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; margin-block: -4px; flex: none; border-radius: var(--control-radius); color: var(--foreground); cursor: pointer; }
 .tile-speaker svg { width: 11px; height: 11px; }
 .tile-speaker:not([aria-disabled='true']):hover { color: var(--primary); background: color-mix(in oklab, var(--primary) 10%, transparent); }
 .tile-speaker[aria-disabled='true'] { color: var(--muted-foreground); cursor: default; }
@@ -1249,7 +1249,7 @@ html[data-display-size='comfortable'] .kangxi-identity-rows { margin-top: 8px; }
 .kangxi-identity-item small { font-size: 10px; color: var(--muted-foreground); }
 .kangxi-identity-meaning { font-size: 13px; color: var(--foreground); }
 .kangxi-identity-badge { font-size: 8px; }
-.decomposition-facts { flex: 1; min-width: 0; font-size: 0.78rem; color: var(--muted-foreground); line-height: 1.4; display: flex; flex-direction: column; gap: 2px; align-items: flex-start; }.decomposition-facts-row { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }.decomposition-facts .pinyin { font-size: inherit; color: var(--terracotta); }.decomposition-facts .decomposition-meaning { color: var(--foreground); }.decomposition-pronunciation { display: inline-flex; align-items: center; gap: 6px; vertical-align: baseline; white-space: nowrap; }.decomposition-pronunciation .decomposition-listen { transform: translateY(-1px); }.decomposition-listen { width: 21px; height: 21px; min-width: 21px; margin-left: -2px; color: var(--foreground); }.decomposition-listen svg { width: 13px; height: 13px; }.decomposition-listen:not(:disabled):hover { color: var(--primary); }
+.decomposition-facts { flex: 1; min-width: 0; font-size: 0.78rem; color: var(--muted-foreground); line-height: 1.4; display: flex; flex-direction: column; gap: 2px; align-items: flex-start; }.decomposition-facts-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }.decomposition-facts .pinyin { font-size: inherit; color: var(--terracotta); }.decomposition-facts .decomposition-meaning { color: var(--foreground); }.decomposition-pronunciation { display: inline-flex; align-items: center; gap: 8px; vertical-align: baseline; white-space: nowrap; }.decomposition-pronunciation .decomposition-listen { transform: translateY(-1px); }.decomposition-listen { width: 30px; height: 30px; min-width: 30px; margin-left: 0; color: var(--foreground); }.decomposition-listen svg { width: 13px; height: 13px; }.decomposition-listen:not(:disabled):hover { color: var(--primary); }
 /* Slash-separated Hanzi names for strokes the source records with two alternatives (心's 斜钩 / 卧钩). */
 .decomposition-ambiguous-glyphs { display: inline-flex; align-items: center; gap: 4px; }
 .decomposition-ambiguous-alt { display: inline-flex; align-items: center; gap: 4px; }
@@ -1804,7 +1804,7 @@ html[data-display-size='comfortable'] .association-note-details .spelling-exampl
 .spelling-examples > p { color: var(--muted-foreground); }
 /* One speaker per recorded reading: "liào 🔊 / liǎo 🔊". */
 .multi-reading { display: inline-flex; flex-wrap: wrap; align-items: center; column-gap: 6px; row-gap: 2px; min-width: 0; }
-.multi-reading-part { display: inline-flex; align-items: center; gap: 2px; min-width: 0; }
+.multi-reading-part { display: inline-flex; align-items: center; gap: 6px; min-width: 0; }
 .multi-reading-separator { opacity: .7; }
 .historical-radical-detail .catalog-detail-glyph-row > strong { color: var(--traditional); }
 .radical-form-choice.is-traditional:hover,
@@ -2797,7 +2797,7 @@ html[data-display-size='comfortable'] .filter-bar .reuse-filter { flex-shrink: 1
 .library-list-view .word-actions { gap: 6px; }
 .library-list-view .word-actions button, .library-list-view .word-actions a { width: 40px; height: 40px; }
 .library-list-view .word-actions svg { width: 19px; height: 19px; }
-.library-list-view .tile-speaker { width: 30px; height: 30px; }
+.library-list-view .tile-speaker { width: 34px; height: 34px; margin-block: 0; }
 .library-list-view .tile-speaker svg { width: 17px; height: 17px; }
 .library-list-view .catalog-card .catalog-source-icon { width: 17px; height: 17px; }
 @media (max-width: 850px) {
@@ -2845,14 +2845,14 @@ html[data-display-size='comfortable'] .filter-bar .reuse-filter { flex-shrink: 1
   --reference-pinyin-size: 13px;
   --reference-translation-size: 13px;
   --reference-line-height: 1.6;
-  --reference-audio-size: 26px;
+  --reference-audio-size: 32px;
   --reference-audio-icon-size: 14px;
   --reference-sentence-hanzi-size: 24px;
 }
 html[data-display-size='comfortable'] {
   --reference-pinyin-size: 16px;
   --reference-translation-size: 16px;
-  --reference-audio-size: 32px;
+  --reference-audio-size: 36px;
   --reference-audio-icon-size: 18px;
   --reference-sentence-hanzi-size: 32px;
 }
@@ -3496,21 +3496,21 @@ html[data-display-size='comfortable'] .hint-rows { font-size: 13px; }
 /* Sound chart link beside a glyph speaker (SoundChartLink): the link colour sets it apart from the
    neutral speaker; it is cyan (--sound-link) so it never reads as a Simplified or Traditional colour. Margins are tuned so the speaker icon sits exactly midway between the last pinyin
    letter and this icon (equal visible gaps, measured on the icons, not their hit areas). */
-.sound-chart-link { position: relative; display: inline-flex; align-items: center; justify-content: center; flex: none; width: 28px; height: 28px; margin-left: -7.5px; border-radius: var(--control-radius); color: var(--sound-link); text-decoration: none; cursor: pointer; }
+.sound-chart-link { position: relative; display: inline-flex; align-items: center; justify-content: center; flex: none; width: 34px; height: 34px; margin-left: 0; border-radius: var(--control-radius); color: var(--sound-link); text-decoration: none; cursor: pointer; }
 .sound-chart-link svg { width: 16px; height: 16px; }
 /* Tiny corner arrow marking that the link leaves the grid for the Sound chart (unlike the
    in-place speaker beside it); it sits on the link's top-right corner at every size. */
 .sound-chart-link svg.sound-chart-link-arrow { position: absolute; top: 1px; right: 1px; width: 8px; height: 8px; stroke-width: 3.25; }
 .sound-chart-link:hover { background: color-mix(in oklab, var(--sound-link) 12%, transparent); }
 .sound-chart-link:focus-visible { outline: 2px solid var(--sound-link); outline-offset: 1px; }
-.sound-chart-link.is-tile { width: 18px; height: 18px; margin-left: -4.5px; border-radius: var(--control-radius); }
+.sound-chart-link.is-tile { width: 28px; height: 28px; margin-left: 0; margin-block: -4px; border-radius: var(--control-radius); }
 .sound-chart-link.is-tile svg { width: 11px; height: 11px; }
 .sound-chart-link.is-tile svg.sound-chart-link-arrow { top: 0; right: 0; width: 6px; height: 6px; }
 /* Card-face external examples icon (Characters/Words), sized like the Sound chart link beside it
    but neutral-coloured, turning accent on hover with a tinted badge. */
 html:not(.dark) { --examples-link: oklch(.48 .18 278); }
 /* Margin matches the Sound chart link's so the speaker → chart → arrow gaps read evenly. */
-.examples-link.is-tile { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 18px; height: 18px; margin-left: -4.5px; border-radius: var(--control-radius); color: var(--examples-link); cursor: pointer; transition: color .15s ease, background .15s ease; }
+.examples-link.is-tile { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 28px; height: 28px; margin-left: 0; margin-block: -4px; border-radius: var(--control-radius); color: var(--examples-link); cursor: pointer; transition: color .15s ease, background .15s ease; }
 .examples-link.is-tile svg { width: 12px; height: 12px; }
 .examples-link.is-tile:hover, .examples-link.is-tile:focus-visible { background: color-mix(in oklch, var(--examples-link) 16%, transparent); outline: none; }
 /* Grid Web and detail Web search actions share the external-link token.
@@ -3521,7 +3521,7 @@ html:not(.dark) { --examples-link: oklch(.48 .18 278); }
 :is(.word-detail-actions, .word-card-bottom) .detail-internet-action:hover, :is(.word-detail-actions, .word-card-bottom) .detail-internet-action:focus-visible { color: var(--examples-link); background: color-mix(in oklch, var(--examples-link) 14%, transparent); border-color: color-mix(in oklch, var(--examples-link) 70%, transparent); }
 .library-list-view .examples-link.is-tile { width: 30px; height: 30px; margin-left: -8px; }
 .library-list-view .examples-link.is-tile svg { width: 18px; height: 18px; }
-.library-list-view .sound-chart-link.is-tile { width: 30px; height: 30px; margin-left: -8px; }
+.library-list-view .sound-chart-link.is-tile { width: 34px; height: 34px; margin-left: 0; margin-block: 0; }
 .library-list-view .sound-chart-link.is-tile svg { width: 17px; height: 17px; }
 .library-list-view .sound-chart-link.is-tile svg.sound-chart-link-arrow { top: 1px; right: 1px; width: 9px; height: 9px; }
 
@@ -3530,9 +3530,9 @@ html:not(.dark) { --examples-link: oklch(.48 .18 278); }
 .daily-hero-pinyin .sound-chart-link { width: 40px; height: 40px; border-radius: var(--control-radius); }
 .daily-hero-pinyin .sound-chart-link svg { width: 24px; height: 24px; }
 .daily-hero-pinyin .sound-chart-link svg.sound-chart-link-arrow { top: 2px; right: 2px; width: 11px; height: 11px; }
-.discovery-record-pinyin .sound-chart-link { margin-left: -6px; }
-.daily-hero-pinyin .sound-chart-link { margin-left: -8px; }
-html[data-display-size='comfortable'] .discovery-record-pinyin .sound-chart-link { width: 40px; height: 40px; margin-left: -12px; }
+.discovery-record-pinyin .sound-chart-link { margin-left: 0; }
+.daily-hero-pinyin .sound-chart-link { margin-left: 0; }
+html[data-display-size='comfortable'] .discovery-record-pinyin .sound-chart-link { width: 40px; height: 40px; margin-left: 0; }
 html[data-display-size='comfortable'] .discovery-record-pinyin .sound-chart-link svg { width: 16px; height: 16px; }
 
 /* Preferences → Character style: the 永 picker at a comfortable tap size, with the
@@ -4532,7 +4532,7 @@ a.lesson-word-link { text-decoration: none; }
 .lesson-headword-glyph { width: 128px; height: 128px; display: grid; place-items: center; border: 1px solid var(--border); border-radius: var(--form-radius); font-family: var(--font-hanzi); font-size: 84px; line-height: 1; color: var(--foreground); }
 .lesson-headword-glyph.is-linked { color: var(--primary); }
 .lesson-headword-glyph.is-linked:hover, .lesson-headword-glyph.is-linked:focus-visible { border-color: var(--primary); outline: none; }
-.lesson-headword-reading { display: inline-flex; align-items: center; gap: 2px; }
+.lesson-headword-reading { display: inline-flex; align-items: center; gap: 8px; }
 .lesson-headword-reading .pinyin { font-size: 18px; }
 .lesson-hero-copy h1 { font-family: var(--font-display); font-weight: 400; font-size: 34px; line-height: 1.3; margin: 10px 0 6px; }
 .lesson-subtitle { font-size: 16px; color: var(--foreground); }
@@ -4714,7 +4714,7 @@ html[data-display-size='comfortable'] .lesson-hint-word > .lesson-hint-word-arro
 .lesson-term.is-lg .lesson-hanzi { font-size: 32px; }
 .lesson-term-reading { display: inline-flex; align-items: center; white-space: nowrap; }
 .lesson-term-reading .pinyin { font-size: 14px; }
-.lesson-term-reading .example-listen { width: 28px; height: 28px; }
+.lesson-term-reading .example-listen { width: 32px; height: 32px; }
 .lesson-term-meaning { flex-basis: 100%; font-size: 14px; line-height: 1.5; }
 .lesson-priority { min-width: 24px; height: 24px; display: grid; place-items: center; border-radius: 999px; font-size: 12px; font-weight: 600; border: 1px solid var(--border); color: var(--muted-foreground); }
 .lesson-priority.is-a { color: var(--primary); border-color: color-mix(in oklab, var(--primary) 45%, transparent); }
