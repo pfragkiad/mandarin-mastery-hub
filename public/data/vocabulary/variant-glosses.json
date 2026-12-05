@@ -1,0 +1,1363 @@
+{
+  "schemaVersion": 1,
+  "source": "CC-CEDICT (MDBG) importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+  "rows": [
+    {
+      "id": "17a4b03a-7d91-5435-9800-f22e0a845dd9",
+      "hsk_index": 5501,
+      "headword": "包扎",
+      "recordedMeanings": [
+        "variant of 包紮|包扎[bao1 za1]"
+      ],
+      "variants": [
+        {
+          "headword": "包紮",
+          "simplified": "包扎",
+          "pinyin": "bao1 za1",
+          "glosses": [
+            "to wrap up",
+            "to pack",
+            "to bind up (a wound)"
+          ],
+          "sourceEntry": "包紮 包扎 [bao1 za1] /to wrap up/to pack/to bind up (a wound)/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "包扎 包扎 [bao1 za1] /variant of 包紮|包扎[bao1 za1]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "1486d031-6daf-5e39-91c4-8624d5448838",
+      "hsk_index": 5545,
+      "headword": "备",
+      "recordedMeanings": [
+        "variant of 備|备[bei4]"
+      ],
+      "variants": [
+        {
+          "headword": "備",
+          "simplified": "备",
+          "pinyin": "bei4",
+          "glosses": [
+            "(bound form) to prepare; to equip",
+            "(literary) fully; completely"
+          ],
+          "sourceEntry": "備 备 [bei4] /(bound form) to prepare; to equip/(literary) fully; completely/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "俻 备 [bei4] /variant of 備|备[bei4]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "d5ba49ec-6fa6-5f62-be4e-13f24b0a4668",
+      "hsk_index": 5570,
+      "headword": "绷",
+      "recordedMeanings": [
+        "variant of 繃|绷[beng1]",
+        "variant of 繃|绷[beng3]"
+      ],
+      "variants": [
+        {
+          "headword": "繃",
+          "simplified": "绷",
+          "pinyin": "beng1",
+          "glosses": [
+            "to draw tight; to stretch taut",
+            "to tack (with thread or pin)",
+            "(bound form) embroidery hoop",
+            "(bound form) woven bed mat"
+          ],
+          "sourceEntry": "繃 绷 [beng1] /to draw tight; to stretch taut/to tack (with thread or pin)/(bound form) embroidery hoop/(bound form) woven bed mat/"
+        },
+        {
+          "headword": "繃",
+          "simplified": "绷",
+          "pinyin": "beng3",
+          "glosses": [
+            "to have a taut face"
+          ],
+          "sourceEntry": "繃 绷 [beng3] /to have a taut face/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "綳 绷 [beng1] /variant of 繃|绷[beng1]/variant of 繃|绷[beng3]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "529b4198-9c3c-5a83-a7b1-a65fdedd3fd8",
+      "hsk_index": 5872,
+      "headword": "沉淀",
+      "recordedMeanings": [
+        "variant of 沉澱|沉淀[chen2 dian4]"
+      ],
+      "variants": [
+        {
+          "headword": "沉澱",
+          "simplified": "沉淀",
+          "pinyin": "chen2 dian4",
+          "glosses": [
+            "(chemistry) to settle; to precipitate",
+            "(chemistry) sediment; precipitate",
+            "(fig.) (of emotions, thoughts, experience etc) to settle and be absorbed over time; to take shape gradually (through reflection or maturation)"
+          ],
+          "sourceEntry": "沉澱 沉淀 [chen2 dian4] /(chemistry) to settle; to precipitate/(chemistry) sediment; precipitate/(fig.) (of emotions, thoughts, experience etc) to settle and be absorbed over time; to take shape gradually (through reflection or maturation)/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "沈澱 沉淀 [chen2 dian4] /variant of 沉澱|沉淀[chen2 dian4]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "fb093d46-5f45-5a08-bcfa-8b831236e8de",
+      "hsk_index": 6035,
+      "headword": "创",
+      "recordedMeanings": [
+        "variant of 創|创[chuang4]"
+      ],
+      "variants": [
+        {
+          "headword": "創",
+          "simplified": "创",
+          "pinyin": "chuang4",
+          "glosses": [
+            "to initiate; to create; to achieve (sth for the first time)"
+          ],
+          "sourceEntry": "創 创 [chuang4] /to initiate; to create; to achieve (sth for the first time)/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "剏 创 [chuang4] /variant of 創|创[chuang4]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "b1076c85-8d59-59de-b23e-96ad11e244a9",
+      "hsk_index": 6046,
+      "headword": "纯朴",
+      "recordedMeanings": [
+        "variant of 淳樸|淳朴[chun2 pu3]"
+      ],
+      "variants": [
+        {
+          "headword": "淳樸",
+          "simplified": "淳朴",
+          "pinyin": "chun2 pu3",
+          "glosses": [
+            "simple and honest",
+            "unsophisticated",
+            "guileless"
+          ],
+          "sourceEntry": "淳樸 淳朴 [chun2 pu3] /simple and honest/unsophisticated/guileless/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "純樸 纯朴 [chun2 pu3] /variant of 淳樸|淳朴[chun2 pu3]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "2ad29c35-5942-5af7-8cbb-6acf5ce13f62",
+      "hsk_index": 6054,
+      "headword": "辞典",
+      "recordedMeanings": [
+        "variant of 詞典|词典[ci2 dian3]"
+      ],
+      "variants": [
+        {
+          "headword": "詞典",
+          "simplified": "词典",
+          "pinyin": "ci2 dian3",
+          "glosses": [
+            "dictionary",
+            "CL:本[ben3],部[bu4]"
+          ],
+          "sourceEntry": "詞典 词典 [ci2 dian3] /dictionary/CL:本[ben3],部[bu4]/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "辭典 辞典 [ci2 dian3] /variant of 詞典|词典[ci2 dian3]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "7db58c46-b0ae-5eaa-9a9e-6ea58f99302b",
+      "hsk_index": 6191,
+      "headword": "荡漾",
+      "recordedMeanings": [
+        "variant of 蕩漾|荡漾[dang4 yang4]"
+      ],
+      "variants": [
+        {
+          "headword": "蕩漾",
+          "simplified": "荡漾",
+          "pinyin": "dang4 yang4",
+          "glosses": [
+            "to ripple",
+            "to undulate"
+          ],
+          "sourceEntry": "蕩漾 荡漾 [dang4 yang4] /to ripple/to undulate/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "盪漾 荡漾 [dang4 yang4] /variant of 蕩漾|荡漾[dang4 yang4]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "6fb1d1e3-dae9-5088-a7ea-dfb0606b5188",
+      "hsk_index": 6222,
+      "headword": "得意扬扬",
+      "recordedMeanings": [
+        "variant of 得意洋洋[de2 yi4 yang2 yang2]"
+      ],
+      "variants": [
+        {
+          "headword": "得意洋洋",
+          "simplified": "得意洋洋",
+          "pinyin": "de2 yi4 yang2 yang2",
+          "glosses": [
+            "joyfully satisfied",
+            "to be immensely proud of oneself",
+            "proudly",
+            "an air of complacency"
+          ],
+          "sourceEntry": "得意洋洋 得意洋洋 [de2 yi4 yang2 yang2] /joyfully satisfied/to be immensely proud of oneself/proudly/an air of complacency/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "得意揚揚 得意扬扬 [de2 yi4 yang2 yang2] /variant of 得意洋洋[de2 yi4 yang2 yang2]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "0692c257-07e6-5eef-b04a-e072de8601c5",
+      "hsk_index": 6294,
+      "headword": "雕",
+      "recordedMeanings": [
+        "variant of 雕[diao1], to engrave"
+      ],
+      "variants": [
+        {
+          "headword": "雕",
+          "simplified": "雕",
+          "pinyin": "diao1",
+          "glosses": [
+            "to carve",
+            "to engrave",
+            "shrewd",
+            "bird of prey"
+          ],
+          "sourceEntry": "雕 雕 [diao1] /to carve/to engrave/shrewd/bird of prey/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "彫 雕 [diao1] /variant of 雕[diao1], to engrave/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "09be5816-5aeb-56e0-8ff3-f747a980bcf3",
+      "hsk_index": 6306,
+      "headword": "叠",
+      "recordedMeanings": [
+        "variant of 疊|叠[die2]"
+      ],
+      "variants": [
+        {
+          "headword": "疊",
+          "simplified": "叠",
+          "pinyin": "die2",
+          "glosses": [
+            "to pile up",
+            "(bound form) repeated",
+            "to fold",
+            "classifier: stack, pile (of thin objects)",
+            "classifier for repeated sections in a musical composition"
+          ],
+          "sourceEntry": "疊 叠 [die2] /to pile up/(bound form) repeated/to fold/classifier: stack, pile (of thin objects)/classifier for repeated sections in a musical composition/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "曡 叠 [die2] /variant of 疊|叠[die2]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "5f1c580c-04ec-56af-acd2-48b58dc19824",
+      "hsk_index": 6338,
+      "headword": "动荡",
+      "recordedMeanings": [
+        "variant of 動蕩|动荡[dong4 dang4]"
+      ],
+      "variants": [
+        {
+          "headword": "動蕩",
+          "simplified": "动荡",
+          "pinyin": "dong4 dang4",
+          "glosses": [
+            "unrest (social or political)",
+            "turmoil",
+            "upheaval",
+            "commotion"
+          ],
+          "sourceEntry": "動蕩 动荡 [dong4 dang4] /unrest (social or political)/turmoil/upheaval/commotion/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "動盪 动荡 [dong4 dang4] /variant of 動蕩|动荡[dong4 dang4]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "15e15bb7-4d5c-52de-85df-e7cd199e44e2",
+      "hsk_index": 6412,
+      "headword": "鹅",
+      "recordedMeanings": [
+        "variant of 鵝|鹅[e2]"
+      ],
+      "variants": [
+        {
+          "headword": "鵝",
+          "simplified": "鹅",
+          "pinyin": "e2",
+          "glosses": [
+            "goose",
+            "CL:隻|只[zhi1]"
+          ],
+          "sourceEntry": "鵝 鹅 [e2] /goose/CL:隻|只[zhi1]/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "䳘 鹅 [e2] /variant of 鵝|鹅[e2]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "9065272a-935e-5d57-a8b2-24d10372d966",
+      "hsk_index": 6460,
+      "headword": "帆",
+      "recordedMeanings": [
+        "variant of 帆[fan1]"
+      ],
+      "variants": [
+        {
+          "headword": "帆",
+          "simplified": "帆",
+          "pinyin": "fan1",
+          "glosses": [
+            "sail",
+            "Taiwan pr. [fan2], except 帆布[fan1 bu4] canvas"
+          ],
+          "sourceEntry": "帆 帆 [fan1] /sail/Taiwan pr. [fan2], except 帆布[fan1 bu4] canvas/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "㠶 帆 [fan1] /variant of 帆[fan1]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "cefd0877-fcd2-5dec-9155-07e9e3111043",
+      "hsk_index": 6652,
+      "headword": "附",
+      "recordedMeanings": [
+        "variant of 附[fu4]"
+      ],
+      "variants": [
+        {
+          "headword": "附",
+          "simplified": "附",
+          "pinyin": "fu4",
+          "glosses": [
+            "to add; to attach",
+            "to be close to; to be attached"
+          ],
+          "sourceEntry": "附 附 [fu4] /to add; to attach/to be close to; to be attached/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "坿 附 [fu4] /variant of 附[fu4]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "3b275eb1-169f-5c97-bf1a-c964fc88ca06",
+      "hsk_index": 6759,
+      "headword": "耕",
+      "recordedMeanings": [
+        "variant of 耕[geng1]"
+      ],
+      "variants": [
+        {
+          "headword": "耕",
+          "simplified": "耕",
+          "pinyin": "geng1",
+          "glosses": [
+            "to plow",
+            "to till"
+          ],
+          "sourceEntry": "耕 耕 [geng1] /to plow/to till/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "畊 耕 [geng1] /variant of 耕[geng1]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "e8eb8f55-569a-5fc4-9810-35de76b8041b",
+      "hsk_index": 6820,
+      "headword": "钩",
+      "recordedMeanings": [
+        "variant of 鉤|钩[gou1]"
+      ],
+      "variants": [
+        {
+          "headword": "鉤",
+          "simplified": "钩",
+          "pinyin": "gou1",
+          "glosses": [
+            "to hook",
+            "to sew",
+            "to crochet",
+            "hook",
+            "check mark or tick",
+            "window catch"
+          ],
+          "sourceEntry": "鉤 钩 [gou1] /to hook/to sew/to crochet/hook/check mark or tick/window catch/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "鈎 钩 [gou1] /variant of 鉤|钩[gou1]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "286cd4f0-84d3-56a7-ac1e-db47656e0076",
+      "hsk_index": 6858,
+      "headword": "雇",
+      "recordedMeanings": [
+        "variant of 雇[gu4]"
+      ],
+      "variants": [
+        {
+          "headword": "雇",
+          "simplified": "雇",
+          "pinyin": "gu4",
+          "glosses": [
+            "to employ",
+            "to hire",
+            "to rent"
+          ],
+          "sourceEntry": "雇 雇 [gu4] /to employ/to hire/to rent/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "僱 雇 [gu4] /variant of 雇[gu4]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "d4cb2c0a-1a28-52ea-90a3-637aaba0652b",
+      "hsk_index": 6861,
+      "headword": "雇主",
+      "recordedMeanings": [
+        "variant of 雇主[gu4 zhu3]"
+      ],
+      "variants": [
+        {
+          "headword": "雇主",
+          "simplified": "雇主",
+          "pinyin": "gu4 zhu3",
+          "glosses": [
+            "employer"
+          ],
+          "sourceEntry": "雇主 雇主 [gu4 zhu3] /employer/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "僱主 雇主 [gu4 zhu3] /variant of 雇主[gu4 zhu3]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "bf90627d-f12d-5bd0-bf04-b3e62626320b",
+      "hsk_index": 6930,
+      "headword": "柜台",
+      "recordedMeanings": [
+        "variant of 櫃檯|柜台[gui4 tai2]"
+      ],
+      "variants": [
+        {
+          "headword": "櫃檯",
+          "simplified": "柜台",
+          "pinyin": "gui4 tai2",
+          "glosses": [
+            "sales counter; front desk; bar",
+            "(of financial trading, medicines etc) OTC (over-the-counter)"
+          ],
+          "sourceEntry": "櫃檯 柜台 [gui4 tai2] /sales counter; front desk; bar/(of financial trading, medicines etc) OTC (over-the-counter)/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "櫃台 柜台 [gui4 tai2] /variant of 櫃檯|柜台[gui4 tai2]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "cb055d69-2df2-55b9-9916-c1406dfd2bbc",
+      "hsk_index": 7108,
+      "headword": "糊",
+      "recordedMeanings": [
+        "variant of 糊[hu2]"
+      ],
+      "variants": [
+        {
+          "headword": "糊",
+          "simplified": "糊",
+          "pinyin": "hu2",
+          "glosses": [
+            "to paste; to glue",
+            "blurry; unclear; muddled",
+            "(esp. of food) scorched; burnt",
+            "paste; mush; thick gruel"
+          ],
+          "sourceEntry": "糊 糊 [hu2] /to paste; to glue/blurry; unclear; muddled/(esp. of food) scorched; burnt/paste; mush; thick gruel/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "䊀 糊 [hu2] /variant of 糊[hu2]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "669549d4-2170-586f-814d-838b64c00337",
+      "hsk_index": 7172,
+      "headword": "晃",
+      "recordedMeanings": [
+        "variant of 晃[huang3]"
+      ],
+      "variants": [
+        {
+          "headword": "晃",
+          "simplified": "晃",
+          "pinyin": "huang3",
+          "glosses": [
+            "to dazzle",
+            "to flash past"
+          ],
+          "sourceEntry": "晃 晃 [huang3] /to dazzle/to flash past/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "㨪 晃 [huang3] /variant of 晃[huang3]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "3a952893-f6ff-50db-a32b-eef899f13bb9",
+      "hsk_index": 7175,
+      "headword": "晃",
+      "recordedMeanings": [
+        "variant of 晃[huang3]"
+      ],
+      "variants": [
+        {
+          "headword": "晃",
+          "simplified": "晃",
+          "pinyin": "huang3",
+          "glosses": [
+            "to dazzle",
+            "to flash past"
+          ],
+          "sourceEntry": "晃 晃 [huang3] /to dazzle/to flash past/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "㨪 晃 [huang3] /variant of 晃[huang3]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "5a0c2d67-285d-5061-add4-31aa7a3ae718",
+      "hsk_index": 7180,
+      "headword": "回避",
+      "recordedMeanings": [
+        "variant of 迴避|回避[hui2 bi4]"
+      ],
+      "variants": [
+        {
+          "headword": "迴避",
+          "simplified": "回避",
+          "pinyin": "hui2 bi4",
+          "glosses": [
+            "to shun",
+            "to avoid (sb)",
+            "to skirt",
+            "to evade (an issue)",
+            "to step back",
+            "to withdraw",
+            "to recuse (a judge etc)"
+          ],
+          "sourceEntry": "迴避 回避 [hui2 bi4] /to shun/to avoid (sb)/to skirt/to evade (an issue)/to step back/to withdraw/to recuse (a judge etc)/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "回避 回避 [hui2 bi4] /variant of 迴避|回避[hui2 bi4]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "67d692a3-210c-5478-b107-ac81f67ba36e",
+      "hsk_index": 7327,
+      "headword": "家伙",
+      "recordedMeanings": [
+        "variant of 家伙[jia1 huo5]"
+      ],
+      "variants": [
+        {
+          "headword": "家伙",
+          "simplified": "家伙",
+          "pinyin": "jia1 huo5",
+          "glosses": [
+            "household dish, implement or furniture",
+            "domestic animal",
+            "(coll.) guy",
+            "chap",
+            "weapon"
+          ],
+          "sourceEntry": "家伙 家伙 [jia1 huo5] /household dish, implement or furniture/domestic animal/(coll.) guy/chap/weapon/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "傢伙 家伙 [jia1 huo5] /variant of 家伙[jia1 huo5]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "35a94908-729b-50f4-ad6f-5b657a289681",
+      "hsk_index": 7358,
+      "headword": "艰巨",
+      "recordedMeanings": [
+        "variant of 艱鉅|艰巨[jian1 ju4]"
+      ],
+      "variants": [
+        {
+          "headword": "艱鉅",
+          "simplified": "艰巨",
+          "pinyin": "jian1 ju4",
+          "glosses": [
+            "(of a task, mission or responsibility) extremely difficult; challenging; demanding"
+          ],
+          "sourceEntry": "艱鉅 艰巨 [jian1 ju4] /(of a task, mission or responsibility) extremely difficult; challenging; demanding/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "艱巨 艰巨 [jian1 ju4] /variant of 艱鉅|艰巨[jian1 ju4]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "ce7dac24-0912-5436-954d-03764a25dd8b",
+      "hsk_index": 7490,
+      "headword": "劫",
+      "recordedMeanings": [
+        "variant of 劫[jie2]"
+      ],
+      "variants": [
+        {
+          "headword": "劫",
+          "simplified": "劫",
+          "pinyin": "jie2",
+          "glosses": [
+            "to rob",
+            "to plunder",
+            "to seize by force",
+            "to coerce",
+            "calamity",
+            "abbr. for kalpa 劫波[jie2 bo1]"
+          ],
+          "sourceEntry": "劫 劫 [jie2] /to rob/to plunder/to seize by force/to coerce/calamity/abbr. for kalpa 劫波[jie2 bo1]/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "刦 劫 [jie2] /variant of 劫[jie2]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "92d4436c-e19f-5d79-91a6-2dd400cb3216",
+      "hsk_index": 7818,
+      "headword": "夸夸其谈",
+      "recordedMeanings": [
+        "variant of 誇誇其談|夸夸其谈[kua1 kua1 qi2 tan2]"
+      ],
+      "variants": [
+        {
+          "headword": "誇誇其談",
+          "simplified": "夸夸其谈",
+          "pinyin": "kua1 kua1 qi2 tan2",
+          "glosses": [
+            "(idiom) to talk big; to sound off; to be full of hot air"
+          ],
+          "sourceEntry": "誇誇其談 夸夸其谈 [kua1 kua1 qi2 tan2] /(idiom) to talk big; to sound off; to be full of hot air/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "夸夸其談 夸夸其谈 [kua1 kua1 qi2 tan2] /variant of 誇誇其談|夸夸其谈[kua1 kua1 qi2 tan2]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "5f2dc603-c129-5a2b-a229-ef3ea6c21eed",
+      "hsk_index": 8111,
+      "headword": "裸",
+      "recordedMeanings": [
+        "variant of 裸[luo3]"
+      ],
+      "variants": [
+        {
+          "headword": "裸",
+          "simplified": "裸",
+          "pinyin": "luo3",
+          "glosses": [
+            "naked"
+          ],
+          "sourceEntry": "裸 裸 [luo3] /naked/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "臝 裸 [luo3] /variant of 裸[luo3]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "4ec2888e-2067-563f-975c-0098bf208bc3",
+      "hsk_index": 8201,
+      "headword": "秘诀",
+      "recordedMeanings": [
+        "variant of 秘訣|秘诀[mi4 jue2]"
+      ],
+      "variants": [
+        {
+          "headword": "秘訣",
+          "simplified": "秘诀",
+          "pinyin": "mi4 jue2",
+          "glosses": [
+            "secret know-how",
+            "key (to longevity)",
+            "secret (of happiness)",
+            "recipe (for success)"
+          ],
+          "sourceEntry": "秘訣 秘诀 [mi4 jue2] /secret know-how/key (to longevity)/secret (of happiness)/recipe (for success)/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "祕訣 秘诀 [mi4 jue2] /variant of 秘訣|秘诀[mi4 jue2]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "024e234f-ffdf-55ec-b36e-01e2095c4a03",
+      "hsk_index": 8259,
+      "headword": "磨炼",
+      "recordedMeanings": [
+        "variant of 磨練|磨练[mo2 lian4]"
+      ],
+      "variants": [
+        {
+          "headword": "磨練",
+          "simplified": "磨练",
+          "pinyin": "mo2 lian4",
+          "glosses": [
+            "to temper oneself",
+            "to steel oneself",
+            "self-discipline",
+            "endurance"
+          ],
+          "sourceEntry": "磨練 磨练 [mo2 lian4] /to temper oneself/to steel oneself/self-discipline/endurance/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "磨煉 磨炼 [mo2 lian4] /variant of 磨練|磨练[mo2 lian4]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "19107974-1c05-5146-9bf4-6933453efff9",
+      "hsk_index": 9063,
+      "headword": "湿地",
+      "recordedMeanings": [
+        "variant of 濕地|湿地[shi1 di4]"
+      ],
+      "variants": [
+        {
+          "headword": "濕地",
+          "simplified": "湿地",
+          "pinyin": "shi1 di4",
+          "glosses": [
+            "wetland"
+          ],
+          "sourceEntry": "濕地 湿地 [shi1 di4] /wetland/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "溼地 湿地 [shi1 di4] /variant of 濕地|湿地[shi1 di4]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "6311cb1a-bbfa-5661-9900-e99cf15802ad",
+      "hsk_index": 9557,
+      "headword": "驮",
+      "recordedMeanings": [
+        "variant of 馱|驮[tuo2]"
+      ],
+      "variants": [
+        {
+          "headword": "馱",
+          "simplified": "驮",
+          "pinyin": "tuo2",
+          "glosses": [
+            "to carry on one's back"
+          ],
+          "sourceEntry": "馱 驮 [tuo2] /to carry on one's back/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "䭾 驮 [tuo2] /variant of 馱|驮[tuo2]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "11afcaeb-6e75-5e7e-9626-d4a74752c454",
+      "hsk_index": 9697,
+      "headword": "污蔑",
+      "recordedMeanings": [
+        "variant of 污衊|污蔑[wu1 mie4]"
+      ],
+      "variants": [
+        {
+          "headword": "污衊",
+          "simplified": "污蔑",
+          "pinyin": "wu1 mie4",
+          "glosses": [
+            "to slander",
+            "to smear",
+            "to tarnish"
+          ],
+          "sourceEntry": "污衊 污蔑 [wu1 mie4] /to slander/to smear/to tarnish/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "污蔑 污蔑 [wu1 mie4] /variant of 污衊|污蔑[wu1 mie4]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "6fc4e23c-ba36-5a95-a9a0-c8b7ee75a7d7",
+      "hsk_index": 9926,
+      "headword": "泄",
+      "recordedMeanings": [
+        "variant of 洩|泄[xie4]"
+      ],
+      "variants": [
+        {
+          "headword": "洩",
+          "simplified": "泄",
+          "pinyin": "xie4",
+          "glosses": [
+            "(bound form) to leak out; to discharge; (fig.) to divulge"
+          ],
+          "sourceEntry": "洩 泄 [xie4] /(bound form) to leak out; to discharge; (fig.) to divulge/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "泄 泄 [xie4] /variant of 洩|泄[xie4]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "f4078382-abc2-55cf-a5de-f00b01f72cef",
+      "hsk_index": 10004,
+      "headword": "凶狠",
+      "recordedMeanings": [
+        "variant of 凶狠[xiong1 hen3]"
+      ],
+      "variants": [
+        {
+          "headword": "凶狠",
+          "simplified": "凶狠",
+          "pinyin": "xiong1 hen3",
+          "glosses": [
+            "cruel",
+            "vicious",
+            "fierce and malicious",
+            "vengeful"
+          ],
+          "sourceEntry": "凶狠 凶狠 [xiong1 hen3] /cruel/vicious/fierce and malicious/vengeful/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "兇狠 凶狠 [xiong1 hen3] /variant of 凶狠[xiong1 hen3]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "e785b017-4990-5a31-ace7-39e1ab3b581b",
+      "hsk_index": 10028,
+      "headword": "绣",
+      "recordedMeanings": [
+        "variant of 繡|绣[xiu4]"
+      ],
+      "variants": [
+        {
+          "headword": "繡",
+          "simplified": "绣",
+          "pinyin": "xiu4",
+          "glosses": [
+            "to embroider; embroidery"
+          ],
+          "sourceEntry": "繡 绣 [xiu4] /to embroider; embroidery/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "綉 绣 [xiu4] /variant of 繡|绣[xiu4]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "5da758da-20ec-5423-b6c0-dd862d257621",
+      "hsk_index": 10029,
+      "headword": "锈",
+      "recordedMeanings": [
+        "variant of 鏽|锈[xiu4]"
+      ],
+      "variants": [
+        {
+          "headword": "鏽",
+          "simplified": "锈",
+          "pinyin": "xiu4",
+          "glosses": [
+            "to rust"
+          ],
+          "sourceEntry": "鏽 锈 [xiu4] /to rust/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "銹 锈 [xiu4] /variant of 鏽|锈[xiu4]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "0db65d0d-a009-5785-9c66-cb3457f513d5",
+      "hsk_index": 10160,
+      "headword": "验",
+      "recordedMeanings": [
+        "variant of 驗|验[yan4]"
+      ],
+      "variants": [
+        {
+          "headword": "驗",
+          "simplified": "验",
+          "pinyin": "yan4",
+          "glosses": [
+            "to examine",
+            "to test",
+            "to check"
+          ],
+          "sourceEntry": "驗 验 [yan4] /to examine/to test/to check/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "騐 验 [yan4] /variant of 驗|验[yan4]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "09975bc9-8a9e-5f5f-ad53-f89bef88907c",
+      "hsk_index": 10205,
+      "headword": "一并",
+      "recordedMeanings": [
+        "variant of 一併|一并[yi1 bing4]"
+      ],
+      "variants": [
+        {
+          "headword": "一併",
+          "simplified": "一并",
+          "pinyin": "yi1 bing4",
+          "glosses": [
+            "to lump together; to treat along with all the others"
+          ],
+          "sourceEntry": "一併 一并 [yi1 bing4] /to lump together; to treat along with all the others/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "一並 一并 [yi1 bing4] /variant of 一併|一并[yi1 bing4]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "c841db9c-6c93-592b-88ef-26ae892eae58",
+      "hsk_index": 10362,
+      "headword": "涌",
+      "recordedMeanings": [
+        "variant of 湧|涌[yong3]"
+      ],
+      "variants": [
+        {
+          "headword": "湧",
+          "simplified": "涌",
+          "pinyin": "yong3",
+          "glosses": [
+            "to well up; to gush forth; to surge"
+          ],
+          "sourceEntry": "湧 涌 [yong3] /to well up; to gush forth; to surge/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "涌 涌 [yong3] /variant of 湧|涌[yong3]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "29a6b5b9-4864-59e3-b6e0-f8994c757172",
+      "hsk_index": 10685,
+      "headword": "知识分子",
+      "recordedMeanings": [
+        "variant of 知識分子|知识分子[zhi1 shi5 fen4 zi3]"
+      ],
+      "variants": [
+        {
+          "headword": "知識分子",
+          "simplified": "知识分子",
+          "pinyin": "zhi1 shi5 fen4 zi3",
+          "glosses": [
+            "intellectual; intelligentsia"
+          ],
+          "sourceEntry": "知識分子 知识分子 [zhi1 shi5 fen4 zi3] /intellectual; intelligentsia/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "知識份子 知识分子 [zhi1 shi5 fen4 zi3] /variant of 知識分子|知识分子[zhi1 shi5 fen4 zi3]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "94b162c7-8a8d-5517-9d5a-2a52277fbcd6",
+      "hsk_index": 10999,
+      "headword": "做证",
+      "recordedMeanings": [
+        "variant of 作證|作证[zuo4 zheng4]"
+      ],
+      "variants": [
+        {
+          "headword": "作證",
+          "simplified": "作证",
+          "pinyin": "zuo4 zheng4",
+          "glosses": [
+            "to bear witness; to testify",
+            "to serve as evidence"
+          ],
+          "sourceEntry": "作證 作证 [zuo4 zheng4] /to bear witness; to testify/to serve as evidence/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "做證 做证 [zuo4 zheng4] /variant of 作證|作证[zuo4 zheng4]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    },
+    {
+      "id": "2cf167d7-85ad-50e0-9c27-6d606e273e2f",
+      "hsk_index": 11000,
+      "headword": "做主",
+      "recordedMeanings": [
+        "variant of 作主[zuo4 zhu3]"
+      ],
+      "variants": [
+        {
+          "headword": "作主",
+          "simplified": "作主",
+          "pinyin": "zuo4 zhu3",
+          "glosses": [
+            "to decide; to have the final say"
+          ],
+          "sourceEntry": "作主 作主 [zuo4 zhu3] /to decide; to have the final say/"
+        }
+      ],
+      "meaningSource": {
+        "name": "MDBG CC-CEDICT; CEDICT by Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_path": "../data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "source_sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "source_entry": "做主 做主 [zuo4 zhu3] /variant of 作主[zuo4 zhu3]/",
+        "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
+      }
+    }
+  ]
+}

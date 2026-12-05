@@ -2,6 +2,7 @@
 // Hosted preview uses the fixtures below; a local deployment can fetch the same shape from /api/vocabulary.
 import type { AudioAttachment } from './audio';
 import type { Word } from './mandarin';
+import { variantGlossFor } from './variant-gloss';
 import vocabularyIndex from '@/data/vocabulary/index.json';
 
 export type TextToken = { kind: 'hanzi' | 'punctuation' | 'space'; text: string; pinyin: string | null; reviewed: boolean };
@@ -230,8 +231,12 @@ export const entryTypeLabel = (e: Entry): string =>
 
 export function entryToWord(e: Entry, categories: Category[]): Word {
   const first = orderExamples(e.examples)[0];
+  // A record whose only recorded meaning is a "variant of …" note shows the referenced form's
+  // recorded gloss instead; the note itself stays available for the detail card's ⓘ (variant-gloss.ts).
+  const variant = variantGlossFor(e);
   return {
-    id: e.id, hanzi: e.simplified, pinyin: e.pinyinDisplay, meaning: e.meanings.join(TRANSLATION_SEPARATOR), type: entryTypeLabel(e),
+    id: e.id, hanzi: e.simplified, pinyin: e.pinyinDisplay, meaning: variant?.meaning ?? e.meanings.join(TRANSLATION_SEPARATOR), type: entryTypeLabel(e),
+    ...(variant ? { variantNote: { note: variant.note, source: variant.source } } : {}),
     collection: categoryName(categories.find(c => c.id === e.categoryId)?.name ?? 'Uncategorized'), level: levelLabel(e),
     collections: [...new Set([e.categoryId, ...(e.categoryIds ?? [])].flatMap(id => {
       const category = categories.find(c => c.id === id);

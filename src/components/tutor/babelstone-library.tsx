@@ -116,7 +116,8 @@ export function BabelStoneCard({ item, selected, charMap, onDetails }: {
   return <article data-entry-id={detailId} className={`word-card catalog-card babelstone-tile few-forms card-ink${selected ? ' is-selected' : ''}`}>
     <div className="word-card-top"><span className="word-level-wrap" ref={rowRef}>
       <CardTopMeta lead>{countLabel}</CardTopMeta>
-      <span className="word-hsk-id babelstone-id-pill">#{item.id}</span>
+      {/* Same naming convention as the HSK pill ("HSK L1/#7"): source name, slash, then the ID. */}
+      <span className="word-hsk-id babelstone-id-pill" title="BabelStone component identifier in IDS.TXT">BabelStone/#{item.id}</span>
     </span></div>
     <div ref={tileRef} className="word-open catalog-entry">
       <span className="word-character">

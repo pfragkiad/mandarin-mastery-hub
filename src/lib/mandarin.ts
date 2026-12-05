@@ -18,6 +18,9 @@ export type Word = {
   translation: string;
   sentencePinyin?: string;
   hskId?: number | null;
+  /** Set when the record's only recorded meaning was a "variant of …" note: the note exactly as
+   *  recorded, and where the gloss shown instead comes from, for the detail card's ⓘ details. */
+  variantNote?: { note: string; source: string };
   script?: CharacterScript;
   audio?: AudioAttachment | null;
   entry?: Entry;

@@ -1,3 +1,10 @@
+# BabelStone pill naming and variant-record translations
+- [x] Name the BabelStone grid card's identity pill like the HSK pill does: "BabelStone/#<id>".
+- [x] Resolve every vocabulary record whose only recorded meaning is a "variant of …" note to the gloss recorded for the referenced form in the supplied CC-CEDICT export; keep the raw note as ⓘ source detail and fail closed when the reference is missing or ambiguous.
+- [x] Show the resolved gloss as the translation line in cards, details and search, with the variant note kept in the ⓘ source details.
+- [x] Regenerate the all-levels search index so cold "Search everything" results carry the same gloss, and check the live vocabulary path agrees.
+- [x] Add a focused test for the resolution rule, regenerate the derived vocabulary output, and verify in the browser.
+
 # Detail grid shortcut in every detail card
 - [x] Turn the Characters-only grid shortcut into one shared piece (record description + shared header button) that any detail card can use.
 - [x] Wire it into every record detail card: Characters, Components, Radicals, Strokes, Graphical components, Words, Phrases, Idioms and Practice.
