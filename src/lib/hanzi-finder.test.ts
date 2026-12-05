@@ -65,6 +65,26 @@ describe('Hanzi finder matching', () => {
 });
 
 describe('Sub-stroke matching', () => {
+  it.each(['whole', 'sub-stroke'])('returns only the best 100 matches in %s mode', async mode => {
+    const drawing = referenceDrawing(index, '木');
+    const recorded = index.byGlyph.get('木');
+    if (!drawing || !recorded) throw new Error('Missing recorded 木');
+    // 120 lower-scoring shapes precede the exact shape: cutting before sorting
+    // would incorrectly omit the best result.
+    const worse = prepareDrawing(Array.from({ length: 4 }, (_, i) => [[0, i / 4], [1, i / 4]] as FinderStroke), index.points);
+    const candidates = [...Array.from({ length: 120 }, (_, i) => ({ glyph: `fixture-${i}`, strokes: worse })), recorded];
+    const byCount = new Map<number, typeof candidates>();
+    for (const candidate of candidates) {
+      const group = byCount.get(candidate.strokes.length) ?? [];
+      group.push(candidate);
+      byCount.set(candidate.strokes.length, group);
+    }
+    const fixture = { ...index, candidates, byCount };
+    const matches = mode === 'whole' ? findMatches(drawing, fixture, () => true, 0) : await findSubStrokeMatches(drawing, fixture, () => true, 0);
+    expect(matches).toHaveLength(100);
+    expect(matches[0]?.glyph).toBe('木');
+    expect(matches.map(match => match.score)).toEqual(matches.map(match => match.score).sort((a, b) => b - a));
+  });
   // Synthetic groups test geometry only, never a guessed linguistic identity.
   const part: FinderStroke[] = [[[0.1, 0.1], [0.3, 0.1]], [[0.1, 0.15], [0.1, 0.35]]];
   const extra: FinderStroke[] = Array.from({ length: 8 }, (_, i) => [[0.7, i / 10], [0.95, i / 10]]);

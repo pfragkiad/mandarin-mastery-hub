@@ -215,11 +215,12 @@ export async function findSubStrokeMatches(drawing: readonly FinderStroke[], ind
     if (score >= minScore) matches.push({ glyph: candidate.glyph, score });
     if (++batch % 24 === 0) await new Promise<void>(resolve => setTimeout(resolve, 0));
   }
-  return matches.sort((a, b) => b.score - a.score);
+  // Rank before limiting, so later candidates can still earn a place in the top 100.
+  return matches.sort((a, b) => b.score - a.score).slice(0, 100);
 }
 
 /**
- * Every glyph scoring at least `minScore`, best first (ties keep index order).
+ * Up to 100 glyphs scoring at least `minScore`, best first (ties keep index order).
  * `accept` limits the search (scope, script preference) before any comparison.
  */
 export function findMatches(drawing: readonly FinderStroke[], index: FinderIndex, accept: (glyph: string) => boolean = () => true, minScore = FINDER_MIN_SCORE): FinderMatch[] {
@@ -233,7 +234,7 @@ export function findMatches(drawing: readonly FinderStroke[], index: FinderIndex
       if (score >= minScore) out.push({ glyph: candidate.glyph, score });
     }
   }
-  return out.sort((a, b) => b.score - a.score);
+  return out.sort((a, b) => b.score - a.score).slice(0, 100);
 }
 
 /**
