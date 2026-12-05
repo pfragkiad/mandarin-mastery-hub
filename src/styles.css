@@ -4348,7 +4348,9 @@ html[data-display-size='comfortable'] .library-page .mobile-library-filters .sea
   .library-page .catalog-tabs > [role='tabpanel'] { margin-top: var(--library-top-gap); padding-top: 0; gap: 0; }
   /* Every wrapped control row uses the panel's one 8px rhythm. Child margins must
      not add a second gap beside the selector, search, Filters, Study or results. */
-  .library-page [role='tabpanel']:has(> .mobile-library-filters) { margin-top: var(--library-top-gap); row-gap: var(--library-top-gap); }
+  /* Restore the horizontal gap too: the general tab-panel reset above sets gap: 0,
+     which otherwise leaves the separate Filters/bookmark and Study groups touching. */
+  .library-page [role='tabpanel']:has(> .mobile-library-filters) { margin-top: var(--library-top-gap); row-gap: var(--library-top-gap); column-gap: var(--library-controls-gap, 8px); }
   .library-page .mobile-library-filters > form { margin-block: 0 !important; }
   /* The view switch separates two different result sets, so it keeps one extra
      rhythm on each side: the panel's 8px gap plus its own 8px. The graphical view
