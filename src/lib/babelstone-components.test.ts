@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { babelStoneLocation, lowestRankedReference, resolveBabelStoneComponent } from './babelstone-components';
+import { babelStoneLocation, babelStoneReference, resolveBabelStoneComponent } from './babelstone-components';
 import { parseIdsTree } from './ids-tree';
 
 describe('BabelStone numbered component source identities', () => {
@@ -29,9 +29,10 @@ describe('BabelStone numbered component source identities', () => {
     expect(babelStoneLocation(null)).toBe('Location not recorded');
   });
 
-  it('uses the parent with the lowest recorded rank as the reference', () => {
-    const ranks: Record<string, number> = { '争': 344, '事': 58, '兼': 1515 };
-    expect(lowestRankedReference(['争', '事', '兼', '㚑'], character => ranks[character] ?? null)).toBe('事');
-    expect(lowestRankedReference(['㚑'], () => null)).toBeNull();
+  it('keeps the exact character named by the source as the reference', () => {
+    expect(babelStoneReference('top of 㚑')).toBe('㚑');
+    expect(babelStoneReference('bottom of 年 [J-form of 㐄]')).toBe('年');
+    expect(babelStoneReference('厂 with hooked stroke')).toBe('厂');
+    expect(babelStoneReference(null)).toBeNull();
   });
 });

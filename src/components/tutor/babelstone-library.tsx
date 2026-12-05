@@ -5,8 +5,8 @@ import { Button } from '@/components/ui/button';
 import {
   babelStoneId,
   babelStoneLocation,
+  babelStoneReference,
   babelStoneReferenceChars,
-  lowestRankedReference,
   loadBabelStoneComponents,
   loadBabelStoneParents,
   type BabelStoneComponent as ComponentDefinition,
@@ -95,7 +95,7 @@ function ReferenceCharTile({ char, charMap }: { char: string; charMap: Map<strin
 
 /** Grid/list card for one BabelStone graphical component. It deliberately reuses the
  * standard catalog-card header/body/footer and all three shared fit hooks; only the reading
- * line differs, showing the lowest-ranked exact parent because these parts have no reading. */
+ * line differs, showing the exact source-description reference because these parts have no reading. */
 export function BabelStoneCard({ item, selected, charMap, onDetails }: {
   item: BabelStoneItem;
   selected: boolean;
@@ -105,14 +105,8 @@ export function BabelStoneCard({ item, selected, charMap, onDetails }: {
   const { preferences } = useWorkspace();
   const glyph = useBabelStoneGlyph(item.definition.codePoint);
   const detailId = babelStoneId(item.id);
-  const countLabel = `In ${item.parents.length} ${item.parents.length === 1 ? 'character' : 'characters'}`;
-  const rankedReference = lowestRankedReference(item.parents, character => {
-    const entry = charMap.get(character);
-    return entry ? usageRank(entry, 'Characters', preferences.includeTraditional) : null;
-  });
-  // If every parent is unranked there is no "lowest" to choose. Keep the exact reference
-  // written in the BabelStone description instead, without presenting it as ranked.
-  const reference = rankedReference ?? item.refChars[0] ?? null;
+  const countLabel = `${item.parents.length} ${item.parents.length === 1 ? 'character' : 'characters'}`;
+  const reference = babelStoneReference(item.definition.description);
   const tileRef = useRef<HTMLDivElement>(null);
   const rowRef = useRef<HTMLSpanElement>(null);
   const footerRef = useRef<HTMLDivElement>(null);
@@ -121,7 +115,7 @@ export function BabelStoneCard({ item, selected, charMap, onDetails }: {
   useCardFooterFit(footerRef, [item.id, preferences.libraryView, preferences.font]);
   return <article data-entry-id={detailId} className={`word-card catalog-card babelstone-tile few-forms card-ink${selected ? ' is-selected' : ''}`}>
     <div className="word-card-top"><span className="word-level-wrap" ref={rowRef}>
-      <CardTopMeta lead>{countLabel}</CardTopMeta>
+      <CardTopMeta lead>{countLabel}<span className="usage-strokes" title="Stroke count not recorded"> · – strokes</span></CardTopMeta>
       <span className="word-hsk-id babelstone-id-pill">#{item.id}</span>
     </span></div>
     <div ref={tileRef} className="word-open catalog-entry">
@@ -162,13 +156,8 @@ export function BabelStoneDetail({ componentId, definition, parents }: {
       const rb = usageRank(b, 'Characters', preferences.includeTraditional) ?? Number.MAX_SAFE_INTEGER;
       return ra - rb || a.hanzi.localeCompare(b.hanzi);
     }), [parents, charMap, preferences.includeTraditional]);
-  // Match the grid card: the reference is the exact parent with the lowest recorded rank,
-  // falling back to the source description only when every parent is unranked.
-  const rankedReference = lowestRankedReference(parents, character => {
-    const entry = charMap.get(character);
-    return entry ? usageRank(entry, 'Characters', preferences.includeTraditional) : null;
-  });
-  const reference = rankedReference ?? babelStoneReferenceChars(definition?.description ?? null)[0] ?? null;
+  // Match the grid card exactly: the source description owns the reference character.
+  const reference = babelStoneReference(definition?.description ?? null);
 
   const cards = parentEntries.map(parent => {
     const rank = usageRank(parent, 'Characters', preferences.includeTraditional);
@@ -210,6 +199,12 @@ export function BabelStoneDetail({ componentId, definition, parents }: {
         <br/>Font-specific graphical component · no inferred pronunciation, lexical meaning or stroke order.
       </>}
     />
+    <dl className="catalog-facts">
+      <div><dt>Component number</dt><dd>#{componentId}</dd></div>
+      <div><dt>Frequency</dt><dd>{parents.length} {parents.length === 1 ? 'character' : 'characters'}</dd></div>
+      {/* IDS.TXT records no stroke count for these PUA parts; never borrow one from a substitution. */}
+      <div><dt>Stroke count</dt><dd>Not recorded</dd></div>
+    </dl>
     <section className="glyph-usage-section" aria-label="In a character">
       <h3 className="babelstone-section-heading"><Puzzle aria-hidden="true" size={16}/>In a character <span className="section-count">({parentEntries.length})</span></h3>
       {parentEntries.length > 0
