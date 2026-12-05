@@ -410,5 +410,32 @@ describe('multi-character practice tile filtering', () => {
       grid: 'g1', record: 'Words:学乙', grouping: 'make-me-a-hanzi', character: '学乙', mode: 'trace', focus: 1,
     });
   });
+
+  it.each(['trace', 'recall'] as const)('shows left/right chevron arrows beside the square for multi-character words in %s', mode => {
+    navigateSpy.mockClear();
+    const { rerender } = render(<StrokesPage initialCharacter="学乙" focus={0} mode={mode}/>);
+    const prev = document.querySelector<HTMLButtonElement>('button[aria-label="Previous character"]');
+    const next = document.querySelector<HTMLButtonElement>('button[aria-label="Next character"]');
+    expect(prev?.disabled).toBe(true);
+    expect(next?.disabled).toBe(false);
+    fireEvent.click(next!);
+    expect(navigateSpy).toHaveBeenCalledTimes(1);
+    const forward = navigateSpy.mock.calls[0]?.[0] as { search: (p: Record<string, unknown>) => Record<string, unknown> };
+    expect(forward.search({})).toEqual({ character: '学乙', mode, focus: 1 });
+
+    navigateSpy.mockClear();
+    rerender(<StrokesPage initialCharacter="学乙" focus={1} mode={mode}/>);
+    expect(document.querySelector<HTMLButtonElement>('button[aria-label="Previous character"]')?.disabled).toBe(false);
+    expect(document.querySelector<HTMLButtonElement>('button[aria-label="Next character"]')?.disabled).toBe(true);
+    fireEvent.click(document.querySelector<HTMLButtonElement>('button[aria-label="Previous character"]')!);
+    const backward = navigateSpy.mock.calls[0]?.[0] as { search: (p: Record<string, unknown>) => Record<string, unknown> };
+    expect(backward.search({ focus: 1 })).toEqual({ character: '学乙', mode });
+  });
+
+  it('omits left/right chevron arrows for single-character practice (including characters with variants)', () => {
+    render(<StrokesPage initialCharacter="学" mode="trace"/>);
+    expect(document.querySelector('button[aria-label="Previous character"]')).toBeNull();
+    expect(document.querySelector('button[aria-label="Next character"]')).toBeNull();
+  });
 });
 
