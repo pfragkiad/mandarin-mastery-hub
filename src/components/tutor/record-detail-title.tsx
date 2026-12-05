@@ -9,7 +9,7 @@ import { SourceInfo } from './source-info';
  *  right), then the pinyin line, then the English meaning. Stacking keeps a long phrase from squeezing the translation
  *  into a one-letter-wide column, and the glyph scales down to fit the panel so
  *  a full sentence still reads on one line. */
-export function RecordDetailTitle({ hanzi, glyphContent, pinyin, meaning, script, audio, chartLink, pinyinContent, meaningContent, readingsInMeaning = false, pinyinFallback = 'Pinyin not recorded', meaningFallback = 'No English meaning recorded yet', forms, formSwitch, glyphClassName = '', pill, source, glyphAside, stateControl, layout = 'record' }: {
+export function RecordDetailTitle({ hanzi, glyphContent, pinyin, meaning, meaningNote, script, audio, chartLink, pinyinContent, meaningContent, readingsInMeaning = false, pinyinFallback = 'Pinyin not recorded', meaningFallback = 'No English meaning recorded yet', forms, formSwitch, glyphClassName = '', pill, source, glyphAside, stateControl, layout = 'record' }: {
   /** Entry state, e.g. its bookmark; always last in the right-aligned identity group. */
   stateControl?: ReactNode;
   /** Shown right after the main hanzi and its source ⓘ (e.g. the memory-picture preview). */
@@ -42,6 +42,8 @@ export function RecordDetailTitle({ hanzi, glyphContent, pinyin, meaning, script
   glyphContent?: ReactNode;
   pinyin?: string | null;
   meaning?: string | null;
+  /** Usage/grammar note shown directly below the translation line in the same font (detail cards only). */
+  meaningNote?: ReactNode;
   script?: CharacterScript | undefined;
   audio?: ReactNode;
   /** Sound chart link (SoundChartLink) placed just after the speaker, single readings only. */
@@ -103,6 +105,7 @@ export function RecordDetailTitle({ hanzi, glyphContent, pinyin, meaning, script
         {!meaningContent && <h2 ref={meaningRef}><MeaningText text={meaning || meaningFallback}/></h2>}
       </div>}
       {(meaningContent || readingsInMeaning) && (meaningContent ?? <h2><MeaningText text={meaning || meaningFallback}/></h2>)}
+      {meaningNote && <p className="catalog-detail-meaning-note">{meaningNote}</p>}
     </div>
     {/* Kept outside the head so the head's large-glyph sizing never reaches the switch tiles. */}
     {formSwitch && <div className="catalog-detail-forms">{formSwitch}</div>}
