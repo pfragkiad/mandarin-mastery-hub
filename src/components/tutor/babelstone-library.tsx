@@ -115,7 +115,7 @@ export function BabelStoneCard({ item, selected, charMap, onDetails }: {
   useCardFooterFit(footerRef, [item.id, preferences.libraryView, preferences.font]);
   return <article data-entry-id={detailId} className={`word-card catalog-card babelstone-tile few-forms card-ink${selected ? ' is-selected' : ''}`}>
     <div className="word-card-top"><span className="word-level-wrap" ref={rowRef}>
-      <CardTopMeta lead>{countLabel}<span className="usage-strokes" title="Stroke count not recorded"> · – strokes</span></CardTopMeta>
+      <CardTopMeta lead>{countLabel}</CardTopMeta>
       <span className="word-hsk-id babelstone-id-pill">#{item.id}</span>
     </span></div>
     <div ref={tileRef} className="word-open catalog-entry">
@@ -202,8 +202,6 @@ export function BabelStoneDetail({ componentId, definition, parents }: {
     <dl className="catalog-facts">
       <div><dt>Component number</dt><dd>#{componentId}</dd></div>
       <div><dt>Frequency</dt><dd>{parents.length} {parents.length === 1 ? 'character' : 'characters'}</dd></div>
-      {/* IDS.TXT records no stroke count for these PUA parts; never borrow one from a substitution. */}
-      <div><dt>Stroke count</dt><dd>Not recorded</dd></div>
     </dl>
     <section className="glyph-usage-section" aria-label="In a character">
       <h3 className="babelstone-section-heading"><Puzzle aria-hidden="true" size={16}/>In a character <span className="section-count">({parentEntries.length})</span></h3>
