@@ -3,7 +3,7 @@ import { useNavigate } from '@tanstack/react-router';
 import { PenLine, Check, Eraser, Radio, Search, Undo2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { SourceInfo } from './source-info';
-import { findMatches, FINDER_CAP_OPTIONS, FINDER_MIN_SCORE, loadFinderIndex, referenceDrawing, type FinderIndex, type FinderStroke } from '@/lib/hanzi-finder';
+import { findMatches, findSubStrokeMatches, FINDER_CAP_OPTIONS, FINDER_MIN_SCORE, loadFinderIndex, referenceDrawing, type FinderIndex, type FinderStroke } from '@/lib/hanzi-finder';
 import { finderDestination, finderRecord, FINDER_SCOPES, type FinderScope } from '@/lib/hanzi-finder-records';
 import { accuracyGrade } from '@/lib/accuracy-grade';
 import { glyphCardInk, isRadicalGlyph } from '@/lib/card-ink';
@@ -26,8 +26,10 @@ import { loadStrokeGeometry, type StrokeGeometry } from '@/lib/character-enrichm
  * HanziFinderPage — draw a character on the board and see the catalogue glyphs
  * whose recorded strokes resemble it, each with a similarity percentage.
  *
- * Inputs: `scope` (URL-backed: all kinds or one library) and `onScope`, which
- * pushes the choice into the URL so Back restores it.
+ * Inputs: `scope` (URL-backed: all kinds or one library) and `onScope`, plus
+ * `subStrokes`/`onSubStrokes` (default off). Both push choices into the URL so
+ * Back restores them. Sub-stroke results are visual matches to bounded groups
+ * of recorded strokes, never evidence for a named component's membership.
  * State: the drawn strokes (kept in a module variable too, so opening a result
  * and coming Back shows the same drawing), the lazily loaded comparison index,
  * the remembered "Live results" switch, the remembered similarity cutoff
@@ -265,7 +267,7 @@ export function FinderHitTile({ hit, onOpen, onSimilar }: { hit: FinderHit; onOp
   </div>;
 }
 
-export function HanziFinderPage({ scope, similar, onScope, onLeaveSimilar, onSimilar }: { scope: FinderScope; similar?: string | undefined; onScope: (scope: FinderScope) => void; onLeaveSimilar: () => void; onSimilar: (glyph: string) => void }) {
+export function HanziFinderPage({ scope, similar, subStrokes = false, onSubStrokes, onScope, onLeaveSimilar, onSimilar }: { scope: FinderScope; similar?: string | undefined; subStrokes?: boolean; onSubStrokes?: (enabled: boolean) => void; onScope: (scope: FinderScope) => void; onLeaveSimilar: () => void; onSimilar: (glyph: string) => void }) {
   const navigate = useNavigate();
   const { preferences, catalogVersion } = useWorkspace();
   const initial = similar && rememberedFor !== similar ? [] : rememberedStrokes;
@@ -329,15 +331,19 @@ export function HanziFinderPage({ scope, similar, onScope, onLeaveSimilar, onSim
 
   // Results: computed after the stroke has painted, so pointer-up never waits for the search.
   const [results, setResults] = useState<{ glyph: string; score: number }[]>([]);
+  const [matching, setMatching] = useState(false);
   useEffect(() => {
-    if (!index || !searched.length) { setResults([]); return; }
-    const timer = window.setTimeout(() => {
+    if (!index || !searched.length) { setResults([]); setMatching(false); return; }
+    let cancelled = false;
+    setMatching(true);
+    const timer = window.setTimeout(async () => {
       const accept = (glyph: string) => glyph !== similar && finderRecord(glyph, scope, preferences.includeTraditional) !== null;
-      setResults(findMatches(searched, index, accept, cap));
+      const next = subStrokes ? await findSubStrokeMatches(searched, index, accept, cap, () => cancelled) : findMatches(searched, index, accept, cap);
+      if (!cancelled) { setResults(next); setMatching(false); }
     }, 16);
-    return () => window.clearTimeout(timer);
+    return () => { cancelled = true; window.clearTimeout(timer); };
     // eslint-disable-next-line react-hooks/exhaustive-deps -- catalogVersion re-runs the search once the catalogue hydrates
-  }, [index, searched, scope, similar, cap, preferences.includeTraditional, catalogVersion]);
+  }, [index, searched, scope, similar, subStrokes, cap, preferences.includeTraditional, catalogVersion]);
   const hits = useMemo(() => results.flatMap(r => { const record = finderRecord(r.glyph, scope, preferences.includeTraditional); return record ? [{ ...r, ...record }] : []; }),
     // eslint-disable-next-line react-hooks/exhaustive-deps -- catalogVersion: records resolve after hydration
     [results, scope, preferences.includeTraditional, catalogVersion]);
@@ -444,6 +450,7 @@ export function HanziFinderPage({ scope, similar, onScope, onLeaveSimilar, onSim
     <div className="lesson-filter finder-scope">
       <GameChoices label="Search in" value={scope} options={FINDER_SCOPES.map(s => ({ value: s.key, label: s.label }))} onChange={value => onScope(value as FinderScope)}/>
       <GameChoices label="Similarity" value={String(cap)} options={FINDER_CAP_OPTIONS.map(c => ({ value: String(c), label: `${c}%+` }))} onChange={value => setCap(Number(value))}/>
+      <Button variant="ghost" size="sm" className={`stroke-pill canvas-switch${subStrokes ? ' is-on' : ''}`} aria-pressed={subStrokes} onClick={() => onSubStrokes?.(!subStrokes)}>{subStrokes ? <Check size={16} aria-hidden="true"/> : <Radio size={16} aria-hidden="true"/>}Sub-stroke matching</Button>
     </div>
     {/* "Find similar" note above the board: the reference glyph in its own box (the only
         control that opens its card) and what the board is showing. The glyph's name and
@@ -475,9 +482,10 @@ export function HanziFinderPage({ scope, similar, onScope, onLeaveSimilar, onSim
           {!live && <Button disabled={!strokes.length || !stale || !index} onClick={() => setSearched(strokes)}><Search/>Find</Button>}
         </div>
       </section>
-      <section className="finder-results" aria-label="Matches">
+      <section className="finder-results" aria-label="Matches" aria-busy={matching}>
         <div className="finder-results-head"><h2>{similar && reference ? <>Similar to <span lang="zh-CN">{similar}</span>{similarRecord && <RecordReading glyph={similar} kind={similarRecord.kind} entry={similarRecord.entry} textClassName="finder-heading-pinyin"/>}</> : 'Matches'}</h2><span className="finder-count" aria-live="polite">{strokes.length} {strokes.length === 1 ? 'stroke' : 'strokes'} drawn</span>{!status && <span className="finder-results-count">{hits.length} at {cap}% or more</span>}</div>
         {loadError ? <div className="record-gap"><p className="finder-status">Stroke data couldn’t load.</p><Button variant="outline" onClick={() => setRetry(n => n + 1)}>Try again</Button></div>
+          : matching && !hits.length ? <div className="record-gap"><p className="finder-status">Comparing strokes…</p></div>
           : status ? <div className="record-gap"><p className="finder-status">{status}</p></div>
           : <div ref={sideRef} className="finder-hits finder-hits-side">{hits.slice(0, beside).map(hit => tile(hit))}</div>}
       </section>

@@ -153,6 +153,71 @@ export function comparableCounts(strokes: number): number[] {
   return Array.from({ length: spread * 2 + 1 }, (_, i) => strokes - spread + i).filter(c => c > 0);
 }
 
+/** Normalize only the selected recorded strokes, not their parent glyph. No geometry
+ * or component identity is generated: these are visual similarity candidates only. */
+function normalizeGroup(strokes: Float32Array[]): Float32Array[] {
+  return normalize(strokes.map(stroke => {
+    const points: [number, number][] = [];
+    for (let i = 0; i < stroke.length; i += 2) {
+      const x = stroke[i], y = stroke[i + 1];
+      if (x !== undefined && y !== undefined) points.push([x, y]);
+    }
+    return points;
+  }));
+}
+
+/** Compare whole glyphs plus same-count stroke groups. Contiguous runs cover
+ * ordinary writing order; spatial neighbours also cover interrupted groups.
+ * This bounded search is not an exhaustive search of every possible subset,
+ * and a match never asserts that the glyph contains a named component. */
+export function subStrokeSimilarity(drawn: Float32Array[], target: Float32Array[]): number {
+  let best = similarity(drawn, target);
+  const count = drawn.length;
+  if (!count || target.length <= count || best === 100) return best;
+  const seen = new Set<string>();
+  const compare = (indices: number[]) => {
+    indices.sort((a, b) => a - b);
+    const key = indices.join(',');
+    if (seen.has(key)) return;
+    seen.add(key);
+    const group = indices.flatMap(i => { const stroke = target[i]; return stroke ? [stroke] : []; });
+    if (group.length === count) best = Math.max(best, similarity(drawn, normalizeGroup(group)));
+  };
+  for (let start = 0; start <= target.length - count; start++) {
+    compare(Array.from({ length: count }, (_, offset) => start + offset));
+    if (best === 100) return best;
+  }
+  const centres = target.map(stroke => {
+    let x = 0, y = 0;
+    for (let i = 0; i < stroke.length; i += 2) { x += stroke[i] ?? 0; y += stroke[i + 1] ?? 0; }
+    return [x / (stroke.length / 2), y / (stroke.length / 2)] as const;
+  });
+  for (const [x, y] of centres) {
+    const neighbours = centres.map(([cx, cy], i) => ({ i, distance: Math.hypot(cx - x, cy - y) }))
+      .sort((a, b) => a.distance - b.distance).slice(0, count).map(item => item.i);
+    compare(neighbours);
+    if (best === 100) return best;
+  }
+  return best;
+}
+
+/** Wider searches yield between small batches so drawing, scrolling and switching
+ * off remain responsive. Cancelled queries never publish stale matches. */
+export async function findSubStrokeMatches(drawing: readonly FinderStroke[], index: FinderIndex, accept: (glyph: string) => boolean, minScore = FINDER_MIN_SCORE, cancelled: () => boolean = () => false): Promise<FinderMatch[]> {
+  const drawn = prepareDrawing(drawing, index.points);
+  if (!drawn.length) return [];
+  const matches: FinderMatch[] = [];
+  let batch = 0;
+  for (const candidate of index.candidates) {
+    if (cancelled()) return [];
+    if (!accept(candidate.glyph)) continue;
+    const score = subStrokeSimilarity(drawn, candidate.strokes);
+    if (score >= minScore) matches.push({ glyph: candidate.glyph, score });
+    if (++batch % 24 === 0) await new Promise<void>(resolve => setTimeout(resolve, 0));
+  }
+  return matches.sort((a, b) => b.score - a.score);
+}
+
 /**
  * Every glyph scoring at least `minScore`, best first (ties keep index order).
  * `accept` limits the search (scope, script preference) before any comparison.

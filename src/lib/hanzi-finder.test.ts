@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { comparableCounts, decodeFinderIndex, findMatches, FINDER_CAP_OPTIONS, FINDER_MIN_SCORE, referenceDrawing, type FinderIndexFile, type FinderStroke } from './hanzi-finder';
+import { comparableCounts, decodeFinderIndex, findMatches, findSubStrokeMatches, prepareDrawing, subStrokeSimilarity, FINDER_CAP_OPTIONS, FINDER_MIN_SCORE, referenceDrawing, type FinderIndexFile, type FinderStroke } from './hanzi-finder';
 import { finderCoversGlyph, finderDestination, finderRecord } from './hanzi-finder-records';
 import finderMissing from '@/data/finder-missing.json';
 
@@ -61,6 +61,52 @@ describe('Hanzi finder matching', () => {
   it('holds recorded geometry for one entry per exact glyph only', () => {
     expect(Object.keys(file.glyphs).length).toBe(new Set(Object.keys(file.glyphs)).size);
     expect(file.source.name).toBe('hanzi-writer-data');
+  });
+});
+
+describe('Sub-stroke matching', () => {
+  // Synthetic groups test geometry only, never a guessed linguistic identity.
+  const part: FinderStroke[] = [[[0.1, 0.1], [0.3, 0.1]], [[0.1, 0.15], [0.1, 0.35]]];
+  const extra: FinderStroke[] = Array.from({ length: 8 }, (_, i) => [[0.7, i / 10], [0.95, i / 10]]);
+  it.each([[0.05, 0.05], [0.6, 0.05], [0.05, 0.6], [0.6, 0.6]])('finds a smaller subset at offset %s, %s', (x, y) => {
+    const shifted = part.map(stroke => stroke.map(([px, py]) => [px * 0.2 + x, py * 0.2 + y] as const));
+    const target = prepareDrawing([...extra, ...shifted], 8);
+    expect(subStrokeSimilarity(prepareDrawing(part, 8), target)).toBe(100);
+  });
+  it('also compares spatially grouped strokes interrupted in writing order', () => {
+    const first = part[0], second = part[1];
+    if (!first || !second) throw new Error('Missing test strokes');
+    const target = prepareDrawing([first, ...extra, second], 8);
+    expect(subStrokeSimilarity(prepareDrawing(part, 8), target)).toBe(100);
+  });
+  it('leaves the default search whole-glyph only and enables a larger recorded glyph explicitly', async () => {
+    const candidate = index.byGlyph.get('江');
+    if (!candidate) throw new Error('Missing recorded 江');
+    const partDrawing: FinderStroke[] = candidate.strokes.slice(0, 3).map(stroke => {
+      const points: [number, number][] = [];
+      for (let i = 0; i < stroke.length; i += 2) {
+        const x = stroke[i], y = stroke[i + 1];
+        if (x !== undefined && y !== undefined) points.push([x * 0.4 + 0.3, y * 0.4 + 0.4]);
+      }
+      return points;
+    });
+    expect(findMatches(partDrawing, index, glyph => glyph === '江', 95)).toEqual([]);
+    const matches = await findSubStrokeMatches(partDrawing, index, glyph => glyph === '江', 95);
+    expect(matches.map(match => match.glyph)).toEqual(['江']);
+    // The drawing is resampled again, so a curved recorded median can lose a point.
+    expect(matches[0]?.score).toBeGreaterThanOrEqual(95);
+  });
+  it('keeps scope restrictions and the 40% cutoff in the wider search', async () => {
+    const drawing = referenceDrawing(index, '木');
+    if (!drawing) throw new Error('Missing recorded 木');
+    const matches = await findSubStrokeMatches(drawing, index, glyph => glyph === '江' || glyph === '木');
+    expect(matches.map(match => match.glyph)).toContain('木');
+    expect(matches.every(match => ['江', '木'].includes(match.glyph) && match.score >= 40)).toBe(true);
+    expect(await findSubStrokeMatches(part, index, () => false)).toEqual([]);
+  });
+  it('returns nothing for an empty or cancelled sub-stroke search', async () => {
+    expect(await findSubStrokeMatches([], index, () => true)).toEqual([]);
+    expect(await findSubStrokeMatches(part, index, () => true, 40, () => true)).toEqual([]);
   });
 });
 

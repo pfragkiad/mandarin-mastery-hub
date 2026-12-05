@@ -1,3 +1,8 @@
+# Hanzi finder sub-stroke matching
+- [x] Add an off-by-default, URL-backed toggle using the existing finder switch style.
+- [x] Compare drawings with normalized contiguous and spatial-neighbour recorded stroke groups in cancellable batches, without inferring component identities.
+- [x] All 39 finder tests pass; verified drawing 氵 → 江 → Back, mode history, Clear, and 407/1280px layouts in both display sizes without overflow or preview errors.
+
 # Hanzi finder screen fit and canvas resizing
 - [x] Keep every match within the available width in Compact and Comfortable, beside the canvas and below it.
 - [x] Start with a smaller canvas and reuse Trace's corner grip for resizing without changing strokes or matches.
