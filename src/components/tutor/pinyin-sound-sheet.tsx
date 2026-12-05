@@ -12,13 +12,9 @@
 // Left/Right keys step like the arrow buttons, except inside editable controls or with
 // modifier keys, exactly like DetailSheet.
 import { useEffect, useRef, type ReactNode } from 'react';
-import { ArrowLeft, ChevronDown, X } from 'lucide-react';
 import * as DialogPrimitive from '@radix-ui/react-dialog';
 import { Dialog, DialogPortal, DialogOverlay, DialogTitle, DialogDescription } from '@/components/ui/dialog';
-import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from '@/components/ui/dropdown-menu';
-import { Button } from '@/components/ui/button';
-import { DetailSheetResizeHandle, useDetailSheetResize } from './detail-sheet';
-import { DetailNeighbours } from './detail-neighbours';
+import { DetailSheetBar, DetailSheetResizeHandle, handleDetailSheetKeyDown, useDetailSheetResize } from './detail-sheet';
 import { type TrailStep } from '@/lib/detail-trail';
 
 export function PinyinSoundSheet({ open, title, back, steps, onJump, position, total, previousLabel, nextLabel, onBack, onPrevious, onNext, onClose, onClosed, onLeave, children }: {
@@ -45,41 +41,10 @@ export function PinyinSoundSheet({ open, title, back, steps, onJump, position, t
       onInteractOutside={event => {
         if (event.target instanceof Element && event.target.closest('[data-radix-popper-content-wrapper], [data-sonner-toaster]')) event.preventDefault();
       }}
-      onKeyDown={event => {
-        if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
-        if (event.target instanceof HTMLElement && event.target.closest('input, textarea, select, [contenteditable="true"], [role="slider"], [role="switch"]')) return;
-        const go = event.key === 'ArrowLeft' ? onPrevious : event.key === 'ArrowRight' ? onNext : undefined;
-        if (!go) return;
-        event.preventDefault();
-        go();
-      }}>
+      onKeyDown={event => handleDetailSheetKeyDown(event, { open, onPrevious, onNext })}>
       <DialogTitle className="sr-only">{title}</DialogTitle>
       <DialogDescription className="sr-only">Selected sound</DialogDescription>
-      <div className="detail-sheet-bar">
-        <div className="detail-sheet-start">
-          {/* The shared back group: the newest step as the button, and — when the chain runs
-              deeper — the same small dropdown the details window offers, so any earlier sound
-              (back to the one first opened) is one click away. */}
-          {back && <div className="detail-sheet-back-group">
-            <Button variant="ghost" size="sm" className="detail-sheet-back" title={`Back to ${back.label}`} aria-label={`Back to ${back.label}`} onClick={onBack}><ArrowLeft/><span lang={back.lang ?? 'zh-Latn-pinyin'}>{back.label}</span></Button>
-            {steps && steps.length > 1 && <DropdownMenu>
-              <DropdownMenuTrigger asChild>
-                <Button variant="ghost" size="icon" className="detail-sheet-back-menu" title="Show back history" aria-label="Show back history"><ChevronDown aria-hidden="true"/></Button>
-              </DropdownMenuTrigger>
-              <DropdownMenuContent align="start" className="detail-sheet-back-list">
-                {steps.map((step, i) => <DropdownMenuItem key={`${step.index ?? i}-${step.href}`} onSelect={() => onJump?.(step)}>
-                  <ArrowLeft className="detail-sheet-back-item-icon" aria-hidden="true"/>
-                  <span lang={step.lang ?? 'zh-Latn-pinyin'}>{step.label}</span>
-                </DropdownMenuItem>)}
-              </DropdownMenuContent>
-            </DropdownMenu>}
-          </div>}
-        </div>
-        {inList && <DetailNeighbours position={position} total={total} neighbourLabel="syllable" previousLabel={previousLabel} nextLabel={nextLabel} labelKind="pinyin" onPrevious={onPrevious} onNext={onNext}/>}
-        <div className="detail-sheet-end">
-          <Button variant="ghost" size="icon" className="close-x" aria-label="Close and show the syllable in the chart" title="Close" onClick={onClose}><X/></Button>
-        </div>
-      </div>
+      <DetailSheetBar back={back} backSteps={steps} backLang="zh-Latn-pinyin" onBack={onBack} onJump={onJump} inList={inList} position={position} total={total} neighbourLabel="syllable" previousLabel={previousLabel} nextLabel={nextLabel} neighbourKind="pinyin" onPrevious={onPrevious} onNext={onNext} closeLabel="Close and show the syllable in the chart" closeTitle="Close" onClose={onClose}/>
       <div ref={body} className="detail-sheet-body" onClickCapture={event => {
         if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
         const link = event.target instanceof Element ? event.target.closest<HTMLAnchorElement>('a[href]') : null;

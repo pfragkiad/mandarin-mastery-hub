@@ -172,6 +172,66 @@ export function useNarrowLibrary(maxWidth = 850) {
   return narrow;
 }
 
+/** Shared ArrowLeft / ArrowRight neighbour navigation handler for detail sheets (records,
+ * Practice, Tone pairs, Sound chart). Leaves editing, widget navigation and modified keys
+ * to the control that owns them. */
+export function handleDetailSheetKeyDown(event: React.KeyboardEvent, { open, onPrevious, onNext }: { open: boolean; onPrevious?: (() => void) | undefined; onNext?: (() => void) | undefined }) {
+  if (!open || event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  if (event.target instanceof HTMLElement && event.target.closest('input, textarea, select, [contenteditable="true"], [role="slider"], [role="combobox"], [role="radio"], [role="tab"], [role="switch"]')) return;
+  const navigate = event.key === 'ArrowLeft' ? onPrevious : event.key === 'ArrowRight' ? onNext : undefined;
+  if (!navigate) return;
+  event.preventDefault();
+  navigate();
+}
+
+/** Shared stationary top bar for every detail card (Glyphs, Vocabulary, Practice, Tone pairs,
+ * Sound chart): Back + optional history dropdown on the left, neighbour stepper in the middle,
+ * optional keyboard shortcut help + Close on the right. Each caller owns its return targets. */
+export function DetailSheetBar({ back, backSteps, backLang, onBack, onJump, inList, position, total, neighbourLabel, previousLabel, nextLabel, neighbourKind, onPrevious, onNext, showShortcuts = false, closeLabel, closeTitle, onClose }: {
+  back?: { label: string; lang?: string | undefined } | undefined;
+  backSteps?: TrailStep[] | undefined;
+  backLang?: string | undefined;
+  onBack: () => void;
+  onJump?: ((step: TrailStep) => void) | undefined;
+  inList: boolean;
+  position: number;
+  total: number;
+  neighbourLabel: string;
+  previousLabel?: string | undefined;
+  nextLabel?: string | undefined;
+  neighbourKind: 'hanzi' | 'pinyin' | 'text';
+  onPrevious?: (() => void) | undefined;
+  onNext?: (() => void) | undefined;
+  showShortcuts?: boolean;
+  closeLabel: string;
+  closeTitle?: string | undefined;
+  onClose: () => void;
+}) {
+  return <div className="detail-sheet-bar">
+    <div className="detail-sheet-start">
+      {back && <div className="detail-sheet-back-group">
+        <Button variant="ghost" size="sm" className="detail-sheet-back" title={`Back to ${back.label}`} aria-label={`Back to ${back.label}`} onClick={onBack}><ArrowLeft/><span lang={back.lang ?? backLang}>{back.label}</span></Button>
+        {backSteps && backSteps.length > 1 && <DropdownMenu>
+          <DropdownMenuTrigger asChild>
+            <Button variant="ghost" size="icon" className="detail-sheet-back-menu" title="Show back history" aria-label="Show back history"><ChevronDown aria-hidden="true"/></Button>
+          </DropdownMenuTrigger>
+          <DropdownMenuContent align="start" className="detail-sheet-back-list">
+            {backSteps.map((step, i) => <DropdownMenuItem key={`${step.index ?? i}-${step.href}`} onSelect={() => onJump?.(step)}>
+              <ArrowLeft className="detail-sheet-back-item-icon" aria-hidden="true"/>
+              <span lang={step.lang ?? backLang}>{step.label}</span>
+            </DropdownMenuItem>)}
+          </DropdownMenuContent>
+        </DropdownMenu>}
+      </div>}
+    </div>
+    {inList && <DetailNeighbours position={position} total={total} neighbourLabel={neighbourLabel} previousLabel={previousLabel} nextLabel={nextLabel} labelKind={neighbourKind} onPrevious={onPrevious} onNext={onNext}/>}
+    <div className="detail-sheet-end">
+      {showShortcuts && inList && <NavigationShortcuts context="records"/>}
+      <Button variant="ghost" size="icon" className="close-x" aria-label={closeLabel} title={closeTitle ?? closeLabel} onClick={onClose}><X/></Button>
+    </div>
+  </div>;
+}
+
 /**
  * Where Close goes (pure, so the rule is testable):
  * - the newest trail step that is not this card's own form switch (襾 → 西 steps are
@@ -333,41 +393,10 @@ export function DetailSheet({ open, title, label, position = -1, total = 0, neig
       onInteractOutside={event => {
         if (event.target instanceof Element && event.target.closest('[data-radix-popper-content-wrapper], [data-sonner-toaster]')) event.preventDefault();
       }}
-      onKeyDown={event => {
-        // Reuse button callbacks, but leave editing, widget navigation and
-        // modified/browser shortcuts to the control that owns those keystrokes.
-        if (!open || event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
-        if (event.target instanceof HTMLElement && event.target.closest('input, textarea, select, [contenteditable="true"], [role="slider"], [role="combobox"], [role="radio"], [role="tab"]')) return;
-        const navigate = event.key === 'ArrowLeft' ? previous : event.key === 'ArrowRight' ? next : undefined;
-        if (!navigate) return;
-        event.preventDefault();
-        navigate();
-      }}>
+      onKeyDown={event => handleDetailSheetKeyDown(event, { open, onPrevious: previous, onNext: next })}>
       <DialogTitle className="sr-only">{title}</DialogTitle>
       <DialogDescription className="sr-only">Record details</DialogDescription>
-      <div className="detail-sheet-bar">
-        <div className="detail-sheet-start">
-          {back && <div className="detail-sheet-back-group">
-            <Button variant="ghost" size="sm" className="detail-sheet-back" title={`Back to ${back.label}`} aria-label={`Back to ${back.label}`} onClick={goBack}><ArrowLeft/><span>{back.label}</span></Button>
-            {backSteps.length > 1 && <DropdownMenu>
-              <DropdownMenuTrigger asChild>
-                <Button variant="ghost" size="icon" className="detail-sheet-back-menu" title="Show back history" aria-label="Show back history"><ChevronDown aria-hidden="true"/></Button>
-              </DropdownMenuTrigger>
-              <DropdownMenuContent align="start" className="detail-sheet-back-list">
-                {backSteps.map((step, i) => <DropdownMenuItem key={`${step.index ?? i}-${step.href}`} onSelect={() => goToStep(step)}>
-                  <ArrowLeft className="detail-sheet-back-item-icon" aria-hidden="true"/>
-                  <span lang={step.lang}>{step.label}</span>
-                </DropdownMenuItem>)}
-              </DropdownMenuContent>
-            </DropdownMenu>}
-          </div>}
-        </div>
-        {inList && <DetailNeighbours position={position} total={total} neighbourLabel={neighbourLabel} previousLabel={previousLabel} nextLabel={nextLabel} labelKind={neighbourKind} onPrevious={previous} onNext={next}/>}
-        <div className="detail-sheet-end">
-          {inList && <NavigationShortcuts context="records"/>}
-          <Button variant="ghost" size="icon" className="close-x" aria-label={closeLabel} title={closeLabel} onClick={close}><X/></Button>
-        </div>
-      </div>
+      <DetailSheetBar back={back} backSteps={backSteps} onBack={goBack} onJump={goToStep} inList={inList} position={position} total={total} neighbourLabel={neighbourLabel} previousLabel={previousLabel} nextLabel={nextLabel} neighbourKind={neighbourKind} onPrevious={previous} onNext={next} showShortcuts closeLabel={closeLabel} onClose={close}/>
       {/* A link followed inside the window remembers this record for Back. */}
       <div ref={body} className="detail-sheet-body" onClickCapture={event => {
         const link = event.target instanceof Element ? event.target.closest('a[href]') : null;

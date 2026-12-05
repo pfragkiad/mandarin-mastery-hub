@@ -1,6 +1,6 @@
 import { useEffect, useState, type MouseEvent, type SyntheticEvent } from 'react';
 import { Link, useNavigate } from '@tanstack/react-router';
-import { AudioLines, ArrowUpRight } from 'lucide-react';
+import { AudioLines, ChevronRight } from 'lucide-react';
 import { detailTrail, historyEntry } from '@/lib/detail-trail';
 import { loadTonePairForWord, type TonePairExample } from '@/lib/tone-pairs';
 import type { Word } from '@/lib/mandarin';
@@ -24,7 +24,7 @@ export function TonePairLink({ word, variant }: { word: Word; variant: 'tile' | 
   if (!row || row.vocabularyEntryId !== word.id || row.headword !== word.hanzi || row.sourceReading !== word.pinyin || row.audio.url !== word.audio?.url) return null;
   const search = { pair: row.pair, example: row.id };
   const label = `Open ${word.hanzi} in Tone pairs`;
-  const icon = <><AudioLines/><ArrowUpRight className="sound-chart-link-arrow" aria-hidden/></>;
+  const icon = <><AudioLines/><ChevronRight className="sound-chart-link-arrow" aria-hidden/></>;
   const remember = () => {
     const step = { label: word.hanzi, href: historyEntry(), lang: 'zh-CN' as const };
     if (variant === 'tile') detailTrail.replace(step);
