@@ -48,6 +48,16 @@ describe('Modal detail sheet', () => {
     expect(onClose).toHaveBeenCalledTimes(1);
   });
 
+  it('offers the exact grid destination beside Close without triggering Close', () => {
+    const onClose = vi.fn();
+    const onSelect = vi.fn();
+    render(<DetailSheet open title="Details for 巨" onClose={onClose} gridAction={{ label: 'Show 巨 in Characters grid', onSelect }}><p>Record</p></DetailSheet>);
+    fireEvent.click(screen.getByRole('button', { name: 'Show 巨 in Characters grid' }));
+    expect(onSelect).toHaveBeenCalledTimes(1);
+    expect(onClose).not.toHaveBeenCalled();
+    expect(screen.getByRole('button', { name: 'Close and show card in list' })).toBeInTheDocument();
+  });
+
   it('navigates to the previous record with ArrowLeft and the next with ArrowRight', () => {
     const onPrevious = vi.fn();
     const onNext = vi.fn();

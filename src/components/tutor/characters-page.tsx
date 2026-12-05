@@ -783,6 +783,13 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   const selected = entries.find(entry => entry.id === selectedId);
   const selectedForm = selected?.kangxiIndex ? radicalForm(selected.kangxiIndex, search.variant) : undefined;
   const selectedBookmarkId = selected && selectedForm ? radicalVariantEntry(selected, selectedForm).id : selected ? cardSelectedId : undefined;
+  // The grid shortcut deliberately reuses Close's exact-record fallback, while Close itself
+  // remains free to return through the detail trail to a component, lesson or other source.
+  const showSelectedInGrid = () => {
+    if (!selected) return;
+    set({ id: '', variant: undefined, page: paged.current }, true);
+    focusRecordCard(selectedBookmarkId ?? selected.id);
+  };
   useRecordScroll(isGraphical && selectedBabelStoneId !== null ? babelStoneId(selectedBabelStoneId) : selected ? cardSelectedId : '', isGraphical ? babelStone.loaded : catalogReady);
   const topPaginationRef = useRef<HTMLDivElement>(null);
   const lastPageRef = useRef<number | null>(null);
@@ -842,7 +849,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
         </section></LessonHintsProvider></div>
         </>}
       </TabsContent>)}
-    </Tabs>{selected && <DetailSheet open title={`Details for ${selected.hanzi} ${search.variant ?? ''}`} label={/* Back shows the exact form glyph, never its internal form key (140-1). */ selectedForm?.character ?? selected.hanzi} position={sheetIndex} total={filtered.length} previousLabel={sheetIndex > 0 ? filtered[sheetIndex - 1]?.hanzi : undefined} nextLabel={sheetIndex >= 0 ? filtered[sheetIndex + 1]?.hanzi : undefined} onClose={() => { set({ id: '', variant: undefined, page: paged.current }, true); focusRecordCard(selectedBookmarkId ?? selected.id); }} onPrevious={sheetIndex > 0 ? () => stepTo(sheetIndex - 1) : undefined} onNext={sheetIndex >= 0 && sheetIndex < filtered.length - 1 ? () => stepTo(sheetIndex + 1) : undefined}><DetailLoading loading={detailLoading}><MemoCharacterDetails key={`${selected.id}:${search.variant ?? ''}`} entry={selected} kind={kind} variant={search.variant} /></DetailLoading></DetailSheet>}
+    </Tabs>{selected && <DetailSheet open title={`Details for ${selected.hanzi} ${search.variant ?? ''}`} label={/* Back shows the exact form glyph, never its internal form key (140-1). */ selectedForm?.character ?? selected.hanzi} position={sheetIndex} total={filtered.length} previousLabel={sheetIndex > 0 ? filtered[sheetIndex - 1]?.hanzi : undefined} nextLabel={sheetIndex >= 0 ? filtered[sheetIndex + 1]?.hanzi : undefined} gridAction={kind === 'Characters' ? { label: `Show ${selected.hanzi} in Characters grid`, onSelect: showSelectedInGrid } : undefined} onClose={showSelectedInGrid} onPrevious={sheetIndex > 0 ? () => stepTo(sheetIndex - 1) : undefined} onNext={sheetIndex >= 0 && sheetIndex < filtered.length - 1 ? () => stepTo(sheetIndex + 1) : undefined}><DetailLoading loading={detailLoading}><MemoCharacterDetails key={`${selected.id}:${search.variant ?? ''}`} entry={selected} kind={kind} variant={search.variant} /></DetailLoading></DetailSheet>}
     {selectedBabelStoneId !== null && <DetailSheet open title={`BabelStone component #${selectedBabelStoneId}`} label={`#${selectedBabelStoneId}`} neighbourKind="text" position={graphicalSheetIndex} total={isGraphical ? graphicalItems.length : 0} previousLabel={graphicalSheetIndex > 0 ? `#${graphicalItems[graphicalSheetIndex - 1]?.id}` : undefined} nextLabel={graphicalSheetIndex >= 0 && graphicalSheetIndex < graphicalItems.length - 1 ? `#${graphicalItems[graphicalSheetIndex + 1]?.id}` : undefined} onClose={() => { set({ id: '', ...(isGraphical ? { page: graphicalPaged.current } : {}) }, true); focusRecordCard(babelStoneId(selectedBabelStoneId)); }} onPrevious={graphicalSheetIndex > 0 ? () => { const prev = graphicalItems[graphicalSheetIndex - 1]; if (prev) set({ id: babelStoneId(prev.id) }); } : undefined} onNext={graphicalSheetIndex >= 0 && graphicalSheetIndex < graphicalItems.length - 1 ? () => { const next = graphicalItems[graphicalSheetIndex + 1]; if (next) set({ id: babelStoneId(next.id) }); } : undefined}><BabelStoneDetail componentId={selectedBabelStoneId} definition={babelStone.allById[String(selectedBabelStoneId)]} parents={[...(babelStone.parentsById[String(selectedBabelStoneId)] ?? '')]} /></DetailSheet>}
   </div>;
 }

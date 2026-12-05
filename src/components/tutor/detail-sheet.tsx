@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, type ReactNode } from 'react';
-import { ArrowLeft, ChevronDown, GripVertical, X } from 'lucide-react';
+import { ArrowLeft, ChevronDown, GripVertical, LayoutGrid, X } from 'lucide-react';
 import * as DialogPrimitive from '@radix-ui/react-dialog';
 import { Dialog, DialogPortal, DialogOverlay, DialogTitle, DialogDescription } from '@/components/ui/dialog';
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from '@/components/ui/dropdown-menu';
@@ -187,7 +187,7 @@ export function handleDetailSheetKeyDown(event: React.KeyboardEvent, { open, onP
 /** Shared stationary top bar for every detail card (Glyphs, Vocabulary, Practice, Tone pairs,
  * Sound chart): Back + optional history dropdown on the left, neighbour stepper in the middle,
  * optional keyboard shortcut help + Close on the right. Each caller owns its return targets. */
-export function DetailSheetBar({ back, backSteps, backLang, onBack, onJump, inList, position, total, neighbourLabel, previousLabel, nextLabel, neighbourKind, onPrevious, onNext, showShortcuts = false, closeLabel, closeTitle, onClose }: {
+export function DetailSheetBar({ back, backSteps, backLang, onBack, onJump, inList, position, total, neighbourLabel, previousLabel, nextLabel, neighbourKind, onPrevious, onNext, showShortcuts = false, gridAction, closeLabel, closeTitle, onClose }: {
   back?: { label: string; lang?: string | undefined } | undefined;
   backSteps?: TrailStep[] | undefined;
   backLang?: string | undefined;
@@ -203,6 +203,8 @@ export function DetailSheetBar({ back, backSteps, backLang, onBack, onJump, inLi
   onPrevious?: (() => void) | undefined;
   onNext?: (() => void) | undefined;
   showShortcuts?: boolean;
+  /** Optional exact library destination; the shared bar keeps it beside, but independent of, Close. */
+  gridAction?: { label: string; onSelect: () => void } | undefined;
   closeLabel: string;
   closeTitle?: string | undefined;
   onClose: () => void;
@@ -227,6 +229,7 @@ export function DetailSheetBar({ back, backSteps, backLang, onBack, onJump, inLi
     {inList && <DetailNeighbours position={position} total={total} neighbourLabel={neighbourLabel} previousLabel={previousLabel} nextLabel={nextLabel} labelKind={neighbourKind} onPrevious={onPrevious} onNext={onNext}/>}
     <div className="detail-sheet-end">
       {showShortcuts && inList && <NavigationShortcuts context="records"/>}
+      {gridAction && <Button variant="ghost" size="icon" className="close-x" aria-label={gridAction.label} title={gridAction.label} onClick={gridAction.onSelect}><LayoutGrid aria-hidden="true"/></Button>}
       <Button variant="ghost" size="icon" className="close-x" aria-label={closeLabel} title={closeTitle ?? closeLabel} onClick={onClose}><X/></Button>
     </div>
   </div>;
@@ -296,8 +299,8 @@ export function backTrailSteps(trail: TrailStep[], current: number | undefined):
  * tooltip never names the wrong thing on a page whose grid holds pairs rather than records.
  * State: `openedAt`, the history index of the entry where this window first appeared.
  */
-export function DetailSheet({ open, title, label, position = -1, total = 0, neighbourLabel = 'card', previousLabel, nextLabel, neighbourKind = 'hanzi', listNavigation = false, origin, onBack, onClose, onPrevious, onNext, children }: {
-  open: boolean; title: string; label?: string; position?: number; total?: number; neighbourLabel?: string; previousLabel?: string | undefined; nextLabel?: string | undefined; neighbourKind?: 'hanzi' | 'pinyin' | 'text'; /** Practice may be on another route while still navigating its originating grid. */ listNavigation?: boolean; /** The page this window was opened from when that arrival left no trail step (Practice opened straight from its grid): Back returns to the entry just before the window opened. */ origin?: { label: string } | undefined; /** Restore the source card when Back leaves this window; history performs the navigation. */ onBack?: (() => void) | undefined; onClose: () => void; onPrevious?: (() => void) | undefined; onNext?: (() => void) | undefined; children: ReactNode;
+export function DetailSheet({ open, title, label, position = -1, total = 0, neighbourLabel = 'card', previousLabel, nextLabel, neighbourKind = 'hanzi', listNavigation = false, origin, onBack, gridAction, onClose, onPrevious, onNext, children }: {
+  open: boolean; title: string; label?: string; position?: number; total?: number; neighbourLabel?: string; previousLabel?: string | undefined; nextLabel?: string | undefined; neighbourKind?: 'hanzi' | 'pinyin' | 'text'; /** Practice may be on another route while still navigating its originating grid. */ listNavigation?: boolean; /** The page this window was opened from when that arrival left no trail step (Practice opened straight from its grid): Back returns to the entry just before the window opened. */ origin?: { label: string } | undefined; /** Restore the source card when Back leaves this window; history performs the navigation. */ onBack?: (() => void) | undefined; /** Reveal this exact record in its library instead of returning to the window's source. */ gridAction?: { label: string; onSelect: () => void } | undefined; onClose: () => void; onPrevious?: (() => void) | undefined; onNext?: (() => void) | undefined; children: ReactNode;
 }) {
   const resize = useDetailSheetResize();
   const returnFocus = useRef<HTMLElement | null>(null);
@@ -396,7 +399,7 @@ export function DetailSheet({ open, title, label, position = -1, total = 0, neig
       onKeyDown={event => handleDetailSheetKeyDown(event, { open, onPrevious: previous, onNext: next })}>
       <DialogTitle className="sr-only">{title}</DialogTitle>
       <DialogDescription className="sr-only">Record details</DialogDescription>
-      <DetailSheetBar back={back} backSteps={backSteps} onBack={goBack} onJump={goToStep} inList={inList} position={position} total={total} neighbourLabel={neighbourLabel} previousLabel={previousLabel} nextLabel={nextLabel} neighbourKind={neighbourKind} onPrevious={previous} onNext={next} showShortcuts closeLabel={closeLabel} onClose={close}/>
+      <DetailSheetBar back={back} backSteps={backSteps} onBack={goBack} onJump={goToStep} inList={inList} position={position} total={total} neighbourLabel={neighbourLabel} previousLabel={previousLabel} nextLabel={nextLabel} neighbourKind={neighbourKind} onPrevious={previous} onNext={next} showShortcuts gridAction={gridAction ? { label: gridAction.label, onSelect: () => { detailTrail.clear(); gridAction.onSelect(); } } : undefined} closeLabel={closeLabel} onClose={close}/>
       {/* A link followed inside the window remembers this record for Back. */}
       <div ref={body} className="detail-sheet-body" onClickCapture={event => {
         const link = event.target instanceof Element ? event.target.closest('a[href]') : null;
