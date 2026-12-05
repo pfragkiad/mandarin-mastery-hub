@@ -1,4 +1,4 @@
-import { cleanup, render, within } from '@testing-library/react';
+import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
 import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest';
 import type { ReactNode } from 'react';
 import { readFileSync } from 'node:fs';
@@ -8,11 +8,14 @@ import { libraryEntries, type LibraryKind } from '@/lib/character-library';
 import { CharacterDetails } from './characters-page';
 import type { RadicalIdentityFile } from '@/lib/radical-identities';
 
+const hintPreference = vi.hoisted(() => ({ enabled: false }));
+
 vi.mock('@tanstack/react-router', () => ({
   Link: ({ children, search, ...props }: { children?: ReactNode; search?: Record<string, unknown> } & Record<string, unknown>) =>
     <a {...props} href={search ? `?${new URLSearchParams(Object.entries(search).map(([key, value]) => [key, String(value)]))}` : undefined}>{children}</a>,
   useNavigate: () => () => {},
   useSearch: () => ({}),
+  useLocation: () => ({ pathname: '/characters', search: { tab: 'Characters', id: 'Characters:过' } }),
 }));
 vi.mock('@/lib/character-enrichment', async importOriginal => ({
   ...(await importOriginal<typeof import('@/lib/character-enrichment')>()),
@@ -21,13 +24,13 @@ vi.mock('@/lib/character-enrichment', async importOriginal => ({
 vi.mock('./workspace', () => ({
   useWorkspace: () => ({
     items: [], saved: [], toggleSaved: () => {},
-    preferences: { includeTraditional: true, pinyin: true, slow: false },
+    preferences: { includeTraditional: true, pinyin: true, slow: false, gridHints: hintPreference.enabled },
     catalogVersion: 0, theme: 'light',
   }),
 }));
 
 beforeAll(() => hydrateCatalog(readCatalog()));
-afterEach(cleanup);
+afterEach(() => { cleanup(); hintPreference.enabled = false; });
 
 /** Inspect the actual detail fact's identity and navigation, not its colour or markup. */
 function radicalFact(glyph: string, kind: LibraryKind = 'Characters') {
@@ -42,6 +45,17 @@ function radicalFact(glyph: string, kind: LibraryKind = 'Characters') {
 }
 
 describe('Radical forms own their top-level family', () => {
+  it('opens the exact 辵 quick card from 过 without navigating when hints are on', () => {
+    hintPreference.enabled = true;
+    const { row } = radicalFact('过');
+    const before = window.location.href;
+    expect(within(row).queryByRole('link')).toBeNull();
+    fireEvent.click(within(row).getByRole('button', { name: '辵: quick card' }));
+    const popup = screen.getByRole('dialog', { name: 'Quick card for 辵' });
+    expect(within(popup).getByRole('link', { name: 'Open the radical 辵' }).getAttribute('href')).toContain('id=Radicals%3A%E8%BE%B5');
+    expect(window.location.href).toBe(before);
+  });
+
   it('shows 卤 as family #197, never its imported 卜 (#25) index', () => {
     const { row } = radicalFact('卤');
     expect(row.textContent).toBe('RadicalRadical #197');

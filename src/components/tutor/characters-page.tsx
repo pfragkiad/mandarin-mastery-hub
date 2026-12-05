@@ -222,9 +222,11 @@ export function CharacterDetails({ entry: input, kind, variant }: { entry: Libra
     if (noteRadical) {
       const identity = radicalIdentity(entry.hanzi).radicals.find(radical => radical.glyph === noteRadical);
       const destination = libraryDestination(noteRadical, preferences.includeTraditional);
-      return <span className="facts-radical">{destination
+      // Dictionary radicals use the shared exact-glyph quick card; the original link
+      // remains only when the universal quick-card preference is off.
+      return <SentenceHints backLabel={entry.hanzi}><span className="facts-radical"><SoundExampleGlyph glyph={noteRadical} className="is-radical" fallback={destination
         ? <Button asChild variant="ghost" className="decomposition-glyph is-radical"><Link to="/characters" search={destination} resetScroll={false} title={openDetailsHint(noteRadical, destination.tab)} aria-label={identity ? `Open Kangxi radical ${identity.number}` : `Open radical ${noteRadical}`}><strong lang="zh-CN">{noteRadical}</strong></Link></Button>
-        : <strong lang="zh-CN" className="decomposition-glyph decomposition-glyph-static is-radical">{noteRadical}</strong>}</span>;
+        : <strong lang="zh-CN" className="decomposition-glyph decomposition-glyph-static is-radical">{noteRadical}</strong>}/></span></SentenceHints>;
     }
     return (info.canonicalRadical?.number ?? kangxiNumber) ? <span className="word-hsk-id radical-tag">Radical #{kangxiNumber}</span> : null;
   })();
