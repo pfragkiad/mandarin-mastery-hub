@@ -1250,9 +1250,12 @@ html .global-search.global-search-expanded { --detail-sheet-default-width: 1040p
 .babelstone-sub-glyph { color: var(--foreground); font-size: 14px; font-weight: 500; }
 .babelstone-section-heading { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted-foreground); margin: 0 0 10px; }
 .babelstone-component-source .source-info-trigger { margin-top: 0; flex-shrink: 0; }
-.decomposition-glyph strong { font-family: var(--font-hanzi); font-size: 32px; font-weight: 400; }
+.decomposition-glyph strong { font-size: 32px; font-weight: 400; }
+/* Font-specific graphical identities keep their recorded BabelStone font and cyan
+   ink, even when linked; ordinary character navigation must not override them. */
+.decomposition-glyph:not(.babelstone-glyph-link) strong { font-family: var(--font-hanzi); }
 /* A clickable character says so with the link colour, never an underline; the box itself stays neutral. */
-.decomposition-glyph:not(.decomposition-glyph-static) strong { color: var(--primary); }
+.decomposition-glyph:not(.decomposition-glyph-static):not(.babelstone-glyph-link) strong { color: var(--primary); }
 .decomposition-node .decomposition-glyph-static:not(.decomposition-glyph-unknown):not(.traditional-character):not(.is-radical) strong { color: var(--component-ink-0); }
 .decomposition-glyph.is-component:not(.traditional-character):not(.is-radical) strong { color: var(--component-card-ink); }
 .decomposition-glyph.is-component:not(.traditional-character):not(.is-radical):not(.decomposition-glyph-static):is(:hover, :focus-visible) { border-color: var(--component-card-ink); }
@@ -1260,7 +1263,7 @@ html .global-search.global-search-expanded { --detail-sheet-default-width: 1040p
 /* Radical parts wear the Radical #N gold on the glyph itself, not just the corner stamp;
    a traditional radical form keeps its purple ink (traditional is the more specific mark). */
 .decomposition-glyph.is-radical:not(.traditional-character) strong { color: var(--hsk-id); }
-.decomposition-glyph:not(.decomposition-glyph-static):hover, .decomposition-glyph:not(.decomposition-glyph-static):focus-visible { background-color: transparent; border-color: var(--primary); }
+.decomposition-glyph:not(.decomposition-glyph-static):not(.babelstone-glyph-link):hover, .decomposition-glyph:not(.decomposition-glyph-static):not(.babelstone-glyph-link):focus-visible { background-color: transparent; border-color: var(--primary); }
 .decomposition-glyph-static:hover, .decomposition-glyph-static:focus-visible { border-color: var(--border); }
 
 .decomposition-part { display: flex; align-items: center; gap: 12px; min-width: 0; flex: 1; }
