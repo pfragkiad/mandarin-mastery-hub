@@ -42,8 +42,9 @@ import { DetailExampleReference } from './detail-example-reference';
  */
 
 export type HintWord = { hanzi: string; pinyin: string; meaning: string; search: { tab: 'word' | 'idiom' | 'phrase'; word: string }; audio: Word['audio']; hsk?: { label: string; title: string } | null };
-type OpenState = { el: HTMLElement; glyph: string; word: HintWord | null };
-type HintsContext = { enabled: boolean; backLabel: string; open: (el: HTMLElement, glyph: string, word: HintWord | null) => void; wordFor: (hanzi: string) => HintWord | null; wordsFor: (text: string, wholeFirst?: boolean, exclude?: string) => (HintWord | null)[]; wordsMatching: (hanzi: string) => HintWord[]; refFor: (glyph: string) => string | null };
+type HintCardRenderer = (onClose: () => void) => ReactNode;
+type OpenState = { el: HTMLElement; glyph: string; word: HintWord | null; renderCard?: HintCardRenderer };
+type HintsContext = { enabled: boolean; backLabel: string; open: (el: HTMLElement, glyph: string, word: HintWord | null, renderCard?: HintCardRenderer) => void; wordFor: (hanzi: string) => HintWord | null; wordsFor: (text: string, wholeFirst?: boolean, exclude?: string) => (HintWord | null)[]; wordsMatching: (hanzi: string) => HintWord[]; refFor: (glyph: string) => string | null };
 
 const Ctx = stableContext<HintsContext | null>('lessonHints', null);
 export const useLessonHints = () => useContext(Ctx);
@@ -63,10 +64,10 @@ export function LessonHintsProvider({ enabled, backLabel = 'Lesson', characterRe
     if (activeHintClose === close) activeHintClose = null;
     setState(null);
   }, []);
-  const open = useCallback((el: HTMLElement, glyph: string, word: HintWord | null) => {
+  const open = useCallback((el: HTMLElement, glyph: string, word: HintWord | null, renderCard?: HintCardRenderer) => {
     if (activeHintClose && activeHintClose !== close) activeHintClose();
     activeHintClose = close;
-    setState(current => current?.el === el ? null : { el, glyph, word });
+    setState(current => current?.el === el ? null : { el, glyph, word, ...(renderCard ? { renderCard } : {}) });
   }, [close]);
   useEffect(() => () => { if (activeHintClose === close) activeHintClose = null; }, [close]);
   // Mark the open character (ring stays while its card is open).
@@ -91,7 +92,9 @@ export function LessonHintsProvider({ enabled, backLabel = 'Lesson', characterRe
         onInteractOutside={e => { if ((e.target as Element | null)?.closest?.('[data-lesson-hint]')) e.preventDefault(); }}
         onOpenAutoFocus={e => { e.preventDefault(); (e.currentTarget as HTMLElement | null)?.focus({ preventScroll: true }); }}
         onCloseAutoFocus={e => { e.preventDefault(); anchorRef.current?.focus({ preventScroll: true }); }}>
-        <HintCard key={`${state.glyph}-${state.word?.hanzi ?? ''}`} glyph={state.glyph} word={state.word ?? wordFor(state.glyph)} onClose={close}/>
+        {/* Source-only identities supply their own body, sharing the same popup,
+            dismissal and focus without entering lexical-character lookup. */}
+        {state.renderCard ? state.renderCard(close) : <HintCard key={`${state.glyph}-${state.word?.hanzi ?? ''}`} glyph={state.glyph} word={state.word ?? wordFor(state.glyph)} onClose={close}/>}
       </PopoverContent>}
     </Popover>
   </Ctx.Provider>;
@@ -105,9 +108,9 @@ export function LessonHintsGate({ enabled, children }: { enabled: boolean; child
 }
 
 /** One hint target. Extra props (sentence pair-hover handlers, classes) merge in. */
-export function HintChar({ glyph, word, focusable = true, className = '', children, ...rest }: { glyph: string; word?: HintWord | null; focusable?: boolean } & HTMLAttributes<HTMLSpanElement>) {
+export function HintChar({ glyph, word, renderCard, focusable = true, className = '', children, ...rest }: { glyph: string; word?: HintWord | null; renderCard?: HintCardRenderer; focusable?: boolean } & HTMLAttributes<HTMLSpanElement>) {
   const hints = useLessonHints();
-  const activate = (el: HTMLElement) => hints?.open(el, glyph, word ?? null);
+  const activate = (el: HTMLElement) => hints?.open(el, glyph, word ?? null, renderCard);
   return <span {...rest} role="button" tabIndex={focusable ? 0 : -1} data-lesson-hint="" className={`lesson-hint-char ${className}`.trim()} aria-label={`${glyph}: quick card`}
     onClick={(e: MouseEvent<HTMLSpanElement>) => { e.preventDefault(); e.stopPropagation(); activate(e.currentTarget); }}
     onKeyDown={(e: KeyboardEvent<HTMLSpanElement>) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); activate(e.currentTarget); } }}>{children ?? glyph}</span>;
