@@ -219,6 +219,14 @@ export function CharacterDetails({ entry: input, kind, variant }: { entry: Libra
   // Every radical character/form shows its own family pill, like the canonical Traditional
   // form. Dictionary indexing and decomposition cannot replace that top-level identity.
   const ownRadicals = glyphRadicalLinks(entry.hanzi);
+  // Name the recorded owning radical, not a guessed simplified/traditional partner.
+  // Only call it a traditional character when its exact script and lexical record agree;
+  // substitutes such as 西 → 襾 keep neutral Kangxi wording.
+  const owningRadical = ownRadicals.length === 1 ? ownRadicals[0] : undefined;
+  const traditionalRadicalCharacter = owningRadical && glyphScript(owningRadical.glyph) === 'Traditional' && catalog.characters.some(row => row[0] === owningRadical.glyph && Boolean(row[1]));
+  const dualCharacterNote = owningRadical
+    ? `Corresponds to ${traditionalRadicalCharacter ? 'traditional ' : ''}Kangxi radical ${owningRadical.glyph}${traditionalRadicalCharacter ? ' (also an ordinary traditional character)' : ''}. In modern Chinese, ${entry.hanzi} is also an ordinary standalone character.`
+    : `In modern Chinese, ${entry.hanzi} is also an ordinary standalone character.`;
   const noteRadical = entry.note.match(/·\s*(.+?) radical$/)?.[1] ?? (kind === 'Components' ? catalog.componentRadicals[entry.hanzi] : undefined);
   const kangxiNumber = kind === 'Radicals' ? heading.kangxiIndex : radicalIdentity(entry.hanzi).radicals[0]?.number ?? info.characterRadical?.number;
   const radicalFact = (() => {
@@ -327,7 +335,7 @@ export function CharacterDetails({ entry: input, kind, variant }: { entry: Libra
     {(kind === 'Characters' || kind === 'Components') && <RelatedWrittenForms glyph={entry.hanzi} kind={kind}/>}
     {/* Etymology audit notes belong to radical variant cards only (below the facts), never the family's main form. */}
     {kind === 'Radicals' && form && heading.kangxiIndex && form.character !== heading.hanzi && <RadicalVariantEtymology familyId={heading.kangxiIndex} formKey={form.key} reading={fallback?.pinyin ?? info.reading}/>}
-    {info.component && !fallback && <p className="catalog-record-note">{info.componentName ? `${info.componentName.text} is a component name, not a standalone character reading.` : info.characterPinyin ? 'Radical form that is also an ordinary character.' : 'No standalone character pronunciation is assigned to this form.'}</p>}
+    {info.component && !fallback && <p className="catalog-record-note">{info.componentName ? `${info.componentName.text} is a component name, not a standalone character reading.` : info.characterPinyin ? dualCharacterNote : 'No standalone character pronunciation is assigned to this form.'}</p>}
     {kind !== 'Strokes' && <ExampleTabs key={bookmarkId}>
       {kind === 'Characters' && <CharacterWordsSection entry={entry}/>}
       <GlyphUsageExamples entry={entry} kind={kind} familyGlyph={kind === 'Radicals' ? heading.hanzi : undefined}/>
