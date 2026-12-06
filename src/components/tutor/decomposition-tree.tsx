@@ -2,7 +2,7 @@ import { MeaningText } from './meaning-text';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { useRef } from 'react';
 import { Link } from '@tanstack/react-router';
-import { Columns2, Columns3, Rows2, Rows3, FlipHorizontal2, RotateCw, Layers2, Minus, Volume2 } from 'lucide-react';
+import { ChevronRight, Columns2, Columns3, Rows2, Rows3, FlipHorizontal2, RotateCw, Layers2, Minus, Volume2, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { glyphIndex, glyphScript, libraryDestination, libraryEntries, radicalVariantFallback, type DecompositionNode } from '@/lib/character-library';
 import { glyphPresentation } from '@/lib/glyph-presentation';
@@ -16,7 +16,9 @@ import { strokeSpeech } from '@/lib/stroke-names';
 import { BabelStoneComponent } from './babelstone-component';
 import { useGlyphFit, useGlyphInkShift } from './glyph-fit';
 import { breakdownDisplayGlyph } from '@/lib/radical-identities';
+import { unicodeCodePointLabel, unicodeGraphicalId } from '@/lib/babelstone-components';
 import { HintChar, useLessonHints } from './lesson-hints';
+import { DetailExampleReference } from './detail-example-reference';
 import { SentenceHints } from './sentence-section';
 
 const IDS_LAYOUTS: Record<string, string> = { '⿰': 'Left–right', '⿱': 'Top–bottom', '⿲': 'Left–middle–right', '⿳': 'Top–middle–bottom', '⿴': 'Surround', '⿵': 'Open below', '⿶': 'Open above', '⿷': 'Open right', '⿸': 'Upper-left wrap', '⿹': 'Upper-right wrap', '⿺': 'Lower-left wrap', '⿻': 'Overlaid', '⿼': 'Open left', '⿽': 'Lower-right wrap', '⿾': 'Mirrored', '⿿': 'Rotated', '㇯': 'Subtracted' };
@@ -127,7 +129,8 @@ function DecompositionNodeRow({ node, owner }: { node: DecompositionNode; owner?
   // cyan stroke cards and stroke form tiles already use (styles.css). A part the context
   // resolved to a Kangxi radical keeps its gold (the CSS excludes .is-radical).
   const isStroke = card?.kind === 'Strokes';
-  const tileClass = `decomposition-glyph${traditional ? ' traditional-character' : ''}${isRadical ? ' is-radical' : ''}${isComponent ? ' is-component' : ''}${isStroke ? ' is-stroke' : ''}`;
+  const isUnlistedUnicode = !card && !shared && !unknownPart && !IDS_LAYOUTS[node.glyph];
+  const tileClass = `decomposition-glyph${traditional ? ' traditional-character' : ''}${isRadical ? ' is-radical' : ''}${isComponent ? ' is-component' : ''}${isStroke ? ' is-stroke' : ''}${isUnlistedUnicode ? ' is-graphical' : ''}`;
   const glyph = (card || shared) && destination
     ? hints?.enabled
       // The popup lists each exact record; a displayed alias never replaces the
@@ -135,10 +138,32 @@ function DecompositionNodeRow({ node, owner }: { node: DecompositionNode; owner?
       ? <HintChar glyph={node.glyph} className={tileClass} lang="zh-CN"><strong ref={tileTextRef} style={glyphFitStyle}>{shownGlyph}</strong></HintChar>
       : <Button asChild variant="ghost" className={tileClass}><Link to="/characters" search={destination} resetScroll={false} lang="zh-CN" title={openDetailsHint(node.glyph, destination.tab)} aria-label={`${linkTitle} · ${openDetailsHint(node.glyph, destination.tab)}`}><strong ref={tileTextRef} style={glyphFitStyle}>{shownGlyph}</strong></Link></Button>
     // Recorded Unicode leaves without catalogue cards (𠃋 in 车) still get the shared
-    // dismissible hint. Its absent-record state must not invent a numbered BabelStone
-    // identity, destination, reading or stroke binding. Operators and gaps stay inert.
-    : hints?.enabled && !unknownPart && !IDS_LAYOUTS[node.glyph]
-      ? <HintChar glyph={node.glyph} className={tileClass} lang="zh-CN"><strong ref={tileTextRef} style={glyphFitStyle}>{shownGlyph}</strong></HintChar>
+    // dismissible hint in graphical cyan, linking to their Unicode Graphical components card.
+    : isUnlistedUnicode
+      ? (hints?.enabled
+        ? <HintChar glyph={node.glyph} className={tileClass} lang="zh-CN" renderCard={onClose => {
+            const cpLabel = unicodeCodePointLabel(node.glyph);
+            const label = `Open Unicode graphical component ${node.glyph} (${cpLabel})`;
+            return <div className="lesson-hint-body">
+              <Button variant="ghost" className="lesson-hint-close" aria-label="Close" onClick={onClose}><X aria-hidden="true"/></Button>
+              <div className="lesson-hint-head">
+                <span className="lesson-hint-glyph">{node.glyph}</span>
+                <div className="lesson-hint-reading"><span className="lesson-hint-pills"><span className="lesson-hint-pill babelstone-id-pill">Unicode {cpLabel}</span></span></div>
+              </div>
+              <div className="lesson-hint-records">
+                <DetailExampleReference className="lesson-hint-word">
+                  <Link to="/characters" search={{ tab: 'Components', view: 'graphical', unicode: '1', id: unicodeGraphicalId(node.glyph) }} resetScroll={false} className="lesson-hint-word-target" title={label} aria-label={label}/>
+                  <span className="lesson-hint-word-label">As a graphical component</span>
+                  <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ChevronRight/></span>
+                  <span className="lesson-hint-word-row">
+                    <span className="lesson-hint-word-hanzi">{node.glyph}</span>
+                    <span className="lesson-hint-word-facts"><span className="lesson-hint-word-meaning">Standard Unicode graphical part ({cpLabel})</span></span>
+                  </span>
+                </DetailExampleReference>
+              </div>
+            </div>;
+          }}><strong ref={tileTextRef} style={glyphFitStyle}>{shownGlyph}</strong></HintChar>
+        : <Button asChild variant="ghost" className={tileClass}><Link to="/characters" search={{ tab: 'Components', view: 'graphical', unicode: '1', id: unicodeGraphicalId(node.glyph) }} resetScroll={false} lang="zh-CN" title={`Open Unicode graphical component ${node.glyph}`} aria-label={`Open Unicode graphical component ${node.glyph}`}><strong ref={tileTextRef} style={glyphFitStyle}>{shownGlyph}</strong></Link></Button>)
     // Static tiles keep the same box/text split as linked ones: the bordered box is the
     // outer span and the glyph-fit scale only ever touches the inner <strong>, so an
     // unlinked part (ノ in 丷) never grows its border and matches its linked siblings.

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { babelStoneDescriptionText, babelStoneLocation, babelStoneReference, babelStoneReferenceChars, resolveBabelStoneComponent } from './babelstone-components';
+import { babelStoneDescriptionText, babelStoneLocation, babelStoneReference, babelStoneReferenceChars, findGlyphPositionInTree, isExcludedGraphicalCodePoint, parseUnicodeGraphicalId, resolveBabelStoneComponent, unicodeCodePointLabel, unicodeGraphicalId } from './babelstone-components';
 import { parseIdsTree } from './ids-tree';
 import { libraryPage } from './character-library';
 
@@ -65,5 +65,24 @@ describe('BabelStone numbered component source identities', () => {
     expect(babelStoneReference('bottom of 年 [J-form of 㐄]')).toBe('年');
     expect(babelStoneReference('厂 with hooked stroke')).toBe('厂');
     expect(babelStoneReference(null)).toBeNull();
+  });
+
+  it('formats and parses Unicode graphical component IDs and excludes PUA/IDS/placeholders', () => {
+    expect(unicodeCodePointLabel('𠃋')).toBe('U+200CB');
+    expect(unicodeGraphicalId('𠃋')).toBe('Unicode:200CB');
+    expect(parseUnicodeGraphicalId('Unicode:200CB')).toBe('𠃋');
+    expect(parseUnicodeGraphicalId('BabelStone:48')).toBeNull();
+    expect(isExcludedGraphicalCodePoint(0x200CB)).toBe(false);
+    expect(isExcludedGraphicalCodePoint(0xE000)).toBe(true);
+    expect(isExcludedGraphicalCodePoint(0x2FF0)).toBe(true);
+    expect(isExcludedGraphicalCodePoint(0xFF1F)).toBe(true);
+  });
+
+  it('finds the recorded slot position of an unlisted Unicode glyph in a tree', () => {
+    const tree = parseIdsTree('⿻⿻一𠃋十');
+    expect(findGlyphPositionInTree(tree ?? undefined, '𠃋')).toBe('second');
+    const topBottom = parseIdsTree('⿱𠆢口');
+    expect(findGlyphPositionInTree(topBottom ?? undefined, '𠆢')).toBe('top');
+    expect(findGlyphPositionInTree(topBottom ?? undefined, '木')).toBeNull();
   });
 });

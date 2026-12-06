@@ -1,3 +1,5 @@
+import type { DecompositionNode } from './character-library';
+
 export type BabelStoneComponent = {
   id: number; description: string | null; codePoint: number | null;
   suggestedSubstitution: string | null;
@@ -13,6 +15,48 @@ export function babelStoneId(id: number | string) { return `BabelStone:${id}`; }
 export function parseBabelStoneId(id?: string): number | null {
   const match = /^BabelStone:(\d+)$/.exec(id ?? '');
   return match ? Number(match[1]) : null;
+}
+
+/** Format a single glyph's Unicode code point as e.g. "U+200CB" or "U+2E9D". */
+export function unicodeCodePointLabel(glyph: string): string {
+  const cp = glyph.codePointAt(0);
+  return cp === undefined ? '' : `U+${cp.toString(16).toUpperCase().padStart(4, '0')}`;
+}
+
+/** Stable URL/detail identifier for an unlisted standard Unicode graphical component. */
+export function unicodeGraphicalId(glyph: string): string {
+  const cp = glyph.codePointAt(0);
+  return cp === undefined ? '' : `Unicode:${cp.toString(16).toUpperCase().padStart(4, '0')}`;
+}
+
+/** Parse a Unicode graphical component detail identifier back to its exact glyph, or null. */
+export function parseUnicodeGraphicalId(id?: string): string | null {
+  const match = /^Unicode:([0-9A-Fa-f]{4,6})$/.exec(id ?? '');
+  if (!match) return null;
+  const cp = parseInt(match[1] ?? '', 16);
+  if (!Number.isFinite(cp) || cp < 0 || cp > 0x10FFFF) return null;
+  return String.fromCodePoint(cp);
+}
+
+/** True for code points that should not be listed as standard Unicode graphical parts
+ * (Private Use Areas, IDS operators, or placeholder marks). */
+export function isExcludedGraphicalCodePoint(cp: number): boolean {
+  if ((cp >= 0xE000 && cp <= 0xF8FF) || (cp >= 0xF0000 && cp <= 0xFFFFD) || (cp >= 0x100000 && cp <= 0x10FFFD)) return true;
+  if ((cp >= 0x2FF0 && cp <= 0x2FFF) || cp === 0x31EF) return true;
+  if (cp === 0x003F || cp === 0xFF1F) return true;
+  return false;
+}
+
+/** Find the first recorded slot position (e.g. "top", "left") of `glyph` in a decomposition tree. */
+export function findGlyphPositionInTree(root: DecompositionNode | undefined, glyph: string): string | null {
+  if (!root) return null;
+  const queue: DecompositionNode[] = [root];
+  while (queue.length) {
+    const node = queue.shift()!;
+    if (node.glyph === glyph && node.position && node.position !== 'whole') return node.position;
+    if (node.children) queue.push(...node.children);
+  }
+  return null;
 }
 
 /** Load all numbered BabelStone component definitions on demand. */

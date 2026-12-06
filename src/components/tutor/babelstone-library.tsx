@@ -7,11 +7,17 @@ import {
   babelStoneId,
   babelStoneLocation,
   babelStoneReferenceChars,
+  findGlyphPositionInTree,
+  isExcludedGraphicalCodePoint,
   loadBabelStoneComponents,
   loadBabelStoneParents,
+  unicodeCodePointLabel,
+  unicodeGraphicalId,
   type BabelStoneComponent as ComponentDefinition,
 } from '@/lib/babelstone-components';
+import { loadGSourceParentsIndex } from '@/lib/character-enrichment';
 import { libraryEntries, type LibraryEntry } from '@/lib/character-library';
+import { radicalFamily } from '@/lib/radical-strokes';
 import { usageRank } from '@/lib/usage-frequency';
 import { characterAudioRequest } from '@/lib/catalog-store';
 import { glyphRadicalLinks } from '@/lib/glyph-presentation';
@@ -34,54 +40,158 @@ import { useWorkspace } from './workspace';
 
 /** One BabelStone graphical component paired with its direct-G parent characters in the catalogue. */
 export type BabelStoneItem = {
+  kind: 'babelstone';
   id: number;
+  detailId: string;
   definition: ComponentDefinition;
   parents: string[];
   refChars: string[];
 };
 
-/** Load all BabelStone graphical components used in catalogue direct-G trees, sorted by usage frequency. */
-export function useBabelStoneItems() {
-  const [state, setState] = useState<{ loaded: boolean; items: BabelStoneItem[]; allById: Record<string, ComponentDefinition>; parentsById: Record<string, string> }>({
-    loaded: false, items: [], allById: {}, parentsById: {},
+/** One standard Unicode graphical part that appears in BabelStone direct-G breakdowns
+ * without having a catalogue card of its own (not in Characters, Components, Radicals or Strokes). */
+export type UnicodeGraphicalItem = {
+  kind: 'unicode';
+  id: string;
+  glyph: string;
+  codePoint: number;
+  codePointLabel: string;
+  detailId: string;
+  parents: string[];
+  refChar: string | null;
+  location: string | null;
+};
+
+export type GraphicalItem = BabelStoneItem | UnicodeGraphicalItem;
+
+/** Exact glyph set across every catalogue section (including radical variant forms)
+ * so Unicode graphical parts never duplicate a Standard component or other card. */
+export function knownCatalogueGlyphs(): Set<string> {
+  const known = new Set<string>();
+  for (const kind of ['Characters', 'Components', 'Radicals', 'Strokes'] as const) {
+    for (const entry of libraryEntries(kind)) {
+      known.add(entry.hanzi);
+      if (kind === 'Radicals' && entry.kangxiIndex) {
+        for (const form of radicalFamily(entry.kangxiIndex)?.forms ?? []) known.add(form.character);
+      }
+    }
+  }
+  return known;
+}
+
+/** Build unlisted standard Unicode graphical parts from the direct-G parent index,
+ * excluding every exact catalogue glyph, PUA code point, IDS operator and placeholder. */
+export function buildUnicodeGraphicalItems(
+  gSourceParents: Record<string, string>,
+  knownGlyphs: Set<string>,
+  charByHanzi: Map<string, LibraryEntry>,
+  includeTraditional: boolean,
+): UnicodeGraphicalItem[] {
+  const items: UnicodeGraphicalItem[] = [];
+  for (const [glyph, chars] of Object.entries(gSourceParents)) {
+    if (knownGlyphs.has(glyph)) continue;
+    const cps = [...glyph];
+    if (cps.length !== 1) continue;
+    const codePoint = glyph.codePointAt(0);
+    if (codePoint === undefined || isExcludedGraphicalCodePoint(codePoint)) continue;
+    const parents = [...chars];
+    if (!parents.length) continue;
+    // Pick the most frequent recorded host character by corpus rank as a usage reference.
+    let refEntry: LibraryEntry | undefined;
+    let bestRank = Number.MAX_SAFE_INTEGER;
+    for (const ch of parents) {
+      const entry = charByHanzi.get(ch);
+      if (!entry) continue;
+      const rank = usageRank(entry, 'Characters', includeTraditional) ?? Number.MAX_SAFE_INTEGER;
+      if (!refEntry || rank < bestRank) { refEntry = entry; bestRank = rank; }
+    }
+    const refChar = refEntry?.hanzi ?? parents[0] ?? null;
+    const location = findGlyphPositionInTree(refEntry?.decomposition?.root, glyph);
+    const detailId = unicodeGraphicalId(glyph);
+    items.push({
+      kind: 'unicode',
+      id: detailId,
+      glyph,
+      codePoint,
+      codePointLabel: unicodeCodePointLabel(glyph),
+      detailId,
+      parents,
+      refChar,
+      location,
+    });
+  }
+  items.sort((a, b) => b.parents.length - a.parents.length || a.codePoint - b.codePoint);
+  return items;
+}
+
+/** Load all BabelStone graphical components and unlisted Unicode graphical parts used
+ * in catalogue direct-G trees, sorted by usage frequency. */
+export function useBabelStoneItems(catalogVersion = 0, includeTraditional = true) {
+  const [raw, setRaw] = useState<{
+    loaded: boolean;
+    allById: Record<string, ComponentDefinition>;
+    parentsById: Record<string, string>;
+    gSourceParents: Record<string, string>;
+  }>({
+    loaded: false, allById: {}, parentsById: {}, gSourceParents: {},
   });
   useEffect(() => {
     let active = true;
-    void Promise.all([loadBabelStoneComponents(), loadBabelStoneParents()]).then(([allById, parentsById]) => {
+    void Promise.all([loadBabelStoneComponents(), loadBabelStoneParents(), loadGSourceParentsIndex()]).then(([allById, parentsById, gSourceParents]) => {
       if (!active) return;
-      const items: BabelStoneItem[] = [];
-      for (const [key, chars] of Object.entries(parentsById)) {
-        const definition = allById[key];
-        if (!definition) continue;
-        const parents = [...chars];
-        if (!parents.length) continue;
-        items.push({
-          id: definition.id,
-          definition,
-          parents,
-          refChars: babelStoneReferenceChars(definition.description),
-        });
-      }
-      items.sort((a, b) => b.parents.length - a.parents.length || a.id - b.id);
-      setState({ loaded: true, items, allById, parentsById });
+      setRaw({ loaded: true, allById, parentsById, gSourceParents: gSourceParents ?? {} });
     });
     return () => { active = false; };
   }, []);
-  return state;
+  const items = useMemo<BabelStoneItem[]>(() => {
+    const list: BabelStoneItem[] = [];
+    for (const [key, chars] of Object.entries(raw.parentsById)) {
+      const definition = raw.allById[key];
+      if (!definition) continue;
+      const parents = [...chars];
+      if (!parents.length) continue;
+      list.push({
+        kind: 'babelstone',
+        id: definition.id,
+        detailId: babelStoneId(definition.id),
+        definition,
+        parents,
+        refChars: babelStoneReferenceChars(definition.description),
+      });
+    }
+    list.sort((a, b) => b.parents.length - a.parents.length || a.id - b.id);
+    return list;
+  }, [raw.allById, raw.parentsById]);
+  const unicodeItems = useMemo<UnicodeGraphicalItem[]>(() => {
+    if (!raw.loaded) return [];
+    const known = knownCatalogueGlyphs();
+    const charByHanzi = new Map(libraryEntries('Characters').map(e => [e.hanzi, e]));
+    return buildUnicodeGraphicalItems(raw.gSourceParents, known, charByHanzi, includeTraditional);
+  }, [raw.loaded, raw.gSourceParents, catalogVersion, includeTraditional]);
+  const unicodeByGlyph = useMemo(() => new Map(unicodeItems.map(item => [item.glyph, item])), [unicodeItems]);
+  return { loaded: raw.loaded, items, unicodeItems, unicodeByGlyph, allById: raw.allById, parentsById: raw.parentsById };
 }
 
-/** Match a BabelStone component against a search query (#N, N, description text, or parent/reference hanzi). */
-export function filterBabelStoneItems(items: BabelStoneItem[], query: string): BabelStoneItem[] {
+/** Match a graphical component (BabelStone or Unicode) against a search query. */
+export function filterBabelStoneItems<T extends GraphicalItem>(items: T[], query: string): T[] {
   const q = query.trim().toLowerCase();
   if (!q) return items;
   const num = q.replace(/^[#{]+|[}]+$/g, '');
-  return items.filter(item =>
-    String(item.id) === num
-    || `#${item.id}`.includes(q)
-    || (item.definition.description?.toLowerCase().includes(q) ?? false)
-    || item.parents.some(ch => ch.includes(q))
-    || item.refChars.some(ch => ch.includes(q)),
-  );
+  return items.filter(item => {
+    if (item.kind === 'babelstone') {
+      return String(item.id) === num
+        || `#${item.id}`.includes(q)
+        || (item.definition.description?.toLowerCase().includes(q) ?? false)
+        || item.parents.some(ch => ch.includes(q))
+        || item.refChars.some(ch => ch.includes(q));
+    }
+    return item.glyph === query.trim()
+      || item.codePointLabel.toLowerCase().includes(q)
+      || item.codePoint.toString(16).toLowerCase().includes(q.replace(/^u\+/i, ''))
+      || (item.location?.toLowerCase().includes(q) ?? false)
+      || (item.refChar?.includes(q) ?? false)
+      || item.parents.some(ch => ch.includes(q));
+  });
 }
 
 /** Exact source-reference tile. Reuse the shared quick card when enabled; otherwise
@@ -93,35 +203,43 @@ function ReferenceCharTile({ char, charMap }: { char: string; charMap: Map<strin
     : <span className="decomposition-glyph decomposition-glyph-static babelstone-ref-char">{char}</span>}/>;
 }
 
-/** Grid/list card for one BabelStone graphical component. It deliberately reuses the
+/** Grid/list card for one graphical component (numbered BabelStone or unlisted Unicode). It reuses the
  * standard catalog-card header/body/footer and all three shared fit hooks; only the reading
- * line differs, showing the exact source-description reference because these parts have no reading. */
+ * line differs, showing the reference character because these parts have no reading. */
 export function BabelStoneCard({ item, selected, charMap, onDetails }: {
-  item: BabelStoneItem;
+  item: GraphicalItem;
   selected: boolean;
   charMap: Map<string, LibraryEntry>;
   onDetails: (id: string) => void;
 }) {
   const { preferences } = useWorkspace();
-  const glyph = useBabelStoneGlyph(item.definition.codePoint);
-  const detailId = babelStoneId(item.id);
+  const babelGlyph = useBabelStoneGlyph(item.kind === 'babelstone' ? item.definition.codePoint : null);
+  const detailId = item.detailId;
   const countLabel = `${item.parents.length} ${item.parents.length === 1 ? 'character' : 'characters'}`;
-  const references = item.refChars;
+  const references = item.kind === 'babelstone' ? item.refChars : (item.refChar ? [item.refChar] : []);
+  const meaningText = item.kind === 'babelstone'
+    ? babelStoneDescriptionText(item.definition.description)
+    : (item.location && item.refChar
+      ? `${item.location} of ${item.refChar} (from usage)`
+      : item.refChar ? `Part in ${item.refChar} (from usage)` : 'Standard Unicode graphical part');
+  const backLabel = item.kind === 'babelstone' ? `BabelStone #${item.id}` : `Unicode ${item.codePointLabel}`;
+  const ariaGlyphLabel = item.kind === 'babelstone' ? `BabelStone component #${item.id}` : `Unicode graphical component ${item.glyph} (${item.codePointLabel})`;
   const tileRef = useRef<HTMLDivElement>(null);
   const rowRef = useRef<HTMLSpanElement>(null);
   const footerRef = useRef<HTMLDivElement>(null);
-  useSideFit(tileRef, true, [item.id, references, item.definition.description, preferences.libraryView, preferences.font, preferences.includeTraditional], { shrinkText: true, rowSync: true });
-  useCardTopRowFit(rowRef, false, [item.id, countLabel, preferences.libraryView, preferences.font]);
-  useCardFooterFit(footerRef, [item.id, preferences.libraryView, preferences.font]);
+  useSideFit(tileRef, true, [detailId, references, meaningText, preferences.libraryView, preferences.font, preferences.includeTraditional], { shrinkText: true, rowSync: true });
+  useCardTopRowFit(rowRef, false, [detailId, countLabel, preferences.libraryView, preferences.font]);
+  useCardFooterFit(footerRef, [detailId, preferences.libraryView, preferences.font]);
   return <article data-entry-id={detailId} className={`word-card catalog-card babelstone-tile few-forms card-ink${selected ? ' is-selected' : ''}`}>
     <div className="word-card-top"><span className="word-level-wrap" ref={rowRef}>
       <CardTopMeta lead>{countLabel}</CardTopMeta>
-      {/* Same naming convention as the HSK pill ("HSK L1/#7"): source name, slash, then the ID. */}
-      <span className="word-hsk-id babelstone-id-pill" title="BabelStone component identifier in IDS.TXT">BabelStone/#{item.id}</span>
+      {item.kind === 'babelstone'
+        ? <span className="word-hsk-id babelstone-id-pill" title="BabelStone component identifier in IDS.TXT">BabelStone/#{item.id}</span>
+        : <span className="word-hsk-id babelstone-id-pill" title="Standard Unicode code point">Unicode {item.codePointLabel}</span>}
     </span></div>
     <div ref={tileRef} className="word-open catalog-entry">
       <span className="word-character">
-        <SentenceHints backLabel={`BabelStone #${item.id}`}>
+        <SentenceHints backLabel={backLabel}>
           <span className="pinyin babelstone-reference-line" aria-label={references.length ? `Reference characters ${references.join(' ')}` : 'No reference character recorded'}>
             {references.length
               ? references.map(char => <ReferenceCharTile key={char} char={char} charMap={charMap}/>)
@@ -129,27 +247,24 @@ export function BabelStoneCard({ item, selected, charMap, onDetails }: {
           </span>
         </SentenceHints>
         <span className="tile-hanzi-row" style={{ '--forms-per-row': 1 } as CSSProperties}>
-          <strong lang="zh-CN" className="tile-form" aria-label={`BabelStone component #${item.id}`}>
-            {glyph
-              ? <span className="babelstone-pua-glyph babelstone-card-glyph">{glyph}</span>
-              : <span className="babelstone-component-id">{`{${item.id}}`}</span>}
+          <strong lang="zh-CN" className="tile-form" aria-label={ariaGlyphLabel}>
+            {item.kind === 'babelstone'
+              ? (babelGlyph
+                ? <span className="babelstone-pua-glyph babelstone-card-glyph">{babelGlyph}</span>
+                : <span className="babelstone-component-id">{`{${item.id}}`}</span>)
+              : <span className="babelstone-card-glyph">{item.glyph}</span>}
           </strong>
         </span>
       </span>
-      <span className="word-meaning catalog-entry-meaning">{babelStoneDescriptionText(item.definition.description)}</span>
+      <span className="word-meaning catalog-entry-meaning">{meaningText}</span>
     </div>
-    <RecordCardFooter metadata={countLabel} hanzi={`BabelStone component #${item.id}`} bookmarked={false} onBookmark={() => undefined} comfortable={preferences.libraryView === 'list'} footerRef={footerRef} hideBookmark hidePractice onDetails={() => onDetails(detailId)}/>
+    <RecordCardFooter metadata={countLabel} hanzi={ariaGlyphLabel} bookmarked={false} onBookmark={() => undefined} comfortable={preferences.libraryView === 'list'} footerRef={footerRef} hideBookmark hidePractice onDetails={() => onDetails(detailId)}/>
   </article>;
 }
 
-/** Detail sheet body for a BabelStone graphical component: header, metadata, and In-a-character grid. */
-export function BabelStoneDetail({ componentId, definition, parents }: {
-  componentId: number;
-  definition: ComponentDefinition | undefined;
-  parents: string[];
-}) {
+/** Shared parent-character grid for graphical component detail sheets. */
+function GraphicalParentSection({ parents, backLabel }: { parents: string[]; backLabel: string }) {
   const { preferences } = useWorkspace();
-  const glyph = useBabelStoneGlyph(definition?.codePoint);
   const charMap = useMemo(() => new Map(libraryEntries('Characters').map(entry => [entry.hanzi, entry])), []);
   const parentEntries = useMemo(() => parents
     .map(ch => charMap.get(ch))
@@ -159,9 +274,6 @@ export function BabelStoneDetail({ componentId, definition, parents }: {
       const rb = usageRank(b, 'Characters', preferences.includeTraditional) ?? Number.MAX_SAFE_INTEGER;
       return ra - rb || a.hanzi.localeCompare(b.hanzi);
     }), [parents, charMap, preferences.includeTraditional]);
-  // Match the grid card exactly: all source references keep their recorded order.
-  const references = babelStoneReferenceChars(definition?.description ?? null);
-
   const cards = parentEntries.map(parent => {
     const rank = usageRank(parent, 'Characters', preferences.includeTraditional);
     const hint = openDetailsHint(parent.hanzi, 'Characters');
@@ -181,6 +293,23 @@ export function BabelStoneDetail({ componentId, definition, parents }: {
       </DetailExampleReference>
     </div>;
   });
+  return <section className="glyph-usage-section" aria-label="In a character">
+    <h3 className="babelstone-section-heading"><Puzzle aria-hidden="true" size={16}/>In a character <span className="section-count">({parentEntries.length})</span></h3>
+    {parentEntries.length > 0
+      ? <SentenceHints backLabel={backLabel}><ExpandableCharacterGrid cards={cards} initialCount={12} totalCount={parentEntries.length} label="All characters containing this component" /></SentenceHints>
+      : <div className="empty-state"><Search/><p>No recorded catalogue characters contain this component in their direct-G breakdown.</p></div>}
+  </section>;
+}
+
+/** Detail sheet body for a BabelStone graphical component: header, metadata, and In-a-character grid. */
+export function BabelStoneDetail({ componentId, definition, parents }: {
+  componentId: number;
+  definition: ComponentDefinition | undefined;
+  parents: string[];
+}) {
+  const glyph = useBabelStoneGlyph(definition?.codePoint);
+  const charMap = useMemo(() => new Map(libraryEntries('Characters').map(entry => [entry.hanzi, entry])), []);
+  const references = babelStoneReferenceChars(definition?.description ?? null);
 
   return <div className="catalog-detail babelstone-detail">
     {/* Reuse the standard detail heading: graphical part, top-right identity, a small
@@ -210,11 +339,40 @@ export function BabelStoneDetail({ componentId, definition, parents }: {
       <div><dt>Component number</dt><dd>#{componentId}</dd></div>
       <div><dt>Frequency</dt><dd>{parents.length} {parents.length === 1 ? 'character' : 'characters'}</dd></div>
     </dl>
-    <section className="glyph-usage-section" aria-label="In a character">
-      <h3 className="babelstone-section-heading"><Puzzle aria-hidden="true" size={16}/>In a character <span className="section-count">({parentEntries.length})</span></h3>
-      {parentEntries.length > 0
-        ? <SentenceHints backLabel={`BabelStone #${componentId}`}><ExpandableCharacterGrid cards={cards} initialCount={12} totalCount={parentEntries.length} label="All characters containing this component" /></SentenceHints>
-        : <div className="empty-state"><Search/><p>No recorded catalogue characters contain this component in their direct-G breakdown.</p></div>}
-    </section>
+    <GraphicalParentSection parents={parents} backLabel={`BabelStone #${componentId}`}/>
+  </div>;
+}
+
+/** Detail sheet body for an unlisted standard Unicode graphical component. */
+export function UnicodeGraphicalDetail({ item }: { item: UnicodeGraphicalItem }) {
+  const charMap = useMemo(() => new Map(libraryEntries('Characters').map(entry => [entry.hanzi, entry])), []);
+  const locationText = item.location
+    ? `${item.location} (from usage)`
+    : 'Position not recorded (from usage)';
+  return <div className="catalog-detail babelstone-detail">
+    <RecordDetailTitle
+      hanzi={item.glyph}
+      glyphContent={item.glyph}
+      glyphClassName="babelstone-detail-title-glyph"
+      pill={<span className="word-hsk-id babelstone-id-pill">Unicode {item.codePointLabel}</span>}
+      pinyinContent={<SentenceHints backLabel={`Unicode ${item.codePointLabel}`}>
+        <span className="babelstone-reference-line" aria-label={item.refChar ? `Reference character ${item.refChar} from usage` : 'No reference character recorded'}>
+          <span className="detail-reference-label">Reference character (from usage):</span>
+          {item.refChar ? <ReferenceCharTile char={item.refChar} charMap={charMap}/> : <span className="tile-absent">No reference character recorded</span>}
+        </span>
+      </SentenceHints>}
+      meaning={locationText}
+      meaningContent={<div className="babelstone-reference-line"><span className="detail-reference-label">Location in the reference:</span><h2>{locationText}</h2></div>}
+      source={<>
+        Standard Unicode character · {item.codePointLabel}
+        <br/>Appears in BabelStone direct-G breakdowns without a catalogue card of its own.
+        <br/>Reference character and location are derived from the most frequent recorded host character · no inferred pronunciation, lexical meaning or stroke order.
+      </>}
+    />
+    <dl className="catalog-facts">
+      <div><dt>Code point</dt><dd>{item.codePointLabel}</dd></div>
+      <div><dt>Frequency</dt><dd>{item.parents.length} {item.parents.length === 1 ? 'character' : 'characters'}</dd></div>
+    </dl>
+    <GraphicalParentSection parents={item.parents} backLabel={`Unicode ${item.codePointLabel}`}/>
   </div>;
 }
