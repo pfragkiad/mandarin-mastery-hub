@@ -76,6 +76,7 @@ export function FilterSelect({
   id,
   disabled,
   className,
+  label,
 }: {
   value: string;
   onValueChange: (value: string) => void;
@@ -84,6 +85,9 @@ export function FilterSelect({
   id?: string;
   disabled?: boolean;
   className?: string;
+  /** Explicit purpose word (e.g. "Sort") shown inside the trigger before the value, for
+   * controls whose value alone does not say what the dropdown does. */
+  label?: string;
 }) {
   const orderedItems = orderedFilterItems(items);
   const flat = orderedItems.flatMap(item => (isGroup(item) ? item.options : [item]));
@@ -109,7 +113,10 @@ export function FilterSelect({
   return (
     <Select value={encode(resolvedValue)} onValueChange={changeValue} {...(disabled ? { disabled: true } : {})}>
       <SelectTrigger id={id} className={cn('filter-select gap-3', resolvedValue !== flat[0]?.value && 'filter-select-active', className)} aria-label={ariaLabel}>
-        <SelectValue><span className={selected ? optionClassName(selected) : undefined}>{triggerText}</span></SelectValue>
+        {/* The purpose word and the value stay one unit: the trigger spreads its children
+            apart, so a loose label would drift away from the choice it names. */}
+        {label ? <span className="filter-select-labelled"><span className="filter-select-label">{label}</span><SelectValue><span className={selected ? optionClassName(selected) : undefined}>{triggerText}</span></SelectValue></span>
+          : <SelectValue><span className={selected ? optionClassName(selected) : undefined}>{triggerText}</span></SelectValue>}
       </SelectTrigger>
       <SelectContent>
         {orderedItems.map((item, idx) =>
