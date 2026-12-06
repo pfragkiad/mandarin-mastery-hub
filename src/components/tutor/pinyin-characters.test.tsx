@@ -4,16 +4,17 @@
 // about. The assertions name the shared row's markup (.glyph-usage-facts-row >
 // .example-pinyin-row) and the speaker's own aria-label, and check that a multi-reading
 // record contributes only the reading this sound card is about — never its other tone.
-import { cleanup, render } from '@testing-library/react';
+import { cleanup, render, waitFor } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import type { ReactNode } from 'react';
 import { SyllableCharacters } from './pinyin-characters';
 import type { LibraryEntry } from '@/lib/character-library';
 
+const soundSearch = vi.hoisted(() => ({ focus: '' }));
 vi.mock('@tanstack/react-router', () => ({
   Link: ({ children }: { children?: ReactNode }) => <a>{children}</a>,
   useNavigate: () => () => {},
-  useSearch: () => ({}),
+  useSearch: () => soundSearch,
 }));
 vi.mock('./workspace', () => ({
   useWorkspace: () => ({
@@ -33,11 +34,41 @@ vi.mock('@/lib/character-library', async importOriginal => ({
   libraryEntries: (kind: string) => (kind === 'Characters' ? entries : []),
 }));
 
-afterEach(() => { cleanup(); vi.clearAllMocks(); localStorage.clear(); });
+afterEach(() => { cleanup(); vi.clearAllMocks(); localStorage.clear(); entries.splice(2); soundSearch.focus = ''; });
 
 const renderCard = () => render(<SyllableCharacters base="bao" tone={1} backLabel="Sound chart" onLeave={() => {}}/>);
 
 describe('Sound card "In a character" reading lines', () => {
+  it('reveals and focuses 絲 beyond the first five sound entries on arrival', async () => {
+    const scroll = vi.fn();
+    vi.stubGlobal('ResizeObserver', class { observe() {} disconnect() {} });
+    const previousScroll = HTMLElement.prototype.scrollIntoView;
+    HTMLElement.prototype.scrollIntoView = scroll;
+    try {
+      for (const glyph of ['斯', '司', '思', '私', '丝', '絲']) {
+        entries.push({ id: `Characters:${glyph}`, hanzi: glyph, pinyin: 'sī', meaning: glyph, note: '', script: 'Simplified' } as LibraryEntry);
+      }
+      soundSearch.focus = '絲';
+      const { container } = render(<SyllableCharacters base="si" tone={1} backLabel="絲" onLeave={() => {}}/>);
+      await waitFor(() => expect(container.querySelectorAll('.glyph-parent-card')).toHaveLength(6));
+      await waitFor(() => expect(document.activeElement).toBe(container.querySelector('.glyph-parent-card.is-selected')));
+      expect(scroll).toHaveBeenCalledWith({ block: 'nearest', inline: 'nearest', behavior: 'instant' });
+    } finally {
+      HTMLElement.prototype.scrollIntoView = previousScroll;
+      vi.unstubAllGlobals();
+    }
+  });
+
+  it('keeps an unrelated sound compact when the originating glyph is absent', async () => {
+    for (const glyph of ['斯', '司', '思', '私', '丝', '絲']) {
+      entries.push({ id: `Characters:${glyph}`, hanzi: glyph, pinyin: 'sī', meaning: glyph, note: '', script: 'Simplified' } as LibraryEntry);
+    }
+    soundSearch.focus = '青';
+    const { container } = render(<SyllableCharacters base="si" tone={1} backLabel="青" onLeave={() => {}}/>);
+    await waitFor(() => expect(container.querySelectorAll('.glyph-parent-card')).toHaveLength(5));
+    expect(container.querySelector('.is-selected')).toBeNull();
+  });
+
   it('gives every character card its reading and its own speaker', () => {
     const { container } = renderCard();
     const cards = container.querySelectorAll('.pinyin-characters .glyph-parent-card');

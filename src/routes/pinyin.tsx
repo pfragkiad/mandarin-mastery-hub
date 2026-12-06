@@ -7,13 +7,13 @@ import { exampleTabSearch, type ExampleTabSearch } from '@/lib/detail-example-ta
 // The Sound chart's own page. URL search keeps the selected syllable (s), its
 // chosen tone (t) and the applied chart filters, so history and shared links
 // restore exactly. The three quiz games live on their own routes under /pinyin.
-export type PinyinSearch = { examples?: ExampleTabSearch | undefined; s?: string | undefined; t?: Tone | undefined; q?: string | undefined; initial?: string | undefined; final?: string | undefined };
+export type PinyinSearch = { examples?: ExampleTabSearch | undefined; focus?: string | undefined; s?: string | undefined; t?: Tone | undefined; q?: string | undefined; initial?: string | undefined; final?: string | undefined };
 const text = (v: unknown) => (typeof v === 'string' && v.trim() ? v : undefined);
 export const Route = createFileRoute('/pinyin')({
   validateSearch: (search: Record<string, unknown>): PinyinSearch => {
     const out: PinyinSearch = {};
     const examples = exampleTabSearch(search['examples']); if (examples) out.examples = examples;
-    for (const key of ['s', 'q', 'initial', 'final'] as const) { const v = text(search[key]); if (v) out[key] = v; }
+    for (const key of ['s', 'focus', 'q', 'initial', 'final'] as const) { const v = text(search[key]); if (v) out[key] = v; }
     // The router may parse ?t=3 as a number; accept either form, tones 1–5 only, and only with a syllable.
     const tone = Number(search['t']);
     if (out.s && Number.isInteger(tone) && tone >= 1 && tone <= 5) out.t = tone as Tone;
@@ -32,8 +32,8 @@ function PinyinRoute() {
     filters={{ q: search.q ?? '', initial: search.initial ?? '', final: search.final ?? '' }}
     // Opening a syllable pushes history (so Back returns to the previous one); choosing a
     // tone only replaces the current entry, so tone clicks never pile up history steps.
-    onSelect={(s, t) => navigate({ search: prev => ({ ...prev, s, t: s ? t : undefined }), resetScroll: false, replace: !s })}
-    onTone={t => navigate({ search: prev => ({ ...prev, t }), resetScroll: false, replace: true })}
+    onSelect={(s, t) => navigate({ search: prev => ({ ...prev, s, t: s ? t : undefined, focus: undefined }), resetScroll: false, replace: !s })}
+    onTone={t => navigate({ search: prev => ({ ...prev, t, focus: undefined }), resetScroll: false, replace: true })}
     // Chart filters apply only on Apply/Enter, X or a chip, so each submission pushes one
     // history step (Back restores the previous filters), as in the libraries.
     // A toned search naming one exact sound (ma1) also selects it in the same step.

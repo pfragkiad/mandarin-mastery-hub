@@ -9,11 +9,11 @@
 // Simplified + traditional forms of an ordinary script pair that both read this sound
 // with the same recorded meaning share one row (groupScriptForms); each box still opens
 // its own record and different ranks are listed per box.
-import { useMemo } from 'react';
+import { useEffect, useMemo, useRef, type ReactNode } from 'react';
 import { glyphRadicalLinks } from '@/lib/glyph-presentation';
 import { ChevronRight, Puzzle } from 'lucide-react';
 import { openDetailsHint } from '@/lib/tile-hints';
-import { Link } from '@tanstack/react-router';
+import { Link, useSearch } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
 import { libraryEntries } from '@/lib/character-library';
 import { rememberSoundDetail } from '@/lib/detail-trail';
@@ -34,7 +34,25 @@ import { ExampleSection, ExampleTabs } from './example-tabs';
 /** Characters shown before "Show all". */
 export const SYLLABLE_CHARACTERS_SHOWN = 5;
 
+/** Exact originating sound-example row. Focus only after the modal and expanded
+ * grid settle; nearest scrolling leaves already-visible rows in place. */
+function SoundCharacterCard({ selected, children }: { selected: boolean; children: ReactNode }) {
+  const card = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!selected) return;
+    const timer = window.setTimeout(() => {
+      const element = card.current;
+      if (!element) return;
+      element.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'instant' });
+      element.focus({ preventScroll: true });
+    }, 200);
+    return () => window.clearTimeout(timer);
+  }, [selected]);
+  return <div ref={card} tabIndex={selected ? -1 : undefined} className={`glyph-usage-example glyph-parent-card${selected ? ' is-selected' : ''}`}>{children}</div>;
+}
+
 export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: string; tone: Tone | null; backLabel: string; onLeave: () => void }) {
+  const search = useSearch({ strict: false });
   const { preferences, catalogVersion } = useWorkspace();
   const includeTraditional = preferences.includeTraditional;
   // catalogVersion is 0 until the lazily fetched catalogue is installed.
@@ -61,6 +79,10 @@ export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: s
   // Ordinary script pairs and exact radical-family forms share one sound entry only
   // with identical recorded meanings. Keep both form hints and count the shared entries.
   const rows = useMemo(() => groupSoundForms(matches, shownMeaning, glyph => radicalCard(glyph)?.entry.id), [matches, base, tone, radicalCard]);
+  // Resolve the actual form inside a grouped row, never a similar glyph or its
+  // primary form. Lazy catalogue arrival re-evaluates expansion automatically.
+  const selectedIndex = rows.findIndex(row => row.forms.some(form => form.hanzi === search.focus));
+  const selectedKey = rows[selectedIndex]?.key;
   const rankOf = (entry: (typeof entries)[number]) => rankFor(entry);
 
   // Keep tab + panel in one block, as in record details: the player's flex gap must
@@ -70,7 +92,7 @@ export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: s
       : !catalogVersion ? <p className="library-note">Loading characters…</p>
       : !matches.length ? <p className="library-note">No character in the dictionary reads <span lang="zh-Latn-pinyin">{toneMark(base, tone)}</span>.</p>
       : <>
-        <ExpandableCharacterGrid key={`${base}:${tone}:${includeTraditional}`} initialCount={SYLLABLE_CHARACTERS_SHOWN} totalCount={rows.length} cards={rows.map(({ key, forms }) => {
+        <ExpandableCharacterGrid key={`${base}:${tone}:${includeTraditional}:${search.focus ?? ''}`} initialCount={SYLLABLE_CHARACTERS_SHOWN} totalCount={rows.length} defaultExpanded={selectedIndex >= SYLLABLE_CHARACTERS_SHOWN} {...(selectedKey ? { selectedKey } : {})} cards={rows.map(({ key, forms }) => {
           // All forms in a row record the same meaning (groupScriptForms), so one line serves them.
           const first = forms[0];
           if (!first) return null;
@@ -102,7 +124,7 @@ export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: s
             onClick={() => { onLeave(); rememberSoundDetail(backLabel); }}>
             <ChevronRight aria-hidden="true"/>
           </Link>;
-          return <div key={key} className="glyph-usage-example glyph-parent-card">
+          return <SoundCharacterCard key={key} selected={key === selectedKey}>
           <ExampleCardMeta identity={metadata} link={arrow}/>
           <div className="glyph-usage-reference">
           {/* Hanzi hints and grouped-form links stay above the card-wide destination,
@@ -133,7 +155,7 @@ export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: s
             {meaning && <SmallGridMeaning text={meaning}/>}
           </span>
           </div>
-        </div>; })}/>
+        </SoundCharacterCard>; })}/>
       </>}
   </ExampleSection></ExampleTabs></div></SentenceHints>;
 }

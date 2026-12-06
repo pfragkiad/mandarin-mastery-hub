@@ -27,7 +27,7 @@ export function SoundChartLink({ reading, from, variant }: { reading: string; fr
   const target = syllables ? soundChartTarget({ syllables }, reading) : null;
   if (!target) return null;
   const label = `Open ${toneMark(target.base, target.tone)} in Sound chart`;
-  const search = { s: target.base, t: target.tone };
+  const search = { s: target.base, t: target.tone, focus: from, examples: 'character' as const };
   const remember = () => { soundTrail.replace({ label: from, href: historyEntry(), lang: 'zh-CN' }); };
   if (variant === 'tile') {
     // Inside the card's own <button> a real <a> is invalid markup, so this is a role="link"
