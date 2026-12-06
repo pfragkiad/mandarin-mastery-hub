@@ -1251,7 +1251,7 @@ html .global-search.global-search-expanded { --detail-sheet-default-width: 1040p
 .library-list-view .babelstone-ref-char { width: 34px; height: 34px; font-size: 22px; }
 .babelstone-reference-line .tile-absent { white-space: normal; }
 .babelstone-card-glyph { line-height: 1; color: var(--graphical-ink); }
-.babelstone-id-pill { color: var(--graphical-ink); border-color: color-mix(in oklch, var(--graphical-ink) 40%, var(--border)); }
+.babelstone-id-pill, .lesson-hint-pill.babelstone-id-pill { color: var(--graphical-ink); border-color: color-mix(in oklch, var(--graphical-ink) 40%, var(--border)); }
 .catalog-detail-glyph-row > .babelstone-detail-title-glyph { font-size: 56px; line-height: 1; color: var(--graphical-ink); }
 /* Remove the general heading's top margin so the location description and its
    smaller label share the flex row's vertical centre at either display size. */
