@@ -122,7 +122,12 @@ function DecompositionNodeRow({ node, owner }: { node: DecompositionNode; owner?
   // and ink; a traditional radical form keeps the purple 繁 mark instead (CSS decides).
   const isRadical = context.radicals.length > 0;
   const isComponent = !isRadical && libraryEntries('Components').some(item => item.hanzi === node.glyph);
-  const tileClass = `decomposition-glyph${traditional ? ' traditional-character' : ''}${isRadical ? ' is-radical' : ''}${isComponent ? ' is-component' : ''}`;
+  // A node whose exact catalogue record is a stroke (㇒ in 耂) is handwriting geometry, not a
+  // lexical character, so it must not wear character green: .is-stroke gives it the stroke
+  // cyan stroke cards and stroke form tiles already use (styles.css). A part the context
+  // resolved to a Kangxi radical keeps its gold (the CSS excludes .is-radical).
+  const isStroke = card?.kind === 'Strokes';
+  const tileClass = `decomposition-glyph${traditional ? ' traditional-character' : ''}${isRadical ? ' is-radical' : ''}${isComponent ? ' is-component' : ''}${isStroke ? ' is-stroke' : ''}`;
   const glyph = (card || shared) && destination
     ? hints?.enabled
       // The popup lists each exact record; a displayed alias never replaces the

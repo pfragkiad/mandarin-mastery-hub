@@ -120,3 +120,11 @@ it('marks pure Components parts with is-component instead of character green, wh
   expect(radTile?.classList.contains('is-radical')).toBe(true);
   expect(radTile?.classList.contains('is-component')).toBe(false);
 });
+
+it('marks a single stroke part with is-stroke, so it never takes character green', () => {
+  const { container } = render(<DecompositionTree node={{ glyph: '㇒', position: 'bottom' }} owner="耂"/>);
+  const tile = container.querySelector('.decomposition-glyph');
+  expect(tile?.classList.contains('is-stroke')).toBe(true);
+  expect(tile?.classList.contains('is-component')).toBe(false);
+  expect(tile?.classList.contains('is-radical')).toBe(false);
+});

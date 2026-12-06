@@ -1259,6 +1259,11 @@ html .global-search.global-search-expanded { --detail-sheet-default-width: 1040p
 .decomposition-node .decomposition-glyph-static:not(.decomposition-glyph-unknown):not(.traditional-character):not(.is-radical) strong { color: var(--component-ink-0); }
 .decomposition-glyph.is-component:not(.traditional-character):not(.is-radical) strong { color: var(--component-card-ink); }
 .decomposition-glyph.is-component:not(.traditional-character):not(.is-radical):not(.decomposition-glyph-static):is(:hover, :focus-visible) { border-color: var(--component-card-ink); }
+/* A breakdown part whose exact record is a stroke (㇒ in 耂) is handwriting geometry, not a
+   lexical character: it wears the same cyan ink and hover border as stroke cards
+   (.word-card.stroke-card) and stroke form tiles (.tile-form.stroke-glyph-tile). */
+.decomposition-glyph.is-stroke:not(.traditional-character):not(.is-radical) strong { color: var(--component-ink-0); }
+.decomposition-glyph.is-stroke:not(.traditional-character):not(.is-radical):not(.decomposition-glyph-static):is(:hover, :focus-visible) { border-color: var(--component-ink-0); }
 .decomposition-glyph.traditional-character strong { color: var(--traditional); }
 /* Radical parts wear the Radical #N gold on the glyph itself, not just the corner stamp;
    a traditional radical form keeps its purple ink (traditional is the more specific mark). */

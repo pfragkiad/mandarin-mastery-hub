@@ -2,10 +2,13 @@
 // 1. recording attached to the entry/example (manual or complete word/sentence match, as returned by the API)
 // 2. character-reading recording for the exact glyph + reading (never a different tone)
 // 3. browser TTS with a validated Mandarin voice (last resort, always labelled)
-export type AudioAttachment = { url: string; source: string; license: string; recordingKind?: string | null };
+export type AudioAttachment = { url: string; source: string; license: string; recordingKind?: string | null; /** Names the record a borrowed recording was made for (the stroke ㇒ playing the radical 丿's syllable clip), so the credit survives into the candidate label. */ via?: string };
 export type CharacterReadingAudio = AudioAttachment & { glyph: string; reading: string };
-export type AudioRequest = { text: string; audio?: AudioAttachment | null; reading?: string | null; characterAudio?: CharacterReadingAudio[] };
-export type AudioCandidate = { kind: 'recording'; tier: 'attached' | 'character-reading'; attachment: AudioAttachment; label: string } | { kind: 'tts'; label: 'Browser TTS' };
+/** `alternativeAudio` holds recordings recorded for a different glyph that say this exact
+ *  syllable and tone (a stroke's reading and its matching Kangxi radical). They are offered
+ *  after the entry's own recordings and before the browser voice. */
+export type AudioRequest = { text: string; audio?: AudioAttachment | null; reading?: string | null; characterAudio?: CharacterReadingAudio[]; alternativeAudio?: CharacterReadingAudio[] };
+export type AudioCandidate = { kind: 'recording'; tier: 'attached' | 'character-reading' | 'radical-reading'; attachment: AudioAttachment; label: string } | { kind: 'tts'; label: 'Browser TTS' };
 export type PlayResult = { ok: true; candidate: AudioCandidate } | { ok: false; candidate: AudioCandidate | null; reason: 'recording-failed' | 'no-mandarin-voice' | 'unsupported'; canUseTts: boolean };
 
 export const RATE_MIN = 0.5;
@@ -14,7 +17,7 @@ export const SLOW_RATE = 0.65;
 export const NORMAL_RATE = 1;
 export const clampRate = (rate: number) => Math.min(RATE_MAX, Math.max(RATE_MIN, Number.isFinite(rate) ? rate : NORMAL_RATE));
 
-const recordingLabel = (a: AudioAttachment) => `${a.recordingKind ? 'Recording' : 'Attached recording'} · ${a.source} · ${a.license}`;
+const recordingLabel = (a: AudioAttachment) => `${a.recordingKind ? 'Recording' : 'Attached recording'}${a.via ? ` · ${a.via}` : ''} · ${a.source} · ${a.license}`;
 
 export function audioCandidates(req: AudioRequest): AudioCandidate[] {
   const list: AudioCandidate[] = [];
@@ -25,6 +28,13 @@ export function audioCandidates(req: AudioRequest): AudioCandidate[] {
     // only the exact single-glyph reading is eligible for this tier.
     const match = req.characterAudio?.find(c => c.glyph === glyphs[0] && c.reading === req.reading);
     if (match) list.push({ kind: 'recording', tier: 'character-reading', attachment: match, label: recordingLabel(match) });
+  }
+  // A recording made for a different glyph that says this exact syllable and tone: ㇒ records
+  // piě, the same sound the radical 丿 records, so the radical's clip can speak the stroke's
+  // name. Only an exact reading match qualifies, it never outranks the entry's own recording,
+  // and the attachment keeps its source, licence and the radical it was recorded for.
+  if (req.reading) for (const alt of req.alternativeAudio ?? []) {
+    if (alt.reading === req.reading) list.push({ kind: 'recording', tier: 'radical-reading', attachment: alt, label: recordingLabel(alt) });
   }
   list.push({ kind: 'tts', label: 'Browser TTS' });
   return list;

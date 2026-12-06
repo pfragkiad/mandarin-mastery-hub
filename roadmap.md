@@ -719,3 +719,12 @@
 ## Practice heading matches detail forms
 - [x] Use the common character-detail heading above Trace/Recall, preserving writing modes and Recall hiding.
 - [x] Verified 巨 and 你好 headings at 470/1280px, Trace/Recall URL switching and blurred Recall heading; eight Practice tests pass and preview build is clean.
+
+# Single-stroke ink in breakdowns
+- [x] A breakdown part whose exact record is a stroke wears the stroke cyan, never character green.
+- [x] Audited every other place a single stroke is drawn: hint popup head, detail hero, practice title, source boxes, vocabulary breakdowns, games and search none of them paint a stroke green (only the breakdown tile did).
+- [x] Verified in the browser: the ㇒ tile in 耂's breakdown draws the stroke cyan while 土 and 丿 keep their gold.
+
+# Stroke pronunciations and radical audio
+- [x] Found the match: only ㇒ piě, which is exactly the radical 丿 piě clip (Chen Wang, CC BY-SA 3.0); the other 37 strokes have no radical recording.
+- [x] Owner approved reuse: the stroke's speaker now plays that clip, credited to the radical it was recorded for, and the other strokes keep the computer voice.

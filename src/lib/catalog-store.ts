@@ -164,6 +164,56 @@ for (const r of Object.values(neutralAudio.recordings as Record<string, NeutralR
   neutralSyllableAudio.set(r.reading.normalize('NFC').toLowerCase(), { url: r.url, source: r.source, license: r.license, recordingKind: r.recordingKind ?? 'word' });
 }
 export function isNeutralReading(reading: string) { return /[a-zü]/i.test(reading) && !TONE_MARK.test(reading.normalize('NFC')) && !TONE_MARK.test(reading.normalize('NFD')); }
+/** Strokes record a reading (㇒ piě) but no recording of their own. When a Kangxi radical
+ *  records that exact syllable and tone (丿 piě), its clip says the same sound, so the stroke's
+ *  recorded Chinese name (撇 piě) can be spoken by it. A name enters this index only because a
+ *  stroke row names it, and only while the reading strings match exactly — never shape, stroke
+ *  count, name similarity or a nearby tone — and the radical's own row must record that reading
+ *  too. Clips keep their source, licence and the radical they were recorded for (`via`), so the
+ *  credit reaches the candidate label; strokes with no match keep the browser voice. */
+const strokeNameAudio = new Map<string, CharacterReadingAudio[]>();
+let strokeNameAudioVersion = -1;
+const strokeAudioKey = (name: string, reading: string) => `${name}\u0000${reading}`;
+
+function strokeAudioIndex(): Map<string, CharacterReadingAudio[]> {
+  // Rebuilt only when the catalogue version changes, so the per-card lookup stays a map read.
+  if (strokeNameAudioVersion === catalog.version) return strokeNameAudio;
+  strokeNameAudio.clear();
+  strokeNameAudioVersion = catalog.version;
+  // Kangxi order keeps the choice deterministic when several radicals record one syllable.
+  const radicals = catalog.radicals
+    .map(row => ({ glyph: row[0] ?? '', readings: (row[1] ?? '').split('/').map(part => part.trim()).filter(Boolean), number: Number(row[3]?.match(/\bRadical #(\d+)\b/i)?.[1]) }))
+    .sort((a, b) => (Number.isFinite(a.number) ? a.number : 999) - (Number.isFinite(b.number) ? b.number : 999));
+  for (const [, pinyin, , note] of catalog.strokes) {
+    // The recorded Chinese name is the note's first segment ("撇 · basic · …"); an English
+    // description is not a pronunciation, so a stroke without a Chinese name stays unspoken.
+    const name = (note ?? '').split(' · ')[0]?.trim() ?? '';
+    if (!name || !/^[㐀-鿿]+$/.test(name)) continue;
+    for (const syllable of (pinyin ?? '').split('/').map(part => part.trim()).filter(Boolean)) {
+      const want = syllable.normalize('NFC');
+      if (isNeutralReading(want)) continue;
+      for (const radical of radicals) {
+        if (!radical.readings.some(reading => reading.normalize('NFC') === want)) continue;
+        const id = catalog.readingAudio[radical.glyph]?.[want] ?? catalog.readingAudio[radical.glyph]?.[syllable];
+        const attachment = id && !excludedCharacterRecordings.has(id) ? catalog.audio[id] : undefined;
+        if (!attachment) continue;
+        const key = strokeAudioKey(name, want);
+        const list = strokeNameAudio.get(key) ?? [];
+        // One clip per syllable: the first radical in Kangxi order that records it wins.
+        if (!list.some(item => item.url === attachment.url)) list.push({ ...attachment, glyph: radical.glyph, reading: want, via: `radical ${radical.glyph}` });
+        strokeNameAudio.set(key, list);
+        break;
+      }
+    }
+  }
+  return strokeNameAudio;
+}
+
+/** The radical clips that say a stroke's exact recorded reading, or an empty list. */
+export function strokeReadingAudio(name: string, reading: string | null | undefined): CharacterReadingAudio[] {
+  return reading ? strokeAudioIndex().get(strokeAudioKey(name, reading.normalize('NFC'))) ?? [] : [];
+}
+
 export function characterAudioRequest(glyph: string, reading?: string | null): AudioRequest {
   const readings = catalog.readingAudio[glyph] ?? {};
   const chosen = reading ?? null;
@@ -172,7 +222,7 @@ export function characterAudioRequest(glyph: string, reading?: string | null): A
   // for (the card's own speaker for "de"), plus any toneless reading the glyph records.
   const neutralReadings = new Set([chosen, ...Object.keys(readings)].filter((r): r is string => Boolean(r) && isNeutralReading(r!)).map(r => r.normalize('NFC')));
   for (const r of neutralReadings) { const a = neutralSyllableAudio.get(r.toLowerCase()); if (a) characterAudio.push({ ...a, glyph, reading: r }); }
-  return { text: glyph, reading: chosen, characterAudio };
+  return { text: glyph, reading: chosen, characterAudio, alternativeAudio: strokeReadingAudio(glyph, chosen) };
 }
 
 /** Exact-reading recording for a glyph, or null when only browser TTS could speak it. */
