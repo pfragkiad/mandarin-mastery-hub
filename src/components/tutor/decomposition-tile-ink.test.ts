@@ -67,7 +67,7 @@ describe('breakdown tile ink beats the generic linked-part colour', () => {
     expect(wins(TRADITIONAL, GENERIC)).toBe(true);
   });
 
-  it('keeps the radical gold, the component and stroke/graphical greys and the plain character green', () => {
+  it('keeps radical gold, component grey, stroke cyan and graphical blue distinct', () => {
     const RADICAL = '.decomposition-glyph.is-radical:not(.traditional-character) strong';
     const COMPONENT = '.decomposition-glyph.is-component:not(.traditional-character):not(.is-radical) strong';
     const STROKE = '.decomposition-glyph.is-stroke:not(.traditional-character):not(.is-radical) strong';
@@ -79,6 +79,6 @@ describe('breakdown tile ink beats the generic linked-part colour', () => {
       expect(wins(selector, GENERIC)).toBe(true);
     }
     expect(declared(STROKE, 'color')).toBe('var(--component-ink-0)');
-    expect(declared(GRAPHICAL, 'color')).toBe('var(--component-ink-0)');
+    expect(declared(GRAPHICAL, 'color')).toBe('var(--graphical-ink)');
   });
 });

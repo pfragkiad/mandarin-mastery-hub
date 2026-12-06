@@ -412,8 +412,9 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
   const indicators = header === undefined;
   const unknownTreeRecord = useCharacterEnrichment(entry.hanzi, indicators && entry.decomposition && !hasKnownDecomposition(entry.decomposition.root) ? entry.decomposition.root : undefined);
   const hasBreakdown = decompositionHasContent(entry.decomposition?.root, unknownTreeRecord);
-  const gSourceParents = useGSourceParents(entry, indicators ? kind : null, preferences.includeTraditional, catalogVersion);
-  // Components advertise "In a character" only when their G-source parents exist. Radicals never
+  const componentForms = kind === 'Components' ? componentCardForms(entry, preferences.includeTraditional) : undefined;
+  const gSourceParents = useGSourceParents(entry, indicators ? kind : null, preferences.includeTraditional, catalogVersion, componentForms);
+  // Components advertise "In a character" when any displayed exact form has G-source parents. Radicals never
   // advertise it: every Kangxi family has at least one character in the catalogue, so the badge
   // would say nothing (owner choice, 2026-11-27). Characters advertise a phrase instead.
   const hasExample = useMemo(() => !indicators || kind === 'Radicals' ? false : kind === 'Components' ? (gSourceParents?.length ?? 0) > 0 : glyphUsage(entry, kind, items, libraryEntries('Characters'), preferences.includeTraditional).length > 0, [entry, kind, items, preferences.includeTraditional, catalogVersion, gSourceParents, indicators]);
@@ -472,7 +473,7 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
   // Components cards also show their radical-family forms (刀 刂 ⺈, component-families.ts).
   // Only a card's head shows the group: a Saved card of 爺 or 刂 keeps just its exact form.
   const scriptForms = kind === 'Characters' && preferences.includeTraditional ? scriptGroup(entry.hanzi) : [entry.hanzi];
-  const displayedForms = family ? radicalCardForms(family.id).map(form => form.glyph) : kind === 'Components' ? componentCardForms(entry, preferences.includeTraditional) : scriptForms[0] === entry.hanzi ? scriptForms : [entry.hanzi];
+  const displayedForms = family ? radicalCardForms(family.id).map(form => form.glyph) : componentForms ?? (scriptForms[0] === entry.hanzi ? scriptForms : [entry.hanzi]);
   const primaryForm = displayedForms[0] ?? entry.hanzi;
   // One memory picture per grid card: the first displayed form (tile order) that has one, so a family
   // card showing 辶 offers 辶's picture. Hidden while the card hides its hanzi, since the picture

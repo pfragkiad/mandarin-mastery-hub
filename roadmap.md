@@ -752,3 +752,10 @@
 - [x] Mix BabelStone and Unicode records by descending recorded character count.
 - [x] Match Unicode grid/detail pills and cyan ink; omit its detail location row and centre BabelStone location text.
 - [x] Verify mixed ordering across six pages and both detail types at 1718px/390px; 15 focused tests pass and preview build is clean.
+
+# Distinct graphical ink and grouped example availability
+- [x] Give all graphical tiles, details and hints blue ink while strokes remain cyan.
+- [x] Match BabelStone and Unicode pills to their graphical tile blue.
+- [x] Simplify Unicode pseudo-translations to “part of <reference>”, retaining recorded positions when available and keeping attribution in source information.
+- [x] Include displayed variants in component-card example availability, leaving detail examples exact-form scoped.
+- [x] Verify grass card and graphical/stroke colours at 1718px/390px in both themes, plus Unicode decomposition hint and simplified card copy; focused tests pass and preview build is clean.

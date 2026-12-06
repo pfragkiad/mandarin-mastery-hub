@@ -91,16 +91,24 @@ function useFallbackExample(recordId: string, enabled: boolean, lessonEnabled: b
 }
 
 /** Component parents resolve through lazily loaded BabelStone G-source trees; null while loading. */
-export function useGSourceParents(entry: LibraryEntry, kind: LibraryKind | null, includeTraditional: boolean, catalogVersion: number): LibraryEntry[] | null {
+export function useGSourceParents(entry: LibraryEntry, kind: LibraryKind | null, includeTraditional: boolean, catalogVersion: number, displayedForms?: string[]): LibraryEntry[] | null {
   const [parents, setParents] = useState<LibraryEntry[] | null>(null);
+  // Only grouped-card availability includes displayed variants. Detail callers omit
+  // them and keep their exact-form examples; never synthesize a variant record.
+  const formsKey = displayedForms?.join('') ?? '';
+  const subjects = useMemo(() => {
+    if (!formsKey) return [entry];
+    const forms = new Set(Array.from(formsKey));
+    return [entry, ...libraryEntries('Components').filter(row => row.id !== entry.id && forms.has(row.hanzi))];
+  }, [entry, formsKey, catalogVersion]);
   useEffect(() => {
     if (kind !== 'Components') { setParents(null); return; }
     let cancelled = false;
     setParents(null);
-    glyphParentCharactersGSource(entry, libraryEntries('Characters'), includeTraditional)
-      .then(rows => { if (!cancelled) setParents(rows); });
+    Promise.all(subjects.map(subject => glyphParentCharactersGSource(subject, libraryEntries('Characters'), includeTraditional)))
+      .then(groups => { if (!cancelled) setParents([...new Map(groups.flat().map(row => [row.id, row])).values()]); });
     return () => { cancelled = true; };
-  }, [entry, kind, includeTraditional, catalogVersion]);
+  }, [subjects, kind, includeTraditional, catalogVersion]);
   return parents;
 }
 

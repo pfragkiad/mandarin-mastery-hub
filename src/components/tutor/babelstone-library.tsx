@@ -226,8 +226,8 @@ export function BabelStoneCard({ item, selected, charMap, onDetails }: {
   const meaningText = item.kind === 'babelstone'
     ? babelStoneDescriptionText(item.definition.description)
     : (item.location && item.refChar
-      ? `${item.location} of ${item.refChar} (from usage)`
-      : item.refChar ? `Part in ${item.refChar} (from usage)` : 'Standard Unicode graphical part');
+      ? `${item.location} of ${item.refChar}`
+      : item.refChar ? `part of ${item.refChar}` : 'Standard Unicode graphical part');
   const backLabel = item.kind === 'babelstone' ? `BabelStone #${item.id}` : `Unicode ${item.codePointLabel}`;
   const ariaGlyphLabel = item.kind === 'babelstone' ? `BabelStone component #${item.id}` : `Unicode graphical component ${item.glyph} (${item.codePointLabel})`;
   const tileRef = useRef<HTMLDivElement>(null);

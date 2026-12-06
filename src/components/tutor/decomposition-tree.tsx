@@ -138,7 +138,7 @@ function DecompositionNodeRow({ node, owner }: { node: DecompositionNode; owner?
       ? <HintChar glyph={node.glyph} className={tileClass} lang="zh-CN"><strong ref={tileTextRef} style={glyphFitStyle}>{shownGlyph}</strong></HintChar>
       : <Button asChild variant="ghost" className={tileClass}><Link to="/characters" search={destination} resetScroll={false} lang="zh-CN" title={openDetailsHint(node.glyph, destination.tab)} aria-label={`${linkTitle} · ${openDetailsHint(node.glyph, destination.tab)}`}><strong ref={tileTextRef} style={glyphFitStyle}>{shownGlyph}</strong></Link></Button>
     // Recorded Unicode leaves without catalogue cards (𠃋 in 车) still get the shared
-    // dismissible hint in graphical cyan, linking to their Unicode Graphical components card.
+    // dismissible hint in graphical blue, linking to their Unicode Graphical components card.
     : isUnlistedUnicode
       ? (hints?.enabled
         ? <HintChar glyph={node.glyph} className={tileClass} lang="zh-CN" renderCard={onClose => {
@@ -147,7 +147,7 @@ function DecompositionNodeRow({ node, owner }: { node: DecompositionNode; owner?
             return <div className="lesson-hint-body">
               <Button variant="ghost" className="lesson-hint-close" aria-label="Close" onClick={onClose}><X aria-hidden="true"/></Button>
               <div className="lesson-hint-head">
-                <span className="lesson-hint-glyph">{node.glyph}</span>
+                <span className="lesson-hint-glyph graphical-glyph">{node.glyph}</span>
                 <div className="lesson-hint-reading"><span className="lesson-hint-pills"><span className="lesson-hint-pill babelstone-id-pill">Unicode {cpLabel}</span></span></div>
               </div>
               <div className="lesson-hint-records">
@@ -156,7 +156,7 @@ function DecompositionNodeRow({ node, owner }: { node: DecompositionNode; owner?
                   <span className="lesson-hint-word-label">As a graphical component</span>
                   <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ChevronRight/></span>
                   <span className="lesson-hint-word-row">
-                    <span className="lesson-hint-word-hanzi">{node.glyph}</span>
+                    <span className="lesson-hint-word-hanzi graphical-glyph">{node.glyph}</span>
                     <span className="lesson-hint-word-facts"><span className="lesson-hint-word-meaning">Standard Unicode graphical part ({cpLabel})</span></span>
                   </span>
                 </DetailExampleReference>
