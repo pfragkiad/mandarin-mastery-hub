@@ -4133,12 +4133,18 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-radical.
 
 /* Small-screen library controls: Filters (with its chips) and Study share one line.
    The filter wrapper dissolves into the tab panel's wrapping row; Study and its hidden-face
-   chip form one unbreakable group that moves to the next line together when it doesn't fit. */
+   chip form one unbreakable group that moves to the next line together when it doesn't fit.
+   The tools row itself wraps too: a wider control (e.g. the labelled Sort dropdown) must push
+   the group to a new line rather than squeeze the chip's text against the screen edge. */
 @media (max-width: 1280px) {
   .library-page [role='tabpanel']:has(> .mobile-library-filters) { --library-controls-gap: 8px; display: flex; flex-wrap: wrap; align-items: center; gap: var(--library-controls-gap); }
   .library-page [role='tabpanel'] > .mobile-library-filters { display: contents; }
   .library-page [role='tabpanel'] > .mobile-library-filters > form { flex: 1 0 100%; min-width: 0; }
-  .library-page [role='tabpanel']:has(> .mobile-library-filters) > .catalog-tools-row { flex: 0 1 auto; flex-wrap: nowrap; max-width: 100%; min-width: 0; margin: 0; }
+  .library-page [role='tabpanel']:has(> .mobile-library-filters) > .catalog-tools-row { flex: 0 1 auto; flex-wrap: wrap; max-width: 100%; min-width: 0; margin: 0; }
+  /* Study and its state chip travel together, and the chip keeps its own reading: it never
+     breaks into two lines or loses its X to a shrinking line. */
+  .library-page [role='tabpanel']:has(> .mobile-library-filters) .study-mode-group { display: inline-flex; align-items: center; flex-wrap: wrap; gap: var(--library-controls-gap, 8px); min-width: 0; }
+  .library-page [role='tabpanel']:has(> .mobile-library-filters) .study-mode-group .mobile-state-chip { flex: none; white-space: nowrap; }
   .library-page [role='tabpanel']:has(> .mobile-library-filters) > :is(.catalog-workspace, .vocabulary-workspace) { flex: 1 0 100%; min-width: 0; margin-top: 4px; }
 }
 
