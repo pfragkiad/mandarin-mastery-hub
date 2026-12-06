@@ -1,11 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link } from '@tanstack/react-router';
-import { ChevronRight, Shuffle, Volume2 } from 'lucide-react';
+import { ChevronRight, Volume2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { CardDetailsAction } from './record-card-footer';
 import { useWorkspace } from './workspace';
 import { usePinyinPlayer, sound } from './pinyin-shared';
-import { DiscoveryRowChevron, DiscoveryRowToggle } from './overview-discovery';
+import { DiscoveryReroll, DiscoveryRowChevron, DiscoveryRowToggle } from './overview-discovery';
 import { allSounds, loadPinyinData, randomRecordedSyllable, recordedTones, toneMark, type PinyinData, type PinyinSyllable } from '@/lib/pinyin-guide';
 import { useSideFit } from './use-side-fit';
 import { historyEntry, rememberStartDetails } from '@/lib/detail-trail';
@@ -69,12 +69,9 @@ export function SoundDiscoveryTile({ open = false, onToggle = () => {} }: { open
         <span>{count === null ? '—' : count.toLocaleString('en-US')}</span>
       </span>
     </Link>
-    {/* Shuffle stays beside the section link; full cards use the footer Details action. */}
-    <Button variant="ghost" size="icon" className="discovery-shuffle" title="Show another random sound" aria-label="Show another random sound" onClick={shuffle} disabled={!syllable}>
-      <Shuffle />
-    </Button>
     <DiscoveryRowToggle open={open} onToggle={onToggle} controls="discovery-body-sound" icon={<Volume2/>} label="Sounds" count={count}
       pick={syllable ? <span className="discovery-row-syllable">{syllable.base}</span> : failed ? 'Sounds could not load' : 'Loading sounds…'}/>
+    <DiscoveryReroll label="Show another random sound" onClick={shuffle} disabled={!syllable}/>
     <DiscoveryRowChevron open={open} onToggle={onToggle} controls="discovery-body-sound"/>
   </div>
   );

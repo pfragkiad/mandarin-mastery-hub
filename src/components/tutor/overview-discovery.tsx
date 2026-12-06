@@ -5,7 +5,7 @@ import { CatalogTile } from './characters-page';
 import { WordCard } from './word-card';
 import { LessonHintsProvider } from './lesson-hints';
 import { openDetailsHint } from '@/lib/tile-hints';
-import { Bookmark, ChevronDown, ChevronRight, Shuffle, Volume2 } from 'lucide-react';
+import { Bookmark, ChevronDown, ChevronRight, Dice5, Volume2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useWorkspace } from './workspace';
 import { isSentencePhrasesLoaded, isVocabularyLoaded, vocabularyKind, type Word } from '@/lib/mandarin';
@@ -72,6 +72,12 @@ export function DiscoveryRowToggle({ open, onToggle, controls, icon, label, coun
  * opening a record stays on the row's Details button.
  */
 export const DiscoveryRowChevron = ({ open, onToggle, controls }: { open: boolean; onToggle: () => void; controls: string }) => <Button variant="ghost" size="icon" className="discovery-row-chevron" aria-expanded={open} aria-controls={controls} aria-label={open ? 'Hide this row' : 'Show this row'} title={open ? 'Hide' : 'Show'} onClick={onToggle}><ChevronDown aria-hidden="true"/></Button>;
+
+/** Shared random-pick action for every Start card. Callers own the pick and loading
+ * state; this independent control neither expands the row nor opens a record. */
+export function DiscoveryReroll({ label, disabled, onClick }: { label: string; disabled: boolean; onClick: () => void }) {
+  return <Button variant="ghost" size="icon" className="discovery-shuffle" title={label} aria-label={label} disabled={disabled} onClick={onClick}><Dice5 aria-hidden="true"/></Button>;
+}
 
 /** Shared expansion identities for library records, syllables and tone pairs. */
 export type DiscoveryRowKey = DiscoveryCategory | 'sound' | 'tone-pair';
@@ -201,8 +207,8 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
   const bodyId = `discovery-body-${category}`;
   const ink = entry ? glyphCardInk(category as LibraryKind, entry.script, isRadicalGlyph(entry, category as LibraryKind)) : '';
   // Wider screens: the exact Glyphs/Vocabulary grid card (body, footer, fit rules) inside the same
-  // library wrappers the grids use, with this row (section link + shuffle on the left, shared
-  // open-details arrow on the right) as its header instead of the rank/pill row. Phones (≤700px)
+  // library wrappers the grids use, with category identity on the left and independent
+  // reroll/Save controls on the right instead of the rank/pill row. Phones (≤700px)
   // flatten the card to just this row and show .discovery-tile-body as the open row's detail
   // (styles.css "Start random rows").
   const comfortable = preferences.libraryView === 'list';
@@ -221,13 +227,9 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
         <span>{count === null ? '—' : count.toLocaleString('en-US')}</span>
       </span>
     </Link>
-    {/* The shuffle leads the row beside its section link, which keeps the card's top-right
-        corner free for the shared open-details arrow. */}
-    <Button variant="ghost" size="icon" className="discovery-shuffle" title={`Show another random ${meta.label.toLowerCase().replace(/s$/, '')}`} aria-label={`Show another random ${meta.label.toLowerCase().replace(/s$/, '')}`} onClick={shuffle} disabled={!record}>
-      <Shuffle />
-    </Button>
     <DiscoveryRowToggle open={open} onToggle={onToggle} controls={bodyId} icon={<meta.icon/>} label={meta.label} count={count}
       pick={record ? <span lang="zh-CN" className={`discovery-row-hanzi${ink ? ` ${ink}` : ''}`} style={{ '--pick-chars': Array.from(hanzi ?? '').length || 1 } as React.CSSProperties}>{hanzi}</span> : `Loading ${meta.label.toLowerCase()}…`}/>
+    <DiscoveryReroll label={`Show another random ${meta.label.toLowerCase().replace(/s$/, '')}`} onClick={shuffle} disabled={!record}/>
     {record && hanzi ? <Button variant="ghost" size="icon" className="card-bookmark-action card-rail-bookmark discovery-record-bookmark" title={bookmarkHint(saved.includes(record.id))} aria-label={bookmarkLabel(saved.includes(record.id), hanzi)} aria-pressed={saved.includes(record.id)} onClick={() => toggleSaved(record.id)}><Bookmark aria-hidden="true" className={saved.includes(record.id) ? 'bookmark-saved' : ''}/></Button> : null}
     <DiscoveryRowChevron open={open} onToggle={onToggle} controls={bodyId}/>
   </div>

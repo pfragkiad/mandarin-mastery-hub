@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState, type CSSProperties } from 'react';
 import { Link, useNavigate } from '@tanstack/react-router';
-import { AudioWaveform, Bookmark, ChevronRight, Shuffle } from 'lucide-react';
+import { AudioWaveform, Bookmark, ChevronRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { words } from '@/lib/mandarin';
 import { includeScript } from '@/lib/learning-preferences';
@@ -10,7 +10,7 @@ import { loadTonePairs, pairLabel, type TonePairData, type TonePairExample } fro
 import { randomDiscoveryPair, recordedDiscoveryPairs } from '@/lib/overview-tone-pair';
 import { WordCard } from './word-card';
 import { useWorkspace } from './workspace';
-import { DiscoveryRowChevron, DiscoveryRowToggle } from './overview-discovery';
+import { DiscoveryReroll, DiscoveryRowChevron, DiscoveryRowToggle } from './overview-discovery';
 import { bookmarkHint, bookmarkLabel, CardDetailsAction } from './record-card-footer';
 import { ExamplePronunciation } from './example-pronunciation';
 import { MeaningText } from './meaning-text';
@@ -71,9 +71,9 @@ export function TonePairDiscoveryTile({ open = false, onToggle = () => {} }: { o
       <span className="stat-icon" aria-hidden="true"><AudioWaveform/></span>
       <span className="discovery-tile-count"><strong>Tone pairs<ChevronRight aria-hidden="true"/></strong><span>{count ?? '—'}{label && <> · {label}</>}</span></span>
     </Link>
-    <Button variant="ghost" size="icon" className="discovery-shuffle" title="Show another random tone pair" aria-label="Show another random tone pair" disabled={!row} onClick={shuffle}><Shuffle/></Button>
     <DiscoveryRowToggle open={open} onToggle={onToggle} controls="discovery-body-tone-pair" icon={<AudioWaveform/>} label="Tone pairs" count={count}
       pick={word ? <span lang="zh-CN" className="discovery-row-hanzi" style={{ '--pick-chars': Array.from(word.hanzi).length } as CSSProperties}>{word.hanzi}</span> : note}/>
+    <DiscoveryReroll label="Show another random tone pair" disabled={!row} onClick={shuffle}/>
     {bookmark}<DiscoveryRowChevron open={open} onToggle={onToggle} controls="discovery-body-tone-pair"/>
   </div>;
 

@@ -1355,9 +1355,10 @@ html[data-display-size='comfortable'] .kangxi-identity-rows { margin-top: 8px; }
 .discovery-tile { border: 1px solid var(--border); border-radius: var(--form-radius); background: var(--card); padding: 14px 16px; min-width: 0; display: grid; grid-row: span 5; grid-template-rows: subgrid; row-gap: 8px; }
 .discovery-tile-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .discovery-tile-top > button { width: 28px; height: 28px; flex-shrink: 0; }
-/* Start card header: the section link and its shuffle lead the left side; opening a record goes
-   through the card's own Details action, so the header keeps no separate arrow. */
+/* Start card header: category identity on the left, independent reroll and Save
+   on the right. Record navigation stays on the footer Details action. */
 .discovery-card-top { justify-content: flex-start; }
+.discovery-card-top > .discovery-shuffle { margin-left: auto; border: 1px solid var(--border); border-radius: var(--control-radius); }
 .discovery-tile-heading { display: flex; align-items: center; gap: 10px; min-width: 0; color: var(--foreground); }
 .discovery-tile-heading .stat-icon { width: 34px; height: 34px; font-size: 20px; transition: background-color .2s ease, transform .2s ease; }
 /* Start random cards wear the sidebar's section icons (section-icons.ts); size the
@@ -4244,8 +4245,8 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-radical.
 
 /* Start random rows (≤700px, both display sizes; overview-discovery.tsx DiscoveryRowList):
    like the Start games, the six random cards become one bordered panel of rows — section
-   icon, name + count, the pick on one ellipsised line, a round shuffle button and a Show/Hide action.
-   The whole row toggles (the toggle's ::after covers it; shuffle sits above), and an open
+   icon, name + count, the sampled pick, then independent dice and expansion controls.
+   The whole row toggles (the toggle's ::after covers it; dice sits above), and an open
    row shows its reading, full meaning and Details/Trace/Recall indented under the text.
    :is(html, html[data-display-size]) lifts these over the Comfortable card rules; Comfortable still sizes everything up. */
 @media (max-width: 700px) {
@@ -4256,7 +4257,7 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-radical.
   .discovery-row-group-title .overview-game-group-icon svg { width: 20px; height: 20px; }
   :is(html, html[data-display-size]) .overview-discovery-row .discovery-tile { display: block; grid-row: auto; padding: 0; border: 0; border-radius: 0; background: transparent; }
   :is(html, html[data-display-size]) .overview-discovery-row .discovery-tile + .discovery-tile { border-top: 1px solid var(--border); }
-  :is(html, html[data-display-size]) .overview-discovery-row .discovery-tile-top { position: relative; isolation: isolate; gap: 10px; padding: 10px 6px; margin: 0 -6px; }
+  :is(html, html[data-display-size]) .overview-discovery-row .discovery-tile-top { display: grid; grid-template-columns: minmax(0,1fr) auto auto; align-items: center; position: relative; isolation: isolate; gap: 10px; padding: 10px 6px; margin: 0 -6px; }
   :is(html, html[data-display-size]) .overview-discovery-row .discovery-tile-heading { display: none; }
   /* Only the toggle button (name line) and the inline listen button take clicks; the icon and pick
      line pass them through to the toggle's row-wide ::after, so the whole row still toggles. */
@@ -4280,7 +4281,7 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-radical.
   .discovery-row-syllable { font-family: var(--font-display); }
   .discovery-row-hanzi:is(.is-traditional,.card-ink-radical,.card-ink-character,.card-ink-component) { color: var(--card-ink); }
   .discovery-row-pick-text { display: flex; align-items: center; flex: 0 0 auto; max-width: 100%; min-height: var(--pick-h); }
-  :is(html, html[data-display-size]) .overview-discovery-row .discovery-tile-top > button:not(.discovery-row-toggle):not(.discovery-row-chevron) { position: relative; width: 44px; height: 44px; border: 1px solid var(--border); border-radius: 50%; }
+  :is(html, html[data-display-size]) .overview-discovery-row .discovery-tile-top > button:not(.discovery-row-toggle):not(.discovery-row-chevron) { position: relative; width: 44px; height: 44px; border: 1px solid var(--border); border-radius: var(--control-radius); }
   :is(html, html[data-display-size]) .overview-discovery-row .discovery-tile-top > button:not(.discovery-row-toggle):not(.discovery-row-chevron) svg { width: 18px; height: 18px; }
   /* The row's expansion control: a drop-down arrow pinned to the row's right edge that flips when
      the row opens. It only expands — opening a record stays on the Details button below. */
@@ -5975,7 +5976,7 @@ html[data-display-size='comfortable'] .tone-sounds-reveal.tone-sounds-reveal { h
 .card-details-action:hover { background: color-mix(in oklch, var(--primary) 90%, var(--foreground)); color: var(--primary-foreground); }
 :is(.word-card-bottom, .daily-hero-actions) .card-details-action { margin-left: auto; }
 @media (min-width: 701px) {
-  .discovery-card-top > .discovery-record-bookmark { margin-left: auto; }
+  .discovery-card-top > .discovery-record-bookmark { margin-left: 0; }
 }
 @media (max-width: 700px) {
   .discovery-card-top > .discovery-record-bookmark { display: none; }

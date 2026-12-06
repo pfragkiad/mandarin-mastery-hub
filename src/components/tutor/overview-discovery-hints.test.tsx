@@ -20,7 +20,7 @@ vi.mock('./workspace', () => ({ useWorkspace: () => ({
   vocabularySummary: { wordCount: 10996, phraseCount: 16245, seedWords: [] },
 }) }));
 
-import { DiscoveryTile } from './overview-discovery';
+import { DiscoveryReroll, DiscoveryTile } from './overview-discovery';
 
 afterEach(() => { cleanup(); navigate.mockClear(); detailTrail.clear(); soundTrail.clear(); });
 
@@ -54,6 +54,17 @@ describe('Start collection totals', () => {
 });
 
 describe('Start card header navigation', () => {
+  it('rerolls independently without navigating and waits for an available record', () => {
+    const reroll = vi.fn();
+    const { rerender } = render(<DiscoveryReroll label="Show another random character" disabled onClick={reroll}/>);
+    fireEvent.click(screen.getByRole('button', { name: 'Show another random character' }));
+    expect(reroll).not.toHaveBeenCalled();
+    rerender(<DiscoveryReroll label="Show another random character" disabled={false} onClick={reroll}/>);
+    fireEvent.click(screen.getByRole('button', { name: 'Show another random character' }));
+    expect(reroll).toHaveBeenCalledTimes(1);
+    expect(navigate).not.toHaveBeenCalled();
+  });
+
   it('opens the same record from full-card Details and expanded-row Details, and from nothing else', () => {
     render(<DiscoveryTile category="word"/>);
     // The row's own arrow no longer opens a record: only the two Details actions do.
