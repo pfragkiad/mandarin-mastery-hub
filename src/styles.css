@@ -2244,7 +2244,9 @@ html .game-setup .game-level-pill svg { position: absolute; left: 4px; top: 50%;
 .stroke-range-field { grid-column: 1 / -1; }
 .game-range-popover { --game-field-gap: 12px; width: min(400px, calc(100vw - 24px)); max-height: var(--radix-popover-content-available-height); overflow-y: auto; padding: 0; container-type: inline-size; }
 .game-range-popover .stroke-range-card { border: 0; border-radius: inherit; }
-.game-range-popover .filter-select { max-width: 100%; min-width: 0; height: 40px; }
+/* Range fields stack vertically: inherited mobile flex-basis values describe
+   horizontal filter widths, not the height of this dropdown. */
+.game-range-popover .game-setting-field > .filter-select { flex: none; width: 100%; max-width: 100%; min-width: 0; height: 40px; }
 .game-range-popover .filter-select-active { background: var(--secondary); border-color: color-mix(in oklab, var(--primary) 55%, var(--border)); }
 .game-setup .game-range-trigger.filter-select { width: 100%; max-width: 100%; gap: var(--game-field-gap); }
 .filter-bar .game-range-trigger.filter-select { justify-content: space-between; gap: 10px; padding-right: var(--select-arrow-inset); }
@@ -4351,9 +4353,9 @@ html[data-display-size='comfortable'] .library-page .mobile-library-filters .sea
      which otherwise leaves the separate Filters/bookmark and Study groups touching. */
   .library-page [role='tabpanel']:has(> .mobile-library-filters) { margin-top: var(--library-top-gap); row-gap: var(--library-top-gap); column-gap: var(--library-controls-gap, 8px); }
   .library-page .mobile-library-filters > form { margin-block: 0 !important; }
-  /* The heading's line box already supplies optical space below its letters.
-     Do not add another top margin to the panel's gap. */
-  .library-page [role='tabpanel'] > .components-view-switch { width: 100%; margin-block: 0 var(--library-top-gap); }
+  /* Preserve the title-to-selector space; increase the lower margin to match
+     the visible gap, including the heading's own line-box space. */
+  .library-page [role='tabpanel'] > .components-view-switch { width: 100%; margin-block: var(--library-top-gap) calc(2 * var(--library-top-gap)); }
   html .library-page .components-view-switch > button,
   html[data-display-size='comfortable'] .library-page [role='tabpanel'] > .components-view-switch > button[data-ui-button] { font-size: 13px !important; }
   /* An absent Apply/X must not leave a phantom trailing column and its gap:
