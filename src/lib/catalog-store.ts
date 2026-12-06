@@ -30,7 +30,11 @@ export type CatalogFile = {
   meaningPointers?: Record<string, import('./meaning-pointers').MeaningPointerRecord>;
 };
 /** Logical catalogue passed to hydration after joining metadata with the three row files. */
-export type CatalogData = CatalogFile & CharacterFile & RadicalFile & ComponentFile;
+export type CatalogData = CatalogFile & CharacterFile & RadicalFile & ComponentFile & {
+  /** Independent editorial sidecar, preserved when a base catalogue is reimported. */
+  meaningNormalizations?: import('./character-meaning-normalization').MeaningNormalizationRecord[];
+};
+export type MeaningNormalizationFile = { schemaVersion: number; reviewSha256: string; pairs: NonNullable<CatalogData['meaningNormalizations']> };
 
 /** One owner-reviewed split of a character's combined dictionary meaning by reading.
  *  `combined` is the catalogue meaning the split was reviewed against. */
@@ -55,6 +59,7 @@ export const catalog = {
   trees: {} as Record<string, DecompositionNode>, readingAudio: {} as CatalogFile['readingAudio'], audio: {} as CatalogFile['audio'], componentRadicals: {} as Record<string, string>,
   readingMeanings: {} as Record<string, ReadingMeaningRecord>,
   meaningPointers: {} as NonNullable<CatalogFile['meaningPointers']>,
+  meaningNormalizations: [] as NonNullable<CatalogData['meaningNormalizations']>,
   radicalIdentities: { schemaVersion: 1, sources: {}, identities: {} } as RadicalIdentityFile,
   radicalStrokes: { schemaVersion: 1, source: '', records: {} } as RadicalStrokeFile,
 };
@@ -83,6 +88,7 @@ export function hydrateCatalog(data: CatalogData, identities?: RadicalIdentityFi
   }
   catalog.readingMeanings = data.readingMeanings ?? {};
   catalog.meaningPointers = data.meaningPointers ?? {};
+  catalog.meaningNormalizations = data.meaningNormalizations ?? [];
   if (identities) catalog.radicalIdentities = identities;
   if (strokes) catalog.radicalStrokes = strokes;
   catalog.loaded = true; catalog.version += 1;
@@ -132,10 +138,11 @@ export function loadCatalog(): Promise<void> {
     fetch('/data/usage-order.json').then(r => { if (!r.ok) throw new Error(`usage order ${r.status}`); return r.json() as Promise<UsageOrderFile>; }),
     fetch('/data/character-variants-v1.4.0.json').then(r => { if (!r.ok) throw new Error(`character variants ${r.status}`); return r.json() as Promise<CharacterVariantFile>; }),
     fetch('/data/strokes.json').then(r => { if (!r.ok) throw new Error(`strokes ${r.status}`); return r.json() as Promise<StrokeFile>; }),
-  ]).then(([data, characters, radicals, components, identities, strokes, usage, variants, strokeCatalog]) => {
+    fetch('/data/character-meaning-normalizations.json').then(r => { if (!r.ok) throw new Error(`character-meaning-normalizations ${r.status}`); return r.json() as Promise<MeaningNormalizationFile>; }),
+  ]).then(([data, characters, radicals, components, identities, strokes, usage, variants, strokeCatalog, meanings]) => {
     // Commit only after every required file succeeds, so consumers never see a partial catalogue.
     hydrateUsageOrder(usage); hydrateCharacterVariants(variants);
-    hydrateCatalog({ ...data, characters: characters.characters, radicals: radicals.radicals, components: components.components }, identities, strokes, strokeCatalog);
+    hydrateCatalog({ ...data, characters: characters.characters, radicals: radicals.radicals, components: components.components, meaningNormalizations: meanings.pairs }, identities, strokes, strokeCatalog);
   }).catch(err => { pending = null; throw err; });
   return pending;
 }

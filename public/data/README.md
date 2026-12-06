@@ -17,6 +17,7 @@ The complete glyph file layout and migration contract are in [catalog.md](catalo
 | `radical-strokes.json` | Generated family-qualified radical forms, recorded stroke sequences, and provenance; loaded with the catalogue. |
 | `usage-order.json` | Exact recorded per-scope frequency ranks and exposure statistics; loaded with the catalogue. |
 | `character-variants-v1.4.0.json` | Active owner-curated script associations and lexical caveats; loaded with the catalogue. The old generated `character-variants.json` is not the active source. |
+| `character-meaning-normalizations.json` | Independent, lazily fetched editorial gloss sidecar for 73 reviewed script pairs. Preserved across base catalogue imports; generated/checked by `scripts/import-character-meaning-normalizations.py` from [the review](../../importer/data/character-meanings/README.md). Original rows remain unchanged. |
 | `radical-families-source.json` | Shared versioned input for stroke/outline importers, also linked by radical-family details for source and license notices. |
 | `radical_variant_etymology_audit.json` | Lazily fetched by variant details; also supplies the contextual-identity importer and provenance tests. Its audit filename does not make it an offline-only report. |
 | [character-enrichment/](character-enrichment/README.md) | Optional per-glyph decomposition/stroke mappings, validated against source checksums. |

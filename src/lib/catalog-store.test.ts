@@ -73,7 +73,7 @@ describe('split catalogue loading', () => {
     expect(JSON.stringify(data)).toBe(original);
   });
 
-  it.each(['characters', 'radicals', 'components', 'strokes'] as const)('keeps an incomplete load unpublished and retries failed %s', async section => {
+  it.each(['characters', 'radicals', 'components', 'strokes', 'character-meaning-normalizations'] as const)('keeps an incomplete load unpublished and retries failed %s', async section => {
     let fail = true;
     vi.stubGlobal('fetch', vi.fn(async (url: string) => {
       if (url === `/data/${section}.json` && fail) return { ok: false, status: 503 };
@@ -90,6 +90,6 @@ describe('split catalogue loading', () => {
     fail = false;
     await store.loadCatalog();
     expect(store.catalog.loaded).toBe(true);
-    expect(store.catalog[section].length).toBeGreaterThan(0);
+    expect(store.catalog[section === 'character-meaning-normalizations' ? 'meaningNormalizations' : section].length).toBeGreaterThan(0);
   });
 });

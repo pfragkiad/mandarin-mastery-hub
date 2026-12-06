@@ -1,6 +1,7 @@
 import { cardMeaning, cardReadingSplit } from './glyph-presentation';
 import { getVocabularyRevision, vocabularyKind, words, type Word } from './mandarin';
 import { TRANSLATION_SEPARATOR } from './data-contract';
+import { characterMeaningNormalization } from './character-meaning-normalization';
 
 /**
  * Vocabulary-led character translations: when a Characters record's exact glyph is also an HSK
@@ -12,6 +13,8 @@ import { TRANSLATION_SEPARATOR } from './data-contract';
  * - Exact glyph match on single-character vocabulary words (never phrases), whose reading is
  *   exactly one of the record's readings; a word read differently (长 cháng on a zhǎng card) is
  *   skipped so the card's pinyin never fronts another reading's meaning.
+ * - Explicit source-bound equivalent script pairs may share the simplified glyph's
+ *   vocabulary lead (character-meaning-normalization); arbitrary forms never do.
  * - Glyph comma terms that the vocabulary already gives are removed (爱 → "love; like; be fond
  *   of"), and a glyph sense left empty disappears.
  * - Records with a reviewed per-reading split (了 le / liǎo) keep that split unchanged.
@@ -57,7 +60,11 @@ export function vocabularyLedMeaning(glyph: string, readings: string, meaning: s
  *  Flashcards, search, lesson hints, Practice): cardMeaning, led by its vocabulary word. */
 export function characterMeaning(glyph: string, pinyin: string, meaning: string): string {
   const shown = cardMeaning(glyph, pinyin, meaning);
-  return cardReadingSplit(glyph, pinyin, meaning) ? shown : vocabularyLedMeaning(glyph, pinyin, shown);
+  // Explicitly reviewed equivalent pairs share their simplified form's vocabulary lead,
+  // checked against this exact reading as usual. This does not resolve other script forms,
+  // rewrite a word, or lend a component any lexical pronunciation.
+  const vocabularyGlyph = characterMeaningNormalization(glyph, pinyin, meaning)?.simplified ?? glyph;
+  return cardReadingSplit(glyph, pinyin, meaning) ? shown : vocabularyLedMeaning(vocabularyGlyph, pinyin, shown);
 }
 
 /** Split at separators outside brackets, trimming parts and dropping empty ones. */

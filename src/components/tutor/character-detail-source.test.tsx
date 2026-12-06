@@ -35,6 +35,12 @@ function openSource(glyph = '地', kind: 'Characters' | 'Components' = 'Characte
 }
 
 describe('Sources for reading-specific character meanings', () => {
+  it('shows the normalized gloss and original definition in an actual source popup', () => {
+    const container = openSource('車');
+    expect(container.querySelector('.catalog-detail-title')?.textContent).toContain('carry in a cart');
+    expect(screen.getByText(/Reviewed English gloss shared by 车 \/ 車/)).toBeVisible();
+    expect(screen.getByText(/Original recorded definition: cart, vehicle; carry in a cart; Kangxi radical 159/)).toBeVisible();
+  });
   it('retains Unihan and adds the recorded Taiwan MOE attribution and link in the actual detail popup', () => {
     openSource();
     expect(screen.getByText('Unicode Unihan 17.0.0 readings and meanings.')).toBeVisible();

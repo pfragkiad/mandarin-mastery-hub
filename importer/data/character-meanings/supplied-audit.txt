@@ -1,0 +1,68 @@
+I audited all 1,965 simplified ↔ traditional pairs in the character variants catalogue where both characters share the same pronunciation.
+
+Among those sharing a reading:
+
+40 pairs differ only by trivial cosmetic wording (articles such as "a/an/the", leading "to", minor punctuation, or quotes) — exactly like 车 / 車 ("carry in cart" vs "carry in a cart").
+12 pairs have the exact same words in a different order (e.g. 广/廣 "wide, extensive, broad" vs "broad, wide, extensive").
+108 pairs share high lexical overlap (e.g. identical senses plus an added hexagram gloss like "; hexagram ䷶" on 丰/豐, or a trailing tag like "; surname").
+The remaining pairs have genuinely distinct or context-dependent senses (such as 发 fā "send out" vs 髮 fà "hair").
+The 40 cosmetic-difference pairs (articles, "to", punctuation)
+Pair	Pinyin	Simplified Meaning	Traditional Meaning
+车 / 車	chē	cart, vehicle; carry in cart	cart, vehicle; carry in a cart (Kangxi note stripped)
+争 / 爭	zhēng	dispute, fight, contend, strive	to dispute, fight, contend, strive
+属 / 屬	shǔ	class, category, type; belong to	class, category, type; to belong to
+帮 / 幫	bāng	help, assist; defend; shoe upper	to help, assist; to defend; shoe upper
+欢 / 歡	huān	happy, pleased, glad; joy; enjoy	happy, pleased, glad; joy; to enjoy
+汉 / 漢	hàn	Chinese people; Chinese language	the Chinese people, Chinese language
+练 / 練	liàn	to practice, drill, exercise, train	practice, drill, exercise, train
+绝 / 絕	jué	to cut, sever, break off, terminate	cut, sever, break off, terminate
+错 / 錯	cuò	error, blunder, mistake; wrong	error, blunder, mistake, wrong
+问 / 問	wèn	ask about, inquire after	ask (about), inquire after
+电 / 電	diàn	electricity; electric; lightning	electricity, electric; lightning
+饭 / 飯	fàn	cooked rice; food, meal	cooked rice; food; meal
+简 / 簡	jiǎn	simple, terse, succinct, a letter	simple, terse, succinct; letter
+栋 / 棟	dòng	main beams supporting house	the main beams supporting a house
+济 / 濟	jì	help, aid, relieve; ferry, cross	to help, aid, relieve; to ferry, cross
+没 / 沒	méi	not, have not, none; drown, sink	not, have not, none; to drown, sink
+湿 / 濕	shī	wet, moist, humid, damp; illness	wet, moist, humid, damp; an illness
+烛 / 燭	zhú	candle, taper; shine, illuminate	candle, taper; to shine, illuminate
+睁 / 睜	zhēng	open eyes; stare	to open the eyes; stare
+储 / 儲	chǔ	save money, store, reserve; heir	to save money, store, reserve; an heir
+呕 / 嘔	ǒu	vomit; annoy, enrage	to vomit; annoy, enrage
+哒 / 噠	dā	a sound made to get a horse to move forward	sound made to get a horse to move forward
+数 / 數	shù	number; several, count; fate	number; several; count; fate
+湾 / 灣	wān	bay, cove, inlet, bend of stream	a bay, cove, inlet, bend of stream
+缨 / 纓	yīng	a chin strap; tassel; to annoy, bother	a chin strap, tassel; to annoy, bother
+胁 / 脅	xié	ribs, armpits; flank; threaten	ribs; armpits; flank; threaten
+荥 / 滎	xíng	a county in Henan; the rising and dashing of waves	county in Henan; rising and dashing of waves
+讴 / 謳	ōu	sing; songs	to sing; songs
+诞 / 誕	dàn	bear children, give birth; birth	to bear children, give birth; birth
+谀 / 諛	yú	flatter, truckle	flatter; truckle
+谄 / 諂	chǎn	flatter, truckle, toady	flatter; truckle; toady
+谒 / 謁	yè	visit, pay respects	visit, pay respects to
+赊 / 賒	shē	buy and sell on credit, distant	buy and sell on credit; distant
+铓 / 鋩	máng	point of sword; sharp point	point of a sword; sharp point
+闽 / 閩	mǐn	fujian province; a river; a tribe	Fujian province; a river; a tribe
+阊 / 閶	chāng	gate of heaven; main gate of a palace	gate of heaven; main gate of palace
+陈 / 陳	chén	exhibit, display; plead; a surname	exhibit, display; plead; surname
+霁 / 霽	jì	to clear up after rain; to cease be angry	to clear up after rain; to cease to be angry
+馕 / 饢	náng	bread (Persian naan)	bread (Persian 'naan')
+鬓 / 鬢	bìn	hair on temples	hair on the temples
+The 12 word-order reordering pairs
+广 / 廣 ("wide, extensive, broad" vs "broad, wide, extensive")
+厕 / 廁 ("mingle with; toilet, lavatory" vs "toilet, lavatory; mingle with")
+线 / 線 ("line, thread, wire; clue" vs "thread, line, wire; clue")
+脚 / 腳 ("leg, foot; base, leg, foundation" vs "foot; base, leg, foundation")
+虫 / 蟲 ("insects, worms" vs "worms; insects")
+触 / 觸 ("butt, ram, gore; touch" vs "touch; butt, ram, gore")
+眦 / 眥 ("corner of the eyes, eye sockets" vs "eye sockets; corner of the eyes")
+秆 / 稈 ("straw; stalk of grain" vs "stalk of grain; straw")
+栉 / 櫛 ("comb; comb out; weed out, eliminate" vs "comb out; weed out, eliminate")
+橹 / 櫓 ("oar, scull; row, scull" vs "oar, scull; row")
+逻 / 邏 ("patrol; inspect; watch; patrol" vs "patrol; inspect; watch")
+驷 / 駟 ("team of four horses; horses" vs "team of four horses")
+Next steps
+If you want these pairs to share a single entry on the Sound card:
+
+Frontend equivalence normalization (recommended): In groupScriptForms, compare meanings after normalizing minor cosmetics (ignoring leading "to", articles "a/an/the", and punctuation) so pairs like 车/車 and 争/爭 naturally merge into one card without modifying the source catalogue text.
+Catalogue text harmonization: Edit the definitions in characters.json directly so both simplified and traditional entries use verbatim identical English glosses.

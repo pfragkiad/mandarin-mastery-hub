@@ -35,6 +35,7 @@ Deploy the shared file and all section files together with the updated loader. C
 | `public/data/radicals.json` | `{ "radicals": [...] }` | Exactly 214 Kangxi heading rows; variants remain in their family sidecars. |
 | `public/data/strokes.json` | `{ "strokes": [...] }` | 38 stroke-type rows, including recorded symbols, readings, descriptions, and source notes. These are not handwriting paths. |
 | `public/data/catalog.json` | Shared fields described below | Import metadata, decompositions, pronunciation bindings, and reviewed annotations shared across sections. |
+| `public/data/character-meaning-normalizations.json` | `{ schemaVersion, reviewSha256, pairs }` | Separate editorial English gloss decisions for reviewed script pairs. Base catalogue imports must preserve this sidecar. |
 
 The shared `catalog.json` fields are:
 
@@ -90,7 +91,8 @@ rules change; the catalogue source files remain authoritative.
 
 ```ts
 hydrateCatalog(
-  { ...metadata, characters: characters.characters, radicals: radicals.radicals, components: components.components },
+  { ...metadata, characters: characters.characters, radicals: radicals.radicals, components: components.components,
+    meaningNormalizations: meaningNormalizations.pairs }, // separately fetched editorial sidecar
   radicalIdentities,
   radicalStrokes,
   strokeCatalog,
@@ -116,6 +118,25 @@ for section in ('characters', 'radicals', 'components', 'strokes'):
 This joined object is an in-memory view. When writing a correction, update the owning file instead of writing the joined object back into `catalog.json`.
 
 ## Importers and maintenance
+
+Reviewed script-pair English definitions come from the independent
+[meaning-normalization review](../../importer/data/character-meanings/README.md).
+The loader fetches its generated sidecar with the catalogue; shared meaning adapters
+apply its glosses only while both Characters tuples, all affected lexical sibling rows,
+readings and ordinary script associations still match. Source popups retain original
+definitions. Explicit equivalent pairs share the simplified form's existing vocabulary
+lead for the same reading; arbitrary script forms never borrow vocabulary or pronunciation.
+The sidecar covers 73 pairs, including 12 identical lexical glosses whose recorded
+hexagram annotation is retained on both forms. Extra lexical senses and contextual
+correspondences remain separate; see the full
+[association audit](../../reports/character-meaning-normalizations.json).
+
+After any base catalogue or variant reimport, run
+`python scripts/import-character-meaning-normalizations.py --check`.
+Unchanged imports retain the corrections automatically because neither the review nor
+the runtime sidecar lives in `catalog.json` or a section file. Changed source tuples
+disable affected decisions until explicitly reviewed; `--write` regenerates only the
+sidecar and report, never the imported rows.
 
 The complete [reading audit](../../reports/character-reading-meanings-audit.md)
 is maintained from [preserved sources and explicit editorial mappings](../../importer/data/character-readings/README.md).

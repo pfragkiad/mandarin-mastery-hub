@@ -1,0 +1,3 @@
+# The supplied audit is checksum-bound; preserve review bytes for reproducible outputs.
+supplied-audit.txt -text whitespace=cr-at-eol
+review.json -text whitespace=cr-at-eol
