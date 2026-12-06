@@ -22,7 +22,7 @@ export function randomPage(current: number, pages: number, pick: () => number = 
  * Shared top/bottom row. Only the modal owns jump mode/value drafts; owners
  * supply applied result totals and exact recorded rank bounds, never inferred ranks.
  */
-export function CatalogPagination({ range, total, totalExtra, current, pages, onPageChange, top = false, innerRef, perPage, onPerPageChange, onRankChange, ranks, currentRank, onUnrankedChange, filterKey }: {
+export function CatalogPagination({ range, total, totalExtra, current, pages, onPageChange, top = false, innerRef, perPage, onPerPageChange, onRankChange, ranks, currentRank, onUnrankedChange, filterKey, mobileAction }: {
   range: string;
   total: number;
   /** Optional note rendered right after the total (e.g. the small-screen purple Traditional count). */
@@ -43,6 +43,8 @@ export function CatalogPagination({ range, total, totalExtra, current, pages, on
   onUnrankedChange?: (() => void) | undefined;
   /** Applied filter identity, independent of page and result count. */
   filterKey?: string;
+  /** Small-screen-only trailing action (currently Reshuffle while Shuffle is active). */
+  mobileAction?: ReactNode;
 }) {
   const [open, setOpen] = useState(false);
   const [mode, setMode] = useState<'page' | 'rank'>('page');
@@ -95,6 +97,7 @@ export function CatalogPagination({ range, total, totalExtra, current, pages, on
     <div className="catalog-pagination-summary">
       {perPage && onPerPageChange && <div className="library-per-page" role="group" aria-label="Records per page"><span className="library-per-page-label">Per page</span>{([10, 20, 50] as const).map(value => <Button key={value} variant="ghost" size="sm" aria-label={`${value} per page`} aria-pressed={perPage === value} onClick={() => onPerPageChange(value)}>{value}</Button>)}</div>}
       <NavigationShortcuts context="pages"/>
+      {mobileAction && <span className="catalog-pagination-mobile-action">{mobileAction}</span>}
     </div>
     <Dialog open={open} onOpenChange={setOpen}><DialogContent className="catalog-jump-dialog"><DialogTitle>Go to</DialogTitle>
       <div className="catalog-jump-modes" role="group" aria-label="Jump by"><Button type="button" variant={mode === 'page' ? 'secondary' : 'ghost'} aria-pressed={mode === 'page'} onClick={() => chooseMode('page')}>Page</Button>{onRankChange && <Button type="button" variant={mode === 'rank' ? 'secondary' : 'ghost'} aria-pressed={mode === 'rank'} disabled={!rankAvailable} onClick={() => chooseMode('rank')}>Rank</Button>}</div>

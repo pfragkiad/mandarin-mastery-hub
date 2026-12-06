@@ -738,3 +738,8 @@
 - [x] Make a traditional breakdown tile's glyph ink purple everywhere it is drawn: the Sound chart's "In a character" boxes (輕, 傾, 氫) and breakdown parts inside detail cards (兒 in 倪, 異 in 冀).
 - [x] Guard the rule with a focused test so an identity colour can never silently lose to the generic green linked-part rule again.
 - [x] Verified the sound card, a character detail's form switch and two breakdowns in the browser, plus the Characters/Vocabulary libraries for no change to green characters and gold radicals.
+
+# Library View sheet
+- [x] Move small-screen Sort into a View sheet as Frequency/HSK index, Pinyin and Shuffle segments; keep Show and Glyph quick cards there.
+- [x] Keep Play as an icon-only mobile action, mark non-default sorting on View, and add mobile Reshuffle to the sheet and pagination row.
+- [x] Preserve the desktop Sort dropdown; 59 focused tests pass and Glyphs/Vocabulary are verified at 320/390/470/1440px with correct URL sorting, reshuffling, Play navigation and no overflow or page errors.

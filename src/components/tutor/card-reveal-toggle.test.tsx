@@ -1,6 +1,6 @@
 // Verifies the Hanzi · Pinyin · EN buttons write the universal
 // cardReveal preference, that the last shown face cannot be switched off, that the phone
-// Study sheet and chip use the same rules, that keyboard shortcuts flip or jump the same
+// View sheet uses the same rules, that keyboard shortcuts flip or jump the same
 // values, and that the grid container gets the class the stylesheet keys its hiding rules on.
 import { describe, expect, it, vi, beforeEach } from 'vitest';
 import { render, screen, fireEvent } from '@testing-library/react';
@@ -76,10 +76,10 @@ describe('grid Hanzi · Pinyin · EN buttons', () => {
   });
 });
 
-describe('phone Study sheet', () => {
+describe('phone View sheet', () => {
   it('uses the same buttons and offers remembered reveals once something is hidden', () => {
     const { rerender } = render(<CardRevealToggle study/>);
-    fireEvent.click(screen.getByRole('button', { name: 'Study' }));
+    fireEvent.click(screen.getByRole('button', { name: 'View' }));
     fireEvent.click(face('Pinyin'));
     expect(preferences.cardReveal).toBe('pinyin');
     rerender(<CardRevealToggle study/>);
@@ -87,11 +87,19 @@ describe('phone Study sheet', () => {
     expect(preferences.rememberCardReveals).toBe(true);
   });
 
-  it('the chip names the state and its X shows all again', () => {
+  it('keeps the compact toolbar free of a separate hidden-state chip', () => {
     preferences.cardReveal = 'hanzi-meaning';
     render(<CardRevealToggle study/>);
-    fireEvent.click(screen.getByRole('button', { name: 'Pinyin only — show all' }));
-    expect(preferences.cardReveal).toBe('all');
+    expect(screen.queryByRole('button', { name: 'Pinyin only — show all' })).toBeNull();
+    expect(screen.getByRole('button', { name: 'View' })).toBeInTheDocument();
+  });
+
+  it('marks a non-default sort without crowding the View label', () => {
+    const sort = { value: 'pinyin' as const, onChange: vi.fn(), onReshuffle: vi.fn() };
+    const { rerender } = render(<CardRevealToggle study sort={sort}/>);
+    expect(document.querySelector('.view-state-dot')).not.toBeNull();
+    rerender(<CardRevealToggle study sort={{ ...sort, value: 'rank' }}/>);
+    expect(document.querySelector('.view-state-dot')).toBeNull();
   });
 });
 

@@ -30,6 +30,13 @@ describe('Library paging and explicit jumps', () => {
     expect(screen.queryByRole('button', { name: 'Go to' })).toBeNull();
   });
 
+  it('places the supplied mobile action at the end of the paging summary', () => {
+    render(<CatalogPagination {...base} onPageChange={vi.fn()} mobileAction={<button>Reshuffle</button>}/>);
+    const action = screen.getByRole('button', { name: 'Reshuffle' });
+    expect(action.parentElement).toHaveClass('catalog-pagination-mobile-action');
+    expect(action.parentElement?.parentElement).toHaveClass('catalog-pagination-summary');
+  });
+
   it('an absent rank jumps immediately and closes the form', () => {
     const rank = vi.fn(() => 512);
     render(<CatalogPagination {...base} onPageChange={vi.fn()} onRankChange={rank} ranks={{ count: 1416, min: 1, max: 1436 }}/>);

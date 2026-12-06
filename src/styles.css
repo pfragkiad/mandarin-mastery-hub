@@ -2570,6 +2570,10 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
 .catalog-pagination-navigation { flex: 0 1 auto; min-width: 0; }
 .catalog-pagination-left > .catalog-pagination-navigation { display: flex; flex-wrap: wrap; align-items: center; gap: 0; }
 .catalog-pagination > .catalog-pagination-summary { flex: 0 1 auto; flex-wrap: nowrap; min-width: 0; margin-left: auto; }
+/* The pager's trailing Reshuffle belongs only to the compact layout; desktop already has
+   the same action beside its Sort dropdown. */
+.catalog-pagination-mobile-action { display: none; }
+@media (max-width: 1280px) { .catalog-pagination-mobile-action { display: inline-flex; align-items: center; } }
 .catalog-page-range { white-space: nowrap; text-align: left; color: var(--muted-foreground); }
 @media(max-width:580px) { .catalog-pagination { grid-template-columns: minmax(0, 1fr); } }
 .library-per-page { display: flex; align-items: center; gap: 2px; margin-left: 0; flex-shrink: 0; }
@@ -2974,6 +2978,13 @@ html[data-display-size='comfortable'] {
 .library-sheet-actions { display: flex; justify-content: flex-end; align-items: center; gap: 8px; min-height: 2.25rem; }
 .library-study-section { display: grid; gap: 8px; }
 .library-study-section h3 { font-size: var(--ui-label-size, 13px); color: var(--muted-foreground); }
+/* Sort and Show share the same segmented-control language in the small-screen View sheet. */
+.library-control-sheet .library-study-section .face-toggles.is-toolbar { width: 100%; height: 42px; box-shadow: none; }
+.library-control-sheet .library-study-section .face-toggles.is-toolbar > .face-toggle,
+html[data-display-size='comfortable'] .library-control-sheet .library-study-section .face-toggles.is-toolbar > .face-toggle { flex: 1 1 0; min-width: 0; min-height: 40px; padding-inline: 8px; font-size: 14px; }
+.library-sort-segmented { display: grid; gap: 8px; }
+.library-study-section .library-sort-segmented > .library-sheet-reshuffle { justify-content: center; width: 100%; }
+.view-state-dot { width: 6px; height: 6px; flex: none; border-radius: 50%; background: var(--primary); }
 .library-study-section > button, .library-study-section > div:not(.face-toggles) > button { justify-content: flex-start; width: 100%; min-height: 40px; white-space: normal; text-align: left; }
 .library-study-section > a { justify-content: flex-start; width: 100%; min-height: 40px; }
 .library-study-section button[aria-pressed='true'] { color: var(--primary); background: var(--secondary); }

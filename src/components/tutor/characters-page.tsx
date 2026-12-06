@@ -1,5 +1,5 @@
 import { orderLibrary, newShuffleSeed, type LibrarySort as Sort } from '@/lib/library-order';
-import { LibrarySort } from './library-sort';
+import { ReshuffleButton, type LibrarySortControl } from './library-sort';
 import { MeaningText } from './meaning-text';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { revealToFaceView } from '@/lib/face-view';
@@ -835,6 +835,13 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   const titleRef = useRef<HTMLHeadingElement>(null);
   useOneLineTitle(titleRef, kind);
   void catalogVersion;
+  // One URL-backed sort contract feeds the desktop dropdown, mobile View sheet and pager action.
+  const reshuffle = () => set({ sort: 'random', seed: newShuffleSeed(seed), page: 1, id: '', variant: undefined });
+  const sortControl: LibrarySortControl | undefined = hasUsage ? {
+    value: sort,
+    onChange: next => set({ sort: next, seed: next === 'random' ? newShuffleSeed(seed) : undefined, page: 1, id: '', variant: undefined }),
+    onReshuffle: reshuffle,
+  } : undefined;
   // Saved-only browsing toggles the URL at once (page 1, no selection); the count is this tab's bookmarks.
   const savedFilter = { on: savedOnly, count: filterLibrary(libraryEntries(kind), '', '', false, preferences.includeTraditional, undefined, saved).length, onToggle: () => set({ status: savedOnly ? undefined : 'saved', page: 1, id: '' }), noun: kind.toLowerCase() };
   const sheetIndex = selectedId ? filtered.findIndex(entry => entry.id === (savedOnly ? requestedId : cardSelectedId)) : -1;
@@ -873,8 +880,8 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
         </>}>{({ draft, patch }) => <>
           <PinyinSearchInput value={draft.q} onChange={q => patch({ q })} py={draft.py} onPyChange={py => patch({ py })} ariaLabel="Search character library" placeholder="Search Chinese, pinyin or English…"/>
         </>}</DraftFilterForm>
-        <LibraryTools sort={hasUsage ? <LibrarySort value={sort} onChange={next => set({ sort: next, seed: next === 'random' ? newShuffleSeed(seed) : undefined, page: 1, id: '', variant: undefined })} onReshuffle={() => set({ sort: 'random', seed: newShuffleSeed(seed), page: 1, id: '', variant: undefined })}/> : undefined} flashcards={k !== 'Strokes' ? { category: `Ref:${k.slice(0, -1)}`, ...(savedOnly ? { saved: true } : {}) } : undefined} drawing={k !== 'Strokes' ? { kind: k, ...(savedOnly ? { saved: true } : {}) } : undefined}/>
-        <div className={`catalog-workspace ${cardRevealClass(preferences.cardReveal)}`}>{/* Grid character hints (own `gridHints` switch, apart from lessons and detail cards, which sit outside this provider; disabled on Strokes). */}<LessonHintsProvider enabled={k !== 'Strokes' && preferences.gridHints === true} backLabel={k}><section className="catalog-results" aria-label={`${k} results`} aria-busy={!catalogReady}>{filtered.length > 0 && <StickyPagination key={`sticky-${k}`} label={stickyLabel} current={paged.current} pages={paged.pages} onPageChange={setPage} watchRef={topPaginationRef}/>}{filtered.length > 0 && <CatalogPagination top innerRef={topPaginationRef} {...paginationProps} totalExtra={traditionalTotalExtra} />}<div ref={gridRef} onClickCapture={capturePractice} className={`catalog-entry-grid ${preferences.libraryView === 'list' ? 'library-list-view' : ''}${catalogReady ? '' : ' is-loading'}`}>{!catalogReady && <GridCardPlaceholder/>}{paged.entries.map(entry => <MemoCatalogTile key={entry.id} entry={entry} kind={k} selected={selectedBookmarkId === entry.id} onSelect={selectTile} revealed={peek.revealed.has(entry.id)} onDetails={setSelectedId}/>)}</div>{!filtered.length && catalogReady && <div className="empty-state"><Search/><h3>No matching records.</h3><Button variant="outline" onClick={clearFilters}>Clear filters</Button></div>}
+        <LibraryTools sort={sortControl} flashcards={k !== 'Strokes' ? { category: `Ref:${k.slice(0, -1)}`, ...(savedOnly ? { saved: true } : {}) } : undefined} drawing={k !== 'Strokes' ? { kind: k, ...(savedOnly ? { saved: true } : {}) } : undefined}/>
+        <div className={`catalog-workspace ${cardRevealClass(preferences.cardReveal)}`}>{/* Grid character hints (own `gridHints` switch, apart from lessons and detail cards, which sit outside this provider; disabled on Strokes). */}<LessonHintsProvider enabled={k !== 'Strokes' && preferences.gridHints === true} backLabel={k}><section className="catalog-results" aria-label={`${k} results`} aria-busy={!catalogReady}>{filtered.length > 0 && <StickyPagination key={`sticky-${k}`} label={stickyLabel} current={paged.current} pages={paged.pages} onPageChange={setPage} watchRef={topPaginationRef}/>}{filtered.length > 0 && <CatalogPagination top innerRef={topPaginationRef} {...paginationProps} totalExtra={traditionalTotalExtra} mobileAction={sort === 'random' ? <ReshuffleButton onReshuffle={reshuffle}/> : undefined} />}<div ref={gridRef} onClickCapture={capturePractice} className={`catalog-entry-grid ${preferences.libraryView === 'list' ? 'library-list-view' : ''}${catalogReady ? '' : ' is-loading'}`}>{!catalogReady && <GridCardPlaceholder/>}{paged.entries.map(entry => <MemoCatalogTile key={entry.id} entry={entry} kind={k} selected={selectedBookmarkId === entry.id} onSelect={selectTile} revealed={peek.revealed.has(entry.id)} onDetails={setSelectedId}/>)}</div>{!filtered.length && catalogReady && <div className="empty-state"><Search/><h3>No matching records.</h3><Button variant="outline" onClick={clearFilters}>Clear filters</Button></div>}
           <CatalogPagination {...paginationProps} />
         </section></LessonHintsProvider></div>
         </>}

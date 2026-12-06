@@ -1,4 +1,4 @@
-import { render, screen } from '@testing-library/react';
+import { fireEvent, render, screen } from '@testing-library/react';
 import { describe, expect, it, vi } from 'vitest';
 import { LibrarySort } from './library-sort';
 
@@ -29,5 +29,26 @@ describe('Sort control names its purpose', () => {
     const trigger = screen.getByText('Sort:').closest('div');
     if (!trigger) throw new Error('Sort trigger missing');
     expect(trigger.textContent).toContain('HSK index');
+  });
+});
+
+describe('mobile segmented Sort', () => {
+  it('shows all three choices and applies Pinyin immediately', () => {
+    const change = vi.fn();
+    render(<LibrarySort layout="segmented" value="rank" onChange={change} onReshuffle={vi.fn()}/>);
+    expect(screen.getByRole('group', { name: 'Sort order' })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Frequency' })).toHaveAttribute('aria-pressed', 'true');
+    fireEvent.click(screen.getByRole('button', { name: 'Pinyin' }));
+    expect(change).toHaveBeenCalledExactlyOnceWith('pinyin');
+    fireEvent.click(screen.getByRole('button', { name: 'Shuffle' }));
+    expect(change).toHaveBeenLastCalledWith('random');
+  });
+
+  it('names the vocabulary default HSK index and offers a separate Reshuffle action', () => {
+    const reshuffle = vi.fn();
+    render(<LibrarySort layout="segmented" words value="random" onChange={vi.fn()} onReshuffle={reshuffle}/>);
+    expect(screen.getByRole('button', { name: 'HSK index' })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Reshuffle' }));
+    expect(reshuffle).toHaveBeenCalledOnce();
   });
 });
