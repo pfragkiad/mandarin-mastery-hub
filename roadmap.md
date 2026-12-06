@@ -1,3 +1,7 @@
+# Quick-card header alignment
+- [x] Centre “As a …” labels, plain ranks and pills with a shared text size and vertical centre.
+- [x] Verified word/pill and character/rank rows in both display sizes at 1468/390px; text centres match, 24 focused tests pass and the preview build is clean.
+
 # Small-card edges and complete preview rows
 - [x] Give every small grid card equal 12px header-top, content-bottom and Hanzi-left insets.
 - [x] Fill a collapsed multi-column preview's last row from the next records, including deep-linked selections.

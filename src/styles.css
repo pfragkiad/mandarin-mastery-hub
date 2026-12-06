@@ -4801,8 +4801,12 @@ button.lesson-hint-word-target { appearance: none; background: none; border: 0; 
 html[data-display-size='comfortable'] .lesson-hint-word { padding-right: 38px; }
 html[data-display-size='comfortable'] .lesson-hint-word > .lesson-hint-word-arrow { right: 8px; width: 26px; height: 26px; }
 html[data-display-size='comfortable'] .lesson-hint-word > .lesson-hint-word-arrow svg { width: 16px; height: 16px; }
-.lesson-hint-word-label { display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 12px; color: var(--muted-foreground); }
-.lesson-hint-word-label :is(.word-hsk-id, .component-reuse-label) { font-size: 11px; font-weight: 500; line-height: 16px; letter-spacing: 0; padding: 0 6px; }
+.lesson-hint-word-label { display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: var(--hint-text-size); line-height: 16px; color: var(--muted-foreground); }
+/* Plain context/rank labels and bordered pills share one vertical centre and
+   font size; plain items use an 18px box and only actual pills get pill padding. */
+.lesson-hint-word-label > * { display: inline-flex; align-items: center; justify-content: center; min-height: 18px; font-size: inherit; line-height: 16px; letter-spacing: 0; }
+.lesson-hint-word-label :is(.word-hsk-id, .lesson-hint-pill) { padding: 0 6px; }
+.lesson-hint-word-label .component-reuse-label { padding: 0; font-weight: 500; }
 .lesson-hint-word-row { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: start; gap: 8px; }
 .lesson-hint-word-facts { display: flex; align-items: center; flex-wrap: wrap; gap: 2px 8px; min-width: 0; }
 .lesson-hint-word-pronunciation { display: inline-flex; align-items: center; flex-wrap: wrap; min-width: 0; }
