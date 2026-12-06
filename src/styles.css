@@ -6315,11 +6315,9 @@ html:is(:root, [data-display-size='comfortable']) .tone-matrix-reading .pinyin {
   html[data-display-size='comfortable'] .tone-matrix-cell { padding: 6px 2px; }
 }
 
-/* Start's random records use the library text roles in both their grid cards and
-   collapsed/expanded narrow rows. Keep Hanzi, section headings and action geometry
-   independent; neither the old phone rules nor list-view sizing changes these roles. */
+/* Expanded narrow Start rows use shared detail text roles. Full random cards inherit
+   their corresponding library's grid/list typography directly, without an override. */
 html:is(:root, [data-display-size='comfortable']) .overview-discovery-row :is(
-  .word-card.word-card .word-open .pinyin,
   .discovery-record-pinyin .pinyin,
   .discovery-row-pinyin,
   .discovery-sound-tone
@@ -6328,8 +6326,6 @@ html:is(:root, [data-display-size='comfortable']) .overview-discovery-row :is(
   line-height: var(--card-pinyin-line);
 }
 html:is(:root, [data-display-size='comfortable']) .overview-discovery-row :is(
-  .word-card.word-card .word-open .word-meaning,
-  .word-card.word-card .word-open .catalog-entry-meaning,
   .discovery-tile-record .overview-record-link h2,
   .discovery-row-meaning:not(.discovery-row-pinyin),
   .discovery-sound-count
