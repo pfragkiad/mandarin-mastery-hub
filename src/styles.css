@@ -1247,9 +1247,12 @@ html .global-search.global-search-expanded { --detail-sheet-default-width: 1040p
 .babelstone-ref-char { width: 28px; height: 28px; font-family: var(--font-hanzi); font-size: 18px; }
 .library-list-view .babelstone-ref-char { width: 34px; height: 34px; font-size: 22px; }
 .babelstone-reference-line .tile-absent { white-space: normal; }
-.babelstone-card-glyph { line-height: 1; }
+.babelstone-card-glyph { line-height: 1; color: var(--component-ink-0); }
 .babelstone-id-pill { color: var(--component-ink-0); border-color: color-mix(in oklch, var(--component-ink-0) 40%, var(--border)); }
-.catalog-detail-glyph-row > .babelstone-detail-title-glyph { font-size: 56px; line-height: 1; }
+.catalog-detail-glyph-row > .babelstone-detail-title-glyph { font-size: 56px; line-height: 1; color: var(--component-ink-0); }
+/* Remove the general heading's top margin so the location description and its
+   smaller label share the flex row's vertical centre at either display size. */
+.catalog-detail-head .babelstone-location-line > h2 { margin: 0; }
 .babelstone-sub-glyph { color: var(--foreground); font-size: 14px; font-weight: 500; }
 .babelstone-section-heading { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted-foreground); margin: 0 0 10px; }
 .babelstone-component-source .source-info-trigger { margin-top: 0; flex-shrink: 0; }

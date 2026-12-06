@@ -30,7 +30,7 @@ import { Search, Volume2, GitBranch, Quote, Puzzle } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { babelStoneId, parseBabelStoneId, parseUnicodeGraphicalId, unicodeCodePointLabel, unicodeGraphicalId } from '@/lib/babelstone-components';
 import { useRecordGridAction } from './record-grid-action';
-import { BabelStoneCard, BabelStoneDetail, filterBabelStoneItems, UnicodeGraphicalDetail, useBabelStoneItems, type GraphicalItem } from './babelstone-library';
+import { BabelStoneCard, BabelStoneDetail, filterBabelStoneItems, sortGraphicalItems, UnicodeGraphicalDetail, useBabelStoneItems, type GraphicalItem } from './babelstone-library';
 import { Tabs, TabsContent } from '@/components/ui/tabs';
 import { Tooltip, TooltipTrigger, TooltipContent } from '@/components/ui/tooltip';
 import { usageGroups, usageGroupLabel, usagePercentage, formatUsagePercentage, usageRank, parseGameUsageFilter, usageRankMaximum, usageOrder } from '@/lib/usage-frequency';
@@ -619,7 +619,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   const set = (patch: CharactersSearch, replace = false) => onSearch(clean({ ...base, ...patch }), replace);
   const babelStone = useBabelStoneItems(catalogVersion, preferences.includeTraditional);
   const graphicalPool = useMemo<GraphicalItem[]>(() => (
-    showUnicode ? [...babelStone.items, ...babelStone.unicodeItems] : babelStone.items
+    sortGraphicalItems(showUnicode ? [...babelStone.items, ...babelStone.unicodeItems] : babelStone.items)
   ), [showUnicode, babelStone.items, babelStone.unicodeItems]);
   const graphicalItems = useMemo<GraphicalItem[]>(() => {
     const matches = filterBabelStoneItems(graphicalPool, query);

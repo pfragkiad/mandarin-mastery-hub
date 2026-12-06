@@ -747,3 +747,8 @@
 # Desktop segmented Sort correction
 - [x] Match the supplied desktop mockup too: Frequency/HSK index, Pinyin and Shuffle segments, followed by a compact reshuffle icon, then Show, Play and Glyph quick cards in that order.
 - [x] Verified desktop and phone sorting/reshuffling, exact control order, no dropdown in the desktop tools row, no overflow and no page errors.
+
+# Graphical component consistency
+- [x] Mix BabelStone and Unicode records by descending recorded character count.
+- [x] Match Unicode grid/detail pills and cyan ink; omit its detail location row and centre BabelStone location text.
+- [x] Verify mixed ordering across six pages and both detail types at 1718px/390px; 15 focused tests pass and preview build is clean.

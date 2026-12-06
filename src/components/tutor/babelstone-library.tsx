@@ -64,6 +64,12 @@ export type UnicodeGraphicalItem = {
 
 export type GraphicalItem = BabelStoneItem | UnicodeGraphicalItem;
 
+/** Both sources share one descending recorded-character count; stable exact IDs
+ * break ties without regrouping sources or changing the supplied records. */
+export function sortGraphicalItems(items: GraphicalItem[]): GraphicalItem[] {
+  return [...items].sort((a, b) => b.parents.length - a.parents.length || a.detailId.localeCompare(b.detailId, 'en', { numeric: true }));
+}
+
 /** Exact glyph set across every catalogue section (including radical variant forms)
  * so Unicode graphical parts never duplicate a Standard component or other card. */
 export function knownCatalogueGlyphs(): Set<string> {
@@ -235,7 +241,7 @@ export function BabelStoneCard({ item, selected, charMap, onDetails }: {
       <CardTopMeta lead>{countLabel}</CardTopMeta>
       {item.kind === 'babelstone'
         ? <span className="word-hsk-id babelstone-id-pill" title="BabelStone component identifier in IDS.TXT">BabelStone/#{item.id}</span>
-        : <span className="word-hsk-id babelstone-id-pill" title="Standard Unicode code point">Unicode {item.codePointLabel}</span>}
+        : <span className="word-hsk-id babelstone-id-pill" title="Standard Unicode code point">Unicode/#{item.codePoint.toString(16).toUpperCase().padStart(4, '0')}</span>}
     </span></div>
     <div ref={tileRef} className="word-open catalog-entry">
       <span className="word-character">
@@ -326,7 +332,7 @@ export function BabelStoneDetail({ componentId, definition, parents }: {
         </span>
       </SentenceHints>}
       meaning={babelStoneLocation(definition?.description ?? null)}
-      meaningContent={<div className="babelstone-reference-line"><span className="detail-reference-label">Location in the reference:</span><h2>{babelStoneLocation(definition?.description ?? null)}</h2></div>}
+      meaningContent={<div className="babelstone-reference-line babelstone-location-line"><span className="detail-reference-label">Location in the reference:</span><h2>{babelStoneLocation(definition?.description ?? null)}</h2></div>}
       source={<>
         BabelStone IDS.TXT · 2025-06-27 · component #{componentId}
         {definition?.codePoint ? <><br/>Unicode private-use code point: U+{definition.codePoint.toString(16).toUpperCase()}</> : null}
@@ -346,23 +352,19 @@ export function BabelStoneDetail({ componentId, definition, parents }: {
 /** Detail sheet body for an unlisted standard Unicode graphical component. */
 export function UnicodeGraphicalDetail({ item }: { item: UnicodeGraphicalItem }) {
   const charMap = useMemo(() => new Map(libraryEntries('Characters').map(entry => [entry.hanzi, entry])), []);
-  const locationText = item.location
-    ? `${item.location} (from usage)`
-    : 'Position not recorded (from usage)';
   return <div className="catalog-detail babelstone-detail">
     <RecordDetailTitle
       hanzi={item.glyph}
       glyphContent={item.glyph}
       glyphClassName="babelstone-detail-title-glyph"
-      pill={<span className="word-hsk-id babelstone-id-pill">Unicode {item.codePointLabel}</span>}
+      pill={<span className="word-hsk-id babelstone-id-pill">Unicode component</span>}
       pinyinContent={<SentenceHints backLabel={`Unicode ${item.codePointLabel}`}>
         <span className="babelstone-reference-line" aria-label={item.refChar ? `Reference character ${item.refChar} from usage` : 'No reference character recorded'}>
           <span className="detail-reference-label">Reference character (from usage):</span>
           {item.refChar ? <ReferenceCharTile char={item.refChar} charMap={charMap}/> : <span className="tile-absent">No reference character recorded</span>}
         </span>
       </SentenceHints>}
-      meaning={locationText}
-      meaningContent={<div className="babelstone-reference-line"><span className="detail-reference-label">Location in the reference:</span><h2>{locationText}</h2></div>}
+      meaningContent={<></>}
       source={<>
         Standard Unicode character · {item.codePointLabel}
         <br/>Appears in BabelStone direct-G breakdowns without a catalogue card of its own.
