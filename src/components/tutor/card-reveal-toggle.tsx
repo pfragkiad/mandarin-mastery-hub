@@ -1,8 +1,8 @@
 import { useEffect, useState, type ReactNode } from 'react';
-import { ChevronDown, Eye, Pin } from 'lucide-react';
+import { ChevronDown, Eye, Pin, RotateCcw } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useWorkspace } from './workspace';
-import type { CardReveal } from '@/lib/learning-preferences';
+import { defaultPreferences, type CardReveal } from '@/lib/learning-preferences';
 import { Sheet, SheetContent, SheetTitle } from '@/components/ui/sheet';
 import { Switch } from '@/components/ui/switch';
 import { faceViewToReveal, revealToFaceView, type FaceView } from '@/lib/face-view';
@@ -27,6 +27,12 @@ export function CardRevealToggle({ study, sort, play }: { study?: boolean; sort?
   const current = preferences.cardReveal;
   const view = revealToFaceView(current);
   const setView = (next: FaceView) => { const reveal = faceViewToReveal(next); if (reveal) setPreferences({ ...preferences, cardReveal: reveal }); };
+  // View settings apply immediately: reset only this panel's options, preserving
+  // filters and unrelated preferences. Sort remains owned by the library's URL.
+  const resetView = () => {
+    setPreferences({ ...preferences, cardReveal: defaultPreferences.cardReveal, gridHints: defaultPreferences.gridHints === true, rememberCardReveals: false });
+    sort?.onChange('rank');
+  };
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
@@ -57,6 +63,7 @@ export function CardRevealToggle({ study, sort, play }: { study?: boolean; sort?
         {sort && <section className="library-study-section"><h3>Sort</h3><LibrarySort {...sort} layout="sheet"/></section>}
         <section className="library-study-section"><h3>Show</h3>{toggles('toolbar')}{hints('sheet')}</section>
         {current !== 'all' && <label className="library-remember-row">Remember revealed cards<Switch checked={Boolean(preferences.rememberCardReveals)} onCheckedChange={rememberCardReveals => setPreferences({ ...preferences, rememberCardReveals })}/></label>}
+        <div className="library-sheet-actions"><Button type="button" variant="ghost" onClick={resetView}><RotateCcw/>Reset</Button></div>
       </SheetContent></Sheet>
     </>;
   }

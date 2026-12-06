@@ -77,6 +77,33 @@ describe('grid Hanzi · Pinyin · EN buttons', () => {
 });
 
 describe('phone View sheet', () => {
+  it.each([false, true])('resets all View options while preserving unrelated preferences (words=%s)', words => {
+    preferences.cardReveal = 'hanzi-meaning';
+    preferences.gridHints = false;
+    preferences.rememberCardReveals = true;
+    preferences.font = 'Print';
+    const sort = { value: 'random' as const, words, onChange: vi.fn(), onReshuffle: vi.fn() };
+    render(<CardRevealToggle study sort={sort}/>);
+    fireEvent.click(screen.getByRole('button', { name: 'View' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Reset' }));
+    expect(preferences.cardReveal).toBe('all');
+    expect(preferences.gridHints).toBe(true);
+    expect(preferences.rememberCardReveals).toBe(false);
+    expect(sort.onChange).toHaveBeenCalledWith('rank');
+    expect(sort.onReshuffle).not.toHaveBeenCalled();
+    expect(preferences.font).toBe('Print');
+  });
+
+  it('resets Show options when no sort control is supplied', () => {
+    preferences.cardReveal = 'meaning';
+    preferences.gridHints = false;
+    render(<CardRevealToggle study/>);
+    fireEvent.click(screen.getByRole('button', { name: 'View' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Reset' }));
+    expect(preferences.cardReveal).toBe('all');
+    expect(preferences.gridHints).toBe(true);
+  });
+
   it('uses the same buttons and offers remembered reveals once something is hidden', () => {
     const { rerender } = render(<CardRevealToggle study/>);
     fireEvent.click(screen.getByRole('button', { name: 'View' }));
