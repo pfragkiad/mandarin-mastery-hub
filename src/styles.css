@@ -1385,8 +1385,12 @@ html[data-display-size='comfortable'] .kangxi-identity-rows { margin-top: 8px; }
    bookmark on Comfortable library cards. */
 .discovery-record-pinyin > .discovery-bookmark { margin-left: auto; }
 .discovery-bookmark svg { width: 22px; height: 22px; }
-/* Phone row parts (see "Start random rows" below); wider screens show the full cards, and the
-   body wrapper vanishes from layout so its children stay on the card's subgrid rows. */
+/* Phone row parts (see "Start random rows" below) stay mounted in both layouts, but only the
+   small-screen media query reveals them; otherwise the full card repeats its section heading,
+   count and sampled glyph beside its own header. The small-screen rules below restore display. */
+.discovery-row-main, .discovery-row-chevron { display: none; }
+/* Wider screens show the full cards, and the body wrapper vanishes from layout so its children
+   stay on the card's subgrid rows. */
 .discovery-tile-body { display: contents; }
 .overview-record-link { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; color: var(--foreground); min-width: 0; }
 .overview-record-link strong,.overview-record-link h2 { transition: color .18s ease; }
