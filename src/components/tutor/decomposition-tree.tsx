@@ -134,6 +134,11 @@ function DecompositionNodeRow({ node, owner }: { node: DecompositionNode; owner?
       // source token or borrows the displayed form's lexical identity.
       ? <HintChar glyph={node.glyph} className={tileClass} lang="zh-CN"><strong ref={tileTextRef} style={glyphFitStyle}>{shownGlyph}</strong></HintChar>
       : <Button asChild variant="ghost" className={tileClass}><Link to="/characters" search={destination} resetScroll={false} lang="zh-CN" title={openDetailsHint(node.glyph, destination.tab)} aria-label={`${linkTitle} · ${openDetailsHint(node.glyph, destination.tab)}`}><strong ref={tileTextRef} style={glyphFitStyle}>{shownGlyph}</strong></Link></Button>
+    // Recorded Unicode leaves without catalogue cards (𠃋 in 车) still get the shared
+    // dismissible hint. Its absent-record state must not invent a numbered BabelStone
+    // identity, destination, reading or stroke binding. Operators and gaps stay inert.
+    : hints?.enabled && !unknownPart && !IDS_LAYOUTS[node.glyph]
+      ? <HintChar glyph={node.glyph} className={tileClass} lang="zh-CN"><strong ref={tileTextRef} style={glyphFitStyle}>{shownGlyph}</strong></HintChar>
     // Static tiles keep the same box/text split as linked ones: the bordered box is the
     // outer span and the glyph-fit scale only ever touches the inner <strong>, so an
     // unlinked part (ノ in 丷) never grows its border and matches its linked siblings.

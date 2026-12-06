@@ -34,6 +34,16 @@ vi.mock('./use-pronunciation-availability', () => ({
 }));
 
 describe('Decomposition component audio', () => {
+  it('opens the exact unlisted 𠃋 leaf in 车 without inventing speech or a library link', () => {
+    hints.enabled = true;
+    try {
+      const { container } = render(<DecompositionTree node={{ glyph: '𠃋', position: 'overlaid' }} owner="车"/>);
+      fireEvent.click(screen.getByRole('button', { name: '𠃋: quick card' }));
+      expect(hints.open).toHaveBeenCalledWith('𠃋');
+      expect(screen.queryByRole('button', { name: /Listen/ })).not.toBeInTheDocument();
+      expect(container.querySelector('a')).toBeNull();
+    } finally { hints.enabled = false; }
+  });
   it('opens the exact ㇒ quick card and speaks its recorded 撇 name', () => {
     hints.enabled = true;
     try {
