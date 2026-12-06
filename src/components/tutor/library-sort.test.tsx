@@ -2,40 +2,12 @@ import { fireEvent, render, screen } from '@testing-library/react';
 import { describe, expect, it, vi } from 'vitest';
 import { LibrarySort } from './library-sort';
 
-// The shared trigger is mocked the same way filter-select.test.tsx mocks it, so this file
-// checks what the sort control puts in front of the learner, not Radix's own plumbing.
-vi.mock('@/components/ui/select', () => ({
-  Select: ({ children }: { children: React.ReactNode }) => <div>{children}</div>,
-  SelectContent: ({ children }: { children: React.ReactNode }) => <div>{children}</div>,
-  SelectTrigger: ({ children }: { children: React.ReactNode }) => <div>{children}</div>,
-  SelectValue: ({ children }: { children: React.ReactNode }) => <div>{children}</div>,
-  SelectItem: ({ children }: { children: React.ReactNode }) => <div>{children}</div>,
-  SelectGroup: ({ children }: { children: React.ReactNode }) => <div>{children}</div>,
-  SelectLabel: ({ children }: { children: React.ReactNode }) => <div>{children}</div>,
-}));
-
-// The value alone ("Frequency rank", "HSK index") reads like another filter, so the trigger
-// must always name the action it performs (owner request, Dec 2026).
-describe('Sort control names its purpose', () => {
-  it('shows the Sort label beside the current order', () => {
-    render(<LibrarySort value="rank" onChange={vi.fn()} onReshuffle={vi.fn()}/>);
-    const trigger = screen.getByText('Sort:').closest('div');
-    if (!trigger) throw new Error('Sort trigger missing');
-    expect(trigger.textContent).toContain('Frequency rank');
-  });
-
-  it('keeps the label while the vocabulary order reads HSK index', () => {
-    render(<LibrarySort value="rank" words onChange={vi.fn()} onReshuffle={vi.fn()}/>);
-    const trigger = screen.getByText('Sort:').closest('div');
-    if (!trigger) throw new Error('Sort trigger missing');
-    expect(trigger.textContent).toContain('HSK index');
-  });
-});
-
-describe('mobile segmented Sort', () => {
-  it('shows all three choices and applies Pinyin immediately', () => {
+// Both surfaces expose the same three immediate, URL-backed choices. The accessible group
+// names their purpose; the desktop mockup uses segments rather than a separate dropdown.
+describe('segmented Sort', () => {
+  it('shows all three desktop choices and applies Pinyin immediately', () => {
     const change = vi.fn();
-    render(<LibrarySort layout="segmented" value="rank" onChange={change} onReshuffle={vi.fn()}/>);
+    render(<LibrarySort value="rank" onChange={change} onReshuffle={vi.fn()}/>);
     expect(screen.getByRole('group', { name: 'Sort order' })).toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'Frequency' })).toHaveAttribute('aria-pressed', 'true');
     fireEvent.click(screen.getByRole('button', { name: 'Pinyin' }));
@@ -44,11 +16,24 @@ describe('mobile segmented Sort', () => {
     expect(change).toHaveBeenLastCalledWith('random');
   });
 
-  it('names the vocabulary default HSK index and offers a separate Reshuffle action', () => {
+  it('puts a compact reshuffle icon after desktop Shuffle', () => {
     const reshuffle = vi.fn();
-    render(<LibrarySort layout="segmented" words value="random" onChange={vi.fn()} onReshuffle={reshuffle}/>);
-    expect(screen.getByRole('button', { name: 'HSK index' })).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: 'Reshuffle' }));
+    const { container } = render(<LibrarySort value="random" onChange={vi.fn()} onReshuffle={reshuffle}/>);
+    const action = screen.getByRole('button', { name: 'Reshuffle' });
+    expect(action.parentElement).toHaveClass('library-sort-toolbar');
+    expect(container.querySelector('.library-sheet-reshuffle')).toBeNull();
+    fireEvent.click(action);
     expect(reshuffle).toHaveBeenCalledOnce();
+  });
+
+  it('keeps the full-width Reshuffle action in the mobile View sheet', () => {
+    render(<LibrarySort layout="sheet" value="random" onChange={vi.fn()} onReshuffle={vi.fn()}/>);
+    expect(screen.getByRole('button', { name: 'Reshuffle' })).toHaveClass('library-sheet-reshuffle');
+  });
+
+  it('names the vocabulary default HSK index instead of Frequency', () => {
+    render(<LibrarySort words value="rank" onChange={vi.fn()} onReshuffle={vi.fn()}/>);
+    expect(screen.getByRole('button', { name: 'HSK index' })).toHaveAttribute('aria-pressed', 'true');
+    expect(screen.queryByRole('button', { name: 'Frequency' })).toBeNull();
   });
 });

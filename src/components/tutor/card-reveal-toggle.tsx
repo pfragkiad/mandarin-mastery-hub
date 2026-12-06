@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
 import { ChevronDown, Eye, Pin } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useWorkspace } from './workspace';
@@ -21,7 +21,7 @@ const FLIP_KEYS: Record<string, keyof FaceView> = { '1': 'translations', '2': 'h
 const JUMP_KEYS: Record<string, CardReveal> = { '0': 'all', '4': 'pinyin-meaning', '5': 'hanzi-pinyin', '6': 'hanzi-meaning' };
 
 /** Shared hidden-face buttons and optional remembered-reveal toggle for both libraries. */
-export function CardRevealToggle({ study, sort }: { study?: boolean; sort?: LibrarySortControl | undefined } = {}) {
+export function CardRevealToggle({ study, sort, play }: { study?: boolean; sort?: LibrarySortControl | undefined; play?: ReactNode } = {}) {
   const { preferences, setPreferences } = useWorkspace();
   const [open, setOpen] = useState(false);
   const current = preferences.cardReveal;
@@ -54,13 +54,13 @@ export function CardRevealToggle({ study, sort }: { study?: boolean; sort?: Libr
       <span className="study-mode-group"><Button variant="outline" size="sm" aria-label="View" title={nonDefaultSort ? 'View — non-default sort active' : 'View and display settings'} onClick={() => setOpen(true)}><Eye/>View{nonDefaultSort && <span className="view-state-dot" aria-hidden="true"/>}<ChevronDown/></Button></span>
       <Sheet open={open} onOpenChange={setOpen}><SheetContent side="bottom" className="library-control-sheet" aria-describedby={undefined}>
         <SheetTitle>View</SheetTitle>
-        {sort && <section className="library-study-section"><h3>Sort</h3><LibrarySort {...sort} layout="segmented"/></section>}
+        {sort && <section className="library-study-section"><h3>Sort</h3><LibrarySort {...sort} layout="sheet"/></section>}
         <section className="library-study-section"><h3>Show</h3>{toggles('toolbar')}{hints('sheet')}</section>
         {current !== 'all' && <label className="library-remember-row">Remember revealed cards<Switch checked={Boolean(preferences.rememberCardReveals)} onCheckedChange={rememberCardReveals => setPreferences({ ...preferences, rememberCardReveals })}/></label>}
       </SheetContent></Sheet>
     </>;
   }
-  return <>{toggles('toolbar')}{hints('toolbar')}{current !== 'all' && <Button variant="outline" size="sm" aria-pressed={Boolean(preferences.rememberCardReveals)} title="Remember revealed cards" className={preferences.rememberCardReveals ? 'selected' : ''} onClick={() => setPreferences({ ...preferences, rememberCardReveals: !preferences.rememberCardReveals })}><Pin/>Remember revealed cards</Button>}</>;
+  return <>{toggles('toolbar')}{play}{hints('toolbar')}{current !== 'all' && <Button variant="outline" size="sm" aria-pressed={Boolean(preferences.rememberCardReveals)} title="Remember revealed cards" className={preferences.rememberCardReveals ? 'selected' : ''} onClick={() => setPreferences({ ...preferences, rememberCardReveals: !preferences.rememberCardReveals })}><Pin/>Remember revealed cards</Button>}</>;
 }
 
 /** Grid container class for the active reveal mode ('' shows everything). */

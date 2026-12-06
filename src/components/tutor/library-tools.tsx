@@ -10,7 +10,7 @@ import { LibrarySort, type LibrarySortControl } from './library-sort';
 import { useSmallLibraryScreen } from './use-small-library-screen';
 
 /** Shared library actions. Small screens keep Filters/Saved beside one View sheet and an
- * icon-only Play action; desktop retains the explicit Sort dropdown and labelled controls.
+ * icon-only Play action; desktop shows the same segmented Sort beside labelled Play/Show.
  * Every game link preserves the library's exact filters. */
 export function LibraryTools({ flashcards, drawing, sort }: { flashcards?: Partial<FlashcardFilters> | undefined; drawing?: DrawingSearch | undefined; sort?: LibrarySortControl | undefined }) {
   const small = useSmallLibraryScreen();
@@ -25,7 +25,7 @@ export function LibraryTools({ flashcards, drawing, sort }: { flashcards?: Parti
       ? <Button asChild variant="outline" size="icon"><Link to="/flashcards" search={flashcards} aria-label="Play Flashcards" title="Practice these items with flashcards"><Play/></Link></Button>
       : null;
   return <div className="catalog-tools-row">
-    {!small && sort && <LibrarySort {...sort}/>}
-    {small ? <><CardRevealToggle study sort={sort}/>{mobilePlay}</> : <>{desktopPlay}<CardRevealToggle/></>}
+    {!small && sort && <LibrarySort {...sort} layout="toolbar"/>}
+    {small ? <><CardRevealToggle study sort={sort}/>{mobilePlay}</> : <CardRevealToggle play={desktopPlay}/>}
   </div>;
 }

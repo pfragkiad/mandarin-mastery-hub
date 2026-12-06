@@ -743,3 +743,7 @@
 - [x] Move small-screen Sort into a View sheet as Frequency/HSK index, Pinyin and Shuffle segments; keep Show and Glyph quick cards there.
 - [x] Keep Play as an icon-only mobile action, mark non-default sorting on View, and add mobile Reshuffle to the sheet and pagination row.
 - [x] Preserve the desktop Sort dropdown; 59 focused tests pass and Glyphs/Vocabulary are verified at 320/390/470/1440px with correct URL sorting, reshuffling, Play navigation and no overflow or page errors.
+
+# Desktop segmented Sort correction
+- [x] Match the supplied desktop mockup too: Frequency/HSK index, Pinyin and Shuffle segments, followed by a compact reshuffle icon, then Show, Play and Glyph quick cards in that order.
+- [x] Verified desktop and phone sorting/reshuffling, exact control order, no dropdown in the desktop tools row, no overflow and no page errors.
