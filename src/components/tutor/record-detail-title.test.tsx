@@ -57,4 +57,18 @@ describe('Record detail heading', () => {
     const title = container.querySelector('.catalog-detail-title') as HTMLElement;
     expect([...title.children].map(node => node.className)).toEqual(['catalog-detail-head', 'catalog-detail-forms']);
   });
+
+  it('marks a one-glyph tile as a square box and leaves a multi-character headword as a wide one', () => {
+    const single = render(<RecordDetailTitle hanzi="车" pinyin="chē" meaning="cart"/>);
+    expect(head(single.container).querySelector('.catalog-detail-glyph-row > strong')?.hasAttribute('data-single-glyph')).toBe(true);
+    const multi = render(<RecordDetailTitle hanzi="电话" pinyin="diànhuà" meaning="telephone"/>);
+    expect(head(multi.container).querySelector('.catalog-detail-glyph-row > strong')?.hasAttribute('data-single-glyph')).toBe(false);
+  });
+
+  it('judges the square by the glyph actually shown, so a numbered component label stays a wide box', () => {
+    const glyph = render(<RecordDetailTitle hanzi="{48}" glyphContent="ﹼ" meaning="bottom of 年"/>);
+    expect(head(glyph.container).querySelector('.catalog-detail-glyph-row > strong')?.hasAttribute('data-single-glyph')).toBe(true);
+    const label = render(<RecordDetailTitle hanzi="{48}" glyphContent="{48}" meaning="bottom of 年"/>);
+    expect(head(label.container).querySelector('.catalog-detail-glyph-row > strong')?.hasAttribute('data-single-glyph')).toBe(false);
+  });
 });

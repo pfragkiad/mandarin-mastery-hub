@@ -4517,6 +4517,11 @@ html .game-setup :is(.filter-select, .saved-filter-toggle) { height: var(--game-
 .catalog-facts dd .component-reuse-label { font-size: inherit; line-height: inherit; }
 /* Detail cards: the main hanzi sits in a thin-bordered box (like card form tiles), slightly larger. */
 .catalog-detail-glyph-row > strong { font-size: min(76px, calc((100cqi - 64px) / var(--detail-chars, 1))); line-height: 1 !important; padding: 8px 12px; border: 1px solid var(--border); border-radius: var(--form-radius); }
+/* A single glyph always sits in a square box: the side is the glyph size plus the same
+   breathing room on every edge, so a narrow form (an Ext-D part, a stroke, a private-use
+   component) is never drawn as a rectangle. Multi-character headwords keep the wide box
+   above, where the box has to follow the headword's length. */
+.catalog-detail-glyph-row > strong[data-single-glyph] { width: calc(1em + 26px); height: calc(1em + 26px); padding: 12px; display: inline-flex; align-items: center; justify-content: center; }
 /* Pinyin, speaker and translation share one line; the translation wraps below when it runs long. */
 .catalog-detail-pinyin-row { flex-wrap: wrap; align-items: baseline; row-gap: 0; }
 .catalog-detail-pinyin-row > button, .catalog-detail-pinyin-row > a, .catalog-detail-pinyin-row > .multi-reading { align-self: center; }

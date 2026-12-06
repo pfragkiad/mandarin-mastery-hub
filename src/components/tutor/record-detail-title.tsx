@@ -57,6 +57,13 @@ export function RecordDetailTitle({ hanzi, glyphContent, pinyin, meaning, meanin
   const meaningRef = useRef<HTMLHeadingElement>(null);
   const placement = useMeaningPlacement(rowRef, readingRef, meaningRef, meaning || meaningFallback);
   const headStyle = { '--detail-chars': String(hanzi.length || 1) } as CSSProperties;
+  // A tile holding one glyph is always drawn as a square box (styles.css
+  // .catalog-detail-glyph-row > strong[data-single-glyph]): its side follows the glyph size,
+  // never the glyph's advance width, so a narrow form (an Ext-D part, a stroke) is never
+  // squeezed into a rectangle. Multi-character headwords keep the wide box. The string
+  // content decides the count when it replaces the plain hanzi text, because a numbered
+  // BabelStone tile shows either one private-use glyph or its `{id}` label.
+  const singleGlyph = Array.from(typeof glyphContent === 'string' ? glyphContent : hanzi).length === 1;
   // Identity and saved state share the heading's right edge, even on pill-less entries.
   const pillsGroup = (traditional || pill || stateControl) && <span className={`catalog-detail-pills${stateControl ? ' has-state-control' : ''}`}>
     {traditional && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}
@@ -74,7 +81,7 @@ export function RecordDetailTitle({ hanzi, glyphContent, pinyin, meaning, meanin
         {glyphAside}
       </div>
       <DetailExampleReference className="catalog-detail-glyph-row">
-        {forms ?? <strong lang="zh-CN" className={[traditional ? 'traditional-character' : '', glyphClassName].filter(Boolean).join(' ') || undefined}>{glyphContent ?? hanzi}</strong>}
+        {forms ?? <strong lang="zh-CN" data-single-glyph={singleGlyph ? '' : undefined} className={[traditional ? 'traditional-character' : '', glyphClassName].filter(Boolean).join(' ') || undefined}>{glyphContent ?? hanzi}</strong>}
         {source && <SourceInfo inline className="detail-footnote">{source}</SourceInfo>}
         <div className="glyph-usage-facts">
           {!readingsInMeaning && <span className="catalog-detail-pinyin-row">
@@ -92,7 +99,7 @@ export function RecordDetailTitle({ hanzi, glyphContent, pinyin, meaning, meanin
       {/* Glyph row: the main hanzi (or form tiles) with the record's source ⓘ beside it and the
           identity pills pushed to the far right, so they keep the heading's top-right corner. */}
       <div className="catalog-detail-glyph-row">
-        {forms ?? <strong lang="zh-CN" className={[traditional ? 'traditional-character' : '', glyphClassName].filter(Boolean).join(' ') || undefined}>{glyphContent ?? hanzi}</strong>}
+        {forms ?? <strong lang="zh-CN" data-single-glyph={singleGlyph ? '' : undefined} className={[traditional ? 'traditional-character' : '', glyphClassName].filter(Boolean).join(' ') || undefined}>{glyphContent ?? hanzi}</strong>}
         {source && <SourceInfo inline className="detail-footnote">{source}</SourceInfo>}
         {glyphAside}
         {pillsGroup}
