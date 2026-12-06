@@ -1,3 +1,8 @@
+# Small-card edges and complete preview rows
+- [x] Give every small grid card equal 12px header-top, content-bottom and Hanzi-left insets.
+- [x] Fill a collapsed multi-column preview's last row from the next records, including deep-linked selections.
+- [x] Verified Sound chart previews in both display sizes and at narrow/wide widths; sixth-card focus and Show all/fewer work, 14 focused tests pass and the preview build is clean.
+
 # Hanzi-only closed Start rows
 - [x] Remove secondary header content and the obsolete Preferences choice across library, Sounds and Tone pairs rows.
 - [x] Verified collapsed/expanded library and Sounds rows at 470px, retained full desktop cards, and removed the Preferences option; 26 focused tests pass and preview build is clean.

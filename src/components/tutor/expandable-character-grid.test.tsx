@@ -1,6 +1,21 @@
 import { fireEvent, render, screen } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
-import { ExpandableCharacterGrid } from './expandable-character-grid';
+import { completePreviewRow, ExpandableCharacterGrid } from './expandable-character-grid';
+
+describe('Collapsed preview row completion', () => {
+  it('adds the next records needed to fill a partial multi-column row', () => {
+    expect(completePreviewRow(5, 2, 9)).toBe(6);
+    expect(completePreviewRow(5, 3, 9)).toBe(6);
+    expect(completePreviewRow(12, 5, 20)).toBe(15);
+  });
+
+  it('keeps full rows, single-column lists and the final partial row unchanged', () => {
+    expect(completePreviewRow(6, 2, 9)).toBe(6);
+    expect(completePreviewRow(5, 1, 9)).toBe(5);
+    expect(completePreviewRow(5, 2, 5)).toBe(5);
+    expect(completePreviewRow(6, 4, 6)).toBe(6);
+  });
+});
 
 describe('Expandable character examples', () => {
   it('filters only expanded results and restores the original preview on collapse', () => {

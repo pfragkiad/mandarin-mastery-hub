@@ -2465,7 +2465,9 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
   gap: var(--detail-example-gap);
   align-content: start;
   margin-top: 0;
-  padding: var(--grid-card-edge-gap) 12px;
+  /* Every small-grid outer edge matches the Hanzi tile's left inset. The
+     right-edge navigation strip still supplies its own reserved width. */
+  padding: var(--small-card-edge-gap);
   border: 1px solid var(--border);
   border-radius: var(--form-radius);
   background: color-mix(in oklch, var(--secondary) 40%, transparent);
@@ -6045,6 +6047,7 @@ html[data-display-size='comfortable'] .detail-sheet { --detail-head-meaning-size
    the detail facts row (stroke count, radical, rank, frequency), and decomposition trees
    (items, layout names, and pills). Change these tokens once to update all three together. */
 :root {
+  --small-card-edge-gap: 12px;
   --small-card-pill-size: var(--card-pill-size);
   --small-card-pill-weight: var(--card-pill-weight);
   --small-card-pill-line: var(--card-pill-line);

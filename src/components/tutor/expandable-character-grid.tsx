@@ -6,6 +6,24 @@ import { useWaitCursor } from './use-wait-cursor';
 import { useIncrementalBatch } from './incremental-list';
 import { detailResizeActive, onDetailResizeEnd } from './detail-resize';
 
+/** Complete the collapsed preview's last visual row when more records exist.
+ * The caller supplies only a base count; the actual column count comes from the
+ * resolved grid, so two columns reveal a sixth card instead of leaving a hole. */
+export function completePreviewRow(initialCount: number, columnCount: number, totalCount: number): number {
+  const initial = Math.min(Math.max(0, initialCount), Math.max(0, totalCount));
+  if (columnCount <= 1 || initial === totalCount) return initial;
+  const remainder = initial % columnCount;
+  return remainder === 0 ? initial : Math.min(totalCount, initial + columnCount - remainder);
+}
+
+/** Read the resolved tracks rather than guessing columns from window width: detail
+ * windows are resizable, and their auto-fit grids respond to the available width. */
+function resolvedColumnCount(element: HTMLElement): number {
+  const tracks = getComputedStyle(element).gridTemplateColumns;
+  if (!tracks || tracks === 'none') return 1;
+  return tracks.split(/\s+/).filter(Boolean).length || 1;
+}
+
 /** Measure the border-box height needed to display up to `maxRows` rendered
  * grid rows inside `element`, so expanding on small screens reserves a readable
  * 3-row scroll window instead of shrinking the detail sheet. */
@@ -50,6 +68,8 @@ export function ExpandableCharacterGrid({ cards, initialCount, totalCount = card
   // Opt-in phrase/idiom search is local to this expanded list, never a library filter.
   const [query, setQuery] = useState('');
   const grid = useRef<HTMLDivElement>(null);
+  const [previewColumns, setPreviewColumns] = useState(1);
+  const collapsedCount = completePreviewRow(initialCount, layout === 'list' ? 1 : previewColumns, cards.length);
   const [availableHeight, setAvailableHeight] = useState<number>();
   const id = useId();
   const previousLayout = useRef<{ key: string | undefined; width: number; boxes: Map<string, { x: number; y: number; width: number; height: number }> } | null>(null);
@@ -84,13 +104,31 @@ export function ExpandableCharacterGrid({ cards, initialCount, totalCount = card
     // Replacement picks and teardown cancel native runs, leaving no stale transforms.
     return () => { animations.forEach(animation => animation.cancel()); };
   }, [animateSelection, selectedKey, expanded]);
-  const canExpand = cards.length > initialCount;
+  // A resized detail window can change auto-fit columns without changing records.
+  // Recompute only the small integer; during a handle drag the shared placeholder
+  // stays in place and the real preview recalculates once on release.
+  useLayoutEffect(() => {
+    const element = grid.current;
+    if (!element) return;
+    const measure = () => {
+      if (detailResizeActive(element)) return;
+      const columns = layout === 'list' ? 1 : resolvedColumnCount(element);
+      setPreviewColumns(current => current === columns ? current : columns);
+    };
+    measure();
+    const observer = typeof ResizeObserver === 'undefined' ? undefined : new ResizeObserver(measure);
+    observer?.observe(element);
+    const stopResizeEnd = onDetailResizeEnd(element, measure);
+    window.addEventListener('resize', measure);
+    return () => { observer?.disconnect(); stopResizeEnd(); window.removeEventListener('resize', measure); };
+  }, [layout]);
+  const canExpand = cards.length > collapsedCount;
   const searching = expanded && canExpand && searchTexts !== undefined;
   const loadingMore = !expanded && isPending;
   // The skeleton cards say "examples are coming"; the hourglass says the same thing
   // to the pointer, using the shared wait-cursor policy the filter forms already use.
   useWaitCursor(loadingMore);
-  const shown = expanded ? cards.filter((_, index) => !searching || exampleSearchMatches(searchTexts?.[index] ?? '', query)) : cards.slice(0, initialCount);
+  const shown = expanded ? cards.filter((_, index) => !searching || exampleSearchMatches(searchTexts?.[index] ?? '', query)) : cards.slice(0, collapsedCount);
   // Shared progressive batching on scroll: keep all cards mounted only when FLIP animation
   // or deep-linked selection needs every card in the DOM immediately.
   const batch = useIncrementalBatch({
@@ -99,9 +137,20 @@ export function ExpandableCharacterGrid({ cards, initialCount, totalCount = card
     resetKey: `${expanded}:${query}`,
   });
   const visible = batch.hasMore ? shown.slice(0, batch.count) : shown;
-  useEffect(() => {
-    if (defaultExpanded && canExpand) setExpanded(true);
-  }, [defaultExpanded, canExpand]);
+  useLayoutEffect(() => {
+    if (!defaultExpanded) return;
+    const element = grid.current;
+    let selectedAlreadyVisible = false;
+    if (selectedKey && element) {
+      // Measure against the collapsed count, not whether the currently expanded DOM
+      // contains the selection: a deep link to the newly added row-filler needs no expansion.
+      const rendered = Array.from(element.children).filter(child => !child.classList.contains('resize-grid-placeholder') && !child.classList.contains('section-placeholder-card'));
+      const selectedIndex = rendered.findIndex(child => child.classList.contains('is-selected'));
+      selectedAlreadyVisible = selectedIndex >= 0 && selectedIndex < collapsedCount;
+    }
+    if (selectedAlreadyVisible) setExpanded(false);
+    else if (canExpand) setExpanded(true);
+  }, [defaultExpanded, canExpand, selectedKey, collapsedCount]);
   useLayoutEffect(() => {
     const element = grid.current;
     if (!expanded || !element) return;
