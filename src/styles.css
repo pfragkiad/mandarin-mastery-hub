@@ -4274,6 +4274,11 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-radical.
   .discovery-row-chevron { display: inline-flex; flex-shrink: 0; width: 44px; height: 44px; padding: 0; margin-left: auto; color: var(--muted-foreground); }
   .discovery-row-chevron svg { width: 20px; height: 20px; transition: transform .18s ease; }
   .discovery-tile.is-open .discovery-row-chevron svg { transform: rotate(180deg); }
+  /* Right-edge alignment: the drop-down arrow, the open row's bookmark and its Details button all
+     end at the row's right edge, but their visible marks sat at three different insets because each
+     box centres its own icon while the filled Details button shows its own box. Flex-end puts every
+     right-edge glyph flush on that same edge, so arrow, bookmark and Details read as one column. */
+  :is(html, html[data-display-size]) .overview-discovery-row :is(.discovery-row-chevron, .discovery-record-pinyin > .discovery-bookmark) { justify-content: flex-end; }
   /* Open row: the detail sits under the row text (icon 54px + 14px gap); the hanzi is
      already on the row line, so the card's big hanzi and the sound syllable are hidden. */
   :is(html, html[data-display-size]) .overview-discovery-row .discovery-tile-body { display: none; }
