@@ -4,7 +4,7 @@ import fs from 'fs';
 import { hydrateCatalog } from './catalog-store';
 import { hydrateUsageOrder } from './usage-frequency';
 import { libraryEntries } from './character-library';
-import { characterDestinations, groupScriptForms, radicalDestinations, radicalsFirst, syllableCharacters } from './syllable-characters';
+import { characterDestinations, groupScriptForms, groupSoundForms, radicalDestinations, radicalsFirst, syllableCharacters } from './syllable-characters';
 import { hydrateCharacterVariants } from './character-variants';
 import { usageRank } from './usage-frequency';
 
@@ -12,6 +12,31 @@ const read = (f: string) => JSON.parse(fs.readFileSync(`public/data/${f}`, 'utf8
 beforeAll(() => {
   hydrateUsageOrder(read('usage-order.json'));
   hydrateCatalog(readCatalog(), read('radical-identities.json'), read('radical-strokes.json'));
+});
+
+describe('Sound chart groups exact radical-family forms', () => {
+  it('shows 青 and 靑 as one qīng entry, retaining both exact records', () => {
+    const found = syllableCharacters(libraryEntries('Characters'), 'qing', 1, true);
+    const radical = radicalDestinations(libraryEntries('Radicals'), true);
+    const rows = groupSoundForms(found, entry => entry.meaning, glyph => radical(glyph)?.entry.id);
+    const qing = rows.filter(row => row.forms.some(form => form.hanzi === '青' || form.hanzi === '靑'));
+    expect(qing).toHaveLength(1);
+    expect(qing[0]?.forms.map(form => form.id).sort()).toEqual(['Characters:靑', 'Characters:青'].sort());
+  });
+
+  it('does not merge different meanings or unrelated identities', () => {
+    const rows = [{ id: '1', hanzi: '青', meaning: 'blue' }, { id: '2', hanzi: '靑', meaning: 'young' }, { id: '3', hanzi: '清', meaning: 'blue' }];
+    const family = (glyph: string) => glyph === '清' ? undefined : 'Radicals:靑';
+    expect(groupSoundForms(rows, row => row.meaning, family).map(row => row.forms.map(form => form.id))).toEqual([['1'], ['2'], ['3']]);
+  });
+
+  it('does not introduce a form without the selected recorded tone', () => {
+    const found = syllableCharacters(libraryEntries('Characters'), 'qing', 2, true);
+    const radical = radicalDestinations(libraryEntries('Radicals'), true);
+    const rows = groupSoundForms(found, entry => entry.meaning, glyph => radical(glyph)?.entry.id);
+    expect(rows.flatMap(row => row.forms.map(form => form.hanzi))).not.toContain('青');
+    expect(rows.flatMap(row => row.forms.map(form => form.hanzi))).not.toContain('靑');
+  });
 });
 
 describe('Sound chart "In a character"', () => {

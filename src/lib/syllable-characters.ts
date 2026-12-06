@@ -30,10 +30,38 @@ export function groupScriptForms<T extends { id: string; hanzi: string }>(rows: 
     const key = keyOf(row);
     if (done.has(key)) continue;
     done.add(key);
-    const members = byKey.get(key)!;
+    const members = byKey.get(key);
+    if (!members) continue;
     const position = order(row.hanzi);
     const forms = members.length > 1 ? [...members].sort((a, b) => position.indexOf(a.hanzi) - position.indexOf(b.hanzi)) : members;
     out.push({ key: forms.map(form => form.id).join('|'), forms });
+  }
+  return out;
+}
+
+/** Sound-card presentation only: combine existing script rows when every form resolves
+ * to the same exact sourced radical card and records the same meaning for this sound.
+ * The caller supplies already tone-filtered records; both glyphs retain their own hints,
+ * destinations and records. Shared dictionary radicals or visual similarity are not evidence. */
+export function groupSoundForms<T extends { id: string; hanzi: string }>(rows: T[], meaning: (row: T) => string, family: (glyph: string) => string | undefined): SyllableRow<T>[] {
+  const grouped = groupScriptForms(rows, meaning);
+  const out: SyllableRow<T>[] = [];
+  const families = new Map<string, SyllableRow<T>>();
+  for (const row of grouped) {
+    const first = row.forms[0];
+    const identity = first ? family(first.hanzi) : undefined;
+    const gloss = first ? meaning(first).trim() : '';
+    const eligible = identity && gloss && row.forms.every(form => family(form.hanzi) === identity && meaning(form).trim() === gloss);
+    if (!eligible) { out.push(row); continue; }
+    const key = `${identity}\u0000${gloss}`;
+    const previous = families.get(key);
+    if (previous) {
+      previous.forms.push(...row.forms);
+      previous.key = previous.forms.map(form => form.id).join('|');
+    } else {
+      families.set(key, row);
+      out.push(row);
+    }
   }
   return out;
 }

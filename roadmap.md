@@ -728,3 +728,8 @@
 # Stroke pronunciations and radical audio
 - [x] Found the match: only ㇒ piě, which is exactly the radical 丿 piě clip (Chen Wang, CC BY-SA 3.0); the other 37 strokes have no radical recording.
 - [x] Owner approved reuse: the stroke's speaker now plays that clip, credited to the radical it was recorded for, and the other strokes keep the computer voice.
+
+# Sound card Qing forms
+- [x] Group 青 and 靑 into one sound-card entry using their exact sourced radical identity, retaining both form hints.
+- [x] All 13 focused tests pass; verified one Qing card with both form hints at 390px and 1280px, without page errors.
+- [x] Audited all recorded radical readings: 青/靑 is the only additional same-meaning grouping; existing script groups already cover the other identical-meaning pairs, while different recorded meanings remain separate.

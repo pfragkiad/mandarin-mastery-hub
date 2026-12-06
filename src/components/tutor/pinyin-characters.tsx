@@ -19,7 +19,7 @@ import { libraryEntries } from '@/lib/character-library';
 import { rememberSoundDetail } from '@/lib/detail-trail';
 import { characterAudioRequest, readingMeaning } from '@/lib/catalog-store';
 import { toneMark, type Tone } from '@/lib/pinyin-guide';
-import { characterDestinations, groupScriptForms, radicalDestinations, radicalsFirst, syllableCharacters } from '@/lib/syllable-characters';
+import { characterDestinations, groupSoundForms, radicalDestinations, radicalsFirst, syllableCharacters } from '@/lib/syllable-characters';
 import { usageOrder, usageRank } from '@/lib/usage-frequency';
 import { UsageLabel } from './usage-label';
 import { ExampleCardMeta, SentenceHints } from './sentence-section';
@@ -58,20 +58,19 @@ export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: s
   // A multi-reading character (了 le / liǎo) shows the reviewed meaning of the reading this
   // sound card is about; without a reviewed split it keeps its combined dictionary meaning.
   const shownMeaning = (entry: (typeof entries)[number]) => (tone !== null ? readingMeaning(entry.hanzi, toneMark(base, tone)) : undefined) ?? entry.meaning;
-  // Simplified + traditional forms share a row only for an ordinary script pair recording
-  // the same meaning for this reading (groupScriptForms); "Show all" pages by rows, while
-  // the eyebrow keeps counting every listed character.
-  const rows = useMemo(() => groupScriptForms(matches, shownMeaning), [matches, base, tone]);
+  // Ordinary script pairs and exact radical-family forms share one sound entry only
+  // with identical recorded meanings. Keep both form hints and count the shared entries.
+  const rows = useMemo(() => groupSoundForms(matches, shownMeaning, glyph => radicalCard(glyph)?.entry.id), [matches, base, tone, radicalCard]);
   const rankOf = (entry: (typeof entries)[number]) => rankFor(entry);
 
   // Keep tab + panel in one block, as in record details: the player's flex gap must
   // not add another boundary gap. The shared example scope also styles docked cards.
-  return <SentenceHints backLabel={backLabel}><div className="pinyin-characters detail-examples"><ExampleTabs key={`${base}:${tone}`}><ExampleSection id="character" label="In a character" icon={Puzzle} count={tone === null || !catalogVersion ? undefined : matches.length}>
+  return <SentenceHints backLabel={backLabel}><div className="pinyin-characters detail-examples"><ExampleTabs key={`${base}:${tone}`}><ExampleSection id="character" label="In a character" icon={Puzzle} count={tone === null || !catalogVersion ? undefined : rows.length}>
     {tone === null ? <p className="library-note">Click a tone to see its characters.</p>
       : !catalogVersion ? <p className="library-note">Loading characters…</p>
       : !matches.length ? <p className="library-note">No character in the dictionary reads <span lang="zh-Latn-pinyin">{toneMark(base, tone)}</span>.</p>
       : <>
-        <ExpandableCharacterGrid key={`${base}:${tone}:${includeTraditional}`} initialCount={SYLLABLE_CHARACTERS_SHOWN} totalCount={matches.length} cards={rows.map(({ key, forms }) => {
+        <ExpandableCharacterGrid key={`${base}:${tone}:${includeTraditional}`} initialCount={SYLLABLE_CHARACTERS_SHOWN} totalCount={rows.length} cards={rows.map(({ key, forms }) => {
           // All forms in a row record the same meaning (groupScriptForms), so one line serves them.
           const first = forms[0];
           if (!first) return null;
