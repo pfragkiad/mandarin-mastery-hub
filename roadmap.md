@@ -733,3 +733,8 @@
 - [x] Group 青 and 靑 into one sound-card entry using their exact sourced radical identity, retaining both form hints.
 - [x] All 13 focused tests pass; verified one Qing card with both form hints at 390px and 1280px, without page errors.
 - [x] Audited all recorded radical readings: 青/靑 is the only additional same-meaning grouping; existing script groups already cover the other identical-meaning pairs, while different recorded meanings remain separate.
+
+# Traditional tiles wear the traditional colour
+- [x] Make a traditional breakdown tile's glyph ink purple everywhere it is drawn: the Sound chart's "In a character" boxes (輕, 傾, 氫) and breakdown parts inside detail cards (兒 in 倪, 異 in 冀).
+- [x] Guard the rule with a focused test so an identity colour can never silently lose to the generic green linked-part rule again.
+- [x] Verified the sound card, a character detail's form switch and two breakdowns in the browser, plus the Characters/Vocabulary libraries for no change to green characters and gold radicals.

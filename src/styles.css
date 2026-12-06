@@ -1270,7 +1270,11 @@ html .global-search.global-search-expanded { --detail-sheet-default-width: 1040p
 /* Unlisted standard Unicode graphical parts (e.g. 𠃋 in 车) wear graphical cyan, never character green. */
 .decomposition-glyph.is-graphical:not(.traditional-character):not(.is-radical) strong { color: var(--component-ink-0); }
 .decomposition-glyph.is-graphical:not(.traditional-character):not(.is-radical):not(.decomposition-glyph-static):is(:hover, :focus-visible) { border-color: var(--component-ink-0); }
-.decomposition-glyph.traditional-character strong { color: var(--traditional); }
+/* Traditional parts keep the traditional purple. The generic linked-tile rule above
+   (.decomposition-glyph:not(.decomposition-glyph-static):not(.babelstone-glyph-link) strong)
+   carries two :not() classes, so this rule must repeat them to outrank it — otherwise the
+   glyph ink stays green while only the 繁 stamp and the tile's own colour read purple. */
+.decomposition-glyph.traditional-character:not(.decomposition-glyph-static):not(.babelstone-glyph-link) strong { color: var(--traditional); }
 /* Radical parts wear the Radical #N gold on the glyph itself, not just the corner stamp;
    a traditional radical form keeps its purple ink (traditional is the more specific mark). */
 .decomposition-glyph.is-radical:not(.traditional-character) strong { color: var(--hsk-id); }
