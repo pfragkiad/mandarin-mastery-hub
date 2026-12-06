@@ -16,6 +16,8 @@ vi.mock('./workspace', () => ({ useWorkspace: () => ({
   items: words.filter(word => word.hanzi === '你好'), saved: [], toggleSaved: vi.fn(),
   preferences: { libraryView: 'grid', pinyin: true, meaning: true, gridHints: false, lessonHints: false },
   catalogVersion: 0,
+  // Complete collection totals stay independent of the small Start sample/cached pool.
+  vocabularySummary: { wordCount: 10996, phraseCount: 16245, seedWords: [] },
 }) }));
 
 import { DiscoveryTile } from './overview-discovery';
@@ -40,6 +42,14 @@ describe('Start grid character hints', () => {
     const row = Array.from(dialog.querySelectorAll<HTMLElement>('.lesson-hint-word'))
       .find(card => card.querySelector('.lesson-hint-word-label > span:first-child')?.textContent === 'In the word');
     expect(row?.querySelector('.hsk-level-pill')?.textContent).toBe('HSK L1/#147');
+  });
+});
+
+describe('Start collection totals', () => {
+  it('keeps the complete word and phrase totals when only a small pool is cached', () => {
+    render(<><DiscoveryTile category="word"/><DiscoveryTile category="phrase"/></>);
+    expect(screen.getByLabelText('Words: 10996 records')).toHaveTextContent('10,996');
+    expect(screen.getByLabelText('Phrases: 16245 records')).toHaveTextContent('16,245');
   });
 });
 

@@ -8,7 +8,7 @@ import { openDetailsHint } from '@/lib/tile-hints';
 import { Bookmark, ChevronDown, ChevronRight, Shuffle, Volume2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useWorkspace } from './workspace';
-import { isVocabularyLoaded, vocabularyKind, type Word } from '@/lib/mandarin';
+import { isSentencePhrasesLoaded, isVocabularyLoaded, vocabularyKind, type Word } from '@/lib/mandarin';
 import { randomOverviewWord, randomOverviewIdiom, overviewWordDestination, randomOverviewCharacter, overviewCharacterDestination } from '@/lib/overview';
 import { loadIdioms, type IdiomRankClass } from '@/lib/idioms';
 import { catalog, characterAudioRequest, characterRecording, playCharacter } from '@/lib/catalog-store';
@@ -169,10 +169,14 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
   const word = isVocabulary(category) ? vocabularyPool.find(candidate => candidate.id === selectedId) ?? vocabularyPool[0] : undefined;
   const entry = !isVocabulary(category) ? entries.find(candidate => candidate.id === selectedId) ?? visible[0] : undefined;
 
+  // The summary owns whole-collection totals. Never replace them with the seed, a
+  // level-only cache, or base words loaded without their derived sentence phrases.
   const count = category === 'idiom'
     ? (idioms?.total ?? null)
-    : isVocabulary(category)
-    ? (isVocabularyLoaded() ? vocabularyPool.length : (category === 'word' ? (vocabularySummary?.wordCount ?? null) : (vocabularySummary?.phraseCount ?? null)))
+    : category === 'word'
+      ? (vocabularySummary?.wordCount ?? (isVocabularyLoaded() ? vocabularyPool.length : null))
+      : category === 'phrase'
+        ? (vocabularySummary?.phraseCount ?? (isSentencePhrasesLoaded() ? vocabularyPool.length : null))
     : catalogVersion
       ? category === 'Characters'
         ? catalog.characters.length
