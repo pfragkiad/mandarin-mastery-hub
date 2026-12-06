@@ -115,7 +115,7 @@ export function FilterSelect({
       <SelectTrigger id={id} className={cn('filter-select gap-3', resolvedValue !== flat[0]?.value && 'filter-select-active', className)} aria-label={ariaLabel}>
         {/* The purpose word and the value stay one unit: the trigger spreads its children
             apart, so a loose label would drift away from the choice it names. */}
-        {label ? <span className="filter-select-labelled"><span className="filter-select-label">{label}</span><SelectValue><span className={selected ? optionClassName(selected) : undefined}>{triggerText}</span></SelectValue></span>
+        {label ? <span className="filter-select-labelled"><span className="filter-select-label">{label}:</span><SelectValue><span className={selected ? optionClassName(selected) : undefined}>{triggerText}</span></SelectValue></span>
           : <SelectValue><span className={selected ? optionClassName(selected) : undefined}>{triggerText}</span></SelectValue>}
       </SelectTrigger>
       <SelectContent>

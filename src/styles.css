@@ -1545,10 +1545,11 @@ select.filter-select,.form-field select,.practice-options select { appearance: n
 /* Radix Select triggers are buttons whose chevron is a real flex child, so they
    only need the inset itself, not the 34px room the background arrow reserves. */
 button.filter-select { padding-right: var(--select-arrow-inset); }
-/* Purpose word inside a trigger (the sort dropdown reads "Sort · Frequency rank"): muted so
-   the chosen value stays the loud part, never shrinking so the label can never be dropped. */
+/* Labelled sort triggers follow the Rank/Strokes treatment: one full-colour label/value
+   unit with a colon and the same unobscured chevron, without changing other selects. */
 .filter-select-labelled { display: inline-flex; align-items: center; gap: 6px; min-width: 0; }
-.filter-select-label { flex: none; color: var(--muted-foreground); font-weight: 500; }
+.filter-select-label { flex: none; color: inherit; font-weight: inherit; }
+.filter-select:has(.filter-select-labelled) > svg { opacity: 1; }
 /* Explicit nested options only; shared flat dropdowns keep their existing spacing. */
 :root { --select-option-indent: 20px; --select-topic: oklch(0.48 0.09 190); --select-subtopic: var(--foreground); }
 :root.dark { --select-topic: oklch(0.8 0.1 190); }

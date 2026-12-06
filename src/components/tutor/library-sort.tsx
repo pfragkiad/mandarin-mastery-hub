@@ -15,7 +15,7 @@ export function LibrarySort({ value, words = false, onChange, onReshuffle }: { v
       onValueChange={next => { if (next === 'rank' || next === 'pinyin' || next === 'hsk' || next === 'random') onChange(next); }}
       ariaLabel="Sort order"
       label="Sort"
-      className="min-w-44"
+      className="min-w-44 font-medium"
       items={[
         { value: 'rank', label: words ? 'HSK index' : 'Frequency rank' },
         { value: 'pinyin', label: 'Pinyin' },

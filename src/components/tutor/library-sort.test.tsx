@@ -19,13 +19,15 @@ vi.mock('@/components/ui/select', () => ({
 describe('Sort control names its purpose', () => {
   it('shows the Sort label beside the current order', () => {
     render(<LibrarySort value="rank" onChange={vi.fn()} onReshuffle={vi.fn()}/>);
-    const trigger = screen.getByText('Sort').closest('div')!;
+    const trigger = screen.getByText('Sort:').closest('div');
+    if (!trigger) throw new Error('Sort trigger missing');
     expect(trigger.textContent).toContain('Frequency rank');
   });
 
   it('keeps the label while the vocabulary order reads HSK index', () => {
     render(<LibrarySort value="rank" words onChange={vi.fn()} onReshuffle={vi.fn()}/>);
-    const trigger = screen.getByText('Sort').closest('div')!;
+    const trigger = screen.getByText('Sort:').closest('div');
+    if (!trigger) throw new Error('Sort trigger missing');
     expect(trigger.textContent).toContain('HSK index');
   });
 });
