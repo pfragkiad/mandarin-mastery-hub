@@ -73,8 +73,7 @@ export function TonePairDiscoveryTile({ open = false, onToggle = () => {} }: { o
     </Link>
     <Button variant="ghost" size="icon" className="discovery-shuffle" title="Show another random tone pair" aria-label="Show another random tone pair" disabled={!row} onClick={shuffle}><Shuffle/></Button>
     <DiscoveryRowToggle open={open} onToggle={onToggle} controls="discovery-body-tone-pair" icon={<AudioWaveform/>} label="Tone pairs" count={count}
-      pick={word ? <span lang="zh-CN" className="discovery-row-hanzi" style={{ '--pick-chars': Array.from(word.hanzi).length } as CSSProperties}>{word.hanzi}</span> : note}
-      line={row ? <span className="discovery-row-meaning">{label}</span> : undefined}/>
+      pick={word ? <span lang="zh-CN" className="discovery-row-hanzi" style={{ '--pick-chars': Array.from(word.hanzi).length } as CSSProperties}>{word.hanzi}</span> : note}/>
     {bookmark}<DiscoveryRowChevron open={open} onToggle={onToggle} controls="discovery-body-tone-pair"/>
   </div>;
 

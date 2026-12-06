@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link } from '@tanstack/react-router';
 import { ChevronRight, Shuffle, Volume2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -21,11 +21,8 @@ const soundsByEntry = new Map<string, PinyinSyllable>();
  * plays all its recorded tones in order, each tone chip plays just that tone and
  * the syllable opens it in the Sound chart. Neutral tones (never recorded) are not
  * offered. Phones (≤700px) show it as a collapsible row like the other random cards:
- * `open`/`onToggle` come from DiscoveryRowList; the row line shows the syllable and how
- * many tones are recorded, and the speaker + tone chips are its expandable detail. When the
- * speaker + chips fit whole on the row line beside the syllable they replace the "N recorded
- * tones" text there (and the open detail then drops its duplicate copy); `lineTones` is decided
- * by measurement (see useLineTonesFit), never by a guessed width.
+ * `open`/`onToggle` come from DiscoveryRowList. The compact header keeps only
+ * the sampled syllable; recorded-tone information and playback stay in its body.
  */
 export function SoundDiscoveryTile({ open = false, onToggle = () => {} }: { open?: boolean; onToggle?: () => void }) {
   const { preferences } = useWorkspace();
@@ -48,8 +45,6 @@ export function SoundDiscoveryTile({ open = false, onToggle = () => {} }: { open
   const tones = data && syllable ? recordedTones(data, syllable) : [];
   const shuffle = () => { if (!data) return; player.stop(); setSyllable(randomRecordedSyllable(data, syllable?.base)); };
   const playAll = () => { if (syllable) void player.sequence(tones.map(t => sound(syllable.base, t))); };
-  const sectionRef = useRef<HTMLElement>(null);
-  const lineTones = useLineTonesFit(sectionRef, `${syllable?.base ?? ''}|${tones.join('')}`);
   // The wide-screen card body joins its Start row's side-fit sync (use-side-fit.ts): when any
   // neighbouring card in the row stacks its text under the boxes, this one stacks too.
   const openRef = useRef<HTMLDivElement>(null);
@@ -79,19 +74,14 @@ export function SoundDiscoveryTile({ open = false, onToggle = () => {} }: { open
       <Shuffle />
     </Button>
     <DiscoveryRowToggle open={open} onToggle={onToggle} controls="discovery-body-sound" icon={<Volume2/>} label="Sounds" count={count}
-      pick={syllable ? <span className="discovery-row-syllable">{syllable.base}</span> : failed ? 'Sounds could not load' : 'Loading sounds…'}
-      line={syllable && !lineTones ? <span className="discovery-row-meaning">{countText}</span> : undefined}
-      lineAction={syllable ? <span className={`discovery-row-tones${lineTones ? '' : ' is-measuring'}`} role="group" aria-label={`Tones of ${syllable.base}`} aria-hidden={lineTones ? undefined : true}>
-        <Button variant="ghost" size="icon" aria-label={`Play every recorded tone of ${syllable.base}`} title="Play all tones · Recording" tabIndex={lineTones ? undefined : -1} onClick={player.sequencing ? player.stop : playAll}><Volume2/></Button>
-        {toneButtons('discovery-sound-tone')}
-      </span> : undefined}/>
+      pick={syllable ? <span className="discovery-row-syllable">{syllable.base}</span> : failed ? 'Sounds could not load' : 'Loading sounds…'}/>
     <DiscoveryRowChevron open={open} onToggle={onToggle} controls="discovery-body-sound"/>
   </div>
   );
   const details = syllable && <CardDetailsAction hanzi={syllable.base} renderLink={content => <Link to="/pinyin" search={{ s: syllable.base }} onClick={rememberStart}>{content}</Link>}/>;
 
   return (
-    <section ref={sectionRef} className={`discovery-tile discovery-sound${open ? ' is-open' : ''}${lineTones ? ' has-line-tones' : ''}`} aria-label={`Sounds: ${count ?? '…'} recordings`}>
+    <section className={`discovery-tile discovery-sound${open ? ' is-open' : ''}`} aria-label={`Sounds: ${count ?? '…'} recordings`}>
       <div className="library-page discovery-card-host">
         <div className={`catalog-entry-grid${comfortable ? ' library-list-view' : ''}`}>
           <article className="word-card catalog-card discovery-sound-card">
@@ -138,33 +128,4 @@ export function SoundDiscoveryTile({ open = false, onToggle = () => {} }: { open
       </div>
     </section>
   );
-}
-
-/**
- * Phone Sounds row: do the speaker + tone chips fit whole on the row line beside the syllable?
- * The chips are always rendered in the line (out of flow and invisible while they do not fit,
- * class is-measuring), so their width is read the same either way and the answer never flips
- * back and forth. Re-checks on resize, font loads and a new syllable (`key`). Wide screens hide
- * the row entirely (zero widths), which reads as "does not fit" and changes nothing there.
- */
-function useLineTonesFit(sectionRef: React.RefObject<HTMLElement | null>, key: string) {
-  const [fits, setFits] = useState(false);
-  useLayoutEffect(() => {
-    const section = sectionRef.current;
-    const pick = section?.querySelector<HTMLElement>('.discovery-row-pick');
-    if (!section || !pick) return;
-    const measure = () => {
-      const text = pick.querySelector<HTMLElement>('.discovery-row-pick-text');
-      const chips = pick.querySelector<HTMLElement>('.discovery-row-tones');
-      if (!text || !chips || pick.clientWidth === 0) { setFits(false); return; }
-      const gap = parseFloat(getComputedStyle(pick).columnGap) || 0;
-      setFits(chips.offsetWidth > 0 && text.offsetWidth + gap + chips.offsetWidth <= pick.clientWidth);
-    };
-    measure();
-    const observer = new ResizeObserver(measure);
-    observer.observe(pick);
-    document.fonts?.addEventListener('loadingdone', measure);
-    return () => { observer.disconnect(); document.fonts?.removeEventListener('loadingdone', measure); };
-  }, [sectionRef, key]);
-  return fits;
 }

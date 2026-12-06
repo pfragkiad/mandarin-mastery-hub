@@ -1,3 +1,7 @@
+# Hanzi-only closed Start rows
+- [x] Remove secondary header content and the obsolete Preferences choice across library, Sounds and Tone pairs rows.
+- [x] Verified collapsed/expanded library and Sounds rows at 470px, retained full desktop cards, and removed the Preferences option; 26 focused tests pass and preview build is clean.
+
 # Current notes and clearer Start row actions
 - [x] Update Vocabulary review note and Lessons coverage note.
 - [x] Drop the compact Start row's right-chevron navigation button entirely: the drop-down arrow returns in place of the Show/Hide label, and the row's Details button is the only way to a record.

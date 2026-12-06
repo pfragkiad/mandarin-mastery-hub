@@ -17,7 +17,7 @@ import { libraryEntries, filterLibrary, type LibraryEntry, type LibraryKind } fr
 import { audioCandidates, playPronunciation, audioMessage } from '@/lib/audio';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { SoundChartLink } from './sound-chart-link';
-import { InlineReadingMeanings, ReadingMeanings } from './reading-meanings';
+import { ReadingMeanings } from './reading-meanings';
 import { cardMeaning, cardReadingSplit } from '@/lib/glyph-presentation';
 import { historyEntry, rememberStartDetails } from '@/lib/detail-trail';
 import { glyphCardInk, isRadicalGlyph } from '@/lib/card-ink';
@@ -48,35 +48,19 @@ function isVocabulary(category: DiscoveryCategory): category is 'word' | 'idiom'
   return category === 'word' || category === 'idiom' || category === 'phrase';
 }
 
-/**
- * Phone row toggle (≤700px, CSS only — wider screens keep the full cards and never show it).
- * Inputs: `open` and `onToggle` from the shared row list (DiscoveryRowList) plus the row's
- * content: `pick` (the main hanzi or syllable), an optional secondary `line` (translation,
- * pinyin or tone count) and `lineAction` (the pinyin line's listen button). On phones each card
- * collapses to one row like the Start games: section icon, name + count, then the pick line;
- * the round shuffle button and a drop-down arrow sit on the right. The whole row toggles: the
- * toggle button (the name line) has an ::after that stretches over the row (see styles.css
- * "Start random rows"), and the icon and pick line let clicks fall through to it
- * (pointer-events: none), while the shuffle button sits above it, so the separate drop-down arrow shares the same toggle. The listen button lives outside the toggle button because buttons cannot nest.
- *
- * Fit rule (no ellipsis): the pick is always shown whole — CSS shrinks a long hanzi to the
- * line width via `--pick-chars` (set by the caller) — while `line` + `lineAction` form one
- * unbreakable unit that wraps onto a clipped second flex line when it does not fit beside the
- * pick, so it is hidden entirely rather than cut off. Both stay in the accessible description.
- */
-export function DiscoveryRowToggle({ open, onToggle, controls, icon, label, count, pick, line, lineAction }: { open: boolean; onToggle: () => void; controls: string; icon: React.ReactNode; label: string; count: number | null; pick: React.ReactNode; line?: React.ReactNode; lineAction?: React.ReactNode }) {
+/** Shared compact Start-row toggle. The header keeps only the sampled hanzi or
+ * syllable; readings, meanings and audio belong to the expandable body. The
+ * caller owns expansion and the existing whole-pick fit styles stay unchanged. */
+export function DiscoveryRowToggle({ open, onToggle, controls, icon, label, count, pick }: { open: boolean; onToggle: () => void; controls: string; icon: React.ReactNode; label: string; count: number | null; pick: React.ReactNode }) {
   const pickId = `${controls}-pick`;
-  const lineId = `${controls}-line`;
-  const hasLine = line !== undefined && line !== null && line !== false;
   return <div className="discovery-row-main">
     <span className="stat-icon" aria-hidden="true">{icon}</span>
     <span className="discovery-row-text">
-      <button type="button" className="discovery-row-toggle" aria-expanded={open} aria-controls={controls} aria-describedby={hasLine ? `${pickId} ${lineId}` : pickId} onClick={onToggle}>
+      <button type="button" className="discovery-row-toggle" aria-expanded={open} aria-controls={controls} aria-describedby={pickId} onClick={onToggle}>
         <span className="discovery-row-name"><strong>{label}</strong><span>{count === null ? '—' : count.toLocaleString('en-US')}</span></span>
       </button>
       <span className="discovery-row-pick">
         <span id={pickId} className="discovery-row-pick-text">{pick}</span>
-        {(hasLine || lineAction) && <span className="discovery-row-line">{hasLine && <span id={lineId}>{line}</span>}{lineAction}</span>}
       </span>
     </span>
   </div>;
@@ -216,12 +200,6 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
   // gold radical, green character, text-colour component); Words/Phrases keep the accent.
   const bodyId = `discovery-body-${category}`;
   const ink = entry ? glyphCardInk(category as LibraryKind, entry.script, isRadicalGlyph(entry, category as LibraryKind)) : '';
-  // Phones: the closed row's second line shows the translation or the pinyin (Preferences →
-  // Start random rows). With pinyin chosen, a small listen button sits right after the pinyin
-  // (CSS shows it only on closed phone rows); the opened detail is unchanged either way.
-  const rowLine = preferences.discoveryRowLine ?? 'meaning';
-  const rowPinyin = rowLine === 'pinyin' && preferences.pinyin && pinyin !== '—';
-
   // Wider screens: the exact Glyphs/Vocabulary grid card (body, footer, fit rules) inside the same
   // library wrappers the grids use, with this row (section link + shuffle on the left, shared
   // open-details arrow on the right) as its header instead of the rank/pill row. Phones (≤700px)
@@ -249,9 +227,7 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
       <Shuffle />
     </Button>
     <DiscoveryRowToggle open={open} onToggle={onToggle} controls={bodyId} icon={<meta.icon/>} label={meta.label} count={count}
-      pick={record ? <span lang="zh-CN" className={`discovery-row-hanzi${ink ? ` ${ink}` : ''}`} style={{ '--pick-chars': Array.from(hanzi ?? '').length || 1 } as React.CSSProperties}>{hanzi}</span> : `Loading ${meta.label.toLowerCase()}…`}
-      line={record ? (rowPinyin ? <span className="discovery-row-meaning discovery-row-pinyin">{pinyin}</span> : preferences.meaning && <span className="discovery-row-meaning">{readingSplit ? <InlineReadingMeanings items={readingSplit}/> : meaning}</span>) : undefined}
-      lineAction={rowPinyin && record ? <span className="discovery-row-audio"><DiscoveryAudio word={word} entry={entry} slow={preferences.slow} onError={setAudioError}/></span> : undefined}/>
+      pick={record ? <span lang="zh-CN" className={`discovery-row-hanzi${ink ? ` ${ink}` : ''}`} style={{ '--pick-chars': Array.from(hanzi ?? '').length || 1 } as React.CSSProperties}>{hanzi}</span> : `Loading ${meta.label.toLowerCase()}…`}/>
     {record && hanzi ? <Button variant="ghost" size="icon" className="card-bookmark-action card-rail-bookmark discovery-record-bookmark" title={bookmarkHint(saved.includes(record.id))} aria-label={bookmarkLabel(saved.includes(record.id), hanzi)} aria-pressed={saved.includes(record.id)} onClick={() => toggleSaved(record.id)}><Bookmark aria-hidden="true" className={saved.includes(record.id) ? 'bookmark-saved' : ''}/></Button> : null}
     <DiscoveryRowChevron open={open} onToggle={onToggle} controls={bodyId}/>
   </div>

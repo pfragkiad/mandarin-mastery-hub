@@ -1372,7 +1372,6 @@ html[data-display-size='comfortable'] .kangxi-identity-rows { margin-top: 8px; }
 .discovery-bookmark svg { width: 22px; height: 22px; }
 /* Phone row parts (see "Start random rows" below); wider screens show the full cards, and the
    body wrapper vanishes from layout so its children stay on the card's subgrid rows. */
-.discovery-row-main, .discovery-row-chevron, .discovery-row-audio, .discovery-row-tones { display: none; }
 .discovery-tile-body { display: contents; }
 .overview-record-link { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; color: var(--foreground); min-width: 0; }
 .overview-record-link strong,.overview-record-link h2 { transition: color .18s ease; }
@@ -4242,12 +4241,8 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-radical.
   .discovery-row-name { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 8px; row-gap: 0; min-width: 0; }
   .discovery-row-name > strong { font-size: 16px; font-weight: 600; }
   .discovery-row-name > span { font-size: 12px; color: var(--muted-foreground); }
-  /* Pick line fit (no ellipsis): one visible flex line of --pick-h; the translation/pinyin unit
-     (.discovery-row-line, never shrinking) wraps onto a second line pushed far below by the big
-     row-gap and clipped, so it is either shown whole beside the hanzi or hidden. The hanzi always
-     shows whole: its font shrinks to the line width (100cqi) over its glyph count (--pick-chars). */
-  .discovery-row-pick { --pick-h: 28px; --pick-hanzi: 20px; container-type: inline-size; display: flex; flex-wrap: wrap; align-items: center; align-content: flex-start; column-gap: 8px; row-gap: 100px; height: var(--pick-h); min-width: 0; overflow: hidden; white-space: nowrap; color: var(--muted-foreground); font-size: 13px; line-height: 1.4; }
-  .discovery-row-line { display: inline-flex; align-items: center; gap: 8px; flex: 0 0 auto; min-height: var(--pick-h); }
+  /* The sampled pick stays whole; only a long hanzi shrinks to its available line. */
+  .discovery-row-pick { --pick-h: 28px; --pick-hanzi: 20px; container-type: inline-size; display: flex; align-items: center; height: var(--pick-h); min-width: 0; overflow: hidden; white-space: nowrap; color: var(--muted-foreground); font-size: 13px; line-height: 1.4; }
   .discovery-row-hanzi, .discovery-row-syllable { flex-shrink: 0; color: var(--foreground); font-size: var(--pick-hanzi); line-height: 1.25; }
   .discovery-row-hanzi { font-size: min(var(--pick-hanzi), calc(100cqi / (var(--pick-chars, 1) + .25))); }
   .discovery-row-hanzi { font-family: var(--font-hanzi); }
@@ -4256,19 +4251,6 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-radical.
   .discovery-row-pick-text { display: flex; align-items: center; flex: 0 0 auto; max-width: 100%; min-height: var(--pick-h); }
   :is(html, html[data-display-size]) .overview-discovery-row .discovery-tile-top > button:not(.discovery-row-toggle):not(.discovery-row-chevron) { position: relative; width: 44px; height: 44px; border: 1px solid var(--border); border-radius: 50%; }
   :is(html, html[data-display-size]) .overview-discovery-row .discovery-tile-top > button:not(.discovery-row-toggle):not(.discovery-row-chevron) svg { width: 18px; height: 18px; }
-  /* The closed-row listen button (Preferences → Start random rows → Pinyin + audio) sits right after the pinyin. */
-  .discovery-row-audio { display: inline-flex; flex-shrink: 0; pointer-events: auto; }
-  :is(html, html[data-display-size]) .overview-discovery-row .discovery-row-audio > button { width: 28px; height: 28px; }
-  :is(html, html[data-display-size]) .overview-discovery-row .discovery-row-audio > button svg { width: 16px; height: 16px; }
-  .discovery-tile.is-open .discovery-row-audio { display: none; }
-  /* Sounds row: speaker + tone chips replace "N recorded tones" when they fit whole (overview-sound.tsx
-     useLineTonesFit); while measuring they sit out of flow and invisible. The open detail then drops its copy. */
-  .discovery-row-tones { display: inline-flex; align-items: center; gap: 6px; flex-shrink: 0; pointer-events: auto; }
-  .discovery-row-tones.is-measuring { position: absolute; visibility: hidden; pointer-events: none; }
-  :is(html, html[data-display-size]) .overview-discovery-row .discovery-row-tones > button:first-child { width: 28px; height: 28px; margin-right: 2px; }
-  :is(html, html[data-display-size]) .overview-discovery-row .discovery-row-tones > button:first-child svg { width: 16px; height: 16px; }
-  .discovery-row-tones > .discovery-sound-tone { min-height: 24px; padding: 0 8px; }
-  :is(html, html[data-display-size]) .overview-discovery-row .discovery-sound.has-line-tones .discovery-tile-record { display: none; }
   /* The row's expansion control: a drop-down arrow pinned to the row's right edge that flips when
      the row opens. It only expands — opening a record stays on the Details button below. */
   .discovery-row-chevron { display: inline-flex; flex-shrink: 0; width: 44px; height: 44px; padding: 0; margin-left: auto; color: var(--muted-foreground); }
@@ -4314,8 +4296,6 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-radical.
     :is(html, html[data-display-size]) .overview-discovery-row .discovery-tile-top > .discovery-shuffle { width: 36px; height: 36px; }
     :is(html, html[data-display-size]) .overview-discovery-row .discovery-row-chevron { width: 36px; height: 36px; }
   }
-  html[data-display-size='comfortable'] .overview-discovery-row .discovery-row-audio > button { width: 32px; height: 32px; }
-  html[data-display-size='comfortable'] .overview-discovery-row .discovery-row-audio > button svg { width: 18px; height: 18px; }
   /* The Start games rows below share these row sizes in both display sizes (icon tile, name,
      one-line text, round right-hand button), so Characters and Flashcards read as one list style. */
   html[data-display-size='comfortable'] .overview-game-icon { width: 60px; height: 60px; }
@@ -4323,9 +4303,6 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-radical.
   html[data-display-size='comfortable'] .overview-game-text > strong { font-size: 19px; }
   html[data-display-size='comfortable'] .overview-game-line { font-size: 14px; }
   html[data-display-size='comfortable'] :is(.overview-game-play-dot, .overview-game-card:is(:hover, :focus-visible) .overview-game-play-dot) { width: 50px; height: 50px; }
-  /* An open row shows the translation in its detail (pinyin + speaker, translation, buttons),
-     so the row line keeps only the hanzi. Sounds keep their tone count, which the detail omits. */
-  .discovery-tile.is-open:not(.discovery-sound) .discovery-row-line { display: none; }
   html[data-display-size='comfortable'] .overview-discovery-row .discovery-tile.is-open > .discovery-tile-body { gap: 10px; }
   html[data-display-size='comfortable'] .overview-discovery-row .discovery-record-pinyin .pinyin { font-size: 17px; }
   html[data-display-size='comfortable'] .overview-discovery-row .discovery-tile-record .overview-record-link h2 { font-size: 17px; }
