@@ -158,7 +158,11 @@ const glyphCache = { version: -1, index: null as null | Record<string, IndexedGl
 export function glyphIndex(): Record<string, IndexedGlyph> {
   if (glyphCache.version === catalog.version && glyphCache.index) return glyphCache.index;
   const index: Record<string, IndexedGlyph> = {};
-  for (const kind of ['Radicals', 'Characters', 'Components'] as LibraryKind[]) {
+  // Exact recorded stroke symbols are valid tree leaves too. Put them last so
+  // shared forms keep their existing lexical/radical identity; never index seed samples.
+  const kinds: LibraryKind[] = ['Radicals', 'Characters', 'Components'];
+  if (catalog.strokes.length) kinds.push('Strokes');
+  for (const kind of kinds) {
     for (const entry of libraryEntries(kind)) {
       const existing = index[entry.hanzi];
       if (!existing) index[entry.hanzi] = { kind, id: entry.id, pinyin: entry.pinyin, meaning: entry.meaning, ...(entry.script ? { script: entry.script } : {}) };

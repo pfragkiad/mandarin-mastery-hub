@@ -126,6 +126,11 @@ describe('Catalogue requirements', () => {
     expect(component).toBeDefined();
     expect(libraryDestination(component?.hanzi ?? '')?.id).toBe(component?.id);
   });
+  it('resolves the exact ㇒ stroke in 耂 decomposition without substituting 丿', () => {
+    expect(libraryDestination('㇒')).toEqual(expect.objectContaining({ tab: 'Strokes', id: 'Strokes:㇒' }));
+    expect(libraryDestination('一')?.id).toBe('Radicals:一');
+    expect(libraryDestination('?')).toBeUndefined();
+  });
   it('retains an explicitly linked traditional record while traditional browsing is off', () => {
     expect(libraryDestination('學')?.id).toBe('Characters:學');
     expect(libraryDestination('學')?.tab).toBe('Characters');

@@ -12,6 +12,7 @@ import { useWorkspace } from './workspace';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { childOwner, contextualRadical } from '@/lib/radical-context';
 import { radicalFamily } from '@/lib/radical-strokes';
+import { strokeSpeech } from '@/lib/stroke-names';
 import { BabelStoneComponent } from './babelstone-component';
 import { useGlyphFit, useGlyphInkShift } from './glyph-fit';
 import { breakdownDisplayGlyph } from '@/lib/radical-identities';
@@ -92,6 +93,9 @@ function DecompositionNodeRow({ node, owner }: { node: DecompositionNode; owner?
   const glyphFit = useGlyphFit(tileTextRef, fitGlyph);
   const glyphFitStyle = glyphFit !== 1 ? { transform: `scale(${glyphFit})`, display: 'inline-block' } as const : undefined;
   const card = glyphIndex()[node.glyph];
+  // Stroke symbols speak their recorded Chinese name, never the symbol as a word.
+  const stroke = card?.kind === 'Strokes' ? libraryEntries('Strokes').find(entry => entry.id === card.id && entry.hanzi === node.glyph) : undefined;
+  const strokeName = stroke ? strokeSpeech(stroke) : null;
   const context = contextualRadical(node.glyph, node.position, owner);
   const resolvedHeading = context.radicals[0]?.glyph ?? '';
   const shared = context.form ? sharedFormPresentation(context.form, resolvedHeading, preferences.includeTraditional) : null;
@@ -101,8 +105,8 @@ function DecompositionNodeRow({ node, owner }: { node: DecompositionNode; owner?
   const dictionary = shared ? shared.meaning : exactRecord && card?.meaning ? card.meaning.split(';').map(part => part.trim()).filter(part => part && !/^(?:Kangxi radical\s*#?|rad\.?|radical)\s*#?\s*\d+$/i.test(part)).join('; ') : '';
   const presentation = card ? glyphPresentation(node.glyph, card.kind, card.pinyin, card.meaning) : null;
   const fallback = !shared && presentation?.component ? radicalVariantFallback(node.glyph, card?.pinyin ?? '') : null;
-  const spoken = shared ? shared.spoken : fallback ? fallback.spoken : exactRecord ? presentation?.speech ?? null : null;
-  const reading = shared ? shared.reading : fallback ? fallback.reading : exactRecord ? presentation?.reading || null : null;
+  const spoken = strokeName ? strokeName.name : shared ? shared.spoken : fallback ? fallback.spoken : exactRecord ? presentation?.speech ?? null : null;
+  const reading = strokeName ? strokeName.reading : shared ? shared.reading : fallback ? fallback.reading : exactRecord ? presentation?.reading || null : null;
   const pinyin = shared ? shared.pinyin : fallback ? fallback.pinyin : exactRecord ? presentation?.reading || '' : '';
   const recording = spoken ? characterRecording(spoken, reading) : null;
   const available = usePronunciationAvailability(Boolean(recording), reading);

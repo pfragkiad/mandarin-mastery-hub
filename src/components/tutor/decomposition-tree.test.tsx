@@ -34,6 +34,16 @@ vi.mock('./use-pronunciation-availability', () => ({
 }));
 
 describe('Decomposition component audio', () => {
+  it('opens the exact ㇒ quick card and speaks its recorded 撇 name', () => {
+    hints.enabled = true;
+    try {
+      render(<DecompositionTree node={{ glyph: '㇒', position: 'bottom' }} owner="耂"/>);
+      fireEvent.click(screen.getByRole('button', { name: '㇒: quick card' }));
+      expect(hints.open).toHaveBeenCalledWith('㇒');
+      fireEvent.click(screen.getByRole('button', { name: 'Listen to 撇' }));
+      expect(playCharacter).toHaveBeenCalledWith('撇', false, 'piě');
+    } finally { hints.enabled = false; }
+  });
   it('shows a speaker beside the component pinyin and plays that component', async () => {
     render(<DecompositionTree node={{ glyph: '木', position: 'right' }}/>);
     const button = screen.getByRole('button', { name: 'Listen to 木' });
