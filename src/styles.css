@@ -4351,10 +4351,14 @@ html[data-display-size='comfortable'] .library-page .mobile-library-filters .sea
      which otherwise leaves the separate Filters/bookmark and Study groups touching. */
   .library-page [role='tabpanel']:has(> .mobile-library-filters) { margin-top: var(--library-top-gap); row-gap: var(--library-top-gap); column-gap: var(--library-controls-gap, 8px); }
   .library-page .mobile-library-filters > form { margin-block: 0 !important; }
-  /* The view switch separates two different result sets, so it keeps one extra
-     rhythm on each side: the panel's 8px gap plus its own 8px. The graphical view
-     collapses its bottom margin because the note below carries its own top margin. */
-  .library-page [role='tabpanel'] > .components-view-switch { width: 100%; margin-block: var(--library-top-gap); }
+  /* The heading's line box already supplies optical space below its letters.
+     Do not add another top margin to the panel's gap. */
+  .library-page [role='tabpanel'] > .components-view-switch { width: 100%; margin-block: 0 var(--library-top-gap); }
+  html .library-page .components-view-switch > button,
+  html[data-display-size='comfortable'] .library-page [role='tabpanel'] > .components-view-switch > button[data-ui-button] { font-size: 13px !important; }
+  /* An absent Apply/X must not leave a phantom trailing column and its gap:
+     the Components search, selector and result cards share the same right edge. */
+  .library-page [role='tabpanel']:has(> .components-view-switch) .mobile-library-filters > .filter-bar:not(:has(> .mobile-search-actions)) { grid-template-columns: minmax(0, 1fr); }
   .library-page [role='tabpanel']:has(> .mobile-library-filters) > :is(.catalog-workspace, .vocabulary-workspace) { margin-top: 0; }
 }
 /* One height for the saved collection and its neighbouring dropdowns: aligning
