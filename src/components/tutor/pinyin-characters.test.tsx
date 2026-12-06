@@ -41,7 +41,7 @@ const renderCard = () => render(<SyllableCharacters base="bao" tone={1} backLabe
 describe('Sound card "In a character" reading lines', () => {
   it('reveals and focuses 絲 beyond the first five sound entries on arrival', async () => {
     const scroll = vi.fn();
-    vi.stubGlobal('ResizeObserver', class { observe() {} disconnect() {} });
+    vi.stubGlobal('ResizeObserver', class { observe() {} unobserve() {} disconnect() {} });
     const previousScroll = HTMLElement.prototype.scrollIntoView;
     HTMLElement.prototype.scrollIntoView = scroll;
     try {

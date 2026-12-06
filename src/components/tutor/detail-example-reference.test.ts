@@ -3,9 +3,9 @@ import { detailExampleShouldStack, detailExampleStackedLayout } from './detail-e
 
 const fits = { pinyinLines: 1, meaningLines: 2, overflow: false, below: false, audioWrapped: false };
 describe('universal detail example policy', () => {
-  it('allows two side-column translation lines, but stacks three or four', () => {
+  it('allows up to three side-column translation lines, and stacks four or more', () => {
     expect(detailExampleShouldStack(fits)).toBe(false);
-    expect(detailExampleShouldStack({ ...fits, meaningLines: 3 })).toBe(true);
+    expect(detailExampleShouldStack({ ...fits, meaningLines: 3 })).toBe(false);
     expect(detailExampleShouldStack({ ...fits, meaningLines: 4 })).toBe(true);
   });
   it('moves the entire reading block below Hanzi when pinyin needs two lines', () => {

@@ -28,6 +28,7 @@ import { splitReadings } from './reading-speakers';
 import { SoundExampleGlyph } from './sound-example-glyph';
 import { useWorkspace } from './workspace';
 import { ExpandableCharacterGrid } from './expandable-character-grid';
+import { DetailExampleReference } from './detail-example-reference';
 import { SmallGridMeaning } from './small-grid-meaning';
 import { ExampleSection, ExampleTabs } from './example-tabs';
 
@@ -126,7 +127,7 @@ export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: s
           </Link>;
           return <SoundCharacterCard key={key} selected={key === selectedKey}>
           <ExampleCardMeta identity={metadata} link={arrow}/>
-          <div className="glyph-usage-reference">
+          <DetailExampleReference>
           {/* Hanzi hints and grouped-form links stay above the card-wide destination,
               so each form can still open its own exact record independently. */}
           <span className="pinyin-character-glyphs">{forms.map(entry => {
@@ -154,7 +155,7 @@ export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: s
             </span>
             {meaning && <SmallGridMeaning text={meaning}/>}
           </span>
-          </div>
+          </DetailExampleReference>
         </SoundCharacterCard>; })}/>
       </>}
   </ExampleSection></ExampleTabs></div></SentenceHints>;

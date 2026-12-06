@@ -3,9 +3,9 @@ import { lineCount, MEANING_FONT_FLOOR, sideTextMaxStep, useSideFit } from './us
 import { useWorkspace } from './workspace';
 
 /** Central policy for all small detail cards, independent of record kind or viewport. */
-export function detailExampleShouldStack({ pinyinLines, meaningLines, overflow, below, audioWrapped, meaningWrapped = false, maxMeaningLines = 2 }: {
+export function detailExampleShouldStack({ pinyinLines, meaningLines, overflow, below, audioWrapped, meaningWrapped = false, maxMeaningLines = 3 }: {
   pinyinLines: number; meaningLines: number; overflow: boolean; below: boolean; audioWrapped: boolean;
-  /** Quick cards require pinyin + audio + translation on one line; detail grids allow two. */
+  /** Quick cards require pinyin + audio + translation on one line; detail grids allow three. */
   maxMeaningLines?: number; meaningWrapped?: boolean;
 }): boolean {
   return pinyinLines > 1 || meaningLines > maxMeaningLines || meaningWrapped || overflow || below || audioWrapped;

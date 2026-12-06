@@ -1988,7 +1988,7 @@ html[data-display-size='comfortable'] .source-info-popover > p { font-size: 13px
 .catalog-detail .catalog-detail-title { margin-bottom: 0; }
 .catalog-detail .word-detail-actions { margin: 14px 0 20px; }
 .catalog-detail .catalog-facts { padding-top: 20px; }
-.detail-sheet { position: fixed; z-index: 50; top: 24px; left: 50%; transform: translateX(-50%); --detail-sheet-default-width: 720px; --detail-example-min-width: 220px; --detail-sentence-min-width: 360px; width: min(var(--detail-sheet-width, var(--detail-sheet-default-width)), calc(100% - 32px)); max-height: calc(100dvh - 48px); padding: 0; display: flex; flex-direction: column; border: 1px solid var(--border); background: var(--card); color: var(--foreground); box-shadow: var(--shadow-soft); border-radius: var(--form-radius); gap: 0; overflow: visible; }
+.detail-sheet { position: fixed; z-index: 50; top: 24px; left: 50%; transform: translateX(-50%); --detail-sheet-default-width: 720px; --detail-example-min-width: 270px; --detail-sentence-min-width: 360px; width: min(var(--detail-sheet-width, var(--detail-sheet-default-width)), calc(100% - 32px)); max-height: calc(100dvh - 48px); padding: 0; display: flex; flex-direction: column; border: 1px solid var(--border); background: var(--card); color: var(--foreground); box-shadow: var(--shadow-soft); border-radius: var(--form-radius); gap: 0; overflow: visible; }
 /* Reuse the writing-square grip's appearance; the window stays centred, so a
    right-edge drag changes both sides equally. Sitting just outside the right
    border keeps the grip clear of .detail-sheet-body's vertical scrollbar while
@@ -2418,7 +2418,7 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
 .detail-sheet .word-detail-actions { margin: 0 0 4px; }
 /* One boundary gap for every detail section, including the first section after facts.
    Example lines use a separate smaller unit, never stacked paragraph margins. */
-:is(.detail-sheet, .detail-examples) { --detail-section-pad: 14px; --detail-example-gap: 6px; --detail-example-min-width: 220px; }
+:is(.detail-sheet, .detail-examples) { --detail-section-pad: 14px; --detail-example-gap: 6px; --detail-example-min-width: 270px; }
 /* Facts block: no extra bottom padding — the gap below it is the shared rhythm. */
 .detail-sheet .catalog-facts { margin-top: 16px; padding: var(--detail-section-pad) 0 0; }
 .detail-sheet .glyph-usage-section, .detail-sheet .decomposition-section { margin-top: var(--detail-section-gap); padding-top: var(--detail-section-pad); }

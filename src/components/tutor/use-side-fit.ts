@@ -76,7 +76,7 @@ export function useSideFit(ref: RefObject<HTMLElement | null>, enabled: boolean,
       observer?.disconnect();
       if (rowSync) {
         rowCards.delete(card);
-        sharedObserver()?.unobserve(el);
+        sharedObserver()?.unobserve?.(el);
         // Show fewer removes the extra cards: reconsider the remaining grid even
         // when none of those cards changes width or triggers ResizeObserver.
         scheduleRow(card);
