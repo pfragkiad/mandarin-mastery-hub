@@ -44,14 +44,26 @@ describe('Start grid character hints', () => {
 });
 
 describe('Start card header navigation', () => {
-  it('opens the same record from full-card Details, expanded-row Details and the collapsed-row shortcut', () => {
+  it('opens the same record from full-card Details and expanded-row Details, and from nothing else', () => {
     render(<DiscoveryTile category="word"/>);
+    // The row's own arrow no longer opens a record: only the two Details actions do.
     const actions = screen.getAllByRole('button', { name: 'Open details for 你好' });
+    expect(actions).toHaveLength(2);
     for (const action of actions) {
       fireEvent.click(action);
       expect(detailTrail.get().map(step => step.label)).toEqual(['Start']);
       expect(navigate).toHaveBeenLastCalledWith(expect.objectContaining({ to: '/vocabulary', search: expect.objectContaining({ word: words.find(word => word.hanzi === '你好')?.id }) }));
     }
-    expect(navigate).toHaveBeenCalledTimes(3);
+    expect(navigate).toHaveBeenCalledTimes(2);
+  });
+
+  it('the row\'s drop-down arrow only expands the row and never navigates', () => {
+    const onToggle = vi.fn();
+    render(<DiscoveryTile category="word" open={false} onToggle={onToggle}/>);
+    const arrow = screen.getByRole('button', { name: 'Show this row' });
+    expect(arrow).toHaveAttribute('aria-expanded', 'false');
+    fireEvent.click(arrow);
+    expect(onToggle).toHaveBeenCalledTimes(1);
+    expect(navigate).not.toHaveBeenCalled();
   });
 });

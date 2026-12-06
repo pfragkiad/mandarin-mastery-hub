@@ -1340,13 +1340,9 @@ html[data-display-size='comfortable'] .kangxi-identity-rows { margin-top: 8px; }
 .discovery-tile { border: 1px solid var(--border); border-radius: var(--form-radius); background: var(--card); padding: 14px 16px; min-width: 0; display: grid; grid-row: span 5; grid-template-rows: subgrid; row-gap: 8px; }
 .discovery-tile-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .discovery-tile-top > button { width: 28px; height: 28px; flex-shrink: 0; }
-/* Start card header: the section link and its shuffle lead the left side, and the shared
-   open-details arrow (.card-open-arrow, --record-arrow-ink) sits in the card's top-right corner
-   at the library card's own size — never the discovery row's larger button box. */
+/* Start card header: the section link and its shuffle lead the left side; opening a record goes
+   through the card's own Details action, so the header keeps no separate arrow. */
 .discovery-card-top { justify-content: flex-start; }
-.discovery-card-top > .card-open-arrow { margin-left: auto; width: 26px; height: 26px; padding: 0; }
-html[data-display-size='comfortable'] .discovery-card-top > .card-open-arrow { width: 32px; height: 32px; }
-html[data-display-size='comfortable'] .discovery-card-top > .card-open-arrow svg { width: 20px; height: 20px; }
 .discovery-tile-heading { display: flex; align-items: center; gap: 10px; min-width: 0; color: var(--foreground); }
 .discovery-tile-heading .stat-icon { width: 34px; height: 34px; font-size: 20px; transition: background-color .2s ease, transform .2s ease; }
 /* Start random cards wear the sidebar's section icons (section-icons.ts); size the
@@ -1376,7 +1372,7 @@ html[data-display-size='comfortable'] .discovery-card-top > .card-open-arrow svg
 .discovery-bookmark svg { width: 22px; height: 22px; }
 /* Phone row parts (see "Start random rows" below); wider screens show the full cards, and the
    body wrapper vanishes from layout so its children stay on the card's subgrid rows. */
-.discovery-row-main, .discovery-row-label, .discovery-row-audio, .discovery-row-tones { display: none; }
+.discovery-row-main, .discovery-row-chevron, .discovery-row-audio, .discovery-row-tones { display: none; }
 .discovery-tile-body { display: contents; }
 .overview-record-link { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; color: var(--foreground); min-width: 0; }
 .overview-record-link strong,.overview-record-link h2 { transition: color .18s ease; }
@@ -4258,11 +4254,8 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-radical.
   .discovery-row-syllable { font-family: var(--font-display); }
   .discovery-row-hanzi:is(.is-traditional,.card-ink-radical,.card-ink-character,.card-ink-component) { color: var(--card-ink); }
   .discovery-row-pick-text { display: flex; align-items: center; flex: 0 0 auto; max-width: 100%; min-height: var(--pick-h); }
-  :is(html, html[data-display-size]) .overview-discovery-row .discovery-tile-top > button:not(.discovery-row-toggle):not(.card-open-arrow):not(.discovery-row-label) { position: relative; width: 44px; height: 44px; border: 1px solid var(--border); border-radius: 50%; }
-  :is(html, html[data-display-size]) .overview-discovery-row .discovery-tile-top > button:not(.discovery-row-toggle):not(.card-open-arrow):not(.discovery-row-label) svg { width: 18px; height: 18px; }
-  /* The open-details arrow keeps its own square ghost look on phone rows: no circle border,
-     and a box a little larger than the desktop card's so it stays an easy target. */
-  :is(html, html[data-display-size]) .overview-discovery-row .discovery-card-top > .card-open-arrow { width: 34px; height: 34px; }
+  :is(html, html[data-display-size]) .overview-discovery-row .discovery-tile-top > button:not(.discovery-row-toggle):not(.discovery-row-chevron) { position: relative; width: 44px; height: 44px; border: 1px solid var(--border); border-radius: 50%; }
+  :is(html, html[data-display-size]) .overview-discovery-row .discovery-tile-top > button:not(.discovery-row-toggle):not(.discovery-row-chevron) svg { width: 18px; height: 18px; }
   /* The closed-row listen button (Preferences → Start random rows → Pinyin + audio) sits right after the pinyin. */
   .discovery-row-audio { display: inline-flex; flex-shrink: 0; pointer-events: auto; }
   :is(html, html[data-display-size]) .overview-discovery-row .discovery-row-audio > button { width: 28px; height: 28px; }
@@ -4276,7 +4269,11 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-radical.
   :is(html, html[data-display-size]) .overview-discovery-row .discovery-row-tones > button:first-child svg { width: 16px; height: 16px; }
   .discovery-row-tones > .discovery-sound-tone { min-height: 24px; padding: 0 8px; }
   :is(html, html[data-display-size]) .overview-discovery-row .discovery-sound.has-line-tones .discovery-tile-record { display: none; }
-  .discovery-row-label { display: inline-flex; flex-shrink: 0; min-width: 44px; height: 44px; padding: 0 4px; font-size: 12px; color: var(--muted-foreground); }
+  /* The row's expansion control: a drop-down arrow pinned to the row's right edge that flips when
+     the row opens. It only expands — opening a record stays on the Details button below. */
+  .discovery-row-chevron { display: inline-flex; flex-shrink: 0; width: 44px; height: 44px; padding: 0; margin-left: auto; color: var(--muted-foreground); }
+  .discovery-row-chevron svg { width: 20px; height: 20px; transition: transform .18s ease; }
+  .discovery-tile.is-open .discovery-row-chevron svg { transform: rotate(180deg); }
   /* Open row: the detail sits under the row text (icon 54px + 14px gap); the hanzi is
      already on the row line, so the card's big hanzi and the sound syllable are hidden. */
   :is(html, html[data-display-size]) .overview-discovery-row .discovery-tile-body { display: none; }
@@ -4287,7 +4284,13 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-radical.
   .overview-discovery-row .discovery-tile-record .overview-record-link h2 { font-size: 15px; line-height: 1.5; display: block; overflow: visible; }
   /* Sounds: the play-all speaker and the tone chips share one line. */
   :is(html, html[data-display-size]) .overview-discovery-row .discovery-sound .discovery-tile-record { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
-  :is(html, html[data-display-size]) .overview-discovery-row .discovery-tile-actions { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 8px; margin: 4px 0 0; }
+  /* The opened row's actions keep the shared .daily-hero-actions layout exactly as the cards
+     have it: Trace/Recall hug their own labels and start at the row's left, Details at its right. */
+  :is(html, html[data-display-size]) .overview-discovery-row .discovery-tile-actions { justify-content: flex-start; margin: 4px 0 0; }
+  /* The row's buttons take the library card footer's exact size — the card labelled-action row's
+     padding, gap and icon — so one Trace/Recall/Details action never reads twice. */
+  :is(html, html[data-display-size]) .overview-discovery-row .discovery-tile-actions :is(a, button) { padding-inline: 9px; gap: 5px; min-width: 0; }
+  :is(html, html[data-display-size]) .overview-discovery-row .discovery-tile-actions svg { width: 16px; height: 16px; }
   :is(html, html[data-display-size]) .overview-discovery-row .discovery-tile-body > .library-note { margin: 0; }
   /* Comfortable: the same rows, a size up. */
   html[data-display-size='comfortable'] .overview-discovery-row .discovery-row-main .stat-icon { width: 60px; height: 60px; }
@@ -4295,15 +4298,16 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-radical.
   html[data-display-size='comfortable'] .discovery-row-name > strong { font-size: 19px; }
   html[data-display-size='comfortable'] .discovery-row-name > span { font-size: var(--ui-label-size); }
   html[data-display-size='comfortable'] .discovery-row-pick { --pick-h: 32px; --pick-hanzi: 24px; font-size: 16px; }
-  html[data-display-size='comfortable'] .overview-discovery-row .discovery-tile-top > button:not(.discovery-row-toggle):not(.card-open-arrow):not(.discovery-row-label) { width: 50px; height: 50px; }
-  html[data-display-size='comfortable'] .overview-discovery-row .discovery-tile-top > button:not(.discovery-row-toggle):not(.card-open-arrow):not(.discovery-row-label) svg { width: 20px; height: 20px; }
-  html[data-display-size='comfortable'] .overview-discovery-row .discovery-card-top > .card-open-arrow { width: 40px; height: 40px; }
+  html[data-display-size='comfortable'] .overview-discovery-row .discovery-tile-top > button:not(.discovery-row-toggle):not(.discovery-row-chevron) { width: 50px; height: 50px; }
+  html[data-display-size='comfortable'] .overview-discovery-row .discovery-tile-top > button:not(.discovery-row-toggle):not(.discovery-row-chevron) svg { width: 20px; height: 20px; }
+  html[data-display-size='comfortable'] .overview-discovery-row .discovery-row-chevron { width: 50px; height: 50px; }
+  html[data-display-size='comfortable'] .overview-discovery-row .discovery-row-chevron svg { width: 22px; height: 22px; }
   /* Keep explicit actions readable when the row cannot fit its decorative section icon. */
   @container (max-width: 340px) {
     :is(html, html[data-display-size]) .overview-discovery-row .discovery-row-main .stat-icon { display: none; }
     :is(html, html[data-display-size]) .overview-discovery-row .discovery-tile-top { gap: 6px; }
     :is(html, html[data-display-size]) .overview-discovery-row .discovery-tile-top > .discovery-shuffle { width: 36px; height: 36px; }
-    :is(html, html[data-display-size]) .overview-discovery-row .discovery-card-top > .card-open-arrow { width: 28px; }
+    :is(html, html[data-display-size]) .overview-discovery-row .discovery-row-chevron { width: 36px; height: 36px; }
   }
   html[data-display-size='comfortable'] .overview-discovery-row .discovery-row-audio > button { width: 32px; height: 32px; }
   html[data-display-size='comfortable'] .overview-discovery-row .discovery-row-audio > button svg { width: 18px; height: 18px; }
@@ -5954,7 +5958,6 @@ html[data-display-size='comfortable'] .tone-sounds-reveal.tone-sounds-reveal { h
 .card-details-action:hover { background: color-mix(in oklch, var(--primary) 90%, var(--foreground)); color: var(--primary-foreground); }
 :is(.word-card-bottom, .daily-hero-actions) .card-details-action { margin-left: auto; }
 @media (min-width: 701px) {
-  .discovery-card-top > .discovery-record-arrow { display: none; }
   .discovery-card-top > .discovery-record-bookmark { margin-left: auto; }
 }
 @media (max-width: 700px) {

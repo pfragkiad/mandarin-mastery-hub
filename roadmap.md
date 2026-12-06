@@ -1,7 +1,9 @@
 # Current notes and clearer Start row actions
 - [x] Update Vocabulary review note and Lessons coverage note.
-- [x] Replace compact Start navigation arrows with right chevrons and expansion arrows with Show/Hide.
-- [x] Verify notes and Start row expansion/navigation on small and wide screens; keep explicit actions readable in narrow rows.
+- [x] Drop the compact Start row's right-chevron navigation button entirely: the drop-down arrow returns in place of the Show/Hide label, and the row's Details button is the only way to a record.
+- [x] Keep the drop-down arrow pinned to the row's right edge in every row kind (library, Sounds, Tone pairs).
+- [x] Make the opened row's Trace/Recall/Details fit their own labels like the library cards instead of stretching across the row.
+- [x] Verify the opened row's actions from 320 to 470px: nothing sticks past the row's right edge and Details still navigates.
 
 # Hanzi finder as a Glyphs section
 - [x] Move "Hanzi finder" out of the Learn block into Glyphs: side-menu sub-item, header section dropdown option and phone Glyphs tab.
