@@ -1,5 +1,17 @@
 # Audit and review reports
 
+[Component meaning audit](component-meaning-audit.json) checks all 1,843 Components
+records through the shared frontend adapters. Of 223 recorded script pairs, 148 already
+match and ten receive the existing reviewed normalization. There are no additional
+article/punctuation/word-order-only candidates under its stated comparison method.
+Forty-four pairs need sense-level review; other cases have contextual, pronunciation or
+component-description restrictions. The report also records all grouped cards and three
+additional same-reading family candidates (尢/尣, 巛/川, 聿/肀), whose differing definitions
+must not be merged merely because they share a family. No exact glyph has a different
+imported meaning between its Characters and Components rows. Reproduce with
+`node scripts/audit-component-meanings.mjs --write` or verify with `--check`.
+This is an audit only; no meanings, readings, identities or runtime rules were changed.
+
 [Character meaning normalizations](character-meaning-normalizations.json) records 73
 explicit gloss decisions, five deferred supplied pairs, and an exhaustive inventory of
 current differing same-reading script associations. It distinguishes exact retained

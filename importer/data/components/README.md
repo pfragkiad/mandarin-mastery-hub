@@ -99,6 +99,14 @@ library membership, script metadata, source trees, family form keys or geometry.
 
 ## Agent workflow
 
+For script-pair definition checks, run `node scripts/audit-component-meanings.mjs`.
+Its `--write` option saves the standalone
+[component meaning audit](../../../reports/component-meaning-audit.json), and `--check`
+verifies it. The audit uses the current shared adapters, including existing reviewed
+gloss corrections and family descriptions. Family membership, equal readings and token
+overlap are insufficient evidence for inheriting another form's lexical definition.
+This audit neither applies the proposal sheet nor changes any runtime record.
+
 1. Inspect the current exact `Components:<glyph>` record in
    `public/data/components.json`, any same-glyph Characters record, and the shared
    presentation adapters. The handoff's missing-field counts describe its snapshot;
