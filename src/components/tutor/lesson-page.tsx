@@ -37,6 +37,7 @@ import { LessonHintsGate, LessonHintsProvider } from './lesson-hints';
 import { Switch } from '@/components/ui/switch';
 import { useWorkspace } from './workspace';
 import { displayDescription, displaySubtitle, displayTags } from '@/lib/lesson-header-copy';
+import { FlashcardsIcon } from './game-catalog';
 
 /**
  * One study lesson page, rendered entirely from its JSON document (src/lib/lessons.ts),
@@ -629,7 +630,7 @@ export function LessonPage({ lesson, priority, onPriority }: { lesson: LessonDoc
             <div id={`lesson-${s.id}-body`} className="lesson-section-body" hidden={!open}>{s.body}<SectionTicks where={s.id}/></div>
           </section>;
         })}
-        <LessonFinish entry={progressEntry} total={totalTasks} onComplete={complete} onReset={restart} next={positions[0]?.next}/>
+        <LessonFinish entry={progressEntry} total={totalTasks} onComplete={complete} onReset={restart} next={positions[0]?.next} courseId={positions[0]?.course.id} lessonId={summary.id}/>
         <ReportProvenance lesson={lesson}/>
       </div>
     </div>
@@ -748,19 +749,23 @@ const resetCopy = (total: number) => ({ title: `Reset all ${total} ${total === 1
 /** End-of-lesson box: "Complete lesson" marks it done without opening every task; once done
  *  it reads Lesson complete with, in a course, the next lesson as the main action and a
  *  secondary outline "Practice this lesson again" below it. */
-function LessonFinish({ entry, total, onComplete, onReset, next }: { entry: LessonProgressEntry | undefined; total: number; onComplete: () => void; onReset: () => void; next: LessonSummary | null | undefined }) {
+function LessonFinish({ entry, total, onComplete, onReset, next, courseId, lessonId }: { entry: LessonProgressEntry | undefined; total: number; onComplete: () => void; onReset: () => void; next: LessonSummary | null | undefined; courseId?: string | undefined; lessonId: string }) {
   const done = lessonState(entry).state === 'done' && Boolean(entry);
+  const flashcardLink = courseId ? <Button asChild variant="outline" size="sm" className="lesson-flashcard-trigger">
+    <Link to="/flashcards" search={{ course: courseId, lessons: lessonId, lessonContent: 'both' }}><FlashcardsIcon/>Practice flashcards</Link>
+  </Button> : null;
   return <div className={`lesson-finish${done ? ' is-done' : ''}`}>
     {done ? <>
       <p className="lesson-finish-title"><CheckCircle2 aria-hidden="true"/>Lesson complete</p>
       <div className="lesson-finish-actions is-stacked">
         {next && <Link to="/lessons/$lessonId" params={{ lessonId: next.id }} className="lesson-finish-next" title={`Open next lesson: ${next.title}`}>Next: {next.title}<ArrowRight size={14} aria-hidden="true"/></Link>}
+        {flashcardLink}
         <ResetProgressButton label="Practice this lesson again" {...resetCopy(entry?.total || total)} onReset={onReset}/>
       </div>
     </> : <>
       <p className="lesson-finish-title">Finished this lesson?</p>
       <SectionTicks where="finish"/>
-      <div className="lesson-finish-actions"><Button type="button" onClick={onComplete}><CheckCircle2 aria-hidden="true"/>Complete lesson</Button></div>
+      <div className="lesson-finish-actions"><Button type="button" onClick={onComplete}><CheckCircle2 aria-hidden="true"/>Complete lesson</Button>{flashcardLink}</div>
     </>}
   </div>;
 }

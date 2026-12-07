@@ -4,6 +4,7 @@ import { ChevronDown, ChevronRight, FlaskConical, Library, Search, Tags, X } fro
 import { Button } from '@/components/ui/button';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { lessonCategories, lessonSummaries, lessonSummary, type LessonSummary } from '@/lib/lessons';
+import { CourseLessonFlashcardLauncher } from './course-lesson-collection';
 import { courses, lessonCoursePills, projectIndependentLessons, sectionPlacements, type Course } from '@/lib/lesson-curricula';
 import { LessonText } from './lesson-text';
 import { FilterSelect } from './filter-select';
@@ -213,11 +214,14 @@ function CourseOutline({ course, progress }: { course: Course; progress: LessonP
   const ids = all.map(p => p.lesson.id);
   const started = ids.some(id => progress[id]);
   return <LessonFold id={course.id} title={course.title} shortTitle={course.shortTitle} note={course.description} info={courseCaveat(course)}
-    tools={started ? <ResetProgressButton label="Reset course progress" title={`Reset ${course.title}?`} description="Every lesson in this course goes back to not started. Lessons outside this course keep their progress." onReset={() => resetCourseProgress(ids)}/> : undefined}
+    tools={<div className="lesson-fold-tools">
+      <CourseLessonFlashcardLauncher course={course} label="Play flashcards" />
+      {started && <ResetProgressButton label="Reset course progress" title={`Reset ${course.title}?`} description="Every lesson in this course goes back to not started. Lessons outside this course keep their progress." onReset={() => resetCourseProgress(ids)}/>}
+    </div>}
     aside={<span className="lesson-course-progress"><small>{done} of {all.length} lessons done{working > 0 && ` · ${working} in progress`}</small><ProgressBar fraction={fraction}/></span>}>
     {course.sections.map(section => {
       const flat = sectionPlacements(section);
-      const units = <LevelUnits section={section} flat={flat} progress={progress} next={next}/>;
+      const units = <LevelUnits course={course} section={section} flat={flat} progress={progress} next={next}/>;
       // A one-level course shows its units directly; each level of a multi-level course
       // (HSK Level 1, Level 2…) is its own drawer, since each is a large body of study.
       return course.sections.length > 1
@@ -233,11 +237,18 @@ type Placement = ReturnType<typeof sectionPlacements>[number];
 /** One level's units (each a collapsible <details>, open by default) → numbered lessons on
  *  a path. Inputs: the level, its placements in order (`flat`, which numbers the lessons
  *  through the whole level), progress, and the course's "up next" lesson id. */
-function LevelUnits({ section, flat, progress, next }: { section: Section; flat: Placement[]; progress: LessonProgressMap; next: string | undefined }) {
+function LevelUnits({ course, section, flat, progress, next }: { course: Course; section: Section; flat: Placement[]; progress: LessonProgressMap; next: string | undefined }) {
   return <>{section.units.map((unit, u) => {
     const unitDone = unit.placements.filter(p => isDone(progress, p.lesson.id)).length;
+    const unitLessonIds = unit.placements.map(p => p.lesson.id);
     return <details key={unit.id} className="lessons-unit" open>
-      <summary><h4><span className="lessons-unit-number">Unit {u + 1}</span>{unit.title}</h4><span className="lessons-unit-count">{unitDone} / {unit.placements.length}<ChevronDown aria-hidden="true"/></span></summary>
+      <summary>
+        <h4><span className="lessons-unit-number">Unit {u + 1}</span>{unit.title}</h4>
+        <span className="lessons-unit-actions">
+          <CourseLessonFlashcardLauncher course={course} initialLessonIds={unitLessonIds} label="Flashcards" compact />
+          <span className="lessons-unit-count">{unitDone} / {unit.placements.length}<ChevronDown aria-hidden="true"/></span>
+        </span>
+      </summary>
       <ol className="lessons-grid lessons-path">{unit.placements.map(p => <li key={p.id}>
         <LessonCard lesson={p.lesson} number={flat.indexOf(p) + 1} after={p.prerequisites} progress={progress} upNext={p.lesson.id === next}/>
       </li>)}</ol>
