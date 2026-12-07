@@ -356,7 +356,7 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
           onLessonsChange={ids => patch({ lessons: ids.length ? ids.join(',') : undefined, lesson: undefined })}
           onContentChange={c => patch({ lessonContent: c })}/>}
         {/* Bookmarks narrow the next pool only after Apply, just like other filters. */}
-        {!draftSaved && <GameBookmarkCollection on={Boolean(draft.saved)} count={savedCount} noun="cards" onToggle={() => patch({ saved: draft.saved ? undefined : true })}/>}
+        {!draftSaved && !draftCourse && <GameBookmarkCollection on={Boolean(draft.saved)} count={savedCount} noun="cards" onToggle={() => patch({ saved: draft.saved ? undefined : true })}/>}
         </GameFilters>
       </>; }}</DraftFilterForm>}>
         <div className="game-option-row">
