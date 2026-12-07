@@ -6,7 +6,18 @@ import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover
 import { FilterSelect } from './filter-select';
 import { GameChoices, GameField } from './game-controls';
 import { FlashcardsIcon } from './game-catalog';
-import { courses, sectionPlacements, type Course } from '@/lib/lesson-curricula';
+import { courses as curriculumCourses, projectIndependentLessons, sectionPlacements, type Course } from '@/lib/lesson-curricula';
+
+/** Pseudo-course for the picker only: lessons no course places, in their recorded order,
+ *  so they can be chosen like a course without being added to any curriculum. */
+export const INDEPENDENT_COURSE_ID = 'independent';
+const independentCourse: Course | undefined = projectIndependentLessons.length ? {
+  id: INDEPENDENT_COURSE_ID, title: 'Independent lessons', kind: 'independent', edition: '', status: '', description: '',
+  sections: [{ id: INDEPENDENT_COURSE_ID, title: 'Independent lessons', sequence: 1, level: null, description: '', units: [{ id: INDEPENDENT_COURSE_ID, title: '', sequence: 1,
+    placements: projectIndependentLessons.map((lesson, i) => ({ id: lesson.id, sequence: i + 1, role: '', lesson, prerequisites: [], introducedEntryIds: [], reviewedEntryIds: [] })) }] }],
+} : undefined;
+/** Courses offered by the picker: every curriculum course, then Independent lessons. */
+export const courses: Course[] = independentCourse ? [...curriculumCourses, independentCourse] : curriculumCourses;
 import { LESSON_CONTENT_OPTIONS, lessonContentLabel, parseLessonIdsParam, type LessonFlashcardContent } from '@/lib/course-lesson-deck';
 
 /** Course picks are `courseId` or `courseId::sectionId` (one section, e.g. an HSK level). */

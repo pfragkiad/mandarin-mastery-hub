@@ -1,5 +1,5 @@
 import { GameBookmarkCollection } from './saved-filter';
-import { CourseLessonPickerBody, NO_LESSONS, parseCourseValue, courseCollectionSummary, courseLessonsList } from './course-lesson-collection';
+import { courses as pickerCourses, CourseLessonPickerBody, NO_LESSONS, parseCourseValue, courseCollectionSummary, courseLessonsList } from './course-lesson-collection';
 import { loadCourseLessonDeck, parseLessonContent, parseLessonIdsParam, type LessonFlashcardContent } from '@/lib/course-lesson-deck';
 import { courses as allCourses } from '@/lib/lesson-curricula';
 import { DraftFilterForm } from './filter-form';
@@ -79,7 +79,7 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
   useEffect(() => {
     if (!useCourseCollection) { setCourseDeck([]); setCourseDeckLoading(false); return; }
     const { courseId: baseCourseId, sectionId } = parseCourseValue(customCourseId);
-    const courseObj = allCourses.find(c => c.id === baseCourseId);
+    const courseObj = pickerCourses.find(c => c.id === baseCourseId);
     const targetIds = customLessonIds.length ? customLessonIds.filter(id => id !== NO_LESSONS) : courseLessonsList(courseObj, sectionId).map(l => l.id);
     if (!targetIds.length) { setCourseDeck([]); setCourseDeckLoading(false); return; }
     let cancelled = false;
