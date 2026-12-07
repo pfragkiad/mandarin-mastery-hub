@@ -127,7 +127,7 @@ export function CourseLessonCollection({
     ? `${course?.shortTitle ?? course?.title ?? courseId} · ${selectedIds.length ? `${selectedIds.length} ${selectedIds.length === 1 ? 'lesson' : 'lessons'}` : 'All'}`
     : 'Course lessons';
 
-  return <GameField label="Custom collection">
+  return <GameField label="Course collections">
     <Popover open={open} onOpenChange={setOpen}>
       <PopoverTrigger asChild>
         <Button type="button" variant="outline" size="sm"

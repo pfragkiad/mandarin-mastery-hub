@@ -341,14 +341,15 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
           maxRank={usageRankMaximum(draftRefKind, preferences.includeTraditional)}
           onChange={(usage, upTo) => patch({ usage, usageUpTo: upTo ? '1' : undefined })}/>}
         {draftReference && draftRefKind && <StrokeRangeControl value={draft.strokes ?? ''} strokesUpTo={draft.strokesUpTo === '1'} minStrokes={glyph?.strokes[0]} maxStrokes={glyph?.strokes[glyph.strokes.length - 1]} onChange={strokes => patch({ strokes, strokesUpTo: undefined })} />}
-        {/* Bookmarks narrow the next pool only after Apply, just like other filters. */}
-        <GameBookmarkCollection on={Boolean(draft.saved)} count={savedCount} noun="cards" onToggle={() => patch({ saved: draft.saved ? undefined : true })}/>
+        {/* Course-lesson collections lead the row, before bookmarks. */}
         <CourseLessonCollection
           courseId={draft.course ?? ''}
           lessonsParam={draft.lessons ?? ''}
           content={parseLessonContent(draft.lessonContent)}
           onChange={next => patch({ ...next, lesson: undefined })}
         />
+        {/* Bookmarks narrow the next pool only after Apply, just like other filters. */}
+        <GameBookmarkCollection on={Boolean(draft.saved)} count={savedCount} noun="cards" onToggle={() => patch({ saved: draft.saved ? undefined : true })}/>
         </GameFilters>
       </>; }}</DraftFilterForm>}>
         <div className="game-option-row">

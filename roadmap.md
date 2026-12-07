@@ -769,3 +769,7 @@
 - [x] Simplify Unicode pseudo-translations to “part of <reference>”, retaining recorded positions when available and keeping attribution in source information.
 - [x] Include displayed variants in component-card example availability, leaving detail examples exact-form scoped.
 - [x] Verify grass card and graphical/stroke colours at 1718px/390px in both themes, plus Unicode decomposition hint and simplified card copy; focused tests pass and preview build is clean.
+
+# Course collections label and placement
+- [x] Rename the Flashcards field label "Custom collection" to "Course collections".
+- [x] Put "Course collections" before "Saved collections" in the Flashcards filter row.
