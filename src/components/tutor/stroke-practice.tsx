@@ -16,6 +16,8 @@ import { AnimationSpeedControl } from './animation-speed-control';
 import { strokeSpeed } from '@/lib/practice-speed';
 import { StrokeDirectionHints } from './stroke-direction-hints';
 import type { MedianPoint } from '@/lib/stroke-directions';
+import { Link } from '@tanstack/react-router';
+import { CardDetailsAction } from './record-card-footer';
 
 const toHex = (value: string) => {
   const ctx = document.createElement('canvas').getContext('2d');
@@ -151,7 +153,9 @@ export function StrokePractice({ glyph, mode: selectedMode, onModeChange }: { gl
     </section>
     {/* Footer action row: printing is an action on the record, so it sits below the writing
         card in the shared detail action row. A stroke with no recorded outline stays disabled. */}
-    <PracticePrintAction onPrint={() => setSheet(true)} disabled={!outline}/>
+    <PracticePrintAction onPrint={() => setSheet(true)} disabled={!outline}>
+      <CardDetailsAction hanzi={glyph} renderLink={content => <Link to="/characters" search={{ tab: 'Strokes', id: entry.id }}>{content}</Link>}/>
+    </PracticePrintAction>
     {sheet && outline && <PracticeSheet text={glyph} pinyin={entry.pinyin || undefined} meaning={entry.meaning || undefined} outlines={{ [glyph]: { strokes: [outline] } }} onClose={() => setSheet(false)}/>}
   </div></div>;
 }

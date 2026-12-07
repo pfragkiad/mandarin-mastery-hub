@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import { MeaningText } from './meaning-text';
 import { createPortal } from 'react-dom';
 import { FileText, Printer, X } from 'lucide-react';
@@ -95,10 +95,11 @@ function PracticeRows({ block, diagonal, pinyin, assets }: { block: PracticeBloc
  *  (.detail-reference-row > .word-detail-actions) with the same horizontal divider above it as
  *  every other detail card. `disabled` is reserved for a record with nothing to print (a stroke
  *  with no recorded brush outline), never a guess. */
-export function PracticePrintAction({ onPrint, disabled = false }: { onPrint: () => void; disabled?: boolean }) {
+export function PracticePrintAction({ onPrint, disabled = false, children }: { onPrint: () => void; disabled?: boolean; children?: ReactNode }) {
   return <div className="detail-reference-row">
     <div className="word-detail-actions practice-footer-actions">
       <Button variant="outline" size="sm" className="practice-print-action" disabled={disabled} onClick={onPrint} title={disabled ? 'Nothing to print yet — no brush outline is recorded for this stroke' : 'Print a handwriting sheet to practise on paper'}><Printer aria-hidden="true"/>Print sheet</Button>
+      {children}
     </div>
   </div>;
 }

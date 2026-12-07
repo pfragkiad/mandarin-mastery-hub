@@ -9,14 +9,15 @@ import { practiceCanvasSize, PRACTICE_CANVAS_MIN, practiceProgressPicture, PRACT
 import { accuracyGrade, type AccuracyGrade } from '@/lib/accuracy-grade';
 import { componentInk, practiceStrokeGroups, strokeGroupAt, strokeGroupRuns, DEFAULT_GROUPING_SOURCE, type PracticeStrokeGroup } from '@/lib/practice-stroke-groups';
 import { decompositionHasContent, type CharacterEnrichment } from '@/lib/character-enrichment';
-import { useNavigate } from '@tanstack/react-router';
+import { Link, useNavigate } from '@tanstack/react-router';
 import { Check, ChevronLeft, ChevronRight, ChevronUp, ChevronDown, GitBranch, PenTool, Play, Pause, RotateCcw, Eye, MoveUpRight, Volume2, StepForward, TriangleAlert } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { PracticeModeTabs } from './practice-mode-tabs';
 import { practiceModeOptions, type PracticeMode } from '@/lib/practice-mode';
 import { leniency } from '@/lib/handwriting-strictness';
 import { vocabularyKind, words } from '@/lib/mandarin';
-import { glyphDecomposition, glyphScript, libraryEntries, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
+import { glyphDecomposition, glyphScript, libraryDestination, libraryEntries, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
+import { CardDetailsAction } from './record-card-footer';
 import { pureComponentForm } from '@/lib/glyph-presentation';
 import { catalog, playCharacter, characterRecording, characterAudioRequest } from '@/lib/catalog-store';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
@@ -1134,6 +1135,11 @@ export function StrokesPage({ initialCharacter = '我', focus = 0, family, varia
   const strip = wordChars.length > 1 ? (focusTile: ((word: ProgressTileWord) => ReactNode) | null) => <WordCharacterStrip characters={wordChars} focus={focus} hideGlyphs={recall} mode={mode} progress={wordProgress} onSelect={setCharacter} focusTile={focusTile} onError={message => setAudioError(Boolean(message))}/> : undefined;
   const pairing = usePhrasePairing(initialCharacter, wordFact?.pinyin, isWord && !recall, true);
   const titleText = isWord ? initialCharacter : shownGlyph(character);
+  // Details belongs to the writing footer, not the quick-card popup. Keep explicit
+  // component/family identities; otherwise use the exact recorded glyph destination.
+  const detailGlyph = rankEntry && (family || openedFromComponents || pureComponentForm(character))
+    ? { tab: rankKind, id: rankEntry.id, ...(radicalSelection ? { variant: radicalSelection.key } : {}) }
+    : libraryDestination(character, preferences.includeTraditional);
   return <div className="page-enter practice-page-content">
     <SentenceHints backLabel={recall ? 'Practice' : `Practice (${isWord ? initialCharacter : character})`}>
       <PracticeHeader glyph={titleText} glyphNode={recall ? undefined : <PracticeTitleGlyphs text={titleText} word={wordFact} pairing={pairing} isWord={isWord}/>} glyphClassName={isWord ? 'card-ink-character' : `${practiceInk}${script === 'Traditional' ? ' traditional-character' : ''}`} hideGlyph={recall}
@@ -1148,7 +1154,10 @@ export function StrokesPage({ initialCharacter = '我', focus = 0, family, varia
     <div className="practice-layout practice-layout-single"><WritingPractice decomposition={decomposition && decompositionHasContent(decomposition.root, enrichment) ? { info: <SourceInfo inline className="detail-footnote decomposition-footnote">Breakdowns follow source priority · BabelStone G-source first, then the recorded Hanzi graphical structure when it differs.<br/>IDS describes graphical structure only · not verified etymology or stroke geometry.<br/>Components link to their library cards.</SourceInfo>, body: <div className="decomposition-section"><RecordedDecomposition character={character} tree={decomposition.root} source={decomposition.source} status={decomposition.status} record={enrichment}/></div> } : null} key={isWord ? focus : undefined} character={character} enrichment={showEnrichment ? enrichment : null} groupingSource={groupingSource} radicalSelection={radicalSelection} mode={mode} onModeChange={onModeChange} strip={strip} savedProgress={isWord ? wordProgress[focus] : undefined} onProgress={isWord ? progress => setWordProgress(prev => ({ ...prev, [focus]: progress })) : undefined} onResetAll={isWord ? () => setWordProgress({}) : undefined} characterNav={wordChars.length > 1 ? { hasPrev: focus > 0, hasNext: focus < wordChars.length - 1, onPrev: () => setCharacter(Math.max(0, focus - 1)), onNext: () => setCharacter(Math.min(wordChars.length - 1, focus + 1)) } : undefined} progressInk={isWord ? undefined : practiceInk} reading={!isWord && info.speech && info.reading ? { spoken: info.speech, reading: info.reading, onError: message => setAudioError(Boolean(message)) } : undefined}/>
       {/* Footer action row: the printable sheet is an action on the record, so it sits at the
           bottom of the practice card in the shared detail action row. */}
-      <PracticePrintAction onPrint={() => setSheet(true)}/>
+      <PracticePrintAction onPrint={() => setSheet(true)}>
+        {isWord ? wordFact && <CardDetailsAction hanzi={initialCharacter} renderLink={content => <Link to="/vocabulary" search={{ tab: vocabularyKind(wordFact), word: wordFact.id }}>{content}</Link>}/>
+          : detailGlyph && <CardDetailsAction hanzi={character} renderLink={content => <Link to="/characters" search={detailGlyph}>{content}</Link>}/>}
+      </PracticePrintAction>
       {sheet && <PracticeSheet text={initialCharacter} pinyin={wordFact?.pinyin ?? info.reading} meaning={wordFact?.meaning ?? info.meaning} onClose={() => setSheet(false)}/>}</div></div>;
 }
 
