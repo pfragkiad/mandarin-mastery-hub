@@ -2,7 +2,7 @@
  * Contextual Kangxi resolution for components inside a character's recorded breakdown.
  *
  * Purpose: some codepoints are written for two Kangxi families (right-side 阝 = 邑 #163,
- * left-side 阝 = 阜 #170; 月 under 肉; 日 under 曰; 夂 under 夊), and a few identities are
+ * left-side 阝 = 阜 #170; 月 under 肉; 日 under 曰; 夂 under 夊; 王 as 玉's jade form), and a few identities are
  * dual by source (斗 #68/#191, ⺫ #109/#122). Standalone, a glyph keeps its exact Unicode
  * identity. Inside a character ("owner"), the owner's declared Unihan radical decides when
  * it is one of the candidates; only reviewed shared forms with an exported, contradiction-
@@ -15,6 +15,8 @@
 import { catalog } from './catalog-store';
 import { radicalIdentity, type RadicalLink } from './radical-identities';
 import { glyphRadicalLinks } from './glyph-presentation';
+import { radicalFamily } from './radical-strokes';
+import { contextualVariantIdentity } from './radical-contextual-identity';
 import type { DecompositionNode } from './character-library';
 
 export type ContextualRadical = {
@@ -60,21 +62,45 @@ export function childOwner(node: DecompositionNode, owner?: string): string | un
   return OPERATOR.test(node.glyph) || node.position === 'root' ? owner : node.glyph;
 }
 
+function reviewedForm(family: number, glyph: string): boolean {
+  const key = radicalFamily(family)?.forms.find(form => form.character === glyph)?.key;
+  return Boolean(contextualVariantIdentity(family, key, glyph));
+}
+
+/** Position and owner of the breakdown node at `path` (child indexes from the root), for
+ *  surfaces that name one occurrence outside the tree (Practice stroke-group headings). */
+export function occurrenceContext(root: DecompositionNode, character: string, path: number[]): { position: string; owner: string | undefined } | null {
+  let node: DecompositionNode | undefined = root;
+  let owner: string | undefined = character;
+  for (const index of path) {
+    if (!node) return null;
+    owner = childOwner(node, owner);
+    node = node.children?.[index];
+  }
+  return node ? { position: node.position, owner } : null;
+}
+
 export function contextualRadical(glyph: string, position: string, owner?: string): ContextualRadical {
   const identity = radicalIdentity(glyph);
   const shared = catalog.radicalIdentities.sharedForms?.[glyph];
   const candidates = shared ? shared.families.map(family => family.number) : identity.radicals.map(radical => radical.number);
-  if (candidates.length < 2) return { radicals: glyphRadicalLinks(glyph) };
+  // A reviewed one-family look-alike (王 = 玉's recorded 96-1 form, 母 = 毋's) has a single
+  // candidate: it resolves only when the owner declares that family, else keeps its own identity.
+  const single = Boolean(shared) && candidates.length === 1;
+  if (candidates.length < 2 && !single) return { radicals: glyphRadicalLinks(glyph) };
   const declared = declaredRadical(owner);
   const byDeclared = declared !== undefined && candidates.includes(declared) ? declared : undefined;
   const byPosition = byDeclared === undefined && owner ? shared?.positions?.[position] : undefined;
   const pick = byDeclared ?? byPosition;
-  if (pick === undefined) return { radicals: identity.radicals };
+  if (pick === undefined) return { radicals: single ? glyphRadicalLinks(glyph) : identity.radicals };
   const heading = shared?.families.find(family => family.number === pick)?.glyph ?? identity.radicals.find(radical => radical.number === pick)?.glyph ?? declaredIndex().canonical.get(pick) ?? '';
   const form = shared?.families.find(family => family.number === pick)?.form;
   return {
     radicals: [{ id: `kangxi-${pick}`, number: pick, glyph: heading }],
-    ...(form && form !== glyph ? { form: { family: pick, glyph: form } } : {}),
+    // Same code point: the family lends its reading and meaning only where the variant audit
+    // reviewed that exact family + form (王 as jade). Other look-alikes (母 in 每, 虎 in 彪)
+    // gain the radical alone and keep their own recorded reading, meaning and card.
+    ...(form && (form !== glyph || reviewedForm(pick, glyph)) ? { form: { family: pick, glyph: form } } : {}),
     basis: byDeclared !== undefined ? 'declared' : 'position',
   };
 }

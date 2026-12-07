@@ -66,11 +66,13 @@ function UnknownPartMark({ glyph }: { glyph: string }) {
  *  阝 → 邑's ⻏): reading, sound, meaning and link come from that family form — its own
  *  record when it is the family heading (曰), else the family fallback (⻏ → 邑 yì). The
  *  source glyph shown in the tile is never replaced. */
-function sharedFormPresentation(form: { family: number; glyph: string }, heading: string, includeTraditional: boolean) {
+export function sharedFormPresentation(form: { family: number; glyph: string }, heading: string, includeTraditional: boolean) {
   const familyForm = radicalFamily(form.family)?.forms.find(item => item.character === form.glyph);
   const base = libraryDestination(heading, includeTraditional);
   const destination = base ? { ...base, ...(familyForm && form.glyph !== heading ? { variant: familyForm.key } : {}) } : undefined;
-  const fallback = radicalVariantFallback(form.glyph, '', form.family);
+  // The form key lets a reviewed contextual identity (王 as 玉's jade form) win over the
+  // look-alike character's own reading and meaning.
+  const fallback = radicalVariantFallback(form.glyph, '', form.family, familyForm?.key);
   if (fallback) return { destination, spoken: fallback.spoken, reading: fallback.reading, pinyin: fallback.pinyin, meaning: `${fallback.meaning}; component form of ${fallback.headingGlyph}` };
   const record = glyphIndex()[form.glyph];
   const presentation = record ? glyphPresentation(form.glyph, record.kind, record.pinyin, record.meaning) : null;

@@ -45,6 +45,24 @@ describe('Contextual radical resolution', () => {
   it('has no position rule for 月: an undeclared context keeps #74', () => {
     expect(numbers('月', 'left', '期')).toEqual([74]);
   });
+  it('reads 王 in 理 as 玉 #96 (its recorded 96-1 form) but keeps 王 its own character elsewhere', () => {
+    expect(contextualRadical('王', 'left', '理')).toMatchObject({ radicals: [{ number: 96, glyph: '玉' }], form: { family: 96, glyph: '王' }, basis: 'declared' });
+    expect(numbers('王', 'top', '皇')).toEqual([]);
+    expect(contextualRadical('王', 'top', '皇').form).toBeUndefined();
+    expect(numbers('王', 'left')).toEqual([]);
+  });
+  // Radical only: reading, meaning and card stay the part's own without a reviewed identity.
+  it.each([
+    ['⺀', 'bottom', '冬', 15], ['㔾', 'bottom', '危', 26], ['川', 'inner', '州', 47], ['旡', 'right', '既', 71],
+    ['母', 'bottom', '每', 80], ['民', 'right', '氓', 83], ['耂', 'top', '老', 125], ['肀', 'top', '肃', 129], ['虎', 'left', '彪', 141],
+  ])('gives %s (%s of %s) Radical #%i without borrowing the family reading', (glyph, position, owner, number) => {
+    expect(numbers(glyph, position, owner)).toEqual([number]);
+    expect(contextualRadical(glyph, position, owner).form).toBeUndefined();
+  });
+  it('keeps 母 in 海 (declared 水) and standalone ⺀ on their own identities', () => {
+    expect(numbers('母', 'bottom', '海')).toEqual([]);
+    expect(numbers('⺀', 'bottom')).toEqual([3]);
+  });
   it('records 釒 as Kangxi #167 from Unihan kRSUnicode 167.0', () => {
     expect(radicalIdentity('釒').radicals.map(radical => radical.number)).toEqual([167]);
   });

@@ -1,6 +1,7 @@
 import type { CharacterEnrichment } from './character-enrichment';
 
-export type PracticeStrokeGroup = { id: string; glyph: string | null; strokeIndices: number[]; palette: number };
+/** `path` is the validated mapping's child-index path into the character's breakdown tree. */
+export type PracticeStrokeGroup = { id: string; glyph: string | null; strokeIndices: number[]; palette: number; path?: number[]; position?: string; owner?: string | undefined };
 export const DEFAULT_GROUPING_SOURCE = 'make-me-a-hanzi';
 
 /** Receives only checksum-validated mappings; never interprets an IDS as stroke assignments. */
@@ -10,7 +11,7 @@ export function practiceStrokeGroups(character: string, count: number, record: C
   const whole = () => [{ id: 'whole', glyph: character, strokeIndices: all, palette: 0 }];
   if (radical || !record || record.bindings.strokeCount !== count || source !== DEFAULT_GROUPING_SOURCE || record.mapping.status === 'unavailable') return whole();
   const groups: PracticeStrokeGroup[] = record.mapping.groups.map((group, palette) => ({
-    id: JSON.stringify(group.path), glyph: group.glyph, strokeIndices: [...group.strokeIndices], palette,
+    id: JSON.stringify(group.path), glyph: group.glyph, strokeIndices: [...group.strokeIndices], palette, path: [...group.path],
   }));
   if (!groups.length) return whole();
   if (record.mapping.unknownStrokeIndices.length) groups.push({ id: 'unassigned', glyph: null,

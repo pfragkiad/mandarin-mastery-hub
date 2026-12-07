@@ -148,6 +148,22 @@ SHARED_FORMS = {
     '月': {'families': {74: '月', 130: '⺼'}},
     '日': {'families': {72: '日', 73: '曰'}},
     '夂': {'families': {34: '夂', 35: '夊'}},
+    # One-family look-alikes: a recorded family form whose code point is also an ordinary
+    # character or carries another standalone identity. It resolves to that family only
+    # inside a character whose declared radical is the family (王 in 理 → 玉 #96, ⺀ in 冬 →
+    # 冫 #15, 母 in 每 → 毋 #80); anywhere else it keeps its own identity. Only the radical
+    # changes here: reading and meaning switch to the family solely where the variant audit
+    # records a reviewed contextualIdentity (王), so 母, 民, 虎… keep their own.
+    '王': {'families': {96: '王'}},
+    '⺀': {'families': {15: '⺀'}},
+    '㔾': {'families': {26: '㔾'}},
+    '川': {'families': {47: '川'}},
+    '旡': {'families': {71: '旡'}},
+    '母': {'families': {80: '母'}},
+    '民': {'families': {83: '民'}},
+    '耂': {'families': {125: '耂'}},
+    '肀': {'families': {129: '肀'}},
+    '虎': {'families': {141: '虎'}},
 }
 OPERATORS = set('⿰⿱⿲⿳⿴⿵⿶⿷⿸⿹⿺⿻⿼⿽⿾⿿㇯')
 number_of = {glyph: number for number, glyph in canonical.items()}

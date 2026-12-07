@@ -162,6 +162,21 @@ it('opens the 肉 #130 quick card for 月 in 腰, not the 月 #74 moon records',
   } finally { hints.enabled = false; hints.card = undefined; }
 });
 
+// 王 on the left of 理 (declared 玉 #96) is the jade form, never the character 王 wáng "king".
+it('opens the 玉 #96 quick card for 王 in 理, not the 王 king records', () => {
+  hints.enabled = true;
+  try {
+    const row = render(<DecompositionTree node={{ glyph: '王', position: 'left' }} owner="理"/>).container;
+    expect(row.textContent).toContain('jade');
+    expect(row.textContent).not.toContain('king');
+    fireEvent.click(screen.getByRole('button', { name: '王: quick card' }));
+    const card = render(<>{hints.card?.(() => {})}</>).container;
+    expect(card.textContent).toContain('Radical #96');
+    expect(card.textContent).toContain('yù');
+    expect(card.textContent).not.toContain('wáng');
+  } finally { hints.enabled = false; hints.card = undefined; }
+});
+
 // The quick card's Radical pill must repeat the radical(s) resolved for that exact occurrence.
 it.each([
   ['阝', 'left', '防', [170]],

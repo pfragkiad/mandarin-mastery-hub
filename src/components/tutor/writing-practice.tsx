@@ -46,6 +46,7 @@ import { StrokeDirectionHints } from './stroke-direction-hints';
 import type { MedianPoint } from '@/lib/stroke-directions';
 import { useCharacterEnrichment, RecordedDecomposition } from './character-enrichment';
 import { ComponentPronunciation } from './component-pronunciation';
+import { occurrenceContext } from '@/lib/radical-context';
 import { isHanziChar } from '@/lib/sentence-align';
 import { SentenceHints } from './sentence-section';
 import { HintChar, useLessonHints } from './lesson-hints';
@@ -386,7 +387,7 @@ function StrokeGuide({ etymology = null, cardKey, embedded = false, decompositio
         <div className="stroke-drawer" id={drawerId} role="tabpanel" aria-labelledby={tabId('strokes')}>
           <div className="stroke-component-groups">
           {strokeGroupRuns(groups, strokes.length).map((run, runIndex) => <div className="stroke-component-group" key={`${run.group.id}-${runIndex}`} data-component-group={run.group.id}>
-            <div className="stroke-component-heading"><Button variant="ghost" size="sm" className="stroke-component-label" disabled={mode === 'recall' || playing} aria-label={`Highlight ${run.group.glyph ?? 'unrecorded part'} strokes ${run.group.strokeIndices.map(i => i + 1).join(', ')}`} aria-pressed={mode === 'trace' ? run.group.strokeIndices.every(i => componentIndices.includes(i)) : selectedGroup === run.group.id} onClick={() => onGroupSelect(mode === 'watch' && selectedGroup === run.group.id ? '' : run.group.id)}><span className="component-color-marker" style={{ background: componentInk(run.group.palette) }}/><span lang="zh-CN">{run.group.glyph ?? '—'}</span><span className="stroke-component-indices">{formatStrokeIndices(run.indices)}</span></Button>{run.group.glyph && <ComponentPronunciation glyph={run.group.glyph}/>}</div>
+            <div className="stroke-component-heading"><Button variant="ghost" size="sm" className="stroke-component-label" disabled={mode === 'recall' || playing} aria-label={`Highlight ${run.group.glyph ?? 'unrecorded part'} strokes ${run.group.strokeIndices.map(i => i + 1).join(', ')}`} aria-pressed={mode === 'trace' ? run.group.strokeIndices.every(i => componentIndices.includes(i)) : selectedGroup === run.group.id} onClick={() => onGroupSelect(mode === 'watch' && selectedGroup === run.group.id ? '' : run.group.id)}><span className="component-color-marker" style={{ background: componentInk(run.group.palette) }}/><span lang="zh-CN">{run.group.glyph ?? '—'}</span><span className="stroke-component-indices">{formatStrokeIndices(run.indices)}</span></Button>{run.group.glyph && <ComponentPronunciation glyph={run.group.glyph} position={run.group.position} owner={run.group.owner}/>}</div>
             <ol className="stroke-guide-strip">
             {run.indices.map(i => { const stroke = strokes[i]; if (!stroke) return null; return (
               <li key={i}>
@@ -604,7 +605,11 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
   // The character the live writer was built for; progress is reported only for it, so a
   // render that already carries a new character never files the old one's scores under it.
   const builtFor = useRef('');
-  const groups = practiceStrokeGroups(character, strokes.length, enrichment, singleGroup, groupingSource);
+  // Each mapped group also carries its place in the recorded breakdown, so its heading can
+  // name a look-alike part by the owning character's declared radical (王 in 理 → 玉 yù).
+  const breakdownRoot = catalog.trees[character];
+  const groups = practiceStrokeGroups(character, strokes.length, enrichment, singleGroup, groupingSource)
+    .map(group => group.path && breakdownRoot ? { ...group, ...occurrenceContext(breakdownRoot, character, group.path) } : group);
   const groupRef = useRef(groups);
   groupRef.current = groups;
   const paintStrokes = () => {

@@ -58,7 +58,7 @@ function build() {
     for (const form of orderedRadicalForms(family)) {
       const glyph = form.character;
       if (forms.includes(glyph) || !ownReading.has(glyph)) continue;
-      if ((familyCount.get(glyph) ?? 0) !== 1 || shared[glyph]) continue;
+      if ((familyCount.get(glyph) ?? 0) !== 1 || (shared[glyph]?.families.length ?? 0) > 1) continue;
       const identity = radicalIdentity(glyph).radicals;
       if (identity.length && !(identity.length === 1 && identity[0]?.number === family.id)) continue;
       if (!sharesFamilyReading(ownReading.get(glyph) ?? '', familyReadings)) continue;
