@@ -154,8 +154,9 @@ export function WordDetailContent({ word, onNavigate, unified = false }: { word:
     </dl>}
     {/* Usage | Practice: the same card, heading and facts; switching replaces the history entry. */}
     {unified && <CardViewTabs view={card.view} onChange={card.setView}/>}
-    {/* Details face only (Practice shows the writing card instead). */}
-    {!practising && <>
+    {/* Usage face only (Practice shows the writing card instead), framed like the Practice
+        face so the shared character drawer below clearly sits outside both tabs. */}
+    {!practising && <div className="card-view-panel">
     {/* Words always offer the phrase tab, even with no recorded
         example; a phrase is itself a sentence, so it shows the section only when one is recorded. */}
     <ExampleTabs key={word.id}>
@@ -177,7 +178,7 @@ export function WordDetailContent({ word, onNavigate, unified = false }: { word:
         one more "In a…" tab beside the examples. */}
     <WordLessonsSection word={word}/>
     </ExampleTabs>
-    </>}
+    </div>}
     {/* Unified card: Practice face (the word's character strip and writing square) + the shared
         Strokes | Decomposition | Etymology drawer + the Print sheet footer. Words inherit
         etymology from their characters (one headed block per unique character, like the

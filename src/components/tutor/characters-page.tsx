@@ -340,8 +340,9 @@ export function CharacterDetails({ entry: input, kind, variant }: { entry: Libra
     {/* Usage | Practice: the same card, heading and facts; switching replaces the history entry. */}
     {unified && <CardViewTabs view={card.view} onChange={card.setView}/>}
     {(kind === 'Characters' || kind === 'Components') && !recall && <ComponentFormReference glyph={entry.hanzi}/>}
-    {/* Details face only (Practice shows the writing card instead). */}
-    {!practising && <>
+    {/* Usage face only (Practice shows the writing card instead), framed like the Practice
+        face so the shared drawer below clearly sits outside both tabs. */}
+    {!practising && <div className={unified ? 'card-view-panel' : undefined}>
     {(kind === 'Components' || kind === 'Characters') && ownRadicals.length > 0 && <RadicalIdentityNote glyph={entry.hanzi} fallbackRadical={ownRadicals[0]}/>}
     {/* Context-dependent simplified/traditional associations keep separate cards; Related characters links them with the recorded explanation. */}
     {(kind === 'Characters' || kind === 'Components') && <RelatedWrittenForms glyph={entry.hanzi} kind={kind}/>}
@@ -356,7 +357,7 @@ export function CharacterDetails({ entry: input, kind, variant }: { entry: Libra
           one more "In a…" tab beside the examples. */}
       {kind === 'Characters' && <CharacterLessonsSection recordId={entry.id} hanzi={entry.hanzi}/>}
     </ExampleTabs>}
-    </>}
+    </div>}
     {/* Decomposition | Etymology drawer tabs (detail-tabs.tsx), like Practice's Strokes | Decomposition.
         Every glyph card with a recorded tree — Characters, Components and Radicals (each form its own
         exact tree) — offers the same BabelStone + Hanzi graphical structure breakdown; strokes never do.
