@@ -773,3 +773,9 @@
 # Course collections label and placement
 - [x] Rename the Flashcards field label "Custom collection" to "Course collections".
 - [x] Put "Course collections" before "Saved collections" in the Flashcards filter row.
+
+# Practice Details alignment and exact Current identity
+- [x] Right-align the shared Details action in every footer.
+- [x] Keep Current exact-record scoped in library detail cards, absent in Practice.
+- [x] Verified right-aligned footer at desktop/narrow widths, all Practice hints navigable, and 16 focused tests.
+- [x] Owner clarification: Practice hint rows are all navigable, with no Current markers; only library detail cards mark Current.

@@ -187,16 +187,15 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
     location.pathname === '/vocabulary' && currentSearch['word'] === entry.search.word;
   // A row whose destination is the card the detail window already shows must not navigate to a
   // copy of itself: it is disabled and marked "Current" (owner rule 2026-12-05). Comparison is
-  // by exact URL identity only — the Characters record ID, the Vocabulary record ID, or the
-  // character Practice is writing — never by shape, reading or translation, so any other record
+  // by exact URL identity only — the Characters record ID, the Vocabulary record ID, with its kind — never by shape, reading or translation, so any other record
   // keeps its own link.
   const glyphIsCurrent = (row: LessonGlyphHint) => {
     // /characters: the open card's exact record ID. A family-qualified variant URL shows a
     // different form than this row's plain destination, so that row still navigates.
     if (location.pathname === '/characters') return !currentSearch['variant'] && currentSearch['id'] === row.id;
-    // /strokes: Practice is the detail window for the character it is writing.
-    if (location.pathname === '/strokes') return currentSearch['record'] === row.id
-      || currentSearch['character'] === row.glyph || currentSearch['stroke'] === row.glyph;
+    // Practice is a writing view, not a library record detail: every hint row
+    // keeps its own details link there, even for the glyph being practised.
+
     return false;
   };
   // Leaving the lesson for a full card records one Back step (like Practice does),

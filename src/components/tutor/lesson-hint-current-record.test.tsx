@@ -133,15 +133,6 @@ describe('quick-card rows for the record already open', () => {
     expectClickHidesForm(row!, '今天');
   });
 
-  it('disables the character row for the character Practice is writing', () => {
-    route.pathname = '/strokes';
-    route.search = { mode: 'trace', character: '今' };
-    const card = openPopupFor('今');
-    const row = rowByLabel(card, 'As a character');
-    expectDisabledCurrentRow(row, 'As a character');
-    expectClickHidesForm(row!, '今');
-  });
-
   it('keeps the link when a different record is open', () => {
     route.pathname = '/characters';
     route.search = { tab: 'Characters', id: 'Characters:天' };
@@ -151,6 +142,23 @@ describe('quick-card rows for the record already open', () => {
     expect(row.classList.contains('is-current')).toBe(false);
     expect(row.querySelector('.lesson-hint-pill.is-current')).toBeNull();
     expect(row.querySelector<HTMLAnchorElement>('a.lesson-hint-word-target')?.getAttribute('data-search')).toContain('Characters:今');
+  });
+
+  it.each([
+    { character: '射', mode: 'trace' },
+    { character: '射', record: 'Components:射', mode: 'trace' },
+    { character: '射', mode: 'recall' },
+  ])('keeps every Practice hint record navigable without Current: %j', search => {
+    route.pathname = '/strokes';
+    route.search = search;
+    const card = openPopupFor('射', '射');
+    for (const label of ['As a character', 'As a component']) {
+      const row = rowByLabel(card, label);
+      if (!row) throw new Error(`Missing ${label}`);
+      expect(row.classList.contains('is-current')).toBe(false);
+      expect(row.querySelector('a.lesson-hint-word-target')).not.toBeNull();
+      expect(row.querySelector('.lesson-hint-word-arrow')).not.toBeNull();
+    }
   });
 
   it('keeps the link while a family-qualified variant form is open', () => {

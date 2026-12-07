@@ -6010,9 +6010,8 @@ html[data-display-size='comfortable'] .tone-sounds-reveal.tone-sounds-reveal { h
 
 /* Primary navigation on full record cards; small reference-card arrows are unchanged. */
 .word-card-bottom :is(.card-footer-actions, .card-labelled-actions) { width: 100%; flex: 1 1 auto; min-width: 0; flex-wrap: wrap; }
-.card-details-action { background: var(--primary); color: var(--primary-foreground); border-color: var(--primary); }
+.card-details-action { background: var(--primary); color: var(--primary-foreground); border-color: var(--primary); margin-left: auto; }
 .card-details-action:hover { background: color-mix(in oklch, var(--primary) 90%, var(--foreground)); color: var(--primary-foreground); }
-:is(.word-card-bottom, .daily-hero-actions) .card-details-action { margin-left: auto; }
 @media (min-width: 701px) {
   .discovery-card-top > .discovery-record-bookmark { margin-left: 0; }
 }
