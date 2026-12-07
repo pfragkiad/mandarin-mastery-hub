@@ -4550,7 +4550,14 @@ html .game-setup :is(.filter-select, .saved-filter-toggle) { height: var(--game-
 .lesson-filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 22px; }
 .lessons-group { margin-top: 26px; }
 .lessons-group h2, .lesson-section h2 { font-family: var(--font-display); font-weight: 400; font-size: 22px; margin-bottom: 6px; }
-.lessons-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 14px; margin-top: 14px; }
+/* Lesson cards grow into the room a short row leaves. auto-fill kept the empty tracks a unit with
+   one or two lessons could not fill, so a card sat at a third of the row; auto-fit collapses those
+   tracks, the 360px floor caps a row at two cards while a card still has room for its text, and 1fr
+   keeps every card flush with the row so no grid is left with a strip of unused space at the right. */
+.lessons-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: 14px; margin-top: 14px; }
+/* A unit or group holding a single lesson: the collapsed track would stretch that one card across
+   the whole row, so it keeps the width a card has in a two-card row instead. */
+.lessons-grid > :only-child { max-width: min(100%, 520px); }
 .lesson-index-card { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 16px; align-items: start; padding: 16px; border: 1px solid var(--border); border-radius: var(--form-radius); background: var(--card); color: inherit; text-decoration: none; transition: border-color .2s, transform .2s, box-shadow .2s; }
 .lesson-index-item:has(> .small-card-target:is(:hover, :focus-visible)) strong { color: var(--primary); }
 .lesson-index-glyph { width: 76px; height: 76px; display: grid; place-items: center; border: 1px solid var(--border); border-radius: var(--form-radius); font-family: var(--font-hanzi); font-size: 46px; line-height: 1; color: var(--primary); }
