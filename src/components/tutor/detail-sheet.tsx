@@ -1,12 +1,12 @@
 import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, type ReactNode } from 'react';
-import { ArrowLeft, ChevronDown, GripVertical, LayoutGrid, X } from 'lucide-react';
+import { ArrowLeft, ArrowRight, ChevronDown, GripVertical, LayoutGrid, X } from 'lucide-react';
 import * as DialogPrimitive from '@radix-ui/react-dialog';
 import { Dialog, DialogPortal, DialogOverlay, DialogTitle, DialogDescription } from '@/components/ui/dialog';
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from '@/components/ui/dropdown-menu';
 import { Button } from '@/components/ui/button';
 import { NavigationShortcuts } from './navigation-shortcuts';
 import { DetailNeighbours } from './detail-neighbours';
-import { detailTrail, historyEntry, historyPosition, visitAt, type TrailStep } from '@/lib/detail-trail';
+import { detailForward, detailTrail, historyEntry, historyPosition, visitAt, type TrailStep } from '@/lib/detail-trail';
 import { beginDetailResize, cancelDetailResize, finishDetailResize } from './detail-resize';
 import type { GridAction } from './record-grid-action';
 
@@ -188,8 +188,11 @@ export function handleDetailSheetKeyDown(event: React.KeyboardEvent, { open, onP
 /** Shared stationary top bar for every detail card (Glyphs, Vocabulary, Practice, Tone pairs,
  * Sound chart): Back + optional history dropdown on the left, neighbour stepper in the middle,
  * optional keyboard shortcut help + Close on the right. Each caller owns its return targets. */
-export function DetailSheetBar({ back, backSteps, backLang, onBack, onJump, inList, position, total, neighbourLabel, previousLabel, nextLabel, neighbourKind, onPrevious, onNext, showShortcuts = false, gridAction, closeLabel, closeTitle, onClose }: {
+export function DetailSheetBar({ back, forward, onForward, backSteps, backLang, onBack, onJump, inList, position, total, neighbourLabel, previousLabel, nextLabel, neighbourKind, onPrevious, onNext, showShortcuts = false, gridAction, closeLabel, closeTitle, onClose }: {
   back?: { label: string; lang?: string | undefined } | undefined;
+  /** Card a previous Back left; Forward returns to it (details windows only). */
+  forward?: { label: string } | undefined;
+  onForward?: (() => void) | undefined;
   backSteps?: TrailStep[] | undefined;
   backLang?: string | undefined;
   onBack: () => void;
@@ -226,6 +229,7 @@ export function DetailSheetBar({ back, backSteps, backLang, onBack, onJump, inLi
           </DropdownMenuContent>
         </DropdownMenu>}
       </div>}
+      {forward && onForward && <Button variant="ghost" size="sm" className="detail-sheet-back" title={`Forward to ${forward.label}`} aria-label={`Forward to ${forward.label}`} onClick={onForward}><span lang={backLang}>{forward.label}</span><ArrowRight/></Button>}
     </div>
     {inList && <DetailNeighbours position={position} total={total} neighbourLabel={neighbourLabel} previousLabel={previousLabel} nextLabel={nextLabel} labelKind={neighbourKind} onPrevious={onPrevious} onNext={onNext}/>}
     <div className="detail-sheet-end">
@@ -307,6 +311,7 @@ export function DetailSheet({ open, title, label, position = -1, total = 0, neig
   const returnFocus = useRef<HTMLElement | null>(null);
   const body = useRef<HTMLDivElement>(null);
   const trail = useSyncExternalStore(detailTrail.subscribe, detailTrail.get, detailTrail.get);
+  const forwardStep = useSyncExternalStore(detailForward.subscribe, detailForward.get, () => null);
   // Reset the panel's scroll for a different record (below); also drop a Back step
   // once history has returned to it (our Back button or the browser's). Steps are
   // keyed by history entry, not URL: switching 亻 → 人 → 亻 by links is a new entry
@@ -360,12 +365,17 @@ export function DetailSheet({ open, title, label, position = -1, total = 0, neig
     const now = historyPosition().index;
     const goal = listNavigation ? null : closeTarget(detailTrail.get(), openedAt, now, window.location.pathname);
     if (goal && now !== undefined) { window.history.go(goal.index - now); return; }
-    detailTrail.clear(); onClose();
+    detailTrail.clear(); detailForward.set(null); onClose();
   };
   const goToStep = (step: TrailStep) => {
     // Recomputed at click time: jump straight to the target entry so the same-card
     // form-switch entries after it are skipped, never walked through one by one.
     const now = historyPosition().index;
+    // Remember the card being left (and the steps this jump drops) for Forward.
+    if (now !== undefined) {
+      const from = step.index ?? now - 1;
+      detailForward.set({ label: label ?? title, index: now, steps: detailTrail.get().filter(s => s.index !== undefined && s.index >= from) });
+    }
     if (step.index !== undefined && now !== undefined && step.index < now) {
       onBack?.();
       window.history.go(step.index - now);
@@ -381,8 +391,18 @@ export function DetailSheet({ open, title, label, position = -1, total = 0, neig
     if (step) { goToStep(step); return; }
     window.history.back();
   };
+  // Forward only while history still sits before the card Back left.
+  const forwardLive = forwardStep && current !== undefined && forwardStep.index > current ? forwardStep : null;
+  const goForward = () => {
+    const now = historyPosition().index;
+    const goal = detailForward.get();
+    detailForward.set(null);
+    if (!goal || now === undefined || goal.index <= now) return;
+    detailTrail.restore(goal.steps);
+    window.history.go(goal.index - now);
+  };
   const fromGrid = !target;
-  const step = (go?: () => void) => fromGrid && go ? () => { detailTrail.clear(); go(); } : undefined;
+  const step = (go?: () => void) => fromGrid && go ? () => { detailTrail.clear(); detailForward.set(null); go(); } : undefined;
   const previous = step(onPrevious), next = step(onNext);
   const inList = fromGrid && position >= 0 && total > 0;
   const closeLabel = target ? `Close and return to ${target.label ?? 'the previous page'}` : 'Close and show card in list';
@@ -397,7 +417,7 @@ export function DetailSheet({ open, title, label, position = -1, total = 0, neig
       onKeyDown={event => handleDetailSheetKeyDown(event, { open, onPrevious: previous, onNext: next })}>
       <DialogTitle className="sr-only">{title}</DialogTitle>
       <DialogDescription className="sr-only">Record details</DialogDescription>
-      <DetailSheetBar back={back} backSteps={backSteps} onBack={goBack} onJump={goToStep} inList={inList} position={position} total={total} neighbourLabel={neighbourLabel} previousLabel={previousLabel} nextLabel={nextLabel} neighbourKind={neighbourKind} onPrevious={previous} onNext={next} showShortcuts gridAction={gridAction ? { label: gridAction.label, onSelect: () => { detailTrail.clear(); gridAction.onSelect(); } } : undefined} closeLabel={closeLabel} onClose={close}/>
+      <DetailSheetBar back={back} forward={forwardLive ?? undefined} onForward={goForward} backSteps={backSteps} onBack={goBack} onJump={goToStep} inList={inList} position={position} total={total} neighbourLabel={neighbourLabel} previousLabel={previousLabel} nextLabel={nextLabel} neighbourKind={neighbourKind} onPrevious={previous} onNext={next} showShortcuts gridAction={gridAction ? { label: gridAction.label, onSelect: () => { detailTrail.clear(); detailForward.set(null); gridAction.onSelect(); } } : undefined} closeLabel={closeLabel} onClose={close}/>
       {/* A link followed inside the window remembers this record for Back. */}
       <div ref={body} className="detail-sheet-body" onClickCapture={event => {
         const link = event.target instanceof Element ? event.target.closest('a[href]') : null;
@@ -410,6 +430,7 @@ export function DetailSheet({ open, title, label, position = -1, total = 0, neig
         // Limit this to tiles: source/spelling-note links still navigate normally.
         const sameCard = Boolean(link.closest('.form-switch, .related-forms .related-form-choice'));
         if (sameCard) formSwitch.current = { at: Date.now(), top: event.currentTarget.scrollTop, height: content.current?.offsetHeight ?? 0 };
+        detailForward.set(null);
         detailTrail.push({ label: label ?? title, href: historyEntry(), ...(sameCard ? { sameCard: true } : {}) });
       }}><div ref={content}>{children}</div>
       </div>

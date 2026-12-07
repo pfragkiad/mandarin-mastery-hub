@@ -48,6 +48,8 @@ export function createTrail() {
     push(step: TrailStep) { trail = [...trail, positioned(step)]; emit(); },
     /** Replace the trail with a single return step (leaving Practice for a detail window). */
     replace(step: TrailStep) { trail = [positioned(step)]; emit(); },
+    /** Re-add steps dropped by a Back jump when Forward returns past them. */
+    restore(steps: TrailStep[]) { if (steps.length) { trail = [...trail, ...steps]; emit(); } },
     clear() { if (trail.length) { trail = []; emit(); } },
     /** Drop the top step once the browser is back at its URL (Back button or browser Back). */
     sync(href: string) {
@@ -59,6 +61,17 @@ export function createTrail() {
 }
 
 export const detailTrail = createTrail();
+
+/** Forward step after Back in a details window: the card left (label), its history
+ * index, and the trail steps Back dropped so Forward can restore them exactly. */
+export type ForwardStep = { label: string; index: number; steps: TrailStep[] };
+let forward: ForwardStep | null = null;
+const forwardListeners = new Set<() => void>();
+export const detailForward = {
+  get: () => forward,
+  set(next: ForwardStep | null) { if (next !== forward) { forward = next; forwardListeners.forEach(l => l()); } },
+  subscribe(listener: () => void) { forwardListeners.add(listener); return () => { forwardListeners.delete(listener); }; },
+};
 
 /**
  * Back trail for the Pinyin Sound chart's Selected sound card. Links inside the card

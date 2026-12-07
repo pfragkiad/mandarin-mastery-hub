@@ -14,7 +14,7 @@ import { ExamplePronunciation } from './example-pronunciation';
 import { MeaningText } from './meaning-text';
 import { UsageLabel } from './usage-label';
 import { DetailExampleReference } from './detail-example-reference';
-import { DetailRecordActions } from './record-card-footer';
+import { CardDetailsAction, DetailRecordActions } from './record-card-footer';
 import { externalExampleSources } from '@/lib/external-examples';
 
 /**
@@ -357,6 +357,11 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
       <DetailRecordActions hanzi={actionHanzi} practice={!actionWord && actionGlyph?.kind === 'Strokes' ? { stroke: actionHanzi } : { character: actionHanzi }}
         onNavigate={() => { rememberReturn(); onClose(); }}
         internetSearch={preferences.cardExamplesLinks === true ? externalExampleSources(actionHanzi)[0] : undefined}/>
+      {/* Details opens the same target as the footer actions (word → character → component);
+          hidden when that record is the card already open behind the hint. */}
+      {actionWord
+        ? !wordIsCurrent(actionWord) && <CardDetailsAction hanzi={actionWord.hanzi} renderLink={content => <Link to="/vocabulary" search={actionWord.search} onClick={() => { rememberReturn(); onClose(); }}>{content}</Link>}/>
+        : actionGlyph && !glyphIsCurrent(actionGlyph) && <CardDetailsAction hanzi={actionGlyph.glyph} renderLink={content => <Link to="/characters" search={actionGlyph.search} onClick={() => { rememberReturn(); onClose(); }}>{content}</Link>}/>}
     </div>
   </div>;
 }
