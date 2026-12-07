@@ -3,7 +3,7 @@ import { createFileRoute } from '@tanstack/react-router';
 import { VocabularyPage } from '@/components/tutor/vocabulary';
 import { pageHead } from '@/lib/mandarin';
 import { exampleTabSearch, type ExampleTabSearch } from '@/lib/detail-example-tabs';
-export type VocabularySearch = { examples?: ExampleTabSearch | undefined; sort?: LibrarySort | undefined; seed?: number | undefined; q?: string; word?: string; tab?: 'word' | 'idiom' | 'phrase'; page?: number; collection?: string; subtopic?: string; level?: string; status?: string; py?: 'pinyin' | 'exact' | undefined; pos?: string; style?: string; band?: string; /** '1' widens the idiom rank band to rank 1..band end ("include lower ranks"). */ bandUpTo?: '1' | undefined };
+export type VocabularySearch = { examples?: ExampleTabSearch | undefined; sort?: LibrarySort | undefined; seed?: number | undefined; q?: string; word?: string; tab?: 'word' | 'idiom' | 'phrase'; page?: number; /** Exact word whose grid card to show (paging to it) without opening its details. */ show?: string; collection?: string; subtopic?: string; level?: string; status?: string; py?: 'pinyin' | 'exact' | undefined; pos?: string; style?: string; band?: string; /** '1' widens the idiom rank band to rank 1..band end ("include lower ranks"). */ bandUpTo?: '1' | undefined };
 export const Route = createFileRoute('/vocabulary')({ validateSearch: (search: Record<string, unknown>): VocabularySearch => ({
   ...(exampleTabSearch(search['examples']) ? { examples: exampleTabSearch(search['examples']) } : {}),
   ...(search['sort'] === 'pinyin' || search['sort'] === 'hsk' || search['sort'] === 'random' ? { sort: search['sort'] } : {}),
@@ -13,6 +13,7 @@ export const Route = createFileRoute('/vocabulary')({ validateSearch: (search: R
   ...(typeof search['q'] === 'string' && search['q'] ? { q: search['q'] } : {}),
   ...(typeof search['word'] === 'string' && search['word'] ? { word: search['word'] } : {}),
   ...(typeof search['page'] === 'number' ? { page: search['page'] } : {}),
+  ...(typeof search['show'] === 'string' && search['show'] ? { show: search['show'] } : {}),
   ...(typeof search['collection'] === 'string' && search['collection'] ? { collection: search['collection'] } : {}),
   // Subtopic: the stable registry ID (e.g. digital-technology); unknown IDs simply match nothing.
   ...(typeof search['subtopic'] === 'string' && search['subtopic'] ? { subtopic: search['subtopic'] } : {}),
@@ -28,8 +29,8 @@ export const Route = createFileRoute('/vocabulary')({ validateSearch: (search: R
 function VocabularyRoute() {
   const search = Route.useSearch();
   const navigate = Route.useNavigate();
-  return <VocabularyPage {...search} initialQuery={search.q ?? ''} initialWordId={search.word ?? ''}
+  return <VocabularyPage {...search} initialQuery={search.q ?? ''} initialWordId={search.word ?? ''} revealId={search.show ?? ''}
     onFiltersChange={(patch, replace = false) => navigate({ search: prev => { const { word: _word, ...rest } = prev; return { ...rest, ...patch, page: 1 }; }, resetScroll: false, replace })}
-    onPageChange={page => navigate({ search: prev => { const { word: _word, ...rest } = prev; return { ...rest, page }; }, resetScroll: false })}
+    onPageChange={page => navigate({ search: prev => { const { word: _word, show: _show, ...rest } = prev; return { ...rest, page }; }, resetScroll: false })}
     onWordOpen={(id, page) => navigate({ search: prev => { const { word: _word, ...rest } = prev; return { ...rest, ...(id ? { word: id } : {}), ...(page ? { page } : {}) }; }, resetScroll: false, replace: !id })} />;
 }

@@ -44,7 +44,7 @@ type Filters = { sort?: Sort | undefined; seed?: number | undefined; q?: string;
 // The dialog and session-only addWord stay in place so it can return when storage exists.
 const ADD_WORD_ENABLED = false;
 
-export function VocabularyPage({ initialQuery = '', initialWordId = '', tab, page, sort = 'rank', seed = 1, collection = 'All collections', subtopic = ALL_SUBTOPICS, level = 'All levels', status = 'All words', py = undefined, pos = 'All types', style = 'All styles', band = ALL_IDIOM_BANDS, bandUpTo = undefined, onWordOpen, onPageChange, onFiltersChange }: { initialQuery?: string; initialWordId?: string; sort?: Sort | undefined; seed?: number | undefined; tab?: 'word' | 'idiom' | 'phrase'; page?: number; collection?: string; subtopic?: string; level?: string; status?: string; py?: 'pinyin' | 'exact' | undefined; pos?: string; style?: string; band?: string; bandUpTo?: '1' | undefined; onWordOpen?: (id: string | null, page?: number) => void; onPageChange?: (page: number) => void; onFiltersChange?: (filters: Filters, replace?: boolean) => void } = {}) {
+export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId = '', tab, page, sort = 'rank', seed = 1, collection = 'All collections', subtopic = ALL_SUBTOPICS, level = 'All levels', status = 'All words', py = undefined, pos = 'All types', style = 'All styles', band = ALL_IDIOM_BANDS, bandUpTo = undefined, onWordOpen, onPageChange, onFiltersChange }: { revealId?: string; initialQuery?: string; initialWordId?: string; sort?: Sort | undefined; seed?: number | undefined; tab?: 'word' | 'idiom' | 'phrase'; page?: number; collection?: string; subtopic?: string; level?: string; status?: string; py?: 'pinyin' | 'exact' | undefined; pos?: string; style?: string; band?: string; bandUpTo?: '1' | undefined; onWordOpen?: (id: string | null, page?: number) => void; onPageChange?: (page: number) => void; onFiltersChange?: (filters: Filters, replace?: boolean) => void } = {}) {
   const wantedLevels = !initialWordId && tab !== 'phrase' && level !== 'All levels' ? parseSelectedLevels(level) : undefined;
   const wantedKey = wantedLevels?.join(',') ?? '';
   const { items, saved, addWord, preferences, ensureVocabulary, ensureSentencePhrases, vocabularySummary } = useWorkspace();
@@ -116,7 +116,14 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', tab, pag
   // Keep a directly linked entry reachable even when old browsing filters would
   // exclude it; pagination uses that same pool for reference-window navigation.
   const density = useLibraryDensity(() => onPageChange?.(1));
-  const paged = vocabularyPage(filtered, kind, page, initialWordId, density.size);
+  const paged = vocabularyPage(filtered, kind, page, initialWordId || revealId, density.size);
+  // `show` (from another page's grid shortcut, e.g. Practice opened from Flashcards): page to
+  // that exact card and focus it, then fold the request into a plain page so details never open.
+  useEffect(() => {
+    if (!revealId || !filtered.some(w => w.id === revealId)) return;
+    focusRecordCard(revealId);
+    onPageChange?.(paged.current);
+  }, [revealId, filtered.length]);
   const capturePractice = usePracticeGrid(() => filtered.map(w => ({ id: w.id, hanzi: w.hanzi })), paged.size);
   const paginationProps = {
     total: filtered.length, current: paged.current, pages: paged.pages,
