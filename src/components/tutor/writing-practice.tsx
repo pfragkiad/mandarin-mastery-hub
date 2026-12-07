@@ -1378,6 +1378,34 @@ function WordCharacterStrip({ characters, focus, hideGlyphs, mode, progress, onS
   // The closed selector tile mirrors the small card beside it: its picture box takes the
   // card's own hanzi-tile size (measured, so display size and fonts are never assumed).
   const stripNode = useRef<HTMLDivElement>(null);
+  // Equal widths: when the selector and the card stack (at its one-line, widest size) both
+  // fit side by side at the larger of their two natural widths, both take that width. When
+  // the card's translation is long enough to span to the right, the selector keeps its own
+  // width and the card takes the rest of the line. Measured from the rendered boxes (never
+  // assumed text widths) and re-measured when the row or the cards resize (fonts, display size).
+  const stackNode = useRef<HTMLDivElement>(null);
+  const wordKey = characters.join('');
+  useLayoutEffect(() => {
+    const root = stripNode.current; const stack = stackNode.current;
+    const picker = root?.querySelector<HTMLElement>('.word-strip-picker');
+    if (!root || !stack || !picker) { root?.style.removeProperty('--strip-equal'); return; }
+    let last = '';
+    const apply = () => {
+      root.style.removeProperty('--strip-equal');
+      const selector = picker.offsetWidth;
+      stack.style.maxWidth = 'none';
+      const card = stack.offsetWidth;
+      stack.style.maxWidth = '';
+      const gap = parseFloat(getComputedStyle(root).columnGap) || 0;
+      const equal = Math.ceil(Math.max(selector, card));
+      last = selector > 0 && card > 0 && equal * 2 + gap <= root.clientWidth ? `${equal}px` : '';
+      if (last) root.style.setProperty('--strip-equal', last);
+    };
+    apply();
+    if (typeof ResizeObserver === 'undefined') return;
+    const observer = new ResizeObserver(apply); observer.observe(root); observer.observe(stack);
+    return () => observer.disconnect();
+  }, [wordKey, hideGlyphs, Boolean(focusRecord)]);
   useLayoutEffect(() => {
     const root = stripNode.current;
     const glyph = root?.querySelector<HTMLElement>('.word-strip-card .decomposition-glyph');
@@ -1409,7 +1437,15 @@ function WordCharacterStrip({ characters, focus, hideGlyphs, mode, progress, onS
     {/* Beside the selector: the practised character's own small grid card (the "In a
         character" card). Trace offers its arrow to that character's detail card; Recall masks
         the hanzi and drops the arrow until the character is finished, like the tile itself. */}
-    {focusRecord && <CharacterSmallCard entry={focusRecord} kind="Characters" masked={hideGlyphs && !focusDone} className="word-strip-card"/>}
+    {focusRecord && <div className="word-strip-card-slot">
+      {/* Every other character's card is stacked, hidden and inert, in the same grid cell, so
+          the visible card keeps ONE width and height for the whole word: the widest and
+          tallest of its characters' cards. */}
+      <div ref={stackNode} className="word-strip-card-stack">
+        <CharacterSmallCard entry={focusRecord} kind="Characters" masked={hideGlyphs && !focusDone} className="word-strip-card"/>
+        <div className="word-strip-card-sizers" aria-hidden="true" inert>{characters.map((c, i) => { const record = i === focus ? undefined : records.get(c); return record ? <CharacterSmallCard key={`${c}-${i}`} entry={record} kind="Characters" masked={hideGlyphs} className="word-strip-card is-sizer"/> : null; })}</div>
+      </div>
+    </div>}
   </div>;
 }
 

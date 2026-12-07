@@ -6552,14 +6552,22 @@ html:is(:root, [data-display-size='comfortable']) .daily-hero-copy > p {
 .word-strip.is-picker { display: flex; flex-wrap: wrap; align-items: stretch; gap: 10px 14px; }
 /* The practised character's small grid card sits to the right of the selector and drops below
    it when the two no longer fit on one line. Recall blurs its hanzi past reading. */
-/* Width follows the card's own content (short reading/meaning = narrow card), up to a cap past
-   which the meaning and reading wrap like any small grid card; never wider than the row. */
-.word-strip.is-picker > .word-strip-card { flex: 0 1 auto; width: fit-content; min-width: 0; max-width: min(100%, 320px); margin: 0; align-content: start; }
-.word-strip.is-picker > .word-strip-card :is(.glyph-usage-facts, .glyph-usage-facts-row, .example-pinyin-row) { min-width: 0; flex-wrap: wrap; }
-.word-strip.is-picker > .word-strip-card :is(.glyph-usage-meaning, .pinyin) { overflow-wrap: anywhere; }
+/* The slot takes the rest of the line beside the selector (dropping below only when too little
+   is left). Inside it the stack is as wide as its widest character's card with the
+   translation on one line when there is room, else it wraps; every character's card shares
+   that one grid cell, so width and height never change between characters. --strip-equal
+   (set by WordCharacterStrip when both fit) gives the selector and the card one width. */
+/* contain: the one-line card width must never widen the page on small screens. */
+.word-strip.is-picker > .word-strip-card-slot { flex: 1 1 220px; min-width: 0; display: flex; align-items: stretch; contain: inline-size; }
+.word-strip-card-stack { display: grid; grid-template-columns: minmax(0, 1fr); width: max-content; max-width: 100%; min-width: min(100%, var(--strip-equal, 0px)); }
+.word-strip-card-sizers { display: contents; }
+.word-strip-card-stack .word-strip-card { grid-area: 1 / 1; min-width: 0; margin: 0; align-content: start; }
+.word-strip-card-stack .word-strip-card.is-sizer { visibility: hidden; pointer-events: none; }
+.word-strip-card :is(.glyph-usage-facts, .glyph-usage-facts-row, .example-pinyin-row) { min-width: 0; flex-wrap: wrap; }
+.word-strip-card :is(.glyph-usage-meaning, .pinyin) { overflow-wrap: anywhere; }
 .glyph-parent-card.is-masked .small-card-masked-glyph { pointer-events: none; user-select: none; }
 .glyph-parent-card.is-masked .small-card-masked-glyph > .is-blurred { display: inline-block; filter: blur(.37em) opacity(.75); }
-.word-strip-picker { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) 0; width: fit-content; min-width: min(100%, 220px); max-width: 100%; }
+.word-strip-picker { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) 0; width: fit-content; min-width: min(100%, max(220px, var(--strip-equal, 0px))); max-width: 100%; }
 .word-strip-picker-trigger { position: absolute; inset: 0; padding: 0; border: 0; background: none; border-radius: var(--form-radius); cursor: pointer; }
 .word-strip-picker-trigger:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
 .word-strip-picker :is(.stroke-progress-tile, .word-strip-tile) { pointer-events: none; padding-right: 46px; }
