@@ -231,8 +231,8 @@ it('Recall starts without outline or component overlays, shows a hint after 3 mi
   expect(screen.getByText(/Stroke 1:/)).toHaveTextContent('Stroke 1: 0% accuracy.');
   const guide = container.querySelector('.stroke-guide');
   expect(guide).not.toBeNull();
-  // Recall starts with the drawer collapsed, even though Strokes was open in Trace.
-  expect(screen.getByRole('tab', { name: 'Strokes' })).toHaveAttribute('aria-selected', 'false');
+  // Recall hides the drawer row entirely, even though Strokes was open in Trace.
+  expect(screen.queryByRole('tab', { name: 'Strokes' })).toBeNull();
   expect(container.querySelector('.stroke-guide-strip')).toBeNull();
 });
 
@@ -303,13 +303,13 @@ it('watch mode keeps stroke tiles and component headings clickable', async () =>
   expect(document.querySelector('.stroke-guide')).not.toHaveClass('stroke-guide-readonly');
 });
 
-it('recall shows the Strokes and Decomposition tabs and the drawer arrow, all disabled, and never opens a drawer', async () => {
+it('recall hides the Strokes, Decomposition and Etymology tabs and the drawer arrow completely', async () => {
   render(<WritingPractice character="学" mode="recall" enrichment={selectionRecord()}/>);
   await waitFor(() => expect(fake.quiz).toHaveBeenCalledTimes(1));
-  const strokesTab = screen.getByRole('tab', { name: 'Strokes' });
-  expect(strokesTab).toBeDisabled();
-  expect(screen.getByRole('button', { name: 'Details are closed in Recall' })).toBeDisabled();
-  fireEvent.click(strokesTab);
+  expect(screen.queryByRole('tab', { name: 'Strokes' })).toBeNull();
+  expect(screen.queryByRole('tab', { name: 'Decomposition' })).toBeNull();
+  expect(screen.queryByRole('tab', { name: 'Etymology' })).toBeNull();
+  expect(document.querySelector('.stroke-guide:not(.practice-mode-tabs)')).toBeNull();
   expect(screen.queryByRole('button', { name: 'Play stroke 1' })).toBeNull();
   expect(screen.queryByRole('tabpanel')).toBeNull();
   expect(fake.animateStroke).not.toHaveBeenCalled();

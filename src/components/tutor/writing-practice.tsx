@@ -300,8 +300,8 @@ function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyp
 // recorded breakdown, `decomposition`, built by StrokesPage) — or '' when collapsed, which shows
 // the tab row and a down chevron. Clicking a tab (or that chevron) opens it; the up chevron collapses the section. WritingPractice
 // owns and remembers `panel`. The Decomposition tab is absent when there is no breakdown (e.g.
-// radical practice). In Recall (`locked`) both tabs and the chevron stay visible but disabled
-// and no drawer opens, so neither the stroke tiles nor the breakdown can give the answer away;
+// radical practice). In Recall (`locked`) the whole section (tabs, chevron and drawer) is
+// not rendered, so neither the stroke tiles nor the breakdown can give the answer away;
 // without stroke data only the Decomposition tab is offered. The canvas switches
 // (Arrows, Next stroke, Names) are not here: they sit beside Play/Reset because they change the
 // canvas rather than open something.
@@ -344,8 +344,9 @@ function StrokeGuide({ etymology = null, cardKey, embedded = false, decompositio
     return () => card.removeEventListener('character-grid-expand', collapse);
   });
   const choose = (next: PracticePanel) => { setSuppressed(false); onPanelChange(next); };
-  if (!hasStrokes && !decomposition && !hasEtymology) return null;
-  const closed = locked || suppressed;
+  // Recall removes the whole drawer row (tabs and arrow), so nothing hints at the answer.
+  if (locked || (!hasStrokes && !decomposition && !hasEtymology)) return null;
+  const closed = suppressed;
   const showDecomposition = Boolean(decomposition) && panel === 'decomposition' && !closed;
   const showStrokes = hasStrokes && panel === 'strokes' && !closed;
   const showEtymology = hasEtymology && panel === 'etymology' && !closed;

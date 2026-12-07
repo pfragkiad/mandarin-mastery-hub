@@ -143,8 +143,8 @@ describe('character practice sections by mode', () => {
 
   it('hides the breakdown in recall, keeping the reading and meaning', () => {
     render(<StrokesPage initialCharacter="学" mode="recall"/>);
-    // The tab stays in place but can't be used, so the breakdown never gives the answer away.
-    expect(decompositionPill()).toBeDisabled();
+    // Recall removes the tab itself, so the breakdown never gives the answer away.
+    expect(decompositionPill()).toBeNull();
     expect(screen.queryByText('Hanzi graphical structure')).toBeNull();
     // Recall keeps "Write" but the glyph is only read aloud by screen readers.
     expect(titleGlyph()).toHaveClass('sr-only');
@@ -208,8 +208,8 @@ describe('character practice sections by mode', () => {
       expect(tile).toHaveAttribute('aria-hidden', 'true');
       expect(tile).toHaveAttribute('lang', 'zh-CN');
     });
-    // Recall keeps the radical's breakdown tab in place but unusable, like characters.
-    expect(decompositionPill()).toBeDisabled();
+    // Recall removes the radical's breakdown tab, like characters.
+    expect(decompositionPill()).toBeNull();
     expect(screen.queryByText('Hanzi graphical structure')).toBeNull();
   });
 
