@@ -6079,7 +6079,7 @@ html:is(:root, [data-display-size='comfortable']) .catalog-detail-pills :is(.wor
   letter-spacing: 0;
   padding: var(--card-pill-pad-y) var(--card-pill-pad-x);
 }
-html .practice-progress-row .stroke-progress-meta .word-hsk-id,
+html .practice-progress-row .stroke-progress-head .word-hsk-id,
 :is(.detail-sheet, .pinyin-characters) .glyph-parent-card > .example-card-meta :is(.word-hsk-id, .component-reuse-label, .exact-glyph-label, .example-card-topic, .sentence-style-pill),
 :is(.detail-sheet, .pinyin-characters) .glyph-parent-card :is(.word-hsk-id, .sentence-style-pill, .practice-kind),
 html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-page-content) :is(.decomposition-tree .decomposition-facts-row, .vocabulary-parts) :is(.word-hsk-id, .kangxi-identity-badge) {
@@ -6091,7 +6091,7 @@ html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-p
 /* Every actual pill in small grids uses the same dimensions, including nested
    Radical/Traditional badges and reading-line HSK/style pills. Their semantic
    colour rules remain independent; plain rank/topic labels stay unframed. */
-html .practice-progress-row .stroke-progress-meta .word-hsk-id,
+html .practice-progress-row .stroke-progress-head .word-hsk-id,
 :is(.detail-sheet, .pinyin-characters) .glyph-parent-card :is(.word-hsk-id, .sentence-style-pill, .practice-kind),
 html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-page-content) :is(.decomposition-tree .decomposition-facts-row, .vocabulary-parts) :is(.word-hsk-id, .kangxi-identity-badge) {
   padding: var(--card-pill-pad-y) var(--card-pill-pad-x);
@@ -6624,7 +6624,9 @@ html .stroke-progress-meaning.is-brief > .glyph-usage-meaning { font-size: var(-
 .word-strip-picker.is-open .word-strip-picker-arrow svg { transform: rotate(180deg); }
 /* The menu spans the card and lists the characters two to a row when there is room, one on
    small screens. It also carries .practice-progress-row, the tiles' own style scope. */
-.word-strip-picker-menu.practice-progress-row { display: block; margin: 0; --practice-progress-picture: 44px; width: var(--radix-popover-trigger-width); max-width: 94vw; max-height: min(60vh, 460px); overflow: hidden auto; padding: 10px; }
+.word-strip-picker-menu.practice-progress-row { display: block; margin: 0; --practice-progress-picture: var(--reference-glyph-box-size); width: var(--radix-popover-trigger-width); max-width: 94vw; max-height: min(60vh, 460px); overflow: hidden auto; padding: 10px; }
+/* Preview hanzi share decomposition's reference size, including dropdown cards and narrow layouts. */
+html[data-display-size] .practice-progress-row .stroke-progress-picture .word-strip-glyph { font-size: var(--reference-glyph-size); }
 .word-strip-picker-menu > .word-strip { grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 6px; margin: 0; }
 .word-character-guides, .word-character-guide { min-width: 0; }
 .word-character-guide[hidden] { display: none; }

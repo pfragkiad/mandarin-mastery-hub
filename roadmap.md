@@ -814,3 +814,7 @@
 # Practice header identity and dropdown ranks
 - [x] Replace Practice corner stamps with shared Traditional/Radical header pills, preserving Recall masking.
 - [x] Show Rank before stroke progress in dropdown mini cards.
+
+# Practice reading-row pills and preview size
+- [x] Move Radical/Traditional pills beside audio, matching decomposition.
+- [x] Match preview hanzi size to the decomposition hanzi in both display sizes.

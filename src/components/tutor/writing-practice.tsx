@@ -223,10 +223,10 @@ type SingleReading = { spoken: string; reading: string; onError?: ((message: str
 // the word's other characters, stacked hidden in the same cell so the card keeps ONE height
 // for every character of the word.
 type TileFact = { meaning?: string | undefined; rank?: ReactNode; identity?: ReactNode; position?: string | undefined; sizers?: string[] | undefined };
-function TileMeta({ fact, count, revealIdentity = true }: { fact?: TileFact | undefined; count?: ReactNode; revealIdentity?: boolean }) {
-  if (!fact?.rank && !fact?.identity && !fact?.position && !count) return null;
+function TileMeta({ fact, count }: { fact?: TileFact | undefined; count?: ReactNode }) {
+  if (!fact?.rank && !fact?.position && !count) return null;
   // Same header roles as small grid cards; progress is secondary to the recorded rank.
-  return <span className="stroke-progress-meta example-card-meta">{fact?.rank}{count}{revealIdentity && fact?.identity}{fact?.position && <span className="stroke-progress-position">{fact.position}</span>}</span>;
+  return <span className="stroke-progress-meta example-card-meta">{fact?.rank}{count}{fact?.position && <span className="stroke-progress-position">{fact.position}</span>}</span>;
 }
 /** "×2" on a character's picture box when the practised text holds it more than once: Practice
  *  lists each distinct character a single time, so the badge says the list is not missing one. */
@@ -246,7 +246,7 @@ function TileMeaning({ fact }: { fact: TileFact }) {
 }
 type ProgressTileWord = { repeat?: TileRepeat | undefined; fact?: TileFact | undefined; reading: string | null; label: string; glyph?: string | undefined; ink?: string | undefined; hidden?: boolean | undefined; onError?: ((message: string | null) => void) | undefined };
 // `hidden` (Recall): the word tile keeps `glyph`, `ink` and identity pills back until the character is
-// finished, then reveals the drawn hanzi with its identity colour and header pills — the answer is
+// finished, then reveals the drawn hanzi with its identity colour and reading-row pills — the answer is
 // only shown once it has been written from memory.
 // `glyph` (single character): the practised character, shown in place of the stroke picture when
 // Next stroke is off in Trace, and in Recall only once every stroke is drawn.
@@ -297,7 +297,9 @@ function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyp
   const blank = recall ? <span className="stroke-progress-unknown">?</span> : null;
   const picture = showStroke ? <StrokePicture strokes={strokes} groups={groups} index={next} glowId={glowId}/> : word ? wordGlyph ? <span lang="zh-CN" className="word-strip-glyph">{wordGlyph}</span> : blank : singleGlyph ? <span lang="zh-CN" className="word-strip-glyph">{singleGlyph}</span> : blank;
   const hintGlyph = hints?.enabled && (word ? wordShown : !recall || done) ? (word ? word.glyph : glyph) : undefined;
-  const meta = <TileMeta fact={fact} count={index} revealIdentity={word ? wordShown : !recall || done}/>;
+  const meta = <TileMeta fact={fact} count={index}/>;
+  // Identity follows the reading/speaker like decomposition; Recall withholds it until done.
+  const identity = (word ? wordShown : !recall || done) ? fact?.identity : null;
   return (
     // A tile with a speaker (word character, or a single character's reading) is a group; its read-out is a labelled group (an <img> role
     // would hide that control from screen readers); a single-character tile has no control and
@@ -320,13 +322,13 @@ function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyp
           <span className="pinyin word-strip-pinyin" aria-hidden="true">{word.reading}</span>
           {word.glyph && <GlyphReadingSpeaker spoken={word.glyph} reading={word.reading} variant="tile" onError={word.onError}/>}
         </span>}
-
+        {identity}
       </span> : reading ? <span className="stroke-progress-head">
         <span className="word-strip-reading">{isMultiReading(reading.reading)
           ? <MultiReadingSpeakers spoken={reading.spoken} reading={reading.reading} variant="tile" textClassName="pinyin word-strip-pinyin" onError={reading.onError}/>
           : <><span className="pinyin word-strip-pinyin" aria-hidden="true">{reading.reading}</span><GlyphReadingSpeaker spoken={reading.spoken} reading={reading.reading} variant="tile" onError={reading.onError}/></>}</span>
-
-      </span> : <span className="stroke-progress-head"/>}
+        {identity}
+      </span> : <span className="stroke-progress-head">{identity}</span>}
       {fact && <TileMeaning fact={fact}/>}
       <span className="stroke-pinyin" aria-hidden="true">{subLine}</span>
       <span className="word-strip-progress" aria-hidden="true"><span style={{ width: `${Math.round(fraction * 100)}%` }}/></span>
@@ -1376,7 +1378,7 @@ function WordCharacterStrip({ characters, repeats, focus, hideGlyphs, mode, prog
       const repeat = repeats[i];
       const record = records.get(c);
       const ink = record ? glyphCardInk('Characters', record.script, isRadicalGlyph(record, 'Characters')) : 'card-ink-character';
-      // Exact record pills reuse the grid header; Recall withholds them until completion.
+      // Exact record pills follow the reading/speaker, like decomposition; Recall withholds them until completion.
       const radical = record ? glyphPresentation(c, 'Characters').characterRadical : undefined;
       const identity = <>{record?.script === 'Traditional' && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}{radical && <RadicalPill number={radical.number} title="Sourced Kangxi radical identity"/>}</>;
       const rank = record && usageOrder.loaded ? usageRank(record, 'Characters', preferences.includeTraditional) : null;
@@ -1410,13 +1412,13 @@ function WordCharacterStrip({ characters, repeats, focus, hideGlyphs, mode, prog
       return <div key={`${c}-${i}`} className={`word-strip-tile stroke-progress-tile is-word${shownInk ? ` ${shownInk}` : ''}${loading || (menu && i === focus) ? ' is-selected' : ''}${revealed ? '' : ' is-blank'}${done ? ' is-done' : ''}`}>
         {done && <Check className="word-strip-done" aria-hidden="true"/>}
         <span className="stroke-progress-picture" aria-hidden="true">{hidden ? !revealed && !loading ? <span className="stroke-progress-unknown">?</span> : null : <span lang="zh-CN" className="word-strip-glyph">{c}</span>}<RepeatBadge repeat={repeat}/></span>
-        <TileMeta revealIdentity={revealed} fact={menu ? { rank: cardFact.rank, identity } : cardFact} count={<span className="stroke-index" aria-hidden="true">{count && <>Stroke {count}</>}</span>}/>
+        <TileMeta fact={menu ? { rank: cardFact.rank } : cardFact} count={<span className="stroke-index" aria-hidden="true">{count && <>Stroke {count}</>}</span>}/>
         <span className="stroke-progress-head">
           {single && <span className="word-strip-reading">
             <span className="pinyin word-strip-pinyin" aria-hidden="true">{single}</span>
             <GlyphReadingSpeaker spoken={c} reading={single} variant="tile" onError={onError}/>
           </span>}
-
+          {revealed && identity}
         </span>
         {/* The menu lists a short one-line translation; the closed card keeps the whole one. */}
         {menu ? cardFact.meaning && <span className="stroke-progress-meaning is-brief" title={cardFact.meaning}><span className="glyph-usage-meaning"><MeaningText text={cardFact.meaning}/></span></span> : <TileMeaning fact={cardFact}/>}
