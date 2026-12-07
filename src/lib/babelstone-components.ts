@@ -23,6 +23,19 @@ export function unicodeCodePointLabel(glyph: string): string {
   return cp === undefined ? '' : `U+${cp.toString(16).toUpperCase().padStart(4, '0')}`;
 }
 
+/** Format the grid/hint identity pill for a Unicode graphical component, e.g. "Unicode/#24D13". */
+export function unicodeGraphicalPillLabel(glyph: string): string {
+  const cp = glyph.codePointAt(0);
+  return cp === undefined ? '' : `Unicode/#${cp.toString(16).toUpperCase().padStart(4, '0')}`;
+}
+
+/** Format the learner-facing pseudo-translation for a Unicode graphical component. */
+export function unicodeGraphicalPseudoTranslation(refChar: string | null, location: string | null): string {
+  if (location && refChar) return `${location} of ${refChar}`;
+  if (refChar) return `part of ${refChar}`;
+  return 'Standard Unicode graphical part';
+}
+
 /** Stable URL/detail identifier for an unlisted standard Unicode graphical component. */
 export function unicodeGraphicalId(glyph: string): string {
   const cp = glyph.codePointAt(0);

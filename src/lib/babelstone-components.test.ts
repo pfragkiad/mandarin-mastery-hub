@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { babelStoneDescriptionText, babelStoneLocation, babelStoneReference, babelStoneReferenceChars, findGlyphPositionInTree, isExcludedGraphicalCodePoint, parseUnicodeGraphicalId, resolveBabelStoneComponent, unicodeCodePointLabel, unicodeGraphicalId } from './babelstone-components';
+import { babelStoneDescriptionText, babelStoneLocation, babelStoneReference, babelStoneReferenceChars, findGlyphPositionInTree, isExcludedGraphicalCodePoint, parseUnicodeGraphicalId, resolveBabelStoneComponent, unicodeCodePointLabel, unicodeGraphicalId, unicodeGraphicalPillLabel, unicodeGraphicalPseudoTranslation } from './babelstone-components';
 import { parseIdsTree } from './ids-tree';
 import { libraryPage } from './character-library';
 
@@ -69,7 +69,12 @@ describe('BabelStone numbered component source identities', () => {
 
   it('formats and parses Unicode graphical component IDs and excludes PUA/IDS/placeholders', () => {
     expect(unicodeCodePointLabel('𠃋')).toBe('U+200CB');
+    expect(unicodeGraphicalPillLabel('𠃋')).toBe('Unicode/#200CB');
+    expect(unicodeGraphicalPillLabel('𤴓')).toBe('Unicode/#24D13');
     expect(unicodeGraphicalId('𠃋')).toBe('Unicode:200CB');
+    expect(unicodeGraphicalPseudoTranslation('定', 'bottom')).toBe('bottom of 定');
+    expect(unicodeGraphicalPseudoTranslation('定', null)).toBe('part of 定');
+    expect(unicodeGraphicalPseudoTranslation(null, null)).toBe('Standard Unicode graphical part');
     expect(parseUnicodeGraphicalId('Unicode:200CB')).toBe('𠃋');
     expect(parseUnicodeGraphicalId('BabelStone:48')).toBeNull();
     expect(isExcludedGraphicalCodePoint(0x200CB)).toBe(false);

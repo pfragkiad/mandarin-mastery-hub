@@ -1,6 +1,6 @@
 import { MeaningText } from './meaning-text';
 import { openDetailsHint } from '@/lib/tile-hints';
-import { useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link } from '@tanstack/react-router';
 import { ChevronRight, Columns2, Columns3, Rows2, Rows3, FlipHorizontal2, RotateCw, Layers2, Minus, Volume2, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -16,7 +16,9 @@ import { strokeSpeech } from '@/lib/stroke-names';
 import { BabelStoneComponent } from './babelstone-component';
 import { useGlyphFit, useGlyphInkShift } from './glyph-fit';
 import { breakdownDisplayGlyph } from '@/lib/radical-identities';
-import { unicodeCodePointLabel, unicodeGraphicalId } from '@/lib/babelstone-components';
+import { findGlyphPositionInTree, unicodeCodePointLabel, unicodeGraphicalId, unicodeGraphicalPillLabel, unicodeGraphicalPseudoTranslation } from '@/lib/babelstone-components';
+import { loadGSourceParentsIndex } from '@/lib/character-enrichment';
+import { usageRank } from '@/lib/usage-frequency';
 import { HintChar, useLessonHints } from './lesson-hints';
 import { DetailExampleReference } from './detail-example-reference';
 import { SentenceHints } from './sentence-section';
@@ -84,6 +86,35 @@ export function DecompositionTree({ node, owner }: { node: DecompositionNode; ow
   return <SentenceHints backLabel={owner ?? node.glyph}><DecompositionNodeRow node={node} owner={owner}/></SentenceHints>;
 }
 
+/** Resolve the grid-card pseudo-translation (e.g. "bottom of 定" or "part of 定") for an
+ *  unlisted Unicode graphical part from the cached direct-G parent index. */
+function useUnicodeGraphicalPseudoTranslation(glyph: string, enabled: boolean, includeTraditional: boolean): string | null {
+  const [text, setText] = useState<string | null>(null);
+  useEffect(() => {
+    if (!enabled) { setText(null); return; }
+    let active = true;
+    void loadGSourceParentsIndex().then(index => {
+      if (!active) return;
+      const parents = [...(index?.[glyph] ?? '')];
+      if (!parents.length) { setText(null); return; }
+      const charByHanzi = new Map(libraryEntries('Characters').map(entry => [entry.hanzi, entry]));
+      let refEntry: ReturnType<typeof libraryEntries>[number] | undefined;
+      let bestRank = Number.MAX_SAFE_INTEGER;
+      for (const ch of parents) {
+        const entry = charByHanzi.get(ch);
+        if (!entry) continue;
+        const rank = usageRank(entry, 'Characters', includeTraditional) ?? Number.MAX_SAFE_INTEGER;
+        if (!refEntry || rank < bestRank) { refEntry = entry; bestRank = rank; }
+      }
+      const refChar = refEntry?.hanzi ?? parents[0] ?? null;
+      const location = findGlyphPositionInTree(refEntry?.decomposition?.root, glyph);
+      setText(unicodeGraphicalPseudoTranslation(refChar, location));
+    }).catch(() => { if (active) setText(null); });
+    return () => { active = false; };
+  }, [glyph, enabled, includeTraditional]);
+  return text;
+}
+
 function DecompositionNodeRow({ node, owner }: { node: DecompositionNode; owner?: string | undefined }) {
   const { preferences } = useWorkspace();
   const hints = useLessonHints();
@@ -103,7 +134,16 @@ function DecompositionNodeRow({ node, owner }: { node: DecompositionNode; owner?
   const shared = context.form ? sharedFormPresentation(context.form, resolvedHeading, preferences.includeTraditional) : null;
   const destination = shared ? shared.destination : libraryDestination(node.glyph, preferences.includeTraditional);
   const exactRecord = card?.id.split(':').slice(1).join(':') === node.glyph;
-  const classification = context.radicals.length ? `Kangxi radical ${context.radicals.map(radical => `#${radical.number}`).join(' / ')}` : /^[?？]$/.test(node.glyph) ? 'Unknown or missing part' : 'Graphical component';
+  const unknownPart = /^[?？]$/.test(node.glyph);
+  const isUnlistedUnicode = !card && !shared && !unknownPart && !IDS_LAYOUTS[node.glyph] && !/^\{\d+\}$/.test(node.glyph);
+  const unicodePseudoTranslation = useUnicodeGraphicalPseudoTranslation(node.glyph, isUnlistedUnicode, preferences.includeTraditional);
+  const classification = context.radicals.length
+    ? `Kangxi radical ${context.radicals.map(radical => `#${radical.number}`).join(' / ')}`
+    : unknownPart
+      ? 'Unknown or missing part'
+      : unicodePseudoTranslation
+        ? `Graphical component (${unicodePseudoTranslation})`
+        : 'Graphical component';
   const dictionary = shared ? shared.meaning : exactRecord && card?.meaning ? card.meaning.split(';').map(part => part.trim()).filter(part => part && !/^(?:Kangxi radical\s*#?|rad\.?|radical)\s*#?\s*\d+$/i.test(part)).join('; ') : '';
   const presentation = card ? glyphPresentation(node.glyph, card.kind, card.pinyin, card.meaning) : null;
   const fallback = !shared && presentation?.component ? radicalVariantFallback(node.glyph, card?.pinyin ?? '') : null;
@@ -118,7 +158,6 @@ function DecompositionNodeRow({ node, owner }: { node: DecompositionNode; owner?
   if (/^\{\d+\}$/.test(node.glyph)) return <li><div className="decomposition-node"><span>{node.position}</span><BabelStoneComponent token={node.glyph}/></div></li>;
   // A bare ? (or ？) is a data gap in the recorded sources, not an error: give
   // the placeholder glyph a muted, dashed tile plus a tooltip saying so.
-  const unknownPart = /^[?？]$/.test(node.glyph);
   const traditional = glyphScript(node.glyph) === 'Traditional';
   // A node resolved to a Kangxi radical (context.radicals) gets the gold 部 corner stamp
   // and ink; a traditional radical form keeps the purple 繁 mark instead (CSS decides).
@@ -129,7 +168,6 @@ function DecompositionNodeRow({ node, owner }: { node: DecompositionNode; owner?
   // cyan stroke cards and stroke form tiles already use (styles.css). A part the context
   // resolved to a Kangxi radical keeps its gold (the CSS excludes .is-radical).
   const isStroke = card?.kind === 'Strokes';
-  const isUnlistedUnicode = !card && !shared && !unknownPart && !IDS_LAYOUTS[node.glyph];
   const tileClass = `decomposition-glyph${traditional ? ' traditional-character' : ''}${isRadical ? ' is-radical' : ''}${isComponent ? ' is-component' : ''}${isStroke ? ' is-stroke' : ''}${isUnlistedUnicode ? ' is-graphical' : ''}`;
   const glyph = (card || shared) && destination
     ? hints?.enabled
@@ -143,12 +181,13 @@ function DecompositionNodeRow({ node, owner }: { node: DecompositionNode; owner?
       ? (hints?.enabled
         ? <HintChar glyph={node.glyph} className={tileClass} lang="zh-CN" renderCard={onClose => {
             const cpLabel = unicodeCodePointLabel(node.glyph);
+            const pillLabel = unicodeGraphicalPillLabel(node.glyph);
             const label = `Open Unicode graphical component ${node.glyph} (${cpLabel})`;
             return <div className="lesson-hint-body">
               <Button variant="ghost" className="lesson-hint-close" aria-label="Close" onClick={onClose}><X aria-hidden="true"/></Button>
               <div className="lesson-hint-head">
                 <span className="lesson-hint-glyph graphical-glyph">{node.glyph}</span>
-                <div className="lesson-hint-reading"><span className="lesson-hint-pills"><span className="lesson-hint-pill babelstone-id-pill">Unicode {cpLabel}</span></span></div>
+                <div className="lesson-hint-reading"><span className="lesson-hint-pills"><span className="lesson-hint-pill babelstone-id-pill">{pillLabel}</span></span></div>
               </div>
               <div className="lesson-hint-records">
                 <DetailExampleReference className="lesson-hint-word">
@@ -157,7 +196,7 @@ function DecompositionNodeRow({ node, owner }: { node: DecompositionNode; owner?
                   <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ChevronRight/></span>
                   <span className="lesson-hint-word-row">
                     <span className="lesson-hint-word-hanzi graphical-glyph">{node.glyph}</span>
-                    <span className="lesson-hint-word-facts"><span className="lesson-hint-word-meaning">Standard Unicode graphical part ({cpLabel})</span></span>
+                    <span className="lesson-hint-word-facts"><span className="lesson-hint-word-meaning">{unicodePseudoTranslation ?? `Standard Unicode graphical part (${cpLabel})`}</span></span>
                   </span>
                 </DetailExampleReference>
               </div>

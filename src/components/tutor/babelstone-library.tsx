@@ -13,6 +13,8 @@ import {
   loadBabelStoneParents,
   unicodeCodePointLabel,
   unicodeGraphicalId,
+  unicodeGraphicalPillLabel,
+  unicodeGraphicalPseudoTranslation,
   type BabelStoneComponent as ComponentDefinition,
 } from '@/lib/babelstone-components';
 import { loadGSourceParentsIndex } from '@/lib/character-enrichment';
@@ -225,9 +227,7 @@ export function BabelStoneCard({ item, selected, charMap, onDetails }: {
   const references = item.kind === 'babelstone' ? item.refChars : (item.refChar ? [item.refChar] : []);
   const meaningText = item.kind === 'babelstone'
     ? babelStoneDescriptionText(item.definition.description)
-    : (item.location && item.refChar
-      ? `${item.location} of ${item.refChar}`
-      : item.refChar ? `part of ${item.refChar}` : 'Standard Unicode graphical part');
+    : unicodeGraphicalPseudoTranslation(item.refChar, item.location);
   const backLabel = item.kind === 'babelstone' ? `BabelStone #${item.id}` : `Unicode ${item.codePointLabel}`;
   const ariaGlyphLabel = item.kind === 'babelstone' ? `BabelStone component #${item.id}` : `Unicode graphical component ${item.glyph} (${item.codePointLabel})`;
   const tileRef = useRef<HTMLDivElement>(null);
@@ -241,7 +241,7 @@ export function BabelStoneCard({ item, selected, charMap, onDetails }: {
       <CardTopMeta lead>{countLabel}</CardTopMeta>
       {item.kind === 'babelstone'
         ? <span className="word-hsk-id babelstone-id-pill" title="BabelStone component identifier in IDS.TXT">BabelStone/#{item.id}</span>
-        : <span className="word-hsk-id babelstone-id-pill" title="Standard Unicode code point">Unicode/#{item.codePoint.toString(16).toUpperCase().padStart(4, '0')}</span>}
+        : <span className="word-hsk-id babelstone-id-pill" title="Standard Unicode code point">{unicodeGraphicalPillLabel(item.glyph)}</span>}
     </span></div>
     <div ref={tileRef} className="word-open catalog-entry">
       <span className="word-character">
