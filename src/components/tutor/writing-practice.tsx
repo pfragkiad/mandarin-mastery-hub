@@ -1378,8 +1378,8 @@ function WordCharacterStrip({ characters, focus, hideGlyphs, mode, progress, onS
   // The closed selector tile mirrors the small card beside it: its picture box takes the
   // card's own hanzi-tile size (measured, so display size and fonts are never assumed).
   const stripNode = useRef<HTMLDivElement>(null);
-  // Equal widths: when the selector and the card stack (at its one-line, widest size) both
-  // fit side by side at the larger of their two natural widths, both take that width. When
+  // Widths: when the selector and the card stack (at its one-line, widest size) both
+  // fit side by side at the larger of their two natural widths, both share the row equally. When
   // the card's translation is long enough to span to the right, the selector keeps its own
   // width and the card takes the rest of the line. Measured from the rendered boxes (never
   // assumed text widths) and re-measured when the row or the cards resize (fonts, display size).
@@ -1389,17 +1389,27 @@ function WordCharacterStrip({ characters, focus, hideGlyphs, mode, progress, onS
     const root = stripNode.current; const stack = stackNode.current;
     const picker = root?.querySelector<HTMLElement>('.word-strip-picker');
     if (!root || !stack || !picker) { root?.style.removeProperty('--strip-equal'); return; }
-    let last = '';
+    // The row is always filled: the selector grows into whatever the card leaves free.
+    // --strip-card is the card's share (its one-line width, or what remains beside the
+    // selector when that is too long; its full natural width when it must drop below).
     const apply = () => {
-      root.style.removeProperty('--strip-equal');
-      const selector = picker.offsetWidth;
-      stack.style.maxWidth = 'none';
+      root.style.removeProperty('--strip-equal'); root.style.removeProperty('--strip-card-grow');
+      picker.style.flex = '0 0 auto';
+      // Rounded up to a coarse step, so a live tile a pixel wider than its listed twin can
+      // never make the row resize between characters.
+      const selector = Math.ceil(picker.offsetWidth / 8) * 8;
+      picker.style.flex = '';
+      // Unshrinkable while measured, or the slot would squeeze it back to its current width.
+      stack.style.width = 'max-content'; stack.style.flex = '0 0 auto';
       const card = stack.offsetWidth;
-      stack.style.maxWidth = '';
+      stack.style.width = ''; stack.style.flex = '';
+      if (!(selector > 0 && card > 0)) { root.style.removeProperty('--strip-card'); return; }
       const gap = parseFloat(getComputedStyle(root).columnGap) || 0;
+      const row = root.clientWidth;
       const equal = Math.ceil(Math.max(selector, card));
-      last = selector > 0 && card > 0 && equal * 2 + gap <= root.clientWidth ? `${equal}px` : '';
-      if (last) root.style.setProperty('--strip-equal', last);
+      if (equal * 2 + gap <= row) { root.style.setProperty('--strip-equal', `${equal}px`); root.style.setProperty('--strip-card', `${equal}px`); root.style.setProperty('--strip-card-grow', '1'); return; }
+      const beside = row - gap - selector;
+      root.style.setProperty('--strip-card', `${Math.ceil(beside >= 220 ? Math.min(card, beside) : card)}px`);
     };
     apply();
     if (typeof ResizeObserver === 'undefined') return;

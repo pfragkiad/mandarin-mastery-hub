@@ -6558,8 +6558,9 @@ html:is(:root, [data-display-size='comfortable']) .daily-hero-copy > p {
    that one grid cell, so width and height never change between characters. --strip-equal
    (set by WordCharacterStrip when both fit) gives the selector and the card one width. */
 /* contain: the one-line card width must never widen the page on small screens. */
-.word-strip.is-picker > .word-strip-card-slot { flex: 1 1 220px; min-width: 0; display: flex; align-items: stretch; contain: inline-size; }
-.word-strip-card-stack { display: grid; grid-template-columns: minmax(0, 1fr); width: max-content; max-width: 100%; min-width: min(100%, var(--strip-equal, 0px)); }
+.word-strip.is-picker > .word-strip-card-slot { flex: var(--strip-card-grow, 0) 1 var(--strip-card, 220px); min-width: 0; display: flex; align-items: stretch; contain: inline-size; }
+.word-strip.is-picker:has(.word-strip-card-slot) { --strip-fill: 1; }
+.word-strip-card-stack { display: grid; grid-template-columns: minmax(0, 1fr); width: 100%; }
 .word-strip-card-sizers { display: contents; }
 .word-strip-card-stack .word-strip-card { grid-area: 1 / 1; min-width: 0; margin: 0; align-content: start; }
 .word-strip-card-stack .word-strip-card.is-sizer { visibility: hidden; pointer-events: none; }
@@ -6567,6 +6568,9 @@ html:is(:root, [data-display-size='comfortable']) .daily-hero-copy > p {
 .word-strip-card :is(.glyph-usage-meaning, .pinyin) { overflow-wrap: anywhere; }
 .glyph-parent-card.is-masked .small-card-masked-glyph { pointer-events: none; user-select: none; }
 .glyph-parent-card.is-masked .small-card-masked-glyph > .is-blurred { display: inline-block; filter: blur(.37em) opacity(.75); }
+/* Beside a small card the selector grows into the free space, so the row is always filled;
+   with equal shares (--strip-equal) both start from the same width and grow alike. */
+.word-strip.is-picker > .word-strip-picker { flex: var(--strip-fill, 0) 0 var(--strip-equal, auto); }
 .word-strip-picker { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) 0; width: fit-content; min-width: min(100%, max(220px, var(--strip-equal, 0px))); max-width: 100%; }
 .word-strip-picker-trigger { position: absolute; inset: 0; padding: 0; border: 0; background: none; border-radius: var(--form-radius); cursor: pointer; }
 .word-strip-picker-trigger:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
