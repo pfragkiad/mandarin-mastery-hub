@@ -330,7 +330,8 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
             <GameChoices label="Collections" value={draft.category} options={[{ value: 'Course', label: 'Course', icon: <BookOpen aria-hidden="true"/> }, { value: 'Saved', label: 'Saved', icon: <Bookmark aria-hidden="true"/> }]}
               onChange={category => configure({ category, collection: '', subtopic: '', level: 'All levels', pos: 'All types', usage: '', usageUpTo: undefined, strokes: '', strokesUpTo: undefined, style: undefined, course: category === 'Course' ? allCourses[0]?.id : undefined, lesson: undefined, lessons: undefined, lessonContent: category === 'Course' ? 'both' : undefined, saved: undefined })}/></div>
         </div>
-        <GameFilters count={[draft.subtopic && draft.subtopic !== ALL_SUBTOPICS ? draft.subtopic : draft.collection && draft.collection !== 'All collections' ? draft.collection : '', parseSelectedLevels(draft.level).length > 0, draft.pos !== 'All types' && draft.pos, draft.style !== 'All styles' && draft.style, draft.usage !== ALL_IDIOM_BANDS && draft.usage, draft.strokes, draft.course, draft.lesson, draft.saved].filter(Boolean).length}>
+        {/* Saved has no filters yet: the whole Filters section stays hidden. */}
+        {!draftSaved && <GameFilters count={[draft.subtopic && draft.subtopic !== ALL_SUBTOPICS ? draft.subtopic : draft.collection && draft.collection !== 'All collections' ? draft.collection : '', parseSelectedLevels(draft.level).length > 0, draft.pos !== 'All types' && draft.pos, draft.style !== 'All styles' && draft.style, draft.usage !== ALL_IDIOM_BANDS && draft.usage, draft.strokes, draft.course, draft.lesson, draft.saved].filter(Boolean).length}>
           {!draftReference && !draftCourse && !draftSaved && <>
             {facets.levels.length > 0 && <GameLevelPills levels={facets.levels} value={draft.level} emptyValue="All levels" onChange={level => patch({ level })} />}
             <GameField label="Topic"><TopicSelect topics={facets.collections} subtopics={facets.subtopics} collection={draft.collection || ''} subtopic={draftSubtopic} allTopics="" allSubtopics="" onChange={patch}/></GameField>
@@ -356,7 +357,7 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
           onLessonsChange={ids => patch({ lessons: ids.length ? ids.join(',') : undefined, lesson: undefined })}
           onContentChange={c => patch({ lessonContent: c })}/>}
         {/* Bookmarks live only in Collections → Saved. */}
-        </GameFilters>
+        </GameFilters>}
       </>; }}</DraftFilterForm>}>
         <div className="game-option-row">
         <GameChoices label="Direction" value={direction} onChange={v => { if (v === 'zh' || v === 'en') patch({ direction: v, flipped: false }); }} options={[{ value: 'zh', label: 'Chinese → English' }, { value: 'en', label: 'English → Chinese' }]} />
