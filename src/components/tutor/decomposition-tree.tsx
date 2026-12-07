@@ -202,7 +202,9 @@ function DecompositionNodeRow({ node, owner }: { node: DecompositionNode; owner?
               </div>
             </div>;
           }}><strong ref={tileTextRef} style={glyphFitStyle}>{shownGlyph}</strong></HintChar>
-        : <HintChar glyph={node.glyph} className={tileClass} lang="zh-CN"><strong ref={tileTextRef} style={glyphFitStyle}>{shownGlyph}</strong></HintChar>
+        // Every other part keeps its own records, but the head pill repeats exactly the radical(s)
+        // this row shows (阝 on the left of 防 is #170; unnarrowed 斗 keeps both #68 and #191).
+        : <HintChar glyph={node.glyph} radicals={context.radicals.map(radical => radical.number)} className={tileClass} lang="zh-CN"><strong ref={tileTextRef} style={glyphFitStyle}>{shownGlyph}</strong></HintChar>
       : <Button asChild variant="ghost" className={tileClass}><Link to="/characters" search={destination} resetScroll={false} lang="zh-CN" title={openDetailsHint(node.glyph, destination.tab)} aria-label={`${linkTitle} · ${openDetailsHint(node.glyph, destination.tab)}`}><strong ref={tileTextRef} style={glyphFitStyle}>{shownGlyph}</strong></Link></Button>
     // Recorded Unicode leaves without catalogue cards (𠃋 in 车) still get the shared
     // dismissible hint in graphical blue, linking to their Unicode Graphical components card.

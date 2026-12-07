@@ -44,8 +44,10 @@ import { externalExampleSources } from '@/lib/external-examples';
 
 export type HintWord = { hanzi: string; pinyin: string; meaning: string; search: { tab: 'word' | 'idiom' | 'phrase'; word: string }; audio: Word['audio']; hsk?: { label: string; title: string } | null };
 type HintCardRenderer = (onClose: () => void) => ReactNode;
-type OpenState = { el: HTMLElement; glyph: string; word: HintWord | null; renderCard?: HintCardRenderer };
-type HintsContext = { enabled: boolean; backLabel: string; open: (el: HTMLElement, glyph: string, word: HintWord | null, renderCard?: HintCardRenderer) => void; wordFor: (hanzi: string) => HintWord | null; wordsFor: (text: string, wholeFirst?: boolean, exclude?: string) => (HintWord | null)[]; wordsMatching: (hanzi: string) => HintWord[]; refFor: (glyph: string) => string | null };
+/** `radicals`: Kangxi numbers the caller already resolved for this exact occurrence (a breakdown
+ *  part narrowed by its owner's declared radical); they replace the standalone glyph's pill. */
+type OpenState = { el: HTMLElement; glyph: string; word: HintWord | null; renderCard?: HintCardRenderer; radicals?: number[] };
+type HintsContext = { enabled: boolean; backLabel: string; open: (el: HTMLElement, glyph: string, word: HintWord | null, renderCard?: HintCardRenderer, radicals?: number[]) => void; wordFor: (hanzi: string) => HintWord | null; wordsFor: (text: string, wholeFirst?: boolean, exclude?: string) => (HintWord | null)[]; wordsMatching: (hanzi: string) => HintWord[]; refFor: (glyph: string) => string | null };
 
 const Ctx = stableContext<HintsContext | null>('lessonHints', null);
 export const useLessonHints = () => useContext(Ctx);
@@ -65,10 +67,10 @@ export function LessonHintsProvider({ enabled, backLabel = 'Lesson', characterRe
     if (activeHintClose === close) activeHintClose = null;
     setState(null);
   }, []);
-  const open = useCallback((el: HTMLElement, glyph: string, word: HintWord | null, renderCard?: HintCardRenderer) => {
+  const open = useCallback((el: HTMLElement, glyph: string, word: HintWord | null, renderCard?: HintCardRenderer, radicals?: number[]) => {
     if (activeHintClose && activeHintClose !== close) activeHintClose();
     activeHintClose = close;
-    setState(current => current?.el === el ? null : { el, glyph, word, ...(renderCard ? { renderCard } : {}) });
+    setState(current => current?.el === el ? null : { el, glyph, word, ...(renderCard ? { renderCard } : {}), ...(radicals?.length ? { radicals } : {}) });
   }, [close]);
   useEffect(() => () => { if (activeHintClose === close) activeHintClose = null; }, [close]);
   // Mark the open character (ring stays while its card is open).
@@ -95,7 +97,7 @@ export function LessonHintsProvider({ enabled, backLabel = 'Lesson', characterRe
         onCloseAutoFocus={e => { e.preventDefault(); anchorRef.current?.focus({ preventScroll: true }); }}>
         {/* Source-only identities supply their own body, sharing the same popup,
             dismissal and focus without entering lexical-character lookup. */}
-        {state.renderCard ? state.renderCard(close) : <HintCard key={`${state.glyph}-${state.word?.hanzi ?? ''}`} glyph={state.glyph} word={state.word ?? wordFor(state.glyph)} onClose={close}/>}
+        {state.renderCard ? state.renderCard(close) : <HintCard key={`${state.glyph}-${state.word?.hanzi ?? ''}`} glyph={state.glyph} word={state.word ?? wordFor(state.glyph)} radicals={state.radicals} onClose={close}/>}
       </PopoverContent>}
     </Popover>
   </Ctx.Provider>;
@@ -109,9 +111,9 @@ export function LessonHintsGate({ enabled, children }: { enabled: boolean; child
 }
 
 /** One hint target. Extra props (sentence pair-hover handlers, classes) merge in. */
-export function HintChar({ glyph, word, renderCard, focusable = true, className = '', children, ...rest }: { glyph: string; word?: HintWord | null; renderCard?: HintCardRenderer; focusable?: boolean } & HTMLAttributes<HTMLSpanElement>) {
+export function HintChar({ glyph, word, renderCard, radicals, focusable = true, className = '', children, ...rest }: { glyph: string; word?: HintWord | null; renderCard?: HintCardRenderer; radicals?: number[] | undefined; focusable?: boolean } & HTMLAttributes<HTMLSpanElement>) {
   const hints = useLessonHints();
-  const activate = (el: HTMLElement) => hints?.open(el, glyph, word ?? null, renderCard);
+  const activate = (el: HTMLElement) => hints?.open(el, glyph, word ?? null, renderCard, radicals);
   return <span {...rest} role="button" tabIndex={focusable ? 0 : -1} data-lesson-hint="" className={`lesson-hint-char ${className}`.trim()} aria-label={`${glyph}: quick card`}
     onClick={(e: MouseEvent<HTMLSpanElement>) => { e.preventDefault(); e.stopPropagation(); activate(e.currentTarget); }}
     onKeyDown={(e: KeyboardEvent<HTMLSpanElement>) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); activate(e.currentTarget); } }}>{children ?? glyph}</span>;
@@ -175,7 +177,7 @@ function CurrentMarker() {
  *  below are the only place a meaning appears, so the head carries the reading, pills and
  *  stroke count only.
  *  A one-character word (我) is the head entry itself; glyph rank/strokes sit on their own row. */
-function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | null; onClose: () => void }) {
+function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: HintWord | null; radicals?: number[] | undefined; onClose: () => void }) {
   const { preferences, catalogVersion, ensureVocabulary } = useWorkspace();
   // Quick cards can open on a direct glyph detail visit before full vocabulary
   // has loaded; trigger it so single-character word entries (e.g. 地) appear.
@@ -245,6 +247,9 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
   // "In the word" row, since the head then describes a different record than the word.
   const wordLeads = word != null && Array.from(word.hanzi).length === 1 && word.hanzi === glyph;
   const headInk = wordLeads && wordHanziInk ? wordHanziInk : hint?.ink ?? '';
+  // A breakdown part passes the radical(s) resolved for that exact occurrence (owner's declared
+  // radical, or every recorded candidate when nothing narrows them); otherwise the record's own.
+  const radicalNumbers = radicals?.length ? radicals : hint?.radicalNumber ? [hint.radicalNumber] : [];
   // Actions follow the highest available card: containing/exact word first,
   // then Character, Component, Radical or Stroke without borrowing another form.
   const actionWord = word ?? matchingWords[0];
@@ -258,9 +263,9 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
           八 is gold whichever record the popup describes. */}
       <span lang="zh-CN" className={`lesson-hint-glyph${traditional ? ' traditional-character' : ''} ${headInk}`.trim()}>{glyph}</span>
       <div className="lesson-hint-reading">
-        {(traditional || hint?.radicalNumber) && <span className="lesson-hint-pills">
+        {(traditional || radicalNumbers.length > 0) && <span className="lesson-hint-pills">
           {traditional && <span className="lesson-hint-pill is-traditional">Traditional</span>}
-          {hint?.radicalNumber && <span className="lesson-hint-pill is-radical">Radical #{hint.radicalNumber}</span>}
+          {radicalNumbers.map(number => <span key={number} className="lesson-hint-pill is-radical">Radical #{number}</span>)}
         </span>}
         {wordLeads && word
           ? <span className="lesson-hint-pinyin">

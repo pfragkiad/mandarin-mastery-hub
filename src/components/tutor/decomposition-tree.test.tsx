@@ -5,11 +5,11 @@ import { DecompositionTree } from './decomposition-tree';
 import { SourceGlyphs } from './character-enrichment';
 import { playCharacter } from '@/lib/catalog-store';
 import { pronunciationAvailable } from '@/lib/audio';
-const hints = vi.hoisted(() => ({ enabled: false, open: vi.fn(), card: undefined as undefined | ((close: () => void) => ReactNode) }));
+const hints = vi.hoisted(() => ({ enabled: false, open: vi.fn(), card: undefined as undefined | ((close: () => void) => ReactNode), radicals: undefined as number[] | undefined }));
 vi.mock('./sentence-section', () => ({ SentenceHints: ({ children }: { children: ReactNode }) => children }));
 vi.mock('./lesson-hints', () => ({
   useLessonHints: () => ({ enabled: hints.enabled }),
-  HintChar: ({ glyph, children, className, renderCard }: { glyph: string; children: ReactNode; className: string; renderCard?: (close: () => void) => ReactNode }) => <span role="button" aria-label={`${glyph}: quick card`} className={className} onClick={() => { hints.card = renderCard; hints.open(glyph); }}>{children}</span>,
+  HintChar: ({ glyph, children, className, renderCard, radicals }: { glyph: string; children: ReactNode; className: string; renderCard?: (close: () => void) => ReactNode; radicals?: number[] }) => <span role="button" aria-label={`${glyph}: quick card`} className={className} onClick={() => { hints.card = renderCard; hints.radicals = radicals; hints.open(glyph); }}>{children}</span>,
 }));
 
 vi.mock('@tanstack/react-router', () => ({
@@ -160,4 +160,19 @@ it('opens the 肉 #130 quick card for 月 in 腰, not the 月 #74 moon records',
     expect(card.textContent).not.toContain('#74');
     expect(card.textContent).not.toContain('yuè');
   } finally { hints.enabled = false; hints.card = undefined; }
+});
+
+// The quick card's Radical pill must repeat the radical(s) resolved for that exact occurrence.
+it.each([
+  ['阝', 'left', '防', [170]],
+  ['斗', 'right', '科', [68, 191]],
+  ['斗', 'right', '料', [68]],
+  ['月', 'right', '明', [74]],
+])('gives the %s quick card (%s of %s) the same radical numbers as its row: %j', (glyph, position, owner, numbers) => {
+  hints.enabled = true;
+  try {
+    render(<DecompositionTree node={{ glyph, position }} owner={owner}/>);
+    fireEvent.click(screen.getByRole('button', { name: `${glyph}: quick card` }));
+    expect(hints.radicals).toEqual(numbers);
+  } finally { hints.enabled = false; hints.radicals = undefined; }
 });

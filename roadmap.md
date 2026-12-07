@@ -799,3 +799,4 @@
 - [x] Word Usage tab: one Strokes | Decomposition | Etymology drawer with a character dropdown instead of stacked characters; Practice keeps its practised character fixed.
 - [x] Replace the Character dropdown + separate heading with one picker whose trigger is the character card and whose popup lists small character cards.
 - [x] Hint card for a breakdown part must follow the owner's declared radical (月 in 腰 is 肉 #130, not 月 #74).
+- [x] Audit every context-resolved breakdown part (shared forms, dual identities) so hint cards never show the look-alike radical.
