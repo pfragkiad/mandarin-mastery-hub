@@ -9,23 +9,46 @@ import { FlashcardsIcon } from './game-catalog';
 import { courses, sectionPlacements, type Course } from '@/lib/lesson-curricula';
 import { LESSON_CONTENT_OPTIONS, lessonContentLabel, parseLessonIdsParam, type LessonFlashcardContent } from '@/lib/course-lesson-deck';
 
-/** Flat list of lessons in a course in recorded curriculum order. */
-export function courseLessonsList(course: Course | undefined): { id: string; title: string }[] {
+/** Course picks are `courseId` or `courseId::sectionId` (one section, e.g. an HSK level). */
+export const COURSE_SECTION_SEPARATOR = '::';
+export function parseCourseValue(value: string | undefined): { courseId: string; sectionId?: string } {
+  const [courseId = '', sectionId] = (value ?? '').split(COURSE_SECTION_SEPARATOR);
+  return sectionId ? { courseId, sectionId } : { courseId };
+}
+/** "No lesson ticked" marker in `lessons` (empty means every lesson). */
+export const NO_LESSONS = 'none';
+
+/** Flat list of lessons in a course (or one of its sections) in recorded curriculum order;
+ *  numbering stays the course-wide position so a lesson keeps its number in a section view. */
+export function courseLessonsList(course: Course | undefined, sectionId?: string): { id: string; title: string }[] {
   if (!course) return [];
   const seen = new Set<string>();
-  return course.sections.flatMap(sectionPlacements).flatMap((p, i) => {
+  let n = 0;
+  return course.sections.flatMap(section => sectionPlacements(section).flatMap(p => {
     if (seen.has(p.lesson.id)) return [];
     seen.add(p.lesson.id);
-    return [{ id: p.lesson.id, title: `${i + 1}. ${p.lesson.title}` }];
-  });
+    n += 1;
+    return !sectionId || section.id === sectionId ? [{ id: p.lesson.id, title: `${n}. ${p.lesson.title}` }] : [];
+  }));
+}
+
+/** Nested Course dropdown items: each course, then its sections indented below it when it has several. */
+export function courseSelectItems() {
+  return courses.flatMap(c => [
+    { value: c.id, label: c.shortTitle ?? c.title, ...(c.sections.length > 1 ? { parent: true } : {}) },
+    ...(c.sections.length > 1 ? c.sections.map(sec => ({ value: `${c.id}${COURSE_SECTION_SEPARATOR}${sec.id}`, label: sec.title, nested: true })) : []),
+  ]);
 }
 
 /** Human-readable summary of a selected course-lesson custom collection. */
 export function courseCollectionSummary(courseId: string, lessonIds: readonly string[], content: LessonFlashcardContent): string {
-  const course = courses.find(c => c.id === courseId);
+  const { courseId: baseId, sectionId } = parseCourseValue(courseId);
+  const course = courses.find(c => c.id === baseId);
   if (!course) return '';
-  const name = course.shortTitle ?? course.title;
-  const countLabel = lessonIds.length === 0 ? 'All lessons' : lessonIds.length === 1 ? '1 lesson' : `${lessonIds.length} lessons`;
+  const section = sectionId ? course.sections.find(s => s.id === sectionId) : undefined;
+  const name = section ? section.title : course.shortTitle ?? course.title;
+  const n = lessonIds.filter(x => x !== NO_LESSONS).length;
+  const countLabel = lessonIds.length === 0 ? 'All lessons' : n === 1 ? '1 lesson' : `${n} lessons`;
   return `${name} · ${countLabel} · ${lessonContentLabel(content)}`;
 }
 
@@ -56,17 +79,19 @@ export function CourseLessonPickerBody({
   footer?: React.ReactNode;
 }) {
   const listId = useId();
-  const course = courses.find(c => c.id === courseId);
-  const lessons = courseLessonsList(course);
+  const { courseId: baseCourseId, sectionId } = parseCourseValue(courseId);
+  const course = courses.find(c => c.id === baseCourseId);
+  const lessons = courseLessonsList(course, sectionId);
   const allSelected = selectedIds.length === 0;
+  const picked = selectedIds.filter(x => x !== NO_LESSONS);
 
   const toggleLesson = (id: string) => {
     if (allSelected) {
-      onLessonsChange([id]);
+      onLessonsChange(lessons.filter(l => l.id !== id).map(l => l.id).concat(lessons.length === 1 ? [NO_LESSONS] : []));
       return;
     }
-    const next = selectedIds.includes(id) ? selectedIds.filter(x => x !== id) : [...selectedIds, id];
-    onLessonsChange(next.length === lessons.length ? [] : next);
+    const next = picked.includes(id) ? picked.filter(x => x !== id) : [...picked, id];
+    onLessonsChange(next.length === lessons.length ? [] : next.length ? next : [NO_LESSONS]);
   };
 
   return <div className={`course-lesson-picker${inline ? ' is-inline' : ''}`}>
@@ -76,8 +101,8 @@ export function CourseLessonPickerBody({
         <FilterSelect
           ariaLabel="Course"
           value={courseId}
-          onValueChange={v => { onCourseChange(v); onLessonsChange([]); }}
-          items={[...(inline ? [] : [{ value: '', label: 'None' }]), ...courses.map(c => ({ value: c.id, label: c.shortTitle ?? c.title }))]}
+          onValueChange={v => onCourseChange(v)}
+          items={[...(inline ? [] : [{ value: '', label: 'None' }]), ...courseSelectItems()]}
         />
       </GameField>
     )}
@@ -91,15 +116,21 @@ export function CourseLessonPickerBody({
     {course && <>
       <div className="game-setting-field">
         <div className="course-lesson-picker-head">
-          <span className="game-field-label" id={listId}>Lessons{inline ? ` · ${allSelected ? 'all' : selectedIds.length} selected` : ''}</span>
-          <Button type="button" variant="ghost" size="sm" className="course-lesson-all-btn"
-            onClick={() => onLessonsChange([])} disabled={allSelected}>
-            All ({lessons.length})
-          </Button>
+          <span className="game-field-label" id={listId}>Lessons · {allSelected ? 'all' : picked.length} selected</span>
+          <span className="course-lesson-head-actions">
+            <Button type="button" variant="ghost" size="sm" className="course-lesson-all-btn"
+              onClick={() => onLessonsChange([])} disabled={allSelected}>
+              Select all ({lessons.length})
+            </Button>
+            <Button type="button" variant="ghost" size="sm" className="course-lesson-all-btn"
+              onClick={() => onLessonsChange([NO_LESSONS])} disabled={!allSelected && picked.length === 0}>
+              Clear selection
+            </Button>
+          </span>
         </div>
         <div className="course-lesson-checklist" role="group" aria-labelledby={listId}>
           {lessons.map(l => {
-            const checked = allSelected || selectedIds.includes(l.id);
+            const checked = allSelected || picked.includes(l.id);
             return <label key={l.id} className={`course-lesson-check${checked ? ' is-checked' : ''}`}>
               <input type="checkbox" checked={checked} onChange={() => toggleLesson(l.id)} />
               <span>{l.title}</span>
@@ -130,9 +161,9 @@ export function CourseLessonCollection({
   const [open, setOpen] = useState(false);
   const active = Boolean(courseId);
   const selectedIds = parseLessonIdsParam(lessonsParam);
-  const course = courses.find(c => c.id === courseId);
+  const course = courses.find(c => c.id === parseCourseValue(courseId).courseId);
   const summary = active
-    ? `${course?.shortTitle ?? course?.title ?? courseId} · ${selectedIds.length ? `${selectedIds.length} ${selectedIds.length === 1 ? 'lesson' : 'lessons'}` : 'All'}`
+    ? `${course?.shortTitle ?? course?.title ?? courseId} · ${selectedIds.length ? `${selectedIds.filter(x => x !== NO_LESSONS).length} lessons` : 'All'}`
     : 'Course lessons';
 
   return <GameField label="Course collections">

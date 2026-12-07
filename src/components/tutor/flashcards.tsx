@@ -1,5 +1,5 @@
 import { GameBookmarkCollection } from './saved-filter';
-import { CourseLessonPickerBody, courseCollectionSummary, courseLessonsList } from './course-lesson-collection';
+import { CourseLessonPickerBody, NO_LESSONS, parseCourseValue, courseCollectionSummary, courseLessonsList } from './course-lesson-collection';
 import { loadCourseLessonDeck, parseLessonContent, parseLessonIdsParam, type LessonFlashcardContent } from '@/lib/course-lesson-deck';
 import { courses as allCourses } from '@/lib/lesson-curricula';
 import { DraftFilterForm } from './filter-form';
@@ -72,12 +72,15 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
   const customLessonIds = useMemo(() => parseLessonIdsParam(applied.lessons), [applied.lessons]);
   const customLessonContent = parseLessonContent(applied.lessonContent);
   const useCourseCollection = applied.category === 'Course' && Boolean(customCourseId);
+  // Saved collection: every bookmarked card of every kind, in kind order, each exact record once.
+  const useSavedCollection = applied.category === 'Saved';
   const [courseDeck, setCourseDeck] = useState<Card[]>([]);
   const [courseDeckLoading, setCourseDeckLoading] = useState(false);
   useEffect(() => {
     if (!useCourseCollection) { setCourseDeck([]); setCourseDeckLoading(false); return; }
-    const courseObj = allCourses.find(c => c.id === customCourseId);
-    const targetIds = customLessonIds.length ? customLessonIds : courseLessonsList(courseObj).map(l => l.id);
+    const { courseId: baseCourseId, sectionId } = parseCourseValue(customCourseId);
+    const courseObj = allCourses.find(c => c.id === baseCourseId);
+    const targetIds = customLessonIds.length ? customLessonIds.filter(id => id !== NO_LESSONS) : courseLessonsList(courseObj, sectionId).map(l => l.id);
     if (!targetIds.length) { setCourseDeck([]); setCourseDeckLoading(false); return; }
     let cancelled = false;
     setCourseDeckLoading(true);
@@ -214,8 +217,8 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
     if (inLesson) base = base.filter(card => inLesson.has(card.id));
     return savedFilter ? base.filter(card => saved.includes(card.id)) : base;
   };
-  const poolDeps = [items, idiomWords, idiomRankClasses, category, collection, subtopic, level, pos, savedOnly, saved, usage, strokes, usageUpTo, strokesUpTo, style, course, lesson, preferences.includeTraditional, catalogVersion, useCourseCollection, courseDeck];
-  const pool = useMemo(() => useCourseCollection ? (savedOnly ? courseDeck.filter(c => saved.includes(c.id)) : courseDeck) : poolFor({ ...applied, style, course, lesson }, savedOnly), poolDeps);
+  const poolDeps = [items, idiomWords, idiomRankClasses, category, collection, subtopic, level, pos, savedOnly, saved, usage, strokes, usageUpTo, strokesUpTo, style, course, lesson, preferences.includeTraditional, catalogVersion, useCourseCollection, courseDeck, useSavedCollection];
+  const pool = useMemo(() => useSavedCollection ? [...new Map(flashcardKinds.flatMap(k => poolFor({ category: k.value, collection: '', level: 'All levels', pos: 'All types', usage: '', strokes: '' }, true)).map(c => [c.id, c])).values()] : useCourseCollection ? (savedOnly ? courseDeck.filter(c => saved.includes(c.id)) : courseDeck) : poolFor({ ...applied, style, course, lesson }, savedOnly), poolDeps);
   // Count shown on the Saved half of the All/Saved switch: bookmarks in this category.
   const savedCount = useMemo(() => useCourseCollection ? courseDeck.filter(c => saved.includes(c.id)).length : poolFor({ ...applied, style, course, lesson }, true).length, poolDeps);
   // Course and lesson choices for a draft: only those with at least one card under the
@@ -252,7 +255,7 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
     const idiomBand = category === 'Idioms' && usage ? idiomRankClasses.find(c => c.id === usage) : undefined;
     const subtopicLabel = subtopic ? subtopicById(subtopic)?.label ?? subtopic : '';
     const selectedLevels = parseSelectedLevels(level);
-    const parts = useCourseCollection
+    const parts = useSavedCollection ? ['Saved collection', direction === 'zh' ? 'Chinese → English' : 'English → Chinese'] : useCourseCollection
       ? [...(savedOnly ? ['Saved'] : []), courseCollectionSummary(customCourseId, customLessonIds, customLessonContent), direction === 'zh' ? 'Chinese → English' : 'English → Chinese']
       : [...(savedOnly ? ['Saved'] : []), flashcardKindLabel(category), ...(!isReference && collection ? [collection] : []), ...(!isReference && subtopicLabel ? [subtopicLabel] : []), ...(!isReference && selectedLevels.length ? [selectedLevels.join(', ')] : []), ...(!isReference && pos !== 'All types' ? [pos] : []), ...(style ? [style] : []), ...(course ? [courseLabel(course)] : []), ...(lesson ? [lessonDeckTitle(lesson) ?? lesson] : []), ...(idiomBand ? [usageUpTo === '1' ? `Rank 1–${idiomBand.to.toLocaleString('en-US')}` : `Rank ${idiomBandRangeLabel(idiomBand)}`] : []), ...(refKind && groupInfo ? [usageUpTo === '1' && groupInfo.value !== UNRANKED ? `Rank 1–${groupInfo.max.toLocaleString('en-US')}` : usageGroupLabel(groupInfo, refKind, preferences.includeTraditional)] : []), ...(refKind && strokes ? [formatStrokeRangeLabel(strokes, strokesUpTo === '1')] : []), direction === 'zh' ? 'Chinese → English' : 'English → Chinese'];
     const customRange = parseRankRange(usage);
@@ -316,7 +319,7 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
   }, [setSession]);
   const setup = (action: ReactNode, summary: ReactNode) => <>
       <GameSetup summary={summary} action={action} matchCount={pool.length} selection={settingsLabel()}
-        preview={pool[0] && <><span className="pinyin">{pool[0].pinyin}</span><span className={`game-preview-hanzi${category === 'Radicals' || category === 'Ref:Radical' ? ' card-ink-radical' : ''}${Array.from(pool[0].hanzi).length > 3 ? ' is-long' : ''}`} lang="zh-CN">{pool[0].hanzi}</span></>} filters={<DraftFilterForm applied={applied} active={activeFilters} count={pool.length} showCount={false} resetLabel="Reset" clearPlacement="heading" onApply={configure} onClear={() => { const empty: FlashcardFilters = { category, collection: '', subtopic: '', level: 'All levels', pos: 'All types', usage: '', strokes: '', course: undefined, lesson: undefined, lessons: undefined, lessonContent: undefined }; configure(empty); return empty; }}>{({ draft, patch }) => { const draftReference = draft.category.startsWith('Ref:'); const draftCourse = draft.category === 'Course'; const draftIdiom = draft.category === 'Idioms'; const draftRefKind = draftReference ? libraryKinds[draft.category.slice(4) as ReferenceKind] : undefined; const { facets, glyph } = setupChoices; const draftSubtopic = draft.subtopic || ALL_SUBTOPICS; return <>
+        preview={pool[0] && <><span className="pinyin">{pool[0].pinyin}</span><span className={`game-preview-hanzi${category === 'Radicals' || category === 'Ref:Radical' ? ' card-ink-radical' : ''}${Array.from(pool[0].hanzi).length > 3 ? ' is-long' : ''}`} lang="zh-CN">{pool[0].hanzi}</span></>} filters={<DraftFilterForm applied={applied} active={activeFilters} count={pool.length} showCount={false} resetLabel="Reset" clearPlacement="heading" onApply={configure} onClear={() => { const empty: FlashcardFilters = { category, collection: '', subtopic: '', level: 'All levels', pos: 'All types', usage: '', strokes: '', course: undefined, lesson: undefined, lessons: undefined, lessonContent: undefined }; configure(empty); return empty; }}>{({ draft, patch }) => { const draftReference = draft.category.startsWith('Ref:'); const draftCourse = draft.category === 'Course'; const draftSaved = draft.category === 'Saved'; const draftIdiom = draft.category === 'Idioms'; const draftRefKind = draftReference ? libraryKinds[draft.category.slice(4) as ReferenceKind] : undefined; const { facets, glyph } = setupChoices; const draftSubtopic = draft.subtopic || ALL_SUBTOPICS; return <>
         {/* Kind selection stays separate from vocabulary-only topics and glyph ranges. */}
         <div className="game-filter-row">
           {/* Glyphs and Vocabulary pick a library kind; Collections picks a course-lesson deck instead,
@@ -324,11 +327,11 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
           <div className="game-kind-groups">{['Glyphs', 'Vocabulary'].map(group => <GameChoices key={group} label={group} value={draft.category}
             options={flashcardKinds.filter(k => group === 'Glyphs' ? k.value.startsWith('Ref:') : !k.value.startsWith('Ref:')).map(k => ({ value: k.value, label: k.label }))}
             onChange={category => configure({ category, collection: '', subtopic: '', level: 'All levels', pos: 'All types', usage: '', usageUpTo: undefined, strokes: '', strokesUpTo: undefined, style: undefined, course: undefined, lesson: undefined, lessons: undefined, lessonContent: undefined })}/>)}
-            <GameChoices label="Collections" value={draft.category} options={[{ value: 'Course', label: 'Course' }]}
-              onChange={() => configure({ category: 'Course', collection: '', subtopic: '', level: 'All levels', pos: 'All types', usage: '', usageUpTo: undefined, strokes: '', strokesUpTo: undefined, style: undefined, course: allCourses[0]?.id, lesson: undefined, lessons: undefined, lessonContent: 'both' })}/></div>
+            <GameChoices label="Collections" value={draft.category} options={[{ value: 'Course', label: 'Course' }, { value: 'Saved', label: 'Saved' }]}
+              onChange={category => configure({ category, collection: '', subtopic: '', level: 'All levels', pos: 'All types', usage: '', usageUpTo: undefined, strokes: '', strokesUpTo: undefined, style: undefined, course: category === 'Course' ? allCourses[0]?.id : undefined, lesson: undefined, lessons: undefined, lessonContent: category === 'Course' ? 'both' : undefined, saved: undefined })}/></div>
         </div>
         <GameFilters count={[draft.subtopic && draft.subtopic !== ALL_SUBTOPICS ? draft.subtopic : draft.collection && draft.collection !== 'All collections' ? draft.collection : '', parseSelectedLevels(draft.level).length > 0, draft.pos !== 'All types' && draft.pos, draft.style !== 'All styles' && draft.style, draft.usage !== ALL_IDIOM_BANDS && draft.usage, draft.strokes, draft.course, draft.lesson, draft.saved].filter(Boolean).length}>
-          {!draftReference && !draftCourse && <>
+          {!draftReference && !draftCourse && !draftSaved && <>
             {facets.levels.length > 0 && <GameLevelPills levels={facets.levels} value={draft.level} emptyValue="All levels" onChange={level => patch({ level })} />}
             <GameField label="Topic"><TopicSelect topics={facets.collections} subtopics={facets.subtopics} collection={draft.collection || ''} subtopic={draftSubtopic} allTopics="" allSubtopics="" onChange={patch}/></GameField>
             {facets.posOptions.length > 0 && <GameField label="Type"><FilterSelect ariaLabel="Type" value={draft.pos} onValueChange={pos => patch({ pos })} items={[{ value: 'All types', label: 'All types' }, ...facets.posOptions.map(p => ({ value: p, label: p }))]} /></GameField>}
@@ -349,11 +352,11 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
           courseId={draft.course || allCourses[0]?.id || ''}
           selectedIds={parseLessonIdsParam(draft.lessons ?? '')}
           content={parseLessonContent(draft.lessonContent)}
-          onCourseChange={c => patch({ course: c, lessons: undefined, lesson: undefined })}
+          onCourseChange={c => configure({ ...draft, course: c, lessons: undefined, lesson: undefined })}
           onLessonsChange={ids => patch({ lessons: ids.length ? ids.join(',') : undefined, lesson: undefined })}
           onContentChange={c => patch({ lessonContent: c })}/>}
         {/* Bookmarks narrow the next pool only after Apply, just like other filters. */}
-        <GameBookmarkCollection on={Boolean(draft.saved)} count={savedCount} noun="cards" onToggle={() => patch({ saved: draft.saved ? undefined : true })}/>
+        {!draftSaved && <GameBookmarkCollection on={Boolean(draft.saved)} count={savedCount} noun="cards" onToggle={() => patch({ saved: draft.saved ? undefined : true })}/>}
         </GameFilters>
       </>; }}</DraftFilterForm>}>
         <div className="game-option-row">

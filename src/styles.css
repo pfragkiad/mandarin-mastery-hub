@@ -6448,6 +6448,7 @@ html:is(:root, [data-display-size='comfortable']) .daily-hero-copy > p {
   justify-content: space-between;
   gap: 8px;
 }
+.course-lesson-head-actions { display: inline-flex; gap: 4px; }
 .course-lesson-all-btn {
   height: auto;
   padding: 2px 6px;
