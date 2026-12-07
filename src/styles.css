@@ -3775,7 +3775,7 @@ html :is(.practice-header, .catalog-detail-forms, .related-forms) .form-switch-t
 .word-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 10px; margin: 14px 0 2px; }
 /* A short horizontal read-out: the picture on the left, and to its right the title line, the
    status line and the bar, so the tile row costs little height above the writing square. */
-.word-strip-tile, .stroke-progress-tile { position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "pic head" "pic sub" "pic bar"; grid-template-rows: auto auto auto; align-content: center; align-items: center; column-gap: 12px; row-gap: 1px; padding: 9px 12px 9px 9px; border: 1px solid var(--border); border-radius: var(--control-radius); background: var(--card); color: var(--foreground); text-align: left; cursor: pointer; transition: border-color .15s, background-color .15s; }
+.word-strip-tile, .stroke-progress-tile { position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "pic head" "pic mean" "pic sub" "pic bar"; grid-template-rows: auto auto auto auto; align-content: center; align-items: center; column-gap: 12px; row-gap: 1px; padding: 9px 12px 9px 9px; border: 1px solid var(--border); border-radius: var(--control-radius); background: var(--card); color: var(--foreground); text-align: left; cursor: pointer; transition: border-color .15s, background-color .15s; }
 /* The frame wears the character's identity ink (styles.css `.card-ink-*`, set on the tile
    itself): gold radical, green character, purple traditional, foreground component — the same
    rule as every library card, so hover/selected never reads green on a gold character. */
@@ -3832,6 +3832,8 @@ html[data-display-size='comfortable'] .practice-progress-row .stroke-progress-ti
   html[data-display-size] .practice-progress-row .stroke-progress-picture .word-strip-glyph { font-size: calc(var(--practice-progress-picture, 42px) * .74); }
   html[data-display-size] .practice-progress-row .stroke-progress-head { flex-wrap: wrap; column-gap: 5px; row-gap: 0; font-size: 13px; min-height: 22px; }
   html .stroke-progress-sep { display: none; }
+  /* The rank and word position take their own line under the reading, left-aligned. */
+  html .stroke-progress-meta { margin-left: 0; flex-basis: 100%; }
   html[data-display-size] .practice-progress-row .stroke-progress-tile .stroke-pinyin { font-size: 12px; white-space: normal; text-overflow: clip; }
   .practice-progress-row :is(.word-strip-tile, .stroke-progress-tile) .tile-speaker { width: 20px; height: 20px; }
 }
@@ -6545,67 +6547,58 @@ html:is(:root, [data-display-size='comfortable']) .daily-hero-copy > p {
 .detail-sheet .practice-mode-section { margin-bottom: var(--detail-section-gap); }
 /* Vocabulary Details: one exact character heading followed by its own recorded drawer.
    Practice keeps every writer mounted but exposes only the selected character's section. */
-/* Character selector (WordCharacterStrip): the closed control is the practised character's own
-   progress tile with a position count and drop-down arrow; the trigger button lies under the
-   tile, which lets clicks through except on its speaker. Its width is its widest tile (the
-   hidden sizer stacks every tile in the same grid column) plus room for the count and arrow. */
-.word-strip.is-picker { display: flex; flex-wrap: wrap; align-items: stretch; gap: 10px 14px; }
-/* The practised character's small grid card sits to the right of the selector and drops below
-   it when the two no longer fit on one line. Recall blurs its hanzi past reading. */
-/* The slot takes the rest of the line beside the selector (dropping below only when too little
-   is left). Inside it the stack is as wide as its widest character's card with the
-   translation on one line when there is room, else it wraps; every character's card shares
-   that one grid cell, so width and height never change between characters. --strip-equal
-   (set by WordCharacterStrip when both fit) gives the selector and the card one width. */
-/* contain: the one-line card width must never widen the page on small screens. */
-.word-strip.is-picker > .word-strip-card-slot { flex: var(--strip-card-grow, 0) 1 var(--strip-card, 60%); min-width: 0; display: flex; align-items: stretch; contain: inline-size; }
-.word-strip.is-picker:has(.word-strip-card-slot) { --strip-fill: 1; }
-.word-strip-card-stack { display: grid; grid-template-columns: minmax(0, 1fr); width: 100%; }
-.word-strip-card-sizers { display: contents; }
-.word-strip-card-stack .word-strip-card { grid-area: 1 / 1; min-width: 0; margin: 0; align-content: start; }
-.word-strip-card-stack .word-strip-card.is-sizer { visibility: hidden; pointer-events: none; }
-.word-strip-card :is(.glyph-usage-facts, .glyph-usage-facts-row, .example-pinyin-row) { min-width: 0; flex-wrap: wrap; }
-.word-strip-card :is(.glyph-usage-meaning, .pinyin) { overflow-wrap: anywhere; }
-/* While WordCharacterStrip measures it, the card's natural width is its translation on ONE
-   line (the shared small cards size the text column from min-content, which under-measures
-   it and wrapped the translation); the laid-out card keeps the shared side layout. */
-.word-strip-card-stack.is-measuring .detail-example-reference > .glyph-usage-facts { flex-basis: auto; }
-.glyph-parent-card.is-masked .small-card-masked-glyph { pointer-events: none; user-select: none; }
-.glyph-parent-card.is-masked .small-card-masked-glyph > .is-blurred { display: inline-block; filter: blur(.37em) opacity(.75); }
-/* Beside a small card the selector grows into the free space, so the row is always filled;
-   with equal shares (--strip-equal) both start from the same width and grow alike. */
-.word-strip.is-picker > .word-strip-picker { flex: var(--strip-fill, 0) 0 var(--strip-equal, auto); }
-.word-strip-picker { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) 0; width: fit-content; min-width: min(100%, max(220px, var(--strip-equal, 0px))); max-width: 100%; }
+/* Unified practice card (StrokeProgressTile / WordCharacterStrip): ONE full-width card carries
+   the live stroke progress and the character's own record, laid out like the small grid card
+   (.glyph-parent-card: same edge inset, corner radius, inner gap, surface and type tokens):
+   picture left; then reading + speaker + stroke count with the rank and "Character 2 of 7" at
+   the right of the same line, the translation (free to wrap across the whole row), the status
+   line and the bar. A single character uses the same card without the drop-down arrow. */
+.word-strip.is-picker { display: block; }
+.word-strip-picker { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); width: 100%; }
+/* A word's card is the selector: the trigger button lies under the card, which lets clicks
+   through except on its speaker and its quick-card picture. */
 .word-strip-picker-trigger { position: absolute; inset: 0; padding: 0; border: 0; background: none; border-radius: var(--form-radius); cursor: pointer; }
 .word-strip-picker-trigger:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
-.word-strip-picker :is(.stroke-progress-tile, .word-strip-tile) { pointer-events: none; padding-right: 46px; }
-.word-strip-picker > :is(.stroke-progress-tile, .word-strip-tile) .tile-speaker { pointer-events: auto; }
-.word-strip-picker :is(.stroke-progress-tile, .word-strip-tile) > .word-strip-select { display: none; }
-/* The closed tile is laid out like the small grid card beside it (.glyph-parent-card): same
-   edge inset, corner radius and inner gap, a header line (the "2 / 7" position where the card
-   shows its rank), then the picture with the reading, status and bar starting at its top. It
-   fills the row's height, so both cards are always equally tall. */
+.practice-progress-row > .stroke-progress-tile,
 .word-strip-picker > :is(.stroke-progress-tile, .word-strip-tile) {
-  --strip-head: calc(var(--card-pill-line) + 2 * var(--card-pill-pad-y) + 2px);
-  height: 100%; align-content: start; align-items: start; column-gap: var(--grid-card-inner-gap); row-gap: 2px;
-  grid-template-rows: auto auto minmax(0, 1fr);
-  padding: calc(var(--small-card-edge-gap) + var(--strip-head) + var(--grid-card-inner-gap)) 46px var(--small-card-edge-gap) var(--small-card-edge-gap);
-  border-radius: var(--form-radius);
+  align-content: start; align-items: start; column-gap: var(--grid-card-inner-gap); row-gap: 2px;
+  padding: var(--small-card-edge-gap); border-radius: var(--form-radius);
+  background: color-mix(in oklch, var(--secondary) 40%, transparent);
 }
-.word-strip-picker > :is(.stroke-progress-tile, .word-strip-tile) > .word-strip-progress { align-self: start; }
-html .word-strip-picker > :is(.stroke-progress-tile, .word-strip-tile) .pinyin { font-size: var(--small-card-pinyin-size); line-height: var(--small-card-pinyin-line); }
-.word-strip-picker > :is(.stroke-progress-tile, .word-strip-tile) > .word-strip-done { top: calc(var(--small-card-edge-gap) + 3px); right: var(--small-card-edge-gap); }
-.word-strip-picker-sizer { display: grid; height: 0; overflow: hidden; visibility: hidden; }
-/* Overlay for the header count (top left, the rank label's type) and the drop-down arrow
-   (right edge, vertically centred like the small card's own arrow). */
+.word-strip-picker > :is(.stroke-progress-tile, .word-strip-tile) { pointer-events: none; padding-right: 46px; }
+.word-strip-picker > :is(.stroke-progress-tile, .word-strip-tile) :is(.tile-speaker, .lesson-hint-char) { pointer-events: auto; }
+.word-strip-picker > :is(.stroke-progress-tile, .word-strip-tile) > .word-strip-select { display: none; }
+/* A finished single character keeps its tick clear of the rank at the end of the title line. */
+.practice-progress-row > .stroke-progress-tile.is-done { padding-right: 36px; }
+:is(.practice-progress-row > .stroke-progress-tile, .word-strip-picker > :is(.stroke-progress-tile, .word-strip-tile)) > .word-strip-done { top: calc(var(--small-card-edge-gap) + 3px); right: var(--small-card-edge-gap); }
+html :is(.practice-progress-row > .stroke-progress-tile, .word-strip-picker > :is(.stroke-progress-tile, .word-strip-tile)) .pinyin { font-size: var(--small-card-pinyin-size); line-height: var(--small-card-pinyin-line); }
+/* Title line: reading, speaker and stroke count on the left; rank and word position pushed to
+   the right, dropping to their own line when the card is too narrow (small screens). */
+html .practice-progress-row .stroke-progress-head { flex-wrap: wrap; row-gap: 0; }
+.stroke-progress-meta { display: inline-flex; align-items: center; gap: 4px 10px; flex-wrap: wrap; margin-left: auto; font-weight: 400; }
+.stroke-progress-position { font-size: var(--small-card-pill-size); font-weight: var(--small-card-pill-weight); line-height: var(--small-card-pill-line); color: var(--muted-foreground); font-variant-numeric: tabular-nums; white-space: nowrap; }
+/* Translation: the small card's own type, wrapping across the card. In a word every other
+   character's translation is stacked hidden in the same cell (.is-sizer), so the card keeps
+   one height whichever character is picked; three lines at most, like the shared trim. */
+.stroke-progress-meaning { grid-area: mean; display: grid; grid-template-columns: minmax(0, 1fr); min-width: 0; margin: 1px 0 3px; text-align: left; }
+html .stroke-progress-meaning > .glyph-usage-meaning { grid-area: 1 / 1; min-width: 0; overflow-wrap: anywhere; font-size: var(--small-card-meaning-size); font-weight: var(--small-card-meaning-weight); line-height: var(--small-card-meaning-line); color: var(--foreground); }
+.stroke-progress-meaning > .is-sizer { visibility: hidden; max-height: 3lh; overflow: hidden; pointer-events: none; }
+/* Menu cards: one short line of translation. */
+html .stroke-progress-meaning.is-brief > .glyph-usage-meaning { font-size: 13px; font-weight: 400; line-height: 1.35; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.stroke-progress-meaning.is-brief { margin: 0; }
+/* The picture box as the quick-card target: its hover frame hugs the box itself. */
+.stroke-progress-picture.lesson-hint-char { border-radius: var(--form-radius); }
+.stroke-progress-picture.lesson-hint-char::before { inset: -1px; width: auto; height: auto; transform: none; border-radius: inherit; }
+.glyph-parent-card.is-masked .small-card-masked-glyph { pointer-events: none; user-select: none; }
+.glyph-parent-card.is-masked .small-card-masked-glyph > .is-blurred { display: inline-block; filter: blur(.37em) opacity(.75); }
+/* Drop-down arrow: right edge, vertically centred like the small card's own arrow. */
 .word-strip-picker-arrow { position: absolute; inset: 0; color: var(--muted-foreground); pointer-events: none; }
-.word-strip-picker-count { position: absolute; top: var(--small-card-edge-gap); left: var(--small-card-edge-gap); display: inline-flex; align-items: center; min-height: calc(var(--card-pill-line) + 2 * var(--card-pill-pad-y) + 2px); font-size: var(--small-card-pill-size); font-weight: var(--small-card-pill-weight); line-height: var(--small-card-pill-line); font-variant-numeric: tabular-nums; }
-.word-strip-picker-arrow svg { position: absolute; top: 50%; right: 14px; margin-top: -9px; }
-.word-strip-picker-arrow svg { transition: transform .15s ease; }
+.word-strip-picker-arrow svg { position: absolute; top: 50%; right: 14px; margin-top: -9px; transition: transform .15s ease; }
 .word-strip-picker.is-open .word-strip-picker-arrow svg { transform: rotate(180deg); }
-/* The menu also carries .practice-progress-row, the tiles' own style scope, so its tiles match the strip's. */
+/* The menu spans the card and lists the characters two to a row when there is room, one on
+   small screens. It also carries .practice-progress-row, the tiles' own style scope. */
 .word-strip-picker-menu.practice-progress-row { display: block; margin: 0; --practice-progress-picture: 44px; width: var(--radix-popover-trigger-width); max-width: 94vw; max-height: min(60vh, 460px); overflow: hidden auto; padding: 10px; }
-.word-strip-picker-menu > .word-strip { grid-template-columns: minmax(0, 1fr); gap: 6px; margin: 0; }
+.word-strip-picker-menu > .word-strip { grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 6px; margin: 0; }
 .word-character-guides, .word-character-guide { min-width: 0; }
 .word-character-guide[hidden] { display: none; }
 /* Gap only between two visible guides: in Practice the earlier characters are hidden, and a

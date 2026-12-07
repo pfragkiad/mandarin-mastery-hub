@@ -150,7 +150,7 @@ describe('character practice sections by mode', () => {
     expect(titleGlyph()).toHaveClass('sr-only');
     expect(document.querySelector('.practice-facts')).toBeNull();
     expect(screen.getByText('xué')).toBeInTheDocument();
-    expect(screen.getByText('learn')).toBeInTheDocument();
+    expect(screen.getAllByText('learn').length).toBeGreaterThan(0);
   });
 
   it('creates the writer with character and outline hidden on direct Recall entry', async () => {
@@ -284,19 +284,20 @@ describe('character practice sections by mode', () => {
     unmount();
   });
 
-  it("shows the practised character's small grid card beside the selector: no details arrow, masked in Recall", () => {
+  it("merges the selector and the character's facts into one card: translation shown, no link, hanzi hidden in Recall", () => {
     const { unmount } = render(<StrokesPage initialCharacter="学乙" mode="trace"/>);
-    const card = document.querySelector('.word-strip.is-picker .word-strip-card:not(.is-sizer)') as HTMLElement;
-    expect(card).toHaveClass('glyph-parent-card');
-    // Trace: no open-details arrow (owner: nothing here navigates by accident), nothing masked.
-    expect(card.querySelector('a.detail-arrow-link')).toBeNull();
-    expect(card.querySelector('.is-blurred')).toBeNull();
+    const card = document.querySelector('.word-strip.is-picker .word-strip-picker > .stroke-progress-tile') as HTMLElement;
+    // One card only: no separate small grid card beside it, and nothing that navigates away.
+    expect(document.querySelector('.word-strip.is-picker .glyph-parent-card')).toBeNull();
+    expect(card.querySelector('.stroke-progress-meaning .glyph-usage-meaning')?.textContent).toBeTruthy();
+    expect(card.querySelector('.stroke-progress-position')?.textContent).toBe('Character 1 of 2');
+    expect(card.querySelector('a')).toBeNull();
     unmount();
     render(<StrokesPage initialCharacter="学乙" mode="recall"/>);
-    const masked = document.querySelector('.word-strip.is-picker .word-strip-card:not(.is-sizer)') as HTMLElement;
-    // Recall: hanzi blurred and hidden from assistive tech, and no link away from the exercise.
-    expect(masked.querySelector('.small-card-masked-glyph')).toHaveAttribute('aria-hidden', 'true');
-    expect(masked.querySelector('.is-blurred')).not.toBeNull();
+    const masked = document.querySelector('.word-strip.is-picker .word-strip-picker > .stroke-progress-tile') as HTMLElement;
+    // Recall: the translation stays as the cue; the hanzi is never rendered in the card.
+    expect(masked.querySelector('.stroke-progress-meaning .glyph-usage-meaning')?.textContent).toBeTruthy();
+    expect(masked.querySelector('.stroke-progress-picture')?.textContent).not.toContain('学');
     expect(masked.querySelector('a')).toBeNull();
   });
 

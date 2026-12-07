@@ -48,7 +48,7 @@ import { ComponentPronunciation } from './component-pronunciation';
 import { occurrenceContext } from '@/lib/radical-context';
 import { isHanziChar } from '@/lib/sentence-align';
 import { SentenceHints } from './sentence-section';
-import { CharacterSmallCard } from './character-small-card';
+import { SmallGridMeaning } from './small-grid-meaning';
 import { HintChar, useLessonHints } from './lesson-hints';
 import { usePhrasePairing } from './phrase-pairing';
 import { GlyphReadingSpeaker, MultiReadingSpeakers, isMultiReading } from './reading-speakers';
@@ -216,7 +216,24 @@ function StrokePicture({ strokes, groups, index, glowId }: { strokes: StrokeInfo
 // `onError`: where a failed reading goes (the header's audio note), so the tile's speaker never
 // grows the tile with an inline message.
 type SingleReading = { spoken: string; reading: string; onError?: ((message: string | null) => void) | undefined };
-type ProgressTileWord = { reading: string | null; label: string; glyph?: string | undefined; ink?: string | undefined; stamp?: string | undefined; hidden?: boolean | undefined; onError?: ((message: string | null) => void) | undefined };
+// The unified practice card's library facts (the small grid card's content, so one card carries
+// both the progress and the character's own record): `meaning` is the recorded translation,
+// `rank` its usage label, `position` a word's "Character 2 of 7". `sizers` are the meanings of
+// the word's other characters, stacked hidden in the same cell so the card keeps ONE height
+// for every character of the word.
+type TileFact = { meaning?: string | undefined; rank?: ReactNode; position?: string | undefined; sizers?: string[] | undefined };
+function TileMeta({ fact }: { fact: TileFact }) {
+  if (!fact.rank && !fact.position) return null;
+  return <span className="stroke-progress-meta">{fact.rank}{fact.position && <span className="stroke-progress-position">{fact.position}</span>}</span>;
+}
+function TileMeaning({ fact }: { fact: TileFact }) {
+  if (!fact.meaning && !fact.sizers?.length) return null;
+  return <span className="stroke-progress-meaning">
+    {fact.meaning && <SmallGridMeaning text={fact.meaning}/>}
+    {fact.sizers?.map((text, i) => <span key={i} className="glyph-usage-meaning is-sizer" aria-hidden="true"><MeaningText text={text}/></span>)}
+  </span>;
+}
+type ProgressTileWord = { fact?: TileFact | undefined; reading: string | null; label: string; glyph?: string | undefined; ink?: string | undefined; stamp?: string | undefined; hidden?: boolean | undefined; onError?: ((message: string | null) => void) | undefined };
 // `hidden` (Recall): the word tile keeps `glyph`, `ink` and `stamp` back until the character is
 // finished, then reveals the drawn hanzi with its identity colour and stamp — the answer is
 // only shown once it has been written from memory.
@@ -232,10 +249,12 @@ type ProgressTileWord = { reading: string | null; label: string; glyph?: string 
 // the character is finished the sub-line shows "92% accuracy (1 mistake)" (the percentage
 // coloured by the same grade bands as the status line), or "shown" when nothing was hand-drawn.
 // `playing`: while Play animates, the sub-line names the stroke being drawn.
-function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyph, recall, reading, scores = [], mistakes = [], playing = false }: { reading?: SingleReading | undefined; strokes: StrokeInfo[]; groups: PracticeStrokeGroup[]; next: number; showStroke: boolean; word?: ProgressTileWord | undefined; ink?: string | undefined; glyph?: string | undefined; recall?: boolean | undefined; scores?: (number | null)[]; mistakes?: (number | null)[]; playing?: boolean }) {
+function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyph, recall, reading, fact: ownFact, scores = [], mistakes = [], playing = false }: { fact?: TileFact | undefined; reading?: SingleReading | undefined; strokes: StrokeInfo[]; groups: PracticeStrokeGroup[]; next: number; showStroke: boolean; word?: ProgressTileWord | undefined; ink?: string | undefined; glyph?: string | undefined; recall?: boolean | undefined; scores?: (number | null)[]; mistakes?: (number | null)[]; playing?: boolean }) {
   const glowId = `stroke-glow-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
+  const hints = useLessonHints();
   const total = strokes.length;
   if (!total) return null;
+  const fact = word?.fact ?? ownFact;
   const done = next >= total;
   const stroke = strokes[next];
   // Word tiles hidden by Recall reveal their hanzi, ink and stamp only once finished.
@@ -266,6 +285,9 @@ function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyp
     : showStroke ? (stroke?.pinyin ? `next: ${stroke.pinyin}` : '')
     : (currentStroke?.pinyin ? `current: ${currentStroke.pinyin}` : '');
   const blank = recall ? <span className="stroke-progress-unknown">?</span> : null;
+  const picture = showStroke ? <StrokePicture strokes={strokes} groups={groups} index={next} glowId={glowId}/> : word ? wordGlyph ? <span lang="zh-CN" className="word-strip-glyph">{wordGlyph}</span> : blank : singleGlyph ? <span lang="zh-CN" className="word-strip-glyph">{singleGlyph}</span> : blank;
+  const hintGlyph = hints?.enabled && (word ? wordShown : !recall || done) ? (word ? word.glyph : glyph) : undefined;
+  const meta = fact ? <TileMeta fact={fact}/> : null;
   return (
     // A tile with a speaker (word character, or a single character's reading) is a group; its read-out is a labelled group (an <img> role
     // would hide that control from screen readers); a single-character tile has no control and
@@ -273,7 +295,11 @@ function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyp
     <div className={`stroke-progress-tile${tileInk ? ` ${tileInk}` : ''}${done ? ' is-done' : ''}${showStroke || wordGlyph || singleGlyph ? '' : ' is-blank'}${word ? ' is-word is-selected' : ''}${wordStamp ? ` ${wordStamp}` : ''}`} role={word || reading ? 'group' : 'img'} aria-label={label} aria-current={word ? 'true' : undefined} title={label}>
       {showStroke && <StrokeGlowFilter id={glowId}/>}
       {done && <Check className="word-strip-done" aria-hidden="true"/>}
-      <span className="stroke-progress-picture" aria-hidden="true">{showStroke ? <StrokePicture strokes={strokes} groups={groups} index={next} glowId={glowId}/> : word ? wordGlyph ? <span lang="zh-CN" className="word-strip-glyph">{wordGlyph}</span> : blank : singleGlyph ? <span lang="zh-CN" className="word-strip-glyph">{singleGlyph}</span> : blank}</span>
+      {/* The picture box is the character's quick-card target whenever the hanzi may be seen
+          (Trace, or a finished Recall character); it never navigates away by itself. */}
+      {hintGlyph
+        ? <HintChar glyph={hintGlyph} className="stroke-progress-picture">{picture}</HintChar>
+        : <span className="stroke-progress-picture" aria-hidden="true">{picture}</span>}
       {/* Title line: a word character leads with its reading and speaker (one pair), then the
           count; a single character reads "Stroke 3 / 12", or "Done" once finished. */}
       {word ? <span className="stroke-progress-head">
@@ -282,14 +308,15 @@ function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyp
           {word.glyph && <GlyphReadingSpeaker spoken={word.glyph} reading={word.reading} variant="tile" onError={word.onError}/>}
         </span>}
         {word.reading && count && <span className="stroke-progress-sep" aria-hidden="true">·</span>}
-        {index}
+        {index}{meta}
       </span> : reading ? <span className="stroke-progress-head">
         <span className="word-strip-reading">{isMultiReading(reading.reading)
           ? <MultiReadingSpeakers spoken={reading.spoken} reading={reading.reading} variant="tile" textClassName="pinyin word-strip-pinyin" onError={reading.onError}/>
           : <><span className="pinyin word-strip-pinyin" aria-hidden="true">{reading.reading}</span><GlyphReadingSpeaker spoken={reading.spoken} reading={reading.reading} variant="tile" onError={reading.onError}/></>}</span>
         {count && <span className="stroke-progress-sep" aria-hidden="true">·</span>}
-        {index}
-      </span> : <span className="stroke-progress-head"><span className="stroke-progress-title" aria-hidden="true">{done ? 'Done' : 'Stroke'}</span>{index}</span>}
+        {index}{meta}
+      </span> : <span className="stroke-progress-head"><span className="stroke-progress-title" aria-hidden="true">{done ? 'Done' : 'Stroke'}</span>{index}{meta}</span>}
+      {fact && <TileMeaning fact={fact}/>}
       <span className="stroke-pinyin" aria-hidden="true">{subLine}</span>
       <span className="word-strip-progress" aria-hidden="true"><span style={{ width: `${Math.round(fraction * 100)}%` }}/></span>
     </div>
@@ -435,7 +462,7 @@ export type PracticeProgress = { character: string; mode: PracticeMode; start: n
 // progress tile's frame so its border matches the hanzi's colour (held back in Recall until the character is finished).
 // `onResetAll` is word practice only (more than one character): the button it adds clears every
 // character's stored progress (the caller's job) and re-arms the live writer (this component's job).
-export function WritingPractice({ view, etymology = null, cardKey, decomposition = null, character, onStrokeCount, component, radicalSelection, mode: selectedMode, onModeChange, enrichment, singleGroup = false, groupingSource = DEFAULT_GROUPING_SOURCE, strip, savedProgress, onProgress, progressInk, reading, onResetAll, characterNav, panel: panelOverride, onPanelChange }: { decomposition?: PanelDrawer | null; reading?: SingleReading | undefined; enrichment?: CharacterEnrichment | null; singleGroup?: boolean; groupingSource?: string; mode?: PracticeMode | undefined; onModeChange?: ((mode: PracticeMode) => void) | undefined; character: string; onStrokeCount?: (count: number) => void; component?: ComponentOccurrence | null; radicalSelection?: RadicalForm | undefined; strip?: ((focusTile: ((word: ProgressTileWord) => ReactNode) | null) => ReactNode) | undefined; savedProgress?: PracticeProgress | undefined; onProgress?: ((progress: PracticeProgress) => void) | undefined; progressInk?: string | undefined; onResetAll?: (() => void) | undefined; characterNav?: { hasPrev: boolean; hasNext: boolean; onPrev: () => void; onNext: () => void } | undefined; /** Unified record card: which face is shown. The writer stays mounted on Details (hidden) so the shared Strokes drawer keeps its recorded strokes and progress survives a Details ↔ Practice switch. Absent = the standalone practice window. */ view?: CardView | undefined; etymology?: EtymologyRequest | EtymologyRequest[] | null; cardKey?: string | undefined; /** Optional shared drawer state: a word's character positions use one selection so changing focus keeps the same tab open. */ panel?: PracticePanel | undefined; onPanelChange?: ((panel: PracticePanel) => void) | undefined }) {
+export function WritingPractice({ view, etymology = null, cardKey, decomposition = null, character, onStrokeCount, component, radicalSelection, mode: selectedMode, onModeChange, enrichment, singleGroup = false, groupingSource = DEFAULT_GROUPING_SOURCE, strip, savedProgress, onProgress, progressInk, reading, fact, onResetAll, characterNav, panel: panelOverride, onPanelChange }: { decomposition?: PanelDrawer | null; fact?: TileFact | undefined; reading?: SingleReading | undefined; enrichment?: CharacterEnrichment | null; singleGroup?: boolean; groupingSource?: string; mode?: PracticeMode | undefined; onModeChange?: ((mode: PracticeMode) => void) | undefined; character: string; onStrokeCount?: (count: number) => void; component?: ComponentOccurrence | null; radicalSelection?: RadicalForm | undefined; strip?: ((focusTile: ((word: ProgressTileWord) => ReactNode) | null) => ReactNode) | undefined; savedProgress?: PracticeProgress | undefined; onProgress?: ((progress: PracticeProgress) => void) | undefined; progressInk?: string | undefined; onResetAll?: (() => void) | undefined; characterNav?: { hasPrev: boolean; hasNext: boolean; onPrev: () => void; onNext: () => void } | undefined; /** Unified record card: which face is shown. The writer stays mounted on Details (hidden) so the shared Strokes drawer keeps its recorded strokes and progress survives a Details ↔ Practice switch. Absent = the standalone practice window. */ view?: CardView | undefined; etymology?: EtymologyRequest | EtymologyRequest[] | null; cardKey?: string | undefined; /** Optional shared drawer state: a word's character positions use one selection so changing focus keeps the same tab open. */ panel?: PracticePanel | undefined; onPanelChange?: ((panel: PracticePanel) => void) | undefined }) {
   const { theme, preferences, setPreferences } = useWorkspace();
   const { celebrate, effect: celebration } = usePerfectCelebration(preferences.confetti !== false);
   const [localMode, setLocalMode] = useState<PracticeMode>('trace');
@@ -974,12 +1001,12 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
   // The progress tile stands alone for a single character; in word practice the strip
   // receives it as a renderer and shows it in the focused character's place.
   const progressTile = ready && strokes.length > 0
-    ? (word?: ProgressTileWord) => <StrokeProgressTile strokes={strokes} groups={groups} next={nextStroke} scores={scores} mistakes={mistakes} playing={playing} showStroke={nextPreview} word={word} ink={mode === 'recall' && nextStroke < strokes.length ? undefined : progressInk} glyph={shownGlyph(character)} recall={mode === 'recall'} reading={word ? undefined : reading}/>
+    ? (word?: ProgressTileWord) => <StrokeProgressTile strokes={strokes} groups={groups} next={nextStroke} scores={scores} mistakes={mistakes} playing={playing} showStroke={nextPreview} word={word} ink={mode === 'recall' && nextStroke < strokes.length ? undefined : progressInk} glyph={shownGlyph(character)} recall={mode === 'recall'} reading={word ? undefined : reading} fact={fact}/>
     : null;
   // Until the writer is ready a single character gets an invisible tile of the same frame, so the
   // row keeps its height and the writing square never jumps down when the real tile arrives.
-  const tileSlot = <div className="stroke-progress-tile is-placeholder" aria-hidden="true"><span className="stroke-progress-picture"/><span className="stroke-progress-head">{'\u00a0'}</span><span className="stroke-pinyin">{'\u00a0'}</span><span className="word-strip-progress"><span/></span></div>;
-  // No resize grip: the preview tile takes its picture size from the small character card beside it.
+  const tileSlot = <div className="stroke-progress-tile is-placeholder" aria-hidden="true"><span className="stroke-progress-picture"/><span className="stroke-progress-head">{'\u00a0'}</span>{fact && <TileMeaning fact={fact}/>}<span className="stroke-pinyin">{'\u00a0'}</span><span className="word-strip-progress"><span/></span></div>;
+  // No resize grip: one full-width card carries the progress and the character's own facts.
   const progressRow = <div className="practice-progress-row">{strip ? strip(progressTile) : progressTile?.() ?? tileSlot}</div>;
   // Canvas switches beside Play/Reset (tinted with a tick while on; aria-pressed): direction
   // arrows on the square, the progress tile's next-stroke picture, and spoken stroke names
@@ -1259,7 +1286,7 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus: request
         onResetAll={selected ? () => setWordProgress({}) : undefined}
         characterNav={selected && wordChars.length > 1 ? { hasPrev: focus > 0, hasNext: focus < wordChars.length - 1, onPrev: () => setCharacter(Math.max(0, focus - 1)), onNext: () => setCharacter(Math.min(wordChars.length - 1, focus + 1)) } : undefined}/>
     </section>;
-  })}</div> : <WritingPractice view={embedded?.view} etymology={embedded?.etymology ?? null} cardKey={embedded?.cardKey} decomposition={embedded ? embedded.decomposition : ownDecomposition} key={isWord ? focus : undefined} character={character} enrichment={showEnrichment ? enrichment : null} groupingSource={groupingSource} radicalSelection={radicalSelection} mode={mode} onModeChange={onModeChange} strip={strip} savedProgress={isWord ? wordProgress[focus] : undefined} onProgress={isWord ? progress => setWordProgress(prev => ({ ...prev, [focus]: progress })) : undefined} onResetAll={isWord ? () => setWordProgress({}) : undefined} characterNav={wordChars.length > 1 ? { hasPrev: focus > 0, hasNext: focus < wordChars.length - 1, onPrev: () => setCharacter(Math.max(0, focus - 1)), onNext: () => setCharacter(Math.min(wordChars.length - 1, focus + 1)) } : undefined} progressInk={isWord ? undefined : practiceInk} reading={!isWord && info.speech && info.reading ? { spoken: info.speech, reading: info.reading, onError: message => setAudioError(Boolean(message)) } : undefined}/>;
+  })}</div> : <WritingPractice view={embedded?.view} etymology={embedded?.etymology ?? null} cardKey={embedded?.cardKey} decomposition={embedded ? embedded.decomposition : ownDecomposition} key={isWord ? focus : undefined} character={character} enrichment={showEnrichment ? enrichment : null} groupingSource={groupingSource} radicalSelection={radicalSelection} mode={mode} onModeChange={onModeChange} strip={strip} savedProgress={isWord ? wordProgress[focus] : undefined} onProgress={isWord ? progress => setWordProgress(prev => ({ ...prev, [focus]: progress })) : undefined} onResetAll={isWord ? () => setWordProgress({}) : undefined} characterNav={wordChars.length > 1 ? { hasPrev: focus > 0, hasNext: focus < wordChars.length - 1, onPrev: () => setCharacter(Math.max(0, focus - 1)), onNext: () => setCharacter(Math.min(wordChars.length - 1, focus + 1)) } : undefined} progressInk={isWord ? undefined : practiceInk} fact={isWord ? undefined : { meaning: practiceMeaning || undefined, rank: practiceRank != null ? <UsageLabel rank={practiceRank} kind={rankKind} compact/> : undefined }} reading={!isWord && info.speech && info.reading ? { spoken: info.speech, reading: info.reading, onError: message => setAudioError(Boolean(message)) } : undefined}/>;
   const printSheet = sheet && <PracticeSheet text={initialCharacter} pinyin={wordFact?.pinyin ?? info.reading} meaning={wordFact?.meaning ?? info.meaning} onClose={() => setSheet(false)}/>;
   // Record card: no heading of its own (the card's hero is shared by Details and Practice).
   // The practice scope class keeps every writing style; the footer row is the card's own.
@@ -1308,14 +1335,16 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus: request
 // speaker reports), so a tile never grows with an inline message.
 function WordCharacterStrip({ characters, focus, hideGlyphs, mode, progress, onSelect, focusTile, onError }: { characters: string[]; focus: number; hideGlyphs: boolean; mode: PracticeMode; progress: Record<number, PracticeProgress>; onSelect: (index: number) => void; focusTile: ((word: ProgressTileWord) => ReactNode) | null; onError: (message: string | null) => void }) {
   const facts = charFacts();
+  const { preferences } = useWorkspace();
   const records = new Map(libraryEntries('Characters').map(entry => [entry.hanzi, entry]));
   // Character selector (owner's choice: at every width, never a row of tiles). The closed
-  // control IS the practised character's live progress tile; the menu lists the same
-  // Trace/Recall tiles for every distinct character. The choice drives the writer and its
-  // Strokes | Decomposition | Etymology drawer alike.
-  // Width: the selector is as wide as its widest tile plus room for the count and arrow, so
-  // it never stretches across the card nor changes width between characters. A hidden,
-  // inert copy of every tile (the "sizer") shares the selector's grid column to measure that.
+  // control IS the practised character's unified card: live stroke progress plus that
+  // character's own record (reading, rank, translation), spanning the whole row. The menu
+  // lists the same cards, smaller, for every distinct character. The choice drives the writer
+  // and its Strokes | Decomposition | Etymology drawer alike.
+  // The card keeps one height for the whole word: the other characters' translations are
+  // stacked hidden in its translation cell (TileFact.sizers), never measured by script.
+  const meaningOf = (c: string) => records.get(c)?.meaning || undefined;
   const [open, setOpen] = useState(false);
   const count = characters.length;
   // `menu` renders a tile for the dropdown list: never the live/loading tile, the practised
@@ -1331,7 +1360,9 @@ function WordCharacterStrip({ characters, focus, hideGlyphs, mode, progress, onS
       // Same corner stamps as every glyph tile (繁 traditional, 部 radical), from the exact record;
       // Recall drops them with the hanzi so the tile never hints at the hidden answer.
       const stamp = !record ? undefined : record.script === 'Traditional' ? 'tile-stamp-traditional' : isRadicalGlyph(record, 'Characters') ? 'tile-stamp-radical' : undefined;
-      if (!menu && i === focus && focusTile) return <Fragment key={`${c}-${i}`}>{focusTile({ reading: single, label: `Character ${i + 1}`, glyph: c, ink, stamp, hidden: hideGlyphs, onError })}</Fragment>;
+      const rank = record && usageOrder.loaded ? usageRank(record, 'Characters', preferences.includeTraditional) : null;
+      const cardFact: TileFact = { meaning: meaningOf(c), rank: rank != null ? <UsageLabel rank={rank} kind="Characters" compact/> : undefined, position: `Character ${i + 1} of ${characters.length}`, sizers: characters.filter((other, j) => j !== i).map(meaningOf).filter((text): text is string => Boolean(text)) };
+      if (!menu && i === focus && focusTile) return <Fragment key={`${c}-${i}`}>{focusTile({ fact: cardFact, reading: single, label: `Character ${i + 1}`, glyph: c, ink, stamp, hidden: hideGlyphs, onError })}</Fragment>;
       const p = progress[i]?.mode === mode && progress[i]?.character === c ? progress[i] : undefined;
       const done = Boolean(p && p.total && p.start >= p.total);
       const fraction = p && p.total ? Math.min(1, p.start / p.total) : 0;
@@ -1368,103 +1399,30 @@ function WordCharacterStrip({ characters, focus, hideGlyphs, mode, progress, onS
           </span>}
           {single && count && <span className="stroke-progress-sep" aria-hidden="true">·</span>}
           <span className="stroke-index tile-count-corner" aria-hidden="true">{count}</span>
+          {!menu && <TileMeta fact={cardFact}/>}
         </span>
+        {/* The menu lists a short one-line translation; the closed card keeps the whole one. */}
+        {menu ? cardFact.meaning && <span className="stroke-progress-meaning is-brief" title={cardFact.meaning}><span className="glyph-usage-meaning"><MeaningText text={cardFact.meaning}/></span></span> : <TileMeaning fact={cardFact}/>}
         <span className="stroke-pinyin" aria-hidden="true">{status}</span>
         <span className="word-strip-progress" aria-hidden="true"><span style={{ width: `${Math.round(fraction * 100)}%` }}/></span>
         <button type="button" className="word-strip-select" aria-pressed={i === focus} aria-label={`Practice character ${i + 1}${revealed ? ` ${c}` : ''}${single ? ` (${single})` : ''}${result ? `, ${resultLabel(result)}` : ''}${drawnNote ? `, ${drawnNote}` : ''}`} title={!revealed ? `Practise character ${i + 1}${drawnNote ? ` · ${drawnNote}` : ''}` : `Practise ${c}`} onClick={() => { setOpen(false); if (i !== focus) onSelect(i); }}/>
       </div>;
   };
-  const focusRecord = records.get(characters[focus] ?? '');
-  // The closed selector tile mirrors the small card beside it: its picture box takes the
-  // card's own hanzi-tile size (measured, so display size and fonts are never assumed).
-  const stripNode = useRef<HTMLDivElement>(null);
-  // Widths: when the selector and the card stack (at its one-line, widest size) both
-  // fit side by side at the larger of their two natural widths, both share the row equally. When
-  // the card's translation is long enough to span to the right, the selector keeps its own
-  // width and the card takes the rest of the line. Measured from the rendered boxes (never
-  // assumed text widths) and re-measured when the row or the cards resize (fonts, display size).
-  const stackNode = useRef<HTMLDivElement>(null);
-  const wordKey = characters.join('');
-  useLayoutEffect(() => {
-    const root = stripNode.current; const stack = stackNode.current;
-    const picker = root?.querySelector<HTMLElement>('.word-strip-picker');
-    if (!root || !stack || !picker) { root?.style.removeProperty('--strip-equal'); return; }
-    // The row is always filled: the selector grows into whatever the card leaves free.
-    // --strip-card is the card's share (its one-line width, or what remains beside the
-    // selector when that is too long; its full natural width when it must drop below).
-    const apply = () => {
-      root.style.removeProperty('--strip-equal'); root.style.removeProperty('--strip-card-grow');
-      picker.style.flex = '0 0 auto';
-      // Rounded up to a coarse step, so a live tile a pixel wider than its listed twin can
-      // never make the row resize between characters.
-      const selector = Math.ceil(picker.offsetWidth / 8) * 8;
-      picker.style.flex = '';
-      // Unshrinkable while measured, or the slot would squeeze it back to its current width.
-      stack.classList.add('is-measuring'); stack.style.width = 'max-content'; stack.style.flex = '0 0 auto';
-      // Measured at the cards' own text size: a shrink step left by the shared fit pass would
-      // under-measure the line and wrap the translation again once the size is restored.
-      const shrunk = Array.from(stack.querySelectorAll<HTMLElement>('[style*="font-size"]')).map(node => ({ node, size: node.style.fontSize }));
-      shrunk.forEach(({ node }) => node.style.removeProperty('font-size'));
-      const card = Math.ceil(stack.getBoundingClientRect().width) + 1;
-      shrunk.forEach(({ node, size }) => { node.style.fontSize = size; });
-      stack.style.width = ''; stack.style.flex = ''; stack.classList.remove('is-measuring');
-      if (!(selector > 0 && card > 0)) { root.style.removeProperty('--strip-card'); return; }
-      const gap = parseFloat(getComputedStyle(root).columnGap) || 0;
-      const row = root.clientWidth;
-      const equal = Math.ceil(Math.max(selector, card));
-      if (equal * 2 + gap <= row) { root.style.setProperty('--strip-equal', `${equal}px`); root.style.setProperty('--strip-card', `${equal}px`); root.style.setProperty('--strip-card-grow', '1'); return; }
-      // The small card comes first: it keeps its one-line width whenever the row allows, and
-      // otherwise takes everything beside the selector (about two translation lines). When
-      // even that is too little, it drops below the selector and spans the whole row.
-      const beside = row - gap - selector;
-      root.style.setProperty('--strip-card', `${Math.ceil(beside >= Math.max(220, card * 0.6) ? Math.min(card, beside) : Math.max(card, row))}px`);
-    };
-    apply();
-    if (typeof ResizeObserver === 'undefined') return;
-    const observer = new ResizeObserver(apply); observer.observe(root); observer.observe(stack);
-    return () => observer.disconnect();
-  }, [wordKey, hideGlyphs, Boolean(focusRecord)]);
-  useLayoutEffect(() => {
-    const root = stripNode.current;
-    const glyph = root?.querySelector<HTMLElement>('.word-strip-card .decomposition-glyph');
-    if (!root || !glyph) { root?.style.removeProperty('--practice-progress-picture'); return; }
-    const apply = () => { const size = Math.round(glyph.offsetWidth); if (size > 0) root.style.setProperty('--practice-progress-picture', `${size}px`); };
-    apply();
-    if (typeof ResizeObserver === 'undefined') return;
-    const observer = new ResizeObserver(apply); observer.observe(glyph);
-    return () => observer.disconnect();
-  });
-  const focusProgress = progress[focus]?.mode === mode && progress[focus]?.character === characters[focus] ? progress[focus] : undefined;
-  const focusDone = Boolean(focusProgress && focusProgress.total && focusProgress.start >= focusProgress.total);
-  return <div ref={stripNode} className="word-strip is-picker" role="group" aria-label="Characters in this word">
+  return <div className="word-strip is-picker" role="group" aria-label="Characters in this word">
     <Popover open={open} onOpenChange={setOpen}>
       <div className={`word-strip-picker${open ? ' is-open' : ''}`}>
-        {/* The trigger lies under the tile (which lets clicks through), so the tile's own
-            speaker stays a separate control and no button is nested in another. */}
+        {/* The trigger lies under the card (which lets clicks through), so the card's own
+            speaker and quick-card target stay separate controls and no button is nested. */}
         <PopoverTrigger asChild>
           <button type="button" className="word-strip-picker-trigger" aria-haspopup="listbox" aria-label={`Character ${focus + 1} of ${count} is selected. Choose another character`} title="Choose another character"/>
         </PopoverTrigger>
         {tile(characters[focus] ?? '', focus, false)}
-        <span className="word-strip-picker-arrow" aria-hidden="true"><span className="word-strip-picker-count">{focus + 1} / {count}</span><ChevronDown size={18}/></span>
-        <div className="word-strip-picker-sizer" aria-hidden="true" inert>{characters.map((c, i) => tile(c, i, true))}</div>
+        <span className="word-strip-picker-arrow" aria-hidden="true"><ChevronDown size={18}/></span>
       </div>
       <PopoverContent align="start" sideOffset={6} className="word-strip-picker-menu practice-progress-row">
         <div className="word-strip" role="listbox" aria-label="Characters in this word">{characters.map((c, i) => tile(c, i, true))}</div>
       </PopoverContent>
     </Popover>
-    {/* Beside the selector: the practised character's own small grid card (the "In a
-        character" card), without its open-details arrow so nothing here navigates away by
-        accident; in Trace the hanzi still opens the character quick card. Recall masks the
-        hanzi until the character is finished, like the tile itself. */}
-    {focusRecord && <div className="word-strip-card-slot">
-      {/* Every other character's card is stacked, hidden and inert, in the same grid cell, so
-          the visible card keeps ONE width and height for the whole word: the widest and
-          tallest of its characters' cards. */}
-      <div ref={stackNode} className="word-strip-card-stack">
-        <CharacterSmallCard entry={focusRecord} kind="Characters" masked={hideGlyphs && !focusDone} navigable={false} className="word-strip-card"/>
-        <div className="word-strip-card-sizers" aria-hidden="true" inert>{characters.map((c, i) => { const record = i === focus ? undefined : records.get(c); return record ? <CharacterSmallCard key={`${c}-${i}`} entry={record} kind="Characters" masked={hideGlyphs} navigable={false} className="word-strip-card is-sizer"/> : null; })}</div>
-      </div>
-    </div>}
   </div>;
 }
 
