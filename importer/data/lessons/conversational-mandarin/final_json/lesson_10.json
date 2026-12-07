@@ -1,0 +1,424 @@
+{
+  "schema_version": 1,
+  "edition": "Final study edition",
+  "finalized_on": "2026-12-07",
+  "lesson": 10,
+  "unit": "Unit 10",
+  "title": "Lesson 10",
+  "transcript_file": "../CD5 Lesson 10.txt",
+  "audio_file": "../../CD5 Lesson 10.mp3",
+  "counts": {
+    "new_vocabulary": 7,
+    "new_expressions": 38,
+    "total": 45
+  },
+  "new_vocabulary": [
+    {
+      "entry_id": "L10-E001",
+      "hanzi": "三点钟",
+      "pinyin": "sān diǎn zhōng",
+      "meaning": "three o'clock",
+      "first_heard": "11:41",
+      "time_seconds": 701,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E002",
+      "hanzi": "三",
+      "pinyin": "sān",
+      "meaning": "three",
+      "first_heard": "11:43",
+      "time_seconds": 703,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E003",
+      "hanzi": "五点钟",
+      "pinyin": "wǔ diǎn zhōng",
+      "meaning": "five o'clock",
+      "first_heard": "12:10",
+      "time_seconds": 730,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E004",
+      "hanzi": "四点",
+      "pinyin": "sì diǎn",
+      "meaning": "four o'clock (short for 四点钟)",
+      "first_heard": "12:17",
+      "time_seconds": 737,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E005",
+      "hanzi": "四",
+      "pinyin": "sì",
+      "meaning": "four",
+      "first_heard": "12:18",
+      "time_seconds": 738,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E006",
+      "hanzi": "我要",
+      "pinyin": "wǒ yào",
+      "meaning": "I want; I am going to",
+      "first_heard": "17:38",
+      "time_seconds": 1058,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E007",
+      "hanzi": "啊",
+      "pinyin": "a",
+      "meaning": "topic/emphasis particle",
+      "first_heard": "20:01",
+      "time_seconds": 1201,
+      "timestamp_precision": "approximate"
+    }
+  ],
+  "new_expressions": [
+    {
+      "entry_id": "L10-E009",
+      "hanzi": "我想跟你一起吃一点东西",
+      "pinyin": "wǒ xiǎng gēn nǐ yì qǐ chī yì diǎn dōng xi",
+      "meaning": "I'd like to eat something with you.",
+      "first_heard": "00:08",
+      "time_seconds": 8,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E010",
+      "hanzi": "两点钟好吗",
+      "pinyin": "liǎng diǎn zhōng hǎo ma",
+      "meaning": "How about two o'clock?",
+      "first_heard": "00:13",
+      "time_seconds": 13,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E011",
+      "hanzi": "是九点钟吗",
+      "pinyin": "shì jiǔ diǎn zhōng ma",
+      "meaning": "Is it at nine o'clock?",
+      "first_heard": "02:45",
+      "time_seconds": 165,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E012",
+      "hanzi": "我不想喝东西",
+      "pinyin": "wǒ bù xiǎng hē dōng xi",
+      "meaning": "I don't want to drink anything.",
+      "first_heard": "05:05",
+      "time_seconds": 305,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E013",
+      "hanzi": "你想跟我一起吃一点东西吗",
+      "pinyin": "nǐ xiǎng gēn wǒ yì qǐ chī yì diǎn dōng xi ma",
+      "meaning": "Would you like to eat something with me?",
+      "first_heard": "07:47",
+      "time_seconds": 467,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E014",
+      "hanzi": "我不想去酒店",
+      "pinyin": "wǒ bù xiǎng qù jiǔ diàn",
+      "meaning": "I don’t want to go to the hotel.",
+      "first_heard": "08:34",
+      "time_seconds": 514,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E015",
+      "hanzi": "现在几点钟",
+      "pinyin": "xiàn zài jǐ diǎn zhōng",
+      "meaning": "What time is it?",
+      "first_heard": "09:56",
+      "time_seconds": 596,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E016",
+      "hanzi": "四点钟",
+      "pinyin": "sì diǎn zhōng",
+      "meaning": "Four o’clock.",
+      "first_heard": "12:17",
+      "time_seconds": 737,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E017",
+      "hanzi": "是四点钟吗",
+      "pinyin": "shì sì diǎn zhōng ma",
+      "meaning": "Is it at four o'clock?",
+      "first_heard": "13:15",
+      "time_seconds": 795,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E018",
+      "hanzi": "四点钟或者五点钟",
+      "pinyin": "sì diǎn zhōng huò zhě wǔ diǎn zhōng",
+      "meaning": "four o'clock or five o'clock",
+      "first_heard": "15:01",
+      "time_seconds": 901,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E019",
+      "hanzi": "我要现在吃午饭",
+      "pinyin": "wǒ yào xiàn zài chī wǔ fàn",
+      "meaning": "I'm going to have lunch now.",
+      "first_heard": "17:38",
+      "time_seconds": 1058,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E020",
+      "hanzi": "你要现在吃午饭",
+      "pinyin": "nǐ yào xiàn zài chī wǔ fàn",
+      "meaning": "You're going to have lunch now.",
+      "first_heard": "18:19",
+      "time_seconds": 1099,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E021",
+      "hanzi": "你要吃一点东西吗",
+      "pinyin": "nǐ yào chī yì diǎn dōng xi ma",
+      "meaning": "Are you going to eat something?",
+      "first_heard": "18:31",
+      "time_seconds": 1111,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E022",
+      "hanzi": "你要现在吃一点东西吗",
+      "pinyin": "nǐ yào xiàn zài chī yì diǎn dōng xi ma",
+      "meaning": "Are you going to eat something now?",
+      "first_heard": "18:46",
+      "time_seconds": 1126,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E023",
+      "hanzi": "我不想吃东西",
+      "pinyin": "wǒ bù xiǎng chī dōng xi",
+      "meaning": "I don't want to eat anything.",
+      "first_heard": "19:49",
+      "time_seconds": 1189,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E024",
+      "hanzi": "我啊",
+      "pinyin": "wǒ a",
+      "meaning": "As for me…",
+      "first_heard": "20:01",
+      "time_seconds": 1201,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E025",
+      "hanzi": "我要五点钟吃",
+      "pinyin": "wǒ yào wǔ diǎn zhōng chī",
+      "meaning": "I'm going to eat at five o'clock.",
+      "first_heard": "20:55",
+      "time_seconds": 1255,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E026",
+      "hanzi": "你要五点钟吃吗",
+      "pinyin": "nǐ yào wǔ diǎn zhōng chī ma",
+      "meaning": "Are you going to eat at five o'clock?",
+      "first_heard": "21:11",
+      "time_seconds": 1271,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E027",
+      "hanzi": "我要八点钟吃",
+      "pinyin": "wǒ yào bā diǎn zhōng chī",
+      "meaning": "I'm going to eat at eight o'clock.",
+      "first_heard": "21:42",
+      "time_seconds": 1302,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E028",
+      "hanzi": "我要现在喝一点东西",
+      "pinyin": "wǒ yào xiàn zài hē yì diǎn dōng xi",
+      "meaning": "I'm going to drink something now.",
+      "first_heard": "22:01",
+      "time_seconds": 1321,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E029",
+      "hanzi": "你要什么时候喝一点东西",
+      "pinyin": "nǐ yào shén me shí hou hē yì diǎn dōng xi",
+      "meaning": "When are you going to drink something?",
+      "first_heard": "22:41",
+      "time_seconds": 1361,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E030",
+      "hanzi": "现在还是过一会儿",
+      "pinyin": "xiàn zài hái shì guò yí huìr",
+      "meaning": "Now or later?",
+      "first_heard": "22:49",
+      "time_seconds": 1369,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E031",
+      "hanzi": "三点钟或者四点钟",
+      "pinyin": "sān diǎn zhōng huò zhě sì diǎn zhōng",
+      "meaning": "three o'clock or four o'clock",
+      "first_heard": "23:22",
+      "time_seconds": 1402,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E032",
+      "hanzi": "我要九点钟喝",
+      "pinyin": "wǒ yào jiǔ diǎn zhōng hē",
+      "meaning": "I'm going to drink at nine o'clock.",
+      "first_heard": "23:49",
+      "time_seconds": 1429,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E033",
+      "hanzi": "你要什么时候吃",
+      "pinyin": "nǐ yào shén me shí hou chī",
+      "meaning": "When are you going to eat?",
+      "first_heard": "24:24",
+      "time_seconds": 1464,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E034",
+      "hanzi": "请问你想跟我一起吃一点东西吗",
+      "pinyin": "qǐng wèn nǐ xiǎng gēn wǒ yì qǐ chī yì diǎn dōng xi ma",
+      "meaning": "Excuse me, would you like to eat something with me?",
+      "first_heard": "25:04",
+      "time_seconds": 1504,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E035",
+      "hanzi": "你想八点钟吃吗",
+      "pinyin": "nǐ xiǎng bā diǎn zhōng chī ma",
+      "meaning": "Would you like to eat at eight o'clock?",
+      "first_heard": "25:34",
+      "time_seconds": 1534,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E036",
+      "hanzi": "我想九点钟吃",
+      "pinyin": "wǒ xiǎng jiǔ diǎn zhōng chī",
+      "meaning": "I'd like to eat at nine o'clock.",
+      "first_heard": "25:45",
+      "time_seconds": 1545,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E037",
+      "hanzi": "九点钟不好",
+      "pinyin": "jiǔ diǎn zhōng bù hǎo",
+      "meaning": "Nine o'clock isn't good.",
+      "first_heard": "25:48",
+      "time_seconds": 1548,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E038",
+      "hanzi": "两点钟不好",
+      "pinyin": "liǎng diǎn zhōng bù hǎo",
+      "meaning": "Two o'clock isn't good.",
+      "first_heard": "26:06",
+      "time_seconds": 1566,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E039",
+      "hanzi": "我想三点钟吃",
+      "pinyin": "wǒ xiǎng sān diǎn zhōng chī",
+      "meaning": "I'd like to eat at three o'clock.",
+      "first_heard": "26:06",
+      "time_seconds": 1566,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E040",
+      "hanzi": "三点钟不好",
+      "pinyin": "sān diǎn zhōng bù hǎo",
+      "meaning": "Three o'clock isn't good.",
+      "first_heard": "26:23",
+      "time_seconds": 1583,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E041",
+      "hanzi": "我想四点钟吃",
+      "pinyin": "wǒ xiǎng sì diǎn zhōng chī",
+      "meaning": "I'd like to eat at four o'clock.",
+      "first_heard": "26:23",
+      "time_seconds": 1583,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E042",
+      "hanzi": "四点钟不好",
+      "pinyin": "sì diǎn zhōng bù hǎo",
+      "meaning": "Four o'clock isn't good.",
+      "first_heard": "26:35",
+      "time_seconds": 1595,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E043",
+      "hanzi": "我想五点钟吃",
+      "pinyin": "wǒ xiǎng wǔ diǎn zhōng chī",
+      "meaning": "I'd like to eat at five o'clock.",
+      "first_heard": "26:35",
+      "time_seconds": 1595,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E044",
+      "hanzi": "我不想五点钟吃",
+      "pinyin": "wǒ bù xiǎng wǔ diǎn zhōng chī",
+      "meaning": "I don't want to eat at five o'clock.",
+      "first_heard": "26:58",
+      "time_seconds": 1618,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E045",
+      "hanzi": "你想什么时候吃午饭",
+      "pinyin": "nǐ xiǎng shén me shí hou chī wǔ fàn",
+      "meaning": "When would you like to have lunch?",
+      "first_heard": "27:05",
+      "time_seconds": 1625,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L10-E046",
+      "hanzi": "你想什么时候跟我一起吃午饭",
+      "pinyin": "nǐ xiǎng shén me shí hou gēn wǒ yì qǐ chī wǔ fàn",
+      "meaning": "When would you like to have lunch with me?",
+      "first_heard": "29:00",
+      "time_seconds": 1740,
+      "timestamp_precision": "approximate"
+    }
+  ]
+}

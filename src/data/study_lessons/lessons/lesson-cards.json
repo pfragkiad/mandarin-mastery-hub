@@ -96,6 +96,11 @@
       "optional": 0,
       "estimated_minutes": 15
     },
+    "grammar-measure-words": {
+      "required": 12,
+      "optional": 8,
+      "estimated_minutes": 45
+    },
     "topic-abilities-interests": {
       "required": 18,
       "optional": 3,
@@ -1730,11 +1735,6 @@
       "required": 15,
       "optional": 3,
       "estimated_minutes": 44
-    },
-    "grammar-measure-words": {
-      "required": 12,
-      "optional": 8,
-      "estimated_minutes": 45
     }
   }
 }

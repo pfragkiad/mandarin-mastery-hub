@@ -93,7 +93,12 @@
     "那": "Characters:那",
     "钟": "Characters:钟",
     "间": "Characters:间",
-    "饭": "Characters:饭"
+    "饭": "Characters:饭",
+    "做": "Characters:做",
+    "午": "Characters:午",
+    "啊": "Characters:啊",
+    "茶": "Characters:茶",
+    "要": "Characters:要"
   },
   "sections": {
     "blocks": [
@@ -164,111 +169,410 @@
         "pattern_pseudo_translation": "过 + 一会儿 + <action word>"
       },
       {
+        "id": "study-vocabulary",
+        "kind": "review_set",
+        "items": [
+          {
+            "hanzi": "时候",
+            "pinyin": "shí hou",
+            "meaning_en": "time; occasion",
+            "expression_id": "L06-E005"
+          },
+          {
+            "hanzi": "现在",
+            "pinyin": "xiàn zài",
+            "meaning_en": "now",
+            "expression_id": "L06-E008"
+          },
+          {
+            "hanzi": "过",
+            "pinyin": "guò",
+            "meaning_en": "after; to pass",
+            "expression_id": "L06-E009"
+          },
+          {
+            "hanzi": "一会儿",
+            "pinyin": "yí huìr",
+            "meaning_en": "a little while",
+            "expression_id": "L06-E010"
+          },
+          {
+            "hanzi": "今天",
+            "pinyin": "jīn tiān",
+            "meaning_en": "today",
+            "expression_id": "L11-E010"
+          },
+          {
+            "hanzi": "晚上",
+            "pinyin": "wǎn shang",
+            "meaning_en": "evening; night",
+            "expression_id": "L11-E011"
+          },
+          {
+            "hanzi": "明天",
+            "pinyin": "míng tiān",
+            "meaning_en": "tomorrow",
+            "expression_id": "L11-E019"
+          },
+          {
+            "hanzi": "了",
+            "pinyin": "le",
+            "meaning_en": "change-of-state particle",
+            "expression_id": "L16-E002"
+          }
+        ]
+      },
+      {
         "id": "key-expressions",
         "kind": "review_set",
         "items": [
           {
-            "hanzi": "现在",
-            "pinyin": "xiànzài",
-            "meaning_en": "Now."
+            "hanzi": "过一会儿",
+            "pinyin": "guò yí huìr",
+            "meaning_en": "later; in a little while",
+            "expression_id": "L06-E039"
+          },
+          {
+            "hanzi": "你想什么时候喝一点东西",
+            "pinyin": "nǐ xiǎng shén me shí hou hē yì diǎn dōng xi",
+            "meaning_en": "When would you like to drink something?",
+            "expression_id": "L06-E040"
+          },
+          {
+            "hanzi": "我不想现在喝",
+            "pinyin": "wǒ bù xiǎng xiàn zài hē",
+            "meaning_en": "I don't want to drink now.",
+            "expression_id": "L06-E041"
           },
           {
             "hanzi": "什么时候",
-            "pinyin": "shénme shíhou",
-            "meaning_en": "When?"
+            "pinyin": "shén me shí hou",
+            "meaning_en": "When?",
+            "expression_id": "L06-E042"
           },
           {
-            "hanzi": "过一会儿",
-            "pinyin": "guò yíhuìr",
-            "meaning_en": "In a little while; later."
+            "hanzi": "你想什么时候喝一点儿东西",
+            "pinyin": "nǐ xiǎng shén me shí hou hē yì diǎnr dōng xi",
+            "meaning_en": "When would you like to drink something?",
+            "expression_id": "L06-E046"
           },
           {
-            "hanzi": "今天",
-            "pinyin": "jīntiān",
-            "meaning_en": "Today."
-          },
-          {
-            "hanzi": "今天晚上",
-            "pinyin": "jīntiān wǎnshang",
-            "meaning_en": "Tonight."
-          },
-          {
-            "hanzi": "明天",
-            "pinyin": "míngtiān",
-            "meaning_en": "Tomorrow."
-          },
-          {
-            "hanzi": "明天晚上",
-            "pinyin": "míngtiān wǎnshang",
-            "meaning_en": "Tomorrow evening."
-          },
-          {
-            "hanzi": "现在还是过一会儿",
-            "pinyin": "xiànzài háishi guò yíhuìr",
-            "meaning_en": "Now or a little later?"
-          },
-          {
-            "hanzi": "明天好吗",
-            "pinyin": "míngtiān hǎo ma",
-            "meaning_en": "Would tomorrow be okay?"
-          },
-          {
-            "hanzi": "明天见",
-            "pinyin": "míngtiān jiàn",
-            "meaning_en": "See you tomorrow."
-          },
-          {
-            "hanzi": "明天呢",
-            "pinyin": "míngtiān ne",
-            "meaning_en": "What about tomorrow?"
-          },
-          {
-            "hanzi": "现在吗",
-            "pinyin": "xiànzài ma",
-            "meaning_en": "Now?"
-          },
-          {
-            "hanzi": "过一会儿好吗",
-            "pinyin": "guò yíhuìr hǎo ma",
-            "meaning_en": "Would a little later be okay?"
-          },
-          {
-            "hanzi": "过一会儿不好",
-            "pinyin": "guò yíhuìr bù hǎo",
-            "meaning_en": "Later is not a good time.",
-            "expression_id": "CMX-143FCD826472",
-            "usage_label": "Context",
-            "usage_note": "In the source scheduling exchange, this means that a slightly later time is not good. A more explicit way to say that the time is inconvenient is 过一会儿不方便 (guò yíhuìr bù fāngbiàn). The 儿化 (érhuà) ending in 一会儿 (yíhuìr) reflects northern-leaning spoken usage."
+            "hanzi": "你想过一会儿喝吗",
+            "pinyin": "nǐ xiǎng guò yí huìr hē ma",
+            "meaning_en": "Would you like to drink later?",
+            "expression_id": "L06-E047"
           },
           {
             "hanzi": "我想现在喝",
-            "pinyin": "wǒ xiǎng xiànzài hē",
-            "meaning_en": "I want to drink now."
+            "pinyin": "wǒ xiǎng xiàn zài hē",
+            "meaning_en": "I'd like to drink now.",
+            "expression_id": "L06-E048"
+          },
+          {
+            "hanzi": "我想过一会儿吃一点东西",
+            "pinyin": "wǒ xiǎng guò yí huìr chī yì diǎn dōng xi",
+            "meaning_en": "I'd like to eat something later.",
+            "expression_id": "L06-E050"
+          },
+          {
+            "hanzi": "可是我想现在喝一点东西",
+            "pinyin": "kě shì wǒ xiǎng xiàn zài hē yì diǎn dōng xi",
+            "meaning_en": "But I'd like to drink something now.",
+            "expression_id": "L06-E051"
+          },
+          {
+            "hanzi": "现在吗",
+            "pinyin": "xiàn zài ma",
+            "meaning_en": "Now?",
+            "expression_id": "L07-E011"
+          },
+          {
+            "hanzi": "我想过一会儿吃",
+            "pinyin": "wǒ xiǎng guò yí huìr chī",
+            "meaning_en": "I'd like to eat later.",
+            "expression_id": "L07-E012"
+          },
+          {
+            "hanzi": "我想现在吃",
+            "pinyin": "wǒ xiǎng xiàn zài chī",
+            "meaning_en": "I'd like to eat now.",
+            "expression_id": "L07-E018"
+          },
+          {
+            "hanzi": "可是过一会儿好吗",
+            "pinyin": "kě shì guò yí huìr hǎo ma",
+            "meaning_en": "But how about later?",
+            "expression_id": "L07-E033"
+          },
+          {
+            "hanzi": "现在不好",
+            "pinyin": "xiàn zài bù hǎo",
+            "meaning_en": "Not now. / Now isn't good.",
+            "expression_id": "L07-E034"
+          },
+          {
+            "hanzi": "过一会儿好吗",
+            "pinyin": "guò yí huìr hǎo ma",
+            "meaning_en": "How about later?",
+            "expression_id": "L07-E035"
+          },
+          {
+            "hanzi": "你想现在吃吗",
+            "pinyin": "nǐ xiǎng xiàn zài chī ma",
+            "meaning_en": "Would you like to eat now?",
+            "expression_id": "L07-E036"
+          },
+          {
+            "hanzi": "你想什么时候喝",
+            "pinyin": "nǐ xiǎng shén me shí hou hē",
+            "meaning_en": "When would you like to drink?",
+            "expression_id": "L07-E043"
+          },
+          {
+            "hanzi": "现在好吗",
+            "pinyin": "xiàn zài hǎo ma",
+            "meaning_en": "How about now?",
+            "expression_id": "L07-E044"
+          },
+          {
+            "hanzi": "可是我现在不想喝",
+            "pinyin": "kě shì wǒ xiàn zài bù xiǎng hē",
+            "meaning_en": "But I don't want to drink now.",
+            "expression_id": "L07-E045"
+          },
+          {
+            "hanzi": "你想现在吃一点东西吗",
+            "pinyin": "nǐ xiǎng xiàn zài chī yì diǎn dōng xi ma",
+            "meaning_en": "Would you like to eat something now?",
+            "expression_id": "L08-E016"
+          },
+          {
+            "hanzi": "你想现在喝一点东西吗",
+            "pinyin": "nǐ xiǎng xiàn zài hē yì diǎn dōng xi ma",
+            "meaning_en": "Would you like to drink something now?",
+            "expression_id": "L08-E025"
+          },
+          {
+            "hanzi": "你想现在做什么",
+            "pinyin": "nǐ xiǎng xiàn zài zuò shén me",
+            "meaning_en": "What would you like to do now?",
+            "expression_id": "L08-E040"
+          },
+          {
+            "hanzi": "过一会儿呢",
+            "pinyin": "guò yí huìr ne",
+            "meaning_en": "How about later?",
+            "expression_id": "L09-E036"
+          },
+          {
+            "hanzi": "过一会儿不好",
+            "pinyin": "guò yí huìr bù hǎo",
+            "meaning_en": "Later isn't good.",
+            "expression_id": "L09-E037"
+          },
+          {
+            "hanzi": "你想什么时候吃一点东西",
+            "pinyin": "nǐ xiǎng shén me shí hou chī yì diǎn dōng xi",
+            "meaning_en": "When would you like to eat something?",
+            "expression_id": "L09-E048"
+          },
+          {
+            "hanzi": "你要现在吃午饭",
+            "pinyin": "nǐ yào xiàn zài chī wǔ fàn",
+            "meaning_en": "You're going to have lunch now.",
+            "expression_id": "L10-E020"
+          },
+          {
+            "hanzi": "你要现在吃一点东西吗",
+            "pinyin": "nǐ yào xiàn zài chī yì diǎn dōng xi ma",
+            "meaning_en": "Are you going to eat something now?",
+            "expression_id": "L10-E022"
+          },
+          {
+            "hanzi": "我要现在喝一点东西",
+            "pinyin": "wǒ yào xiàn zài hē yì diǎn dōng xi",
+            "meaning_en": "I'm going to drink something now.",
+            "expression_id": "L10-E028"
+          },
+          {
+            "hanzi": "你要什么时候喝一点东西",
+            "pinyin": "nǐ yào shén me shí hou hē yì diǎn dōng xi",
+            "meaning_en": "When are you going to drink something?",
+            "expression_id": "L10-E029"
+          },
+          {
+            "hanzi": "你要什么时候吃",
+            "pinyin": "nǐ yào shén me shí hou chī",
+            "meaning_en": "When are you going to eat?",
+            "expression_id": "L10-E033"
+          },
+          {
+            "hanzi": "你要现在吃午饭吗",
+            "pinyin": "nǐ yào xiàn zài chī wǔ fàn ma",
+            "meaning_en": "Are you going to eat lunch now?",
+            "expression_id": "L11-E032"
+          },
+          {
+            "hanzi": "我不想现在吃东西",
+            "pinyin": "wǒ bù xiǎng xiàn zài chī dōng xi",
+            "meaning_en": "I don't want to eat anything now.",
+            "expression_id": "L11-E033"
+          },
+          {
+            "hanzi": "我要过一会儿吃一点东西",
+            "pinyin": "wǒ yào guò yí huìr chī yì diǎn dōng xi",
+            "meaning_en": "I'm going to eat something later.",
+            "expression_id": "L11-E034"
+          },
+          {
+            "hanzi": "我要过一会儿喝一点东西",
+            "pinyin": "wǒ yào guò yí huìr hē yì diǎn dōng xi",
+            "meaning_en": "I'm going to drink something later.",
+            "expression_id": "L11-E035"
+          },
+          {
+            "hanzi": "我要过一会儿喝一点茶",
+            "pinyin": "wǒ yào guò yí huìr hē yì diǎn chá",
+            "meaning_en": "I'm going to drink some tea later.",
+            "expression_id": "L11-E036"
+          },
+          {
+            "hanzi": "不是现在",
+            "pinyin": "bú shì xiàn zài",
+            "meaning_en": "Not now.",
+            "expression_id": "L11-E037"
+          },
+          {
+            "hanzi": "今天晚上",
+            "pinyin": "jīn tiān wǎn shàng",
+            "meaning_en": "Tonight.",
+            "expression_id": "L11-E042"
+          },
+          {
+            "hanzi": "今天晚上我要吃晚饭",
+            "pinyin": "jīn tiān wǎn shàng wǒ yào chī wǎn fàn",
+            "meaning_en": "This evening I'm going to have dinner.",
+            "expression_id": "L11-E044"
+          },
+          {
+            "hanzi": "明天呢",
+            "pinyin": "míng tiān ne",
+            "meaning_en": "What about tomorrow?",
+            "expression_id": "L11-E046"
+          },
+          {
+            "hanzi": "明天晚上",
+            "pinyin": "míng tiān wǎn shàng",
+            "meaning_en": "Tomorrow evening.",
+            "expression_id": "L11-E052"
+          },
+          {
+            "hanzi": "今天我不想吃东西",
+            "pinyin": "jīn tiān wǒ bù xiǎng chī dōng xi",
+            "meaning_en": "Today I don't want to eat anything.",
+            "expression_id": "L11-E058"
+          },
+          {
+            "hanzi": "明天好吗",
+            "pinyin": "míng tiān hǎo ma",
+            "meaning_en": "How about tomorrow?",
+            "expression_id": "L11-E059"
+          },
+          {
+            "hanzi": "我要现在吃晚饭",
+            "pinyin": "wǒ yào xiàn zài chī wǎn fàn",
+            "meaning_en": "I'm going to have dinner now.",
+            "expression_id": "L11-E060"
           },
           {
             "hanzi": "今天晚上我不想吃东西",
-            "pinyin": "jīntiān wǎnshang wǒ bù xiǎng chī dōngxi",
-            "meaning_en": "I do not want to eat anything tonight."
+            "pinyin": "jīn tiān wǎn shàng wǒ bù xiǎng chī dōng xi",
+            "meaning_en": "This evening I don't want to eat anything.",
+            "expression_id": "L11-E063"
           },
           {
-            "hanzi": "明天晚上不行",
-            "pinyin": "míngtiān wǎnshang bù xíng",
-            "meaning_en": "Tomorrow evening doesn't work."
+            "hanzi": "那么明天晚上吧",
+            "pinyin": "nà me míng tiān wǎn shàng ba",
+            "meaning_en": "In that case, let's say tomorrow evening.",
+            "expression_id": "L11-E064"
           },
           {
-            "hanzi": "太晚",
-            "pinyin": "tài wǎn",
-            "meaning_en": "too late"
+            "hanzi": "你想今天做什么",
+            "pinyin": "nǐ xiǎng jīn tiān zuò shén me",
+            "meaning_en": "What would you like to do today?",
+            "expression_id": "L11-E066"
           },
           {
-            "hanzi": "现在太晚了",
-            "pinyin": "xiànzài tài wǎn le",
-            "meaning_en": "it is too late now"
+            "hanzi": "你想今天晚上做什么",
+            "pinyin": "nǐ xiǎng jīn tiān wǎn shàng zuò shén me",
+            "meaning_en": "What would you like to do this evening?",
+            "expression_id": "L11-E067"
           },
           {
-            "hanzi": "十点钟",
-            "pinyin": "shí diǎn zhōng",
-            "meaning_en": "ten o’clock"
+            "hanzi": "可是今天晚上不好",
+            "pinyin": "kě shì jīn tiān wǎn shàng bù hǎo",
+            "meaning_en": "But this evening isn't good.",
+            "expression_id": "L11-E068"
+          },
+          {
+            "hanzi": "今天我不想喝",
+            "pinyin": "jīn tiān wǒ bù xiǎng hē",
+            "meaning_en": "Today I don't want to drink.",
+            "expression_id": "L12-E040"
+          },
+          {
+            "hanzi": "今天晚上我不想喝",
+            "pinyin": "jīn tiān wǎn shàng wǒ bù xiǎng hē",
+            "meaning_en": "This evening I don't want to drink.",
+            "expression_id": "L12-E041"
+          },
+          {
+            "hanzi": "今天晚上我不想喝东西",
+            "pinyin": "jīn tiān wǎn shàng wǒ bù xiǎng hē dōng xi",
+            "meaning_en": "This evening I don't want to drink anything.",
+            "expression_id": "L12-E045"
+          },
+          {
+            "hanzi": "明天晚上我要喝一点东西",
+            "pinyin": "míng tiān wǎn shàng wǒ yào hē yì diǎn dōng xi",
+            "meaning_en": "Tomorrow evening I'm going to drink something.",
+            "expression_id": "L12-E046"
+          },
+          {
+            "hanzi": "我啊我想现在吃晚饭",
+            "pinyin": "wǒ a wǒ xiǎng xiàn zài chī wǎn fàn",
+            "meaning_en": "As for me, I'd like to have dinner now.",
+            "expression_id": "L12-E047"
+          },
+          {
+            "hanzi": "今天好吗",
+            "pinyin": "jīn tiān hǎo ma",
+            "meaning_en": "How about today?",
+            "expression_id": "L12-E067"
+          },
+          {
+            "hanzi": "明天吧",
+            "pinyin": "míng tiān ba",
+            "meaning_en": "Let’s say tomorrow.",
+            "expression_id": "L12-E068-P2",
+            "usage_label": "Study note",
+            "usage_note": "Split from a longer drill passage. The time marks the passage, not the exact start of this question or reply."
+          },
+          {
+            "hanzi": "今天晚上呢",
+            "pinyin": "jīn tiān wǎn shang ne",
+            "meaning_en": "What about this evening?",
+            "expression_id": "L12-E068-P3",
+            "usage_label": "Study note",
+            "usage_note": "Split from a longer drill passage. The time marks the passage, not the exact start of this question or reply."
+          },
+          {
+            "hanzi": "明天晚上吧",
+            "pinyin": "míng tiān wǎn shang ba",
+            "meaning_en": "Let’s say tomorrow evening.",
+            "expression_id": "L12-E069-P2",
+            "usage_label": "Study note",
+            "usage_note": "Split from a longer drill passage. The time marks the passage, not the exact start of this question or reply."
           }
         ]
       },

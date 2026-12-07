@@ -63,7 +63,11 @@
     "语": "Characters:语",
     "身": "Characters:身",
     "这": "Characters:这",
-    "陈": "Characters:陈"
+    "陈": "Characters:陈",
+    "太": "Characters:太",
+    "请": "Characters:请",
+    "谁": "Characters:谁",
+    "问": "Characters:问"
   },
   "sections": {
     "blocks": [
@@ -134,108 +138,224 @@
         "pattern_pseudo_translation": "<who or what> + 不是 + <who they are>"
       },
       {
-        "id": "key-expressions",
+        "id": "study-vocabulary",
         "kind": "review_set",
         "items": [
           {
-            "hanzi": "我是美国人",
-            "pinyin": "wǒ shì Měiguó rén",
-            "meaning_en": "I am American."
+            "hanzi": "你",
+            "pinyin": "nǐ",
+            "meaning_en": "you (singular)",
+            "expression_id": "L01-E003"
           },
           {
-            "hanzi": "你是美国人吗",
-            "pinyin": "nǐ shì Měiguó rén ma",
-            "meaning_en": "Are you American?"
+            "hanzi": "我",
+            "pinyin": "wǒ",
+            "meaning_en": "I; me",
+            "expression_id": "L01-E009"
           },
           {
-            "hanzi": "我不是美国人",
-            "pinyin": "wǒ bú shì Měiguó rén",
-            "meaning_en": "I am not American."
+            "hanzi": "是",
+            "pinyin": "shì",
+            "meaning_en": "to be; yes (in response)",
+            "expression_id": "L01-E013"
           },
           {
-            "hanzi": "我是中国人",
-            "pinyin": "wǒ shì Zhōngguó rén",
-            "meaning_en": "I am Chinese."
+            "hanzi": "美国",
+            "pinyin": "Měiguó",
+            "meaning_en": "United States; America",
+            "expression_id": "L01-E014"
           },
           {
-            "hanzi": "你是中国人吗",
-            "pinyin": "nǐ shì Zhōngguó rén ma",
-            "meaning_en": "Are you Chinese?"
+            "hanzi": "人",
+            "pinyin": "rén",
+            "meaning_en": "person; people",
+            "expression_id": "L01-E015"
           },
           {
-            "hanzi": "你呢",
-            "pinyin": "nǐ ne",
-            "meaning_en": "And you?"
+            "hanzi": "不是",
+            "pinyin": "bú shì",
+            "meaning_en": "is not; no",
+            "expression_id": "L02-E001"
+          },
+          {
+            "hanzi": "中国",
+            "pinyin": "zhōng guó",
+            "meaning_en": "China",
+            "expression_id": "L03-E003"
+          },
+          {
+            "hanzi": "呢",
+            "pinyin": "ne",
+            "meaning_en": "and what about…? (particle)",
+            "expression_id": "L03-E004"
           },
           {
             "hanzi": "李先生",
-            "pinyin": "Lǐ xiānsheng",
-            "meaning_en": "Mr. Li."
+            "pinyin": "lǐ xiān sheng",
+            "meaning_en": "Mr. Li",
+            "expression_id": "L08-E001"
           },
           {
             "hanzi": "王小姐",
-            "pinyin": "Wáng xiǎojiě",
-            "meaning_en": "Miss Wang."
+            "pinyin": "wáng xiǎo jie",
+            "meaning_en": "Miss Wang",
+            "expression_id": "L08-E002"
           },
           {
-            "hanzi": "吴先生",
-            "pinyin": "Wú xiānsheng",
-            "meaning_en": "Mr. Wu."
+            "hanzi": "小姐",
+            "pinyin": "xiǎo jie",
+            "meaning_en": "Miss; young woman",
+            "expression_id": "L08-E003"
+          },
+          {
+            "hanzi": "谁",
+            "pinyin": "shéi",
+            "meaning_en": "who",
+            "expression_id": "L08-E012"
+          },
+          {
+            "hanzi": "李明",
+            "pinyin": "lǐ míng",
+            "meaning_en": "Li Ming (personal name)",
+            "expression_id": "L12-E001"
+          },
+          {
+            "hanzi": "先生",
+            "pinyin": "xiān sheng",
+            "meaning_en": "Mr.; gentleman",
+            "expression_id": "L15-E001"
+          },
+          {
+            "hanzi": "太太",
+            "pinyin": "tài tai",
+            "meaning_en": "Mrs.; wife",
+            "expression_id": "L15-E002"
           },
           {
             "hanzi": "这位",
             "pinyin": "zhè wèi",
-            "meaning_en": "This person (polite classifier)."
+            "meaning_en": "this (polite measure word for a person)",
+            "expression_id": "L15-E013"
+          },
+          {
+            "hanzi": "吴先生",
+            "pinyin": "wú xiān sheng",
+            "meaning_en": "Mr. Wu",
+            "expression_id": "L16-E003"
+          }
+        ]
+      },
+      {
+        "id": "key-expressions",
+        "kind": "review_set",
+        "items": [
+          {
+            "hanzi": "你是美国人吗",
+            "pinyin": "nǐ shì měi guó rén ma",
+            "meaning_en": "Are you American?",
+            "expression_id": "L01-E027"
+          },
+          {
+            "hanzi": "我是美国人",
+            "pinyin": "wǒ shì měi guó rén",
+            "meaning_en": "I'm American.",
+            "expression_id": "L01-E028"
           },
           {
             "hanzi": "美国人",
-            "pinyin": "Měiguó rén",
-            "meaning_en": "An American person."
-          },
-          {
-            "hanzi": "中国人",
-            "pinyin": "Zhōngguó rén",
-            "meaning_en": "A Chinese person."
-          },
-          {
-            "hanzi": "你不是美国人吗",
-            "pinyin": "nǐ bú shì Měiguó rén ma",
-            "meaning_en": "Aren't you American?"
-          },
-          {
-            "hanzi": "你不是中国人",
-            "pinyin": "nǐ bú shì Zhōngguó rén",
-            "meaning_en": "You are not Chinese."
-          },
-          {
-            "hanzi": "我不是中国人",
-            "pinyin": "wǒ bú shì Zhōngguó rén",
-            "meaning_en": "I am not Chinese."
-          },
-          {
-            "hanzi": "你是美国人",
-            "pinyin": "nǐ shì Měiguó rén",
-            "meaning_en": "You are American."
+            "pinyin": "měi guó rén",
+            "meaning_en": "American (person)",
+            "expression_id": "L01-E045"
           },
           {
             "hanzi": "我是",
             "pinyin": "wǒ shì",
-            "meaning_en": "I am; it is me."
+            "meaning_en": "I am. (context-dependent)",
+            "expression_id": "L01-E046"
           },
           {
-            "hanzi": "是不是",
-            "pinyin": "shì bú shì",
-            "meaning_en": "is it?; positive-negative question form"
+            "hanzi": "你是",
+            "pinyin": "nǐ shì",
+            "meaning_en": "You are. (context-dependent)",
+            "expression_id": "L01-E047"
           },
           {
-            "hanzi": "李明",
-            "pinyin": "Lǐ Míng",
-            "meaning_en": "Li Ming; personal name"
+            "hanzi": "你是美国人",
+            "pinyin": "nǐ shì měi guó rén",
+            "meaning_en": "You're American.",
+            "expression_id": "L01-E048"
           },
           {
-            "hanzi": "陈小姐",
-            "pinyin": "Chén xiǎojiě",
-            "meaning_en": "Miss Chen"
+            "hanzi": "你是吗",
+            "pinyin": "nǐ shì ma",
+            "meaning_en": "Are you?",
+            "expression_id": "L01-E049"
+          },
+          {
+            "hanzi": "是我是美国人",
+            "pinyin": "Shì, wǒ shì Měiguórén.",
+            "meaning_en": "Yes, I am American.",
+            "expression_id": "L01-E054"
+          },
+          {
+            "hanzi": "不是",
+            "pinyin": "bú shì",
+            "meaning_en": "is not; no",
+            "expression_id": "L02-E013"
+          },
+          {
+            "hanzi": "我不是美国人",
+            "pinyin": "wǒ bú shì měi guó rén",
+            "meaning_en": "I'm not American.",
+            "expression_id": "L02-E014"
+          },
+          {
+            "hanzi": "你是中国人吗",
+            "pinyin": "nǐ shì zhōng guó rén ma",
+            "meaning_en": "Are you Chinese?",
+            "expression_id": "L03-E011"
+          },
+          {
+            "hanzi": "我不是中国人",
+            "pinyin": "wǒ bú shì zhōng guó rén",
+            "meaning_en": "I'm not Chinese.",
+            "expression_id": "L03-E012"
+          },
+          {
+            "hanzi": "你不是中国人",
+            "pinyin": "nǐ bú shì zhōng guó rén",
+            "meaning_en": "You're not Chinese.",
+            "expression_id": "L03-E013"
+          },
+          {
+            "hanzi": "你呢",
+            "pinyin": "nǐ ne",
+            "meaning_en": "And you?",
+            "expression_id": "L03-E014"
+          },
+          {
+            "hanzi": "你不是美国人",
+            "pinyin": "nǐ bú shì měi guó rén",
+            "meaning_en": "You're not American.",
+            "expression_id": "L03-E015"
+          },
+          {
+            "hanzi": "中国人",
+            "pinyin": "zhōng guó rén",
+            "meaning_en": "Chinese (person)",
+            "expression_id": "L03-E017"
+          },
+          {
+            "hanzi": "我是中国人",
+            "pinyin": "wǒ shì zhōng guó rén",
+            "meaning_en": "I'm Chinese.",
+            "expression_id": "L03-E018"
+          },
+          {
+            "hanzi": "请问你是中国人吗",
+            "pinyin": "qǐng wèn nǐ shì zhōng guó rén ma",
+            "meaning_en": "Excuse me, are you Chinese?",
+            "expression_id": "L04-E016"
           }
         ]
       },

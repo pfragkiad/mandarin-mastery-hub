@@ -1,0 +1,589 @@
+{
+  "schema_version": 1,
+  "edition": "Final study edition",
+  "finalized_on": "2026-12-07",
+  "lesson": 11,
+  "unit": "Unit 11",
+  "title": "Lesson 11",
+  "transcript_file": "../CD6 Lesson 11.txt",
+  "audio_file": "../../CD6 Lesson 11.mp3",
+  "counts": {
+    "new_vocabulary": 16,
+    "new_expressions": 47,
+    "total": 63
+  },
+  "new_vocabulary": [
+    {
+      "entry_id": "L11-E001",
+      "hanzi": "六点钟",
+      "pinyin": "liù diǎn zhōng",
+      "meaning": "six o'clock",
+      "first_heard": "00:08",
+      "time_seconds": 8,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E002",
+      "hanzi": "吃饭",
+      "pinyin": "chī fàn",
+      "meaning": "have a meal",
+      "first_heard": "00:14",
+      "time_seconds": 14,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E003",
+      "hanzi": "那么",
+      "pinyin": "nà me",
+      "meaning": "in that case; so",
+      "first_heard": "00:31",
+      "time_seconds": 31,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E004",
+      "hanzi": "吧",
+      "pinyin": "ba",
+      "meaning": "suggestion particle",
+      "first_heard": "00:31",
+      "time_seconds": 31,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E005",
+      "hanzi": "跟着",
+      "pinyin": "gēn zhe",
+      "meaning": "follow along",
+      "first_heard": "08:00",
+      "time_seconds": 480,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E006",
+      "hanzi": "六",
+      "pinyin": "liù",
+      "meaning": "six",
+      "first_heard": "08:35",
+      "time_seconds": 515,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E007",
+      "hanzi": "七点钟",
+      "pinyin": "qī diǎn zhōng",
+      "meaning": "seven o'clock",
+      "first_heard": "08:54",
+      "time_seconds": 534,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E008",
+      "hanzi": "七",
+      "pinyin": "qī",
+      "meaning": "seven",
+      "first_heard": "08:56",
+      "time_seconds": 536,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E010",
+      "hanzi": "今天",
+      "pinyin": "jīn tiān",
+      "meaning": "today",
+      "first_heard": "11:51",
+      "time_seconds": 711,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E011",
+      "hanzi": "晚上",
+      "pinyin": "wǎn shang",
+      "meaning": "evening; night",
+      "first_heard": "11:51",
+      "time_seconds": 711,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E015",
+      "hanzi": "吃晚饭",
+      "pinyin": "chī wǎn fàn",
+      "meaning": "have dinner",
+      "first_heard": "13:32",
+      "time_seconds": 812,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E016",
+      "hanzi": "晚饭",
+      "pinyin": "wǎn fàn",
+      "meaning": "dinner",
+      "first_heard": "13:33",
+      "time_seconds": 813,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E017",
+      "hanzi": "十点钟",
+      "pinyin": "shí diǎn zhōng",
+      "meaning": "ten o'clock",
+      "first_heard": "15:13",
+      "time_seconds": 913,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E018",
+      "hanzi": "十",
+      "pinyin": "shí",
+      "meaning": "ten",
+      "first_heard": "15:13",
+      "time_seconds": 913,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E019",
+      "hanzi": "明天",
+      "pinyin": "míng tiān",
+      "meaning": "tomorrow",
+      "first_heard": "16:25",
+      "time_seconds": 985,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E021",
+      "hanzi": "对话",
+      "pinyin": "duì huà",
+      "meaning": "conversation",
+      "first_heard": "26:22",
+      "time_seconds": 1582,
+      "timestamp_precision": "approximate"
+    }
+  ],
+  "new_expressions": [
+    {
+      "entry_id": "L11-E022",
+      "hanzi": "请问你想几点钟跟我一起吃饭",
+      "pinyin": "qǐng wèn nǐ xiǎng jǐ diǎn zhōng gēn wǒ yì qǐ chī fàn",
+      "meaning": "Excuse me, what time would you like to have a meal with me?",
+      "first_heard": "00:14",
+      "time_seconds": 14,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E023",
+      "hanzi": "一点钟不好",
+      "pinyin": "yì diǎn zhōng bù hǎo",
+      "meaning": "One o'clock isn't good.",
+      "first_heard": "00:20",
+      "time_seconds": 20,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E024",
+      "hanzi": "三点钟好吗",
+      "pinyin": "sān diǎn zhōng hǎo ma",
+      "meaning": "How about three o'clock?",
+      "first_heard": "00:24",
+      "time_seconds": 24,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E025",
+      "hanzi": "四点钟呢",
+      "pinyin": "sì diǎn zhōng ne",
+      "meaning": "What about four o'clock?",
+      "first_heard": "00:27",
+      "time_seconds": 27,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E026",
+      "hanzi": "四点钟不行",
+      "pinyin": "sì diǎn zhōng bù xíng",
+      "meaning": "Four o'clock won't work.",
+      "first_heard": "00:29",
+      "time_seconds": 29,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E027",
+      "hanzi": "那么五点钟吧",
+      "pinyin": "nà me wǔ diǎn zhōng ba",
+      "meaning": "In that case, let's say five o'clock.",
+      "first_heard": "00:31",
+      "time_seconds": 31,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E028",
+      "hanzi": "五点钟不行",
+      "pinyin": "wǔ diǎn zhōng bù xíng",
+      "meaning": "Five o'clock won't work.",
+      "first_heard": "00:33",
+      "time_seconds": 33,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E029",
+      "hanzi": "六点钟好吗",
+      "pinyin": "liù diǎn zhōng hǎo ma",
+      "meaning": "How about six o'clock?",
+      "first_heard": "00:33",
+      "time_seconds": 33,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E030",
+      "hanzi": "六点钟不好",
+      "pinyin": "liù diǎn zhōng bù hǎo",
+      "meaning": "Six o'clock isn't good.",
+      "first_heard": "00:36",
+      "time_seconds": 36,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E031",
+      "hanzi": "我不想跟你一起吃饭",
+      "pinyin": "wǒ bù xiǎng gēn nǐ yì qǐ chī fàn",
+      "meaning": "I don't want to eat with you.",
+      "first_heard": "00:39",
+      "time_seconds": 39,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E032",
+      "hanzi": "你要现在吃午饭吗",
+      "pinyin": "nǐ yào xiàn zài chī wǔ fàn ma",
+      "meaning": "Are you going to eat lunch now?",
+      "first_heard": "03:16",
+      "time_seconds": 196,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E033",
+      "hanzi": "我不想现在吃东西",
+      "pinyin": "wǒ bù xiǎng xiàn zài chī dōng xi",
+      "meaning": "I don't want to eat anything now.",
+      "first_heard": "03:38",
+      "time_seconds": 218,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E034",
+      "hanzi": "我要过一会儿吃一点东西",
+      "pinyin": "wǒ yào guò yí huìr chī yì diǎn dōng xi",
+      "meaning": "I'm going to eat something later.",
+      "first_heard": "04:13",
+      "time_seconds": 253,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E035",
+      "hanzi": "我要过一会儿喝一点东西",
+      "pinyin": "wǒ yào guò yí huìr hē yì diǎn dōng xi",
+      "meaning": "I'm going to drink something later.",
+      "first_heard": "04:49",
+      "time_seconds": 289,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E036",
+      "hanzi": "我要过一会儿喝一点茶",
+      "pinyin": "wǒ yào guò yí huìr hē yì diǎn chá",
+      "meaning": "I'm going to drink some tea later.",
+      "first_heard": "05:06",
+      "time_seconds": 306,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E037",
+      "hanzi": "不是现在",
+      "pinyin": "bú shì xiàn zài",
+      "meaning": "Not now.",
+      "first_heard": "07:52",
+      "time_seconds": 472,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E038",
+      "hanzi": "或者七点钟",
+      "pinyin": "huò zhě qī diǎn zhōng",
+      "meaning": "or seven o'clock",
+      "first_heard": "08:54",
+      "time_seconds": 534,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E039",
+      "hanzi": "六点钟或者七点钟",
+      "pinyin": "liù diǎn zhōng huò zhě qī diǎn zhōng",
+      "meaning": "six o'clock or seven o'clock",
+      "first_heard": "09:38",
+      "time_seconds": 578,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E040",
+      "hanzi": "六点钟不行",
+      "pinyin": "liù diǎn zhōng bù xíng",
+      "meaning": "Six o'clock won't work.",
+      "first_heard": "10:11",
+      "time_seconds": 611,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E041",
+      "hanzi": "那么七点钟吧",
+      "pinyin": "nà me qī diǎn zhōng ba",
+      "meaning": "In that case, let's say seven o'clock.",
+      "first_heard": "10:28",
+      "time_seconds": 628,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E042",
+      "hanzi": "今天晚上",
+      "pinyin": "jīn tiān wǎn shàng",
+      "meaning": "Tonight.",
+      "first_heard": "11:51",
+      "time_seconds": 711,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E044",
+      "hanzi": "今天晚上我要吃晚饭",
+      "pinyin": "jīn tiān wǎn shàng wǒ yào chī wǎn fàn",
+      "meaning": "This evening I'm going to have dinner.",
+      "first_heard": "14:07",
+      "time_seconds": 847,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E045",
+      "hanzi": "你想五点钟吃吗",
+      "pinyin": "nǐ xiǎng wǔ diǎn zhōng chī ma",
+      "meaning": "Would you like to eat at five o'clock?",
+      "first_heard": "14:41",
+      "time_seconds": 881,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E046",
+      "hanzi": "明天呢",
+      "pinyin": "míng tiān ne",
+      "meaning": "What about tomorrow?",
+      "first_heard": "17:12",
+      "time_seconds": 1032,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E047",
+      "hanzi": "明天我要跟你一起吃午饭",
+      "pinyin": "míng tiān wǒ yào gēn nǐ yì qǐ chī wǔ fàn",
+      "meaning": "Tomorrow I'm going to have lunch with you.",
+      "first_heard": "17:31",
+      "time_seconds": 1051,
+      "timestamp_precision": "approximate",
+      "notes": [
+        "The English narration says dinner; the audio re-check supports 午饭 (lunch). The Chinese and translation retain lunch."
+      ]
+    },
+    {
+      "entry_id": "L11-E049",
+      "hanzi": "那么十点钟吧",
+      "pinyin": "nà me shí diǎn zhōng ba",
+      "meaning": "In that case, let's say ten o'clock.",
+      "first_heard": "19:02",
+      "time_seconds": 1142,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E050",
+      "hanzi": "不是十点钟",
+      "pinyin": "bú shì shí diǎn zhōng",
+      "meaning": "It's not at ten o'clock.",
+      "first_heard": "19:24",
+      "time_seconds": 1164,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E052",
+      "hanzi": "明天晚上",
+      "pinyin": "míng tiān wǎn shàng",
+      "meaning": "Tomorrow evening.",
+      "first_heard": "20:28",
+      "time_seconds": 1228,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E053",
+      "hanzi": "明天晚上七点钟",
+      "pinyin": "míng tiān wǎn shàng qī diǎn zhōng",
+      "meaning": "tomorrow evening at seven o'clock",
+      "first_heard": "20:53",
+      "time_seconds": 1253,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E054",
+      "hanzi": "不是七点钟",
+      "pinyin": "bú shì qī diǎn zhōng",
+      "meaning": "It's not at seven o'clock.",
+      "first_heard": "21:07",
+      "time_seconds": 1267,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E055",
+      "hanzi": "十点钟好吗",
+      "pinyin": "shí diǎn zhōng hǎo ma",
+      "meaning": "How about ten o'clock?",
+      "first_heard": "21:19",
+      "time_seconds": 1279,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E056",
+      "hanzi": "你要吃晚饭吗",
+      "pinyin": "nǐ yào chī wǎn fàn ma",
+      "meaning": "Are you going to have dinner?",
+      "first_heard": "22:10",
+      "time_seconds": 1330,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E057",
+      "hanzi": "你要跟我一起吃晚饭吗",
+      "pinyin": "nǐ yào gēn wǒ yì qǐ chī wǎn fàn ma",
+      "meaning": "Are you going to have dinner with me?",
+      "first_heard": "22:34",
+      "time_seconds": 1354,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E058",
+      "hanzi": "今天我不想吃东西",
+      "pinyin": "jīn tiān wǒ bù xiǎng chī dōng xi",
+      "meaning": "Today I don't want to eat anything.",
+      "first_heard": "22:54",
+      "time_seconds": 1374,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E059",
+      "hanzi": "明天好吗",
+      "pinyin": "míng tiān hǎo ma",
+      "meaning": "How about tomorrow?",
+      "first_heard": "23:15",
+      "time_seconds": 1395,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E060",
+      "hanzi": "我要现在吃晚饭",
+      "pinyin": "wǒ yào xiàn zài chī wǎn fàn",
+      "meaning": "I'm going to have dinner now.",
+      "first_heard": "24:10",
+      "time_seconds": 1450,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E061",
+      "hanzi": "我也要吃",
+      "pinyin": "wǒ yě yào chī",
+      "meaning": "I'm going to eat too.",
+      "first_heard": "24:25",
+      "time_seconds": 1465,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E062",
+      "hanzi": "我想跟你一起吃晚饭",
+      "pinyin": "wǒ xiǎng gēn nǐ yì qǐ chī wǎn fàn",
+      "meaning": "I'd like to have dinner with you.",
+      "first_heard": "25:25",
+      "time_seconds": 1525,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E063",
+      "hanzi": "今天晚上我不想吃东西",
+      "pinyin": "jīn tiān wǎn shàng wǒ bù xiǎng chī dōng xi",
+      "meaning": "This evening I don't want to eat anything.",
+      "first_heard": "25:43",
+      "time_seconds": 1543,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E064",
+      "hanzi": "那么明天晚上吧",
+      "pinyin": "nà me míng tiān wǎn shàng ba",
+      "meaning": "In that case, let's say tomorrow evening.",
+      "first_heard": "26:02",
+      "time_seconds": 1562,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E066",
+      "hanzi": "你想今天做什么",
+      "pinyin": "nǐ xiǎng jīn tiān zuò shén me",
+      "meaning": "What would you like to do today?",
+      "first_heard": "26:55",
+      "time_seconds": 1615,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E067",
+      "hanzi": "你想今天晚上做什么",
+      "pinyin": "nǐ xiǎng jīn tiān wǎn shàng zuò shén me",
+      "meaning": "What would you like to do this evening?",
+      "first_heard": "27:21",
+      "time_seconds": 1641,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E068",
+      "hanzi": "可是今天晚上不好",
+      "pinyin": "kě shì jīn tiān wǎn shàng bù hǎo",
+      "meaning": "But this evening isn't good.",
+      "first_heard": "28:03",
+      "time_seconds": 1683,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E069",
+      "hanzi": "你想几点钟吃晚饭",
+      "pinyin": "nǐ xiǎng jǐ diǎn zhōng chī wǎn fàn",
+      "meaning": "What time would you like to have dinner?",
+      "first_heard": "28:37",
+      "time_seconds": 1717,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E070",
+      "hanzi": "你想几点钟去我那儿喝一点东西",
+      "pinyin": "nǐ xiǎng jǐ diǎn zhōng qù wǒ nàr hē yì diǎn dōng xi",
+      "meaning": "What time would you like to go to my place to drink something?",
+      "first_heard": "29:07",
+      "time_seconds": 1747,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E071",
+      "hanzi": "我想十点钟去你那儿喝一点东西",
+      "pinyin": "wǒ xiǎng shí diǎn zhōng qù nǐ nàr hē yì diǎn dōng xi",
+      "meaning": "I'd like to go to your place at ten o'clock to drink something.",
+      "first_heard": "29:19",
+      "time_seconds": 1759,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L11-E072",
+      "hanzi": "明天见",
+      "pinyin": "míng tiān jiàn",
+      "meaning": "See you tomorrow.",
+      "first_heard": "29:37",
+      "time_seconds": 1777,
+      "timestamp_precision": "approximate"
+    }
+  ]
+}

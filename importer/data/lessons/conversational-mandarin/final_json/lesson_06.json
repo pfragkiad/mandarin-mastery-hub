@@ -1,0 +1,451 @@
+{
+  "schema_version": 1,
+  "edition": "Final study edition",
+  "finalized_on": "2026-12-07",
+  "lesson": 6,
+  "unit": "Unit 06",
+  "title": "Lesson 06",
+  "transcript_file": "../CD3 Lesson 6.txt",
+  "audio_file": "../../CD3 Lesson 6.mp3",
+  "counts": {
+    "new_vocabulary": 9,
+    "new_expressions": 39,
+    "total": 48
+  },
+  "new_vocabulary": [
+    {
+      "entry_id": "L06-E001",
+      "hanzi": "也",
+      "pinyin": "yě",
+      "meaning": "also; too",
+      "first_heard": "00:08",
+      "time_seconds": 8,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E002",
+      "hanzi": "去",
+      "pinyin": "qù",
+      "meaning": "go",
+      "first_heard": "00:25",
+      "time_seconds": 25,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E003",
+      "hanzi": "街",
+      "pinyin": "jiē",
+      "meaning": "street",
+      "first_heard": "00:56",
+      "time_seconds": 56,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E004",
+      "hanzi": "您",
+      "pinyin": "nín",
+      "meaning": "you (polite)",
+      "first_heard": "05:44",
+      "time_seconds": 344,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E005",
+      "hanzi": "时候",
+      "pinyin": "shí hou",
+      "meaning": "time; occasion",
+      "first_heard": "16:14",
+      "time_seconds": 974,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E008",
+      "hanzi": "现在",
+      "pinyin": "xiàn zài",
+      "meaning": "now",
+      "first_heard": "18:48",
+      "time_seconds": 1128,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E009",
+      "hanzi": "过",
+      "pinyin": "guò",
+      "meaning": "after; to pass",
+      "first_heard": "19:52",
+      "time_seconds": 1192,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E010",
+      "hanzi": "一会儿",
+      "pinyin": "yí huìr",
+      "meaning": "a little while",
+      "first_heard": "19:52",
+      "time_seconds": 1192,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E012",
+      "hanzi": "一",
+      "pinyin": "yī",
+      "meaning": "one",
+      "first_heard": "20:02",
+      "time_seconds": 1202,
+      "timestamp_precision": "approximate"
+    }
+  ],
+  "new_expressions": [
+    {
+      "entry_id": "L06-E013",
+      "hanzi": "我也想吃一点东西",
+      "pinyin": "wǒ yě xiǎng chī yì diǎn dōng xi",
+      "meaning": "I'd also like to eat something.",
+      "first_heard": "00:19",
+      "time_seconds": 19,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E014",
+      "hanzi": "去哪儿喝",
+      "pinyin": "qù nǎr hē",
+      "meaning": "Where to go to drink?",
+      "first_heard": "00:25",
+      "time_seconds": 25,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E015",
+      "hanzi": "去长安街",
+      "pinyin": "qù cháng ān jiē",
+      "meaning": "Go to Chang’an Street.",
+      "first_heard": "00:26",
+      "time_seconds": 26,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E016",
+      "hanzi": "我想吃一点儿东西",
+      "pinyin": "wǒ xiǎng chī yì diǎnr dōng xi",
+      "meaning": "I'd like to eat something.",
+      "first_heard": "00:37",
+      "time_seconds": 37,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E017",
+      "hanzi": "我也想吃一点儿东西",
+      "pinyin": "wǒ yě xiǎng chī yì diǎnr dōng xi",
+      "meaning": "I'd also like to eat something.",
+      "first_heard": "00:41",
+      "time_seconds": 41,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E018",
+      "hanzi": "你想喝一点儿东西吗",
+      "pinyin": "nǐ xiǎng hē yì diǎnr dōng xi ma",
+      "meaning": "Would you like to drink something?",
+      "first_heard": "00:41",
+      "time_seconds": 41,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E019",
+      "hanzi": "我想喝一点儿东西",
+      "pinyin": "wǒ xiǎng hē yì diǎnr dōng xi",
+      "meaning": "I'd like to drink something.",
+      "first_heard": "00:44",
+      "time_seconds": 44,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E020",
+      "hanzi": "长安街不在那儿",
+      "pinyin": "cháng ān jiē bù zài nàr",
+      "meaning": "Chang'an Street isn't over there.",
+      "first_heard": "02:05",
+      "time_seconds": 125,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E021",
+      "hanzi": "学院路呢",
+      "pinyin": "xué yuàn lù ne",
+      "meaning": "What about College Road?",
+      "first_heard": "02:31",
+      "time_seconds": 151,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E022",
+      "hanzi": "不是在这儿",
+      "pinyin": "bú shì zài zhèr",
+      "meaning": "No, it's not here.",
+      "first_heard": "03:22",
+      "time_seconds": 202,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E023",
+      "hanzi": "学院路在那儿",
+      "pinyin": "xué yuàn lù zài nàr",
+      "meaning": "College Road is over there.",
+      "first_heard": "03:36",
+      "time_seconds": 216,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E024",
+      "hanzi": "你说",
+      "pinyin": "nǐ shuō",
+      "meaning": "You speak.",
+      "first_heard": "03:47",
+      "time_seconds": 227,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E025",
+      "hanzi": "你说得很好",
+      "pinyin": "nǐ shuō de hěn hǎo",
+      "meaning": "You speak very well.",
+      "first_heard": "03:58",
+      "time_seconds": 238,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E026",
+      "hanzi": "您想吃一点东西吗",
+      "pinyin": "nín xiǎng chī yì diǎn dōng xi ma",
+      "meaning": "Would you (polite) like to eat something?",
+      "first_heard": "05:44",
+      "time_seconds": 344,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E027",
+      "hanzi": "可是我想喝一点东西",
+      "pinyin": "kě shì wǒ xiǎng hē yì diǎn dōng xi",
+      "meaning": "But I'd like something to drink.",
+      "first_heard": "08:12",
+      "time_seconds": 492,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E028",
+      "hanzi": "你想去哪儿吃",
+      "pinyin": "nǐ xiǎng qù nǎr chī",
+      "meaning": "Where would you like to go to eat?",
+      "first_heard": "10:57",
+      "time_seconds": 657,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E029",
+      "hanzi": "去哪儿",
+      "pinyin": "qù nǎr",
+      "meaning": "where to go?",
+      "first_heard": "11:36",
+      "time_seconds": 696,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E030",
+      "hanzi": "我那儿",
+      "pinyin": "wǒ nàr",
+      "meaning": "My place.",
+      "first_heard": "11:57",
+      "time_seconds": 717,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E031",
+      "hanzi": "去我那儿",
+      "pinyin": "qù wǒ nàr",
+      "meaning": "Go to my place.",
+      "first_heard": "13:11",
+      "time_seconds": 791,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E032",
+      "hanzi": "我想去我那儿吃",
+      "pinyin": "wǒ xiǎng qù wǒ nàr chī",
+      "meaning": "I'd like to go to my place to eat.",
+      "first_heard": "13:24",
+      "time_seconds": 804,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E033",
+      "hanzi": "你那儿",
+      "pinyin": "nǐ nàr",
+      "meaning": "Your place.",
+      "first_heard": "13:57",
+      "time_seconds": 837,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E034",
+      "hanzi": "我想去你那儿吃",
+      "pinyin": "wǒ xiǎng qù nǐ nàr chī",
+      "meaning": "I'd like to go to your place to eat.",
+      "first_heard": "14:10",
+      "time_seconds": 850,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E035",
+      "hanzi": "去你那儿",
+      "pinyin": "qù nǐ nàr",
+      "meaning": "Go to your place.",
+      "first_heard": "14:10",
+      "time_seconds": 850,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E036",
+      "hanzi": "我也想",
+      "pinyin": "wǒ yě xiǎng",
+      "meaning": "I'd like to as well.",
+      "first_heard": "14:25",
+      "time_seconds": 865,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E037",
+      "hanzi": "你想什么时候吃",
+      "pinyin": "nǐ xiǎng shén me shí hou chī",
+      "meaning": "When would you like to eat?",
+      "first_heard": "18:29",
+      "time_seconds": 1109,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E038",
+      "hanzi": "我不想现在吃",
+      "pinyin": "wǒ bù xiǎng xiàn zài chī",
+      "meaning": "I don't want to eat now.",
+      "first_heard": "19:36",
+      "time_seconds": 1176,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E039",
+      "hanzi": "过一会儿",
+      "pinyin": "guò yí huìr",
+      "meaning": "later; in a little while",
+      "first_heard": "19:52",
+      "time_seconds": 1192,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E040",
+      "hanzi": "你想什么时候喝一点东西",
+      "pinyin": "nǐ xiǎng shén me shí hou hē yì diǎn dōng xi",
+      "meaning": "When would you like to drink something?",
+      "first_heard": "22:51",
+      "time_seconds": 1371,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E041",
+      "hanzi": "我不想现在喝",
+      "pinyin": "wǒ bù xiǎng xiàn zài hē",
+      "meaning": "I don't want to drink now.",
+      "first_heard": "23:20",
+      "time_seconds": 1400,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E042",
+      "hanzi": "什么时候",
+      "pinyin": "shén me shí hou",
+      "meaning": "When?",
+      "first_heard": "23:59",
+      "time_seconds": 1439,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E043",
+      "hanzi": "我不想在这儿喝",
+      "pinyin": "wǒ bù xiǎng zài zhèr hē",
+      "meaning": "I don't want to drink here.",
+      "first_heard": "25:35",
+      "time_seconds": 1535,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E044",
+      "hanzi": "我不想去你那儿吃",
+      "pinyin": "wǒ bù xiǎng qù nǐ nàr chī",
+      "meaning": "I don't want to go to your place to eat.",
+      "first_heard": "26:08",
+      "time_seconds": 1568,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E045",
+      "hanzi": "我也想喝一点儿东西",
+      "pinyin": "wǒ yě xiǎng hē yì diǎnr dōng xi",
+      "meaning": "I'd also like to drink something.",
+      "first_heard": "26:47",
+      "time_seconds": 1607,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E046",
+      "hanzi": "你想什么时候喝一点儿东西",
+      "pinyin": "nǐ xiǎng shén me shí hou hē yì diǎnr dōng xi",
+      "meaning": "When would you like to drink something?",
+      "first_heard": "27:19",
+      "time_seconds": 1639,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E047",
+      "hanzi": "你想过一会儿喝吗",
+      "pinyin": "nǐ xiǎng guò yí huìr hē ma",
+      "meaning": "Would you like to drink later?",
+      "first_heard": "27:46",
+      "time_seconds": 1666,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E048",
+      "hanzi": "我想现在喝",
+      "pinyin": "wǒ xiǎng xiàn zài hē",
+      "meaning": "I'd like to drink now.",
+      "first_heard": "28:08",
+      "time_seconds": 1688,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E049",
+      "hanzi": "你想去我那儿喝一点东西吗",
+      "pinyin": "nǐ xiǎng qù wǒ nàr hē yì diǎn dōng xi ma",
+      "meaning": "Would you like to go to my place to drink something?",
+      "first_heard": "28:31",
+      "time_seconds": 1711,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E050",
+      "hanzi": "我想过一会儿吃一点东西",
+      "pinyin": "wǒ xiǎng guò yí huìr chī yì diǎn dōng xi",
+      "meaning": "I'd like to eat something later.",
+      "first_heard": "29:10",
+      "time_seconds": 1750,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L06-E051",
+      "hanzi": "可是我想现在喝一点东西",
+      "pinyin": "kě shì wǒ xiǎng xiàn zài hē yì diǎn dōng xi",
+      "meaning": "But I'd like to drink something now.",
+      "first_heard": "29:37",
+      "time_seconds": 1777,
+      "timestamp_precision": "approximate"
+    }
+  ]
+}

@@ -1,0 +1,748 @@
+{
+  "schema_version": 1,
+  "edition": "Final study edition",
+  "finalized_on": "2026-12-07",
+  "lesson": 12,
+  "unit": "Unit 12",
+  "title": "Lesson 12",
+  "transcript_file": "../CD6 Lesson 12.txt",
+  "audio_file": "../../CD6 Lesson 12.mp3",
+  "counts": {
+    "new_vocabulary": 21,
+    "new_expressions": 58,
+    "total": 79
+  },
+  "new_vocabulary": [
+    {
+      "entry_id": "L12-E001",
+      "hanzi": "李明",
+      "pinyin": "lǐ míng",
+      "meaning": "Li Ming (personal name)",
+      "first_heard": "00:49",
+      "time_seconds": 49,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E002",
+      "hanzi": "多少",
+      "pinyin": "duō shǎo",
+      "meaning": "how much; how many",
+      "first_heard": "10:36",
+      "time_seconds": 636,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E003",
+      "hanzi": "少",
+      "pinyin": "shǎo",
+      "meaning": "few; little",
+      "first_heard": "10:38",
+      "time_seconds": 638,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E004",
+      "hanzi": "钱",
+      "pinyin": "qián",
+      "meaning": "money",
+      "first_heard": "11:10",
+      "time_seconds": 670,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E005",
+      "hanzi": "人民币",
+      "pinyin": "rén mín bì",
+      "meaning": "renminbi (Chinese currency)",
+      "first_heard": "12:02",
+      "time_seconds": 722,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E007",
+      "hanzi": "一块",
+      "pinyin": "yī kuài",
+      "meaning": "one yuan / one unit (of currency)",
+      "first_heard": "13:18",
+      "time_seconds": 798,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E008",
+      "hanzi": "块",
+      "pinyin": "kuài",
+      "meaning": "unit of currency; yuan in this context",
+      "first_heard": "13:18",
+      "time_seconds": 798,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E009",
+      "hanzi": "八块",
+      "pinyin": "bā kuài",
+      "meaning": "eight yuan / eight units",
+      "first_heard": "14:21",
+      "time_seconds": 861,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E010",
+      "hanzi": "十一",
+      "pinyin": "shí yī",
+      "meaning": "eleven",
+      "first_heard": "14:39",
+      "time_seconds": 879,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E011",
+      "hanzi": "十一块",
+      "pinyin": "shí yī kuài",
+      "meaning": "eleven yuan / eleven units",
+      "first_heard": "15:36",
+      "time_seconds": 936,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E012",
+      "hanzi": "十二",
+      "pinyin": "shí èr",
+      "meaning": "twelve",
+      "first_heard": "15:51",
+      "time_seconds": 951,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E013",
+      "hanzi": "二",
+      "pinyin": "èr",
+      "meaning": "two",
+      "first_heard": "15:53",
+      "time_seconds": 953,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E014",
+      "hanzi": "十三块",
+      "pinyin": "shí sān kuài",
+      "meaning": "thirteen yuan / thirteen units",
+      "first_heard": "18:25",
+      "time_seconds": 1105,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E015",
+      "hanzi": "十三",
+      "pinyin": "shí sān",
+      "meaning": "thirteen",
+      "first_heard": "18:25",
+      "time_seconds": 1105,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E016",
+      "hanzi": "十二块",
+      "pinyin": "shí èr kuài",
+      "meaning": "twelve yuan / twelve units",
+      "first_heard": "19:10",
+      "time_seconds": 1150,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E017",
+      "hanzi": "十块",
+      "pinyin": "shí kuài",
+      "meaning": "ten yuan / ten units",
+      "first_heard": "20:01",
+      "time_seconds": 1201,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E018",
+      "hanzi": "两块",
+      "pinyin": "liǎng kuài",
+      "meaning": "two yuan / two units",
+      "first_heard": "20:16",
+      "time_seconds": 1216,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E019",
+      "hanzi": "六块",
+      "pinyin": "liù kuài",
+      "meaning": "six yuan / six units",
+      "first_heard": "21:07",
+      "time_seconds": 1267,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E020",
+      "hanzi": "四块",
+      "pinyin": "sì kuài",
+      "meaning": "four yuan / four units",
+      "first_heard": "22:03",
+      "time_seconds": 1323,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E021",
+      "hanzi": "七块",
+      "pinyin": "qī kuài",
+      "meaning": "seven yuan / seven units",
+      "first_heard": "22:28",
+      "time_seconds": 1348,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E022",
+      "hanzi": "听",
+      "pinyin": "tīng",
+      "meaning": "listen",
+      "first_heard": "24:32",
+      "time_seconds": 1472,
+      "timestamp_precision": "approximate"
+    }
+  ],
+  "new_expressions": [
+    {
+      "entry_id": "L12-E024",
+      "hanzi": "七点钟不行",
+      "pinyin": "qī diǎn zhōng bù xíng",
+      "meaning": "Seven o'clock won't work.",
+      "first_heard": "00:31",
+      "time_seconds": 31,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E025",
+      "hanzi": "那么八点钟好吗",
+      "pinyin": "nà me bā diǎn zhōng hǎo ma",
+      "meaning": "In that case, how about eight o'clock?",
+      "first_heard": "00:33",
+      "time_seconds": 33,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E026",
+      "hanzi": "明天晚上八点钟去我那儿",
+      "pinyin": "míng tiān wǎn shàng bā diǎn zhōng qù wǒ nàr",
+      "meaning": "Go to my place tomorrow evening at eight o'clock.",
+      "first_heard": "00:36",
+      "time_seconds": 36,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E027",
+      "hanzi": "请问是王小姐吗",
+      "pinyin": "qǐng wèn shì wáng xiǎo jiě ma",
+      "meaning": "Excuse me, is this Miss Wang?",
+      "first_heard": "00:46",
+      "time_seconds": 46,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E028",
+      "hanzi": "我是李明",
+      "pinyin": "wǒ shì lǐ míng",
+      "meaning": "I'm Li Ming.",
+      "first_heard": "00:49",
+      "time_seconds": 49,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E029",
+      "hanzi": "你今天晚上想跟我一起吃晚饭吗",
+      "pinyin": "nǐ jīn tiān wǎn shàng xiǎng gēn wǒ yì qǐ chī wǎn fàn ma",
+      "meaning": "Would you like to have dinner with me this evening?",
+      "first_heard": "00:50",
+      "time_seconds": 50,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E030",
+      "hanzi": "今天晚上不好",
+      "pinyin": "jīn tiān wǎn shàng bù hǎo",
+      "meaning": "This evening isn't good.",
+      "first_heard": "00:55",
+      "time_seconds": 55,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E031",
+      "hanzi": "明天晚上好吗",
+      "pinyin": "míng tiān wǎn shàng hǎo ma",
+      "meaning": "How about tomorrow evening?",
+      "first_heard": "00:55",
+      "time_seconds": 55,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E032",
+      "hanzi": "七点钟好吗",
+      "pinyin": "qī diǎn zhōng hǎo ma",
+      "meaning": "How about seven o'clock?",
+      "first_heard": "01:01",
+      "time_seconds": 61,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E033",
+      "hanzi": "那么八点钟吧",
+      "pinyin": "nà me bā diǎn zhōng ba",
+      "meaning": "In that case, let's say eight o'clock.",
+      "first_heard": "02:08",
+      "time_seconds": 128,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E034",
+      "hanzi": "现在十点钟",
+      "pinyin": "xiàn zài shí diǎn zhōng",
+      "meaning": "It's ten o'clock now.",
+      "first_heard": "02:42",
+      "time_seconds": 162,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E035",
+      "hanzi": "是十点钟吗",
+      "pinyin": "shì shí diǎn zhōng ma",
+      "meaning": "Is it ten o’clock?",
+      "first_heard": "02:55",
+      "time_seconds": 175,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E036",
+      "hanzi": "现在四点钟",
+      "pinyin": "xiàn zài sì diǎn zhōng",
+      "meaning": "It's four o'clock now.",
+      "first_heard": "03:52",
+      "time_seconds": 232,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E037",
+      "hanzi": "我也想吃",
+      "pinyin": "wǒ yě xiǎng chī",
+      "meaning": "I'd like to eat too.",
+      "first_heard": "06:19",
+      "time_seconds": 379,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E039",
+      "hanzi": "我想喝啤酒",
+      "pinyin": "wǒ xiǎng hē pí jiǔ",
+      "meaning": "I'd like to drink beer.",
+      "first_heard": "06:57",
+      "time_seconds": 417,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E040",
+      "hanzi": "今天我不想喝",
+      "pinyin": "jīn tiān wǒ bù xiǎng hē",
+      "meaning": "Today I don't want to drink.",
+      "first_heard": "07:14",
+      "time_seconds": 434,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E041",
+      "hanzi": "今天晚上我不想喝",
+      "pinyin": "jīn tiān wǎn shàng wǒ bù xiǎng hē",
+      "meaning": "This evening I don't want to drink.",
+      "first_heard": "07:45",
+      "time_seconds": 465,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E042",
+      "hanzi": "今天我要三点钟吃",
+      "pinyin": "jīn tiān wǒ yào sān diǎn zhōng chī",
+      "meaning": "Today I'm going to eat at three o'clock.",
+      "first_heard": "08:28",
+      "time_seconds": 508,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E043",
+      "hanzi": "我要三点钟吃",
+      "pinyin": "wǒ yào sān diǎn zhōng chī",
+      "meaning": "I'm going to eat at three o'clock.",
+      "first_heard": "08:28",
+      "time_seconds": 508,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E044",
+      "hanzi": "或者四点钟吃",
+      "pinyin": "huò zhě sì diǎn zhōng chī",
+      "meaning": "or eat at four o'clock",
+      "first_heard": "08:48",
+      "time_seconds": 528,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E045",
+      "hanzi": "今天晚上我不想喝东西",
+      "pinyin": "jīn tiān wǎn shàng wǒ bù xiǎng hē dōng xi",
+      "meaning": "This evening I don't want to drink anything.",
+      "first_heard": "09:11",
+      "time_seconds": 551,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E046",
+      "hanzi": "明天晚上我要喝一点东西",
+      "pinyin": "míng tiān wǎn shàng wǒ yào hē yì diǎn dōng xi",
+      "meaning": "Tomorrow evening I'm going to drink something.",
+      "first_heard": "09:30",
+      "time_seconds": 570,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E047",
+      "hanzi": "我啊我想现在吃晚饭",
+      "pinyin": "wǒ a wǒ xiǎng xiàn zài chī wǎn fàn",
+      "meaning": "As for me, I'd like to have dinner now.",
+      "first_heard": "10:04",
+      "time_seconds": 604,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E048",
+      "hanzi": "多少钱",
+      "pinyin": "duō shǎo qián",
+      "meaning": "How much does it cost?",
+      "first_heard": "11:10",
+      "time_seconds": 670,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E049",
+      "hanzi": "今天多少钱",
+      "pinyin": "jīn tiān duō shǎo qián",
+      "meaning": "How much is it today?",
+      "first_heard": "13:04",
+      "time_seconds": 784,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E050",
+      "hanzi": "一块人民币",
+      "pinyin": "yī kuài rén mín bì",
+      "meaning": "One yuan.",
+      "first_heard": "13:18",
+      "time_seconds": 798,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E051",
+      "hanzi": "八块人民币",
+      "pinyin": "bā kuài rén mín bì",
+      "meaning": "Eight yuan.",
+      "first_heard": "14:21",
+      "time_seconds": 861,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E052",
+      "hanzi": "十一块人民币",
+      "pinyin": "shí yī kuài rén mín bì",
+      "meaning": "Eleven yuan.",
+      "first_heard": "15:36",
+      "time_seconds": 936,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E054",
+      "hanzi": "十三块人民币",
+      "pinyin": "shí sān kuài rén mín bì",
+      "meaning": "Thirteen yuan.",
+      "first_heard": "18:25",
+      "time_seconds": 1105,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E055",
+      "hanzi": "十二块人民币",
+      "pinyin": "shí èr kuài rén mín bì",
+      "meaning": "Twelve yuan.",
+      "first_heard": "19:10",
+      "time_seconds": 1150,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E056",
+      "hanzi": "十块人民币",
+      "pinyin": "shí kuài rén mín bì",
+      "meaning": "Ten yuan.",
+      "first_heard": "20:01",
+      "time_seconds": 1201,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E057",
+      "hanzi": "两块人民币",
+      "pinyin": "liǎng kuài rén mín bì",
+      "meaning": "Two yuan.",
+      "first_heard": "20:16",
+      "time_seconds": 1216,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E058",
+      "hanzi": "六块人民币",
+      "pinyin": "liù kuài rén mín bì",
+      "meaning": "Six yuan.",
+      "first_heard": "21:07",
+      "time_seconds": 1267,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E059",
+      "hanzi": "是四块人民币",
+      "pinyin": "shì sì kuài rén mín bì",
+      "meaning": "It's four yuan (renminbi).",
+      "first_heard": "22:03",
+      "time_seconds": 1323,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E060",
+      "hanzi": "七块人民币",
+      "pinyin": "qī kuài rén mín bì",
+      "meaning": "Seven yuan.",
+      "first_heard": "22:28",
+      "time_seconds": 1348,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E061",
+      "hanzi": "是十三块人民币吗",
+      "pinyin": "shì shí sān kuài rén mín bì ma",
+      "meaning": "Is it thirteen yuan (renminbi)?",
+      "first_heard": "22:49",
+      "time_seconds": 1369,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E062",
+      "hanzi": "不是十三",
+      "pinyin": "bú shì shí sān",
+      "meaning": "It's not thirteen.",
+      "first_heard": "23:06",
+      "time_seconds": 1386,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E063",
+      "hanzi": "是十二块吗",
+      "pinyin": "shì shí èr kuài ma",
+      "meaning": "Is it twelve yuan (units)?",
+      "first_heard": "23:24",
+      "time_seconds": 1404,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E064",
+      "hanzi": "是十一块人民币",
+      "pinyin": "shì shí yī kuài rén mín bì",
+      "meaning": "It's eleven yuan (renminbi).",
+      "first_heard": "23:43",
+      "time_seconds": 1423,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E065",
+      "hanzi": "你明白吗",
+      "pinyin": "nǐ míng bái ma",
+      "meaning": "Do you understand?",
+      "first_heard": "24:06",
+      "time_seconds": 1446,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E067",
+      "hanzi": "今天好吗",
+      "pinyin": "jīn tiān hǎo ma",
+      "meaning": "How about today?",
+      "first_heard": "25:57",
+      "time_seconds": 1557,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E068-P2",
+      "hanzi": "明天吧",
+      "pinyin": "míng tiān ba",
+      "meaning": "Let’s say tomorrow.",
+      "first_heard": "26:00",
+      "time_seconds": 1560,
+      "timestamp_precision": "passage",
+      "notes": [
+        "Split from a longer drill passage. The time marks the passage, not the exact start of this question or reply."
+      ]
+    },
+    {
+      "entry_id": "L12-E068-P3",
+      "hanzi": "今天晚上呢",
+      "pinyin": "jīn tiān wǎn shang ne",
+      "meaning": "What about this evening?",
+      "first_heard": "26:00",
+      "time_seconds": 1560,
+      "timestamp_precision": "passage",
+      "notes": [
+        "Split from a longer drill passage. The time marks the passage, not the exact start of this question or reply."
+      ]
+    },
+    {
+      "entry_id": "L12-E069-P2",
+      "hanzi": "明天晚上吧",
+      "pinyin": "míng tiān wǎn shang ba",
+      "meaning": "Let’s say tomorrow evening.",
+      "first_heard": "26:20",
+      "time_seconds": 1580,
+      "timestamp_precision": "passage",
+      "notes": [
+        "Split from a longer drill passage. The time marks the passage, not the exact start of this question or reply."
+      ]
+    },
+    {
+      "entry_id": "L12-E069-P4",
+      "hanzi": "五点钟好吗",
+      "pinyin": "wǔ diǎn zhōng hǎo ma",
+      "meaning": "How about five o’clock?",
+      "first_heard": "26:20",
+      "time_seconds": 1580,
+      "timestamp_precision": "passage",
+      "notes": [
+        "Split from a longer drill passage. The time marks the passage, not the exact start of this question or reply."
+      ]
+    },
+    {
+      "entry_id": "L12-E070-P1",
+      "hanzi": "五点钟不好",
+      "pinyin": "wǔ diǎn zhōng bù hǎo",
+      "meaning": "Five o’clock isn’t good.",
+      "first_heard": "26:55",
+      "time_seconds": 1615,
+      "timestamp_precision": "passage",
+      "notes": [
+        "Split from a longer drill passage. The time marks the passage, not the exact start of this question or reply."
+      ]
+    },
+    {
+      "entry_id": "L12-E070-P2",
+      "hanzi": "六点钟吧",
+      "pinyin": "liù diǎn zhōng ba",
+      "meaning": "Let’s say six o’clock.",
+      "first_heard": "26:55",
+      "time_seconds": 1615,
+      "timestamp_precision": "passage",
+      "notes": [
+        "Split from a longer drill passage. The time marks the passage, not the exact start of this question or reply."
+      ]
+    },
+    {
+      "entry_id": "L12-E071",
+      "hanzi": "七点钟吧",
+      "pinyin": "qī diǎn zhōng ba",
+      "meaning": "Let's say seven o'clock.",
+      "first_heard": "27:06",
+      "time_seconds": 1626,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E072",
+      "hanzi": "七点钟不好",
+      "pinyin": "qī diǎn zhōng bù hǎo",
+      "meaning": "Seven o'clock isn't good.",
+      "first_heard": "27:26",
+      "time_seconds": 1646,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E073",
+      "hanzi": "八点钟吧",
+      "pinyin": "bā diǎn zhōng ba",
+      "meaning": "Let's say eight o'clock.",
+      "first_heard": "27:26",
+      "time_seconds": 1646,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E074",
+      "hanzi": "明天晚上八点钟",
+      "pinyin": "míng tiān wǎn shàng bā diǎn zhōng",
+      "meaning": "tomorrow evening at eight o'clock",
+      "first_heard": "27:34",
+      "time_seconds": 1654,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E075",
+      "hanzi": "是十二块人民币",
+      "pinyin": "shì shí èr kuài rén mín bì",
+      "meaning": "It's twelve yuan (renminbi).",
+      "first_heard": "28:21",
+      "time_seconds": 1701,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E076",
+      "hanzi": "不是十一块",
+      "pinyin": "bú shì shí yī kuài",
+      "meaning": "It's not eleven yuan (units).",
+      "first_heard": "28:51",
+      "time_seconds": 1731,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E077",
+      "hanzi": "是十块",
+      "pinyin": "shì shí kuài",
+      "meaning": "It's ten yuan (units).",
+      "first_heard": "28:51",
+      "time_seconds": 1731,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E078",
+      "hanzi": "十块不行",
+      "pinyin": "shí kuài bù xíng",
+      "meaning": "Ten yuan (units) won't work.",
+      "first_heard": "29:04",
+      "time_seconds": 1744,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E079",
+      "hanzi": "八块人民币好吗",
+      "pinyin": "bā kuài rén mín bì hǎo ma",
+      "meaning": "Is eight yuan (renminbi) okay?",
+      "first_heard": "29:04",
+      "time_seconds": 1744,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E080",
+      "hanzi": "七块人民币好吗",
+      "pinyin": "qī kuài rén mín bì hǎo ma",
+      "meaning": "Is seven yuan okay?",
+      "first_heard": "29:21",
+      "time_seconds": 1761,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L12-E081",
+      "hanzi": "那么七块人民币吧",
+      "pinyin": "nà me qī kuài rén mín bì ba",
+      "meaning": "In that case, let’s say seven yuan.",
+      "first_heard": "29:32",
+      "time_seconds": 1772,
+      "timestamp_precision": "approximate"
+    }
+  ]
+}

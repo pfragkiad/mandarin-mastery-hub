@@ -358,8 +358,10 @@ export function LessonPage({ lesson, priority, onPriority }: { lesson: LessonDoc
     <CardTick target={g.id}/>
   </div>)}</div> });
   for (const b of blocks) {
-    if (b.kind === 'review_set' && b.items.length) sections.push({ id: `block-${b.id}`, title: 'Key expressions', hint: count(b.items.length, 'expression'), body: <LessonFitGrid className="lesson-grid lesson-vocab-grid">
-      {b.items.map((item, i) => <KeyExpressionCard key={item.expression_id ?? `${item.hanzi}-${i}`} hanzi={item.hanzi} pinyin={item.pinyin} meaning={item.meaning_en} usageLabel={item.usage_label} usageNote={item.usage_note}/>)}
+    // The final-study importer keeps the source's vocabulary bank independent
+    // of library matches, including words with no Vocabulary record.
+    if (b.kind === 'review_set' && b.items.length) sections.push({ id: `block-${b.id}`, title: b.id === 'study-vocabulary' ? 'Vocabulary' : 'Key expressions', hint: count(b.items.length, b.id === 'study-vocabulary' ? 'entry' : 'expression'), body: <LessonFitGrid className="lesson-grid lesson-vocab-grid">
+      {b.items.map((item, i) => <KeyExpressionCard key={item.expression_id ?? `${item.hanzi}-${i}`} hanzi={item.hanzi} pinyin={item.pinyin} meaning={item.meaning_en} vocabulary={b.id === 'study-vocabulary'} usageLabel={item.usage_label} usageNote={item.usage_note}/>)}
     </LessonFitGrid> });
   }
   for (const b of laterNotes) {
@@ -803,19 +805,20 @@ function TopicWordCard({ item, record }: { item: TopicVocabItem; record: Word | 
   </div>;
 }
 
-/** A Key expressions card. Inputs: the recorded expression and its optional usage label/note.
+/** A study-bank card. Inputs: recorded text, source vocabulary category and optional usage note.
  * When exactly one Vocabulary record has this exact headword, its HSK pill (the grid cards' own
  * wordHskPill) marks the whole expression as an entry; composite expressions wear a neutral
- * Expression pill instead. Hanzi colour stays uniform either way. The usage note sits below the
+ * Expression pill instead; source vocabulary keeps its Vocabulary label without a library match.
+ * Hanzi colour stays uniform either way. The usage note sits below the
  * expression as text only: its alternative forms are never spoken — the speaker stays on the phrase. */
-function KeyExpressionCard({ hanzi, pinyin, meaning, usageLabel, usageNote }: { hanzi: string; pinyin: string; meaning?: string | undefined; usageLabel?: string | undefined; usageNote?: string | undefined }) {
+function KeyExpressionCard({ hanzi, pinyin, meaning, vocabulary = false, usageLabel, usageNote }: { hanzi: string; pinyin: string; meaning?: string | undefined; vocabulary?: boolean; usageLabel?: string | undefined; usageNote?: string | undefined }) {
   const { items } = useWorkspace();
   const matches = items.filter(w => w.hanzi === hanzi);
   const hsk = matches.length === 1 ? wordHskPill(matches[0]!) : null;
   // Same layout as the word-bank/Vocabulary grid cards: a header row that always reserves its
   // height (Expression pill for composite expressions), then the hanzi box with pinyin and translation to its right.
   return <div className="lesson-card lesson-vocab lesson-bank-word">
-    <div className="lesson-bank-top"><HeaderStrut/>{hsk ? <span className="word-hsk-id hsk-level-pill" title={hsk.title}>{hsk.label}</span> : <span className="word-hsk-id lesson-expression-pill" title="Expression built from words; not a single dictionary entry">Expression</span>}</div>
+    <div className="lesson-bank-top"><HeaderStrut/>{hsk ? <span className="word-hsk-id hsk-level-pill" title={hsk.title}>{hsk.label}</span> : <span className="word-hsk-id lesson-expression-pill" title={vocabulary ? 'Vocabulary entry from this lesson' : 'Expression built from words; not a single dictionary entry'}>{vocabulary ? 'Vocabulary' : 'Expression'}</span>}</div>
     <LessonWord hanzi={hanzi} pinyin={pinyin} meaning={meaning} tile/>
     {usageNote && <p className="lesson-usage-note">{usageLabel && <span className="lesson-usage-label">{usageLabel}</span>}<LessonText text={usageNote}/></p>}
   </div>;

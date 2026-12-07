@@ -45,18 +45,38 @@ A polite way to introduce a request for information.
 请问，现在几点钟？ (Qǐngwèn, xiànzài jǐ diǎn zhōng?) — Excuse me, what time is it?
 Use this opener when politely approaching someone you do not know.
 
-## Key expressions and vocabulary
+## Vocabulary
 
+- 对不起 (duìbuqǐ) — excuse me; sorry
+- 请问 (qǐngwèn) — excuse me, may I ask…
+- 问 (wèn) — ask
+- 请 (qǐng) — please
+- 好 (hǎo) — good; well; okay
+- 不好 (bù hǎo) — not good; not okay
+- 你好 (nǐ hǎo) — hello; hi
+- 很 (hěn) — very
+- 谢谢 (xiè xie) — thank you
+- 见 (jiàn) — see; meet
+- 再 (zài) — again
+- 再见 (zài jiàn) — goodbye
+- 您 (nín) — you (polite)
+- 客气 (kè qi) — polite; courteous
+
+## Key expressions
+
+- 对不起 (duì bù qǐ) — Excuse me; sorry.
+- 请问 (qǐng wèn) — Excuse me, may I ask?
+- 对不起请问 (Duìbuqǐ, qǐngwèn.) — Excuse me, may I ask?
 - 你好 (nǐ hǎo) — Hello.
 - 你好吗 (nǐ hǎo ma) — How are you?
 - 很好 (hěn hǎo) — Very well.
-- 对不起 (duìbuqǐ) — Excuse me; sorry.
-- 请问 (qǐngwèn) — Excuse me, may I ask
-- 谢谢 (xièxie) — Thank you.
-- 谢谢你 (xièxie nǐ) — Thank you.
-- 不客气 (bú kèqi) — You’re welcome.
-- 再见 (zàijiàn) — Goodbye.
-- 明天见 (míngtiān jiàn) — See you tomorrow.
+- 谢谢 (xiè xie) — Thank you.
+- 再见 (zài jiàn) — Goodbye.
+- 谢谢你 (xiè xie nǐ) — Thank you.
+- 不想谢谢你 (bù xiǎng xiè xie nǐ) — No, thank you. (lit. I don't want to, thank you)
+- 明天见 (míng tiān jiàn) — See you tomorrow.
+- 不客气 (bú kè qi) — You're welcome.
+- 一会儿见 (yí huìr jiàn) — See you later.
 
 ## Study guidance
 

@@ -48,29 +48,45 @@ Negate a location with 不在 (bú zài); the 不 changes tone before fourth-ton
 不在这儿。 (bú zài zhèr.) — It is not here.
 After correcting a mistaken location, give the right place or direction.
 
-## Key expressions and vocabulary
+## Vocabulary
 
-- 请问学院路在哪儿 (qǐngwèn Xuéyuàn Lù zài nǎr) — Excuse me, where is Xueyuan Road?  [Northern-style -r]
-- 学院路在哪儿 (Xuéyuàn Lù zài nǎr) — Where is Xueyuan Road?  [Northern-style -r]
-- 长安街在哪儿 (Cháng'ān Jiē zài nǎr) — Where is Chang’an Street?  [Northern-style -r]
-- 在这儿 (zài zhèr) — It is here; located here.  [Northern-style -r]
-- 在那儿 (zài nàr) — It is there; located there.  [Northern-style -r]
-- 不在这儿 (bú zài zhèr) — Not here.  [Northern-style -r]
-- 长安街在那儿 (Cháng'ān Jiē zài nàr) — Chang’an Street is over there.  [Northern-style -r]
-- 学院路在这儿 (Xuéyuàn Lù zài zhèr) — Xueyuan Road is here.  [Northern-style -r]
-- 我不知道 (wǒ bù zhīdào) — I do not know.
-- 学院路在那儿 (Xuéyuàn Lù zài nàr) — Xueyuan Road is over there.  [Northern-style -r]
-- 长安街在这儿 (Cháng'ān Jiē zài zhèr) — Chang'an Street is here.  [Northern-style -r]
-- 长安街不在这儿 (Cháng'ān Jiē bú zài zhèr) — Chang'an Street is not here.  [Northern-style -r]
-- 学院路呢 (Xuéyuàn Lù ne) — How about Xueyuan Road?
-- 不在那儿 (bú zài nàr) — Not over there.  [Northern-style -r]
-- 你知道长安街在哪儿吗 (nǐ zhīdào Cháng'ān Jiē zài nǎr ma) — Do you know where Chang'an Street is?  [Northern-style -r]
-- 长安街呢 (Cháng'ān Jiē ne) — And what about Chang'an Street?
-- 学院路 (Xuéyuàn Lù) — Xueyuan Road
-- 长安街 (Cháng'ān Jiē) — Chang’an Avenue
-- 可是 (kěshì) — but; however
-- 您 (nín) — you (polite)
-- 去长安街 (qù Cháng'ān Jiē) — go to Chang’an Avenue
+- 学院路 (xué yuàn lù) — College Road (Xuéyuàn Lù)
+- 在 (zài) — at; in; located at
+- 哪儿 (nǎr) — where
+- 路 (lù) — road
+- 那儿 (nàr) — there
+- 这儿 (zhèr) — here
+- 长安街 (cháng ān jiē) — Chang’an Street (called Long Peace Street in the course)
+- 去 (qù) — go
+- 街 (jiē) — street
+
+## Key expressions
+
+- 请问学院路在哪儿 (qǐng wèn xué yuàn lù zài nǎr) — Excuse me, where is College Road?
+- 学院路在哪儿 (xué yuàn lù zài nǎr) — Where is College Road?
+- 在哪儿 (zài nǎr) — Where is it? / located where?
+- 在这儿 (zài zhèr) — It's here. / located here
+- 是在这儿吗 (shì zài zhèr ma) — Is it located here?
+- 在那儿 (zài nàr) — It's over there. / located there
+- 不在这儿 (bù zài zhèr) — It's not here.
+- 不在那儿 (bù zài nàr) — It's not over there.
+- 长安街在那儿 (cháng ān jiē zài nàr) — Chang’an Street is over there.
+- 学院路在这儿 (xué yuàn lù zài zhèr) — College Road is here.
+- 长安街呢 (cháng ān jiē ne) — What about Chang'an Street?
+- 是在这儿 (shì zài zhèr) — It is here.
+- 长安街在哪儿 (cháng ān jiē zài nǎr) — Where is Chang’an Street?
+- 长安街在这儿 (cháng ān jiē zài zhèr) — Chang’an Street is here.
+- 是在那儿 (shì zài nàr) — It is over there.
+- 不是在那儿 (bú shì zài nàr) — It's not over there.
+- 可是不是在这儿 (kě shì bú shì zài zhèr) — But it's not here.
+- 长安街不在这儿 (cháng ān jiē bù zài zhèr) — Chang'an Street isn't here.
+- 可是学院路在这儿 (kě shì xué yuàn lù zài zhèr) — But College Road is here.
+- 去长安街 (qù cháng ān jiē) — Go to Chang’an Street.
+- 长安街不在那儿 (cháng ān jiē bù zài nàr) — Chang'an Street isn't over there.
+- 学院路呢 (xué yuàn lù ne) — What about College Road?
+- 不是在这儿 (bú shì zài zhèr) — No, it's not here.
+- 学院路在那儿 (xué yuàn lù zài nàr) — College Road is over there.
+- 你知道长安街在哪儿吗 (nǐ zhī dào cháng ān jiē zài nǎr ma) — Do you know where Chang'an Street is?
 
 ## Study guidance
 

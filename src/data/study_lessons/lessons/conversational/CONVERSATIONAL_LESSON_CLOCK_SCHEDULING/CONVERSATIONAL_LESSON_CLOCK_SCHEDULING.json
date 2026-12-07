@@ -93,7 +93,17 @@
     "钟": "Characters:钟",
     "间": "Characters:间",
     "面": "Characters:面",
-    "饭": "Characters:饭"
+    "饭": "Characters:饭",
+    "东": "Characters:东",
+    "儿": "Characters:儿",
+    "去": "Characters:去",
+    "喝": "Characters:喝",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "请": "Characters:请",
+    "起": "Characters:起",
+    "跟": "Characters:跟",
+    "问": "Characters:问"
   },
   "sections": {
     "blocks": [
@@ -164,153 +174,500 @@
         "pattern_pseudo_translation": "<proposed time> + 不行"
       },
       {
-        "id": "key-expressions",
+        "id": "study-vocabulary",
         "kind": "review_set",
         "items": [
           {
-            "hanzi": "现在几点钟",
-            "pinyin": "xiànzài jǐ diǎn zhōng",
-            "meaning_en": "What time is it now?"
+            "hanzi": "几点钟",
+            "pinyin": "jǐ diǎn zhōng",
+            "meaning_en": "what time; what o’clock",
+            "expression_id": "L09-E002"
           },
           {
-            "hanzi": "是九点钟吗",
-            "pinyin": "shì jiǔ diǎn zhōng ma",
-            "meaning_en": "Is it nine o’clock?"
+            "hanzi": "点钟",
+            "pinyin": "diǎn zhōng",
+            "meaning_en": "o’clock",
+            "expression_id": "L09-E003"
           },
           {
-            "hanzi": "八点钟还是九点钟",
-            "pinyin": "bā diǎn zhōng háishi jiǔ diǎn zhōng",
-            "meaning_en": "Eight or nine o’clock?"
-          },
-          {
-            "hanzi": "一点钟好吗",
-            "pinyin": "yì diǎn zhōng hǎo ma",
-            "meaning_en": "Is one o’clock okay?"
-          },
-          {
-            "hanzi": "两点钟好吗",
-            "pinyin": "liǎng diǎn zhōng hǎo ma",
-            "meaning_en": "Is two o’clock okay?"
-          },
-          {
-            "hanzi": "八点钟不行",
-            "pinyin": "bā diǎn zhōng bù xíng",
-            "meaning_en": "Eight o’clock does not work."
-          },
-          {
-            "hanzi": "那么七点钟吧",
-            "pinyin": "nàme qī diǎn zhōng ba",
-            "meaning_en": "Then let’s say seven o’clock."
-          },
-          {
-            "hanzi": "你想什么时候吃午饭",
-            "pinyin": "nǐ xiǎng shénme shíhou chī wǔfàn",
-            "meaning_en": "When do you want to have lunch?"
-          },
-          {
-            "hanzi": "今天晚上",
-            "pinyin": "jīntiān wǎnshang",
-            "meaning_en": "This evening."
-          },
-          {
-            "hanzi": "六点钟好吗",
-            "pinyin": "liù diǎn zhōng hǎo ma",
-            "meaning_en": "Does six o'clock work?"
-          },
-          {
-            "hanzi": "六点钟不行",
-            "pinyin": "liù diǎn zhōng bù xíng",
-            "meaning_en": "Six o'clock doesn't work."
-          },
-          {
-            "hanzi": "三点钟不行",
-            "pinyin": "sān diǎn zhōng bù xíng",
-            "meaning_en": "Three o'clock doesn't work."
-          },
-          {
-            "hanzi": "九点钟不行",
-            "pinyin": "jiǔ diǎn zhōng bù xíng",
-            "meaning_en": "Nine o'clock doesn't work."
-          },
-          {
-            "hanzi": "我想五点钟吃",
-            "pinyin": "wǒ xiǎng wǔ diǎn zhōng chī",
-            "meaning_en": "I want to eat at five o'clock."
-          },
-          {
-            "hanzi": "现在四点钟",
-            "pinyin": "xiànzài sì diǎn zhōng",
-            "meaning_en": "It is four o'clock now."
-          },
-          {
-            "hanzi": "五点钟不行",
-            "pinyin": "wǔ diǎn zhōng bù xíng",
-            "meaning_en": "Five o'clock doesn't work."
-          },
-          {
-            "hanzi": "十点钟",
-            "pinyin": "shí diǎn zhōng",
-            "meaning_en": "ten o’clock"
-          },
-          {
-            "hanzi": "八点钟",
-            "pinyin": "bā diǎn zhōng",
-            "meaning_en": "eight o’clock"
-          },
-          {
-            "hanzi": "九点钟",
-            "pinyin": "jiǔ diǎn zhōng",
-            "meaning_en": "nine o’clock"
+            "hanzi": "点",
+            "pinyin": "diǎn",
+            "meaning_en": "o’clock; point",
+            "expression_id": "L09-E004"
           },
           {
             "hanzi": "一点钟",
             "pinyin": "yì diǎn zhōng",
-            "meaning_en": "one o’clock"
+            "meaning_en": "one o'clock",
+            "expression_id": "L09-E005"
+          },
+          {
+            "hanzi": "九点钟",
+            "pinyin": "jiǔ diǎn zhōng",
+            "meaning_en": "nine o'clock",
+            "expression_id": "L09-E006"
+          },
+          {
+            "hanzi": "八点钟",
+            "pinyin": "bā diǎn zhōng",
+            "meaning_en": "eight o'clock",
+            "expression_id": "L09-E009"
           },
           {
             "hanzi": "两点钟",
             "pinyin": "liǎng diǎn zhōng",
-            "meaning_en": "two o’clock"
-          },
-          {
-            "hanzi": "三点钟",
-            "pinyin": "sān diǎn zhōng",
-            "meaning_en": "three o’clock"
-          },
-          {
-            "hanzi": "四点",
-            "pinyin": "sì diǎn",
-            "meaning_en": "four o’clock"
-          },
-          {
-            "hanzi": "五点钟",
-            "pinyin": "wǔ diǎn zhōng",
-            "meaning_en": "five o’clock"
-          },
-          {
-            "hanzi": "六点钟",
-            "pinyin": "liù diǎn zhōng",
-            "meaning_en": "six o’clock"
-          },
-          {
-            "hanzi": "七点钟",
-            "pinyin": "qī diǎn zhōng",
-            "meaning_en": "seven o’clock"
-          },
-          {
-            "hanzi": "那么",
-            "pinyin": "nàme",
-            "meaning_en": "then; in that case"
+            "meaning_en": "two o'clock",
+            "expression_id": "L09-E011"
           },
           {
             "hanzi": "不行",
             "pinyin": "bù xíng",
-            "meaning_en": "that will not work; cannot"
+            "meaning_en": "not possible; won't work",
+            "expression_id": "L09-E012"
+          },
+          {
+            "hanzi": "行",
+            "pinyin": "xíng",
+            "meaning_en": "okay; all right; will do",
+            "expression_id": "L09-E013"
+          },
+          {
+            "hanzi": "三点钟",
+            "pinyin": "sān diǎn zhōng",
+            "meaning_en": "three o'clock",
+            "expression_id": "L10-E001"
+          },
+          {
+            "hanzi": "五点钟",
+            "pinyin": "wǔ diǎn zhōng",
+            "meaning_en": "five o'clock",
+            "expression_id": "L10-E003"
+          },
+          {
+            "hanzi": "四点",
+            "pinyin": "sì diǎn",
+            "meaning_en": "four o'clock (short for 四点钟)",
+            "expression_id": "L10-E004"
+          },
+          {
+            "hanzi": "六点钟",
+            "pinyin": "liù diǎn zhōng",
+            "meaning_en": "six o'clock",
+            "expression_id": "L11-E001"
+          },
+          {
+            "hanzi": "七点钟",
+            "pinyin": "qī diǎn zhōng",
+            "meaning_en": "seven o'clock",
+            "expression_id": "L11-E007"
+          },
+          {
+            "hanzi": "十点钟",
+            "pinyin": "shí diǎn zhōng",
+            "meaning_en": "ten o'clock",
+            "expression_id": "L11-E017"
+          },
+          {
+            "hanzi": "十一点",
+            "pinyin": "shí yī diǎn",
+            "meaning_en": "eleven o'clock",
+            "expression_id": "L13-E005"
+          }
+        ]
+      },
+      {
+        "id": "key-expressions",
+        "kind": "review_set",
+        "items": [
+          {
+            "hanzi": "是八点钟吗",
+            "pinyin": "shì bā diǎn zhōng ma",
+            "meaning_en": "Is it eight o’clock?",
+            "expression_id": "L09-E028"
+          },
+          {
+            "hanzi": "是九点钟",
+            "pinyin": "shì jiǔ diǎn zhōng",
+            "meaning_en": "It's at nine o'clock.",
+            "expression_id": "L09-E029"
+          },
+          {
+            "hanzi": "一点钟好吗",
+            "pinyin": "yì diǎn zhōng hǎo ma",
+            "meaning_en": "How about one o'clock?",
+            "expression_id": "L09-E038"
+          },
+          {
+            "hanzi": "我不想两点钟喝",
+            "pinyin": "wǒ bù xiǎng liǎng diǎn zhōng hē",
+            "meaning_en": "I don't want to drink at two o'clock.",
+            "expression_id": "L09-E039"
+          },
+          {
+            "hanzi": "你想八点钟喝一点东西吗",
+            "pinyin": "nǐ xiǎng bā diǎn zhōng hē yì diǎn dōng xi ma",
+            "meaning_en": "Would you like to drink something at eight o'clock?",
+            "expression_id": "L09-E040"
+          },
+          {
+            "hanzi": "不行",
+            "pinyin": "bù xíng",
+            "meaning_en": "That won't work.",
+            "expression_id": "L09-E041"
+          },
+          {
+            "hanzi": "八点钟不行",
+            "pinyin": "bā diǎn zhōng bù xíng",
+            "meaning_en": "Eight o'clock won't work.",
+            "expression_id": "L09-E046"
+          },
+          {
+            "hanzi": "九点钟不行",
+            "pinyin": "jiǔ diǎn zhōng bù xíng",
+            "meaning_en": "Nine o'clock won't work.",
+            "expression_id": "L09-E047"
+          },
+          {
+            "hanzi": "两点钟好吗",
+            "pinyin": "liǎng diǎn zhōng hǎo ma",
+            "meaning_en": "How about two o'clock?",
+            "expression_id": "L10-E010"
+          },
+          {
+            "hanzi": "是九点钟吗",
+            "pinyin": "shì jiǔ diǎn zhōng ma",
+            "meaning_en": "Is it at nine o'clock?",
+            "expression_id": "L10-E011"
+          },
+          {
+            "hanzi": "现在几点钟",
+            "pinyin": "xiàn zài jǐ diǎn zhōng",
+            "meaning_en": "What time is it?",
+            "expression_id": "L10-E015"
+          },
+          {
+            "hanzi": "四点钟",
+            "pinyin": "sì diǎn zhōng",
+            "meaning_en": "Four o’clock.",
+            "expression_id": "L10-E016"
+          },
+          {
+            "hanzi": "是四点钟吗",
+            "pinyin": "shì sì diǎn zhōng ma",
+            "meaning_en": "Is it at four o'clock?",
+            "expression_id": "L10-E017"
+          },
+          {
+            "hanzi": "我要五点钟吃",
+            "pinyin": "wǒ yào wǔ diǎn zhōng chī",
+            "meaning_en": "I'm going to eat at five o'clock.",
+            "expression_id": "L10-E025"
+          },
+          {
+            "hanzi": "你要五点钟吃吗",
+            "pinyin": "nǐ yào wǔ diǎn zhōng chī ma",
+            "meaning_en": "Are you going to eat at five o'clock?",
+            "expression_id": "L10-E026"
+          },
+          {
+            "hanzi": "我要八点钟吃",
+            "pinyin": "wǒ yào bā diǎn zhōng chī",
+            "meaning_en": "I'm going to eat at eight o'clock.",
+            "expression_id": "L10-E027"
+          },
+          {
+            "hanzi": "我要九点钟喝",
+            "pinyin": "wǒ yào jiǔ diǎn zhōng hē",
+            "meaning_en": "I'm going to drink at nine o'clock.",
+            "expression_id": "L10-E032"
+          },
+          {
+            "hanzi": "你想八点钟吃吗",
+            "pinyin": "nǐ xiǎng bā diǎn zhōng chī ma",
+            "meaning_en": "Would you like to eat at eight o'clock?",
+            "expression_id": "L10-E035"
+          },
+          {
+            "hanzi": "我想九点钟吃",
+            "pinyin": "wǒ xiǎng jiǔ diǎn zhōng chī",
+            "meaning_en": "I'd like to eat at nine o'clock.",
+            "expression_id": "L10-E036"
+          },
+          {
+            "hanzi": "九点钟不好",
+            "pinyin": "jiǔ diǎn zhōng bù hǎo",
+            "meaning_en": "Nine o'clock isn't good.",
+            "expression_id": "L10-E037"
+          },
+          {
+            "hanzi": "两点钟不好",
+            "pinyin": "liǎng diǎn zhōng bù hǎo",
+            "meaning_en": "Two o'clock isn't good.",
+            "expression_id": "L10-E038"
+          },
+          {
+            "hanzi": "我想三点钟吃",
+            "pinyin": "wǒ xiǎng sān diǎn zhōng chī",
+            "meaning_en": "I'd like to eat at three o'clock.",
+            "expression_id": "L10-E039"
+          },
+          {
+            "hanzi": "三点钟不好",
+            "pinyin": "sān diǎn zhōng bù hǎo",
+            "meaning_en": "Three o'clock isn't good.",
+            "expression_id": "L10-E040"
+          },
+          {
+            "hanzi": "我想四点钟吃",
+            "pinyin": "wǒ xiǎng sì diǎn zhōng chī",
+            "meaning_en": "I'd like to eat at four o'clock.",
+            "expression_id": "L10-E041"
+          },
+          {
+            "hanzi": "四点钟不好",
+            "pinyin": "sì diǎn zhōng bù hǎo",
+            "meaning_en": "Four o'clock isn't good.",
+            "expression_id": "L10-E042"
+          },
+          {
+            "hanzi": "我想五点钟吃",
+            "pinyin": "wǒ xiǎng wǔ diǎn zhōng chī",
+            "meaning_en": "I'd like to eat at five o'clock.",
+            "expression_id": "L10-E043"
+          },
+          {
+            "hanzi": "我不想五点钟吃",
+            "pinyin": "wǒ bù xiǎng wǔ diǎn zhōng chī",
+            "meaning_en": "I don't want to eat at five o'clock.",
+            "expression_id": "L10-E044"
+          },
+          {
+            "hanzi": "你想什么时候吃午饭",
+            "pinyin": "nǐ xiǎng shén me shí hou chī wǔ fàn",
+            "meaning_en": "When would you like to have lunch?",
+            "expression_id": "L10-E045"
+          },
+          {
+            "hanzi": "请问你想几点钟跟我一起吃饭",
+            "pinyin": "qǐng wèn nǐ xiǎng jǐ diǎn zhōng gēn wǒ yì qǐ chī fàn",
+            "meaning_en": "Excuse me, what time would you like to have a meal with me?",
+            "expression_id": "L11-E022"
+          },
+          {
+            "hanzi": "一点钟不好",
+            "pinyin": "yì diǎn zhōng bù hǎo",
+            "meaning_en": "One o'clock isn't good.",
+            "expression_id": "L11-E023"
+          },
+          {
+            "hanzi": "三点钟好吗",
+            "pinyin": "sān diǎn zhōng hǎo ma",
+            "meaning_en": "How about three o'clock?",
+            "expression_id": "L11-E024"
+          },
+          {
+            "hanzi": "四点钟呢",
+            "pinyin": "sì diǎn zhōng ne",
+            "meaning_en": "What about four o'clock?",
+            "expression_id": "L11-E025"
+          },
+          {
+            "hanzi": "四点钟不行",
+            "pinyin": "sì diǎn zhōng bù xíng",
+            "meaning_en": "Four o'clock won't work.",
+            "expression_id": "L11-E026"
+          },
+          {
+            "hanzi": "那么五点钟吧",
+            "pinyin": "nà me wǔ diǎn zhōng ba",
+            "meaning_en": "In that case, let's say five o'clock.",
+            "expression_id": "L11-E027"
+          },
+          {
+            "hanzi": "五点钟不行",
+            "pinyin": "wǔ diǎn zhōng bù xíng",
+            "meaning_en": "Five o'clock won't work.",
+            "expression_id": "L11-E028"
+          },
+          {
+            "hanzi": "六点钟好吗",
+            "pinyin": "liù diǎn zhōng hǎo ma",
+            "meaning_en": "How about six o'clock?",
+            "expression_id": "L11-E029"
+          },
+          {
+            "hanzi": "六点钟不好",
+            "pinyin": "liù diǎn zhōng bù hǎo",
+            "meaning_en": "Six o'clock isn't good.",
+            "expression_id": "L11-E030"
+          },
+          {
+            "hanzi": "六点钟不行",
+            "pinyin": "liù diǎn zhōng bù xíng",
+            "meaning_en": "Six o'clock won't work.",
+            "expression_id": "L11-E040"
+          },
+          {
+            "hanzi": "那么七点钟吧",
+            "pinyin": "nà me qī diǎn zhōng ba",
+            "meaning_en": "In that case, let's say seven o'clock.",
+            "expression_id": "L11-E041"
+          },
+          {
+            "hanzi": "你想五点钟吃吗",
+            "pinyin": "nǐ xiǎng wǔ diǎn zhōng chī ma",
+            "meaning_en": "Would you like to eat at five o'clock?",
+            "expression_id": "L11-E045"
+          },
+          {
+            "hanzi": "那么十点钟吧",
+            "pinyin": "nà me shí diǎn zhōng ba",
+            "meaning_en": "In that case, let's say ten o'clock.",
+            "expression_id": "L11-E049"
+          },
+          {
+            "hanzi": "不是十点钟",
+            "pinyin": "bú shì shí diǎn zhōng",
+            "meaning_en": "It's not at ten o'clock.",
+            "expression_id": "L11-E050"
+          },
+          {
+            "hanzi": "明天晚上七点钟",
+            "pinyin": "míng tiān wǎn shàng qī diǎn zhōng",
+            "meaning_en": "tomorrow evening at seven o'clock",
+            "expression_id": "L11-E053"
+          },
+          {
+            "hanzi": "不是七点钟",
+            "pinyin": "bú shì qī diǎn zhōng",
+            "meaning_en": "It's not at seven o'clock.",
+            "expression_id": "L11-E054"
+          },
+          {
+            "hanzi": "十点钟好吗",
+            "pinyin": "shí diǎn zhōng hǎo ma",
+            "meaning_en": "How about ten o'clock?",
+            "expression_id": "L11-E055"
+          },
+          {
+            "hanzi": "你想几点钟吃晚饭",
+            "pinyin": "nǐ xiǎng jǐ diǎn zhōng chī wǎn fàn",
+            "meaning_en": "What time would you like to have dinner?",
+            "expression_id": "L11-E069"
+          },
+          {
+            "hanzi": "你想几点钟去我那儿喝一点东西",
+            "pinyin": "nǐ xiǎng jǐ diǎn zhōng qù wǒ nàr hē yì diǎn dōng xi",
+            "meaning_en": "What time would you like to go to my place to drink something?",
+            "expression_id": "L11-E070"
+          },
+          {
+            "hanzi": "我想十点钟去你那儿喝一点东西",
+            "pinyin": "wǒ xiǎng shí diǎn zhōng qù nǐ nàr hē yì diǎn dōng xi",
+            "meaning_en": "I'd like to go to your place at ten o'clock to drink something.",
+            "expression_id": "L11-E071"
+          },
+          {
+            "hanzi": "七点钟不行",
+            "pinyin": "qī diǎn zhōng bù xíng",
+            "meaning_en": "Seven o'clock won't work.",
+            "expression_id": "L12-E024"
+          },
+          {
+            "hanzi": "那么八点钟好吗",
+            "pinyin": "nà me bā diǎn zhōng hǎo ma",
+            "meaning_en": "In that case, how about eight o'clock?",
+            "expression_id": "L12-E025"
+          },
+          {
+            "hanzi": "现在十点钟",
+            "pinyin": "xiàn zài shí diǎn zhōng",
+            "meaning_en": "It's ten o'clock now.",
+            "expression_id": "L12-E034"
           },
           {
             "hanzi": "是十点钟吗",
             "pinyin": "shì shí diǎn zhōng ma",
-            "meaning_en": "is it ten o’clock?"
+            "meaning_en": "Is it ten o’clock?",
+            "expression_id": "L12-E035"
+          },
+          {
+            "hanzi": "现在四点钟",
+            "pinyin": "xiàn zài sì diǎn zhōng",
+            "meaning_en": "It's four o'clock now.",
+            "expression_id": "L12-E036"
+          },
+          {
+            "hanzi": "今天我要三点钟吃",
+            "pinyin": "jīn tiān wǒ yào sān diǎn zhōng chī",
+            "meaning_en": "Today I'm going to eat at three o'clock.",
+            "expression_id": "L12-E042"
+          },
+          {
+            "hanzi": "我要三点钟吃",
+            "pinyin": "wǒ yào sān diǎn zhōng chī",
+            "meaning_en": "I'm going to eat at three o'clock.",
+            "expression_id": "L12-E043"
+          },
+          {
+            "hanzi": "五点钟好吗",
+            "pinyin": "wǔ diǎn zhōng hǎo ma",
+            "meaning_en": "How about five o’clock?",
+            "expression_id": "L12-E069-P4",
+            "usage_label": "Study note",
+            "usage_note": "Split from a longer drill passage. The time marks the passage, not the exact start of this question or reply."
+          },
+          {
+            "hanzi": "五点钟不好",
+            "pinyin": "wǔ diǎn zhōng bù hǎo",
+            "meaning_en": "Five o’clock isn’t good.",
+            "expression_id": "L12-E070-P1",
+            "usage_label": "Study note",
+            "usage_note": "Split from a longer drill passage. The time marks the passage, not the exact start of this question or reply."
+          },
+          {
+            "hanzi": "六点钟吧",
+            "pinyin": "liù diǎn zhōng ba",
+            "meaning_en": "Let’s say six o’clock.",
+            "expression_id": "L12-E070-P2",
+            "usage_label": "Study note",
+            "usage_note": "Split from a longer drill passage. The time marks the passage, not the exact start of this question or reply."
+          },
+          {
+            "hanzi": "七点钟吧",
+            "pinyin": "qī diǎn zhōng ba",
+            "meaning_en": "Let's say seven o'clock.",
+            "expression_id": "L12-E071"
+          },
+          {
+            "hanzi": "七点钟不好",
+            "pinyin": "qī diǎn zhōng bù hǎo",
+            "meaning_en": "Seven o'clock isn't good.",
+            "expression_id": "L12-E072"
+          },
+          {
+            "hanzi": "八点钟吧",
+            "pinyin": "bā diǎn zhōng ba",
+            "meaning_en": "Let's say eight o'clock.",
+            "expression_id": "L12-E073"
+          },
+          {
+            "hanzi": "明天晚上八点钟",
+            "pinyin": "míng tiān wǎn shàng bā diǎn zhōng",
+            "meaning_en": "tomorrow evening at eight o'clock",
+            "expression_id": "L12-E074"
+          },
+          {
+            "hanzi": "现在十一点钟",
+            "pinyin": "xiàn zài shí yī diǎn zhōng",
+            "meaning_en": "It's eleven o'clock now.",
+            "expression_id": "L13-E027"
+          },
+          {
+            "hanzi": "现在八点钟",
+            "pinyin": "xiàn zài bā diǎn zhōng",
+            "meaning_en": "It's eight o'clock now.",
+            "expression_id": "L13-E028"
           }
         ]
       },

@@ -48,29 +48,79 @@ This phrase means after a short while; 一 (yī) is pronounced yí before fourth
 过一会儿见。 (guò yíhuìr jiàn.) — See you in a little while.
 Use this when proposing to meet shortly rather than immediately.
 
-## Key expressions and vocabulary
+## Vocabulary
 
-- 现在 (xiànzài) — Now.
-- 什么时候 (shénme shíhou) — When?
-- 过一会儿 (guò yíhuìr) — In a little while; later.  [Northern-style -r]
-- 今天 (jīntiān) — Today.
-- 今天晚上 (jīntiān wǎnshang) — Tonight.
-- 明天 (míngtiān) — Tomorrow.
-- 明天晚上 (míngtiān wǎnshang) — Tomorrow evening.
-- 现在还是过一会儿 (xiànzài háishi guò yíhuìr) — Now or a little later?  [Northern-style -r]
-- 明天好吗 (míngtiān hǎo ma) — Would tomorrow be okay?
-- 明天见 (míngtiān jiàn) — See you tomorrow.
-- 明天呢 (míngtiān ne) — What about tomorrow?
-- 现在吗 (xiànzài ma) — Now?
-- 过一会儿好吗 (guò yíhuìr hǎo ma) — Would a little later be okay?  [Northern-style -r]
-- 过一会儿不好 (guò yíhuìr bù hǎo) — Later is not a good time.  [Northern-style -r]
-  - **Usage note · Context** (`CMX-143FCD826472`): In the source scheduling exchange, this means that a slightly later time is not good. A more explicit way to say that the time is inconvenient is 过一会儿不方便 (guò yíhuìr bù fāngbiàn). The 儿化 (érhuà) ending in 一会儿 (yíhuìr) reflects northern-leaning spoken usage.
-- 我想现在喝 (wǒ xiǎng xiànzài hē) — I want to drink now.
-- 今天晚上我不想吃东西 (jīntiān wǎnshang wǒ bù xiǎng chī dōngxi) — I do not want to eat anything tonight.
-- 明天晚上不行 (míngtiān wǎnshang bù xíng) — Tomorrow evening doesn't work.
-- 太晚 (tài wǎn) — too late
-- 现在太晚了 (xiànzài tài wǎn le) — it is too late now
-- 十点钟 (shí diǎn zhōng) — ten o’clock
+- 时候 (shí hou) — time; occasion
+- 现在 (xiàn zài) — now
+- 过 (guò) — after; to pass
+- 一会儿 (yí huìr) — a little while
+- 今天 (jīn tiān) — today
+- 晚上 (wǎn shang) — evening; night
+- 明天 (míng tiān) — tomorrow
+- 了 (le) — change-of-state particle
+
+## Key expressions
+
+- 过一会儿 (guò yí huìr) — later; in a little while
+- 你想什么时候喝一点东西 (nǐ xiǎng shén me shí hou hē yì diǎn dōng xi) — When would you like to drink something?
+- 我不想现在喝 (wǒ bù xiǎng xiàn zài hē) — I don't want to drink now.
+- 什么时候 (shén me shí hou) — When?
+- 你想什么时候喝一点儿东西 (nǐ xiǎng shén me shí hou hē yì diǎnr dōng xi) — When would you like to drink something?
+- 你想过一会儿喝吗 (nǐ xiǎng guò yí huìr hē ma) — Would you like to drink later?
+- 我想现在喝 (wǒ xiǎng xiàn zài hē) — I'd like to drink now.
+- 我想过一会儿吃一点东西 (wǒ xiǎng guò yí huìr chī yì diǎn dōng xi) — I'd like to eat something later.
+- 可是我想现在喝一点东西 (kě shì wǒ xiǎng xiàn zài hē yì diǎn dōng xi) — But I'd like to drink something now.
+- 现在吗 (xiàn zài ma) — Now?
+- 我想过一会儿吃 (wǒ xiǎng guò yí huìr chī) — I'd like to eat later.
+- 我想现在吃 (wǒ xiǎng xiàn zài chī) — I'd like to eat now.
+- 可是过一会儿好吗 (kě shì guò yí huìr hǎo ma) — But how about later?
+- 现在不好 (xiàn zài bù hǎo) — Not now. / Now isn't good.
+- 过一会儿好吗 (guò yí huìr hǎo ma) — How about later?
+- 你想现在吃吗 (nǐ xiǎng xiàn zài chī ma) — Would you like to eat now?
+- 你想什么时候喝 (nǐ xiǎng shén me shí hou hē) — When would you like to drink?
+- 现在好吗 (xiàn zài hǎo ma) — How about now?
+- 可是我现在不想喝 (kě shì wǒ xiàn zài bù xiǎng hē) — But I don't want to drink now.
+- 你想现在吃一点东西吗 (nǐ xiǎng xiàn zài chī yì diǎn dōng xi ma) — Would you like to eat something now?
+- 你想现在喝一点东西吗 (nǐ xiǎng xiàn zài hē yì diǎn dōng xi ma) — Would you like to drink something now?
+- 你想现在做什么 (nǐ xiǎng xiàn zài zuò shén me) — What would you like to do now?
+- 过一会儿呢 (guò yí huìr ne) — How about later?
+- 过一会儿不好 (guò yí huìr bù hǎo) — Later isn't good.
+- 你想什么时候吃一点东西 (nǐ xiǎng shén me shí hou chī yì diǎn dōng xi) — When would you like to eat something?
+- 你要现在吃午饭 (nǐ yào xiàn zài chī wǔ fàn) — You're going to have lunch now.
+- 你要现在吃一点东西吗 (nǐ yào xiàn zài chī yì diǎn dōng xi ma) — Are you going to eat something now?
+- 我要现在喝一点东西 (wǒ yào xiàn zài hē yì diǎn dōng xi) — I'm going to drink something now.
+- 你要什么时候喝一点东西 (nǐ yào shén me shí hou hē yì diǎn dōng xi) — When are you going to drink something?
+- 你要什么时候吃 (nǐ yào shén me shí hou chī) — When are you going to eat?
+- 你要现在吃午饭吗 (nǐ yào xiàn zài chī wǔ fàn ma) — Are you going to eat lunch now?
+- 我不想现在吃东西 (wǒ bù xiǎng xiàn zài chī dōng xi) — I don't want to eat anything now.
+- 我要过一会儿吃一点东西 (wǒ yào guò yí huìr chī yì diǎn dōng xi) — I'm going to eat something later.
+- 我要过一会儿喝一点东西 (wǒ yào guò yí huìr hē yì diǎn dōng xi) — I'm going to drink something later.
+- 我要过一会儿喝一点茶 (wǒ yào guò yí huìr hē yì diǎn chá) — I'm going to drink some tea later.
+- 不是现在 (bú shì xiàn zài) — Not now.
+- 今天晚上 (jīn tiān wǎn shàng) — Tonight.
+- 今天晚上我要吃晚饭 (jīn tiān wǎn shàng wǒ yào chī wǎn fàn) — This evening I'm going to have dinner.
+- 明天呢 (míng tiān ne) — What about tomorrow?
+- 明天晚上 (míng tiān wǎn shàng) — Tomorrow evening.
+- 今天我不想吃东西 (jīn tiān wǒ bù xiǎng chī dōng xi) — Today I don't want to eat anything.
+- 明天好吗 (míng tiān hǎo ma) — How about tomorrow?
+- 我要现在吃晚饭 (wǒ yào xiàn zài chī wǎn fàn) — I'm going to have dinner now.
+- 今天晚上我不想吃东西 (jīn tiān wǎn shàng wǒ bù xiǎng chī dōng xi) — This evening I don't want to eat anything.
+- 那么明天晚上吧 (nà me míng tiān wǎn shàng ba) — In that case, let's say tomorrow evening.
+- 你想今天做什么 (nǐ xiǎng jīn tiān zuò shén me) — What would you like to do today?
+- 你想今天晚上做什么 (nǐ xiǎng jīn tiān wǎn shàng zuò shén me) — What would you like to do this evening?
+- 可是今天晚上不好 (kě shì jīn tiān wǎn shàng bù hǎo) — But this evening isn't good.
+- 今天我不想喝 (jīn tiān wǒ bù xiǎng hē) — Today I don't want to drink.
+- 今天晚上我不想喝 (jīn tiān wǎn shàng wǒ bù xiǎng hē) — This evening I don't want to drink.
+- 今天晚上我不想喝东西 (jīn tiān wǎn shàng wǒ bù xiǎng hē dōng xi) — This evening I don't want to drink anything.
+- 明天晚上我要喝一点东西 (míng tiān wǎn shàng wǒ yào hē yì diǎn dōng xi) — Tomorrow evening I'm going to drink something.
+- 我啊我想现在吃晚饭 (wǒ a wǒ xiǎng xiàn zài chī wǎn fàn) — As for me, I'd like to have dinner now.
+- 今天好吗 (jīn tiān hǎo ma) — How about today?
+- 明天吧 (míng tiān ba) — Let’s say tomorrow.
+  Study note: Split from a longer drill passage. The time marks the passage, not the exact start of this question or reply.
+- 今天晚上呢 (jīn tiān wǎn shang ne) — What about this evening?
+  Study note: Split from a longer drill passage. The time marks the passage, not the exact start of this question or reply.
+- 明天晚上吧 (míng tiān wǎn shang ba) — Let’s say tomorrow evening.
+  Study note: Split from a longer drill passage. The time marks the passage, not the exact start of this question or reply.
 
 ## Study guidance
 

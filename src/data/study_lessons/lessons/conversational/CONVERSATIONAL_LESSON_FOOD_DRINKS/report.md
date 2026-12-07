@@ -42,3 +42,9 @@ Standardized learner-facing pinyin orthography and American-English spelling. Ed
 ## Source-expression restoration / usage notes — coverage v1.1.5
 
 Core v3.4.0 / general-lesson v3.3.0. Restored 0 authentic source-derived review expressions that had been rewritten in v1.1.4. The original wording is the learner-visible entry, while neutral/explicit alternatives are shown only in usage notes. Existing identity and progress keys remain unchanged. See the external v1.1.5 release audit for expression-level provenance.
+
+## Final study edition — 2026-12-07
+
+The review banks now contain 11 vocabulary entries and 33 expressions from the owner-supplied final study JSONs. Source IDs, pinyin, meanings and notes are retained exactly, including entries without Vocabulary library records. The earlier coverage counts and CMX inventories above describe the historical editorial package, not the current study banks.
+
+Authored dialogues, grammar, practice questions, existing progress checkpoints and course placement are unchanged. Generated/checked by `scripts/import-conversational-final.py`; see `reports/conversational-final-import.json` for the complete checksum-bound source crosswalk and `reports/conversational-final-vocabulary.md` for missing-library coverage. Final study status is the source designation, not an independent linguistic certification.

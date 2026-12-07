@@ -65,22 +65,35 @@ Use 太晚了 (tài wǎn le) to object and 早点 (zǎo diǎn) to suggest an ear
 太晚了，我们早点见。 (Tài wǎn le, wǒmen zǎo diǎn jiàn.) — That is too late; let us meet earlier.
 Pair your objection with a concrete earlier meeting suggestion.
 
-## Key expressions and vocabulary
+## Vocabulary
 
-- 电话 (diànhuà) — telephone; phone call
-- 打电话 (dǎ diànhuà) — make a phone call
-- 喂 (wèi) — hello (on the phone)
-- 请问 (qǐngwèn) — excuse me, may I ask
-- 是吗 (shì ma) — is that so?
-- 是不是 (shì bú shì) — is it or not?
+- 电话 (diàn huà) — telephone; phone call
+- 陈小姐 (chén xiǎo jie) — Miss Chen
 - 太晚 (tài wǎn) — too late
-- 不行 (bù xíng) — that does not work
-- 那么 (nàme) — then; in that case
-- 一会儿 (yíhuìr) — in a little while  [Northern-style -r]
-- 今天 (jīntiān) — today
-- 明天 (míngtiān) — tomorrow
-- 晚上 (wǎnshang) — evening
-- 陈小姐 (Chén xiǎojiě) — Miss Chen
+
+## Key expressions
+
+- 明天晚上八点钟去我那儿 (míng tiān wǎn shàng bā diǎn zhōng qù wǒ nàr) — Go to my place tomorrow evening at eight o'clock.
+- 请问是王小姐吗 (qǐng wèn shì wáng xiǎo jiě ma) — Excuse me, is this Miss Wang?
+- 我是李明 (wǒ shì lǐ míng) — I'm Li Ming.
+- 你今天晚上想跟我一起吃晚饭吗 (nǐ jīn tiān wǎn shàng xiǎng gēn wǒ yì qǐ chī wǎn fàn ma) — Would you like to have dinner with me this evening?
+- 今天晚上不好 (jīn tiān wǎn shàng bù hǎo) — This evening isn't good.
+- 明天晚上好吗 (míng tiān wǎn shàng hǎo ma) — How about tomorrow evening?
+- 七点钟好吗 (qī diǎn zhōng hǎo ma) — How about seven o'clock?
+- 那么八点钟吧 (nà me bā diǎn zhōng ba) — In that case, let's say eight o'clock.
+- 你今天晚上想做什么 (nǐ jīn tiān wǎn shàng xiǎng zuò shén me) — What would you like to do this evening?
+- 我想六点钟跟你一起吃晚饭 (wǒ xiǎng liù diǎn zhōng gēn nǐ yì qǐ chī wǎn fàn) — I'd like to have dinner with you at six o'clock.
+- 我六点钟要跟陈小姐一起吃晚饭 (wǒ liù diǎn zhōng yào gēn chén xiǎo jiě yì qǐ chī wǎn fàn) — At six o'clock I'm going to have dinner with Miss Chen.
+- 你想今天晚上喝一点东西吗 (nǐ xiǎng jīn tiān wǎn shàng hē yì diǎn dōng xi ma) — Would you like to drink something this evening?
+- 九点钟或者十点钟 (jiǔ diǎn zhōng huò zhě shí diǎn zhōng) — nine o'clock or ten o'clock
+- 十点钟在你那儿 (shí diǎn zhōng zài nǐ nàr) — ten o'clock at your place
+- 是今天吗 (shì jīn tiān ma) — Is it today?
+- 还是明天 (hái shì míng tiān) — or tomorrow?
+- 明天晚上不行 (míng tiān wǎn shàng bù xíng) — Tomorrow evening won't work.
+- 现在太晚了 (xiàn zài tài wǎn le) — It's too late now.
+- 是吴先生吗 (shì wú xiān sheng ma) — Is this Mr. Wu?
+- 今天晚上不行 (jīn tiān wǎn shàng bù xíng) — This evening won't work.
+- 不是今天晚上 (bú shì jīn tiān wǎn shàng) — Not this evening.
 
 ## Study guidance
 

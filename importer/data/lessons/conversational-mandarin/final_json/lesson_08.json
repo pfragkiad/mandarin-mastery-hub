@@ -1,0 +1,442 @@
+{
+  "schema_version": 1,
+  "edition": "Final study edition",
+  "finalized_on": "2026-12-07",
+  "lesson": 8,
+  "unit": "Unit 08",
+  "title": "Lesson 08",
+  "transcript_file": "../CD4 Lesson 8.txt",
+  "audio_file": "../../CD4 Lesson 8.mp3",
+  "counts": {
+    "new_vocabulary": 15,
+    "new_expressions": 32,
+    "total": 47
+  },
+  "new_vocabulary": [
+    {
+      "entry_id": "L08-E001",
+      "hanzi": "李先生",
+      "pinyin": "lǐ xiān sheng",
+      "meaning": "Mr. Li",
+      "first_heard": "00:10",
+      "time_seconds": 10,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E002",
+      "hanzi": "王小姐",
+      "pinyin": "wáng xiǎo jie",
+      "meaning": "Miss Wang",
+      "first_heard": "00:10",
+      "time_seconds": 10,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E003",
+      "hanzi": "小姐",
+      "pinyin": "xiǎo jie",
+      "meaning": "Miss; young woman",
+      "first_heard": "00:19",
+      "time_seconds": 19,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E004",
+      "hanzi": "想要",
+      "pinyin": "xiǎng yào",
+      "meaning": "would like; want",
+      "first_heard": "00:47",
+      "time_seconds": 47,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E005",
+      "hanzi": "两杯",
+      "pinyin": "liǎng bēi",
+      "meaning": "two cups/glasses",
+      "first_heard": "00:47",
+      "time_seconds": 47,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E006",
+      "hanzi": "午饭",
+      "pinyin": "wǔ fàn",
+      "meaning": "lunch",
+      "first_heard": "01:28",
+      "time_seconds": 88,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E007",
+      "hanzi": "喝啤酒",
+      "pinyin": "hē pí jiǔ",
+      "meaning": "to drink beer",
+      "first_heard": "07:02",
+      "time_seconds": 422,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E008",
+      "hanzi": "要",
+      "pinyin": "yào",
+      "meaning": "want; need; going to",
+      "first_heard": "08:48",
+      "time_seconds": 528,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E009",
+      "hanzi": "还是",
+      "pinyin": "hái shì",
+      "meaning": "or (in questions)",
+      "first_heard": "12:51",
+      "time_seconds": 771,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E010",
+      "hanzi": "做",
+      "pinyin": "zuò",
+      "meaning": "do; make",
+      "first_heard": "14:18",
+      "time_seconds": 858,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E011",
+      "hanzi": "酒店",
+      "pinyin": "jiǔ diàn",
+      "meaning": "hotel",
+      "first_heard": "15:53",
+      "time_seconds": 953,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E012",
+      "hanzi": "谁",
+      "pinyin": "shéi",
+      "meaning": "who",
+      "first_heard": "20:46",
+      "time_seconds": 1246,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E013",
+      "hanzi": "跟",
+      "pinyin": "gēn",
+      "meaning": "with",
+      "first_heard": "20:54",
+      "time_seconds": 1254,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E014",
+      "hanzi": "一起",
+      "pinyin": "yì qǐ",
+      "meaning": "together",
+      "first_heard": "20:54",
+      "time_seconds": 1254,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E015",
+      "hanzi": "喝茶",
+      "pinyin": "hē chá",
+      "meaning": "to drink tea",
+      "first_heard": "28:33",
+      "time_seconds": 1713,
+      "timestamp_precision": "approximate"
+    }
+  ],
+  "new_expressions": [
+    {
+      "entry_id": "L08-E016",
+      "hanzi": "你想现在吃一点东西吗",
+      "pinyin": "nǐ xiǎng xiàn zài chī yì diǎn dōng xi ma",
+      "meaning": "Would you like to eat something now?",
+      "first_heard": "00:26",
+      "time_seconds": 26,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E017",
+      "hanzi": "一点啤酒",
+      "pinyin": "yì diǎn pí jiǔ",
+      "meaning": "some beer; a little beer",
+      "first_heard": "00:40",
+      "time_seconds": 40,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E018",
+      "hanzi": "我也想喝一点啤酒",
+      "pinyin": "wǒ yě xiǎng hē yì diǎn pí jiǔ",
+      "meaning": "I'd also like to drink some beer.",
+      "first_heard": "00:44",
+      "time_seconds": 44,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E019",
+      "hanzi": "我想要两杯啤酒",
+      "pinyin": "wǒ xiǎng yào liǎng bēi pí jiǔ",
+      "meaning": "I'd like to order two glasses of beer.",
+      "first_heard": "00:47",
+      "time_seconds": 47,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E020",
+      "hanzi": "吃午饭",
+      "pinyin": "chī wǔ fàn",
+      "meaning": "eat lunch; have lunch",
+      "first_heard": "01:28",
+      "time_seconds": 88,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E021",
+      "hanzi": "我想吃午饭",
+      "pinyin": "wǒ xiǎng chī wǔ fàn",
+      "meaning": "I'd like to have lunch.",
+      "first_heard": "02:18",
+      "time_seconds": 138,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E022",
+      "hanzi": "我想现在吃午饭",
+      "pinyin": "wǒ xiǎng xiàn zài chī wǔ fàn",
+      "meaning": "I'd like to have lunch now.",
+      "first_heard": "02:39",
+      "time_seconds": 159,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E023",
+      "hanzi": "你想去哪儿吃午饭",
+      "pinyin": "nǐ xiǎng qù nǎr chī wǔ fàn",
+      "meaning": "Where would you like to go for lunch?",
+      "first_heard": "03:12",
+      "time_seconds": 192,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E024",
+      "hanzi": "去我那儿吗",
+      "pinyin": "qù wǒ nàr ma",
+      "meaning": "To my place?",
+      "first_heard": "04:13",
+      "time_seconds": 253,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E025",
+      "hanzi": "你想现在喝一点东西吗",
+      "pinyin": "nǐ xiǎng xiàn zài hē yì diǎn dōng xi ma",
+      "meaning": "Would you like to drink something now?",
+      "first_heard": "05:08",
+      "time_seconds": 308,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E026",
+      "hanzi": "你想喝啤酒吗",
+      "pinyin": "nǐ xiǎng hē pí jiǔ ma",
+      "meaning": "Would you like to drink beer?",
+      "first_heard": "07:02",
+      "time_seconds": 422,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E027",
+      "hanzi": "我想要",
+      "pinyin": "wǒ xiǎng yào",
+      "meaning": "I would like (to order).",
+      "first_heard": "09:02",
+      "time_seconds": 542,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E028",
+      "hanzi": "我想要一点茶",
+      "pinyin": "wǒ xiǎng yào yì diǎn chá",
+      "meaning": "I'd like to order some tea.",
+      "first_heard": "10:59",
+      "time_seconds": 659,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E029",
+      "hanzi": "我想喝一点啤酒",
+      "pinyin": "wǒ xiǎng hē yì diǎn pí jiǔ",
+      "meaning": "I'd like to drink some beer.",
+      "first_heard": "12:00",
+      "time_seconds": 720,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E030",
+      "hanzi": "你想要茶还是啤酒",
+      "pinyin": "nǐ xiǎng yào chá hái shì pí jiǔ",
+      "meaning": "Would you like tea or beer?",
+      "first_heard": "12:51",
+      "time_seconds": 771,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E031",
+      "hanzi": "你想做什么",
+      "pinyin": "nǐ xiǎng zuò shén me",
+      "meaning": "What would you like to do?",
+      "first_heard": "14:18",
+      "time_seconds": 858,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E032",
+      "hanzi": "你想去哪儿喝一点东西",
+      "pinyin": "nǐ xiǎng qù nǎr hē yì diǎn dōng xi",
+      "meaning": "Where would you like to go to drink something?",
+      "first_heard": "15:05",
+      "time_seconds": 905,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E033",
+      "hanzi": "去酒店",
+      "pinyin": "qù jiǔ diàn",
+      "meaning": "go to the hotel",
+      "first_heard": "15:53",
+      "time_seconds": 953,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E034",
+      "hanzi": "我想去酒店",
+      "pinyin": "wǒ xiǎng qù jiǔ diàn",
+      "meaning": "I’d like to go to the hotel.",
+      "first_heard": "16:35",
+      "time_seconds": 995,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E035",
+      "hanzi": "你想买什么",
+      "pinyin": "nǐ xiǎng mǎi shén me",
+      "meaning": "What would you like to buy?",
+      "first_heard": "18:26",
+      "time_seconds": 1106,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E036",
+      "hanzi": "你想去哪儿",
+      "pinyin": "nǐ xiǎng qù nǎr",
+      "meaning": "Where would you like to go?",
+      "first_heard": "18:42",
+      "time_seconds": 1122,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E037",
+      "hanzi": "跟谁一起",
+      "pinyin": "gēn shuí yì qǐ",
+      "meaning": "With whom?",
+      "first_heard": "20:54",
+      "time_seconds": 1254,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E038",
+      "hanzi": "跟你一起",
+      "pinyin": "gēn nǐ yì qǐ",
+      "meaning": "With you.",
+      "first_heard": "21:53",
+      "time_seconds": 1313,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E039",
+      "hanzi": "你想买一点东西吗",
+      "pinyin": "nǐ xiǎng mǎi yì diǎn dōng xi ma",
+      "meaning": "Would you like to buy something?",
+      "first_heard": "22:30",
+      "time_seconds": 1350,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E040",
+      "hanzi": "你想现在做什么",
+      "pinyin": "nǐ xiǎng xiàn zài zuò shén me",
+      "meaning": "What would you like to do now?",
+      "first_heard": "23:49",
+      "time_seconds": 1429,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E041",
+      "hanzi": "你想跟我一起喝一点东西吗",
+      "pinyin": "nǐ xiǎng gēn wǒ yì qǐ hē yì diǎn dōng xi ma",
+      "meaning": "Would you like to drink something with me?",
+      "first_heard": "24:52",
+      "time_seconds": 1492,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E042",
+      "hanzi": "跟我一起",
+      "pinyin": "gēn wǒ yì qǐ",
+      "meaning": "with me",
+      "first_heard": "25:01",
+      "time_seconds": 1501,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E043",
+      "hanzi": "你想去酒店吗",
+      "pinyin": "nǐ xiǎng qù jiǔ diàn ma",
+      "meaning": "Would you like to go to the hotel?",
+      "first_heard": "25:41",
+      "time_seconds": 1541,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E044",
+      "hanzi": "我想去北京饭店喝",
+      "pinyin": "wǒ xiǎng qù běi jīng fàn diàn hē",
+      "meaning": "I'd like to go to the Beijing Hotel / Beijing Restaurant to drink.",
+      "first_heard": "25:51",
+      "time_seconds": 1551,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E045",
+      "hanzi": "你想喝茶还是啤酒",
+      "pinyin": "nǐ xiǎng hē chá hái shì pí jiǔ",
+      "meaning": "Would you like to drink tea or beer?",
+      "first_heard": "28:33",
+      "time_seconds": 1713,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E046",
+      "hanzi": "我想跟你一起吃午饭",
+      "pinyin": "wǒ xiǎng gēn nǐ yì qǐ chī wǔ fàn",
+      "meaning": "I'd like to have lunch with you.",
+      "first_heard": "29:10",
+      "time_seconds": 1750,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L08-E047",
+      "hanzi": "我也想跟你一起吃午饭",
+      "pinyin": "wǒ yě xiǎng gēn nǐ yì qǐ chī wǔ fàn",
+      "meaning": "I'd also like to have lunch with you.",
+      "first_heard": "29:11",
+      "time_seconds": 1751,
+      "timestamp_precision": "approximate"
+    }
+  ]
+}

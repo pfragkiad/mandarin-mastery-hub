@@ -46,31 +46,68 @@ An A-not-A question asks whether someone wants to do something.
 你想不想喝茶？ (nǐ xiǎng bu xiǎng hē chá?) — Do you want to drink tea?
 The listener can answer 想 (xiǎng) or 不想 (bù xiǎng).
 
-## Key expressions and vocabulary
+## Vocabulary
 
-- 我想 (wǒ xiǎng) — I would like to; I want to.
-- 你想 (nǐ xiǎng) — You would like to; you want to.
-- 我不想 (wǒ bù xiǎng) — I do not want to.
-- 我想吃 (wǒ xiǎng chī) — I want to eat.
-- 我想喝一点东西 (wǒ xiǎng hē yìdiǎn dōngxi) — I would like something to drink.
-- 你想买什么 (nǐ xiǎng mǎi shénme) — What do you want to buy?
-- 我想要一点茶 (wǒ xiǎng yào yìdiǎn chá) — I would like a little tea.
-- 你想不想 (nǐ xiǎng bu xiǎng) — Do you want to (or not)?
-- 我不要 (wǒ bú yào) — I do not want it.
-- 你想吃一点东西吗 (nǐ xiǎng chī yìdiǎn dōngxi ma) — Would you like something to eat?
-- 我想吃一点东西 (wǒ xiǎng chī yìdiǎn dōngxi) — I would like something to eat.
-- 我不想现在吃 (wǒ bù xiǎng xiànzài chī) — I do not want to eat now.
-- 我想现在喝 (wǒ xiǎng xiànzài hē) — I would like to drink now.
-- 我要现在吃午饭 (wǒ yào xiànzài chī wǔfàn) — I intend to have lunch now.
-  - **Usage note · Emphasis** (`CMX-121F2BDD3E59`): Placing 现在 (xiànzài) after 要 (yào) gives extra emphasis to eating now rather than later. For a neutral statement, 我现在要吃午饭 (wǒ xiànzài yào chī wǔfàn) is more common.
-- 我不要吃 (wǒ bú yào chī) — I do not want to eat.
-- 你想什么时候吃 (nǐ xiǎng shénme shíhou chī) — When would you like to eat?
-- 一点儿 (yìdiǎnr) — a little (optional -r pronunciation)  [Northern-style -r]
-- 可是 (kěshì) — but; however
-- 你想做什么 (nǐ xiǎng zuò shénme) — what would you like to do?
-- 你想喝一点东西吗 (nǐ xiǎng hē yìdiǎn dōngxi ma) — would you like something to drink?
-- 我想现在吃午饭 (wǒ xiǎng xiànzài chī wǔfàn) — I would like to have lunch now.
-  - **Usage note · Emphasis** (`CMX-254A75AEDE95`): Placing 现在 (xiànzài) after 想 (xiǎng) highlights the desired time: now rather than later. The more neutral order is 我现在想吃午饭 (wǒ xiànzài xiǎng chī wǔfàn).
+- 想 (xiǎng) — want to; would like to
+- 买 (mǎi) — buy
+- 东西 (dōng xi) — thing; something
+- 不想 (bù xiǎng) — do not want to
+- 吃 (chī) — eat
+- 喝 (hē) — drink
+- 也 (yě) — also; too
+- 想要 (xiǎng yào) — would like; want
+- 要 (yào) — want; need; going to
+- 做 (zuò) — do; make
+- 我要 (wǒ yào) — I want; I am going to
+- 啊 (a) — topic/emphasis particle
+- 不要 (bú yào) — do not want; don't want
+
+## Key expressions
+
+- 我想买一点东西 (wǒ xiǎng mǎi yì diǎn dōng xi) — I'd like to buy something.
+- 我想 (wǒ xiǎng) — I would like to.
+- 你想 (nǐ xiǎng) — You would like to.
+- 我不想 (wǒ bù xiǎng) — I wouldn't like to. / I don't want to.
+- 你想吃一点东西吗 (nǐ xiǎng chī yì diǎn dōng xi ma) — Would you like something to eat?
+- 一点东西 (yì diǎn dōng xi) — something; a little something
+- 吃一点东西 (chī yì diǎn dōng xi) — eat something
+- 你想吃一点东西 (nǐ xiǎng chī yì diǎn dōng xi) — You would like to eat something.
+- 我想吃 (wǒ xiǎng chī) — I would like to eat.
+- 我想吃一点东西 (wǒ xiǎng chī yì diǎn dōng xi) — I'd like something to eat.
+- 我想喝一点东西 (wǒ xiǎng hē yì diǎn dōng xi) — I'd like something to drink.
+- 你想喝一点东西吗 (nǐ xiǎng hē yì diǎn dōng xi ma) — Would you like something to drink?
+- 可是我想吃一点东西 (kě shì wǒ xiǎng chī yì diǎn dōng xi) — But I'd like something to eat.
+- 我也想吃一点东西 (wǒ yě xiǎng chī yì diǎn dōng xi) — I'd also like to eat something.
+- 我想吃一点儿东西 (wǒ xiǎng chī yì diǎnr dōng xi) — I'd like to eat something.
+- 我也想吃一点儿东西 (wǒ yě xiǎng chī yì diǎnr dōng xi) — I'd also like to eat something.
+- 你想喝一点儿东西吗 (nǐ xiǎng hē yì diǎnr dōng xi ma) — Would you like to drink something?
+- 我想喝一点儿东西 (wǒ xiǎng hē yì diǎnr dōng xi) — I'd like to drink something.
+- 您想吃一点东西吗 (nín xiǎng chī yì diǎn dōng xi ma) — Would you (polite) like to eat something?
+- 可是我想喝一点东西 (kě shì wǒ xiǎng hē yì diǎn dōng xi) — But I'd like something to drink.
+- 我也想 (wǒ yě xiǎng) — I'd like to as well.
+- 你想什么时候吃 (nǐ xiǎng shén me shí hou chī) — When would you like to eat?
+- 我不想现在吃 (wǒ bù xiǎng xiàn zài chī) — I don't want to eat now.
+- 我也想喝一点儿东西 (wǒ yě xiǎng hē yì diǎnr dōng xi) — I'd also like to drink something.
+- 我想现在吃午饭 (wǒ xiǎng xiàn zài chī wǔ fàn) — I'd like to have lunch now.
+- 我想要 (wǒ xiǎng yào) — I would like (to order).
+- 你想做什么 (nǐ xiǎng zuò shén me) — What would you like to do?
+- 你想买什么 (nǐ xiǎng mǎi shén me) — What would you like to buy?
+- 你想买一点东西吗 (nǐ xiǎng mǎi yì diǎn dōng xi ma) — Would you like to buy something?
+- 我不想喝东西 (wǒ bù xiǎng hē dōng xi) — I don't want to drink anything.
+- 我要现在吃午饭 (wǒ yào xiàn zài chī wǔ fàn) — I'm going to have lunch now.
+- 你要吃一点东西吗 (nǐ yào chī yì diǎn dōng xi ma) — Are you going to eat something?
+- 我不想吃东西 (wǒ bù xiǎng chī dōng xi) — I don't want to eat anything.
+- 我啊 (wǒ a) — As for me…
+- 我也要吃 (wǒ yě yào chī) — I'm going to eat too.
+- 我也想吃 (wǒ yě xiǎng chī) — I'd like to eat too.
+- 我要买一点东西 (wǒ yào mǎi yì diǎn dōng xi) — I'm going to buy something.
+- 我要去买一点东西 (wǒ yào qù mǎi yì diǎn dōng xi) — I'm going to buy something.
+- 我不要吃 (wǒ bú yào chī) — I don't want to eat.
+- 我要一点 (wǒ yào yì diǎn) — I want some.
+- 你要一点 (nǐ yào yì diǎn) — You want some.
+- 我要一点儿 (wǒ yào yì diǎnr) — I want some.
+- 那么我不要 (nà me wǒ bú yào) — In that case, I don't want any.
+- 我不要 (wǒ bú yào) — I don't want any.
 
 ## Study guidance
 

@@ -62,7 +62,8 @@
     "还": "Characters:还",
     "这": "Characters:这",
     "那": "Characters:那",
-    "钱": "Characters:钱"
+    "钱": "Characters:钱",
+    "次": "Characters:次"
   },
   "sections": {
     "blocks": [
@@ -133,138 +134,320 @@
         "pattern_pseudo_translation": "<tens digit> + 十 + <ones digit>"
       },
       {
+        "id": "study-vocabulary",
+        "kind": "review_set",
+        "items": [
+          {
+            "hanzi": "一",
+            "pinyin": "yī",
+            "meaning_en": "one",
+            "expression_id": "L06-E012"
+          },
+          {
+            "hanzi": "九",
+            "pinyin": "jiǔ",
+            "meaning_en": "nine",
+            "expression_id": "L09-E007"
+          },
+          {
+            "hanzi": "八",
+            "pinyin": "bā",
+            "meaning_en": "eight",
+            "expression_id": "L09-E008"
+          },
+          {
+            "hanzi": "两",
+            "pinyin": "liǎng",
+            "meaning_en": "two (before measure words)",
+            "expression_id": "L09-E010"
+          },
+          {
+            "hanzi": "三",
+            "pinyin": "sān",
+            "meaning_en": "three",
+            "expression_id": "L10-E002"
+          },
+          {
+            "hanzi": "四",
+            "pinyin": "sì",
+            "meaning_en": "four",
+            "expression_id": "L10-E005"
+          },
+          {
+            "hanzi": "六",
+            "pinyin": "liù",
+            "meaning_en": "six",
+            "expression_id": "L11-E006"
+          },
+          {
+            "hanzi": "七",
+            "pinyin": "qī",
+            "meaning_en": "seven",
+            "expression_id": "L11-E008"
+          },
+          {
+            "hanzi": "十",
+            "pinyin": "shí",
+            "meaning_en": "ten",
+            "expression_id": "L11-E018"
+          },
+          {
+            "hanzi": "十一",
+            "pinyin": "shí yī",
+            "meaning_en": "eleven",
+            "expression_id": "L12-E010"
+          },
+          {
+            "hanzi": "十二",
+            "pinyin": "shí èr",
+            "meaning_en": "twelve",
+            "expression_id": "L12-E012"
+          },
+          {
+            "hanzi": "二",
+            "pinyin": "èr",
+            "meaning_en": "two",
+            "expression_id": "L12-E013"
+          },
+          {
+            "hanzi": "十三",
+            "pinyin": "shí sān",
+            "meaning_en": "thirteen",
+            "expression_id": "L12-E015"
+          },
+          {
+            "hanzi": "一次",
+            "pinyin": "yí cì",
+            "meaning_en": "one time; once",
+            "expression_id": "L13-E004"
+          },
+          {
+            "hanzi": "十四",
+            "pinyin": "shí sì",
+            "meaning_en": "fourteen",
+            "expression_id": "L13-E007"
+          },
+          {
+            "hanzi": "十五",
+            "pinyin": "shí wǔ",
+            "meaning_en": "fifteen",
+            "expression_id": "L13-E013"
+          },
+          {
+            "hanzi": "十六",
+            "pinyin": "shí liù",
+            "meaning_en": "sixteen",
+            "expression_id": "L13-E016"
+          },
+          {
+            "hanzi": "十七",
+            "pinyin": "shí qī",
+            "meaning_en": "seventeen",
+            "expression_id": "L14-E009"
+          },
+          {
+            "hanzi": "十八",
+            "pinyin": "shí bā",
+            "meaning_en": "eighteen",
+            "expression_id": "L14-E011"
+          },
+          {
+            "hanzi": "十九",
+            "pinyin": "shí jiǔ",
+            "meaning_en": "nineteen",
+            "expression_id": "L14-E012"
+          },
+          {
+            "hanzi": "加",
+            "pinyin": "jiā",
+            "meaning_en": "plus; to add",
+            "expression_id": "L15-E008"
+          },
+          {
+            "hanzi": "二十",
+            "pinyin": "èr shí",
+            "meaning_en": "twenty",
+            "expression_id": "L16-E006"
+          },
+          {
+            "hanzi": "二十四",
+            "pinyin": "èr shí sì",
+            "meaning_en": "twenty-four",
+            "expression_id": "L16-E008"
+          },
+          {
+            "hanzi": "二十五",
+            "pinyin": "èr shí wǔ",
+            "meaning_en": "twenty-five",
+            "expression_id": "L16-E010"
+          },
+          {
+            "hanzi": "二十八",
+            "pinyin": "èr shí bā",
+            "meaning_en": "twenty-eight",
+            "expression_id": "L16-E011"
+          },
+          {
+            "hanzi": "三十",
+            "pinyin": "sān shí",
+            "meaning_en": "thirty",
+            "expression_id": "L16-E012"
+          },
+          {
+            "hanzi": "三十九",
+            "pinyin": "sān shí jiǔ",
+            "meaning_en": "thirty-nine",
+            "expression_id": "L16-E014"
+          },
+          {
+            "hanzi": "二十九",
+            "pinyin": "èr shí jiǔ",
+            "meaning_en": "twenty-nine",
+            "expression_id": "L16-E015"
+          },
+          {
+            "hanzi": "三十五",
+            "pinyin": "sān shí wǔ",
+            "meaning_en": "thirty-five",
+            "expression_id": "L16-E018"
+          },
+          {
+            "hanzi": "四十",
+            "pinyin": "sì shí",
+            "meaning_en": "forty",
+            "expression_id": "L16-E020"
+          },
+          {
+            "hanzi": "四十七",
+            "pinyin": "sì shí qī",
+            "meaning_en": "forty-seven",
+            "expression_id": "L16-E021"
+          },
+          {
+            "hanzi": "四十六",
+            "pinyin": "sì shí liù",
+            "meaning_en": "forty-six",
+            "expression_id": "L16-E022"
+          },
+          {
+            "hanzi": "四十八",
+            "pinyin": "sì shí bā",
+            "meaning_en": "forty-eight",
+            "expression_id": "L16-E023"
+          },
+          {
+            "hanzi": "三十八",
+            "pinyin": "sān shí bā",
+            "meaning_en": "thirty-eight",
+            "expression_id": "L16-E024"
+          },
+          {
+            "hanzi": "二十六",
+            "pinyin": "èr shí liù",
+            "meaning_en": "twenty-six",
+            "expression_id": "L16-E031"
+          },
+          {
+            "hanzi": "三十二",
+            "pinyin": "sān shí èr",
+            "meaning_en": "thirty-two",
+            "expression_id": "L16-E032"
+          },
+          {
+            "hanzi": "三十四",
+            "pinyin": "sān shí sì",
+            "meaning_en": "thirty-four",
+            "expression_id": "L16-E033"
+          },
+          {
+            "hanzi": "三十三",
+            "pinyin": "sān shí sān",
+            "meaning_en": "thirty-three",
+            "expression_id": "L16-E034"
+          },
+          {
+            "hanzi": "四十三",
+            "pinyin": "sì shí sān",
+            "meaning_en": "forty-three",
+            "expression_id": "L16-E036"
+          }
+        ]
+      },
+      {
         "id": "key-expressions",
         "kind": "review_set",
         "items": [
           {
-            "hanzi": "一加二是多少",
-            "pinyin": "yī jiā èr shì duōshao",
-            "meaning_en": "What is one plus two?"
+            "hanzi": "六加六是多少",
+            "pinyin": "liù jiā liù shì duō shǎo",
+            "meaning_en": "What is six plus six?",
+            "expression_id": "L15-E070"
           },
           {
-            "hanzi": "六加六是多少",
-            "pinyin": "liù jiā liù shì duōshao",
-            "meaning_en": "What is six plus six?"
+            "hanzi": "一加二是多少",
+            "pinyin": "yī jiā èr shì duō shǎo",
+            "meaning_en": "What is one plus two?",
+            "expression_id": "L15-E071"
           },
           {
             "hanzi": "二加三是多少",
-            "pinyin": "èr jiā sān shì duōshao",
-            "meaning_en": "What is two plus three?"
+            "pinyin": "èr jiā sān shì duō shǎo",
+            "meaning_en": "What is two plus three?",
+            "expression_id": "L15-E072"
+          },
+          {
+            "hanzi": "八加四是多少",
+            "pinyin": "bā jiā sì shì duō shǎo",
+            "meaning_en": "What is eight plus four?",
+            "expression_id": "L15-E073-P1",
+            "usage_label": "Study note",
+            "usage_note": "Split from a longer drill passage. The time marks the passage, not the exact start of this question or reply."
+          },
+          {
+            "hanzi": "十三加三是多少",
+            "pinyin": "shí sān jiā sān shì duō shǎo",
+            "meaning_en": "What is thirteen plus three?",
+            "expression_id": "L15-E073-P2",
+            "usage_label": "Study note",
+            "usage_note": "Split from a longer drill passage. The time marks the passage, not the exact start of this question or reply."
+          },
+          {
+            "hanzi": "十五加二是多少",
+            "pinyin": "shí wǔ jiā èr shì duō shǎo",
+            "meaning_en": "What is fifteen plus two?",
+            "expression_id": "L15-E073-P3",
+            "usage_label": "Study note",
+            "usage_note": "Split from a longer drill passage. The time marks the passage, not the exact start of this question or reply."
           },
           {
             "hanzi": "十六加四是多少",
-            "pinyin": "shíliù jiā sì shì duōshao",
-            "meaning_en": "What is sixteen plus four?"
+            "pinyin": "shí liù jiā sì shì duō shǎo",
+            "meaning_en": "What is sixteen plus four?",
+            "expression_id": "L16-E085"
           },
           {
             "hanzi": "二十加六是多少",
-            "pinyin": "èrshí jiā liù shì duōshao",
-            "meaning_en": "What is twenty plus six?"
+            "pinyin": "èr shí jiā liù shì duō shǎo",
+            "meaning_en": "What is twenty plus six?",
+            "expression_id": "L16-E086"
           },
           {
             "hanzi": "二十八加四是多少",
-            "pinyin": "èrshíbā jiā sì shì duōshao",
-            "meaning_en": "What is twenty-eight plus four?"
+            "pinyin": "èr shí bā jiā sì shì duō shǎo",
+            "meaning_en": "What is twenty-eight plus four?",
+            "expression_id": "L16-E087"
           },
           {
-            "hanzi": "二十五",
-            "pinyin": "èrshíwǔ",
-            "meaning_en": "Twenty-five."
+            "hanzi": "三十二加二是多少",
+            "pinyin": "sān shí èr jiā èr shì duō shǎo",
+            "meaning_en": "What is thirty-two plus two?",
+            "expression_id": "L16-E088"
           },
           {
-            "hanzi": "三十",
-            "pinyin": "sānshí",
-            "meaning_en": "Thirty."
-          },
-          {
-            "hanzi": "四十",
-            "pinyin": "sìshí",
-            "meaning_en": "Forty."
-          },
-          {
-            "hanzi": "二十六",
-            "pinyin": "èrshíliù",
-            "meaning_en": "Twenty-six."
-          },
-          {
-            "hanzi": "三十二",
-            "pinyin": "sānshí'èr",
-            "meaning_en": "Thirty-two."
-          },
-          {
-            "hanzi": "三十四",
-            "pinyin": "sānshísì",
-            "meaning_en": "Thirty-four."
-          },
-          {
-            "hanzi": "四十三",
-            "pinyin": "sìshísān",
-            "meaning_en": "Forty-three."
-          },
-          {
-            "hanzi": "三十九",
-            "pinyin": "sānshíjiǔ",
-            "meaning_en": "Thirty-nine."
-          },
-          {
-            "hanzi": "二十八",
-            "pinyin": "èrshíbā",
-            "meaning_en": "Twenty-eight."
-          },
-          {
-            "hanzi": "四十七",
-            "pinyin": "sìshíqī",
-            "meaning_en": "Forty-seven."
-          },
-          {
-            "hanzi": "十一",
-            "pinyin": "shíyī",
-            "meaning_en": "eleven"
-          },
-          {
-            "hanzi": "十二",
-            "pinyin": "shí'èr",
-            "meaning_en": "twelve"
-          },
-          {
-            "hanzi": "十三",
-            "pinyin": "shísān",
-            "meaning_en": "thirteen"
-          },
-          {
-            "hanzi": "十四",
-            "pinyin": "shísì",
-            "meaning_en": "fourteen"
-          },
-          {
-            "hanzi": "十五",
-            "pinyin": "shíwǔ",
-            "meaning_en": "fifteen"
-          },
-          {
-            "hanzi": "十六",
-            "pinyin": "shíliù",
-            "meaning_en": "sixteen"
-          },
-          {
-            "hanzi": "十七",
-            "pinyin": "shíqī",
-            "meaning_en": "seventeen"
-          },
-          {
-            "hanzi": "十八",
-            "pinyin": "shíbā",
-            "meaning_en": "eighteen"
-          },
-          {
-            "hanzi": "十九",
-            "pinyin": "shíjiǔ",
-            "meaning_en": "nineteen"
-          },
-          {
-            "hanzi": "二十",
-            "pinyin": "èrshí",
-            "meaning_en": "twenty"
+            "hanzi": "三十三加十是多少",
+            "pinyin": "sān shí sān jiā shí shì duō shǎo",
+            "meaning_en": "What is thirty-three plus ten?",
+            "expression_id": "L16-E089"
           }
         ]
       },

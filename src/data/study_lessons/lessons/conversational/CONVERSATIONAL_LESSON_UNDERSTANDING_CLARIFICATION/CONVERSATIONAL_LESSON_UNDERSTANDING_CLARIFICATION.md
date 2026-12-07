@@ -45,23 +45,37 @@ This is a natural way to signal difficulty following what someone says.
 你说什么？ (nǐ shuō shénme?) — What did you say?
 In a conversation, this asks the other person to clarify their words.
 
-## Key expressions and vocabulary
+## Vocabulary
 
-- 我明白 (wǒ míngbai) — I understand.
-- 我不明白 (wǒ bù míngbai) — I do not understand.
-- 你明白吗 (nǐ míngbai ma) — Do you understand?
-- 我不知道 (wǒ bù zhīdào) — I do not know.
-- 你知道吗 (nǐ zhīdào ma) — Do you know?
-- 我不明白你说什么 (wǒ bù míngbai nǐ shuō shénme) — I do not understand what you are saying.
-- 你说什么 (nǐ shuō shénme) — What did you say?
-- 我普通话说得不好 (wǒ Pǔtōnghuà shuō de bù hǎo) — I do not speak Mandarin well.
-- 你明白 (nǐ míngbai) — You understand.
-- 我知道 (wǒ zhīdào) — I know.
-- 你不知道 (nǐ bù zhīdào) — You do not know.
-- 你不明白 (nǐ bù míngbai) — You do not understand.
-- 说得不好 (shuō de bù hǎo) — To speak poorly.
-- 不是很好 (bú shì hěn hǎo) — not very good
-- 可是 (kěshì) — but; however
+- 明白 (míng bai) — understand; be clear
+- 什么 (shén me) — what
+- 知道 (zhī dao) — know
+- 跟着 (gēn zhe) — follow along
+- 对话 (duì huà) — conversation
+- 听 (tīng) — listen
+- 这段 (zhè duàn) — this passage
+- 回答 (huí dá) — to answer; to reply
+- 问题 (wèn tí) — question; problem
+
+## Key expressions
+
+- 不是很好 (bú shì hěn hǎo) — Not very well.
+- 你明白 (nǐ míng bái) — You understand.
+- 我明白 (wǒ míng bái) — I understand.
+- 我不明白 (wǒ bù míng bái) — I don't understand.
+- 我不明白你说什么 (wǒ bù míng bái nǐ shuō shén me) — I don't understand what you're saying.
+- 我普通话说得不好 (wǒ pǔ tōng huà shuō de bù hǎo) — I don't speak Mandarin well.
+- 我不知道 (wǒ bù zhī dào) — I don't know.
+- 我知道 (wǒ zhī dào) — I know.
+- 可是我知道 (kě shì wǒ zhī dào) — But I know.
+- 你知道 (nǐ zhī dào) — You know.
+- 你知道吗 (nǐ zhī dào ma) — Do you know?
+- 不知道 (bù zhī dào) — I don't know. / don't know
+- 你不明白 (nǐ bù míng bái) — You don't understand.
+- 我不明白什么 (wǒ bù míng bái shén me) — What don't I understand?
+- 你不明白我说什么 (nǐ bù míng bái wǒ shuō shén me) — You don't understand what I'm saying.
+- 你明白吗 (nǐ míng bái ma) — Do you understand?
+- 你说什么 (nǐ shuō shén me) — What did you say?
 
 ## Study guidance
 

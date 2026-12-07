@@ -95,7 +95,24 @@
     "量": "Characters:量",
     "金": "Characters:金",
     "钱": "Characters:钱",
-    "问": "Characters:问"
+    "问": "Characters:问",
+    "七": "Characters:七",
+    "上": "Characters:上",
+    "么": "Characters:么",
+    "九": "Characters:九",
+    "今": "Characters:今",
+    "八": "Characters:八",
+    "喏": "Characters:喏",
+    "四": "Characters:四",
+    "天": "Characters:天",
+    "或": "Characters:或",
+    "晚": "Characters:晚",
+    "的": "Characters:的",
+    "者": "Characters:者",
+    "诺": "Characters:诺",
+    "跟": "Characters:跟",
+    "那": "Characters:那",
+    "饭": "Characters:饭"
   },
   "sections": {
     "blocks": [
@@ -166,113 +183,340 @@
         "pattern_pseudo_translation": "给 + <person> + <number or amount> + <item>"
       },
       {
+        "id": "study-vocabulary",
+        "kind": "review_set",
+        "items": [
+          {
+            "hanzi": "喏",
+            "pinyin": "nuò",
+            "meaning_en": "here you are (handing something over)",
+            "expression_id": "L13-E018",
+            "usage_label": "Study note",
+            "usage_note": "An interjection used when handing something over. 喏 is the contextual written form; the source transcript uses the homophone 诺."
+          },
+          {
+            "hanzi": "给",
+            "pinyin": "gěi",
+            "meaning_en": "give; for; to",
+            "expression_id": "L14-E007"
+          },
+          {
+            "hanzi": "可以",
+            "pinyin": "kě yǐ",
+            "meaning_en": "can; may (permission/possibility)",
+            "expression_id": "L15-E003"
+          },
+          {
+            "hanzi": "可不可以",
+            "pinyin": "kě bù kě yǐ",
+            "meaning_en": "can or cannot?; may I?",
+            "expression_id": "L15-E004"
+          }
+        ]
+      },
+      {
         "id": "key-expressions",
         "kind": "review_set",
         "items": [
           {
-            "hanzi": "我可以",
-            "pinyin": "wǒ kěyǐ",
-            "meaning_en": "I can; I am allowed to."
-          },
-          {
-            "hanzi": "你可以",
-            "pinyin": "nǐ kěyǐ",
-            "meaning_en": "You can; you are allowed to."
-          },
-          {
-            "hanzi": "你可不可以",
-            "pinyin": "nǐ kě bu kěyǐ",
-            "meaning_en": "Can you?; may you?"
-          },
-          {
-            "hanzi": "你可不可以现在吃",
-            "pinyin": "nǐ kě bu kěyǐ xiànzài chī",
-            "meaning_en": "Can you eat now?"
-          },
-          {
-            "hanzi": "我不可以",
-            "pinyin": "wǒ bù kěyǐ",
-            "meaning_en": "I cannot; I am not allowed to."
-          },
-          {
             "hanzi": "给我一点人民币",
-            "pinyin": "gěi wǒ yìdiǎn rénmínbì",
-            "meaning_en": "Give me a little RMB."
+            "pinyin": "gěi wǒ yì diǎn rén mín bì",
+            "meaning_en": "Give me some renminbi.",
+            "expression_id": "L14-E037"
           },
           {
-            "hanzi": "你可不可以给我一点钱",
-            "pinyin": "nǐ kě bu kěyǐ gěi wǒ yìdiǎn qián",
-            "meaning_en": "Could you give me some money?"
+            "hanzi": "给我",
+            "pinyin": "gěi wǒ",
+            "meaning_en": "Give me.",
+            "expression_id": "L14-E038"
+          },
+          {
+            "hanzi": "给我一点美金",
+            "pinyin": "gěi wǒ yì diǎn měi jīn",
+            "meaning_en": "Give me some US dollars.",
+            "expression_id": "L14-E039"
+          },
+          {
+            "hanzi": "给我一块人民币",
+            "pinyin": "gěi wǒ yī kuài rén mín bì",
+            "meaning_en": "Give me one yuan (renminbi).",
+            "expression_id": "L14-E044"
+          },
+          {
+            "hanzi": "给我十七块人民币",
+            "pinyin": "gěi wǒ shí qī kuài rén mín bì",
+            "meaning_en": "Give me seventeen yuan (renminbi).",
+            "expression_id": "L14-E049"
+          },
+          {
+            "hanzi": "给我十五块美金",
+            "pinyin": "gěi wǒ shí wǔ kuài měi jīn",
+            "meaning_en": "Give me fifteen US dollars.",
+            "expression_id": "L14-E058"
+          },
+          {
+            "hanzi": "给我十七或者十八块美金",
+            "pinyin": "gěi wǒ shí qī huò zhě shí bā kuài měi jīn",
+            "meaning_en": "Give me seventeen or eighteen US dollars.",
+            "expression_id": "L14-E059"
+          },
+          {
+            "hanzi": "给我十九块",
+            "pinyin": "gěi wǒ shí jiǔ kuài",
+            "meaning_en": "Give me nineteen yuan (units).",
+            "expression_id": "L14-E062"
+          },
+          {
+            "hanzi": "我给",
+            "pinyin": "wǒ gěi",
+            "meaning_en": "I give. / I'm giving.",
+            "expression_id": "L14-E063"
           },
           {
             "hanzi": "我给你十块美金",
-            "pinyin": "wǒ gěi nǐ shí kuài měijīn",
-            "meaning_en": "I will give you ten US dollars."
+            "pinyin": "wǒ gěi nǐ shí kuài měi jīn",
+            "meaning_en": "I'm giving you ten US dollars.",
+            "expression_id": "L14-E064"
           },
           {
-            "hanzi": "不客气",
-            "pinyin": "bú kèqi",
-            "meaning_en": "You are welcome."
+            "hanzi": "我给你一点人民币",
+            "pinyin": "wǒ gěi nǐ yì diǎn rén mín bì",
+            "meaning_en": "I'll give you some renminbi.",
+            "expression_id": "L15-E023"
           },
           {
-            "hanzi": "你可不可以买很多啤酒",
-            "pinyin": "nǐ kě bu kěyǐ mǎi hěn duō píjiǔ",
-            "meaning_en": "Can you buy a lot of beer?"
-          },
-          {
-            "hanzi": "我可以买很多啤酒",
-            "pinyin": "wǒ kěyǐ mǎi hěn duō píjiǔ",
-            "meaning_en": "I can buy a lot of beer."
-          },
-          {
-            "hanzi": "你可不可以去买一点啤酒",
-            "pinyin": "nǐ kě bu kěyǐ qù mǎi yìdiǎn píjiǔ",
-            "meaning_en": "Can you go buy some beer?"
-          },
-          {
-            "hanzi": "我可以去买一点啤酒",
-            "pinyin": "wǒ kěyǐ qù mǎi yìdiǎn píjiǔ",
-            "meaning_en": "I can go buy some beer."
-          },
-          {
-            "hanzi": "我不可以给你",
-            "pinyin": "wǒ bù kěyǐ gěi nǐ",
-            "meaning_en": "I cannot give it to you."
-          },
-          {
-            "hanzi": "给我三块人民币",
-            "pinyin": "gěi wǒ sān kuài rénmínbì",
-            "meaning_en": "Give me three yuan."
+            "hanzi": "给我五块美金",
+            "pinyin": "gěi wǒ wǔ kuài měi jīn",
+            "meaning_en": "Give me five US dollars.",
+            "expression_id": "L15-E033"
           },
           {
             "hanzi": "我给你五块美金",
-            "pinyin": "wǒ gěi nǐ wǔ kuài měijīn",
-            "meaning_en": "I will give you five US dollars."
+            "pinyin": "wǒ gěi nǐ wǔ kuài měi jīn",
+            "meaning_en": "I'm giving you five US dollars.",
+            "expression_id": "L15-E034"
           },
           {
-            "hanzi": "可不可以",
-            "pinyin": "kě bu kěyǐ",
-            "meaning_en": "may I?; can or cannot?"
+            "hanzi": "那么给我一块人民币",
+            "pinyin": "nà me gěi wǒ yī kuài rén mín bì",
+            "meaning_en": "In that case, give me one yuan (renminbi).",
+            "expression_id": "L15-E039"
           },
           {
-            "hanzi": "是不是",
-            "pinyin": "shì bú shì",
-            "meaning_en": "is it or not?"
+            "hanzi": "茶是给你的",
+            "pinyin": "chá shì gěi nǐ de",
+            "meaning_en": "The tea is for you.",
+            "expression_id": "L15-E040"
           },
           {
-            "hanzi": "有没有",
-            "pinyin": "yǒu méiyǒu",
-            "meaning_en": "do you have?; is there any?"
+            "hanzi": "给我的",
+            "pinyin": "gěi wǒ de",
+            "meaning_en": "For me.",
+            "expression_id": "L15-E041"
           },
           {
-            "hanzi": "给你",
-            "pinyin": "gěi nǐ",
-            "meaning_en": "here you are; give to you"
+            "hanzi": "可是啤酒是给我的",
+            "pinyin": "kě shì pí jiǔ shì gěi wǒ de",
+            "meaning_en": "But the beer is for me.",
+            "expression_id": "L15-E042"
           },
           {
-            "hanzi": "太多了",
-            "pinyin": "tài duō le",
-            "meaning_en": "that is too much"
+            "hanzi": "给我三块人民币",
+            "pinyin": "gěi wǒ sān kuài rén mín bì",
+            "meaning_en": "Give me three yuan (renminbi).",
+            "expression_id": "L15-E046"
+          },
+          {
+            "hanzi": "我可以",
+            "pinyin": "wǒ kě yǐ",
+            "meaning_en": "I can.",
+            "expression_id": "L15-E047"
+          },
+          {
+            "hanzi": "你可以",
+            "pinyin": "nǐ kě yǐ",
+            "meaning_en": "You can.",
+            "expression_id": "L15-E048"
+          },
+          {
+            "hanzi": "你不可以",
+            "pinyin": "nǐ bù kě yǐ",
+            "meaning_en": "You cannot.",
+            "expression_id": "L15-E049"
+          },
+          {
+            "hanzi": "你可不可以",
+            "pinyin": "nǐ kě bù kě yǐ",
+            "meaning_en": "Can you?",
+            "expression_id": "L15-E050"
+          },
+          {
+            "hanzi": "不可以",
+            "pinyin": "bù kě yǐ",
+            "meaning_en": "Cannot. / Not allowed.",
+            "expression_id": "L15-E051"
+          },
+          {
+            "hanzi": "你可不可以现在吃",
+            "pinyin": "nǐ kě bù kě yǐ xiàn zài chī",
+            "meaning_en": "Can you eat now?",
+            "expression_id": "L15-E052"
+          },
+          {
+            "hanzi": "我可以现在吃",
+            "pinyin": "wǒ kě yǐ xiàn zài chī",
+            "meaning_en": "I can eat now.",
+            "expression_id": "L15-E053"
+          },
+          {
+            "hanzi": "我不可以现在吃",
+            "pinyin": "wǒ bù kě yǐ xiàn zài chī",
+            "meaning_en": "I cannot eat now.",
+            "expression_id": "L15-E054"
+          },
+          {
+            "hanzi": "给你的",
+            "pinyin": "gěi nǐ de",
+            "meaning_en": "For you.",
+            "expression_id": "L15-E058"
+          },
+          {
+            "hanzi": "你可不可以给我一点钱",
+            "pinyin": "nǐ kě bù kě yǐ gěi wǒ yì diǎn qián",
+            "meaning_en": "Can you give me some money?",
+            "expression_id": "L15-E059"
+          },
+          {
+            "hanzi": "我给你十四块",
+            "pinyin": "wǒ gěi nǐ shí sì kuài",
+            "meaning_en": "I’m giving you fourteen units.",
+            "expression_id": "L15-E062"
+          },
+          {
+            "hanzi": "我不可以",
+            "pinyin": "wǒ bù kě yǐ",
+            "meaning_en": "I cannot.",
+            "expression_id": "L15-E064"
+          },
+          {
+            "hanzi": "我不可以给你",
+            "pinyin": "wǒ bù kě yǐ gěi nǐ",
+            "meaning_en": "I cannot give it to you.",
+            "expression_id": "L15-E065"
+          },
+          {
+            "hanzi": "那么给我人民币",
+            "pinyin": "nà me gěi wǒ rén mín bì",
+            "meaning_en": "In that case, give me renminbi.",
+            "expression_id": "L15-E068"
+          },
+          {
+            "hanzi": "你今天晚上可不可以",
+            "pinyin": "nǐ jīn tiān wǎn shàng kě bù kě yǐ",
+            "meaning_en": "Can you make it this evening?",
+            "expression_id": "L15-E077"
+          },
+          {
+            "hanzi": "我今天晚上可以",
+            "pinyin": "wǒ jīn tiān wǎn shàng kě yǐ",
+            "meaning_en": "I can make it this evening.",
+            "expression_id": "L15-E078"
+          },
+          {
+            "hanzi": "你可不可以去买一点啤酒",
+            "pinyin": "nǐ kě bù kě yǐ qù mǎi yì diǎn pí jiǔ",
+            "meaning_en": "Can you go buy some beer?",
+            "expression_id": "L15-E080"
+          },
+          {
+            "hanzi": "我可以去买一点啤酒",
+            "pinyin": "wǒ kě yǐ qù mǎi yì diǎn pí jiǔ",
+            "meaning_en": "I can go buy some beer.",
+            "expression_id": "L15-E081"
+          },
+          {
+            "hanzi": "那么你可不可以买很多啤酒",
+            "pinyin": "nà me nǐ kě bù kě yǐ mǎi hěn duō pí jiǔ",
+            "meaning_en": "In that case, can you buy a lot of beer?",
+            "expression_id": "L15-E086"
+          },
+          {
+            "hanzi": "我可以买很多啤酒",
+            "pinyin": "wǒ kě yǐ mǎi hěn duō pí jiǔ",
+            "meaning_en": "I can buy a lot of beer.",
+            "expression_id": "L15-E087"
+          },
+          {
+            "hanzi": "那么我可以跟你吃晚饭",
+            "pinyin": "nà me wǒ kě yǐ gēn nǐ chī wǎn fàn",
+            "meaning_en": "In that case, I can have dinner with you.",
+            "expression_id": "L15-E088"
+          },
+          {
+            "hanzi": "是不是给我的",
+            "pinyin": "shì bú shì gěi wǒ de",
+            "meaning_en": "Is it for me?",
+            "expression_id": "L16-E041"
+          },
+          {
+            "hanzi": "是给我的吗",
+            "pinyin": "shì gěi wǒ de ma",
+            "meaning_en": "Is it for me?",
+            "expression_id": "L16-E042"
+          },
+          {
+            "hanzi": "是给你的",
+            "pinyin": "shì gěi nǐ de",
+            "meaning_en": "Yes, it's for you.",
+            "expression_id": "L16-E043"
+          },
+          {
+            "hanzi": "给我人民币",
+            "pinyin": "gěi wǒ rén mín bì",
+            "meaning_en": "Give me renminbi.",
+            "expression_id": "L16-E044"
+          },
+          {
+            "hanzi": "你可以吗",
+            "pinyin": "nǐ kě yǐ ma",
+            "meaning_en": "Can you?",
+            "expression_id": "L16-E045"
+          },
+          {
+            "hanzi": "我可以给你美金",
+            "pinyin": "wǒ kě yǐ gěi nǐ měi jīn",
+            "meaning_en": "I can give you US dollars.",
+            "expression_id": "L16-E046"
+          },
+          {
+            "hanzi": "我给你十七块美金",
+            "pinyin": "wǒ gěi nǐ shí qī kuài měi jīn",
+            "meaning_en": "I’m giving you seventeen US dollars.",
+            "expression_id": "L16-E050"
+          },
+          {
+            "hanzi": "给我四十七块人民币",
+            "pinyin": "gěi wǒ sì shí qī kuài rén mín bì",
+            "meaning_en": "Give me forty-seven yuan (renminbi).",
+            "expression_id": "L16-E069"
+          },
+          {
+            "hanzi": "你可以给我一点钱吗",
+            "pinyin": "nǐ kě yǐ gěi wǒ yì diǎn qián ma",
+            "meaning_en": "Can you give me some money?",
+            "expression_id": "L16-E076"
+          },
+          {
+            "hanzi": "你可以买一点吗",
+            "pinyin": "nǐ kě yǐ mǎi yì diǎn ma",
+            "meaning_en": "Can you buy a little?",
+            "expression_id": "L16-E096"
+          },
+          {
+            "hanzi": "我可以买一点",
+            "pinyin": "wǒ kě yǐ mǎi yì diǎn",
+            "meaning_en": "I can buy a little.",
+            "expression_id": "L16-E097"
           }
         ]
       },

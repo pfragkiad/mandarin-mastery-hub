@@ -91,7 +91,22 @@
     "量": "Characters:量",
     "金": "Characters:金",
     "钱": "Characters:钱",
-    "问": "Characters:问"
+    "问": "Characters:问",
+    "两": "Characters:两",
+    "么": "Characters:么",
+    "今": "Characters:今",
+    "儿": "Characters:儿",
+    "六": "Characters:六",
+    "吧": "Characters:吧",
+    "呢": "Characters:呢",
+    "在": "Characters:在",
+    "天": "Characters:天",
+    "好": "Characters:好",
+    "或": "Characters:或",
+    "现": "Characters:现",
+    "者": "Characters:者",
+    "行": "Characters:行",
+    "还": "Characters:还"
   },
   "sections": {
     "blocks": [
@@ -162,153 +177,938 @@
         "pattern_pseudo_translation": "<number or amount> + 块 + 人民币"
       },
       {
+        "id": "study-vocabulary",
+        "kind": "review_set",
+        "items": [
+          {
+            "hanzi": "多少",
+            "pinyin": "duō shǎo",
+            "meaning_en": "how much; how many",
+            "expression_id": "L12-E002"
+          },
+          {
+            "hanzi": "少",
+            "pinyin": "shǎo",
+            "meaning_en": "few; little",
+            "expression_id": "L12-E003"
+          },
+          {
+            "hanzi": "钱",
+            "pinyin": "qián",
+            "meaning_en": "money",
+            "expression_id": "L12-E004"
+          },
+          {
+            "hanzi": "人民币",
+            "pinyin": "rén mín bì",
+            "meaning_en": "renminbi (Chinese currency)",
+            "expression_id": "L12-E005"
+          },
+          {
+            "hanzi": "一块",
+            "pinyin": "yī kuài",
+            "meaning_en": "one yuan / one unit (of currency)",
+            "expression_id": "L12-E007"
+          },
+          {
+            "hanzi": "块",
+            "pinyin": "kuài",
+            "meaning_en": "unit of currency; yuan in this context",
+            "expression_id": "L12-E008"
+          },
+          {
+            "hanzi": "八块",
+            "pinyin": "bā kuài",
+            "meaning_en": "eight yuan / eight units",
+            "expression_id": "L12-E009"
+          },
+          {
+            "hanzi": "十一块",
+            "pinyin": "shí yī kuài",
+            "meaning_en": "eleven yuan / eleven units",
+            "expression_id": "L12-E011"
+          },
+          {
+            "hanzi": "十三块",
+            "pinyin": "shí sān kuài",
+            "meaning_en": "thirteen yuan / thirteen units",
+            "expression_id": "L12-E014"
+          },
+          {
+            "hanzi": "十二块",
+            "pinyin": "shí èr kuài",
+            "meaning_en": "twelve yuan / twelve units",
+            "expression_id": "L12-E016"
+          },
+          {
+            "hanzi": "十块",
+            "pinyin": "shí kuài",
+            "meaning_en": "ten yuan / ten units",
+            "expression_id": "L12-E017"
+          },
+          {
+            "hanzi": "两块",
+            "pinyin": "liǎng kuài",
+            "meaning_en": "two yuan / two units",
+            "expression_id": "L12-E018"
+          },
+          {
+            "hanzi": "六块",
+            "pinyin": "liù kuài",
+            "meaning_en": "six yuan / six units",
+            "expression_id": "L12-E019"
+          },
+          {
+            "hanzi": "四块",
+            "pinyin": "sì kuài",
+            "meaning_en": "four yuan / four units",
+            "expression_id": "L12-E020"
+          },
+          {
+            "hanzi": "七块",
+            "pinyin": "qī kuài",
+            "meaning_en": "seven yuan / seven units",
+            "expression_id": "L12-E021"
+          },
+          {
+            "hanzi": "有",
+            "pinyin": "yǒu",
+            "meaning_en": "have; there is",
+            "expression_id": "L13-E006"
+          },
+          {
+            "hanzi": "美金",
+            "pinyin": "měi jīn",
+            "meaning_en": "US dollars",
+            "expression_id": "L13-E008"
+          },
+          {
+            "hanzi": "十四块",
+            "pinyin": "shí sì kuài",
+            "meaning_en": "fourteen yuan / fourteen dollars (units)",
+            "expression_id": "L13-E010"
+          },
+          {
+            "hanzi": "五块",
+            "pinyin": "wǔ kuài",
+            "meaning_en": "five yuan / five dollars (units)",
+            "expression_id": "L13-E011"
+          },
+          {
+            "hanzi": "十五块",
+            "pinyin": "shí wǔ kuài",
+            "meaning_en": "fifteen yuan / fifteen dollars (units)",
+            "expression_id": "L13-E012"
+          },
+          {
+            "hanzi": "没有",
+            "pinyin": "méi yǒu",
+            "meaning_en": "do not have; there isn't",
+            "expression_id": "L13-E015"
+          },
+          {
+            "hanzi": "十六块",
+            "pinyin": "shí liù kuài",
+            "meaning_en": "sixteen yuan / sixteen dollars (units)",
+            "expression_id": "L13-E017"
+          },
+          {
+            "hanzi": "十八块",
+            "pinyin": "shí bā kuài",
+            "meaning_en": "eighteen yuan / eighteen units",
+            "expression_id": "L14-E003"
+          },
+          {
+            "hanzi": "很多",
+            "pinyin": "hěn duō",
+            "meaning_en": "a lot; many",
+            "expression_id": "L14-E005"
+          },
+          {
+            "hanzi": "多",
+            "pinyin": "duō",
+            "meaning_en": "much; many",
+            "expression_id": "L14-E006"
+          },
+          {
+            "hanzi": "三块",
+            "pinyin": "sān kuài",
+            "meaning_en": "three yuan / three dollars (units)",
+            "expression_id": "L14-E008"
+          },
+          {
+            "hanzi": "十七块",
+            "pinyin": "shí qī kuài",
+            "meaning_en": "seventeen yuan / seventeen units",
+            "expression_id": "L14-E010"
+          },
+          {
+            "hanzi": "十九块",
+            "pinyin": "shí jiǔ kuài",
+            "meaning_en": "nineteen yuan / nineteen dollars (units)",
+            "expression_id": "L14-E013"
+          },
+          {
+            "hanzi": "太多",
+            "pinyin": "tài duō",
+            "meaning_en": "too much",
+            "expression_id": "L16-E004"
+          },
+          {
+            "hanzi": "太",
+            "pinyin": "tài",
+            "meaning_en": "too; excessively",
+            "expression_id": "L16-E005"
+          },
+          {
+            "hanzi": "二十块",
+            "pinyin": "èr shí kuài",
+            "meaning_en": "twenty yuan / twenty dollars (units)",
+            "expression_id": "L16-E007"
+          },
+          {
+            "hanzi": "二十五块",
+            "pinyin": "èr shí wǔ kuài",
+            "meaning_en": "twenty-five yuan / twenty-five dollars (units)",
+            "expression_id": "L16-E009"
+          },
+          {
+            "hanzi": "三十块",
+            "pinyin": "sān shí kuài",
+            "meaning_en": "thirty yuan / thirty dollars (units)",
+            "expression_id": "L16-E013"
+          },
+          {
+            "hanzi": "够",
+            "pinyin": "gòu",
+            "meaning_en": "enough; sufficient",
+            "expression_id": "L16-E016"
+          },
+          {
+            "hanzi": "不够",
+            "pinyin": "bù gòu",
+            "meaning_en": "not enough",
+            "expression_id": "L16-E017"
+          },
+          {
+            "hanzi": "四十块",
+            "pinyin": "sì shí kuài",
+            "meaning_en": "forty yuan / forty dollars (units)",
+            "expression_id": "L16-E019"
+          },
+          {
+            "hanzi": "有钱",
+            "pinyin": "yǒu qián",
+            "meaning_en": "to have money; wealthy",
+            "expression_id": "L16-E025"
+          }
+        ]
+      },
+      {
         "id": "key-expressions",
         "kind": "review_set",
         "items": [
           {
             "hanzi": "多少钱",
-            "pinyin": "duōshao qián",
-            "meaning_en": "How much does it cost?"
+            "pinyin": "duō shǎo qián",
+            "meaning_en": "How much does it cost?",
+            "expression_id": "L12-E048"
+          },
+          {
+            "hanzi": "今天多少钱",
+            "pinyin": "jīn tiān duō shǎo qián",
+            "meaning_en": "How much is it today?",
+            "expression_id": "L12-E049"
           },
           {
             "hanzi": "一块人民币",
-            "pinyin": "yí kuài rénmínbì",
-            "meaning_en": "One yuan."
+            "pinyin": "yī kuài rén mín bì",
+            "meaning_en": "One yuan.",
+            "expression_id": "L12-E050"
           },
           {
-            "hanzi": "十块人民币",
-            "pinyin": "shí kuài rénmínbì",
-            "meaning_en": "Ten yuan."
+            "hanzi": "八块人民币",
+            "pinyin": "bā kuài rén mín bì",
+            "meaning_en": "Eight yuan.",
+            "expression_id": "L12-E051"
+          },
+          {
+            "hanzi": "十一块人民币",
+            "pinyin": "shí yī kuài rén mín bì",
+            "meaning_en": "Eleven yuan.",
+            "expression_id": "L12-E052"
+          },
+          {
+            "hanzi": "十三块人民币",
+            "pinyin": "shí sān kuài rén mín bì",
+            "meaning_en": "Thirteen yuan.",
+            "expression_id": "L12-E054"
           },
           {
             "hanzi": "十二块人民币",
-            "pinyin": "shí'èr kuài rénmínbì",
-            "meaning_en": "Twelve yuan."
+            "pinyin": "shí èr kuài rén mín bì",
+            "meaning_en": "Twelve yuan.",
+            "expression_id": "L12-E055"
+          },
+          {
+            "hanzi": "十块人民币",
+            "pinyin": "shí kuài rén mín bì",
+            "meaning_en": "Ten yuan.",
+            "expression_id": "L12-E056"
+          },
+          {
+            "hanzi": "两块人民币",
+            "pinyin": "liǎng kuài rén mín bì",
+            "meaning_en": "Two yuan.",
+            "expression_id": "L12-E057"
+          },
+          {
+            "hanzi": "六块人民币",
+            "pinyin": "liù kuài rén mín bì",
+            "meaning_en": "Six yuan.",
+            "expression_id": "L12-E058"
+          },
+          {
+            "hanzi": "是四块人民币",
+            "pinyin": "shì sì kuài rén mín bì",
+            "meaning_en": "It's four yuan (renminbi).",
+            "expression_id": "L12-E059"
+          },
+          {
+            "hanzi": "七块人民币",
+            "pinyin": "qī kuài rén mín bì",
+            "meaning_en": "Seven yuan.",
+            "expression_id": "L12-E060"
+          },
+          {
+            "hanzi": "是十三块人民币吗",
+            "pinyin": "shì shí sān kuài rén mín bì ma",
+            "meaning_en": "Is it thirteen yuan (renminbi)?",
+            "expression_id": "L12-E061"
+          },
+          {
+            "hanzi": "不是十三",
+            "pinyin": "bú shì shí sān",
+            "meaning_en": "It's not thirteen.",
+            "expression_id": "L12-E062"
+          },
+          {
+            "hanzi": "是十二块吗",
+            "pinyin": "shì shí èr kuài ma",
+            "meaning_en": "Is it twelve yuan (units)?",
+            "expression_id": "L12-E063"
+          },
+          {
+            "hanzi": "是十一块人民币",
+            "pinyin": "shì shí yī kuài rén mín bì",
+            "meaning_en": "It's eleven yuan (renminbi).",
+            "expression_id": "L12-E064"
+          },
+          {
+            "hanzi": "是十二块人民币",
+            "pinyin": "shì shí èr kuài rén mín bì",
+            "meaning_en": "It's twelve yuan (renminbi).",
+            "expression_id": "L12-E075"
+          },
+          {
+            "hanzi": "不是十一块",
+            "pinyin": "bú shì shí yī kuài",
+            "meaning_en": "It's not eleven yuan (units).",
+            "expression_id": "L12-E076"
+          },
+          {
+            "hanzi": "是十块",
+            "pinyin": "shì shí kuài",
+            "meaning_en": "It's ten yuan (units).",
+            "expression_id": "L12-E077"
+          },
+          {
+            "hanzi": "十块不行",
+            "pinyin": "shí kuài bù xíng",
+            "meaning_en": "Ten yuan (units) won't work.",
+            "expression_id": "L12-E078"
+          },
+          {
+            "hanzi": "八块人民币好吗",
+            "pinyin": "bā kuài rén mín bì hǎo ma",
+            "meaning_en": "Is eight yuan (renminbi) okay?",
+            "expression_id": "L12-E079"
+          },
+          {
+            "hanzi": "七块人民币好吗",
+            "pinyin": "qī kuài rén mín bì hǎo ma",
+            "meaning_en": "Is seven yuan okay?",
+            "expression_id": "L12-E080"
+          },
+          {
+            "hanzi": "那么七块人民币吧",
+            "pinyin": "nà me qī kuài rén mín bì ba",
+            "meaning_en": "In that case, let’s say seven yuan.",
+            "expression_id": "L12-E081"
+          },
+          {
+            "hanzi": "是十二块",
+            "pinyin": "shì shí èr kuài",
+            "meaning_en": "It's twelve yuan (units).",
+            "expression_id": "L13-E029"
+          },
+          {
+            "hanzi": "是十二",
+            "pinyin": "shì shí èr",
+            "meaning_en": "It's twelve.",
+            "expression_id": "L13-E030"
+          },
+          {
+            "hanzi": "两块还是十二块",
+            "pinyin": "liǎng kuài hái shì shí èr kuài",
+            "meaning_en": "Two yuan or twelve yuan?",
+            "expression_id": "L13-E031"
+          },
+          {
+            "hanzi": "你有多少",
+            "pinyin": "nǐ yǒu duō shǎo",
+            "meaning_en": "How much / how many do you have?",
+            "expression_id": "L13-E037"
+          },
+          {
+            "hanzi": "我有十四块人民币",
+            "pinyin": "wǒ yǒu shí sì kuài rén mín bì",
+            "meaning_en": "I have fourteen yuan.",
+            "expression_id": "L13-E038"
           },
           {
             "hanzi": "你有多少人民币",
-            "pinyin": "nǐ yǒu duōshao rénmínbì",
-            "meaning_en": "How much RMB do you have?"
+            "pinyin": "nǐ yǒu duō shǎo rén mín bì",
+            "meaning_en": "How much renminbi do you have?",
+            "expression_id": "L13-E039"
           },
           {
             "hanzi": "你有多少美金",
-            "pinyin": "nǐ yǒu duōshao měijīn",
-            "meaning_en": "How many US dollars do you have?"
-          },
-          {
-            "hanzi": "我有十五块美金",
-            "pinyin": "wǒ yǒu shíwǔ kuài měijīn",
-            "meaning_en": "I have fifteen US dollars."
-          },
-          {
-            "hanzi": "我没有人民币",
-            "pinyin": "wǒ méiyǒu rénmínbì",
-            "meaning_en": "I have no RMB."
-          },
-          {
-            "hanzi": "一杯啤酒多少钱",
-            "pinyin": "yì bēi píjiǔ duōshao qián",
-            "meaning_en": "How much is a glass of beer?"
-          },
-          {
-            "hanzi": "你有没有人民币",
-            "pinyin": "nǐ yǒu méiyǒu rénmínbì",
-            "meaning_en": "Do you have any RMB?"
+            "pinyin": "nǐ yǒu duō shǎo měi jīn",
+            "meaning_en": "How many US dollars do you have?",
+            "expression_id": "L13-E040"
           },
           {
             "hanzi": "我有十四块美金",
-            "pinyin": "wǒ yǒu shísì kuài měijīn",
-            "meaning_en": "I have fourteen US dollars."
+            "pinyin": "wǒ yǒu shí sì kuài měi jīn",
+            "meaning_en": "I have fourteen US dollars.",
+            "expression_id": "L13-E041"
+          },
+          {
+            "hanzi": "五块美金",
+            "pinyin": "wǔ kuài měi jīn",
+            "meaning_en": "five US dollars",
+            "expression_id": "L13-E043"
+          },
+          {
+            "hanzi": "我有十五块美金",
+            "pinyin": "wǒ yǒu shí wǔ kuài měi jīn",
+            "meaning_en": "I have fifteen US dollars.",
+            "expression_id": "L13-E044"
+          },
+          {
+            "hanzi": "我有十五块人民币",
+            "pinyin": "wǒ yǒu shí wǔ kuài rén mín bì",
+            "meaning_en": "I have fifteen yuan (renminbi).",
+            "expression_id": "L13-E045"
+          },
+          {
+            "hanzi": "你有吗",
+            "pinyin": "nǐ yǒu ma",
+            "meaning_en": "Do you have?",
+            "expression_id": "L13-E046"
+          },
+          {
+            "hanzi": "我有十三块人民币",
+            "pinyin": "wǒ yǒu shí sān kuài rén mín bì",
+            "meaning_en": "I have thirteen yuan (renminbi).",
+            "expression_id": "L13-E048"
+          },
+          {
+            "hanzi": "你有没有十六块美金",
+            "pinyin": "nǐ yǒu méi yǒu shí liù kuài měi jīn",
+            "meaning_en": "Do you have sixteen US dollars?",
+            "expression_id": "L13-E049"
+          },
+          {
+            "hanzi": "十五块人民币",
+            "pinyin": "shí wǔ kuài rén mín bì",
+            "meaning_en": "Fifteen yuan.",
+            "expression_id": "L13-E050"
+          },
+          {
+            "hanzi": "美金呢",
+            "pinyin": "měi jīn ne",
+            "meaning_en": "What about US dollars?",
+            "expression_id": "L13-E051"
+          },
+          {
+            "hanzi": "我有十块美金",
+            "pinyin": "wǒ yǒu shí kuài měi jīn",
+            "meaning_en": "I have ten US dollars.",
+            "expression_id": "L13-E052"
+          },
+          {
+            "hanzi": "你有没有五块美金",
+            "pinyin": "nǐ yǒu méi yǒu wǔ kuài měi jīn",
+            "meaning_en": "Do you have five US dollars?",
+            "expression_id": "L13-E053"
+          },
+          {
+            "hanzi": "那么十四块人民币吧",
+            "pinyin": "nà me shí sì kuài rén mín bì ba",
+            "meaning_en": "In that case, let's say fourteen yuan (renminbi).",
+            "expression_id": "L13-E054"
+          },
+          {
+            "hanzi": "十六块人民币",
+            "pinyin": "shí liù kuài rén mín bì",
+            "meaning_en": "Sixteen yuan.",
+            "expression_id": "L13-E055"
+          },
+          {
+            "hanzi": "我没有人民币",
+            "pinyin": "wǒ méi yǒu rén mín bì",
+            "meaning_en": "I don't have any renminbi.",
+            "expression_id": "L13-E056"
+          },
+          {
+            "hanzi": "那么十块美金吧",
+            "pinyin": "nà me shí kuài měi jīn ba",
+            "meaning_en": "In that case, let's say ten US dollars.",
+            "expression_id": "L13-E057"
+          },
+          {
+            "hanzi": "十块美金",
+            "pinyin": "shí kuài měi jīn",
+            "meaning_en": "ten US dollars",
+            "expression_id": "L13-E058"
+          },
+          {
+            "hanzi": "你有人民币吗",
+            "pinyin": "nǐ yǒu rén mín bì ma",
+            "meaning_en": "Do you have renminbi?",
+            "expression_id": "L13-E066"
+          },
+          {
+            "hanzi": "你有没有人民币",
+            "pinyin": "nǐ yǒu méi yǒu rén mín bì",
+            "meaning_en": "Do you have any renminbi?",
+            "expression_id": "L13-E067"
+          },
+          {
+            "hanzi": "我要十二块人民币",
+            "pinyin": "wǒ yào shí èr kuài rén mín bì",
+            "meaning_en": "I want twelve yuan.",
+            "expression_id": "L14-E023"
+          },
+          {
+            "hanzi": "十四块人民币",
+            "pinyin": "shí sì kuài rén mín bì",
+            "meaning_en": "Fourteen yuan.",
+            "expression_id": "L14-E024"
+          },
+          {
+            "hanzi": "我不要一块人民币",
+            "pinyin": "wǒ bú yào yí kuài rén mín bì",
+            "meaning_en": "I don’t want one yuan.",
+            "expression_id": "L14-E025"
+          },
+          {
+            "hanzi": "你要不要十一块人民币",
+            "pinyin": "nǐ yào bu yào shí yī kuài rén mín bì",
+            "meaning_en": "Do you want eleven yuan?",
+            "expression_id": "L14-E026"
+          },
+          {
+            "hanzi": "不是十五块",
+            "pinyin": "bú shì shí wǔ kuài",
+            "meaning_en": "It’s not fifteen units.",
+            "expression_id": "L14-E027"
+          },
+          {
+            "hanzi": "我没有美金",
+            "pinyin": "wǒ méi yǒu měi jīn",
+            "meaning_en": "I don't have any US dollars.",
+            "expression_id": "L14-E028"
           },
           {
             "hanzi": "我有很多人民币",
-            "pinyin": "wǒ yǒu hěn duō rénmínbì",
-            "meaning_en": "I have plenty of RMB."
+            "pinyin": "wǒ yǒu hěn duō rén mín bì",
+            "meaning_en": "I have a lot of renminbi.",
+            "expression_id": "L14-E029"
           },
           {
-            "hanzi": "你要多少人民币",
-            "pinyin": "nǐ yào duōshao rénmínbì",
-            "meaning_en": "How much RMB do you want?"
-          },
-          {
-            "hanzi": "我没有钱",
-            "pinyin": "wǒ méiyǒu qián",
-            "meaning_en": "I have no money."
+            "hanzi": "我有一点人民币",
+            "pinyin": "wǒ yǒu yì diǎn rén mín bì",
+            "meaning_en": "I have some renminbi.",
+            "expression_id": "L14-E032"
           },
           {
             "hanzi": "我有一点美金",
-            "pinyin": "wǒ yǒu yìdiǎn měijīn",
-            "meaning_en": "I have a little US currency."
+            "pinyin": "wǒ yǒu yì diǎn měi jīn",
+            "meaning_en": "I have some US dollars.",
+            "expression_id": "L14-E033"
+          },
+          {
+            "hanzi": "我有很多美金",
+            "pinyin": "wǒ yǒu hěn duō měi jīn",
+            "meaning_en": "I have a lot of US dollars.",
+            "expression_id": "L14-E034"
+          },
+          {
+            "hanzi": "可是我没有人民币",
+            "pinyin": "kě shì wǒ méi yǒu rén mín bì",
+            "meaning_en": "But I don't have any renminbi.",
+            "expression_id": "L14-E035"
+          },
+          {
+            "hanzi": "我没有",
+            "pinyin": "wǒ méi yǒu",
+            "meaning_en": "I don't have any.",
+            "expression_id": "L14-E036"
+          },
+          {
+            "hanzi": "我有十七块人民币",
+            "pinyin": "wǒ yǒu shí qī kuài rén mín bì",
+            "meaning_en": "I have seventeen yuan (renminbi).",
+            "expression_id": "L14-E041"
+          },
+          {
+            "hanzi": "我有十九块美金",
+            "pinyin": "wǒ yǒu shí jiǔ kuài měi jīn",
+            "meaning_en": "I have nineteen US dollars.",
+            "expression_id": "L14-E042"
+          },
+          {
+            "hanzi": "你有没有美金",
+            "pinyin": "nǐ yǒu méi yǒu měi jīn",
+            "meaning_en": "Do you have any US dollars?",
+            "expression_id": "L14-E051"
+          },
+          {
+            "hanzi": "人民币呢",
+            "pinyin": "rén mín bì ne",
+            "meaning_en": "What about renminbi?",
+            "expression_id": "L14-E052"
+          },
+          {
+            "hanzi": "不是很多",
+            "pinyin": "bú shì hěn duō",
+            "meaning_en": "Not very much. / Not many.",
+            "expression_id": "L14-E053"
+          },
+          {
+            "hanzi": "你要多少人民币",
+            "pinyin": "nǐ yào duō shǎo rén mín bì",
+            "meaning_en": "How much renminbi do you want?",
+            "expression_id": "L14-E060"
+          },
+          {
+            "hanzi": "十八或者十九块",
+            "pinyin": "shí bā huò zhě shí jiǔ kuài",
+            "meaning_en": "eighteen or nineteen yuan (units)",
+            "expression_id": "L14-E061"
+          },
+          {
+            "hanzi": "可是你没有人民币",
+            "pinyin": "kě shì nǐ méi yǒu rén mín bì",
+            "meaning_en": "But you don't have any renminbi.",
+            "expression_id": "L15-E021"
+          },
+          {
+            "hanzi": "十四块或者十五块",
+            "pinyin": "shí sì kuài huò zhě shí wǔ kuài",
+            "meaning_en": "fourteen or fifteen yuan (units)",
+            "expression_id": "L15-E022"
+          },
+          {
+            "hanzi": "十九块人民币",
+            "pinyin": "shí jiǔ kuài rén mín bì",
+            "meaning_en": "Nineteen yuan.",
+            "expression_id": "L15-E024"
+          },
+          {
+            "hanzi": "现在你有多少钱",
+            "pinyin": "xiàn zài nǐ yǒu duō shǎo qián",
+            "meaning_en": "How much money do you have now?",
+            "expression_id": "L15-E025"
+          },
+          {
+            "hanzi": "我现在有很多钱",
+            "pinyin": "wǒ xiàn zài yǒu hěn duō qián",
+            "meaning_en": "I have a lot of money now.",
+            "expression_id": "L15-E026"
+          },
+          {
+            "hanzi": "我有人民币",
+            "pinyin": "wǒ yǒu rén mín bì",
+            "meaning_en": "I have renminbi.",
+            "expression_id": "L15-E035"
+          },
+          {
+            "hanzi": "是不是十八块",
+            "pinyin": "shì bú shì shí bā kuài",
+            "meaning_en": "Is it eighteen yuan (units)?",
+            "expression_id": "L15-E036"
+          },
+          {
+            "hanzi": "是十六块",
+            "pinyin": "shì shí liù kuài",
+            "meaning_en": "It's sixteen yuan (units).",
+            "expression_id": "L15-E037"
+          },
+          {
+            "hanzi": "是十四块",
+            "pinyin": "shì shí sì kuài",
+            "meaning_en": "It’s fourteen units.",
+            "expression_id": "L15-E038"
+          },
+          {
+            "hanzi": "十八块或者十九块",
+            "pinyin": "shí bā kuài huò zhě shí jiǔ kuài",
+            "meaning_en": "eighteen or nineteen yuan (units)",
+            "expression_id": "L15-E043"
+          },
+          {
+            "hanzi": "一杯啤酒多少钱",
+            "pinyin": "yī bēi pí jiǔ duō shǎo qián",
+            "meaning_en": "How much is one glass of beer?",
+            "expression_id": "L15-E044"
+          },
+          {
+            "hanzi": "茶两块",
+            "pinyin": "chá liǎng kuài",
+            "meaning_en": "The tea is two yuan (units).",
+            "expression_id": "L15-E045"
+          },
+          {
+            "hanzi": "我有一点",
+            "pinyin": "wǒ yǒu yì diǎn",
+            "meaning_en": "I have a little.",
+            "expression_id": "L15-E056"
+          },
+          {
+            "hanzi": "是不是美金",
+            "pinyin": "shì bú shì měi jīn",
+            "meaning_en": "Is it US dollars?",
+            "expression_id": "L15-E063"
+          },
+          {
+            "hanzi": "我有一点儿",
+            "pinyin": "wǒ yǒu yì diǎnr",
+            "meaning_en": "I have a little.",
+            "expression_id": "L15-E067"
+          },
+          {
+            "hanzi": "我有",
+            "pinyin": "wǒ yǒu",
+            "meaning_en": "I have (some).",
+            "expression_id": "L15-E082"
+          },
+          {
+            "hanzi": "我有美金",
+            "pinyin": "wǒ yǒu měi jīn",
+            "meaning_en": "I have US dollars.",
+            "expression_id": "L15-E083"
+          },
+          {
+            "hanzi": "你有没有很多",
+            "pinyin": "nǐ yǒu méi yǒu hěn duō",
+            "meaning_en": "Do you have a lot (of it)?",
+            "expression_id": "L15-E084"
+          },
+          {
+            "hanzi": "我有很多",
+            "pinyin": "wǒ yǒu hěn duō",
+            "meaning_en": "I have a lot.",
+            "expression_id": "L15-E085"
+          },
+          {
+            "hanzi": "你要美金吗",
+            "pinyin": "nǐ yào měi jīn ma",
+            "meaning_en": "Do you want US dollars?",
+            "expression_id": "L16-E047"
+          },
+          {
+            "hanzi": "我不要美金",
+            "pinyin": "wǒ bú yào měi jīn",
+            "meaning_en": "I don't want US dollars.",
+            "expression_id": "L16-E048"
+          },
+          {
+            "hanzi": "很多钱",
+            "pinyin": "hěn duō qián",
+            "meaning_en": "a lot of money",
+            "expression_id": "L16-E051"
+          },
+          {
+            "hanzi": "太多了",
+            "pinyin": "tài duō le",
+            "meaning_en": "That's too much.",
+            "expression_id": "L16-E052"
+          },
+          {
+            "hanzi": "太多钱了",
+            "pinyin": "tài duō qián le",
+            "meaning_en": "That's too much money.",
+            "expression_id": "L16-E054"
+          },
+          {
+            "hanzi": "你有多少钱",
+            "pinyin": "nǐ yǒu duō shǎo qián",
+            "meaning_en": "How much money do you have?",
+            "expression_id": "L16-E055"
+          },
+          {
+            "hanzi": "我有二十块美金",
+            "pinyin": "wǒ yǒu èr shí kuài měi jīn",
+            "meaning_en": "I have twenty US dollars.",
+            "expression_id": "L16-E056"
+          },
+          {
+            "hanzi": "我有二十五块美金",
+            "pinyin": "wǒ yǒu èr shí wǔ kuài měi jīn",
+            "meaning_en": "I have twenty-five US dollars.",
+            "expression_id": "L16-E058"
+          },
+          {
+            "hanzi": "我有三十块美金",
+            "pinyin": "wǒ yǒu sān shí kuài měi jīn",
+            "meaning_en": "I have thirty US dollars.",
+            "expression_id": "L16-E060"
+          },
+          {
+            "hanzi": "我有三十九块人民币",
+            "pinyin": "wǒ yǒu sān shí jiǔ kuài rén mín bì",
+            "meaning_en": "I have thirty-nine yuan (renminbi).",
+            "expression_id": "L16-E061"
+          },
+          {
+            "hanzi": "二十九块",
+            "pinyin": "èr shí jiǔ kuài",
+            "meaning_en": "twenty-nine yuan (units)",
+            "expression_id": "L16-E062"
+          },
+          {
+            "hanzi": "够了",
+            "pinyin": "gòu le",
+            "meaning_en": "That's enough.",
+            "expression_id": "L16-E063"
+          },
+          {
+            "hanzi": "太多了吗",
+            "pinyin": "tài duō le ma",
+            "meaning_en": "Is it too much?",
+            "expression_id": "L16-E064"
+          },
+          {
+            "hanzi": "可是够了",
+            "pinyin": "kě shì gòu le",
+            "meaning_en": "But it's enough.",
+            "expression_id": "L16-E066"
+          },
+          {
+            "hanzi": "四十块美金",
+            "pinyin": "sì shí kuài měi jīn",
+            "meaning_en": "forty US dollars",
+            "expression_id": "L16-E067"
+          },
+          {
+            "hanzi": "十四块美金",
+            "pinyin": "shí sì kuài měi jīn",
+            "meaning_en": "fourteen US dollars",
+            "expression_id": "L16-E068"
+          },
+          {
+            "hanzi": "我要四十八块人民币",
+            "pinyin": "wǒ yào sì shí bā kuài rén mín bì",
+            "meaning_en": "I want forty-eight yuan (renminbi).",
+            "expression_id": "L16-E070"
+          },
+          {
+            "hanzi": "你要多少美金",
+            "pinyin": "nǐ yào duō shǎo měi jīn",
+            "meaning_en": "How many US dollars do you want?",
+            "expression_id": "L16-E071"
+          },
+          {
+            "hanzi": "多少美金",
+            "pinyin": "duō shǎo měi jīn",
+            "meaning_en": "how many US dollars?",
+            "expression_id": "L16-E072"
           },
           {
             "hanzi": "你有钱吗",
             "pinyin": "nǐ yǒu qián ma",
-            "meaning_en": "Do you have money?"
+            "meaning_en": "Do you have money?",
+            "expression_id": "L16-E073"
           },
           {
-            "hanzi": "八块",
-            "pinyin": "bā kuài",
-            "meaning_en": "eight yuan (contextual)"
+            "hanzi": "你有没有钱",
+            "pinyin": "nǐ yǒu méi yǒu qián",
+            "meaning_en": "Do you have any money?",
+            "expression_id": "L16-E074"
           },
           {
-            "hanzi": "十八块",
-            "pinyin": "shíbā kuài",
-            "meaning_en": "eighteen yuan (contextual)"
+            "hanzi": "我要一点钱",
+            "pinyin": "wǒ yào yì diǎn qián",
+            "meaning_en": "I want some money.",
+            "expression_id": "L16-E075"
           },
           {
-            "hanzi": "十七块",
-            "pinyin": "shíqī kuài",
-            "meaning_en": "seventeen yuan"
+            "hanzi": "我没有钱",
+            "pinyin": "wǒ méi yǒu qián",
+            "meaning_en": "I don't have any money.",
+            "expression_id": "L16-E078"
           },
           {
-            "hanzi": "十九块",
-            "pinyin": "shíjiǔ kuài",
-            "meaning_en": "nineteen yuan"
+            "hanzi": "你有",
+            "pinyin": "nǐ yǒu",
+            "meaning_en": "You have (some).",
+            "expression_id": "L16-E079"
           },
           {
-            "hanzi": "十一块",
-            "pinyin": "shíyī kuài",
-            "meaning_en": "eleven yuan"
+            "hanzi": "你有很多",
+            "pinyin": "nǐ yǒu hěn duō",
+            "meaning_en": "You have a lot.",
+            "expression_id": "L16-E080"
           },
           {
-            "hanzi": "十三块",
-            "pinyin": "shísān kuài",
-            "meaning_en": "thirteen yuan"
+            "hanzi": "二十五块人民币",
+            "pinyin": "èr shí wǔ kuài rén mín bì",
+            "meaning_en": "Twenty-five yuan.",
+            "expression_id": "L16-E081"
           },
           {
-            "hanzi": "十五块",
-            "pinyin": "shíwǔ kuài",
-            "meaning_en": "fifteen yuan"
+            "hanzi": "我有钱",
+            "pinyin": "wǒ yǒu qián",
+            "meaning_en": "I have money.",
+            "expression_id": "L16-E091"
           },
           {
-            "hanzi": "人民币",
-            "pinyin": "rénmínbì",
-            "meaning_en": "renminbi; Chinese currency"
+            "hanzi": "你有很多钱吗",
+            "pinyin": "nǐ yǒu hěn duō qián ma",
+            "meaning_en": "Do you have a lot of money?",
+            "expression_id": "L16-E092"
           },
           {
-            "hanzi": "美金",
-            "pinyin": "měijīn",
-            "meaning_en": "US dollars (colloquial)"
+            "hanzi": "我有很多钱",
+            "pinyin": "wǒ yǒu hěn duō qián",
+            "meaning_en": "I have a lot of money.",
+            "expression_id": "L16-E093"
           },
           {
-            "hanzi": "没有",
-            "pinyin": "méiyǒu",
-            "meaning_en": "do not have; there is none"
+            "hanzi": "你有美金吗",
+            "pinyin": "nǐ yǒu měi jīn ma",
+            "meaning_en": "Do you have US dollars?",
+            "expression_id": "L16-E094"
           },
           {
-            "hanzi": "太多",
-            "pinyin": "tài duō",
-            "meaning_en": "too much; too many"
-          },
-          {
-            "hanzi": "不够",
-            "pinyin": "bú gòu",
-            "meaning_en": "not enough"
-          },
-          {
-            "hanzi": "有钱",
-            "pinyin": "yǒu qián",
-            "meaning_en": "have money"
+            "hanzi": "可是我没有",
+            "pinyin": "kě shì wǒ méi yǒu",
+            "meaning_en": "But I don't have any.",
+            "expression_id": "L16-E095"
           }
         ]
       },

@@ -48,30 +48,58 @@ Use this to describe a language you can speak, even if your ability is limited.
 你说得很好。 (nǐ shuō de hěn hǎo.) — You speak very well.
 This form can compliment someone on how well they speak a language.
 
-## Key expressions and vocabulary
+## Vocabulary
 
-- 你会说英文吗 (nǐ huì shuō Yīngwén ma) — Can you speak English?
-- 你会说普通话吗 (nǐ huì shuō Pǔtōnghuà ma) — Can you speak Mandarin?
-- 会说 (huì shuō) — Can speak; know how to speak.
-- 不会说 (bú huì shuō) — Cannot speak.
-- 我会说英文 (wǒ huì shuō Yīngwén) — I can speak English.
-- 我不会说英文 (wǒ bú huì shuō Yīngwén) — I cannot speak English.
-- 我会说一点普通话 (wǒ huì shuō yìdiǎn Pǔtōnghuà) — I can speak a little Mandarin.
-- 我说得不好 (wǒ shuō de bù hǎo) — I do not speak very well.
-- 你普通话说得很好 (nǐ Pǔtōnghuà shuō de hěn hǎo) — You speak Mandarin very well.
+- 会 (huì) — can; know how to
+- 说 (shuō) — to speak; to say
+- 英文 (Yīngwén) — English (language)
+- 不会 (bú huì) — cannot; do not know how to
+- 我会 (wǒ huì) — I can; I know how to
+- 一点 (yìdiǎn) — a little
+- 普通话 (Pǔtōnghuà) — Standard Mandarin
+- 一点儿 (yìdiǎnr) — a little (with -r suffix)
+- 得 (de) — complement marker (how an action is done)
+
+## Key expressions
+
+- 请问你会说英文吗 (qǐng wèn nǐ huì shuō yīng wén ma) — Excuse me, can you speak English?
+- 不会 (bú huì) — No, I cannot.
+- 我不会说英文 (wǒ bú huì shuō yīng wén) — I can't speak English.
+- 我会说一点普通话 (wǒ huì shuō yì diǎn pǔ tōng huà) — I can speak a little Mandarin.
+- 会说 (huì shuō) — can speak
 - 你会说 (nǐ huì shuō) — You can speak.
-- 你会说英文 (nǐ huì shuō Yīngwén) — You can speak English.
-- 我会说普通话 (wǒ huì shuō Pǔtōnghuà) — I can speak Mandarin.
-- 我不会说普通话 (wǒ bú huì shuō Pǔtōnghuà) — I cannot speak Mandarin.
-- 我会说一点英文 (wǒ huì shuō yìdiǎn Yīngwén) — I can speak a little English.
-- 你不会说英文 (nǐ bú huì shuō Yīngwén) — You cannot speak English.
-- 你会说普通话 (nǐ huì shuō Pǔtōnghuà) — You can speak Mandarin.
-- 一点儿 (yìdiǎnr) — a little; optional northern -r pronunciation  [Northern-style -r]
-- 可是 (kěshì) — but; however
-- 说得不好 (shuō de bù hǎo) — speak poorly; not speak well
+- 你会说英文 (nǐ huì shuō yīng wén) — You can speak English.
+- 不会说 (bú huì shuō) — cannot speak
+- 你会说吗 (nǐ huì shuō ma) — Can you speak?
+- 你会说英文吗 (nǐ huì shuō yīng wén ma) — Can you speak English?
+- 你不会说 (nǐ bú huì shuō) — You cannot speak.
+- 我会说 (wǒ huì shuō) — I can speak.
+- 我会说英文 (wǒ huì shuō yīng wén) — I can speak English.
+- 我不会说 (wǒ bú huì shuō) — I cannot speak.
+- 我会说普通话 (wǒ huì shuō pǔ tōng huà) — I can speak Mandarin.
+- 我不会说普通话 (wǒ bú huì shuō pǔ tōng huà) — I can't speak Mandarin.
+- 你会说普通话 (nǐ huì shuō pǔ tōng huà) — You can speak Mandarin.
+- 你会说普通话吗 (nǐ huì shuō pǔ tōng huà ma) — Can you speak Mandarin?
+- 我会说一点英文 (wǒ huì shuō yì diǎn yīng wén) — I can speak a little English.
+- 我会说一点儿普通话 (wǒ huì shuō yì diǎnr pǔ tōng huà) — I can speak a little Mandarin.
+- 我会说一点 (wǒ huì shuō yì diǎn) — I can speak a little.
+- 请问你会说普通话吗 (qǐng wèn nǐ huì shuō pǔ tōng huà ma) — Excuse me, can you speak Mandarin?
+- 我不会 (wǒ bú huì) — I can't.
+- 我说得不好 (wǒ shuō de bù hǎo) — I don't speak well.
+- 说得不好 (shuō de bù hǎo) — not speak well
+- 我会说一点儿 (wǒ huì shuō yì diǎnr) — I can speak a little.
+- 可是你普通话说得很好 (kě shì nǐ pǔ tōng huà shuō de hěn hǎo) — But you speak Mandarin very well.
+- 一点儿 (yì diǎnr) — a little
+- 我会说一点儿英文 (wǒ huì shuō yì diǎnr yīng wén) — I can speak a little English.
+- 你不会说英文 (nǐ bú huì shuō yīng wén) — You can't speak English.
+- 可是我会说普通话 (kě shì wǒ huì shuō pǔ tōng huà) — But I can speak Mandarin.
+- 你普通话说得很好 (nǐ pǔ tōng huà shuō de hěn hǎo) — You speak Mandarin very well.
+- 可是你会说普通话 (kě shì nǐ huì shuō pǔ tōng huà) — But you can speak Mandarin.
+- 说一点普通话 (shuō yì diǎn pǔ tōng huà) — speak a little Mandarin
 - 说得很好 (shuō de hěn hǎo) — speak very well
-- 我会说一点儿普通话 (wǒ huì shuō yìdiǎnr Pǔtōnghuà) — I can speak a little Mandarin.  [Northern-style -r]
-- 我会说一点儿英文 (wǒ huì shuō yìdiǎnr Yīngwén) — I can speak a little English.  [Northern-style -r]
+- 可是我会说一点普通话 (kě shì wǒ huì shuō yì diǎn pǔ tōng huà) — But I can speak a little Mandarin.
+- 你说 (nǐ shuō) — You speak.
+- 你说得很好 (nǐ shuō de hěn hǎo) — You speak very well.
 
 ## Study guidance
 

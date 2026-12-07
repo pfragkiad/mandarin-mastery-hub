@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "edition": "Final study edition",
+  "finalized_on": "2026-12-07",
+  "lesson": 2,
+  "unit": "Unit 02",
+  "title": "Lesson 02",
+  "transcript_file": "../CD1 Lesson 2.txt",
+  "audio_file": "../../CD1 Lesson 2.mp3",
+  "counts": {
+    "new_vocabulary": 10,
+    "new_expressions": 11,
+    "total": 21
+  },
+  "new_vocabulary": [
+    {
+      "entry_id": "L02-E001",
+      "hanzi": "不是",
+      "pinyin": "bú shì",
+      "meaning": "is not; no",
+      "first_heard": "09:11",
+      "time_seconds": 551,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L02-E002",
+      "hanzi": "好",
+      "pinyin": "hǎo",
+      "meaning": "good; well; okay",
+      "first_heard": "10:51",
+      "time_seconds": 651,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L02-E003",
+      "hanzi": "得",
+      "pinyin": "de",
+      "meaning": "complement marker (how an action is done)",
+      "first_heard": "11:21",
+      "time_seconds": 681,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L02-E004",
+      "hanzi": "不好",
+      "pinyin": "bù hǎo",
+      "meaning": "not good; not okay",
+      "first_heard": "11:21",
+      "time_seconds": 681,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L02-E005",
+      "hanzi": "你好",
+      "pinyin": "nǐ hǎo",
+      "meaning": "hello; hi",
+      "first_heard": "16:30",
+      "time_seconds": 990,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L02-E006",
+      "hanzi": "很",
+      "pinyin": "hěn",
+      "meaning": "very",
+      "first_heard": "18:42",
+      "time_seconds": 1122,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L02-E007",
+      "hanzi": "谢谢",
+      "pinyin": "xiè xie",
+      "meaning": "thank you",
+      "first_heard": "18:42",
+      "time_seconds": 1122,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L02-E008",
+      "hanzi": "见",
+      "pinyin": "jiàn",
+      "meaning": "see; meet",
+      "first_heard": "21:53",
+      "time_seconds": 1313,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L02-E009",
+      "hanzi": "再",
+      "pinyin": "zài",
+      "meaning": "again",
+      "first_heard": "21:53",
+      "time_seconds": 1313,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L02-E010",
+      "hanzi": "再见",
+      "pinyin": "zài jiàn",
+      "meaning": "goodbye",
+      "first_heard": "21:53",
+      "time_seconds": 1313,
+      "timestamp_precision": "approximate"
+    }
+  ],
+  "new_expressions": [
+    {
+      "entry_id": "L02-E011",
+      "hanzi": "请问你会说普通话吗",
+      "pinyin": "qǐng wèn nǐ huì shuō pǔ tōng huà ma",
+      "meaning": "Excuse me, can you speak Mandarin?",
+      "first_heard": "00:08",
+      "time_seconds": 8,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L02-E012",
+      "hanzi": "我不会",
+      "pinyin": "wǒ bú huì",
+      "meaning": "I can't.",
+      "first_heard": "05:40",
+      "time_seconds": 340,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L02-E013",
+      "hanzi": "不是",
+      "pinyin": "bú shì",
+      "meaning": "is not; no",
+      "first_heard": "09:11",
+      "time_seconds": 551,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L02-E014",
+      "hanzi": "我不是美国人",
+      "pinyin": "wǒ bú shì měi guó rén",
+      "meaning": "I'm not American.",
+      "first_heard": "09:32",
+      "time_seconds": 572,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L02-E015",
+      "hanzi": "我说得不好",
+      "pinyin": "wǒ shuō de bù hǎo",
+      "meaning": "I don't speak well.",
+      "first_heard": "11:21",
+      "time_seconds": 681,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L02-E016",
+      "hanzi": "说得不好",
+      "pinyin": "shuō de bù hǎo",
+      "meaning": "not speak well",
+      "first_heard": "11:23",
+      "time_seconds": 683,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L02-E017",
+      "hanzi": "你好",
+      "pinyin": "nǐ hǎo",
+      "meaning": "Hello.",
+      "first_heard": "16:30",
+      "time_seconds": 990,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L02-E018",
+      "hanzi": "你好吗",
+      "pinyin": "nǐ hǎo ma",
+      "meaning": "How are you?",
+      "first_heard": "18:06",
+      "time_seconds": 1086,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L02-E019",
+      "hanzi": "很好",
+      "pinyin": "hěn hǎo",
+      "meaning": "Very well.",
+      "first_heard": "18:42",
+      "time_seconds": 1122,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L02-E020",
+      "hanzi": "谢谢",
+      "pinyin": "xiè xie",
+      "meaning": "Thank you.",
+      "first_heard": "18:42",
+      "time_seconds": 1122,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L02-E021",
+      "hanzi": "再见",
+      "pinyin": "zài jiàn",
+      "meaning": "Goodbye.",
+      "first_heard": "21:53",
+      "time_seconds": 1313,
+      "timestamp_precision": "approximate"
+    }
+  ]
+}

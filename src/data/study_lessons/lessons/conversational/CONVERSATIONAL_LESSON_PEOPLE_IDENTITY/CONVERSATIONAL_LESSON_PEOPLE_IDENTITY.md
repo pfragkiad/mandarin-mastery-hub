@@ -45,28 +45,46 @@ Replace the nationality with another identity to introduce yourself or someone e
 我不是美国人。 (wǒ bú shì Měiguó rén.) — I am not American.
 The spoken reading changes to bú shì before fourth-tone 是 (shì).
 
-## Key expressions and vocabulary
+## Vocabulary
 
-- 我是美国人 (wǒ shì Měiguó rén) — I am American.
-- 你是美国人吗 (nǐ shì Měiguó rén ma) — Are you American?
-- 我不是美国人 (wǒ bú shì Měiguó rén) — I am not American.
-- 我是中国人 (wǒ shì Zhōngguó rén) — I am Chinese.
-- 你是中国人吗 (nǐ shì Zhōngguó rén ma) — Are you Chinese?
+- 你 (nǐ) — you (singular)
+- 我 (wǒ) — I; me
+- 是 (shì) — to be; yes (in response)
+- 美国 (Měiguó) — United States; America
+- 人 (rén) — person; people
+- 不是 (bú shì) — is not; no
+- 中国 (zhōng guó) — China
+- 呢 (ne) — and what about…? (particle)
+- 李先生 (lǐ xiān sheng) — Mr. Li
+- 王小姐 (wáng xiǎo jie) — Miss Wang
+- 小姐 (xiǎo jie) — Miss; young woman
+- 谁 (shéi) — who
+- 李明 (lǐ míng) — Li Ming (personal name)
+- 先生 (xiān sheng) — Mr.; gentleman
+- 太太 (tài tai) — Mrs.; wife
+- 这位 (zhè wèi) — this (polite measure word for a person)
+- 吴先生 (wú xiān sheng) — Mr. Wu
+
+## Key expressions
+
+- 你是美国人吗 (nǐ shì měi guó rén ma) — Are you American?
+- 我是美国人 (wǒ shì měi guó rén) — I'm American.
+- 美国人 (měi guó rén) — American (person)
+- 我是 (wǒ shì) — I am. (context-dependent)
+- 你是 (nǐ shì) — You are. (context-dependent)
+- 你是美国人 (nǐ shì měi guó rén) — You're American.
+- 你是吗 (nǐ shì ma) — Are you?
+- 是我是美国人 (Shì, wǒ shì Měiguórén.) — Yes, I am American.
+- 不是 (bú shì) — is not; no
+- 我不是美国人 (wǒ bú shì měi guó rén) — I'm not American.
+- 你是中国人吗 (nǐ shì zhōng guó rén ma) — Are you Chinese?
+- 我不是中国人 (wǒ bú shì zhōng guó rén) — I'm not Chinese.
+- 你不是中国人 (nǐ bú shì zhōng guó rén) — You're not Chinese.
 - 你呢 (nǐ ne) — And you?
-- 李先生 (Lǐ xiānsheng) — Mr. Li.
-- 王小姐 (Wáng xiǎojiě) — Miss Wang.
-- 吴先生 (Wú xiānsheng) — Mr. Wu.
-- 这位 (zhè wèi) — This person (polite classifier).
-- 美国人 (Měiguó rén) — An American person.
-- 中国人 (Zhōngguó rén) — A Chinese person.
-- 你不是美国人吗 (nǐ bú shì Měiguó rén ma) — Aren't you American?
-- 你不是中国人 (nǐ bú shì Zhōngguó rén) — You are not Chinese.
-- 我不是中国人 (wǒ bú shì Zhōngguó rén) — I am not Chinese.
-- 你是美国人 (nǐ shì Měiguó rén) — You are American.
-- 我是 (wǒ shì) — I am; it is me.
-- 是不是 (shì bú shì) — is it?; positive-negative question form
-- 李明 (Lǐ Míng) — Li Ming; personal name
-- 陈小姐 (Chén xiǎojiě) — Miss Chen
+- 你不是美国人 (nǐ bú shì měi guó rén) — You're not American.
+- 中国人 (zhōng guó rén) — Chinese (person)
+- 我是中国人 (wǒ shì zhōng guó rén) — I'm Chinese.
+- 请问你是中国人吗 (qǐng wèn nǐ shì zhōng guó rén ma) — Excuse me, are you Chinese?
 
 ## Study guidance
 

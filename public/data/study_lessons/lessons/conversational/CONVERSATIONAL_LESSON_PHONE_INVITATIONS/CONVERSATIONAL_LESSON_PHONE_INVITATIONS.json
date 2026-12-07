@@ -103,7 +103,26 @@
     "问": "Characters:问",
     "间": "Characters:间",
     "陈": "Characters:陈",
-    "饭": "Characters:饭"
+    "饭": "Characters:饭",
+    "东": "Characters:东",
+    "九": "Characters:九",
+    "什": "Characters:什",
+    "做": "Characters:做",
+    "八": "Characters:八",
+    "六": "Characters:六",
+    "去": "Characters:去",
+    "吧": "Characters:吧",
+    "吴": "Characters:吴",
+    "喝": "Characters:喝",
+    "想": "Characters:想",
+    "或": "Characters:或",
+    "王": "Characters:王",
+    "现": "Characters:现",
+    "者": "Characters:者",
+    "西": "Characters:西",
+    "要": "Characters:要",
+    "跟": "Characters:跟",
+    "还": "Characters:还"
   },
   "sections": {
     "blocks": [
@@ -213,78 +232,158 @@
         "pattern_pseudo_translation": "太晚了 + 早点见"
       },
       {
-        "id": "key-expressions",
+        "id": "study-vocabulary",
         "kind": "review_set",
         "items": [
           {
             "hanzi": "电话",
-            "pinyin": "diànhuà",
-            "meaning_en": "telephone; phone call"
+            "pinyin": "diàn huà",
+            "meaning_en": "telephone; phone call",
+            "expression_id": "L13-E002"
           },
           {
-            "hanzi": "打电话",
-            "pinyin": "dǎ diànhuà",
-            "meaning_en": "make a phone call"
-          },
-          {
-            "hanzi": "喂",
-            "pinyin": "wèi",
-            "meaning_en": "hello (on the phone)"
-          },
-          {
-            "hanzi": "请问",
-            "pinyin": "qǐngwèn",
-            "meaning_en": "excuse me, may I ask"
-          },
-          {
-            "hanzi": "是吗",
-            "pinyin": "shì ma",
-            "meaning_en": "is that so?"
-          },
-          {
-            "hanzi": "是不是",
-            "pinyin": "shì bú shì",
-            "meaning_en": "is it or not?"
+            "hanzi": "陈小姐",
+            "pinyin": "chén xiǎo jie",
+            "meaning_en": "Miss Chen",
+            "expression_id": "L13-E003"
           },
           {
             "hanzi": "太晚",
             "pinyin": "tài wǎn",
-            "meaning_en": "too late"
+            "meaning_en": "too late",
+            "expression_id": "L16-E001"
+          }
+        ]
+      },
+      {
+        "id": "key-expressions",
+        "kind": "review_set",
+        "items": [
+          {
+            "hanzi": "明天晚上八点钟去我那儿",
+            "pinyin": "míng tiān wǎn shàng bā diǎn zhōng qù wǒ nàr",
+            "meaning_en": "Go to my place tomorrow evening at eight o'clock.",
+            "expression_id": "L12-E026"
           },
           {
-            "hanzi": "不行",
-            "pinyin": "bù xíng",
-            "meaning_en": "that does not work"
+            "hanzi": "请问是王小姐吗",
+            "pinyin": "qǐng wèn shì wáng xiǎo jiě ma",
+            "meaning_en": "Excuse me, is this Miss Wang?",
+            "expression_id": "L12-E027"
           },
           {
-            "hanzi": "那么",
-            "pinyin": "nàme",
-            "meaning_en": "then; in that case"
+            "hanzi": "我是李明",
+            "pinyin": "wǒ shì lǐ míng",
+            "meaning_en": "I'm Li Ming.",
+            "expression_id": "L12-E028"
           },
           {
-            "hanzi": "一会儿",
-            "pinyin": "yíhuìr",
-            "meaning_en": "in a little while"
+            "hanzi": "你今天晚上想跟我一起吃晚饭吗",
+            "pinyin": "nǐ jīn tiān wǎn shàng xiǎng gēn wǒ yì qǐ chī wǎn fàn ma",
+            "meaning_en": "Would you like to have dinner with me this evening?",
+            "expression_id": "L12-E029"
           },
           {
-            "hanzi": "今天",
-            "pinyin": "jīntiān",
-            "meaning_en": "today"
+            "hanzi": "今天晚上不好",
+            "pinyin": "jīn tiān wǎn shàng bù hǎo",
+            "meaning_en": "This evening isn't good.",
+            "expression_id": "L12-E030"
           },
           {
-            "hanzi": "明天",
-            "pinyin": "míngtiān",
-            "meaning_en": "tomorrow"
+            "hanzi": "明天晚上好吗",
+            "pinyin": "míng tiān wǎn shàng hǎo ma",
+            "meaning_en": "How about tomorrow evening?",
+            "expression_id": "L12-E031"
           },
           {
-            "hanzi": "晚上",
-            "pinyin": "wǎnshang",
-            "meaning_en": "evening"
+            "hanzi": "七点钟好吗",
+            "pinyin": "qī diǎn zhōng hǎo ma",
+            "meaning_en": "How about seven o'clock?",
+            "expression_id": "L12-E032"
           },
           {
-            "hanzi": "陈小姐",
-            "pinyin": "Chén xiǎojiě",
-            "meaning_en": "Miss Chen"
+            "hanzi": "那么八点钟吧",
+            "pinyin": "nà me bā diǎn zhōng ba",
+            "meaning_en": "In that case, let's say eight o'clock.",
+            "expression_id": "L12-E033"
+          },
+          {
+            "hanzi": "你今天晚上想做什么",
+            "pinyin": "nǐ jīn tiān wǎn shàng xiǎng zuò shén me",
+            "meaning_en": "What would you like to do this evening?",
+            "expression_id": "L13-E020"
+          },
+          {
+            "hanzi": "我想六点钟跟你一起吃晚饭",
+            "pinyin": "wǒ xiǎng liù diǎn zhōng gēn nǐ yì qǐ chī wǎn fàn",
+            "meaning_en": "I'd like to have dinner with you at six o'clock.",
+            "expression_id": "L13-E021"
+          },
+          {
+            "hanzi": "我六点钟要跟陈小姐一起吃晚饭",
+            "pinyin": "wǒ liù diǎn zhōng yào gēn chén xiǎo jiě yì qǐ chī wǎn fàn",
+            "meaning_en": "At six o'clock I'm going to have dinner with Miss Chen.",
+            "expression_id": "L13-E022"
+          },
+          {
+            "hanzi": "你想今天晚上喝一点东西吗",
+            "pinyin": "nǐ xiǎng jīn tiān wǎn shàng hē yì diǎn dōng xi ma",
+            "meaning_en": "Would you like to drink something this evening?",
+            "expression_id": "L13-E023"
+          },
+          {
+            "hanzi": "九点钟或者十点钟",
+            "pinyin": "jiǔ diǎn zhōng huò zhě shí diǎn zhōng",
+            "meaning_en": "nine o'clock or ten o'clock",
+            "expression_id": "L13-E025"
+          },
+          {
+            "hanzi": "十点钟在你那儿",
+            "pinyin": "shí diǎn zhōng zài nǐ nàr",
+            "meaning_en": "ten o'clock at your place",
+            "expression_id": "L13-E026"
+          },
+          {
+            "hanzi": "是今天吗",
+            "pinyin": "shì jīn tiān ma",
+            "meaning_en": "Is it today?",
+            "expression_id": "L13-E033"
+          },
+          {
+            "hanzi": "还是明天",
+            "pinyin": "hái shì míng tiān",
+            "meaning_en": "or tomorrow?",
+            "expression_id": "L13-E034"
+          },
+          {
+            "hanzi": "明天晚上不行",
+            "pinyin": "míng tiān wǎn shàng bù xíng",
+            "meaning_en": "Tomorrow evening won't work.",
+            "expression_id": "L13-E036"
+          },
+          {
+            "hanzi": "现在太晚了",
+            "pinyin": "xiàn zài tài wǎn le",
+            "meaning_en": "It's too late now.",
+            "expression_id": "L16-E037"
+          },
+          {
+            "hanzi": "是吴先生吗",
+            "pinyin": "shì wú xiān sheng ma",
+            "meaning_en": "Is this Mr. Wu?",
+            "expression_id": "L16-E038"
+          },
+          {
+            "hanzi": "今天晚上不行",
+            "pinyin": "jīn tiān wǎn shàng bù xíng",
+            "meaning_en": "This evening won't work.",
+            "expression_id": "L16-E039"
+          },
+          {
+            "hanzi": "不是今天晚上",
+            "pinyin": "bú shì jīn tiān wǎn shàng",
+            "meaning_en": "Not this evening.",
+            "expression_id": "L16-E040"
           }
         ]
       },

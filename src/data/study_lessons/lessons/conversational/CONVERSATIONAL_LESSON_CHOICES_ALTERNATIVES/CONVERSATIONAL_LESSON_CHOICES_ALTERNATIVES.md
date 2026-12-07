@@ -46,26 +46,49 @@ The speaker is asking the listener to select one of the drinks.
 我想买茶或者啤酒。 (wǒ xiǎng mǎi chá huòzhě píjiǔ.) — I want to buy tea or beer.
 This describes possibilities instead of directly requesting a choice.
 
-## Key expressions and vocabulary
+## Vocabulary
 
-- 你想喝茶还是啤酒 (nǐ xiǎng hē chá háishi píjiǔ) — Would you like tea or beer?
-- 我想买茶或者啤酒 (wǒ xiǎng mǎi chá huòzhě píjiǔ) — I want to buy tea or beer.
-- 一点钟还是两点钟 (yì diǎn zhōng háishi liǎng diǎn zhōng) — One o’clock or two o’clock?
-- 四点钟或者五点钟 (sì diǎn zhōng huòzhě wǔ diǎn zhōng) — Four or five o’clock.
-- 你要不要 (nǐ yào bu yào) — Do you want it?
-- 你想不想 (nǐ xiǎng bu xiǎng) — Do you want to?
-- 你有没有 (nǐ yǒu méiyǒu) — Do you have any?
-- 好不好 (hǎo bu hǎo) — Is that okay?
-- 八点钟还是九点钟 (bā diǎn zhōng háishi jiǔ diǎn zhōng) — Eight or nine o'clock?
-- 你想要茶还是啤酒 (nǐ xiǎng yào chá háishi píjiǔ) — Would you like tea or beer?
-- 你要不要美金 (nǐ yào bu yào měijīn) — Do you want US dollars?
-- 你有没有人民币 (nǐ yǒu méiyǒu rénmínbì) — Do you have any RMB?
-- 你想不想吃一点东西 (nǐ xiǎng bu xiǎng chī yìdiǎn dōngxi) — Do you want something to eat?
-- 现在还是过一会儿 (xiànzài háishi guò yíhuìr) — Now or later?  [Northern-style -r]
-- 可是 (kěshì) — but; however
-- 是不是 (shì bú shì) — is it or not?
-- 太晚 (tài wǎn) — too late
-- 那么 (nàme) — then; in that case
+- 吗 (ma) — yes–no question particle
+- 不 (bù / bú) — not (tone changes before fourth tone)
+- 可是 (kě shì) — but; however
+- 还是 (hái shì) — or (in questions)
+- 或者 (huò zhě) — or (in statements)
+- 那么 (nà me) — in that case; so
+- 吧 (ba) — suggestion particle
+- 有没有 (yǒu méi yǒu) — have or not; do you have?
+- 是不是 (shì bú shì) — is it or not?; whether
+- 好不好 (hǎo bù hǎo) — is it okay?; how about it?
+
+## Key expressions
+
+- 好吗 (hǎo ma) — Okay? / Is that good?
+- 你想要茶还是啤酒 (nǐ xiǎng yào chá hái shì pí jiǔ) — Would you like tea or beer?
+- 你想喝茶还是啤酒 (nǐ xiǎng hē chá hái shì pí jiǔ) — Would you like to drink tea or beer?
+- 我想买茶或者啤酒 (wǒ xiǎng mǎi chá huò zhě pí jiǔ) — I'd like to buy tea or beer.
+- 你想喝一点东西还是吃一点东西 (nǐ xiǎng hē yì diǎn dōng xi hái shì chī yì diǎn dōng xi) — Would you like to drink something or eat something?
+- 我想喝一点东西或者吃一点东西 (wǒ xiǎng hē yì diǎn dōng xi huò zhě chī yì diǎn dōng xi) — I'd like to drink something or eat something.
+- 或者吃一点儿东西 (huò zhě chī yì diǎnr dōng xi) — or eat something
+- 一点钟或者两点钟 (yì diǎn zhōng huò zhě liǎng diǎn zhōng) — one o'clock or two o'clock
+- 一点钟还是两点钟 (yì diǎn zhōng hái shì liǎng diǎn zhōng) — one o'clock or two o'clock? (in a question)
+- 八点钟还是九点钟 (bā diǎn zhōng hái shì jiǔ diǎn zhōng) — eight o'clock or nine o'clock? (in a question)
+- 四点钟或者五点钟 (sì diǎn zhōng huò zhě wǔ diǎn zhōng) — four o'clock or five o'clock
+- 现在还是过一会儿 (xiàn zài hái shì guò yí huìr) — Now or later?
+- 三点钟或者四点钟 (sān diǎn zhōng huò zhě sì diǎn zhōng) — three o'clock or four o'clock
+- 或者七点钟 (huò zhě qī diǎn zhōng) — or seven o'clock
+- 六点钟或者七点钟 (liù diǎn zhōng huò zhě qī diǎn zhōng) — six o'clock or seven o'clock
+- 或者四点钟吃 (huò zhě sì diǎn zhōng chī) — or eat at four o'clock
+- 你有没有 (nǐ yǒu méi yǒu) — Do you have any?
+- 你想不想 (nǐ xiǎng bù xiǎng) — Would you like to (or not)?
+- 你想不想吃一点东西 (nǐ xiǎng bù xiǎng chī yì diǎn dōng xi) — Would you like to eat something?
+- 想不想 (xiǎng bù xiǎng) — want to or not?
+- 你想要一杯还是两杯 (nǐ xiǎng yào yī bēi hái shì liǎng bēi) — Would you like one glass or two glasses?
+- 你要不要美金 (nǐ yào bú yào měi jīn) — Do you want US dollars?
+- 你要不要 (nǐ yào bú yào) — Do you want it/any?
+- 是不是在那儿 (shì bú shì zài nàr) — Is it over there?
+- 还是在这儿 (hái shì zài zhèr) — or is it here?
+- 你想不想跟我一起吃晚饭 (nǐ xiǎng bù xiǎng gēn wǒ yì qǐ chī wǎn fàn) — Would you like to have dinner with me?
+- 七点钟好不好 (qī diǎn zhōng hǎo bù hǎo) — Is seven o'clock okay?
+- 是不是太多了 (shì bú shì tài duō le) — Is it too much?
 
 ## Study guidance
 

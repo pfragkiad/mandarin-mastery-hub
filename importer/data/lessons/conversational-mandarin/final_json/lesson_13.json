@@ -1,0 +1,598 @@
+{
+  "schema_version": 1,
+  "edition": "Final study edition",
+  "finalized_on": "2026-12-07",
+  "lesson": 13,
+  "unit": "Unit 13",
+  "title": "Lesson 13",
+  "transcript_file": "../CD7 Lesson 13.txt",
+  "audio_file": "../../CD7 Lesson 13.mp3",
+  "counts": {
+    "new_vocabulary": 18,
+    "new_expressions": 46,
+    "total": 64
+  },
+  "new_vocabulary": [
+    {
+      "entry_id": "L13-E001",
+      "hanzi": "这段",
+      "pinyin": "zhè duàn",
+      "meaning": "this passage",
+      "first_heard": "00:07",
+      "time_seconds": 7,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E002",
+      "hanzi": "电话",
+      "pinyin": "diàn huà",
+      "meaning": "telephone; phone call",
+      "first_heard": "00:07",
+      "time_seconds": 7,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E003",
+      "hanzi": "陈小姐",
+      "pinyin": "chén xiǎo jie",
+      "meaning": "Miss Chen",
+      "first_heard": "00:31",
+      "time_seconds": 31,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E004",
+      "hanzi": "一次",
+      "pinyin": "yí cì",
+      "meaning": "one time; once",
+      "first_heard": "01:06",
+      "time_seconds": 66,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E005",
+      "hanzi": "十一点",
+      "pinyin": "shí yī diǎn",
+      "meaning": "eleven o'clock",
+      "first_heard": "02:05",
+      "time_seconds": 125,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E006",
+      "hanzi": "有",
+      "pinyin": "yǒu",
+      "meaning": "have; there is",
+      "first_heard": "07:58",
+      "time_seconds": 478,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E007",
+      "hanzi": "十四",
+      "pinyin": "shí sì",
+      "meaning": "fourteen",
+      "first_heard": "09:41",
+      "time_seconds": 581,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E008",
+      "hanzi": "美金",
+      "pinyin": "měi jīn",
+      "meaning": "US dollars",
+      "first_heard": "10:18",
+      "time_seconds": 618,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E010",
+      "hanzi": "十四块",
+      "pinyin": "shí sì kuài",
+      "meaning": "fourteen yuan / fourteen dollars (units)",
+      "first_heard": "11:26",
+      "time_seconds": 686,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E011",
+      "hanzi": "五块",
+      "pinyin": "wǔ kuài",
+      "meaning": "five yuan / five dollars (units)",
+      "first_heard": "11:46",
+      "time_seconds": 706,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E012",
+      "hanzi": "十五块",
+      "pinyin": "shí wǔ kuài",
+      "meaning": "fifteen yuan / fifteen dollars (units)",
+      "first_heard": "12:01",
+      "time_seconds": 721,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E013",
+      "hanzi": "十五",
+      "pinyin": "shí wǔ",
+      "meaning": "fifteen",
+      "first_heard": "12:07",
+      "time_seconds": 727,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E014",
+      "hanzi": "有没有",
+      "pinyin": "yǒu méi yǒu",
+      "meaning": "have or not; do you have?",
+      "first_heard": "13:25",
+      "time_seconds": 805,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E015",
+      "hanzi": "没有",
+      "pinyin": "méi yǒu",
+      "meaning": "do not have; there isn't",
+      "first_heard": "13:25",
+      "time_seconds": 805,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E016",
+      "hanzi": "十六",
+      "pinyin": "shí liù",
+      "meaning": "sixteen",
+      "first_heard": "15:44",
+      "time_seconds": 944,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E017",
+      "hanzi": "十六块",
+      "pinyin": "shí liù kuài",
+      "meaning": "sixteen yuan / sixteen dollars (units)",
+      "first_heard": "16:40",
+      "time_seconds": 1000,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E018",
+      "hanzi": "喏",
+      "pinyin": "nuò",
+      "meaning": "here you are (handing something over)",
+      "first_heard": "25:04",
+      "time_seconds": 1504,
+      "timestamp_precision": "approximate",
+      "notes": [
+        "An interjection used when handing something over. 喏 is the contextual written form; the source transcript uses the homophone 诺."
+      ]
+    },
+    {
+      "entry_id": "L13-E019",
+      "hanzi": "一杯",
+      "pinyin": "yī bēi",
+      "meaning": "one cup / one glass",
+      "first_heard": "27:03",
+      "time_seconds": 1623,
+      "timestamp_precision": "approximate"
+    }
+  ],
+  "new_expressions": [
+    {
+      "entry_id": "L13-E020",
+      "hanzi": "你今天晚上想做什么",
+      "pinyin": "nǐ jīn tiān wǎn shàng xiǎng zuò shén me",
+      "meaning": "What would you like to do this evening?",
+      "first_heard": "00:21",
+      "time_seconds": 21,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E021",
+      "hanzi": "我想六点钟跟你一起吃晚饭",
+      "pinyin": "wǒ xiǎng liù diǎn zhōng gēn nǐ yì qǐ chī wǎn fàn",
+      "meaning": "I'd like to have dinner with you at six o'clock.",
+      "first_heard": "00:27",
+      "time_seconds": 27,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E022",
+      "hanzi": "我六点钟要跟陈小姐一起吃晚饭",
+      "pinyin": "wǒ liù diǎn zhōng yào gēn chén xiǎo jiě yì qǐ chī wǎn fàn",
+      "meaning": "At six o'clock I'm going to have dinner with Miss Chen.",
+      "first_heard": "00:31",
+      "time_seconds": 31,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E023",
+      "hanzi": "你想今天晚上喝一点东西吗",
+      "pinyin": "nǐ xiǎng jīn tiān wǎn shàng hē yì diǎn dōng xi ma",
+      "meaning": "Would you like to drink something this evening?",
+      "first_heard": "00:36",
+      "time_seconds": 36,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E024",
+      "hanzi": "可是我想去北京饭店喝",
+      "pinyin": "kě shì wǒ xiǎng qù běi jīng fàn diàn hē",
+      "meaning": "But I'd like to go to the Beijing Hotel / Beijing Restaurant to drink.",
+      "first_heard": "00:41",
+      "time_seconds": 41,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E025",
+      "hanzi": "九点钟或者十点钟",
+      "pinyin": "jiǔ diǎn zhōng huò zhě shí diǎn zhōng",
+      "meaning": "nine o'clock or ten o'clock",
+      "first_heard": "00:46",
+      "time_seconds": 46,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E026",
+      "hanzi": "十点钟在你那儿",
+      "pinyin": "shí diǎn zhōng zài nǐ nàr",
+      "meaning": "ten o'clock at your place",
+      "first_heard": "00:49",
+      "time_seconds": 49,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E027",
+      "hanzi": "现在十一点钟",
+      "pinyin": "xiàn zài shí yī diǎn zhōng",
+      "meaning": "It's eleven o'clock now.",
+      "first_heard": "02:05",
+      "time_seconds": 125,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E028",
+      "hanzi": "现在八点钟",
+      "pinyin": "xiàn zài bā diǎn zhōng",
+      "meaning": "It's eight o'clock now.",
+      "first_heard": "02:20",
+      "time_seconds": 140,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E029",
+      "hanzi": "是十二块",
+      "pinyin": "shì shí èr kuài",
+      "meaning": "It's twelve yuan (units).",
+      "first_heard": "03:21",
+      "time_seconds": 201,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E030",
+      "hanzi": "是十二",
+      "pinyin": "shì shí èr",
+      "meaning": "It's twelve.",
+      "first_heard": "03:21",
+      "time_seconds": 201,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E031",
+      "hanzi": "两块还是十二块",
+      "pinyin": "liǎng kuài hái shì shí èr kuài",
+      "meaning": "Two yuan or twelve yuan?",
+      "first_heard": "03:29",
+      "time_seconds": 209,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E032",
+      "hanzi": "你想跟我一起吃晚饭吗",
+      "pinyin": "nǐ xiǎng gēn wǒ yì qǐ chī wǎn fàn ma",
+      "meaning": "Would you like to have dinner with me?",
+      "first_heard": "04:15",
+      "time_seconds": 255,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E033",
+      "hanzi": "是今天吗",
+      "pinyin": "shì jīn tiān ma",
+      "meaning": "Is it today?",
+      "first_heard": "04:47",
+      "time_seconds": 287,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E034",
+      "hanzi": "还是明天",
+      "pinyin": "hái shì míng tiān",
+      "meaning": "or tomorrow?",
+      "first_heard": "05:01",
+      "time_seconds": 301,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E036",
+      "hanzi": "明天晚上不行",
+      "pinyin": "míng tiān wǎn shàng bù xíng",
+      "meaning": "Tomorrow evening won't work.",
+      "first_heard": "06:39",
+      "time_seconds": 399,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E037",
+      "hanzi": "你有多少",
+      "pinyin": "nǐ yǒu duō shǎo",
+      "meaning": "How much / how many do you have?",
+      "first_heard": "07:58",
+      "time_seconds": 478,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E038",
+      "hanzi": "我有十四块人民币",
+      "pinyin": "wǒ yǒu shí sì kuài rén mín bì",
+      "meaning": "I have fourteen yuan.",
+      "first_heard": "09:33",
+      "time_seconds": 573,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E039",
+      "hanzi": "你有多少人民币",
+      "pinyin": "nǐ yǒu duō shǎo rén mín bì",
+      "meaning": "How much renminbi do you have?",
+      "first_heard": "10:06",
+      "time_seconds": 606,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E040",
+      "hanzi": "你有多少美金",
+      "pinyin": "nǐ yǒu duō shǎo měi jīn",
+      "meaning": "How many US dollars do you have?",
+      "first_heard": "10:18",
+      "time_seconds": 618,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E041",
+      "hanzi": "我有十四块美金",
+      "pinyin": "wǒ yǒu shí sì kuài měi jīn",
+      "meaning": "I have fourteen US dollars.",
+      "first_heard": "11:26",
+      "time_seconds": 686,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E043",
+      "hanzi": "五块美金",
+      "pinyin": "wǔ kuài měi jīn",
+      "meaning": "five US dollars",
+      "first_heard": "11:46",
+      "time_seconds": 706,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E044",
+      "hanzi": "我有十五块美金",
+      "pinyin": "wǒ yǒu shí wǔ kuài měi jīn",
+      "meaning": "I have fifteen US dollars.",
+      "first_heard": "12:01",
+      "time_seconds": 721,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E045",
+      "hanzi": "我有十五块人民币",
+      "pinyin": "wǒ yǒu shí wǔ kuài rén mín bì",
+      "meaning": "I have fifteen yuan (renminbi).",
+      "first_heard": "12:42",
+      "time_seconds": 762,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E046",
+      "hanzi": "你有吗",
+      "pinyin": "nǐ yǒu ma",
+      "meaning": "Do you have?",
+      "first_heard": "13:16",
+      "time_seconds": 796,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E047",
+      "hanzi": "你有没有",
+      "pinyin": "nǐ yǒu méi yǒu",
+      "meaning": "Do you have any?",
+      "first_heard": "13:25",
+      "time_seconds": 805,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E048",
+      "hanzi": "我有十三块人民币",
+      "pinyin": "wǒ yǒu shí sān kuài rén mín bì",
+      "meaning": "I have thirteen yuan (renminbi).",
+      "first_heard": "16:00",
+      "time_seconds": 960,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E049",
+      "hanzi": "你有没有十六块美金",
+      "pinyin": "nǐ yǒu méi yǒu shí liù kuài měi jīn",
+      "meaning": "Do you have sixteen US dollars?",
+      "first_heard": "16:40",
+      "time_seconds": 1000,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E050",
+      "hanzi": "十五块人民币",
+      "pinyin": "shí wǔ kuài rén mín bì",
+      "meaning": "Fifteen yuan.",
+      "first_heard": "17:27",
+      "time_seconds": 1047,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E051",
+      "hanzi": "美金呢",
+      "pinyin": "měi jīn ne",
+      "meaning": "What about US dollars?",
+      "first_heard": "17:42",
+      "time_seconds": 1062,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E052",
+      "hanzi": "我有十块美金",
+      "pinyin": "wǒ yǒu shí kuài měi jīn",
+      "meaning": "I have ten US dollars.",
+      "first_heard": "18:03",
+      "time_seconds": 1083,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E053",
+      "hanzi": "你有没有五块美金",
+      "pinyin": "nǐ yǒu méi yǒu wǔ kuài měi jīn",
+      "meaning": "Do you have five US dollars?",
+      "first_heard": "18:36",
+      "time_seconds": 1116,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E054",
+      "hanzi": "那么十四块人民币吧",
+      "pinyin": "nà me shí sì kuài rén mín bì ba",
+      "meaning": "In that case, let's say fourteen yuan (renminbi).",
+      "first_heard": "20:34",
+      "time_seconds": 1234,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E055",
+      "hanzi": "十六块人民币",
+      "pinyin": "shí liù kuài rén mín bì",
+      "meaning": "Sixteen yuan.",
+      "first_heard": "23:33",
+      "time_seconds": 1413,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E056",
+      "hanzi": "我没有人民币",
+      "pinyin": "wǒ méi yǒu rén mín bì",
+      "meaning": "I don't have any renminbi.",
+      "first_heard": "23:51",
+      "time_seconds": 1431,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E057",
+      "hanzi": "那么十块美金吧",
+      "pinyin": "nà me shí kuài měi jīn ba",
+      "meaning": "In that case, let's say ten US dollars.",
+      "first_heard": "24:44",
+      "time_seconds": 1484,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E058",
+      "hanzi": "十块美金",
+      "pinyin": "shí kuài měi jīn",
+      "meaning": "ten US dollars",
+      "first_heard": "25:04",
+      "time_seconds": 1504,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E059",
+      "hanzi": "你想不想",
+      "pinyin": "nǐ xiǎng bù xiǎng",
+      "meaning": "Would you like to (or not)?",
+      "first_heard": "25:54",
+      "time_seconds": 1554,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E060",
+      "hanzi": "你想不想吃一点东西",
+      "pinyin": "nǐ xiǎng bù xiǎng chī yì diǎn dōng xi",
+      "meaning": "Would you like to eat something?",
+      "first_heard": "26:09",
+      "time_seconds": 1569,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E061",
+      "hanzi": "想不想",
+      "pinyin": "xiǎng bù xiǎng",
+      "meaning": "want to or not?",
+      "first_heard": "26:17",
+      "time_seconds": 1577,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E062",
+      "hanzi": "我想吃晚饭",
+      "pinyin": "wǒ xiǎng chī wǎn fàn",
+      "meaning": "I'd like to eat dinner.",
+      "first_heard": "26:33",
+      "time_seconds": 1593,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E063",
+      "hanzi": "我想要一杯啤酒",
+      "pinyin": "wǒ xiǎng yào yī bēi pí jiǔ",
+      "meaning": "I'd like to order a glass of beer.",
+      "first_heard": "27:03",
+      "time_seconds": 1623,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E064",
+      "hanzi": "你想要一杯还是两杯",
+      "pinyin": "nǐ xiǎng yào yī bēi hái shì liǎng bēi",
+      "meaning": "Would you like one glass or two glasses?",
+      "first_heard": "27:14",
+      "time_seconds": 1634,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E065",
+      "hanzi": "一杯啤酒",
+      "pinyin": "yī bēi pí jiǔ",
+      "meaning": "one glass of beer",
+      "first_heard": "28:07",
+      "time_seconds": 1687,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E066",
+      "hanzi": "你有人民币吗",
+      "pinyin": "nǐ yǒu rén mín bì ma",
+      "meaning": "Do you have renminbi?",
+      "first_heard": "28:43",
+      "time_seconds": 1723,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L13-E067",
+      "hanzi": "你有没有人民币",
+      "pinyin": "nǐ yǒu méi yǒu rén mín bì",
+      "meaning": "Do you have any renminbi?",
+      "first_heard": "28:43",
+      "time_seconds": 1723,
+      "timestamp_precision": "approximate"
+    }
+  ]
+}

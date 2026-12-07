@@ -65,20 +65,18 @@ Check numbers carefully: 八 (bā) is eight, whereas 十八 (shíbā) is eightee
 八块，不是十八块。 (Bā kuài, bú shì shíbā kuài.) — Eight yuan, not eighteen yuan.
 Repeat the corrected number if the buyer misheard the price.
 
-## Key expressions and vocabulary
+## Vocabulary
 
-- 报纸 (bàozhǐ) — newspaper
-- 美国报纸 (Měiguó bàozhǐ) — American newspaper
-- 有没有 (yǒu méiyǒu) — have or not have; do you have?
-- 是不是 (shì bú shì) — is it or not?
-- 八块 (bā kuài) — eight yuan
-- 十八块 (shíbā kuài) — eighteen yuan
-- 人民币 (rénmínbì) — renminbi
-- 美金 (měijīn) — US dollars
-- 给你 (gěi nǐ) — here you are
-- 太多 (tài duō) — too much
-- 不够 (bú gòu) — not enough
-- 没有 (méiyǒu) — do not have
+- 报纸 (bào zhǐ) — newspaper
+
+## Key expressions
+
+- 美国报纸 (měi guó bào zhǐ) — American newspapers.
+- 你有没有美国报纸 (nǐ yǒu méi yǒu měi guó bào zhǐ) — Do you have any American newspapers?
+- 是不是十八块人民币 (shì bú shì shí bā kuài rén mín bì) — Is it eighteen yuan (renminbi)?
+- 不是十八块 (bú shì shí bā kuài) — It's not eighteen yuan (units).
+- 是八块 (shì bā kuài) — It's eight yuan (units).
+- 请问你有没有美国报纸 (qǐng wèn nǐ yǒu méi yǒu měi guó bào zhǐ) — Excuse me, do you have any American newspapers?
 
 ## Study guidance
 

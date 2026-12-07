@@ -46,31 +46,55 @@ Offer two drinks and let the listener choose one.
 我要两杯茶。 (wǒ yào liǎng bēi chá.) — I want two cups of tea.
 Use the classifier when ordering a specific number of cups.
 
-## Key expressions and vocabulary
+## Vocabulary
 
-- 你想喝什么 (nǐ xiǎng hē shénme) — What would you like to drink?
-- 你想吃什么 (nǐ xiǎng chī shénme) — What would you like to eat?
-- 我想喝一点茶 (wǒ xiǎng hē yìdiǎn chá) — I would like some tea.
-- 我想喝一点啤酒 (wǒ xiǎng hē yìdiǎn píjiǔ) — I would like a little beer.
-- 我想要两杯啤酒 (wǒ xiǎng yào liǎng bēi píjiǔ) — I would like two glasses of beer.
-- 你想喝茶还是啤酒 (nǐ xiǎng hē chá háishi píjiǔ) — Would you like tea or beer?
-- 一杯啤酒 (yì bēi píjiǔ) — A glass of beer.
-- 我想吃午饭 (wǒ xiǎng chī wǔfàn) — I would like to eat lunch.
-- 我想去饭店吃 (wǒ xiǎng qù fàndiàn chī) — I want to eat at a restaurant.
-- 我想吃一点东西 (wǒ xiǎng chī yìdiǎn dōngxi) — I would like something to eat.
-- 你想喝啤酒吗 (nǐ xiǎng hē píjiǔ ma) — Would you like to drink beer?
-- 一点茶 (yìdiǎn chá) — A little tea.
-- 一点啤酒 (yìdiǎn píjiǔ) — A little beer.
-- 我想要一点茶 (wǒ xiǎng yào yìdiǎn chá) — I would like some tea.
-- 我想要一杯啤酒 (wǒ xiǎng yào yì bēi píjiǔ) — I would like a glass of beer.
-- 我想喝一点东西 (wǒ xiǎng hē yìdiǎn dōngxi) — I would like something to drink.
-- 两杯 (liǎng bēi) — two cups or glasses
-- 喝啤酒 (hē píjiǔ) — drink beer
-- 喝茶 (hē chá) — drink tea
-- 啤酒 (píjiǔ) — beer
-- 一杯 (yì bēi) — one cup/glass
-- 想要 (xiǎng yào) — would like; want
-- 我想喝啤酒 (wǒ xiǎng hē píjiǔ) — I would like to drink beer.
+- 咖啡 (kā fēi) — coffee
+- 茶 (chá) — tea
+- 啤酒 (pí jiǔ) — beer
+- 两杯 (liǎng bēi) — two cups/glasses
+- 午饭 (wǔ fàn) — lunch
+- 喝啤酒 (hē pí jiǔ) — to drink beer
+- 喝茶 (hē chá) — to drink tea
+- 吃饭 (chī fàn) — have a meal
+- 吃晚饭 (chī wǎn fàn) — have dinner
+- 晚饭 (wǎn fàn) — dinner
+- 一杯 (yī bēi) — one cup / one glass
+
+## Key expressions
+
+- 你想吃什么 (nǐ xiǎng chī shén me) — What would you like to eat?
+- 你想喝什么 (nǐ xiǎng hē shén me) — What would you like to drink?
+- 一点茶 (yì diǎn chá) — some tea; a little tea
+- 我想喝一点茶 (wǒ xiǎng hē yì diǎn chá) — I'd like to drink some tea.
+- 你想喝一点茶吗 (nǐ xiǎng hē yì diǎn chá ma) — Would you like to drink some tea?
+- 我想去饭店吃 (wǒ xiǎng qù fàn diàn chī) — I'd like to go to a restaurant to eat.
+- 你想喝一点啤酒吗 (nǐ xiǎng hē yì diǎn pí jiǔ ma) — Would you like to drink some beer?
+- 一点啤酒 (yì diǎn pí jiǔ) — some beer; a little beer
+- 我也想喝一点啤酒 (wǒ yě xiǎng hē yì diǎn pí jiǔ) — I'd also like to drink some beer.
+- 我想要两杯啤酒 (wǒ xiǎng yào liǎng bēi pí jiǔ) — I'd like to order two glasses of beer.
+- 吃午饭 (chī wǔ fàn) — eat lunch; have lunch
+- 我想吃午饭 (wǒ xiǎng chī wǔ fàn) — I'd like to have lunch.
+- 你想喝啤酒吗 (nǐ xiǎng hē pí jiǔ ma) — Would you like to drink beer?
+- 我想要一点茶 (wǒ xiǎng yào yì diǎn chá) — I'd like to order some tea.
+- 我想喝一点啤酒 (wǒ xiǎng hē yì diǎn pí jiǔ) — I'd like to drink some beer.
+- 你想吃午饭吗 (nǐ xiǎng chī wǔ fàn ma) — Would you like to eat lunch?
+- 我不想吃午饭 (wǒ bù xiǎng chī wǔ fàn) — I don't want to eat lunch.
+- 两杯啤酒 (liǎng bēi pí jiǔ) — two glasses of beer
+- 你要吃晚饭吗 (nǐ yào chī wǎn fàn ma) — Are you going to have dinner?
+- 我想喝啤酒 (wǒ xiǎng hē pí jiǔ) — I'd like to drink beer.
+- 我想吃晚饭 (wǒ xiǎng chī wǎn fàn) — I'd like to eat dinner.
+- 我想要一杯啤酒 (wǒ xiǎng yào yī bēi pí jiǔ) — I'd like to order a glass of beer.
+- 一杯啤酒 (yī bēi pí jiǔ) — one glass of beer
+- 我没有啤酒 (wǒ méi yǒu pí jiǔ) — I don't have any beer.
+- 我想要一点啤酒 (wǒ xiǎng yào yì diǎn pí jiǔ) — I'd like to order some beer.
+- 我想买一点啤酒 (wǒ xiǎng mǎi yì diǎn pí jiǔ) — I'd like to buy some beer.
+- 我有一点啤酒 (wǒ yǒu yì diǎn pí jiǔ) — I have a little beer.
+- 我要一点茶 (wǒ yào yì diǎn chá) — I want some tea.
+- 你有没有茶 (nǐ yǒu méi yǒu chá) — Do you have any tea?
+- 我没有茶 (wǒ méi yǒu chá) — I don't have any tea.
+- 可是我有啤酒 (kě shì wǒ yǒu pí jiǔ) — But I have beer.
+- 那么一杯啤酒吧 (nà me yī bēi pí jiǔ ba) — In that case, let's say one glass of beer.
+- 你有没有啤酒 (nǐ yǒu méi yǒu pí jiǔ) — Do you have any beer?
 
 ## Study guidance
 

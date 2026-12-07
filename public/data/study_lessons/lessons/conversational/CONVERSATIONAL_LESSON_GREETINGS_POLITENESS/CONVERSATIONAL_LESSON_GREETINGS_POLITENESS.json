@@ -62,7 +62,12 @@
     "钟": "Characters:钟",
     "问": "Characters:问",
     "陈": "Characters:陈",
-    "题": "Characters:题"
+    "题": "Characters:题",
+    "一": "Characters:一",
+    "会": "Characters:会",
+    "儿": "Characters:儿",
+    "您": "Characters:您",
+    "想": "Characters:想"
   },
   "sections": {
     "blocks": [
@@ -133,58 +138,176 @@
         "pattern_pseudo_translation": "请问 + <your question>"
       },
       {
-        "id": "key-expressions",
+        "id": "study-vocabulary",
         "kind": "review_set",
         "items": [
           {
-            "hanzi": "你好",
-            "pinyin": "nǐ hǎo",
-            "meaning_en": "Hello."
-          },
-          {
-            "hanzi": "你好吗",
-            "pinyin": "nǐ hǎo ma",
-            "meaning_en": "How are you?"
-          },
-          {
-            "hanzi": "很好",
-            "pinyin": "hěn hǎo",
-            "meaning_en": "Very well."
-          },
-          {
             "hanzi": "对不起",
             "pinyin": "duìbuqǐ",
-            "meaning_en": "Excuse me; sorry."
+            "meaning_en": "excuse me; sorry",
+            "expression_id": "L01-E001"
           },
           {
             "hanzi": "请问",
             "pinyin": "qǐngwèn",
-            "meaning_en": "Excuse me, may I ask"
+            "meaning_en": "excuse me, may I ask…",
+            "expression_id": "L01-E002"
+          },
+          {
+            "hanzi": "问",
+            "pinyin": "wèn",
+            "meaning_en": "ask",
+            "expression_id": "L01-E018"
+          },
+          {
+            "hanzi": "请",
+            "pinyin": "qǐng",
+            "meaning_en": "please",
+            "expression_id": "L01-E019"
+          },
+          {
+            "hanzi": "好",
+            "pinyin": "hǎo",
+            "meaning_en": "good; well; okay",
+            "expression_id": "L02-E002"
+          },
+          {
+            "hanzi": "不好",
+            "pinyin": "bù hǎo",
+            "meaning_en": "not good; not okay",
+            "expression_id": "L02-E004"
+          },
+          {
+            "hanzi": "你好",
+            "pinyin": "nǐ hǎo",
+            "meaning_en": "hello; hi",
+            "expression_id": "L02-E005"
+          },
+          {
+            "hanzi": "很",
+            "pinyin": "hěn",
+            "meaning_en": "very",
+            "expression_id": "L02-E006"
           },
           {
             "hanzi": "谢谢",
-            "pinyin": "xièxie",
-            "meaning_en": "Thank you."
+            "pinyin": "xiè xie",
+            "meaning_en": "thank you",
+            "expression_id": "L02-E007"
           },
           {
-            "hanzi": "谢谢你",
-            "pinyin": "xièxie nǐ",
-            "meaning_en": "Thank you."
+            "hanzi": "见",
+            "pinyin": "jiàn",
+            "meaning_en": "see; meet",
+            "expression_id": "L02-E008"
           },
           {
-            "hanzi": "不客气",
-            "pinyin": "bú kèqi",
-            "meaning_en": "You’re welcome."
+            "hanzi": "再",
+            "pinyin": "zài",
+            "meaning_en": "again",
+            "expression_id": "L02-E009"
           },
           {
             "hanzi": "再见",
-            "pinyin": "zàijiàn",
-            "meaning_en": "Goodbye."
+            "pinyin": "zài jiàn",
+            "meaning_en": "goodbye",
+            "expression_id": "L02-E010"
+          },
+          {
+            "hanzi": "您",
+            "pinyin": "nín",
+            "meaning_en": "you (polite)",
+            "expression_id": "L06-E004"
+          },
+          {
+            "hanzi": "客气",
+            "pinyin": "kè qi",
+            "meaning_en": "polite; courteous",
+            "expression_id": "L14-E014"
+          }
+        ]
+      },
+      {
+        "id": "key-expressions",
+        "kind": "review_set",
+        "items": [
+          {
+            "hanzi": "对不起",
+            "pinyin": "duì bù qǐ",
+            "meaning_en": "Excuse me; sorry.",
+            "expression_id": "L01-E022"
+          },
+          {
+            "hanzi": "请问",
+            "pinyin": "qǐng wèn",
+            "meaning_en": "Excuse me, may I ask?",
+            "expression_id": "L01-E033"
+          },
+          {
+            "hanzi": "对不起请问",
+            "pinyin": "Duìbuqǐ, qǐngwèn.",
+            "meaning_en": "Excuse me, may I ask?",
+            "expression_id": "L01-E053"
+          },
+          {
+            "hanzi": "你好",
+            "pinyin": "nǐ hǎo",
+            "meaning_en": "Hello.",
+            "expression_id": "L02-E017"
+          },
+          {
+            "hanzi": "你好吗",
+            "pinyin": "nǐ hǎo ma",
+            "meaning_en": "How are you?",
+            "expression_id": "L02-E018"
+          },
+          {
+            "hanzi": "很好",
+            "pinyin": "hěn hǎo",
+            "meaning_en": "Very well.",
+            "expression_id": "L02-E019"
+          },
+          {
+            "hanzi": "谢谢",
+            "pinyin": "xiè xie",
+            "meaning_en": "Thank you.",
+            "expression_id": "L02-E020"
+          },
+          {
+            "hanzi": "再见",
+            "pinyin": "zài jiàn",
+            "meaning_en": "Goodbye.",
+            "expression_id": "L02-E021"
+          },
+          {
+            "hanzi": "谢谢你",
+            "pinyin": "xiè xie nǐ",
+            "meaning_en": "Thank you.",
+            "expression_id": "L03-E008"
+          },
+          {
+            "hanzi": "不想谢谢你",
+            "pinyin": "bù xiǎng xiè xie nǐ",
+            "meaning_en": "No, thank you. (lit. I don't want to, thank you)",
+            "expression_id": "L05-E033"
           },
           {
             "hanzi": "明天见",
-            "pinyin": "míngtiān jiàn",
-            "meaning_en": "See you tomorrow."
+            "pinyin": "míng tiān jiàn",
+            "meaning_en": "See you tomorrow.",
+            "expression_id": "L11-E072"
+          },
+          {
+            "hanzi": "不客气",
+            "pinyin": "bú kè qi",
+            "meaning_en": "You're welcome.",
+            "expression_id": "L14-E056"
+          },
+          {
+            "hanzi": "一会儿见",
+            "pinyin": "yí huìr jiàn",
+            "meaning_en": "See you later.",
+            "expression_id": "L15-E018"
           }
         ]
       },

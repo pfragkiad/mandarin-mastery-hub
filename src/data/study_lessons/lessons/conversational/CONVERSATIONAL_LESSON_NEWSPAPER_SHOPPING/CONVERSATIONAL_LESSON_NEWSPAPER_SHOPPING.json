@@ -213,68 +213,56 @@
         "pattern_pseudo_translation": "<number> + 不是 + <another number>"
       },
       {
-        "id": "key-expressions",
+        "id": "study-vocabulary",
         "kind": "review_set",
         "items": [
           {
             "hanzi": "报纸",
-            "pinyin": "bàozhǐ",
-            "meaning_en": "newspaper"
-          },
+            "pinyin": "bào zhǐ",
+            "meaning_en": "newspaper",
+            "expression_id": "L14-E001"
+          }
+        ]
+      },
+      {
+        "id": "key-expressions",
+        "kind": "review_set",
+        "items": [
           {
             "hanzi": "美国报纸",
-            "pinyin": "Měiguó bàozhǐ",
-            "meaning_en": "American newspaper"
+            "pinyin": "měi guó bào zhǐ",
+            "meaning_en": "American newspapers.",
+            "expression_id": "L14-E017"
           },
           {
-            "hanzi": "有没有",
-            "pinyin": "yǒu méiyǒu",
-            "meaning_en": "have or not have; do you have?"
+            "hanzi": "你有没有美国报纸",
+            "pinyin": "nǐ yǒu méi yǒu měi guó bào zhǐ",
+            "meaning_en": "Do you have any American newspapers?",
+            "expression_id": "L14-E018"
           },
           {
-            "hanzi": "是不是",
-            "pinyin": "shì bú shì",
-            "meaning_en": "is it or not?"
+            "hanzi": "是不是十八块人民币",
+            "pinyin": "shì bú shì shí bā kuài rén mín bì",
+            "meaning_en": "Is it eighteen yuan (renminbi)?",
+            "expression_id": "L14-E019"
           },
           {
-            "hanzi": "八块",
-            "pinyin": "bā kuài",
-            "meaning_en": "eight yuan"
+            "hanzi": "不是十八块",
+            "pinyin": "bú shì shí bā kuài",
+            "meaning_en": "It's not eighteen yuan (units).",
+            "expression_id": "L14-E020"
           },
           {
-            "hanzi": "十八块",
-            "pinyin": "shíbā kuài",
-            "meaning_en": "eighteen yuan"
+            "hanzi": "是八块",
+            "pinyin": "shì bā kuài",
+            "meaning_en": "It's eight yuan (units).",
+            "expression_id": "L14-E021"
           },
           {
-            "hanzi": "人民币",
-            "pinyin": "rénmínbì",
-            "meaning_en": "renminbi"
-          },
-          {
-            "hanzi": "美金",
-            "pinyin": "měijīn",
-            "meaning_en": "US dollars"
-          },
-          {
-            "hanzi": "给你",
-            "pinyin": "gěi nǐ",
-            "meaning_en": "here you are"
-          },
-          {
-            "hanzi": "太多",
-            "pinyin": "tài duō",
-            "meaning_en": "too much"
-          },
-          {
-            "hanzi": "不够",
-            "pinyin": "bú gòu",
-            "meaning_en": "not enough"
-          },
-          {
-            "hanzi": "没有",
-            "pinyin": "méiyǒu",
-            "meaning_en": "do not have"
+            "hanzi": "请问你有没有美国报纸",
+            "pinyin": "qǐng wèn nǐ yǒu méi yǒu měi guó bào zhǐ",
+            "meaning_en": "Excuse me, do you have any American newspapers?",
+            "expression_id": "L14-E022"
           }
         ]
       },

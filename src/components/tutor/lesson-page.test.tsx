@@ -94,7 +94,26 @@ describe('LessonPage', () => {
       expect(speakers.length).toBeGreaterThan(0);
       expect(speakers.every(label => label === `Listen to ${item.hanzi}`)).toBe(true);
     });
-    expect(items.filter(i => i.usage_note)).toHaveLength(2);
+    expect(items.filter(i => i.usage_note)).toHaveLength(1);
+  });
+
+  it('shows final vocabulary with its own reading and meaning when no library word exists', async () => {
+    const lesson = (await loadLesson('convm-speaking-languages'))!;
+    const bank = lesson.sections.blocks!.find(b => b.kind === 'review_set' && b.id === 'study-vocabulary');
+    expect(bank?.kind).toBe('review_set');
+    if (bank?.kind !== 'review_set') throw new Error('Missing final vocabulary');
+    // This supplied word has no exact library word; it must still be studyable.
+    const item = bank.items.find(item => item.expression_id === 'L01-E006')!;
+    expect(item.hanzi).toBe('英文');
+    prefs.items = [];
+    const { container } = render(<LessonPage lesson={lesson} priority={undefined} onPriority={() => {}}/>);
+    const section = container.querySelector('#lesson-block-study-vocabulary')!;
+    expect(section.textContent).toContain('Vocabulary');
+    expect(section.textContent).toContain(item.hanzi);
+    expect(section.textContent).toContain(item.pinyin);
+    expect(section.textContent).toContain(item.meaning_en);
+    expect(section.querySelectorAll('.lesson-vocab')).toHaveLength(bank.items.length);
+    expect(Array.from(section.querySelectorAll('.lesson-expression-pill'), pill => pill.textContent)).toEqual(bank.items.map(() => 'Vocabulary'));
   });
 
   it('a pattern whose example repeats the formula and function shows each once', async () => {

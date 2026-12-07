@@ -1,0 +1,160 @@
+{
+  "title": "Pimsleur Mandarin Chinese 1 - Final study JSONs, Lessons 01-16",
+  "schema_version": 1,
+  "edition": "Final study edition",
+  "finalized_on": "2026-12-07",
+  "study_reference": "../pimsleur_mandarin_lessons_01_16_reviewed_v2.html",
+  "lesson_count": 16,
+  "totals": {
+    "new_vocabulary": 207,
+    "new_expressions": 610,
+    "total": 817
+  },
+  "lessons": [
+    {
+      "lesson": 1,
+      "title": "Lesson 01",
+      "file": "lesson_01.json",
+      "new_vocabulary": 19,
+      "new_expressions": 32,
+      "total": 51
+    },
+    {
+      "lesson": 2,
+      "title": "Lesson 02",
+      "file": "lesson_02.json",
+      "new_vocabulary": 10,
+      "new_expressions": 11,
+      "total": 21
+    },
+    {
+      "lesson": 3,
+      "title": "Lesson 03",
+      "file": "lesson_03.json",
+      "new_vocabulary": 3,
+      "new_expressions": 15,
+      "total": 18
+    },
+    {
+      "lesson": 4,
+      "title": "Lesson 04",
+      "file": "lesson_04.json",
+      "new_vocabulary": 12,
+      "new_expressions": 20,
+      "total": 32
+    },
+    {
+      "lesson": 5,
+      "title": "Lesson 05",
+      "file": "lesson_05.json",
+      "new_vocabulary": 4,
+      "new_expressions": 30,
+      "total": 34
+    },
+    {
+      "lesson": 6,
+      "title": "Lesson 06",
+      "file": "lesson_06.json",
+      "new_vocabulary": 9,
+      "new_expressions": 39,
+      "total": 48
+    },
+    {
+      "lesson": 7,
+      "title": "Lesson 07",
+      "file": "lesson_07.json",
+      "new_vocabulary": 7,
+      "new_expressions": 35,
+      "total": 42
+    },
+    {
+      "lesson": 8,
+      "title": "Lesson 08",
+      "file": "lesson_08.json",
+      "new_vocabulary": 15,
+      "new_expressions": 32,
+      "total": 47
+    },
+    {
+      "lesson": 9,
+      "title": "Lesson 09",
+      "file": "lesson_09.json",
+      "new_vocabulary": 13,
+      "new_expressions": 38,
+      "total": 51
+    },
+    {
+      "lesson": 10,
+      "title": "Lesson 10",
+      "file": "lesson_10.json",
+      "new_vocabulary": 7,
+      "new_expressions": 38,
+      "total": 45
+    },
+    {
+      "lesson": 11,
+      "title": "Lesson 11",
+      "file": "lesson_11.json",
+      "new_vocabulary": 16,
+      "new_expressions": 47,
+      "total": 63
+    },
+    {
+      "lesson": 12,
+      "title": "Lesson 12",
+      "file": "lesson_12.json",
+      "new_vocabulary": 21,
+      "new_expressions": 58,
+      "total": 79
+    },
+    {
+      "lesson": 13,
+      "title": "Lesson 13",
+      "file": "lesson_13.json",
+      "new_vocabulary": 18,
+      "new_expressions": 46,
+      "total": 64
+    },
+    {
+      "lesson": 14,
+      "title": "Lesson 14",
+      "file": "lesson_14.json",
+      "new_vocabulary": 14,
+      "new_expressions": 46,
+      "total": 60
+    },
+    {
+      "lesson": 15,
+      "title": "Lesson 15",
+      "file": "lesson_15.json",
+      "new_vocabulary": 7,
+      "new_expressions": 70,
+      "total": 77
+    },
+    {
+      "lesson": 16,
+      "title": "Lesson 16",
+      "file": "lesson_16.json",
+      "new_vocabulary": 32,
+      "new_expressions": 53,
+      "total": 85
+    }
+  ],
+  "format": {
+    "new_vocabulary": "Finalized vocabulary first introduced in this lesson.",
+    "new_expressions": "Finalized expressions first introduced in this lesson, including complete questions and replies split from longer practice passages.",
+    "entry_fields": {
+      "entry_id": "Stable identifier shared with the Revision 2 HTML.",
+      "hanzi": "Chinese study text.",
+      "pinyin": "Pinyin for the study text.",
+      "meaning": "Final English meaning.",
+      "first_heard": "Approximate audio position, in mm:ss.",
+      "time_seconds": "The same audio position in seconds.",
+      "timestamp_precision": "approximate for a source occurrence; passage when the time anchors a longer passage containing the expression.",
+      "notes": "Optional usage or timing notes."
+    }
+  },
+  "excluded_uncertain_passages": 1,
+  "uncertainty_details": "../reports/unified_unclear_cases.json",
+  "archive": "Original review history and source-entry records remain in ../reports; they are not duplicated in these study-only exports."
+}

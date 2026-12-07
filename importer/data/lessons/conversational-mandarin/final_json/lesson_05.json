@@ -1,0 +1,325 @@
+{
+  "schema_version": 1,
+  "edition": "Final study edition",
+  "finalized_on": "2026-12-07",
+  "lesson": 5,
+  "unit": "Unit 05",
+  "title": "Lesson 05",
+  "transcript_file": "../CD3 Lesson 5.txt",
+  "audio_file": "../../CD3 Lesson 5.mp3",
+  "counts": {
+    "new_vocabulary": 4,
+    "new_expressions": 30,
+    "total": 34
+  },
+  "new_vocabulary": [
+    {
+      "entry_id": "L05-E001",
+      "hanzi": "知道",
+      "pinyin": "zhī dao",
+      "meaning": "know",
+      "first_heard": "09:51",
+      "time_seconds": 591,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L05-E002",
+      "hanzi": "不想",
+      "pinyin": "bù xiǎng",
+      "meaning": "do not want to",
+      "first_heard": "15:08",
+      "time_seconds": 908,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L05-E003",
+      "hanzi": "吃",
+      "pinyin": "chī",
+      "meaning": "eat",
+      "first_heard": "15:47",
+      "time_seconds": 947,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L05-E005",
+      "hanzi": "喝",
+      "pinyin": "hē",
+      "meaning": "drink",
+      "first_heard": "20:24",
+      "time_seconds": 1224,
+      "timestamp_precision": "approximate"
+    }
+  ],
+  "new_expressions": [
+    {
+      "entry_id": "L05-E006",
+      "hanzi": "长安街呢",
+      "pinyin": "cháng ān jiē ne",
+      "meaning": "What about Chang'an Street?",
+      "first_heard": "00:14",
+      "time_seconds": 14,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L05-E007",
+      "hanzi": "是在这儿",
+      "pinyin": "shì zài zhèr",
+      "meaning": "It is here.",
+      "first_heard": "00:16",
+      "time_seconds": 16,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L05-E008",
+      "hanzi": "我普通话说得不好",
+      "pinyin": "wǒ pǔ tōng huà shuō de bù hǎo",
+      "meaning": "I don't speak Mandarin well.",
+      "first_heard": "04:23",
+      "time_seconds": 263,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L05-E009",
+      "hanzi": "长安街在哪儿",
+      "pinyin": "cháng ān jiē zài nǎr",
+      "meaning": "Where is Chang’an Street?",
+      "first_heard": "06:55",
+      "time_seconds": 415,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L05-E010",
+      "hanzi": "长安街在这儿",
+      "pinyin": "cháng ān jiē zài zhèr",
+      "meaning": "Chang’an Street is here.",
+      "first_heard": "07:19",
+      "time_seconds": 439,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L05-E011",
+      "hanzi": "是在那儿",
+      "pinyin": "shì zài nàr",
+      "meaning": "It is over there.",
+      "first_heard": "07:54",
+      "time_seconds": 474,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L05-E012",
+      "hanzi": "不是在那儿",
+      "pinyin": "bú shì zài nàr",
+      "meaning": "It's not over there.",
+      "first_heard": "08:14",
+      "time_seconds": 494,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L05-E013",
+      "hanzi": "可是不是在这儿",
+      "pinyin": "kě shì bú shì zài zhèr",
+      "meaning": "But it's not here.",
+      "first_heard": "08:21",
+      "time_seconds": 501,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L05-E014",
+      "hanzi": "长安街不在这儿",
+      "pinyin": "cháng ān jiē bù zài zhèr",
+      "meaning": "Chang'an Street isn't here.",
+      "first_heard": "08:43",
+      "time_seconds": 523,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L05-E015",
+      "hanzi": "可是学院路在这儿",
+      "pinyin": "kě shì xué yuàn lù zài zhèr",
+      "meaning": "But College Road is here.",
+      "first_heard": "09:06",
+      "time_seconds": 546,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L05-E016",
+      "hanzi": "我不知道",
+      "pinyin": "wǒ bù zhī dào",
+      "meaning": "I don't know.",
+      "first_heard": "09:51",
+      "time_seconds": 591,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L05-E017",
+      "hanzi": "我知道",
+      "pinyin": "wǒ zhī dào",
+      "meaning": "I know.",
+      "first_heard": "10:39",
+      "time_seconds": 639,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L05-E018",
+      "hanzi": "可是我知道",
+      "pinyin": "kě shì wǒ zhī dào",
+      "meaning": "But I know.",
+      "first_heard": "11:15",
+      "time_seconds": 675,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L05-E019",
+      "hanzi": "你知道",
+      "pinyin": "nǐ zhī dào",
+      "meaning": "You know.",
+      "first_heard": "12:17",
+      "time_seconds": 737,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L05-E020",
+      "hanzi": "我想",
+      "pinyin": "wǒ xiǎng",
+      "meaning": "I would like to.",
+      "first_heard": "13:28",
+      "time_seconds": 808,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L05-E021",
+      "hanzi": "你想",
+      "pinyin": "nǐ xiǎng",
+      "meaning": "You would like to.",
+      "first_heard": "13:52",
+      "time_seconds": 832,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L05-E022",
+      "hanzi": "你知道吗",
+      "pinyin": "nǐ zhī dào ma",
+      "meaning": "Do you know?",
+      "first_heard": "14:27",
+      "time_seconds": 867,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L05-E023",
+      "hanzi": "不知道",
+      "pinyin": "bù zhī dào",
+      "meaning": "I don't know. / don't know",
+      "first_heard": "14:44",
+      "time_seconds": 884,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L05-E024",
+      "hanzi": "我不想",
+      "pinyin": "wǒ bù xiǎng",
+      "meaning": "I wouldn't like to. / I don't want to.",
+      "first_heard": "15:08",
+      "time_seconds": 908,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L05-E025",
+      "hanzi": "你想吃一点东西吗",
+      "pinyin": "nǐ xiǎng chī yì diǎn dōng xi ma",
+      "meaning": "Would you like something to eat?",
+      "first_heard": "15:47",
+      "time_seconds": 947,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L05-E026",
+      "hanzi": "一点东西",
+      "pinyin": "yì diǎn dōng xi",
+      "meaning": "something; a little something",
+      "first_heard": "17:20",
+      "time_seconds": 1040,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L05-E027",
+      "hanzi": "吃一点东西",
+      "pinyin": "chī yì diǎn dōng xi",
+      "meaning": "eat something",
+      "first_heard": "17:32",
+      "time_seconds": 1052,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L05-E028",
+      "hanzi": "你想吃一点东西",
+      "pinyin": "nǐ xiǎng chī yì diǎn dōng xi",
+      "meaning": "You would like to eat something.",
+      "first_heard": "18:09",
+      "time_seconds": 1089,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L05-E029",
+      "hanzi": "我想吃",
+      "pinyin": "wǒ xiǎng chī",
+      "meaning": "I would like to eat.",
+      "first_heard": "18:51",
+      "time_seconds": 1131,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L05-E030",
+      "hanzi": "我想吃一点东西",
+      "pinyin": "wǒ xiǎng chī yì diǎn dōng xi",
+      "meaning": "I'd like something to eat.",
+      "first_heard": "19:12",
+      "time_seconds": 1152,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L05-E031",
+      "hanzi": "我想喝一点东西",
+      "pinyin": "wǒ xiǎng hē yì diǎn dōng xi",
+      "meaning": "I'd like something to drink.",
+      "first_heard": "20:51",
+      "time_seconds": 1251,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L05-E032",
+      "hanzi": "你想喝一点东西吗",
+      "pinyin": "nǐ xiǎng hē yì diǎn dōng xi ma",
+      "meaning": "Would you like something to drink?",
+      "first_heard": "21:05",
+      "time_seconds": 1265,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L05-E033",
+      "hanzi": "不想谢谢你",
+      "pinyin": "bù xiǎng xiè xie nǐ",
+      "meaning": "No, thank you. (lit. I don't want to, thank you)",
+      "first_heard": "22:16",
+      "time_seconds": 1336,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L05-E034",
+      "hanzi": "可是我想吃一点东西",
+      "pinyin": "kě shì wǒ xiǎng chī yì diǎn dōng xi",
+      "meaning": "But I'd like something to eat.",
+      "first_heard": "22:36",
+      "time_seconds": 1356,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L05-E035",
+      "hanzi": "可是我会说一点普通话",
+      "pinyin": "kě shì wǒ huì shuō yì diǎn pǔ tōng huà",
+      "meaning": "But I can speak a little Mandarin.",
+      "first_heard": "24:37",
+      "time_seconds": 1477,
+      "timestamp_precision": "approximate"
+    }
+  ]
+}

@@ -143,113 +143,218 @@
         "pattern_pseudo_translation": "不在 + <place>"
       },
       {
+        "id": "study-vocabulary",
+        "kind": "review_set",
+        "items": [
+          {
+            "hanzi": "学院路",
+            "pinyin": "xué yuàn lù",
+            "meaning_en": "College Road (Xuéyuàn Lù)",
+            "expression_id": "L04-E003"
+          },
+          {
+            "hanzi": "在",
+            "pinyin": "zài",
+            "meaning_en": "at; in; located at",
+            "expression_id": "L04-E004"
+          },
+          {
+            "hanzi": "哪儿",
+            "pinyin": "nǎr",
+            "meaning_en": "where",
+            "expression_id": "L04-E005"
+          },
+          {
+            "hanzi": "路",
+            "pinyin": "lù",
+            "meaning_en": "road",
+            "expression_id": "L04-E009"
+          },
+          {
+            "hanzi": "那儿",
+            "pinyin": "nàr",
+            "meaning_en": "there",
+            "expression_id": "L04-E010"
+          },
+          {
+            "hanzi": "这儿",
+            "pinyin": "zhèr",
+            "meaning_en": "here",
+            "expression_id": "L04-E011"
+          },
+          {
+            "hanzi": "长安街",
+            "pinyin": "cháng ān jiē",
+            "meaning_en": "Chang’an Street (called Long Peace Street in the course)",
+            "expression_id": "L04-E012"
+          },
+          {
+            "hanzi": "去",
+            "pinyin": "qù",
+            "meaning_en": "go",
+            "expression_id": "L06-E002"
+          },
+          {
+            "hanzi": "街",
+            "pinyin": "jiē",
+            "meaning_en": "street",
+            "expression_id": "L06-E003"
+          }
+        ]
+      },
+      {
         "id": "key-expressions",
         "kind": "review_set",
         "items": [
           {
             "hanzi": "请问学院路在哪儿",
-            "pinyin": "qǐngwèn Xuéyuàn Lù zài nǎr",
-            "meaning_en": "Excuse me, where is Xueyuan Road?"
+            "pinyin": "qǐng wèn xué yuàn lù zài nǎr",
+            "meaning_en": "Excuse me, where is College Road?",
+            "expression_id": "L04-E028"
           },
           {
             "hanzi": "学院路在哪儿",
-            "pinyin": "Xuéyuàn Lù zài nǎr",
-            "meaning_en": "Where is Xueyuan Road?"
+            "pinyin": "xué yuàn lù zài nǎr",
+            "meaning_en": "Where is College Road?",
+            "expression_id": "L04-E029"
           },
           {
-            "hanzi": "长安街在哪儿",
-            "pinyin": "Cháng'ān Jiē zài nǎr",
-            "meaning_en": "Where is Chang’an Street?"
+            "hanzi": "在哪儿",
+            "pinyin": "zài nǎr",
+            "meaning_en": "Where is it? / located where?",
+            "expression_id": "L04-E030"
           },
           {
             "hanzi": "在这儿",
             "pinyin": "zài zhèr",
-            "meaning_en": "It is here; located here."
+            "meaning_en": "It's here. / located here",
+            "expression_id": "L04-E031"
+          },
+          {
+            "hanzi": "是在这儿吗",
+            "pinyin": "shì zài zhèr ma",
+            "meaning_en": "Is it located here?",
+            "expression_id": "L04-E032"
           },
           {
             "hanzi": "在那儿",
             "pinyin": "zài nàr",
-            "meaning_en": "It is there; located there."
+            "meaning_en": "It's over there. / located there",
+            "expression_id": "L04-E033"
           },
           {
             "hanzi": "不在这儿",
-            "pinyin": "bú zài zhèr",
-            "meaning_en": "Not here."
-          },
-          {
-            "hanzi": "长安街在那儿",
-            "pinyin": "Cháng'ān Jiē zài nàr",
-            "meaning_en": "Chang’an Street is over there."
-          },
-          {
-            "hanzi": "学院路在这儿",
-            "pinyin": "Xuéyuàn Lù zài zhèr",
-            "meaning_en": "Xueyuan Road is here."
-          },
-          {
-            "hanzi": "我不知道",
-            "pinyin": "wǒ bù zhīdào",
-            "meaning_en": "I do not know."
-          },
-          {
-            "hanzi": "学院路在那儿",
-            "pinyin": "Xuéyuàn Lù zài nàr",
-            "meaning_en": "Xueyuan Road is over there."
-          },
-          {
-            "hanzi": "长安街在这儿",
-            "pinyin": "Cháng'ān Jiē zài zhèr",
-            "meaning_en": "Chang'an Street is here."
-          },
-          {
-            "hanzi": "长安街不在这儿",
-            "pinyin": "Cháng'ān Jiē bú zài zhèr",
-            "meaning_en": "Chang'an Street is not here."
-          },
-          {
-            "hanzi": "学院路呢",
-            "pinyin": "Xuéyuàn Lù ne",
-            "meaning_en": "How about Xueyuan Road?"
+            "pinyin": "bù zài zhèr",
+            "meaning_en": "It's not here.",
+            "expression_id": "L04-E034"
           },
           {
             "hanzi": "不在那儿",
-            "pinyin": "bú zài nàr",
-            "meaning_en": "Not over there."
+            "pinyin": "bù zài nàr",
+            "meaning_en": "It's not over there.",
+            "expression_id": "L04-E035"
           },
           {
-            "hanzi": "你知道长安街在哪儿吗",
-            "pinyin": "nǐ zhīdào Cháng'ān Jiē zài nǎr ma",
-            "meaning_en": "Do you know where Chang'an Street is?"
+            "hanzi": "长安街在那儿",
+            "pinyin": "cháng ān jiē zài nàr",
+            "meaning_en": "Chang’an Street is over there.",
+            "expression_id": "L04-E036"
+          },
+          {
+            "hanzi": "学院路在这儿",
+            "pinyin": "xué yuàn lù zài zhèr",
+            "meaning_en": "College Road is here.",
+            "expression_id": "L04-E037"
           },
           {
             "hanzi": "长安街呢",
-            "pinyin": "Cháng'ān Jiē ne",
-            "meaning_en": "And what about Chang'an Street?"
+            "pinyin": "cháng ān jiē ne",
+            "meaning_en": "What about Chang'an Street?",
+            "expression_id": "L05-E006"
           },
           {
-            "hanzi": "学院路",
-            "pinyin": "Xuéyuàn Lù",
-            "meaning_en": "Xueyuan Road"
+            "hanzi": "是在这儿",
+            "pinyin": "shì zài zhèr",
+            "meaning_en": "It is here.",
+            "expression_id": "L05-E007"
           },
           {
-            "hanzi": "长安街",
-            "pinyin": "Cháng'ān Jiē",
-            "meaning_en": "Chang’an Avenue"
+            "hanzi": "长安街在哪儿",
+            "pinyin": "cháng ān jiē zài nǎr",
+            "meaning_en": "Where is Chang’an Street?",
+            "expression_id": "L05-E009"
           },
           {
-            "hanzi": "可是",
-            "pinyin": "kěshì",
-            "meaning_en": "but; however"
+            "hanzi": "长安街在这儿",
+            "pinyin": "cháng ān jiē zài zhèr",
+            "meaning_en": "Chang’an Street is here.",
+            "expression_id": "L05-E010"
           },
           {
-            "hanzi": "您",
-            "pinyin": "nín",
-            "meaning_en": "you (polite)"
+            "hanzi": "是在那儿",
+            "pinyin": "shì zài nàr",
+            "meaning_en": "It is over there.",
+            "expression_id": "L05-E011"
+          },
+          {
+            "hanzi": "不是在那儿",
+            "pinyin": "bú shì zài nàr",
+            "meaning_en": "It's not over there.",
+            "expression_id": "L05-E012"
+          },
+          {
+            "hanzi": "可是不是在这儿",
+            "pinyin": "kě shì bú shì zài zhèr",
+            "meaning_en": "But it's not here.",
+            "expression_id": "L05-E013"
+          },
+          {
+            "hanzi": "长安街不在这儿",
+            "pinyin": "cháng ān jiē bù zài zhèr",
+            "meaning_en": "Chang'an Street isn't here.",
+            "expression_id": "L05-E014"
+          },
+          {
+            "hanzi": "可是学院路在这儿",
+            "pinyin": "kě shì xué yuàn lù zài zhèr",
+            "meaning_en": "But College Road is here.",
+            "expression_id": "L05-E015"
           },
           {
             "hanzi": "去长安街",
-            "pinyin": "qù Cháng'ān Jiē",
-            "meaning_en": "go to Chang’an Avenue"
+            "pinyin": "qù cháng ān jiē",
+            "meaning_en": "Go to Chang’an Street.",
+            "expression_id": "L06-E015"
+          },
+          {
+            "hanzi": "长安街不在那儿",
+            "pinyin": "cháng ān jiē bù zài nàr",
+            "meaning_en": "Chang'an Street isn't over there.",
+            "expression_id": "L06-E020"
+          },
+          {
+            "hanzi": "学院路呢",
+            "pinyin": "xué yuàn lù ne",
+            "meaning_en": "What about College Road?",
+            "expression_id": "L06-E021"
+          },
+          {
+            "hanzi": "不是在这儿",
+            "pinyin": "bú shì zài zhèr",
+            "meaning_en": "No, it's not here.",
+            "expression_id": "L06-E022"
+          },
+          {
+            "hanzi": "学院路在那儿",
+            "pinyin": "xué yuàn lù zài nàr",
+            "meaning_en": "College Road is over there.",
+            "expression_id": "L06-E023"
+          },
+          {
+            "hanzi": "你知道长安街在哪儿吗",
+            "pinyin": "nǐ zhī dào cháng ān jiē zài nǎr ma",
+            "meaning_en": "Do you know where Chang'an Street is?",
+            "expression_id": "L09-E017"
           }
         ]
       },

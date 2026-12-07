@@ -46,34 +46,64 @@ Numbers 11–19 use ten plus a digit, while 20–99 use tens plus a digit.
 二十五 (èrshíwǔ) — Twenty-five.
 二十五 (èrshíwǔ) consists of two tens plus five.
 
-## Key expressions and vocabulary
+## Vocabulary
 
-- 一加二是多少 (yī jiā èr shì duōshao) — What is one plus two?
-- 六加六是多少 (liù jiā liù shì duōshao) — What is six plus six?
-- 二加三是多少 (èr jiā sān shì duōshao) — What is two plus three?
-- 十六加四是多少 (shíliù jiā sì shì duōshao) — What is sixteen plus four?
-- 二十加六是多少 (èrshí jiā liù shì duōshao) — What is twenty plus six?
-- 二十八加四是多少 (èrshíbā jiā sì shì duōshao) — What is twenty-eight plus four?
-- 二十五 (èrshíwǔ) — Twenty-five.
-- 三十 (sānshí) — Thirty.
-- 四十 (sìshí) — Forty.
-- 二十六 (èrshíliù) — Twenty-six.
-- 三十二 (sānshí'èr) — Thirty-two.
-- 三十四 (sānshísì) — Thirty-four.
-- 四十三 (sìshísān) — Forty-three.
-- 三十九 (sānshíjiǔ) — Thirty-nine.
-- 二十八 (èrshíbā) — Twenty-eight.
-- 四十七 (sìshíqī) — Forty-seven.
-- 十一 (shíyī) — eleven
-- 十二 (shí'èr) — twelve
-- 十三 (shísān) — thirteen
-- 十四 (shísì) — fourteen
-- 十五 (shíwǔ) — fifteen
-- 十六 (shíliù) — sixteen
-- 十七 (shíqī) — seventeen
-- 十八 (shíbā) — eighteen
-- 十九 (shíjiǔ) — nineteen
-- 二十 (èrshí) — twenty
+- 一 (yī) — one
+- 九 (jiǔ) — nine
+- 八 (bā) — eight
+- 两 (liǎng) — two (before measure words)
+- 三 (sān) — three
+- 四 (sì) — four
+- 六 (liù) — six
+- 七 (qī) — seven
+- 十 (shí) — ten
+- 十一 (shí yī) — eleven
+- 十二 (shí èr) — twelve
+- 二 (èr) — two
+- 十三 (shí sān) — thirteen
+- 一次 (yí cì) — one time; once
+- 十四 (shí sì) — fourteen
+- 十五 (shí wǔ) — fifteen
+- 十六 (shí liù) — sixteen
+- 十七 (shí qī) — seventeen
+- 十八 (shí bā) — eighteen
+- 十九 (shí jiǔ) — nineteen
+- 加 (jiā) — plus; to add
+- 二十 (èr shí) — twenty
+- 二十四 (èr shí sì) — twenty-four
+- 二十五 (èr shí wǔ) — twenty-five
+- 二十八 (èr shí bā) — twenty-eight
+- 三十 (sān shí) — thirty
+- 三十九 (sān shí jiǔ) — thirty-nine
+- 二十九 (èr shí jiǔ) — twenty-nine
+- 三十五 (sān shí wǔ) — thirty-five
+- 四十 (sì shí) — forty
+- 四十七 (sì shí qī) — forty-seven
+- 四十六 (sì shí liù) — forty-six
+- 四十八 (sì shí bā) — forty-eight
+- 三十八 (sān shí bā) — thirty-eight
+- 二十六 (èr shí liù) — twenty-six
+- 三十二 (sān shí èr) — thirty-two
+- 三十四 (sān shí sì) — thirty-four
+- 三十三 (sān shí sān) — thirty-three
+- 四十三 (sì shí sān) — forty-three
+
+## Key expressions
+
+- 六加六是多少 (liù jiā liù shì duō shǎo) — What is six plus six?
+- 一加二是多少 (yī jiā èr shì duō shǎo) — What is one plus two?
+- 二加三是多少 (èr jiā sān shì duō shǎo) — What is two plus three?
+- 八加四是多少 (bā jiā sì shì duō shǎo) — What is eight plus four?
+  Study note: Split from a longer drill passage. The time marks the passage, not the exact start of this question or reply.
+- 十三加三是多少 (shí sān jiā sān shì duō shǎo) — What is thirteen plus three?
+  Study note: Split from a longer drill passage. The time marks the passage, not the exact start of this question or reply.
+- 十五加二是多少 (shí wǔ jiā èr shì duō shǎo) — What is fifteen plus two?
+  Study note: Split from a longer drill passage. The time marks the passage, not the exact start of this question or reply.
+- 十六加四是多少 (shí liù jiā sì shì duō shǎo) — What is sixteen plus four?
+- 二十加六是多少 (èr shí jiā liù shì duō shǎo) — What is twenty plus six?
+- 二十八加四是多少 (èr shí bā jiā sì shì duō shǎo) — What is twenty-eight plus four?
+- 三十二加二是多少 (sān shí èr jiā èr shì duō shǎo) — What is thirty-two plus two?
+- 三十三加十是多少 (sān shí sān jiā shí shì duō shǎo) — What is thirty-three plus ten?
 
 ## Study guidance
 

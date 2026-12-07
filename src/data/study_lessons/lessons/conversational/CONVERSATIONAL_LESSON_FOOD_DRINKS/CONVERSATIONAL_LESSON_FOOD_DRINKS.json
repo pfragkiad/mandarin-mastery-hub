@@ -78,7 +78,17 @@
     "酒": "Characters:酒",
     "量": "Characters:量",
     "饭": "Characters:饭",
-    "饮": "Characters:饮"
+    "饮": "Characters:饮",
+    "不": "Characters:不",
+    "也": "Characters:也",
+    "买": "Characters:买",
+    "可": "Characters:可",
+    "咖": "Characters:咖",
+    "啡": "Characters:啡",
+    "晚": "Characters:晚",
+    "有": "Characters:有",
+    "没": "Characters:没",
+    "那": "Characters:那"
   },
   "sections": {
     "blocks": [
@@ -149,123 +159,278 @@
         "pattern_pseudo_translation": "<number or amount> + 杯 + <drink>"
       },
       {
-        "id": "key-expressions",
+        "id": "study-vocabulary",
         "kind": "review_set",
         "items": [
           {
-            "hanzi": "你想喝什么",
-            "pinyin": "nǐ xiǎng hē shénme",
-            "meaning_en": "What would you like to drink?"
+            "hanzi": "咖啡",
+            "pinyin": "kā fēi",
+            "meaning_en": "coffee",
+            "expression_id": "L07-E002"
           },
           {
-            "hanzi": "你想吃什么",
-            "pinyin": "nǐ xiǎng chī shénme",
-            "meaning_en": "What would you like to eat?"
+            "hanzi": "茶",
+            "pinyin": "chá",
+            "meaning_en": "tea",
+            "expression_id": "L07-E005"
           },
           {
-            "hanzi": "我想喝一点茶",
-            "pinyin": "wǒ xiǎng hē yìdiǎn chá",
-            "meaning_en": "I would like some tea."
-          },
-          {
-            "hanzi": "我想喝一点啤酒",
-            "pinyin": "wǒ xiǎng hē yìdiǎn píjiǔ",
-            "meaning_en": "I would like a little beer."
-          },
-          {
-            "hanzi": "我想要两杯啤酒",
-            "pinyin": "wǒ xiǎng yào liǎng bēi píjiǔ",
-            "meaning_en": "I would like two glasses of beer."
-          },
-          {
-            "hanzi": "你想喝茶还是啤酒",
-            "pinyin": "nǐ xiǎng hē chá háishi píjiǔ",
-            "meaning_en": "Would you like tea or beer?"
-          },
-          {
-            "hanzi": "一杯啤酒",
-            "pinyin": "yì bēi píjiǔ",
-            "meaning_en": "A glass of beer."
-          },
-          {
-            "hanzi": "我想吃午饭",
-            "pinyin": "wǒ xiǎng chī wǔfàn",
-            "meaning_en": "I would like to eat lunch."
-          },
-          {
-            "hanzi": "我想去饭店吃",
-            "pinyin": "wǒ xiǎng qù fàndiàn chī",
-            "meaning_en": "I want to eat at a restaurant."
-          },
-          {
-            "hanzi": "我想吃一点东西",
-            "pinyin": "wǒ xiǎng chī yìdiǎn dōngxi",
-            "meaning_en": "I would like something to eat."
-          },
-          {
-            "hanzi": "你想喝啤酒吗",
-            "pinyin": "nǐ xiǎng hē píjiǔ ma",
-            "meaning_en": "Would you like to drink beer?"
-          },
-          {
-            "hanzi": "一点茶",
-            "pinyin": "yìdiǎn chá",
-            "meaning_en": "A little tea."
-          },
-          {
-            "hanzi": "一点啤酒",
-            "pinyin": "yìdiǎn píjiǔ",
-            "meaning_en": "A little beer."
-          },
-          {
-            "hanzi": "我想要一点茶",
-            "pinyin": "wǒ xiǎng yào yìdiǎn chá",
-            "meaning_en": "I would like some tea."
-          },
-          {
-            "hanzi": "我想要一杯啤酒",
-            "pinyin": "wǒ xiǎng yào yì bēi píjiǔ",
-            "meaning_en": "I would like a glass of beer."
-          },
-          {
-            "hanzi": "我想喝一点东西",
-            "pinyin": "wǒ xiǎng hē yìdiǎn dōngxi",
-            "meaning_en": "I would like something to drink."
+            "hanzi": "啤酒",
+            "pinyin": "pí jiǔ",
+            "meaning_en": "beer",
+            "expression_id": "L07-E006"
           },
           {
             "hanzi": "两杯",
             "pinyin": "liǎng bēi",
-            "meaning_en": "two cups or glasses"
+            "meaning_en": "two cups/glasses",
+            "expression_id": "L08-E005"
+          },
+          {
+            "hanzi": "午饭",
+            "pinyin": "wǔ fàn",
+            "meaning_en": "lunch",
+            "expression_id": "L08-E006"
           },
           {
             "hanzi": "喝啤酒",
-            "pinyin": "hē píjiǔ",
-            "meaning_en": "drink beer"
+            "pinyin": "hē pí jiǔ",
+            "meaning_en": "to drink beer",
+            "expression_id": "L08-E007"
           },
           {
             "hanzi": "喝茶",
             "pinyin": "hē chá",
-            "meaning_en": "drink tea"
+            "meaning_en": "to drink tea",
+            "expression_id": "L08-E015"
           },
           {
-            "hanzi": "啤酒",
-            "pinyin": "píjiǔ",
-            "meaning_en": "beer"
+            "hanzi": "吃饭",
+            "pinyin": "chī fàn",
+            "meaning_en": "have a meal",
+            "expression_id": "L11-E002"
+          },
+          {
+            "hanzi": "吃晚饭",
+            "pinyin": "chī wǎn fàn",
+            "meaning_en": "have dinner",
+            "expression_id": "L11-E015"
+          },
+          {
+            "hanzi": "晚饭",
+            "pinyin": "wǎn fàn",
+            "meaning_en": "dinner",
+            "expression_id": "L11-E016"
           },
           {
             "hanzi": "一杯",
-            "pinyin": "yì bēi",
-            "meaning_en": "one cup/glass"
+            "pinyin": "yī bēi",
+            "meaning_en": "one cup / one glass",
+            "expression_id": "L13-E019"
+          }
+        ]
+      },
+      {
+        "id": "key-expressions",
+        "kind": "review_set",
+        "items": [
+          {
+            "hanzi": "你想吃什么",
+            "pinyin": "nǐ xiǎng chī shén me",
+            "meaning_en": "What would you like to eat?",
+            "expression_id": "L07-E027"
           },
           {
-            "hanzi": "想要",
-            "pinyin": "xiǎng yào",
-            "meaning_en": "would like; want"
+            "hanzi": "你想喝什么",
+            "pinyin": "nǐ xiǎng hē shén me",
+            "meaning_en": "What would you like to drink?",
+            "expression_id": "L07-E028"
+          },
+          {
+            "hanzi": "一点茶",
+            "pinyin": "yì diǎn chá",
+            "meaning_en": "some tea; a little tea",
+            "expression_id": "L07-E029"
+          },
+          {
+            "hanzi": "我想喝一点茶",
+            "pinyin": "wǒ xiǎng hē yì diǎn chá",
+            "meaning_en": "I'd like to drink some tea.",
+            "expression_id": "L07-E030"
+          },
+          {
+            "hanzi": "你想喝一点茶吗",
+            "pinyin": "nǐ xiǎng hē yì diǎn chá ma",
+            "meaning_en": "Would you like to drink some tea?",
+            "expression_id": "L07-E032"
+          },
+          {
+            "hanzi": "我想去饭店吃",
+            "pinyin": "wǒ xiǎng qù fàn diàn chī",
+            "meaning_en": "I'd like to go to a restaurant to eat.",
+            "expression_id": "L07-E038"
+          },
+          {
+            "hanzi": "你想喝一点啤酒吗",
+            "pinyin": "nǐ xiǎng hē yì diǎn pí jiǔ ma",
+            "meaning_en": "Would you like to drink some beer?",
+            "expression_id": "L07-E042"
+          },
+          {
+            "hanzi": "一点啤酒",
+            "pinyin": "yì diǎn pí jiǔ",
+            "meaning_en": "some beer; a little beer",
+            "expression_id": "L08-E017"
+          },
+          {
+            "hanzi": "我也想喝一点啤酒",
+            "pinyin": "wǒ yě xiǎng hē yì diǎn pí jiǔ",
+            "meaning_en": "I'd also like to drink some beer.",
+            "expression_id": "L08-E018"
+          },
+          {
+            "hanzi": "我想要两杯啤酒",
+            "pinyin": "wǒ xiǎng yào liǎng bēi pí jiǔ",
+            "meaning_en": "I'd like to order two glasses of beer.",
+            "expression_id": "L08-E019"
+          },
+          {
+            "hanzi": "吃午饭",
+            "pinyin": "chī wǔ fàn",
+            "meaning_en": "eat lunch; have lunch",
+            "expression_id": "L08-E020"
+          },
+          {
+            "hanzi": "我想吃午饭",
+            "pinyin": "wǒ xiǎng chī wǔ fàn",
+            "meaning_en": "I'd like to have lunch.",
+            "expression_id": "L08-E021"
+          },
+          {
+            "hanzi": "你想喝啤酒吗",
+            "pinyin": "nǐ xiǎng hē pí jiǔ ma",
+            "meaning_en": "Would you like to drink beer?",
+            "expression_id": "L08-E026"
+          },
+          {
+            "hanzi": "我想要一点茶",
+            "pinyin": "wǒ xiǎng yào yì diǎn chá",
+            "meaning_en": "I'd like to order some tea.",
+            "expression_id": "L08-E028"
+          },
+          {
+            "hanzi": "我想喝一点啤酒",
+            "pinyin": "wǒ xiǎng hē yì diǎn pí jiǔ",
+            "meaning_en": "I'd like to drink some beer.",
+            "expression_id": "L08-E029"
+          },
+          {
+            "hanzi": "你想吃午饭吗",
+            "pinyin": "nǐ xiǎng chī wǔ fàn ma",
+            "meaning_en": "Would you like to eat lunch?",
+            "expression_id": "L09-E018"
+          },
+          {
+            "hanzi": "我不想吃午饭",
+            "pinyin": "wǒ bù xiǎng chī wǔ fàn",
+            "meaning_en": "I don't want to eat lunch.",
+            "expression_id": "L09-E020"
+          },
+          {
+            "hanzi": "两杯啤酒",
+            "pinyin": "liǎng bēi pí jiǔ",
+            "meaning_en": "two glasses of beer",
+            "expression_id": "L09-E021"
+          },
+          {
+            "hanzi": "你要吃晚饭吗",
+            "pinyin": "nǐ yào chī wǎn fàn ma",
+            "meaning_en": "Are you going to have dinner?",
+            "expression_id": "L11-E056"
           },
           {
             "hanzi": "我想喝啤酒",
-            "pinyin": "wǒ xiǎng hē píjiǔ",
-            "meaning_en": "I would like to drink beer."
+            "pinyin": "wǒ xiǎng hē pí jiǔ",
+            "meaning_en": "I'd like to drink beer.",
+            "expression_id": "L12-E039"
+          },
+          {
+            "hanzi": "我想吃晚饭",
+            "pinyin": "wǒ xiǎng chī wǎn fàn",
+            "meaning_en": "I'd like to eat dinner.",
+            "expression_id": "L13-E062"
+          },
+          {
+            "hanzi": "我想要一杯啤酒",
+            "pinyin": "wǒ xiǎng yào yī bēi pí jiǔ",
+            "meaning_en": "I'd like to order a glass of beer.",
+            "expression_id": "L13-E063"
+          },
+          {
+            "hanzi": "一杯啤酒",
+            "pinyin": "yī bēi pí jiǔ",
+            "meaning_en": "one glass of beer",
+            "expression_id": "L13-E065"
+          },
+          {
+            "hanzi": "我没有啤酒",
+            "pinyin": "wǒ méi yǒu pí jiǔ",
+            "meaning_en": "I don't have any beer.",
+            "expression_id": "L14-E045"
+          },
+          {
+            "hanzi": "我想要一点啤酒",
+            "pinyin": "wǒ xiǎng yào yì diǎn pí jiǔ",
+            "meaning_en": "I'd like to order some beer.",
+            "expression_id": "L14-E046"
+          },
+          {
+            "hanzi": "我想买一点啤酒",
+            "pinyin": "wǒ xiǎng mǎi yì diǎn pí jiǔ",
+            "meaning_en": "I'd like to buy some beer.",
+            "expression_id": "L14-E047"
+          },
+          {
+            "hanzi": "我有一点啤酒",
+            "pinyin": "wǒ yǒu yì diǎn pí jiǔ",
+            "meaning_en": "I have a little beer.",
+            "expression_id": "L14-E048"
+          },
+          {
+            "hanzi": "我要一点茶",
+            "pinyin": "wǒ yào yì diǎn chá",
+            "meaning_en": "I want some tea.",
+            "expression_id": "L14-E050"
+          },
+          {
+            "hanzi": "你有没有茶",
+            "pinyin": "nǐ yǒu méi yǒu chá",
+            "meaning_en": "Do you have any tea?",
+            "expression_id": "L15-E028"
+          },
+          {
+            "hanzi": "我没有茶",
+            "pinyin": "wǒ méi yǒu chá",
+            "meaning_en": "I don't have any tea.",
+            "expression_id": "L15-E029"
+          },
+          {
+            "hanzi": "可是我有啤酒",
+            "pinyin": "kě shì wǒ yǒu pí jiǔ",
+            "meaning_en": "But I have beer.",
+            "expression_id": "L15-E030"
+          },
+          {
+            "hanzi": "那么一杯啤酒吧",
+            "pinyin": "nà me yī bēi pí jiǔ ba",
+            "meaning_en": "In that case, let's say one glass of beer.",
+            "expression_id": "L15-E031"
+          },
+          {
+            "hanzi": "你有没有啤酒",
+            "pinyin": "nǐ yǒu méi yǒu pí jiǔ",
+            "meaning_en": "Do you have any beer?",
+            "expression_id": "L15-E057"
           }
         ]
       },

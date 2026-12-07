@@ -4,6 +4,11 @@ Only the current package for each collection is kept here, byte-for-byte. These
 ZIPs are offline importer inputs, not application bundles. All four supplied
 packages are imported together by `scripts/import-lessons-v3.6.1.py`.
 
+Conversational Mandarin's current vocabulary/expression banks additionally use the
+[final study JSON handoff](conversational-mandarin/README.md), containing all 817
+entries. Run `scripts/import-conversational-final.py --write` and the documented
+derived-data generators after importing the original package, which predates this update.
+
 | Source | Purpose | SHA-256 |
 | --- | --- | --- |
 | Core: [Mandarin_Core_Project_Sources_v3.6.1_taxonomy-v2.0.0.zip](Mandarin_Core_Project_Sources_v3.6.1_taxonomy-v2.0.0.zip) | 20 canonical Core files; topic/general format 3.4.0, character format 3.2.0. | `4b9009ed9092cba766eaf69b5051498b05ac9f9b6e366753c8d2263a89cae667` |

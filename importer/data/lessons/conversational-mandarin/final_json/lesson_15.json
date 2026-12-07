@@ -1,0 +1,721 @@
+{
+  "schema_version": 1,
+  "edition": "Final study edition",
+  "finalized_on": "2026-12-07",
+  "lesson": 15,
+  "unit": "Unit 15",
+  "title": "Lesson 15",
+  "transcript_file": "../CD8 Lesson 15.txt",
+  "audio_file": "../../CD8 Lesson 15.mp3",
+  "counts": {
+    "new_vocabulary": 7,
+    "new_expressions": 70,
+    "total": 77
+  },
+  "new_vocabulary": [
+    {
+      "entry_id": "L15-E001",
+      "hanzi": "先生",
+      "pinyin": "xiān sheng",
+      "meaning": "Mr.; gentleman",
+      "first_heard": "00:07",
+      "time_seconds": 7,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E002",
+      "hanzi": "太太",
+      "pinyin": "tài tai",
+      "meaning": "Mrs.; wife",
+      "first_heard": "00:07",
+      "time_seconds": 7,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E003",
+      "hanzi": "可以",
+      "pinyin": "kě yǐ",
+      "meaning": "can; may (permission/possibility)",
+      "first_heard": "11:54",
+      "time_seconds": 714,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E004",
+      "hanzi": "可不可以",
+      "pinyin": "kě bù kě yǐ",
+      "meaning": "can or cannot?; may I?",
+      "first_heard": "12:52",
+      "time_seconds": 772,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E008",
+      "hanzi": "加",
+      "pinyin": "jiā",
+      "meaning": "plus; to add",
+      "first_heard": "24:37",
+      "time_seconds": 1477,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E013",
+      "hanzi": "这位",
+      "pinyin": "zhè wèi",
+      "meaning": "this (polite measure word for a person)",
+      "first_heard": "26:11",
+      "time_seconds": 1571,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E014",
+      "hanzi": "好不好",
+      "pinyin": "hǎo bù hǎo",
+      "meaning": "is it okay?; how about it?",
+      "first_heard": "27:49",
+      "time_seconds": 1669,
+      "timestamp_precision": "approximate"
+    }
+  ],
+  "new_expressions": [
+    {
+      "entry_id": "L15-E018",
+      "hanzi": "一会儿见",
+      "pinyin": "yí huìr jiàn",
+      "meaning": "See you later.",
+      "first_heard": "00:24",
+      "time_seconds": 24,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E019",
+      "hanzi": "你去哪儿",
+      "pinyin": "nǐ qù nǎr",
+      "meaning": "Where are you going?",
+      "first_heard": "00:31",
+      "time_seconds": 31,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E020",
+      "hanzi": "我要去买一点东西",
+      "pinyin": "wǒ yào qù mǎi yì diǎn dōng xi",
+      "meaning": "I'm going to buy something.",
+      "first_heard": "00:33",
+      "time_seconds": 33,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E021",
+      "hanzi": "可是你没有人民币",
+      "pinyin": "kě shì nǐ méi yǒu rén mín bì",
+      "meaning": "But you don't have any renminbi.",
+      "first_heard": "00:35",
+      "time_seconds": 35,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E022",
+      "hanzi": "十四块或者十五块",
+      "pinyin": "shí sì kuài huò zhě shí wǔ kuài",
+      "meaning": "fourteen or fifteen yuan (units)",
+      "first_heard": "00:42",
+      "time_seconds": 42,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E023",
+      "hanzi": "我给你一点人民币",
+      "pinyin": "wǒ gěi nǐ yì diǎn rén mín bì",
+      "meaning": "I'll give you some renminbi.",
+      "first_heard": "00:46",
+      "time_seconds": 46,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E024",
+      "hanzi": "十九块人民币",
+      "pinyin": "shí jiǔ kuài rén mín bì",
+      "meaning": "Nineteen yuan.",
+      "first_heard": "00:48",
+      "time_seconds": 48,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E025",
+      "hanzi": "现在你有多少钱",
+      "pinyin": "xiàn zài nǐ yǒu duō shǎo qián",
+      "meaning": "How much money do you have now?",
+      "first_heard": "00:50",
+      "time_seconds": 50,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E026",
+      "hanzi": "我现在有很多钱",
+      "pinyin": "wǒ xiàn zài yǒu hěn duō qián",
+      "meaning": "I have a lot of money now.",
+      "first_heard": "00:53",
+      "time_seconds": 53,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E027",
+      "hanzi": "你说什么",
+      "pinyin": "nǐ shuō shén me",
+      "meaning": "What did you say?",
+      "first_heard": "01:22",
+      "time_seconds": 82,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E028",
+      "hanzi": "你有没有茶",
+      "pinyin": "nǐ yǒu méi yǒu chá",
+      "meaning": "Do you have any tea?",
+      "first_heard": "01:54",
+      "time_seconds": 114,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E029",
+      "hanzi": "我没有茶",
+      "pinyin": "wǒ méi yǒu chá",
+      "meaning": "I don't have any tea.",
+      "first_heard": "02:01",
+      "time_seconds": 121,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E030",
+      "hanzi": "可是我有啤酒",
+      "pinyin": "kě shì wǒ yǒu pí jiǔ",
+      "meaning": "But I have beer.",
+      "first_heard": "02:17",
+      "time_seconds": 137,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E031",
+      "hanzi": "那么一杯啤酒吧",
+      "pinyin": "nà me yī bēi pí jiǔ ba",
+      "meaning": "In that case, let's say one glass of beer.",
+      "first_heard": "02:32",
+      "time_seconds": 152,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E033",
+      "hanzi": "给我五块美金",
+      "pinyin": "gěi wǒ wǔ kuài měi jīn",
+      "meaning": "Give me five US dollars.",
+      "first_heard": "03:08",
+      "time_seconds": 188,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E034",
+      "hanzi": "我给你五块美金",
+      "pinyin": "wǒ gěi nǐ wǔ kuài měi jīn",
+      "meaning": "I'm giving you five US dollars.",
+      "first_heard": "03:34",
+      "time_seconds": 214,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E035",
+      "hanzi": "我有人民币",
+      "pinyin": "wǒ yǒu rén mín bì",
+      "meaning": "I have renminbi.",
+      "first_heard": "04:00",
+      "time_seconds": 240,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E036",
+      "hanzi": "是不是十八块",
+      "pinyin": "shì bú shì shí bā kuài",
+      "meaning": "Is it eighteen yuan (units)?",
+      "first_heard": "04:42",
+      "time_seconds": 282,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E037",
+      "hanzi": "是十六块",
+      "pinyin": "shì shí liù kuài",
+      "meaning": "It's sixteen yuan (units).",
+      "first_heard": "05:17",
+      "time_seconds": 317,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E038",
+      "hanzi": "是十四块",
+      "pinyin": "shì shí sì kuài",
+      "meaning": "It’s fourteen units.",
+      "first_heard": "06:00",
+      "time_seconds": 360,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E039",
+      "hanzi": "那么给我一块人民币",
+      "pinyin": "nà me gěi wǒ yī kuài rén mín bì",
+      "meaning": "In that case, give me one yuan (renminbi).",
+      "first_heard": "06:18",
+      "time_seconds": 378,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E040",
+      "hanzi": "茶是给你的",
+      "pinyin": "chá shì gěi nǐ de",
+      "meaning": "The tea is for you.",
+      "first_heard": "07:51",
+      "time_seconds": 471,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E041",
+      "hanzi": "给我的",
+      "pinyin": "gěi wǒ de",
+      "meaning": "For me.",
+      "first_heard": "08:15",
+      "time_seconds": 495,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E042",
+      "hanzi": "可是啤酒是给我的",
+      "pinyin": "kě shì pí jiǔ shì gěi wǒ de",
+      "meaning": "But the beer is for me.",
+      "first_heard": "08:30",
+      "time_seconds": 510,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E043",
+      "hanzi": "十八块或者十九块",
+      "pinyin": "shí bā kuài huò zhě shí jiǔ kuài",
+      "meaning": "eighteen or nineteen yuan (units)",
+      "first_heard": "09:03",
+      "time_seconds": 543,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E044",
+      "hanzi": "一杯啤酒多少钱",
+      "pinyin": "yī bēi pí jiǔ duō shǎo qián",
+      "meaning": "How much is one glass of beer?",
+      "first_heard": "09:24",
+      "time_seconds": 564,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E045",
+      "hanzi": "茶两块",
+      "pinyin": "chá liǎng kuài",
+      "meaning": "The tea is two yuan (units).",
+      "first_heard": "10:23",
+      "time_seconds": 623,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E046",
+      "hanzi": "给我三块人民币",
+      "pinyin": "gěi wǒ sān kuài rén mín bì",
+      "meaning": "Give me three yuan (renminbi).",
+      "first_heard": "10:38",
+      "time_seconds": 638,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E047",
+      "hanzi": "我可以",
+      "pinyin": "wǒ kě yǐ",
+      "meaning": "I can.",
+      "first_heard": "11:54",
+      "time_seconds": 714,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E048",
+      "hanzi": "你可以",
+      "pinyin": "nǐ kě yǐ",
+      "meaning": "You can.",
+      "first_heard": "12:27",
+      "time_seconds": 747,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E049",
+      "hanzi": "你不可以",
+      "pinyin": "nǐ bù kě yǐ",
+      "meaning": "You cannot.",
+      "first_heard": "12:42",
+      "time_seconds": 762,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E050",
+      "hanzi": "你可不可以",
+      "pinyin": "nǐ kě bù kě yǐ",
+      "meaning": "Can you?",
+      "first_heard": "12:52",
+      "time_seconds": 772,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E051",
+      "hanzi": "不可以",
+      "pinyin": "bù kě yǐ",
+      "meaning": "Cannot. / Not allowed.",
+      "first_heard": "13:01",
+      "time_seconds": 781,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E052",
+      "hanzi": "你可不可以现在吃",
+      "pinyin": "nǐ kě bù kě yǐ xiàn zài chī",
+      "meaning": "Can you eat now?",
+      "first_heard": "13:57",
+      "time_seconds": 837,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E053",
+      "hanzi": "我可以现在吃",
+      "pinyin": "wǒ kě yǐ xiàn zài chī",
+      "meaning": "I can eat now.",
+      "first_heard": "14:31",
+      "time_seconds": 871,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E054",
+      "hanzi": "我不可以现在吃",
+      "pinyin": "wǒ bù kě yǐ xiàn zài chī",
+      "meaning": "I cannot eat now.",
+      "first_heard": "14:46",
+      "time_seconds": 886,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E055",
+      "hanzi": "我不要吃",
+      "pinyin": "wǒ bú yào chī",
+      "meaning": "I don't want to eat.",
+      "first_heard": "15:05",
+      "time_seconds": 905,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E056",
+      "hanzi": "我有一点",
+      "pinyin": "wǒ yǒu yì diǎn",
+      "meaning": "I have a little.",
+      "first_heard": "15:38",
+      "time_seconds": 938,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E057",
+      "hanzi": "你有没有啤酒",
+      "pinyin": "nǐ yǒu méi yǒu pí jiǔ",
+      "meaning": "Do you have any beer?",
+      "first_heard": "16:07",
+      "time_seconds": 967,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E058",
+      "hanzi": "给你的",
+      "pinyin": "gěi nǐ de",
+      "meaning": "For you.",
+      "first_heard": "16:32",
+      "time_seconds": 992,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E059",
+      "hanzi": "你可不可以给我一点钱",
+      "pinyin": "nǐ kě bù kě yǐ gěi wǒ yì diǎn qián",
+      "meaning": "Can you give me some money?",
+      "first_heard": "19:07",
+      "time_seconds": 1147,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E060",
+      "hanzi": "我要一点",
+      "pinyin": "wǒ yào yì diǎn",
+      "meaning": "I want some.",
+      "first_heard": "19:25",
+      "time_seconds": 1165,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E061",
+      "hanzi": "你要一点",
+      "pinyin": "nǐ yào yì diǎn",
+      "meaning": "You want some.",
+      "first_heard": "19:40",
+      "time_seconds": 1180,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E062",
+      "hanzi": "我给你十四块",
+      "pinyin": "wǒ gěi nǐ shí sì kuài",
+      "meaning": "I’m giving you fourteen units.",
+      "first_heard": "19:51",
+      "time_seconds": 1191,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E063",
+      "hanzi": "是不是美金",
+      "pinyin": "shì bú shì měi jīn",
+      "meaning": "Is it US dollars?",
+      "first_heard": "20:24",
+      "time_seconds": 1224,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E064",
+      "hanzi": "我不可以",
+      "pinyin": "wǒ bù kě yǐ",
+      "meaning": "I cannot.",
+      "first_heard": "20:56",
+      "time_seconds": 1256,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E065",
+      "hanzi": "我不可以给你",
+      "pinyin": "wǒ bù kě yǐ gěi nǐ",
+      "meaning": "I cannot give it to you.",
+      "first_heard": "21:12",
+      "time_seconds": 1272,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E066",
+      "hanzi": "我要一点儿",
+      "pinyin": "wǒ yào yì diǎnr",
+      "meaning": "I want some.",
+      "first_heard": "22:05",
+      "time_seconds": 1325,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E067",
+      "hanzi": "我有一点儿",
+      "pinyin": "wǒ yǒu yì diǎnr",
+      "meaning": "I have a little.",
+      "first_heard": "22:41",
+      "time_seconds": 1361,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E068",
+      "hanzi": "那么给我人民币",
+      "pinyin": "nà me gěi wǒ rén mín bì",
+      "meaning": "In that case, give me renminbi.",
+      "first_heard": "22:57",
+      "time_seconds": 1377,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E069",
+      "hanzi": "那么我不要",
+      "pinyin": "nà me wǒ bú yào",
+      "meaning": "In that case, I don't want any.",
+      "first_heard": "23:41",
+      "time_seconds": 1421,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E070",
+      "hanzi": "六加六是多少",
+      "pinyin": "liù jiā liù shì duō shǎo",
+      "meaning": "What is six plus six?",
+      "first_heard": "23:55",
+      "time_seconds": 1435,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E071",
+      "hanzi": "一加二是多少",
+      "pinyin": "yī jiā èr shì duō shǎo",
+      "meaning": "What is one plus two?",
+      "first_heard": "24:31",
+      "time_seconds": 1471,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E072",
+      "hanzi": "二加三是多少",
+      "pinyin": "èr jiā sān shì duō shǎo",
+      "meaning": "What is two plus three?",
+      "first_heard": "24:37",
+      "time_seconds": 1477,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E073-P1",
+      "hanzi": "八加四是多少",
+      "pinyin": "bā jiā sì shì duō shǎo",
+      "meaning": "What is eight plus four?",
+      "first_heard": "25:38",
+      "time_seconds": 1538,
+      "timestamp_precision": "passage",
+      "notes": [
+        "Split from a longer drill passage. The time marks the passage, not the exact start of this question or reply."
+      ]
+    },
+    {
+      "entry_id": "L15-E073-P2",
+      "hanzi": "十三加三是多少",
+      "pinyin": "shí sān jiā sān shì duō shǎo",
+      "meaning": "What is thirteen plus three?",
+      "first_heard": "25:38",
+      "time_seconds": 1538,
+      "timestamp_precision": "passage",
+      "notes": [
+        "Split from a longer drill passage. The time marks the passage, not the exact start of this question or reply."
+      ]
+    },
+    {
+      "entry_id": "L15-E073-P3",
+      "hanzi": "十五加二是多少",
+      "pinyin": "shí wǔ jiā èr shì duō shǎo",
+      "meaning": "What is fifteen plus two?",
+      "first_heard": "25:38",
+      "time_seconds": 1538,
+      "timestamp_precision": "passage",
+      "notes": [
+        "Split from a longer drill passage. The time marks the passage, not the exact start of this question or reply."
+      ]
+    },
+    {
+      "entry_id": "L15-E076",
+      "hanzi": "你想不想跟我一起吃晚饭",
+      "pinyin": "nǐ xiǎng bù xiǎng gēn wǒ yì qǐ chī wǎn fàn",
+      "meaning": "Would you like to have dinner with me?",
+      "first_heard": "26:38",
+      "time_seconds": 1598,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E077",
+      "hanzi": "你今天晚上可不可以",
+      "pinyin": "nǐ jīn tiān wǎn shàng kě bù kě yǐ",
+      "meaning": "Can you make it this evening?",
+      "first_heard": "27:13",
+      "time_seconds": 1633,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E078",
+      "hanzi": "我今天晚上可以",
+      "pinyin": "wǒ jīn tiān wǎn shàng kě yǐ",
+      "meaning": "I can make it this evening.",
+      "first_heard": "27:40",
+      "time_seconds": 1660,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E079",
+      "hanzi": "七点钟好不好",
+      "pinyin": "qī diǎn zhōng hǎo bù hǎo",
+      "meaning": "Is seven o'clock okay?",
+      "first_heard": "27:49",
+      "time_seconds": 1669,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E080",
+      "hanzi": "你可不可以去买一点啤酒",
+      "pinyin": "nǐ kě bù kě yǐ qù mǎi yì diǎn pí jiǔ",
+      "meaning": "Can you go buy some beer?",
+      "first_heard": "28:03",
+      "time_seconds": 1683,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E081",
+      "hanzi": "我可以去买一点啤酒",
+      "pinyin": "wǒ kě yǐ qù mǎi yì diǎn pí jiǔ",
+      "meaning": "I can go buy some beer.",
+      "first_heard": "28:15",
+      "time_seconds": 1695,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E082",
+      "hanzi": "我有",
+      "pinyin": "wǒ yǒu",
+      "meaning": "I have (some).",
+      "first_heard": "28:42",
+      "time_seconds": 1722,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E083",
+      "hanzi": "我有美金",
+      "pinyin": "wǒ yǒu měi jīn",
+      "meaning": "I have US dollars.",
+      "first_heard": "28:42",
+      "time_seconds": 1722,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E084",
+      "hanzi": "你有没有很多",
+      "pinyin": "nǐ yǒu méi yǒu hěn duō",
+      "meaning": "Do you have a lot (of it)?",
+      "first_heard": "28:52",
+      "time_seconds": 1732,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E085",
+      "hanzi": "我有很多",
+      "pinyin": "wǒ yǒu hěn duō",
+      "meaning": "I have a lot.",
+      "first_heard": "29:00",
+      "time_seconds": 1740,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E086",
+      "hanzi": "那么你可不可以买很多啤酒",
+      "pinyin": "nà me nǐ kě bù kě yǐ mǎi hěn duō pí jiǔ",
+      "meaning": "In that case, can you buy a lot of beer?",
+      "first_heard": "29:29",
+      "time_seconds": 1769,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E087",
+      "hanzi": "我可以买很多啤酒",
+      "pinyin": "wǒ kě yǐ mǎi hěn duō pí jiǔ",
+      "meaning": "I can buy a lot of beer.",
+      "first_heard": "29:41",
+      "time_seconds": 1781,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L15-E088",
+      "hanzi": "那么我可以跟你吃晚饭",
+      "pinyin": "nà me wǒ kě yǐ gēn nǐ chī wǎn fàn",
+      "meaning": "In that case, I can have dinner with you.",
+      "first_heard": "29:51",
+      "time_seconds": 1791,
+      "timestamp_precision": "approximate"
+    }
+  ]
+}

@@ -1,0 +1,562 @@
+{
+  "schema_version": 1,
+  "edition": "Final study edition",
+  "finalized_on": "2026-12-07",
+  "lesson": 14,
+  "unit": "Unit 14",
+  "title": "Lesson 14",
+  "transcript_file": "../CD7 Lesson 14.txt",
+  "audio_file": "../../CD7 Lesson 14.mp3",
+  "counts": {
+    "new_vocabulary": 14,
+    "new_expressions": 46,
+    "total": 60
+  },
+  "new_vocabulary": [
+    {
+      "entry_id": "L14-E001",
+      "hanzi": "报纸",
+      "pinyin": "bào zhǐ",
+      "meaning": "newspaper",
+      "first_heard": "00:13",
+      "time_seconds": 13,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E002",
+      "hanzi": "是不是",
+      "pinyin": "shì bú shì",
+      "meaning": "is it or not?; whether",
+      "first_heard": "00:28",
+      "time_seconds": 28,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E003",
+      "hanzi": "十八块",
+      "pinyin": "shí bā kuài",
+      "meaning": "eighteen yuan / eighteen units",
+      "first_heard": "00:28",
+      "time_seconds": 28,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E004",
+      "hanzi": "不要",
+      "pinyin": "bú yào",
+      "meaning": "do not want; don't want",
+      "first_heard": "06:17",
+      "time_seconds": 377,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E005",
+      "hanzi": "很多",
+      "pinyin": "hěn duō",
+      "meaning": "a lot; many",
+      "first_heard": "09:42",
+      "time_seconds": 582,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E006",
+      "hanzi": "多",
+      "pinyin": "duō",
+      "meaning": "much; many",
+      "first_heard": "09:50",
+      "time_seconds": 590,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E007",
+      "hanzi": "给",
+      "pinyin": "gěi",
+      "meaning": "give; for; to",
+      "first_heard": "13:13",
+      "time_seconds": 793,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E008",
+      "hanzi": "三块",
+      "pinyin": "sān kuài",
+      "meaning": "three yuan / three dollars (units)",
+      "first_heard": "14:05",
+      "time_seconds": 845,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E009",
+      "hanzi": "十七",
+      "pinyin": "shí qī",
+      "meaning": "seventeen",
+      "first_heard": "15:18",
+      "time_seconds": 918,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E010",
+      "hanzi": "十七块",
+      "pinyin": "shí qī kuài",
+      "meaning": "seventeen yuan / seventeen units",
+      "first_heard": "15:43",
+      "time_seconds": 943,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E011",
+      "hanzi": "十八",
+      "pinyin": "shí bā",
+      "meaning": "eighteen",
+      "first_heard": "15:54",
+      "time_seconds": 954,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E012",
+      "hanzi": "十九",
+      "pinyin": "shí jiǔ",
+      "meaning": "nineteen",
+      "first_heard": "16:10",
+      "time_seconds": 970,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E013",
+      "hanzi": "十九块",
+      "pinyin": "shí jiǔ kuài",
+      "meaning": "nineteen yuan / nineteen dollars (units)",
+      "first_heard": "16:32",
+      "time_seconds": 992,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E014",
+      "hanzi": "客气",
+      "pinyin": "kè qi",
+      "meaning": "polite; courteous",
+      "first_heard": "25:36",
+      "time_seconds": 1536,
+      "timestamp_precision": "approximate"
+    }
+  ],
+  "new_expressions": [
+    {
+      "entry_id": "L14-E017",
+      "hanzi": "美国报纸",
+      "pinyin": "měi guó bào zhǐ",
+      "meaning": "American newspapers.",
+      "first_heard": "00:13",
+      "time_seconds": 13,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E018",
+      "hanzi": "你有没有美国报纸",
+      "pinyin": "nǐ yǒu méi yǒu měi guó bào zhǐ",
+      "meaning": "Do you have any American newspapers?",
+      "first_heard": "00:20",
+      "time_seconds": 20,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E019",
+      "hanzi": "是不是十八块人民币",
+      "pinyin": "shì bú shì shí bā kuài rén mín bì",
+      "meaning": "Is it eighteen yuan (renminbi)?",
+      "first_heard": "00:28",
+      "time_seconds": 28,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E020",
+      "hanzi": "不是十八块",
+      "pinyin": "bú shì shí bā kuài",
+      "meaning": "It's not eighteen yuan (units).",
+      "first_heard": "00:30",
+      "time_seconds": 30,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E021",
+      "hanzi": "是八块",
+      "pinyin": "shì bā kuài",
+      "meaning": "It's eight yuan (units).",
+      "first_heard": "00:30",
+      "time_seconds": 30,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E022",
+      "hanzi": "请问你有没有美国报纸",
+      "pinyin": "qǐng wèn nǐ yǒu méi yǒu měi guó bào zhǐ",
+      "meaning": "Excuse me, do you have any American newspapers?",
+      "first_heard": "00:49",
+      "time_seconds": 49,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E023",
+      "hanzi": "我要十二块人民币",
+      "pinyin": "wǒ yào shí èr kuài rén mín bì",
+      "meaning": "I want twelve yuan.",
+      "first_heard": "02:32",
+      "time_seconds": 152,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E024",
+      "hanzi": "十四块人民币",
+      "pinyin": "shí sì kuài rén mín bì",
+      "meaning": "Fourteen yuan.",
+      "first_heard": "03:36",
+      "time_seconds": 216,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E025",
+      "hanzi": "我不要一块人民币",
+      "pinyin": "wǒ bú yào yí kuài rén mín bì",
+      "meaning": "I don’t want one yuan.",
+      "first_heard": "06:17",
+      "time_seconds": 377,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E026",
+      "hanzi": "你要不要十一块人民币",
+      "pinyin": "nǐ yào bu yào shí yī kuài rén mín bì",
+      "meaning": "Do you want eleven yuan?",
+      "first_heard": "06:37",
+      "time_seconds": 397,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E027",
+      "hanzi": "不是十五块",
+      "pinyin": "bú shì shí wǔ kuài",
+      "meaning": "It’s not fifteen units.",
+      "first_heard": "07:57",
+      "time_seconds": 477,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E028",
+      "hanzi": "我没有美金",
+      "pinyin": "wǒ méi yǒu měi jīn",
+      "meaning": "I don't have any US dollars.",
+      "first_heard": "09:16",
+      "time_seconds": 556,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E029",
+      "hanzi": "我有很多人民币",
+      "pinyin": "wǒ yǒu hěn duō rén mín bì",
+      "meaning": "I have a lot of renminbi.",
+      "first_heard": "09:42",
+      "time_seconds": 582,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E030",
+      "hanzi": "你要不要美金",
+      "pinyin": "nǐ yào bú yào měi jīn",
+      "meaning": "Do you want US dollars?",
+      "first_heard": "10:59",
+      "time_seconds": 659,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E031",
+      "hanzi": "你要不要",
+      "pinyin": "nǐ yào bú yào",
+      "meaning": "Do you want it/any?",
+      "first_heard": "11:04",
+      "time_seconds": 664,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E032",
+      "hanzi": "我有一点人民币",
+      "pinyin": "wǒ yǒu yì diǎn rén mín bì",
+      "meaning": "I have some renminbi.",
+      "first_heard": "12:00",
+      "time_seconds": 720,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E033",
+      "hanzi": "我有一点美金",
+      "pinyin": "wǒ yǒu yì diǎn měi jīn",
+      "meaning": "I have some US dollars.",
+      "first_heard": "12:24",
+      "time_seconds": 744,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E034",
+      "hanzi": "我有很多美金",
+      "pinyin": "wǒ yǒu hěn duō měi jīn",
+      "meaning": "I have a lot of US dollars.",
+      "first_heard": "12:46",
+      "time_seconds": 766,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E035",
+      "hanzi": "可是我没有人民币",
+      "pinyin": "kě shì wǒ méi yǒu rén mín bì",
+      "meaning": "But I don't have any renminbi.",
+      "first_heard": "12:53",
+      "time_seconds": 773,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E036",
+      "hanzi": "我没有",
+      "pinyin": "wǒ méi yǒu",
+      "meaning": "I don't have any.",
+      "first_heard": "13:00",
+      "time_seconds": 780,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E037",
+      "hanzi": "给我一点人民币",
+      "pinyin": "gěi wǒ yì diǎn rén mín bì",
+      "meaning": "Give me some renminbi.",
+      "first_heard": "13:13",
+      "time_seconds": 793,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E038",
+      "hanzi": "给我",
+      "pinyin": "gěi wǒ",
+      "meaning": "Give me.",
+      "first_heard": "13:32",
+      "time_seconds": 812,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E039",
+      "hanzi": "给我一点美金",
+      "pinyin": "gěi wǒ yì diǎn měi jīn",
+      "meaning": "Give me some US dollars.",
+      "first_heard": "13:49",
+      "time_seconds": 829,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E041",
+      "hanzi": "我有十七块人民币",
+      "pinyin": "wǒ yǒu shí qī kuài rén mín bì",
+      "meaning": "I have seventeen yuan (renminbi).",
+      "first_heard": "15:43",
+      "time_seconds": 943,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E042",
+      "hanzi": "我有十九块美金",
+      "pinyin": "wǒ yǒu shí jiǔ kuài měi jīn",
+      "meaning": "I have nineteen US dollars.",
+      "first_heard": "16:32",
+      "time_seconds": 992,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E044",
+      "hanzi": "给我一块人民币",
+      "pinyin": "gěi wǒ yī kuài rén mín bì",
+      "meaning": "Give me one yuan (renminbi).",
+      "first_heard": "18:11",
+      "time_seconds": 1091,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E045",
+      "hanzi": "我没有啤酒",
+      "pinyin": "wǒ méi yǒu pí jiǔ",
+      "meaning": "I don't have any beer.",
+      "first_heard": "18:29",
+      "time_seconds": 1109,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E046",
+      "hanzi": "我想要一点啤酒",
+      "pinyin": "wǒ xiǎng yào yì diǎn pí jiǔ",
+      "meaning": "I'd like to order some beer.",
+      "first_heard": "18:42",
+      "time_seconds": 1122,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E047",
+      "hanzi": "我想买一点啤酒",
+      "pinyin": "wǒ xiǎng mǎi yì diǎn pí jiǔ",
+      "meaning": "I'd like to buy some beer.",
+      "first_heard": "19:00",
+      "time_seconds": 1140,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E048",
+      "hanzi": "我有一点啤酒",
+      "pinyin": "wǒ yǒu yì diǎn pí jiǔ",
+      "meaning": "I have a little beer.",
+      "first_heard": "19:32",
+      "time_seconds": 1172,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E049",
+      "hanzi": "给我十七块人民币",
+      "pinyin": "gěi wǒ shí qī kuài rén mín bì",
+      "meaning": "Give me seventeen yuan (renminbi).",
+      "first_heard": "20:11",
+      "time_seconds": 1211,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E050",
+      "hanzi": "我要一点茶",
+      "pinyin": "wǒ yào yì diǎn chá",
+      "meaning": "I want some tea.",
+      "first_heard": "20:31",
+      "time_seconds": 1231,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E051",
+      "hanzi": "你有没有美金",
+      "pinyin": "nǐ yǒu méi yǒu měi jīn",
+      "meaning": "Do you have any US dollars?",
+      "first_heard": "22:16",
+      "time_seconds": 1336,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E052",
+      "hanzi": "人民币呢",
+      "pinyin": "rén mín bì ne",
+      "meaning": "What about renminbi?",
+      "first_heard": "22:48",
+      "time_seconds": 1368,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E053",
+      "hanzi": "不是很多",
+      "pinyin": "bú shì hěn duō",
+      "meaning": "Not very much. / Not many.",
+      "first_heard": "23:43",
+      "time_seconds": 1423,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E054",
+      "hanzi": "是不是在那儿",
+      "pinyin": "shì bú shì zài nàr",
+      "meaning": "Is it over there?",
+      "first_heard": "24:38",
+      "time_seconds": 1478,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E055",
+      "hanzi": "还是在这儿",
+      "pinyin": "hái shì zài zhèr",
+      "meaning": "or is it here?",
+      "first_heard": "24:57",
+      "time_seconds": 1497,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E056",
+      "hanzi": "不客气",
+      "pinyin": "bú kè qi",
+      "meaning": "You're welcome.",
+      "first_heard": "25:36",
+      "time_seconds": 1536,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E057",
+      "hanzi": "我要买一点东西",
+      "pinyin": "wǒ yào mǎi yì diǎn dōng xi",
+      "meaning": "I'm going to buy something.",
+      "first_heard": "26:21",
+      "time_seconds": 1581,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E058",
+      "hanzi": "给我十五块美金",
+      "pinyin": "gěi wǒ shí wǔ kuài měi jīn",
+      "meaning": "Give me fifteen US dollars.",
+      "first_heard": "26:37",
+      "time_seconds": 1597,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E059",
+      "hanzi": "给我十七或者十八块美金",
+      "pinyin": "gěi wǒ shí qī huò zhě shí bā kuài měi jīn",
+      "meaning": "Give me seventeen or eighteen US dollars.",
+      "first_heard": "26:56",
+      "time_seconds": 1616,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E060",
+      "hanzi": "你要多少人民币",
+      "pinyin": "nǐ yào duō shǎo rén mín bì",
+      "meaning": "How much renminbi do you want?",
+      "first_heard": "28:19",
+      "time_seconds": 1699,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E061",
+      "hanzi": "十八或者十九块",
+      "pinyin": "shí bā huò zhě shí jiǔ kuài",
+      "meaning": "eighteen or nineteen yuan (units)",
+      "first_heard": "28:35",
+      "time_seconds": 1715,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E062",
+      "hanzi": "给我十九块",
+      "pinyin": "gěi wǒ shí jiǔ kuài",
+      "meaning": "Give me nineteen yuan (units).",
+      "first_heard": "28:56",
+      "time_seconds": 1736,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E063",
+      "hanzi": "我给",
+      "pinyin": "wǒ gěi",
+      "meaning": "I give. / I'm giving.",
+      "first_heard": "29:04",
+      "time_seconds": 1744,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L14-E064",
+      "hanzi": "我给你十块美金",
+      "pinyin": "wǒ gěi nǐ shí kuài měi jīn",
+      "meaning": "I'm giving you ten US dollars.",
+      "first_heard": "29:15",
+      "time_seconds": 1755,
+      "timestamp_precision": "approximate"
+    }
+  ],
+  "notes": [
+    "One passage with an uncertain opening interjection is excluded from these finalized study entries. Details remain in ../reports/unified_unclear_cases.json."
+  ]
+}

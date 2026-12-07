@@ -79,7 +79,12 @@
     "谢": "Characters:谢",
     "起": "Characters:起",
     "间": "Characters:间",
-    "饭": "Characters:饭"
+    "饭": "Characters:饭",
+    "也": "Characters:也",
+    "去": "Characters:去",
+    "啊": "Characters:啊",
+    "您": "Characters:您",
+    "那": "Characters:那"
   },
   "sections": {
     "blocks": [
@@ -150,119 +155,356 @@
         "pattern_pseudo_translation": "想不想 + <what to do>？"
       },
       {
+        "id": "study-vocabulary",
+        "kind": "review_set",
+        "items": [
+          {
+            "hanzi": "想",
+            "pinyin": "xiǎng",
+            "meaning_en": "want to; would like to",
+            "expression_id": "L04-E013"
+          },
+          {
+            "hanzi": "买",
+            "pinyin": "mǎi",
+            "meaning_en": "buy",
+            "expression_id": "L04-E014"
+          },
+          {
+            "hanzi": "东西",
+            "pinyin": "dōng xi",
+            "meaning_en": "thing; something",
+            "expression_id": "L04-E015"
+          },
+          {
+            "hanzi": "不想",
+            "pinyin": "bù xiǎng",
+            "meaning_en": "do not want to",
+            "expression_id": "L05-E002"
+          },
+          {
+            "hanzi": "吃",
+            "pinyin": "chī",
+            "meaning_en": "eat",
+            "expression_id": "L05-E003"
+          },
+          {
+            "hanzi": "喝",
+            "pinyin": "hē",
+            "meaning_en": "drink",
+            "expression_id": "L05-E005"
+          },
+          {
+            "hanzi": "也",
+            "pinyin": "yě",
+            "meaning_en": "also; too",
+            "expression_id": "L06-E001"
+          },
+          {
+            "hanzi": "想要",
+            "pinyin": "xiǎng yào",
+            "meaning_en": "would like; want",
+            "expression_id": "L08-E004"
+          },
+          {
+            "hanzi": "要",
+            "pinyin": "yào",
+            "meaning_en": "want; need; going to",
+            "expression_id": "L08-E008"
+          },
+          {
+            "hanzi": "做",
+            "pinyin": "zuò",
+            "meaning_en": "do; make",
+            "expression_id": "L08-E010"
+          },
+          {
+            "hanzi": "我要",
+            "pinyin": "wǒ yào",
+            "meaning_en": "I want; I am going to",
+            "expression_id": "L10-E006"
+          },
+          {
+            "hanzi": "啊",
+            "pinyin": "a",
+            "meaning_en": "topic/emphasis particle",
+            "expression_id": "L10-E007"
+          },
+          {
+            "hanzi": "不要",
+            "pinyin": "bú yào",
+            "meaning_en": "do not want; don't want",
+            "expression_id": "L14-E004"
+          }
+        ]
+      },
+      {
         "id": "key-expressions",
         "kind": "review_set",
         "items": [
           {
+            "hanzi": "我想买一点东西",
+            "pinyin": "wǒ xiǎng mǎi yì diǎn dōng xi",
+            "meaning_en": "I'd like to buy something.",
+            "expression_id": "L04-E038"
+          },
+          {
             "hanzi": "我想",
             "pinyin": "wǒ xiǎng",
-            "meaning_en": "I would like to; I want to."
+            "meaning_en": "I would like to.",
+            "expression_id": "L05-E020"
           },
           {
             "hanzi": "你想",
             "pinyin": "nǐ xiǎng",
-            "meaning_en": "You would like to; you want to."
+            "meaning_en": "You would like to.",
+            "expression_id": "L05-E021"
           },
           {
             "hanzi": "我不想",
             "pinyin": "wǒ bù xiǎng",
-            "meaning_en": "I do not want to."
+            "meaning_en": "I wouldn't like to. / I don't want to.",
+            "expression_id": "L05-E024"
+          },
+          {
+            "hanzi": "你想吃一点东西吗",
+            "pinyin": "nǐ xiǎng chī yì diǎn dōng xi ma",
+            "meaning_en": "Would you like something to eat?",
+            "expression_id": "L05-E025"
+          },
+          {
+            "hanzi": "一点东西",
+            "pinyin": "yì diǎn dōng xi",
+            "meaning_en": "something; a little something",
+            "expression_id": "L05-E026"
+          },
+          {
+            "hanzi": "吃一点东西",
+            "pinyin": "chī yì diǎn dōng xi",
+            "meaning_en": "eat something",
+            "expression_id": "L05-E027"
+          },
+          {
+            "hanzi": "你想吃一点东西",
+            "pinyin": "nǐ xiǎng chī yì diǎn dōng xi",
+            "meaning_en": "You would like to eat something.",
+            "expression_id": "L05-E028"
           },
           {
             "hanzi": "我想吃",
             "pinyin": "wǒ xiǎng chī",
-            "meaning_en": "I want to eat."
-          },
-          {
-            "hanzi": "我想喝一点东西",
-            "pinyin": "wǒ xiǎng hē yìdiǎn dōngxi",
-            "meaning_en": "I would like something to drink."
-          },
-          {
-            "hanzi": "你想买什么",
-            "pinyin": "nǐ xiǎng mǎi shénme",
-            "meaning_en": "What do you want to buy?"
-          },
-          {
-            "hanzi": "我想要一点茶",
-            "pinyin": "wǒ xiǎng yào yìdiǎn chá",
-            "meaning_en": "I would like a little tea."
-          },
-          {
-            "hanzi": "你想不想",
-            "pinyin": "nǐ xiǎng bu xiǎng",
-            "meaning_en": "Do you want to (or not)?"
-          },
-          {
-            "hanzi": "我不要",
-            "pinyin": "wǒ bú yào",
-            "meaning_en": "I do not want it."
-          },
-          {
-            "hanzi": "你想吃一点东西吗",
-            "pinyin": "nǐ xiǎng chī yìdiǎn dōngxi ma",
-            "meaning_en": "Would you like something to eat?"
+            "meaning_en": "I would like to eat.",
+            "expression_id": "L05-E029"
           },
           {
             "hanzi": "我想吃一点东西",
-            "pinyin": "wǒ xiǎng chī yìdiǎn dōngxi",
-            "meaning_en": "I would like something to eat."
+            "pinyin": "wǒ xiǎng chī yì diǎn dōng xi",
+            "meaning_en": "I'd like something to eat.",
+            "expression_id": "L05-E030"
+          },
+          {
+            "hanzi": "我想喝一点东西",
+            "pinyin": "wǒ xiǎng hē yì diǎn dōng xi",
+            "meaning_en": "I'd like something to drink.",
+            "expression_id": "L05-E031"
+          },
+          {
+            "hanzi": "你想喝一点东西吗",
+            "pinyin": "nǐ xiǎng hē yì diǎn dōng xi ma",
+            "meaning_en": "Would you like something to drink?",
+            "expression_id": "L05-E032"
+          },
+          {
+            "hanzi": "可是我想吃一点东西",
+            "pinyin": "kě shì wǒ xiǎng chī yì diǎn dōng xi",
+            "meaning_en": "But I'd like something to eat.",
+            "expression_id": "L05-E034"
+          },
+          {
+            "hanzi": "我也想吃一点东西",
+            "pinyin": "wǒ yě xiǎng chī yì diǎn dōng xi",
+            "meaning_en": "I'd also like to eat something.",
+            "expression_id": "L06-E013"
+          },
+          {
+            "hanzi": "我想吃一点儿东西",
+            "pinyin": "wǒ xiǎng chī yì diǎnr dōng xi",
+            "meaning_en": "I'd like to eat something.",
+            "expression_id": "L06-E016"
+          },
+          {
+            "hanzi": "我也想吃一点儿东西",
+            "pinyin": "wǒ yě xiǎng chī yì diǎnr dōng xi",
+            "meaning_en": "I'd also like to eat something.",
+            "expression_id": "L06-E017"
+          },
+          {
+            "hanzi": "你想喝一点儿东西吗",
+            "pinyin": "nǐ xiǎng hē yì diǎnr dōng xi ma",
+            "meaning_en": "Would you like to drink something?",
+            "expression_id": "L06-E018"
+          },
+          {
+            "hanzi": "我想喝一点儿东西",
+            "pinyin": "wǒ xiǎng hē yì diǎnr dōng xi",
+            "meaning_en": "I'd like to drink something.",
+            "expression_id": "L06-E019"
+          },
+          {
+            "hanzi": "您想吃一点东西吗",
+            "pinyin": "nín xiǎng chī yì diǎn dōng xi ma",
+            "meaning_en": "Would you (polite) like to eat something?",
+            "expression_id": "L06-E026"
+          },
+          {
+            "hanzi": "可是我想喝一点东西",
+            "pinyin": "kě shì wǒ xiǎng hē yì diǎn dōng xi",
+            "meaning_en": "But I'd like something to drink.",
+            "expression_id": "L06-E027"
+          },
+          {
+            "hanzi": "我也想",
+            "pinyin": "wǒ yě xiǎng",
+            "meaning_en": "I'd like to as well.",
+            "expression_id": "L06-E036"
+          },
+          {
+            "hanzi": "你想什么时候吃",
+            "pinyin": "nǐ xiǎng shén me shí hou chī",
+            "meaning_en": "When would you like to eat?",
+            "expression_id": "L06-E037"
           },
           {
             "hanzi": "我不想现在吃",
-            "pinyin": "wǒ bù xiǎng xiànzài chī",
-            "meaning_en": "I do not want to eat now."
+            "pinyin": "wǒ bù xiǎng xiàn zài chī",
+            "meaning_en": "I don't want to eat now.",
+            "expression_id": "L06-E038"
           },
           {
-            "hanzi": "我想现在喝",
-            "pinyin": "wǒ xiǎng xiànzài hē",
-            "meaning_en": "I would like to drink now."
+            "hanzi": "我也想喝一点儿东西",
+            "pinyin": "wǒ yě xiǎng hē yì diǎnr dōng xi",
+            "meaning_en": "I'd also like to drink something.",
+            "expression_id": "L06-E045"
+          },
+          {
+            "hanzi": "我想现在吃午饭",
+            "pinyin": "wǒ xiǎng xiàn zài chī wǔ fàn",
+            "meaning_en": "I'd like to have lunch now.",
+            "expression_id": "L08-E022"
+          },
+          {
+            "hanzi": "我想要",
+            "pinyin": "wǒ xiǎng yào",
+            "meaning_en": "I would like (to order).",
+            "expression_id": "L08-E027"
+          },
+          {
+            "hanzi": "你想做什么",
+            "pinyin": "nǐ xiǎng zuò shén me",
+            "meaning_en": "What would you like to do?",
+            "expression_id": "L08-E031"
+          },
+          {
+            "hanzi": "你想买什么",
+            "pinyin": "nǐ xiǎng mǎi shén me",
+            "meaning_en": "What would you like to buy?",
+            "expression_id": "L08-E035"
+          },
+          {
+            "hanzi": "你想买一点东西吗",
+            "pinyin": "nǐ xiǎng mǎi yì diǎn dōng xi ma",
+            "meaning_en": "Would you like to buy something?",
+            "expression_id": "L08-E039"
+          },
+          {
+            "hanzi": "我不想喝东西",
+            "pinyin": "wǒ bù xiǎng hē dōng xi",
+            "meaning_en": "I don't want to drink anything.",
+            "expression_id": "L10-E012"
           },
           {
             "hanzi": "我要现在吃午饭",
-            "pinyin": "wǒ yào xiànzài chī wǔfàn",
-            "meaning_en": "I intend to have lunch now.",
-            "expression_id": "CMX-121F2BDD3E59",
-            "usage_label": "Emphasis",
-            "usage_note": "Placing 现在 (xiànzài) after 要 (yào) gives extra emphasis to eating now rather than later. For a neutral statement, 我现在要吃午饭 (wǒ xiànzài yào chī wǔfàn) is more common."
+            "pinyin": "wǒ yào xiàn zài chī wǔ fàn",
+            "meaning_en": "I'm going to have lunch now.",
+            "expression_id": "L10-E019"
+          },
+          {
+            "hanzi": "你要吃一点东西吗",
+            "pinyin": "nǐ yào chī yì diǎn dōng xi ma",
+            "meaning_en": "Are you going to eat something?",
+            "expression_id": "L10-E021"
+          },
+          {
+            "hanzi": "我不想吃东西",
+            "pinyin": "wǒ bù xiǎng chī dōng xi",
+            "meaning_en": "I don't want to eat anything.",
+            "expression_id": "L10-E023"
+          },
+          {
+            "hanzi": "我啊",
+            "pinyin": "wǒ a",
+            "meaning_en": "As for me…",
+            "expression_id": "L10-E024"
+          },
+          {
+            "hanzi": "我也要吃",
+            "pinyin": "wǒ yě yào chī",
+            "meaning_en": "I'm going to eat too.",
+            "expression_id": "L11-E061"
+          },
+          {
+            "hanzi": "我也想吃",
+            "pinyin": "wǒ yě xiǎng chī",
+            "meaning_en": "I'd like to eat too.",
+            "expression_id": "L12-E037"
+          },
+          {
+            "hanzi": "我要买一点东西",
+            "pinyin": "wǒ yào mǎi yì diǎn dōng xi",
+            "meaning_en": "I'm going to buy something.",
+            "expression_id": "L14-E057"
+          },
+          {
+            "hanzi": "我要去买一点东西",
+            "pinyin": "wǒ yào qù mǎi yì diǎn dōng xi",
+            "meaning_en": "I'm going to buy something.",
+            "expression_id": "L15-E020"
           },
           {
             "hanzi": "我不要吃",
             "pinyin": "wǒ bú yào chī",
-            "meaning_en": "I do not want to eat."
+            "meaning_en": "I don't want to eat.",
+            "expression_id": "L15-E055"
           },
           {
-            "hanzi": "你想什么时候吃",
-            "pinyin": "nǐ xiǎng shénme shíhou chī",
-            "meaning_en": "When would you like to eat?"
+            "hanzi": "我要一点",
+            "pinyin": "wǒ yào yì diǎn",
+            "meaning_en": "I want some.",
+            "expression_id": "L15-E060"
           },
           {
-            "hanzi": "一点儿",
-            "pinyin": "yìdiǎnr",
-            "meaning_en": "a little (optional -r pronunciation)"
+            "hanzi": "你要一点",
+            "pinyin": "nǐ yào yì diǎn",
+            "meaning_en": "You want some.",
+            "expression_id": "L15-E061"
           },
           {
-            "hanzi": "可是",
-            "pinyin": "kěshì",
-            "meaning_en": "but; however"
+            "hanzi": "我要一点儿",
+            "pinyin": "wǒ yào yì diǎnr",
+            "meaning_en": "I want some.",
+            "expression_id": "L15-E066"
           },
           {
-            "hanzi": "你想做什么",
-            "pinyin": "nǐ xiǎng zuò shénme",
-            "meaning_en": "what would you like to do?"
+            "hanzi": "那么我不要",
+            "pinyin": "nà me wǒ bú yào",
+            "meaning_en": "In that case, I don't want any.",
+            "expression_id": "L15-E069"
           },
           {
-            "hanzi": "你想喝一点东西吗",
-            "pinyin": "nǐ xiǎng hē yìdiǎn dōngxi ma",
-            "meaning_en": "would you like something to drink?"
-          },
-          {
-            "hanzi": "我想现在吃午饭",
-            "pinyin": "wǒ xiǎng xiànzài chī wǔfàn",
-            "meaning_en": "I would like to have lunch now.",
-            "expression_id": "CMX-254A75AEDE95",
-            "usage_label": "Emphasis",
-            "usage_note": "Placing 现在 (xiànzài) after 想 (xiǎng) highlights the desired time: now rather than later. The more neutral order is 我现在想吃午饭 (wǒ xiànzài xiǎng chī wǔfàn)."
+            "hanzi": "我不要",
+            "pinyin": "wǒ bú yào",
+            "meaning_en": "I don't want any.",
+            "expression_id": "L16-E049"
           }
         ]
       },

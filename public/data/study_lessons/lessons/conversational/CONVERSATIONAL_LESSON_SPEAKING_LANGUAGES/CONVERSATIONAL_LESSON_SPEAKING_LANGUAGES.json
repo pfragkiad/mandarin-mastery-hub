@@ -152,118 +152,296 @@
         "pattern_pseudo_translation": "<who or what> + 说 + 得 + <how well>"
       },
       {
-        "id": "key-expressions",
+        "id": "study-vocabulary",
         "kind": "review_set",
         "items": [
           {
-            "hanzi": "你会说英文吗",
-            "pinyin": "nǐ huì shuō Yīngwén ma",
-            "meaning_en": "Can you speak English?"
+            "hanzi": "会",
+            "pinyin": "huì",
+            "meaning_en": "can; know how to",
+            "expression_id": "L01-E004"
           },
           {
-            "hanzi": "你会说普通话吗",
-            "pinyin": "nǐ huì shuō Pǔtōnghuà ma",
-            "meaning_en": "Can you speak Mandarin?"
+            "hanzi": "说",
+            "pinyin": "shuō",
+            "meaning_en": "to speak; to say",
+            "expression_id": "L01-E005"
           },
           {
-            "hanzi": "会说",
-            "pinyin": "huì shuō",
-            "meaning_en": "Can speak; know how to speak."
+            "hanzi": "英文",
+            "pinyin": "Yīngwén",
+            "meaning_en": "English (language)",
+            "expression_id": "L01-E006"
           },
           {
-            "hanzi": "不会说",
-            "pinyin": "bú huì shuō",
-            "meaning_en": "Cannot speak."
+            "hanzi": "不会",
+            "pinyin": "bú huì",
+            "meaning_en": "cannot; do not know how to",
+            "expression_id": "L01-E008"
           },
           {
-            "hanzi": "我会说英文",
-            "pinyin": "wǒ huì shuō Yīngwén",
-            "meaning_en": "I can speak English."
+            "hanzi": "我会",
+            "pinyin": "wǒ huì",
+            "meaning_en": "I can; I know how to",
+            "expression_id": "L01-E010"
           },
           {
-            "hanzi": "我不会说英文",
-            "pinyin": "wǒ bú huì shuō Yīngwén",
-            "meaning_en": "I cannot speak English."
+            "hanzi": "一点",
+            "pinyin": "yìdiǎn",
+            "meaning_en": "a little",
+            "expression_id": "L01-E011"
           },
           {
-            "hanzi": "我会说一点普通话",
-            "pinyin": "wǒ huì shuō yìdiǎn Pǔtōnghuà",
-            "meaning_en": "I can speak a little Mandarin."
-          },
-          {
-            "hanzi": "我说得不好",
-            "pinyin": "wǒ shuō de bù hǎo",
-            "meaning_en": "I do not speak very well."
-          },
-          {
-            "hanzi": "你普通话说得很好",
-            "pinyin": "nǐ Pǔtōnghuà shuō de hěn hǎo",
-            "meaning_en": "You speak Mandarin very well."
-          },
-          {
-            "hanzi": "你会说",
-            "pinyin": "nǐ huì shuō",
-            "meaning_en": "You can speak."
-          },
-          {
-            "hanzi": "你会说英文",
-            "pinyin": "nǐ huì shuō Yīngwén",
-            "meaning_en": "You can speak English."
-          },
-          {
-            "hanzi": "我会说普通话",
-            "pinyin": "wǒ huì shuō Pǔtōnghuà",
-            "meaning_en": "I can speak Mandarin."
-          },
-          {
-            "hanzi": "我不会说普通话",
-            "pinyin": "wǒ bú huì shuō Pǔtōnghuà",
-            "meaning_en": "I cannot speak Mandarin."
-          },
-          {
-            "hanzi": "我会说一点英文",
-            "pinyin": "wǒ huì shuō yìdiǎn Yīngwén",
-            "meaning_en": "I can speak a little English."
-          },
-          {
-            "hanzi": "你不会说英文",
-            "pinyin": "nǐ bú huì shuō Yīngwén",
-            "meaning_en": "You cannot speak English."
-          },
-          {
-            "hanzi": "你会说普通话",
-            "pinyin": "nǐ huì shuō Pǔtōnghuà",
-            "meaning_en": "You can speak Mandarin."
+            "hanzi": "普通话",
+            "pinyin": "Pǔtōnghuà",
+            "meaning_en": "Standard Mandarin",
+            "expression_id": "L01-E012"
           },
           {
             "hanzi": "一点儿",
             "pinyin": "yìdiǎnr",
-            "meaning_en": "a little; optional northern -r pronunciation"
+            "meaning_en": "a little (with -r suffix)",
+            "expression_id": "L01-E021"
           },
           {
-            "hanzi": "可是",
-            "pinyin": "kěshì",
-            "meaning_en": "but; however"
+            "hanzi": "得",
+            "pinyin": "de",
+            "meaning_en": "complement marker (how an action is done)",
+            "expression_id": "L02-E003"
+          }
+        ]
+      },
+      {
+        "id": "key-expressions",
+        "kind": "review_set",
+        "items": [
+          {
+            "hanzi": "请问你会说英文吗",
+            "pinyin": "qǐng wèn nǐ huì shuō yīng wén ma",
+            "meaning_en": "Excuse me, can you speak English?",
+            "expression_id": "L01-E023"
+          },
+          {
+            "hanzi": "不会",
+            "pinyin": "bú huì",
+            "meaning_en": "No, I cannot.",
+            "expression_id": "L01-E024"
+          },
+          {
+            "hanzi": "我不会说英文",
+            "pinyin": "wǒ bú huì shuō yīng wén",
+            "meaning_en": "I can't speak English.",
+            "expression_id": "L01-E025"
+          },
+          {
+            "hanzi": "我会说一点普通话",
+            "pinyin": "wǒ huì shuō yì diǎn pǔ tōng huà",
+            "meaning_en": "I can speak a little Mandarin.",
+            "expression_id": "L01-E026"
+          },
+          {
+            "hanzi": "会说",
+            "pinyin": "huì shuō",
+            "meaning_en": "can speak",
+            "expression_id": "L01-E029"
+          },
+          {
+            "hanzi": "你会说",
+            "pinyin": "nǐ huì shuō",
+            "meaning_en": "You can speak.",
+            "expression_id": "L01-E030"
+          },
+          {
+            "hanzi": "你会说英文",
+            "pinyin": "nǐ huì shuō yīng wén",
+            "meaning_en": "You can speak English.",
+            "expression_id": "L01-E031"
+          },
+          {
+            "hanzi": "不会说",
+            "pinyin": "bú huì shuō",
+            "meaning_en": "cannot speak",
+            "expression_id": "L01-E032"
+          },
+          {
+            "hanzi": "你会说吗",
+            "pinyin": "nǐ huì shuō ma",
+            "meaning_en": "Can you speak?",
+            "expression_id": "L01-E034"
+          },
+          {
+            "hanzi": "你会说英文吗",
+            "pinyin": "nǐ huì shuō yīng wén ma",
+            "meaning_en": "Can you speak English?",
+            "expression_id": "L01-E035"
+          },
+          {
+            "hanzi": "你不会说",
+            "pinyin": "nǐ bú huì shuō",
+            "meaning_en": "You cannot speak.",
+            "expression_id": "L01-E036"
+          },
+          {
+            "hanzi": "我会说",
+            "pinyin": "wǒ huì shuō",
+            "meaning_en": "I can speak.",
+            "expression_id": "L01-E037"
+          },
+          {
+            "hanzi": "我会说英文",
+            "pinyin": "wǒ huì shuō yīng wén",
+            "meaning_en": "I can speak English.",
+            "expression_id": "L01-E038"
+          },
+          {
+            "hanzi": "我不会说",
+            "pinyin": "wǒ bú huì shuō",
+            "meaning_en": "I cannot speak.",
+            "expression_id": "L01-E039"
+          },
+          {
+            "hanzi": "我会说普通话",
+            "pinyin": "wǒ huì shuō pǔ tōng huà",
+            "meaning_en": "I can speak Mandarin.",
+            "expression_id": "L01-E040"
+          },
+          {
+            "hanzi": "我不会说普通话",
+            "pinyin": "wǒ bú huì shuō pǔ tōng huà",
+            "meaning_en": "I can't speak Mandarin.",
+            "expression_id": "L01-E041"
+          },
+          {
+            "hanzi": "你会说普通话",
+            "pinyin": "nǐ huì shuō pǔ tōng huà",
+            "meaning_en": "You can speak Mandarin.",
+            "expression_id": "L01-E042"
+          },
+          {
+            "hanzi": "你会说普通话吗",
+            "pinyin": "nǐ huì shuō pǔ tōng huà ma",
+            "meaning_en": "Can you speak Mandarin?",
+            "expression_id": "L01-E043"
+          },
+          {
+            "hanzi": "我会说一点英文",
+            "pinyin": "wǒ huì shuō yì diǎn yīng wén",
+            "meaning_en": "I can speak a little English.",
+            "expression_id": "L01-E044"
+          },
+          {
+            "hanzi": "我会说一点儿普通话",
+            "pinyin": "wǒ huì shuō yì diǎnr pǔ tōng huà",
+            "meaning_en": "I can speak a little Mandarin.",
+            "expression_id": "L01-E051"
+          },
+          {
+            "hanzi": "我会说一点",
+            "pinyin": "wǒ huì shuō yì diǎn",
+            "meaning_en": "I can speak a little.",
+            "expression_id": "L01-E052"
+          },
+          {
+            "hanzi": "请问你会说普通话吗",
+            "pinyin": "qǐng wèn nǐ huì shuō pǔ tōng huà ma",
+            "meaning_en": "Excuse me, can you speak Mandarin?",
+            "expression_id": "L02-E011"
+          },
+          {
+            "hanzi": "我不会",
+            "pinyin": "wǒ bú huì",
+            "meaning_en": "I can't.",
+            "expression_id": "L02-E012"
+          },
+          {
+            "hanzi": "我说得不好",
+            "pinyin": "wǒ shuō de bù hǎo",
+            "meaning_en": "I don't speak well.",
+            "expression_id": "L02-E015"
           },
           {
             "hanzi": "说得不好",
             "pinyin": "shuō de bù hǎo",
-            "meaning_en": "speak poorly; not speak well"
+            "meaning_en": "not speak well",
+            "expression_id": "L02-E016"
+          },
+          {
+            "hanzi": "我会说一点儿",
+            "pinyin": "wǒ huì shuō yì diǎnr",
+            "meaning_en": "I can speak a little.",
+            "expression_id": "L03-E005"
+          },
+          {
+            "hanzi": "可是你普通话说得很好",
+            "pinyin": "kě shì nǐ pǔ tōng huà shuō de hěn hǎo",
+            "meaning_en": "But you speak Mandarin very well.",
+            "expression_id": "L03-E006"
+          },
+          {
+            "hanzi": "一点儿",
+            "pinyin": "yì diǎnr",
+            "meaning_en": "a little",
+            "expression_id": "L03-E007"
+          },
+          {
+            "hanzi": "我会说一点儿英文",
+            "pinyin": "wǒ huì shuō yì diǎnr yīng wén",
+            "meaning_en": "I can speak a little English.",
+            "expression_id": "L03-E009"
+          },
+          {
+            "hanzi": "你不会说英文",
+            "pinyin": "nǐ bú huì shuō yīng wén",
+            "meaning_en": "You can't speak English.",
+            "expression_id": "L03-E016"
+          },
+          {
+            "hanzi": "可是我会说普通话",
+            "pinyin": "kě shì wǒ huì shuō pǔ tōng huà",
+            "meaning_en": "But I can speak Mandarin.",
+            "expression_id": "L03-E019"
+          },
+          {
+            "hanzi": "你普通话说得很好",
+            "pinyin": "nǐ pǔ tōng huà shuō de hěn hǎo",
+            "meaning_en": "You speak Mandarin very well.",
+            "expression_id": "L03-E020"
+          },
+          {
+            "hanzi": "可是你会说普通话",
+            "pinyin": "kě shì nǐ huì shuō pǔ tōng huà",
+            "meaning_en": "But you can speak Mandarin.",
+            "expression_id": "L04-E017"
+          },
+          {
+            "hanzi": "说一点普通话",
+            "pinyin": "shuō yì diǎn pǔ tōng huà",
+            "meaning_en": "speak a little Mandarin",
+            "expression_id": "L04-E020"
           },
           {
             "hanzi": "说得很好",
             "pinyin": "shuō de hěn hǎo",
-            "meaning_en": "speak very well"
+            "meaning_en": "speak very well",
+            "expression_id": "L04-E024"
           },
           {
-            "hanzi": "我会说一点儿普通话",
-            "pinyin": "wǒ huì shuō yìdiǎnr Pǔtōnghuà",
-            "meaning_en": "I can speak a little Mandarin."
+            "hanzi": "可是我会说一点普通话",
+            "pinyin": "kě shì wǒ huì shuō yì diǎn pǔ tōng huà",
+            "meaning_en": "But I can speak a little Mandarin.",
+            "expression_id": "L05-E035"
           },
           {
-            "hanzi": "我会说一点儿英文",
-            "pinyin": "wǒ huì shuō yìdiǎnr Yīngwén",
-            "meaning_en": "I can speak a little English."
+            "hanzi": "你说",
+            "pinyin": "nǐ shuō",
+            "meaning_en": "You speak.",
+            "expression_id": "L06-E024"
+          },
+          {
+            "hanzi": "你说得很好",
+            "pinyin": "nǐ shuō de hěn hǎo",
+            "meaning_en": "You speak very well.",
+            "expression_id": "L06-E025"
           }
         ]
       },

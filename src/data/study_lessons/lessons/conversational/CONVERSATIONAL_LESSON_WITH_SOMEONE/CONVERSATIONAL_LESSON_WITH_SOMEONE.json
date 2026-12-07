@@ -74,7 +74,17 @@
     "谁": "Characters:谁",
     "起": "Characters:起",
     "跟": "Characters:跟",
-    "饭": "Characters:饭"
+    "饭": "Characters:饭",
+    "么": "Characters:么",
+    "什": "Characters:什",
+    "候": "Characters:候",
+    "可": "Characters:可",
+    "时": "Characters:时",
+    "明": "Characters:明",
+    "是": "Characters:是",
+    "要": "Characters:要",
+    "请": "Characters:请",
+    "问": "Characters:问"
   },
   "sections": {
     "blocks": [
@@ -145,94 +155,154 @@
         "pattern_pseudo_translation": "<who or what> + 也 + 想 + <what to do>"
       },
       {
+        "id": "study-vocabulary",
+        "kind": "review_set",
+        "items": [
+          {
+            "hanzi": "跟",
+            "pinyin": "gēn",
+            "meaning_en": "with",
+            "expression_id": "L08-E013"
+          },
+          {
+            "hanzi": "一起",
+            "pinyin": "yì qǐ",
+            "meaning_en": "together",
+            "expression_id": "L08-E014"
+          }
+        ]
+      },
+      {
         "id": "key-expressions",
         "kind": "review_set",
         "items": [
           {
             "hanzi": "跟谁一起",
-            "pinyin": "gēn shéi yìqǐ",
-            "meaning_en": "Together with whom?"
+            "pinyin": "gēn shuí yì qǐ",
+            "meaning_en": "With whom?",
+            "expression_id": "L08-E037"
           },
           {
             "hanzi": "跟你一起",
-            "pinyin": "gēn nǐ yìqǐ",
-            "meaning_en": "Together with you."
-          },
-          {
-            "hanzi": "跟我一起",
-            "pinyin": "gēn wǒ yìqǐ",
-            "meaning_en": "Together with me."
-          },
-          {
-            "hanzi": "你想跟我一起吃午饭吗",
-            "pinyin": "nǐ xiǎng gēn wǒ yìqǐ chī wǔfàn ma",
-            "meaning_en": "Would you like to have lunch with me?"
-          },
-          {
-            "hanzi": "我想跟你一起吃午饭",
-            "pinyin": "wǒ xiǎng gēn nǐ yìqǐ chī wǔfàn",
-            "meaning_en": "I would like to have lunch with you."
-          },
-          {
-            "hanzi": "我也想跟你一起吃午饭",
-            "pinyin": "wǒ yě xiǎng gēn nǐ yìqǐ chī wǔfàn",
-            "meaning_en": "I would also like to have lunch with you."
-          },
-          {
-            "hanzi": "你想跟我一起吃晚饭吗",
-            "pinyin": "nǐ xiǎng gēn wǒ yìqǐ chī wǎnfàn ma",
-            "meaning_en": "Would you like to have dinner with me?"
-          },
-          {
-            "hanzi": "我不想跟你一起喝",
-            "pinyin": "wǒ bù xiǎng gēn nǐ yìqǐ hē",
-            "meaning_en": "I do not want to drink with you.",
-            "expression_id": "CMX-B8F4416EDA77",
-            "usage_label": "Context",
-            "usage_note": "The object of 喝 (hē) is understood if the speakers already know what drink is being discussed. Without that context, the refusal sounds abrupt or incomplete. A softer, more explicit alternative is 我今天不太想跟你一起喝茶 (wǒ jīntiān bú tài xiǎng gēn nǐ yìqǐ hē chá)."
+            "pinyin": "gēn nǐ yì qǐ",
+            "meaning_en": "With you.",
+            "expression_id": "L08-E038"
           },
           {
             "hanzi": "你想跟我一起喝一点东西吗",
-            "pinyin": "nǐ xiǎng gēn wǒ yìqǐ hē yìdiǎn dōngxi ma",
-            "meaning_en": "Would you like to have a drink with me?"
+            "pinyin": "nǐ xiǎng gēn wǒ yì qǐ hē yì diǎn dōng xi ma",
+            "meaning_en": "Would you like to drink something with me?",
+            "expression_id": "L08-E041"
           },
           {
-            "hanzi": "我想跟你一起吃晚饭",
-            "pinyin": "wǒ xiǎng gēn nǐ yìqǐ chī wǎnfàn",
-            "meaning_en": "I would like to have dinner with you."
+            "hanzi": "跟我一起",
+            "pinyin": "gēn wǒ yì qǐ",
+            "meaning_en": "with me",
+            "expression_id": "L08-E042"
           },
           {
-            "hanzi": "你不想跟我一起喝",
-            "pinyin": "nǐ bù xiǎng gēn wǒ yìqǐ hē",
-            "meaning_en": "You do not want to drink with me.",
-            "expression_id": "CMX-C9042CF1784B",
-            "usage_label": "Context",
-            "usage_note": "The drink after 喝 (hē) is omitted because it is understood from the conversation. As an isolated sentence this can sound abrupt. A more explicit form is 你不想跟我一起喝茶 (nǐ bù xiǎng gēn wǒ yìqǐ hē chá)."
+            "hanzi": "我想跟你一起吃午饭",
+            "pinyin": "wǒ xiǎng gēn nǐ yì qǐ chī wǔ fàn",
+            "meaning_en": "I'd like to have lunch with you.",
+            "expression_id": "L08-E046"
+          },
+          {
+            "hanzi": "我也想跟你一起吃午饭",
+            "pinyin": "wǒ yě xiǎng gēn nǐ yì qǐ chī wǔ fàn",
+            "meaning_en": "I'd also like to have lunch with you.",
+            "expression_id": "L08-E047"
+          },
+          {
+            "hanzi": "你想跟我一起吃吗",
+            "pinyin": "nǐ xiǎng gēn wǒ yì qǐ chī ma",
+            "meaning_en": "Would you like to eat with me?",
+            "expression_id": "L09-E014"
+          },
+          {
+            "hanzi": "你想跟我一起吃午饭吗",
+            "pinyin": "nǐ xiǎng gēn wǒ yì qǐ chī wǔ fàn ma",
+            "meaning_en": "Would you like to have lunch with me?",
+            "expression_id": "L09-E019"
           },
           {
             "hanzi": "我想跟你一起喝一点东西",
-            "pinyin": "wǒ xiǎng gēn nǐ yìqǐ hē yìdiǎn dōngxi",
-            "meaning_en": "I would like to have a drink with you."
+            "pinyin": "wǒ xiǎng gēn nǐ yì qǐ hē yì diǎn dōng xi",
+            "meaning_en": "I'd like to drink something with you.",
+            "expression_id": "L09-E024"
           },
           {
-            "hanzi": "一起",
-            "pinyin": "yìqǐ",
-            "meaning_en": "together"
+            "hanzi": "我不想跟你一起喝",
+            "pinyin": "wǒ bù xiǎng gēn nǐ yì qǐ hē",
+            "meaning_en": "I don't want to drink with you.",
+            "expression_id": "L09-E042"
           },
           {
-            "hanzi": "跟",
-            "pinyin": "gēn",
-            "meaning_en": "with; follow"
+            "hanzi": "你不想跟我一起喝",
+            "pinyin": "nǐ bù xiǎng gēn wǒ yì qǐ hē",
+            "meaning_en": "You don't want to drink with me.",
+            "expression_id": "L09-E043"
           },
           {
-            "hanzi": "跟朋友一起",
-            "pinyin": "gēn péngyou yìqǐ",
-            "meaning_en": "together with a friend"
+            "hanzi": "可是你想跟我一起吃午饭",
+            "pinyin": "kě shì nǐ xiǎng gēn wǒ yì qǐ chī wǔ fàn",
+            "meaning_en": "But you'd like to have lunch with me.",
+            "expression_id": "L09-E044"
           },
           {
-            "hanzi": "一起吃晚饭",
-            "pinyin": "yìqǐ chī wǎnfàn",
-            "meaning_en": "have dinner together"
+            "hanzi": "我想跟你一起吃一点东西",
+            "pinyin": "wǒ xiǎng gēn nǐ yì qǐ chī yì diǎn dōng xi",
+            "meaning_en": "I'd like to eat something with you.",
+            "expression_id": "L10-E009"
+          },
+          {
+            "hanzi": "你想跟我一起吃一点东西吗",
+            "pinyin": "nǐ xiǎng gēn wǒ yì qǐ chī yì diǎn dōng xi ma",
+            "meaning_en": "Would you like to eat something with me?",
+            "expression_id": "L10-E013"
+          },
+          {
+            "hanzi": "请问你想跟我一起吃一点东西吗",
+            "pinyin": "qǐng wèn nǐ xiǎng gēn wǒ yì qǐ chī yì diǎn dōng xi ma",
+            "meaning_en": "Excuse me, would you like to eat something with me?",
+            "expression_id": "L10-E034"
+          },
+          {
+            "hanzi": "你想什么时候跟我一起吃午饭",
+            "pinyin": "nǐ xiǎng shén me shí hou gēn wǒ yì qǐ chī wǔ fàn",
+            "meaning_en": "When would you like to have lunch with me?",
+            "expression_id": "L10-E046"
+          },
+          {
+            "hanzi": "我不想跟你一起吃饭",
+            "pinyin": "wǒ bù xiǎng gēn nǐ yì qǐ chī fàn",
+            "meaning_en": "I don't want to eat with you.",
+            "expression_id": "L11-E031"
+          },
+          {
+            "hanzi": "明天我要跟你一起吃午饭",
+            "pinyin": "míng tiān wǒ yào gēn nǐ yì qǐ chī wǔ fàn",
+            "meaning_en": "Tomorrow I'm going to have lunch with you.",
+            "expression_id": "L11-E047",
+            "usage_label": "Study note",
+            "usage_note": "The English narration says dinner; the audio re-check supports 午饭 (lunch). The Chinese and translation retain lunch."
+          },
+          {
+            "hanzi": "你要跟我一起吃晚饭吗",
+            "pinyin": "nǐ yào gēn wǒ yì qǐ chī wǎn fàn ma",
+            "meaning_en": "Are you going to have dinner with me?",
+            "expression_id": "L11-E057"
+          },
+          {
+            "hanzi": "我想跟你一起吃晚饭",
+            "pinyin": "wǒ xiǎng gēn nǐ yì qǐ chī wǎn fàn",
+            "meaning_en": "I'd like to have dinner with you.",
+            "expression_id": "L11-E062"
+          },
+          {
+            "hanzi": "你想跟我一起吃晚饭吗",
+            "pinyin": "nǐ xiǎng gēn wǒ yì qǐ chī wǎn fàn ma",
+            "meaning_en": "Would you like to have dinner with me?",
+            "expression_id": "L13-E032"
           }
         ]
       },

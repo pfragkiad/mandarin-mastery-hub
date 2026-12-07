@@ -80,7 +80,12 @@
     "钟": "Characters:钟",
     "面": "Characters:面",
     "饭": "Characters:饭",
-    "馆": "Characters:馆"
+    "馆": "Characters:馆",
+    "东": "Characters:东",
+    "也": "Characters:也",
+    "可": "Characters:可",
+    "是": "Characters:是",
+    "西": "Characters:西"
   },
   "sections": {
     "blocks": [
@@ -151,103 +156,326 @@
         "pattern_pseudo_translation": "在 + <place> + <what to do>"
       },
       {
+        "id": "study-vocabulary",
+        "kind": "review_set",
+        "items": [
+          {
+            "hanzi": "咖啡厅",
+            "pinyin": "kā fēi tīng",
+            "meaning_en": "café",
+            "expression_id": "L07-E001"
+          },
+          {
+            "hanzi": "饭店",
+            "pinyin": "fàn diàn",
+            "meaning_en": "restaurant; hotel",
+            "expression_id": "L07-E004"
+          },
+          {
+            "hanzi": "北京饭店",
+            "pinyin": "běi jīng fàn diàn",
+            "meaning_en": "Beijing Hotel / Beijing Restaurant",
+            "expression_id": "L07-E009"
+          },
+          {
+            "hanzi": "北京",
+            "pinyin": "běi jīng",
+            "meaning_en": "Beijing",
+            "expression_id": "L07-E010"
+          },
+          {
+            "hanzi": "酒店",
+            "pinyin": "jiǔ diàn",
+            "meaning_en": "hotel",
+            "expression_id": "L08-E011"
+          }
+        ]
+      },
+      {
         "id": "key-expressions",
         "kind": "review_set",
         "items": [
           {
-            "hanzi": "你想去哪儿",
-            "pinyin": "nǐ xiǎng qù nǎr",
-            "meaning_en": "Where do you want to go?"
+            "hanzi": "去哪儿喝",
+            "pinyin": "qù nǎr hē",
+            "meaning_en": "Where to go to drink?",
+            "expression_id": "L06-E014"
           },
           {
             "hanzi": "你想去哪儿吃",
             "pinyin": "nǐ xiǎng qù nǎr chī",
-            "meaning_en": "Where do you want to eat?"
+            "meaning_en": "Where would you like to go to eat?",
+            "expression_id": "L06-E028"
           },
           {
-            "hanzi": "去咖啡厅",
-            "pinyin": "qù kāfēitīng",
-            "meaning_en": "Go to a café."
+            "hanzi": "去哪儿",
+            "pinyin": "qù nǎr",
+            "meaning_en": "where to go?",
+            "expression_id": "L06-E029"
           },
           {
-            "hanzi": "去饭店",
-            "pinyin": "qù fàndiàn",
-            "meaning_en": "Go to a restaurant."
-          },
-          {
-            "hanzi": "我想去酒店",
-            "pinyin": "wǒ xiǎng qù jiǔdiàn",
-            "meaning_en": "I want to go to the hotel."
-          },
-          {
-            "hanzi": "我想去北京饭店",
-            "pinyin": "wǒ xiǎng qù Běijīng Fàndiàn",
-            "meaning_en": "I want to go to the Beijing Hotel."
-          },
-          {
-            "hanzi": "我想去你那儿",
-            "pinyin": "wǒ xiǎng qù nǐ nàr",
-            "meaning_en": "I want to go to your place."
-          },
-          {
-            "hanzi": "我不想在这儿吃",
-            "pinyin": "wǒ bù xiǎng zài zhèr chī",
-            "meaning_en": "I do not want to eat here."
-          },
-          {
-            "hanzi": "你想去哪儿喝",
-            "pinyin": "nǐ xiǎng qù nǎr hē",
-            "meaning_en": "Where would you like to go for a drink?"
-          },
-          {
-            "hanzi": "北京饭店在哪儿",
-            "pinyin": "Běijīng Fàndiàn zài nǎr",
-            "meaning_en": "Where is the Beijing Hotel?"
-          },
-          {
-            "hanzi": "你想去酒店吗",
-            "pinyin": "nǐ xiǎng qù jiǔdiàn ma",
-            "meaning_en": "Do you want to go to the hotel?"
-          },
-          {
-            "hanzi": "去你那儿",
-            "pinyin": "qù nǐ nàr",
-            "meaning_en": "Go to your place."
+            "hanzi": "我那儿",
+            "pinyin": "wǒ nàr",
+            "meaning_en": "My place.",
+            "expression_id": "L06-E030"
           },
           {
             "hanzi": "去我那儿",
             "pinyin": "qù wǒ nàr",
-            "meaning_en": "Go to my place."
+            "meaning_en": "Go to my place.",
+            "expression_id": "L06-E031"
           },
           {
-            "hanzi": "在饭店",
-            "pinyin": "zài fàndiàn",
-            "meaning_en": "At a restaurant."
+            "hanzi": "我想去我那儿吃",
+            "pinyin": "wǒ xiǎng qù wǒ nàr chī",
+            "meaning_en": "I'd like to go to my place to eat.",
+            "expression_id": "L06-E032"
+          },
+          {
+            "hanzi": "你那儿",
+            "pinyin": "nǐ nàr",
+            "meaning_en": "Your place.",
+            "expression_id": "L06-E033"
+          },
+          {
+            "hanzi": "我想去你那儿吃",
+            "pinyin": "wǒ xiǎng qù nǐ nàr chī",
+            "meaning_en": "I'd like to go to your place to eat.",
+            "expression_id": "L06-E034"
+          },
+          {
+            "hanzi": "去你那儿",
+            "pinyin": "qù nǐ nàr",
+            "meaning_en": "Go to your place.",
+            "expression_id": "L06-E035"
+          },
+          {
+            "hanzi": "我不想在这儿喝",
+            "pinyin": "wǒ bù xiǎng zài zhèr hē",
+            "meaning_en": "I don't want to drink here.",
+            "expression_id": "L06-E043"
+          },
+          {
+            "hanzi": "我不想去你那儿吃",
+            "pinyin": "wǒ bù xiǎng qù nǐ nàr chī",
+            "meaning_en": "I don't want to go to your place to eat.",
+            "expression_id": "L06-E044"
+          },
+          {
+            "hanzi": "你想去我那儿喝一点东西吗",
+            "pinyin": "nǐ xiǎng qù wǒ nàr hē yì diǎn dōng xi ma",
+            "meaning_en": "Would you like to go to my place to drink something?",
+            "expression_id": "L06-E049"
+          },
+          {
+            "hanzi": "你想去哪儿喝",
+            "pinyin": "nǐ xiǎng qù nǎr hē",
+            "meaning_en": "Where would you like to go to drink?",
+            "expression_id": "L07-E013"
+          },
+          {
+            "hanzi": "你想去我那儿喝吗",
+            "pinyin": "nǐ xiǎng qù wǒ nàr hē ma",
+            "meaning_en": "Would you like to go to my place to drink?",
+            "expression_id": "L07-E014"
+          },
+          {
+            "hanzi": "我想去咖啡厅喝",
+            "pinyin": "wǒ xiǎng qù kā fēi tīng hē",
+            "meaning_en": "I'd like to go to a café to drink.",
+            "expression_id": "L07-E015"
+          },
+          {
+            "hanzi": "去咖啡厅",
+            "pinyin": "qù kā fēi tīng",
+            "meaning_en": "Go to a café.",
+            "expression_id": "L07-E016"
+          },
+          {
+            "hanzi": "我不想去你那儿",
+            "pinyin": "wǒ bù xiǎng qù nǐ nàr",
+            "meaning_en": "I don't want to go to your place.",
+            "expression_id": "L07-E017"
+          },
+          {
+            "hanzi": "我不想在这儿吃",
+            "pinyin": "wǒ bù xiǎng zài zhèr chī",
+            "meaning_en": "I don't want to eat here.",
+            "expression_id": "L07-E019"
+          },
+          {
+            "hanzi": "你想在那儿吃吗",
+            "pinyin": "nǐ xiǎng zài nàr chī ma",
+            "meaning_en": "Would you like to eat over there?",
+            "expression_id": "L07-E020"
+          },
+          {
+            "hanzi": "我不想在那儿吃",
+            "pinyin": "wǒ bù xiǎng zài nàr chī",
+            "meaning_en": "I don't want to eat over there.",
+            "expression_id": "L07-E021"
+          },
+          {
+            "hanzi": "我想去你那儿",
+            "pinyin": "wǒ xiǎng qù nǐ nàr",
+            "meaning_en": "I'd like to go to your place.",
+            "expression_id": "L07-E022"
           },
           {
             "hanzi": "我想在这儿吃",
             "pinyin": "wǒ xiǎng zài zhèr chī",
-            "meaning_en": "I want to eat here."
+            "meaning_en": "I'd like to eat here.",
+            "expression_id": "L07-E023"
           },
           {
-            "hanzi": "北京饭店",
-            "pinyin": "Běijīng Fàndiàn",
-            "meaning_en": "Beijing Hotel; hotel name"
+            "hanzi": "去哪儿吃",
+            "pinyin": "qù nǎr chī",
+            "meaning_en": "Where to go to eat?",
+            "expression_id": "L07-E024"
           },
           {
-            "hanzi": "咖啡厅",
-            "pinyin": "kāfēitīng",
-            "meaning_en": "café"
+            "hanzi": "去饭店",
+            "pinyin": "qù fàn diàn",
+            "meaning_en": "go to a restaurant",
+            "expression_id": "L07-E025"
           },
           {
-            "hanzi": "饭店",
-            "pinyin": "fàndiàn",
-            "meaning_en": "restaurant; hotel, context-dependent"
+            "hanzi": "我想去饭店",
+            "pinyin": "wǒ xiǎng qù fàn diàn",
+            "meaning_en": "I’d like to go to a restaurant.",
+            "expression_id": "L07-E031"
           },
           {
-            "hanzi": "酒店",
-            "pinyin": "jiǔdiàn",
-            "meaning_en": "hotel"
+            "hanzi": "你想去我那儿吃吗",
+            "pinyin": "nǐ xiǎng qù wǒ nàr chī ma",
+            "meaning_en": "Would you like to go to my place to eat?",
+            "expression_id": "L07-E037"
+          },
+          {
+            "hanzi": "我想去北京饭店",
+            "pinyin": "wǒ xiǎng qù běi jīng fàn diàn",
+            "meaning_en": "I'd like to go to the Beijing Hotel / Beijing Restaurant.",
+            "expression_id": "L07-E039"
+          },
+          {
+            "hanzi": "去北京饭店",
+            "pinyin": "qù běi jīng fàn diàn",
+            "meaning_en": "Go to the Beijing Hotel / Beijing Restaurant.",
+            "expression_id": "L07-E040"
+          },
+          {
+            "hanzi": "北京饭店在哪儿",
+            "pinyin": "běi jīng fàn diàn zài nǎr",
+            "meaning_en": "Where is the Beijing Hotel / Beijing Restaurant?",
+            "expression_id": "L07-E041"
+          },
+          {
+            "hanzi": "你想去哪儿吃午饭",
+            "pinyin": "nǐ xiǎng qù nǎr chī wǔ fàn",
+            "meaning_en": "Where would you like to go for lunch?",
+            "expression_id": "L08-E023"
+          },
+          {
+            "hanzi": "去我那儿吗",
+            "pinyin": "qù wǒ nàr ma",
+            "meaning_en": "To my place?",
+            "expression_id": "L08-E024"
+          },
+          {
+            "hanzi": "你想去哪儿喝一点东西",
+            "pinyin": "nǐ xiǎng qù nǎr hē yì diǎn dōng xi",
+            "meaning_en": "Where would you like to go to drink something?",
+            "expression_id": "L08-E032"
+          },
+          {
+            "hanzi": "去酒店",
+            "pinyin": "qù jiǔ diàn",
+            "meaning_en": "go to the hotel",
+            "expression_id": "L08-E033"
+          },
+          {
+            "hanzi": "我想去酒店",
+            "pinyin": "wǒ xiǎng qù jiǔ diàn",
+            "meaning_en": "I’d like to go to the hotel.",
+            "expression_id": "L08-E034"
+          },
+          {
+            "hanzi": "你想去哪儿",
+            "pinyin": "nǐ xiǎng qù nǎr",
+            "meaning_en": "Where would you like to go?",
+            "expression_id": "L08-E036"
+          },
+          {
+            "hanzi": "你想去酒店吗",
+            "pinyin": "nǐ xiǎng qù jiǔ diàn ma",
+            "meaning_en": "Would you like to go to the hotel?",
+            "expression_id": "L08-E043"
+          },
+          {
+            "hanzi": "我想去北京饭店喝",
+            "pinyin": "wǒ xiǎng qù běi jīng fàn diàn hē",
+            "meaning_en": "I'd like to go to the Beijing Hotel / Beijing Restaurant to drink.",
+            "expression_id": "L08-E044"
+          },
+          {
+            "hanzi": "可是我想去北京饭店吃",
+            "pinyin": "kě shì wǒ xiǎng qù běi jīng fàn diàn chī",
+            "meaning_en": "But I'd like to go to the Beijing Hotel / Beijing Restaurant to eat.",
+            "expression_id": "L09-E015"
+          },
+          {
+            "hanzi": "我也想去北京饭店吃",
+            "pinyin": "wǒ yě xiǎng qù běi jīng fàn diàn chī",
+            "meaning_en": "I'd also like to go to the Beijing Hotel / Beijing Restaurant to eat.",
+            "expression_id": "L09-E016"
+          },
+          {
+            "hanzi": "我想去你那儿喝一点儿东西",
+            "pinyin": "wǒ xiǎng qù nǐ nàr hē yì diǎnr dōng xi",
+            "meaning_en": "I'd like to go to your place to drink something.",
+            "expression_id": "L09-E027"
+          },
+          {
+            "hanzi": "可是我想去酒店吃午饭",
+            "pinyin": "kě shì wǒ xiǎng qù jiǔ diàn chī wǔ fàn",
+            "meaning_en": "But I'd like to go to the hotel to have lunch.",
+            "expression_id": "L09-E032"
+          },
+          {
+            "hanzi": "我想去酒店吃午饭",
+            "pinyin": "wǒ xiǎng qù jiǔ diàn chī wǔ fàn",
+            "meaning_en": "I'd like to go to the hotel to have lunch.",
+            "expression_id": "L09-E033"
+          },
+          {
+            "hanzi": "在酒店",
+            "pinyin": "zài jiǔ diàn",
+            "meaning_en": "at the hotel",
+            "expression_id": "L09-E035"
+          },
+          {
+            "hanzi": "在饭店",
+            "pinyin": "zài fàn diàn",
+            "meaning_en": "at the restaurant",
+            "expression_id": "L09-E045"
+          },
+          {
+            "hanzi": "我不想去酒店",
+            "pinyin": "wǒ bù xiǎng qù jiǔ diàn",
+            "meaning_en": "I don’t want to go to the hotel.",
+            "expression_id": "L10-E014"
+          },
+          {
+            "hanzi": "可是我想去北京饭店喝",
+            "pinyin": "kě shì wǒ xiǎng qù běi jīng fàn diàn hē",
+            "meaning_en": "But I'd like to go to the Beijing Hotel / Beijing Restaurant to drink.",
+            "expression_id": "L13-E024"
+          },
+          {
+            "hanzi": "你去哪儿",
+            "pinyin": "nǐ qù nǎr",
+            "meaning_en": "Where are you going?",
+            "expression_id": "L15-E019"
           }
         ]
       },

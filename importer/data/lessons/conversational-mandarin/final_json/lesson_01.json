@@ -1,0 +1,478 @@
+{
+  "schema_version": 1,
+  "edition": "Final study edition",
+  "finalized_on": "2026-12-07",
+  "lesson": 1,
+  "unit": "Unit 01",
+  "title": "Lesson 01",
+  "transcript_file": "../CD1 Lesson 1.txt",
+  "audio_file": "../../CD1 Lesson 1.mp3",
+  "counts": {
+    "new_vocabulary": 19,
+    "new_expressions": 32,
+    "total": 51
+  },
+  "new_vocabulary": [
+    {
+      "entry_id": "L01-E001",
+      "hanzi": "对不起",
+      "pinyin": "duìbuqǐ",
+      "meaning": "excuse me; sorry",
+      "first_heard": "00:09",
+      "time_seconds": 9,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E002",
+      "hanzi": "请问",
+      "pinyin": "qǐngwèn",
+      "meaning": "excuse me, may I ask…",
+      "first_heard": "00:09",
+      "time_seconds": 9,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E003",
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "meaning": "you (singular)",
+      "first_heard": "00:09",
+      "time_seconds": 9,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E004",
+      "hanzi": "会",
+      "pinyin": "huì",
+      "meaning": "can; know how to",
+      "first_heard": "00:09",
+      "time_seconds": 9,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E005",
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "meaning": "to speak; to say",
+      "first_heard": "00:09",
+      "time_seconds": 9,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E006",
+      "hanzi": "英文",
+      "pinyin": "Yīngwén",
+      "meaning": "English (language)",
+      "first_heard": "00:09",
+      "time_seconds": 9,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E007",
+      "hanzi": "吗",
+      "pinyin": "ma",
+      "meaning": "yes–no question particle",
+      "first_heard": "00:09",
+      "time_seconds": 9,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E008",
+      "hanzi": "不会",
+      "pinyin": "bú huì",
+      "meaning": "cannot; do not know how to",
+      "first_heard": "00:13",
+      "time_seconds": 13,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E009",
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "meaning": "I; me",
+      "first_heard": "00:13",
+      "time_seconds": 13,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E010",
+      "hanzi": "我会",
+      "pinyin": "wǒ huì",
+      "meaning": "I can; I know how to",
+      "first_heard": "00:15",
+      "time_seconds": 15,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E011",
+      "hanzi": "一点",
+      "pinyin": "yìdiǎn",
+      "meaning": "a little",
+      "first_heard": "00:15",
+      "time_seconds": 15,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E012",
+      "hanzi": "普通话",
+      "pinyin": "Pǔtōnghuà",
+      "meaning": "Standard Mandarin",
+      "first_heard": "00:15",
+      "time_seconds": 15,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E013",
+      "hanzi": "是",
+      "pinyin": "shì",
+      "meaning": "to be; yes (in response)",
+      "first_heard": "00:18",
+      "time_seconds": 18,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E014",
+      "hanzi": "美国",
+      "pinyin": "Měiguó",
+      "meaning": "United States; America",
+      "first_heard": "00:18",
+      "time_seconds": 18,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E015",
+      "hanzi": "人",
+      "pinyin": "rén",
+      "meaning": "person; people",
+      "first_heard": "00:18",
+      "time_seconds": 18,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E017",
+      "hanzi": "不",
+      "pinyin": "bù / bú",
+      "meaning": "not (tone changes before fourth tone)",
+      "first_heard": "05:43",
+      "time_seconds": 343,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E018",
+      "hanzi": "问",
+      "pinyin": "wèn",
+      "meaning": "ask",
+      "first_heard": "08:10",
+      "time_seconds": 490,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E019",
+      "hanzi": "请",
+      "pinyin": "qǐng",
+      "meaning": "please",
+      "first_heard": "08:18",
+      "time_seconds": 498,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E021",
+      "hanzi": "一点儿",
+      "pinyin": "yìdiǎnr",
+      "meaning": "a little (with -r suffix)",
+      "first_heard": "25:51",
+      "time_seconds": 1551,
+      "timestamp_precision": "approximate"
+    }
+  ],
+  "new_expressions": [
+    {
+      "entry_id": "L01-E022",
+      "hanzi": "对不起",
+      "pinyin": "duì bù qǐ",
+      "meaning": "Excuse me; sorry.",
+      "first_heard": "00:09",
+      "time_seconds": 9,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E023",
+      "hanzi": "请问你会说英文吗",
+      "pinyin": "qǐng wèn nǐ huì shuō yīng wén ma",
+      "meaning": "Excuse me, can you speak English?",
+      "first_heard": "00:09",
+      "time_seconds": 9,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E024",
+      "hanzi": "不会",
+      "pinyin": "bú huì",
+      "meaning": "No, I cannot.",
+      "first_heard": "00:13",
+      "time_seconds": 13,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E025",
+      "hanzi": "我不会说英文",
+      "pinyin": "wǒ bú huì shuō yīng wén",
+      "meaning": "I can't speak English.",
+      "first_heard": "00:13",
+      "time_seconds": 13,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E026",
+      "hanzi": "我会说一点普通话",
+      "pinyin": "wǒ huì shuō yì diǎn pǔ tōng huà",
+      "meaning": "I can speak a little Mandarin.",
+      "first_heard": "00:15",
+      "time_seconds": 15,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E027",
+      "hanzi": "你是美国人吗",
+      "pinyin": "nǐ shì měi guó rén ma",
+      "meaning": "Are you American?",
+      "first_heard": "00:18",
+      "time_seconds": 18,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E028",
+      "hanzi": "我是美国人",
+      "pinyin": "wǒ shì měi guó rén",
+      "meaning": "I'm American.",
+      "first_heard": "00:20",
+      "time_seconds": 20,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E029",
+      "hanzi": "会说",
+      "pinyin": "huì shuō",
+      "meaning": "can speak",
+      "first_heard": "03:01",
+      "time_seconds": 181,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E030",
+      "hanzi": "你会说",
+      "pinyin": "nǐ huì shuō",
+      "meaning": "You can speak.",
+      "first_heard": "03:25",
+      "time_seconds": 205,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E031",
+      "hanzi": "你会说英文",
+      "pinyin": "nǐ huì shuō yīng wén",
+      "meaning": "You can speak English.",
+      "first_heard": "05:18",
+      "time_seconds": 318,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E032",
+      "hanzi": "不会说",
+      "pinyin": "bú huì shuō",
+      "meaning": "cannot speak",
+      "first_heard": "05:42",
+      "time_seconds": 342,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E033",
+      "hanzi": "请问",
+      "pinyin": "qǐng wèn",
+      "meaning": "Excuse me, may I ask?",
+      "first_heard": "08:09",
+      "time_seconds": 489,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E034",
+      "hanzi": "你会说吗",
+      "pinyin": "nǐ huì shuō ma",
+      "meaning": "Can you speak?",
+      "first_heard": "09:19",
+      "time_seconds": 559,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E035",
+      "hanzi": "你会说英文吗",
+      "pinyin": "nǐ huì shuō yīng wén ma",
+      "meaning": "Can you speak English?",
+      "first_heard": "09:41",
+      "time_seconds": 581,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E036",
+      "hanzi": "你不会说",
+      "pinyin": "nǐ bú huì shuō",
+      "meaning": "You cannot speak.",
+      "first_heard": "10:20",
+      "time_seconds": 620,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E037",
+      "hanzi": "我会说",
+      "pinyin": "wǒ huì shuō",
+      "meaning": "I can speak.",
+      "first_heard": "11:16",
+      "time_seconds": 676,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E038",
+      "hanzi": "我会说英文",
+      "pinyin": "wǒ huì shuō yīng wén",
+      "meaning": "I can speak English.",
+      "first_heard": "11:22",
+      "time_seconds": 682,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E039",
+      "hanzi": "我不会说",
+      "pinyin": "wǒ bú huì shuō",
+      "meaning": "I cannot speak.",
+      "first_heard": "12:51",
+      "time_seconds": 771,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E040",
+      "hanzi": "我会说普通话",
+      "pinyin": "wǒ huì shuō pǔ tōng huà",
+      "meaning": "I can speak Mandarin.",
+      "first_heard": "14:54",
+      "time_seconds": 894,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E041",
+      "hanzi": "我不会说普通话",
+      "pinyin": "wǒ bú huì shuō pǔ tōng huà",
+      "meaning": "I can't speak Mandarin.",
+      "first_heard": "15:29",
+      "time_seconds": 929,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E042",
+      "hanzi": "你会说普通话",
+      "pinyin": "nǐ huì shuō pǔ tōng huà",
+      "meaning": "You can speak Mandarin.",
+      "first_heard": "15:41",
+      "time_seconds": 941,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E043",
+      "hanzi": "你会说普通话吗",
+      "pinyin": "nǐ huì shuō pǔ tōng huà ma",
+      "meaning": "Can you speak Mandarin?",
+      "first_heard": "16:12",
+      "time_seconds": 972,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E044",
+      "hanzi": "我会说一点英文",
+      "pinyin": "wǒ huì shuō yì diǎn yīng wén",
+      "meaning": "I can speak a little English.",
+      "first_heard": "18:04",
+      "time_seconds": 1084,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E045",
+      "hanzi": "美国人",
+      "pinyin": "měi guó rén",
+      "meaning": "American (person)",
+      "first_heard": "21:10",
+      "time_seconds": 1270,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E046",
+      "hanzi": "我是",
+      "pinyin": "wǒ shì",
+      "meaning": "I am. (context-dependent)",
+      "first_heard": "22:09",
+      "time_seconds": 1329,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E047",
+      "hanzi": "你是",
+      "pinyin": "nǐ shì",
+      "meaning": "You are. (context-dependent)",
+      "first_heard": "22:37",
+      "time_seconds": 1357,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E048",
+      "hanzi": "你是美国人",
+      "pinyin": "nǐ shì měi guó rén",
+      "meaning": "You're American.",
+      "first_heard": "22:50",
+      "time_seconds": 1370,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E049",
+      "hanzi": "你是吗",
+      "pinyin": "nǐ shì ma",
+      "meaning": "Are you?",
+      "first_heard": "23:06",
+      "time_seconds": 1386,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E051",
+      "hanzi": "我会说一点儿普通话",
+      "pinyin": "wǒ huì shuō yì diǎnr pǔ tōng huà",
+      "meaning": "I can speak a little Mandarin.",
+      "first_heard": "25:51",
+      "time_seconds": 1551,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E052",
+      "hanzi": "我会说一点",
+      "pinyin": "wǒ huì shuō yì diǎn",
+      "meaning": "I can speak a little.",
+      "first_heard": "28:09",
+      "time_seconds": 1689,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E053",
+      "hanzi": "对不起请问",
+      "pinyin": "Duìbuqǐ, qǐngwèn.",
+      "meaning": "Excuse me, may I ask?",
+      "first_heard": "08:56",
+      "time_seconds": 536,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L01-E054",
+      "hanzi": "是我是美国人",
+      "pinyin": "Shì, wǒ shì Měiguórén.",
+      "meaning": "Yes, I am American.",
+      "first_heard": "00:20",
+      "time_seconds": 20,
+      "timestamp_precision": "approximate"
+    }
+  ]
+}

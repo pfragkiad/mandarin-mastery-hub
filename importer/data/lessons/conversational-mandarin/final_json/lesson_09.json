@@ -1,0 +1,478 @@
+{
+  "schema_version": 1,
+  "edition": "Final study edition",
+  "finalized_on": "2026-12-07",
+  "lesson": 9,
+  "unit": "Unit 09",
+  "title": "Lesson 09",
+  "transcript_file": "../CD5 Lesson 9.txt",
+  "audio_file": "../../CD5 Lesson 9.mp3",
+  "counts": {
+    "new_vocabulary": 13,
+    "new_expressions": 38,
+    "total": 51
+  },
+  "new_vocabulary": [
+    {
+      "entry_id": "L09-E001",
+      "hanzi": "或者",
+      "pinyin": "huò zhě",
+      "meaning": "or (in statements)",
+      "first_heard": "05:11",
+      "time_seconds": 311,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E002",
+      "hanzi": "几点钟",
+      "pinyin": "jǐ diǎn zhōng",
+      "meaning": "what time; what o’clock",
+      "first_heard": "09:40",
+      "time_seconds": 580,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E003",
+      "hanzi": "点钟",
+      "pinyin": "diǎn zhōng",
+      "meaning": "o’clock",
+      "first_heard": "09:40",
+      "time_seconds": 580,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E004",
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "meaning": "o’clock; point",
+      "first_heard": "09:40",
+      "time_seconds": 580,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E005",
+      "hanzi": "一点钟",
+      "pinyin": "yì diǎn zhōng",
+      "meaning": "one o'clock",
+      "first_heard": "10:23",
+      "time_seconds": 623,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E006",
+      "hanzi": "九点钟",
+      "pinyin": "jiǔ diǎn zhōng",
+      "meaning": "nine o'clock",
+      "first_heard": "11:18",
+      "time_seconds": 678,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E007",
+      "hanzi": "九",
+      "pinyin": "jiǔ",
+      "meaning": "nine",
+      "first_heard": "11:20",
+      "time_seconds": 680,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E008",
+      "hanzi": "八",
+      "pinyin": "bā",
+      "meaning": "eight",
+      "first_heard": "12:43",
+      "time_seconds": 763,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E009",
+      "hanzi": "八点钟",
+      "pinyin": "bā diǎn zhōng",
+      "meaning": "eight o'clock",
+      "first_heard": "12:59",
+      "time_seconds": 779,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E010",
+      "hanzi": "两",
+      "pinyin": "liǎng",
+      "meaning": "two (before measure words)",
+      "first_heard": "13:53",
+      "time_seconds": 833,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E011",
+      "hanzi": "两点钟",
+      "pinyin": "liǎng diǎn zhōng",
+      "meaning": "two o'clock",
+      "first_heard": "14:07",
+      "time_seconds": 847,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E012",
+      "hanzi": "不行",
+      "pinyin": "bù xíng",
+      "meaning": "not possible; won't work",
+      "first_heard": "24:32",
+      "time_seconds": 1472,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E013",
+      "hanzi": "行",
+      "pinyin": "xíng",
+      "meaning": "okay; all right; will do",
+      "first_heard": "24:32",
+      "time_seconds": 1472,
+      "timestamp_precision": "approximate"
+    }
+  ],
+  "new_expressions": [
+    {
+      "entry_id": "L09-E014",
+      "hanzi": "你想跟我一起吃吗",
+      "pinyin": "nǐ xiǎng gēn wǒ yì qǐ chī ma",
+      "meaning": "Would you like to eat with me?",
+      "first_heard": "00:45",
+      "time_seconds": 45,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E015",
+      "hanzi": "可是我想去北京饭店吃",
+      "pinyin": "kě shì wǒ xiǎng qù běi jīng fàn diàn chī",
+      "meaning": "But I'd like to go to the Beijing Hotel / Beijing Restaurant to eat.",
+      "first_heard": "00:47",
+      "time_seconds": 47,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E016",
+      "hanzi": "我也想去北京饭店吃",
+      "pinyin": "wǒ yě xiǎng qù běi jīng fàn diàn chī",
+      "meaning": "I'd also like to go to the Beijing Hotel / Beijing Restaurant to eat.",
+      "first_heard": "00:52",
+      "time_seconds": 52,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E017",
+      "hanzi": "你知道长安街在哪儿吗",
+      "pinyin": "nǐ zhī dào cháng ān jiē zài nǎr ma",
+      "meaning": "Do you know where Chang'an Street is?",
+      "first_heard": "01:37",
+      "time_seconds": 97,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E018",
+      "hanzi": "你想吃午饭吗",
+      "pinyin": "nǐ xiǎng chī wǔ fàn ma",
+      "meaning": "Would you like to eat lunch?",
+      "first_heard": "02:24",
+      "time_seconds": 144,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E019",
+      "hanzi": "你想跟我一起吃午饭吗",
+      "pinyin": "nǐ xiǎng gēn wǒ yì qǐ chī wǔ fàn ma",
+      "meaning": "Would you like to have lunch with me?",
+      "first_heard": "02:38",
+      "time_seconds": 158,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E020",
+      "hanzi": "我不想吃午饭",
+      "pinyin": "wǒ bù xiǎng chī wǔ fàn",
+      "meaning": "I don't want to eat lunch.",
+      "first_heard": "02:56",
+      "time_seconds": 176,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E021",
+      "hanzi": "两杯啤酒",
+      "pinyin": "liǎng bēi pí jiǔ",
+      "meaning": "two glasses of beer",
+      "first_heard": "04:28",
+      "time_seconds": 268,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E022",
+      "hanzi": "我想买茶或者啤酒",
+      "pinyin": "wǒ xiǎng mǎi chá huò zhě pí jiǔ",
+      "meaning": "I'd like to buy tea or beer.",
+      "first_heard": "05:11",
+      "time_seconds": 311,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E023",
+      "hanzi": "你想喝一点东西还是吃一点东西",
+      "pinyin": "nǐ xiǎng hē yì diǎn dōng xi hái shì chī yì diǎn dōng xi",
+      "meaning": "Would you like to drink something or eat something?",
+      "first_heard": "06:33",
+      "time_seconds": 393,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E024",
+      "hanzi": "我想跟你一起喝一点东西",
+      "pinyin": "wǒ xiǎng gēn nǐ yì qǐ hē yì diǎn dōng xi",
+      "meaning": "I'd like to drink something with you.",
+      "first_heard": "07:21",
+      "time_seconds": 441,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E025",
+      "hanzi": "我想喝一点东西或者吃一点东西",
+      "pinyin": "wǒ xiǎng hē yì diǎn dōng xi huò zhě chī yì diǎn dōng xi",
+      "meaning": "I'd like to drink something or eat something.",
+      "first_heard": "08:21",
+      "time_seconds": 501,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E026",
+      "hanzi": "或者吃一点儿东西",
+      "pinyin": "huò zhě chī yì diǎnr dōng xi",
+      "meaning": "or eat something",
+      "first_heard": "08:32",
+      "time_seconds": 512,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E027",
+      "hanzi": "我想去你那儿喝一点儿东西",
+      "pinyin": "wǒ xiǎng qù nǐ nàr hē yì diǎnr dōng xi",
+      "meaning": "I'd like to go to your place to drink something.",
+      "first_heard": "08:57",
+      "time_seconds": 537,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E028",
+      "hanzi": "是八点钟吗",
+      "pinyin": "shì bā diǎn zhōng ma",
+      "meaning": "Is it eight o’clock?",
+      "first_heard": "13:10",
+      "time_seconds": 790,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E029",
+      "hanzi": "是九点钟",
+      "pinyin": "shì jiǔ diǎn zhōng",
+      "meaning": "It's at nine o'clock.",
+      "first_heard": "13:29",
+      "time_seconds": 809,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E030",
+      "hanzi": "一点钟或者两点钟",
+      "pinyin": "yì diǎn zhōng huò zhě liǎng diǎn zhōng",
+      "meaning": "one o'clock or two o'clock",
+      "first_heard": "14:57",
+      "time_seconds": 897,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E031",
+      "hanzi": "一点钟还是两点钟",
+      "pinyin": "yì diǎn zhōng hái shì liǎng diǎn zhōng",
+      "meaning": "one o'clock or two o'clock? (in a question)",
+      "first_heard": "15:28",
+      "time_seconds": 928,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E032",
+      "hanzi": "可是我想去酒店吃午饭",
+      "pinyin": "kě shì wǒ xiǎng qù jiǔ diàn chī wǔ fàn",
+      "meaning": "But I'd like to go to the hotel to have lunch.",
+      "first_heard": "16:14",
+      "time_seconds": 974,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E033",
+      "hanzi": "我想去酒店吃午饭",
+      "pinyin": "wǒ xiǎng qù jiǔ diàn chī wǔ fàn",
+      "meaning": "I'd like to go to the hotel to have lunch.",
+      "first_heard": "16:26",
+      "time_seconds": 986,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E034",
+      "hanzi": "八点钟还是九点钟",
+      "pinyin": "bā diǎn zhōng hái shì jiǔ diǎn zhōng",
+      "meaning": "eight o'clock or nine o'clock? (in a question)",
+      "first_heard": "17:31",
+      "time_seconds": 1051,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E035",
+      "hanzi": "在酒店",
+      "pinyin": "zài jiǔ diàn",
+      "meaning": "at the hotel",
+      "first_heard": "18:10",
+      "time_seconds": 1090,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E036",
+      "hanzi": "过一会儿呢",
+      "pinyin": "guò yí huìr ne",
+      "meaning": "How about later?",
+      "first_heard": "22:14",
+      "time_seconds": 1334,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E037",
+      "hanzi": "过一会儿不好",
+      "pinyin": "guò yí huìr bù hǎo",
+      "meaning": "Later isn't good.",
+      "first_heard": "22:29",
+      "time_seconds": 1349,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E038",
+      "hanzi": "一点钟好吗",
+      "pinyin": "yì diǎn zhōng hǎo ma",
+      "meaning": "How about one o'clock?",
+      "first_heard": "22:40",
+      "time_seconds": 1360,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E039",
+      "hanzi": "我不想两点钟喝",
+      "pinyin": "wǒ bù xiǎng liǎng diǎn zhōng hē",
+      "meaning": "I don't want to drink at two o'clock.",
+      "first_heard": "23:26",
+      "time_seconds": 1406,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E040",
+      "hanzi": "你想八点钟喝一点东西吗",
+      "pinyin": "nǐ xiǎng bā diǎn zhōng hē yì diǎn dōng xi ma",
+      "meaning": "Would you like to drink something at eight o'clock?",
+      "first_heard": "23:56",
+      "time_seconds": 1436,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E041",
+      "hanzi": "不行",
+      "pinyin": "bù xíng",
+      "meaning": "That won't work.",
+      "first_heard": "24:32",
+      "time_seconds": 1472,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E042",
+      "hanzi": "我不想跟你一起喝",
+      "pinyin": "wǒ bù xiǎng gēn nǐ yì qǐ hē",
+      "meaning": "I don't want to drink with you.",
+      "first_heard": "25:29",
+      "time_seconds": 1529,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E043",
+      "hanzi": "你不想跟我一起喝",
+      "pinyin": "nǐ bù xiǎng gēn wǒ yì qǐ hē",
+      "meaning": "You don't want to drink with me.",
+      "first_heard": "25:52",
+      "time_seconds": 1552,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E044",
+      "hanzi": "可是你想跟我一起吃午饭",
+      "pinyin": "kě shì nǐ xiǎng gēn wǒ yì qǐ chī wǔ fàn",
+      "meaning": "But you'd like to have lunch with me.",
+      "first_heard": "26:08",
+      "time_seconds": 1568,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E045",
+      "hanzi": "在饭店",
+      "pinyin": "zài fàn diàn",
+      "meaning": "at the restaurant",
+      "first_heard": "26:25",
+      "time_seconds": 1585,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E046",
+      "hanzi": "八点钟不行",
+      "pinyin": "bā diǎn zhōng bù xíng",
+      "meaning": "Eight o'clock won't work.",
+      "first_heard": "28:21",
+      "time_seconds": 1701,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E047",
+      "hanzi": "九点钟不行",
+      "pinyin": "jiǔ diǎn zhōng bù xíng",
+      "meaning": "Nine o'clock won't work.",
+      "first_heard": "28:21",
+      "time_seconds": 1701,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E048",
+      "hanzi": "你想什么时候吃一点东西",
+      "pinyin": "nǐ xiǎng shén me shí hou chī yì diǎn dōng xi",
+      "meaning": "When would you like to eat something?",
+      "first_heard": "28:45",
+      "time_seconds": 1725,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E049",
+      "hanzi": "你不明白",
+      "pinyin": "nǐ bù míng bái",
+      "meaning": "You don't understand.",
+      "first_heard": "29:10",
+      "time_seconds": 1750,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E050",
+      "hanzi": "我不明白什么",
+      "pinyin": "wǒ bù míng bái shén me",
+      "meaning": "What don't I understand?",
+      "first_heard": "29:26",
+      "time_seconds": 1766,
+      "timestamp_precision": "approximate"
+    },
+    {
+      "entry_id": "L09-E051",
+      "hanzi": "你不明白我说什么",
+      "pinyin": "nǐ bù míng bái wǒ shuō shén me",
+      "meaning": "You don't understand what I'm saying.",
+      "first_heard": "29:44",
+      "time_seconds": 1784,
+      "timestamp_precision": "approximate"
+    }
+  ]
+}
