@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { cleanup, fireEvent, render, screen, waitFor, act } from '@testing-library/react';
+import { cleanup, fireEvent, render, screen, waitFor, act, within } from '@testing-library/react';
 import { StrokesPage } from './writing-practice';
 import { hydrateCatalog, type CatalogData } from '@/lib/catalog-store';
 import type { RadicalStrokeFile } from '@/lib/radical-strokes';
@@ -16,6 +16,12 @@ vi.mock('@tanstack/react-router', () => ({
   useNavigate: () => navigateSpy,
   useRouter: () => ({ history: { back: () => {} } }),
 }));
+/** Word practice picks its character from a dropdown whose menu lists one progress tile per
+ *  distinct character; this opens it (once) and returns the menu. */
+const characterMenu = () => {
+  if (!document.querySelector('.word-strip-picker-menu')) fireEvent.click(document.querySelector('.word-strip-picker-trigger')!);
+  return document.querySelector('.word-strip-picker-menu') as HTMLElement;
+};
 // The writing card only needs a writer instance to exist; no stroke animation runs here.
 const writer = vi.hoisted(() => ({
   create: vi.fn(),
@@ -227,8 +233,8 @@ describe('character practice sections by mode', () => {
 
   it("word practice shows a character strip with each character's own reading, blanked in recall", () => {
     const { unmount } = render(<StrokesPage initialCharacter="学乙" mode="trace"/>);
-    const strip = screen.getByRole('group', { name: 'Characters in this word' });
-    expect(strip.closest('.writing-tool')).not.toBeNull();
+    expect(screen.getByRole('group', { name: 'Characters in this word' }).closest('.writing-tool')).not.toBeNull();
+    const strip = characterMenu();
     expect(Array.from(strip.querySelectorAll('.word-strip-pinyin')).map(node => node.textContent)).toEqual(['xué', 'yǐ']);
     // The focused 学 tile waits for its writer with an empty picture (no glyph flash); 乙 shows its hanzi.
     expect(strip.textContent).toContain('乙');
@@ -238,7 +244,7 @@ describe('character practice sections by mode', () => {
     expect(document.querySelector('.practice-header-forms')).toBeNull();
     unmount();
     render(<StrokesPage initialCharacter="学乙" mode="recall"/>);
-    const recallStrip = screen.getByRole('group', { name: 'Characters in this word' });
+    const recallStrip = characterMenu();
     expect(recallStrip.textContent).not.toContain('学');
     expect(recallStrip.textContent).not.toContain('乙');
     // Each blank tile carries its own recorded stroke count on its title line.
@@ -247,7 +253,7 @@ describe('character practice sections by mode', () => {
 
   it("puts each tile's reading and its speaker in one centred pair", () => {
     const { unmount } = render(<StrokesPage initialCharacter="学乙" mode="trace"/>);
-    const strip = screen.getByRole('group', { name: 'Characters in this word' });
+    const strip = characterMenu();
     // The focused 学 tile is the live progress tile, so its reading pair lives there; 乙 is the
     // inactive tile. Both readings sit in the head's centre column with the speaker right after.
     const pairs = Array.from(strip.querySelectorAll('.word-strip-reading'));
@@ -258,8 +264,8 @@ describe('character practice sections by mode', () => {
     }
     expect(pairs.map(pair => pair.querySelector('.word-strip-pinyin')?.textContent)).toEqual(['xué', 'yǐ']);
     // The speakers are the shared character-reading controls, one per exact recorded reading.
-    expect(screen.getByRole('button', { name: 'Listen to 学 xué' })).not.toBeNull();
-    expect(screen.getByRole('button', { name: 'Listen to 乙 yǐ' })).not.toBeNull();
+    expect(within(strip).getByRole('button', { name: 'Listen to 学 xué' })).not.toBeNull();
+    expect(within(strip).getByRole('button', { name: 'Listen to 乙 yǐ' })).not.toBeNull();
     unmount();
   });
 
@@ -267,12 +273,13 @@ describe('character practice sections by mode', () => {
     const play = vi.spyOn(catalogStore, 'playCharacter').mockResolvedValue(null);
     const { unmount } = render(<StrokesPage initialCharacter="学乙" mode="trace"/>);
     const strip = screen.getByRole('group', { name: 'Characters in this word' });
-    fireEvent.click(screen.getByRole('button', { name: 'Listen to 乙 yǐ' }));
+    const menu = characterMenu();
+    fireEvent.click(within(menu).getByRole('button', { name: 'Listen to 乙 yǐ' }));
     expect(play).toHaveBeenCalledWith('乙', false, 'yǐ');
     // Hearing 乙 must not move the practice focus: the pressed tile is still 学 (character 1),
     // whether it is the live progress tile or still waiting for its writer.
     expect(strip.querySelector('.stroke-progress-tile.is-word.is-selected')).not.toBeNull();
-    expect(strip.querySelector('.word-strip-select[aria-pressed="true"]')?.getAttribute('aria-label')).toContain('Practice character 1');
+    expect(menu.querySelector('.word-strip-select[aria-pressed="true"]')?.getAttribute('aria-label')).toContain('Practice character 1');
     play.mockRestore();
     unmount();
   });
@@ -288,7 +295,7 @@ describe('character practice sections by mode', () => {
     // Draw 乙's first stroke, then move back to 学: 乙 keeps that drawn stroke in the strip.
     act(() => writer.quiz.mock.calls.at(-1)?.[0].onCorrectStroke({ strokeNum: 0, mistakesOnStroke: 0 }));
     rerender(<StrokesPage initialCharacter="学乙" focus={0} mode="trace"/>);
-    const secondTile = () => (screen.getByRole('button', { name: /^Practice character 2/ }).closest('.word-strip-tile') as HTMLElement);
+    const secondTile = () => (within(characterMenu()).getByRole('button', { name: /^Practice character 2/ }).closest('.word-strip-tile') as HTMLElement);
     await waitFor(() => expect(secondTile().querySelector('.stroke-pinyin')?.textContent).toBe('1 of 2 drawn'));
     // Both reset controls live in the same playback row under the square.
     const resetAll = screen.getByRole('button', { name: 'Reset all characters' });
@@ -425,13 +432,13 @@ describe('multi-character practice tile filtering', () => {
 
   it('omits punctuation, quotes, and spaces from character tiles', () => {
     render(<StrokesPage initialCharacter="“学，乙。” 乙。" mode="trace"/>);
-    const tiles = document.querySelectorAll('.word-strip-tile');
-    expect(tiles).toHaveLength(3);
-    const labels = Array.from(document.querySelectorAll('.word-strip-select')).map(el => el.getAttribute('aria-label') ?? '');
+    // A repeated character (乙) is offered once.
+    const tiles = characterMenu().querySelectorAll('.word-strip-tile');
+    expect(tiles).toHaveLength(2);
+    const labels = Array.from(characterMenu().querySelectorAll('.word-strip-select')).map(el => el.getAttribute('aria-label') ?? '');
     expect(labels.join(' ')).not.toMatch(/[“”，。]/);
     expect(labels[0]).toContain('学');
     expect(labels[1]).toContain('乙');
-    expect(labels[2]).toContain('乙');
     // First drawable Han character is focused by default, not the opening quote.
     expect(document.querySelector('.word-strip-tile.is-selected')).toBeTruthy();
   });
@@ -448,7 +455,7 @@ describe('multi-character practice tile filtering', () => {
   it('replaces the history entry and keeps grid/record search state when switching characters in a word', () => {
     navigateSpy.mockClear();
     render(<StrokesPage initialCharacter="学乙" focus={0} mode="trace"/>);
-    const tiles = document.querySelectorAll<HTMLButtonElement>('.word-strip-select');
+    const tiles = characterMenu().querySelectorAll<HTMLButtonElement>('.word-strip-select');
     fireEvent.click(tiles[1]!);
     expect(navigateSpy).toHaveBeenCalledTimes(1);
     const call = navigateSpy.mock.calls[0]?.[0] as { to: string; replace?: boolean; resetScroll?: boolean; search: (prev: Record<string, unknown>) => Record<string, unknown> };

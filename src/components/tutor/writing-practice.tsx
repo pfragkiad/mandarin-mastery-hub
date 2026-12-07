@@ -1116,13 +1116,19 @@ function WordCharacterPractice({ embedded, character, mode, onModeChange, groupi
     panel={panel} onPanelChange={onPanelChange}/>;
 }
 
-export function StrokesPage({ embedded, initialCharacter = '我', focus = 0, family, variant, mode = 'trace', onModeChange, groupingSource = DEFAULT_GROUPING_SOURCE }: { embedded?: EmbeddedPractice | undefined;  groupingSource?: string; onGroupingSourceChange?: (source: string) => void; mode?: PracticeMode | undefined; onModeChange?: ((mode: PracticeMode) => void) | undefined; initialCharacter?: string; focus?: number; family?: number | undefined; variant?: string | undefined }) {
+export function StrokesPage({ embedded, initialCharacter = '我', focus: requestedFocus = 0, family, variant, mode = 'trace', onModeChange, groupingSource = DEFAULT_GROUPING_SOURCE }: { embedded?: EmbeddedPractice | undefined;  groupingSource?: string; onGroupingSourceChange?: (source: string) => void; mode?: PracticeMode | undefined; onModeChange?: ((mode: PracticeMode) => void) | undefined; initialCharacter?: string; focus?: number; family?: number | undefined; variant?: string | undefined }) {
   const rawChars = Array.from(initialCharacter);
   const isWord = rawChars.length > 1;
   // Multi-character practice strips punctuation, quotes, spaces, and other non-Han
   // characters that have no handwriting data, keeping only drawable Hanzi tiles.
   const hanChars = isWord ? rawChars.filter(ch => /\p{Script=Han}/u.test(ch)) : rawChars;
-  const wordChars = hanChars.length > 0 ? hanChars : rawChars;
+  const textChars = hanChars.length > 0 ? hanChars : rawChars;
+  // Practice lists each distinct character once (爸爸爱看… offers 爸 a single time): writing,
+  // strokes, breakdown and etymology are the same for a repeated character. The URL `focus`
+  // stays a position in the text, so existing links keep working; it resolves to the
+  // character's first occurrence here and is written back as that position.
+  const wordChars = textChars.filter((glyph, index) => textChars.indexOf(glyph) === index);
+  const focus = Math.max(0, wordChars.indexOf(textChars[requestedFocus] ?? ''));
   const { preferences, vocabularyVersion, ensureVocabulary } = useWorkspace();
   useEffect(() => { ensureVocabulary?.(); }, [ensureVocabulary]);
   const wordFact = useMemo(() => embedded?.word ?? (isWord ? words.find(w => w.hanzi === initialCharacter) : undefined), [embedded?.word, isWord, initialCharacter, vocabularyVersion]);
@@ -1131,7 +1137,8 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus = 0, fam
   // Switching characters within the same word stays on the same card: replace the
   // history entry and keep grid/record/grouping search state intact so Back and Close
   // never treat another character in the word as a separate card.
-  const setCharacter = (i: number) => {
+  const setCharacter = (distinctIndex: number) => {
+    const i = Math.max(0, textChars.indexOf(wordChars[distinctIndex] ?? ''));
     if (embedded) { embedded.onFocus?.(i); return; }
     navigate({
       to: '/strokes',
@@ -1309,9 +1316,6 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus = 0, fam
       {printSheet}</div></div>;
 }
 
-/** Narrowest width (px) at which a word-strip tile still reads on one line. */
-const STRIP_TILE_MIN = 170;
-
 // Word practice's character strip, inside the writing card under the mode tabs.
 // Inputs: the word's characters, the focused position, the live mode and each position's
 // reported progress. A tile shows the character, its own pinyin only when the catalogue
@@ -1329,25 +1333,15 @@ const STRIP_TILE_MIN = 170;
 function WordCharacterStrip({ characters, focus, hideGlyphs, mode, progress, onSelect, focusTile, onError }: { characters: string[]; focus: number; hideGlyphs: boolean; mode: PracticeMode; progress: Record<number, PracticeProgress>; onSelect: (index: number) => void; focusTile: ((word: ProgressTileWord) => ReactNode) | null; onError: (message: string | null) => void }) {
   const facts = charFacts();
   const records = new Map(libraryEntries('Characters').map(entry => [entry.hanzi, entry]));
-  // Character selector for small screens ("phones" = the tiles no longer fit on one line; a
-  // layout condition measured here, never a device width). Instead of stacking every tile,
-  // the strip becomes one dropdown whose closed state IS the practised character's live
-  // progress tile and whose menu lists the same Trace/Recall tiles for every character.
-  // The choice drives the writer and its Strokes | Decomposition | Etymology drawer alike.
-  const root = useRef<HTMLDivElement>(null);
-  const [compact, setCompact] = useState(false);
+  // Character selector (owner's choice: at every width, never a row of tiles). The closed
+  // control IS the practised character's live progress tile; the menu lists the same
+  // Trace/Recall tiles for every distinct character. The choice drives the writer and its
+  // Strokes | Decomposition | Etymology drawer alike.
+  // Width: the selector is as wide as its widest tile plus room for the count and arrow, so
+  // it never stretches across the card nor changes width between characters. A hidden,
+  // inert copy of every tile (the "sizer") shares the selector's grid column to measure that.
   const [open, setOpen] = useState(false);
   const count = characters.length;
-  useLayoutEffect(() => {
-    const node = root.current;
-    if (!node || typeof ResizeObserver === 'undefined') return;
-    // Narrowest readable tile (picture + reading + count) and the row gap between tiles.
-    const fits = () => { const width = node.getBoundingClientRect().width; if (width > 0) setCompact(width < count * STRIP_TILE_MIN + (count - 1) * 10); };
-    fits();
-    const observer = new ResizeObserver(fits);
-    observer.observe(node);
-    return () => observer.disconnect();
-  }, [count]);
   // `menu` renders a tile for the dropdown list: never the live/loading tile, the practised
   // one is marked selected, and choosing closes the menu.
   const tile = (c: string, i: number, menu: boolean) => {
@@ -1404,7 +1398,7 @@ function WordCharacterStrip({ characters, focus, hideGlyphs, mode, progress, onS
         <button type="button" className="word-strip-select" aria-pressed={i === focus} aria-label={`Practice character ${i + 1}${revealed ? ` ${c}` : ''}${single ? ` (${single})` : ''}${result ? `, ${resultLabel(result)}` : ''}${drawnNote ? `, ${drawnNote}` : ''}`} title={!revealed ? `Practise character ${i + 1}${drawnNote ? ` · ${drawnNote}` : ''}` : `Practise ${c}`} onClick={() => { setOpen(false); if (i !== focus) onSelect(i); }}/>
       </div>;
   };
-  if (compact) return <div ref={root} className="word-strip is-picker" role="group" aria-label="Characters in this word">
+  return <div className="word-strip is-picker" role="group" aria-label="Characters in this word">
     <Popover open={open} onOpenChange={setOpen}>
       <div className={`word-strip-picker${open ? ' is-open' : ''}`}>
         {/* The trigger lies under the tile (which lets clicks through), so the tile's own
@@ -1414,15 +1408,12 @@ function WordCharacterStrip({ characters, focus, hideGlyphs, mode, progress, onS
         </PopoverTrigger>
         {tile(characters[focus] ?? '', focus, false)}
         <span className="word-strip-picker-arrow" aria-hidden="true"><span>{focus + 1} / {count}</span><ChevronDown size={16}/></span>
+        <div className="word-strip-picker-sizer" aria-hidden="true" inert>{characters.map((c, i) => tile(c, i, true))}</div>
       </div>
       <PopoverContent align="start" sideOffset={6} className="word-strip-picker-menu practice-progress-row">
         <div className="word-strip" role="listbox" aria-label="Characters in this word">{characters.map((c, i) => tile(c, i, true))}</div>
       </PopoverContent>
     </Popover>
-  </div>;
-  // Wide enough: every tile on one line (never wrapped; wrapping is what the selector replaces).
-  return <div ref={root} className="word-strip" role="group" aria-label="Characters in this word" style={{ gridTemplateColumns: `repeat(${count}, minmax(0, 1fr))` }}>
-    {characters.map((c, i) => tile(c, i, false))}
   </div>;
 }
 
