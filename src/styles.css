@@ -3798,15 +3798,6 @@ html[data-display-size='comfortable'] .tile-count { font-size: 18px; }
 .practice-progress-row:empty { display: none; }
 .practice-progress-row > .word-strip { margin: 0; flex: 1 1 100%; }
 .practice-progress-row > .stroke-progress-tile { flex: 1 1 100%; }
-/* Grip on the row's bottom edge: drag it to grow or shrink the preview box (and the row with
-   it); double-click restores the display size's own default. Its own full-width line keeps it
-   centred under the tiles, and it is hidden on phones like the writing square's handle. */
-.practice-progress-grip { flex: 1 1 100%; display: flex; align-items: center; justify-content: center; height: 14px; margin: -6px 0 0; padding: 0; border: 0; background: none; color: color-mix(in oklab, var(--muted-foreground) 70%, transparent); cursor: ns-resize; touch-action: none; }
-.practice-progress-grip svg { transition: color .15s, transform .15s; }
-.practice-progress-grip:hover, .practice-progress-grip:focus-visible { color: var(--primary); outline: none; }
-.practice-progress-grip:hover svg, .practice-progress-grip:focus-visible svg { transform: scaleY(1.5); }
-.practice-progress-row.is-resizing { user-select: none; }
-@media (max-width: 580px) { .practice-progress-grip { display: none; } }
 .stroke-progress-tile { cursor: default; }
 .stroke-progress-tile.is-placeholder { visibility: hidden; }
 .stroke-progress-tile.is-done { border-color: color-mix(in oklab, var(--card-ink, var(--primary)) 55%, transparent); }
@@ -6568,15 +6559,32 @@ html:is(:root, [data-display-size='comfortable']) .daily-hero-copy > p {
 .word-strip.is-picker > .word-strip-card :is(.glyph-usage-meaning, .pinyin) { overflow-wrap: anywhere; }
 .glyph-parent-card.is-masked .small-card-masked-glyph { pointer-events: none; user-select: none; }
 .glyph-parent-card.is-masked .small-card-masked-glyph > .is-blurred { display: inline-block; filter: blur(.37em) opacity(.75); }
-.word-strip-picker { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); width: fit-content; min-width: min(100%, 260px); max-width: 100%; }
+.word-strip-picker { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) 0; width: fit-content; min-width: min(100%, 220px); max-width: 100%; }
 .word-strip-picker-trigger { position: absolute; inset: 0; padding: 0; border: 0; background: none; border-radius: var(--form-radius); cursor: pointer; }
 .word-strip-picker-trigger:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
-.word-strip-picker :is(.stroke-progress-tile, .word-strip-tile) { pointer-events: none; padding-right: 100px; }
+.word-strip-picker :is(.stroke-progress-tile, .word-strip-tile) { pointer-events: none; padding-right: 46px; }
 .word-strip-picker > :is(.stroke-progress-tile, .word-strip-tile) .tile-speaker { pointer-events: auto; }
 .word-strip-picker :is(.stroke-progress-tile, .word-strip-tile) > .word-strip-select { display: none; }
-.word-strip-picker > :is(.stroke-progress-tile, .word-strip-tile) > .word-strip-done { right: 76px; }
+/* The closed tile is laid out like the small grid card beside it (.glyph-parent-card): same
+   edge inset, corner radius and inner gap, a header line (the "2 / 7" position where the card
+   shows its rank), then the picture with the reading, status and bar starting at its top. It
+   fills the row's height, so both cards are always equally tall. */
+.word-strip-picker > :is(.stroke-progress-tile, .word-strip-tile) {
+  --strip-head: calc(var(--card-pill-line) + 2 * var(--card-pill-pad-y) + 2px);
+  height: 100%; align-content: start; align-items: start; column-gap: var(--grid-card-inner-gap); row-gap: 2px;
+  grid-template-rows: auto auto minmax(0, 1fr);
+  padding: calc(var(--small-card-edge-gap) + var(--strip-head) + var(--grid-card-inner-gap)) 46px var(--small-card-edge-gap) var(--small-card-edge-gap);
+  border-radius: var(--form-radius);
+}
+.word-strip-picker > :is(.stroke-progress-tile, .word-strip-tile) > .word-strip-progress { align-self: start; }
+html .word-strip-picker > :is(.stroke-progress-tile, .word-strip-tile) .pinyin { font-size: var(--small-card-pinyin-size); line-height: var(--small-card-pinyin-line); }
+.word-strip-picker > :is(.stroke-progress-tile, .word-strip-tile) > .word-strip-done { top: calc(var(--small-card-edge-gap) + 3px); right: var(--small-card-edge-gap); }
 .word-strip-picker-sizer { display: grid; height: 0; overflow: hidden; visibility: hidden; }
-.word-strip-picker-arrow { position: absolute; top: 50%; right: 12px; transform: translateY(-50%); display: inline-flex; align-items: center; gap: 6px; color: var(--muted-foreground); font-size: 13px; pointer-events: none; }
+/* Overlay for the header count (top left, the rank label's type) and the drop-down arrow
+   (right edge, vertically centred like the small card's own arrow). */
+.word-strip-picker-arrow { position: absolute; inset: 0; color: var(--muted-foreground); pointer-events: none; }
+.word-strip-picker-count { position: absolute; top: var(--small-card-edge-gap); left: var(--small-card-edge-gap); display: inline-flex; align-items: center; min-height: calc(var(--card-pill-line) + 2 * var(--card-pill-pad-y) + 2px); font-size: var(--small-card-pill-size); font-weight: var(--small-card-pill-weight); line-height: var(--small-card-pill-line); font-variant-numeric: tabular-nums; }
+.word-strip-picker-arrow svg { position: absolute; top: 50%; right: 14px; margin-top: -9px; }
 .word-strip-picker-arrow svg { transition: transform .15s ease; }
 .word-strip-picker.is-open .word-strip-picker-arrow svg { transform: rotate(180deg); }
 /* The menu also carries .practice-progress-row, the tiles' own style scope, so its tiles match the strip's. */

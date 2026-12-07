@@ -5,7 +5,7 @@ import { strokeSpeed } from '@/lib/practice-speed';
 import { SourceInfo } from '@/components/tutor/source-info';
 import { characterScore, completionWord, finishedResult, mistakeNote, strokeScore, type CharacterResult } from '@/lib/stroke-score';
 import { Fragment, useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type PointerEvent as ReactPointerEvent, type ReactNode } from 'react';
-import { practiceCanvasSize, PRACTICE_CANVAS_MIN, practiceProgressPicture, PRACTICE_PROGRESS_PICTURE_MIN, PRACTICE_PROGRESS_PICTURE_MAX } from '@/lib/learning-preferences';
+import { practiceCanvasSize, PRACTICE_CANVAS_MIN } from '@/lib/learning-preferences';
 import { accuracyGrade, type AccuracyGrade } from '@/lib/accuracy-grade';
 import { componentInk, practiceStrokeGroups, strokeGroupAt, strokeGroupRuns, DEFAULT_GROUPING_SOURCE, type PracticeStrokeGroup } from '@/lib/practice-stroke-groups';
 import { decompositionHasContent, type CharacterEnrichment } from '@/lib/character-enrichment';
@@ -488,33 +488,6 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
     window.addEventListener('pointermove', move); window.addEventListener('pointerup', up);
   };
   const resetSize = () => { const { practiceCanvasSize: _drop, ...rest } = preferences; setPreferences(rest); };
-  // Progress-tile preview size: the grip under the row drags the small picture box (and the
-  // stroke or hanzi drawn inside it) larger or smaller, which grows the whole row with it.
-  // Dragging only writes a CSS variable on the row, so nothing rerenders per frame; the size
-  // is saved on release, and double-clicking the grip restores the display size's own default.
-  const progressRowNode = useRef<HTMLDivElement>(null);
-  const progressPicture = practiceProgressPicture(preferences.practiceProgressPicture);
-  const startProgressResize = (event: ReactPointerEvent<HTMLButtonElement>) => {
-    const node = progressRowNode.current; if (!node) return;
-    event.preventDefault();
-    // Begin from the box actually on screen, so an unsaved Compact / Comfortable / phone
-    // default is the starting point rather than one hard-coded size.
-    const start = Math.round(node.querySelector('.stroke-progress-picture')?.clientWidth ?? progressPicture ?? 58);
-    node.classList.add('is-resizing');
-    const startY = event.clientY;
-    let size = start;
-    const move = (e: PointerEvent) => {
-      size = Math.min(PRACTICE_PROGRESS_PICTURE_MAX, Math.max(PRACTICE_PROGRESS_PICTURE_MIN, start + (e.clientY - startY)));
-      node.style.setProperty('--practice-progress-picture', `${size}px`);
-    };
-    const up = () => {
-      window.removeEventListener('pointermove', move); window.removeEventListener('pointerup', up);
-      node.classList.remove('is-resizing');
-      setPreferences({ ...preferences, practiceProgressPicture: Math.round(size) });
-    };
-    window.addEventListener('pointermove', move); window.addEventListener('pointerup', up);
-  };
-  const resetProgressPicture = () => { const { practiceProgressPicture: _drop, ...rest } = preferences; setPreferences(rest); };
   useLayoutEffect(() => {
     const node = board.current; if (!node) return;
     const measure = () => { if (resizing.current) return; const w = Math.round(node.clientWidth); if (w > 0) setBoardSize(prev => Math.abs(prev - w) > 2 ? w : prev); };
@@ -1006,7 +979,8 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
   // Until the writer is ready a single character gets an invisible tile of the same frame, so the
   // row keeps its height and the writing square never jumps down when the real tile arrives.
   const tileSlot = <div className="stroke-progress-tile is-placeholder" aria-hidden="true"><span className="stroke-progress-picture"/><span className="stroke-progress-head">{'\u00a0'}</span><span className="stroke-pinyin">{'\u00a0'}</span><span className="word-strip-progress"><span/></span></div>;
-  const progressRow = <div ref={progressRowNode} className="practice-progress-row" style={progressPicture ? { ['--practice-progress-picture' as string]: `${progressPicture}px` } : undefined}>{strip ? strip(progressTile) : progressTile?.() ?? tileSlot}<button type="button" className="practice-progress-grip" title="Drag to resize the preview · double-click to reset" aria-label="Resize the stroke preview" onPointerDown={startProgressResize} onDoubleClick={resetProgressPicture}><svg width="34" height="6" viewBox="0 0 34 6" aria-hidden="true"><rect x="1" y="1.5" width="32" height="3" rx="1.5" fill="currentColor"/></svg></button></div>;
+  // No resize grip: the preview tile takes its picture size from the small character card beside it.
+  const progressRow = <div className="practice-progress-row">{strip ? strip(progressTile) : progressTile?.() ?? tileSlot}</div>;
   // Canvas switches beside Play/Reset (tinted with a tick while on; aria-pressed): direction
   // arrows on the square, the progress tile's next-stroke picture, and spoken stroke names
   // (Names shares Step's mute state).
@@ -1401,9 +1375,22 @@ function WordCharacterStrip({ characters, focus, hideGlyphs, mode, progress, onS
       </div>;
   };
   const focusRecord = records.get(characters[focus] ?? '');
+  // The closed selector tile mirrors the small card beside it: its picture box takes the
+  // card's own hanzi-tile size (measured, so display size and fonts are never assumed).
+  const stripNode = useRef<HTMLDivElement>(null);
+  useLayoutEffect(() => {
+    const root = stripNode.current;
+    const glyph = root?.querySelector<HTMLElement>('.word-strip-card .decomposition-glyph');
+    if (!root || !glyph) { root?.style.removeProperty('--practice-progress-picture'); return; }
+    const apply = () => { const size = Math.round(glyph.offsetWidth); if (size > 0) root.style.setProperty('--practice-progress-picture', `${size}px`); };
+    apply();
+    if (typeof ResizeObserver === 'undefined') return;
+    const observer = new ResizeObserver(apply); observer.observe(glyph);
+    return () => observer.disconnect();
+  });
   const focusProgress = progress[focus]?.mode === mode && progress[focus]?.character === characters[focus] ? progress[focus] : undefined;
   const focusDone = Boolean(focusProgress && focusProgress.total && focusProgress.start >= focusProgress.total);
-  return <div className="word-strip is-picker" role="group" aria-label="Characters in this word">
+  return <div ref={stripNode} className="word-strip is-picker" role="group" aria-label="Characters in this word">
     <Popover open={open} onOpenChange={setOpen}>
       <div className={`word-strip-picker${open ? ' is-open' : ''}`}>
         {/* The trigger lies under the tile (which lets clicks through), so the tile's own
@@ -1412,7 +1399,7 @@ function WordCharacterStrip({ characters, focus, hideGlyphs, mode, progress, onS
           <button type="button" className="word-strip-picker-trigger" aria-haspopup="listbox" aria-label={`Character ${focus + 1} of ${count} is selected. Choose another character`} title="Choose another character"/>
         </PopoverTrigger>
         {tile(characters[focus] ?? '', focus, false)}
-        <span className="word-strip-picker-arrow" aria-hidden="true"><span>{focus + 1} / {count}</span><ChevronDown size={16}/></span>
+        <span className="word-strip-picker-arrow" aria-hidden="true"><span className="word-strip-picker-count">{focus + 1} / {count}</span><ChevronDown size={18}/></span>
         <div className="word-strip-picker-sizer" aria-hidden="true" inert>{characters.map((c, i) => tile(c, i, true))}</div>
       </div>
       <PopoverContent align="start" sideOffset={6} className="word-strip-picker-menu practice-progress-row">
