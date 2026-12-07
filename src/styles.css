@@ -6439,6 +6439,9 @@ html:is(:root, [data-display-size='comfortable']) .daily-hero-copy > p {
   flex-direction: column;
   gap: 12px;
 }
+/* The Include segmented control sizes to its own labels instead of being stretched
+   to the popover's full width, which left a long empty pill after the last option. */
+.course-lesson-picker .game-choice-options { width: fit-content; max-width: 100%; }
 .course-lesson-picker-head {
   display: flex;
   align-items: center;
