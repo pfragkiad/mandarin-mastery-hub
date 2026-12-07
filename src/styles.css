@@ -6561,7 +6561,11 @@ html:is(:root, [data-display-size='comfortable']) .daily-hero-copy > p {
 .word-strip.is-picker { display: flex; flex-wrap: wrap; align-items: stretch; gap: 10px 14px; }
 /* The practised character's small grid card sits to the right of the selector and drops below
    it when the two no longer fit on one line. Recall blurs its hanzi past reading. */
-.word-strip.is-picker > .word-strip-card { flex: 0 1 300px; min-width: min(100%, 220px); margin: 0; align-content: start; }
+/* Width follows the card's own content (short reading/meaning = narrow card), up to a cap past
+   which the meaning and reading wrap like any small grid card; never wider than the row. */
+.word-strip.is-picker > .word-strip-card { flex: 0 1 auto; width: fit-content; min-width: 0; max-width: min(100%, 320px); margin: 0; align-content: start; }
+.word-strip.is-picker > .word-strip-card :is(.glyph-usage-facts, .glyph-usage-facts-row, .example-pinyin-row) { min-width: 0; flex-wrap: wrap; }
+.word-strip.is-picker > .word-strip-card :is(.glyph-usage-meaning, .pinyin) { overflow-wrap: anywhere; }
 .glyph-parent-card.is-masked .small-card-masked-glyph { pointer-events: none; user-select: none; }
 .glyph-parent-card.is-masked .small-card-masked-glyph > .is-blurred { display: inline-block; filter: blur(.37em) opacity(.75); }
 .word-strip-picker { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); width: fit-content; min-width: min(100%, 260px); max-width: 100%; }
