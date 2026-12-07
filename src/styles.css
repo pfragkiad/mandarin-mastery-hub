@@ -6554,6 +6554,23 @@ html:is(:root, [data-display-size='comfortable']) .daily-hero-copy > p {
 .detail-sheet .practice-mode-section { margin-bottom: var(--detail-section-gap); }
 /* Vocabulary Details: one exact character heading followed by its own recorded drawer.
    Practice keeps every writer mounted but exposes only the selected character's section. */
+/* Small-screen character selector (WordCharacterStrip `compact`): the closed control is the
+   practised character's own progress tile with a position count and drop-down arrow; the
+   trigger button lies under the tile, which lets clicks through except on its speaker. */
+.word-strip.is-picker { display: block; }
+.word-strip-picker { position: relative; }
+.word-strip-picker-trigger { position: absolute; inset: 0; padding: 0; border: 0; background: none; border-radius: var(--form-radius); cursor: pointer; }
+.word-strip-picker-trigger:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+.word-strip-picker > :is(.stroke-progress-tile, .word-strip-tile) { pointer-events: none; padding-right: 76px; }
+.word-strip-picker > :is(.stroke-progress-tile, .word-strip-tile) .tile-speaker { pointer-events: auto; }
+.word-strip-picker > :is(.stroke-progress-tile, .word-strip-tile) > .word-strip-select { display: none; }
+.word-strip-picker > :is(.stroke-progress-tile, .word-strip-tile) > .word-strip-done { right: 76px; }
+.word-strip-picker-arrow { position: absolute; top: 50%; right: 12px; transform: translateY(-50%); display: inline-flex; align-items: center; gap: 6px; color: var(--muted-foreground); font-size: 13px; pointer-events: none; }
+.word-strip-picker-arrow svg { transition: transform .15s ease; }
+.word-strip-picker.is-open .word-strip-picker-arrow svg { transform: rotate(180deg); }
+/* The menu also carries .practice-progress-row, the tiles' own style scope, so its tiles match the strip's. */
+.word-strip-picker-menu.practice-progress-row { display: block; margin: 0; --practice-progress-picture: 44px; width: var(--radix-popover-trigger-width); max-width: 94vw; max-height: min(60vh, 460px); overflow-y: auto; padding: 6px; }
+.word-strip-picker-menu > .word-strip { grid-template-columns: minmax(0, 1fr); gap: 6px; margin: 0; }
 .word-character-guides, .word-character-guide { min-width: 0; }
 .word-character-guide[hidden] { display: none; }
 /* Gap only between two visible guides: in Practice the earlier characters are hidden, and a

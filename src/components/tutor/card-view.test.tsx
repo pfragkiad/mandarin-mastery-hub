@@ -39,3 +39,23 @@ describe('unified record card URL state', () => {
     expect(call.search(search)).toEqual({ id: 'Characters:好', focus: 1 });
   });
 });
+
+/** Owner rule: a card whose Usage tab has nothing to show opens Learn & Practice directly. */
+describe('empty Usage face', () => {
+  it.each([
+    ['nothing recorded', false, true],
+    ['recorded content', true, false],
+  ])('reports %s', async (_name, filled, expected) => {
+    const { render, screen, act } = await import('@testing-library/react');
+    const { useEmptyUsage } = await import('./card-view');
+    vi.useFakeTimers();
+    function Probe() {
+      const usage = useEmptyUsage('record-1');
+      return <div><div ref={usage.ref}>{filled ? <p>In a phrase</p> : null}</div><output>{String(usage.empty)}</output></div>;
+    }
+    render(<Probe/>);
+    act(() => { vi.advanceTimersByTime(1000); });
+    expect(screen.getByRole('status').textContent).toBe(String(expected));
+    vi.useRealTimers();
+  });
+});

@@ -7,7 +7,7 @@ import { Button } from '@/components/ui/button';
 import { DetailSheet } from './detail-sheet';
 import { vocabularyKind, wordCollections, words as vocabularyWords, type Word } from '@/lib/mandarin';
 import { primarySubtopicLabel } from '@/lib/vocabulary-subtopics';
-import { phraseParts, wordCharacters } from '@/lib/vocabulary-decomposition';
+import { phraseParts, wordCharacters, isChineseGlyph } from '@/lib/vocabulary-decomposition';
 import { wordEtymologyRequests } from './word-etymology';
 import { matchedWordSpans, phraseTileLines } from '@/lib/phrase-tile-fit';
 import { playPronunciation, audioCandidates, audioMessage } from '@/lib/audio';
@@ -29,7 +29,7 @@ import { ExampleCardMeta, MoreExamples, SentenceHints, SentenceSection } from '.
 import { HintChar, useLessonHints } from './lesson-hints';
 import { isHanziChar } from '@/lib/sentence-align';
 import { RecordDetailTitle } from './record-detail-title';
-import { CardViewTabs, useCardView } from './card-view';
+import { CardViewTabs, useCardView, useEmptyUsage } from './card-view';
 import { StrokesPage } from './writing-practice';
 import { WordIdentityPills, wordHskPill, SentenceStylePill } from './word-identity-pills';
 import { UsageLabel } from './usage-label';
@@ -96,7 +96,11 @@ function useCardHintGlyph(word: Word, pairing: ReturnType<typeof usePhrasePairin
  *  place on another page) the classic card stays, and Trace/Recall open the unified card. */
 export function WordDetailContent({ word, onNavigate, unified = false }: { word: Word; onNavigate?: () => void; unified?: boolean }) {
   const card = useCardView();
-  const practising = unified && card.view === 'practice';
+  // An empty Usage face (nothing recorded to show) opens Learn & Practice directly.
+  const usage = useEmptyUsage(word.id);
+  const usageEmpty = unified && usage.empty;
+  const view = usageEmpty ? 'practice' : card.view;
+  const practising = unified && view === 'practice';
   // Recall hides the answer in the shared heading too.
   const recall = practising && card.mode === 'recall';
   const [audioError, setAudioError] = useState<string | null>(null);
@@ -116,6 +120,12 @@ export function WordDetailContent({ word, onNavigate, unified = false }: { word:
     // Every word lists its characters under headings, as its Decomposition does — even a
     // one-character word (百) and a repeated one (爸爸, listed once).
     const requests = wordEtymologyRequests(wordCharacters(word).map(part => part.text));
+    return requests.length ? requests : null;
+  }, [word]);
+  // Unified card: every vocabulary kind (words, phrases and idioms alike) shows the notes of
+  // the ONE character picked in Learn & Practice, so each Han character gets its own request.
+  const characterEtymology = useMemo(() => {
+    const requests = wordEtymologyRequests(Array.from(word.hanzi).filter(isChineseGlyph));
     return requests.length ? requests : null;
   }, [word]);
   // Same pills as the grid card's top row (word-identity-pills.tsx): merged HSK L<level>/#<id>,
@@ -153,10 +163,10 @@ export function WordDetailContent({ word, onNavigate, unified = false }: { word:
       {topics.length > 0 && <div><dt>{topics.length > 1 ? 'Topics' : 'Topic'}</dt><dd className="catalog-record-value">{topics.join(' · ')}</dd></div>}
     </dl>}
     {/* Usage | Practice: the same card, heading and facts; switching replaces the history entry. */}
-    {unified && <CardViewTabs view={card.view} onChange={card.setView}/>}
+    {unified && <CardViewTabs view={view} onChange={card.setView} usageEmpty={usageEmpty}/>}
     {/* Usage face only (Practice shows the writing card instead), framed like the Practice
         face so the shared character drawer below clearly sits outside both tabs. */}
-    {!practising && <div className="card-view-panel">
+    {(!practising || usageEmpty) && <div className="card-view-panel" ref={usage.ref} hidden={practising}>
     {/* Words always offer the phrase tab, even with no recorded
         example; a phrase is itself a sentence, so it shows the section only when one is recorded. */}
     <ExampleTabs key={word.id}>
@@ -184,7 +194,7 @@ export function WordDetailContent({ word, onNavigate, unified = false }: { word:
         etymology from their characters (one headed block per unique character, like the
         Decomposition list); phrases have none. */}
     {unified ? <StrokesPage initialCharacter={word.hanzi} focus={card.focus} mode={card.mode} onModeChange={card.setMode}
-      embedded={{ view: card.view, cardKey: `word-${word.id}`, word, onFocus: card.setFocus, etymology,
+      embedded={{ view, cardKey: `word-${word.id}`, word, onFocus: card.setFocus, etymology: Array.from(word.hanzi).filter(isChineseGlyph).length > 1 ? characterEtymology : etymology,
         decomposition: { info: <VocabularyDecompositionInfo word={word}/>, body: <VocabularyDecomposition word={word} bare/> },
         footer: <DetailExtraActions hanzi={word.hanzi} onNavigate={close} internetSearch={preferences.cardExamplesLinks === true && (word.sentence || vocabularyKind(word) === 'word') ? externalExampleSources(word.hanzi)[0] : undefined}/> }}/>
     : <>

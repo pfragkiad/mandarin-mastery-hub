@@ -12,6 +12,7 @@ import { decompositionHasContent, type CharacterEnrichment } from '@/lib/charact
 import { Link, useNavigate } from '@tanstack/react-router';
 import { Check, ChevronLeft, ChevronRight, ChevronUp, ChevronDown, GitBranch, History, PenTool, Play, Pause, RotateCcw, Eye, MoveUpRight, Volume2, StepForward, TriangleAlert } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { PracticeModeTabs } from './practice-mode-tabs';
 import { practiceModeOptions, type PracticeMode } from '@/lib/practice-mode';
 import { leniency } from '@/lib/handwriting-strictness';
@@ -1258,14 +1259,17 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus = 0, fam
     ? { tab: rankKind, id: rankEntry.id, ...(radicalSelection ? { variant: radicalSelection.key } : {}) }
     : libraryDestination(character, preferences.includeTraditional);
   const ownDecomposition = characterDecompositionPanel(character, enrichment);
-  // Ordinary vocabulary words keep one writer per character, each with its own Strokes |
-  // Decomposition | Etymology drawer inside its writing card. Only the practised character's
-  // section is shown (the strip above the square picks it); the others stay mounted (hidden)
-  // to keep their progress. Phrase/idiom breakdowns keep their recorded matched-word
-  // presentation. WordCharacterPicker (word-character-picker.tsx) is kept for reuse elsewhere.
-  const perCharacterWord = embedded?.word && isWord && vocabularyKind(embedded.word) === 'word' ? embedded.word : undefined;
+  // Every multi-character vocabulary record (word, phrase or idiom) practises one character at
+  // a time, and its Strokes | Decomposition | Etymology drawer always belongs to that ONE
+  // character (the strip / character selector above the square picks it) — never a list of
+  // all characters. Words keep every character's writer mounted (hidden) so progress survives
+  // switching; phrases and idioms can be long sentences, so they mount only the selected
+  // character and restore its progress from `wordProgress`.
+  const perCharacterWord = embedded?.word && isWord ? embedded.word : undefined;
+  const keepWriters = perCharacterWord ? vocabularyKind(perCharacterWord) === 'word' : false;
   const writing = perCharacterWord && embedded ? <div className="word-character-guides">{wordChars.map((glyph, index) => {
     const selected = index === focus;
+    if (!selected && !keepWriters) return null;
     return <section key={`${glyph}-${index}`} className="word-character-guide" data-character={glyph} aria-label={`Character ${index + 1}: ${glyph}`} hidden={!selected}>
       <WordCharacterPractice embedded={embedded} character={glyph} mode={mode} onModeChange={onModeChange} groupingSource={groupingSource}
         panel={wordPanel} onPanelChange={setWordPanel} strip={selected ? strip : undefined} savedProgress={wordProgress[index]} onProgress={progress => setWordProgress(prev => ({ ...prev, [index]: progress }))}
@@ -1305,6 +1309,9 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus = 0, fam
       {printSheet}</div></div>;
 }
 
+/** Narrowest width (px) at which a word-strip tile still reads on one line. */
+const STRIP_TILE_MIN = 170;
+
 // Word practice's character strip, inside the writing card under the mode tabs.
 // Inputs: the word's characters, the focused position, the live mode and each position's
 // reported progress. A tile shows the character, its own pinyin only when the catalogue
@@ -1322,8 +1329,28 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus = 0, fam
 function WordCharacterStrip({ characters, focus, hideGlyphs, mode, progress, onSelect, focusTile, onError }: { characters: string[]; focus: number; hideGlyphs: boolean; mode: PracticeMode; progress: Record<number, PracticeProgress>; onSelect: (index: number) => void; focusTile: ((word: ProgressTileWord) => ReactNode) | null; onError: (message: string | null) => void }) {
   const facts = charFacts();
   const records = new Map(libraryEntries('Characters').map(entry => [entry.hanzi, entry]));
-  return <div className="word-strip" role="group" aria-label="Characters in this word">
-    {characters.map((c, i) => {
+  // Character selector for small screens ("phones" = the tiles no longer fit on one line; a
+  // layout condition measured here, never a device width). Instead of stacking every tile,
+  // the strip becomes one dropdown whose closed state IS the practised character's live
+  // progress tile and whose menu lists the same Trace/Recall tiles for every character.
+  // The choice drives the writer and its Strokes | Decomposition | Etymology drawer alike.
+  const root = useRef<HTMLDivElement>(null);
+  const [compact, setCompact] = useState(false);
+  const [open, setOpen] = useState(false);
+  const count = characters.length;
+  useLayoutEffect(() => {
+    const node = root.current;
+    if (!node || typeof ResizeObserver === 'undefined') return;
+    // Narrowest readable tile (picture + reading + count) and the row gap between tiles.
+    const fits = () => { const width = node.getBoundingClientRect().width; if (width > 0) setCompact(width < count * STRIP_TILE_MIN + (count - 1) * 10); };
+    fits();
+    const observer = new ResizeObserver(fits);
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, [count]);
+  // `menu` renders a tile for the dropdown list: never the live/loading tile, the practised
+  // one is marked selected, and choosing closes the menu.
+  const tile = (c: string, i: number, menu: boolean) => {
       const reading = facts[c]?.pinyin;
       const single = reading && !isMultiReading(reading) ? reading : null;
       const record = records.get(c);
@@ -1334,7 +1361,7 @@ function WordCharacterStrip({ characters, focus, hideGlyphs, mode, progress, onS
       // Same corner stamps as every glyph tile (繁 traditional, 部 radical), from the exact record;
       // Recall drops them with the hanzi so the tile never hints at the hidden answer.
       const stamp = !record ? undefined : record.script === 'Traditional' ? 'tile-stamp-traditional' : isRadicalGlyph(record, 'Characters') ? 'tile-stamp-radical' : undefined;
-      if (i === focus && focusTile) return <Fragment key={`${c}-${i}`}>{focusTile({ reading: single, label: `Character ${i + 1}`, glyph: c, ink, stamp, hidden: hideGlyphs, onError })}</Fragment>;
+      if (!menu && i === focus && focusTile) return <Fragment key={`${c}-${i}`}>{focusTile({ reading: single, label: `Character ${i + 1}`, glyph: c, ink, stamp, hidden: hideGlyphs, onError })}</Fragment>;
       const p = progress[i]?.mode === mode && progress[i]?.character === c ? progress[i] : undefined;
       const done = Boolean(p && p.total && p.start >= p.total);
       const fraction = p && p.total ? Math.min(1, p.start / p.total) : 0;
@@ -1347,7 +1374,7 @@ function WordCharacterStrip({ characters, focus, hideGlyphs, mode, progress, onS
       const drawnNote = total ? `${drawn} of ${total} strokes drawn` : '';
       // The focused tile while its writer loads keeps the same frame with an empty picture
       // (no hanzi), so switching characters never flashes the glyph or changes the height.
-      const loading = i === focus;
+      const loading = !menu && i === focus;
       // Recall hides the hanzi until that character is finished, then shows what was written.
       const revealed = !hideGlyphs || done;
       const hidden = !revealed || loading;
@@ -1361,7 +1388,7 @@ function WordCharacterStrip({ characters, focus, hideGlyphs, mode, progress, onS
       // The frame is a plain box: the whole tile stays the select target through an invisible
       // button laid under the head (styles.css .word-strip-select), and the reading's speaker is
       // a real control above it, so hearing one character never selects another.
-      return <div key={`${c}-${i}`} className={`word-strip-tile stroke-progress-tile is-word${shownInk ? ` ${shownInk}` : ''}${loading ? ' is-selected' : ''}${revealed ? '' : ' is-blank'}${done ? ' is-done' : ''}${shownStamp ? ` ${shownStamp}` : ''}`}>
+      return <div key={`${c}-${i}`} className={`word-strip-tile stroke-progress-tile is-word${shownInk ? ` ${shownInk}` : ''}${loading || (menu && i === focus) ? ' is-selected' : ''}${revealed ? '' : ' is-blank'}${done ? ' is-done' : ''}${shownStamp ? ` ${shownStamp}` : ''}`}>
         {done && <Check className="word-strip-done" aria-hidden="true"/>}
         <span className="stroke-progress-picture" aria-hidden="true">{hidden ? !revealed && !loading ? <span className="stroke-progress-unknown">?</span> : null : <span lang="zh-CN" className="word-strip-glyph">{c}</span>}</span>
         <span className="stroke-progress-head">
@@ -1374,9 +1401,28 @@ function WordCharacterStrip({ characters, focus, hideGlyphs, mode, progress, onS
         </span>
         <span className="stroke-pinyin" aria-hidden="true">{status}</span>
         <span className="word-strip-progress" aria-hidden="true"><span style={{ width: `${Math.round(fraction * 100)}%` }}/></span>
-        <button type="button" className="word-strip-select" aria-pressed={i === focus} aria-label={`Practice character ${i + 1}${revealed ? ` ${c}` : ''}${single ? ` (${single})` : ''}${result ? `, ${resultLabel(result)}` : ''}${drawnNote ? `, ${drawnNote}` : ''}`} title={!revealed ? `Practise character ${i + 1}${drawnNote ? ` · ${drawnNote}` : ''}` : `Practise ${c}`} onClick={() => onSelect(i)}/>
+        <button type="button" className="word-strip-select" aria-pressed={i === focus} aria-label={`Practice character ${i + 1}${revealed ? ` ${c}` : ''}${single ? ` (${single})` : ''}${result ? `, ${resultLabel(result)}` : ''}${drawnNote ? `, ${drawnNote}` : ''}`} title={!revealed ? `Practise character ${i + 1}${drawnNote ? ` · ${drawnNote}` : ''}` : `Practise ${c}`} onClick={() => { setOpen(false); if (i !== focus) onSelect(i); }}/>
       </div>;
-    })}
+  };
+  if (compact) return <div ref={root} className="word-strip is-picker" role="group" aria-label="Characters in this word">
+    <Popover open={open} onOpenChange={setOpen}>
+      <div className={`word-strip-picker${open ? ' is-open' : ''}`}>
+        {/* The trigger lies under the tile (which lets clicks through), so the tile's own
+            speaker stays a separate control and no button is nested in another. */}
+        <PopoverTrigger asChild>
+          <button type="button" className="word-strip-picker-trigger" aria-haspopup="listbox" aria-label={`Character ${focus + 1} of ${count} is selected. Choose another character`} title="Choose another character"/>
+        </PopoverTrigger>
+        {tile(characters[focus] ?? '', focus, false)}
+        <span className="word-strip-picker-arrow" aria-hidden="true"><span>{focus + 1} / {count}</span><ChevronDown size={16}/></span>
+      </div>
+      <PopoverContent align="start" sideOffset={6} className="word-strip-picker-menu practice-progress-row">
+        <div className="word-strip" role="listbox" aria-label="Characters in this word">{characters.map((c, i) => tile(c, i, true))}</div>
+      </PopoverContent>
+    </Popover>
+  </div>;
+  // Wide enough: every tile on one line (never wrapped; wrapping is what the selector replaces).
+  return <div ref={root} className="word-strip" role="group" aria-label="Characters in this word" style={{ gridTemplateColumns: `repeat(${count}, minmax(0, 1fr))` }}>
+    {characters.map((c, i) => tile(c, i, false))}
   </div>;
 }
 

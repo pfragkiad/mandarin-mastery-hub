@@ -90,7 +90,7 @@ import { collapseScriptForms, scriptGroup, scriptHead } from '@/lib/character-va
 import { usePublishSections } from '@/lib/section-switch';
 import { useOneLineTitle } from './one-line-title';
 import { shownGlyph } from '@/lib/radical-display-glyph';
-import { CardViewTabs, useCardView } from './card-view';
+import { CardViewTabs, useCardView, useEmptyUsage } from './card-view';
 import { StrokesPage } from './writing-practice';
 
 const kinds: LibraryKind[] = ['Characters', 'Components', 'Radicals', 'Strokes'];
@@ -217,7 +217,11 @@ export function CharacterDetails({ entry: input, kind, variant }: { entry: Libra
   // records keep their separate single-stroke practice window, so they show no switch.
   const card = useCardView();
   const unified = kind !== 'Strokes';
-  const practising = unified && card.view === 'practice';
+  // An empty Usage face (nothing recorded to show) opens Learn & Practice directly.
+  const usage = useEmptyUsage(`${heading.id}:${form?.key ?? ''}`);
+  const usageEmpty = unified && usage.empty;
+  const view = usageEmpty ? 'practice' : card.view;
+  const practising = unified && view === 'practice';
   // Recall hides the answer wherever the card would show it: hero, form tiles, memory picture.
   const recall = practising && card.mode === 'recall';
   // Resolve alternatives only for an otherwise unknown tree; raw trees stay checksum-bound.
@@ -338,11 +342,11 @@ export function CharacterDetails({ entry: input, kind, variant }: { entry: Libra
         before related characters. All exact script forms share this one detail template. */}
     <dl className="catalog-facts"><div><dt>Stroke count</dt><dd>{entry.strokes ?? (kind === 'Strokes' ? 1 : 'Not recorded')}</dd></div>{strokeNameFact}{radicalFact && kind !== 'Radicals' && <div><dt>Radical</dt><dd>{radicalFact}</dd></div>}{kind === 'Strokes' && <div><dt>Record</dt><dd className="catalog-record-value">{info.label}</dd></div>}{(kind === 'Characters' || kind === 'Components' || kind === 'Radicals') && usageOrder.loaded && <div><dt className="catalog-rank-label">Rank<SourceInfo inline className="detail-footnote">{kind === 'Characters' ? 'Corpus frequency rank' : `Estimated ${kind === 'Radicals' ? 'radical assignment' : 'component exposure'} rank, derived from character frequencies`} · {usageOrder.data?.source.provider ?? 'Jun Da Modern Chinese corpus'}{kind === 'Characters' ? ' · Percentage is this character’s share of corpus tokens.' : kind === 'Components' ? ' · Percentage is this component’s share of weighted known-leaf occurrences; not character corpus coverage.' : kind === 'Radicals' ? ' · Share of matched corpus tokens assigned to this Kangxi family, not graphical radical occurrences.' : ''}</SourceInfo></dt><dd><UsageLabel rank={usageRank(heading, kind, preferences.includeTraditional)} kind={kind}/></dd></div>}{percentage !== null && <div><dt>{kind === 'Characters' ? 'Corpus frequency' : kind === 'Radicals' ? 'Radical assignment share' : 'Occurrence share'}</dt><dd>{formatUsagePercentage(percentage)}</dd></div>}</dl>
     {/* Usage | Practice: the same card, heading and facts; switching replaces the history entry. */}
-    {unified && <CardViewTabs view={card.view} onChange={card.setView}/>}
+    {unified && <CardViewTabs view={view} onChange={card.setView} usageEmpty={usageEmpty}/>}
     {(kind === 'Characters' || kind === 'Components') && !recall && <ComponentFormReference glyph={entry.hanzi}/>}
     {/* Usage face only (Practice shows the writing card instead), framed like the Practice
         face so the shared drawer below clearly sits outside both tabs. */}
-    {!practising && <div className={unified ? 'card-view-panel' : undefined}>
+    {(!practising || usageEmpty) && <div className={unified ? 'card-view-panel' : undefined} ref={unified ? usage.ref : undefined} hidden={practising}>
     {(kind === 'Components' || kind === 'Characters') && ownRadicals.length > 0 && <RadicalIdentityNote glyph={entry.hanzi} fallbackRadical={ownRadicals[0]}/>}
     {/* Context-dependent simplified/traditional associations keep separate cards; Related characters links them with the recorded explanation. */}
     {(kind === 'Characters' || kind === 'Components') && <RelatedWrittenForms glyph={entry.hanzi} kind={kind}/>}
@@ -367,7 +371,7 @@ export function CharacterDetails({ entry: input, kind, variant }: { entry: Libra
         Practice only; Strokes | Decomposition | Etymology sit below either face (closed in
         Recall); the footer leads with Print sheet, then Similar glyphs and Web search. */}
     {unified && <StrokesPage initialCharacter={entry.hanzi} family={form ? heading.kangxiIndex : undefined} variant={form?.key} mode={card.mode} onModeChange={card.setMode}
-      embedded={{ view: card.view, cardKey: heading.id, component: kind === 'Components',
+      embedded={{ view, cardKey: heading.id, component: kind === 'Components',
         decomposition: entry.decomposition && hasBreakdown ? { info: <SourceInfo inline className="detail-footnote decomposition-footnote">Breakdowns follow source priority · BabelStone G-source first, then the recorded Hanzi graphical structure when it differs.<br/>IDS describes graphical structure only · not verified etymology or stroke geometry.<br/>Components link to their library cards.</SourceInfo>, body: <div className="decomposition-section"><CharacterDecomposition character={entry.hanzi} tree={entry.decomposition.root} source={entry.decomposition.source} status={entry.decomposition.status}/></div> } : null,
         etymology: { recordId: bookmarkId, glyph: entry.hanzi, familyId: radicalFamilyRecord?.id, formKey: form?.key ?? radicalFamilyRecord?.forms.find(item => item.character === heading.hanzi)?.key },
         footer: <DetailExtraActions hanzi={entry.hanzi} similar={finderCoversGlyph(entry.hanzi) ? entry.hanzi : undefined} internetSearch={kind === 'Characters' && preferences.cardExamplesLinks === true ? externalExampleSources(entry.hanzi)[0] : undefined}/> }}/>}

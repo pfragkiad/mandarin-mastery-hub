@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react';
 import { useNavigate, useSearch } from '@tanstack/react-router';
 import { Tabs, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { practiceMode, type PracticeMode } from '@/lib/practice-mode';
@@ -32,12 +33,43 @@ export function useCardView() {
   };
 }
 
-/** In Context | Learn & Practice switch under the card's heading, form selector and facts
- *  row. Those are the learner-facing labels; the URL/state values stay `details`/`practice`. */
-export function CardViewTabs({ view, onChange }: { view: CardView; onChange: (view: CardView) => void }) {
+/**
+ * Tells a card whether its Usage face rendered nothing (an idiom with no recorded example,
+ * idiom or lesson), so the card can open Learn & Practice directly instead of an empty tab.
+ * Input: `key` = the record's identity (the answer resets when the record changes).
+ * Returns `ref` for the Usage panel element and `empty`.
+ * Tricky part: the "In a…" sections register only after their sources load, so the panel is
+ * briefly empty on every card. `empty` therefore turns true only after the panel has stayed
+ * empty for a short moment, and turns false again as soon as content arrives — the card keeps
+ * the (empty, hidden) panel mounted for exactly that reason.
+ */
+export function useEmptyUsage(key: string) {
+  const [node, setNode] = useState<HTMLElement | null>(null);
+  const [empty, setEmpty] = useState(false);
+  useEffect(() => {
+    setEmpty(false);
+    if (!node || typeof MutationObserver === 'undefined') return;
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    const check = () => {
+      clearTimeout(timer);
+      if (node.childElementCount > 0) setEmpty(false);
+      else timer = setTimeout(() => setEmpty(true), 400);
+    };
+    check();
+    const observer = new MutationObserver(check);
+    observer.observe(node, { childList: true });
+    return () => { clearTimeout(timer); observer.disconnect(); };
+  }, [node, key]);
+  return { ref: setNode, empty };
+}
+
+/** Usage | Learn & Practice switch under the card's heading, form selector and facts
+ *  row. Those are the learner-facing labels; the URL/state values stay `details`/`practice`.
+ *  `usageEmpty` disables Usage: the card then shows Learn & Practice whatever the URL says. */
+export function CardViewTabs({ view, onChange, usageEmpty = false }: { view: CardView; onChange: (view: CardView) => void; usageEmpty?: boolean }) {
   return <Tabs value={view} onValueChange={value => onChange(value === 'practice' ? 'practice' : 'details')} className="practice-mode-tabs card-view-tabs">
     <TabsList aria-label="Card view" className="grid w-full grid-cols-2">
-      <TabsTrigger value="details">In Context</TabsTrigger>
+      <TabsTrigger value="details" disabled={usageEmpty} title={usageEmpty ? 'No usage examples recorded' : undefined}>Usage</TabsTrigger>
       <TabsTrigger value="practice">Learn &amp; Practice</TabsTrigger>
     </TabsList>
   </Tabs>;
