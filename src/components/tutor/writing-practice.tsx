@@ -1405,7 +1405,9 @@ function WordCharacterStrip({ characters, repeats, focus, hideGlyphs, mode, prog
       // the title line; a status line; bar), so the row keeps one height and one look.
       // A finished character keeps its accuracy here, so a word's characters can be compared.
       const result = done && p ? finishedResult(p.scores, p.mistakes) : null;
-      const status = result ? <ResultText result={result}/> : loading ? '' : drawn > 0 ? `${drawn} of ${total} drawn` : 'not started';
+      // Dropdown cards already count progress in their header; retain only distinct status
+      // (not started or final accuracy), never a second in-progress stroke count.
+      const status = result ? <ResultText result={result}/> : loading ? '' : drawn > 0 ? menu ? '' : `${drawn} of ${total} drawn` : 'not started';
       // The frame is a plain box: the whole tile stays the select target through an invisible
       // button laid under the head (styles.css .word-strip-select), and the reading's speaker is
       // a real control above it, so hearing one character never selects another.

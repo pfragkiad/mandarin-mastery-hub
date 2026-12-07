@@ -313,14 +313,16 @@ describe('character practice sections by mode', () => {
     act(() => writer.quiz.mock.calls.at(-1)?.[0].onCorrectStroke({ strokeNum: 0, mistakesOnStroke: 0 }));
     rerender(<StrokesPage initialCharacter="学乙" focus={0} mode="trace"/>);
     const secondTile = () => (within(characterMenu()).getByRole('button', { name: /^Practice character 2/ }).closest('.word-strip-tile') as HTMLElement);
-    await waitFor(() => expect(secondTile().querySelector('.stroke-pinyin')?.textContent).toBe('1 of 2 drawn'));
+    // The dropdown reports the saved half-complete round through its progress bar,
+    // not a duplicate "1 of 2 drawn" caption below the translation.
+    await waitFor(() => expect(secondTile().querySelector<HTMLElement>('.word-strip-progress > span')?.style.width).toBe('50%'));
     // Both reset controls live in the same playback row under the square.
     const resetAll = screen.getByRole('button', { name: 'Reset all characters' });
     expect(resetAll.closest('.writer-playback')).not.toBeNull();
     expect(screen.getByRole('button', { name: 'Reset character' }).closest('.writer-playback')).toBe(resetAll.closest('.writer-playback'));
     fireEvent.click(resetAll);
     // The other character's drawn stroke is gone and the live writer re-armed at its first stroke.
-    expect(secondTile().querySelector('.stroke-pinyin')?.textContent).toBe('not started');
+    expect(secondTile().querySelector<HTMLElement>('.word-strip-progress > span')?.style.width).toBe('0%');
     expect(writer.quiz.mock.calls.at(-1)?.[0].quizStartStrokeNum).toBe(0);
     writer.create.mockReturnValue(writer);
   });
