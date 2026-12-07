@@ -1,4 +1,5 @@
 # Quick-card header alignment
+- [x] Add shared Trace/Recall/Web hint footer targeting Word → Character → Component; 21 tests pass and a revealed course flashcard opens the exact word in Trace. Web respects Preferences.
 - [x] Centre “As a …” labels, plain ranks and pills with a shared text size and vertical centre.
 - [x] Verified word/pill and character/rank rows in both display sizes at 1468/390px; text centres match, 24 focused tests pass and the preview build is clean.
 

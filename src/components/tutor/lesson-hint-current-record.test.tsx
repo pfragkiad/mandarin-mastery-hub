@@ -35,7 +35,7 @@ vi.mock('./workspace', () => ({
       { id: 'ban', hanzi: '半', pinyin: 'bàn', meaning: 'half', collection: 'Numbers', level: 'Level 1', hskLevel: 1, hsk_index: 7, audio: null },
     ],
     saved: [], toggleSaved: () => {},
-    preferences: { includeTraditional: false, pinyin: true, slow: false },
+    preferences: { includeTraditional: false, pinyin: true, slow: false, cardExamplesLinks: true },
     catalogVersion: 1, theme: 'light',
   }),
 }));
@@ -77,6 +77,27 @@ function expectClickHidesForm(row: HTMLElement, hanzi: string) {
 }
 
 afterEach(() => { cleanup(); detailTrail.clear(); route.pathname = '/lessons'; route.search = {}; });
+
+describe('quick-card footer target priority', () => {
+  it('targets the containing word before its character for Trace, Recall and Web search', () => {
+    const card = openPopupFor('今');
+    expect(card.querySelector('[aria-label="Trace 今天"]')?.getAttribute('data-search')).toBe(JSON.stringify({ character: '今天', mode: 'trace' }));
+    expect(card.querySelector('[aria-label="Recall 今天"]')?.getAttribute('data-search')).toBe(JSON.stringify({ character: '今天', mode: 'recall' }));
+    expect(decodeURIComponent(card.querySelector('.detail-internet-action')?.getAttribute('href') ?? '')).toContain('今天');
+  });
+
+  it('targets the character when no word is available', () => {
+    const card = openPopupFor('今', '今');
+    expect(card.querySelector('[aria-label="Trace 今"]')?.getAttribute('data-search')).toBe(JSON.stringify({ character: '今', mode: 'trace' }));
+  });
+
+  it('targets the component when neither word nor character is available', () => {
+    const card = openPopupFor('亻', '亻');
+    expect(rowByLabel(card, 'As a character')).toBeUndefined();
+    expect(rowByLabel(card, 'As a component')).toBeDefined();
+    expect(card.querySelector('[aria-label="Recall 亻"]')?.getAttribute('data-search')).toBe(JSON.stringify({ character: '亻', mode: 'recall' }));
+  });
+});
 
 describe('quick-card rows for the record already open', () => {
   it('disables the character row and marks it Current on the open character card', () => {

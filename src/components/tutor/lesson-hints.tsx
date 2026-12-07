@@ -14,6 +14,8 @@ import { ExamplePronunciation } from './example-pronunciation';
 import { MeaningText } from './meaning-text';
 import { UsageLabel } from './usage-label';
 import { DetailExampleReference } from './detail-example-reference';
+import { DetailRecordActions } from './record-card-footer';
+import { externalExampleSources } from '@/lib/external-examples';
 
 /**
  * Lesson character hints: every hanzi on a lesson page draws a thin ring on hover and,
@@ -241,6 +243,12 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
   // "In the word" row, since the head then describes a different record than the word.
   const wordLeads = word != null && Array.from(word.hanzi).length === 1 && word.hanzi === glyph;
   const headInk = wordLeads && wordHanziInk ? wordHanziInk : hint?.ink ?? '';
+  // Actions follow the highest available card: containing/exact word first,
+  // then Character, Component, Radical or Stroke without borrowing another form.
+  const actionWord = word ?? matchingWords[0];
+  const actionGlyph = allHints.find(row => row.kind === 'Characters')
+    ?? allHints.find(row => row.kind === 'Components') ?? hint;
+  const actionHanzi = actionWord?.hanzi ?? actionGlyph?.glyph ?? glyph;
   return <div className="lesson-hint-body">
     <button type="button" className="lesson-hint-close" aria-label="Close" onClick={onClose}><X size={14} aria-hidden="true"/></button>
     <div className="lesson-hint-head">
@@ -343,6 +351,12 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
           </span>
         </DetailExampleReference>;
       })}
+    </div>
+    {/* Shared footer preserves the originating page and exact stroke-symbol target. */}
+    <div className="detail-reference-row">
+      <DetailRecordActions hanzi={actionHanzi} practice={!actionWord && actionGlyph?.kind === 'Strokes' ? { stroke: actionHanzi } : { character: actionHanzi }}
+        onNavigate={() => { rememberReturn(); onClose(); }}
+        internetSearch={preferences.cardExamplesLinks === true ? externalExampleSources(actionHanzi)[0] : undefined}/>
     </div>
   </div>;
 }
