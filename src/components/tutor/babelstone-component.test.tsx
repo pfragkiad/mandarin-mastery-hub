@@ -14,7 +14,7 @@ describe('Graphical decomposition quick cards', () => {
   it('opens a dismissible hint without navigating, offering only its exact graphical detail destination', async () => {
     render(<LessonHintsProvider enabled><BabelStoneComponent token="{43}"/></LessonHintsProvider>);
     await waitFor(() => expect(screen.getByText('Graphical component (top-right of 巨)')).toBeInTheDocument());
-    expect(screen.getByText(/BabelStone component #43/)).toBeInTheDocument();
+    expect(screen.queryByText(/BabelStone component #43/)).not.toBeInTheDocument();
     const tile = screen.getByRole('button', { name: '{43}: quick card' });
     fireEvent.click(tile);
     const destination = screen.getByRole('link', { name: 'Open BabelStone component #43' });

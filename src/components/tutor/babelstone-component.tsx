@@ -3,7 +3,6 @@ import { Link } from '@tanstack/react-router';
 import { ChevronRight, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { babelStoneDescriptionText, babelStoneGraphicalLabel, babelStoneId, resolveBabelStoneComponent, type BabelStoneComponent as ComponentDefinition } from '@/lib/babelstone-components';
-import { SourceInfo } from './source-info';
 import { HintChar, useLessonHints } from './lesson-hints';
 import { DetailExampleReference } from './detail-example-reference';
 
@@ -74,12 +73,6 @@ export function BabelStoneComponent({ token }: { token: string }) {
       : <Link to="/characters" search={{ tab: 'Components', view: 'graphical', id: babelStoneId(componentId) }} resetScroll={false} className="decomposition-glyph babelstone-glyph-link" title={`Open BabelStone component #${componentId}`} aria-label={`BabelStone component #${componentId}`}>{tile}</Link>}
     <small className="decomposition-facts babelstone-component-facts">
       <span className="decomposition-classification">{babelStoneGraphicalLabel(definition?.description ?? null)}</span>
-      <span className="babelstone-component-source">BabelStone component #{componentId}<SourceInfo inline className="detail-footnote">
-        BabelStone IDS.TXT · 2025-06-27<br/>
-        {definition?.codePoint ? <>BabelStone Han PUA · U+{definition.codePoint.toString(16).toUpperCase()}<br/></> : null}
-        {definition?.suggestedSubstitution ? <>Suggested substitution: {definition.suggestedSubstitution} · may be approximate, not an exact identity<br/></> : null}
-        Font-specific graphical component · no inferred pronunciation, meaning or stroke order
-      </SourceInfo></span>
     </small>
   </div>;
 }
