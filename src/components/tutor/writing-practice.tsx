@@ -17,8 +17,7 @@ import { practiceModeOptions, type PracticeMode } from '@/lib/practice-mode';
 import { leniency } from '@/lib/handwriting-strictness';
 import { vocabularyKind, words } from '@/lib/mandarin';
 import { wordCharacters } from '@/lib/vocabulary-decomposition';
-import { VocabularyCharacterHeading } from './vocabulary-decomposition';
-import { FilterSelect } from './filter-select';
+import { WordCharacterPicker } from './word-character-picker';
 import { glyphDecomposition, glyphScript, libraryDestination, libraryEntries, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
 import { CardDetailsAction } from './record-card-footer';
 import { pureComponentForm } from '@/lib/glyph-presentation';
@@ -1266,10 +1265,9 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus = 0, fam
   const writing = perCharacterWord && embedded ? <div className="word-character-guides">{wordChars.map((glyph, index) => {
     const selected = index === focus;
     return <section key={`${glyph}-${index}`} className="word-character-guide" data-character={glyph} aria-label={`Character ${index + 1}: ${glyph}`} hidden={!selected}>
+      {/* The picker's closed state is the chosen character's own card, so it appears once. */}
       {embedded.view === 'details' && selected && <div className="word-character-select">
-        {wordChars.length > 1 && <FilterSelect label="Character" ariaLabel="Character shown in Strokes, Decomposition and Etymology" value={String(focus)} onValueChange={value => setCharacter(Number(value))}
-          items={wordChars.map((option, position) => ({ value: String(position), label: [option, wordParts[position]?.pinyin].filter(Boolean).join(' ') }))}/>}
-        <VocabularyCharacterHeading glyph={glyph} pinyin={wordParts[index]?.pinyin}/>
+        <WordCharacterPicker value={focus} onChange={setCharacter} options={wordChars.map((option, position) => ({ glyph: option, pinyin: wordParts[position]?.pinyin }))}/>
       </div>}
       <WordCharacterPractice embedded={embedded} character={glyph} mode={mode} onModeChange={onModeChange} groupingSource={groupingSource}
         panel={wordPanel} onPanelChange={setWordPanel} strip={selected ? strip : undefined} savedProgress={wordProgress[index]} onProgress={progress => setWordProgress(prev => ({ ...prev, [index]: progress }))}

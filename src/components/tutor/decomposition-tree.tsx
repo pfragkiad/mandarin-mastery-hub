@@ -173,7 +173,36 @@ function DecompositionNodeRow({ node, owner }: { node: DecompositionNode; owner?
     ? hints?.enabled
       // The popup lists each exact record; a displayed alias never replaces the
       // source token or borrows the displayed form's lexical identity.
-      ? <HintChar glyph={node.glyph} className={tileClass} lang="zh-CN"><strong ref={tileTextRef} style={glyphFitStyle}>{shownGlyph}</strong></HintChar>
+      // A shared look-alike form resolved by the owner's declared radical (月 in 腰 is 肉 #130,
+      // never 月 #74) must not open the standalone glyph's records: its quick card shows the
+      // resolved family only — same number, reading, meaning and destination as this row.
+      ? shared && context.radicals[0]
+        ? <HintChar glyph={node.glyph} className={tileClass} lang="zh-CN" renderCard={onClose => {
+            const radical = context.radicals[0]!;
+            const label = `Open Kangxi radical #${radical.number} ${resolvedHeading}`;
+            return <div className="lesson-hint-body">
+              <Button variant="ghost" className="lesson-hint-close" aria-label="Close" onClick={onClose}><X aria-hidden="true"/></Button>
+              <div className="lesson-hint-head">
+                <span lang="zh-CN" className="lesson-hint-glyph card-ink-radical">{shownGlyph}</span>
+                <div className="lesson-hint-reading">
+                  <span className="lesson-hint-pills"><span className="lesson-hint-pill is-radical" title={radicalTitle}>Radical #{radical.number}</span></span>
+                  {shared.pinyin && <span className="lesson-hint-pinyin"><span className="pinyin">{shared.pinyin}</span>{spoken && <NodeAudio glyph={node.glyph} spoken={spoken} reading={reading} recording={Boolean(recording)} available={available}/>}</span>}
+                </div>
+              </div>
+              <div className="lesson-hint-records">
+                <DetailExampleReference className="lesson-hint-word">
+                  <Link to="/characters" search={shared.destination!} resetScroll={false} className="lesson-hint-word-target" title={label} aria-label={label}/>
+                  <span className="lesson-hint-word-label">As a radical · form of {resolvedHeading}</span>
+                  <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ChevronRight/></span>
+                  <span className="lesson-hint-word-row">
+                    <span lang="zh-CN" className="lesson-hint-word-hanzi card-ink-radical">{shownGlyph}</span>
+                    <span className="lesson-hint-word-facts"><span className="lesson-hint-word-meaning"><MeaningText text={shared.meaning}/></span></span>
+                  </span>
+                </DetailExampleReference>
+              </div>
+            </div>;
+          }}><strong ref={tileTextRef} style={glyphFitStyle}>{shownGlyph}</strong></HintChar>
+        : <HintChar glyph={node.glyph} className={tileClass} lang="zh-CN"><strong ref={tileTextRef} style={glyphFitStyle}>{shownGlyph}</strong></HintChar>
       : <Button asChild variant="ghost" className={tileClass}><Link to="/characters" search={destination} resetScroll={false} lang="zh-CN" title={openDetailsHint(node.glyph, destination.tab)} aria-label={`${linkTitle} · ${openDetailsHint(node.glyph, destination.tab)}`}><strong ref={tileTextRef} style={glyphFitStyle}>{shownGlyph}</strong></Link></Button>
     // Recorded Unicode leaves without catalogue cards (𠃋 in 车) still get the shared
     // dismissible hint in graphical blue, linking to their Unicode Graphical components card.

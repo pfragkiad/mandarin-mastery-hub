@@ -6559,8 +6559,24 @@ html:is(:root, [data-display-size='comfortable']) .daily-hero-copy > p {
 /* Gap only between two visible guides: in Practice the earlier characters are hidden, and a
    plain sibling gap would push the selected one (and its Trace | Recall row) down. */
 .word-character-guide:not([hidden]) + .word-character-guide { margin-top: var(--detail-section-gap, 16px); }
-/* Usage: the "Character" dropdown sits beside the chosen character's heading and wraps above
-   it when the row is too narrow. */
-.word-character-select { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; min-width: 0; margin-top: var(--detail-section-gap, 16px); }
-.word-character-select > .filter-select { flex: none; }
+/* Usage: the character picker (word-character-picker.tsx). Its closed state is the chosen
+   character's small card with a drop-down arrow; the menu lists the same cards. The card-wide
+   trigger button lies under the content, so only the speaker sits above it as its own control. */
+.word-character-select { display: flex; min-width: 0; margin-top: var(--detail-section-gap, 16px); }
+.word-character-picker { position: relative; display: inline-flex; align-items: center; gap: 12px; min-width: min(100%, 260px); max-width: 100%; padding: 8px 12px 8px 8px; border: 1px solid var(--border); border-radius: var(--form-radius); background: var(--card); transition: border-color .15s ease; }
+.word-character-picker:not(.is-single):is(:hover, .is-open) { border-color: var(--primary); }
+.word-character-picker-trigger { position: absolute; inset: 0; border: 0; background: transparent; border-radius: inherit; cursor: pointer; }
+.word-character-picker-trigger:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+.word-character-picker > :not(.word-character-picker-trigger) { position: relative; pointer-events: none; }
+.word-character-picker .word-character-picker-audio, .word-character-picker .example-pinyin-row button { pointer-events: auto; }
+.word-character-picker > .vocabulary-part-facts, .word-character-picker-option > .vocabulary-part-facts { flex: 1 1 auto; text-align: left; }
+.word-character-picker-arrow { flex: none; margin-left: 4px; color: var(--muted-foreground); transition: transform .15s ease; }
+.word-character-picker.is-open .word-character-picker-arrow { transform: rotate(180deg); }
+.word-character-picker-menu { width: max-content; min-width: var(--radix-popover-trigger-width); max-width: min(92vw, 420px); max-height: min(60vh, 420px); overflow-y: auto; padding: 6px; }
+.word-character-picker-menu [role='listbox'] { display: grid; gap: 6px; }
+.word-character-picker-option { display: flex; align-items: center; gap: 12px; width: 100%; padding: 8px 12px 8px 8px; border: 1px solid var(--border); border-radius: var(--form-radius); background: transparent; color: inherit; cursor: pointer; transition: border-color .15s ease, background .15s ease; }
+.word-character-picker-option:is(:hover, :focus-visible) { border-color: var(--primary); background: color-mix(in srgb, var(--primary) 8%, transparent); outline: none; }
+.word-character-picker-option.is-selected { border-color: var(--primary); }
+:is(.word-character-picker, .word-character-picker-option) .decomposition-glyph:not(.is-radical) strong { color: var(--primary); }
+.word-character-picker-check { flex: none; color: var(--primary); }
 .word-character-select > .decomposition-part { min-height: 46px; flex: 1 1 220px; min-width: 0; }

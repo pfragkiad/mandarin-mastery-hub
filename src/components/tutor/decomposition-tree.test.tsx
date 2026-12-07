@@ -5,11 +5,11 @@ import { DecompositionTree } from './decomposition-tree';
 import { SourceGlyphs } from './character-enrichment';
 import { playCharacter } from '@/lib/catalog-store';
 import { pronunciationAvailable } from '@/lib/audio';
-const hints = vi.hoisted(() => ({ enabled: false, open: vi.fn() }));
+const hints = vi.hoisted(() => ({ enabled: false, open: vi.fn(), card: undefined as undefined | ((close: () => void) => ReactNode) }));
 vi.mock('./sentence-section', () => ({ SentenceHints: ({ children }: { children: ReactNode }) => children }));
 vi.mock('./lesson-hints', () => ({
   useLessonHints: () => ({ enabled: hints.enabled }),
-  HintChar: ({ glyph, children, className }: { glyph: string; children: ReactNode; className: string }) => <span role="button" aria-label={`${glyph}: quick card`} className={className} onClick={() => hints.open(glyph)}>{children}</span>,
+  HintChar: ({ glyph, children, className, renderCard }: { glyph: string; children: ReactNode; className: string; renderCard?: (close: () => void) => ReactNode }) => <span role="button" aria-label={`${glyph}: quick card`} className={className} onClick={() => { hints.card = renderCard; hints.open(glyph); }}>{children}</span>,
 }));
 
 vi.mock('@tanstack/react-router', () => ({
@@ -145,4 +145,19 @@ it('marks a single stroke part with is-stroke, so it never takes character green
   expect(tile?.classList.contains('is-stroke')).toBe(true);
   expect(tile?.classList.contains('is-component')).toBe(false);
   expect(tile?.classList.contains('is-radical')).toBe(false);
+});
+
+// Owner rule: a look-alike part follows the owning character's declared radical, in its quick
+// card too — 月 inside 腰 is the 肉 form (Radical #130, ròu), never 月 "moon" (Radical #74).
+it('opens the 肉 #130 quick card for 月 in 腰, not the 月 #74 moon records', () => {
+  hints.enabled = true;
+  try {
+    render(<DecompositionTree node={{ glyph: '月', position: 'left' }} owner="腰"/>);
+    fireEvent.click(screen.getByRole('button', { name: '月: quick card' }));
+    const card = render(<>{hints.card?.(() => {})}</>).container;
+    expect(card.textContent).toContain('Radical #130');
+    expect(card.textContent).toContain('ròu');
+    expect(card.textContent).not.toContain('#74');
+    expect(card.textContent).not.toContain('yuè');
+  } finally { hints.enabled = false; hints.card = undefined; }
 });

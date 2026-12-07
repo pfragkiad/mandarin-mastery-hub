@@ -388,8 +388,10 @@ describe('unified vocabulary word character drawers', () => {
     const guide = (glyph: string) => document.querySelector(`.word-character-guide[data-character="${glyph}"]`);
     expect(guide('学')).not.toHaveAttribute('hidden');
     expect(guide('乙')).toHaveAttribute('hidden');
-    expect(guide('学')?.querySelector('.decomposition-part')?.textContent).toContain('学');
-    expect(screen.getByRole('combobox', { name: /Character shown/ })).toHaveTextContent('学');
+    expect(guide('学')?.querySelector('.word-character-picker')?.textContent).toContain('学');
+    // The picker's closed state is the character card itself: 学 appears once, not twice.
+    expect(screen.getByRole('button', { name: /Character shown.*: 学/ })).toBeInTheDocument();
+    expect(guide('学')?.querySelectorAll('.decomposition-glyph')).toHaveLength(1);
     expect(screen.queryByText('Whole-word breakdown must not be reused')).toBeNull();
     fireEvent.click(await screen.findByRole('tab', { name: 'Strokes' }));
     expect(guide('学')?.querySelector('.stroke-guide-strip')).not.toBeNull();
@@ -397,7 +399,7 @@ describe('unified vocabulary word character drawers', () => {
     rerender(view(1));
     expect(guide('学')).toHaveAttribute('hidden');
     expect(guide('乙')).not.toHaveAttribute('hidden');
-    expect(screen.getByRole('combobox', { name: /Character shown/ })).toHaveTextContent('乙');
+    expect(screen.getByRole('button', { name: /Character shown.*: 乙/ })).toBeInTheDocument();
     expect(screen.getByRole('tab', { name: 'Strokes' })).toHaveAttribute('aria-selected', 'true');
   });
 
