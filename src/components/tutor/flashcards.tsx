@@ -1,4 +1,3 @@
-import { GameBookmarkCollection } from './saved-filter';
 import { courses as pickerCourses, CourseLessonPickerBody, NO_LESSONS, parseCourseValue, courseCollectionSummary, courseLessonsList } from './course-lesson-collection';
 import { loadCourseLessonDeck, parseLessonContent, parseLessonIdsParam, type LessonFlashcardContent } from '@/lib/course-lesson-deck';
 import { courses as allCourses } from '@/lib/lesson-curricula';
@@ -110,7 +109,8 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
   const course = lessonDeckKind(category) ? applied.course ?? '' : '';
   const lesson = lessonDeckKind(category) ? applied.lesson ?? '' : '';
   const courseLabel = (id: string) => lessonDeckGroups().find(g => g.id === id)?.label ?? id;
-  const savedOnly = Boolean(applied.saved);
+  // Bookmarks are a collection of their own (Saved); an old saved=1 link no longer narrows a kind.
+  const savedOnly = false;
   const activeFilters = Boolean(collection || subtopic || parseSelectedLevels(level).length > 0 || pos !== 'All types' || style || usage || strokes || savedOnly || course || lesson || useCourseCollection);
   const configure = (filters: FlashcardFilters) => { setLocalFilters(filters); onFiltersChange?.(filters); };
   // The round lives in root session state so opening a card's Details and pressing
@@ -355,8 +355,7 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
           onCourseChange={c => configure({ ...draft, course: c, lessons: undefined, lesson: undefined })}
           onLessonsChange={ids => patch({ lessons: ids.length ? ids.join(',') : undefined, lesson: undefined })}
           onContentChange={c => patch({ lessonContent: c })}/>}
-        {/* Bookmarks narrow the next pool only after Apply, just like other filters. */}
-        {!draftSaved && !draftCourse && <GameBookmarkCollection on={Boolean(draft.saved)} count={savedCount} noun="cards" onToggle={() => patch({ saved: draft.saved ? undefined : true })}/>}
+        {/* Bookmarks live only in Collections → Saved. */}
         </GameFilters>
       </>; }}</DraftFilterForm>}>
         <div className="game-option-row">
