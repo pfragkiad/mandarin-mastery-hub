@@ -2801,8 +2801,8 @@ html[data-display-size='comfortable'] .discovery-tile-record .overview-record-li
 html[data-display-size='comfortable'] .discovery-tile-record .overview-record-link > strong.is-long { font-size: 32px; }
 html[data-display-size='comfortable'] .discovery-tile-record .overview-record-link h2 { font-size: var(--ui-control-size); line-height: 1.6; display: block; overflow: visible; }
 html[data-display-size='comfortable'] :is(.catalog-page-jump, .library-per-page, .catalog-page-range, .flash-option, .flash-meta, .game-options) { font-size: var(--ui-label-size); }
-html[data-display-size='comfortable'] .practice-mode-tabs [role='tablist'] { height: auto; min-height: 48px; }
-html[data-display-size='comfortable'] .practice-mode-tabs [role='tab'] { font-size: 16px; min-height: 40px; }
+html[data-display-size='comfortable'] .card-view-tabs [role='tablist'] { height: auto; min-height: 48px; }
+html[data-display-size='comfortable'] .card-view-tabs [role='tab'] { font-size: 16px; min-height: 40px; }
 html[data-display-size='comfortable'] .catalog-pagination button { min-width: 36px; }
 /* Narrow only desktop arrow hit areas; keep touch targets and text sizing intact. */
 @media (pointer: fine) {
@@ -5995,7 +5995,8 @@ html[data-display-size='comfortable'] .tone-sounds-reveal.tone-sounds-reveal { h
    header, writing area and stroke groups expand to fill the resized window. */
 .detail-sheet .practice-page-content .practice-layout.practice-layout-single { max-width: none; gap: 0; }
 .detail-sheet .practice-page-content:has(> .practice-layout-single) > .practice-header { max-width: none; }
-.detail-sheet .practice-layout-single > .writing-tool { border: 0; background: transparent; padding: 0; border-radius: 0; }
+.detail-sheet .practice-layout-single > .writing-tool,
+.detail-sheet .practice-layout-single .word-character-guide > .writing-tool { border: 0; background: transparent; padding: 0; border-radius: 0; }
 /* Follow the main detail-card gap policy (--detail-section-pad / --detail-section-gap = 14px)
    at every section boundary: around Trace/Recall, above/below the stroke guide border,
    between the last stroke group and the footer divider, and between that divider and actions. */
@@ -6534,3 +6535,14 @@ html:is(:root, [data-display-size='comfortable']) .daily-hero-copy > p {
 .practice-embedded .practice-layout.practice-layout-single { margin-top: 0; }
 /* Footer: Print sheet (and Similar glyphs) on the left, Web search at the right edge. */
 .practice-footer-actions > .detail-internet-action { margin-left: auto; }
+/* Trace | Recall reuses the ruled section-tab row of "In a…" and Strokes/Decomposition,
+   not the large Details | Practice segments. It cannot collapse, so there is no arrow. */
+.practice-mode-section,
+.detail-sheet .practice-mode-section { margin-top: 0; padding-top: 0; }
+.detail-sheet .practice-mode-section { margin-bottom: var(--detail-section-gap); }
+/* Vocabulary Details: one exact character heading followed by its own recorded drawer.
+   Practice keeps every writer mounted but exposes only the selected character's section. */
+.word-character-guides, .word-character-guide { min-width: 0; }
+.word-character-guide[hidden] { display: none; }
+.word-character-guide + .word-character-guide { margin-top: var(--detail-section-gap, 16px); }
+.word-character-guide > .decomposition-part { min-height: 46px; }

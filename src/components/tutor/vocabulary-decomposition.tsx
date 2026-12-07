@@ -21,6 +21,20 @@ export function VocabularyDecompositionInfo({ word }: { word: Word }) {
   return <SourceInfo inline className="detail-footnote decomposition-footnote">{phrase ? <>Text matched to vocabulary records · not a verified grammatical analysis</> : <>Breakdowns follow source priority · BabelStone G-source first, then the recorded Hanzi graphical structure when it differs.<br/>IDS describes graphical structure only · not verified etymology or stroke geometry.<br/>Components link to their library cards.</>}</SourceInfo>;
 }
 
+/** One vocabulary character's heading: its exact record link, context reading + audio and
+ * catalogue meaning. Shared by the word breakdown and the per-character Details drawers so
+ * strokes, decomposition and etymology introduce the same character in exactly the same form. */
+export function VocabularyCharacterHeading({ glyph, pinyin = '' }: { glyph: string; pinyin?: string | undefined }) {
+  const { preferences } = useWorkspace();
+  const destination = libraryDestination(glyph, preferences.includeTraditional);
+  const facts = glyphIndex()[glyph];
+  const reading = pinyin || facts?.pinyin || '';
+  return <div className="decomposition-part">
+    {destination ? <Button asChild variant="ghost" className={`decomposition-glyph${glyphRadicalLinks(glyph).length ? ' is-radical' : ''}`}><Link to="/characters" search={destination} resetScroll={false} title={openDetailsHint(glyph, destination.tab)} aria-label={openDetailsHint(glyph, destination.tab)}><strong lang="zh-CN">{glyph}</strong></Link></Button> : <strong lang="zh-CN" className={`decomposition-glyph decomposition-glyph-static${glyphRadicalLinks(glyph).length ? ' is-radical' : ''}`}>{glyph}</strong>}
+    <div className="vocabulary-part-facts"><span className="example-pinyin-row">{isMultiReading(reading) ? <MultiReadingSpeakers spoken={glyph} reading={reading} variant="example"/> : <><span className="pinyin">{reading || '—'}</span>{reading && <ExamplePronunciation request={characterAudioRequest(glyph, reading)} label={`character ${glyph}`}/>}</>}</span><small>{facts?.meaning || 'Meaning not recorded'}</small></div>
+  </div>;
+}
+
 /** Shared vocabulary breakdown: matched phrase words keep their own record/readings/audio,
  * while individual glyph boxes link independently to character records. `bare` drops the
  * section heading when the breakdown already sits inside the Decomposition drawer tab. */
@@ -54,13 +68,8 @@ export function VocabularyDecomposition({ word, bare = false }: { word: Word; ba
     </> : <>
       {!catalogVersion && <p className="library-note">Loading character data…</p>}
       <ul className="decomposition-tree vocabulary-parts">{characters.map((part, index) => {
-        const destination = libraryDestination(part.text, preferences.includeTraditional);
-        const facts = glyphIndex()[part.text];
         const tree = catalog.trees[part.text];
-        return <li key={index}><div className="decomposition-part">
-          {destination ? <Button asChild variant="ghost" className={`decomposition-glyph${glyphRadicalLinks(part.text).length ? ' is-radical' : ''}`}><Link to="/characters" search={destination} resetScroll={false} title={openDetailsHint(part.text, destination.tab)} aria-label={openDetailsHint(part.text, destination.tab)}><strong lang="zh-CN">{part.text}</strong></Link></Button> : <strong lang="zh-CN" className={`decomposition-glyph decomposition-glyph-static${glyphRadicalLinks(part.text).length ? ' is-radical' : ''}`}>{part.text}</strong>}
-          <div className="vocabulary-part-facts"><span className="example-pinyin-row">{Array.from(part.text).length === 1 && isMultiReading(part.pinyin || facts?.pinyin) ? <MultiReadingSpeakers spoken={part.text} reading={part.pinyin || facts?.pinyin || ''} variant="example"/> : <><span className="pinyin">{part.pinyin || facts?.pinyin || '—'}</span><ExamplePronunciation request={characterAudioRequest(part.text, part.pinyin || facts?.pinyin)} label={`character ${part.text}`}/></>}</span><small>{facts?.meaning || 'Meaning not recorded'}</small></div>
-        </div>{tree ? <CharacterDecomposition character={part.text} tree={tree} source={TREE_SOURCE}/> : Boolean(catalogVersion) && <p className="library-note">No recorded character breakdown.</p>}</li>;
+        return <li key={index}><VocabularyCharacterHeading glyph={part.text} pinyin={part.pinyin}/>{tree ? <CharacterDecomposition character={part.text} tree={tree} source={TREE_SOURCE}/> : Boolean(catalogVersion) && <p className="library-note">No recorded character breakdown.</p>}</li>;
       })}</ul>
     </>}
   </div>;

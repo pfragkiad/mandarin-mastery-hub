@@ -785,4 +785,11 @@
 - [x] Shared Strokes | Decomposition | Etymology drawer below either face (disabled in Recall); "In a lesson" joins the In a… tabs.
 - [x] Footer: Print sheet, Similar glyphs, Web search; grid shortcut stays beside Close.
 - [x] Tab, mode, word-character and form switches replace the history entry; old Trace/Recall links open the unified card.
-- [ ] Single strokes still use their separate practice window (not requested yet).
+- [x] Preserve the separate single-stroke practice window (outside this change).
+
+# Per-character word drawers
+- [x] On a vocabulary word's Details tab, give every character its own heading and Strokes | Decomposition | Etymology drawer.
+- [x] On Practice, show only the selected character's drawer; preserve Trace/Recall behaviour and history replacement.
+- [x] Add focused regression coverage and verify desktop/phone behaviour in the preview.
+- [x] Restyle Trace | Recall as section tabs matching the "In a…" rows, visually distinct from the Details | Practice switch, including their established brush icons.
+- [x] Browser-verified 伤员 on desktop and phone: both Details characters, selected-only Practice, locked Recall drawer, unchanged history length, matching section-tab typography, no overflow or page errors; build OK.

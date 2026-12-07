@@ -3,6 +3,7 @@ import { cleanup, fireEvent, render, screen, waitFor, act } from '@testing-libra
 import { StrokesPage } from './writing-practice';
 import { hydrateCatalog, type CatalogData } from '@/lib/catalog-store';
 import type { RadicalStrokeFile } from '@/lib/radical-strokes';
+import type { Word } from '@/lib/mandarin';
 import * as catalogStore from '@/lib/catalog-store';
 
 const navigateSpy = vi.hoisted(() => vi.fn());
@@ -368,6 +369,45 @@ describe('Practice heading actions', () => {
     const facts = ref.querySelector(':scope > .glyph-usage-facts')!;
     expect(facts.querySelector('.catalog-detail-reading')).not.toBeNull();
     expect(facts.querySelector('h2')).not.toBeNull();
+  });
+});
+
+describe('unified vocabulary word character drawers', () => {
+  afterEach(() => { cleanup(); localStorage.clear(); });
+  const word: Word = {
+    id: 'word-test', hanzi: '学乙', pinyin: 'xué yǐ', meaning: 'test word', type: 'noun', collection: 'Test',
+    level: '1', sentence: '', translation: '', entryKind: 'word',
+  };
+
+  it('gives every character its own Details drawer and exact breakdown', async () => {
+    render(<StrokesPage initialCharacter="学乙" embedded={{
+      view: 'details', cardKey: 'word-test', word, etymology: null,
+      decomposition: { info: null, body: <div>Whole-word breakdown must not be reused</div> },
+    }}/>);
+    const guides = document.querySelectorAll('.word-character-guide');
+    expect(guides).toHaveLength(2);
+    expect(guides[0]?.querySelector('.decomposition-part')?.textContent).toContain('学');
+    expect(guides[1]?.querySelector('.decomposition-part')?.textContent).toContain('乙');
+    expect(screen.queryByText('Whole-word breakdown must not be reused')).toBeNull();
+    const strokes = await screen.findAllByRole('tab', { name: 'Strokes' });
+    expect(strokes).toHaveLength(2);
+    fireEvent.click(strokes[0]!);
+    expect(guides[0]?.querySelector('.stroke-guide-strip')).not.toBeNull();
+    expect(guides[1]?.querySelector('.stroke-guide-strip')).toBeNull();
+    fireEvent.click(screen.getByRole('tab', { name: 'Decomposition' }));
+    expect(guides[0]?.textContent).toContain('Hanzi graphical structure');
+  });
+
+  it('shows only the selected character drawer in Practice', async () => {
+    render(<StrokesPage initialCharacter="学乙" focus={1} mode="trace" embedded={{
+      view: 'practice', cardKey: 'word-test', word, etymology: null,
+      decomposition: { info: null, body: <div>Whole-word breakdown must not be reused</div> },
+    }}/>);
+    expect(document.querySelector('.word-character-guide[data-character="学"]')).toHaveAttribute('hidden');
+    expect(document.querySelector('.word-character-guide[data-character="乙"]')).not.toHaveAttribute('hidden');
+    expect(await screen.findByRole('tab', { name: 'Strokes' })).toBeInTheDocument();
+    expect(screen.queryByText('Whole-word breakdown must not be reused')).toBeNull();
+    expect(screen.getByRole('group', { name: 'Characters in this word' }).closest('.word-character-guide')).toHaveAttribute('data-character', '乙');
   });
 });
 

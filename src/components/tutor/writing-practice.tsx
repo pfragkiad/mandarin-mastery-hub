@@ -16,6 +16,8 @@ import { PracticeModeTabs } from './practice-mode-tabs';
 import { practiceModeOptions, type PracticeMode } from '@/lib/practice-mode';
 import { leniency } from '@/lib/handwriting-strictness';
 import { vocabularyKind, words } from '@/lib/mandarin';
+import { wordCharacters } from '@/lib/vocabulary-decomposition';
+import { VocabularyCharacterHeading } from './vocabulary-decomposition';
 import { glyphDecomposition, glyphScript, libraryDestination, libraryEntries, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
 import { CardDetailsAction } from './record-card-footer';
 import { pureComponentForm } from '@/lib/glyph-presentation';
@@ -1047,6 +1049,15 @@ function decompositionFor(glyph: string): LibraryEntry['decomposition'] {
   return glyphDecomposition(glyph).decomposition;
 }
 
+/** One exact character's recorded breakdown drawer. Used by a glyph card and by every
+ * character of a vocabulary word, so neither view borrows a word-level or sibling tree. */
+function characterDecompositionPanel(character: string, enrichment: CharacterEnrichment | null): PanelDrawer | null {
+  const decomposition = decompositionFor(character);
+  return decomposition && decompositionHasContent(decomposition.root, enrichment)
+    ? { info: <SourceInfo inline className="detail-footnote decomposition-footnote">Breakdowns follow source priority · BabelStone G-source first, then the recorded Hanzi graphical structure when it differs.<br/>IDS describes graphical structure only · not verified etymology or stroke geometry.<br/>Components link to their library cards.</SourceInfo>, body: <div className="decomposition-section"><RecordedDecomposition character={character} tree={decomposition.root} source={decomposition.source} status={decomposition.status} record={enrichment}/></div> }
+    : null;
+}
+
 
 /** How a record card (Glyphs / Vocabulary details) hosts this practice as its Practice face.
  *  The card owns the heading, form selector and Details content; this component then renders
@@ -1068,6 +1079,34 @@ export type EmbeddedPractice = {
   /** Switch the practised character of a word (the card replaces its URL position). */
   onFocus?: ((index: number) => void) | undefined;
 };
+
+/** One character of an embedded vocabulary word. Each position owns its exact enrichment,
+ * breakdown and etymology request; the parent decides whether every Details drawer is visible
+ * or only the selected Practice character. Keeping these writers mounted preserves each
+ * character's progress while switching faces or positions without adding history entries. */
+function WordCharacterPractice({ embedded, character, mode, onModeChange, groupingSource, strip, savedProgress, onProgress, onResetAll, characterNav }: {
+  embedded: EmbeddedPractice;
+  character: string;
+  mode: PracticeMode;
+  onModeChange?: ((mode: PracticeMode) => void) | undefined;
+  groupingSource: string;
+  strip?: ((focusTile: ((word: ProgressTileWord) => ReactNode) | null) => ReactNode) | undefined;
+  savedProgress?: PracticeProgress | undefined;
+  onProgress: (progress: PracticeProgress) => void;
+  onResetAll?: (() => void) | undefined;
+  characterNav?: { hasPrev: boolean; hasNext: boolean; onPrev: () => void; onNext: () => void } | undefined;
+}) {
+  const decomposition = decompositionFor(character);
+  const enrichment = useCharacterEnrichment(character, decomposition?.root);
+  const etymology = Array.isArray(embedded.etymology)
+    ? embedded.etymology.find(request => request.glyph === character) ?? null
+    : embedded.etymology;
+  return <WritingPractice view={embedded.view} etymology={etymology} cardKey={embedded.cardKey}
+    decomposition={characterDecompositionPanel(character, enrichment)} character={character}
+    enrichment={enrichment} groupingSource={groupingSource} mode={mode} onModeChange={onModeChange}
+    strip={strip} savedProgress={savedProgress} onProgress={onProgress} onResetAll={onResetAll}
+    characterNav={characterNav}/>;
+}
 
 export function StrokesPage({ embedded, initialCharacter = '我', focus = 0, family, variant, mode = 'trace', onModeChange, groupingSource = DEFAULT_GROUPING_SOURCE }: { embedded?: EmbeddedPractice | undefined;  groupingSource?: string; onGroupingSourceChange?: (source: string) => void; mode?: PracticeMode | undefined; onModeChange?: ((mode: PracticeMode) => void) | undefined; initialCharacter?: string; focus?: number; family?: number | undefined; variant?: string | undefined }) {
   const rawChars = Array.from(initialCharacter);
@@ -1207,8 +1246,23 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus = 0, fam
   const detailGlyph = rankEntry && (family || openedFromComponents || pureComponentForm(character))
     ? { tab: rankKind, id: rankEntry.id, ...(radicalSelection ? { variant: radicalSelection.key } : {}) }
     : libraryDestination(character, preferences.includeTraditional);
-  const ownDecomposition: PanelDrawer | null = decomposition && decompositionHasContent(decomposition.root, enrichment) ? { info: <SourceInfo inline className="detail-footnote decomposition-footnote">Breakdowns follow source priority · BabelStone G-source first, then the recorded Hanzi graphical structure when it differs.<br/>IDS describes graphical structure only · not verified etymology or stroke geometry.<br/>Components link to their library cards.</SourceInfo>, body: <div className="decomposition-section"><RecordedDecomposition character={character} tree={decomposition.root} source={decomposition.source} status={decomposition.status} record={enrichment}/></div> } : null;
-  const writing = <WritingPractice view={embedded?.view} etymology={embedded?.etymology ?? null} cardKey={embedded?.cardKey} decomposition={embedded ? embedded.decomposition : ownDecomposition} key={isWord ? focus : undefined} character={character} enrichment={showEnrichment ? enrichment : null} groupingSource={groupingSource} radicalSelection={radicalSelection} mode={mode} onModeChange={onModeChange} strip={strip} savedProgress={isWord ? wordProgress[focus] : undefined} onProgress={isWord ? progress => setWordProgress(prev => ({ ...prev, [focus]: progress })) : undefined} onResetAll={isWord ? () => setWordProgress({}) : undefined} characterNav={wordChars.length > 1 ? { hasPrev: focus > 0, hasNext: focus < wordChars.length - 1, onPrev: () => setCharacter(Math.max(0, focus - 1)), onNext: () => setCharacter(Math.min(wordChars.length - 1, focus + 1)) } : undefined} progressInk={isWord ? undefined : practiceInk} reading={!isWord && info.speech && info.reading ? { spoken: info.speech, reading: info.reading, onError: message => setAudioError(Boolean(message)) } : undefined}/>;
+  const ownDecomposition = characterDecompositionPanel(character, enrichment);
+  // Ordinary vocabulary words already organise Decomposition and Etymology by character.
+  // Give Strokes the same structure: Details lists every character with its own drawer;
+  // Practice hides every sibling except the selected position. Phrase/idiom breakdowns keep
+  // their recorded matched-word presentation and are deliberately not rebuilt by this rule.
+  const perCharacterWord = embedded?.word && isWord && vocabularyKind(embedded.word) === 'word' ? embedded.word : undefined;
+  const wordParts = perCharacterWord ? wordCharacters(perCharacterWord) : [];
+  const writing = perCharacterWord && embedded ? <div className="word-character-guides">{wordChars.map((glyph, index) => {
+    const selected = index === focus;
+    return <section key={`${glyph}-${index}`} className="word-character-guide" data-character={glyph} aria-label={`Character ${index + 1}: ${glyph}`} hidden={embedded.view === 'practice' && !selected}>
+      {embedded.view === 'details' && <VocabularyCharacterHeading glyph={glyph} pinyin={wordParts[index]?.pinyin}/>}
+      <WordCharacterPractice embedded={embedded} character={glyph} mode={mode} onModeChange={onModeChange} groupingSource={groupingSource}
+        strip={selected ? strip : undefined} savedProgress={wordProgress[index]} onProgress={progress => setWordProgress(prev => ({ ...prev, [index]: progress }))}
+        onResetAll={selected ? () => setWordProgress({}) : undefined}
+        characterNav={selected && wordChars.length > 1 ? { hasPrev: focus > 0, hasNext: focus < wordChars.length - 1, onPrev: () => setCharacter(Math.max(0, focus - 1)), onNext: () => setCharacter(Math.min(wordChars.length - 1, focus + 1)) } : undefined}/>
+    </section>;
+  })}</div> : <WritingPractice view={embedded?.view} etymology={embedded?.etymology ?? null} cardKey={embedded?.cardKey} decomposition={embedded ? embedded.decomposition : ownDecomposition} key={isWord ? focus : undefined} character={character} enrichment={showEnrichment ? enrichment : null} groupingSource={groupingSource} radicalSelection={radicalSelection} mode={mode} onModeChange={onModeChange} strip={strip} savedProgress={isWord ? wordProgress[focus] : undefined} onProgress={isWord ? progress => setWordProgress(prev => ({ ...prev, [focus]: progress })) : undefined} onResetAll={isWord ? () => setWordProgress({}) : undefined} characterNav={wordChars.length > 1 ? { hasPrev: focus > 0, hasNext: focus < wordChars.length - 1, onPrev: () => setCharacter(Math.max(0, focus - 1)), onNext: () => setCharacter(Math.min(wordChars.length - 1, focus + 1)) } : undefined} progressInk={isWord ? undefined : practiceInk} reading={!isWord && info.speech && info.reading ? { spoken: info.speech, reading: info.reading, onError: message => setAudioError(Boolean(message)) } : undefined}/>;
   const printSheet = sheet && <PracticeSheet text={initialCharacter} pinyin={wordFact?.pinyin ?? info.reading} meaning={wordFact?.meaning ?? info.meaning} onClose={() => setSheet(false)}/>;
   // Record card: no heading of its own (the card's hero is shared by Details and Practice).
   // The practice scope class keeps every writing style; the footer row is the card's own.
