@@ -6526,7 +6526,7 @@ html:is(:root, [data-display-size='comfortable']) .daily-hero-copy > p {
    The switch reuses the Trace | Recall tab look; both faces start one shared section gap below
    it, so the facts row and the writing card begin at the same height. */
 .detail-sheet .catalog-detail > .card-view-tabs { margin-top: var(--detail-section-gap, 16px); margin-bottom: var(--detail-section-gap, 16px); }
-.detail-sheet .catalog-detail > .card-view-tabs + .catalog-facts { margin-top: 0; }
+/* The facts row (Part of speech, Topic, Rank, Strokes…) sits above the switch on both faces. */
 /* The embedded practice adds no box or gap of its own: the writing card is frameless inside the
    window and the shared drawer brings the card's section gap (.detail-tabs). On Details the
    writing card is hidden, so only the drawer remains. */
@@ -6536,7 +6536,10 @@ html:is(:root, [data-display-size='comfortable']) .daily-hero-copy > p {
 /* Footer: Print sheet (and Similar glyphs) on the left, Web search at the right edge. */
 .practice-footer-actions > .detail-internet-action { margin-left: auto; }
 /* Trace | Recall reuses the ruled section-tab row of "In a…" and Strokes/Decomposition,
-   not the large Details | Practice segments. It cannot collapse, so there is no arrow. */
+   not the large Usage | Practice segments, including the collapse arrow. Folding hides the
+   writing area only; the writer stays mounted and the shared drawer below stays available. */
+.writing-tool-tabbed:has(> .practice-mode-section.is-collapsed) > :not(.stroke-guide) { display: none; }
+.detail-sheet .practice-mode-section.is-collapsed { margin-bottom: 0; }
 .practice-mode-section,
 .detail-sheet .practice-mode-section { margin-top: 0; padding-top: 0; }
 .detail-sheet .practice-mode-section { margin-bottom: var(--detail-section-gap); }
@@ -6544,5 +6547,7 @@ html:is(:root, [data-display-size='comfortable']) .daily-hero-copy > p {
    Practice keeps every writer mounted but exposes only the selected character's section. */
 .word-character-guides, .word-character-guide { min-width: 0; }
 .word-character-guide[hidden] { display: none; }
-.word-character-guide + .word-character-guide { margin-top: var(--detail-section-gap, 16px); }
+/* Gap only between two visible guides: in Practice the earlier characters are hidden, and a
+   plain sibling gap would push the selected one (and its Trace | Recall row) down. */
+.word-character-guide:not([hidden]) + .word-character-guide { margin-top: var(--detail-section-gap, 16px); }
 .word-character-guide > .decomposition-part { min-height: 46px; }

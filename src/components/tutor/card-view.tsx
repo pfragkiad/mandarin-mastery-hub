@@ -32,12 +32,12 @@ export function useCardView() {
   };
 }
 
-/** Details | Practice switch under the card's heading and form selector. It reuses the
- *  Trace | Recall tab styling (PracticeModeTabs) so both tab rows read as one family. */
+/** Usage | Practice switch under the card's heading, form selector and facts row. The
+ *  reference face is labelled "Usage" for learners; its URL/state value stays `details`. */
 export function CardViewTabs({ view, onChange }: { view: CardView; onChange: (view: CardView) => void }) {
   return <Tabs value={view} onValueChange={value => onChange(value === 'practice' ? 'practice' : 'details')} className="practice-mode-tabs card-view-tabs">
     <TabsList aria-label="Card view" className="grid w-full grid-cols-2">
-      <TabsTrigger value="details">Details</TabsTrigger>
+      <TabsTrigger value="details">Usage</TabsTrigger>
       <TabsTrigger value="practice">Practice</TabsTrigger>
     </TabsList>
   </Tabs>;

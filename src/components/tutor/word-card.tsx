@@ -143,10 +143,6 @@ export function WordDetailContent({ word, onNavigate, unified = false }: { word:
     {/* Owner-created file metadata stays internal; only genuine public sources and audio credits belong in this hint. */}
     <RecordDetailTitle stateControl={<DetailBookmark hanzi={word.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(word.id)}/>} hanzi={word.hanzi} {...(recall ? { glyphContent: <span className="practice-title-glyph is-blurred" aria-hidden="true">{word.hanzi}</span> } : headwordHints ? { glyphContent: <HeadwordGlyphs word={word} pairing={pairing}/> } : {})} {...(idiomTraditional && !recall ? { glyphAside: <strong lang="zh-Hant" className="traditional-character tile-stamp-traditional idiom-traditional-glyph" title="Traditional form"><HeadwordGlyphs word={word} text={idiomTraditional} pairing={pairing}/></strong> } : {})} {...(pairing.paired ? { pinyinContent: <><span className="pinyin">{pairing.pinyinText}</span>{speaker}{vocabularyKind(word) === 'word' && <TonePairLink word={word} variant="header"/>}</> } : {})} source={<>{idiom?.source ? <>{idiom.source} · </> : !word.entry ? <>Added this session · </> : null}{source}{word.variantNote && <><br/>Recorded meaning: {word.variantNote.note}<br/>{word.variantNote.source}</>}</>} {...(idiom ? { pill: <span className="practice-kind">Idiom</span> } : hasPills ? { pill: <WordIdentityPills word={word} traditional={false}/> } : {})} glyphClassName="vocabulary-hanzi" pinyin={word.pinyin} meaning={word.meaning} {...(usageNote ? { meaningNote: usageNote } : {})} script={word.script} audio={speaker} chartLink={vocabularyKind(word) === 'word' ? (Array.from(word.hanzi).length === 1 ? <SoundChartLink reading={word.pinyin} from={word.hanzi} variant="header"/> : <TonePairLink word={word} variant="header"/>) : undefined}/>
     {audioError && <p role="status" className="library-note">{audioError}{canTts && <> <Button variant="link" size="sm" className="h-auto p-0" onClick={() => listen(true)}>Use Browser TTS</Button></>}</p>}
-    {/* Details | Practice: the same card and heading; switching replaces the history entry. */}
-    {unified && <CardViewTabs view={card.view} onChange={card.setView}/>}
-    {/* Details face only (Practice shows the writing card instead). */}
-    {!practising && <>
     {/* Facts use the grid's and filters' names: the HSK level lives in the top-right pill, so the
         row reads Part of speech and Topic(s); only records without an HSK pill keep a Level fact. */}
     {(showType || topics.length > 0 || (!hskPill && word.level) || idiom) && <dl className="catalog-facts">
@@ -156,6 +152,10 @@ export function WordDetailContent({ word, onNavigate, unified = false }: { word:
       {showType && <div><dt>Part of speech</dt><dd className="catalog-record-value">{word.type}</dd></div>}
       {topics.length > 0 && <div><dt>{topics.length > 1 ? 'Topics' : 'Topic'}</dt><dd className="catalog-record-value">{topics.join(' · ')}</dd></div>}
     </dl>}
+    {/* Usage | Practice: the same card, heading and facts; switching replaces the history entry. */}
+    {unified && <CardViewTabs view={card.view} onChange={card.setView}/>}
+    {/* Details face only (Practice shows the writing card instead). */}
+    {!practising && <>
     {/* Words always offer the phrase tab, even with no recorded
         example; a phrase is itself a sentence, so it shows the section only when one is recorded. */}
     <ExampleTabs key={word.id}>
