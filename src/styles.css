@@ -6520,3 +6520,17 @@ html:is(:root, [data-display-size='comfortable']) .daily-hero-copy > p {
   padding: 0 9px;
   font-size: 12px;
 }
+
+/* Unified record card (card-view.tsx): one heading, then Details | Practice.
+   The switch reuses the Trace | Recall tab look; both faces start one shared section gap below
+   it, so the facts row and the writing card begin at the same height. */
+.detail-sheet .catalog-detail > .card-view-tabs { margin-top: var(--detail-section-gap, 16px); margin-bottom: var(--detail-section-gap, 16px); }
+.detail-sheet .catalog-detail > .card-view-tabs + .catalog-facts { margin-top: 0; }
+/* The embedded practice adds no box or gap of its own: the writing card is frameless inside the
+   window and the shared drawer brings the card's section gap (.detail-tabs). On Details the
+   writing card is hidden, so only the drawer remains. */
+.practice-embedded { min-width: 0; }
+.practice-embedded .writing-tool[hidden] { display: none; }
+.practice-embedded .practice-layout.practice-layout-single { margin-top: 0; }
+/* Footer: Print sheet (and Similar glyphs) on the left, Web search at the right edge. */
+.practice-footer-actions > .detail-internet-action { margin-left: auto; }

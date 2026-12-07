@@ -183,8 +183,11 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
   const hints = useLessonHints();
   const location = useLocation();
   const currentSearch = location.search as Record<string, unknown>;
+  // The unified card's Practice face (card=practice) is a writing view, not a record detail:
+  // nothing is "Current" there and every hint row keeps its own details link.
+  const practiceFace = currentSearch['card'] === 'practice';
   const wordIsCurrent = (entry: HintWord) =>
-    location.pathname === '/vocabulary' && currentSearch['word'] === entry.search.word;
+    !practiceFace && location.pathname === '/vocabulary' && currentSearch['word'] === entry.search.word;
   // A row whose destination is the card the detail window already shows must not navigate to a
   // copy of itself: it is disabled and marked "Current" (owner rule 2026-12-05). Comparison is
   // by exact URL identity only — the Characters record ID, the Vocabulary record ID, with its kind — never by shape, reading or translation, so any other record
@@ -192,7 +195,7 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
   const glyphIsCurrent = (row: LessonGlyphHint) => {
     // /characters: the open card's exact record ID. A family-qualified variant URL shows a
     // different form than this row's plain destination, so that row still navigates.
-    if (location.pathname === '/characters') return !currentSearch['variant'] && currentSearch['id'] === row.id;
+    if (location.pathname === '/characters') return !practiceFace && !currentSearch['variant'] && currentSearch['id'] === row.id;
     // Practice is a writing view, not a library record detail: every hint row
     // keeps its own details link there, even for the glyph being practised.
 

@@ -162,7 +162,16 @@ export function RecordCardFooter({ metadata, hanzi, bookmarked, onBookmark, prac
 export function DetailRecordActions({ practice, hanzi, onNavigate, similar, internetSearch }: { practice: PracticeSearch; hanzi: string; onNavigate?: () => void; similar?: string | undefined; internetSearch?: { name: string; url: string } | undefined }) {
   return <div className="word-detail-actions">
     <CardPracticeActions hanzi={hanzi} practice={practice} onNavigate={onNavigate}/>
+    <DetailExtraActions hanzi={hanzi} onNavigate={onNavigate} similar={similar} internetSearch={internetSearch}/>
+  </div>;
+}
+
+/** The non-writing detail actions (Similar glyphs, Web search), shared by the classic action
+ *  row above and the unified record card's footer, where Print sheet leads the row and the
+ *  card's own Practice tab replaces Trace/Recall. */
+export function DetailExtraActions({ hanzi, onNavigate, similar, internetSearch }: { hanzi: string; onNavigate?: (() => void) | undefined; similar?: string | undefined; internetSearch?: { name: string; url: string } | undefined }) {
+  return <>
     {similar && <Button asChild variant="outline" size="sm" className="detail-similar-action"><Link to="/finder" search={{ similar }} title={`Hanzi finder · glyphs whose recorded strokes look like ${similar}`} onClick={onNavigate}><PenLine aria-hidden="true"/>Similar glyphs</Link></Button>}
     {internetSearch && <WebSearchAction source={internetSearch} hanzi={hanzi} detail/>}
-  </div>;
+  </>;
 }

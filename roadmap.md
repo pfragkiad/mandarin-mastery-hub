@@ -779,3 +779,10 @@
 - [x] Keep Current exact-record scoped in library detail cards, absent in Practice.
 - [x] Verified right-aligned footer at desktop/narrow widths, all Practice hints navigable, and 16 focused tests.
 - [x] Owner clarification: Practice hint rows are all navigable, with no Current markers; only library detail cards mark Current.
+
+# Unified Details / Practice record card
+- [x] One card for Characters, Components, Radicals, Words, Phrases and Idioms: shared heading and form selector, then Details | Practice tabs.
+- [x] Shared Strokes | Decomposition | Etymology drawer below either face (disabled in Recall); "In a lesson" joins the In a… tabs.
+- [x] Footer: Print sheet, Similar glyphs, Web search; grid shortcut stays beside Close.
+- [x] Tab, mode, word-character and form switches replace the history entry; old Trace/Recall links open the unified card.
+- [ ] Single strokes still use their separate practice window (not requested yet).

@@ -9,6 +9,7 @@ import { DetailNeighbours } from './detail-neighbours';
 import { detailForward, detailTrail, historyEntry, historyPosition, visitAt, type TrailStep } from '@/lib/detail-trail';
 import { beginDetailResize, cancelDetailResize, finishDetailResize } from './detail-resize';
 import type { GridAction } from './record-grid-action';
+import { originLabel } from '@/lib/practice-return';
 
 /** How long a form switch may hold the previous content height (see DetailSheet). */
 const HOLD_MS = 1500;
@@ -304,8 +305,8 @@ export function backTrailSteps(trail: TrailStep[], current: number | undefined):
  * tooltip never names the wrong thing on a page whose grid holds pairs rather than records.
  * State: `openedAt`, the history index of the entry where this window first appeared.
  */
-export function DetailSheet({ open, title, label, position = -1, total = 0, neighbourLabel = 'card', previousLabel, nextLabel, neighbourKind = 'hanzi', listNavigation = false, origin, onBack, gridAction, onClose, onPrevious, onNext, children }: {
-  open: boolean; title: string; label?: string; position?: number; total?: number; neighbourLabel?: string; previousLabel?: string | undefined; nextLabel?: string | undefined; neighbourKind?: 'hanzi' | 'pinyin' | 'text'; /** Practice may be on another route while still navigating its originating grid. */ listNavigation?: boolean; /** The page this window was opened from when that arrival left no trail step (Practice opened straight from its grid): Back returns to the entry just before the window opened. */ origin?: { label: string } | undefined; /** Restore the source card when Back leaves this window; history performs the navigation. */ onBack?: (() => void) | undefined; /** Reveal this exact record in its library instead of returning to the window's source. */ gridAction?: GridAction | undefined; onClose: () => void; onPrevious?: (() => void) | undefined; onNext?: (() => void) | undefined; children: ReactNode;
+export function DetailSheet({ open, title, label, position = -1, total = 0, neighbourLabel = 'card', previousLabel, nextLabel, neighbourKind = 'hanzi', listNavigation = false, origin: namedOrigin, originFromHistory = false, onBack, gridAction, onClose, onPrevious, onNext, children }: {
+  open: boolean; title: string; label?: string; position?: number; total?: number; neighbourLabel?: string; previousLabel?: string | undefined; nextLabel?: string | undefined; neighbourKind?: 'hanzi' | 'pinyin' | 'text'; /** Practice may be on another route while still navigating its originating grid. */ listNavigation?: boolean; /** The page this window was opened from when that arrival left no trail step (Practice opened straight from its grid): Back returns to the entry just before the window opened. */ origin?: { label: string } | undefined; /** Unified record cards: with no `origin` given, name Back after the page recorded just before the window opened, when that is another page (Flashcards, a game, Start) — the same one-step Back the practice window offered. */ originFromHistory?: boolean; /** Restore the source card when Back leaves this window; history performs the navigation. */ onBack?: (() => void) | undefined; /** Reveal this exact record in its library instead of returning to the window's source. */ gridAction?: GridAction | undefined; onClose: () => void; onPrevious?: (() => void) | undefined; onNext?: (() => void) | undefined; children: ReactNode;
 }) {
   const resize = useDetailSheetResize();
   const returnFocus = useRef<HTMLElement | null>(null);
@@ -350,6 +351,8 @@ export function DetailSheet({ open, title, label, position = -1, total = 0, neig
   // directly to any earlier step back to the original source.
   const target = listNavigation ? null : closeTarget(trail, openedAt, current, typeof window === 'undefined' ? '' : window.location.pathname);
   const realSteps = backTrailSteps(trail, current);
+  const visitBefore = originFromHistory && openedAt !== null && openedAt > 0 ? visitAt(openedAt - 1) : undefined;
+  const origin = namedOrigin ?? (visitBefore && typeof window !== 'undefined' && visitBefore.pathname !== window.location.pathname ? { label: originLabel(visitBefore.pathname) } : undefined);
   // A window opened straight from a page (Practice from its grid) records no trail step,
   // so Back would be missing even though there is somewhere to return to. Offer the entry
   // just before this window opened as one synthetic step, named by the caller, but only

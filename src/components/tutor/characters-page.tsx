@@ -45,7 +45,7 @@ import { includeSelectedRecord } from '@/lib/record-selection';
 import { glyphUsage } from '@/lib/glyph-usage';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { useWorkspace } from './workspace';
-import { CardSideRail, CardTopMeta, DetailBookmark, DetailRecordActions, RecordCardFooter } from './record-card-footer';
+import { CardSideRail, CardTopMeta, DetailBookmark, DetailExtraActions, DetailRecordActions, RecordCardFooter } from './record-card-footer';
 import { finderCoversGlyph } from '@/lib/hanzi-finder-records';
 import { TileSpeaker } from './tile-speaker';
 import { CharacterWordsSection, CharacterIdiomsSection, GlyphUsageExamples, useGSourceParents } from './glyph-usage';
@@ -62,7 +62,6 @@ import { decompositionHasContent } from '@/lib/character-enrichment';
 import { hasKnownDecomposition } from '@/lib/ids-tree';
 import { RadicalIdentityNote } from './radical-identity';
 import { RadicalVariantEtymology } from './radical-variant-etymology';
-import { GlyphDetailTabs } from './detail-tabs';
 import { EtymologyIndicator } from './etymology-section';
 import { radicalIdentity } from '@/lib/radical-identities';
 import { glyphTitleInk, isRadicalGlyph } from '@/lib/card-ink';
@@ -91,6 +90,8 @@ import { collapseScriptForms, scriptGroup, scriptHead } from '@/lib/character-va
 import { usePublishSections } from '@/lib/section-switch';
 import { useOneLineTitle } from './one-line-title';
 import { shownGlyph } from '@/lib/radical-display-glyph';
+import { CardViewTabs, useCardView } from './card-view';
+import { StrokesPage } from './writing-practice';
 
 const kinds: LibraryKind[] = ['Characters', 'Components', 'Radicals', 'Strokes'];
 const kindNotes: Record<LibraryKind, string> = { Characters: 'Traditional forms marked from Unihan variant data', Radicals: 'Kangxi families · Unihan 17.0.0 · variants: cjklib C-locale', Components: 'Make Me a Hanzi components', Strokes: 'Unicode 18.0 stroke inventory' };
@@ -212,6 +213,13 @@ export function CharacterDetails({ entry: input, kind, variant }: { entry: Libra
   const { script: headingScript, decomposition: headingTree, ...headingWithoutScript } = heading;
   const entry = form ? { ...headingWithoutScript, ...glyphDecomposition(form.character), ...(exact?.script ? { script: exact.script } : {}), hanzi: form.character, strokes: form.strokeCount, pinyin: exact?.pinyin ?? '', meaning: exact?.meaning ?? '', note: `${form.strokeCount} ${form.strokeCount === 1 ? 'stroke' : 'strokes'} · Kangxi family #${heading.kangxiIndex} · ${form.formKind}` } : heading;
   const { preferences, saved, toggleSaved } = useWorkspace();
+  // One card, two faces (card-view.tsx): Details, or writing Practice with Trace/Recall. Stroke
+  // records keep their separate single-stroke practice window, so they show no switch.
+  const card = useCardView();
+  const unified = kind !== 'Strokes';
+  const practising = unified && card.view === 'practice';
+  // Recall hides the answer wherever the card would show it: hero, form tiles, memory picture.
+  const recall = practising && card.mode === 'recall';
   // Resolve alternatives only for an otherwise unknown tree; raw trees stay checksum-bound.
   const unknownTreeRecord = useCharacterEnrichment(entry.hanzi, entry.decomposition && !hasKnownDecomposition(entry.decomposition.root) ? entry.decomposition.root : undefined);
   const hasBreakdown = decompositionHasContent(entry.decomposition?.root, unknownTreeRecord);
@@ -294,7 +302,7 @@ export function CharacterDetails({ entry: input, kind, variant }: { entry: Libra
   // A selected substitute (西 under 襾) wears its own olive ink instead: an associated glyph, not a variant.
   const substituteSelected = Boolean(radicalFamilyRecord && form && isRadicalSubstitute(radicalFamilyRecord.id, form.key));
   const radicalTitleInk = substituteSelected ? 'card-ink-substitute' : radicalFamilyRecord ? (historicalRadicalHeading(entry.hanzi, radicalFamilyRecord.id) || glyphScript(entry.hanzi) === 'Traditional' ? 'traditional-character card-ink-radical' : 'card-ink-radical') : '';
-  const radicalSwitch = radicalFamilyRecord && orderedRadicalForms(radicalFamilyRecord).length > 1 ? <RadicalForms familyId={radicalFamilyRecord.id} selectedKey={form?.key ?? radicalFamilyRecord.forms.find(item => item.character === heading.hanzi)?.key} hideLabel layout="switch"/> : undefined;
+  const radicalSwitch = radicalFamilyRecord && orderedRadicalForms(radicalFamilyRecord).length > 1 ? <RadicalForms familyId={radicalFamilyRecord.id} selectedKey={form?.key ?? radicalFamilyRecord.forms.find(item => item.character === heading.hanzi)?.key} hideLabel layout="switch" hideGlyph={recall}/> : undefined;
   // Characters/Components with other script (or component-family) forms follow the same
   // pattern: the record's own hanzi in the title, Practice's form switch below the meaning
   // (each tile opens that form's own record), and the group's provenance merged into the
@@ -302,7 +310,7 @@ export function CharacterDetails({ entry: input, kind, variant }: { entry: Libra
   const scriptGrouped = (kind === 'Characters' || kind === 'Components') && cardFormRecords(entry.hanzi, kind, preferences.includeTraditional).length > 1;
   const groupNote = useScriptFormsSourceNote(entry.hanzi, kind === 'Components' ? 'Components' : 'Characters');
   const scriptNote = scriptGrouped ? groupNote : null;
-  const scriptSwitch = scriptGrouped ? <ScriptForms glyph={entry.hanzi} kind={kind as 'Characters' | 'Components'} grouping="card" hideLabel layout="switch"/> : undefined;
+  const scriptSwitch = scriptGrouped ? <ScriptForms glyph={entry.hanzi} kind={kind as 'Characters' | 'Components'} grouping="card" hideLabel layout="switch" hideGlyph={recall}/> : undefined;
   // Memory picture: the shown form's own picture first; otherwise a radical family shares its one
   // picture across every form (owner's choice: #162 shows 辶's picture on 辵 too), labelled with the
   // form it belongs to, so it is never presented as the selected form's own.
@@ -322,11 +330,15 @@ export function CharacterDetails({ entry: input, kind, variant }: { entry: Libra
     {scriptNote && <><br/>{scriptNote}</>}
   </>;
   return <section className={`catalog-detail ${kind === 'Radicals' && historicalRadicalHeading(entry.hanzi, heading.kangxiIndex) ? 'historical-radical-detail' : ''}`} aria-label={`Details for ${entry.hanzi}`}>
-    <RecordDetailTitle stateControl={<DetailBookmark hanzi={entry.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(bookmarkId)}/>} glyphContent={kind !== 'Strokes' ? <SentenceHints backLabel={entry.hanzi}><DetailGlyphHint glyph={entry.hanzi} display={kind === 'Radicals' ? shownGlyph(entry.hanzi) : entry.hanzi}/></SentenceHints> : undefined} glyphAside={mnemonic ? <MnemonicPreview mnemonic={mnemonic} labelled={mnemonic.glyph !== entry.hanzi} facts={detailMnemonicFacts} family={kind === 'Radicals' && !substituteSelected ? radicalMnemonicFamily(heading, preferences.slow, setAudioError, { glyph: entry.hanzi, facts: detailMnemonicFacts }) : undefined}/> : undefined} hanzi={kind === 'Radicals' ? shownGlyph(entry.hanzi) : entry.hanzi} source={sourceNote} pill={kind === 'Radicals' && kangxiNumber ? <span className="word-hsk-id" title="Official Kangxi radical index">Radical #{kangxiNumber}</span> : kind === 'Characters' || kind === 'Components' ? <>{/* Characters and Components detail cards always name their own kind; a sourced radical identity (and Traditional, added by RecordDetailTitle) is only an additional pill beside it. */}{kangxiNumber ? <span className="word-hsk-id" title="Official Kangxi radical index">Radical #{kangxiNumber}</span> : null}<span className="practice-kind">{kind === 'Components' ? 'Component' : info.label}</span></> : undefined}  glyphClassName={radicalTitleInk || glyphTitleInk(entry, kind)} formSwitch={radicalSwitch ?? scriptSwitch} pinyin={fallback ? fallback.pinyin : info.componentName ? `Component name · ${info.reading}` : info.reading} pinyinFallback={fallback ? '' : info.readingFallback} meaning={kind === 'Radicals' && form && fallback ? `${fallback.meaning}; component form of ${fallback.headingGlyph}` : kind === 'Radicals' && form ? radicalVariantMeaning(entry.hanzi, info.meaning, heading.kangxiIndex) ?? info.meaning : kind === 'Components' && fallback?.meaning ? (/component form of/i.test(info.meaning) ? info.meaning : `${fallback.meaning}; ${info.meaning}`) : kind === 'Components' ? stripKangxiLabel(info.meaning) : shownMeaning} script={entry.script} readingsInMeaning={readingsInMeaning} meaningContent={perReading ? <ReadingMeanings items={perReading.map(item => ({ ...item, parts: kind === 'Radicals' ? null : meaningPointers(entry.hanzi, entry.meaning, item.meaning, item.reading) }))} speaker={readingsInMeaning && spoken ? reading => <><GlyphReadingSpeaker spoken={spoken} reading={reading} variant="header" onError={setAudioError}/><SoundChartLink reading={reading} from={entry.hanzi} variant="header"/></> : undefined}/> : pointedMeaning ? <PointedMeaning parts={pointedMeaning}/> : undefined} pinyinContent={spoken && reading && isMultiReading(reading) ? <MultiReadingSpeakers spoken={spoken} reading={reading} variant="header" prefix={!fallback && info.componentName ? 'Component name · ' : undefined} onError={setAudioError} chartFrom={kind !== 'Strokes' ? entry.hanzi : undefined}/> : undefined} audio={<Button variant="ghost" size="icon" className={recording ? '' : 'audio-tts-only'} disabled={!audioAvailable} aria-label={audioAvailable ? `Listen to ${spoken ?? entry.hanzi}` : `No audio available for ${spoken ?? entry.hanzi}`} title={audioAvailable ? recording ? 'Listen to pronunciation' : 'Browser speech · no recording for this character' : undefined} onClick={listen}><Volume2/></Button>}
+    <RecordDetailTitle stateControl={<DetailBookmark hanzi={entry.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(bookmarkId)}/>} glyphContent={recall ? <span className="practice-title-glyph is-blurred" aria-hidden="true">{kind === 'Radicals' ? shownGlyph(entry.hanzi) : entry.hanzi}</span> : kind !== 'Strokes' ? <SentenceHints backLabel={entry.hanzi}><DetailGlyphHint glyph={entry.hanzi} display={kind === 'Radicals' ? shownGlyph(entry.hanzi) : entry.hanzi}/></SentenceHints> : undefined} glyphAside={mnemonic && !recall ? <MnemonicPreview mnemonic={mnemonic} labelled={mnemonic.glyph !== entry.hanzi} facts={detailMnemonicFacts} family={kind === 'Radicals' && !substituteSelected ? radicalMnemonicFamily(heading, preferences.slow, setAudioError, { glyph: entry.hanzi, facts: detailMnemonicFacts }) : undefined}/> : undefined} hanzi={kind === 'Radicals' ? shownGlyph(entry.hanzi) : entry.hanzi} source={sourceNote} pill={kind === 'Radicals' && kangxiNumber ? <span className="word-hsk-id" title="Official Kangxi radical index">Radical #{kangxiNumber}</span> : kind === 'Characters' || kind === 'Components' ? <>{/* Characters and Components detail cards always name their own kind; a sourced radical identity (and Traditional, added by RecordDetailTitle) is only an additional pill beside it. */}{kangxiNumber ? <span className="word-hsk-id" title="Official Kangxi radical index">Radical #{kangxiNumber}</span> : null}<span className="practice-kind">{kind === 'Components' ? 'Component' : info.label}</span></> : undefined}  glyphClassName={recall ? '' : radicalTitleInk || glyphTitleInk(entry, kind)} formSwitch={radicalSwitch ?? scriptSwitch} pinyin={fallback ? fallback.pinyin : info.componentName ? `Component name · ${info.reading}` : info.reading} pinyinFallback={fallback ? '' : info.readingFallback} meaning={kind === 'Radicals' && form && fallback ? `${fallback.meaning}; component form of ${fallback.headingGlyph}` : kind === 'Radicals' && form ? radicalVariantMeaning(entry.hanzi, info.meaning, heading.kangxiIndex) ?? info.meaning : kind === 'Components' && fallback?.meaning ? (/component form of/i.test(info.meaning) ? info.meaning : `${fallback.meaning}; ${info.meaning}`) : kind === 'Components' ? stripKangxiLabel(info.meaning) : shownMeaning} script={entry.script} readingsInMeaning={readingsInMeaning} meaningContent={perReading ? <ReadingMeanings items={perReading.map(item => ({ ...item, parts: kind === 'Radicals' ? null : meaningPointers(entry.hanzi, entry.meaning, item.meaning, item.reading) }))} speaker={readingsInMeaning && spoken ? reading => <><GlyphReadingSpeaker spoken={spoken} reading={reading} variant="header" onError={setAudioError}/><SoundChartLink reading={reading} from={entry.hanzi} variant="header"/></> : undefined}/> : pointedMeaning ? <PointedMeaning parts={pointedMeaning}/> : undefined} pinyinContent={spoken && reading && isMultiReading(reading) ? <MultiReadingSpeakers spoken={spoken} reading={reading} variant="header" prefix={!fallback && info.componentName ? 'Component name · ' : undefined} onError={setAudioError} chartFrom={kind !== 'Strokes' ? entry.hanzi : undefined}/> : undefined} audio={<Button variant="ghost" size="icon" className={recording ? '' : 'audio-tts-only'} disabled={!audioAvailable} aria-label={audioAvailable ? `Listen to ${spoken ?? entry.hanzi}` : `No audio available for ${spoken ?? entry.hanzi}`} title={audioAvailable ? recording ? 'Listen to pronunciation' : 'Browser speech · no recording for this character' : undefined} onClick={listen}><Volume2/></Button>}
       // Beside the speaker: this exact reading's Sound chart card (Glyphs only, never Strokes).
       chartLink={kind !== 'Strokes' && reading ? <SoundChartLink reading={reading} from={entry.hanzi} variant="header"/> : undefined}/>
     {audioError && <p role="status" className="library-note">{audioError}</p>}
-    {(kind === 'Characters' || kind === 'Components') && <ComponentFormReference glyph={entry.hanzi}/>}
+    {/* Details | Practice: the same card and heading; switching replaces the history entry. */}
+    {unified && <CardViewTabs view={card.view} onChange={card.setView}/>}
+    {(kind === 'Characters' || kind === 'Components') && !recall && <ComponentFormReference glyph={entry.hanzi}/>}
+    {/* Details face only (Practice shows the writing card instead). */}
+    {!practising && <>
     {/* Facts follow the title's variant selector; owning Kangxi identity follows facts,
         before related characters. All exact script forms share this one detail template. */}
     <dl className="catalog-facts"><div><dt>Stroke count</dt><dd>{entry.strokes ?? (kind === 'Strokes' ? 1 : 'Not recorded')}</dd></div>{strokeNameFact}{radicalFact && kind !== 'Radicals' && <div><dt>Radical</dt><dd>{radicalFact}</dd></div>}{kind === 'Strokes' && <div><dt>Record</dt><dd className="catalog-record-value">{info.label}</dd></div>}{(kind === 'Characters' || kind === 'Components' || kind === 'Radicals') && usageOrder.loaded && <div><dt className="catalog-rank-label">Rank<SourceInfo inline className="detail-footnote">{kind === 'Characters' ? 'Corpus frequency rank' : `Estimated ${kind === 'Radicals' ? 'radical assignment' : 'component exposure'} rank, derived from character frequencies`} · {usageOrder.data?.source.provider ?? 'Jun Da Modern Chinese corpus'}{kind === 'Characters' ? ' · Percentage is this character’s share of corpus tokens.' : kind === 'Components' ? ' · Percentage is this component’s share of weighted known-leaf occurrences; not character corpus coverage.' : kind === 'Radicals' ? ' · Share of matched corpus tokens assigned to this Kangxi family, not graphical radical occurrences.' : ''}</SourceInfo></dt><dd><UsageLabel rank={usageRank(heading, kind, preferences.includeTraditional)} kind={kind}/></dd></div>}{percentage !== null && <div><dt>{kind === 'Characters' ? 'Corpus frequency' : kind === 'Radicals' ? 'Radical assignment share' : 'Occurrence share'}</dt><dd>{formatUsagePercentage(percentage)}</dd></div>}</dl>
@@ -340,21 +352,26 @@ export function CharacterDetails({ entry: input, kind, variant }: { entry: Libra
       {kind === 'Characters' && <CharacterWordsSection entry={entry}/>}
       <GlyphUsageExamples entry={entry} kind={kind} familyGlyph={kind === 'Radicals' ? heading.hanzi : undefined}/>
       {kind === 'Characters' && <CharacterIdiomsSection entry={entry}/>}
+      {/* Lessons whose recorded headword is exactly this character (Characters records only):
+          one more "In a…" tab beside the examples. */}
+      {kind === 'Characters' && <CharacterLessonsSection recordId={entry.id} hanzi={entry.hanzi}/>}
     </ExampleTabs>}
-    {/* Lessons whose recorded headword is exactly this character (Characters records only). */}
-    {kind === 'Characters' && <CharacterLessonsSection recordId={entry.id} hanzi={entry.hanzi}/>}
+    </>}
     {/* Decomposition | Etymology drawer tabs (detail-tabs.tsx), like Practice's Strokes | Decomposition.
         Every glyph card with a recorded tree — Characters, Components and Radicals (each form its own
         exact tree) — offers the same BabelStone + Hanzi graphical structure breakdown; strokes never do.
         Etymology looks up this exact record or family-qualified radical form: bookmarkId is the
         selected form's own ID (…:variant:146-2), never the heading's. */}
-    {kind !== 'Strokes' && <GlyphDetailTabs cardKey={heading.id}
-      decomposition={entry.decomposition && hasBreakdown ? { info: <SourceInfo inline className="detail-footnote decomposition-footnote">Breakdowns follow source priority · BabelStone G-source first, then the recorded Hanzi graphical structure when it differs.<br/>IDS describes graphical structure only · not verified etymology or stroke geometry.<br/>Components link to their library cards.</SourceInfo>, body: <div className="decomposition-section"><CharacterDecomposition character={entry.hanzi} tree={entry.decomposition.root} source={entry.decomposition.source} status={entry.decomposition.status}/></div> } : null}
-      etymology={{ recordId: bookmarkId, glyph: entry.hanzi, familyId: radicalFamilyRecord?.id, formKey: form?.key ?? radicalFamilyRecord?.forms.find(item => item.character === heading.hanzi)?.key }}/>}
-    {/* Bottom row contains immediate actions only; saved state lives beside the title identity pills.
-        The external example search joins this row only where the card shows the "In a phrase"
-        section (Characters records) and the External search links preference is enabled. */}
-    <div className="detail-reference-row"><DetailRecordActions practice={kind === 'Strokes' ? { stroke: entry.hanzi } : { character: entry.hanzi, ...(form ? { family: heading.kangxiIndex, variant: form.key } : {}) }} hanzi={entry.hanzi} similar={kind !== 'Strokes' && finderCoversGlyph(entry.hanzi) ? entry.hanzi : undefined} internetSearch={kind === 'Characters' && preferences.cardExamplesLinks === true ? externalExampleSources(entry.hanzi)[0] : undefined}/></div>
+    {/* Practice face + shared drawer + footer (StrokesPage `embedded`): the writing card shows on
+        Practice only; Strokes | Decomposition | Etymology sit below either face (closed in
+        Recall); the footer leads with Print sheet, then Similar glyphs and Web search. */}
+    {unified && <StrokesPage initialCharacter={entry.hanzi} family={form ? heading.kangxiIndex : undefined} variant={form?.key} mode={card.mode} onModeChange={card.setMode}
+      embedded={{ view: card.view, cardKey: heading.id, component: kind === 'Components',
+        decomposition: entry.decomposition && hasBreakdown ? { info: <SourceInfo inline className="detail-footnote decomposition-footnote">Breakdowns follow source priority · BabelStone G-source first, then the recorded Hanzi graphical structure when it differs.<br/>IDS describes graphical structure only · not verified etymology or stroke geometry.<br/>Components link to their library cards.</SourceInfo>, body: <div className="decomposition-section"><CharacterDecomposition character={entry.hanzi} tree={entry.decomposition.root} source={entry.decomposition.source} status={entry.decomposition.status}/></div> } : null,
+        etymology: { recordId: bookmarkId, glyph: entry.hanzi, familyId: radicalFamilyRecord?.id, formKey: form?.key ?? radicalFamilyRecord?.forms.find(item => item.character === heading.hanzi)?.key },
+        footer: <DetailExtraActions hanzi={entry.hanzi} similar={finderCoversGlyph(entry.hanzi) ? entry.hanzi : undefined} internetSearch={kind === 'Characters' && preferences.cardExamplesLinks === true ? externalExampleSources(entry.hanzi)[0] : undefined}/> }}/>}
+    {/* Stroke records: immediate actions only; their practice opens its own single-stroke window. */}
+    {!unified && <div className="detail-reference-row"><DetailRecordActions practice={{ stroke: entry.hanzi }} hanzi={entry.hanzi}/></div>}
   </section>;
 }
 /** Tiles already show the Kangxi ID badge, so drop the redundant "Kangxi radical N" gloss fragment. */
@@ -581,7 +598,7 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
 
 const MemoCatalogTile = memo(CatalogTile, (a, b) => a.entry === b.entry && a.kind === b.kind && a.selected === b.selected && a.onSelect === b.onSelect && a.revealed === b.revealed && a.onDetails === b.onDetails);
 
-export type CharactersSearch = { examples?: ExampleTabSearch | undefined; sort?: Sort | undefined; seed?: number | undefined; character?: string; tab?: LibraryKind; view?: 'graphical' | undefined; unicode?: '1' | undefined; q?: string; strokes?: string; usage?: string | undefined; page?: number; id?: string; status?: 'saved' | undefined; py?: 'pinyin' | 'exact' | undefined; variant?: string | undefined; /** '1' widens the rank group to rank 1..group end ("include lower ranks"). */ usageUpTo?: '1' | undefined; /** '1' widens the stroke count to 1..count ("include fewer strokes"). */ strokesUpTo?: '1' | undefined; /** '1' hides cards whose glyph is a Kangxi radical (Characters and Components tabs). */ hideRadicals?: '1' | undefined };
+export type CharactersSearch = { /** Unified record card: 'practice' shows the writing face; `mode` is its Trace/Recall tab. */ card?: 'practice' | undefined; mode?: 'recall' | undefined; examples?: ExampleTabSearch | undefined; sort?: Sort | undefined; seed?: number | undefined; character?: string; tab?: LibraryKind; view?: 'graphical' | undefined; unicode?: '1' | undefined; q?: string; strokes?: string; usage?: string | undefined; page?: number; id?: string; status?: 'saved' | undefined; py?: 'pinyin' | 'exact' | undefined; variant?: string | undefined; /** '1' widens the rank group to rank 1..group end ("include lower ranks"). */ usageUpTo?: '1' | undefined; /** '1' widens the stroke count to 1..count ("include fewer strokes"). */ strokesUpTo?: '1' | undefined; /** '1' hides cards whose glyph is a Kangxi radical (Characters and Components tabs). */ hideRadicals?: '1' | undefined };
 
 /** All library state lives in the URL so browser back/forward restores tab, filters, page and selection. */
 export function CharactersPage({ search, onSearch }: { search: CharactersSearch; onSearch: (next: CharactersSearch, replace?: boolean) => void }) {
@@ -616,7 +633,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   // No first-row fallback: ordinary visits and tab changes must not open a modal.
   // Explicit record IDs take precedence over glyph-only links to preserve kind.
   const clean = (s: CharactersSearch): CharactersSearch => Object.fromEntries(Object.entries(s).filter(([, v]) => v !== undefined && v !== '' && !(v === 1))) as CharactersSearch;
-  const base: CharactersSearch = { sort: search.sort, seed: search.seed, variant: search.variant, tab: kind, view: isGraphical ? 'graphical' : undefined, unicode: showUnicode ? '1' : undefined, q: query, strokes: strokeCount, usage, page, id: selectedId, status: search.status, py: search.py, usageUpTo: search.usageUpTo, strokesUpTo: search.strokesUpTo, hideRadicals: hideRadicalsField };
+  const base: CharactersSearch = { sort: search.sort, seed: search.seed, variant: search.variant, tab: kind, view: isGraphical ? 'graphical' : undefined, unicode: showUnicode ? '1' : undefined, q: query, strokes: strokeCount, usage, page, id: selectedId, status: search.status, py: search.py, usageUpTo: search.usageUpTo, strokesUpTo: search.strokesUpTo, hideRadicals: hideRadicalsField, card: search.card, mode: search.mode };
   const set = (patch: CharactersSearch, replace = false) => onSearch(clean({ ...base, ...patch }), replace);
   const babelStone = useBabelStoneItems(catalogVersion, preferences.includeTraditional);
   const graphicalPool = useMemo<GraphicalItem[]>(() => (
@@ -803,7 +820,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   // remains free to return through the detail trail to a component, lesson or other source.
   const showSelectedInGrid = () => {
     if (!selected) return;
-    set({ id: '', variant: undefined, page: paged.current }, true);
+    set({ id: '', variant: undefined, card: undefined, mode: undefined, page: paged.current }, true);
     focusRecordCard(selectedBookmarkId ?? selected.id);
   };
   // Every glyph record gets the shared grid shortcut beside Close: Characters, Components,
@@ -887,7 +904,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
         </section></LessonHintsProvider></div>
         </>}
       </TabsContent>)}
-    </Tabs>{selected && <DetailSheet open title={`Details for ${selected.hanzi} ${search.variant ?? ''}`} label={/* Back shows the exact form glyph, never its internal form key (140-1). */ selectedForm?.character ?? selected.hanzi} position={sheetIndex} total={filtered.length} previousLabel={sheetIndex > 0 ? filtered[sheetIndex - 1]?.hanzi : undefined} nextLabel={sheetIndex >= 0 ? filtered[sheetIndex + 1]?.hanzi : undefined} gridAction={gridShortcut} onClose={showSelectedInGrid} onPrevious={sheetIndex > 0 ? () => stepTo(sheetIndex - 1) : undefined} onNext={sheetIndex >= 0 && sheetIndex < filtered.length - 1 ? () => stepTo(sheetIndex + 1) : undefined}><DetailLoading loading={detailLoading}><MemoCharacterDetails key={`${selected.id}:${search.variant ?? ''}`} entry={selected} kind={kind} variant={search.variant} /></DetailLoading></DetailSheet>}
+    </Tabs>{selected && <DetailSheet open originFromHistory title={`Details for ${selected.hanzi} ${search.variant ?? ''}`} label={/* Back shows the exact form glyph, never its internal form key (140-1). */ selectedForm?.character ?? selected.hanzi} position={sheetIndex} total={filtered.length} previousLabel={sheetIndex > 0 ? filtered[sheetIndex - 1]?.hanzi : undefined} nextLabel={sheetIndex >= 0 ? filtered[sheetIndex + 1]?.hanzi : undefined} gridAction={gridShortcut} onClose={showSelectedInGrid} onPrevious={sheetIndex > 0 ? () => stepTo(sheetIndex - 1) : undefined} onNext={sheetIndex >= 0 && sheetIndex < filtered.length - 1 ? () => stepTo(sheetIndex + 1) : undefined}><DetailLoading loading={detailLoading}><MemoCharacterDetails key={`${selected.id}:${search.variant ?? ''}`} entry={selected} kind={kind} variant={search.variant} /></DetailLoading></DetailSheet>}
     {selectedBabelStoneId !== null && <DetailSheet open title={`BabelStone component #${selectedBabelStoneId}`} label={`#${selectedBabelStoneId}`} neighbourKind="text" gridAction={graphicalShortcut} position={graphicalSheetIndex} total={isGraphical ? graphicalItems.length : 0} previousLabel={graphicalSheetIndex > 0 ? graphicalItemLabel(graphicalItems[graphicalSheetIndex - 1]) : undefined} nextLabel={graphicalSheetIndex >= 0 && graphicalSheetIndex < graphicalItems.length - 1 ? graphicalItemLabel(graphicalItems[graphicalSheetIndex + 1]) : undefined} onClose={() => { set({ id: '', ...(isGraphical ? { page: graphicalPaged.current } : {}) }, true); focusRecordCard(babelStoneId(selectedBabelStoneId)); }} onPrevious={graphicalSheetIndex > 0 ? () => { const prev = graphicalItems[graphicalSheetIndex - 1]; if (prev) set({ id: prev.detailId }); } : undefined} onNext={graphicalSheetIndex >= 0 && graphicalSheetIndex < graphicalItems.length - 1 ? () => { const next = graphicalItems[graphicalSheetIndex + 1]; if (next) set({ id: next.detailId }); } : undefined}><BabelStoneDetail componentId={selectedBabelStoneId} definition={babelStone.allById[String(selectedBabelStoneId)]} parents={[...(babelStone.parentsById[String(selectedBabelStoneId)] ?? '')]} /></DetailSheet>}
     {selectedUnicodeGlyph && selectedUnicodeItem && <DetailSheet open title={`Unicode graphical component ${selectedUnicodeGlyph} (${selectedUnicodeItem.codePointLabel})`} label={selectedUnicodeGlyph} neighbourKind="text" gridAction={graphicalShortcut} position={graphicalSheetIndex} total={isGraphical ? graphicalItems.length : 0} previousLabel={graphicalSheetIndex > 0 ? graphicalItemLabel(graphicalItems[graphicalSheetIndex - 1]) : undefined} nextLabel={graphicalSheetIndex >= 0 && graphicalSheetIndex < graphicalItems.length - 1 ? graphicalItemLabel(graphicalItems[graphicalSheetIndex + 1]) : undefined} onClose={() => { set({ id: '', ...(isGraphical ? { page: graphicalPaged.current } : {}) }, true); focusRecordCard(selectedUnicodeItem.detailId); }} onPrevious={graphicalSheetIndex > 0 ? () => { const prev = graphicalItems[graphicalSheetIndex - 1]; if (prev) set({ id: prev.detailId }); } : undefined} onNext={graphicalSheetIndex >= 0 && graphicalSheetIndex < graphicalItems.length - 1 ? () => { const next = graphicalItems[graphicalSheetIndex + 1]; if (next) set({ id: next.detailId }); } : undefined}><UnicodeGraphicalDetail item={selectedUnicodeItem} /></DetailSheet>}
   </div>;

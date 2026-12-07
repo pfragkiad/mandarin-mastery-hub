@@ -32,6 +32,9 @@ export const Route = createFileRoute('/characters')({
     const page = Number(search['page']); if (Number.isInteger(page) && page > 1) out.page = page;
     const variant = str(search['variant']); if (variant) out.variant = variant;
     const id = str(search['id']); if (id) out.id = id;
+    // Unified record card: Practice face and its Recall tab (Trace is the default).
+    if (search['card'] === 'practice') out.card = 'practice';
+    if (search['mode'] === 'recall') out.mode = 'recall';
     return out;
   },
   head: () => pageHead('Characters', 'Browse characters, radicals, components and strokes, then open one to practise writing it stroke by stroke.'),

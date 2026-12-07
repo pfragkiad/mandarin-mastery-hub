@@ -11,12 +11,51 @@ import { focusRecordCard } from '@/lib/selection-scroll';
 import { useRecordGridAction } from '@/components/tutor/record-grid-action';
 import { useWorkspace } from '@/components/tutor/workspace';
 import { libraryDestination } from '@/lib/character-library';
-import { vocabularyKind } from '@/lib/mandarin';
+import { isVocabularyLoaded, vocabularyKind } from '@/lib/mandarin';
+import { libraryEntries } from '@/lib/character-library';
 export const Route = createFileRoute('/strokes')({ validateSearch: (search: Record<string, unknown>): { grouping?: string; mode?: PracticeMode; character?: string; focus?: number; stroke?: string; family?: number; variant?: string; grid?: string; record?: string } => { const focus = Number(search['focus']); return { ...(typeof search['grid'] === 'string' ? { grid: search['grid'] } : {}), ...(typeof search['record'] === 'string' ? { record: search['record'] } : {}), ...(search['grouping'] === 'make-me-a-hanzi' ? { grouping: 'make-me-a-hanzi' } : {}), mode: practiceMode(search['mode']), ...(Number.isInteger(Number(search['family'])) && Number(search['family']) >= 1 && Number(search['family']) <= 214 ? { family: Number(search['family']) } : {}), ...(typeof search['variant'] === 'string' ? { variant: search['variant'] } : {}), ...(typeof search['stroke'] === 'string' && search['stroke'] ? { stroke: search['stroke'] } : {}), ...(typeof search['character'] === 'string' && search['character'] ? { character: search['character'] } : {}), ...(Number.isInteger(focus) && focus > 0 ? { focus } : {}) }; }, head: () => pageHead('Writing practice', 'Watch authentic Chinese stroke order and practice writing Mandarin characters one stroke at a time.'), component: StrokesRoute });
 /** Writing remains URL-addressable, but uses the shared resizable detail window.
  * Mode/focus changes retain this mounted window and writer; Close returns to the
  * originating exact record (or Glyphs for a direct arrival), never an empty practice page. */
 function StrokesRoute() {
+  const { character, focus, stroke, family, variant, mode } = Route.useSearch();
+  const navigate = Route.useNavigate();
+  const { items, preferences, catalogVersion, vocabularyVersion, ensureVocabulary } = useWorkspace();
+  // Practice is the Practice face of the record's own card (card-view.tsx). Every older link
+  // (hint footers, games, lessons, saved variants) still arrives here, so resolve the exact
+  // library record and replace this entry with its card; history gains nothing.
+  // - a family-qualified radical form → that family's Radicals card and form key;
+  // - one character → its exact catalogue record (libraryDestination);
+  // - several characters → the vocabulary record with exactly this headword.
+  // `undefined` = still loading the data that decides; `null` = no library record (a lesson
+  // word outside the vocabulary, a single stroke): the standalone practice window stays.
+  const single = character ? Array.from(character).length === 1 : false;
+  const glyphTarget = (() => {
+    if (stroke || !character) return null;
+    if (!catalogVersion) return undefined;
+    const heading = family ? libraryEntries('Radicals').find(entry => entry.kangxiIndex === family) : undefined;
+    type Target = { tab: 'Characters' | 'Components' | 'Radicals'; id: string; variant?: string; page?: number };
+    if (heading) return { tab: 'Radicals', id: heading.id, ...(variant ? { variant } : {}) } satisfies Target as Target;
+    const hit = single ? libraryDestination(character, preferences.includeTraditional) : undefined;
+    // Stroke records have no Practice face; they keep the single-stroke window.
+    return hit && hit.tab !== 'Strokes' ? { tab: hit.tab, id: hit.id, ...(hit.page ? { page: hit.page } : {}) } satisfies Target as Target : null;
+  })();
+  const needsWord = glyphTarget === null && Boolean(character) && !stroke;
+  useEffect(() => { if (needsWord) ensureVocabulary?.(); }, [needsWord, ensureVocabulary]);
+  const word = needsWord ? items.find(w => w.hanzi === character && vocabularyKind(w) === 'word') ?? (single ? undefined : items.find(w => w.hanzi === character)) : undefined;
+  const waiting = glyphTarget === undefined || (needsWord && !word && !isVocabularyLoaded());
+  const recall = mode === 'recall' ? { mode: 'recall' as const } : {};
+  const resolved = Boolean(glyphTarget || word);
+  useEffect(() => {
+    if (glyphTarget) void navigate({ to: '/characters', search: { tab: glyphTarget.tab, id: glyphTarget.id, ...(glyphTarget.variant ? { variant: glyphTarget.variant } : {}), ...(glyphTarget.page ? { page: glyphTarget.page } : {}), card: 'practice', ...recall }, replace: true, resetScroll: false });
+    else if (word) void navigate({ to: '/vocabulary', search: { tab: vocabularyKind(word), word: word.id, card: 'practice', ...recall, ...(focus ? { focus } : {}) }, replace: true, resetScroll: false });
+  }, [glyphTarget?.id, word?.id, vocabularyVersion]); // eslint-disable-line react-hooks/exhaustive-deps
+  if (waiting || resolved) return null;
+  return <StandalonePractice/>;
+}
+/** The separate practice window, kept for what has no record card: single strokes and
+ *  words or characters that are not library records. */
+function StandalonePractice() {
   const { character, focus, stroke, family, variant, mode, grouping, grid, record } = Route.useSearch();
   const navigate = Route.useNavigate();
   const onModeChange = (mode: PracticeMode) => { void navigate({ search: previous => ({ ...previous, mode }), resetScroll: false }); };

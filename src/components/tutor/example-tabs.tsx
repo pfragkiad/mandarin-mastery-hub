@@ -10,7 +10,7 @@ import { SectionPlaceholder } from './section-placeholder';
 type Section = { id: ExampleTab; label: string; icon: LucideIcon; count?: number | undefined };
 type ExampleContext = { active: ExampleTab | undefined; panelId: string; register: (section: Section) => () => void; loading: ReturnType<typeof useDetailLoading> };
 const Context = stableContext<ExampleContext | null>('detailExampleTabs', null);
-const order: ExampleTab[] = ['character', 'component', 'word', 'phrase', 'idiom'];
+const order: ExampleTab[] = ['character', 'component', 'word', 'phrase', 'idiom', 'lesson'];
 /** Layout observers re-arm after a previously hidden example body mounts. */
 export const useExampleTab = () => useContext(Context)?.active;
 
