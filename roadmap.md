@@ -802,3 +802,7 @@
 - [x] Audit every context-resolved breakdown part (shared forms, dual identities) so hint cards never show the look-alike radical.
 - [x] Look-alike breakdown parts beyond 王→玉: audit every recorded family form that is also an ordinary character (川, 母, 民, 虎, 旡, 歺, 孑…) and resolve by the owner's declared radical where evidence exists
 - [x] Owner confirmed: BabelStone-only shapes (𤣩 in 理, 𠆢 in 今, 𧘇 in 表, 𫜹 in 归) stay plain graphical components in the breakdown, without a radical pill.
+
+# Practice selector row: small card priority
+- [x] Small character card keeps its translation on one line (max two); the selector tile only takes what is left.
+- [x] Remove the open-details arrow from that small card (character hint stays) and reclaim its right-hand space.

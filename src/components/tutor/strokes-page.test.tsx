@@ -284,12 +284,12 @@ describe('character practice sections by mode', () => {
     unmount();
   });
 
-  it("shows the practised character's small grid card beside the selector: arrow in Trace, masked in Recall", () => {
+  it("shows the practised character's small grid card beside the selector: no details arrow, masked in Recall", () => {
     const { unmount } = render(<StrokesPage initialCharacter="学乙" mode="trace"/>);
     const card = document.querySelector('.word-strip.is-picker .word-strip-card:not(.is-sizer)') as HTMLElement;
     expect(card).toHaveClass('glyph-parent-card');
-    // Trace: the arrow leads to that exact character's detail card and nothing is masked.
-    expect(card.querySelector('a.detail-arrow-link')).not.toBeNull();
+    // Trace: no open-details arrow (owner: nothing here navigates by accident), nothing masked.
+    expect(card.querySelector('a.detail-arrow-link')).toBeNull();
     expect(card.querySelector('.is-blurred')).toBeNull();
     unmount();
     render(<StrokesPage initialCharacter="学乙" mode="recall"/>);

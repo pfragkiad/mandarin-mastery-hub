@@ -24,8 +24,11 @@ import { DetailExampleReference } from './detail-example-reference';
  *  "Same as …" note and frame used by the usage lists.
  *  `masked` is for Recall: the hanzi is blurred past reading and is not a link or quick-card
  *  target, the arrow is gone, and the script pill and radical stamp are dropped because they
- *  would hint at the hidden character. Reading, speaker and meaning stay (as in the heading). */
-export function CharacterSmallCard({ entry, kind, sameLabel, masked = false, className = '' }: { entry: LibraryEntry; kind: 'Characters' | 'Components'; sameLabel?: string | undefined; masked?: boolean; className?: string }) {
+ *  would hint at the hidden character. Reading, speaker and meaning stay (as in the heading).
+ *  `navigable={false}` (the Trace/Recall selector row) drops the open-details arrow and its
+ *  reserved right-hand strip, so the card cannot navigate away by accident; the hanzi tile
+ *  still opens the character quick card. */
+export function CharacterSmallCard({ entry, kind, sameLabel, masked = false, navigable = true, className = '' }: { entry: LibraryEntry; kind: 'Characters' | 'Components'; sameLabel?: string | undefined; masked?: boolean; navigable?: boolean; className?: string }) {
   const { preferences } = useWorkspace();
   const rank = usageOrder.loaded ? usageRank(entry, kind, preferences.includeTraditional) : null;
   const hint = openDetailsHint(entry.hanzi, kind);
@@ -35,11 +38,11 @@ export function CharacterSmallCard({ entry, kind, sameLabel, masked = false, cla
   return <div className={`glyph-usage-example glyph-parent-card${sameLabel ? ' is-exact-glyph' : ''}${masked ? ' is-masked' : ''}${className ? ` ${className}` : ''}`}>
     <ExampleCardMeta
       identity={<><UsageLabel rank={rank} kind={kind} compact/>{!masked && entry.script === 'Traditional' && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}{sameLabel && <span className="example-card-topic exact-glyph-label">{sameLabel}</span>}</>}
-      link={masked ? undefined : <Link to="/characters" search={{ tab: kind, id: entry.id }} resetScroll={false} className="detail-arrow-link small-card-target" title={hint} aria-label={hint}><ChevronRight aria-hidden="true"/></Link>}/>
+      link={masked || !navigable ? undefined : <Link to="/characters" search={{ tab: kind, id: entry.id }} resetScroll={false} className="detail-arrow-link small-card-target" title={hint} aria-label={hint}><ChevronRight aria-hidden="true"/></Link>}/>
     <DetailExampleReference>
       {masked
         ? <span className="decomposition-glyph small-card-masked-glyph" aria-hidden="true"><strong lang="zh-CN" className="is-blurred">{entry.hanzi}</strong></span>
-        : <SoundExampleGlyph glyph={entry.hanzi} className={tileInk.trim()} fallback={<Button asChild variant="ghost" className={`decomposition-glyph${tileInk}`}><Link to="/characters" search={{ tab: kind, id: entry.id }} resetScroll={false} title={hint} aria-label={hint}><strong lang="zh-CN">{entry.hanzi}</strong></Link></Button>}/>}
+        : <SoundExampleGlyph glyph={entry.hanzi} className={tileInk.trim()} fallback={!navigable ? <span className={`decomposition-glyph${tileInk}`}><strong lang="zh-CN">{entry.hanzi}</strong></span> : <Button asChild variant="ghost" className={`decomposition-glyph${tileInk}`}><Link to="/characters" search={{ tab: kind, id: entry.id }} resetScroll={false} title={hint} aria-label={hint}><strong lang="zh-CN">{entry.hanzi}</strong></Link></Button>}/>}
       {/* Two lines beside the tile: reading + speaker on top, meaning below. */}
       <span className="glyph-usage-facts">
         {preferences.pinyin && entry.pinyin && <span className="glyph-usage-facts-row">

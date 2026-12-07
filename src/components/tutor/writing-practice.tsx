@@ -1400,16 +1400,24 @@ function WordCharacterStrip({ characters, focus, hideGlyphs, mode, progress, onS
       const selector = Math.ceil(picker.offsetWidth / 8) * 8;
       picker.style.flex = '';
       // Unshrinkable while measured, or the slot would squeeze it back to its current width.
-      stack.style.width = 'max-content'; stack.style.flex = '0 0 auto';
-      const card = stack.offsetWidth;
-      stack.style.width = ''; stack.style.flex = '';
+      stack.classList.add('is-measuring'); stack.style.width = 'max-content'; stack.style.flex = '0 0 auto';
+      // Measured at the cards' own text size: a shrink step left by the shared fit pass would
+      // under-measure the line and wrap the translation again once the size is restored.
+      const shrunk = Array.from(stack.querySelectorAll<HTMLElement>('[style*="font-size"]')).map(node => ({ node, size: node.style.fontSize }));
+      shrunk.forEach(({ node }) => node.style.removeProperty('font-size'));
+      const card = Math.ceil(stack.getBoundingClientRect().width) + 1;
+      shrunk.forEach(({ node, size }) => { node.style.fontSize = size; });
+      stack.style.width = ''; stack.style.flex = ''; stack.classList.remove('is-measuring');
       if (!(selector > 0 && card > 0)) { root.style.removeProperty('--strip-card'); return; }
       const gap = parseFloat(getComputedStyle(root).columnGap) || 0;
       const row = root.clientWidth;
       const equal = Math.ceil(Math.max(selector, card));
       if (equal * 2 + gap <= row) { root.style.setProperty('--strip-equal', `${equal}px`); root.style.setProperty('--strip-card', `${equal}px`); root.style.setProperty('--strip-card-grow', '1'); return; }
+      // The small card comes first: it keeps its one-line width whenever the row allows, and
+      // otherwise takes everything beside the selector (about two translation lines). When
+      // even that is too little, it drops below the selector and spans the whole row.
       const beside = row - gap - selector;
-      root.style.setProperty('--strip-card', `${Math.ceil(beside >= 220 ? Math.min(card, beside) : card)}px`);
+      root.style.setProperty('--strip-card', `${Math.ceil(beside >= Math.max(220, card * 0.6) ? Math.min(card, beside) : Math.max(card, row))}px`);
     };
     apply();
     if (typeof ResizeObserver === 'undefined') return;
@@ -1445,15 +1453,16 @@ function WordCharacterStrip({ characters, focus, hideGlyphs, mode, progress, onS
       </PopoverContent>
     </Popover>
     {/* Beside the selector: the practised character's own small grid card (the "In a
-        character" card). Trace offers its arrow to that character's detail card; Recall masks
-        the hanzi and drops the arrow until the character is finished, like the tile itself. */}
+        character" card), without its open-details arrow so nothing here navigates away by
+        accident; in Trace the hanzi still opens the character quick card. Recall masks the
+        hanzi until the character is finished, like the tile itself. */}
     {focusRecord && <div className="word-strip-card-slot">
       {/* Every other character's card is stacked, hidden and inert, in the same grid cell, so
           the visible card keeps ONE width and height for the whole word: the widest and
           tallest of its characters' cards. */}
       <div ref={stackNode} className="word-strip-card-stack">
-        <CharacterSmallCard entry={focusRecord} kind="Characters" masked={hideGlyphs && !focusDone} className="word-strip-card"/>
-        <div className="word-strip-card-sizers" aria-hidden="true" inert>{characters.map((c, i) => { const record = i === focus ? undefined : records.get(c); return record ? <CharacterSmallCard key={`${c}-${i}`} entry={record} kind="Characters" masked={hideGlyphs} className="word-strip-card is-sizer"/> : null; })}</div>
+        <CharacterSmallCard entry={focusRecord} kind="Characters" masked={hideGlyphs && !focusDone} navigable={false} className="word-strip-card"/>
+        <div className="word-strip-card-sizers" aria-hidden="true" inert>{characters.map((c, i) => { const record = i === focus ? undefined : records.get(c); return record ? <CharacterSmallCard key={`${c}-${i}`} entry={record} kind="Characters" masked={hideGlyphs} navigable={false} className="word-strip-card is-sizer"/> : null; })}</div>
       </div>
     </div>}
   </div>;
