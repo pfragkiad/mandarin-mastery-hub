@@ -7,6 +7,10 @@
 //
 // The popup's cards are navigation targets, so the speaker is a sibling control above an
 // invisible card link rather than a control nested inside an anchor (see .lesson-hint-word-target).
+//
+// The hero — the big glyph and its reading line — is reading only: it carries no link at all,
+// so a tap there can never open a card (owner rule 2026-12-07). The speaker beside the pinyin
+// is the hero's one control; every record stays reachable from the small card below it.
 
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
@@ -184,5 +188,33 @@ describe('quick-card speakers', () => {
       expect(target?.getAttribute('data-to'), label).toMatch(/^\/(characters|vocabulary)$/);
       expect(target?.getAttribute('data-search'), label).toBeTruthy();
     }
+  });
+});
+
+// Owner rule (2026-12-07): the hero never navigates. The one-character word 半 leads the popup
+// with its own reading, so it is the case that used to carry a link in the hero; 今 inside the
+// word 今天 is the ordinary case. Both must offer the speaker and nothing else up there.
+describe('quick-card hero is reading only', () => {
+  it('has no link in the hero of a one-character word, and its speaker still speaks', () => {
+    const card = openPopupFor('半', '半');
+    const head = card.querySelector<HTMLElement>('.lesson-hint-head')!;
+    expect(head.querySelector('a')).toBeNull();
+    // The close × sits outside the hero, so the speaker is the hero's only button.
+    expect(head.querySelectorAll('button')).toHaveLength(1);
+    fireEvent.click(within(head).getByRole('button', { name: 'Listen to 半' }));
+    // The speaker's own request: the mock keeps earlier tests' calls, so read the newest one.
+    expect(vi.mocked(audio.playPronunciation).mock.calls.at(-1)?.[0]).toEqual({
+      text: '半', reading: 'bàn', audio: null,
+    });
+    // Still on the popup: hearing the reading changed nothing else.
+    expect(card.isConnected).toBe(true);
+  });
+
+  it('has no link in the hero of a character inside a word, and the record stays one tap below', () => {
+    const card = openPopupFor('今');
+    const head = card.querySelector<HTMLElement>('.lesson-hint-head')!;
+    expect(head.querySelector('a')).toBeNull();
+    const row = wordRow(card, 'As a character')!;
+    expect(row.querySelector('a.lesson-hint-word-target')?.getAttribute('data-search')).toContain('今');
   });
 });

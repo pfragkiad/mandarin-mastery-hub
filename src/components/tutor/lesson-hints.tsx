@@ -6,7 +6,6 @@ import { Popover, PopoverAnchor, PopoverContent } from '@/components/ui/popover'
 import { detailTrail, historyEntry, rememberSoundDetail } from '@/lib/detail-trail';
 import { lessonGlyphHint, lessonGlyphHintById, lessonGlyphHints, type LessonGlyphHint } from '@/lib/lesson-hints';
 import { vocabularyKind, type Word } from '@/lib/mandarin';
-import { openDetailsHint } from '@/lib/tile-hints';
 import { wordInk } from '@/lib/card-ink';
 import { useSentenceWords } from './use-sentence-words';
 import { useWorkspace } from './workspace';
@@ -255,10 +254,10 @@ function HintCard({ glyph, word, onClose }: { glyph: string; word: HintWord | nu
         </span>}
         {wordLeads && word
           ? <span className="lesson-hint-pinyin">
-            {word != null && wordIsCurrent(word)
-              ? <span className="pinyin">{word.pinyin}</span>
-              : <Link to="/vocabulary" search={word.search} className="detail-arrow-link lesson-hint-word-link" title={openDetailsHint(word.hanzi, 'word')} aria-label={openDetailsHint(word.hanzi, 'word')} onClick={rememberReturn}><span className="pinyin">{word.pinyin}</span></Link>}
-            {/* Speaker stays outside the link so listening never navigates. */}
+            {/* The hero is reading only: it never navigates (owner rule 2026-12-07). The word's
+                own card is reached from the small card below, like every other record. */}
+            <span className="pinyin">{word.pinyin}</span>
+            {/* The speaker is the hero's only control, so listening never navigates. */}
             {word.pinyin && <ExamplePronunciation request={{ text: word.hanzi, reading: word.pinyin, audio: word.audio ?? null }} label={word.hanzi}/>}
           </span>
           : hint?.pinyin ? (isMultiReading(hint.pinyin)
