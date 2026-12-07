@@ -437,9 +437,10 @@ it('Trace group click resumes after its final stroke and leaves the next group u
   expect(screen.getByRole('button', { name: 'Continue tracing after stroke 2' })).toHaveAttribute('aria-pressed', 'false');
   expect(fake.animateStroke).not.toHaveBeenCalled();
   expect(document.querySelectorAll('.stroke-score')).toHaveLength(0);
-  // Re-clicking a group is a continuation command, not a deselect/reset command.
+  // Re-clicking an already-completed group deselects it: tracing goes back to the stroke
+  // before the group (its first stroke), so the group can be traced again.
   fireEvent.click(first);
-  expect(fake.quiz.mock.calls.at(-1)?.[0].quizStartStrokeNum).toBe(1);
+  expect(fake.quiz.mock.calls.at(-1)?.[0].quizStartStrokeNum).toBe(0);
   fireEvent.click(screen.getByRole('button', { name: 'Highlight 冖 strokes 2, 3' }));
   expect(fake.quiz).toHaveBeenCalledTimes(3);
   expect(fake.showCharacter).toHaveBeenCalledWith({ duration: 0 });
@@ -551,7 +552,7 @@ it('word practice shows the progress tile in the focused character\'s place, rea
   // One tile only: the strip's focused tile is the progress tile, not an extra one beside it.
   expect(document.querySelectorAll('.stroke-progress-tile')).toHaveLength(1);
   const tile = screen.getByRole('group', { name: 'Characters in this word' }).querySelector('.stroke-progress-tile');
-  expect(tile?.querySelector('.stroke-progress-head .stroke-index')?.textContent).toBe('1 / 3');
+  expect(tile?.querySelector('.stroke-progress-meta .stroke-index')?.textContent).toBe('Stroke 1 / 3');
   expect(tile?.querySelector('.stroke-progress-head .word-strip-pinyin')?.textContent).toBe('wǒ');
   expect(tile?.getAttribute('aria-label')).toMatch(/^Character 1 我 \(wǒ\) · Next: stroke 1 of 3/);
 });
@@ -616,7 +617,7 @@ it('the progress tile shows the next stroke glowing and fills its bar as strokes
   const named = tile()?.querySelector('.stroke-pinyin')?.textContent;
   fireEvent.click(screen.getByRole('button', { name: 'Next stroke' }));
   expect(tile()?.querySelector('.stroke-shape')).toBeNull();
-  expect(tile()?.querySelector('.stroke-progress-head .stroke-index')?.textContent).toBe('2 / 3');
+  expect(tile()?.querySelector('.stroke-progress-meta .stroke-index')?.textContent).toBe('Stroke 2 / 3');
   expect(named).toMatch(/^next: \S/);
   expect(tile()?.querySelector('.stroke-pinyin')?.textContent).toMatch(/^current: \S/);
   expect(tile()?.getAttribute('aria-label')).toBe('1 of 3 strokes drawn');
@@ -627,7 +628,7 @@ it('a finished character keeps its tick but shows no stroke count', async () => 
   await waitFor(() => expect(fake.quiz).toHaveBeenCalled());
   const tile = () => document.querySelector('.stroke-progress-tile');
   await waitFor(() => expect(tile()?.getAttribute('aria-label')).toMatch(/^Next: stroke 1 of 3/));
-  expect(tile()?.querySelector('.stroke-index')?.textContent).toBe('1 / 3');
+  expect(tile()?.querySelector('.stroke-index')?.textContent).toBe('Stroke 1 / 3');
   act(() => {
     const quiz = fake.quiz.mock.calls.at(-1)?.[0];
     quiz?.onCorrectStroke({ strokeNum: 0, mistakesOnStroke: 0 });
@@ -682,7 +683,7 @@ it('Recall keeps the progress tile to its bar, even with Next stroke switched on
   expect(tile()?.textContent).not.toContain('Preview hidden');
   // The empty box reads as a question, and the title keeps the stroke you are on.
   expect(tile()?.querySelector('.stroke-progress-unknown')?.textContent).toBe('?');
-  expect(tile()?.querySelector('.stroke-progress-head .stroke-index')?.textContent).toBe('2 / 3');
+  expect(tile()?.querySelector('.stroke-progress-meta .stroke-index')?.textContent).toBe('Stroke 2 / 3');
   expect((tile()?.querySelector('.word-strip-progress > span') as HTMLElement).style.width).toBe('33%');
 });
 
@@ -693,7 +694,7 @@ it('a single character\'s progress tile leads with its reading and speaker, then
   // Same title line as a word character's tile: reading, its speaker, then the stroke you are on.
   expect(tile?.querySelector('.stroke-progress-head .word-strip-pinyin')?.textContent).toBe('wǒ');
   expect(tile?.querySelector('.stroke-progress-head .tile-speaker')).not.toBeNull();
-  expect(tile?.querySelector('.stroke-progress-head .stroke-index')?.textContent).toBe('1 / 3');
+  expect(tile?.querySelector('.stroke-progress-meta .stroke-index')?.textContent).toBe('Stroke 1 / 3');
   // The reading replaces the "Stroke" caption, so both layouts read alike.
   expect(tile?.querySelector('.stroke-progress-title')).toBeNull();
   // A tile holding a speaker is a group, so the control stays reachable for screen readers.
@@ -705,8 +706,8 @@ it('a character with no recorded reading keeps the plain "Stroke N / total" titl
   await waitFor(() => expect(document.querySelector('.stroke-progress-tile')).not.toBeNull());
   const tile = document.querySelector('.stroke-progress-tile');
   expect(tile?.querySelector('.stroke-progress-head .word-strip-pinyin')).toBeNull();
-  expect(tile?.querySelector('.stroke-progress-head .stroke-progress-title')?.textContent).toBe('Stroke');
-  expect(tile?.querySelector('.stroke-progress-head .stroke-index')?.textContent).toBe('1 / 3');
+  expect(tile?.querySelector('.stroke-progress-head .stroke-progress-title')).toBeNull();
+  expect(tile?.querySelector('.stroke-progress-meta .stroke-index')?.textContent).toBe('Stroke 1 / 3');
   // No control inside, so the read-out stays a plain image label.
   expect(tile?.getAttribute('role')).toBe('img');
 });

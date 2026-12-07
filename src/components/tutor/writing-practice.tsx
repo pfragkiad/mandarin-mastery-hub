@@ -222,9 +222,10 @@ type SingleReading = { spoken: string; reading: string; onError?: ((message: str
 // the word's other characters, stacked hidden in the same cell so the card keeps ONE height
 // for every character of the word.
 type TileFact = { meaning?: string | undefined; rank?: ReactNode; position?: string | undefined; sizers?: string[] | undefined };
-function TileMeta({ fact }: { fact: TileFact }) {
-  if (!fact.rank && !fact.position) return null;
-  return <span className="stroke-progress-meta">{fact.rank}{fact.position && <span className="stroke-progress-position">{fact.position}</span>}</span>;
+function TileMeta({ fact, count }: { fact?: TileFact | undefined; count?: ReactNode }) {
+  if (!fact?.rank && !fact?.position && !count) return null;
+  // Same header roles as small grid cards; progress is secondary to the recorded rank.
+  return <span className="stroke-progress-meta example-card-meta">{fact?.rank}{count}{fact?.position && <span className="stroke-progress-position">{fact.position}</span>}</span>;
 }
 /** "×2" on a character's picture box when the practised text holds it more than once: Practice
  *  lists each distinct character a single time, so the badge says the list is not missing one. */
@@ -284,7 +285,7 @@ function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyp
   // and a finished one carries no count at all — the tick already says it is done.
   const count = done ? '' : `${next + 1} / ${total}`;
   // The count names its unit ("Stroke 1 / 15"), so it never reads as the character's position.
-  const index = <span className="stroke-index" aria-hidden="true">{count && (word || reading) ? <><span className="stroke-index-unit">Stroke</span> {count}</> : count}</span>;
+  const index = <span className="stroke-index" aria-hidden="true">{count ? <><span className="stroke-index-unit">Stroke</span> {count}</> : count}</span>;
   // The sub-line names a stroke in every mode (owner's choice): with the Next stroke switch on
   // it names the next stroke; with the switch off it names the stroke just completed ("current:
   // héng"), staying empty until the first stroke is drawn. While Play animates it names the
@@ -297,7 +298,7 @@ function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyp
   const blank = recall ? <span className="stroke-progress-unknown">?</span> : null;
   const picture = showStroke ? <StrokePicture strokes={strokes} groups={groups} index={next} glowId={glowId}/> : word ? wordGlyph ? <span lang="zh-CN" className="word-strip-glyph">{wordGlyph}</span> : blank : singleGlyph ? <span lang="zh-CN" className="word-strip-glyph">{singleGlyph}</span> : blank;
   const hintGlyph = hints?.enabled && (word ? wordShown : !recall || done) ? (word ? word.glyph : glyph) : undefined;
-  const meta = fact ? <TileMeta fact={fact}/> : null;
+  const meta = <TileMeta fact={fact} count={index}/>;
   return (
     // A tile with a speaker (word character, or a single character's reading) is a group; its read-out is a labelled group (an <img> role
     // would hide that control from screen readers); a single-character tile has no control and
@@ -320,15 +321,13 @@ function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyp
           <span className="pinyin word-strip-pinyin" aria-hidden="true">{word.reading}</span>
           {word.glyph && <GlyphReadingSpeaker spoken={word.glyph} reading={word.reading} variant="tile" onError={word.onError}/>}
         </span>}
-        {word.reading && count && <span className="stroke-progress-sep" aria-hidden="true">·</span>}
-        {index}
+
       </span> : reading ? <span className="stroke-progress-head">
         <span className="word-strip-reading">{isMultiReading(reading.reading)
           ? <MultiReadingSpeakers spoken={reading.spoken} reading={reading.reading} variant="tile" textClassName="pinyin word-strip-pinyin" onError={reading.onError}/>
           : <><span className="pinyin word-strip-pinyin" aria-hidden="true">{reading.reading}</span><GlyphReadingSpeaker spoken={reading.spoken} reading={reading.reading} variant="tile" onError={reading.onError}/></>}</span>
-        {count && <span className="stroke-progress-sep" aria-hidden="true">·</span>}
-        {index}
-      </span> : <span className="stroke-progress-head"><span className="stroke-progress-title" aria-hidden="true">{done ? 'Done' : 'Stroke'}</span>{index}</span>}
+
+      </span> : <span className="stroke-progress-head"/>}
       {fact && <TileMeaning fact={fact}/>}
       <span className="stroke-pinyin" aria-hidden="true">{subLine}</span>
       <span className="word-strip-progress" aria-hidden="true"><span style={{ width: `${Math.round(fraction * 100)}%` }}/></span>
@@ -1416,14 +1415,13 @@ function WordCharacterStrip({ characters, repeats, focus, hideGlyphs, mode, prog
       return <div key={`${c}-${i}`} className={`word-strip-tile stroke-progress-tile is-word${shownInk ? ` ${shownInk}` : ''}${loading || (menu && i === focus) ? ' is-selected' : ''}${revealed ? '' : ' is-blank'}${done ? ' is-done' : ''}${shownStamp ? ` ${shownStamp}` : ''}`}>
         {done && <Check className="word-strip-done" aria-hidden="true"/>}
         <span className="stroke-progress-picture" aria-hidden="true">{hidden ? !revealed && !loading ? <span className="stroke-progress-unknown">?</span> : null : <span lang="zh-CN" className="word-strip-glyph">{c}</span>}<RepeatBadge repeat={repeat}/></span>
-        {!menu && <TileMeta fact={cardFact}/>}
+        <TileMeta fact={menu ? undefined : cardFact} count={<span className="stroke-index" aria-hidden="true">{count && <>Stroke {count}</>}</span>}/>
         <span className="stroke-progress-head">
           {single && <span className="word-strip-reading">
             <span className="pinyin word-strip-pinyin" aria-hidden="true">{single}</span>
             <GlyphReadingSpeaker spoken={c} reading={single} variant="tile" onError={onError}/>
           </span>}
-          {single && count && <span className="stroke-progress-sep" aria-hidden="true">·</span>}
-          <span className="stroke-index tile-count-corner" aria-hidden="true">{count && <><span className="stroke-index-unit">Stroke</span> {count}</>}</span>
+
         </span>
         {/* The menu lists a short one-line translation; the closed card keeps the whole one. */}
         {menu ? cardFact.meaning && <span className="stroke-progress-meaning is-brief" title={cardFact.meaning}><span className="glyph-usage-meaning"><MeaningText text={cardFact.meaning}/></span></span> : <TileMeaning fact={cardFact}/>}

@@ -806,3 +806,7 @@
 # Practice selector row: small card priority
 - [x] Small character card keeps its translation on one line (max two); the selector tile only takes what is left.
 - [x] Remove the open-details arrow from that small card (character hint stays) and reclaim its right-hand space.
+
+# Practice check maintenance and card consistency
+- [x] Correct stale heading, stroke counter and Trace group checks; 89 focused checks pass.
+- [x] Align unified practice card header, stroke count, reading, translation and progress typography with small grid cards; verified both display sizes wide/narrow, 89 Practice checks pass.

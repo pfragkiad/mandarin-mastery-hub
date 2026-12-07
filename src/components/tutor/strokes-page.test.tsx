@@ -238,8 +238,8 @@ describe('character practice sections by mode', () => {
     expect(Array.from(strip.querySelectorAll('.word-strip-pinyin')).map(node => node.textContent)).toEqual(['xué', 'yǐ']);
     // The focused 学 tile waits for its writer with an empty picture (no glyph flash); 乙 shows its hanzi.
     expect(strip.textContent).toContain('乙');
-    // Every tile carries the same count after its reading: the stroke you are on.
-    expect(Array.from(strip.querySelectorAll('.tile-count-corner')).map(node => node.textContent)).toEqual(['Stroke 1 / 8', 'Stroke 1 / 1']);
+    // Every tile's header carries the same count: the stroke you are on.
+    expect(Array.from(strip.querySelectorAll('.stroke-progress-meta .stroke-index')).map(node => node.textContent)).toEqual(['Stroke 1 / 8', 'Stroke 1 / 1']);
     // Words have no traditional records yet, so no form tiles.
     expect(document.querySelector('.practice-header-forms')).toBeNull();
     unmount();
@@ -248,7 +248,7 @@ describe('character practice sections by mode', () => {
     expect(recallStrip.textContent).not.toContain('学');
     expect(recallStrip.textContent).not.toContain('乙');
     // Each blank tile carries its own recorded stroke count on its title line.
-    expect(Array.from(recallStrip.querySelectorAll('.tile-count-corner')).map(node => node.textContent)).toEqual(['Stroke 1 / 8', 'Stroke 1 / 1']);
+    expect(Array.from(recallStrip.querySelectorAll('.stroke-progress-meta .stroke-index')).map(node => node.textContent)).toEqual(['Stroke 1 / 8', 'Stroke 1 / 1']);
   });
 
   it("puts each tile's reading and its speaker in one centred pair", () => {
@@ -381,18 +381,18 @@ describe('Practice heading actions', () => {
     expect(document.querySelector('.practice-header .practice-print-action')).toBeNull();
   });
 
-  it('puts the pills on their own line above the hanzi, with the reading beside it', () => {
+  it('uses the shared record heading: hanzi with the identity pills on its line, then the reading and translation', () => {
     render(<StrokesPage initialCharacter="学" mode="trace"/>);
-    const identity = document.querySelector('.catalog-detail-identity-row')!;
-    expect(identity.querySelector('.catalog-detail-pills')?.textContent).toContain('Character');
-    // The hero stays on the line below: the pill row carries no glyph.
-    expect(identity.querySelector('strong')).toBeNull();
-    // Reading and translation reuse the shared DetailExampleReference (.glyph-usage-facts)
-    // beside the hero, with the translation below the pinyin.
-    const ref = document.querySelector('.catalog-detail-title.is-practice .detail-example-reference')!;
-    const facts = ref.querySelector(':scope > .glyph-usage-facts')!;
-    expect(facts.querySelector('.catalog-detail-reading')).not.toBeNull();
-    expect(facts.querySelector('h2')).not.toBeNull();
+    // Practice reuses RecordDetailTitle's standard arrangement (no separate practice layout).
+    expect(document.querySelector('.catalog-detail-title.is-practice')).toBeNull();
+    const row = document.querySelector('.practice-header .catalog-detail-glyph-row');
+    if (!row) throw new Error('Missing shared glyph row');
+    expect(row.querySelector('strong')?.textContent).toBe('学');
+    expect(row.querySelector('.practice-pills')?.textContent).toContain('Character');
+    const head = document.querySelector('.practice-header .catalog-detail-head');
+    if (!head) throw new Error('Missing shared heading');
+    expect(head.querySelector('.catalog-detail-pinyin-row .catalog-detail-reading')).not.toBeNull();
+    expect(head.querySelector('h2')).not.toBeNull();
   });
 });
 

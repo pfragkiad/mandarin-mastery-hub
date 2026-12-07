@@ -6577,7 +6577,7 @@ html .practice-progress-row .stroke-progress-head { flex-wrap: wrap; row-gap: 0;
 /* Header row, like the small grid card's: rank at the top left, the character's position in
    the word at the top right, above the picture and the reading line. */
 .word-strip-tile, .stroke-progress-tile { grid-template-areas: "meta meta" "pic head" "pic mean" "pic sub" "pic bar"; grid-template-rows: auto auto auto auto auto; }
-.stroke-progress-meta { grid-area: meta; display: flex; align-items: center; gap: 4px 10px; min-width: 0; margin-bottom: 4px; font-weight: 400; }
+.stroke-progress-meta { grid-area: meta; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; min-width: 0; margin-bottom: 4px; font-weight: 400; }
 .stroke-progress-meta > .stroke-progress-position { margin-left: auto; }
 .stroke-index-unit { font-weight: 500; color: var(--muted-foreground); }
 /* "×2": the character occurs more than once in the practised text (listed once). */
@@ -6585,7 +6585,23 @@ html .practice-progress-row .stroke-progress-head { flex-wrap: wrap; row-gap: 0;
 .tile-repeat-badge { position: absolute; right: -5px; bottom: -5px; min-width: 20px; padding: 1px 5px; border: 1px solid var(--border); border-radius: 999px; background: var(--card); color: var(--muted-foreground); font-size: 11px; font-weight: 600; line-height: 1.3; text-align: center; font-variant-numeric: tabular-nums; }
 /* Recall: finished characters stand revealed among the still-blurred ones. */
 .practice-title-glyph .practice-title-glyph.is-blurred { display: inline-block; }
-.stroke-progress-position { font-size: var(--small-card-pill-size); font-weight: var(--small-card-pill-weight); line-height: var(--small-card-pill-line); color: var(--muted-foreground); font-variant-numeric: tabular-nums; white-space: nowrap; }
+/* Rank, stroke counter, character position and next-stroke text share the grid header role.
+   Explicit scope defeats the older canvas/readout sizes, including narrow-screen overrides. */
+html .practice-progress-row .stroke-progress-meta :is(.component-reuse-label, .stroke-index, .stroke-progress-position),
+html[data-display-size] .practice-progress-row .stroke-progress-tile .stroke-pinyin {
+  font-size: var(--small-card-pill-size);
+  font-weight: var(--small-card-pill-weight);
+  line-height: var(--small-card-pill-line);
+  letter-spacing: 0;
+  font-variant-numeric: tabular-nums;
+}
+.stroke-progress-position { color: var(--muted-foreground); white-space: nowrap; }
+html .practice-progress-row .stroke-progress-meta .stroke-index { color: var(--muted-foreground); white-space: nowrap; }
+html .practice-progress-row .stroke-progress-meta .stroke-index:not(:empty)::before { content: '·'; margin-right: 6px; }
+html .practice-progress-row .stroke-progress-meta .stroke-index:first-child::before { content: none; }
+html[data-display-size] .practice-progress-row .stroke-progress-head { font-size: var(--small-card-pinyin-size); line-height: var(--small-card-pinyin-line); font-weight: 400; }
+html[data-display-size] .practice-progress-row .stroke-progress-head .pinyin { font-size: var(--small-card-pinyin-size); line-height: var(--small-card-pinyin-line); }
+
 /* Translation: the small card's own type, wrapping across the card. In a word every other
    character's translation is stacked hidden in the same cell (.is-sizer), so the card keeps
    one height whichever character is picked; three lines at most, like the shared trim. */
@@ -6593,7 +6609,7 @@ html .practice-progress-row .stroke-progress-head { flex-wrap: wrap; row-gap: 0;
 html .stroke-progress-meaning > .glyph-usage-meaning { grid-area: 1 / 1; min-width: 0; overflow-wrap: anywhere; font-size: var(--small-card-meaning-size); font-weight: var(--small-card-meaning-weight); line-height: var(--small-card-meaning-line); color: var(--foreground); }
 .stroke-progress-meaning > .is-sizer { visibility: hidden; max-height: 3lh; overflow: hidden; pointer-events: none; }
 /* Menu cards: one short line of translation. */
-html .stroke-progress-meaning.is-brief > .glyph-usage-meaning { font-size: 13px; font-weight: 400; line-height: 1.35; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+html .stroke-progress-meaning.is-brief > .glyph-usage-meaning { font-size: var(--small-card-meaning-size); font-weight: var(--small-card-meaning-weight); line-height: var(--small-card-meaning-line); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .stroke-progress-meaning.is-brief { margin: 0; }
 /* The picture box as the quick-card target: its hover frame hugs the box itself. */
 .stroke-progress-picture.lesson-hint-char { border-radius: var(--form-radius); }
