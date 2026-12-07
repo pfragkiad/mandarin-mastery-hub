@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { babelStoneDescriptionText, babelStoneLocation, babelStoneReference, babelStoneReferenceChars, findGlyphPositionInTree, isExcludedGraphicalCodePoint, parseUnicodeGraphicalId, resolveBabelStoneComponent, unicodeCodePointLabel, unicodeGraphicalId, unicodeGraphicalPillLabel, unicodeGraphicalPseudoTranslation } from './babelstone-components';
+import { babelStoneDescriptionText, babelStoneGraphicalLabel, babelStoneLocation, babelStoneReference, babelStoneReferenceChars, findGlyphPositionInTree, isExcludedGraphicalCodePoint, parseUnicodeGraphicalId, resolveBabelStoneComponent, unicodeCodePointLabel, unicodeGraphicalId, unicodeGraphicalPillLabel, unicodeGraphicalPseudoTranslation } from './babelstone-components';
 import { parseIdsTree } from './ids-tree';
 import { libraryPage } from './character-library';
 
@@ -50,6 +50,13 @@ describe('BabelStone numbered component source identities', () => {
     // The location phrase never carries the note either.
     expect(babelStoneLocation('bottom right of 龜 [G source glyph]')).toBe('bottom-right');
     expect(babelStoneLocation('core of 龜 [G source glyph]')).toBe('core');
+  });
+
+  it('labels a numbered part as a graphical component with its recorded description', () => {
+    expect(babelStoneGraphicalLabel('bottom right of 龜 [G source glyph]')).toBe('Graphical component (bottom right of 龜)');
+    expect(babelStoneGraphicalLabel('之 without top stroke')).toBe('Graphical component (之 without top stroke)');
+    // No recorded description: the bare label, never an invented pseudo-translation.
+    expect(babelStoneGraphicalLabel(null)).toBe('Graphical component');
   });
 
   it('keeps every exact reference in source order without duplicating characters', () => {

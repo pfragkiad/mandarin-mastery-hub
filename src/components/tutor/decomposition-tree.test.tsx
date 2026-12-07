@@ -87,11 +87,19 @@ describe('breakdown character boxes', () => {
   });
 
   it('keeps an unlinked part in the same box/text split as linked parts, so scaling never resizes its border', () => {
-    const { container } = render(<DecompositionTree node={{ glyph: 'ㄅ', position: 'right' }}/>);
+    // The unknown-part placeholder is the one breakdown tile with no destination at all.
+    const { container } = render(<DecompositionTree node={{ glyph: '?', position: 'right' }}/>);
     const box = container.querySelector('.decomposition-glyph.decomposition-glyph-static');
     expect(box?.tagName).toBe('SPAN');
-    expect(box?.querySelector(':scope > strong')?.textContent).toBe('ㄅ');
+    expect(box?.querySelector(':scope > strong')?.textContent).toBe('?');
     expect((box as HTMLElement)?.style.transform ?? '').toBe('');
+  });
+
+  it('links an unlisted Unicode part to its graphical component card instead of leaving it bare', () => {
+    const { container } = render(<DecompositionTree node={{ glyph: '𠃋', position: 'overlaid' }} owner="车"/>);
+    const tile = container.querySelector('a.decomposition-glyph');
+    expect(tile?.textContent).toBe('𠃋');
+    expect(tile?.classList.contains('is-graphical')).toBe(true);
   });
 
   it('never scales a tile glyph when ink measurement is unavailable (fail closed)', () => {

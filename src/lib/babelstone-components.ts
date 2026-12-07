@@ -116,6 +116,15 @@ export function babelStoneDescriptionText(description: string | null): string {
   return description.replace(SOURCE_GLYPH_NOTE, '').replace(/\s{2,}/g, ' ').trim();
 }
 
+/** Decomposition label for a numbered BabelStone graphical part. It presents the recorded
+ * description exactly like the unlisted Unicode parts' shared breakdown label, so both
+ * graphical kinds read the same way in a breakdown. A part with no recorded description
+ * keeps the bare label: nothing is invented to fill the parentheses. */
+export function babelStoneGraphicalLabel(description: string | null): string {
+  if (!description) return 'Graphical component';
+  return `Graphical component (${babelStoneDescriptionText(description)})`;
+}
+
 /** Present the location phrase already recorded in a BabelStone description using the
  * same hyphenated corner names as decomposition rows. This is presentation only: the
  * complete source description remains available in the detail's technical information. */

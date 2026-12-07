@@ -13,7 +13,8 @@ vi.mock('@/lib/babelstone-components', async original => ({ ...await original<ob
 describe('Graphical decomposition quick cards', () => {
   it('opens a dismissible hint without navigating, offering only its exact graphical detail destination', async () => {
     render(<LessonHintsProvider enabled><BabelStoneComponent token="{43}"/></LessonHintsProvider>);
-    await waitFor(() => expect(screen.getByText('top-right of 巨')).toBeInTheDocument());
+    await waitFor(() => expect(screen.getByText('Graphical component (top-right of 巨)')).toBeInTheDocument());
+    expect(screen.getByText(/BabelStone component #43/)).toBeInTheDocument();
     const tile = screen.getByRole('button', { name: '{43}: quick card' });
     fireEvent.click(tile);
     const destination = screen.getByRole('link', { name: 'Open BabelStone component #43' });
@@ -26,7 +27,7 @@ describe('Graphical decomposition quick cards', () => {
 
   it('preserves the exact direct link when universal quick cards are disabled', async () => {
     render(<LessonHintsProvider enabled={false}><BabelStoneComponent token="{43}"/></LessonHintsProvider>);
-    await waitFor(() => expect(screen.getByText('top-right of 巨')).toBeInTheDocument());
+    await waitFor(() => expect(screen.getByText('Graphical component (top-right of 巨)')).toBeInTheDocument());
     expect(screen.getByRole('link', { name: 'BabelStone component #43' }).getAttribute('href')).toBe('/characters?tab=Components&view=graphical&id=BabelStone%3A43');
     expect(screen.queryByRole('button', { name: '{43}: quick card' })).not.toBeInTheDocument();
   });
