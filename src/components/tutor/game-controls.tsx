@@ -13,14 +13,14 @@ import { formatSelectedLevels, parseSelectedLevels } from '@/lib/mandarin';
 
 /** Single-choice buttons reuse the Preferences segmented control; values remain owned by the game. */
 export function GameChoices({ label, value, options, onChange }: {
-  label: string; value: string; options: { value: string; label: string }[]; onChange: (value: string) => void;
+  label: string; value: string; options: { value: string; label: string; /** Optional leading icon (e.g. Saved = bookmark). */ icon?: React.ReactNode }[]; onChange: (value: string) => void;
 }) {
   const id = useId();
   return <div className="game-choice-field"><span className="game-setup-label" id={id}>{label}</span>
     <div className="writer-speed-options game-choice-options" role="group" aria-labelledby={id}>
       {options.map(option => <Button key={option.value} type="button" size="sm" variant="ghost"
         className={option.value === value ? 'active' : ''} aria-pressed={option.value === value}
-        onClick={() => { if (option.value !== value) onChange(option.value); }}>{option.label}</Button>)}
+        onClick={() => { if (option.value !== value) onChange(option.value); }}>{option.icon}{option.label}</Button>)}
     </div></div>;
 }
 

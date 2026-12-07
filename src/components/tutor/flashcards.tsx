@@ -18,7 +18,7 @@ import { MeaningText } from './meaning-text';
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { useFlashcardSession, type FlashCard } from './flashcard-session';
 import { detailTrail } from '@/lib/detail-trail';
-import { RotateCcw, Volume2, Check, X, Play, Target, BookText } from 'lucide-react';
+import { RotateCcw, Volume2, Check, X, Play, Target, BookText, Bookmark, BookOpen } from 'lucide-react';
 import { cardLessons, lessonCourseIds, lessonDeckGroups, lessonDeckIds, lessonDeckKind, lessonDeckTitle, type LessonDeckGroup } from '@/lib/flashcard-lessons';
 import { Link } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
@@ -327,7 +327,7 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
           <div className="game-kind-groups">{['Glyphs', 'Vocabulary'].map(group => <GameChoices key={group} label={group} value={draft.category}
             options={flashcardKinds.filter(k => group === 'Glyphs' ? k.value.startsWith('Ref:') : !k.value.startsWith('Ref:')).map(k => ({ value: k.value, label: k.label }))}
             onChange={category => configure({ category, collection: '', subtopic: '', level: 'All levels', pos: 'All types', usage: '', usageUpTo: undefined, strokes: '', strokesUpTo: undefined, style: undefined, course: undefined, lesson: undefined, lessons: undefined, lessonContent: undefined })}/>)}
-            <GameChoices label="Collections" value={draft.category} options={[{ value: 'Course', label: 'Course' }, { value: 'Saved', label: 'Saved' }]}
+            <GameChoices label="Collections" value={draft.category} options={[{ value: 'Course', label: 'Course', icon: <BookOpen aria-hidden="true"/> }, { value: 'Saved', label: 'Saved', icon: <Bookmark aria-hidden="true"/> }]}
               onChange={category => configure({ category, collection: '', subtopic: '', level: 'All levels', pos: 'All types', usage: '', usageUpTo: undefined, strokes: '', strokesUpTo: undefined, style: undefined, course: category === 'Course' ? allCourses[0]?.id : undefined, lesson: undefined, lessons: undefined, lessonContent: category === 'Course' ? 'both' : undefined, saved: undefined })}/></div>
         </div>
         <GameFilters count={[draft.subtopic && draft.subtopic !== ALL_SUBTOPICS ? draft.subtopic : draft.collection && draft.collection !== 'All collections' ? draft.collection : '', parseSelectedLevels(draft.level).length > 0, draft.pos !== 'All types' && draft.pos, draft.style !== 'All styles' && draft.style, draft.usage !== ALL_IDIOM_BANDS && draft.usage, draft.strokes, draft.course, draft.lesson, draft.saved].filter(Boolean).length}>
