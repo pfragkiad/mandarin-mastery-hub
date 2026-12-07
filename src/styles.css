@@ -5180,7 +5180,7 @@ html[data-display-size='comfortable'] .word-card[data-card-foot-step] .word-card
    use-rail-hanzi-top.ts, because the Hanzi sits below a header row and a reading line whose
    heights change with the record; the measured gap is clamped so the group never rises into the
    arrow or sits on the bookmark. */
-.word-card.has-side-rail { display: grid; grid-template-columns: minmax(0, 1fr) auto; }
+ .word-card.has-side-rail, .vocab-grid:not(.list-view) .word-card.has-side-rail { display: grid; grid-template-columns: minmax(0, 1fr) auto; }
 .word-card.has-side-rail > :not(.card-side-rail) { grid-column: 1; }
 .word-card.has-side-rail > .word-card-top { padding-right: 6px; }
 .word-card.has-side-rail > .word-open { padding-right: 6px; }
