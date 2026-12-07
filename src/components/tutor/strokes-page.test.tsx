@@ -389,13 +389,26 @@ describe('unified vocabulary word character drawers', () => {
     expect(guides[0]?.querySelector('.decomposition-part')?.textContent).toContain('学');
     expect(guides[1]?.querySelector('.decomposition-part')?.textContent).toContain('乙');
     expect(screen.queryByText('Whole-word breakdown must not be reused')).toBeNull();
-    const strokes = await screen.findAllByRole('tab', { name: 'Strokes' });
-    expect(strokes).toHaveLength(2);
+    await waitFor(() => expect(screen.getAllByRole('tab', { name: 'Strokes' })).toHaveLength(2));
+    const strokes = screen.getAllByRole('tab', { name: 'Strokes' });
     fireEvent.click(strokes[0]!);
     expect(guides[0]?.querySelector('.stroke-guide-strip')).not.toBeNull();
     expect(guides[1]?.querySelector('.stroke-guide-strip')).toBeNull();
     fireEvent.click(screen.getByRole('tab', { name: 'Decomposition' }));
     expect(guides[0]?.textContent).toContain('Hanzi graphical structure');
+  });
+
+  it('keeps the open drawer tab when Practice switches characters', async () => {
+    const { rerender } = render(<StrokesPage initialCharacter="学乙" focus={0} mode="trace" embedded={{
+      view: 'practice', cardKey: 'word-test', word, etymology: null, decomposition: null,
+    }}/>);
+    fireEvent.click(await screen.findByRole('tab', { name: 'Strokes' }));
+    expect(document.querySelector('.word-character-guide[data-character="学"] .stroke-guide-strip')).not.toBeNull();
+    rerender(<StrokesPage initialCharacter="学乙" focus={1} mode="trace" embedded={{
+      view: 'practice', cardKey: 'word-test', word, etymology: null, decomposition: null,
+    }}/>);
+    expect(screen.getByRole('tab', { name: 'Strokes' })).toHaveAttribute('aria-selected', 'true');
+    expect(document.querySelector('.word-character-guide[data-character="乙"] .stroke-guide-strip')).not.toBeNull();
   });
 
   it('shows only the selected character drawer in Practice', async () => {

@@ -793,3 +793,4 @@
 - [x] Add focused regression coverage and verify desktop/phone behaviour in the preview.
 - [x] Restyle Trace | Recall as section tabs matching the "In a…" rows, visually distinct from the Details | Practice switch, including their established brush icons.
 - [x] Browser-verified 伤员 on desktop and phone: both Details characters, selected-only Practice, locked Recall drawer, unchanged history length, matching section-tab typography, no overflow or page errors; build OK.
+- [x] Share the open Strokes/Decomposition/Etymology tab across Practice character switches while Details drawers stay independent; three focused tests pass, all three tabs browser-verified across switches and Etymology across Recall → Trace, with unchanged history and build OK.

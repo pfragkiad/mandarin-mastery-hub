@@ -433,7 +433,7 @@ export type PracticeProgress = { character: string; mode: PracticeMode; start: n
 // progress tile's frame so its border matches the hanzi's colour (held back in Recall until the character is finished).
 // `onResetAll` is word practice only (more than one character): the button it adds clears every
 // character's stored progress (the caller's job) and re-arms the live writer (this component's job).
-export function WritingPractice({ view, etymology = null, cardKey, decomposition = null, character, onStrokeCount, component, radicalSelection, mode: selectedMode, onModeChange, enrichment, singleGroup = false, groupingSource = DEFAULT_GROUPING_SOURCE, strip, savedProgress, onProgress, progressInk, reading, onResetAll, characterNav }: { decomposition?: PanelDrawer | null; reading?: SingleReading | undefined; enrichment?: CharacterEnrichment | null; singleGroup?: boolean; groupingSource?: string; mode?: PracticeMode | undefined; onModeChange?: ((mode: PracticeMode) => void) | undefined; character: string; onStrokeCount?: (count: number) => void; component?: ComponentOccurrence | null; radicalSelection?: RadicalForm | undefined; strip?: ((focusTile: ((word: ProgressTileWord) => ReactNode) | null) => ReactNode) | undefined; savedProgress?: PracticeProgress | undefined; onProgress?: ((progress: PracticeProgress) => void) | undefined; progressInk?: string | undefined; onResetAll?: (() => void) | undefined; characterNav?: { hasPrev: boolean; hasNext: boolean; onPrev: () => void; onNext: () => void } | undefined; /** Unified record card: which face is shown. The writer stays mounted on Details (hidden) so the shared Strokes drawer keeps its recorded strokes and progress survives a Details ↔ Practice switch. Absent = the standalone practice window. */ view?: CardView | undefined; etymology?: EtymologyRequest | EtymologyRequest[] | null; cardKey?: string | undefined }) {
+export function WritingPractice({ view, etymology = null, cardKey, decomposition = null, character, onStrokeCount, component, radicalSelection, mode: selectedMode, onModeChange, enrichment, singleGroup = false, groupingSource = DEFAULT_GROUPING_SOURCE, strip, savedProgress, onProgress, progressInk, reading, onResetAll, characterNav, panel: panelOverride, onPanelChange }: { decomposition?: PanelDrawer | null; reading?: SingleReading | undefined; enrichment?: CharacterEnrichment | null; singleGroup?: boolean; groupingSource?: string; mode?: PracticeMode | undefined; onModeChange?: ((mode: PracticeMode) => void) | undefined; character: string; onStrokeCount?: (count: number) => void; component?: ComponentOccurrence | null; radicalSelection?: RadicalForm | undefined; strip?: ((focusTile: ((word: ProgressTileWord) => ReactNode) | null) => ReactNode) | undefined; savedProgress?: PracticeProgress | undefined; onProgress?: ((progress: PracticeProgress) => void) | undefined; progressInk?: string | undefined; onResetAll?: (() => void) | undefined; characterNav?: { hasPrev: boolean; hasNext: boolean; onPrev: () => void; onNext: () => void } | undefined; /** Unified record card: which face is shown. The writer stays mounted on Details (hidden) so the shared Strokes drawer keeps its recorded strokes and progress survives a Details ↔ Practice switch. Absent = the standalone practice window. */ view?: CardView | undefined; etymology?: EtymologyRequest | EtymologyRequest[] | null; cardKey?: string | undefined; /** Optional shared drawer state: a word's character positions use one selection so changing focus keeps the same tab open. */ panel?: PracticePanel | undefined; onPanelChange?: ((panel: PracticePanel) => void) | undefined }) {
   const { theme, preferences, setPreferences } = useWorkspace();
   const { celebrate, effect: celebration } = usePerfectCelebration(preferences.confetti !== false);
   const [localMode, setLocalMode] = useState<PracticeMode>('trace');
@@ -987,8 +987,8 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
   const highlighted = ready && mode !== 'recall' ? selected?.strokeIndices ?? component?.strokeIndices ?? [] : [];
   // Recall hides the answer only while practising; the Details face of the same card shows it.
   const recallLock = mode === 'recall' && view !== 'details';
-  const panel = recallLock ? recallPanel : panelPref;
-  const setPanel = recallLock ? setRecallPanel : setPanelPref;
+  const panel = recallLock ? recallPanel : panelOverride ?? panelPref;
+  const setPanel = recallLock ? setRecallPanel : onPanelChange ?? setPanelPref;
   const nextPreview = nextPref && mode !== 'recall';
   // Next undrawn stroke, the same position reported through onProgress (Watch: the Step position).
   const nextStroke = mode === 'watch' ? Math.min(stepIndex, strokes.length) : Math.min(tracePos.current, strokes.length);
@@ -1084,10 +1084,12 @@ export type EmbeddedPractice = {
  * breakdown and etymology request; the parent decides whether every Details drawer is visible
  * or only the selected Practice character. Keeping these writers mounted preserves each
  * character's progress while switching faces or positions without adding history entries. */
-function WordCharacterPractice({ embedded, character, mode, onModeChange, groupingSource, strip, savedProgress, onProgress, onResetAll, characterNav }: {
+function WordCharacterPractice({ embedded, character, mode, onModeChange, groupingSource, strip, savedProgress, onProgress, onResetAll, characterNav, panel, onPanelChange }: {
   embedded: EmbeddedPractice;
   character: string;
   mode: PracticeMode;
+  panel: PracticePanel;
+  onPanelChange: (panel: PracticePanel) => void;
   onModeChange?: ((mode: PracticeMode) => void) | undefined;
   groupingSource: string;
   strip?: ((focusTile: ((word: ProgressTileWord) => ReactNode) | null) => ReactNode) | undefined;
@@ -1105,7 +1107,9 @@ function WordCharacterPractice({ embedded, character, mode, onModeChange, groupi
     decomposition={characterDecompositionPanel(character, enrichment)} character={character}
     enrichment={enrichment} groupingSource={groupingSource} mode={mode} onModeChange={onModeChange}
     strip={strip} savedProgress={savedProgress} onProgress={onProgress} onResetAll={onResetAll}
-    characterNav={characterNav}/>;
+    characterNav={characterNav}
+    panel={embedded.view === 'practice' ? panel : undefined}
+    onPanelChange={embedded.view === 'practice' ? onPanelChange : undefined}/>;
 }
 
 export function StrokesPage({ embedded, initialCharacter = '我', focus = 0, family, variant, mode = 'trace', onModeChange, groupingSource = DEFAULT_GROUPING_SOURCE }: { embedded?: EmbeddedPractice | undefined;  groupingSource?: string; onGroupingSourceChange?: (source: string) => void; mode?: PracticeMode | undefined; onModeChange?: ((mode: PracticeMode) => void) | undefined; initialCharacter?: string; focus?: number; family?: number | undefined; variant?: string | undefined }) {
@@ -1140,6 +1144,10 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus = 0, fam
   // Word practice: each character's progress by its position in the word (StrokesPage is
   // keyed by the word, so this lives exactly as long as this word's practice).
   const [wordProgress, setWordProgress] = useState<Record<number, PracticeProgress>>({});
+  // Practice character positions share one drawer selection. Opening Strokes/Decomposition/
+  // Etymology and then moving to another character keeps that tab open; Recall still locks it.
+  // Details drawers stay independent so opening one character does not expand every sibling.
+  const [wordPanel, setWordPanel] = useRememberedChoice<PracticePanel>('tutor-practice-panel', '', ['', 'strokes', 'decomposition', 'etymology']);
   // The shared detail window owns the trail: a link followed inside this page (a
   // Decomposition part) is recorded by the window itself, so the chain back through
   // Practice to the originating card stays intact and the Back dropdown can offer it.
@@ -1258,7 +1266,7 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus = 0, fam
     return <section key={`${glyph}-${index}`} className="word-character-guide" data-character={glyph} aria-label={`Character ${index + 1}: ${glyph}`} hidden={embedded.view === 'practice' && !selected}>
       {embedded.view === 'details' && <VocabularyCharacterHeading glyph={glyph} pinyin={wordParts[index]?.pinyin}/>}
       <WordCharacterPractice embedded={embedded} character={glyph} mode={mode} onModeChange={onModeChange} groupingSource={groupingSource}
-        strip={selected ? strip : undefined} savedProgress={wordProgress[index]} onProgress={progress => setWordProgress(prev => ({ ...prev, [index]: progress }))}
+        panel={wordPanel} onPanelChange={setWordPanel} strip={selected ? strip : undefined} savedProgress={wordProgress[index]} onProgress={progress => setWordProgress(prev => ({ ...prev, [index]: progress }))}
         onResetAll={selected ? () => setWordProgress({}) : undefined}
         characterNav={selected && wordChars.length > 1 ? { hasPrev: focus > 0, hasNext: focus < wordChars.length - 1, onPrev: () => setCharacter(Math.max(0, focus - 1)), onNext: () => setCharacter(Math.min(wordChars.length - 1, focus + 1)) } : undefined}/>
     </section>;
