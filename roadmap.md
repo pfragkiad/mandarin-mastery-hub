@@ -810,3 +810,7 @@
 # Practice check maintenance and card consistency
 - [x] Correct stale heading, stroke counter and Trace group checks; 89 focused checks pass.
 - [x] Align unified practice card header, stroke count, reading, translation and progress typography with small grid cards; verified both display sizes wide/narrow, 89 Practice checks pass.
+
+# Practice header identity and dropdown ranks
+- [x] Replace Practice corner stamps with shared Traditional/Radical header pills, preserving Recall masking.
+- [x] Show Rank before stroke progress in dropdown mini cards.

@@ -35,6 +35,7 @@ import { ScriptForms, scriptFormRecords, cardFormRecords } from './script-forms'
 import { audioCandidates, audioMessage, playPronunciation, speakTts, stopAllAudio } from '@/lib/audio';
 import { PracticeHeader } from './practice-header';
 import { UsageLabel } from './usage-label';
+import { RadicalPill } from './radical-pill';
 import { WordIdentityPills } from './word-identity-pills';
 import { usageOrder, usageRank } from '@/lib/usage-frequency';
 import { glyphCardInk, isRadicalGlyph } from '@/lib/card-ink';
@@ -221,11 +222,11 @@ type SingleReading = { spoken: string; reading: string; onError?: ((message: str
 // `rank` its usage label, `position` a word's "Character 2 of 7". `sizers` are the meanings of
 // the word's other characters, stacked hidden in the same cell so the card keeps ONE height
 // for every character of the word.
-type TileFact = { meaning?: string | undefined; rank?: ReactNode; position?: string | undefined; sizers?: string[] | undefined };
-function TileMeta({ fact, count }: { fact?: TileFact | undefined; count?: ReactNode }) {
-  if (!fact?.rank && !fact?.position && !count) return null;
+type TileFact = { meaning?: string | undefined; rank?: ReactNode; identity?: ReactNode; position?: string | undefined; sizers?: string[] | undefined };
+function TileMeta({ fact, count, revealIdentity = true }: { fact?: TileFact | undefined; count?: ReactNode; revealIdentity?: boolean }) {
+  if (!fact?.rank && !fact?.identity && !fact?.position && !count) return null;
   // Same header roles as small grid cards; progress is secondary to the recorded rank.
-  return <span className="stroke-progress-meta example-card-meta">{fact?.rank}{count}{fact?.position && <span className="stroke-progress-position">{fact.position}</span>}</span>;
+  return <span className="stroke-progress-meta example-card-meta">{fact?.rank}{count}{revealIdentity && fact?.identity}{fact?.position && <span className="stroke-progress-position">{fact.position}</span>}</span>;
 }
 /** "×2" on a character's picture box when the practised text holds it more than once: Practice
  *  lists each distinct character a single time, so the badge says the list is not missing one. */
@@ -243,13 +244,12 @@ function TileMeaning({ fact }: { fact: TileFact }) {
     {fact.sizers?.map((text, i) => <span key={i} className="glyph-usage-meaning is-sizer" aria-hidden="true"><MeaningText text={text}/></span>)}
   </span>;
 }
-type ProgressTileWord = { repeat?: TileRepeat | undefined; fact?: TileFact | undefined; reading: string | null; label: string; glyph?: string | undefined; ink?: string | undefined; stamp?: string | undefined; hidden?: boolean | undefined; onError?: ((message: string | null) => void) | undefined };
-// `hidden` (Recall): the word tile keeps `glyph`, `ink` and `stamp` back until the character is
-// finished, then reveals the drawn hanzi with its identity colour and stamp — the answer is
+type ProgressTileWord = { repeat?: TileRepeat | undefined; fact?: TileFact | undefined; reading: string | null; label: string; glyph?: string | undefined; ink?: string | undefined; hidden?: boolean | undefined; onError?: ((message: string | null) => void) | undefined };
+// `hidden` (Recall): the word tile keeps `glyph`, `ink` and identity pills back until the character is
+// finished, then reveals the drawn hanzi with its identity colour and header pills — the answer is
 // only shown once it has been written from memory.
 // `glyph` (single character): the practised character, shown in place of the stroke picture when
 // Next stroke is off in Trace, and in Recall only once every stroke is drawn.
-// `stamp`: the 繁 / 部 corner-stamp class of the character's exact identity (omitted in Recall).
 // `ink`: the identity ink class of the character practised (styles.css `.card-ink-*`), worn by the
 // tile frame so its hover/selected border matches the hanzi's colour; a word tile's own `word.ink`
 // wins because that frame shows a different character.
@@ -267,10 +267,9 @@ function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyp
   const fact = word?.fact ?? ownFact;
   const done = next >= total;
   const stroke = strokes[next];
-  // Word tiles hidden by Recall reveal their hanzi, ink and stamp only once finished.
+  // Recall reveals the exact character identity pills only after completion, like its hanzi.
   const wordShown = Boolean(word && (!word.hidden || done));
   const wordGlyph = wordShown ? word?.glyph : undefined;
-  const wordStamp = wordShown ? word?.stamp : undefined;
   // A single character with the stroke picture off shows its hanzi in Trace (like an unfocused
   // word tile); Recall keeps the box empty until every stroke is written from memory.
   const singleGlyph = !word && !showStroke && (done || !recall) ? glyph : undefined;
@@ -298,12 +297,12 @@ function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyp
   const blank = recall ? <span className="stroke-progress-unknown">?</span> : null;
   const picture = showStroke ? <StrokePicture strokes={strokes} groups={groups} index={next} glowId={glowId}/> : word ? wordGlyph ? <span lang="zh-CN" className="word-strip-glyph">{wordGlyph}</span> : blank : singleGlyph ? <span lang="zh-CN" className="word-strip-glyph">{singleGlyph}</span> : blank;
   const hintGlyph = hints?.enabled && (word ? wordShown : !recall || done) ? (word ? word.glyph : glyph) : undefined;
-  const meta = <TileMeta fact={fact} count={index}/>;
+  const meta = <TileMeta fact={fact} count={index} revealIdentity={word ? wordShown : !recall || done}/>;
   return (
     // A tile with a speaker (word character, or a single character's reading) is a group; its read-out is a labelled group (an <img> role
     // would hide that control from screen readers); a single-character tile has no control and
     // stays a plain image read-out.
-    <div className={`stroke-progress-tile${tileInk ? ` ${tileInk}` : ''}${done ? ' is-done' : ''}${showStroke || wordGlyph || singleGlyph ? '' : ' is-blank'}${word ? ' is-word is-selected' : ''}${wordStamp ? ` ${wordStamp}` : ''}`} role={word || reading ? 'group' : 'img'} aria-label={label} aria-current={word ? 'true' : undefined} title={label}>
+    <div className={`stroke-progress-tile${tileInk ? ` ${tileInk}` : ''}${done ? ' is-done' : ''}${showStroke || wordGlyph || singleGlyph ? '' : ' is-blank'}${word ? ' is-word is-selected' : ''}`} role={word || reading ? 'group' : 'img'} aria-label={label} aria-current={word ? 'true' : undefined} title={label}>
       {showStroke && <StrokeGlowFilter id={glowId}/>}
       {done && <Check className="word-strip-done" aria-hidden="true"/>}
       {/* The picture box is the character's quick-card target whenever the hanzi may be seen
@@ -1308,7 +1307,7 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus: request
         onResetAll={selected ? () => setWordProgress({}) : undefined}
         characterNav={selected && wordChars.length > 1 ? { hasPrev: focus > 0, hasNext: focus < wordChars.length - 1, onPrev: () => setCharacter(Math.max(0, focus - 1)), onNext: () => setCharacter(Math.min(wordChars.length - 1, focus + 1)) } : undefined}/>
     </section>;
-  })}</div> : <WritingPractice view={embedded?.view} etymology={embedded?.etymology ?? null} cardKey={embedded?.cardKey} decomposition={embedded ? embedded.decomposition : ownDecomposition} key={isWord ? focus : undefined} character={character} enrichment={showEnrichment ? enrichment : null} groupingSource={groupingSource} radicalSelection={radicalSelection} mode={mode} onModeChange={onModeChange} strip={strip} savedProgress={isWord ? wordProgress[focus] : undefined} onProgress={isWord ? progress => setWordProgress(prev => ({ ...prev, [focus]: progress })) : undefined} onResetAll={isWord ? () => setWordProgress({}) : undefined} characterNav={wordChars.length > 1 ? { hasPrev: focus > 0, hasNext: focus < wordChars.length - 1, onPrev: () => setCharacter(Math.max(0, focus - 1)), onNext: () => setCharacter(Math.min(wordChars.length - 1, focus + 1)) } : undefined} progressInk={isWord ? undefined : practiceInk} fact={isWord ? undefined : { meaning: practiceMeaning || undefined, rank: practiceRank != null ? <UsageLabel rank={practiceRank} kind={rankKind} compact/> : undefined }} reading={!isWord && info.speech && info.reading ? { spoken: info.speech, reading: info.reading, onError: message => setAudioError(Boolean(message)) } : undefined}/>;
+  })}</div> : <WritingPractice view={embedded?.view} etymology={embedded?.etymology ?? null} cardKey={embedded?.cardKey} decomposition={embedded ? embedded.decomposition : ownDecomposition} key={isWord ? focus : undefined} character={character} enrichment={showEnrichment ? enrichment : null} groupingSource={groupingSource} radicalSelection={radicalSelection} mode={mode} onModeChange={onModeChange} strip={strip} savedProgress={isWord ? wordProgress[focus] : undefined} onProgress={isWord ? progress => setWordProgress(prev => ({ ...prev, [focus]: progress })) : undefined} onResetAll={isWord ? () => setWordProgress({}) : undefined} characterNav={wordChars.length > 1 ? { hasPrev: focus > 0, hasNext: focus < wordChars.length - 1, onPrev: () => setCharacter(Math.max(0, focus - 1)), onNext: () => setCharacter(Math.min(wordChars.length - 1, focus + 1)) } : undefined} progressInk={isWord ? undefined : practiceInk} fact={isWord ? undefined : { identity: <>{traditionalPill && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}{radId && <RadicalPill number={radId} title="Sourced Kangxi radical identity"/>}</>, meaning: practiceMeaning || undefined, rank: practiceRank != null ? <UsageLabel rank={practiceRank} kind={rankKind} compact/> : undefined }} reading={!isWord && info.speech && info.reading ? { spoken: info.speech, reading: info.reading, onError: message => setAudioError(Boolean(message)) } : undefined}/>;
   const printSheet = sheet && <PracticeSheet text={initialCharacter} pinyin={wordFact?.pinyin ?? info.reading} meaning={wordFact?.meaning ?? info.meaning} onClose={() => setSheet(false)}/>;
   // Record card: no heading of its own (the card's hero is shared by Details and Practice).
   // The practice scope class keeps every writing style; the footer row is the card's own.
@@ -1377,15 +1376,12 @@ function WordCharacterStrip({ characters, repeats, focus, hideGlyphs, mode, prog
       const repeat = repeats[i];
       const record = records.get(c);
       const ink = record ? glyphCardInk('Characters', record.script, isRadicalGlyph(record, 'Characters')) : 'card-ink-character';
-      // Recall drops the identity ink with the hanzi and the stamps: a gold or purple frame
-      // would hint at the hidden character the same way the 部 / 繁 mark would.
-      // A finished character is revealed again (see `revealed` below).
-      // Same corner stamps as every glyph tile (繁 traditional, 部 radical), from the exact record;
-      // Recall drops them with the hanzi so the tile never hints at the hidden answer.
-      const stamp = !record ? undefined : record.script === 'Traditional' ? 'tile-stamp-traditional' : isRadicalGlyph(record, 'Characters') ? 'tile-stamp-radical' : undefined;
+      // Exact record pills reuse the grid header; Recall withholds them until completion.
+      const radical = record ? glyphPresentation(c, 'Characters').characterRadical : undefined;
+      const identity = <>{record?.script === 'Traditional' && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}{radical && <RadicalPill number={radical.number} title="Sourced Kangxi radical identity"/>}</>;
       const rank = record && usageOrder.loaded ? usageRank(record, 'Characters', preferences.includeTraditional) : null;
-      const cardFact: TileFact = { meaning: meaningOf(c), rank: rank != null ? <UsageLabel rank={rank} kind="Characters" compact/> : undefined, position: `Character ${i + 1} of ${characters.length}`, sizers: characters.filter((other, j) => j !== i).map(meaningOf).filter((text): text is string => Boolean(text)) };
-      if (!menu && i === focus && focusTile) return <Fragment key={`${c}-${i}`}>{focusTile({ repeat, fact: cardFact, reading: single, label: `Character ${i + 1}`, glyph: c, ink, stamp, hidden: hideGlyphs, onError })}</Fragment>;
+      const cardFact: TileFact = { identity, meaning: meaningOf(c), rank: rank != null ? <UsageLabel rank={rank} kind="Characters" compact/> : undefined, position: `Character ${i + 1} of ${characters.length}`, sizers: characters.filter((other, j) => j !== i).map(meaningOf).filter((text): text is string => Boolean(text)) };
+      if (!menu && i === focus && focusTile) return <Fragment key={`${c}-${i}`}>{focusTile({ repeat, fact: cardFact, reading: single, label: `Character ${i + 1}`, glyph: c, ink, hidden: hideGlyphs, onError })}</Fragment>;
       const p = progress[i]?.mode === mode && progress[i]?.character === c ? progress[i] : undefined;
       const done = Boolean(p && p.total && p.start >= p.total);
       const fraction = p && p.total ? Math.min(1, p.start / p.total) : 0;
@@ -1403,7 +1399,6 @@ function WordCharacterStrip({ characters, repeats, focus, hideGlyphs, mode, prog
       const revealed = !hideGlyphs || done;
       const hidden = !revealed || loading;
       const shownInk = revealed ? ink : '';
-      const shownStamp = revealed ? stamp : undefined;
       // Every tile shares the progress tile's frame (picture left; reading, speaker and count on
       // the title line; a status line; bar), so the row keeps one height and one look.
       // A finished character keeps its accuracy here, so a word's characters can be compared.
@@ -1412,10 +1407,10 @@ function WordCharacterStrip({ characters, repeats, focus, hideGlyphs, mode, prog
       // The frame is a plain box: the whole tile stays the select target through an invisible
       // button laid under the head (styles.css .word-strip-select), and the reading's speaker is
       // a real control above it, so hearing one character never selects another.
-      return <div key={`${c}-${i}`} className={`word-strip-tile stroke-progress-tile is-word${shownInk ? ` ${shownInk}` : ''}${loading || (menu && i === focus) ? ' is-selected' : ''}${revealed ? '' : ' is-blank'}${done ? ' is-done' : ''}${shownStamp ? ` ${shownStamp}` : ''}`}>
+      return <div key={`${c}-${i}`} className={`word-strip-tile stroke-progress-tile is-word${shownInk ? ` ${shownInk}` : ''}${loading || (menu && i === focus) ? ' is-selected' : ''}${revealed ? '' : ' is-blank'}${done ? ' is-done' : ''}`}>
         {done && <Check className="word-strip-done" aria-hidden="true"/>}
         <span className="stroke-progress-picture" aria-hidden="true">{hidden ? !revealed && !loading ? <span className="stroke-progress-unknown">?</span> : null : <span lang="zh-CN" className="word-strip-glyph">{c}</span>}<RepeatBadge repeat={repeat}/></span>
-        <TileMeta fact={menu ? undefined : cardFact} count={<span className="stroke-index" aria-hidden="true">{count && <>Stroke {count}</>}</span>}/>
+        <TileMeta revealIdentity={revealed} fact={menu ? { rank: cardFact.rank, identity } : cardFact} count={<span className="stroke-index" aria-hidden="true">{count && <>Stroke {count}</>}</span>}/>
         <span className="stroke-progress-head">
           {single && <span className="word-strip-reading">
             <span className="pinyin word-strip-pinyin" aria-hidden="true">{single}</span>
