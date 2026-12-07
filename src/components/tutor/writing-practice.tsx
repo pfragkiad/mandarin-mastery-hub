@@ -223,10 +223,10 @@ type SingleReading = { spoken: string; reading: string; onError?: ((message: str
 // the word's other characters, stacked hidden in the same cell so the card keeps ONE height
 // for every character of the word.
 type TileFact = { meaning?: string | undefined; rank?: ReactNode; identity?: ReactNode; position?: string | undefined; sizers?: string[] | undefined };
-function TileMeta({ fact, count }: { fact?: TileFact | undefined; count?: ReactNode }) {
-  if (!fact?.rank && !fact?.position && !count) return null;
+function TileMeta({ fact, count, identity }: { fact?: TileFact | undefined; count?: ReactNode; identity?: ReactNode }) {
+  if (!fact?.rank && !fact?.position && !count && !identity) return null;
   // Same header roles as small grid cards; progress is secondary to the recorded rank.
-  return <span className="stroke-progress-meta example-card-meta">{fact?.rank}{count}{fact?.position && <span className="stroke-progress-position">{fact.position}</span>}</span>;
+  return <span className="stroke-progress-meta example-card-meta">{fact?.rank}{identity}{count}{fact?.position && <span className="stroke-progress-position">{fact.position}</span>}</span>;
 }
 /** "×2" on a character's picture box when the practised text holds it more than once: Practice
  *  lists each distinct character a single time, so the badge says the list is not missing one. */
@@ -1405,22 +1405,22 @@ function WordCharacterStrip({ characters, repeats, focus, hideGlyphs, mode, prog
       // the title line; a status line; bar), so the row keeps one height and one look.
       // A finished character keeps its accuracy here, so a word's characters can be compared.
       const result = done && p ? finishedResult(p.scores, p.mistakes) : null;
-      // Dropdown cards already count progress in their header; retain only distinct status
-      // (not started or final accuracy), never a second in-progress stroke count.
-      const status = result ? <ResultText result={result}/> : loading ? '' : drawn > 0 ? menu ? '' : `${drawn} of ${total} drawn` : 'not started';
+      // Dropdowns report completed strokes here, not the live writer's next-stroke count
+      // in the header. Finished cards still show their accuracy instead.
+      const status = result ? <ResultText result={result}/> : loading ? '' : drawn > 0 ? `${drawn} of ${total} drawn` : 'not started';
       // The frame is a plain box: the whole tile stays the select target through an invisible
       // button laid under the head (styles.css .word-strip-select), and the reading's speaker is
       // a real control above it, so hearing one character never selects another.
       return <div key={`${c}-${i}`} className={`word-strip-tile stroke-progress-tile is-word${shownInk ? ` ${shownInk}` : ''}${loading || (menu && i === focus) ? ' is-selected' : ''}${revealed ? '' : ' is-blank'}${done ? ' is-done' : ''}`}>
         {done && <Check className="word-strip-done" aria-hidden="true"/>}
         <span className="stroke-progress-picture" aria-hidden="true">{hidden ? !revealed && !loading ? <span className="stroke-progress-unknown">?</span> : null : <span lang="zh-CN" className="word-strip-glyph">{c}</span>}<RepeatBadge repeat={repeat}/></span>
-        <TileMeta fact={menu ? { rank: cardFact.rank } : cardFact} count={<span className="stroke-index" aria-hidden="true">{count && <>Stroke {count}</>}</span>}/>
+        <TileMeta fact={menu ? { rank: cardFact.rank } : cardFact} identity={menu && revealed ? identity : null} count={menu ? null : <span className="stroke-index" aria-hidden="true">{count && <>Stroke {count}</>}</span>}/>
         <span className="stroke-progress-head">
           {single && <span className="word-strip-reading">
             <span className="pinyin word-strip-pinyin" aria-hidden="true">{single}</span>
             <GlyphReadingSpeaker spoken={c} reading={single} variant="tile" onError={onError}/>
           </span>}
-          {revealed && identity}
+          {!menu && revealed && identity}
         </span>
         {/* The menu lists a short one-line translation; the closed card keeps the whole one. */}
         {menu ? cardFact.meaning && <span className="stroke-progress-meaning is-brief" title={cardFact.meaning}><span className="glyph-usage-meaning"><MeaningText text={cardFact.meaning}/></span></span> : <TileMeaning fact={cardFact}/>}

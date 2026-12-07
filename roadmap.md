@@ -818,3 +818,7 @@
 # Practice reading-row pills and preview size
 - [x] Move Radical/Traditional pills beside audio, matching decomposition.
 - [x] Match preview hanzi size to the decomposition hanzi in both display sizes.
+
+# Dropdown progress and identity placement
+- [x] Restore the drawn-stroke status and remove the next-stroke header count from dropdown mini cards.
+- [x] Place dropdown Radical/Traditional pills immediately after Rank, preserving the main card and Recall masking.

@@ -6079,7 +6079,7 @@ html:is(:root, [data-display-size='comfortable']) .catalog-detail-pills :is(.wor
   letter-spacing: 0;
   padding: var(--card-pill-pad-y) var(--card-pill-pad-x);
 }
-html .practice-progress-row .stroke-progress-head .word-hsk-id,
+html .practice-progress-row :is(.stroke-progress-head, .stroke-progress-meta) .word-hsk-id,
 :is(.detail-sheet, .pinyin-characters) .glyph-parent-card > .example-card-meta :is(.word-hsk-id, .component-reuse-label, .exact-glyph-label, .example-card-topic, .sentence-style-pill),
 :is(.detail-sheet, .pinyin-characters) .glyph-parent-card :is(.word-hsk-id, .sentence-style-pill, .practice-kind),
 html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-page-content) :is(.decomposition-tree .decomposition-facts-row, .vocabulary-parts) :is(.word-hsk-id, .kangxi-identity-badge) {
@@ -6091,7 +6091,7 @@ html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-p
 /* Every actual pill in small grids uses the same dimensions, including nested
    Radical/Traditional badges and reading-line HSK/style pills. Their semantic
    colour rules remain independent; plain rank/topic labels stay unframed. */
-html .practice-progress-row .stroke-progress-head .word-hsk-id,
+html .practice-progress-row :is(.stroke-progress-head, .stroke-progress-meta) .word-hsk-id,
 :is(.detail-sheet, .pinyin-characters) .glyph-parent-card :is(.word-hsk-id, .sentence-style-pill, .practice-kind),
 html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-page-content) :is(.decomposition-tree .decomposition-facts-row, .vocabulary-parts) :is(.word-hsk-id, .kangxi-identity-badge) {
   padding: var(--card-pill-pad-y) var(--card-pill-pad-x);

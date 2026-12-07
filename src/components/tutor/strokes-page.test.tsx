@@ -238,8 +238,6 @@ describe('character practice sections by mode', () => {
     expect(Array.from(strip.querySelectorAll('.word-strip-pinyin')).map(node => node.textContent)).toEqual(['xué', 'yǐ']);
     // The focused 学 tile waits for its writer with an empty picture (no glyph flash); 乙 shows its hanzi.
     expect(strip.textContent).toContain('乙');
-    // Every tile's header carries the same count: the stroke you are on.
-    expect(Array.from(strip.querySelectorAll('.stroke-progress-meta .stroke-index')).map(node => node.textContent)).toEqual(['Stroke 1 / 8', 'Stroke 1 / 1']);
     // Words have no traditional records yet, so no form tiles.
     expect(document.querySelector('.practice-header-forms')).toBeNull();
     unmount();
@@ -247,8 +245,6 @@ describe('character practice sections by mode', () => {
     const recallStrip = characterMenu();
     expect(recallStrip.textContent).not.toContain('学');
     expect(recallStrip.textContent).not.toContain('乙');
-    // Each blank tile carries its own recorded stroke count on its title line.
-    expect(Array.from(recallStrip.querySelectorAll('.stroke-progress-meta .stroke-index')).map(node => node.textContent)).toEqual(['Stroke 1 / 8', 'Stroke 1 / 1']);
   });
 
   it("puts each tile's reading and its speaker in one centred pair", () => {
@@ -313,8 +309,7 @@ describe('character practice sections by mode', () => {
     act(() => writer.quiz.mock.calls.at(-1)?.[0].onCorrectStroke({ strokeNum: 0, mistakesOnStroke: 0 }));
     rerender(<StrokesPage initialCharacter="学乙" focus={0} mode="trace"/>);
     const secondTile = () => (within(characterMenu()).getByRole('button', { name: /^Practice character 2/ }).closest('.word-strip-tile') as HTMLElement);
-    // The dropdown reports the saved half-complete round through its progress bar,
-    // not a duplicate "1 of 2 drawn" caption below the translation.
+    // The dropdown retains the saved half-complete round when focus moves away.
     await waitFor(() => expect(secondTile().querySelector<HTMLElement>('.word-strip-progress > span')?.style.width).toBe('50%'));
     // Both reset controls live in the same playback row under the square.
     const resetAll = screen.getByRole('button', { name: 'Reset all characters' });
