@@ -5264,8 +5264,8 @@ html[data-display-size='comfortable'] .card-rail-bookmark svg { width: 18px; hei
    width from the chosen size, capped to reserve a full match tile; these halves are only the
    pre-measurement default. Column gap = SIDE_GAP, tile gap = TILE_GAP in hanzi-finder.tsx. */
 .finder-scope { margin: 0 0 18px; }
-/* The similarity cutoff switch follows the scope buttons with the same 8px gap every finder button row uses, wrapping with them. */
-.finder-scope { gap: 8px; }
+/* Align the unlabelled Sub-stroke matching toggle with the segmented pill bars of Search in / Similarity rather than stretching it across their labels. */
+.finder-scope { align-items: flex-end; gap: 8px; }
 .finder-cap { display: inline-flex; flex-wrap: wrap; gap: 8px; }
 .finder-layout { --finder-tile-min: 124px; --finder-tile-gap: 10px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; gap: 16px; }
 .finder-board-column { min-width: 0; }
