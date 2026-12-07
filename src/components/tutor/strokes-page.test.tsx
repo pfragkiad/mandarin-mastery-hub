@@ -239,7 +239,7 @@ describe('character practice sections by mode', () => {
     // The focused 学 tile waits for its writer with an empty picture (no glyph flash); 乙 shows its hanzi.
     expect(strip.textContent).toContain('乙');
     // Every tile carries the same count after its reading: the stroke you are on.
-    expect(Array.from(strip.querySelectorAll('.tile-count-corner')).map(node => node.textContent)).toEqual(['1 / 8', '1 / 1']);
+    expect(Array.from(strip.querySelectorAll('.tile-count-corner')).map(node => node.textContent)).toEqual(['Stroke 1 / 8', 'Stroke 1 / 1']);
     // Words have no traditional records yet, so no form tiles.
     expect(document.querySelector('.practice-header-forms')).toBeNull();
     unmount();

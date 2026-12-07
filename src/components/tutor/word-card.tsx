@@ -1,6 +1,7 @@
 import { isPlainCardDoubleClick } from './card-peek';
 import { MeaningText } from './meaning-text';
 import { useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
+import { RecallHeadword } from './practice-header';
 import { Volume2, Quote } from 'lucide-react';
 import { Link } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
@@ -104,6 +105,8 @@ export function WordDetailContent({ word, onNavigate, unified = false }: { word:
   // Recall hides the answer in the shared heading too.
   const recall = practising && card.mode === 'recall';
   const [audioError, setAudioError] = useState<string | null>(null);
+  // Characters finished in Recall (reported by the embedded practice): revealed in the hidden headword.
+  const [recallRevealed, setRecallRevealed] = useState('');
   const [canTts, setCanTts] = useState(false);
   const request = { ...characterAudioRequest(word.hanzi, word.pinyin), audio: word.audio ?? null };
   const source = audioCandidates(request)[0]?.label ?? 'Browser TTS';
@@ -151,7 +154,7 @@ export function WordDetailContent({ word, onNavigate, unified = false }: { word:
   // One hints provider for the whole card: the heading and "In a phrase" share one popup.
   return <SentenceHints backLabel={word.hanzi}>
     {/* Owner-created file metadata stays internal; only genuine public sources and audio credits belong in this hint. */}
-    <RecordDetailTitle stateControl={<DetailBookmark hanzi={word.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(word.id)}/>} hanzi={word.hanzi} {...(recall ? { glyphContent: <span className="practice-title-glyph is-blurred" aria-hidden="true">{word.hanzi}</span> } : headwordHints ? { glyphContent: <HeadwordGlyphs word={word} pairing={pairing}/> } : {})} {...(idiomTraditional && !recall ? { glyphAside: <strong lang="zh-Hant" className="traditional-character tile-stamp-traditional idiom-traditional-glyph" title="Traditional form"><HeadwordGlyphs word={word} text={idiomTraditional} pairing={pairing}/></strong> } : {})} {...(pairing.paired ? { pinyinContent: <><span className="pinyin">{pairing.pinyinText}</span>{speaker}{vocabularyKind(word) === 'word' && <TonePairLink word={word} variant="header"/>}</> } : {})} source={<>{idiom?.source ? <>{idiom.source} · </> : !word.entry ? <>Added this session · </> : null}{source}{word.variantNote && <><br/>Recorded meaning: {word.variantNote.note}<br/>{word.variantNote.source}</>}</>} {...(idiom ? { pill: <span className="practice-kind">Idiom</span> } : hasPills ? { pill: <WordIdentityPills word={word} traditional={false}/> } : {})} glyphClassName="vocabulary-hanzi" pinyin={word.pinyin} meaning={word.meaning} {...(usageNote ? { meaningNote: usageNote } : {})} script={word.script} audio={speaker} chartLink={vocabularyKind(word) === 'word' ? (Array.from(word.hanzi).length === 1 ? <SoundChartLink reading={word.pinyin} from={word.hanzi} variant="header"/> : <TonePairLink word={word} variant="header"/>) : undefined}/>
+    <RecordDetailTitle stateControl={<DetailBookmark hanzi={word.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(word.id)}/>} hanzi={word.hanzi} {...(recall ? { glyphContent: <RecallHeadword text={word.hanzi} revealed={recallRevealed}/> } : headwordHints ? { glyphContent: <HeadwordGlyphs word={word} pairing={pairing}/> } : {})} {...(idiomTraditional && !recall ? { glyphAside: <strong lang="zh-Hant" className="traditional-character tile-stamp-traditional idiom-traditional-glyph" title="Traditional form"><HeadwordGlyphs word={word} text={idiomTraditional} pairing={pairing}/></strong> } : {})} {...(pairing.paired ? { pinyinContent: <><span className="pinyin">{pairing.pinyinText}</span>{speaker}{vocabularyKind(word) === 'word' && <TonePairLink word={word} variant="header"/>}</> } : {})} source={<>{idiom?.source ? <>{idiom.source} · </> : !word.entry ? <>Added this session · </> : null}{source}{word.variantNote && <><br/>Recorded meaning: {word.variantNote.note}<br/>{word.variantNote.source}</>}</>} {...(idiom ? { pill: <span className="practice-kind">Idiom</span> } : hasPills ? { pill: <WordIdentityPills word={word} traditional={false}/> } : {})} glyphClassName="vocabulary-hanzi" pinyin={word.pinyin} meaning={word.meaning} {...(usageNote ? { meaningNote: usageNote } : {})} script={word.script} audio={speaker} chartLink={vocabularyKind(word) === 'word' ? (Array.from(word.hanzi).length === 1 ? <SoundChartLink reading={word.pinyin} from={word.hanzi} variant="header"/> : <TonePairLink word={word} variant="header"/>) : undefined}/>
     {audioError && <p role="status" className="library-note">{audioError}{canTts && <> <Button variant="link" size="sm" className="h-auto p-0" onClick={() => listen(true)}>Use Browser TTS</Button></>}</p>}
     {/* Facts use the grid's and filters' names: the HSK level lives in the top-right pill, so the
         row reads Part of speech and Topic(s); only records without an HSK pill keep a Level fact. */}
@@ -194,7 +197,7 @@ export function WordDetailContent({ word, onNavigate, unified = false }: { word:
         etymology from their characters (one headed block per unique character, like the
         Decomposition list); phrases have none. */}
     {unified ? <StrokesPage initialCharacter={word.hanzi} focus={card.focus} mode={card.mode} onModeChange={card.setMode}
-      embedded={{ view, cardKey: `word-${word.id}`, word, onFocus: card.setFocus, etymology: Array.from(word.hanzi).filter(isChineseGlyph).length > 1 ? characterEtymology : etymology,
+      embedded={{ view, cardKey: `word-${word.id}`, word, onFocus: card.setFocus, onRecallRevealed: setRecallRevealed, etymology: Array.from(word.hanzi).filter(isChineseGlyph).length > 1 ? characterEtymology : etymology,
         decomposition: { info: <VocabularyDecompositionInfo word={word}/>, body: <VocabularyDecomposition word={word} bare/> },
         footer: <DetailExtraActions hanzi={word.hanzi} onNavigate={close} internetSearch={preferences.cardExamplesLinks === true && (word.sentence || vocabularyKind(word) === 'word') ? externalExampleSources(word.hanzi)[0] : undefined}/> }}/>
     : <>

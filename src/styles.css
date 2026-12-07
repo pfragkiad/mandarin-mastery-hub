@@ -3833,7 +3833,6 @@ html[data-display-size='comfortable'] .practice-progress-row .stroke-progress-ti
   html[data-display-size] .practice-progress-row .stroke-progress-head { flex-wrap: wrap; column-gap: 5px; row-gap: 0; font-size: 13px; min-height: 22px; }
   html .stroke-progress-sep { display: none; }
   /* The rank and word position take their own line under the reading, left-aligned. */
-  html .stroke-progress-meta { margin-left: 0; flex-basis: 100%; }
   html[data-display-size] .practice-progress-row .stroke-progress-tile .stroke-pinyin { font-size: 12px; white-space: normal; text-overflow: clip; }
   .practice-progress-row :is(.word-strip-tile, .stroke-progress-tile) .tile-speaker { width: 20px; height: 20px; }
 }
@@ -6575,7 +6574,17 @@ html :is(.practice-progress-row > .stroke-progress-tile, .word-strip-picker > :i
 /* Title line: reading, speaker and stroke count on the left; rank and word position pushed to
    the right, dropping to their own line when the card is too narrow (small screens). */
 html .practice-progress-row .stroke-progress-head { flex-wrap: wrap; row-gap: 0; }
-.stroke-progress-meta { display: inline-flex; align-items: center; gap: 4px 10px; flex-wrap: wrap; margin-left: auto; font-weight: 400; }
+/* Header row, like the small grid card's: rank at the top left, the character's position in
+   the word at the top right, above the picture and the reading line. */
+.word-strip-tile, .stroke-progress-tile { grid-template-areas: "meta meta" "pic head" "pic mean" "pic sub" "pic bar"; grid-template-rows: auto auto auto auto auto; }
+.stroke-progress-meta { grid-area: meta; display: flex; align-items: center; gap: 4px 10px; min-width: 0; margin-bottom: 4px; font-weight: 400; }
+.stroke-progress-meta > .stroke-progress-position { margin-left: auto; }
+.stroke-index-unit { font-weight: 500; color: var(--muted-foreground); }
+/* "×2": the character occurs more than once in the practised text (listed once). */
+.stroke-progress-picture { position: relative; }
+.tile-repeat-badge { position: absolute; right: -5px; bottom: -5px; min-width: 20px; padding: 1px 5px; border: 1px solid var(--border); border-radius: 999px; background: var(--card); color: var(--muted-foreground); font-size: 11px; font-weight: 600; line-height: 1.3; text-align: center; font-variant-numeric: tabular-nums; }
+/* Recall: finished characters stand revealed among the still-blurred ones. */
+.practice-title-glyph .practice-title-glyph.is-blurred { display: inline-block; }
 .stroke-progress-position { font-size: var(--small-card-pill-size); font-weight: var(--small-card-pill-weight); line-height: var(--small-card-pill-line); color: var(--muted-foreground); font-variant-numeric: tabular-nums; white-space: nowrap; }
 /* Translation: the small card's own type, wrapping across the card. In a word every other
    character's translation is stacked hidden in the same cell (.is-sizer), so the card keeps

@@ -226,6 +226,15 @@ function TileMeta({ fact }: { fact: TileFact }) {
   if (!fact.rank && !fact.position) return null;
   return <span className="stroke-progress-meta">{fact.rank}{fact.position && <span className="stroke-progress-position">{fact.position}</span>}</span>;
 }
+/** "×2" on a character's picture box when the practised text holds it more than once: Practice
+ *  lists each distinct character a single time, so the badge says the list is not missing one. */
+function RepeatBadge({ repeat }: { repeat: TileRepeat | undefined }) {
+  return repeat ? <span className="tile-repeat-badge" title={repeat.note} aria-hidden="true">×{repeat.count}</span> : null;
+}
+type TileRepeat = { count: number; note: string };
+function repeatNote(count: number, unit: string) {
+  return `Appears ${count === 2 ? 'twice' : count === 3 ? 'three times' : `${count} times`} in this ${unit}`;
+}
 function TileMeaning({ fact }: { fact: TileFact }) {
   if (!fact.meaning && !fact.sizers?.length) return null;
   return <span className="stroke-progress-meaning">
@@ -233,7 +242,7 @@ function TileMeaning({ fact }: { fact: TileFact }) {
     {fact.sizers?.map((text, i) => <span key={i} className="glyph-usage-meaning is-sizer" aria-hidden="true"><MeaningText text={text}/></span>)}
   </span>;
 }
-type ProgressTileWord = { fact?: TileFact | undefined; reading: string | null; label: string; glyph?: string | undefined; ink?: string | undefined; stamp?: string | undefined; hidden?: boolean | undefined; onError?: ((message: string | null) => void) | undefined };
+type ProgressTileWord = { repeat?: TileRepeat | undefined; fact?: TileFact | undefined; reading: string | null; label: string; glyph?: string | undefined; ink?: string | undefined; stamp?: string | undefined; hidden?: boolean | undefined; onError?: ((message: string | null) => void) | undefined };
 // `hidden` (Recall): the word tile keeps `glyph`, `ink` and `stamp` back until the character is
 // finished, then reveals the drawn hanzi with its identity colour and stamp — the answer is
 // only shown once it has been written from memory.
@@ -270,11 +279,12 @@ function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyp
   const status = (showStroke
     ? done ? `All ${total} strokes drawn` : `Next: stroke ${next + 1} of ${total}${stroke?.pinyin ? `, ${stroke.pinyin}` : ''}`
     : `${Math.min(next, total)} of ${total} strokes drawn`) + (result ? `, ${resultLabel(result)}` : '');
-  const label = word ? `${word.label}${wordGlyph ? ` ${wordGlyph}` : ''}${word.reading ? ` (${word.reading})` : ''} · ${status}` : status;
+  const label = word ? `${word.label}${wordGlyph ? ` ${wordGlyph}` : ''}${word.reading ? ` (${word.reading})` : ''} · ${status}${word.repeat ? ` · ${word.repeat.note}` : ''}` : status;
   // Every top tile counts the stroke you are on, so an untouched character reads "1 / 5"
   // and a finished one carries no count at all — the tick already says it is done.
   const count = done ? '' : `${next + 1} / ${total}`;
-  const index = <span className="stroke-index" aria-hidden="true">{count}</span>;
+  // The count names its unit ("Stroke 1 / 15"), so it never reads as the character's position.
+  const index = <span className="stroke-index" aria-hidden="true">{count && (word || reading) ? <><span className="stroke-index-unit">Stroke</span> {count}</> : count}</span>;
   // The sub-line names a stroke in every mode (owner's choice): with the Next stroke switch on
   // it names the next stroke; with the switch off it names the stroke just completed ("current:
   // héng"), staying empty until the first stroke is drawn. While Play animates it names the
@@ -298,8 +308,11 @@ function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyp
       {/* The picture box is the character's quick-card target whenever the hanzi may be seen
           (Trace, or a finished Recall character); it never navigates away by itself. */}
       {hintGlyph
-        ? <HintChar glyph={hintGlyph} className="stroke-progress-picture">{picture}</HintChar>
-        : <span className="stroke-progress-picture" aria-hidden="true">{picture}</span>}
+        ? <HintChar glyph={hintGlyph} className="stroke-progress-picture">{picture}<RepeatBadge repeat={word?.repeat}/></HintChar>
+        : <span className="stroke-progress-picture" aria-hidden="true">{picture}<RepeatBadge repeat={word?.repeat}/></span>}
+      {/* Header row (like the small grid card's): rank on the left, the character's position
+          in the word on the right. */}
+      {meta}
       {/* Title line: a word character leads with its reading and speaker (one pair), then the
           count; a single character reads "Stroke 3 / 12", or "Done" once finished. */}
       {word ? <span className="stroke-progress-head">
@@ -308,14 +321,14 @@ function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyp
           {word.glyph && <GlyphReadingSpeaker spoken={word.glyph} reading={word.reading} variant="tile" onError={word.onError}/>}
         </span>}
         {word.reading && count && <span className="stroke-progress-sep" aria-hidden="true">·</span>}
-        {index}{meta}
+        {index}
       </span> : reading ? <span className="stroke-progress-head">
         <span className="word-strip-reading">{isMultiReading(reading.reading)
           ? <MultiReadingSpeakers spoken={reading.spoken} reading={reading.reading} variant="tile" textClassName="pinyin word-strip-pinyin" onError={reading.onError}/>
           : <><span className="pinyin word-strip-pinyin" aria-hidden="true">{reading.reading}</span><GlyphReadingSpeaker spoken={reading.spoken} reading={reading.reading} variant="tile" onError={reading.onError}/></>}</span>
         {count && <span className="stroke-progress-sep" aria-hidden="true">·</span>}
-        {index}{meta}
-      </span> : <span className="stroke-progress-head"><span className="stroke-progress-title" aria-hidden="true">{done ? 'Done' : 'Stroke'}</span>{index}{meta}</span>}
+        {index}
+      </span> : <span className="stroke-progress-head"><span className="stroke-progress-title" aria-hidden="true">{done ? 'Done' : 'Stroke'}</span>{index}</span>}
       {fact && <TileMeaning fact={fact}/>}
       <span className="stroke-pinyin" aria-hidden="true">{subLine}</span>
       <span className="word-strip-progress" aria-hidden="true"><span style={{ width: `${Math.round(fraction * 100)}%` }}/></span>
@@ -1086,6 +1099,9 @@ export type EmbeddedPractice = {
   component?: boolean;
   /** Switch the practised character of a word (the card replaces its URL position). */
   onFocus?: ((index: number) => void) | undefined;
+  /** The characters finished in Recall (joined, distinct), so the card's hidden headword can
+   *  reveal every occurrence of each one. Empty outside Recall. */
+  onRecallRevealed?: ((characters: string) => void) | undefined;
 };
 
 /** One character of an embedded vocabulary word. Each position owns its exact enrichment,
@@ -1260,7 +1276,14 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus: request
   const practiceRank = usageOrder.loaded && rankEntry ? usageRank(rankEntry, rankKind, preferences.includeTraditional) : null;
   const characterPills = <span className="practice-pills">{practiceRank != null && <UsageLabel rank={practiceRank} kind={rankKind} compact/>}{traditionalPill && !forms && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}{radId ? <span className="word-hsk-id" title="Official Kangxi radical index">Radical #{radId}</span> : <span className="practice-kind">{kindLabel}</span>}</span>;
   const wordPills = wordFact ? <span className="practice-pills"><WordIdentityPills word={wordFact}/></span> : undefined;
-  const strip = wordChars.length > 1 ? (focusTile: ((word: ProgressTileWord) => ReactNode) | null) => <WordCharacterStrip characters={wordChars} focus={focus} hideGlyphs={recall} mode={mode} progress={wordProgress} onSelect={setCharacter} focusTile={focusTile} onError={message => setAudioError(Boolean(message))}/> : undefined;
+  const strip = wordChars.length > 1 ? (focusTile: ((word: ProgressTileWord) => ReactNode) | null) => <WordCharacterStrip characters={wordChars} repeats={repeats} focus={focus} hideGlyphs={recall} mode={mode} progress={wordProgress} onSelect={setCharacter} focusTile={focusTile} onError={message => setAudioError(Boolean(message))}/> : undefined;
+  // Repeated characters (爸爸…): how often each distinct character occurs, for the "×2" badge.
+  const repeatUnit = wordFact && vocabularyKind(wordFact) === 'word' ? 'word' : hanChars.length !== rawChars.length || textChars.length > 4 ? 'sentence' : 'word';
+  const repeats = wordChars.map(glyph => { const n = textChars.filter(other => other === glyph).length; return n > 1 ? { count: n, note: repeatNote(n, repeatUnit) } : undefined; });
+  // Recall: a finished character is revealed at every place it occurs in the hidden headword.
+  const recallRevealed = recall && isWord ? wordChars.filter((glyph, index) => { const p = wordProgress[index]; return Boolean(p && p.mode === 'recall' && p.character === glyph && p.total && p.start >= p.total); }).join('') : '';
+  const onRecallRevealed = embedded?.onRecallRevealed;
+  useEffect(() => { onRecallRevealed?.(recallRevealed); }, [recallRevealed]); // eslint-disable-line react-hooks/exhaustive-deps
   const pairing = usePhrasePairing(initialCharacter, wordFact?.pinyin, isWord && !recall, true);
   const titleText = isWord ? initialCharacter : shownGlyph(character);
   // Details belongs to the writing footer, not the quick-card popup. Keep explicit
@@ -1300,7 +1323,7 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus: request
   </>;
   return <div className="page-enter practice-page-content">
     <SentenceHints backLabel={recall ? 'Practice' : `Practice (${isWord ? initialCharacter : character})`}>
-      <PracticeHeader glyph={titleText} glyphNode={recall ? undefined : <PracticeTitleGlyphs text={titleText} word={wordFact} pairing={pairing} isWord={isWord}/>} glyphClassName={isWord ? 'card-ink-character' : `${practiceInk}${script === 'Traditional' ? ' traditional-character' : ''}`} hideGlyph={recall}
+      <PracticeHeader glyph={titleText} glyphNode={recall ? undefined : <PracticeTitleGlyphs text={titleText} word={wordFact} pairing={pairing} isWord={isWord}/>} glyphClassName={isWord ? 'card-ink-character' : `${practiceInk}${script === 'Traditional' ? ' traditional-character' : ''}`} hideGlyph={recall} revealed={recallRevealed}
         reading={isWord ? <WordReading word={wordFact} pinyin={pairing.pinyinText} onError={setAudioError}/> : characterReading}
         meaning={isWord ? wordFact?.meaning || <span className="meaning-missing">Word practice</span> : fact?.word && fact.word.meaning !== info.meaning && !wordReadingShown ? <>{practiceMeaning ? <MeaningText text={practiceMeaning}/> : <span className="meaning-missing">No English meaning recorded yet</span>}<span className="practice-hsk-word">HSK word{fact.word.pinyin !== info.reading ? <> (<span className="pinyin">{fact.word.pinyin}</span>)</> : null}: {fact.word.meaning}</span></> : practiceMeaning || <span className="meaning-missing">No English meaning recorded yet</span>}
         pills={isWord ? wordPills : characterPills} forms={forms}
@@ -1333,7 +1356,7 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus: request
 // shows a separate progress tile; while loading the focused tile keeps the plain look.
 // `onError` routes a failed reading to the header's audio note (the same place the word's own
 // speaker reports), so a tile never grows with an inline message.
-function WordCharacterStrip({ characters, focus, hideGlyphs, mode, progress, onSelect, focusTile, onError }: { characters: string[]; focus: number; hideGlyphs: boolean; mode: PracticeMode; progress: Record<number, PracticeProgress>; onSelect: (index: number) => void; focusTile: ((word: ProgressTileWord) => ReactNode) | null; onError: (message: string | null) => void }) {
+function WordCharacterStrip({ characters, repeats, focus, hideGlyphs, mode, progress, onSelect, focusTile, onError }: { characters: string[]; repeats: (TileRepeat | undefined)[]; focus: number; hideGlyphs: boolean; mode: PracticeMode; progress: Record<number, PracticeProgress>; onSelect: (index: number) => void; focusTile: ((word: ProgressTileWord) => ReactNode) | null; onError: (message: string | null) => void }) {
   const facts = charFacts();
   const { preferences } = useWorkspace();
   const records = new Map(libraryEntries('Characters').map(entry => [entry.hanzi, entry]));
@@ -1352,6 +1375,7 @@ function WordCharacterStrip({ characters, focus, hideGlyphs, mode, progress, onS
   const tile = (c: string, i: number, menu: boolean) => {
       const reading = facts[c]?.pinyin;
       const single = reading && !isMultiReading(reading) ? reading : null;
+      const repeat = repeats[i];
       const record = records.get(c);
       const ink = record ? glyphCardInk('Characters', record.script, isRadicalGlyph(record, 'Characters')) : 'card-ink-character';
       // Recall drops the identity ink with the hanzi and the stamps: a gold or purple frame
@@ -1362,7 +1386,7 @@ function WordCharacterStrip({ characters, focus, hideGlyphs, mode, progress, onS
       const stamp = !record ? undefined : record.script === 'Traditional' ? 'tile-stamp-traditional' : isRadicalGlyph(record, 'Characters') ? 'tile-stamp-radical' : undefined;
       const rank = record && usageOrder.loaded ? usageRank(record, 'Characters', preferences.includeTraditional) : null;
       const cardFact: TileFact = { meaning: meaningOf(c), rank: rank != null ? <UsageLabel rank={rank} kind="Characters" compact/> : undefined, position: `Character ${i + 1} of ${characters.length}`, sizers: characters.filter((other, j) => j !== i).map(meaningOf).filter((text): text is string => Boolean(text)) };
-      if (!menu && i === focus && focusTile) return <Fragment key={`${c}-${i}`}>{focusTile({ fact: cardFact, reading: single, label: `Character ${i + 1}`, glyph: c, ink, stamp, hidden: hideGlyphs, onError })}</Fragment>;
+      if (!menu && i === focus && focusTile) return <Fragment key={`${c}-${i}`}>{focusTile({ repeat, fact: cardFact, reading: single, label: `Character ${i + 1}`, glyph: c, ink, stamp, hidden: hideGlyphs, onError })}</Fragment>;
       const p = progress[i]?.mode === mode && progress[i]?.character === c ? progress[i] : undefined;
       const done = Boolean(p && p.total && p.start >= p.total);
       const fraction = p && p.total ? Math.min(1, p.start / p.total) : 0;
@@ -1391,21 +1415,21 @@ function WordCharacterStrip({ characters, focus, hideGlyphs, mode, progress, onS
       // a real control above it, so hearing one character never selects another.
       return <div key={`${c}-${i}`} className={`word-strip-tile stroke-progress-tile is-word${shownInk ? ` ${shownInk}` : ''}${loading || (menu && i === focus) ? ' is-selected' : ''}${revealed ? '' : ' is-blank'}${done ? ' is-done' : ''}${shownStamp ? ` ${shownStamp}` : ''}`}>
         {done && <Check className="word-strip-done" aria-hidden="true"/>}
-        <span className="stroke-progress-picture" aria-hidden="true">{hidden ? !revealed && !loading ? <span className="stroke-progress-unknown">?</span> : null : <span lang="zh-CN" className="word-strip-glyph">{c}</span>}</span>
+        <span className="stroke-progress-picture" aria-hidden="true">{hidden ? !revealed && !loading ? <span className="stroke-progress-unknown">?</span> : null : <span lang="zh-CN" className="word-strip-glyph">{c}</span>}<RepeatBadge repeat={repeat}/></span>
+        {!menu && <TileMeta fact={cardFact}/>}
         <span className="stroke-progress-head">
           {single && <span className="word-strip-reading">
             <span className="pinyin word-strip-pinyin" aria-hidden="true">{single}</span>
             <GlyphReadingSpeaker spoken={c} reading={single} variant="tile" onError={onError}/>
           </span>}
           {single && count && <span className="stroke-progress-sep" aria-hidden="true">·</span>}
-          <span className="stroke-index tile-count-corner" aria-hidden="true">{count}</span>
-          {!menu && <TileMeta fact={cardFact}/>}
+          <span className="stroke-index tile-count-corner" aria-hidden="true">{count && <><span className="stroke-index-unit">Stroke</span> {count}</>}</span>
         </span>
         {/* The menu lists a short one-line translation; the closed card keeps the whole one. */}
         {menu ? cardFact.meaning && <span className="stroke-progress-meaning is-brief" title={cardFact.meaning}><span className="glyph-usage-meaning"><MeaningText text={cardFact.meaning}/></span></span> : <TileMeaning fact={cardFact}/>}
         <span className="stroke-pinyin" aria-hidden="true">{status}</span>
         <span className="word-strip-progress" aria-hidden="true"><span style={{ width: `${Math.round(fraction * 100)}%` }}/></span>
-        <button type="button" className="word-strip-select" aria-pressed={i === focus} aria-label={`Practice character ${i + 1}${revealed ? ` ${c}` : ''}${single ? ` (${single})` : ''}${result ? `, ${resultLabel(result)}` : ''}${drawnNote ? `, ${drawnNote}` : ''}`} title={!revealed ? `Practise character ${i + 1}${drawnNote ? ` · ${drawnNote}` : ''}` : `Practise ${c}`} onClick={() => { setOpen(false); if (i !== focus) onSelect(i); }}/>
+        <button type="button" className="word-strip-select" aria-pressed={i === focus} aria-label={`Practice character ${i + 1}${revealed ? ` ${c}` : ''}${single ? ` (${single})` : ''}${result ? `, ${resultLabel(result)}` : ''}${drawnNote ? `, ${drawnNote}` : ''}${repeat ? `, ${repeat.note}` : ''}`} title={(!revealed ? `Practise character ${i + 1}${drawnNote ? ` · ${drawnNote}` : ''}` : `Practise ${c}`) + (repeat ? ` · ${repeat.note}` : '')} onClick={() => { setOpen(false); if (i !== focus) onSelect(i); }}/>
       </div>;
   };
   return <div className="word-strip is-picker" role="group" aria-label="Characters in this word">
@@ -1414,7 +1438,7 @@ function WordCharacterStrip({ characters, focus, hideGlyphs, mode, progress, onS
         {/* The trigger lies under the card (which lets clicks through), so the card's own
             speaker and quick-card target stay separate controls and no button is nested. */}
         <PopoverTrigger asChild>
-          <button type="button" className="word-strip-picker-trigger" aria-haspopup="listbox" aria-label={`Character ${focus + 1} of ${count} is selected. Choose another character`} title="Choose another character"/>
+          <button type="button" className="word-strip-picker-trigger" aria-haspopup="listbox" aria-label={`Character ${focus + 1} of ${count} is selected. Choose another character`} title={`Choose another character${repeats[focus] ? ` · ${repeats[focus].note}` : ''}`}/>
         </PopoverTrigger>
         {tile(characters[focus] ?? '', focus, false)}
         <span className="word-strip-picker-arrow" aria-hidden="true"><ChevronDown size={18}/></span>
