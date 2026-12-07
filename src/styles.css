@@ -6530,9 +6530,9 @@ html:is(:root, [data-display-size='comfortable']) .daily-hero-copy > p {
 /* The embedded practice adds no box or gap of its own: the writing card is frameless inside the
    window and the shared drawer brings the card's section gap (.detail-tabs). On Details the
    writing card is hidden, so only the drawer remains. */
-/* Both faces sit in one identical frame under the switch (Usage: .card-view-panel; Practice:
-   the embedded writing card), so everything outside it — the character selector and the
-   Strokes | Decomposition | Etymology drawer — reads as shared, belonging to neither tab. */
+/* Both faces sit in one identical frame under the switch (In Context: .card-view-panel;
+   Learn & Practice: the embedded writing card, which also holds the Strokes | Decomposition |
+   Etymology drawer), so nothing floats between the tabs and the footer. */
 .detail-sheet .catalog-detail .card-view-panel,
 .detail-sheet .practice-embedded .practice-layout-single > .writing-tool,
 .detail-sheet .practice-embedded .practice-layout-single .word-character-guide > .writing-tool { border: 1px solid var(--border); border-radius: var(--card-radius, 14px); padding: var(--detail-section-pad); background: transparent; min-width: 0; }
@@ -6545,7 +6545,7 @@ html:is(:root, [data-display-size='comfortable']) .daily-hero-copy > p {
 /* Footer: Print sheet (and Similar glyphs) on the left, Web search at the right edge. */
 .practice-footer-actions > .detail-internet-action { margin-left: auto; }
 /* Trace | Recall reuses the ruled section-tab row of "In a…" and Strokes/Decomposition,
-   not the large Usage | Practice segments, including the collapse arrow. Folding hides the
+   not the large In Context | Learn & Practice segments, including the collapse arrow. Folding hides the
    writing area only; the writer stays mounted and the shared drawer below stays available. */
 .writing-tool-tabbed:has(> .practice-mode-section.is-collapsed) > :not(.stroke-guide) { display: none; }
 .detail-sheet .practice-mode-section.is-collapsed { margin-bottom: 0; }
@@ -6559,7 +6559,7 @@ html:is(:root, [data-display-size='comfortable']) .daily-hero-copy > p {
 /* Gap only between two visible guides: in Practice the earlier characters are hidden, and a
    plain sibling gap would push the selected one (and its Trace | Recall row) down. */
 .word-character-guide:not([hidden]) + .word-character-guide { margin-top: var(--detail-section-gap, 16px); }
-/* Usage: the character picker (word-character-picker.tsx). Its closed state is the chosen
+/* The character picker (word-character-picker.tsx; currently unmounted, kept for reuse). Its closed state is the chosen
    character's small card with a drop-down arrow; the menu lists the same cards. The card-wide
    trigger button lies under the content, so only the speaker sits above it as its own control. */
 .word-character-select { display: flex; min-width: 0; margin-top: var(--detail-section-gap, 16px); }

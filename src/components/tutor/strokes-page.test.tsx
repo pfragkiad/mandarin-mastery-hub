@@ -379,28 +379,19 @@ describe('unified vocabulary word character drawers', () => {
     level: '1', sentence: '', translation: '', entryKind: 'word',
   };
 
-  it('shows one Usage drawer for the dropdown character, never the whole-word breakdown', async () => {
-    const view = (focus: number) => <StrokesPage initialCharacter="学乙" focus={focus} embedded={{
-      view: 'details', cardKey: 'word-test', word, etymology: null,
-      decomposition: { info: null, body: <div>Whole-word breakdown must not be reused</div> },
+  it('keeps the Strokes | Decomposition | Etymology drawer inside the Practice face only', async () => {
+    const view = (face: 'details' | 'practice') => <StrokesPage initialCharacter="学乙" focus={0} mode="trace" embedded={{
+      view: face, cardKey: 'word-test', word, etymology: null, decomposition: null,
     }}/>;
-    const { rerender } = render(view(0));
-    const guide = (glyph: string) => document.querySelector(`.word-character-guide[data-character="${glyph}"]`);
-    expect(guide('学')).not.toHaveAttribute('hidden');
-    expect(guide('乙')).toHaveAttribute('hidden');
-    expect(guide('学')?.querySelector('.word-character-picker')?.textContent).toContain('学');
-    // The picker's closed state is the character card itself: 学 appears once, not twice.
-    expect(screen.getByRole('button', { name: /Character shown.*: 学/ })).toBeInTheDocument();
-    expect(guide('学')?.querySelectorAll('.decomposition-glyph')).toHaveLength(1);
-    expect(screen.queryByText('Whole-word breakdown must not be reused')).toBeNull();
-    fireEvent.click(await screen.findByRole('tab', { name: 'Strokes' }));
-    expect(guide('学')?.querySelector('.stroke-guide-strip')).not.toBeNull();
-    // The other character takes over the single drawer and keeps the open tab.
-    rerender(view(1));
-    expect(guide('学')).toHaveAttribute('hidden');
-    expect(guide('乙')).not.toHaveAttribute('hidden');
-    expect(screen.getByRole('button', { name: /Character shown.*: 乙/ })).toBeInTheDocument();
-    expect(screen.getByRole('tab', { name: 'Strokes' })).toHaveAttribute('aria-selected', 'true');
+    const { rerender } = render(view('practice'));
+    const tab = await screen.findByRole('tab', { name: 'Strokes' });
+    // Closed on first arrival, and part of the writing card.
+    expect(tab).toHaveAttribute('aria-selected', 'false');
+    expect(tab.closest('.writing-tool')).not.toBeNull();
+    rerender(view('details'));
+    expect(screen.queryByRole('tab', { name: 'Strokes' })).toBeNull();
+    for (const guide of document.querySelectorAll('.stroke-guide')) expect(guide.closest('.writing-tool')).toHaveAttribute('hidden');
+    expect(document.querySelector('.word-character-picker')).toBeNull();
   });
 
   it('keeps the open drawer tab when Practice switches characters', async () => {

@@ -25,20 +25,20 @@ export function useCardView() {
   };
   return {
     view, mode, focus,
-    // The word position and chosen mode stay: Usage's character dropdown and Practice share them.
+    // The word position and chosen mode stay: Practice keeps them across face switches.
     setView: (next: CardView) => patch({ card: next === 'practice' ? 'practice' : undefined }),
     setMode: (next: PracticeMode) => patch({ mode: next === 'recall' ? 'recall' : undefined }),
     setFocus: (index: number) => patch({ focus: index > 0 ? index : undefined }),
   };
 }
 
-/** Usage | Practice switch under the card's heading, form selector and facts row. The
- *  reference face is labelled "Usage" for learners; its URL/state value stays `details`. */
+/** In Context | Learn & Practice switch under the card's heading, form selector and facts
+ *  row. Those are the learner-facing labels; the URL/state values stay `details`/`practice`. */
 export function CardViewTabs({ view, onChange }: { view: CardView; onChange: (view: CardView) => void }) {
   return <Tabs value={view} onValueChange={value => onChange(value === 'practice' ? 'practice' : 'details')} className="practice-mode-tabs card-view-tabs">
     <TabsList aria-label="Card view" className="grid w-full grid-cols-2">
-      <TabsTrigger value="details">Usage</TabsTrigger>
-      <TabsTrigger value="practice">Practice</TabsTrigger>
+      <TabsTrigger value="details">In Context</TabsTrigger>
+      <TabsTrigger value="practice">Learn &amp; Practice</TabsTrigger>
     </TabsList>
   </Tabs>;
 }
