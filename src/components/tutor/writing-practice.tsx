@@ -48,6 +48,7 @@ import { ComponentPronunciation } from './component-pronunciation';
 import { occurrenceContext } from '@/lib/radical-context';
 import { isHanziChar } from '@/lib/sentence-align';
 import { SentenceHints } from './sentence-section';
+import { CharacterSmallCard } from './character-small-card';
 import { HintChar, useLessonHints } from './lesson-hints';
 import { usePhrasePairing } from './phrase-pairing';
 import { GlyphReadingSpeaker, MultiReadingSpeakers, isMultiReading } from './reading-speakers';
@@ -1399,6 +1400,9 @@ function WordCharacterStrip({ characters, focus, hideGlyphs, mode, progress, onS
         <button type="button" className="word-strip-select" aria-pressed={i === focus} aria-label={`Practice character ${i + 1}${revealed ? ` ${c}` : ''}${single ? ` (${single})` : ''}${result ? `, ${resultLabel(result)}` : ''}${drawnNote ? `, ${drawnNote}` : ''}`} title={!revealed ? `Practise character ${i + 1}${drawnNote ? ` · ${drawnNote}` : ''}` : `Practise ${c}`} onClick={() => { setOpen(false); if (i !== focus) onSelect(i); }}/>
       </div>;
   };
+  const focusRecord = records.get(characters[focus] ?? '');
+  const focusProgress = progress[focus]?.mode === mode && progress[focus]?.character === characters[focus] ? progress[focus] : undefined;
+  const focusDone = Boolean(focusProgress && focusProgress.total && focusProgress.start >= focusProgress.total);
   return <div className="word-strip is-picker" role="group" aria-label="Characters in this word">
     <Popover open={open} onOpenChange={setOpen}>
       <div className={`word-strip-picker${open ? ' is-open' : ''}`}>
@@ -1415,6 +1419,10 @@ function WordCharacterStrip({ characters, focus, hideGlyphs, mode, progress, onS
         <div className="word-strip" role="listbox" aria-label="Characters in this word">{characters.map((c, i) => tile(c, i, true))}</div>
       </PopoverContent>
     </Popover>
+    {/* Beside the selector: the practised character's own small grid card (the "In a
+        character" card). Trace offers its arrow to that character's detail card; Recall masks
+        the hanzi and drops the arrow until the character is finished, like the tile itself. */}
+    {focusRecord && <CharacterSmallCard entry={focusRecord} kind="Characters" masked={hideGlyphs && !focusDone} className="word-strip-card"/>}
   </div>;
 }
 

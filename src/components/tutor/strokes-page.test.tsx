@@ -284,6 +284,22 @@ describe('character practice sections by mode', () => {
     unmount();
   });
 
+  it("shows the practised character's small grid card beside the selector: arrow in Trace, masked in Recall", () => {
+    const { unmount } = render(<StrokesPage initialCharacter="学乙" mode="trace"/>);
+    const card = document.querySelector('.word-strip.is-picker > .word-strip-card') as HTMLElement;
+    expect(card).toHaveClass('glyph-parent-card');
+    // Trace: the arrow leads to that exact character's detail card and nothing is masked.
+    expect(card.querySelector('a.detail-arrow-link')).not.toBeNull();
+    expect(card.querySelector('.is-blurred')).toBeNull();
+    unmount();
+    render(<StrokesPage initialCharacter="学乙" mode="recall"/>);
+    const masked = document.querySelector('.word-strip.is-picker > .word-strip-card') as HTMLElement;
+    // Recall: hanzi blurred and hidden from assistive tech, and no link away from the exercise.
+    expect(masked.querySelector('.small-card-masked-glyph')).toHaveAttribute('aria-hidden', 'true');
+    expect(masked.querySelector('.is-blurred')).not.toBeNull();
+    expect(masked.querySelector('a')).toBeNull();
+  });
+
   it('offers Reset all beside Reset in word practice, clearing every character', async () => {
     // Every writer build reports its stroke data as loaded, so each character's round arms.
     writer.create.mockImplementation((_el: unknown, _glyph: string, options: { onLoadCharDataSuccess?: () => void }) => {

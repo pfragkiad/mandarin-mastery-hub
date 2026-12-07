@@ -29,6 +29,7 @@ import { SoundExampleGlyph } from './sound-example-glyph';
 import { sectionIcons } from '@/lib/section-icons';
 import { wordTileFit } from './word-card';
 import { ExampleSection } from './example-tabs';
+import { CharacterSmallCard } from './character-small-card';
 import { DetailExampleReference } from './detail-example-reference';
 import { componentCharacterExamples, exactGlyphFirst, isExactGlyphExample, radicalComponentExamples } from './exact-glyph-examples';
 import { toSentenceWord } from './use-sentence-words';
@@ -176,23 +177,8 @@ export function GlyphUsageExamples({ entry, kind, familyGlyph }: { entry: Librar
   // placeholder in the section's own shape; once loaded with no sourced parent characters, hide
   // the whole "In a character" section (owner choice).
   const parentGrid = (rows: LibraryEntry[], targetKind: 'Characters' | 'Components') => <SentenceHints backLabel={entry.hanzi}><ExpandableCharacterGrid key={`${targetKind}:${entry.id}:${familyGlyph ?? ''}:${preferences.includeTraditional}`} initialCount={6} cards={rows.map(parent => {
-      const rank = usageOrder.loaded ? usageRank(parent, targetKind, preferences.includeTraditional) : null;
       const same = isExactGlyphExample(entry.hanzi, parent.hanzi);
-      return <div className={`glyph-usage-example glyph-parent-card${same ? ' is-exact-glyph' : ''}`} key={parent.id}>
-        <ExampleCardMeta identity={<><UsageLabel rank={rank} kind={targetKind} compact/>{parent.script === 'Traditional' && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}{same && <span className="example-card-topic exact-glyph-label">Same as {kind === 'Components' ? 'component' : kind === 'Radicals' ? 'radical' : 'character'}</span>}</>} link={<Link to="/characters" search={{ tab: targetKind, id: parent.id }} resetScroll={false} className="detail-arrow-link small-card-target" title={openDetailsHint(parent.hanzi, targetKind)} aria-label={openDetailsHint(parent.hanzi, targetKind)}><ChevronRight aria-hidden="true"/></Link>}/>
-        <DetailExampleReference>
-          {/* Traditional parents keep the purple tile used everywhere else; script comes from exact record metadata, never shape inference. A parent that is itself a sourced Kangxi radical wears the gold 部 stamp. */}
-          <SoundExampleGlyph glyph={parent.hanzi} className={`${parent.script === 'Traditional' ? 'traditional-character' : ''}${glyphRadicalLinks(parent.hanzi).length ? ' is-radical' : ''}`} fallback={<Button asChild variant="ghost" className={`decomposition-glyph${parent.script === 'Traditional' ? ' traditional-character' : ''}${glyphRadicalLinks(parent.hanzi).length ? ' is-radical' : ''}`}><Link to="/characters" search={{ tab: targetKind, id: parent.id }} resetScroll={false} title={openDetailsHint(parent.hanzi, targetKind)} aria-label={openDetailsHint(parent.hanzi, targetKind)}><strong lang="zh-CN">{parent.hanzi}</strong></Link></Button>}/>
-          {/* Two lines beside the tile: reading + speaker on top, meaning below. Rank (+ Traditional
-              pill) sits in the card header above, matching phrase and idiom small grid cards. */}
-          <span className="glyph-usage-facts">
-            {preferences.pinyin && parent.pinyin && <span className="glyph-usage-facts-row">
-              <span className="example-pinyin-row">{isMultiReading(parent.pinyin) ? <MultiReadingSpeakers spoken={parent.hanzi} reading={parent.pinyin} variant="example"/> : <><span className="pinyin">{parent.pinyin}</span><ExamplePronunciation request={characterAudioRequest(parent.hanzi, parent.pinyin)} label={`character ${parent.hanzi}`}/></>}</span>
-            </span>}
-            <SmallGridMeaning text={parent.meaning}/>
-          </span>
-        </DetailExampleReference>
-      </div>;
+      return <CharacterSmallCard key={parent.id} entry={parent} kind={targetKind} sameLabel={same ? `Same as ${kind === 'Components' ? 'component' : kind === 'Radicals' ? 'radical' : 'character'}` : undefined}/>;
     })}/></SentenceHints>;
   if (kind === 'Components' || kind === 'Radicals') return <>
     <ExampleSection id="character" label="In a character" icon={Puzzle} count={loadedParents === null ? undefined : parents.length}>

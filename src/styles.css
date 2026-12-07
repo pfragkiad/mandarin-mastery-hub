@@ -6558,7 +6558,12 @@ html:is(:root, [data-display-size='comfortable']) .daily-hero-copy > p {
    progress tile with a position count and drop-down arrow; the trigger button lies under the
    tile, which lets clicks through except on its speaker. Its width is its widest tile (the
    hidden sizer stacks every tile in the same grid column) plus room for the count and arrow. */
-.word-strip.is-picker { display: block; }
+.word-strip.is-picker { display: flex; flex-wrap: wrap; align-items: stretch; gap: 10px 14px; }
+/* The practised character's small grid card sits to the right of the selector and drops below
+   it when the two no longer fit on one line. Recall blurs its hanzi past reading. */
+.word-strip.is-picker > .word-strip-card { flex: 0 1 300px; min-width: min(100%, 220px); margin: 0; align-content: start; }
+.glyph-parent-card.is-masked .small-card-masked-glyph { pointer-events: none; user-select: none; }
+.glyph-parent-card.is-masked .small-card-masked-glyph > .is-blurred { display: inline-block; filter: blur(.37em) opacity(.75); }
 .word-strip-picker { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); width: fit-content; min-width: min(100%, 260px); max-width: 100%; }
 .word-strip-picker-trigger { position: absolute; inset: 0; padding: 0; border: 0; background: none; border-radius: var(--form-radius); cursor: pointer; }
 .word-strip-picker-trigger:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
