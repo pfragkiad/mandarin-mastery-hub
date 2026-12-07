@@ -13,6 +13,7 @@ import { formatStrokeRangeLabel, matchesStrokeFilter } from '@/lib/stroke-range'
 import { GamePlayBar, GameResults, MissedTick, toggleSkipped, useRoundEnd } from './game-round';
 import { ExamplePronunciation } from './example-pronunciation';
 import { TileBookmark, CardDetailsAction } from './record-card-footer';
+import { HintGlyphs, LessonHintsProvider } from './lesson-hints';
 import { ROUND_SIZES, mixedRound } from '@/lib/pinyin-round';
 import { MeaningText } from './meaning-text';
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
@@ -387,7 +388,7 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
               {/* Only on the answer side, so opening details never gives the answer away. */}
               {!card.id.startsWith('lesson:') && <CardDetailsAction hanzi={card.hanzi} className="flash-details" renderLink={content => <Link {...detailsFor(card)} onClick={rememberReturn}>{content}</Link>}/>}
               <div className="flash-pinyin-row">{!card.audio && Array.from(card.hanzi).length === 1 && isMultiReading(card.pinyin) ? <MultiReadingSpeakers spoken={card.hanzi} reading={card.pinyin} variant="header" textClassName="pinyin flash-pinyin"/> : <><span className="pinyin flash-pinyin">{card.pinyin}</span><Button variant="ghost" size="icon" className={audioAvailable ? '' : 'audio-tts-only'} disabled={!audioAvailable} title={audioAvailable ? `Listen · ${source}` : undefined} aria-label={audioAvailable ? `Listen to ${card.hanzi}` : `No audio available for ${card.hanzi}`} onClick={() => playPronunciation(request, preferences.slow)}><Volume2/></Button></>}</div>
-              <span className="flash-big" lang="zh-CN" style={{ '--flash-chars': Array.from(card.hanzi).length } as React.CSSProperties}>{card.hanzi}</span><span className="flash-word"><MeaningText text={card.meaning}/></span>
+              <LessonHintsProvider enabled={flipped} backLabel="Flashcards"><span className="flash-big" lang="zh-CN" style={{ '--flash-chars': Array.from(card.hanzi).length } as React.CSSProperties}><HintGlyphs text={card.hanzi}/></span></LessonHintsProvider><span className="flash-word"><MeaningText text={card.meaning}/></span>
               {/* Lessons that teach this exact record (answer side only, like Details). */}
               {cardLessons(card).length > 0 && <div className="flash-lessons" aria-label="Lessons">{cardLessons(card).map(l => <Link key={l.id} to="/lessons/$lessonId" params={{ lessonId: l.id }} onClick={rememberReturn} className="flash-lesson-link" title={`Open the lesson ${l.title}`}><BookText aria-hidden="true"/><span>{l.title}</span></Link>)}</div>}
             </div>

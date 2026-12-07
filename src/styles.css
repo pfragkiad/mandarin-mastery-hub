@@ -544,6 +544,7 @@ html .workspace.is-collapsed .help-link svg:last-child { display: none; }
 /* Multi-reading cards render one speaker per reading inside .multi-reading, not as a direct row child. */
 .flash-face.back .multi-reading button { width: 46px; height: 46px; }
 .flash-face.back .multi-reading button svg { width: 24px; height: 24px; }
+.flash-face.back .flash-big { pointer-events: auto; }
 .flash-big { font-family: var(--font-hanzi); font-size: min(88px, calc(100cqi / var(--flash-chars, 1))); line-height: 1.2; max-width: 100%; }
 .flash-word { font-family: var(--font-display); font-size: 30px; font-weight: 400; line-height: 1.4; text-align: center; width: 100%; min-width: 0; white-space: normal; overflow-wrap: anywhere; text-wrap: pretty; }
 .flash-face > .flash-hint { font-size: 10px; color: var(--muted-foreground); letter-spacing: 1px; position: absolute; bottom: 14px; }
