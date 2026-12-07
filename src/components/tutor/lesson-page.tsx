@@ -752,7 +752,7 @@ const resetCopy = (total: number) => ({ title: `Reset all ${total} ${total === 1
 function LessonFinish({ entry, total, onComplete, onReset, next, courseId, lessonId }: { entry: LessonProgressEntry | undefined; total: number; onComplete: () => void; onReset: () => void; next: LessonSummary | null | undefined; courseId?: string | undefined; lessonId: string }) {
   const done = lessonState(entry).state === 'done' && Boolean(entry);
   const flashcardLink = courseId ? <Button asChild variant="outline" size="sm" className="lesson-flashcard-trigger">
-    <Link to="/flashcards" search={{ course: courseId, lessons: lessonId, lessonContent: 'both' }}><FlashcardsIcon/>Practice flashcards</Link>
+    <Link to="/flashcards" search={{ category: 'Course', course: courseId, lessons: lessonId, lessonContent: 'both' }}><FlashcardsIcon/>Practice flashcards</Link>
   </Button> : null;
   return <div className={`lesson-finish${done ? ' is-done' : ''}`}>
     {done ? <>

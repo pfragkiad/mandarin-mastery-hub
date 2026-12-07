@@ -29,12 +29,17 @@ export function courseCollectionSummary(courseId: string, lessonIds: readonly st
   return `${name} · ${countLabel} · ${lessonContentLabel(content)}`;
 }
 
-/** Shared lesson-picker body used by both Flashcards custom collections and the Lessons launcher. */
-function CourseLessonPickerBody({
+/**
+ * Shared lesson-picker body: inline in Flashcards' "Course" collection (`inline` lays Course and
+ * Include side by side with a two-column lesson list, and offers no "None" course) and inside the
+ * Lessons-page launcher popover.
+ */
+export function CourseLessonPickerBody({
   courseId,
   selectedIds,
   content,
   lockCourse = false,
+  inline = false,
   onCourseChange,
   onLessonsChange,
   onContentChange,
@@ -44,6 +49,7 @@ function CourseLessonPickerBody({
   selectedIds: string[];
   content: LessonFlashcardContent;
   lockCourse?: boolean;
+  inline?: boolean;
   onCourseChange?: (courseId: string) => void;
   onLessonsChange: (lessonIds: string[]) => void;
   onContentChange: (content: LessonFlashcardContent) => void;
@@ -63,27 +69,29 @@ function CourseLessonPickerBody({
     onLessonsChange(next.length === lessons.length ? [] : next);
   };
 
-  return <div className="course-lesson-picker">
+  return <div className={`course-lesson-picker${inline ? ' is-inline' : ''}`}>
+    <div className="course-lesson-picker-row">
     {!lockCourse && onCourseChange && (
       <GameField label="Course">
         <FilterSelect
           ariaLabel="Course"
           value={courseId}
           onValueChange={v => { onCourseChange(v); onLessonsChange([]); }}
-          items={[{ value: '', label: 'None' }, ...courses.map(c => ({ value: c.id, label: c.shortTitle ?? c.title }))]}
+          items={[...(inline ? [] : [{ value: '', label: 'None' }]), ...courses.map(c => ({ value: c.id, label: c.shortTitle ?? c.title }))]}
         />
       </GameField>
     )}
-    {course && <>
-      <GameChoices
+    {course && <GameChoices
         label="Include"
         value={content}
         options={LESSON_CONTENT_OPTIONS}
         onChange={v => onContentChange(v as LessonFlashcardContent)}
-      />
+      />}
+    </div>
+    {course && <>
       <div className="game-setting-field">
         <div className="course-lesson-picker-head">
-          <span className="game-field-label" id={listId}>Lessons</span>
+          <span className="game-field-label" id={listId}>Lessons{inline ? ` · ${allSelected ? 'all' : selectedIds.length} selected` : ''}</span>
           <Button type="button" variant="ghost" size="sm" className="course-lesson-all-btn"
             onClick={() => onLessonsChange([])} disabled={allSelected}>
             All ({lessons.length})
@@ -213,7 +221,7 @@ export function CourseLessonFlashcardLauncher({
           <Button asChild size="sm">
             <Link
               to="/flashcards"
-              search={{ course: course.id, ...(lessonsParam ? { lessons: lessonsParam } : {}), lessonContent: content }}
+              search={{ category: 'Course', course: course.id, ...(lessonsParam ? { lessons: lessonsParam } : {}), lessonContent: content }}
               onClick={() => setOpen(false)}
             >
               <FlashcardsIcon />Open in Flashcards

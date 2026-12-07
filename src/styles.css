@@ -6479,6 +6479,22 @@ html:is(:root, [data-display-size='comfortable']) .daily-hero-copy > p {
   accent-color: var(--accent);
   flex-shrink: 0;
 }
+/* Popover: Course and Include stack; inline (Flashcards' Course collection): side by side,
+   wrapping when they no longer fit, with a bordered two-column lesson list. */
+.course-lesson-picker-row { display: flex; flex-direction: column; gap: 12px; }
+.course-lesson-picker.is-inline { width: 100%; }
+.course-lesson-picker.is-inline .course-lesson-picker-row { flex-direction: row; flex-wrap: wrap; align-items: flex-end; }
+.course-lesson-picker.is-inline .course-lesson-picker-row > :first-child { flex: 1 1 240px; }
+.course-lesson-picker.is-inline .course-lesson-checklist {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
+  gap: 8px;
+  max-height: 260px;
+  border: 0;
+  padding: 0;
+}
+.course-lesson-picker.is-inline .course-lesson-check { border: 1px solid var(--border); padding: 9px 12px; }
+.course-lesson-picker.is-inline .course-lesson-check.is-checked { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); }
 .course-lesson-picker-footer {
   display: flex;
   align-items: center;

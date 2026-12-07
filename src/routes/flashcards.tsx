@@ -11,6 +11,10 @@ function FlashcardsRoute() {
   const search = Route.useSearch();
   const navigate = Route.useNavigate();
   // Older links kept a collection name (or "All vocabulary") in `category`; read them as Words + that collection.
-  const { category, collection } = normalizeFlashcardCategory(search.category, search.collection, collections);
+  const normalized = normalizeFlashcardCategory(search.category, search.collection, collections);
+  // "Course" is the Collections group's course-lesson deck; older links named only course + lessonContent.
+  const courseCollection = search.category === 'Course' || (!search.category && Boolean(search.lessonContent));
+  const category = courseCollection ? 'Course' : normalized.category;
+  const collection = courseCollection ? '' : normalized.collection;
   return <FlashcardsPage category={category} collection={collection} subtopic={search.subtopic} level={search.level ?? 'All levels'} pos={search.pos ?? 'All types'} usage={search.usage ?? ''} strokes={search.strokes ?? ''} saved={search.saved} usageUpTo={search.usageUpTo} strokesUpTo={search.strokesUpTo} style={search.style} course={search.course} lesson={search.lesson} lessons={search.lessons} lessonContent={search.lessonContent} onFiltersChange={filters => { void navigate({ search: { ...filters, collection: filters.collection || undefined, subtopic: filters.subtopic || undefined, course: filters.course || undefined, lesson: filters.lesson || undefined, lessons: filters.lessons || undefined, lessonContent: filters.lessonContent || undefined }, resetScroll: false }); }} />;
 }
