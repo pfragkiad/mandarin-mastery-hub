@@ -18,6 +18,7 @@ import { leniency } from '@/lib/handwriting-strictness';
 import { vocabularyKind, words } from '@/lib/mandarin';
 import { wordCharacters } from '@/lib/vocabulary-decomposition';
 import { VocabularyCharacterHeading } from './vocabulary-decomposition';
+import { FilterSelect } from './filter-select';
 import { glyphDecomposition, glyphScript, libraryDestination, libraryEntries, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
 import { CardDetailsAction } from './record-card-footer';
 import { pureComponentForm } from '@/lib/glyph-presentation';
@@ -1108,8 +1109,7 @@ function WordCharacterPractice({ embedded, character, mode, onModeChange, groupi
     enrichment={enrichment} groupingSource={groupingSource} mode={mode} onModeChange={onModeChange}
     strip={strip} savedProgress={savedProgress} onProgress={onProgress} onResetAll={onResetAll}
     characterNav={characterNav}
-    panel={embedded.view === 'practice' ? panel : undefined}
-    onPanelChange={embedded.view === 'practice' ? onPanelChange : undefined}/>;
+    panel={panel} onPanelChange={onPanelChange}/>;
 }
 
 export function StrokesPage({ embedded, initialCharacter = '我', focus = 0, family, variant, mode = 'trace', onModeChange, groupingSource = DEFAULT_GROUPING_SOURCE }: { embedded?: EmbeddedPractice | undefined;  groupingSource?: string; onGroupingSourceChange?: (source: string) => void; mode?: PracticeMode | undefined; onModeChange?: ((mode: PracticeMode) => void) | undefined; initialCharacter?: string; focus?: number; family?: number | undefined; variant?: string | undefined }) {
@@ -1146,7 +1146,7 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus = 0, fam
   const [wordProgress, setWordProgress] = useState<Record<number, PracticeProgress>>({});
   // Practice character positions share one drawer selection. Opening Strokes/Decomposition/
   // Etymology and then moving to another character keeps that tab open; Recall still locks it.
-  // Details drawers stay independent so opening one character does not expand every sibling.
+  // Usage shows the same single drawer for the dropdown's character, so it shares the choice.
   const [wordPanel, setWordPanel] = useRememberedChoice<PracticePanel>('tutor-practice-panel', '', ['', 'strokes', 'decomposition', 'etymology']);
   // The shared detail window owns the trail: a link followed inside this page (a
   // Decomposition part) is recorded by the window itself, so the chain back through
@@ -1256,15 +1256,21 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus = 0, fam
     : libraryDestination(character, preferences.includeTraditional);
   const ownDecomposition = characterDecompositionPanel(character, enrichment);
   // Ordinary vocabulary words already organise Decomposition and Etymology by character.
-  // Give Strokes the same structure: Details lists every character with its own drawer;
-  // Practice hides every sibling except the selected position. Phrase/idiom breakdowns keep
+  // Strokes follow the same structure, but only ONE character's drawer is ever shown: on Usage
+  // a "Character" dropdown picks it, on Practice it is fixed to the practised character. Both
+  // use the card's one word position (focus), so the choice carries between the two tabs.
+  // Every writer stays mounted (hidden) to keep its progress. Phrase/idiom breakdowns keep
   // their recorded matched-word presentation and are deliberately not rebuilt by this rule.
   const perCharacterWord = embedded?.word && isWord && vocabularyKind(embedded.word) === 'word' ? embedded.word : undefined;
   const wordParts = perCharacterWord ? wordCharacters(perCharacterWord) : [];
   const writing = perCharacterWord && embedded ? <div className="word-character-guides">{wordChars.map((glyph, index) => {
     const selected = index === focus;
-    return <section key={`${glyph}-${index}`} className="word-character-guide" data-character={glyph} aria-label={`Character ${index + 1}: ${glyph}`} hidden={embedded.view === 'practice' && !selected}>
-      {embedded.view === 'details' && <VocabularyCharacterHeading glyph={glyph} pinyin={wordParts[index]?.pinyin}/>}
+    return <section key={`${glyph}-${index}`} className="word-character-guide" data-character={glyph} aria-label={`Character ${index + 1}: ${glyph}`} hidden={!selected}>
+      {embedded.view === 'details' && selected && <div className="word-character-select">
+        {wordChars.length > 1 && <FilterSelect label="Character" ariaLabel="Character shown in Strokes, Decomposition and Etymology" value={String(focus)} onValueChange={value => setCharacter(Number(value))}
+          items={wordChars.map((option, position) => ({ value: String(position), label: [option, wordParts[position]?.pinyin].filter(Boolean).join(' ') }))}/>}
+        <VocabularyCharacterHeading glyph={glyph} pinyin={wordParts[index]?.pinyin}/>
+      </div>}
       <WordCharacterPractice embedded={embedded} character={glyph} mode={mode} onModeChange={onModeChange} groupingSource={groupingSource}
         panel={wordPanel} onPanelChange={setWordPanel} strip={selected ? strip : undefined} savedProgress={wordProgress[index]} onProgress={progress => setWordProgress(prev => ({ ...prev, [index]: progress }))}
         onResetAll={selected ? () => setWordProgress({}) : undefined}

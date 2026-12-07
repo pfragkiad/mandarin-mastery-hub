@@ -25,8 +25,8 @@ export function useCardView() {
   };
   return {
     view, mode, focus,
-    // Leaving Practice drops the word position; the chosen mode stays for the next visit.
-    setView: (next: CardView) => patch(next === 'practice' ? { card: 'practice' } : { card: undefined, focus: undefined }),
+    // The word position and chosen mode stay: Usage's character dropdown and Practice share them.
+    setView: (next: CardView) => patch({ card: next === 'practice' ? 'practice' : undefined }),
     setMode: (next: PracticeMode) => patch({ mode: next === 'recall' ? 'recall' : undefined }),
     setFocus: (index: number) => patch({ focus: index > 0 ? index : undefined }),
   };

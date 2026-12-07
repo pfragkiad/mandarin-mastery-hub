@@ -379,23 +379,26 @@ describe('unified vocabulary word character drawers', () => {
     level: '1', sentence: '', translation: '', entryKind: 'word',
   };
 
-  it('gives every character its own Details drawer and exact breakdown', async () => {
-    render(<StrokesPage initialCharacter="学乙" embedded={{
+  it('shows one Usage drawer for the dropdown character, never the whole-word breakdown', async () => {
+    const view = (focus: number) => <StrokesPage initialCharacter="学乙" focus={focus} embedded={{
       view: 'details', cardKey: 'word-test', word, etymology: null,
       decomposition: { info: null, body: <div>Whole-word breakdown must not be reused</div> },
-    }}/>);
-    const guides = document.querySelectorAll('.word-character-guide');
-    expect(guides).toHaveLength(2);
-    expect(guides[0]?.querySelector('.decomposition-part')?.textContent).toContain('学');
-    expect(guides[1]?.querySelector('.decomposition-part')?.textContent).toContain('乙');
+    }}/>;
+    const { rerender } = render(view(0));
+    const guide = (glyph: string) => document.querySelector(`.word-character-guide[data-character="${glyph}"]`);
+    expect(guide('学')).not.toHaveAttribute('hidden');
+    expect(guide('乙')).toHaveAttribute('hidden');
+    expect(guide('学')?.querySelector('.decomposition-part')?.textContent).toContain('学');
+    expect(screen.getByRole('combobox', { name: /Character shown/ })).toHaveTextContent('学');
     expect(screen.queryByText('Whole-word breakdown must not be reused')).toBeNull();
-    await waitFor(() => expect(screen.getAllByRole('tab', { name: 'Strokes' })).toHaveLength(2));
-    const strokes = screen.getAllByRole('tab', { name: 'Strokes' });
-    fireEvent.click(strokes[0]!);
-    expect(guides[0]?.querySelector('.stroke-guide-strip')).not.toBeNull();
-    expect(guides[1]?.querySelector('.stroke-guide-strip')).toBeNull();
-    fireEvent.click(screen.getByRole('tab', { name: 'Decomposition' }));
-    expect(guides[0]?.textContent).toContain('Hanzi graphical structure');
+    fireEvent.click(await screen.findByRole('tab', { name: 'Strokes' }));
+    expect(guide('学')?.querySelector('.stroke-guide-strip')).not.toBeNull();
+    // The other character takes over the single drawer and keeps the open tab.
+    rerender(view(1));
+    expect(guide('学')).toHaveAttribute('hidden');
+    expect(guide('乙')).not.toHaveAttribute('hidden');
+    expect(screen.getByRole('combobox', { name: /Character shown/ })).toHaveTextContent('乙');
+    expect(screen.getByRole('tab', { name: 'Strokes' })).toHaveAttribute('aria-selected', 'true');
   });
 
   it('keeps the open drawer tab when Practice switches characters', async () => {

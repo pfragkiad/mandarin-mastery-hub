@@ -31,11 +31,11 @@ describe('unified record card URL state', () => {
     expect(call.search({ word: 'w1' })).toEqual(expected);
   });
 
-  it('returning to Details keeps the record and drops the Practice face', () => {
+  it('returning to Details keeps the record and character position and drops the Practice face', () => {
     search = { id: 'Characters:好', card: 'practice', focus: 1 };
     renderHook(() => useCardView()).result.current.setView('details');
     const call = navigate.mock.calls[0]![0] as { replace: boolean; search: (previous: Record<string, unknown>) => Record<string, unknown> };
     expect(call.replace).toBe(true);
-    expect(call.search(search)).toEqual({ id: 'Characters:好' });
+    expect(call.search(search)).toEqual({ id: 'Characters:好', focus: 1 });
   });
 });
