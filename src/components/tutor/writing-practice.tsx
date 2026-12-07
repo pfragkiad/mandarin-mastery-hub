@@ -280,24 +280,22 @@ function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyp
     ? done ? `All ${total} strokes drawn` : `Next: stroke ${next + 1} of ${total}${stroke?.pinyin ? `, ${stroke.pinyin}` : ''}`
     : `${Math.min(next, total)} of ${total} strokes drawn`) + (result ? `, ${resultLabel(result)}` : '');
   const label = word ? `${word.label}${wordGlyph ? ` ${wordGlyph}` : ''}${word.reading ? ` (${word.reading})` : ''} · ${status}${word.repeat ? ` · ${word.repeat.note}` : ''}` : status;
-  // Every top tile counts the stroke you are on, so an untouched character reads "1 / 5"
-  // and a finished one carries no count at all — the tick already says it is done.
-  const count = done ? '' : `${next + 1} / ${total}`;
-  // The count names its unit ("Stroke 1 / 15"), so it never reads as the character's position.
-  const index = <span className="stroke-index" aria-hidden="true">{count ? <><span className="stroke-index-unit">Stroke</span> {count}</> : count}</span>;
   // The sub-line names a stroke in every mode (owner's choice): with the Next stroke switch on
   // it names the next stroke; with the switch off it names the stroke just completed ("current:
   // héng"), staying empty until the first stroke is drawn. While Play animates it names the
   // stroke being drawn. A stroke with no recorded name leaves it empty rather than guessing one.
   const currentStroke = next > 0 ? strokes[next - 1] : undefined;
-  const subLine = result ? <ResultText result={result}/>
-    : playing ? stroke?.pinyin ?? ''
+  const strokeLabel = playing ? stroke?.pinyin ?? ''
     : showStroke ? (stroke?.pinyin ? `next: ${stroke.pinyin}` : '')
     : (currentStroke?.pinyin ? `current: ${currentStroke.pinyin}` : '');
+  // Count completed strokes before the recorded stroke name; keep one progress line,
+  // while finished rounds retain their accuracy result instead.
+  const subLine = result ? <ResultText result={result}/>
+    : `${Math.min(next, total)} of ${total} drawn${strokeLabel ? ` · ${strokeLabel}` : ''}`;
   const blank = recall ? <span className="stroke-progress-unknown">?</span> : null;
   const picture = showStroke ? <StrokePicture strokes={strokes} groups={groups} index={next} glowId={glowId}/> : word ? wordGlyph ? <span lang="zh-CN" className="word-strip-glyph">{wordGlyph}</span> : blank : singleGlyph ? <span lang="zh-CN" className="word-strip-glyph">{singleGlyph}</span> : blank;
   const hintGlyph = hints?.enabled && (word ? wordShown : !recall || done) ? (word ? word.glyph : glyph) : undefined;
-  const meta = <TileMeta fact={fact} count={index}/>;
+  const meta = <TileMeta fact={fact}/>;
   // Identity follows the reading/speaker like decomposition; Recall withholds it until done.
   const identity = (word ? wordShown : !recall || done) ? fact?.identity : null;
   return (
@@ -315,8 +313,7 @@ function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyp
       {/* Header row (like the small grid card's): rank on the left, the character's position
           in the word on the right. */}
       {meta}
-      {/* Title line: a word character leads with its reading and speaker (one pair), then the
-          count; a single character reads "Stroke 3 / 12", or "Done" once finished. */}
+      {/* Reading and speaker stay separate from the completed-stroke status below. */}
       {word ? <span className="stroke-progress-head">
         {word.reading && <span className="word-strip-reading">
           <span className="pinyin word-strip-pinyin" aria-hidden="true">{word.reading}</span>
@@ -1391,8 +1388,6 @@ function WordCharacterStrip({ characters, repeats, focus, hideGlyphs, mode, prog
       // reported, otherwise its recorded count, so an untouched tile still reads "1 / 8".
       const total = p?.total ?? record?.strokes;
       const drawn = Math.min(p?.start ?? 0, total ?? 0);
-      // The same count as the focused tile: the stroke you are on, and nothing once done.
-      const count = total && !done ? `${Math.min(drawn + 1, total)} / ${total}` : '';
       const drawnNote = total ? `${drawn} of ${total} strokes drawn` : '';
       // The focused tile while its writer loads keeps the same frame with an empty picture
       // (no hanzi), so switching characters never flashes the glyph or changes the height.
@@ -1414,7 +1409,7 @@ function WordCharacterStrip({ characters, repeats, focus, hideGlyphs, mode, prog
       return <div key={`${c}-${i}`} className={`word-strip-tile stroke-progress-tile is-word${shownInk ? ` ${shownInk}` : ''}${loading || (menu && i === focus) ? ' is-selected' : ''}${revealed ? '' : ' is-blank'}${done ? ' is-done' : ''}`}>
         {done && <Check className="word-strip-done" aria-hidden="true"/>}
         <span className="stroke-progress-picture" aria-hidden="true">{hidden ? !revealed && !loading ? <span className="stroke-progress-unknown">?</span> : null : <span lang="zh-CN" className="word-strip-glyph">{c}</span>}<RepeatBadge repeat={repeat}/></span>
-        <TileMeta fact={menu ? { rank: cardFact.rank } : cardFact} identity={menu && revealed ? identity : null} count={menu ? null : <span className="stroke-index" aria-hidden="true">{count && <>Stroke {count}</>}</span>}/>
+        <TileMeta fact={menu ? { rank: cardFact.rank } : cardFact} identity={menu && revealed ? identity : null}/>
         <span className="stroke-progress-head">
           {single && <span className="word-strip-reading">
             <span className="pinyin word-strip-pinyin" aria-hidden="true">{single}</span>
