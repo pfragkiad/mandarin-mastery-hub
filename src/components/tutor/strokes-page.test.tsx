@@ -248,7 +248,7 @@ describe('character practice sections by mode', () => {
     expect(recallStrip.textContent).not.toContain('学');
     expect(recallStrip.textContent).not.toContain('乙');
     // Each blank tile carries its own recorded stroke count on its title line.
-    expect(Array.from(recallStrip.querySelectorAll('.tile-count-corner')).map(node => node.textContent)).toEqual(['1 / 8', '1 / 1']);
+    expect(Array.from(recallStrip.querySelectorAll('.tile-count-corner')).map(node => node.textContent)).toEqual(['Stroke 1 / 8', 'Stroke 1 / 1']);
   });
 
   it("puts each tile's reading and its speaker in one centred pair", () => {
