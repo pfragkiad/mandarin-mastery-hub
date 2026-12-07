@@ -73,7 +73,7 @@ export function BabelStoneComponent({ token }: { token: string }) {
       ? <HintChar glyph={token} className="decomposition-glyph babelstone-glyph-link" renderCard={onClose => <BabelStoneHintCard token={token} definition={definition} glyph={glyph} onClose={onClose}/>}>{tile}</HintChar>
       : <Link to="/characters" search={{ tab: 'Components', view: 'graphical', id: babelStoneId(componentId) }} resetScroll={false} className="decomposition-glyph babelstone-glyph-link" title={`Open BabelStone component #${componentId}`} aria-label={`BabelStone component #${componentId}`}>{tile}</Link>}
     <small className="decomposition-facts babelstone-component-facts">
-      <span className="decomposition-meaning">{babelStoneGraphicalLabel(definition?.description ?? null)}</span>
+      <span className="decomposition-classification">{babelStoneGraphicalLabel(definition?.description ?? null)}</span>
       <span className="babelstone-component-source">BabelStone component #{componentId}<SourceInfo inline className="detail-footnote">
         BabelStone IDS.TXT · 2025-06-27<br/>
         {definition?.codePoint ? <>BabelStone Han PUA · U+{definition.codePoint.toString(16).toUpperCase()}<br/></> : null}
