@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button';
 import type { GameIcon } from './game-catalog';
 
 /** One sub-item of a nav group (a library section, a vocabulary tab, a game). */
-export type NavSub = { key: string; label: string; to: string; search?: Record<string, string> | undefined; active: boolean; icon?: GameIcon | undefined; cls: string };
+export type NavSub = { key: string; label: string; to: string; search?: Record<string, string> | undefined; active: boolean; icon?: GameIcon | undefined; cls: string; /** Draws a thin line above this sub-item, setting it apart from the ones before it (the Hanzi finder below the four Glyphs grids). */ divided?: boolean | undefined };
 
 /**
  * One main menu item plus its sub-items.
@@ -94,10 +94,10 @@ export function NavGroup({ id: itemId, name, to, search, icon: MainIcon, selecte
     </Button>
     {/* Full menu / drawer: sub-items always visible inside .nav-subs, whose left
         border is the thin guide line aligned with the parent icon. */}
-    {!rail && subs?.length ? <div className="nav-subs">{subs.map(s => <Fragment key={s.key}><Button asChild variant="ghost" className={`nav-sub-item ${s.cls} ${selected && s.active ? 'is-active' : ''}`}><Link to={s.to} search={s.search ?? {}} onClick={onNavigate} title={`Open ${s.label.toLowerCase()}`}>{s.icon && <s.icon/>}<span>{s.label}</span></Link></Button></Fragment>)}</div> : null}
+    {!rail && subs?.length ? <div className="nav-subs">{subs.map(s => <Fragment key={s.key}>{s.divided && <span className="nav-sub-divider" role="separator"/>}<Button asChild variant="ghost" className={`nav-sub-item ${s.cls} ${selected && s.active ? 'is-active' : ''}`}><Link to={s.to} search={s.search ?? {}} onClick={onNavigate} title={`Open ${s.label.toLowerCase()}`}>{s.icon && <s.icon/>}<span>{s.label}</span></Link></Button></Fragment>)}</div> : null}
     {flyoutEnabled && open && <div ref={flyoutRef} id={id} className="nav-flyout" role="group" aria-label={name} style={{ top: pos.top, left: pos.left }}>
       <span className="nav-flyout-title" aria-hidden="true">{name}</span>
-      {subs!.map(s => <Fragment key={s.key}><Button asChild variant="ghost" className={`nav-flyout-item ${selected && s.active ? 'is-active' : ''}`}><Link to={s.to} search={s.search ?? {}} onClick={() => { setOpen(false); onNavigate(); }}>{s.icon && <s.icon/>}<span>{s.label}</span></Link></Button></Fragment>)}
+      {subs!.map(s => <Fragment key={s.key}>{s.divided && <span className="nav-sub-divider" role="separator"/>}<Button asChild variant="ghost" className={`nav-flyout-item ${selected && s.active ? 'is-active' : ''}`}><Link to={s.to} search={s.search ?? {}} onClick={() => { setOpen(false); onNavigate(); }}>{s.icon && <s.icon/>}<span>{s.label}</span></Link></Button></Fragment>)}
     </div>}
   </div>;
 }
