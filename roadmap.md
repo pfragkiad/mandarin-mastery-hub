@@ -860,3 +860,4 @@
 - [x] Practice Strokes panel scrolls in its own box and follows the current stroke (Trace and Play)
 - [x] Strokes: no Trace/Recall without a recorded outline; stroke detail uses the unified card (tabs, pill, Print sheet footer)
 - [x] Clear legacy leftovers: remove the unused classic word card layout; strokes never get quick cards (drop stroke handling from hint cards)
+- [x] Direct Trace/Recall entry aligns the writing card at the detail window's content top; Trace opens Strokes by default, Recall keeps it hidden; 90 focused checks pass and glyph/word entries are browser-verified.

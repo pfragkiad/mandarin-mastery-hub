@@ -570,6 +570,14 @@ it('every canvas switch starts off and the drawer starts collapsed on a first vi
   expect(container.querySelector('.stroke-direction-overlay')).toBeNull();
 });
 
+it('opens Strokes when a record card arrives directly on Trace practice', async () => {
+  localStorage.setItem('tutor-practice-panel', '');
+  render(<WritingPractice character="我" mode="trace" view="practice"/>);
+  await waitFor(() => expect(fake.quiz).toHaveBeenCalled());
+  expect(screen.getByRole('tab', { name: 'Strokes' })).toHaveAttribute('aria-selected', 'true');
+  expect(document.querySelectorAll('.stroke-chip')).toHaveLength(3);
+});
+
 it('the Strokes tab opens every stroke tile and the chevron collapses the drawer', async () => {
   localStorage.setItem('tutor-practice-panel', '');
   render(<WritingPractice character="我" mode="trace"/>);

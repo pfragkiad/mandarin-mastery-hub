@@ -406,8 +406,8 @@ describe('unified vocabulary word character drawers', () => {
     }}/>;
     const { rerender } = render(view('practice'));
     const tab = await screen.findByRole('tab', { name: 'Strokes' });
-    // Closed on first arrival, and part of the writing card.
-    expect(tab).toHaveAttribute('aria-selected', 'false');
+    // Arriving directly on Practice (the grid's Trace action) opens Strokes by default.
+    expect(tab).toHaveAttribute('aria-selected', 'true');
     expect(tab.closest('.writing-tool')).not.toBeNull();
     rerender(view('details'));
     expect(screen.queryByRole('tab', { name: 'Strokes' })).toBeNull();
@@ -419,7 +419,8 @@ describe('unified vocabulary word character drawers', () => {
     const { rerender } = render(<StrokesPage initialCharacter="学乙" focus={0} mode="trace" embedded={{
       view: 'practice', cardKey: 'word-test', word, etymology: null, decomposition: null,
     }}/>);
-    fireEvent.click(await screen.findByRole('tab', { name: 'Strokes' }));
+    // Direct Practice entry already opened Strokes; switching characters must preserve it.
+    await screen.findByRole('tab', { name: 'Strokes' });
     expect(document.querySelector('.word-character-guide[data-character="学"] .stroke-guide-strip')).not.toBeNull();
     rerender(<StrokesPage initialCharacter="学乙" focus={1} mode="trace" embedded={{
       view: 'practice', cardKey: 'word-test', word, etymology: null, decomposition: null,

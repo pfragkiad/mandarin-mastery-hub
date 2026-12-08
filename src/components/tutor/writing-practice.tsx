@@ -151,6 +151,35 @@ function useRememberedChoice<T extends string>(key: string, initial: T, allowed:
   const update = (next: T) => { setValue(next); try { localStorage.setItem(key, next); } catch { /* ignore */ } };
   return [value, update];
 }
+
+/** A Trace/Recall action opens the record already on its Practice face. Align the whole
+ *  writing card (including the Trace/Recall tabs) with the detail window's content top,
+ *  scrolling only that window; the library page behind it must not move. Hidden writers
+ *  kept mounted for a word's other characters have no layout box and are ignored. */
+function alignPracticeEntry(node: HTMLElement | null): { content: HTMLElement; padding: string } | null {
+  if (!node || node.getClientRects().length === 0) return null;
+  const body = node.closest('.detail-sheet-body');
+  if (body instanceof HTMLElement) {
+    const padding = parseFloat(getComputedStyle(body).paddingTop) || 0;
+    const top = Math.max(0, node.getBoundingClientRect().top - body.getBoundingClientRect().top + body.scrollTop - padding);
+    // Recall hides its drawer, so its shorter card can otherwise hit the scroll bottom with the
+    // writer still too low. Add only the missing scroll room; the entry effect restores it when
+    // Usage opens or the card unmounts. This is spacing below the footer, never a content shift.
+    const max = body.scrollHeight - body.clientHeight;
+    const content = body.firstElementChild;
+    if (top > max && content instanceof HTMLElement) {
+      const previous = content.style.paddingBottom;
+      const current = parseFloat(getComputedStyle(content).paddingBottom) || 0;
+      content.style.paddingBottom = `${current + top - max}px`;
+      body.scrollTo({ top, behavior: 'auto' });
+      return { content, padding: previous };
+    }
+    body.scrollTo({ top, behavior: 'auto' });
+    return null;
+  }
+  node.scrollIntoView?.({ block: 'start', behavior: 'auto' });
+  return null;
+}
 function useRememberedFlag(key: string, initial: boolean): [boolean, (next: boolean | ((v: boolean) => boolean)) => void] {
   const [value, setValue] = useState(initial);
   useEffect(() => { try { const saved = localStorage.getItem(key); if (saved !== null) setValue(saved === '1'); } catch { /* storage unavailable */ } }, [key]);
@@ -516,6 +545,7 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
   const [localMode, setLocalMode] = useState<PracticeMode>('trace');
   const mode = selectedMode ?? localMode;
   const changeMode = (next: PracticeMode) => { setLocalMode(next); onModeChange?.(next); };
+  const practiceRoot = useRef<HTMLElement | null>(null);
   const target = useRef<HTMLDivElement>(null);
   // The drawing square fills the card width (aligned with the tabs and buttons).
   // Hanzi Writer maps touches in real pixels, so the writer is created at the
@@ -596,6 +626,56 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
   // in Watch/Trace; Recall starts collapsed each time it is entered so nothing reveals the answer.
   const [panelPref, setPanelPref] = useRememberedChoice<PracticePanel>('tutor-practice-panel', '', ['', 'strokes', 'decomposition', 'etymology']);
   const [recallPanel, setRecallPanel] = useState<PracticePanel>('');
+  // A grid/quick-card Trace or Recall action lands here with Practice already selected.
+  // Scroll once after the detail window's own mount effects; ordinary Usage → Practice tab
+  // switches keep their position. Trace opens Strokes even if the remembered drawer was closed;
+  // Recall still renders no drawer because its tiles would reveal the answer.
+  const practiceEntry = useRef(view === 'practice');
+  const openStrokesOnEntry = useRef(view === 'practice' && mode !== 'recall');
+  const entrySpacing = useRef<{ content: HTMLElement; padding: string } | null>(null);
+  useEffect(() => {
+    if (openStrokesOnEntry.current && panelOverride === undefined) setPanelPref('strokes');
+    if (!practiceEntry.current) return;
+    let frame = 0;
+    const align = () => {
+      if (!practiceEntry.current) return;
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        if (!practiceEntry.current) return;
+        const spacing = alignPracticeEntry(practiceRoot.current);
+        if (spacing && !entrySpacing.current) entrySpacing.current = spacing;
+      });
+    };
+    align();
+    // Rank/script facts and the drawer can settle after the first paint, changing how far the
+    // writer sits below the detail header. Re-align on those size changes, briefly; any manual
+    // scroll ends the entry adjustment immediately so the window never follows the learner.
+    const body = practiceRoot.current?.closest('.detail-sheet-body');
+    const content = body?.firstElementChild;
+    const observer = typeof ResizeObserver !== 'undefined' && content ? new ResizeObserver(align) : null;
+    if (content) observer?.observe(content);
+    const stop = () => { observer?.disconnect(); clearTimeout(timer); };
+    const timer = setTimeout(stop, 2000);
+    body?.addEventListener('wheel', stop, { passive: true });
+    body?.addEventListener('touchstart', stop, { passive: true });
+    return () => {
+      stop();
+      cancelAnimationFrame(frame);
+      body?.removeEventListener('wheel', stop);
+      body?.removeEventListener('touchstart', stop);
+      if (entrySpacing.current) {
+        entrySpacing.current.content.style.paddingBottom = entrySpacing.current.padding;
+        entrySpacing.current = null;
+      }
+    };
+  }, []); // Entry-only behavior: mode/tab changes must not scroll or reopen the drawer.
+  useEffect(() => {
+    if (view !== 'details') return;
+    practiceEntry.current = false;
+    if (!entrySpacing.current) return;
+    entrySpacing.current.content.style.paddingBottom = entrySpacing.current.padding;
+    entrySpacing.current = null;
+  }, [view]);
   useEffect(() => { setRecallPanel(''); }, [mode]);
   const arrows = arrowsPref && mode !== 'recall';
   const [medians, setMedians] = useState<MedianPoint[][]>([]);
@@ -1070,7 +1150,7 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
   // The Strokes | Decomposition | Etymology drawer belongs to the writing card, so in the
   // unified record card it shows on the Learn & Practice face only (hidden with the card on
   // In Context) and stays reachable while the Trace | Recall drawer is folded.
-  return <><section className="writing-tool writing-tool-tabbed" hidden={view === 'details'}><PracticeModeTabs mode={mode} onChange={changeMode}/>{progressRow}<div className={`writer-stage${characterNav ? ' has-char-nav' : ''}`}>{characterNav && <Button variant="ghost" size="icon" className="writer-char-nav is-prev" disabled={!characterNav.hasPrev} aria-label="Previous character" title="Previous character" onClick={characterNav.onPrev}><ChevronLeft size={20} aria-hidden="true"/></Button>}<div ref={board} className="writer-board writer-board-fill" style={typeof preferences.practiceCanvasSize === 'number' ? { ['--writer-size' as string]: `${canvasSize}px` } : undefined}><div className="writing-grid">{celebration}<div ref={target} className="hanzi-target"/><button type="button" className="writer-resize-handle" title="Drag to resize · double-click to reset" aria-label="Resize writing square" onPointerDown={startResize} onDoubleClick={resetSize}><svg width="14" height="14" viewBox="0 0 12 12" aria-hidden="true"><path d="M10.5 2.5 2.5 10.5M10.5 6.5 6.5 10.5M10.5 10.5h0" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round"/></svg></button>{highlighted.length > 0 && <svg className="component-stroke-overlay" viewBox="0 0 300 300" aria-label={`Highlighted strokes for ${selected?.glyph ?? component?.glyph}`}><g transform="translate(22, 247) scale(0.25, -0.25)">{highlighted.map(index => <path key={index} data-stroke-index={index} d={strokes[index]?.path}/>)}</g></svg>}{ready && arrows && <StrokeDirectionHints medians={medians} activeStroke={activeStroke}/>} {!ready && <div className="writer-message">{message.includes('couldn’t') ? <Button variant="outline" onClick={() => setRetry(n => n + 1)}>Try again</Button> : message.startsWith('No handwriting outline') ? null : 'Loading…'}</div>}</div></div>{characterNav && <Button variant="ghost" size="icon" className="writer-char-nav is-next" disabled={!characterNav.hasNext} aria-label="Next character" title="Next character" onClick={characterNav.onNext}><ChevronRight size={20} aria-hidden="true"/></Button>}</div><WriterStatus message={message} grade={messageGrade}/><div className="writer-controls writer-controls-arranged"><div className="writer-playback">{mode !== 'recall' && <Button disabled={!ready || pausing || (playing && stepMode)} onClick={playing ? pause : play}>{playing ? <Pause/> : <Play/>}<span className="writer-play-label">{playing ? 'Pause' : paused ? 'Resume' : 'Play'}</span></Button>}{mode === 'watch' && <><Button disabled={!ready || playing} variant="outline" title="Draw one stroke at a time" onClick={step}><StepForward/>Step</Button></>}<Button disabled={!ready} variant="outline" title="Reset character" aria-label="Reset character" onClick={reset}><RotateCcw/>Reset</Button>{onResetAll && <Button disabled={!ready} variant="outline" title="Reset every character in this word" aria-label="Reset all characters" onClick={() => { onResetAll(); reset(); }}><RotateCcw/>Reset all</Button>}</div>{canvasSwitches}</div>{guide}</section></>;
+  return <><section ref={practiceRoot} className="writing-tool writing-tool-tabbed" hidden={view === 'details'}><PracticeModeTabs mode={mode} onChange={changeMode}/>{progressRow}<div className={`writer-stage${characterNav ? ' has-char-nav' : ''}`}>{characterNav && <Button variant="ghost" size="icon" className="writer-char-nav is-prev" disabled={!characterNav.hasPrev} aria-label="Previous character" title="Previous character" onClick={characterNav.onPrev}><ChevronLeft size={20} aria-hidden="true"/></Button>}<div ref={board} className="writer-board writer-board-fill" style={typeof preferences.practiceCanvasSize === 'number' ? { ['--writer-size' as string]: `${canvasSize}px` } : undefined}><div className="writing-grid">{celebration}<div ref={target} className="hanzi-target"/><button type="button" className="writer-resize-handle" title="Drag to resize · double-click to reset" aria-label="Resize writing square" onPointerDown={startResize} onDoubleClick={resetSize}><svg width="14" height="14" viewBox="0 0 12 12" aria-hidden="true"><path d="M10.5 2.5 2.5 10.5M10.5 6.5 6.5 10.5M10.5 10.5h0" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round"/></svg></button>{highlighted.length > 0 && <svg className="component-stroke-overlay" viewBox="0 0 300 300" aria-label={`Highlighted strokes for ${selected?.glyph ?? component?.glyph}`}><g transform="translate(22, 247) scale(0.25, -0.25)">{highlighted.map(index => <path key={index} data-stroke-index={index} d={strokes[index]?.path}/>)}</g></svg>}{ready && arrows && <StrokeDirectionHints medians={medians} activeStroke={activeStroke}/>} {!ready && <div className="writer-message">{message.includes('couldn’t') ? <Button variant="outline" onClick={() => setRetry(n => n + 1)}>Try again</Button> : message.startsWith('No handwriting outline') ? null : 'Loading…'}</div>}</div></div>{characterNav && <Button variant="ghost" size="icon" className="writer-char-nav is-next" disabled={!characterNav.hasNext} aria-label="Next character" title="Next character" onClick={characterNav.onNext}><ChevronRight size={20} aria-hidden="true"/></Button>}</div><WriterStatus message={message} grade={messageGrade}/><div className="writer-controls writer-controls-arranged"><div className="writer-playback">{mode !== 'recall' && <Button disabled={!ready || pausing || (playing && stepMode)} onClick={playing ? pause : play}>{playing ? <Pause/> : <Play/>}<span className="writer-play-label">{playing ? 'Pause' : paused ? 'Resume' : 'Play'}</span></Button>}{mode === 'watch' && <><Button disabled={!ready || playing} variant="outline" title="Draw one stroke at a time" onClick={step}><StepForward/>Step</Button></>}<Button disabled={!ready} variant="outline" title="Reset character" aria-label="Reset character" onClick={reset}><RotateCcw/>Reset</Button>{onResetAll && <Button disabled={!ready} variant="outline" title="Reset every character in this word" aria-label="Reset all characters" onClick={() => { onResetAll(); reset(); }}><RotateCcw/>Reset all</Button>}</div>{canvasSwitches}</div>{guide}</section></>;
 }
 type CharFact = { pinyin: string; meaning: string; kind: ReferenceKind; note: string; word?: { pinyin: string; meaning: string } };
 
@@ -1213,6 +1293,10 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus: request
   // Etymology and then moving to another character keeps that tab open; Recall still locks it.
   // Usage shows the same single drawer for the dropdown's character, so it shares the choice.
   const [wordPanel, setWordPanel] = useRememberedChoice<PracticePanel>('tutor-practice-panel', '', ['', 'strokes', 'decomposition', 'etymology']);
+  // The shared word drawer is owned here rather than by its hidden sibling writers. Apply the
+  // same direct-Trace default after this hook has loaded the remembered choice, just once.
+  const openWordStrokesOnEntry = useRef(Boolean(isWord && embedded?.view === 'practice' && mode !== 'recall'));
+  useEffect(() => { if (openWordStrokesOnEntry.current) setWordPanel('strokes'); }, []); // eslint-disable-line react-hooks/exhaustive-deps
   // The shared detail window owns the trail: a link followed inside this page (a
   // Decomposition part) is recorded by the window itself, so the chain back through
   // Practice to the originating card stays intact and the Back dropdown can offer it.
