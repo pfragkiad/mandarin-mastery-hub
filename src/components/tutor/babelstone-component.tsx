@@ -5,6 +5,8 @@ import { Button } from '@/components/ui/button';
 import { babelStoneDescriptionText, babelStoneGraphicalLabel, babelStoneId, resolveBabelStoneComponent, type BabelStoneComponent as ComponentDefinition } from '@/lib/babelstone-components';
 import { HintChar, useLessonHints } from './lesson-hints';
 import { DetailExampleReference } from './detail-example-reference';
+import { GraphicalRelationshipNotes } from './graphical-relationship';
+import type { GraphicalRelationshipQuery } from '@/lib/graphical-relationships';
 
 /** Load the BabelStone Han PUA font face for a single code point, returning the rendered glyph when ready. */
 export function useBabelStoneGlyph(codePoint: number | null | undefined): string | null {
@@ -27,7 +29,7 @@ export function useBabelStoneGlyph(codePoint: number | null | undefined): string
 /** One source-only quick card, with the same small-card layout as glyph hints.
  * The supplied definition and font glyph retain the numbered identity; its single
  * destination is Graphical Components, never a substituted lexical character. */
-function BabelStoneHintCard({ token, definition, glyph, onClose }: { token: string; definition: ComponentDefinition | undefined; glyph: string | null; onClose: () => void }) {
+function BabelStoneHintCard({ token, definition, glyph, relationshipQuery, onClose }: { token: string; definition: ComponentDefinition | undefined; glyph: string | null; relationshipQuery: GraphicalRelationshipQuery; onClose: () => void }) {
   const id = definition?.id ?? token.slice(1, -1);
   const label = `Open BabelStone component #${id}`;
   return <div className="lesson-hint-body">
@@ -46,13 +48,16 @@ function BabelStoneHintCard({ token, definition, glyph, onClose }: { token: stri
           <span className="lesson-hint-word-facts"><span className="lesson-hint-word-meaning">{babelStoneDescriptionText(definition?.description ?? null)}</span></span>
         </span>
       </DetailExampleReference>
+      <GraphicalRelationshipNotes query={relationshipQuery} limit={3}/>
     </div>
   </div>;
 }
 
 /** Font-specific source glyph: shared quick-card target when enabled, exact
  * graphical-library link otherwise. No lexical lookup or inferred pronunciation. */
-export function BabelStoneComponent({ token }: { token: string }) {
+/** `relationshipQuery`: the exact occurrence in a bound G-source tree, when the caller has
+ *  one; otherwise approved related-form links are looked up for the numbered part as a whole. */
+export function BabelStoneComponent({ token, relationshipQuery }: { token: string; relationshipQuery?: GraphicalRelationshipQuery | null | undefined }) {
   const hints = useLessonHints();
   const [resolved, setResolved] = useState<{ token: string; definition: ComponentDefinition } | null>(null);
   useEffect(() => {
@@ -66,13 +71,15 @@ export function BabelStoneComponent({ token }: { token: string }) {
   const definition = current?.definition;
   const componentId = definition?.id ?? token.slice(1, -1);
   const glyph = useBabelStoneGlyph(definition?.codePoint);
+  const relationships = relationshipQuery ?? { partId: babelStoneId(componentId) };
   const tile = glyph ? <strong className="babelstone-pua-glyph">{glyph}</strong> : <span className="babelstone-component-id">{token}</span>;
   return <div className="decomposition-part babelstone-component" data-component-id={componentId}>
     {hints?.enabled
-      ? <HintChar glyph={token} className="decomposition-glyph babelstone-glyph-link" renderCard={onClose => <BabelStoneHintCard token={token} definition={definition} glyph={glyph} onClose={onClose}/>}>{tile}</HintChar>
+      ? <HintChar glyph={token} className="decomposition-glyph babelstone-glyph-link" renderCard={onClose => <BabelStoneHintCard token={token} definition={definition} glyph={glyph} relationshipQuery={relationships} onClose={onClose}/>}>{tile}</HintChar>
       : <Link to="/characters" search={{ tab: 'Components', view: 'graphical', id: babelStoneId(componentId) }} resetScroll={false} className="decomposition-glyph babelstone-glyph-link" title={`Open BabelStone component #${componentId}`} aria-label={`BabelStone component #${componentId}`}>{tile}</Link>}
     <small className="decomposition-facts babelstone-component-facts">
       <span className="decomposition-classification">{babelStoneGraphicalLabel(definition?.description ?? null)}</span>
+      <GraphicalRelationshipNotes query={relationships}/>
     </small>
   </div>;
 }

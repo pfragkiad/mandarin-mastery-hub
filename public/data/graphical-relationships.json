@@ -1,0 +1,11 @@
+{
+  "format": "mandarin-graphical-relationships",
+  "schemaVersion": 1,
+  "generatedBy": "python scripts/export-graphical-relationships.py --write",
+  "reviewStatus": "no-approved-relationships",
+  "notice": "Not verified modern etymology",
+  "sourcePriority": "howell-over-shuowen-on-conflict",
+  "lexicalInheritanceAllowed": false,
+  "approvedRuntimeRelationships": 0,
+  "relationships": []
+}

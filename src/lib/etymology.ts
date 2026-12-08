@@ -219,3 +219,19 @@ export async function resolveEtymology(request: EtymologyRequest): Promise<Etymo
     return parsed.success ? etymologyView(index, request, await validateEtymologyTranslations(parsed.data)) : null;
   } catch { return null; }
 }
+
+/** One exact source entry of a Characters headword, read from its checksum-pinned shard.
+ *  Used by graphical relationships to re-verify the passage an approval was bound to;
+ *  null on any identity, integrity or schema mismatch (fail closed). */
+export async function loadEtymologyEntry(headword: string, entryId: string): Promise<EtymologyEntry | null> {
+  try {
+    const index = await loadEtymologyIndex();
+    const target = index.records[`Characters:${headword}`];
+    if (!target || target.glyph !== headword) return null;
+    const characters = await loadShard(index, target.file);
+    const parsed = characterSchema.safeParse(characters[headword]);
+    if (!parsed.success) return null;
+    const entry = (await validateEtymologyTranslations(parsed.data)).entries.find(item => item.id === entryId);
+    return entry && entry.headword === headword ? entry : null;
+  } catch { return null; }
+}

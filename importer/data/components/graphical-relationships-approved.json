@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "attribution": "Owner-approved runtime relationships for graphical components. Authored by hand; one row per exact parent occurrence. Empty until the owner approves a candidate from graphical-relationships-review.json.",
+  "sourcePriority": "howell-over-shuowen-on-conflict",
+  "rowFields": ["partId", "parentGlyph", "token", "expression", "qualifiers", "path", "treeChecksum", "targetGlyph", "sourceEntryId", "sourceTextSha256", "approvedBy", "approvedOn", "note"],
+  "approvals": []
+}

@@ -17,7 +17,7 @@ afterEach(() => { cleanup(); listen.mockClear(); });
 describe('independent related-record pronunciation', () => {
   it('opens the exact 卷 record and speaks its own juǎn reading', () => {
     render(<ComponentFormReference glyph="龹"/>);
-    const link = screen.getByRole('link', { name: 'Open character 卷' });
+    const link = screen.getByRole('link', { name: "Click to open 卷's character usage" });
     expect(link).toHaveAttribute('href', '/characters?tab=Characters&id=Characters%3A%E5%8D%B7');
     const speaker = screen.getByRole('button', { name: 'Listen to 卷 (juǎn)' });
     expect(link.contains(speaker)).toBe(false);
@@ -29,7 +29,7 @@ describe('independent related-record pronunciation', () => {
   it('keeps variant meaning attribution distinct from the phonetic-related label', () => {
     const { rerender } = render(<ComponentFormReference glyph="歨"/>);
     expect(screen.getByText('Meaning from')).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: 'Open character 步' })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: "Click to open 步's character usage" })).toBeInTheDocument();
     rerender(<ComponentFormReference glyph="龹"/>);
     expect(screen.getByText('Related character')).toBeInTheDocument();
   });

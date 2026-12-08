@@ -834,3 +834,8 @@
 # BabelStone contextual meat form
 - [x] Resolve ⺝ through the owning character's declared radical, with direct-G source evidence; preserve moon and standalone identities, source trees and stroke bindings.
 - [x] Verify 胃 and related meat forms, moon counterexamples and strict source disagreement; 102 focused tests passed.
+
+# Graphical component relationships (related historical form)
+- [x] Shared lazy adapter over an approved runtime export only (exact parent/token/expression/qualifiers/path/treeChecksum/sourceTextSha256; fail closed). Candidate queue is never read by the app.
+- [x] Show "Not verified modern etymology" first, then "Related historical form in <parent>: <target>" (exact record link, independent audio, English draft status separate) in: decomposition graphical tiles, graphical grid cards, hint cards, graphical detail cards.
+- [ ] Blocked on owner: 0 relationships approved for runtime; nothing renders until an approved export exists.

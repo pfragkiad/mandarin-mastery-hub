@@ -6652,3 +6652,12 @@ html[data-display-size] .practice-progress-row .stroke-progress-picture .word-st
 :is(.word-character-picker, .word-character-picker-option) .decomposition-glyph:not(.is-radical) strong { color: var(--primary); }
 .word-character-picker-check { flex: none; color: var(--primary); }
 .word-character-select > .decomposition-part { min-height: 46px; flex: 1 1 220px; min-width: 0; }
+
+/* Approved "related historical form" note for graphical components (breakdown tiles, graphical
+   grid cards, hint cards, graphical detail cards). It reuses the library-note type scale and the
+   decomposition tile for the linked target; the warning leads on its own line so it is read first. */
+.graphical-relationship { display: flex; flex-direction: column; gap: 4px; min-width: 0; color: var(--muted-foreground); font-size: 10px; line-height: 1.8; }
+.graphical-relationship-notice { font-weight: 600; color: var(--foreground); }
+.graphical-relationship-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; min-width: 0; }
+.catalog-detail > .graphical-relationship { margin-top: 14px; }
+.babelstone-tile > .graphical-relationship { padding: 0 16px 10px; }

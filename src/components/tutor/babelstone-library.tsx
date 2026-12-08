@@ -38,6 +38,7 @@ import { UsageLabel } from './usage-label';
 import { ExamplePronunciation } from './example-pronunciation';
 import { SmallGridMeaning } from './small-grid-meaning';
 import { RecordDetailTitle } from './record-detail-title';
+import { GraphicalRelationshipNotes } from './graphical-relationship';
 import { useWorkspace } from './workspace';
 
 /** One BabelStone graphical component paired with its direct-G parent characters in the catalogue. */
@@ -264,6 +265,8 @@ export function BabelStoneCard({ item, selected, charMap, onDetails }: {
       </span>
       <span className="word-meaning catalog-entry-meaning">{meaningText}</span>
     </div>
+    {/* Approved related historical forms only; absent (no box, no gap) for every other part. */}
+    <GraphicalRelationshipNotes query={{ partId: detailId }} limit={2}/>
     <RecordCardFooter metadata={countLabel} hanzi={ariaGlyphLabel} bookmarked={false} onBookmark={() => undefined} comfortable={preferences.libraryView === 'list'} footerRef={footerRef} hideBookmark hidePractice onDetails={() => onDetails(detailId)}/>
   </article>;
 }
@@ -345,6 +348,7 @@ export function BabelStoneDetail({ componentId, definition, parents }: {
       <div><dt>Component number</dt><dd>#{componentId}</dd></div>
       <div><dt>Frequency</dt><dd>{parents.length} {parents.length === 1 ? 'character' : 'characters'}</dd></div>
     </dl>
+    <GraphicalRelationshipNotes query={{ partId: babelStoneId(componentId) }}/>
     <GraphicalParentSection parents={parents} backLabel={`BabelStone #${componentId}`}/>
   </div>;
 }
@@ -375,6 +379,7 @@ export function UnicodeGraphicalDetail({ item }: { item: UnicodeGraphicalItem })
       <div><dt>Code point</dt><dd>{item.codePointLabel}</dd></div>
       <div><dt>Frequency</dt><dd>{item.parents.length} {item.parents.length === 1 ? 'character' : 'characters'}</dd></div>
     </dl>
+    <GraphicalRelationshipNotes query={{ partId: item.detailId }}/>
     <GraphicalParentSection parents={item.parents} backLabel={`Unicode ${item.codePointLabel}`}/>
   </div>;
 }
