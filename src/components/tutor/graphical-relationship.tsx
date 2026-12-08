@@ -1,6 +1,8 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import { Link } from '@tanstack/react-router';
 import { catalog, characterAudioRequest } from '@/lib/catalog-store';
+import { libraryEntries } from '@/lib/character-library';
+import { CharacterSmallCard } from './character-small-card';
 import { graphicalRelationshipQueryKey, graphicalRelationships, type GraphicalRelationshipQuery, type VerifiedGraphicalRelationship } from '@/lib/graphical-relationships';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { ExamplePronunciation } from './example-pronunciation';
@@ -8,7 +10,7 @@ import { SourceInfo } from './source-info';
 import { MeaningText } from './meaning-text';
 import { HintChar, useLessonHints } from './lesson-hints';
 import { SentenceHints } from './sentence-section';
-import { combinedReasonParent, identifiedHanziForms, occurrenceForm, type CombinedReasonParent, type EtymologyEvidence, type OccurrenceForm } from '@/lib/graphical-combined-forms';
+import { combinedReasonParent, hanziStandIns, identifiedHanziForms, occurrenceForm, standInOccurrence, type CombinedReasonParent, type EtymologyEvidence, type OccurrenceForm, type StandIn } from '@/lib/graphical-combined-forms';
 import type { DecompositionNode } from '@/lib/character-library';
 
 /** Hook over occurrenceForm (combined reason, or etymology alone): null until answered and
@@ -42,6 +44,77 @@ export function useIdentifiedHanziForms(parent: string | undefined, hanziTree: D
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [key]);
   return state.key === key ? state.forms : NO_FORMS;
+}
+/** Hook over standInOccurrence for one breakdown place; null until answered. */
+function useStandIn(part: string | null, parent: string | null) {
+  const key = part && parent ? `${part}|${parent}` : '';
+  const [state, setState] = useState<{ key: string; found: StandIn | null }>({ key: '', found: null });
+  useEffect(() => {
+    if (!part || !parent) return;
+    let active = true;
+    void standInOccurrence(part, parent).then(found => { if (active) setState({ key, found }); });
+    return () => { active = false; };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [key]);
+  return state.key === key ? state.found : null;
+}
+
+const NO_STAND_INS: Record<string, StandIn> = {};
+/** Visual stand-ins per place of a character's Hanzi graphical structure (see hanziStandIns);
+ *  same inputs as useIdentifiedHanziForms. Empty until answered. */
+export function useHanziStandIns(parent: string | undefined, hanziTree: DecompositionNode | undefined, alternatives: readonly { tree?: DecompositionNode | null | undefined; expression: string; qualifiers: string }[]): Record<string, StandIn> {
+  const key = parent && hanziTree ? `${parent}|${alternatives.map(item => `${item.expression}/${item.qualifiers}`).join('|')}` : '';
+  const [state, setState] = useState<{ key: string; found: Record<string, StandIn> }>({ key: '', found: NO_STAND_INS });
+  useEffect(() => {
+    if (!parent || !hanziTree) return;
+    let active = true;
+    void hanziStandIns(parent, hanziTree, alternatives).catch(() => NO_STAND_INS).then(found => { if (active) setState({ key, found }); });
+    return () => { active = false; };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [key]);
+  return state.key === key ? state.found : NO_STAND_INS;
+}
+
+/** Characters (of `candidates`, the ones with no related form) where `part` is a visual
+ *  stand-in (see standInOccurrence). Empty until every candidate is answered. */
+export function useStandInParents(part: string | null, candidates: string[]): StandIn[] {
+  const key = part && candidates.length ? `${part}|${candidates.join('')}` : '';
+  const [state, setState] = useState<{ key: string; rows: StandIn[] }>({ key: '', rows: [] });
+  useEffect(() => {
+    if (!part || !candidates.length) return;
+    let active = true;
+    void Promise.all(candidates.map(parent => standInOccurrence(part, parent)))
+      .then(rows => { if (active) setState({ key, rows: rows.filter((row): row is StandIn => row !== null) }); });
+    return () => { active = false; };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [key]);
+  return state.key === key ? state.rows : [];
+}
+
+/** Dual display for a visual stand-in under a breakdown tile (owner's rule, 聽):
+ *  line 1, the modern shape: "visual stand-in · not 玉" (correct for writing);
+ *  line 2, the origin from the etymology: "origin · right-hand element of 廷" (correct for
+ *  understanding), in Howell's own wording when he gives one. The named characters open the
+ *  usual quick card; nothing of them is copied onto the part. */
+export function StandInNote({ standIn }: { standIn: StandIn }) {
+  const hints = useLessonHints();
+  const box = (glyph: string) => hints?.enabled
+    ? <HintChar key={glyph} glyph={glyph} className="graphical-structural-target" lang="zh-CN">{glyph}</HintChar>
+    : <Link key={glyph} to="/characters" search={{ tab: 'Characters', id: `Characters:${glyph}` }} resetScroll={false} className="graphical-structural-target" lang="zh-CN" title={openDetailsHint(glyph, 'Characters')}>{glyph}</Link>;
+  return <span className="graphical-stand-in" data-stand-in={standIn.notForms.join('')}>
+    <span className="graphical-structural-variant">
+      <span className="graphical-structural-words">visual stand-in · not</span>
+      {standIn.notForms.map(box)}
+      <SourceInfo inline className="detail-footnote">
+        Modern shape · written like the form of <span lang="zh-CN">{standIn.notForms.join(' / ')}</span>; follow it for writing.<br/>
+        Origin · {sourceName(standIn.source)}{standIn.headword !== standIn.parent && <> (entry for <span lang="zh-CN">{standIn.headword}</span>)</>} does not name <span lang="zh-CN">{standIn.notForms.join(' / ')}</span> in this character.
+      </SourceInfo>
+    </span>
+    {standIn.origin && <span className="graphical-structural-variant">
+      <span className="graphical-structural-words">origin · {standIn.origin.phrase}</span>
+      {box(standIn.origin.glyph)}
+    </span>}
+  </span>;
 }
 const sourceName = (source: EtymologyEvidence['source']) => source === 'howell' ? 'Howell’s account' : 'Shuowen jiezi';
 
@@ -81,13 +154,6 @@ export function useCombinedReasonParents(part: string | null, candidates: { hanz
   return state.key === key ? state.rows : [];
 }
 
-/** English status of the cited passage: Howell is the author's own English; Shuowen
- *  English is the separate AI draft layer, with its review state disclosed. */
-function englishStatus(row: VerifiedGraphicalRelationship) {
-  if (row.entry.sourceId === 'howell') return 'English · Howell’s own interpretation, unreviewed source material';
-  return row.entry.translation?.editorialReview ? 'English · AI-generated draft, partly reviewed' : 'English · AI-generated draft, not reviewed';
-}
-
 /** Rows that point at the same target, in first-seen order: one part can sit in dozens of
  *  parents with the same approved form (𤣩 → 玉), and that must read as one line, not dozens. */
 function byTarget(rows: VerifiedGraphicalRelationship[]) {
@@ -117,7 +183,6 @@ function VariantLine({ target, scope, basis, children }: { target: VariantTarget
     {scope && <span className="graphical-structural-words">· {scope}</span>}
     <SourceInfo inline className="detail-footnote">
       {children}
-      The reading, speaker and meaning belong to <span lang="zh-CN">{target.glyph}</span>. This part keeps its own shape, with no borrowed reading, meaning, radical or strokes.
     </SourceInfo>
   </span>;
 }
@@ -164,21 +229,25 @@ export function GraphicalRelationshipNotes({ query, limit, combined = NO_COMBINE
       const three = group.extra.flatMap(item => item.basis === 'combined' ? [item] : []);
       const alone = group.extra.flatMap(item => item.basis === 'etymology' ? [item] : []);
       const byRadical = group.extra.filter(item => item.basis === 'radical');
-      const inherited = three.filter(item => item.headword !== item.parent).length;
+      const scope = parents.length <= NAMED_PARENTS ? <>in <span lang="zh-CN">{parents.join(', ')}</span></> : `in ${parents.length} characters`;
+      // One short hint: how many characters each kind of evidence covers, strongest first.
+      const approvedCount = unique(group.rows.map(item => item.parent.glyph)).length;
+      const count = (n: number) => `${n} ${n === 1 ? 'character' : 'characters'}`;
+      const hint = <>
+        {approvedCount > 0 && <>{count(approvedCount)} · etymology ({sources.join(', ')})<br/></>}
+        {three.length > 0 && <>{count(three.length)} · etymology + breakdown + dictionary radical<br/></>}
+        {alone.length > 0 && <>{count(alone.length)} · etymology alone (<span lang="zh-CN">{alone.map(item => item.parent).join(' ')}</span>)<br/></>}
+        {byRadical.length > 0 && <>{count(byRadical.length)} · dictionary radical only, weaker<br/></>}
+      </>;
+      // Detail card: the related form as the shared small character card, with the count in
+      // its header. Small surfaces (grid cards, hints) keep the one-line sentence.
+      const entry = limit ? undefined : libraryEntries('Characters').find(item => item.hanzi === group.target.glyph);
+      if (entry) return <div key={group.target.recordId} className="graphical-variant-card" data-basis={row ? 'approved' : 'combined'}>
+        <h3 className="babelstone-section-heading graphical-variant-heading">Structural variant of <span className="section-count">· {scope}</span><SourceInfo inline className="detail-footnote">{hint}</SourceInfo></h3>
+        <CharacterSmallCard entry={entry} kind="Characters"/>
+      </div>;
       return <span key={group.target.recordId} className="graphical-relationship-group">
-        <VariantLine basis={row ? 'approved' : 'combined'} target={group.target}
-          scope={parents.length <= NAMED_PARENTS ? <>in <span lang="zh-CN">{parents.join(', ')}</span></> : `in ${parents.length} characters`}>
-          {row && parents.length === 1
-            ? <>Verified via etymology · {sources[0]}, entry for <span lang="zh-CN">{row.source.headword}</span>
-              {row.source.sourceUrl && <> · <a href={row.source.sourceUrl} target="_blank" rel="noopener noreferrer">Source</a></>}<br/>
-              Applies to this exact place in <span lang="zh-CN">{row.parent.glyph}</span> only (<span lang="zh-CN">{row.expression}</span> · {row.qualifiers}).<br/></>
-            : <>{row && <>Verified via etymology · {sources.join(' and ')}, each character’s own entry{group.extra.length > 0 && <> ({unique(group.rows.map(item => item.parent.glyph)).length} characters)</>}<br/></>}
-              {three.length > 0 && <>Verified by a combined reason, all three agree ({three.length} {three.length === 1 ? 'character' : 'characters'}) · {unique(three.map(item => sourceName(item.source))).join(' or ')} names <span lang="zh-CN">{group.target.glyph}</span> as an element{inherited > 0 && <> ({inherited === three.length ? 'each' : inherited} through the entry for the character’s traditional form)</>}, the Hanzi graphical structure records the <span lang="zh-CN">{group.target.glyph}</span> radical at this place, and it is the dictionary radical (Unihan).<br/></>}
-              {alone.length > 0 && <>Verified via etymology alone ({alone.length} {alone.length === 1 ? 'character' : 'characters'}: <span lang="zh-CN">{alone.map(item => item.parent).join(' ')}</span>) · {unique(alone.map(item => sourceName(item.source))).join(' or ')} names <span lang="zh-CN">{group.target.glyph}</span> in the character’s make-up and nothing recorded conflicts; the dictionary radical there is a different one.<br/></>}
-              {byRadical.length > 0 && <>Identified via radical, the weaker group ({byRadical.length} {byRadical.length === 1 ? 'character' : 'characters'}: <span lang="zh-CN">{byRadical.map(item => item.parent).join(' ')}</span>) · no etymology notes are available; <span lang="zh-CN">{group.target.glyph}</span> is the dictionary radical (Unihan) at this place.<br/></>}
-              Applies to these {parents.length} characters only; other characters containing this part are not covered.<br/></>}
-          {unique(group.rows.map(englishStatus)).map(status => <span key={status}>{status}<br/></span>)}
-        </VariantLine>
+        <VariantLine basis={row ? 'approved' : 'combined'} target={group.target} scope={scope}>{hint}</VariantLine>
       </span>;
     })}
     {shown.length < all.length && <span className="graphical-relationship-more">+{all.length - shown.length} more in the component card</span>}
@@ -203,25 +272,20 @@ const NO_COMBINED: CombinedReasonParent[] = [];
 export function GraphicalStructuralVariant({ query, parent, part = null, gTree, structuralRadical }: { query: GraphicalRelationshipQuery | null; parent: string | null; part?: string | null | undefined; gTree?: DecompositionNode | undefined; structuralRadical: string | null }) {
   const exact = useGraphicalRelationships(query)[0];
   const found = useOccurrenceForm(exact ? null : part, parent, structuralRadical, gTree);
+  const standIn = useStandIn(exact || found ? null : part, parent);
   const formRow = found ? catalog.characters.find(item => item[0] === found.form) : undefined;
   const target = exact
     ? { glyph: exact.target.glyph, recordId: exact.target.recordId, reading: exact.targetReading, meaning: exact.target.row[2] ?? '' }
     : formRow ? { glyph: formRow[0]!, recordId: `Characters:${formRow[0]}`, reading: formRow[1] ?? '', meaning: formRow[2] ?? '' } : null;
-  if (!target) return null;
-  const via = found && found.basis !== 'radical' && <>{sourceName(found.source)}{found.headword !== parent && <> (entry for <span lang="zh-CN">{found.headword}</span>, this character’s traditional form)</>}</>;
+  if (!target) return standIn ? <SentenceHints backLabel="Component"><span className="decomposition-meaning"><StandInNote standIn={standIn}/></span></SentenceHints> : null;
+  const via = found && found.basis !== 'radical' && <>{sourceName(found.source)}{found.headword !== parent && <> (entry for <span lang="zh-CN">{found.headword}</span>)</>}</>;
   return <SentenceHints backLabel="Component"><span className="decomposition-meaning"><VariantLine target={target} basis={exact ? 'approved' : found?.basis ?? 'combined'}>
     {exact
-      ? <>Verified via etymology · {exact.entry.sourceId === 'howell' ? 'Howell' : 'Shuowen jiezi'}, entry for <span lang="zh-CN">{exact.source.headword}</span>, for this exact place in <span lang="zh-CN">{exact.parent.glyph}</span>.<br/>{englishStatus(exact)}<br/></>
+      ? <>Etymology · {exact.entry.sourceId === 'howell' ? 'Howell' : 'Shuowen jiezi'}, entry for <span lang="zh-CN">{exact.source.headword}</span></>
       : found?.basis === 'etymology'
-        ? <>Verified via etymology · {via} names <span lang="zh-CN">{target.glyph}</span> in this character’s make-up.<br/>
-          No conflict · this part is already identified as <span lang="zh-CN">{target.glyph}</span> in other characters, and no other source reads it differently here.<br/>
-          Dictionary radical · a different one, so it cannot confirm this place.<br/></>
+        ? <>Etymology alone · {via}</>
         : found?.basis === 'radical'
-        ? <>Identified via radical · <span lang="zh-CN">{target.glyph}</span> is this character’s dictionary radical (Unihan) at this place.<br/>
-          Etymology · no notes are available for this character, so this is weaker than etymology + radical.<br/></>
-        : <>Verified by a combined reason, all three agree:<br/>
-          Etymology · {via} names <span lang="zh-CN">{target.glyph}</span> as an element.<br/>
-          Hanzi graphical structure · records the <span lang="zh-CN">{target.glyph}</span> radical at this place.<br/>
-          Dictionary radical · <span lang="zh-CN">{target.glyph}</span> (Unihan).<br/></>}
+        ? <>Dictionary radical only, weaker · no etymology notes for this character</>
+        : <>Etymology ({via}) + breakdown + dictionary radical</>}
   </VariantLine></span></SentenceHints>;
 }

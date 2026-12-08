@@ -40,7 +40,7 @@ import { UsageLabel } from './usage-label';
 import { ExamplePronunciation } from './example-pronunciation';
 import { SmallGridMeaning } from './small-grid-meaning';
 import { RecordDetailTitle } from './record-detail-title';
-import { GraphicalRelationshipNotes, useCombinedReasonParents, useGraphicalRelationships } from './graphical-relationship';
+import { GraphicalRelationshipNotes, useCombinedReasonParents, useStandInParents, useGraphicalRelationships } from './graphical-relationship';
 import type { CombinedReasonParent } from '@/lib/graphical-combined-forms';
 import { useWorkspace } from './workspace';
 
@@ -284,7 +284,9 @@ export function BabelStoneCard({ item, selected, charMap, onDetails }: {
  *  so other parents are never implied; "Not identified yet" lists the remaining ones. */
 /** Filter value for parents without any related form; never a real glyph. */
 const UNIDENTIFIED = 'unidentified';
-function GraphicalParentSection({ parents, backLabel, partId, combined = [] }: { parents: string[]; backLabel: string; partId: string; combined?: CombinedReasonParent[] }) {
+/** Filter value for visual stand-ins (the shape is another form's, the origin is not). */
+const STAND_IN = 'stand-in';
+function GraphicalParentSection({ parents, backLabel, partId, part, combined = [] }: { parents: string[]; backLabel: string; partId: string; part: string; combined?: CombinedReasonParent[] }) {
   const { preferences } = useWorkspace();
   const relationships = useGraphicalRelationships({ partId });
   const [picked, setPicked] = useState<{ partId: string; form: string } | null>(null);
@@ -310,11 +312,19 @@ function GraphicalParentSection({ parents, backLabel, partId, combined = [] }: {
     const identified = new Set(forms.flatMap(item => item.entries.map(entry => entry.id)));
     return parentEntries.filter(entry => !identified.has(entry.id));
   }, [forms, parentEntries]);
+  // Split what is left: visual stand-ins (the etymology names another origin; 聽) and
+  // characters with nothing to go on yet.
+  const candidates = useMemo(() => unidentified.map(entry => entry.hanzi), [unidentified]);
+  const standIns = useStandInParents(part, candidates);
+  const standInEntries = useMemo(() => unidentified.filter(entry => standIns.some(item => item.parent === entry.hanzi)), [unidentified, standIns]);
+  const pending = useMemo(() => unidentified.filter(entry => !standInEntries.includes(entry)), [unidentified, standInEntries]);
+  const notForms = [...new Set(standIns.flatMap(item => item.notForms))];
   const mine = picked?.partId === partId ? picked.form : null;
   const active = mine ? forms.find(item => item.glyph === mine) ?? null : null;
-  const onlyUnidentified = mine === UNIDENTIFIED && unidentified.length > 0;
-  const showAll = !active && !onlyUnidentified;
-  const shownEntries = active ? active.entries : onlyUnidentified ? unidentified : parentEntries;
+  const onlyUnidentified = mine === UNIDENTIFIED && pending.length > 0;
+  const onlyStandIns = mine === STAND_IN && standInEntries.length > 0;
+  const showAll = !active && !onlyUnidentified && !onlyStandIns;
+  const shownEntries = active ? active.entries : onlyStandIns ? standInEntries : onlyUnidentified ? pending : parentEntries;
   // The shared small card; a simplified ↔ traditional pair with the same translation and
   // reading shares one (pairScriptForms). Counts above still count characters.
   const cards = pairScriptForms(shownEntries).map(({ key, forms }) => <CharacterSmallCard key={key} entry={forms[0]!} partners={forms.slice(1)} kind="Characters"/>);
@@ -322,11 +332,12 @@ function GraphicalParentSection({ parents, backLabel, partId, combined = [] }: {
     {forms.length > 0 && <div className="lesson-view-switch writer-speed-options graphical-form-filter" role="group" aria-label="Show characters">
       <Button variant="ghost" size="sm" type="button" className={showAll ? 'active' : ''} aria-pressed={showAll} onClick={() => setPicked(null)}>All with this part ({parentEntries.length})</Button>
       {forms.map(item => <Button key={item.glyph} variant="ghost" size="sm" type="button" className={active === item ? 'active' : ''} aria-pressed={active === item} onClick={() => setPicked({ partId, form: item.glyph })}>As variant of <span lang="zh-CN">{item.glyph}</span> ({item.entries.length})</Button>)}
-      {unidentified.length > 0 && <Button variant="ghost" size="sm" type="button" className={onlyUnidentified ? 'active' : ''} aria-pressed={onlyUnidentified} onClick={() => setPicked({ partId, form: UNIDENTIFIED })}>Not identified yet ({unidentified.length})</Button>}
+      {standInEntries.length > 0 && <Button variant="ghost" size="sm" type="button" className={onlyStandIns ? 'active' : ''} aria-pressed={onlyStandIns} onClick={() => setPicked({ partId, form: STAND_IN })}>Visual stand-in · not <span lang="zh-CN">{notForms.join(' / ')}</span> ({standInEntries.length})</Button>}
+      {pending.length > 0 && <Button variant="ghost" size="sm" type="button" className={onlyUnidentified ? 'active' : ''} aria-pressed={onlyUnidentified} onClick={() => setPicked({ partId, form: UNIDENTIFIED })}>Not identified yet ({pending.length})</Button>}
     </div>}
     <h3 className="babelstone-section-heading"><Puzzle aria-hidden="true" size={16}/>In a character <span className="section-count">({shownEntries.length})</span></h3>
     {parentEntries.length > 0
-      ? <SentenceHints backLabel={backLabel}><ExpandableCharacterGrid key={active?.glyph ?? (onlyUnidentified ? UNIDENTIFIED : 'all')} cards={cards} initialCount={12} label="All characters containing this component" /></SentenceHints>
+      ? <SentenceHints backLabel={backLabel}><ExpandableCharacterGrid key={active?.glyph ?? (onlyStandIns ? STAND_IN : onlyUnidentified ? UNIDENTIFIED : 'all')} cards={cards} initialCount={12} label="All characters containing this component" /></SentenceHints>
       : <div className="empty-state"><Search/><p>No recorded catalogue characters contain this component in their direct-G breakdown.</p></div>}
   </section>;
 }
@@ -373,7 +384,7 @@ export function BabelStoneDetail({ componentId, definition, parents }: {
       <div><dt>Frequency</dt><dd>{parents.length} {parents.length === 1 ? 'character' : 'characters'}</dd></div>
     </dl>
     <GraphicalRelationshipNotes query={{ partId: babelStoneId(componentId) }} combined={combined}/>
-    <GraphicalParentSection parents={parents} backLabel={`BabelStone #${componentId}`} partId={babelStoneId(componentId)} combined={combined}/>
+    <GraphicalParentSection parents={parents} backLabel={`BabelStone #${componentId}`} partId={babelStoneId(componentId)} part={`{${componentId}}`} combined={combined}/>
   </div>;
 }
 
@@ -408,6 +419,6 @@ export function UnicodeGraphicalDetail({ item }: { item: UnicodeGraphicalItem })
       <div><dt>Frequency</dt><dd>{item.parents.length} {item.parents.length === 1 ? 'character' : 'characters'}</dd></div>
     </dl>
     <GraphicalRelationshipNotes query={{ partId: item.detailId }} combined={combined}/>
-    <GraphicalParentSection parents={item.parents} backLabel={`Unicode ${item.codePointLabel}`} partId={item.detailId} combined={combined}/>
+    <GraphicalParentSection parents={item.parents} backLabel={`Unicode ${item.codePointLabel}`} partId={item.detailId} part={item.glyph} combined={combined}/>
   </div>;
 }

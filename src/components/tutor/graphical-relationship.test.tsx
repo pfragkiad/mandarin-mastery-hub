@@ -42,6 +42,8 @@ vi.mock('./example-pronunciation', () => ({
 }));
 // Quick cards are off here, so the form renders as its plain record link.
 vi.mock('./sentence-section', () => ({ SentenceHints: ({ children }: { children: ReactNode }) => <>{children}</> }));
+// The shared small character card needs the workspace; the detail card only has to hand it the form.
+vi.mock('./character-small-card', () => ({ CharacterSmallCard: ({ entry }: { entry: { hanzi: string } }) => <div data-small-card={entry.hanzi}/> }));
 vi.mock('./lesson-hints', () => ({ useLessonHints: () => null, HintChar: () => null }));
 afterEach(() => { cleanup(); listen.mockClear(); rows.current = []; rows.occurrence = []; resetCombinedReasonParents(); });
 
@@ -57,7 +59,7 @@ describe('related historical form note', () => {
 
   it('reads as one sentence naming the parent, linking the exact target with its own speaker', async () => {
     rows.current = [link];
-    const { container } = render(<GraphicalRelationshipNotes query={{ partId: 'Unicode:20087' }}/>);
+    const { container } = render(<GraphicalRelationshipNotes query={{ partId: 'Unicode:20087' }} limit={3}/>);
     const target = await screen.findByRole('link', { name: "Click to open 又's character usage" });
     expect(container.querySelector('.graphical-structural-variant')?.textContent).toMatch(/^structural variant of又\(yòuListen\)· in 有/);
     expect(target).toHaveAttribute('href', '/characters?tab=Characters&id=Characters%3A%E5%8F%88');
@@ -70,7 +72,7 @@ describe('related historical form note', () => {
   it('shows one line per target, however many parents share it', async () => {
     const inParent = (glyph: string) => ({ ...link, id: glyph, parent: { glyph, recordId: `Characters:${glyph}` } });
     rows.current = ['斑', '玩', '珍', '球'].map(inParent);
-    const { container } = render(<GraphicalRelationshipNotes query={{ partId: 'Unicode:20087' }}/>);
+    const { container } = render(<GraphicalRelationshipNotes query={{ partId: 'Unicode:20087' }} limit={3}/>);
     await screen.findByRole('link', { name: "Click to open 又's character usage" });
     expect(container.querySelectorAll('.graphical-structural-variant')).toHaveLength(1);
     expect(container.querySelector('.graphical-structural-variant')).toHaveTextContent('in 4 characters');
@@ -83,10 +85,20 @@ describe('related historical form note', () => {
     rows.current = ['斑', '玩', '珍'].map(inParent);
     // 现 holds through its traditional form's entry; 斑 is already approved.
     const combined = [{ parent: '现', form: link.target.glyph, headword: '現', source: 'howell' as const, basis: 'combined' as const }, { parent: '斑', form: link.target.glyph, headword: '斑', source: 'howell' as const, basis: 'combined' as const }];
-    const { container } = render(<GraphicalRelationshipNotes query={{ partId: 'Unicode:20087' }} combined={combined}/>);
+    const { container } = render(<GraphicalRelationshipNotes query={{ partId: 'Unicode:20087' }} limit={3} combined={combined}/>);
     await screen.findByRole('link', { name: "Click to open 又's character usage" });
     expect(container.querySelectorAll('.graphical-structural-variant')).toHaveLength(1);
     expect(container.querySelector('.graphical-structural-variant')).toHaveTextContent('in 4 characters');
+  });
+
+  // Owner's rule: on the detail card the related form is a full small card with the count in its header.
+  it('shows the related form as a small card with the character count in its header on the detail card', async () => {
+    const inParent = (glyph: string) => ({ ...link, id: glyph, parent: { glyph, recordId: `Characters:${glyph}` } });
+    rows.current = ['斑', '玩', '珍', '球'].map(inParent);
+    const { container } = render(<GraphicalRelationshipNotes query={{ partId: 'Unicode:20087' }}/>);
+    await waitFor(() => expect(container.querySelector('[data-small-card="又"]')).not.toBeNull());
+    expect(container.querySelector('.graphical-variant-heading')).toHaveTextContent('Structural variant of · in 4 characters');
+    expect(container.querySelector('.graphical-structural-variant')).toBeNull();
   });
 
   it('caps target lines on small surfaces and says how many remain', async () => {
@@ -145,6 +157,24 @@ describe('structural variant line on a breakdown tile', () => {
     for (const view of [noEtymology, other, none, howellFirst]) expect(view.container).toBeEmptyDOMElement();
   });
 
+  // Owner's generic rule for conflicting cases (聽): the part is 玉 elsewhere, but this
+  // character's etymology names another origin, so it reads as a visual stand-in, not 玉.
+  it('marks a visual stand-in where the etymology exists and does not name the form', async () => {
+    rows.current = [jade];
+    accounts['聽!'] = accounts['聽'];
+    accounts['聽'] = howell('聽', 'As per 𢛳# (true nature) + an element combining 耳 ear with the right-hand element of 廷 (extend straight) → *listen*.');
+    const { container } = render(<GraphicalStructuralVariant part="𤣩" query={{ ...occurrence, parent: '聽' }} parent="聽" structuralRadical={null}/>);
+    await waitFor(() => expect(container.querySelector('[data-stand-in="玉"]')).not.toBeNull());
+    expect(container).toHaveTextContent('visual stand-in · not');
+    expect(container).toHaveTextContent('origin · right-hand element of');
+    expect(container.querySelector('a[href*="%E5%BB%B7"]')).toHaveTextContent('廷');
+    // 琏 has no etymology notes at all: never a stand-in.
+    const none = render(<GraphicalStructuralVariant part="𤣩" query={{ ...occurrence, parent: '琏' }} parent="琏" structuralRadical={null}/>);
+    await new Promise(resolve => setTimeout(resolve, 30));
+    expect(none.container.querySelector('[data-stand-in]')).toBeNull();
+    accounts['聽'] = accounts['聽!']; delete accounts['聽!'];
+  });
+
   // Owner's rule (顼): radical 頁 and the Hanzi structure cannot answer, but Shuowen (via 頊)
   // names 玉 and the part is already approved as 玉 elsewhere, with no conflict.
   const tree = (...parts: string[]) => ({ glyph: '⿰', position: '', children: parts.map(glyph => ({ glyph, position: '' })) });
@@ -175,6 +205,9 @@ describe('structural variant line on a breakdown tile', () => {
     const prose = render(<GraphicalStructuralVariant part="𤣩" query={{ ...occurrence, parent: '聽' }} parent="聽" gTree={tree('耳', '𤣩')} structuralRadical={null}/>);
     const unknown = render(<GraphicalStructuralVariant part="𤣩" query={{ ...occurrence, parent: '农' }} parent="农" gTree={tree('𤣩', '页')} structuralRadical={null}/>);
     await new Promise(resolve => setTimeout(resolve, 30));
-    for (const view of [conflict, prose, unknown]) expect(view.container).toBeEmptyDOMElement();
+    for (const view of [conflict, unknown]) expect(view.container).toBeEmptyDOMElement();
+    // 聽 is never read as 玉: with notes that name another make-up it is a visual stand-in.
+    expect(prose.container).not.toHaveTextContent('structural variant of');
+    expect(prose.container.querySelector('[data-stand-in="玉"]')).not.toBeNull();
   });
 });

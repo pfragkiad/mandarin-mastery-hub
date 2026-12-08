@@ -6662,6 +6662,12 @@ html[data-display-size] .practice-progress-row .stroke-progress-picture .word-st
 .graphical-relationship-more { color: var(--muted-foreground); }
 .catalog-detail > .graphical-relationship { margin-top: 14px; padding: 12px 16px; border: 1px solid var(--border); border-radius: var(--form-radius); background: var(--card); font-size: 14px; }
 /* Related-form filter above the "In a character" grid; wraps when it no longer fits one line. */
+/* Detail card: the related form as the shared small character card under its own heading. */
+.catalog-detail > .graphical-relationship:has(> .graphical-variant-card) { padding: 0; border: 0; background: none; }
+.graphical-variant-card { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.graphical-variant-card > .glyph-parent-card { width: min(100%, 340px); }
+.graphical-variant-heading { display: flex; align-items: center; gap: 6px; margin: 0; }
+.graphical-stand-in { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
 .graphical-form-filter { display: flex; flex-wrap: wrap; width: fit-content; max-width: 100%; margin: 0 0 14px; }
 .graphical-form-filter button { font-size: 13px; }
 .graphical-form-filter button [lang] { font-family: var(--font-hanzi); font-size: 1.2em; margin-inline: 0.3em; }

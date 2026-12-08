@@ -3,7 +3,7 @@ import { resolveEnrichment, visibleGSourceDecompositions } from './character-enr
 import { inheritableCounterpart, resolveEtymology } from './etymology';
 import { howellInline, howellPresentation } from './howell-structure';
 import { hasKnownDecomposition } from './ids-tree';
-import { contextualRadical, declaredRadicalHeading, occurrenceContext } from './radical-context';
+import { contextualRadical, declaredRadicalHeading, occurrenceContext, sharedFamilyHeadings } from './radical-context';
 import { graphicalRelationships, loadGraphicalRelationships } from './graphical-relationships';
 
 /** The "combined reason" for reading an unlisted graphical part as a structural variant of a
@@ -108,20 +108,24 @@ export async function etymologyEvidence(parent: string, target: string): Promise
 export type IdentificationBasis = 'combined' | 'etymology' | 'radical';
 export type OccurrenceForm = ({ basis: 'combined' | 'etymology' } & EtymologyEvidence | { basis: 'radical' }) & { form: string };
 
-const approvedCache = new Map<string, Promise<string[]>>();
-/** The forms this exact part token is owner-approved as in other characters, re-verified
- *  against live data by the relationships adapter. Empty for a part with no approval. */
-export function approvedForms(part: string): Promise<string[]> {
+const approvedCache = new Map<string, Promise<{ forms: string[]; parents: Set<string> }>>();
+/** The owner-approved links of this exact part token, re-verified against live data by the
+ *  relationships adapter: the forms it is approved as, and the characters approved. */
+function approvedLinks(part: string) {
   let hit = approvedCache.get(part);
   if (!hit) {
     hit = (async () => {
       const partIds = [...new Set((await loadGraphicalRelationships()).filter(row => row.token === part).map(row => row.partId))];
-      const rows = (await Promise.all(partIds.map(partId => graphicalRelationships({ partId })))).flat();
-      return [...new Set(rows.filter(row => row.token === part).map(row => row.target.glyph))];
-    })().catch(() => []);
+      const rows = (await Promise.all(partIds.map(partId => graphicalRelationships({ partId })))).flat().filter(row => row.token === part);
+      return { forms: [...new Set(rows.map(row => row.target.glyph))], parents: new Set(rows.map(row => row.parent.glyph)) };
+    })().catch(() => ({ forms: [], parents: new Set<string>() }));
     approvedCache.set(part, hit);
   }
   return hit;
+}
+/** The forms this part is owner-approved as in other characters. Empty with no approval. */
+export async function approvedForms(part: string): Promise<string[]> {
+  return (await approvedLinks(part)).forms;
 }
 
 function leaves(node: DecompositionNode): string[] {
@@ -221,4 +225,65 @@ export async function identifiedHanziForms(parent: string, hanziTree: Decomposit
   }
   return found;
 }
-export function resetCombinedReasonParents() { cache.clear(); approvedCache.clear(); }
+/** A VISUAL STAND-IN (owner's generic rule for conflicting cases; 聽): the part is written
+ *  like the shape that is `notForms` elsewhere (𤣩 → 玉), but this character's etymology
+ *  notes exist and name none of those forms, so the shape here is not that form. Shown as a
+ *  dual display: the modern shape (correct for writing) and the etymological origin (correct
+ *  for understanding). `origin` is Howell's own wording when he places the part inside
+ *  another character ("the right-hand element of 廷"); nothing is resolved beyond that. */
+export type StandIn = { parent: string; notForms: string[]; headword: string; source: EtymologyEvidence['source']; origin: { phrase: string; glyph: string } | null };
+
+/** Howell's "<place> element of <character>" wording, kept verbatim. */
+const ORIGIN = /\b((?:the )?(?:(?:right|left)-hand|top|upper|lower|bottom|inner|outer|central|middle) (?:element|side|portion|part|half) of) (\p{Script=Han})/u;
+
+const standInCache = new Map<string, Promise<StandIn | null>>();
+/** Is `part` a visual stand-in in `parent`? Only for a part approved as some form elsewhere,
+ *  in a character whose notes (own, or its plain traditional counterpart's) name none of
+ *  those forms. Callers ask only for places that are neither approved nor identified. A
+ *  character without notes is never a stand-in: it stays "not identified yet". */
+export function standInOccurrence(part: string, parent: string): Promise<StandIn | null> {
+  const key = `${part}|${parent}`;
+  let hit = standInCache.get(key);
+  if (!hit) {
+    hit = (async () => {
+      const { forms: notForms, parents } = await approvedLinks(part);
+      // An approved character is never a stand-in, whatever the notes parser can read.
+      const view = notForms.length && !parents.has(parent) ? await etymologyNotes(parent) : null;
+      if (!view) return null;
+      for (const form of notForms) if (await etymologyEvidence(parent, form)) return null;
+      const howell = view.entries.find(entry => entry.sourceId === 'howell');
+      const match = howell ? ORIGIN.exec(howell.text) : null;
+      return { parent, notForms, headword: view.glyph, source: howell ? 'howell' as const : 'shuowen' as const, origin: match ? { phrase: match[1]!.replace(/^the /, ''), glyph: match[2]! } : null };
+    })().catch(() => null);
+    standInCache.set(key, hit);
+  }
+  return hit;
+}
+
+/** Stand-ins for places of the Hanzi graphical structure (key: child indexes joined by
+ *  "."): a Hanzi leaf that is a recorded shape of a form (王 for 玉) which a G-source part of
+ *  the same character merely stands in for. The tile then drops the look-alike's own
+ *  reading and meaning (王 in 聽 is not "king"). Matching is by recorded family forms only. */
+export async function hanziStandIns(parent: string, hanziTree: DecompositionNode | undefined, alternatives: readonly { tree?: DecompositionNode | null | undefined; expression: string; qualifiers: string }[]): Promise<Record<string, StandIn>> {
+  const found: Record<string, StandIn> = {};
+  if (!hanziTree) return found;
+  const standIns: StandIn[] = [];
+  for (const alternative of alternatives) {
+    if (!alternative.tree) continue;
+    for (const leaf of allLeafPaths(alternative.tree)) {
+      if (!(await approvedForms(leaf.glyph)).length) continue;
+      if ((await graphicalRelationships({ parent, token: leaf.glyph, expression: alternative.expression, qualifiers: alternative.qualifiers, path: leaf.path })).length) continue;
+      if (await occurrenceForm(leaf.glyph, parent, structuralRadicalAt(parent, hanziTree, alternative.tree, leaf.path), alternative.tree)) continue;
+      const standIn = await standInOccurrence(leaf.glyph, parent);
+      if (standIn) standIns.push(standIn);
+    }
+  }
+  if (!standIns.length) return found;
+  for (const leaf of allLeafPaths(hanziTree)) {
+    const families = sharedFamilyHeadings(leaf.glyph);
+    const standIn = standIns.find(item => item.notForms.some(form => families.includes(form)));
+    if (standIn) found[leaf.path.join('.')] = standIn;
+  }
+  return found;
+}
+export function resetCombinedReasonParents() { cache.clear(); approvedCache.clear(); standInCache.clear(); }

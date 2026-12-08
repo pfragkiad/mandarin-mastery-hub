@@ -86,6 +86,12 @@ export function occurrenceContext(root: DecompositionNode, character: string, pa
   return node ? { position: node.position, owner } : null;
 }
 
+/** Heading glyphs of the families this glyph is a recorded shared look-alike form of
+ *  (王 → 玉). Empty for a glyph without recorded shared forms. */
+export function sharedFamilyHeadings(glyph: string): string[] {
+  return (catalog.radicalIdentities.sharedForms?.[glyph]?.families ?? []).map(family => family.glyph);
+}
+
 export function contextualRadical(glyph: string, position: string, owner?: string, identified?: string): ContextualRadical {
   const identity = radicalIdentity(glyph);
   const shared = catalog.radicalIdentities.sharedForms?.[glyph];
