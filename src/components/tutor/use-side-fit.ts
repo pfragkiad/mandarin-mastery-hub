@@ -255,6 +255,14 @@ function sideLayoutFits(open: HTMLElement): boolean {
     const speaker = open.querySelector<HTMLElement>('.pinyin .tile-speaker');
     if (speaker && speaker.getBoundingClientRect().top >= text.getBoundingClientRect().bottom - 1) return false;
   }
+  // Graphical cards keep each reference value (tile + pinyin + speaker) beside its label.
+  // If a narrow text column moves that value onto another line, use the existing stacked body
+  // rather than presenting "structural variant of" and its character as separate lines.
+  for (const line of open.querySelectorAll<HTMLElement>('.babelstone-variant-lines .graphical-structural-variant')) {
+    const label = line.querySelector<HTMLElement>('.graphical-structural-words');
+    const value = line.querySelector<HTMLElement>('.babelstone-part-ref');
+    if (label && value && value.getBoundingClientRect().top >= label.getBoundingClientRect().bottom - 1) return false;
+  }
   const meaning = meaningElement(open);
   // Single-tile glyph cards (one form box) may keep a three-line translation beside the box;
   // every other card stacks once the translation would need a third line there.

@@ -846,3 +846,7 @@
 
 # Graphical component detail card selector
 - [x] "Structural variants" stays its own section (ordinary small cards); one selector row inside "In a character" (All · form tile + reading + count · stand-ins · not identified) filters the grid, per the mockup.
+
+# Graphical grid-card reference lines
+- [x] Put "part of" first and "structural variant of" second, with both using the same translation typography and shared hint tile + exact pinyin + speaker value.
+- [x] Reuse the existing stacked-card fit when a variant value would separate from its label; verified wide/narrow preview cards, 38 focused tests and typechecking.

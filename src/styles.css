@@ -1244,20 +1244,24 @@ html .global-search.global-search-expanded { --detail-sheet-default-width: 1040p
 .library-page.graphical-components-page .filter-bar.shared-filter-form { margin-block: var(--library-top-gap, 16px); }
 .graphical-components-page .shared-filter-form > .filter-submit:empty { display: none; }
 /* Graphical components use the standard catalog-card shell, body grid, typography,
-   density tokens and footer. Only their reference tile is content-specific: it replaces
-   the reading line because BabelStone records no lexical pronunciation. */
+   density tokens and footer. Their reference values name exact Characters records; the
+   graphical part itself has no lexical pronunciation. */
 .word-card.babelstone-tile { --card-ink: var(--graphical-ink); }
 .babelstone-reference-line { min-height: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .babelstone-ref-char { width: 28px; height: 28px; font-family: var(--font-hanzi); font-size: 18px; }
 .library-list-view .babelstone-ref-char { width: 34px; height: 34px; font-size: 22px; }
 .babelstone-reference-line .tile-absent { white-space: normal; }
-/* Graphical grid card: the reading slot lists the related forms (collapsed when there are
-   none); the "part of" line carries the reference character as a hint tile with its reading. */
-.babelstone-variant-lines { flex-direction: column; align-items: flex-start; gap: 4px; min-height: 0; font-size: 13px; font-weight: 500; line-height: 1.4; }
+/* Graphical grid card: "part of" is always the first text line and the related forms follow.
+   Both use the translation row's typography and the same tile + pinyin + speaker value. */
+.babelstone-variant-lines { flex-direction: column; align-items: flex-start; gap: 4px; min-height: 0; }
 .babelstone-variant-lines:empty { display: none; }
-/* Same grid slot as a glyph card's reading line (beside the box; second row once stacked). */
-.library-page .word-card .word-open .babelstone-variant-lines { grid-column: 2; grid-row: 1; align-self: start; margin: 0; }
-.library-page .word-card .word-open[data-stacked] .babelstone-variant-lines { grid-column: 1; grid-row: 2; }
+/* Keep the two translation-format lines in their own rows beside the box, or below it once
+   the shared card fit policy stacks the body. */
+.library-page .word-card.babelstone-tile .word-open .babelstone-part-of { grid-column: 2; grid-row: 1; align-self: start; margin: 0; }
+.library-page .word-card.babelstone-tile .word-open .babelstone-variant-lines { display: flex; grid-column: 2; grid-row: 2; align-self: start; margin: 0; }
+.library-page .word-card.babelstone-tile .word-open[data-stacked] .babelstone-part-of { grid-column: 1; grid-row: 2; }
+.library-page .word-card.babelstone-tile .word-open[data-stacked] .babelstone-variant-lines { grid-column: 1; grid-row: 3; }
+.babelstone-variant-lines .graphical-structural-words { color: inherit; }
 .babelstone-part-ref { display: inline-flex; align-items: center; gap: 6px; margin-left: 4px; vertical-align: middle; }
 .babelstone-part-ref + .babelstone-part-ref { margin-left: 8px; }
 .babelstone-part-of .babelstone-ref-char { border-radius: 6px; }

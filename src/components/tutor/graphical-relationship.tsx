@@ -12,6 +12,7 @@ import { HintChar, useLessonHints } from './lesson-hints';
 import { SentenceHints } from './sentence-section';
 import { combinedReasonParent, hanziStandIns, identifiedHanziForms, occurrenceForm, standInOccurrence, type CombinedReasonParent, type EtymologyEvidence, type OccurrenceForm, type StandIn } from '@/lib/graphical-combined-forms';
 import type { DecompositionNode } from '@/lib/character-library';
+import { ReferenceCharValue } from './graphical-reference-value';
 
 /** Hook over occurrenceForm (combined reason, or etymology alone): null until answered and
  *  whenever the part or the character is missing. */
@@ -171,9 +172,14 @@ type VariantTarget = { glyph: string; recordId: string; reading: string; meaning
  *  The form opens the usual character quick card when quick cards are on (otherwise it
  *  links to its exact record); the reading, speaker and meaning are that form's own. */
 /** `compact` (graphical grid cards): just the words, the boxed form, its reading and speaker. */
-function VariantLine({ target, scope, basis, compact = false, children }: { target: VariantTarget; scope?: ReactNode; basis?: string; compact?: boolean; children?: ReactNode }) {
+function VariantLine({ target, scope, basis, compact = false, showReading = true, children }: { target: VariantTarget; scope?: ReactNode; basis?: string; compact?: boolean; showReading?: boolean; children?: ReactNode }) {
   const hints = useLessonHints();
   const label = openDetailsHint(target.glyph, 'Characters');
+  // Graphical grid cards use exactly the same reference value as their "part of" line.
+  if (compact) return <span className="graphical-structural-variant" data-basis={basis}>
+    <span className="graphical-structural-words">structural variant of</span>
+    <ReferenceCharValue char={target.glyph} recordId={target.recordId} reading={target.reading} showReading={showReading}/>
+  </span>;
   return <span className="graphical-structural-variant" data-basis={basis}>
     <span className="graphical-structural-words">structural variant of</span>
     {hints?.enabled
@@ -202,7 +208,7 @@ function VariantLine({ target, scope, basis, compact = false, children }: { targ
 /** Detail card (no `limit`): the related forms sit in their own "Structural variants"
  *  section as ordinary small character cards (count in each header, arrow to the record).
  *  Filtering by a form lives in the "In a character" selector row, not here. */
-export function GraphicalRelationshipNotes({ query, limit, combined = NO_COMBINED, compact = false }: { query: GraphicalRelationshipQuery | null; limit?: number | undefined; combined?: CombinedReasonParent[] | undefined; compact?: boolean }) {
+export function GraphicalRelationshipNotes({ query, limit, combined = NO_COMBINED, compact = false, showReading = true }: { query: GraphicalRelationshipQuery | null; limit?: number | undefined; combined?: CombinedReasonParent[] | undefined; compact?: boolean; showReading?: boolean }) {
   const rows = useGraphicalRelationships(query);
   // One group per related form: its approved rows plus the characters that hold by the
   // combined reason (never counted twice when a character is also approved).
@@ -246,8 +252,8 @@ export function GraphicalRelationshipNotes({ query, limit, combined = NO_COMBINE
     return { group, row, parents, scope, hint, entry: entryOf(group.target.glyph) };
   });
   const cards = parts.filter(part => part.entry);
-  // Grid card: bare lines for the card's own reading slot (the card supplies the hint scope).
-  if (compact) return <>{parts.map(part => <VariantLine key={part.group.target.recordId} compact basis={part.row ? 'approved' : 'combined'} target={part.group.target}/>)}{shown.length < all.length && <span className="graphical-relationship-more">+{all.length - shown.length} more</span>}</>;
+  // Grid card: compact lines below "part of", sharing its tile + reading + speaker format.
+  if (compact) return <>{parts.map(part => <VariantLine key={part.group.target.recordId} compact showReading={showReading} basis={part.row ? 'approved' : 'combined'} target={part.group.target}/>)}{shown.length < all.length && <span className="graphical-relationship-more">+{all.length - shown.length} more</span>}</>;
   return <SentenceHints backLabel="Component"><div className="graphical-relationship" data-relationship-count={rows.length}>
     {/* Detail card: one section, one shared small character card per related form. */}
     {cards.length > 0 && <div className="graphical-variant-card">

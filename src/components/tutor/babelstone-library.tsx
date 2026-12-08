@@ -21,9 +21,7 @@ import { loadGSourceParentsIndex } from '@/lib/character-enrichment';
 import { libraryEntries, type LibraryEntry } from '@/lib/character-library';
 import { radicalFamily } from '@/lib/radical-strokes';
 import { usageRank } from '@/lib/usage-frequency';
-import { characterAudioRequest } from '@/lib/catalog-store';
 import { glyphRadicalLinks } from '@/lib/glyph-presentation';
-import { openDetailsHint } from '@/lib/tile-hints';
 import { useBabelStoneGlyph } from './babelstone-component';
 import { CardTopMeta, RecordCardFooter } from './record-card-footer';
 import { ExampleCardMeta, SentenceHints } from './sentence-section';
@@ -34,10 +32,9 @@ import { ExpandableCharacterGrid } from './expandable-character-grid';
 import { CharacterSmallCard } from './character-small-card';
 import { pairScriptForms } from '@/lib/syllable-characters';
 import { DetailExampleReference } from './detail-example-reference';
-import { SoundExampleGlyph } from './sound-example-glyph';
+import { ReferenceCharTile, ReferenceCharValue } from './graphical-reference-value';
 import { MultiReadingSpeakers, isMultiReading } from './reading-speakers';
 import { UsageLabel } from './usage-label';
-import { ExamplePronunciation } from './example-pronunciation';
 import { SmallGridMeaning } from './small-grid-meaning';
 import { RecordDetailTitle } from './record-detail-title';
 import { GraphicalRelationshipNotes, useCombinedReasonParents, useStandInParents, useGraphicalRelationships } from './graphical-relationship';
@@ -206,18 +203,9 @@ export function filterBabelStoneItems<T extends GraphicalItem>(items: T[], query
   });
 }
 
-/** Exact source-reference tile. Reuse the shared quick card when enabled; otherwise
- * retain its exact Characters link (or a static tile for an unrecorded character). */
-function ReferenceCharTile({ char, charMap }: { char: string; charMap: Map<string, LibraryEntry> }) {
-  const target = charMap.get(char);
-  return <SoundExampleGlyph glyph={char} className="babelstone-ref-char" fallback={target
-    ? <Link to="/characters" search={{ tab: 'Characters', id: target.id }} resetScroll={false} className="decomposition-glyph babelstone-ref-char" title={`Open character ${char}`}>{char}</Link>
-    : <span className="decomposition-glyph decomposition-glyph-static babelstone-ref-char">{char}</span>}/>;
-}
-
-/** Grid/list card for one graphical component (numbered BabelStone or unlisted Unicode). It reuses the
- * standard catalog-card header/body/footer and all three shared fit hooks; only the reading
- * line differs, showing the reference character because these parts have no reading. */
+/** Grid/list card for one graphical component (numbered BabelStone or unlisted Unicode). It reuses
+ * the standard catalog-card header/body/footer and shared fit hooks. The part itself has no lexical
+ * reading: its two translation-format lines name the recorded reference and any verified variants. */
 export function BabelStoneCard({ item, selected, charMap, onDetails }: {
   item: GraphicalItem;
   selected: boolean;
@@ -249,11 +237,6 @@ export function BabelStoneCard({ item, selected, charMap, onDetails }: {
     </span></div>
     <div ref={tileRef} className="word-open catalog-entry">
       <span className="word-character">
-        {/* Reading slot: the related forms this part stands for (form, reading, speaker); empty
-            and collapsed for parts with none. */}
-        <SentenceHints backLabel={backLabel}>
-          <span className="babelstone-reference-line babelstone-variant-lines"><GraphicalRelationshipNotes query={{ partId: detailId }} limit={2} compact/></span>
-        </SentenceHints>
         <span className="tile-hanzi-row" style={{ '--forms-per-row': 1 } as CSSProperties}>
           <strong lang="zh-CN" className="tile-form" aria-label={ariaGlyphLabel}>
             {item.kind === 'babelstone'
@@ -264,18 +247,22 @@ export function BabelStoneCard({ item, selected, charMap, onDetails }: {
           </strong>
         </span>
       </span>
-      {/* "part of 现": each reference character named in the text becomes its hint tile with
-          its own reading and speaker; the words around it stay as recorded. */}
+      {/* First line: "part of 现". Second line: each verified structural variant. Both use
+          ReferenceCharValue, so the hint tile, recorded reading and speaker stay identical. */}
       <SentenceHints backLabel={backLabel}>
         <span className="word-meaning catalog-entry-meaning babelstone-part-of" aria-label={meaningText}>
           {[...meaningText].map((ch, i) => {
             if (!references.includes(ch)) return ch;
             const target = charMap.get(ch);
-            return <span key={i} className="babelstone-part-ref"><ReferenceCharTile char={ch} charMap={charMap}/>{preferences.pinyin && target?.pinyin && <><span className="pinyin">{target.pinyin}</span><ExamplePronunciation request={characterAudioRequest(ch, target.pinyin)} label={`character ${ch}`}/></>}</span>;
+            return <ReferenceCharValue key={i} char={ch} recordId={target?.id} reading={target?.pinyin} showReading={preferences.pinyin} audioLabel={`character ${ch}`}/>;
           })}
           {/* A reference character the text does not name still gets its tile. */}
-          {references.filter(ch => !meaningText.includes(ch)).map(ch => <span key={ch} className="babelstone-part-ref"><ReferenceCharTile char={ch} charMap={charMap}/></span>)}
+          {references.filter(ch => !meaningText.includes(ch)).map(ch => {
+            const target = charMap.get(ch);
+            return <ReferenceCharValue key={ch} char={ch} recordId={target?.id} reading={target?.pinyin} showReading={preferences.pinyin} audioLabel={`character ${ch}`}/>;
+          })}
         </span>
+        <span className="word-meaning catalog-entry-meaning babelstone-variant-lines"><GraphicalRelationshipNotes query={{ partId: detailId }} limit={2} compact showReading={preferences.pinyin}/></span>
       </SentenceHints>
     </div>
     <RecordCardFooter metadata={countLabel} hanzi={ariaGlyphLabel} bookmarked={false} onBookmark={() => undefined} comfortable={preferences.libraryView === 'list'} footerRef={footerRef} hideBookmark hidePractice onDetails={() => onDetails(detailId)}/>
