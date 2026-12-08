@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
+import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { Link } from '@tanstack/react-router';
 import { ChevronRight, Puzzle, Search } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -328,17 +328,26 @@ function GraphicalParentSection({ parents, backLabel, partId, part, combined = [
   // The shared small card; a simplified ↔ traditional pair with the same translation and
   // reading shares one (pairScriptForms). Counts above still count characters.
   const cards = pairScriptForms(shownEntries).map(({ key, forms }) => <CharacterSmallCard key={key} entry={forms[0]!} partners={forms.slice(1)} kind="Characters"/>);
-  // The related-form cards above the list are the selector for it: count in the header, no arrow.
-  const selector = { selected: active?.glyph ?? null, onSelect: (form: string | null) => setPicked(form ? { partId, form } : null), countOf: (form: string) => forms.find(item => item.glyph === form)?.entries.length ?? 0 };
-  const others = standInEntries.length > 0 || pending.length > 0;
-  return <><GraphicalRelationshipNotes query={{ partId }} combined={combined} selector={selector}/>
+  // One selector row inside the section (owner's mockup): All · one tile per related form
+  // (boxed form, its own reading, count) · stand-ins · not identified. The related forms'
+  // full cards stay in their own "Structural variants" section above.
+  const option = (on: boolean, pick: () => void, label: ReactNode, n: number, key?: string) => <Button key={key} variant="ghost" size="sm" type="button" className={on ? 'active' : ''} aria-pressed={on} onClick={pick}>{label}<span className="graphical-form-count">{n}</span></Button>;
+  const caption = active ? <>Showing the characters where this part stands for <span lang="zh-CN">{active.glyph}</span>.</>
+    : onlyStandIns ? <>Showing the characters where this part only looks like <span lang="zh-CN">{notForms.join(' / ')}</span>; their etymology names another origin.</>
+    : onlyUnidentified ? 'Showing the characters with no identified base character yet.'
+    : 'Showing every character that contains this part. Pick a variant to see which base character it stands for.';
+  return <><GraphicalRelationshipNotes query={{ partId }} combined={combined}/>
   <section className="glyph-usage-section" aria-label="In a character">
-    {forms.length > 0 && others && <div className="lesson-view-switch writer-speed-options graphical-form-filter" role="group" aria-label="Show characters">
-      <Button variant="ghost" size="sm" type="button" className={showAll ? 'active' : ''} aria-pressed={showAll} onClick={() => setPicked(null)}>All with this part ({parentEntries.length})</Button>
-      {standInEntries.length > 0 && <Button variant="ghost" size="sm" type="button" className={onlyStandIns ? 'active' : ''} aria-pressed={onlyStandIns} onClick={() => setPicked({ partId, form: STAND_IN })}>Visual stand-in · not <span lang="zh-CN">{notForms.join(' / ')}</span> ({standInEntries.length})</Button>}
-      {pending.length > 0 && <Button variant="ghost" size="sm" type="button" className={onlyUnidentified ? 'active' : ''} aria-pressed={onlyUnidentified} onClick={() => setPicked({ partId, form: UNIDENTIFIED })}>Not identified yet ({pending.length})</Button>}
-    </div>}
     <h3 className="babelstone-section-heading"><Puzzle aria-hidden="true" size={16}/>In a character <span className="section-count">({shownEntries.length})</span></h3>
+    {forms.length > 0 && <>
+      <div className="lesson-view-switch writer-speed-options graphical-form-filter" role="group" aria-label="Show characters">
+        {option(showAll, () => setPicked(null), 'All with this part', parentEntries.length)}
+        {forms.map(item => option(active === item, () => setPicked({ partId, form: item.glyph }), <><span className={`graphical-form-tile${glyphRadicalLinks(item.glyph).length ? ' is-radical-form' : ''}`} lang="zh-CN">{item.glyph}</span>{preferences.pinyin && charMap.get(item.glyph)?.pinyin && <span className="pinyin">{charMap.get(item.glyph)!.pinyin}</span>}</>, item.entries.length, item.glyph))}
+        {standInEntries.length > 0 && option(onlyStandIns, () => setPicked({ partId, form: STAND_IN }), <>Visual stand-in · not <span lang="zh-CN">{notForms.join(' / ')}</span></>, standInEntries.length)}
+        {pending.length > 0 && option(onlyUnidentified, () => setPicked({ partId, form: UNIDENTIFIED }), 'Not identified yet', pending.length)}
+      </div>
+      <p className="graphical-form-caption">{caption}</p>
+    </>}
     {parentEntries.length > 0
       ? <SentenceHints backLabel={backLabel}><ExpandableCharacterGrid key={active?.glyph ?? (onlyStandIns ? STAND_IN : onlyUnidentified ? UNIDENTIFIED : 'all')} cards={cards} initialCount={12} label="All characters containing this component" /></SentenceHints>
       : <div className="empty-state"><Search/><p>No recorded catalogue characters contain this component in their direct-G breakdown.</p></div>}

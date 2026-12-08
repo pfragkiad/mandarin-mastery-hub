@@ -843,3 +843,6 @@
 - [x] Etymology-only identification (顼 via 頊: Shuowen names 玉, no conflict) for every graphical part, and the Hanzi breakdown tile shows the identified radical (jade, not king) at that place.
 - [x] Radical-only identification (琏: no etymology, clear dictionary radical) as a weaker "identified via radical" group.
 - [x] "In a character" grids everywhere: a simplified/traditional pair shares one small card when both are listed and translation/audio agree.
+
+# Graphical component detail card selector
+- [x] "Structural variants" stays its own section (ordinary small cards); one selector row inside "In a character" (All · form tile + reading + count · stand-ins · not identified) filters the grid, per the mockup.

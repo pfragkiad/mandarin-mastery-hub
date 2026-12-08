@@ -198,11 +198,10 @@ function VariantLine({ target, scope, basis, children }: { target: VariantTarget
  *  counts) the approved parents; unapproved parents are never implied. Nothing of the form
  *  is copied onto the part. `combined` (detail card only) adds the characters that hold by
  *  the combined reason; they join the same form's line and count as the same case. */
-export type VariantSelector = { selected: string | null; onSelect: (form: string | null) => void; countOf: (form: string) => number };
-/** `selector` (detail card only) turns each related-form card into a selector tile without
- *  an arrow: its header carries the character count, and picking it filters the
- *  "In a character" grid below (picking it again shows all). */
-export function GraphicalRelationshipNotes({ query, limit, combined = NO_COMBINED, selector }: { query: GraphicalRelationshipQuery | null; limit?: number | undefined; combined?: CombinedReasonParent[] | undefined; selector?: VariantSelector | undefined }) {
+/** Detail card (no `limit`): the related forms sit in their own "Structural variants"
+ *  section as ordinary small character cards (count in each header, arrow to the record).
+ *  Filtering by a form lives in the "In a character" selector row, not here. */
+export function GraphicalRelationshipNotes({ query, limit, combined = NO_COMBINED }: { query: GraphicalRelationshipQuery | null; limit?: number | undefined; combined?: CombinedReasonParent[] | undefined }) {
   const rows = useGraphicalRelationships(query);
   // One group per related form: its approved rows plus the characters that hold by the
   // combined reason (never counted twice when a character is also approved).
@@ -225,46 +224,37 @@ export function GraphicalRelationshipNotes({ query, limit, combined = NO_COMBINE
   const all = [...groups.values()];
   if (!all.length) return null;
   const shown = limit ? all.slice(0, limit) : all;
+  const entryOf = (glyph: string) => limit ? undefined : libraryEntries('Characters').find(item => item.hanzi === glyph);
+  const count = (n: number) => `${n} ${n === 1 ? 'character' : 'characters'}`;
+  const parts = shown.map(group => {
+    const row = group.rows[0];
+    const parents = unique([...group.rows.map(item => item.parent.glyph), ...group.extra.map(item => item.parent)]);
+    const sources = unique(group.rows.map(item => item.entry.sourceId === 'howell' ? 'Howell' : 'Shuowen jiezi'));
+    const three = group.extra.filter(item => item.basis === 'combined');
+    const alone = group.extra.filter(item => item.basis === 'etymology');
+    const byRadical = group.extra.filter(item => item.basis === 'radical');
+    const scope = parents.length <= NAMED_PARENTS ? <>in <span lang="zh-CN">{parents.join(', ')}</span></> : `in ${parents.length} characters`;
+    // One short hint: how many characters each kind of evidence covers, strongest first.
+    const approvedCount = unique(group.rows.map(item => item.parent.glyph)).length;
+    const hint = <>
+      {approvedCount > 0 && <>{count(approvedCount)} · etymology ({sources.join(', ')})<br/></>}
+      {three.length > 0 && <>{count(three.length)} · etymology + breakdown + dictionary radical<br/></>}
+      {alone.length > 0 && <>{count(alone.length)} · etymology alone (<span lang="zh-CN">{alone.map(item => item.parent).join(' ')}</span>)<br/></>}
+      {byRadical.length > 0 && <>{count(byRadical.length)} · dictionary radical only, weaker<br/></>}
+    </>;
+    return { group, row, parents, scope, hint, entry: entryOf(group.target.glyph) };
+  });
+  const cards = parts.filter(part => part.entry);
   return <SentenceHints backLabel="Component"><div className="graphical-relationship" data-relationship-count={rows.length}>
-    {shown.map(group => {
-      const row = group.rows[0];
-      const parents = unique([...group.rows.map(item => item.parent.glyph), ...group.extra.map(item => item.parent)]);
-      const sources = unique(group.rows.map(item => item.entry.sourceId === 'howell' ? 'Howell' : 'Shuowen jiezi'));
-      const three = group.extra.flatMap(item => item.basis === 'combined' ? [item] : []);
-      const alone = group.extra.flatMap(item => item.basis === 'etymology' ? [item] : []);
-      const byRadical = group.extra.filter(item => item.basis === 'radical');
-      const scope = parents.length <= NAMED_PARENTS ? <>in <span lang="zh-CN">{parents.join(', ')}</span></> : `in ${parents.length} characters`;
-      // One short hint: how many characters each kind of evidence covers, strongest first.
-      const approvedCount = unique(group.rows.map(item => item.parent.glyph)).length;
-      const count = (n: number) => `${n} ${n === 1 ? 'character' : 'characters'}`;
-      const hint = <>
-        {approvedCount > 0 && <>{count(approvedCount)} · etymology ({sources.join(', ')})<br/></>}
-        {three.length > 0 && <>{count(three.length)} · etymology + breakdown + dictionary radical<br/></>}
-        {alone.length > 0 && <>{count(alone.length)} · etymology alone (<span lang="zh-CN">{alone.map(item => item.parent).join(' ')}</span>)<br/></>}
-        {byRadical.length > 0 && <>{count(byRadical.length)} · dictionary radical only, weaker<br/></>}
-      </>;
-      // Detail card: the related form as the shared small character card, with the count in
-      // its header. Small surfaces (grid cards, hints) keep the one-line sentence.
-      const entry = limit ? undefined : libraryEntries('Characters').find(item => item.hanzi === group.target.glyph);
-      if (entry) {
-        const shownCount = selector ? selector.countOf(group.target.glyph) : parents.length;
-        const picked = selector?.selected === group.target.glyph;
-        const toggle = () => selector?.onSelect(picked ? null : group.target.glyph);
-        const card = <CharacterSmallCard entry={entry} kind="Characters" navigable={!selector} headerNote={selector ? `${shownCount} ${shownCount === 1 ? 'character' : 'characters'}` : undefined} className={picked ? 'is-exact-glyph' : ''}/>;
-        return <div key={group.target.recordId} className="graphical-variant-card" data-basis={row ? 'approved' : 'combined'}>
-          <h3 className="babelstone-section-heading graphical-variant-heading">Structural variant of {!selector && <span className="section-count">· {scope}</span>}<SourceInfo inline className="detail-footnote">{hint}</SourceInfo></h3>
-          {/* Selector tile: the whole card toggles the filter; its speaker and hint keep their own clicks. */}
-          {selector
-            ? <div className="graphical-variant-select" role="button" tabIndex={0} aria-pressed={picked} aria-label={`Show the ${shownCount} characters where this part is a variant of ${group.target.glyph}`}
-                onClick={event => { if (!(event.target as HTMLElement).closest('button, a')) toggle(); }}
-                onKeyDown={event => { if (event.target === event.currentTarget && (event.key === 'Enter' || event.key === ' ')) { event.preventDefault(); toggle(); } }}>{card}</div>
-            : card}
-        </div>;
-      }
-      return <span key={group.target.recordId} className="graphical-relationship-group">
-        <VariantLine basis={row ? 'approved' : 'combined'} target={group.target} scope={scope}>{hint}</VariantLine>
-      </span>;
-    })}
+    {/* Detail card: one section, one shared small character card per related form. */}
+    {cards.length > 0 && <div className="graphical-variant-card">
+      <h3 className="babelstone-section-heading graphical-variant-heading">Structural variants<SourceInfo inline className="detail-footnote">{cards.map(part => <span key={part.group.target.recordId}>{cards.length > 1 && <><span lang="zh-CN">{part.group.target.glyph}</span><br/></>}{part.hint}</span>)}</SourceInfo></h3>
+      <div className="graphical-variant-cards">{cards.map(part => <CharacterSmallCard key={part.group.target.recordId} entry={part.entry!} kind="Characters" headerNote={`in ${count(part.parents.length)}`}/>)}</div>
+    </div>}
+    {/* Small surfaces (grid cards, hints): the one-line sentence. */}
+    {parts.filter(part => !part.entry).map(part => <span key={part.group.target.recordId} className="graphical-relationship-group">
+      <VariantLine basis={part.row ? 'approved' : 'combined'} target={part.group.target} scope={part.scope}>{part.hint}</VariantLine>
+    </span>)}
     {shown.length < all.length && <span className="graphical-relationship-more">+{all.length - shown.length} more in the component card</span>}
   </div></SentenceHints>;
 }

@@ -97,7 +97,7 @@ describe('related historical form note', () => {
     rows.current = ['斑', '玩', '珍', '球'].map(inParent);
     const { container } = render(<GraphicalRelationshipNotes query={{ partId: 'Unicode:20087' }}/>);
     await waitFor(() => expect(container.querySelector('[data-small-card="又"]')).not.toBeNull());
-    expect(container.querySelector('.graphical-variant-heading')).toHaveTextContent('Structural variant of · in 4 characters');
+    expect(container.querySelector('.graphical-variant-heading')).toHaveTextContent('Structural variants');
     expect(container.querySelector('.graphical-structural-variant')).toBeNull();
   });
 

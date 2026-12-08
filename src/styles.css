@@ -6667,14 +6667,19 @@ html[data-display-size] .practice-progress-row .stroke-progress-picture .word-st
 .graphical-variant-card { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
 .graphical-variant-card > .glyph-parent-card { width: min(100%, 340px); }
 .graphical-variant-heading { display: flex; align-items: center; gap: 6px; margin: 0; }
-.graphical-variant-select { width: min(100%, 340px); border-radius: var(--form-radius); cursor: pointer; }
-.graphical-variant-select > .glyph-parent-card { width: 100%; }
-.graphical-variant-select:is(:hover, :focus-visible) > .glyph-parent-card { border-color: var(--primary); }
-.graphical-variant-select:focus-visible { outline: none; }
+.graphical-variant-cards { display: flex; flex-wrap: wrap; gap: 10px; }
+.graphical-variant-cards > .glyph-parent-card { width: min(100%, 340px); }
 .graphical-stand-in { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
-.graphical-form-filter { display: flex; flex-wrap: wrap; width: fit-content; max-width: 100%; margin: 0 0 14px; }
-.graphical-form-filter button { font-size: 13px; }
-.graphical-form-filter button [lang] { font-family: var(--font-hanzi); font-size: 1.2em; margin-inline: 0.3em; }
+/* Selector row inside "In a character": one option per group, count muted after the label;
+   a related form shows as a thin boxed tile with its own reading. Wraps when it cannot fit. */
+.graphical-form-filter { display: flex; flex-wrap: wrap; width: fit-content; max-width: 100%; margin: 0 0 6px; }
+.graphical-form-filter button { height: auto; min-height: 40px; padding: 5px 12px; gap: 8px; font-size: 14px; }
+.graphical-form-filter button [lang] { font-family: var(--font-hanzi); font-size: 1.15em; }
+.graphical-form-filter button .graphical-form-tile { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; width: 30px; height: 30px; font-size: 20px; line-height: 1; border: 1px solid var(--border); border-radius: 8px; }
+.graphical-form-filter button .pinyin { font-size: 15px; }
+.graphical-form-filter button .graphical-form-tile.is-radical-form { color: var(--hsk-id); }
+.graphical-form-count { color: var(--muted-foreground); font-size: 0.92em; font-variant-numeric: tabular-nums; }
+.graphical-form-caption { margin: 0 0 14px; color: var(--muted-foreground); font-size: 13px; }
 .graphical-structural-variant { display: flex; flex-wrap: wrap; align-items: center; column-gap: 0.4em; row-gap: 2px; min-width: 0; }
 .graphical-structural-words { color: var(--muted-foreground); }
 /* The linked form sits in its own thin-bordered box, like every hanzi in a breakdown. */
