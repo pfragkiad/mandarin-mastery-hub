@@ -5232,6 +5232,9 @@ html[data-display-size='comfortable'] .card-rail-bookmark svg { width: 18px; hei
   .catalog-results .catalog-entry-grid.library-list-view,
   .vocab-grid.vocab-word-grid.library-list-view,
   .vocab-grid.vocab-phrase-grid.library-list-view { grid-template-columns: repeat(auto-fill, minmax(min(calc((100% - 18px) / 2), max(380px, calc((100% - 36px) / 3))), 1fr)); gap: 18px; }
+  /* Comfortable graphical cards need room for both complete reference rows; keep
+     at most two columns and fall back to one when the available space is too narrow. */
+  .catalog-results .catalog-entry-grid.graphical-entry-grid.library-list-view { grid-template-columns: repeat(auto-fill, minmax(min(100%, max(480px, calc((100% - 18px) / 2))), 1fr)); }
 }
 
 /* ── Start random cards = library grid cards (overview-discovery.tsx, overview-sound.tsx) ──

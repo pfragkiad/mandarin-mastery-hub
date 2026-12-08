@@ -855,3 +855,4 @@
 - [x] Put "part of" first and "structural variant of" second, with both using the same translation typography and shared hint tile + exact pinyin + speaker value.
 - [x] Reuse the existing stacked-card fit when a variant value would separate from its label; verified wide/narrow preview cards, 38 focused tests and typechecking.
 - [x] Graphical grid cards: four columns at desktop widths; compact line reads "variant of" (no "structural").
+- [x] Comfortable graphical grid uses two wider cards per row, falling back to one when needed; Compact remains unchanged.
