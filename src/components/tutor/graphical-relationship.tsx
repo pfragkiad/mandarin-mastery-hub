@@ -7,6 +7,39 @@ import { openDetailsHint } from '@/lib/tile-hints';
 import { ExamplePronunciation } from './example-pronunciation';
 import { SourceInfo } from './source-info';
 import { MeaningText } from './meaning-text';
+import { glyphScript } from '@/lib/character-library';
+import { inheritableCounterpart, resolveEtymology } from '@/lib/etymology';
+import { howellInline, howellPresentation } from '@/lib/howell-structure';
+
+/** Etymology leg of the combined reason: does Howell's account shown for `parent` list
+ *  `target` among its elements ("見# appear + 玉 jewel")? It reads exactly the account the
+ *  Etymology tab shows for that character: its own entry, or, with no entry of its own, the
+ *  single plain traditional counterpart's (现 → 現), by the same inheritableCounterpart rule.
+ *  Only an exact hanzi in the parsed "Elements" line counts, never prose mentions. Returns the
+ *  headword whose entry said so, or null (also on any load or integrity failure). */
+export async function howellElementHeadword(parent: string, target: string): Promise<string | null> {
+  const own = await resolveEtymology({ recordId: `Characters:${parent}`, glyph: parent });
+  const form = inheritableCounterpart(own, glyph => glyphScript(glyph) === 'Traditional');
+  const view = own?.entries.length ? own : form ? await resolveEtymology({ recordId: form.recordId, glyph: form.glyph }) : null;
+  const entry = view?.entries.find(item => item.sourceId === 'howell');
+  if (!view || !entry) return null;
+  const named = howellPresentation(entry.text).blocks.some(block => block.kind === 'composition'
+    && block.parts.some(part => howellInline(part.text).some(token => token.kind === 'glyph' && token.glyph === target)));
+  return named ? view.glyph : null;
+}
+/** Hook over howellElementHeadword; null until answered and whenever either input is missing. */
+function useHowellElementHeadword(parent: string | null, target: string | null) {
+  const key = parent && target ? `${parent}|${target}` : '';
+  const [state, setState] = useState<{ key: string; headword: string | null }>({ key: '', headword: null });
+  useEffect(() => {
+    if (!parent || !target) return;
+    let active = true;
+    void howellElementHeadword(parent, target).catch(() => null).then(headword => { if (active) setState({ key, headword }); });
+    return () => { active = false; };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [key]);
+  return state.key === key ? state.headword : null;
+}
 
 /** Owner-approved links for one graphical part (`{ partId }`) or one exact occurrence in a
  *  breakdown. Empty until the lazy adapter has re-verified every binding, and again whenever
@@ -103,19 +136,22 @@ export function GraphicalRelationshipNotes({ query, limit }: { query: GraphicalR
  *  character's Hanzi graphical structure records at this very place, in accordance with the
  *  character's dictionary radical (or null). The line appears in exactly two cases:
  *  1. this exact occurrence is owner-approved (its approved form is shown); or
- *  2. `structuralRadical` is set and has its own Characters record (现: no Howell entry of
- *     its own, but its structure and radical both say 玉).
+ *  2. a combined reason, all three required (owner's rule): ETYMOLOGY (Howell's account
+ *     shown for `parent` lists that form among its elements) + HANZI structure + dictionary
+ *     RADICAL (both carried by `structuralRadical`). 现: Howell (via 現) 見 + 玉, 王 = 玉 #96.
  *  Otherwise nothing renders. The reading, speaker and meaning are the linked character's
  *  own, read from its exact record and worded as such; the part itself gets none of them.
  *  The (i) keeps the "not verified" warning and says which case applies. */
-export function GraphicalStructuralVariant({ query, structuralRadical }: { query: GraphicalRelationshipQuery | null; structuralRadical: string | null }) {
+export function GraphicalStructuralVariant({ query, parent, structuralRadical }: { query: GraphicalRelationshipQuery | null; parent: string | null; structuralRadical: string | null }) {
   const exact = useGraphicalRelationships(query)[0];
-  const radicalRow = exact || !structuralRadical ? undefined : catalog.characters.find(item => item[0] === structuralRadical);
+  // Looked up only when the structure and radical legs already hold.
+  const howellHeadword = useHowellElementHeadword(exact ? null : parent, exact ? null : structuralRadical);
+  const radicalRow = howellHeadword ? catalog.characters.find(item => item[0] === structuralRadical) : undefined;
   const target = exact
     ? { glyph: exact.target.glyph, recordId: exact.target.recordId, reading: exact.targetReading, meaning: exact.target.row[2] ?? '' }
     : radicalRow ? { glyph: radicalRow[0]!, recordId: `Characters:${radicalRow[0]}`, reading: radicalRow[1] ?? '', meaning: radicalRow[2] ?? '' } : null;
   if (!target) return null;
-  return <span className="decomposition-meaning graphical-structural-variant" data-basis={exact ? 'approved' : 'structure-and-radical'}>
+  return <span className="decomposition-meaning graphical-structural-variant" data-basis={exact ? 'approved' : 'combined'}>
     <span>structural variant of</span>
     <Link to="/characters" search={{ tab: 'Characters', id: target.recordId }} resetScroll={false} className="graphical-structural-target" lang="zh-CN" title={openDetailsHint(target.glyph, 'Characters')} aria-label={openDetailsHint(target.glyph, 'Characters')}>{target.glyph}</Link>
     {target.reading && <span className="graphical-structural-reading">(<span className="pinyin">{target.reading}</span><ExamplePronunciation request={characterAudioRequest(target.glyph, target.reading)} label={`${target.glyph} (${target.reading})`}/>)</span>}
@@ -124,7 +160,10 @@ export function GraphicalStructuralVariant({ query, structuralRadical }: { query
       Not verified modern etymology.<br/>
       {exact
         ? <>Approved for this exact place in <span lang="zh-CN">{exact.parent.glyph}</span> ({exact.entry.sourceId === 'howell' ? 'Howell' : 'Shuowen jiezi'}, entry for <span lang="zh-CN">{exact.source.headword}</span>).<br/>{englishStatus(exact)}<br/></>
-        : <>Hanzi graphical structure records the <span lang="zh-CN">{target.glyph}</span> radical at this place, in accordance with this character’s dictionary radical (Unihan).<br/></>}
+        : <>Combined reason, all three agree:<br/>
+          Etymology · Howell’s account{howellHeadword !== parent && <> (entry for <span lang="zh-CN">{howellHeadword}</span>, this character’s traditional form)</>} lists <span lang="zh-CN">{target.glyph}</span> among its elements; unreviewed source material.<br/>
+          Hanzi graphical structure · records the <span lang="zh-CN">{target.glyph}</span> radical at this place.<br/>
+          Dictionary radical · <span lang="zh-CN">{target.glyph}</span> (Unihan).<br/></>}
       The reading, speaker and meaning belong to <span lang="zh-CN">{target.glyph}</span>. This part keeps its own shape, with no borrowed reading, meaning, radical or strokes.
     </SourceInfo>
   </span>;

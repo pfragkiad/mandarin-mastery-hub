@@ -10,6 +10,16 @@ vi.mock('@/lib/graphical-relationships', () => ({
   // Part-wide lookups and exact-occurrence lookups answer separately.
   graphicalRelationships: async (query: { partId?: string }) => query.partId ? rows.current : rows.occurrence,
 }));
+// Howell's accounts as the Etymology tab would resolve them: 现 has no entry of its own and
+// one plain traditional counterpart, 現, whose entry lists 見 and 玉 as elements.
+const howell = (glyph: string, text: string) => ({ glyph, status: 'exact-headword', entries: [{ id: `howell:${glyph}`, sourceId: 'howell', headword: glyph, text }], related: [] });
+const accounts: Record<string, unknown> = {
+  '现': { glyph: '现', status: 'no-exact-headword', entries: [], related: [{ glyph: '現', recordId: 'Characters:現' }] },
+  '現': howell('現', '見# appear + 玉 jewel → gem appearing from the earth → *appear*.'),
+  '聽': howell('聽', '耳 ear + 悳# virtue → *listen*. Compare 玉 in prose only.'),
+};
+vi.mock('@/lib/etymology', async original => ({ ...await original<typeof import('@/lib/etymology')>(),
+  resolveEtymology: async ({ glyph }: { glyph: string }) => accounts[glyph] ?? null }));
 vi.mock('@tanstack/react-router', () => ({
   Link: ({ children, search, resetScroll: _reset, to, ...props }: { children: ReactNode; search: { tab: string; id: string }; resetScroll?: boolean; to: string }) =>
     <a {...props} href={`${to}?${new URLSearchParams(search)}`}>{children}</a>,
@@ -70,25 +80,30 @@ describe('structural variant line on a breakdown tile', () => {
 
   it('shows an approved occurrence as "structural variant of 玉 (yù) jade…"', async () => {
     rows.occurrence = [jade];
-    const { container } = render(<GraphicalStructuralVariant query={occurrence} structuralRadical={null}/>);
+    const { container } = render(<GraphicalStructuralVariant query={occurrence} parent="现" structuralRadical={null}/>);
     await screen.findByRole('link', { name: "Click to open 玉's character usage" });
     const line = container.querySelector('.graphical-structural-variant')!;
     expect(line).toHaveAttribute('data-basis', 'approved');
     expect(line.textContent).toMatch(/^structural variant of玉\(yùListen\)jade, precious stone, gem/);
   });
 
-  it('shows an unapproved occurrence when the Hanzi structure radical accords, with no approval needed', async () => {
-    const { container } = render(<GraphicalStructuralVariant query={occurrence} structuralRadical="玉"/>);
+  it('shows an unapproved occurrence for the combined reason: etymology + Hanzi structure + radical', async () => {
+    const { container } = render(<GraphicalStructuralVariant query={occurrence} parent="现" structuralRadical="玉"/>);
     await screen.findByRole('link', { name: "Click to open 玉's character usage" });
     const line = container.querySelector('.graphical-structural-variant')!;
-    expect(line).toHaveAttribute('data-basis', 'structure-and-radical');
+    expect(line).toHaveAttribute('data-basis', 'combined');
     expect(line.textContent).toMatch(/^structural variant of玉\(yùListen\)jade, precious stone, gem/);
   });
 
-  it('stays empty when the structure and radical do not agree on this place', async () => {
-    rows.current = [jade];
-    const { container } = render(<GraphicalStructuralVariant query={occurrence} structuralRadical={null}/>);
-    await new Promise(resolve => setTimeout(resolve, 20));
-    expect(container).toBeEmptyDOMElement();
+  it('stays empty when any one of the three is missing', async () => {
+    // Structure + radical say 玉, but Howell's elements for 聽 do not list it (prose mention only).
+    const noEtymology = render(<GraphicalStructuralVariant query={{ ...occurrence, parent: '聽' }} parent="聽" structuralRadical="玉"/>);
+    // Howell lists 玉 for 现, but the structure/radical point elsewhere or nowhere.
+    const other = render(<GraphicalStructuralVariant query={occurrence} parent="现" structuralRadical="耳"/>);
+    const none = render(<GraphicalStructuralVariant query={occurrence} parent="现" structuralRadical={null}/>);
+    // No account at all for the character.
+    const unknown = render(<GraphicalStructuralVariant query={occurrence} parent="农" structuralRadical="玉"/>);
+    await new Promise(resolve => setTimeout(resolve, 30));
+    for (const view of [noEtymology, other, none, unknown]) expect(view.container).toBeEmptyDOMElement();
   });
 });
