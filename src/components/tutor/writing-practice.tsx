@@ -349,25 +349,41 @@ type PanelDrawer = { info: ReactNode; body: ReactNode };
 export type PracticePanel = '' | 'strokes' | 'decomposition' | 'etymology';
 function StrokeGuide({ etymology = null, cardKey, embedded = false, decomposition = null, panel, onPanelChange, locked = false, derivedSource = null, strokes, onPlay, activeStroke, componentIndices = [], scores = [], groups, selectedGroup, onGroupSelect, mapped = false, playing = false, interactive = true, mode = 'watch', outlineSource }: { decomposition?: PanelDrawer | null; panel: PracticePanel; onPanelChange: (panel: PracticePanel) => void; locked?: boolean; derivedSource?: string | null; outlineSource?: OutlineSource | undefined; selectedGroup: string; onGroupSelect: (id: string) => void; mapped?: boolean; strokes: StrokeInfo[]; onPlay: (index: number) => void; activeStroke: number | null; componentIndices?: number[]; scores?: (number | null)[]; groups: PracticeStrokeGroup[]; playing?: boolean; interactive?: boolean; mode?: PracticeMode; /** Unified record card: the exact etymology request(s) for the Etymology tab (a list = one block per character of a word). */ etymology?: EtymologyRequest | EtymologyRequest[] | null; /** The card's identity, so an Etymology tile link can ask the next card to open on Etymology. */ cardKey?: string | undefined; /** Rendered as the record card's shared drawer (below Details or Practice) rather than inside the writing card. */ embedded?: boolean }) {
   const drawerId = `stroke-drawer-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
-  // The stroke tiles scroll inside their own box (styles.css .stroke-component-groups). When the
-  // current stroke changes (the next one to trace, or the one being played) its row is brought
-  // to the top of that box. Only the box's own scrollTop moves, never scrollIntoView, so the
-  // page and the writing canvas above stay exactly where they are.
+  // The stroke tiles scroll inside their own box (styles.css .stroke-component-groups). The box
+  // is exactly as tall as the tallest stroke group (measured, and re-measured when tiles wrap),
+  // so it stays as short as possible while any one group always fits in it completely. When the
+  // current stroke changes (the next one to trace, or the one being played) its whole group is
+  // brought to the top of that box. Only the box's own scrollTop moves, never scrollIntoView,
+  // so the page and the writing canvas above stay exactly where they are.
   const tilesRef = useRef<HTMLDivElement | null>(null);
   const tilesOpen = !locked && panel === 'strokes';
   useEffect(() => {
     const box = tilesRef.current;
+    if (!tilesOpen || !box || typeof ResizeObserver === 'undefined') return;
+    const fit = () => {
+      const items = [...box.querySelectorAll<HTMLElement>('.stroke-component-group')];
+      if (!items.length) { box.style.maxHeight = ''; return; }
+      const style = getComputedStyle(box);
+      const pad = parseFloat(style.paddingTop) + parseFloat(style.paddingBottom);
+      box.style.maxHeight = `${Math.ceil(Math.max(...items.map(item => item.offsetHeight)) + pad)}px`;
+    };
+    const observer = new ResizeObserver(fit);
+    observer.observe(box);
+    box.querySelectorAll('.stroke-component-group').forEach(item => observer.observe(item));
+    fit();
+    // No reset on cleanup: clearing the height between two measurements would interrupt a running scroll.
+    return () => observer.disconnect();
+  }, [tilesOpen, groups, strokes.length]);
+  useEffect(() => {
+    const box = tilesRef.current;
     if (!tilesOpen || !box || activeStroke === null) return;
-    const item = box.querySelector<HTMLElement>(`[data-stroke-index="${activeStroke}"]`);
-    const group = item?.closest<HTMLElement>('.stroke-component-group');
-    if (!item || !group) return;
+    const group = box.querySelector<HTMLElement>(`[data-stroke-index="${activeStroke}"]`)?.closest<HTMLElement>('.stroke-component-group');
+    if (!group) return;
     const frame = box.getBoundingClientRect();
-    const row = item.getBoundingClientRect();
-    if (row.top >= frame.top && row.bottom <= frame.bottom) return; // already fully in view
-    // A group's first row keeps its heading (glyph, stroke range, reading) in view with it.
-    const first = group.querySelector<HTMLElement>('[data-stroke-index]');
-    const anchor = first && Math.abs(first.getBoundingClientRect().top - row.top) < 2 ? group : item;
-    const top = anchor.getBoundingClientRect().top - frame.top + box.scrollTop - 4;
+    const area = group.getBoundingClientRect();
+    const pad = parseFloat(getComputedStyle(box).paddingTop) || 0;
+    if (area.top >= frame.top - 1 && area.bottom <= frame.bottom + 1) return; // group already fully in view
+    const top = area.top - frame.top + box.scrollTop - pad;
     const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     box.scrollTo({ top: Math.max(0, top), behavior: calm ? 'auto' : 'smooth' });
   }, [activeStroke, tilesOpen]);

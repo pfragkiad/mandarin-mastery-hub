@@ -961,9 +961,13 @@ html[data-display-size='comfortable'] .decomposition-trees > p.enrichment-expres
 .component-color-marker { display: inline-block; width: 8px; height: 8px; flex: 0 0 8px; border-radius: 50%; }
 .stroke-component-groups { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 20px; }
 /* The stroke tiles scroll inside their own box, so a long character never pushes the page away
-   from the writing canvas; StrokeGuide scrolls the current stroke's row into this box. The small
-   padding (cancelled by the margin) keeps the tiles' glow from being clipped at the edges. */
-.stroke-drawer > .stroke-component-groups { max-height: clamp(240px, 32vh, 340px); overflow-y: auto; align-content: flex-start; padding: 6px; margin-inline: -6px; scrollbar-width: thin; scrollbar-gutter: stable; }
+   from the writing canvas. StrokeGuide sets the box's max-height to its tallest stroke group
+   (this value is only the fallback before measuring) and scrolls the current group into it. The
+   small padding (cancelled by the margin) keeps the tiles' glow from being clipped at the edges. */
+/* Scrolling by hand also settles on a whole group, never between two. */
+.stroke-drawer > .stroke-component-groups { scroll-snap-type: y mandatory; scroll-padding-block: 6px; }
+.stroke-drawer > .stroke-component-groups > .stroke-component-group { scroll-snap-align: start; }
+.stroke-drawer > .stroke-component-groups { max-height: 340px; overflow-y: auto; align-content: flex-start; padding: 6px; margin-inline: -6px; scrollbar-width: thin; scrollbar-gutter: stable; }
 .stroke-component-group { min-width: 0; max-width: 100%; border: 1px solid var(--border); border-radius: var(--form-radius); padding: 10px 12px 6px; }
 :root { --stroke-selection-ink: oklch(.36 .02 200); --stroke-selection-surface: oklch(.91 .01 200); --stroke-selection-border: oklch(.5 .03 200); --stroke-selection-glow: oklch(.6 .07 200 / .4); }
 .component-pronunciation { display: inline-flex; align-items: center; gap: 6px; }
