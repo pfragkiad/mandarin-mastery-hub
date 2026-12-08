@@ -41,7 +41,7 @@ export type EtymologyEvidence = { headword: string; source: 'howell' | 'shuowen'
  *  reads exactly the notes the Etymology tab shows for that character: its own entries, or,
  *  with none of its own, the single plain traditional counterpart's (现 → 現), by the same
  *  inheritableCounterpart rule. Howell has priority; Shuowen is consulted only when Howell
- *  does not answer. What counts, and nothing else:
+ *  has no entry at all. What counts, and nothing else:
  *  - Howell: an exact hanzi in the parsed "Elements" line ("見# appear + 玉 jewel"), or the
  *    entry's own "<headword> adds <form>" sentence ("環 adds 玉 jewel");
  *  - Shuowen: the original Chinese formula "从<form>" ("从玉敻聲"), never the English draft.
@@ -57,6 +57,9 @@ export async function etymologyEvidence(parent: string, target: string): Promise
       && block.parts.some(part => howellInline(part.text).some(token => token.kind === 'glyph' && token.glyph === target)));
     if (named || entry.text.includes(`${view.glyph} adds ${target}`)) return { headword: view.glyph, source: 'howell' };
   }
+  // Howell has priority: where he has an entry that does not name the form (有: Howell reads
+  // the part differently from Shuowen's 从月), Shuowen never overrides him.
+  if (view.entries.some(entry => entry.sourceId === 'howell')) return null;
   for (const entry of view.entries) {
     if (entry.sourceId === 'shuowen' && entry.headword === view.glyph && entry.text.includes(`从${target}`)) return { headword: view.glyph, source: 'shuowen' };
   }

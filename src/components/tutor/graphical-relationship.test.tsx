@@ -20,6 +20,8 @@ const accounts: Record<string, unknown> = {
   '環': howell('環', '睘# was originally 袁 (wrap about/enclose) + 目 eye → all-encompassing observation. 環 adds 玉 jewel → jeweled *ring*.'),
   '琼': { glyph: '琼', status: 'no-exact-headword', entries: [], related: [{ glyph: '瓊', recordId: 'Characters:瓊' }] },
   '瓊': { glyph: '瓊', status: 'exact-headword', entries: [{ id: 'shuowen:94', sourceId: 'shuowen', headword: '瓊', text: '赤玉也。从玉敻聲。' }], related: [] },
+  // Howell has an entry that does not name 月; Shuowen's 从月 must not override it.
+  '有': { glyph: '有', status: 'exact-headword', entries: [{ id: 'howell:有', sourceId: 'howell', headword: '有', text: '又# hand + 肉 meat → *have*.' }, { id: 'shuowen:有', sourceId: 'shuowen', headword: '有', text: '不宜有也。从月又聲。' }], related: [] },
   '聽': howell('聽', '耳 ear + 悳# virtue → *listen*. Compare 玉 in prose only.'),
 };
 vi.mock('@/lib/etymology', async original => ({ ...await original<typeof import('@/lib/etymology')>(),
@@ -134,6 +136,8 @@ describe('structural variant line on a breakdown tile', () => {
     // No account at all for the character.
     const unknown = render(<GraphicalStructuralVariant query={occurrence} parent="农" structuralRadical="玉"/>);
     await new Promise(resolve => setTimeout(resolve, 30));
-    for (const view of [noEtymology, other, none, unknown]) expect(view.container).toBeEmptyDOMElement();
+    const howellFirst = render(<GraphicalStructuralVariant query={{ ...occurrence, parent: '有' }} parent="有" structuralRadical="月"/>);
+    await new Promise(resolve => setTimeout(resolve, 30));
+    for (const view of [noEtymology, other, none, unknown, howellFirst]) expect(view.container).toBeEmptyDOMElement();
   });
 });
