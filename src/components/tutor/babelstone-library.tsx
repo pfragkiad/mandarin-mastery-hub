@@ -279,7 +279,9 @@ export function BabelStoneCard({ item, selected, charMap, onDetails }: {
  *  State: `form`, the related form the grid is narrowed to (session-only, cleared when the
  *  part changes). The switch appears only when approved forms exist; each option counts the
  *  visible characters approved for that form or holding by the combined reason (`combined`),
- *  so other parents are never implied. */
+ *  so other parents are never implied; "Not identified yet" lists the remaining ones. */
+/** Filter value for parents without any related form; never a real glyph. */
+const UNIDENTIFIED = 'unidentified';
 function GraphicalParentSection({ parents, backLabel, partId, combined = [] }: { parents: string[]; backLabel: string; partId: string; combined?: CombinedReasonParent[] }) {
   const { preferences } = useWorkspace();
   const relationships = useGraphicalRelationships({ partId });
@@ -301,8 +303,16 @@ function GraphicalParentSection({ parents, backLabel, partId, combined = [] }: {
     for (const row of combined) byForm.set(row.form, (byForm.get(row.form) ?? new Set()).add(row.parent));
     return [...byForm].map(([glyph, set]) => ({ glyph, entries: parentEntries.filter(entry => set.has(entry.hanzi)) })).filter(item => item.entries.length > 0);
   }, [relationships, combined, parentEntries]);
-  const active = picked?.partId === partId ? forms.find(item => item.glyph === picked.form) ?? null : null;
-  const shownEntries = active ? active.entries : parentEntries;
+  // Characters with no related form yet: neither approved nor holding by the combined reason.
+  const unidentified = useMemo(() => {
+    const identified = new Set(forms.flatMap(item => item.entries.map(entry => entry.id)));
+    return parentEntries.filter(entry => !identified.has(entry.id));
+  }, [forms, parentEntries]);
+  const mine = picked?.partId === partId ? picked.form : null;
+  const active = mine ? forms.find(item => item.glyph === mine) ?? null : null;
+  const onlyUnidentified = mine === UNIDENTIFIED && unidentified.length > 0;
+  const showAll = !active && !onlyUnidentified;
+  const shownEntries = active ? active.entries : onlyUnidentified ? unidentified : parentEntries;
   const cards = shownEntries.map(parent => {
     const rank = usageRank(parent, 'Characters', preferences.includeTraditional);
     const hint = openDetailsHint(parent.hanzi, 'Characters');
@@ -324,12 +334,13 @@ function GraphicalParentSection({ parents, backLabel, partId, combined = [] }: {
   });
   return <section className="glyph-usage-section" aria-label="In a character">
     {forms.length > 0 && <div className="lesson-view-switch writer-speed-options graphical-form-filter" role="group" aria-label="Show characters">
-      <Button variant="ghost" size="sm" type="button" className={!active ? 'active' : ''} aria-pressed={!active} onClick={() => setPicked(null)}>All with this part ({parentEntries.length})</Button>
+      <Button variant="ghost" size="sm" type="button" className={showAll ? 'active' : ''} aria-pressed={showAll} onClick={() => setPicked(null)}>All with this part ({parentEntries.length})</Button>
       {forms.map(item => <Button key={item.glyph} variant="ghost" size="sm" type="button" className={active === item ? 'active' : ''} aria-pressed={active === item} onClick={() => setPicked({ partId, form: item.glyph })}>As variant of <span lang="zh-CN">{item.glyph}</span> ({item.entries.length})</Button>)}
+      {unidentified.length > 0 && <Button variant="ghost" size="sm" type="button" className={onlyUnidentified ? 'active' : ''} aria-pressed={onlyUnidentified} onClick={() => setPicked({ partId, form: UNIDENTIFIED })}>Not identified yet ({unidentified.length})</Button>}
     </div>}
     <h3 className="babelstone-section-heading"><Puzzle aria-hidden="true" size={16}/>In a character <span className="section-count">({shownEntries.length})</span></h3>
     {parentEntries.length > 0
-      ? <SentenceHints backLabel={backLabel}><ExpandableCharacterGrid key={active?.glyph ?? 'all'} cards={cards} initialCount={12} totalCount={shownEntries.length} label="All characters containing this component" /></SentenceHints>
+      ? <SentenceHints backLabel={backLabel}><ExpandableCharacterGrid key={active?.glyph ?? (onlyUnidentified ? UNIDENTIFIED : 'all')} cards={cards} initialCount={12} totalCount={shownEntries.length} label="All characters containing this component" /></SentenceHints>
       : <div className="empty-state"><Search/><p>No recorded catalogue characters contain this component in their direct-G breakdown.</p></div>}
   </section>;
 }
