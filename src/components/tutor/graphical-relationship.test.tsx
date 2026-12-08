@@ -70,31 +70,24 @@ describe('structural variant line on a breakdown tile', () => {
 
   it('shows an approved occurrence as "structural variant of 玉 (yù) jade…"', async () => {
     rows.occurrence = [jade];
-    const { container } = render(<GraphicalStructuralVariant query={occurrence} partId="Unicode:248E9" structuralRadical={null}/>);
+    const { container } = render(<GraphicalStructuralVariant query={occurrence} structuralRadical={null}/>);
     await screen.findByRole('link', { name: "Click to open 玉's character usage" });
     const line = container.querySelector('.graphical-structural-variant')!;
     expect(line).toHaveAttribute('data-basis', 'approved');
     expect(line.textContent).toMatch(/^structural variant of玉\(yùListen\)jade, precious stone, gem/);
   });
 
-  it('shows an unapproved occurrence only when the Hanzi structure radical matches a form approved elsewhere', async () => {
-    rows.current = [jade];
-    const { container } = render(<GraphicalStructuralVariant query={occurrence} partId="Unicode:248E9" structuralRadical="玉"/>);
+  it('shows an unapproved occurrence when the Hanzi structure radical accords, with no approval needed', async () => {
+    const { container } = render(<GraphicalStructuralVariant query={occurrence} structuralRadical="玉"/>);
     await screen.findByRole('link', { name: "Click to open 玉's character usage" });
-    expect(container.querySelector('.graphical-structural-variant')).toHaveAttribute('data-basis', 'indirect');
+    const line = container.querySelector('.graphical-structural-variant')!;
+    expect(line).toHaveAttribute('data-basis', 'structure-and-radical');
+    expect(line.textContent).toMatch(/^structural variant of玉\(yùListen\)jade, precious stone, gem/);
   });
 
-  it('stays empty when the Hanzi structure records a different radical (聽) or none', async () => {
+  it('stays empty when the structure and radical do not agree on this place', async () => {
     rows.current = [jade];
-    const ear = render(<GraphicalStructuralVariant query={occurrence} partId="Unicode:248E9" structuralRadical="耳"/>);
-    const none = render(<GraphicalStructuralVariant query={occurrence} partId="Unicode:248E9" structuralRadical={null}/>);
-    await new Promise(resolve => setTimeout(resolve, 20));
-    expect(ear.container).toBeEmptyDOMElement();
-    expect(none.container).toBeEmptyDOMElement();
-  });
-
-  it('stays empty when the radical matches but nothing is approved for the part', async () => {
-    const { container } = render(<GraphicalStructuralVariant query={occurrence} partId="Unicode:248E9" structuralRadical="玉"/>);
+    const { container } = render(<GraphicalStructuralVariant query={occurrence} structuralRadical={null}/>);
     await new Promise(resolve => setTimeout(resolve, 20));
     expect(container).toBeEmptyDOMElement();
   });
