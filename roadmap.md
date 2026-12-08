@@ -838,4 +838,5 @@
 # Graphical component relationships (related historical form)
 - [x] Shared lazy adapter over an approved runtime export only (exact parent/token/expression/qualifiers/path/treeChecksum/sourceTextSha256; fail closed). Candidate queue is never read by the app.
 - [x] Show "Not verified modern etymology" first, then "Related historical form in <parent>: <target>" (exact record link, independent audio, English draft status separate) in: decomposition graphical tiles, graphical grid cards, hint cards, graphical detail cards.
-- [ ] Blocked on owner: 0 relationships approved for runtime; nothing renders until an approved export exists.
+- [x] First owner batch (121 occurrences) verified in all four places; excluded parents stay empty.
+- [x] Parents sharing one related form show as one line (named up to three, counted beyond), not one line per parent.

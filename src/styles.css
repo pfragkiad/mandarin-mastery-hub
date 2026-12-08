@@ -6659,5 +6659,8 @@ html[data-display-size] .practice-progress-row .stroke-progress-picture .word-st
 .graphical-relationship { display: flex; flex-direction: column; gap: 4px; min-width: 0; color: var(--muted-foreground); font-size: 10px; line-height: 1.8; }
 .graphical-relationship-notice { font-weight: 600; color: var(--foreground); }
 .graphical-relationship-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; min-width: 0; }
+.graphical-relationship-target { display: inline-flex; align-items: center; gap: 8px; flex: none; }
+.graphical-relationship-group { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.graphical-relationship-parents { font-size: 13px; line-height: 1.7; letter-spacing: 0.12em; overflow-wrap: anywhere; }
 .catalog-detail > .graphical-relationship { margin-top: 14px; }
 .babelstone-tile > .graphical-relationship { padding: 0 16px 10px; }

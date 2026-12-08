@@ -35,10 +35,15 @@ beforeEach(() => resetGraphicalRelationships());
 afterEach(() => vi.unstubAllGlobals());
 
 describe('approved graphical relationships', () => {
-  it('ships no approved relationship: the app shows none', () => {
+  it('every shipped approval still matches the live data, and excluded parents stay empty', async () => {
     const shipped = JSON.parse(readFileSync('public/data/graphical-relationships.json', 'utf8'));
-    expect(shipped.approvedRuntimeRelationships).toBe(0);
-    expect(shipped.relationships).toEqual([]);
+    expect(shipped.approvedRuntimeRelationships).toBe(shipped.relationships.length);
+    serve(shipped);
+    const parts = [...new Set(shipped.relationships.map((row: GraphicalRelationship) => row.partId))] as string[];
+    const verified = (await Promise.all(parts.map(partId => graphicalRelationships({ partId })))).flat();
+    expect(verified.map(row => row.id).sort()).toEqual(shipped.relationships.map((row: GraphicalRelationship) => row.id).sort());
+    // 聽 (𤣩) and 农 (𧘇) were excluded from the owner's first batch.
+    expect(verified.some(row => row.parent.glyph === '聽' || row.parent.glyph === '农')).toBe(false);
   });
 
   it('never reads rows from a file that is not an approved export', async () => {

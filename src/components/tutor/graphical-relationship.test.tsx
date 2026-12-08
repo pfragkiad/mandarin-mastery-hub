@@ -42,10 +42,21 @@ describe('related historical form note', () => {
     expect(listen).toHaveBeenCalledWith(expect.objectContaining({ text: '又', reading: 'yòu' }));
   });
 
-  it('caps rows on small surfaces and says how many remain', async () => {
-    rows.current = [link, { ...link, id: 'b' }, { ...link, id: 'c' }];
+  it('shows one line per target, however many parents share it', async () => {
+    const inParent = (glyph: string) => ({ ...link, id: glyph, parent: { glyph, recordId: `Characters:${glyph}` } });
+    rows.current = ['斑', '玩', '珍', '球'].map(inParent);
+    const { container } = render(<GraphicalRelationshipNotes query={{ partId: 'Unicode:20087' }}/>);
+    await screen.findByRole('link', { name: "Click to open 又's character usage" });
+    expect(container.querySelectorAll('.graphical-relationship-row')).toHaveLength(1);
+    expect(container.querySelector('.graphical-relationship-row')).toHaveTextContent('Related historical form in 4 characters:');
+    expect(container.querySelector('.graphical-relationship-parents')).toHaveTextContent('斑 玩 珍 球');
+  });
+
+  it('caps target lines on small surfaces and says how many remain', async () => {
+    const other = (glyph: string) => ({ ...link, id: glyph, target: { glyph, recordId: `Characters:${glyph}`, row: [] } });
+    rows.current = [link, other('口'), other('衣')];
     const { container } = render(<GraphicalRelationshipNotes query={{ partId: 'Unicode:20087' }} limit={2}/>);
-    await screen.findAllByRole('link', { name: "Click to open 又's character usage" });
+    await screen.findByRole('link', { name: "Click to open 又's character usage" });
     expect(container.querySelectorAll('.graphical-relationship-row')).toHaveLength(2);
     expect(container).toHaveTextContent('+1 more in the component card');
   });
