@@ -151,15 +151,15 @@ describe('Saved deck', () => {
 });
 
 describe('Card details and Back', () => {
-  it('offers Details only on the answer side and Back resumes the same turned-over card', async () => {
+  it('offers Usage only on the answer side and Back resumes the same turned-over card', async () => {
     // The provider stays mounted (as at the app root) while the page leaves and returns.
     const page = (shown: boolean) => <FlashcardSessionProvider>{shown && <FlashcardsPage />}</FlashcardSessionProvider>;
     const view = await renderWords(page(true));
     pickOption(screen.getByRole('combobox', { name: 'Topic' }), 'Greetings');
     fireEvent.click(await screen.findByRole('button', { name: 'Start · 1 card' }));
-    expect(screen.queryByRole('link', { name: 'Open details for 你好' })).not.toBeInTheDocument();
+    expect(screen.queryByRole('link', { name: 'Open usage for 你好' })).not.toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Flip card' }));
-    const details = screen.getByRole('link', { name: 'Open details for 你好' });
+    const details = screen.getByRole('link', { name: 'Open usage for 你好' });
     expect(details).toHaveAttribute('href', '/vocabulary?word=hello&tab=word');
     fireEvent.click(details);
     expect(detailTrail.get()).toEqual([{ label: 'Flashcards', href: window.location.href }]);

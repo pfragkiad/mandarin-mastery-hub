@@ -65,10 +65,10 @@ describe('Start card header navigation', () => {
     expect(navigate).not.toHaveBeenCalled();
   });
 
-  it('opens the same record from full-card Details and expanded-row Details, and from nothing else', () => {
+  it('opens the same record from full-card Usage and expanded-row Usage, and from nothing else', () => {
     render(<DiscoveryTile category="word"/>);
-    // The row's own arrow no longer opens a record: only the two Details actions do.
-    const actions = screen.getAllByRole('button', { name: 'Open details for 你好' });
+    // The row's own arrow no longer opens a record: only the two Usage actions do.
+    const actions = screen.getAllByRole('button', { name: 'Open usage for 你好' });
     expect(actions).toHaveLength(2);
     for (const action of actions) {
       fireEvent.click(action);

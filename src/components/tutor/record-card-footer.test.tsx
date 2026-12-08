@@ -37,7 +37,7 @@ it('full cards open their exact detail through the primary action and keep pract
   render(<RecordCardFooter metadata="" hanzi="好" bookmarked={false} onBookmark={vi.fn()} comfortable hideBookmark onDetails={open}/>);
   expect(screen.getByRole('link', { name: 'Trace 好' }).getAttribute('href')).toBe('/strokes?character=%E5%A5%BD&mode=trace');
   expect(screen.getByRole('link', { name: 'Recall 好' }).getAttribute('href')).toBe('/strokes?character=%E5%A5%BD&mode=recall');
-  screen.getByRole('button', { name: 'Open details for 好' }).click();
+  screen.getByRole('button', { name: 'Open usage for 好' }).click();
   expect(open).toHaveBeenCalledTimes(1);
   expect(screen.queryByRole('button', { name: 'Bookmark 好' })).toBeNull();
 });

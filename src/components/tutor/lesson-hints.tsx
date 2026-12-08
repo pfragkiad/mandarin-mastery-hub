@@ -16,6 +16,7 @@ import { UsageLabel } from './usage-label';
 import { DetailExampleReference } from './detail-example-reference';
 import { DetailRecordActions } from './record-card-footer';
 import { externalExampleSources } from '@/lib/external-examples';
+import { openDetailsHint } from '@/lib/tile-hints';
 
 /**
  * Lesson character hints: every hanzi on a lesson page draws a thin ring on hover and,
@@ -292,7 +293,7 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
             marked "Current", and clicking it only hides the popup. */}
         {wordIsCurrent(word)
           ? <HintCloseTarget name={word.hanzi} onClose={onClose}/>
-          : <Link to="/vocabulary" search={word.search} className="lesson-hint-word-target" title={`Open the word ${word.hanzi}`} aria-label={`Open the word ${word.hanzi}`} onClick={rememberReturn}/>}
+          : <Link to="/vocabulary" search={word.search} className="lesson-hint-word-target" title={openDetailsHint(word.hanzi, word.search.tab)} aria-label={openDetailsHint(word.hanzi, word.search.tab)} onClick={rememberReturn}/>}
         <span className="lesson-hint-word-label"><span>In the word</span>{word.hsk && <span className="word-hsk-id hsk-level-pill" title={word.hsk.title}>{word.hsk.label}</span>}{wordIsCurrent(word) && <CurrentMarker/>}</span>
         {/* The card-wide link keeps this centred navigation mark decorative only; a disabled
             row has no destination, so it shows no arrow. */}
@@ -313,7 +314,7 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
         return <DetailExampleReference key={entry.search.word} className={`lesson-hint-word${current ? ' is-current' : ''}`}>
           {current
             ? <HintCloseTarget name={entry.hanzi} onClose={onClose}/>
-            : <Link to="/vocabulary" search={entry.search} className="lesson-hint-word-target" title={`Open the word ${entry.hanzi}`} aria-label={`Open the word ${entry.hanzi}`} onClick={rememberReturn}/>}
+            : <Link to="/vocabulary" search={entry.search} className="lesson-hint-word-target" title={openDetailsHint(entry.hanzi, entry.search.tab)} aria-label={openDetailsHint(entry.hanzi, entry.search.tab)} onClick={rememberReturn}/>}
           <span className="lesson-hint-word-label"><span>As a word</span>{entry.hsk && <span className="word-hsk-id hsk-level-pill" title={entry.hsk.title}>{entry.hsk.label}</span>}{current && <CurrentMarker/>}</span>
           {!current && <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ChevronRight/></span>}
           <span className="lesson-hint-word-row">
@@ -336,7 +337,7 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
             : <><span className="pinyin">{row.pinyin}</span><GlyphReadingSpeaker spoken={row.spoken} reading={row.pinyin} variant="example"/></>)
           : row.componentName ? <span className="pinyin">Name · {row.componentName}</span> : null;
         const glyphEl = <span lang="zh-CN" className={`lesson-hint-word-hanzi ${row.ink}`.trim()}>{row.glyph}</span>;
-        const rowLabel = `Open the ${row.kind === 'Components' ? 'component' : row.kind === 'Radicals' ? 'radical' : 'character'} ${row.glyph}`;
+        const rowLabel = openDetailsHint(row.glyph, row.kind);
         const current = glyphIsCurrent(row);
         return <DetailExampleReference key={row.id} className={`lesson-hint-word${current ? ' is-current' : ''}`}>
           {/* One invisible link under the whole card keeps the card a single navigation target,

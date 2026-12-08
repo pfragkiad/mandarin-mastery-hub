@@ -822,3 +822,7 @@
 # Dropdown progress and identity placement
 - [x] Restore the drawn-stroke status and remove the next-stroke header count from dropdown mini cards.
 - [x] Place dropdown Radical/Traditional pills immediately after Rank, preserving the main card and Recall masking.
+
+# Usage navigation labels
+- [x] Rename shared Details actions and record-opening hints to Usage without changing destinations or history.
+- [x] Verify library navigation and hints in the preview and run focused shared-action checks (16 passed); broader legacy Flashcards checks timed out.

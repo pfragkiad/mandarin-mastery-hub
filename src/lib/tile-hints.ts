@@ -3,7 +3,7 @@
  * rows, script/radical form tiles, sentence characters, review chips…).
  *
  * Owner rule: a tile hint always says what the click will do, in one consistent
- * sentence ("Click to open 贝's character details"). It never repeats the meaning or
+ * sentence ("Click to open 贝's character usage"). It never repeats the meaning or
  * reading printed beside the tile, nor names only the script (the purple box and the
  * Traditional pill already show that).
  *
@@ -17,10 +17,11 @@ const KIND_NOUN: Record<TileHintKind, string> = {
   Characters: 'character', Components: 'component', Radicals: 'radical', Strokes: 'stroke', word: 'word', phrase: 'phrase',
 };
 
-/** "Click to open 贝's character details" — the tile opens that record's details window. */
+/** "Click to open 贝's character usage" — the tile opens the record's Usage face.
+ * Keep the helper name stable: existing callers retain their exact destinations. */
 export function openDetailsHint(glyph: string, kind: TileHintKind | string | undefined) {
   const noun = KIND_NOUN[(kind ?? 'Characters') as TileHintKind] ?? 'character';
-  return `Click to open ${glyph}'s ${noun} details`;
+  return `Click to open ${glyph}'s ${noun} usage`;
 }
 
 /** "Click to switch to 預" — a form tile that swaps the open details window to that form. */

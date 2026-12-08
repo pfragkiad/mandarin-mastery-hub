@@ -52,7 +52,7 @@ describe('Radical forms own their top-level family', () => {
     expect(within(row).queryByRole('link')).toBeNull();
     fireEvent.click(within(row).getByRole('button', { name: '辵: quick card' }));
     const popup = screen.getByRole('dialog', { name: 'Quick card for 辵' });
-    expect(within(popup).getByRole('link', { name: 'Open the radical 辵' }).getAttribute('href')).toContain('id=Radicals%3A%E8%BE%B5');
+    expect(within(popup).getByRole('link', { name: "Click to open 辵's radical usage" }).getAttribute('href')).toContain('id=Radicals%3A%E8%BE%B5');
     expect(window.location.href).toBe(before);
   });
 

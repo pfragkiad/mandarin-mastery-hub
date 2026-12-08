@@ -88,15 +88,15 @@ export function CardSideRail({ hanzi, bookmarked, onBookmark, indicators }: {
   </div>;
 }
 
-/** Shared filled Details action for full library and discovery cards.
+/** Shared filled Usage action for full library and discovery cards.
  * Callers retain exact destinations/return trails via a link renderer or callback;
  * the label, arrow and filled button are never recreated by individual pages. */
 export function CardDetailsAction({ hanzi, onDetails, renderLink, className = '' }: {
   hanzi: string;
   className?: string;
 } & ({ onDetails: () => void; renderLink?: never } | { renderLink: (content: ReactNode) => ReactElement; onDetails?: never })) {
-  const content = <>Details<ArrowRight aria-hidden="true"/></>;
-  return <Button asChild={Boolean(renderLink)} size="sm" className={`card-details-action ${className}`} title={`Open details for ${hanzi}`} aria-label={`Open details for ${hanzi}`} onClick={onDetails}>{renderLink ? renderLink(content) : content}</Button>;
+  const content = <>Usage<ArrowRight aria-hidden="true"/></>;
+  return <Button asChild={Boolean(renderLink)} size="sm" className={`card-details-action ${className}`} title={`Open usage for ${hanzi}`} aria-label={`Open usage for ${hanzi}`} onClick={onDetails}>{renderLink ? renderLink(content) : content}</Button>;
 }
 
 /** One writing action for every card and detail panel. Callers keep exact glyph,
@@ -123,7 +123,7 @@ export function CardPracticeActions({ hanzi, practice, onNavigate }: {
   return <><CardPracticeAction hanzi={hanzi} mode="trace" practice={practice} onNavigate={onNavigate}/><CardPracticeAction hanzi={hanzi} mode="recall" practice={practice} onNavigate={onNavigate}/></>;
 }
 
-/** Full record cards share Trace/Recall, optional Web and the primary Details action.
+/** Full record cards share Trace/Recall, optional Web and the primary Usage action.
  * onDetails opens the exact existing record; small reference/hint cards keep their own arrows.
  * The caller owns bookmark state, and hides the footer bookmark when a top rail/header owns it. */
 export function RecordCardFooter({ metadata, hanzi, bookmarked, onBookmark, practice, comfortable = false, footerRef, internetSearch, hideBookmark = false, hidePractice = false, onDetails }: {

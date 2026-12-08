@@ -250,7 +250,7 @@ describe('Traditional parent characters', () => {
     // The arrow is the shared no-background detail link, and it names the exact record it opens.
     const arrow = card?.querySelector('.example-card-meta > a.detail-arrow-link');
     expect(arrow).not.toBeNull();
-    expect(arrow).toHaveAttribute('title', "Click to open 鮮's character details");
+    expect(arrow).toHaveAttribute('title', "Click to open 鮮's character usage");
     // The router's own encoding keeps the record-id colon as %3A, so compare the exact href.
     expect(decodeURI(arrow?.getAttribute('href') ?? '')).toBe('/characters?tab=Characters&id=Characters%3A鮮');
     workspaceState.includeTraditional = false;

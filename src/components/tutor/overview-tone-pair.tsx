@@ -85,7 +85,7 @@ export function TonePairDiscoveryTile({ open = false, onToggle = () => {} }: { o
     <div className="discovery-tile-body" id="discovery-body-tone-pair">
       {word && row ? <><div className="discovery-tile-record">
         <div className="discovery-record-pinyin"><span className="discovery-sound-count">{label}</span>{preferences.pinyin && <span className="pinyin">{word.pinyin}</span>}<ExamplePronunciation request={{ text: word.hanzi, audio: row.audio }} label={word.hanzi}/></div>
-        <Link to="/pinyin/tone-pairs" search={{ pair: row.pair, example: row.id }} onClick={rememberStart} className="overview-record-link" title={`Open details for ${word.hanzi}`}><strong lang="zh-CN">{word.hanzi}</strong>{preferences.meaning && <h2><MeaningText text={word.meaning}/></h2>}</Link>
+        <Link to="/pinyin/tone-pairs" search={{ pair: row.pair, example: row.id }} onClick={rememberStart} className="overview-record-link" title={`Open usage for ${word.hanzi}`}><strong lang="zh-CN">{word.hanzi}</strong>{preferences.meaning && <h2><MeaningText text={word.meaning}/></h2>}</Link>
       </div><div className="daily-hero-actions discovery-tile-actions"><CardDetailsAction hanzi={word.hanzi} onDetails={openRecord}/></div></> : <p className="library-note">{note}</p>}
     </div>
   </section>;
