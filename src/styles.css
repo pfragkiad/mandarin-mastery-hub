@@ -6653,19 +6653,19 @@ html[data-display-size] .practice-progress-row .stroke-progress-picture .word-st
 .word-character-picker-check { flex: none; color: var(--primary); }
 .word-character-select > .decomposition-part { min-height: 46px; flex: 1 1 220px; min-width: 0; }
 
-/* Approved "related historical form" note for graphical components (breakdown tiles, graphical
-   grid cards, hint cards, graphical detail cards). It reuses the library-note type scale and the
-   decomposition tile for the linked target; the warning leads on its own line so it is read first. */
-.graphical-relationship { display: flex; flex-direction: column; gap: 4px; min-width: 0; color: var(--muted-foreground); font-size: 10px; line-height: 1.8; }
-.graphical-relationship-notice { font-weight: 600; color: var(--foreground); }
-.graphical-relationship-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; min-width: 0; }
-.graphical-relationship-target { display: inline-flex; align-items: center; gap: 8px; flex: none; }
-.graphical-relationship-group { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
-.graphical-relationship-parents { font-size: 13px; line-height: 1.7; letter-spacing: 0.12em; overflow-wrap: anywhere; }
-.catalog-detail > .graphical-relationship { margin-top: 14px; }
-/* One wrapping line under "Graphical component": words, linked form, (reading + speaker), meaning, (i). */
+/* Related form of a graphical component: one readable sentence shared by breakdown tiles,
+   graphical grid cards, hint cards and graphical detail cards ("structural variant of 玉
+   (yù) jade · in 74 characters"). It uses the card's own meaning text size and colour;
+   only the connecting words are muted. */
+.graphical-relationship { display: flex; flex-direction: column; gap: 6px; min-width: 0; font-size: 12px; font-weight: 500; line-height: 1.5; color: var(--foreground); }
+.graphical-relationship-group { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.graphical-relationship-parents { color: var(--muted-foreground); font-size: 1.1em; line-height: 1.7; letter-spacing: 0.12em; overflow-wrap: anywhere; }
+.graphical-relationship-more { color: var(--muted-foreground); }
+.catalog-detail > .graphical-relationship { margin-top: 14px; font-size: 14px; }
 .graphical-structural-variant { display: flex; flex-wrap: wrap; align-items: center; column-gap: 0.4em; row-gap: 2px; min-width: 0; }
-.graphical-structural-target { color: var(--primary); font-weight: 600; font-size: 1.25em; line-height: 1; text-decoration: none; }
+.graphical-structural-words { color: var(--muted-foreground); }
+/* The linked form sits in its own thin-bordered box, like every hanzi in a breakdown. */
+.graphical-structural-target { display: inline-grid; place-items: center; min-width: 1.6em; padding: 0.15em 0.25em; border: 1px solid var(--border); border-radius: 6px; color: var(--primary); font-weight: 600; font-size: 1.35em; line-height: 1; text-decoration: none; cursor: pointer; }
 /* Brackets hug the reading and speaker: no gap after ( or before ). */
 .graphical-structural-reading { display: inline-flex; align-items: center; }
 .graphical-structural-reading > .pinyin { margin-right: 2px; }

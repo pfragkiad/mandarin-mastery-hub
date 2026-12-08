@@ -28,6 +28,9 @@ vi.mock('./example-pronunciation', () => ({
   ExamplePronunciation: ({ request, label }: { request: { text: string; reading: string }; label: string }) =>
     <button onClick={() => listen(request)} aria-label={`Listen to ${label}`}>Listen</button>,
 }));
+// Quick cards are off here, so the form renders as its plain record link.
+vi.mock('./sentence-section', () => ({ SentenceHints: ({ children }: { children: ReactNode }) => <>{children}</> }));
+vi.mock('./lesson-hints', () => ({ useLessonHints: () => null, HintChar: () => null }));
 afterEach(() => { cleanup(); listen.mockClear(); rows.current = []; rows.occurrence = []; });
 
 const link = { id: 'a', partId: 'Unicode:20087', token: '𠂇', parent: { glyph: '有', recordId: 'Characters:有' },
@@ -40,12 +43,11 @@ describe('related historical form note', () => {
     await waitFor(() => expect(container).toBeEmptyDOMElement());
   });
 
-  it('leads with the warning, then links the exact target with its own speaker', async () => {
+  it('reads as one sentence naming the parent, linking the exact target with its own speaker', async () => {
     rows.current = [link];
     const { container } = render(<GraphicalRelationshipNotes query={{ partId: 'Unicode:20087' }}/>);
     const target = await screen.findByRole('link', { name: "Click to open 又's character usage" });
-    expect(container.querySelector('.graphical-relationship')?.firstElementChild).toHaveTextContent('Not verified modern etymology');
-    expect(container.querySelector('.graphical-relationship-row')).toHaveTextContent('Related historical form in 有:');
+    expect(container.querySelector('.graphical-structural-variant')?.textContent).toMatch(/^structural variant of又\(yòuListen\)· in 有/);
     expect(target).toHaveAttribute('href', '/characters?tab=Characters&id=Characters%3A%E5%8F%88');
     const speaker = screen.getByRole('button', { name: 'Listen to 又 (yòu)' });
     expect(target.contains(speaker)).toBe(false);
@@ -58,8 +60,8 @@ describe('related historical form note', () => {
     rows.current = ['斑', '玩', '珍', '球'].map(inParent);
     const { container } = render(<GraphicalRelationshipNotes query={{ partId: 'Unicode:20087' }}/>);
     await screen.findByRole('link', { name: "Click to open 又's character usage" });
-    expect(container.querySelectorAll('.graphical-relationship-row')).toHaveLength(1);
-    expect(container.querySelector('.graphical-relationship-row')).toHaveTextContent('Related historical form in 4 characters:');
+    expect(container.querySelectorAll('.graphical-structural-variant')).toHaveLength(1);
+    expect(container.querySelector('.graphical-structural-variant')).toHaveTextContent('in 4 characters');
     expect(container.querySelector('.graphical-relationship-parents')).toHaveTextContent('斑 玩 珍 球');
   });
 
@@ -68,7 +70,7 @@ describe('related historical form note', () => {
     rows.current = [link, other('口'), other('衣')];
     const { container } = render(<GraphicalRelationshipNotes query={{ partId: 'Unicode:20087' }} limit={2}/>);
     await screen.findByRole('link', { name: "Click to open 又's character usage" });
-    expect(container.querySelectorAll('.graphical-relationship-row')).toHaveLength(2);
+    expect(container.querySelectorAll('.graphical-structural-variant')).toHaveLength(2);
     expect(container).toHaveTextContent('+1 more in the component card');
   });
 });
