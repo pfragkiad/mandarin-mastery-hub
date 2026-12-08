@@ -8,22 +8,23 @@ import { SourceInfo } from './source-info';
 import { MeaningText } from './meaning-text';
 import { HintChar, useLessonHints } from './lesson-hints';
 import { SentenceHints } from './sentence-section';
-import { combinedReasonParent, howellElementHeadword, type CombinedReasonParent } from '@/lib/graphical-combined-forms';
+import { combinedReasonParent, etymologyEvidence, type CombinedReasonParent, type EtymologyEvidence } from '@/lib/graphical-combined-forms';
 import type { DecompositionNode } from '@/lib/character-library';
 
-/** Hook over howellElementHeadword; null until answered and whenever either input is missing. */
-function useHowellElementHeadword(parent: string | null, target: string | null) {
+/** Hook over etymologyEvidence; null until answered and whenever either input is missing. */
+function useEtymologyEvidence(parent: string | null, target: string | null) {
   const key = parent && target ? `${parent}|${target}` : '';
-  const [state, setState] = useState<{ key: string; headword: string | null }>({ key: '', headword: null });
+  const [state, setState] = useState<{ key: string; evidence: EtymologyEvidence | null }>({ key: '', evidence: null });
   useEffect(() => {
     if (!parent || !target) return;
     let active = true;
-    void howellElementHeadword(parent, target).catch(() => null).then(headword => { if (active) setState({ key, headword }); });
+    void etymologyEvidence(parent, target).catch(() => null).then(evidence => { if (active) setState({ key, evidence }); });
     return () => { active = false; };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [key]);
-  return state.key === key ? state.headword : null;
+  return state.key === key ? state.evidence : null;
 }
+const sourceName = (source: EtymologyEvidence['source']) => source === 'howell' ? 'Howell’s account' : 'Shuowen jiezi';
 
 /** Owner-approved links for one graphical part (`{ partId }`) or one exact occurrence in a
  *  breakdown. Empty until the lazy adapter has re-verified every binding, and again whenever
@@ -150,7 +151,7 @@ export function GraphicalRelationshipNotes({ query, limit, combined = NO_COMBINE
               {row.source.sourceUrl && <> · <a href={row.source.sourceUrl} target="_blank" rel="noopener noreferrer">Source</a></>}<br/>
               Applies to this exact place in <span lang="zh-CN">{row.parent.glyph}</span> only (<span lang="zh-CN">{row.expression}</span> · {row.qualifiers}).<br/></>
             : <>{row && <>Verified via etymology · {sources.join(' and ')}, each character’s own entry{group.extra.length > 0 && <> ({unique(group.rows.map(item => item.parent.glyph)).length} characters)</>}<br/></>}
-              {group.extra.length > 0 && <>Verified by a combined reason, all three agree ({group.extra.length} {group.extra.length === 1 ? 'character' : 'characters'}) · Howell’s account lists <span lang="zh-CN">{group.target.glyph}</span> among its elements{inherited > 0 && <> ({inherited === group.extra.length ? 'each' : inherited} through the entry for the character’s traditional form)</>}, the Hanzi graphical structure records the <span lang="zh-CN">{group.target.glyph}</span> radical at this place, and it is the dictionary radical (Unihan).<br/></>}
+              {group.extra.length > 0 && <>Verified by a combined reason, all three agree ({group.extra.length} {group.extra.length === 1 ? 'character' : 'characters'}) · {unique(group.extra.map(item => sourceName(item.source))).join(' or ')} names <span lang="zh-CN">{group.target.glyph}</span> as an element{inherited > 0 && <> ({inherited === group.extra.length ? 'each' : inherited} through the entry for the character’s traditional form)</>}, the Hanzi graphical structure records the <span lang="zh-CN">{group.target.glyph}</span> radical at this place, and it is the dictionary radical (Unihan).<br/></>}
               Applies to these {parents.length} characters only; other characters containing this part are not covered.<br/></>}
           {unique(group.rows.map(englishStatus)).map(status => <span key={status}>{status}<br/></span>)}
         </VariantLine>
@@ -175,8 +176,8 @@ const NO_COMBINED: CombinedReasonParent[] = [];
 export function GraphicalStructuralVariant({ query, parent, structuralRadical }: { query: GraphicalRelationshipQuery | null; parent: string | null; structuralRadical: string | null }) {
   const exact = useGraphicalRelationships(query)[0];
   // Looked up only when the structure and radical legs already hold.
-  const howellHeadword = useHowellElementHeadword(exact ? null : parent, exact ? null : structuralRadical);
-  const radicalRow = howellHeadword ? catalog.characters.find(item => item[0] === structuralRadical) : undefined;
+  const evidence = useEtymologyEvidence(exact ? null : parent, exact ? null : structuralRadical);
+  const radicalRow = evidence ? catalog.characters.find(item => item[0] === structuralRadical) : undefined;
   const target = exact
     ? { glyph: exact.target.glyph, recordId: exact.target.recordId, reading: exact.targetReading, meaning: exact.target.row[2] ?? '' }
     : radicalRow ? { glyph: radicalRow[0]!, recordId: `Characters:${radicalRow[0]}`, reading: radicalRow[1] ?? '', meaning: radicalRow[2] ?? '' } : null;
@@ -185,7 +186,7 @@ export function GraphicalStructuralVariant({ query, parent, structuralRadical }:
     {exact
       ? <>Verified via etymology · {exact.entry.sourceId === 'howell' ? 'Howell' : 'Shuowen jiezi'}, entry for <span lang="zh-CN">{exact.source.headword}</span>, for this exact place in <span lang="zh-CN">{exact.parent.glyph}</span>.<br/>{englishStatus(exact)}<br/></>
       : <>Verified by a combined reason, all three agree:<br/>
-        Etymology · Howell’s account{howellHeadword !== parent && <> (entry for <span lang="zh-CN">{howellHeadword}</span>, this character’s traditional form)</>} lists <span lang="zh-CN">{target.glyph}</span> among its elements.<br/>
+        Etymology · {evidence ? sourceName(evidence.source) : ''}{evidence && evidence.headword !== parent && <> (entry for <span lang="zh-CN">{evidence.headword}</span>, this character’s traditional form)</>} names <span lang="zh-CN">{target.glyph}</span> as an element{evidence?.source === 'shuowen' && <> (从<span lang="zh-CN">{target.glyph}</span>)</>}.<br/>
         Hanzi graphical structure · records the <span lang="zh-CN">{target.glyph}</span> radical at this place.<br/>
         Dictionary radical · <span lang="zh-CN">{target.glyph}</span> (Unihan).<br/></>}
   </VariantLine></span></SentenceHints>;

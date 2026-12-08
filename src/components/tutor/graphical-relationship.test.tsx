@@ -18,6 +18,8 @@ const accounts: Record<string, unknown> = {
   '現': howell('現', '見# appear + 玉 jewel → gem appearing from the earth → *appear*.'),
   '环': { glyph: '环', status: 'no-exact-headword', entries: [], related: [{ glyph: '環', recordId: 'Characters:環' }] },
   '環': howell('環', '睘# was originally 袁 (wrap about/enclose) + 目 eye → all-encompassing observation. 環 adds 玉 jewel → jeweled *ring*.'),
+  '琼': { glyph: '琼', status: 'no-exact-headword', entries: [], related: [{ glyph: '瓊', recordId: 'Characters:瓊' }] },
+  '瓊': { glyph: '瓊', status: 'exact-headword', entries: [{ id: 'shuowen:94', sourceId: 'shuowen', headword: '瓊', text: '赤玉也。从玉敻聲。' }], related: [] },
   '聽': howell('聽', '耳 ear + 悳# virtue → *listen*. Compare 玉 in prose only.'),
 };
 vi.mock('@/lib/etymology', async original => ({ ...await original<typeof import('@/lib/etymology')>(),
@@ -72,7 +74,7 @@ describe('related historical form note', () => {
     const inParent = (glyph: string) => ({ ...link, id: glyph, parent: { glyph, recordId: `Characters:${glyph}` } });
     rows.current = ['斑', '玩', '珍'].map(inParent);
     // 现 holds through its traditional form's entry; 斑 is already approved.
-    const combined = [{ parent: '现', form: link.target.glyph, headword: '現' }, { parent: '斑', form: link.target.glyph, headword: '斑' }];
+    const combined = [{ parent: '现', form: link.target.glyph, headword: '現', source: 'howell' as const }, { parent: '斑', form: link.target.glyph, headword: '斑', source: 'howell' as const }];
     const { container } = render(<GraphicalRelationshipNotes query={{ partId: 'Unicode:20087' }} combined={combined}/>);
     await screen.findByRole('link', { name: "Click to open 又's character usage" });
     expect(container.querySelectorAll('.graphical-structural-variant')).toHaveLength(1);
@@ -113,6 +115,12 @@ describe('structural variant line on a breakdown tile', () => {
 
   it('accepts Howell\'s "<headword> adds <form>" sentence through the traditional form (环 via 環)', async () => {
     const { container } = render(<GraphicalStructuralVariant query={{ ...occurrence, parent: '环' }} parent="环" structuralRadical="玉"/>);
+    await screen.findByRole('link', { name: "Click to open 玉's character usage" });
+    expect(container.querySelector('.graphical-structural-variant')).toHaveAttribute('data-basis', 'combined');
+  });
+
+  it('accepts Shuowen\'s "从<form>" formula when Howell has no entry (琼 via 瓊)', async () => {
+    const { container } = render(<GraphicalStructuralVariant query={{ ...occurrence, parent: '琼' }} parent="琼" structuralRadical="玉"/>);
     await screen.findByRole('link', { name: "Click to open 玉's character usage" });
     expect(container.querySelector('.graphical-structural-variant')).toHaveAttribute('data-basis', 'combined');
   });

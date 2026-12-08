@@ -354,6 +354,9 @@ export function BabelStoneDetail({ componentId, definition, parents }: {
   const glyph = useBabelStoneGlyph(definition?.codePoint);
   const charMap = useMemo(() => new Map(libraryEntries('Characters').map(entry => [entry.hanzi, entry])), []);
   const references = babelStoneReferenceChars(definition?.description ?? null);
+  // Same combined-reason check as unlisted Unicode parts; the trees carry the {n} token.
+  const candidates = useMemo(() => parents.flatMap(ch => { const entry = charMap.get(ch); return entry ? [{ hanzi: ch, tree: entry.decomposition?.root }] : []; }), [parents, charMap]);
+  const combined = useCombinedReasonParents(`{${componentId}}`, candidates);
 
   return <div className="catalog-detail babelstone-detail">
     {/* Reuse the standard detail heading: graphical part, top-right identity, a small
@@ -383,8 +386,8 @@ export function BabelStoneDetail({ componentId, definition, parents }: {
       <div><dt>Component number</dt><dd>#{componentId}</dd></div>
       <div><dt>Frequency</dt><dd>{parents.length} {parents.length === 1 ? 'character' : 'characters'}</dd></div>
     </dl>
-    <GraphicalRelationshipNotes query={{ partId: babelStoneId(componentId) }}/>
-    <GraphicalParentSection parents={parents} backLabel={`BabelStone #${componentId}`} partId={babelStoneId(componentId)}/>
+    <GraphicalRelationshipNotes query={{ partId: babelStoneId(componentId) }} combined={combined}/>
+    <GraphicalParentSection parents={parents} backLabel={`BabelStone #${componentId}`} partId={babelStoneId(componentId)} combined={combined}/>
   </div>;
 }
 

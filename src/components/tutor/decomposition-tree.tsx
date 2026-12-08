@@ -175,7 +175,7 @@ function DecompositionNodeRow({ node, owner, scope, path }: { node: Decompositio
   const relationshipQuery: GraphicalRelationshipQuery | null = scope && (numbered || isUnlistedUnicode)
     ? { ...scope, token: node.glyph, path }
     : isUnlistedUnicode ? { partId: unicodeGraphicalId(node.glyph) } : null;
-  if (numbered) return <li><div className="decomposition-node"><span>{node.position}</span><BabelStoneComponent token={node.glyph} relationshipQuery={scope ? relationshipQuery : undefined}/></div></li>;
+  if (numbered) return <li><div className="decomposition-node"><span>{node.position}</span><BabelStoneComponent token={node.glyph} relationshipQuery={scope ? relationshipQuery : undefined} structuralVariant={scope ? <GraphicalStructuralVariant query={relationshipQuery} parent={scope.parent} structuralRadical={structuralRadicalAt(scope.parent, scope.hanziTree, scope.gTree, path)}/> : undefined}/></div></li>;
   // A bare ? (or ？) is a data gap in the recorded sources, not an error: give
   // the placeholder glyph a muted, dashed tile plus a tooltip saying so.
   const traditional = glyphScript(node.glyph) === 'Traditional';

@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
 import { Link } from '@tanstack/react-router';
 import { ChevronRight, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -57,7 +57,9 @@ function BabelStoneHintCard({ token, definition, glyph, relationshipQuery, onClo
  * graphical-library link otherwise. No lexical lookup or inferred pronunciation. */
 /** `relationshipQuery`: the exact occurrence in a bound G-source tree, when the caller has
  *  one; otherwise approved related-form links are looked up for the numbered part as a whole. */
-export function BabelStoneComponent({ token, relationshipQuery }: { token: string; relationshipQuery?: GraphicalRelationshipQuery | null | undefined }) {
+/** `structuralVariant` (breakdown tiles only) replaces the part-wide related-form note with the
+ *  exact occurrence's own line, so approved and combined-reason places read the same way. */
+export function BabelStoneComponent({ token, relationshipQuery, structuralVariant }: { token: string; relationshipQuery?: GraphicalRelationshipQuery | null | undefined; structuralVariant?: ReactNode }) {
   const hints = useLessonHints();
   const [resolved, setResolved] = useState<{ token: string; definition: ComponentDefinition } | null>(null);
   useEffect(() => {
@@ -79,7 +81,7 @@ export function BabelStoneComponent({ token, relationshipQuery }: { token: strin
       : <Link to="/characters" search={{ tab: 'Components', view: 'graphical', id: babelStoneId(componentId) }} resetScroll={false} className="decomposition-glyph babelstone-glyph-link" title={`Open BabelStone component #${componentId}`} aria-label={`BabelStone component #${componentId}`}>{tile}</Link>}
     <small className="decomposition-facts babelstone-component-facts">
       <span className="decomposition-classification">{babelStoneGraphicalLabel(definition?.description ?? null)}</span>
-      <GraphicalRelationshipNotes query={relationships}/>
+      {structuralVariant ?? <GraphicalRelationshipNotes query={relationships}/>}
     </small>
   </div>;
 }

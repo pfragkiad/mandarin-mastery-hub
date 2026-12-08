@@ -7,7 +7,7 @@ import { contextualRadical, occurrenceContext } from './radical-context';
 
 /** The "combined reason" for reading an unlisted graphical part as a structural variant of a
  *  radical inside one character (owner's rule, all three legs required):
- *  ETYMOLOGY (Howell's account lists the form among its elements) + HANZI graphical structure
+ *  ETYMOLOGY (Howell's account, or failing that Shuowen's "从…" formula, names the form as an element) + HANZI graphical structure
  *  (records that radical at the very same place) + DICTIONARY RADICAL (the character's own
  *  declared Unihan radical). The etymology may be the character's own entry or, when it has
  *  none, its single plain traditional counterpart's (现 → 現): the owner treats both as the
@@ -34,31 +34,39 @@ export function structuralRadicalAt(parent: string, hanziTree: DecompositionNode
   return context.basis === 'declared' && context.radicals.length === 1 ? context.radicals[0]!.glyph : null;
 }
 
-/** Etymology leg: does Howell's account shown for `parent` list `target` among its elements
- *  ("見# appear + 玉 jewel")? It reads exactly the account the Etymology tab shows for that
- *  character: its own entry, or, with no entry of its own, the single plain traditional
- *  counterpart's, by the same inheritableCounterpart rule. Only an exact hanzi in the parsed
- *  "Elements" line counts, or the entry's own "<headword> adds <form>" sentence; other prose
- *  mentions never do. Returns the headword whose entry said so,
- *  or null (also on any load or integrity failure). */
-export async function howellElementHeadword(parent: string, target: string): Promise<string | null> {
+/** Which source supplied the etymology leg, and under which headword. */
+export type EtymologyEvidence = { headword: string; source: 'howell' | 'shuowen' };
+
+/** Etymology leg: do the notes shown for `parent` name `target` as one of its elements? It
+ *  reads exactly the notes the Etymology tab shows for that character: its own entries, or,
+ *  with none of its own, the single plain traditional counterpart's (现 → 現), by the same
+ *  inheritableCounterpart rule. Howell has priority; Shuowen is consulted only when Howell
+ *  does not answer. What counts, and nothing else:
+ *  - Howell: an exact hanzi in the parsed "Elements" line ("見# appear + 玉 jewel"), or the
+ *    entry's own "<headword> adds <form>" sentence ("環 adds 玉 jewel");
+ *  - Shuowen: the original Chinese formula "从<form>" ("从玉敻聲"), never the English draft.
+ *  Other prose mentions never count. Null on any load or integrity failure. */
+export async function etymologyEvidence(parent: string, target: string): Promise<EtymologyEvidence | null> {
   const own = await resolveEtymology({ recordId: `Characters:${parent}`, glyph: parent });
   const form = inheritableCounterpart(own, glyph => glyphScript(glyph) === 'Traditional');
   const view = own?.entries.length ? own : form ? await resolveEtymology({ recordId: form.recordId, glyph: form.glyph }) : null;
-  const entry = view?.entries.find(item => item.sourceId === 'howell');
-  if (!view || !entry) return null;
-  const named = howellPresentation(entry.text).blocks.some(block => block.kind === 'composition'
-    && block.parts.some(part => howellInline(part.text).some(token => token.kind === 'glyph' && token.glyph === target)));
-  // Howell's formula for a derivative character names its own added element in a later
-  // sentence: "環 adds 玉 jewel". Only that exact wording, with the entry's own headword
-  // directly before "adds" and the form directly after, counts; other prose never does.
-  const added = entry.text.includes(`${view.glyph} adds ${target}`);
-  return named || added ? view.glyph : null;
+  if (!view) return null;
+  for (const entry of view.entries) {
+    if (entry.sourceId !== 'howell') continue;
+    const named = howellPresentation(entry.text).blocks.some(block => block.kind === 'composition'
+      && block.parts.some(part => howellInline(part.text).some(token => token.kind === 'glyph' && token.glyph === target)));
+    if (named || entry.text.includes(`${view.glyph} adds ${target}`)) return { headword: view.glyph, source: 'howell' };
+  }
+  for (const entry of view.entries) {
+    if (entry.sourceId === 'shuowen' && entry.headword === view.glyph && entry.text.includes(`从${target}`)) return { headword: view.glyph, source: 'shuowen' };
+  }
+  return null;
 }
 
 /** One character where the combined reason holds: `form` is the radical, `headword` the
- *  Howell entry that names it (the character itself or its traditional counterpart). */
-export type CombinedReasonParent = { parent: string; form: string; headword: string };
+ *  entry that names it (the character itself or its traditional counterpart) and `source`
+ *  the dictionary that entry belongs to. */
+export type CombinedReasonParent = { parent: string; form: string } & EtymologyEvidence;
 
 /** Every leaf path of `part` in a tree, in reading order. */
 function leafPaths(node: DecompositionNode, part: string, path: number[] = []): number[][] {
@@ -80,8 +88,8 @@ export function combinedReasonParent(part: string, parent: string, tree: Decompo
       if (!alternative.tree) continue;
       for (const path of leafPaths(alternative.tree, part)) {
         const form = structuralRadicalAt(parent, tree, alternative.tree, path);
-        const headword = form ? await howellElementHeadword(parent, form) : null;
-        if (form && headword) return { parent, form, headword };
+        const evidence = form ? await etymologyEvidence(parent, form) : null;
+        if (form && evidence) return { parent, form, ...evidence };
       }
     }
     return null;
