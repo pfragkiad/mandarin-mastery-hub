@@ -38,7 +38,8 @@ export function structuralRadicalAt(parent: string, hanziTree: DecompositionNode
  *  ("見# appear + 玉 jewel")? It reads exactly the account the Etymology tab shows for that
  *  character: its own entry, or, with no entry of its own, the single plain traditional
  *  counterpart's, by the same inheritableCounterpart rule. Only an exact hanzi in the parsed
- *  "Elements" line counts, never prose mentions. Returns the headword whose entry said so,
+ *  "Elements" line counts, or the entry's own "<headword> adds <form>" sentence; other prose
+ *  mentions never do. Returns the headword whose entry said so,
  *  or null (also on any load or integrity failure). */
 export async function howellElementHeadword(parent: string, target: string): Promise<string | null> {
   const own = await resolveEtymology({ recordId: `Characters:${parent}`, glyph: parent });
@@ -48,7 +49,11 @@ export async function howellElementHeadword(parent: string, target: string): Pro
   if (!view || !entry) return null;
   const named = howellPresentation(entry.text).blocks.some(block => block.kind === 'composition'
     && block.parts.some(part => howellInline(part.text).some(token => token.kind === 'glyph' && token.glyph === target)));
-  return named ? view.glyph : null;
+  // Howell's formula for a derivative character names its own added element in a later
+  // sentence: "環 adds 玉 jewel". Only that exact wording, with the entry's own headword
+  // directly before "adds" and the form directly after, counts; other prose never does.
+  const added = entry.text.includes(`${view.glyph} adds ${target}`);
+  return named || added ? view.glyph : null;
 }
 
 /** One character where the combined reason holds: `form` is the radical, `headword` the

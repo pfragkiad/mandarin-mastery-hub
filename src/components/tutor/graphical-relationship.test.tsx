@@ -16,6 +16,8 @@ const howell = (glyph: string, text: string) => ({ glyph, status: 'exact-headwor
 const accounts: Record<string, unknown> = {
   '现': { glyph: '现', status: 'no-exact-headword', entries: [], related: [{ glyph: '現', recordId: 'Characters:現' }] },
   '現': howell('現', '見# appear + 玉 jewel → gem appearing from the earth → *appear*.'),
+  '环': { glyph: '环', status: 'no-exact-headword', entries: [], related: [{ glyph: '環', recordId: 'Characters:環' }] },
+  '環': howell('環', '睘# was originally 袁 (wrap about/enclose) + 目 eye → all-encompassing observation. 環 adds 玉 jewel → jeweled *ring*.'),
   '聽': howell('聽', '耳 ear + 悳# virtue → *listen*. Compare 玉 in prose only.'),
 };
 vi.mock('@/lib/etymology', async original => ({ ...await original<typeof import('@/lib/etymology')>(),
@@ -107,6 +109,12 @@ describe('structural variant line on a breakdown tile', () => {
     const line = container.querySelector('.graphical-structural-variant')!;
     expect(line).toHaveAttribute('data-basis', 'combined');
     expect(line.textContent).toMatch(/^structural variant of玉\(yùListen\)jade, precious stone, gem/);
+  });
+
+  it('accepts Howell\'s "<headword> adds <form>" sentence through the traditional form (环 via 環)', async () => {
+    const { container } = render(<GraphicalStructuralVariant query={{ ...occurrence, parent: '环' }} parent="环" structuralRadical="玉"/>);
+    await screen.findByRole('link', { name: "Click to open 玉's character usage" });
+    expect(container.querySelector('.graphical-structural-variant')).toHaveAttribute('data-basis', 'combined');
   });
 
   it('stays empty when any one of the three is missing', async () => {
