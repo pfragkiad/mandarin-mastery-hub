@@ -1,5 +1,5 @@
 /**
- * Session memory for the glyph detail card's Decomposition | Etymology tabs (detail-tabs.tsx).
+ * Session memory for the glyph detail card's Decomposition | Etymology tabs (StrokeGuide, writing-practice.tsx).
  * - entryTabs: the tab chosen on each history entry's card (`${historyKey}|${cardKey}`), so
  *   Back/Close to a card returns to the tab it was left on. In memory only, never saved.
  * - requestDetailTab: a one-shot request for the next card opened — Etymology links set it on

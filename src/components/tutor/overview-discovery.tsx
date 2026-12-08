@@ -242,7 +242,7 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
       <LessonHintsProvider enabled backLabel="Start">
       <div className="library-page discovery-card-host">
         {word ? <div className={`word-grid vocab-grid vocab-${category}-grid${comfortable ? ' list-view library-list-view' : ''}`}>
-          <WordCard word={word} panel open={false} onOpenChange={next => { if (next) openRecord(); }} onDetails={openRecord} header={header}/>
+          <WordCard word={word} open={false} onOpenChange={next => { if (next) openRecord(); }} onDetails={openRecord} header={header}/>
         </div> : entry ? <div className={`catalog-entry-grid${comfortable ? ' library-list-view' : ''}`}>
           <CatalogTile entry={entry} kind={category as LibraryKind} selected={false} onSelect={openRecord} onDetails={openRecord} header={header}/>
         </div> : <div className={`catalog-entry-grid${comfortable ? ' library-list-view' : ''}`}>

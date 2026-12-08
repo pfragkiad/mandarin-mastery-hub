@@ -367,7 +367,7 @@ export function CharacterDetails({ entry: input, kind, variant }: { entry: Libra
       {kind === 'Characters' && <CharacterLessonsSection recordId={entry.id} hanzi={entry.hanzi}/>}
     </ExampleTabs>}
     </div>}
-    {/* Decomposition | Etymology drawer tabs (detail-tabs.tsx), like Practice's Strokes | Decomposition.
+    {/* Decomposition | Etymology drawer tabs (StrokeGuide, writing-practice.tsx), like Practice's Strokes | Decomposition.
         Every glyph card with a recorded tree — Characters, Components and Radicals (each form its own
         exact tree) — offers the same BabelStone + Hanzi graphical structure breakdown; strokes never do.
         Etymology looks up this exact record or family-qualified radical form: bookmarkId is the

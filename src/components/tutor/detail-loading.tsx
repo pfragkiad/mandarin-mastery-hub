@@ -61,7 +61,7 @@ export function DetailLoading({ loading, children, variant = 'record' }: { loadi
     if (!id || url.href === window.location.href) return;
     event.preventDefault();
     // Preserve replace/resetScroll on same-card form switches (script, related, radical variants)
-    // so history index stays put and GlyphDetailTabs carries the active tab (e.g. Etymology).
+    // so history index stays put and the record card's drawer keeps the active tab (e.g. Etymology).
     const replace = link.dataset['replace'] === 'true';
     void loading.run(id, () => navigate({ href: url.pathname + url.search, ...(replace ? { replace: true, resetScroll: false } : {}) }));
   }}>

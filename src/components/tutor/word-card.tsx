@@ -5,7 +5,6 @@ import { RecallHeadword } from './practice-header';
 import { Volume2, Quote } from 'lucide-react';
 import { Link } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
-import { DetailSheet } from './detail-sheet';
 import { vocabularyKind, wordCollections, words as vocabularyWords, type Word } from '@/lib/mandarin';
 import { primarySubtopicLabel } from '@/lib/vocabulary-subtopics';
 import { phraseParts, wordCharacters, isChineseGlyph } from '@/lib/vocabulary-decomposition';
@@ -15,12 +14,11 @@ import { playPronunciation, audioCandidates, audioMessage } from '@/lib/audio';
 import { useWorkspace } from './workspace';
 import { characterAudioRequest } from '@/lib/catalog-store';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
-import { CardSideRail, CardTopMeta, DetailBookmark, DetailExtraActions, DetailRecordActions, RecordCardFooter } from './record-card-footer';
+import { CardSideRail, CardTopMeta, DetailBookmark, DetailExtraActions, RecordCardFooter } from './record-card-footer';
 import { TileSpeaker } from './tile-speaker';
 import { SoundChartLink } from './sound-chart-link';
 import { TonePairLink } from './tone-pair-link';
 import { VocabularyDecomposition, VocabularyDecompositionInfo } from './vocabulary-decomposition';
-import { GlyphDetailTabs } from './detail-tabs';
 import { ExampleTabs } from './example-tabs';
 import { WordLessonIndicator, WordLessonsSection, wordLessonCount } from './lesson-links';
 import { SentenceExample } from './sentence-example';
@@ -91,17 +89,16 @@ function useCardHintGlyph(word: Word, pairing: ReturnType<typeof usePhrasePairin
 /** Full word detail, shared by the floating dialog (mobile) and the side panel (desktop).
  *  Mirrors the catalog-detail structure used on the Characters page so both side
  *  columns read the same way. */
-/** `unified` (the Vocabulary detail window, whose URL carries the card's face): the card gains
- *  the Details | Practice switch, the shared Strokes | Decomposition | Etymology drawer and the
- *  Print sheet footer (card-view.tsx, StrokesPage `embedded`). Elsewhere (a word opened in
- *  place on another page) the classic card stays, and Trace/Recall open the unified card. */
-export function WordDetailContent({ word, onNavigate, unified = false }: { word: Word; onNavigate?: () => void; unified?: boolean }) {
+/** Always the unified record card (its URL carries the card's face): the Usage | Learn &
+ *  Practice switch, the shared Strokes | Decomposition | Etymology drawer and the Print sheet
+ *  footer (card-view.tsx, StrokesPage `embedded`). There is no other word detail layout. */
+export function WordDetailContent({ word, onNavigate }: { word: Word; onNavigate?: () => void }) {
   const card = useCardView();
   // An empty Usage face (nothing recorded to show) opens Learn & Practice directly.
   const usage = useEmptyUsage(word.id);
-  const usageEmpty = unified && usage.empty;
+  const usageEmpty = usage.empty;
   const view = usageEmpty ? 'practice' : card.view;
-  const practising = unified && view === 'practice';
+  const practising = view === 'practice';
   // Recall hides the answer in the shared heading too.
   const recall = practising && card.mode === 'recall';
   const [audioError, setAudioError] = useState<string | null>(null);
@@ -166,7 +163,7 @@ export function WordDetailContent({ word, onNavigate, unified = false }: { word:
       {topics.length > 0 && <div><dt>{topics.length > 1 ? 'Topics' : 'Topic'}</dt><dd className="catalog-record-value">{topics.join(' · ')}</dd></div>}
     </dl>}
     {/* Usage | Practice: the same card, heading and facts; switching replaces the history entry. */}
-    {unified && <CardViewTabs view={view} onChange={card.setView} usageEmpty={usageEmpty}/>}
+    <CardViewTabs view={view} onChange={card.setView} usageEmpty={usageEmpty}/>
     {/* Usage face only (Practice shows the writing card instead), framed like the Practice
         face so the shared character drawer below clearly sits outside both tabs. */}
     {(!practising || usageEmpty) && <div className="card-view-panel" ref={usage.ref} hidden={practising}>
@@ -196,16 +193,10 @@ export function WordDetailContent({ word, onNavigate, unified = false }: { word:
         Strokes | Decomposition | Etymology drawer + the Print sheet footer. Words inherit
         etymology from their characters (one headed block per unique character, like the
         Decomposition list); phrases have none. */}
-    {unified ? <StrokesPage initialCharacter={word.hanzi} focus={card.focus} mode={card.mode} onModeChange={card.setMode}
+    <StrokesPage initialCharacter={word.hanzi} focus={card.focus} mode={card.mode} onModeChange={card.setMode}
       embedded={{ view, cardKey: `word-${word.id}`, word, onFocus: card.setFocus, onRecallRevealed: setRecallRevealed, etymology: Array.from(word.hanzi).filter(isChineseGlyph).length > 1 ? characterEtymology : etymology,
         decomposition: { info: <VocabularyDecompositionInfo word={word}/>, body: <VocabularyDecomposition word={word} bare/> },
         footer: <DetailExtraActions hanzi={word.hanzi} onNavigate={close} internetSearch={preferences.cardExamplesLinks === true && (word.sentence || vocabularyKind(word) === 'word') ? externalExampleSources(word.hanzi)[0] : undefined}/> }}/>
-    : <>
-    {/* Classic card: same collapsed Decomposition | Etymology drawer as before (detail-tabs.tsx). */}
-    <GlyphDetailTabs cardKey={`word-${word.id}`} etymology={etymology}
-      decomposition={{ info: <VocabularyDecompositionInfo word={word}/>, body: <VocabularyDecomposition word={word} bare/> }}/>
-    <div className="detail-reference-row"><DetailRecordActions practice={{ character: word.hanzi }} hanzi={word.hanzi} onNavigate={close} internetSearch={preferences.cardExamplesLinks === true && (word.sentence || vocabularyKind(word) === 'word') ? externalExampleSources(word.hanzi)[0] : undefined}/></div>
-    </>}
   </SentenceHints>;
 }
 
@@ -239,7 +230,7 @@ export function wordTileFit(hanzi: string): { lines: 1 | 2; style: CSSProperties
 // with the caller's own row (section link + shuffle); body and footer stay the exact grid card.
 // `hideInternetSearch` (Start's random tone-pair card) drops the external example-search link
 // from the footer while leaving every other card action, including the preference, untouched.
-export function WordCard({ word, list = false, initiallyOpen = false, open: controlledOpen, onOpenChange, panel = false, revealed = false, hidePractice = false, hideInternetSearch = false, onDetails, header }: { word: Word; list?: boolean; initiallyOpen?: boolean; open?: boolean; onOpenChange?: (open: boolean) => void; panel?: boolean; revealed?: boolean; hidePractice?: boolean; hideInternetSearch?: boolean; onDetails?: () => void; header?: ReactNode }) {
+export function WordCard({ word, list = false, initiallyOpen = false, open: controlledOpen, onOpenChange, revealed = false, hidePractice = false, hideInternetSearch = false, onDetails, header }: { word: Word; list?: boolean; initiallyOpen?: boolean; open?: boolean; onOpenChange?: (open: boolean) => void; revealed?: boolean; hidePractice?: boolean; hideInternetSearch?: boolean; onDetails?: () => void; header?: ReactNode }) {
   const [internalOpen, setInternalOpen] = useState(initiallyOpen);
   const open = controlledOpen ?? internalOpen;
   const setOpen = onOpenChange ?? setInternalOpen;
@@ -317,7 +308,7 @@ export function WordCard({ word, list = false, initiallyOpen = false, open: cont
   const railIndicators = wordStyleTop && (word.sentence || hasLessons)
     ? <>{hasLessons && <WordLessonIndicator word={word}/>}{word.sentence && <span title="In a phrase available"><Quote className="catalog-source-icon" aria-label="In a phrase available"/></span>}</>
     : null;
-  return <><article data-entry-id={word.id} className={`word-card ${hasSideRail ? 'has-side-rail' : ''} ${wordStyleTop ? 'headword-card' : ''} ${comfortableWord ? 'comfortable-word-card' : ''} ${list ? 'word-list-item' : ''} ${ink ? `${ink} card-ink` : ''} ${open && panel ? 'is-selected' : ''} ${revealed ? 'is-revealed' : ''}`} onDoubleClick={event => { if (onDetails && isPlainCardDoubleClick(preferences.cardReveal, event.target)) onDetails(); }}>
+  return <><article data-entry-id={word.id} className={`word-card ${hasSideRail ? 'has-side-rail' : ''} ${wordStyleTop ? 'headword-card' : ''} ${comfortableWord ? 'comfortable-word-card' : ''} ${list ? 'word-list-item' : ''} ${ink ? `${ink} card-ink` : ''} ${open ? 'is-selected' : ''} ${revealed ? 'is-revealed' : ''}`} onDoubleClick={event => { if (onDetails && isPlainCardDoubleClick(preferences.cardReveal, event.target)) onDetails(); }}>
     {/* Word cards (Compact and Comfortable): the top row shows the HSK/identity pills on the left;
         lesson/sentence indicators sit in the right side rail above the bookmark. */}
     {header !== undefined ? header : <div className="word-card-top"><span className="word-level-wrap" ref={rowRef}>{levelLabel && <span className="word-level">{levelLabel}</span>}{phraseTopicLabel && <CardTopMeta lead={!levelLabel}><span className="card-top-pos">{phraseTopicLabel}</span></CardTopMeta>}<WordIdentityPills word={word}/>{vocabularyKind(word) === 'idiom' && idiomTopicLabel && <CardTopMeta><span className="card-top-pos">{idiomTopicLabel}</span></CardTopMeta>}</span></div>}
@@ -329,5 +320,5 @@ export function WordCard({ word, list = false, initiallyOpen = false, open: cont
         and the row's width belongs to the actions; ordinary words keep their part of speech. */}
     <RecordCardFooter internetSearch={!hideInternetSearch && !isPhrase && preferences.cardExamplesLinks === true ? externalExampleSources(word.hanzi)[0] : undefined} footerRef={footerRef} metadata={isPhrase ? '' : word.type} hanzi={word.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(word.id)} comfortable={comfortableView} hideBookmark hidePractice={hidePractice} onDetails={onDetails ?? (() => setOpen(true))}/>
     {hasSideRail && <CardSideRail hanzi={word.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(word.id)} indicators={railIndicators}/>}
-  </article>{!panel && open && <DetailSheet open title={`Details for ${word.hanzi}`} label={word.hanzi} onClose={() => setOpen(false)}><section className="catalog-detail word-detail-panel"><WordDetailContent word={word} onNavigate={() => setOpen(false)}/></section></DetailSheet>}</>;
+  </article></>;
 }

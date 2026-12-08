@@ -24,7 +24,6 @@ vi.mock('./workspace', () => ({
 }));
 vi.mock('./detail-sheet', () => ({ DetailSheet: () => null }));
 vi.mock('./record-detail-title', () => ({ RecordDetailTitle: () => null }));
-vi.mock('./detail-tabs', () => ({ GlyphDetailTabs: () => null }));
 vi.mock('./glyph-usage', () => ({ WrittenFormIdiomsSection: () => null }));
 vi.mock('./lesson-links', () => ({
   WordLessonIndicator: () => null, WordLessonsSection: () => null, wordLessonCount: () => 0,
@@ -51,13 +50,13 @@ const word = () => {
 
 describe('Start tone-pair card has no external Web search button', () => {
   it('drops the Web button from a card that asks for it, while the preference stays on', () => {
-    render(<WordCard word={word()} panel hidePractice hideInternetSearch open={false}/>);
+    render(<WordCard word={word()} hidePractice hideInternetSearch open={false}/>);
     expect(screen.queryByText('Web')).not.toBeInTheDocument();
-    expect(screen.getByText('Details')).toBeInTheDocument();
+    expect(screen.getByText('Usage')).toBeInTheDocument();
   });
 
   it('keeps the Web button on an ordinary word card with the same preference', () => {
-    render(<WordCard word={word()} panel open={false}/>);
+    render(<WordCard word={word()} open={false}/>);
     expect(screen.getByText('Web')).toBeInTheDocument();
   });
 });

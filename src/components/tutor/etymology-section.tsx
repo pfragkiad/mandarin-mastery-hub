@@ -16,7 +16,7 @@ import { hasAnyOwnEtymologyText, inheritableCounterpart, loadEtymologyIndex, res
 
 /**
  * Etymology tab content of a glyph detail card (Characters, Components, Radicals and radical
- * forms), shown inside GlyphDetailTabs (detail-tabs.tsx).
+ * forms), shown inside the record card's drawer (StrokeGuide, writing-practice.tsx).
  * - useEtymologyView(request, enabled): resolves the EtymologyView (lib/etymology.ts) only while
  *   `enabled` (the drawer is open), so a collapsed drawer downloads nothing. `undefined` = not
  *   resolved yet; `null` = no entry, or any identity/integrity check failed (fail closed).

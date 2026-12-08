@@ -5615,7 +5615,7 @@ html[data-display-size='comfortable'] .detail-sheet .section-placeholder-tile { 
    is left alone: there a card genuinely is one full-width row. */
 .library-page .catalog-entry-grid.is-loading:not(.library-list-view) { grid-template-columns: repeat(auto-fill,minmax(min(230px,calc((100% - 20px) / 2)),1fr)); }
 
-/* Detail cards: Decomposition | Etymology drawer tabs (detail-tabs.tsx) reuse Practice's
+/* Detail cards: Decomposition | Etymology drawer tabs (StrokeGuide, writing-practice.tsx) reuse Practice's
    drawer styles but open like every other detail section — the shared divider and the
    detail-sheet section rhythm (--detail-section-gap / --detail-section-pad). */
 .catalog-detail .detail-tabs { margin-top: var(--detail-section-gap, 28px); padding-top: var(--detail-section-pad, 22px); border-top: 1px solid var(--border); }

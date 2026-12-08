@@ -79,7 +79,7 @@ export function TonePairDiscoveryTile({ open = false, onToggle = () => {} }: { o
 
   return <section className={`discovery-tile discovery-tone-pair${open ? ' is-open' : ''}`} aria-label="Random tone pair">
     <LessonHintsProvider enabled backLabel="Start"><div className="library-page discovery-card-host"><div className={`word-grid vocab-grid vocab-word-grid${comfortable ? ' list-view library-list-view' : ''}`}>
-      {word ? <WordCard word={word} panel hidePractice hideInternetSearch open={false} onOpenChange={next => { if (next) openRecord(); }} onDetails={openRecord} header={header}/>
+      {word ? <WordCard word={word} hidePractice hideInternetSearch open={false} onOpenChange={next => { if (next) openRecord(); }} onDetails={openRecord} header={header}/>
         : <article className="word-card discovery-card-loading">{header}<p className="library-note">{note}</p></article>}
     </div></div></LessonHintsProvider>
     <div className="discovery-tile-body" id="discovery-body-tone-pair">

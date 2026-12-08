@@ -24,7 +24,6 @@ vi.mock('./workspace', () => ({
 // The detail body's own chrome is not under test here: only the example cards' header row is.
 vi.mock('./detail-sheet', () => ({ DetailSheet: () => null }));
 vi.mock('./record-detail-title', () => ({ RecordDetailTitle: () => null }));
-vi.mock('./detail-tabs', () => ({ GlyphDetailTabs: () => null }));
 vi.mock('./glyph-usage', () => ({ WrittenFormIdiomsSection: () => null }));
 vi.mock('./lesson-links', () => ({
   WordLessonIndicator: () => null, WordLessonsSection: () => null, wordLessonCount: () => 0,
