@@ -153,7 +153,8 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
   // Fewer cards per row rather than wrapped Details/Trace/Recall buttons (use-footer-fit-columns.ts).
   const gridRef = useRef<HTMLDivElement>(null);
   const resultsReady = gridReady && (kind !== 'idiom' || Boolean(idiomsState) || Boolean(idiomsError));
-  useFooterFitColumns(gridRef, [preferences.libraryView, preferences.font, preferences.cardReveal, kind, resultsReady, filtered.length > 0]);
+  // The returned callback goes on the grid's ref, so the column rule follows the mounted grid.
+  const gridFit = useFooterFitColumns(gridRef, [preferences.libraryView, preferences.font, preferences.cardReveal, kind, resultsReady, filtered.length > 0]);
   const lastPageRef = useRef<number | null>(null);
   useEffect(() => {
     const previous = lastPageRef.current;
@@ -201,12 +202,12 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
     </>}</DraftFilterForm>
     <LibraryTools sort={sortControl} flashcards={kind === 'idiom' ? { category: 'Idioms', ...(status === 'Saved words' ? { saved: true } : {}), ...(collection !== 'All collections' ? { collection } : {}), ...(subtopic !== ALL_SUBTOPICS ? { subtopic } : {}), ...(band !== ALL_IDIOM_BANDS ? { usage: band } : {}), ...(band !== ALL_IDIOM_BANDS && bandUpTo === '1' ? { usageUpTo: '1' as const } : {}) } : { category: kind === 'phrase' ? 'Phrases' : 'Words', ...(status === 'Saved words' ? { saved: true } : {}), ...(collection !== 'All collections' ? { collection } : {}), ...(subtopic !== ALL_SUBTOPICS ? { subtopic } : {}), ...(level !== 'All levels' ? { level } : {}), ...(pos !== 'All types' ? { pos } : {}), ...(kind === 'phrase' && style && style !== 'All styles' ? { style } : {}) }} drawing={kind === 'word' ? { kind: 'Words', ...(status === 'Saved words' ? { saved: true } : {}), ...(collection !== 'All collections' ? { collection } : {}), ...(level !== 'All levels' ? { level } : {}), ...(pos !== 'All types' ? { pos } : {}) } : undefined}/>
     <div className={`vocabulary-workspace ${cardRevealClass(preferences.cardReveal)}`}>{/* Grid character hints (own `gridHints` switch, apart from lessons and detail cards, which sit outside this provider). */}<LessonHintsProvider enabled={preferences.gridHints === true} backLabel={label}><section className="catalog-results" aria-label={`${label} results`} aria-busy={!resultsReady}>
-      {!resultsReady ? <div ref={gridRef} className={`word-grid vocab-grid ${gridKindClass} ${preferences.libraryView === 'list' ? 'list-view library-list-view' : ''}`}><GridCardPlaceholder/></div>
+      {!resultsReady ? <div ref={gridFit} className={`word-grid vocab-grid ${gridKindClass} ${preferences.libraryView === 'list' ? 'list-view library-list-view' : ''}`}><GridCardPlaceholder/></div>
       : kind === 'idiom' && idiomsError ? <div className="empty-state"><BookOpen size={32}/><h3>Could not load idioms.</h3><p>{idiomsError}</p></div>
       : filtered.length ? <>
       <StickyPagination key={`sticky-${kind}`} label={`Page ${paged.current} / ${paged.pages}`} current={paged.current} pages={paged.pages} onPageChange={onPageChange ?? (() => undefined)} watchRef={topPaginationRef}/>
       <CatalogPagination top innerRef={topPaginationRef} {...paginationProps} mobileAction={wordSort === 'random' ? <ReshuffleButton onReshuffle={reshuffle}/> : undefined} />
-      <div ref={gridRef} onClickCapture={capturePractice} className={`word-grid vocab-grid ${gridKindClass} ${preferences.libraryView === 'list' ? 'list-view library-list-view' : ''}`}>{paged.entries.map(w => <WordCard word={w} key={w.id} initiallyOpen={w.id === initialWordId} revealed={peek.revealed.has(w.id)} {...(onWordOpen ? { open: w.id === selectedWord?.id, // Card clicks only peek in a Hide mode; the panel opens solely via the details button.
+      <div ref={gridFit} onClickCapture={capturePractice} className={`word-grid vocab-grid ${gridKindClass} ${preferences.libraryView === 'list' ? 'list-view library-list-view' : ''}`}>{paged.entries.map(w => <WordCard word={w} key={w.id} initiallyOpen={w.id === initialWordId} revealed={peek.revealed.has(w.id)} {...(onWordOpen ? { open: w.id === selectedWord?.id, // Card clicks only peek in a Hide mode; the panel opens solely via the details button.
         onOpenChange: next => { if (next) peek.reveal(w.id); else onWordOpen(null, paged.current); }, onDetails: () => void detailLoading.run(w.id, () => onWordOpen(w.id, paged.current)) } : {})}/>)}</div>
       <CatalogPagination {...paginationProps} />
     </> : <div className="empty-state"><BookOpen size={32}/><h3>{status === 'Saved words' ? 'A place for your favorite words.' : `No ${label} found.`}</h3><p>{status === 'Saved words' ? 'Your bookmarked vocabulary will be right here.' : 'Try another meaning, Chinese character, or pinyin.'}</p><Button variant="outline" onClick={reset}>Clear filters</Button></div>}

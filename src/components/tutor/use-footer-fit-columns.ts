@@ -1,4 +1,4 @@
-import { useLayoutEffect, useState, type DependencyList, type RefObject } from 'react';
+import { useCallback, useLayoutEffect, useState, type DependencyList, type RefObject } from 'react';
 import { footerItemsWrap } from './use-card-footer-fit';
 import { HEAD_FONT_STEPS, rowItemsWrap } from './use-card-top-row-fit';
 
@@ -14,7 +14,8 @@ import { HEAD_FONT_STEPS, rowItemsWrap } from './use-card-top-row-fit';
  * the same visual row share the tallest header height in that row so their hanzi boxes start at
  * the same vertical edge.
  *
- * Inputs: `ref` — the grid element; `deps` — whatever changes the cards' buttons or text
+ * Inputs: `ref` — filled with the grid element (put the RETURNED callback on the grid's `ref`,
+ * never this object); `deps` — whatever changes the cards' buttons or text
  * (display size, font, reveal mode); `choices` — optional allowed column counts (Start's six
  * cards use 6/3/2/1 so no row is left with a lone card).
  * State: only an inline `grid-template-columns` on the grid while a cap applies, so measuring
@@ -29,14 +30,23 @@ import { HEAD_FONT_STEPS, rowItemsWrap } from './use-card-top-row-fit';
  * forth. Content changes (new page, shuffled card, web font) start the search afresh.
  */
 export function useFooterFitColumns(ref: RefObject<HTMLElement | null>, deps: DependencyList, choices?: readonly number[]) {
-  // The grid element itself can be replaced while every dep stays the same (switching Glyphs
-  // tabs, an empty result, a new page of results): the measuring effect below would then keep
-  // watching the removed element and the new grid would stay at the stylesheet's full column
-  // count with wrapped headers. So the attached element is tracked after every render and the
-  // effect re-attaches whenever it changes (one extra render of the owner, only on a swap).
+  // The grid element can be replaced while every dep stays the same, and without this hook's
+  // owner rendering again: the Glyphs tabs mount the new tab's grid from inside the tab panel a
+  // moment after the owner rendered, so reading `ref.current` during the owner's render still
+  // finds the outgoing grid and the new one would stay at the stylesheet's full column count
+  // with wrapped headers and buttons. The hook therefore hands back a callback ref — React calls
+  // it for whichever grid element actually mounts — and the measuring effect re-attaches then.
+  // The cleanup only forgets a grid that is still the tracked one, so an outgoing grid leaving
+  // after the new one arrived never blanks it. `ref` is still filled for the owner's other uses.
   const [node, setNode] = useState<HTMLElement | null>(null);
-  // eslint-disable-next-line react-hooks/exhaustive-deps
-  useLayoutEffect(() => { if (ref.current !== node) setNode(ref.current); });
+  const attach = useCallback((element: HTMLElement | null) => {
+    ref.current = element;
+    setNode(element);
+    return () => {
+      if (ref.current === element) ref.current = null;
+      setNode(current => (current === element ? null : current));
+    };
+  }, [ref]);
   useLayoutEffect(() => {
     const grid = node;
     if (!grid) return;
@@ -86,6 +96,7 @@ export function useFooterFitColumns(ref: RefObject<HTMLElement | null>, deps: De
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [node, ...deps]);
+  return attach;
 }
 
 /** Width of one card when `columns` cards share a row of `width` with `gap` between them. */
