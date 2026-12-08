@@ -38,7 +38,7 @@ import { UsageLabel } from './usage-label';
 import { ExamplePronunciation } from './example-pronunciation';
 import { SmallGridMeaning } from './small-grid-meaning';
 import { RecordDetailTitle } from './record-detail-title';
-import { GraphicalRelationshipNotes } from './graphical-relationship';
+import { GraphicalRelationshipNotes, useGraphicalRelationships } from './graphical-relationship';
 import { useWorkspace } from './workspace';
 
 /** One BabelStone graphical component paired with its direct-G parent characters in the catalogue. */
@@ -272,8 +272,16 @@ export function BabelStoneCard({ item, selected, charMap, onDetails }: {
 }
 
 /** Shared parent-character grid for graphical component detail sheets. */
-function GraphicalParentSection({ parents, backLabel }: { parents: string[]; backLabel: string }) {
+/** "In a character" grid of a graphical part.
+ *  Inputs: `parents` (every catalogue character whose direct-G breakdown holds the part),
+ *  `partId` (looks up the owner-approved related forms) and `backLabel` for quick cards.
+ *  State: `form`, the related form the grid is narrowed to (session-only, cleared when the
+ *  part changes). The switch appears only when approved forms exist; each option counts the
+ *  visible characters approved for that form, so unapproved parents are never implied. */
+function GraphicalParentSection({ parents, backLabel, partId }: { parents: string[]; backLabel: string; partId: string }) {
   const { preferences } = useWorkspace();
+  const relationships = useGraphicalRelationships({ partId });
+  const [picked, setPicked] = useState<{ partId: string; form: string } | null>(null);
   const charMap = useMemo(() => new Map(libraryEntries('Characters').map(entry => [entry.hanzi, entry])), []);
   const parentEntries = useMemo(() => parents
     .map(ch => charMap.get(ch))
@@ -283,7 +291,15 @@ function GraphicalParentSection({ parents, backLabel }: { parents: string[]; bac
       const rb = usageRank(b, 'Characters', preferences.includeTraditional) ?? Number.MAX_SAFE_INTEGER;
       return ra - rb || a.hanzi.localeCompare(b.hanzi);
     }), [parents, charMap, preferences.includeTraditional]);
-  const cards = parentEntries.map(parent => {
+  // Approved parents per related form, limited to the characters this list can show.
+  const forms = useMemo(() => {
+    const byForm = new Map<string, Set<string>>();
+    for (const row of relationships) byForm.set(row.target.glyph, (byForm.get(row.target.glyph) ?? new Set()).add(row.parent.glyph));
+    return [...byForm].map(([glyph, set]) => ({ glyph, entries: parentEntries.filter(entry => set.has(entry.hanzi)) })).filter(item => item.entries.length > 0);
+  }, [relationships, parentEntries]);
+  const active = picked?.partId === partId ? forms.find(item => item.glyph === picked.form) ?? null : null;
+  const shownEntries = active ? active.entries : parentEntries;
+  const cards = shownEntries.map(parent => {
     const rank = usageRank(parent, 'Characters', preferences.includeTraditional);
     const hint = openDetailsHint(parent.hanzi, 'Characters');
     return <div key={parent.id} className="glyph-usage-example glyph-parent-card">
@@ -303,9 +319,13 @@ function GraphicalParentSection({ parents, backLabel }: { parents: string[]; bac
     </div>;
   });
   return <section className="glyph-usage-section" aria-label="In a character">
-    <h3 className="babelstone-section-heading"><Puzzle aria-hidden="true" size={16}/>In a character <span className="section-count">({parentEntries.length})</span></h3>
+    {forms.length > 0 && <div className="lesson-view-switch writer-speed-options graphical-form-filter" role="group" aria-label="Show characters">
+      <Button variant="ghost" size="sm" type="button" className={!active ? 'active' : ''} aria-pressed={!active} onClick={() => setPicked(null)}>All with this part ({parentEntries.length})</Button>
+      {forms.map(item => <Button key={item.glyph} variant="ghost" size="sm" type="button" className={active === item ? 'active' : ''} aria-pressed={active === item} onClick={() => setPicked({ partId, form: item.glyph })}>As variant of <span lang="zh-CN">{item.glyph}</span> ({item.entries.length})</Button>)}
+    </div>}
+    <h3 className="babelstone-section-heading"><Puzzle aria-hidden="true" size={16}/>In a character <span className="section-count">({shownEntries.length})</span></h3>
     {parentEntries.length > 0
-      ? <SentenceHints backLabel={backLabel}><ExpandableCharacterGrid cards={cards} initialCount={12} totalCount={parentEntries.length} label="All characters containing this component" /></SentenceHints>
+      ? <SentenceHints backLabel={backLabel}><ExpandableCharacterGrid key={active?.glyph ?? 'all'} cards={cards} initialCount={12} totalCount={shownEntries.length} label="All characters containing this component" /></SentenceHints>
       : <div className="empty-state"><Search/><p>No recorded catalogue characters contain this component in their direct-G breakdown.</p></div>}
   </section>;
 }
@@ -349,7 +369,7 @@ export function BabelStoneDetail({ componentId, definition, parents }: {
       <div><dt>Frequency</dt><dd>{parents.length} {parents.length === 1 ? 'character' : 'characters'}</dd></div>
     </dl>
     <GraphicalRelationshipNotes query={{ partId: babelStoneId(componentId) }}/>
-    <GraphicalParentSection parents={parents} backLabel={`BabelStone #${componentId}`}/>
+    <GraphicalParentSection parents={parents} backLabel={`BabelStone #${componentId}`} partId={babelStoneId(componentId)}/>
   </div>;
 }
 
@@ -380,6 +400,6 @@ export function UnicodeGraphicalDetail({ item }: { item: UnicodeGraphicalItem })
       <div><dt>Frequency</dt><dd>{item.parents.length} {item.parents.length === 1 ? 'character' : 'characters'}</dd></div>
     </dl>
     <GraphicalRelationshipNotes query={{ partId: item.detailId }}/>
-    <GraphicalParentSection parents={item.parents} backLabel={`Unicode ${item.codePointLabel}`}/>
+    <GraphicalParentSection parents={item.parents} backLabel={`Unicode ${item.codePointLabel}`} partId={item.detailId}/>
   </div>;
 }

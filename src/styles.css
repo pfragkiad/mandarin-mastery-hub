@@ -6659,9 +6659,12 @@ html[data-display-size] .practice-progress-row .stroke-progress-picture .word-st
    only the connecting words are muted. */
 .graphical-relationship { display: flex; flex-direction: column; gap: 6px; min-width: 0; font-size: 12px; font-weight: 500; line-height: 1.5; color: var(--foreground); }
 .graphical-relationship-group { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
-.graphical-relationship-parents { color: var(--muted-foreground); font-size: 1.1em; line-height: 1.7; letter-spacing: 0.12em; overflow-wrap: anywhere; }
 .graphical-relationship-more { color: var(--muted-foreground); }
-.catalog-detail > .graphical-relationship { margin-top: 14px; font-size: 14px; }
+.catalog-detail > .graphical-relationship { margin-top: 14px; padding: 12px 16px; border: 1px solid var(--border); border-radius: var(--form-radius); background: var(--card); font-size: 14px; }
+/* Related-form filter above the "In a character" grid; wraps when it no longer fits one line. */
+.graphical-form-filter { display: flex; flex-wrap: wrap; width: fit-content; max-width: 100%; margin: 0 0 14px; }
+.graphical-form-filter button { font-size: 13px; }
+.graphical-form-filter button [lang] { font-family: var(--font-hanzi); font-size: 1.2em; margin-inline: 0.3em; }
 .graphical-structural-variant { display: flex; flex-wrap: wrap; align-items: center; column-gap: 0.4em; row-gap: 2px; min-width: 0; }
 .graphical-structural-words { color: var(--muted-foreground); }
 /* The linked form sits in its own thin-bordered box, like every hanzi in a breakdown. */

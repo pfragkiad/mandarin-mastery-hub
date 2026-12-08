@@ -62,7 +62,8 @@ describe('related historical form note', () => {
     await screen.findByRole('link', { name: "Click to open 又's character usage" });
     expect(container.querySelectorAll('.graphical-structural-variant')).toHaveLength(1);
     expect(container.querySelector('.graphical-structural-variant')).toHaveTextContent('in 4 characters');
-    expect(container.querySelector('.graphical-relationship-parents')).toHaveTextContent('斑 玩 珍 球');
+    // Parents are never listed inline; the detail card filters its character grid instead.
+    expect(container).not.toHaveTextContent('斑');
   });
 
   it('caps target lines on small surfaces and says how many remain', async () => {

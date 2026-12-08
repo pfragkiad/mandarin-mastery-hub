@@ -104,7 +104,8 @@ function VariantLine({ target, scope, basis, children }: { target: VariantTarget
  *  cards and graphical detail cards (and numbered breakdown tiles).
  *
  *  Inputs: `query` (a part ID or one exact breakdown occurrence); `limit` marks a small
- *  surface: it caps the number of lines and leaves out the full parent list. Renders nothing
+ *  surface: it caps the number of lines. The parents are never listed here: the detail
+ *  card's "In a character" switch filters its grid to them instead. Renders nothing
  *  when no approved, verified link exists. Approvals stay per parent occurrence, but
  *  occurrences sharing a form read as ONE VariantLine whose scope names (or, past three,
  *  counts) the approved parents; unapproved parents are never implied. Nothing of the form
@@ -131,7 +132,6 @@ export function GraphicalRelationshipNotes({ query, limit }: { query: GraphicalR
               Applies to these {parents.length} characters only; other characters containing this part are not covered.<br/></>}
           {unique(group.map(englishStatus)).map(status => <span key={status}>{status}<br/></span>)}
         </VariantLine>
-        {!limit && parents.length > NAMED_PARENTS && <span className="graphical-relationship-parents" lang="zh-CN">{parents.join(' ')}</span>}
       </span>;
     })}
     {shown.length < groups.length && <span className="graphical-relationship-more">+{groups.length - shown.length} more in the component card</span>}
