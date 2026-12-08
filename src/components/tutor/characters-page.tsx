@@ -886,7 +886,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
           </>}</DraftFilterForm>
           <div className="catalog-workspace"><section className="catalog-results" aria-label="Graphical components results" aria-busy={!babelStone.loaded}>
             {graphicalItems.length > 0 && <CatalogPagination top innerRef={topPaginationRef} {...graphicalPaginationProps}/>}
-            <div className={`catalog-entry-grid ${preferences.libraryView === 'list' ? 'library-list-view' : ''}${babelStone.loaded ? '' : ' is-loading'}`}>
+            <div className={`catalog-entry-grid graphical-entry-grid ${preferences.libraryView === 'list' ? 'library-list-view' : ''}${babelStone.loaded ? '' : ' is-loading'}`}>
               {!babelStone.loaded && <GridCardPlaceholder/>}
               {graphicalPaged.entries.map(item => <BabelStoneCard key={item.detailId} item={item} selected={selectedGraphicalId === item.detailId} charMap={charByHanzi} onDetails={id => set({ id, page: graphicalPaged.current })} />)}
             </div>

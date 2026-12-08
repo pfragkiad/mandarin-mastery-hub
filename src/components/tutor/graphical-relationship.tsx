@@ -171,13 +171,13 @@ type VariantTarget = { glyph: string; recordId: string; reading: string; meaning
  *  "structural variant of 玉 (yù 🔊) jade, precious stone, gem · in 74 characters (i)".
  *  The form opens the usual character quick card when quick cards are on (otherwise it
  *  links to its exact record); the reading, speaker and meaning are that form's own. */
-/** `compact` (graphical grid cards): just the words, the boxed form, its reading and speaker. */
+/** `compact` (graphical grid cards): just "variant of" (no "structural", to save space), the boxed form, its reading and speaker. */
 function VariantLine({ target, scope, basis, compact = false, showReading = true, children }: { target: VariantTarget; scope?: ReactNode; basis?: string; compact?: boolean; showReading?: boolean; children?: ReactNode }) {
   const hints = useLessonHints();
   const label = openDetailsHint(target.glyph, 'Characters');
   // Graphical grid cards use exactly the same reference value as their "part of" line.
   if (compact) return <span className="graphical-structural-variant" data-basis={basis}>
-    <span className="graphical-structural-words">structural variant of</span>
+    <span className="graphical-structural-words">variant of</span>
     <ReferenceCharValue char={target.glyph} recordId={target.recordId} reading={target.reading} showReading={showReading}/>
   </span>;
   return <span className="graphical-structural-variant" data-basis={basis}>

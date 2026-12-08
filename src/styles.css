@@ -2140,6 +2140,10 @@ html[data-display-size='comfortable'] .source-info-popover > p { font-size: 13px
    never drops to a single over-wide Compact card. */
 .library-page .catalog-entry-grid, .library-page .vocab-word-grid:not(.list-view) { grid-template-columns: repeat(auto-fit,minmax(min(230px,calc((100% - 20px) / 2)),1fr)); gap: 20px; }
 .library-page .vocab-phrase-grid:not(.list-view) { grid-template-columns: repeat(auto-fit,minmax(min(300px,calc((100% - 20px) / 2)),1fr)); gap: 20px; }
+/* Graphical component cards carry two reference lines ("part of" and "structural variant of",
+   each tile + pinyin + speaker), so they need wider tracks than other glyph cards: fewer cards per
+   row (4 at a full desktop width) instead of wrapping those lines. */
+.library-page .catalog-entry-grid.graphical-entry-grid:not(.library-list-view) { grid-template-columns: repeat(auto-fill,minmax(min(100%,max(280px,calc((100% - 60px) / 4))),1fr)); }
 @media(max-width:580px) {
   .library-page .catalog-entry-grid, .library-page .vocab-word-grid:not(.list-view), .library-page .vocab-phrase-grid:not(.list-view) { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
   .detail-sheet { top: 16px; width: calc(100% - 24px); max-height: calc(100dvh - 32px); }
