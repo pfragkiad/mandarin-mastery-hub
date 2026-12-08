@@ -1,4 +1,4 @@
-import { useLayoutEffect, type DependencyList, type RefObject } from 'react';
+import { useLayoutEffect, useState, type DependencyList, type RefObject } from 'react';
 import { footerItemsWrap } from './use-card-footer-fit';
 import { HEAD_FONT_STEPS, rowItemsWrap } from './use-card-top-row-fit';
 
@@ -29,8 +29,16 @@ import { HEAD_FONT_STEPS, rowItemsWrap } from './use-card-top-row-fit';
  * forth. Content changes (new page, shuffled card, web font) start the search afresh.
  */
 export function useFooterFitColumns(ref: RefObject<HTMLElement | null>, deps: DependencyList, choices?: readonly number[]) {
+  // The grid element itself can be replaced while every dep stays the same (switching Glyphs
+  // tabs, an empty result, a new page of results): the measuring effect below would then keep
+  // watching the removed element and the new grid would stay at the stylesheet's full column
+  // count with wrapped headers. So the attached element is tracked after every render and the
+  // effect re-attaches whenever it changes (one extra render of the owner, only on a swap).
+  const [node, setNode] = useState<HTMLElement | null>(null);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  useLayoutEffect(() => { if (ref.current !== node) setNode(ref.current); });
   useLayoutEffect(() => {
-    const grid = ref.current;
+    const grid = node;
     if (!grid) return;
     let needed = 0;
     let lastWidth = -1;
@@ -77,7 +85,7 @@ export function useFooterFitColumns(ref: RefObject<HTMLElement | null>, deps: De
       clearRowHeaderHeights(grid);
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, deps);
+  }, [node, ...deps]);
 }
 
 /** Width of one card when `columns` cards share a row of `width` with `gap` between them. */
