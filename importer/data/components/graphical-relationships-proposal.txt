@@ -1,0 +1,131 @@
+the candidate review list for the Tier 1 high-frequency graphical components, grouped by their linguistic relationship.
+
+
+
+
+Together, these cover over 80% of all occurrences of non-standard components across the entire 10,000-character catalogue.
+
+
+
+
+
+Category A: Direct Simplification Counterparts
+
+
+
+These are standard simplified Chinese component reductions. Linking them to their traditional/original root instantly clarifies the character's phonetic clue and structure.
+
+
+
+Graphical Part	Unicode	Chars	Example Characters	Related Standard Form	Relationship & Evidence
+𠃓	U+200D3	12	场, 扬, 杨, 汤, 殇, 炀	昜 (yáng)	Simplified right side of 昜 (as in 揚→扬, 場→场, 湯→汤). Supplies sound.
+𠬤	U+20B24	9	择, 泽, 译, 释, 绎, 峄	睪 (yì / gāo)	Simplified right side of 睪 (as in 譯→译, 澤→泽, 擇→择). Supplies sound.
+𫇦	U+2B1E6	12	劳, 荣, 萤, 营, 茕, 荦	𤇾 / 熒 (yíng)	Simplified top of 勞, 榮, 螢, 營 (two fires/torches reduced to 艹 + 冖).
+𰁜	U+3005C	12	变, 弯, 蛮, 孪, 峦, 恋	䜌 (luán) / 亦	Simplified top of 變→变, 彎→弯, 蠻→蛮 (reduction of 䜌 silk/words compound).
+𰃮	U+300EE	6	学, 觉, 喾, 泶, 黉	𦥯 (xué)	Simplified top of 學→学, 覺→觉 (reduction of two hands 𦥑 + 爻 + 冖).
+𢀖	U+22016	17	劲, 径, 经, 颈, 刭, 巯	巠 (jīng)	Simplified right side of 勁→劲, 徑→径, 經→经, 頸→颈. Supplies sound.
+𫩠	U+2BA60	10	堂, 常, 掌, 赏, 棠, 牚	尚 / 尙 (shàng)	Positional top variant of 尚 (Xiao Zhuan 尙).
+
+
+
+
+Category B: Positional Radical & Structural Variants
+
+
+
+These are graphical shapes that standard Unicode separates from their canonical radical, leaving them without an identity today.
+
+
+
+Graphical Part	Unicode	Chars	Example Characters	Related Standard Form	Relationship & Evidence
+𤣩	U+248E9	102	斑, 玖, 玛, 玻, 珊, 珍...	玉 (yù / Radical #96)	The standard left-side jade radical form (jade 王). Currently has no card.
+𠆢	U+201A2	27	今, 介, 企, 会, 仑, 㐱...	人 (rén / Radical #9)	Roof/top positional variant of 人 (standing/covering person).
+𧘇	U+27607	18	哀, 衰, 衷, 袁, 亵, 表...	衣 (yī / Radical #145)	Split surrounding form of 衣 (top 亠 + bottom 𧘇 wrapping the inner element).
+𠂇	U+20087	11	友, 右, 有, 灰, 厷, 丈...	又 (yòu) / Left hand	Historical left hand; in 友/右/有 functions as hand/action counterpart to 又.
+龰	U+9FB0	7	走, 疋, 從, 疌, 歨...	疋 / 足 (zú / Radical #103/157)	Bottom foot/stepping component (Unicode Equivalent to 疋).
+𠂤	U+200A4	6	師, 帥, 歸, 追, 阜...	阜 / 堆 (fù / duī)	Ancient pictograph of an earthen mound/hill (root of 阜, 官, 追).
+𡗗	U+215D7	6	春, 泰, 秦, 奏, 奉...	廾 + 丰 (gǒng + fēng)	Two hands holding up plants/grain (ancient combined top of 春/泰/秦).
+
+
+
+
+Category C: Classical & Compound Duplications
+
+
+
+Components formed by repeating standard characters or preserving ancient archaic forms.
+
+
+
+Graphical Part	Unicode	Chars	Example Characters	Related Standard Form	Relationship & Evidence
+吅	U+5405	12	哭, 咒, 品, 僉, 喪, 咢	口 (kǒu) / 喧 (xuān)	Double 口: ancient ideograph for clamor/loud voices.
+䖵	U+45B5	7	蟲, 蠡, 蝨, 蠢...	虫 (chóng) / 昆 (kūn)	Double 虫: ancient character for a swarm of insects.
+𠦝	U+2099D	10	乾, 倝, 幹, 斡, 戟...	倝 (gàn)	Left side of 倝 (sun rising over mist/flags); supplies phonetic and semantic core.
+𡨄	U+21A04	11	寒, 塞, 寨, 蹇, 搴, 褰	寒 (hán) body	Combined body: roof 宀 + grass 艹 + person 人 packed in bedding (cold/protect).
+㐅	U+3405	14	凶, 刈, 冈, 区, 希...	五 / 爻	Ancient cross/interlocking symbol (original form of 五; cross stroke).
+
+
+
+
+Category D: Phonetic Series Anchors
+
+
+
+These graphical components serve as the explicit phonetic core (声旁) for a whole family of characters.
+
+
+
+Graphical Part	Unicode	Chars	Example Characters	Related Standard Form	Relationship & Evidence
+𢦏	U+2298F	7	栽, 载, 裁, 戴, 截, 哉	哉 / 栽 (zāi / zài)	Sourced phonetic stem for the entire zai / dai / jie series (戈 + 𢦏).
+𠬶	U+20B36	5	侵, 浸, 寝, 唚, 锓	寝 / 侵 (qǐn / qīn)	Hand holding a broom into an enclosure; phonetic marker for the qin series.
+𦐇	U+26407	7	塌, 榻, 蹋, 遢, 溻, 褟	榻 / 塌 (tā)	Feathers/wings spreading downward; phonetic marker for the ta series.
+𠘧	U+20627	6	船, 沿, 朵, 铅, 船...	船 / 沿 (chuán / yán)	Ancient boat/water vehicle variant; phonetic clue in 沿, 船.
+
+
+
+
+Category E: Key BabelStone Numbered Components
+
+
+
+BabelStone private-use numbered parts that directly represent standard characters or standard components in context.
+
+
+
+BabelStone ID	Recorded Description	Parent Characters	Related Standard Form	Relationship & Evidence
+#46	“middle of 電”	電	申 (shēn)	The rain radical 雨 is removed, leaving 申 (lightning/extension) without the lower extension.
+#47	“bottom of 島梟裊”	島, 梟, 裊	鳥 (niǎo)	Bird body without the mountain/tree top (鳥 minus upper head).
+#57	“bottom right of 在存”	在, 存	才 (cái)	Standard character 才 serving as phonetic and semantic core.
+#10	“right of 巩 [T source]”	巩	𢀖 (from 巠) / 凡	The right-hand tool/frame component in 巩.
+#7	“top of 專惠”	專, 惠	叀 (zhuān) top	Top spindle/spool portion of 叀.
+#2	“top of 免象”	免, 象	𠂉 / ⺈	Head/top of animal pictograph.
+#5	“left of 叚”	叚	𠁁	Left component of 叚 (historical rock/vessel).
+
+
+
+
+Proposed Presentation in the App
+
+
+
+On a graphical component's card (e.g. 𠃓 or BabelStone #46), and in breakdowns/hints where it appears:
+
+
+
+Related standard form: 昜 (yáng)
+Simplified counterpart · seen in 场, 扬, 杨, 汤
+
+
+
+
+or for radical variants:
+
+
+
+Related radical: 玉 (yù · Radical #96)
+Left-side jade radical form
+
+
+
+
+How does this categorization look to you? If approved, I can draft the reviewer review file (importer/data/components/graphical-relationships-review.json) so these can be verified and hooked up cleanly.

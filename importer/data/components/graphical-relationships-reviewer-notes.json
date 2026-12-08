@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "attribution": "Structured digest of the two reviewer posts supplied by the owner in this conversation; historical and linguistic assessments are reviewer claims, not independently verified source evidence.",
+  "approvalEffect": "none",
+  "verificationPost": {
+    "scope": "Baseline before applying the content-review post; current output counts and dispositions are regenerated independently.",
+    "reportedChecks": [
+      { "command": "python scripts/review-graphical-relationships.py --check", "exitCode": 0 },
+      { "command": "python scripts/review-graphical-relationships.test.py", "passedTests": 5, "elapsedSeconds": 0.244 }
+    ],
+    "reportedBaseline": {
+      "pendingReview": 21,
+      "defer": 9,
+      "catalogueCharacterRecords": 9536,
+      "pinnedNumberedDefinitions": 122,
+      "numberedDefinitionsWithHostReferences": 121,
+      "browserIndexParts": 435,
+      "browserIndexUnicodeParts": 353,
+      "browserIndexNumberedParts": 82,
+      "validatedUsedParts": 432,
+      "validatedUnicodeParts": 351,
+      "validatedNumberedParts": 81,
+      "indexDifferenceCount": 9,
+      "partParentPairs": 1191,
+      "occurrencesAcrossAlternatives": 1204,
+      "suppliedUsedParts": 28,
+      "suppliedPartParentPairs": 345,
+      "suppliedLeafOccurrences": 349
+    },
+    "reportedDeferredCandidates": [
+      "BabelStone:46", "BabelStone:47", "BabelStone:57", "BabelStone:10",
+      "Unicode:9FB0", "Unicode:2B1E6", "Unicode:2BA60", "Unicode:201A2", "BabelStone:2"
+    ],
+    "invariantsToRetain": [
+      "unapproved-candidates",
+      "historicalRoleVerified=false",
+      "approvedForRuntime=false",
+      "reviewAxes.roleVerified=false",
+      "source format separate from linguistic role",
+      "exact-parent-occurrence scope"
+    ]
+  },
+  "contentPost": {
+    "commonCautions": [
+      "A modern direct-G graphical leaf does not establish a shared historical origin across its parents.",
+      "Keep every supplied form reference, including secondary and parenthesized references; distinguish its proposed role from lexical identity.",
+      "A reading gloss or phonetic-series reference does not supply the graphical part's lexical reading.",
+      "The six simplification candidates need attributable simplification-table evidence bound to each exact traditional/simplified parent pair and component correspondence; Howell/Shuowen mention leads are insufficient."
+    ],
+    "candidates": {
+      "Unicode:20627": {
+        "summary": "The boat/phonetic account overgeneralizes across parents. The reviewer associates 沿, 船, 鉛 and 铅 with 㕣, while disputing that account for 朵 and 殳. The proposed intermediary 㕣 remains a review lead, not a source substitution.",
+        "blocksCandidateWideClaim": true,
+        "reviewerProposedParents": ["沿", "船", "鉛", "铅"],
+        "reviewerDisputedParents": ["朵", "殳"],
+        "additionalReferenceForms": ["㕣"]
+      },
+      "Unicode:3405": {
+        "summary": "The reviewer distinguishes the proposed 五/爻 account from modern graphical leaves in 凶, 刈, 冈, 区, 希, 杀, 网, 產 and 彥. Do not extend an origin account to every modern cross-shaped occurrence. 五 is a reviewer-named context, not a validated parent of this part in the current inventory.",
+        "blocksCandidateWideClaim": true,
+        "reviewerProposedParents": ["五", "爻"],
+        "reviewerDisputedParents": ["凶", "刈", "冈", "区", "希", "杀", "网", "產", "彥"]
+      },
+      "Unicode:20087": {
+        "summary": "Keep the proposed hand/又 account scoped to the reviewer-named contexts 友, 右, 有, 左, 灰 and 厷. 丈, 尢, 布 and 戎 need separate treatment; remaining parents are unassessed.",
+        "blocksCandidateWideClaim": true,
+        "reviewerProposedParents": ["友", "右", "有", "左", "灰", "厷"],
+        "reviewerDisputedParents": ["丈", "尢", "布", "戎"]
+      },
+      "BabelStone:46": {
+        "summary": "Review the proposed 申 connection in 電 separately from 龟; the reviewer disputes extending the 電 account to the simplified turtle component. The pinned description remains bottom of 竜.",
+        "blocksCandidateWideClaim": true,
+        "reviewerProposedParents": ["電"],
+        "reviewerDisputedParents": ["龟"]
+      },
+      "Unicode:3005C": {
+        "summary": "The reviewer identifies 䜌 as the simplification reference for 变, 弯, 蛮, 孪, 峦 and 恋, and rejects 亦 as an identity target based only on visual similarity. Retain 亦 in the proposal record without promoting it to an equivalent form.",
+        "blocksCandidateWideClaim": true,
+        "reviewerProposedParents": ["变", "弯", "蛮", "孪", "峦", "恋"],
+        "reviewerDisputedParents": [],
+        "targetRoles": {
+          "䜌": { "role": "simplification-reference", "assessment": "source-evidence-required" },
+          "亦": { "role": "visual-comparison-only", "assessment": "reviewer-rejects-identity-inference" }
+        }
+      },
+      "Unicode:200A4": {
+        "summary": "The supplied narrative names 官, which has no validated direct-G occurrence under this part. The reviewer flags 薛 for separate treatment from 阜/追/師; shared modern membership alone does not establish one origin account.",
+        "blocksCandidateWideClaim": true,
+        "reviewerProposedParents": ["阜", "追", "師"],
+        "reviewerDisputedParents": ["薛"],
+        "narrativeParentReferencesToCheck": ["官"]
+      },
+      "Unicode:2BA60": {
+        "summary": "The proposed positional 尚 relationship also occurs in Traditional 嘗, 當, 賞 and 黨. Keep its classification structural/positional; 常 remains absent from the validated direct-G parent list.",
+        "reviewerProposedParents": ["嘗", "當", "賞", "黨"],
+        "reviewerDisputedParents": []
+      },
+      "BabelStone:57": {
+        "summary": "The reviewer rejects bottom-right wording for 在/存 and describes an outer/top-left frame involving 𠂇 and 丨. Retain this as an attributed graphical observation; the pinned outside of 在 description and opaque {57} token remain authoritative for source identity, without inferred stroke geometry.",
+        "reviewerProposedParents": [],
+        "reviewerDisputedParents": [],
+        "additionalReferenceForms": ["𠂇", "丨"]
+      },
+      "BabelStone:10": {
+        "summary": "The pinned/supplied description difference is an abbreviated source-glyph qualifier, not a changed host/location. 巩 has no validated direct-G occurrence of {10}. Retain 𢀖, parenthesized 巠, and alternative 凡 as distinct unapproved references.",
+        "reviewerProposedParents": [],
+        "reviewerDisputedParents": [],
+        "descriptionDifferenceKind": "source-qualifier-wording-only",
+        "targetRoles": {
+          "𢀖": { "role": "proposed-related-form", "assessment": "source-evidence-required" },
+          "巠": { "role": "contextual-root-reference", "assessment": "source-evidence-required" },
+          "凡": { "role": "alternative-proposed-form", "assessment": "source-evidence-required" }
+        }
+      },
+      "BabelStone:2": {
+        "summary": "Retain both 𠂉 and the distinct radical symbol ⺈. Neither 免 nor 象 has a validated direct-G occurrence of {2} in this inventory.",
+        "reviewerProposedParents": [],
+        "reviewerDisputedParents": [],
+        "targetRoles": {
+          "𠂉": { "role": "proposed-related-form", "assessment": "source-evidence-required" },
+          "⺈": { "role": "alternative-radical-symbol-reference", "assessment": "source-evidence-required" }
+        }
+      },
+      "Unicode:5405": {
+        "summary": "Retain both 口 and the secondary 喧 reference; a repeated element and a lexical comparison are different proposed roles.",
+        "reviewerProposedParents": [],
+        "reviewerDisputedParents": [],
+        "targetRoles": {
+          "口": { "role": "repeated-element-reference", "assessment": "source-evidence-required" },
+          "喧": { "role": "lexical-comparison-reference", "assessment": "source-evidence-required" }
+        }
+      },
+      "Unicode:45B5": {
+        "summary": "Retain 虫 and 昆 separately. The reviewer identifies 昆 as a kūn reading gloss/reference for 䖵, not an equivalent identity or inherited pronunciation.",
+        "reviewerProposedParents": [],
+        "reviewerDisputedParents": [],
+        "targetRoles": {
+          "虫": { "role": "repeated-element-reference", "assessment": "source-evidence-required" },
+          "昆": { "role": "reviewer-described-reading-gloss", "assessment": "not-an-identity-or-reading-approval" }
+        }
+      }
+    }
+  }
+}

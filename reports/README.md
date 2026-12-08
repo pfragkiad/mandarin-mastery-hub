@@ -22,6 +22,30 @@ the app loads only the separate runtime sidecar.
 
 Keep standalone audit, notes, and report JSON files here unless application loading code reads them at runtime. Inputs required to regenerate datasets belong under `importer/data/`, including source reviews used by importers; see [the importer data guide](../importer/README.md). Generated runtime data stays in its existing data location.
 
+[Graphical relationship candidate audit](graphical-relationships-audit.md) and its
+[complete occurrence inventory](graphical-relationships-audit.json) review all 435
+browser-index parts (82 numbered + 353 Unicode), retaining the supplied 30-row
+Tier 1 proposal separately as a sample. Exact Unihan definition/variant evidence,
+BabelStone substitutions/structures, CC-CEDICT entries and historical source
+contexts are recorded separately from approval. Both parent Hanzi and direct-G
+trees retain nested contextual radical accounting, parent dictionary assignments
+and exact radical heading/form usage, preventing residual identity inference.
+The [unapproved queue](../importer/data/components/graphical-relationships-review.json)
+also lists all 122 pinned BabelStone definitions separately from historical/phonetic
+claims. Generate with `python scripts/review-graphical-relationships.py --write` or
+verify with `--check`. Source mentions never approve relationships; no runtime
+records, identities, readings, source trees or geometry change.
+The owner-supplied verification/content posts are separately attributed in the
+[reviewer-notes input](../importer/data/components/graphical-relationships-reviewer-notes.json).
+The report distinguishes the earlier verification baseline from current
+dispositions and adds contextual cautions, complete role-labeled form references
+and explicit simplification-table evidence gaps.
+Howell-first historical preference preserves Shuowen's separate account. Automated
+reference-set differences are screening flags; the
+[source-bound passage comparisons](../importer/data/components/graphical-relationships-source-conflicts.json)
+document reviewed interpretation differences separately, without treating either
+source as verified history or changing dictionary/graphical identities.
+
 The [character reading audit](character-reading-meanings-audit.md) and its
 [JSON evidence](character-reading-meanings-audit.json) cover all 75 explicitly
 multi-reading Characters records, now all with source-backed dispositions.

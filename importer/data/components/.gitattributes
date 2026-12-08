@@ -2,3 +2,6 @@
 cjk_component_metadata_patch.md -text whitespace=cr-at-eol
 radical-family-metadata-review.json -text whitespace=cr-at-eol
 form-reference-review.json -text whitespace=cr-at-eol
+graphical-relationships-proposal.txt -text whitespace=cr-at-eol
+graphical-relationships-context.txt -text whitespace=cr-at-eol
+graphical-relationships-expansion-request.txt -text whitespace=cr-at-eol

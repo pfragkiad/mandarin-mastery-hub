@@ -12,6 +12,13 @@ The handoff is a review queue, not an executable patch or verified dictionary.
 | [cjk_component_metadata_patch.md](cjk_component_metadata_patch.md) | Original owner-supplied suggestions: 26 components missing both fields, four missing pinyin, 30 missing translations, and six proposed resolver mappings that overlap those lists. | Offline agent/editor review; the identity importer checks its SHA-256 but never parses its suggestions. Preserve its supplied bytes. |
 | [radical-family-metadata-review.json](radical-family-metadata-review.json) | Explicit selection of five exact Unicode symbol/ideograph pairs and a separate descriptive-only decision for 龶, with source/proposal checksums. | `scripts/import-radical-identities.py` validates the selected pairs against the pinned Unicode property and each symbol's independently recorded family. 龶's attributed description is maintained in the shared presentation adapter. |
 | [form-reference-review.json](form-reference-review.json) | Four exact source/target tuple bindings, dictionary relationship evidence and explicit shared-meaning versus related-only decisions. | `scripts/import-component-form-references.py` compiles a small browser-safe presentation subset into `src/data/component-form-references.json`. |
+| [graphical-relationships-proposal.txt](graphical-relationships-proposal.txt) | Preserved owner-supplied 30-row Tier 1 proposal, including its unverified counts and relationship claims. | Offline candidate generator/review; preserve original bytes. |
+| [graphical-relationships-context.txt](graphical-relationships-context.txt) | Preserved conversation context requesting investigation and a candidate list, including earlier claims requiring correction. | Offline review context only; preserve original bytes. |
+| [graphical-relationships-reviewer-notes.json](graphical-relationships-reviewer-notes.json) | Structured, attributed digest of the owner's verification and content-review posts: reported baseline checks/counts, contextual cautions and proposed reference roles. Historical claims remain unverified. | Input to `scripts/review-graphical-relationships.py`; no runtime or linguistic approval effect. |
+| [graphical-relationships-source-conflicts.json](graphical-relationships-source-conflicts.json) | Six exact-source-text-bound comparisons of differing Howell/Shuowen accounts, scoped to their parent characters and component IDs. | The review generator validates source IDs, original-text hashes and current parent membership; interpretation differences remain unverified history. |
+| [graphical-relationships-expansion-request.txt](graphical-relationships-expansion-request.txt) | Preserved owner-supplied context clarifying that the earlier list was a sample and requesting the full graphical inventory. Its estimates are not imported as measured coverage. | Offline review scope; preserve original bytes. |
+| [graphical-reference-evidence.json](graphical-reference-evidence.json) | Exact selected source lines for all 353 Unicode parts, parent Unihan radical assignments, standalone BabelStone IDS and CC-CEDICT entries, with archive/member/line hashes and notices. | `scripts/acquire-graphical-relationship-evidence.py` extracts from pinned original sources; the review generator consumes it offline. |
+| [graphical-relationships-review.json](graphical-relationships-review.json) | Complete, unapproved review of all 435 indexed parts, both parent decomposition sources, radical accounting and source texts; retains the original 30 proposals and all 122 BabelStone definitions separately. | `scripts/review-graphical-relationships.py --write` / `--check`; never consumed by the application. |
 | [README.md](README.md) | Application workflow, evidence requirements and validation for that handoff. | Maintainers and agents; maintained manually. |
 
 The supplied patch's SHA-256 is
@@ -98,6 +105,120 @@ and decisions are bundled. These links do not alter readings, audio attachments,
 library membership, script metadata, source trees, family form keys or geometry.
 
 ## Agent workflow
+
+### Graphical relationship candidates
+
+The [graphical relationship audit](../../../reports/graphical-relationships-audit.md)
+corrects the supplied proposal's coverage and source-description claims. Its
+[JSON inventory](../../../reports/graphical-relationships-audit.json) retains exact
+direct-G tokens, qualifiers, occurrence paths and current tree/sidecar bindings.
+Generate the offline queue and reports with
+`python scripts/review-graphical-relationships.py --write`, or verify them with
+`python scripts/review-graphical-relationships.py --check`. The script invokes the
+existing exact-library/IDS exporter and requires Node/project dependencies plus
+Python's standard library. `--snapshot <path>` can reuse that export after validating
+its recorded dependencies and every sidecar hash; it does not skip source checks.
+
+This JSON is a regenerable candidate queue, not an approval file. Keep future
+editorial decisions in a separate source-bound review rather than editing its
+generated dispositions. Positional host references establish neither equivalence
+nor historical role. Original-text mentions are screening leads only, even when
+Howell and Shuowen both mention the proposed target. Never auto-accept candidates
+by elimination, mention agreement, similar shapes or a proposed phonetic series.
+Read the original passage against the exact parent occurrence; preserve conflicts
+and explicit unreviewed status. No relationship in this queue authorizes runtime
+presentation, inherited readings/meanings, radical aliases or stroke geometry.
+
+The existing applied reviews above remain independent of this candidate queue.
+
+`fullComponentReview` contains exactly the current browser inventory (82 used
+numbered parts and 353 Unicode parts). The original 30 rows in `candidates` are
+preserved sample proposals, including the two numbered definitions absent from
+this browser inventory. The complete review separately records explicit Unihan
+variant fields, standalone definitions, source-authored graphical substitutions,
+standalone IDS, exact historical headword entries and each parent's source context.
+`kSpoofingVariant` is never treated as historical or lexical identity evidence.
+Source substitutions can be approximate and can be compound IDS expressions;
+they do not authorize equivalent-character identities or borrowed stroke data.
+
+**Historical source priority: Howell before Shuowen.** Preserve both accounts,
+source IDs, original text, uncertainty and English-draft labels; preference is not
+verification. This applies to historical interpretation only and never overrides
+exact Unicode identity, dictionary indexing, lexical readings, recorded source
+trees or geometry. Prefer the Howell account even when its parser produces no
+unaligned reference; an empty extraction does not establish agreement or license
+promoting the Shuowen token to a component identity.
+
+The existing `hasSourceConflict` field is retained as a **screening flag** for
+unequal nonempty extracted reference sets. Different granularity, synonyms or
+parsing omissions can trigger it; equal/empty sets can also miss real account
+differences. `sourceReferenceComparison` records this explicitly, while
+`sourceConflictStatus` distinguishes potential reference differences from the
+separate original-passage comparisons in
+[the source-conflict review](graphical-relationships-source-conflicts.json).
+Those comparisons are bound to exact entry IDs/text hashes and component-parent
+membership; changed bindings fail closed. They document differences in recorded
+interpretations, not scholarly verification or exhaustive conflict adjudication.
+
+`parentDecompositionContexts` preserves the recorded Hanzi tree and each current
+BabelStone direct-G alternative independently. The offline Node bridge calls the
+existing shared IDS and contextual radical adapters, retaining raw tokens, paths,
+nearest enclosing owners and family-qualified forms. Per-occurrence accounting
+distinguishes a radical inside the selected occurrence, in an enclosing branch,
+or already used in a separate/nested branch. A token absent from one source stays
+unmatched; never assign an unknown slot or a remaining source element to it by
+elimination. Parent kRSUnicode groups and exact use in recorded radical headings
+are context only, independent of the component's own family/history/geometry.
+
+Historical composition references remain **unaligned screening leads**, even when
+Howell and Shuowen both name the same element. `relationshipSourceEntries` keeps
+original passages, separate source IDs, hashes, locators, full source notices and
+the independently labeled English draft. The Howell bridge uses the existing
+parser's first explicit composition; Shuowen 从/從 clause references remain raw,
+unreviewed candidates. Parent context alone never proves a fragment's origin.
+Complete inventory review does not promise a standard equivalent for every part;
+the report distinguishes recorded references, historical leads and unresolved
+cases. In particular 〾 is recorded source notation, not a lexical component.
+
+The source excerpt can be recreated with:
+
+```text
+python scripts/acquire-graphical-relationship-evidence.py --unihan <Unihan.zip> --babelstone <IDS.TXT> --write
+python scripts/acquire-graphical-relationship-evidence.py --unihan <Unihan.zip> --babelstone <IDS.TXT> --check
+```
+
+Use the versioned Unicode 17 URL and BabelStone URL recorded in the evidence.
+The acquisition script checks both original SHA-256 values before extracting
+unchanged UTF-8 lines with their original line endings, retaining archive/member
+hashes and source notices. Full downloaded files remain outside the repository;
+normal `--write`/`--check` review generation is offline. The CC-CEDICT archive is
+reused from the existing checksum-bound character-reading source directory.
+
+The two owner-supplied reviewer posts are recorded separately in
+[reviewer notes](graphical-relationships-reviewer-notes.json). The first post's
+21 pending / 9 deferred counts describe the earlier queue, not a required outcome.
+The content post's parent-specific cautions defer five additional sample blanket claims;
+the generated report compares the supplied numerical baseline with current counts
+and reports the resulting dispositions separately. Review notes never promote
+source mentions or parent groupings to verified historical relationships.
+
+`proposedTargets` retains every form reference from the complete supplied target
+column, including parenthesized references, secondary forms and radical symbols,
+with exact source spans and separate role labels. It is not an equivalence set:
+reading-gloss, visual-comparison, repeated-element and alternative references
+never authorize lexical inheritance. Reviewer-only references remain in their
+attributed notes rather than being added to the original proposal's targets.
+Each parent context records whether the reviewer proposed it for further source
+review, disputed the shared account or did not assess it. Named parents lacking a
+validated occurrence remain separate checks and never become tree occurrences.
+
+The six simplification candidates explicitly record missing simplification-table
+evidence. Review requires an attributable, versioned traditional/simplified parent
+pair and evidence for the component correspondence; a whole-character mapping or
+an unrelated headword's explanation is insufficient. Verify changes with
+`python scripts/review-graphical-relationships.test.py` as well as `--check`.
+
+### Existing component metadata workflow
 
 For script-pair definition checks, run `node scripts/audit-component-meanings.mjs`.
 Its `--write` option saves the standalone

@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "assessment": "Owner-requested comparison of original recorded source passages, 2026-12-08. These are differences between historical interpretations, not verification of either account or proof that different historical stages cannot reconcile them.",
+  "sourcePriority": "howell-over-shuowen-on-conflict",
+  "priorityScope": "Historical interpretations only. Preserve both accounts. Exact Unicode identities, dictionary indexing, lexical readings, recorded IDS and geometry remain governed by their independent sources.",
+  "cases": [
+    {
+      "parentGlyph": "有",
+      "componentIds": ["Unicode:2E9D", "Unicode:20087"],
+      "classification": "reviewed-historical-account-disagreement",
+      "differenceKind": "different-named-element",
+      "howellAccount": "Describes 又 (right hand/arm) plus 肉 (flesh), with the arm shouldering meat.",
+      "shuowenAccount": "Records 从月又聲: 月 with 又 supplying the sound.",
+      "reviewNote": "Prefer Howell's historical account while retaining Shuowen's exact 月 statement. Do not change 有's recorded moon radical or make 𠂇 an unconditional 又 alias.",
+      "sourceBindings": [
+        { "entryId": "howell:6709", "sourceTextSha256": "f946eeee3c299102b5869f815fab13d43ff99ffea2a017f6044fd2043c1cc964" },
+        { "entryId": "shuowen:4301", "sourceTextSha256": "31fc3a61de0c60933bd0506a8ddf8d2c43bf5e7cab8990e785ba380bd305a05b" }
+      ]
+    },
+    {
+      "parentGlyph": "寒",
+      "componentIds": ["Unicode:21A04"],
+      "classification": "reviewed-historical-account-disagreement",
+      "differenceKind": "different-described-elements",
+      "howellAccount": "Describes a roof, piled bricks/stones and a pair of hands raising a shelter; ice is described as a later addition.",
+      "shuowenAccount": "Describes a person beneath a roof, covered with 茻 vegetation, with ice underneath.",
+      "reviewNote": "Prefer Howell's shelter/building account. Preserve the person/vegetation account separately; do not identify the modern fragment by combining elements from the two explanations.",
+      "sourceBindings": [
+        { "entryId": "howell:5bd2", "sourceTextSha256": "35d1a1db805ab92b53cba7cc8a9c76d8d8afa210da9244a4200883e2c9d231b2" },
+        { "entryId": "shuowen:4593", "sourceTextSha256": "a34590fddac72330b9cbc1cf516661fdb3699142d0dab8f8446584baf350d15e" }
+      ]
+    },
+    {
+      "parentGlyph": "是",
+      "componentIds": ["Unicode:24D13"],
+      "classification": "reviewed-historical-account-disagreement",
+      "differenceKind": "different-described-elements-and-historical-stage",
+      "howellAccount": "Describes the bronzeware form as 止 plus a spoon/ladle, producing a straight spoon/ladle account.",
+      "shuowenAccount": "Records 从日、正: 日 plus 正.",
+      "reviewNote": "Prefer Howell's stated bronzeware interpretation. The differing historical stages may matter; this comparison does not prove a direct logical contradiction or license changing the modern G-source token.",
+      "sourceBindings": [
+        { "entryId": "howell:662f", "sourceTextSha256": "5e8cf8a2d483cc454ad71ff6a58565090ca0383c18129a6b30d746b6a88c6cff" },
+        { "entryId": "shuowen:1088", "sourceTextSha256": "fed5d6e9472154d8482f9892ab05bd227bc1f4fa202779f722e3db24366a7af4" }
+      ]
+    },
+    {
+      "parentGlyph": "谷",
+      "componentIds": ["Unicode:201A2"],
+      "classification": "reviewed-historical-account-disagreement",
+      "differenceKind": "different-described-elements",
+      "howellAccount": "Describes 口 as a cavity with 八 doubled, splitting right and left, to explain a sunken fountainhead.",
+      "shuowenAccount": "Describes water half-visible and emerging from 口: 从水半見，出於口.",
+      "reviewNote": "Prefer Howell's account. The residual reference sets alone cannot detect this reliably because 八 and 口 are already present as modern leaves; retain the complete passages and do not infer a 人 or 水 identity for 𠆢.",
+      "sourceBindings": [
+        { "entryId": "howell:8c37", "sourceTextSha256": "e76737a74b6af9b6e037a75dea3304cf8e36a3623525ae22998149ffe87b979f" },
+        { "entryId": "shuowen:7462", "sourceTextSha256": "db42c452b1217fb4d672b6d880477dd59bfe0dd922ea5e956a38ee2059ef3a94" }
+      ]
+    },
+    {
+      "parentGlyph": "龍",
+      "componentIds": ["BabelStone:12", "Unicode:2668F"],
+      "classification": "reviewed-historical-account-disagreement",
+      "differenceKind": "different-origin-account",
+      "howellAccount": "Describes an original coiled-serpent depiction, with a seal-form addition suggesting rising; the original oracle-bone form supplies the sound.",
+      "shuowenAccount": "Describes 肉, a flying form, and abbreviated 童 supplying the sound: 从肉，飛之形，童省聲.",
+      "reviewNote": "Prefer Howell's pictographic account. Keep Shuowen's analysis separately attributed; do not assign its 肉 or 童 references to either modern fragment by elimination.",
+      "sourceBindings": [
+        { "entryId": "howell:9f8d", "sourceTextSha256": "c87b9e40834301fb40541206683701fb22d6b8bc4efcc05885261a95d8f6a8aa" },
+        { "entryId": "shuowen:7649", "sourceTextSha256": "a5e4a5f13cca0b9cd13f216a7339e94422f7960925e8a0e9d05bbe530628e650" }
+      ]
+    },
+    {
+      "parentGlyph": "歸",
+      "componentIds": ["Unicode:200A4"],
+      "classification": "reviewed-historical-account-disagreement",
+      "differenceKind": "different-origin-and-semantic-account",
+      "howellAccount": "Describes a broom and a tall pile of objects, explaining return through sweeping in a circle; 止 is described as a later completion indicator.",
+      "shuowenAccount": "Defines a woman's marriage and analyzes 止, abbreviated 婦, and phonetic 𠂤: 从止，从婦省，𠂤聲.",
+      "reviewNote": "Prefer Howell's sweeping/pile interpretation for historical context, preserving the marriage account and its phonetic analysis separately. Their partly overlapping forms do not establish matching historical roles.",
+      "sourceBindings": [
+        { "entryId": "howell:6b78", "sourceTextSha256": "251937b6bb902aba2e180527519063b3a4d21f740c0b493b067b5ffdf817cfa3" },
+        { "entryId": "shuowen:1072", "sourceTextSha256": "928172f436002fcb7ce4fd2c13dbebfa64a221127d19d5793c64ae80549d15d7" }
+      ]
+    }
+  ]
+}
