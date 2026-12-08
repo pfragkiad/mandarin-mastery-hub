@@ -198,7 +198,11 @@ function VariantLine({ target, scope, basis, children }: { target: VariantTarget
  *  counts) the approved parents; unapproved parents are never implied. Nothing of the form
  *  is copied onto the part. `combined` (detail card only) adds the characters that hold by
  *  the combined reason; they join the same form's line and count as the same case. */
-export function GraphicalRelationshipNotes({ query, limit, combined = NO_COMBINED }: { query: GraphicalRelationshipQuery | null; limit?: number | undefined; combined?: CombinedReasonParent[] | undefined }) {
+export type VariantSelector = { selected: string | null; onSelect: (form: string | null) => void; countOf: (form: string) => number };
+/** `selector` (detail card only) turns each related-form card into a selector tile without
+ *  an arrow: its header carries the character count, and picking it filters the
+ *  "In a character" grid below (picking it again shows all). */
+export function GraphicalRelationshipNotes({ query, limit, combined = NO_COMBINED, selector }: { query: GraphicalRelationshipQuery | null; limit?: number | undefined; combined?: CombinedReasonParent[] | undefined; selector?: VariantSelector | undefined }) {
   const rows = useGraphicalRelationships(query);
   // One group per related form: its approved rows plus the characters that hold by the
   // combined reason (never counted twice when a character is also approved).
@@ -242,10 +246,21 @@ export function GraphicalRelationshipNotes({ query, limit, combined = NO_COMBINE
       // Detail card: the related form as the shared small character card, with the count in
       // its header. Small surfaces (grid cards, hints) keep the one-line sentence.
       const entry = limit ? undefined : libraryEntries('Characters').find(item => item.hanzi === group.target.glyph);
-      if (entry) return <div key={group.target.recordId} className="graphical-variant-card" data-basis={row ? 'approved' : 'combined'}>
-        <h3 className="babelstone-section-heading graphical-variant-heading">Structural variant of <span className="section-count">· {scope}</span><SourceInfo inline className="detail-footnote">{hint}</SourceInfo></h3>
-        <CharacterSmallCard entry={entry} kind="Characters"/>
-      </div>;
+      if (entry) {
+        const shownCount = selector ? selector.countOf(group.target.glyph) : parents.length;
+        const picked = selector?.selected === group.target.glyph;
+        const toggle = () => selector?.onSelect(picked ? null : group.target.glyph);
+        const card = <CharacterSmallCard entry={entry} kind="Characters" navigable={!selector} headerNote={selector ? `${shownCount} ${shownCount === 1 ? 'character' : 'characters'}` : undefined} className={picked ? 'is-exact-glyph' : ''}/>;
+        return <div key={group.target.recordId} className="graphical-variant-card" data-basis={row ? 'approved' : 'combined'}>
+          <h3 className="babelstone-section-heading graphical-variant-heading">Structural variant of {!selector && <span className="section-count">· {scope}</span>}<SourceInfo inline className="detail-footnote">{hint}</SourceInfo></h3>
+          {/* Selector tile: the whole card toggles the filter; its speaker and hint keep their own clicks. */}
+          {selector
+            ? <div className="graphical-variant-select" role="button" tabIndex={0} aria-pressed={picked} aria-label={`Show the ${shownCount} characters where this part is a variant of ${group.target.glyph}`}
+                onClick={event => { if (!(event.target as HTMLElement).closest('button, a')) toggle(); }}
+                onKeyDown={event => { if (event.target === event.currentTarget && (event.key === 'Enter' || event.key === ' ')) { event.preventDefault(); toggle(); } }}>{card}</div>
+            : card}
+        </div>;
+      }
       return <span key={group.target.recordId} className="graphical-relationship-group">
         <VariantLine basis={row ? 'approved' : 'combined'} target={group.target} scope={scope}>{hint}</VariantLine>
       </span>;

@@ -328,10 +328,13 @@ function GraphicalParentSection({ parents, backLabel, partId, part, combined = [
   // The shared small card; a simplified ↔ traditional pair with the same translation and
   // reading shares one (pairScriptForms). Counts above still count characters.
   const cards = pairScriptForms(shownEntries).map(({ key, forms }) => <CharacterSmallCard key={key} entry={forms[0]!} partners={forms.slice(1)} kind="Characters"/>);
-  return <section className="glyph-usage-section" aria-label="In a character">
-    {forms.length > 0 && <div className="lesson-view-switch writer-speed-options graphical-form-filter" role="group" aria-label="Show characters">
+  // The related-form cards above the list are the selector for it: count in the header, no arrow.
+  const selector = { selected: active?.glyph ?? null, onSelect: (form: string | null) => setPicked(form ? { partId, form } : null), countOf: (form: string) => forms.find(item => item.glyph === form)?.entries.length ?? 0 };
+  const others = standInEntries.length > 0 || pending.length > 0;
+  return <><GraphicalRelationshipNotes query={{ partId }} combined={combined} selector={selector}/>
+  <section className="glyph-usage-section" aria-label="In a character">
+    {forms.length > 0 && others && <div className="lesson-view-switch writer-speed-options graphical-form-filter" role="group" aria-label="Show characters">
       <Button variant="ghost" size="sm" type="button" className={showAll ? 'active' : ''} aria-pressed={showAll} onClick={() => setPicked(null)}>All with this part ({parentEntries.length})</Button>
-      {forms.map(item => <Button key={item.glyph} variant="ghost" size="sm" type="button" className={active === item ? 'active' : ''} aria-pressed={active === item} onClick={() => setPicked({ partId, form: item.glyph })}>As variant of <span lang="zh-CN">{item.glyph}</span> ({item.entries.length})</Button>)}
       {standInEntries.length > 0 && <Button variant="ghost" size="sm" type="button" className={onlyStandIns ? 'active' : ''} aria-pressed={onlyStandIns} onClick={() => setPicked({ partId, form: STAND_IN })}>Visual stand-in · not <span lang="zh-CN">{notForms.join(' / ')}</span> ({standInEntries.length})</Button>}
       {pending.length > 0 && <Button variant="ghost" size="sm" type="button" className={onlyUnidentified ? 'active' : ''} aria-pressed={onlyUnidentified} onClick={() => setPicked({ partId, form: UNIDENTIFIED })}>Not identified yet ({pending.length})</Button>}
     </div>}
@@ -339,7 +342,7 @@ function GraphicalParentSection({ parents, backLabel, partId, part, combined = [
     {parentEntries.length > 0
       ? <SentenceHints backLabel={backLabel}><ExpandableCharacterGrid key={active?.glyph ?? (onlyStandIns ? STAND_IN : onlyUnidentified ? UNIDENTIFIED : 'all')} cards={cards} initialCount={12} label="All characters containing this component" /></SentenceHints>
       : <div className="empty-state"><Search/><p>No recorded catalogue characters contain this component in their direct-G breakdown.</p></div>}
-  </section>;
+  </section></>;
 }
 
 /** Detail sheet body for a BabelStone graphical component: header, metadata, and In-a-character grid. */
@@ -383,7 +386,6 @@ export function BabelStoneDetail({ componentId, definition, parents }: {
       <div><dt>Component number</dt><dd>#{componentId}</dd></div>
       <div><dt>Frequency</dt><dd>{parents.length} {parents.length === 1 ? 'character' : 'characters'}</dd></div>
     </dl>
-    <GraphicalRelationshipNotes query={{ partId: babelStoneId(componentId) }} combined={combined}/>
     <GraphicalParentSection parents={parents} backLabel={`BabelStone #${componentId}`} partId={babelStoneId(componentId)} part={`{${componentId}}`} combined={combined}/>
   </div>;
 }
@@ -418,7 +420,6 @@ export function UnicodeGraphicalDetail({ item }: { item: UnicodeGraphicalItem })
       <div><dt>Code point</dt><dd>{item.codePointLabel}</dd></div>
       <div><dt>Frequency</dt><dd>{item.parents.length} {item.parents.length === 1 ? 'character' : 'characters'}</dd></div>
     </dl>
-    <GraphicalRelationshipNotes query={{ partId: item.detailId }} combined={combined}/>
     <GraphicalParentSection parents={item.parents} backLabel={`Unicode ${item.codePointLabel}`} partId={item.detailId} part={item.glyph} combined={combined}/>
   </div>;
 }

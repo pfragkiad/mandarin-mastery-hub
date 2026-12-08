@@ -6667,6 +6667,10 @@ html[data-display-size] .practice-progress-row .stroke-progress-picture .word-st
 .graphical-variant-card { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
 .graphical-variant-card > .glyph-parent-card { width: min(100%, 340px); }
 .graphical-variant-heading { display: flex; align-items: center; gap: 6px; margin: 0; }
+.graphical-variant-select { width: min(100%, 340px); border-radius: var(--form-radius); cursor: pointer; }
+.graphical-variant-select > .glyph-parent-card { width: 100%; }
+.graphical-variant-select:is(:hover, :focus-visible) > .glyph-parent-card { border-color: var(--primary); }
+.graphical-variant-select:focus-visible { outline: none; }
 .graphical-stand-in { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
 .graphical-form-filter { display: flex; flex-wrap: wrap; width: fit-content; max-width: 100%; margin: 0 0 14px; }
 .graphical-form-filter button { font-size: 13px; }

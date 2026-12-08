@@ -20,7 +20,8 @@ import { DetailExampleReference } from './detail-example-reference';
  *  meaning. Shared by the "In a character" / "In a component" lists (glyph-usage.tsx) and
  *  by the Trace/Recall character selector (writing-practice.tsx), so both show one card.
  *
- *  Inputs: `entry` is the exact library record and `kind` its library; `sameLabel` adds the
+ *  Inputs: `entry` is the exact library record and `kind` its library; `headerNote` adds a plain
+ *  note after the rank (a selector card's character count); `sameLabel` adds the
  *  "Same as …" note and frame used by the usage lists.
  *  `masked` is for Recall: the hanzi is blurred past reading and is not a link or quick-card
  *  target, the arrow is gone, and the script pill and radical stamp are dropped because they
@@ -32,7 +33,7 @@ import { DetailExampleReference } from './detail-example-reference';
  *  translation and reading, both listed): each gets its own tile, quick card, link and rank
  *  beside `entry`; the reading, speaker and meaning line are `entry`'s and serve them all. */
 const NO_PARTNERS: LibraryEntry[] = [];
-export function CharacterSmallCard({ entry, kind, sameLabel, masked = false, navigable = true, className = '', partners = NO_PARTNERS }: { entry: LibraryEntry; kind: 'Characters' | 'Components'; sameLabel?: string | undefined; masked?: boolean; navigable?: boolean; className?: string; partners?: LibraryEntry[] }) {
+export function CharacterSmallCard({ entry, kind, sameLabel, headerNote, masked = false, navigable = true, className = '', partners = NO_PARTNERS }: { entry: LibraryEntry; kind: 'Characters' | 'Components'; sameLabel?: string | undefined; headerNote?: string | undefined; masked?: boolean; navigable?: boolean; className?: string; partners?: LibraryEntry[] }) {
   const { preferences } = useWorkspace();
   const forms = [entry, ...partners];
   const ranks = forms.map(form => usageOrder.loaded ? usageRank(form, kind, preferences.includeTraditional) : null);
@@ -50,7 +51,7 @@ export function CharacterSmallCard({ entry, kind, sameLabel, masked = false, nav
   };
   return <div className={`glyph-usage-example glyph-parent-card${sameLabel ? ' is-exact-glyph' : ''}${masked ? ' is-masked' : ''}${className ? ` ${className}` : ''}`}>
     <ExampleCardMeta
-      identity={<>{sameRank ? <UsageLabel rank={rank} kind={kind} compact/> : <span className="pinyin-character-ranks">{forms.map((form, i) => <span key={form.id}>{i > 0 && <span className="pinyin-character-rank-sep" aria-hidden="true">/</span>}<UsageLabel rank={ranks[i] ?? null} kind={kind} compact/></span>)}</span>}{!masked && onlyTraditional && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}{sameLabel && <span className="example-card-topic exact-glyph-label">{sameLabel}</span>}</>}
+      identity={<>{sameRank ? <UsageLabel rank={rank} kind={kind} compact/> : <span className="pinyin-character-ranks">{forms.map((form, i) => <span key={form.id}>{i > 0 && <span className="pinyin-character-rank-sep" aria-hidden="true">/</span>}<UsageLabel rank={ranks[i] ?? null} kind={kind} compact/></span>)}</span>}{!masked && onlyTraditional && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}{sameLabel && <span className="example-card-topic exact-glyph-label">{sameLabel}</span>}{headerNote && <span className="example-card-topic"><span aria-hidden="true">· </span>{headerNote}</span>}</>}
       link={masked || !navigable ? undefined : <Link to="/characters" search={{ tab: kind, id: entry.id }} resetScroll={false} className="detail-arrow-link small-card-target" title={hint} aria-label={hint}><ChevronRight aria-hidden="true"/></Link>}/>
     <DetailExampleReference>
       {masked
