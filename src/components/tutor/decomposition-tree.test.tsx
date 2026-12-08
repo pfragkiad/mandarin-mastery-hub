@@ -177,6 +177,19 @@ it('opens the 玉 #96 quick card for 王 in 理, not the 王 king records', () =
   } finally { hints.enabled = false; hints.card = undefined; }
 });
 
+// 顼's dictionary radical is 頁, so 王 stays "king" on its own; once the etymology identifies
+// 玉 at that place the Hanzi tile reads as jade. A form that is no recorded 玉 form is untouched.
+it('shows 王 in 顼 as jade only where the etymology identified 玉 at that place', () => {
+  const plain = render(<DecompositionTree node={{ glyph: '王', position: 'left' }} owner="顼"/>).container;
+  expect(plain.textContent).toContain('king');
+  const jade = render(<DecompositionTree node={{ glyph: '王', position: 'left' }} owner="顼" identified={{ '': '玉' }}/>).container;
+  expect(jade.textContent).toContain('jade');
+  expect(jade.textContent).toContain('Radical #96');
+  expect(jade.textContent).not.toContain('king');
+  const other = render(<DecompositionTree node={{ glyph: '木', position: 'left' }} owner="顼" identified={{ '': '玉' }}/>).container;
+  expect(other.textContent).not.toContain('jade');
+});
+
 // The quick card's Radical pill must repeat the radical(s) resolved for that exact occurrence.
 it.each([
   ['阝', 'left', '防', [170]],

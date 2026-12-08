@@ -2,6 +2,7 @@ import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/re
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import type { ReactNode } from 'react';
 import { GraphicalRelationshipNotes, GraphicalStructuralVariant } from './graphical-relationship';
+import { resetCombinedReasonParents } from '@/lib/graphical-combined-forms';
 
 const listen = vi.hoisted(() => vi.fn());
 const rows = vi.hoisted(() => ({ current: [] as unknown[], occurrence: [] as unknown[] }));
@@ -9,6 +10,8 @@ vi.mock('@/lib/graphical-relationships', () => ({
   graphicalRelationshipQueryKey: (query: { partId?: string } | null) => query?.partId ?? (query ? 'occurrence' : ''),
   // Part-wide lookups and exact-occurrence lookups answer separately.
   graphicalRelationships: async (query: { partId?: string }) => query.partId ? rows.current : rows.occurrence,
+  // The approved export itself: which forms a part is approved as in other characters.
+  loadGraphicalRelationships: async () => rows.current,
 }));
 // Howell's accounts as the Etymology tab would resolve them: 现 has no entry of its own and
 // one plain traditional counterpart, 現, whose entry lists 見 and 玉 as elements.
@@ -22,6 +25,9 @@ const accounts: Record<string, unknown> = {
   '瓊': { glyph: '瓊', status: 'exact-headword', entries: [{ id: 'shuowen:94', sourceId: 'shuowen', headword: '瓊', text: '赤玉也。从玉敻聲。' }], related: [] },
   // Howell has an entry that does not name 月; Shuowen's 从月 must not override it.
   '有': { glyph: '有', status: 'exact-headword', entries: [{ id: 'howell:有', sourceId: 'howell', headword: '有', text: '又# hand + 肉 meat → *have*.' }, { id: 'shuowen:有', sourceId: 'shuowen', headword: '有', text: '不宜有也。从月又聲。' }], related: [] },
+  // 顼: radical 頁, no Howell entry; Shuowen (via 頊) names 玉 as the sound part.
+  '顼': { glyph: '顼', status: 'no-exact-headword', entries: [], related: [{ glyph: '頊', recordId: 'Characters:頊' }] },
+  '頊': { glyph: '頊', status: 'exact-headword', entries: [{ id: 'shuowen:頊', sourceId: 'shuowen', headword: '頊', text: '頭頊頊謹皃。从頁玉聲。' }], related: [] },
   '聽': howell('聽', '耳 ear + 悳# virtue → *listen*. Compare 玉 in prose only.'),
 };
 vi.mock('@/lib/etymology', async original => ({ ...await original<typeof import('@/lib/etymology')>(),
@@ -37,7 +43,7 @@ vi.mock('./example-pronunciation', () => ({
 // Quick cards are off here, so the form renders as its plain record link.
 vi.mock('./sentence-section', () => ({ SentenceHints: ({ children }: { children: ReactNode }) => <>{children}</> }));
 vi.mock('./lesson-hints', () => ({ useLessonHints: () => null, HintChar: () => null }));
-afterEach(() => { cleanup(); listen.mockClear(); rows.current = []; rows.occurrence = []; });
+afterEach(() => { cleanup(); listen.mockClear(); rows.current = []; rows.occurrence = []; resetCombinedReasonParents(); });
 
 const link = { id: 'a', partId: 'Unicode:20087', token: '𠂇', parent: { glyph: '有', recordId: 'Characters:有' },
   expression: '⿸𠂇⺝', qualifiers: 'GHJKPV[S]', path: [0], target: { glyph: '又', recordId: 'Characters:又', row: [] }, targetReading: 'yòu',
@@ -76,7 +82,7 @@ describe('related historical form note', () => {
     const inParent = (glyph: string) => ({ ...link, id: glyph, parent: { glyph, recordId: `Characters:${glyph}` } });
     rows.current = ['斑', '玩', '珍'].map(inParent);
     // 现 holds through its traditional form's entry; 斑 is already approved.
-    const combined = [{ parent: '现', form: link.target.glyph, headword: '現', source: 'howell' as const }, { parent: '斑', form: link.target.glyph, headword: '斑', source: 'howell' as const }];
+    const combined = [{ parent: '现', form: link.target.glyph, headword: '現', source: 'howell' as const, basis: 'combined' as const }, { parent: '斑', form: link.target.glyph, headword: '斑', source: 'howell' as const, basis: 'combined' as const }];
     const { container } = render(<GraphicalRelationshipNotes query={{ partId: 'Unicode:20087' }} combined={combined}/>);
     await screen.findByRole('link', { name: "Click to open 又's character usage" });
     expect(container.querySelectorAll('.graphical-structural-variant')).toHaveLength(1);
@@ -100,7 +106,7 @@ describe('structural variant line on a breakdown tile', () => {
 
   it('shows an approved occurrence as "structural variant of 玉 (yù) jade…"', async () => {
     rows.occurrence = [jade];
-    const { container } = render(<GraphicalStructuralVariant query={occurrence} parent="现" structuralRadical={null}/>);
+    const { container } = render(<GraphicalStructuralVariant part="𤣩" query={occurrence} parent="现" structuralRadical={null}/>);
     await screen.findByRole('link', { name: "Click to open 玉's character usage" });
     const line = container.querySelector('.graphical-structural-variant')!;
     expect(line).toHaveAttribute('data-basis', 'approved');
@@ -108,7 +114,7 @@ describe('structural variant line on a breakdown tile', () => {
   });
 
   it('shows an unapproved occurrence for the combined reason: etymology + Hanzi structure + radical', async () => {
-    const { container } = render(<GraphicalStructuralVariant query={occurrence} parent="现" structuralRadical="玉"/>);
+    const { container } = render(<GraphicalStructuralVariant part="𤣩" query={occurrence} parent="现" structuralRadical="玉"/>);
     await screen.findByRole('link', { name: "Click to open 玉's character usage" });
     const line = container.querySelector('.graphical-structural-variant')!;
     expect(line).toHaveAttribute('data-basis', 'combined');
@@ -116,28 +122,59 @@ describe('structural variant line on a breakdown tile', () => {
   });
 
   it('accepts Howell\'s "<headword> adds <form>" sentence through the traditional form (环 via 環)', async () => {
-    const { container } = render(<GraphicalStructuralVariant query={{ ...occurrence, parent: '环' }} parent="环" structuralRadical="玉"/>);
+    const { container } = render(<GraphicalStructuralVariant part="𤣩" query={{ ...occurrence, parent: '环' }} parent="环" structuralRadical="玉"/>);
     await screen.findByRole('link', { name: "Click to open 玉's character usage" });
     expect(container.querySelector('.graphical-structural-variant')).toHaveAttribute('data-basis', 'combined');
   });
 
   it('accepts Shuowen\'s "从<form>" formula when Howell has no entry (琼 via 瓊)', async () => {
-    const { container } = render(<GraphicalStructuralVariant query={{ ...occurrence, parent: '琼' }} parent="琼" structuralRadical="玉"/>);
+    const { container } = render(<GraphicalStructuralVariant part="𤣩" query={{ ...occurrence, parent: '琼' }} parent="琼" structuralRadical="玉"/>);
     await screen.findByRole('link', { name: "Click to open 玉's character usage" });
     expect(container.querySelector('.graphical-structural-variant')).toHaveAttribute('data-basis', 'combined');
   });
 
   it('stays empty when any one of the three is missing', async () => {
     // Structure + radical say 玉, but Howell's elements for 聽 do not list it (prose mention only).
-    const noEtymology = render(<GraphicalStructuralVariant query={{ ...occurrence, parent: '聽' }} parent="聽" structuralRadical="玉"/>);
+    const noEtymology = render(<GraphicalStructuralVariant part="𤣩" query={{ ...occurrence, parent: '聽' }} parent="聽" structuralRadical="玉"/>);
     // Howell lists 玉 for 现, but the structure/radical point elsewhere or nowhere.
-    const other = render(<GraphicalStructuralVariant query={occurrence} parent="现" structuralRadical="耳"/>);
-    const none = render(<GraphicalStructuralVariant query={occurrence} parent="现" structuralRadical={null}/>);
-    // No account at all for the character.
-    const unknown = render(<GraphicalStructuralVariant query={occurrence} parent="农" structuralRadical="玉"/>);
+    const other = render(<GraphicalStructuralVariant part="𤣩" query={occurrence} parent="现" structuralRadical="耳"/>);
+    const none = render(<GraphicalStructuralVariant part="𤣩" query={occurrence} parent="现" structuralRadical={null}/>);
     await new Promise(resolve => setTimeout(resolve, 30));
-    const howellFirst = render(<GraphicalStructuralVariant query={{ ...occurrence, parent: '有' }} parent="有" structuralRadical="月"/>);
+    const howellFirst = render(<GraphicalStructuralVariant part="𤣩" query={{ ...occurrence, parent: '有' }} parent="有" structuralRadical="月"/>);
     await new Promise(resolve => setTimeout(resolve, 30));
-    for (const view of [noEtymology, other, none, unknown, howellFirst]) expect(view.container).toBeEmptyDOMElement();
+    for (const view of [noEtymology, other, none, howellFirst]) expect(view.container).toBeEmptyDOMElement();
+  });
+
+  // Owner's rule (顼): radical 頁 and the Hanzi structure cannot answer, but Shuowen (via 頊)
+  // names 玉 and the part is already approved as 玉 elsewhere, with no conflict.
+  const tree = (...parts: string[]) => ({ glyph: '⿰', position: '', children: parts.map(glyph => ({ glyph, position: '' })) });
+  it('identifies a place through the etymology alone when nothing conflicts (顼 via 頊)', async () => {
+    rows.current = [jade];
+    const { container } = render(<GraphicalStructuralVariant part="𤣩" query={{ ...occurrence, parent: '顼' }} parent="顼" gTree={tree('𤣩', '页')} structuralRadical={null}/>);
+    await screen.findByRole('link', { name: "Click to open 玉's character usage" });
+    expect(container.querySelector('.graphical-structural-variant')).toHaveAttribute('data-basis', 'etymology');
+  });
+
+  // Owner's rule (琏): no etymology notes at all, but the dictionary radical is clear here.
+  it('identifies a place via the radical alone when no etymology notes exist, as the weaker group', async () => {
+    const { container } = render(<GraphicalStructuralVariant part="𤣩" query={{ ...occurrence, parent: '琏' }} parent="琏" structuralRadical="玉"/>);
+    await screen.findByRole('link', { name: "Click to open 玉's character usage" });
+    expect(container.querySelector('.graphical-structural-variant')).toHaveAttribute('data-basis', 'radical');
+  });
+
+  it('keeps the etymology-alone rule closed without an approval elsewhere, an explicit mention, or with a conflict', async () => {
+    // The part is not approved as 玉 anywhere.
+    const unapproved = render(<GraphicalStructuralVariant part="𤣩" query={{ ...occurrence, parent: '顼' }} parent="顼" gTree={tree('𤣩', '页')} structuralRadical={null}/>);
+    await new Promise(resolve => setTimeout(resolve, 30));
+    expect(unapproved.container).toBeEmptyDOMElement();
+    resetCombinedReasonParents();
+    rows.current = [jade];
+    // 玉 is itself another part of the breakdown: the source may mean that part.
+    const conflict = render(<GraphicalStructuralVariant part="𤣩" query={{ ...occurrence, parent: '顼' }} parent="顼" gTree={tree('𤣩', '玉')} structuralRadical={null}/>);
+    // Prose mention only (聽), and no account with a different dictionary radical (农).
+    const prose = render(<GraphicalStructuralVariant part="𤣩" query={{ ...occurrence, parent: '聽' }} parent="聽" gTree={tree('耳', '𤣩')} structuralRadical={null}/>);
+    const unknown = render(<GraphicalStructuralVariant part="𤣩" query={{ ...occurrence, parent: '农' }} parent="农" gTree={tree('𤣩', '页')} structuralRadical={null}/>);
+    await new Promise(resolve => setTimeout(resolve, 30));
+    for (const view of [conflict, prose, unknown]) expect(view.container).toBeEmptyDOMElement();
   });
 });

@@ -6,6 +6,7 @@ import { visibleGSourceDecompositions, resolveEnrichment, recordedLayoutDifferen
 import { hasKnownDecomposition } from '@/lib/ids-tree';
 import { Button } from '@/components/ui/button';
 import { DecompositionTree } from './decomposition-tree';
+import { useIdentifiedHanziForms } from './graphical-relationship';
 import { useSharedLabelColumn } from './decomposition-labels';
 import { componentInk } from '@/lib/practice-stroke-groups';
 
@@ -48,6 +49,9 @@ export function RecordedDecomposition({ character, tree, source, status, record 
   // only the layout operator differs (止 ⿽上丨 vs ⿻上丨), so the G-source tree shows alone with the
   // usual "matches" line (owner's choice); a real part difference (null) keeps both trees.
   const matchesGSource = alternatives.some(alternative => recordedLayoutDifferences(alternative.tree ?? undefined, tree, character) !== null);
+  // Where the G-source part at the same slot is identified (approved, combined reason or
+  // etymology alone), the Hanzi tile presents that radical too: 王 in 顼 reads as jade.
+  const identified = useIdentifiedHanziForms(character, hasHanziStructure && !matchesGSource ? tree : undefined, alternatives);
   const treesRef = useRef<HTMLDivElement | null>(null);
   useSharedLabelColumn(treesRef, `${character}|${record ? 'enriched' : 'plain'}|${alternatives.length}|${matchesGSource}`);
   if (!hasHanziStructure && !alternatives.length) return null;
@@ -60,7 +64,7 @@ export function RecordedDecomposition({ character, tree, source, status, record 
       ? <p className="enrichment-expression"><small>The recorded graphical structure matches the G-source breakdown above.</small></p>
       : <>
         <h4 className="library-note">Hanzi graphical structure<SourceInfo inline className="detail-footnote">Source · {source}<br/>{status ?? 'Imported graphical structure · not verified etymology'}</SourceInfo></h4>
-        <ul className="decomposition-tree" aria-label="Hanzi graphical structure"><DecompositionTree node={tree} owner={character}/></ul>
+        <ul className="decomposition-tree" aria-label="Hanzi graphical structure"><DecompositionTree node={tree} owner={character} identified={identified}/></ul>
       </>)}
   </div>;
 }

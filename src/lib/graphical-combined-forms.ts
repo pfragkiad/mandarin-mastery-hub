@@ -3,7 +3,8 @@ import { resolveEnrichment, visibleGSourceDecompositions } from './character-enr
 import { inheritableCounterpart, resolveEtymology } from './etymology';
 import { howellInline, howellPresentation } from './howell-structure';
 import { hasKnownDecomposition } from './ids-tree';
-import { contextualRadical, occurrenceContext } from './radical-context';
+import { contextualRadical, declaredRadicalHeading, occurrenceContext } from './radical-context';
+import { graphicalRelationships, loadGraphicalRelationships } from './graphical-relationships';
 
 /** The "combined reason" for reading an unlisted graphical part as a structural variant of a
  *  radical inside one character (owner's rule, all three legs required):
@@ -12,15 +13,24 @@ import { contextualRadical, occurrenceContext } from './radical-context';
  *  declared Unihan radical). The etymology may be the character's own entry or, when it has
  *  none, its single plain traditional counterpart's (现 → 現): the owner treats both as the
  *  same case. Shared by breakdown tiles and the graphical detail card so they always agree.
- *  Nothing is inferred from shape, and nothing of the form is copied onto the part. */
+ *  Nothing is inferred from shape, and nothing of the form is copied onto the part.
+ *
+ *  ETYMOLOGY ALONE (owner's rule, 顼): where the radical and Hanzi legs cannot answer (顼's
+ *  dictionary radical is 頁), the etymology still identifies the part when it names a form
+ *  this very part is already owner-approved as in other characters (𤣩 → 玉; 頊: 从頁玉聲)
+ *  and nothing conflicts: Howell keeps priority, exactly one such form is named, and that
+ *  form is not itself another part of the same breakdown. See occurrenceForm.
+ *
+ *  RADICAL ALONE (owner's rule, 琏; the weaker group): a character with no etymology notes
+ *  at all (none of its own, none through a traditional counterpart) is still identified when
+ *  its dictionary radical is clear at this place: the Hanzi structure records it there, or
+ *  the part is already approved as exactly that radical elsewhere. Notes that exist but do
+ *  not name the form are never overridden this way (有: radical 月, Howell reads meat). */
 
-/** The Kangxi radical the Hanzi graphical structure records at `path` of the same character.
- *  It answers only when both trees are laid out the same way down to this place (same
- *  operator and number of parts at every step, so the two leaves really are the same slot)
- *  and the Hanzi leaf there resolves to the character's own declared (Unihan) radical: 王 on
- *  the left of 现 is 玉 #96. Anything else (no tree, a different layout, a position guess,
- *  several candidates) yields null. */
-export function structuralRadicalAt(parent: string, hanziTree: DecompositionNode | undefined, gTree: DecompositionNode | undefined, path: readonly number[]): string | null {
+/** The Hanzi leaf at `path`, only when both trees are laid out the same way down to this
+ *  place (same operator and number of parts at every step), so the two leaves really are the
+ *  same slot. Null otherwise. */
+function alignedLeaf(hanziTree: DecompositionNode | undefined, gTree: DecompositionNode | undefined, path: readonly number[]): DecompositionNode | null {
   if (!hanziTree || !gTree) return null;
   let node: DecompositionNode | undefined = hanziTree;
   let mirror: DecompositionNode | undefined = gTree;
@@ -28,14 +38,42 @@ export function structuralRadicalAt(parent: string, hanziTree: DecompositionNode
     if (!node || !mirror || node.glyph !== mirror.glyph || node.children?.length !== mirror.children?.length) return null;
     node = node.children?.[step]; mirror = mirror.children?.[step];
   }
-  const place = occurrenceContext(hanziTree, parent, [...path]);
-  if (!node || node.children?.length || !place) return null;
+  return node && !node.children?.length ? node : null;
+}
+
+/** The Kangxi radical the Hanzi graphical structure records at `path` of the same character.
+ *  It answers only when both trees are laid out the same way down to this place and the
+ *  Hanzi leaf there resolves to the character's own declared (Unihan) radical: 王 on the left
+ *  of 现 is 玉 #96. Anything else (no tree, a different layout, a position guess, several
+ *  candidates) yields null. */
+export function structuralRadicalAt(parent: string, hanziTree: DecompositionNode | undefined, gTree: DecompositionNode | undefined, path: readonly number[]): string | null {
+  const node = alignedLeaf(hanziTree, gTree, path);
+  const place = node && hanziTree ? occurrenceContext(hanziTree, parent, [...path]) : null;
+  if (!node || !place) return null;
   const context = contextualRadical(node.glyph, place.position, place.owner);
   return context.basis === 'declared' && context.radicals.length === 1 ? context.radicals[0]!.glyph : null;
 }
 
 /** Which source supplied the etymology leg, and under which headword. */
 export type EtymologyEvidence = { headword: string; source: 'howell' | 'shuowen' };
+
+/** Shuowen's own structural formula: the form stands after 从 in the same sentence, as the
+ *  meaning part ("从玉敻聲") or the sound part ("从頁玉聲"). Sound glosses (讀若…) and
+ *  alternative readings (一曰…) after the formula never count. */
+function shuowenNames(text: string, target: string) {
+  return text.split('。').some(sentence => {
+    const at = sentence.indexOf('从');
+    return at >= 0 && (sentence.slice(at + 1).split(/讀|一曰/u)[0] ?? '').includes(target);
+  });
+}
+/** The notes the Etymology tab shows for `parent`: its own, or its single plain traditional
+ *  counterpart's. Null when there are none. */
+async function etymologyNotes(parent: string) {
+  const own = await resolveEtymology({ recordId: `Characters:${parent}`, glyph: parent });
+  const form = inheritableCounterpart(own, glyph => glyphScript(glyph) === 'Traditional');
+  const view = own?.entries.length ? own : form ? await resolveEtymology({ recordId: form.recordId, glyph: form.glyph }) : null;
+  return view?.entries.length ? view : null;
+}
 
 /** Etymology leg: do the notes shown for `parent` name `target` as one of its elements? It
  *  reads exactly the notes the Etymology tab shows for that character: its own entries, or,
@@ -44,12 +82,11 @@ export type EtymologyEvidence = { headword: string; source: 'howell' | 'shuowen'
  *  has no entry at all. What counts, and nothing else:
  *  - Howell: an exact hanzi in the parsed "Elements" line ("見# appear + 玉 jewel"), or the
  *    entry's own "<headword> adds <form>" sentence ("環 adds 玉 jewel");
- *  - Shuowen: the original Chinese formula "从<form>" ("从玉敻聲"), never the English draft.
+ *  - Shuowen: the original Chinese formula after 从 ("从玉敻聲", "从頁玉聲"), never the
+ *    English draft.
  *  Other prose mentions never count. Null on any load or integrity failure. */
 export async function etymologyEvidence(parent: string, target: string): Promise<EtymologyEvidence | null> {
-  const own = await resolveEtymology({ recordId: `Characters:${parent}`, glyph: parent });
-  const form = inheritableCounterpart(own, glyph => glyphScript(glyph) === 'Traditional');
-  const view = own?.entries.length ? own : form ? await resolveEtymology({ recordId: form.recordId, glyph: form.glyph }) : null;
+  const view = await etymologyNotes(parent);
   if (!view) return null;
   for (const entry of view.entries) {
     if (entry.sourceId !== 'howell') continue;
@@ -61,15 +98,69 @@ export async function etymologyEvidence(parent: string, target: string): Promise
   // the part differently from Shuowen's 从月), Shuowen never overrides him.
   if (view.entries.some(entry => entry.sourceId === 'howell')) return null;
   for (const entry of view.entries) {
-    if (entry.sourceId === 'shuowen' && entry.headword === view.glyph && entry.text.includes(`从${target}`)) return { headword: view.glyph, source: 'shuowen' };
+    if (entry.sourceId === 'shuowen' && entry.headword === view.glyph && shuowenNames(entry.text, target)) return { headword: view.glyph, source: 'shuowen' };
   }
   return null;
 }
 
-/** One character where the combined reason holds: `form` is the radical, `headword` the
- *  entry that names it (the character itself or its traditional counterpart) and `source`
- *  the dictionary that entry belongs to. */
-export type CombinedReasonParent = { parent: string; form: string } & EtymologyEvidence;
+/** How a place was identified: all three legs, the etymology alone (no conflict), or, the
+ *  weaker group, the dictionary radical alone where no etymology notes exist. */
+export type IdentificationBasis = 'combined' | 'etymology' | 'radical';
+export type OccurrenceForm = ({ basis: 'combined' | 'etymology' } & EtymologyEvidence | { basis: 'radical' }) & { form: string };
+
+const approvedCache = new Map<string, Promise<string[]>>();
+/** The forms this exact part token is owner-approved as in other characters, re-verified
+ *  against live data by the relationships adapter. Empty for a part with no approval. */
+export function approvedForms(part: string): Promise<string[]> {
+  let hit = approvedCache.get(part);
+  if (!hit) {
+    hit = (async () => {
+      const partIds = [...new Set((await loadGraphicalRelationships()).filter(row => row.token === part).map(row => row.partId))];
+      const rows = (await Promise.all(partIds.map(partId => graphicalRelationships({ partId })))).flat();
+      return [...new Set(rows.filter(row => row.token === part).map(row => row.target.glyph))];
+    })().catch(() => []);
+    approvedCache.set(part, hit);
+  }
+  return hit;
+}
+
+function leaves(node: DecompositionNode): string[] {
+  return node.children?.length ? node.children.flatMap(leaves) : [node.glyph];
+}
+
+/** The form one not-yet-approved occurrence of `part` in `parent` stands for, or null.
+ *  1. combined: `structuralRadical` (Hanzi structure + dictionary radical, see
+ *     structuralRadicalAt) is named by the etymology;
+ *  2. etymology alone: the etymology names exactly one form this part is approved as
+ *     elsewhere, and that form is not itself another leaf of this breakdown (the source
+ *     could then mean that leaf). Howell's priority lives in etymologyEvidence;
+ *  3. radical alone: no etymology notes exist, and the dictionary radical is clear here
+ *     (`structuralRadical`, or the declared radical is a form this part is approved as). */
+export async function occurrenceForm(part: string, parent: string, structuralRadical: string | null, gTree: DecompositionNode | undefined): Promise<OccurrenceForm | null> {
+  if (structuralRadical) {
+    const evidence = await etymologyEvidence(parent, structuralRadical);
+    if (evidence) return { form: structuralRadical, basis: 'combined', ...evidence };
+  }
+  const present = gTree ? leaves(gTree) : null;
+  const approved = present ? (await approvedForms(part)).filter(form => !present.includes(form)) : [];
+  const named: OccurrenceForm[] = [];
+  for (const form of approved) {
+    const evidence = await etymologyEvidence(parent, form);
+    if (evidence) named.push({ form, basis: 'etymology', ...evidence });
+  }
+  if (named.length) return named.length === 1 ? named[0]! : null;
+  // 3. radical alone, only where no etymology notes exist to ask.
+  if (await etymologyNotes(parent)) return null;
+  if (structuralRadical) return { form: structuralRadical, basis: 'radical' };
+  const declared = declaredRadicalHeading(parent);
+  return declared && approved.includes(declared) ? { form: declared, basis: 'radical' } : null;
+}
+
+/** One character where a part is identified without its own approval: `form` is the related
+ *  form and `basis` which rule applied; with an etymology basis, `headword` is the entry
+ *  that names it (the character itself or its traditional counterpart) and `source` that
+ *  entry's dictionary. */
+export type CombinedReasonParent = { parent: string } & OccurrenceForm;
 
 /** Every leaf path of `part` in a tree, in reading order. */
 function leafPaths(node: DecompositionNode, part: string, path: number[] = []): number[][] {
@@ -85,14 +176,14 @@ export function combinedReasonParent(part: string, parent: string, tree: Decompo
   const cached = cache.get(key);
   if (cached) return cached;
   const promise = (async () => {
-    if (!tree || !hasKnownDecomposition(tree)) return null;
+    if (!tree) return null;
+    const hanzi = hasKnownDecomposition(tree) ? tree : undefined;
     const record = await resolveEnrichment(parent, tree);
     for (const alternative of visibleGSourceDecompositions(record)) {
       if (!alternative.tree) continue;
       for (const path of leafPaths(alternative.tree, part)) {
-        const form = structuralRadicalAt(parent, tree, alternative.tree, path);
-        const evidence = form ? await etymologyEvidence(parent, form) : null;
-        if (form && evidence) return { parent, form, ...evidence };
+        const found = await occurrenceForm(part, parent, structuralRadicalAt(parent, hanzi, alternative.tree, path), alternative.tree);
+        if (found) return { parent, ...found };
       }
     }
     return null;
@@ -100,4 +191,34 @@ export function combinedReasonParent(part: string, parent: string, tree: Decompo
   cache.set(key, promise);
   return promise;
 }
-export function resetCombinedReasonParents() { cache.clear(); }
+
+function allLeafPaths(node: DecompositionNode, path: number[] = []): { glyph: string; path: number[] }[] {
+  if (!node.children?.length) return [{ glyph: node.glyph, path }];
+  return node.children.flatMap((child, index) => allLeafPaths(child, [...path, index]));
+}
+
+/** For the Hanzi graphical structure of `parent`: the form identified at each place
+ *  (key: child indexes joined by "."), taken from the G-source breakdown's graphical part at
+ *  the very same slot — its approved occurrence, else occurrenceForm. The Hanzi tile there
+ *  may then present that radical (王 in 顼 as jade, not king); contextualRadical still only
+ *  accepts a recorded family form, so nothing is renamed by shape. Places where two
+ *  G-source alternatives disagree are dropped. */
+export async function identifiedHanziForms(parent: string, hanziTree: DecompositionNode | undefined, alternatives: readonly { tree?: DecompositionNode | null | undefined; expression: string; qualifiers: string }[]): Promise<Record<string, string>> {
+  const found: Record<string, string> = {};
+  const dropped = new Set<string>();
+  if (!hanziTree) return found;
+  for (const alternative of alternatives) {
+    if (!alternative.tree) continue;
+    for (const leaf of allLeafPaths(alternative.tree)) {
+      if (!alignedLeaf(hanziTree, alternative.tree, leaf.path) || !(await approvedForms(leaf.glyph)).length) continue;
+      const exact = (await graphicalRelationships({ parent, token: leaf.glyph, expression: alternative.expression, qualifiers: alternative.qualifiers, path: leaf.path }))[0];
+      const form = exact?.target.glyph
+        ?? (await occurrenceForm(leaf.glyph, parent, structuralRadicalAt(parent, hanziTree, alternative.tree, leaf.path), alternative.tree))?.form;
+      const key = leaf.path.join('.');
+      if (!form || dropped.has(key)) continue;
+      if (found[key] && found[key] !== form) { delete found[key]; dropped.add(key); } else found[key] = form;
+    }
+  }
+  return found;
+}
+export function resetCombinedReasonParents() { cache.clear(); approvedCache.clear(); }

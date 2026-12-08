@@ -23,7 +23,7 @@ export type ContextualRadical = {
   radicals: RadicalLink[];
   /** The family form this shared glyph stands for, only when it differs from the glyph itself. */
   form?: { family: number; glyph: string };
-  basis?: 'declared' | 'position';
+  basis?: 'declared' | 'etymology' | 'position';
 };
 
 const OPERATOR = /^[\u2FF0-\u2FFF\u31EF]$/u;
@@ -56,6 +56,12 @@ export function declaredRadical(owner?: string): number | undefined {
   return owner ? declaredIndex().map.get(owner) : undefined;
 }
 
+/** Heading glyph of a character's declared (Unihan) radical family (琏 → 玉), if recorded. */
+export function declaredRadicalHeading(owner?: string): string | undefined {
+  const number = declaredRadical(owner);
+  return number === undefined ? undefined : declaredIndex().canonical.get(number);
+}
+
 /** Children of an IDS operator belong to the same owner; children of a real component
  *  belong to that component, so its own declared radical applies inside it. */
 export function childOwner(node: DecompositionNode, owner?: string): string | undefined {
@@ -80,7 +86,7 @@ export function occurrenceContext(root: DecompositionNode, character: string, pa
   return node ? { position: node.position, owner } : null;
 }
 
-export function contextualRadical(glyph: string, position: string, owner?: string): ContextualRadical {
+export function contextualRadical(glyph: string, position: string, owner?: string, identified?: string): ContextualRadical {
   const identity = radicalIdentity(glyph);
   const shared = catalog.radicalIdentities.sharedForms?.[glyph];
   const candidates = shared ? shared.families.map(family => family.number) : identity.radicals.map(radical => radical.number);
@@ -90,8 +96,14 @@ export function contextualRadical(glyph: string, position: string, owner?: strin
   if (candidates.length < 2 && !single) return { radicals: glyphRadicalLinks(glyph) };
   const declared = declaredRadical(owner);
   const byDeclared = declared !== undefined && candidates.includes(declared) ? declared : undefined;
-  const byPosition = byDeclared === undefined && owner ? shared?.positions?.[position] : undefined;
-  const pick = byDeclared ?? byPosition;
+  // `identified` is the radical heading the character's etymology identified at this exact
+  // place (graphical-combined-forms.ts, 王 in 顼 → 玉). It applies only when this glyph is a
+  // recorded form of that family, after the declared radical and before any position rule.
+  const byEtymology = byDeclared === undefined && identified
+    ? (shared?.families.find(family => family.glyph === identified)?.number ?? identity.radicals.find(radical => radical.glyph === identified)?.number)
+    : undefined;
+  const byPosition = byDeclared === undefined && byEtymology === undefined && owner ? shared?.positions?.[position] : undefined;
+  const pick = byDeclared ?? byEtymology ?? byPosition;
   if (pick === undefined) return { radicals: single ? glyphRadicalLinks(glyph) : identity.radicals };
   const heading = shared?.families.find(family => family.number === pick)?.glyph ?? identity.radicals.find(radical => radical.number === pick)?.glyph ?? declaredIndex().canonical.get(pick) ?? '';
   const form = shared?.families.find(family => family.number === pick)?.form;
@@ -101,7 +113,7 @@ export function contextualRadical(glyph: string, position: string, owner?: strin
     // reviewed that exact family + form (王 as jade). Other look-alikes (母 in 每, 虎 in 彪)
     // gain the radical alone and keep their own recorded reading, meaning and card.
     ...(form && (form !== glyph || reviewedForm(pick, glyph)) ? { form: { family: pick, glyph: form } } : {}),
-    basis: byDeclared !== undefined ? 'declared' : 'position',
+    basis: byDeclared !== undefined ? 'declared' : byEtymology !== undefined ? 'etymology' : 'position',
   };
 }
 

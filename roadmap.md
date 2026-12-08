@@ -840,3 +840,6 @@
 - [x] Show "Not verified modern etymology" first, then "Related historical form in <parent>: <target>" (exact record link, independent audio, English draft status separate) in: decomposition graphical tiles, graphical grid cards, hint cards, graphical detail cards.
 - [x] First owner batch (121 occurrences) verified in all four places; excluded parents stay empty.
 - [x] Parents sharing one related form show as one line (named up to three, counted beyond), not one line per parent.
+- [ ] Etymology-only identification (顼 via 頊: Shuowen names 玉, no conflict) for every graphical part, and the Hanzi breakdown tile shows the identified radical (jade, not king) at that place.
+- [ ] Radical-only identification (琏: no etymology, clear dictionary radical) as a weaker "identified via radical" group.
+- [ ] "In a character" grids everywhere: a simplified/traditional pair shares one small card when both are listed and translation/audio agree.
