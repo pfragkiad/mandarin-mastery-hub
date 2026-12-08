@@ -8,26 +8,9 @@ import { SourceInfo } from './source-info';
 import { MeaningText } from './meaning-text';
 import { HintChar, useLessonHints } from './lesson-hints';
 import { SentenceHints } from './sentence-section';
-import { glyphScript } from '@/lib/character-library';
-import { inheritableCounterpart, resolveEtymology } from '@/lib/etymology';
-import { howellInline, howellPresentation } from '@/lib/howell-structure';
+import { combinedReasonParent, howellElementHeadword, type CombinedReasonParent } from '@/lib/graphical-combined-forms';
+import type { DecompositionNode } from '@/lib/character-library';
 
-/** Etymology leg of the combined reason: does Howell's account shown for `parent` list
- *  `target` among its elements ("見# appear + 玉 jewel")? It reads exactly the account the
- *  Etymology tab shows for that character: its own entry, or, with no entry of its own, the
- *  single plain traditional counterpart's (现 → 現), by the same inheritableCounterpart rule.
- *  Only an exact hanzi in the parsed "Elements" line counts, never prose mentions. Returns the
- *  headword whose entry said so, or null (also on any load or integrity failure). */
-export async function howellElementHeadword(parent: string, target: string): Promise<string | null> {
-  const own = await resolveEtymology({ recordId: `Characters:${parent}`, glyph: parent });
-  const form = inheritableCounterpart(own, glyph => glyphScript(glyph) === 'Traditional');
-  const view = own?.entries.length ? own : form ? await resolveEtymology({ recordId: form.recordId, glyph: form.glyph }) : null;
-  const entry = view?.entries.find(item => item.sourceId === 'howell');
-  if (!view || !entry) return null;
-  const named = howellPresentation(entry.text).blocks.some(block => block.kind === 'composition'
-    && block.parts.some(part => howellInline(part.text).some(token => token.kind === 'glyph' && token.glyph === target)));
-  return named ? view.glyph : null;
-}
 /** Hook over howellElementHeadword; null until answered and whenever either input is missing. */
 function useHowellElementHeadword(parent: string | null, target: string | null) {
   const key = parent && target ? `${parent}|${target}` : '';
@@ -54,6 +37,25 @@ export function useGraphicalRelationships(query: GraphicalRelationshipQuery | nu
     void graphicalRelationships(query).then(rows => { if (active) setState({ key, rows }); });
     return () => { active = false; };
     // The key carries every field of the query.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [key]);
+  return state.key === key ? state.rows : [];
+}
+
+/** Characters where an unlisted Unicode part holds by the combined reason (see
+ *  graphical-combined-forms.ts). Inputs: the part glyph (null to skip) and each candidate
+ *  character with its recorded Hanzi structure. Empty until every candidate is answered and
+ *  whenever the inputs change. Detail-card only: each candidate loads its own breakdown. */
+export function useCombinedReasonParents(part: string | null, candidates: { hanzi: string; tree: DecompositionNode | undefined }[]): CombinedReasonParent[] {
+  const key = part ? `${part}|${candidates.map(item => item.hanzi).join('')}` : '';
+  const [state, setState] = useState<{ key: string; rows: CombinedReasonParent[] }>({ key: '', rows: [] });
+  useEffect(() => {
+    if (!part) return;
+    let active = true;
+    void Promise.all(candidates.map(item => combinedReasonParent(part, item.hanzi, item.tree)))
+      .then(rows => { if (active) setState({ key, rows: rows.filter((row): row is CombinedReasonParent => row !== null) }); });
+    return () => { active = false; };
+    // The key carries the part and every candidate.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [key]);
   return state.key === key ? state.rows : [];
@@ -109,34 +111,55 @@ function VariantLine({ target, scope, basis, children }: { target: VariantTarget
  *  when no approved, verified link exists. Approvals stay per parent occurrence, but
  *  occurrences sharing a form read as ONE VariantLine whose scope names (or, past three,
  *  counts) the approved parents; unapproved parents are never implied. Nothing of the form
- *  is copied onto the part. */
-export function GraphicalRelationshipNotes({ query, limit }: { query: GraphicalRelationshipQuery | null; limit?: number | undefined }) {
+ *  is copied onto the part. `combined` (detail card only) adds the characters that hold by
+ *  the combined reason; they join the same form's line and count as the same case. */
+export function GraphicalRelationshipNotes({ query, limit, combined = NO_COMBINED }: { query: GraphicalRelationshipQuery | null; limit?: number | undefined; combined?: CombinedReasonParent[] | undefined }) {
   const rows = useGraphicalRelationships(query);
-  if (!rows.length) return null;
-  const groups = byTarget(rows);
-  const shown = limit ? groups.slice(0, limit) : groups;
+  // One group per related form: its approved rows plus the characters that hold by the
+  // combined reason (never counted twice when a character is also approved).
+  const groups = new Map<string, { target: VariantTarget; rows: VerifiedGraphicalRelationship[]; extra: CombinedReasonParent[] }>();
+  for (const group of byTarget(rows)) {
+    const row = group[0]!;
+    groups.set(row.target.glyph, { target: { glyph: row.target.glyph, recordId: row.target.recordId, reading: row.targetReading, meaning: row.target.row[2] ?? '' }, rows: group, extra: [] });
+  }
+  for (const item of combined) {
+    let group = groups.get(item.form);
+    if (!group) {
+      // The form's own Characters row supplies its reading and meaning; no row, no line.
+      const record = catalog.characters.find(entry => entry[0] === item.form);
+      if (!record) continue;
+      group = { target: { glyph: record[0]!, recordId: `Characters:${record[0]}`, reading: record[1] ?? '', meaning: record[2] ?? '' }, rows: [], extra: [] };
+      groups.set(item.form, group);
+    }
+    if (!group.rows.some(row => row.parent.glyph === item.parent)) group.extra.push(item);
+  }
+  const all = [...groups.values()];
+  if (!all.length) return null;
+  const shown = limit ? all.slice(0, limit) : all;
   return <SentenceHints backLabel="Component"><div className="graphical-relationship" data-relationship-count={rows.length}>
     {shown.map(group => {
-      const row = group[0]!;
-      const parents = unique(group.map(item => item.parent.glyph));
-      const sources = unique(group.map(item => item.entry.sourceId === 'howell' ? 'Howell' : 'Shuowen jiezi'));
-      return <span key={row.target.recordId} className="graphical-relationship-group">
-        <VariantLine basis="approved"
-          target={{ glyph: row.target.glyph, recordId: row.target.recordId, reading: row.targetReading, meaning: row.target.row[2] ?? '' }}
+      const row = group.rows[0];
+      const parents = unique([...group.rows.map(item => item.parent.glyph), ...group.extra.map(item => item.parent)]);
+      const sources = unique(group.rows.map(item => item.entry.sourceId === 'howell' ? 'Howell' : 'Shuowen jiezi'));
+      const inherited = group.extra.filter(item => item.headword !== item.parent).length;
+      return <span key={group.target.recordId} className="graphical-relationship-group">
+        <VariantLine basis={row ? 'approved' : 'combined'} target={group.target}
           scope={parents.length <= NAMED_PARENTS ? <>in <span lang="zh-CN">{parents.join(', ')}</span></> : `in ${parents.length} characters`}>
-          {group.length === 1
+          {row && parents.length === 1
             ? <>Verified via etymology · {sources[0]}, entry for <span lang="zh-CN">{row.source.headword}</span>
               {row.source.sourceUrl && <> · <a href={row.source.sourceUrl} target="_blank" rel="noopener noreferrer">Source</a></>}<br/>
               Applies to this exact place in <span lang="zh-CN">{row.parent.glyph}</span> only (<span lang="zh-CN">{row.expression}</span> · {row.qualifiers}).<br/></>
-            : <>Verified via etymology · {sources.join(' and ')}, each character’s own entry<br/>
+            : <>{row && <>Verified via etymology · {sources.join(' and ')}, each character’s own entry{group.extra.length > 0 && <> ({unique(group.rows.map(item => item.parent.glyph)).length} characters)</>}<br/></>}
+              {group.extra.length > 0 && <>Verified by a combined reason, all three agree ({group.extra.length} {group.extra.length === 1 ? 'character' : 'characters'}) · Howell’s account lists <span lang="zh-CN">{group.target.glyph}</span> among its elements{inherited > 0 && <> ({inherited === group.extra.length ? 'each' : inherited} through the entry for the character’s traditional form)</>}, the Hanzi graphical structure records the <span lang="zh-CN">{group.target.glyph}</span> radical at this place, and it is the dictionary radical (Unihan).<br/></>}
               Applies to these {parents.length} characters only; other characters containing this part are not covered.<br/></>}
-          {unique(group.map(englishStatus)).map(status => <span key={status}>{status}<br/></span>)}
+          {unique(group.rows.map(englishStatus)).map(status => <span key={status}>{status}<br/></span>)}
         </VariantLine>
       </span>;
     })}
-    {shown.length < groups.length && <span className="graphical-relationship-more">+{groups.length - shown.length} more in the component card</span>}
+    {shown.length < all.length && <span className="graphical-relationship-more">+{all.length - shown.length} more in the component card</span>}
   </div></SentenceHints>;
 }
+const NO_COMBINED: CombinedReasonParent[] = [];
 
 /** The same VariantLine under a breakdown tile's "Graphical component" line.
  *

@@ -66,6 +66,17 @@ describe('related historical form note', () => {
     expect(container).not.toHaveTextContent('斑');
   });
 
+  it('counts combined-reason characters with the approved ones, never twice', async () => {
+    const inParent = (glyph: string) => ({ ...link, id: glyph, parent: { glyph, recordId: `Characters:${glyph}` } });
+    rows.current = ['斑', '玩', '珍'].map(inParent);
+    // 现 holds through its traditional form's entry; 斑 is already approved.
+    const combined = [{ parent: '现', form: link.target.glyph, headword: '現' }, { parent: '斑', form: link.target.glyph, headword: '斑' }];
+    const { container } = render(<GraphicalRelationshipNotes query={{ partId: 'Unicode:20087' }} combined={combined}/>);
+    await screen.findByRole('link', { name: "Click to open 又's character usage" });
+    expect(container.querySelectorAll('.graphical-structural-variant')).toHaveLength(1);
+    expect(container.querySelector('.graphical-structural-variant')).toHaveTextContent('in 4 characters');
+  });
+
   it('caps target lines on small surfaces and says how many remain', async () => {
     const other = (glyph: string) => ({ ...link, id: glyph, target: { glyph, recordId: `Characters:${glyph}`, row: [] } });
     rows.current = [link, other('口'), other('衣')];

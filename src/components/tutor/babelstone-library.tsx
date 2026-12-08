@@ -38,7 +38,8 @@ import { UsageLabel } from './usage-label';
 import { ExamplePronunciation } from './example-pronunciation';
 import { SmallGridMeaning } from './small-grid-meaning';
 import { RecordDetailTitle } from './record-detail-title';
-import { GraphicalRelationshipNotes, useGraphicalRelationships } from './graphical-relationship';
+import { GraphicalRelationshipNotes, useCombinedReasonParents, useGraphicalRelationships } from './graphical-relationship';
+import type { CombinedReasonParent } from '@/lib/graphical-combined-forms';
 import { useWorkspace } from './workspace';
 
 /** One BabelStone graphical component paired with its direct-G parent characters in the catalogue. */
@@ -277,8 +278,9 @@ export function BabelStoneCard({ item, selected, charMap, onDetails }: {
  *  `partId` (looks up the owner-approved related forms) and `backLabel` for quick cards.
  *  State: `form`, the related form the grid is narrowed to (session-only, cleared when the
  *  part changes). The switch appears only when approved forms exist; each option counts the
- *  visible characters approved for that form, so unapproved parents are never implied. */
-function GraphicalParentSection({ parents, backLabel, partId }: { parents: string[]; backLabel: string; partId: string }) {
+ *  visible characters approved for that form or holding by the combined reason (`combined`),
+ *  so other parents are never implied. */
+function GraphicalParentSection({ parents, backLabel, partId, combined = [] }: { parents: string[]; backLabel: string; partId: string; combined?: CombinedReasonParent[] }) {
   const { preferences } = useWorkspace();
   const relationships = useGraphicalRelationships({ partId });
   const [picked, setPicked] = useState<{ partId: string; form: string } | null>(null);
@@ -295,8 +297,10 @@ function GraphicalParentSection({ parents, backLabel, partId }: { parents: strin
   const forms = useMemo(() => {
     const byForm = new Map<string, Set<string>>();
     for (const row of relationships) byForm.set(row.target.glyph, (byForm.get(row.target.glyph) ?? new Set()).add(row.parent.glyph));
+    // Combined-reason characters are the same case as approved ones (owner's rule).
+    for (const row of combined) byForm.set(row.form, (byForm.get(row.form) ?? new Set()).add(row.parent));
     return [...byForm].map(([glyph, set]) => ({ glyph, entries: parentEntries.filter(entry => set.has(entry.hanzi)) })).filter(item => item.entries.length > 0);
-  }, [relationships, parentEntries]);
+  }, [relationships, combined, parentEntries]);
   const active = picked?.partId === partId ? forms.find(item => item.glyph === picked.form) ?? null : null;
   const shownEntries = active ? active.entries : parentEntries;
   const cards = shownEntries.map(parent => {
@@ -376,6 +380,10 @@ export function BabelStoneDetail({ componentId, definition, parents }: {
 /** Detail sheet body for an unlisted standard Unicode graphical component. */
 export function UnicodeGraphicalDetail({ item }: { item: UnicodeGraphicalItem }) {
   const charMap = useMemo(() => new Map(libraryEntries('Characters').map(entry => [entry.hanzi, entry])), []);
+  // Characters where this part holds by the combined reason (etymology + Hanzi structure +
+  // dictionary radical), checked once here and shared by the sentence and the filter below.
+  const candidates = useMemo(() => item.parents.flatMap(ch => { const entry = charMap.get(ch); return entry ? [{ hanzi: ch, tree: entry.decomposition?.root }] : []; }), [item.parents, charMap]);
+  const combined = useCombinedReasonParents(item.glyph, candidates);
   return <div className="catalog-detail babelstone-detail">
     <RecordDetailTitle
       hanzi={item.glyph}
@@ -399,7 +407,7 @@ export function UnicodeGraphicalDetail({ item }: { item: UnicodeGraphicalItem })
       <div><dt>Code point</dt><dd>{item.codePointLabel}</dd></div>
       <div><dt>Frequency</dt><dd>{item.parents.length} {item.parents.length === 1 ? 'character' : 'characters'}</dd></div>
     </dl>
-    <GraphicalRelationshipNotes query={{ partId: item.detailId }}/>
-    <GraphicalParentSection parents={item.parents} backLabel={`Unicode ${item.codePointLabel}`} partId={item.detailId}/>
+    <GraphicalRelationshipNotes query={{ partId: item.detailId }} combined={combined}/>
+    <GraphicalParentSection parents={item.parents} backLabel={`Unicode ${item.codePointLabel}`} partId={item.detailId} combined={combined}/>
   </div>;
 }
