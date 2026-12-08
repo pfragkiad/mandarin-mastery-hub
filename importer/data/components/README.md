@@ -20,6 +20,7 @@ The handoff is a review queue, not an executable patch or verified dictionary.
 | [graphical-reference-evidence.json](graphical-reference-evidence.json) | Exact selected source lines for all 353 Unicode parts, parent Unihan radical assignments, standalone BabelStone IDS and CC-CEDICT entries, with archive/member/line hashes and notices. | `scripts/acquire-graphical-relationship-evidence.py` extracts from pinned original sources; the review generator consumes it offline. |
 | [graphical-relationships-review.json](graphical-relationships-review.json) | Complete, unapproved review of all 435 indexed parts, both parent decomposition sources, radical accounting and source texts; retains the original 30 proposals and all 122 BabelStone definitions separately. | `scripts/review-graphical-relationships.py --write` / `--check`; never consumed by the application. |
 | [graphical-relationships-approved.json](graphical-relationships-approved.json) | Hand-authored owner approvals, one row per exact parent occurrence (`partId`, `parentGlyph`, `token`, `expression`, `qualifiers`, `path`, `treeChecksum`, `targetGlyph`, `sourceEntryId`, `sourceTextSha256`, `approvedBy`, `approvedOn`, optional `note`). Empty until the owner approves a candidate. | `scripts/export-graphical-relationships.py --write` / `--check` validates each row against the review queue, the source passage hash and the exact Characters target row, then writes the only relationship file the app loads, `public/data/graphical-relationships.json`. Any stale, duplicate or unknown binding aborts the export. |
+| [STRUCTURAL_VARIANTS.md](STRUCTURAL_VARIANTS.md) | Consolidated owner-agreed identification, source-priority, visual stand-in and presentation rules, including current implementation limits. | Maintainers and reviewers; maintained manually, never consumed as an approval input or by the browser. |
 | [README.md](README.md) | Application workflow, evidence requirements and validation for that handoff. | Maintainers and agents; maintained manually. |
 
 The supplied patch's SHA-256 is
@@ -108,6 +109,11 @@ library membership, script metadata, source trees, family form keys or geometry.
 ## Agent workflow
 
 ### Graphical relationship candidates
+
+For the current runtime identification and presentation rules, read
+[Structural variants and visual stand-ins](STRUCTURAL_VARIANTS.md). The offline
+candidate queue described below remains separate from exact owner approvals and
+the subsequently agreed rule-based identification.
 
 The [graphical relationship audit](../../../reports/graphical-relationships-audit.md)
 corrects the supplied proposal's coverage and source-description claims. Its
