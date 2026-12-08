@@ -271,10 +271,10 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
       ) : (
         <p className="library-note">Loading {meta.label.toLowerCase()}…</p>
       )}
-      {/* Narrow expanded rows share the same actions as full cards, with Details last. */}
+      {/* Narrow expanded rows share the full cards' Usage, Trace, Recall order. */}
       {record && recordLink && hanzi && <div className="daily-hero-actions discovery-tile-actions">
-        <CardPracticeActions hanzi={hanzi}/>
         <CardDetailsAction hanzi={hanzi} onDetails={openRecord}/>
+        <CardPracticeActions hanzi={hanzi}/>
       </div>}
       {audioError && <p className="library-note" role="status">{audioError}</p>}
       </div>

@@ -826,3 +826,7 @@
 # Usage navigation labels
 - [x] Rename shared Details actions and record-opening hints to Usage without changing destinations or history.
 - [x] Verify library navigation and hints in the preview and run focused shared-action checks (16 passed); broader legacy Flashcards checks timed out.
+
+# Peer record actions
+- [x] Place Usage before Trace/Recall across shared card rows, using their outline style and a list icon.
+- [x] Verify card rows and Usage navigation at wide and narrow widths; 13 shared navigation tests passed.

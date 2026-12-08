@@ -4322,7 +4322,7 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-radical.
   /* Sounds: the play-all speaker and the tone chips share one line. */
   :is(html, html[data-display-size]) .overview-discovery-row .discovery-sound .discovery-tile-record { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
   /* The opened row's actions keep the shared .daily-hero-actions layout exactly as the cards
-     have it: Trace/Recall hug their own labels and start at the row's left, Details at its right. */
+     have it: Usage/Trace/Recall hug their own labels and start at the row's left. */
   :is(html, html[data-display-size]) .overview-discovery-row .discovery-tile-actions { justify-content: flex-start; margin: 4px 0 0; }
   /* The row's buttons take the library card footer's exact size — the card labelled-action row's
      padding, gap and icon — so one Trace/Recall/Details action never reads twice. */
@@ -6001,10 +6001,8 @@ html[data-display-size='comfortable'] .tone-sounds-reveal.tone-sounds-reveal { h
 .detail-sheet .stroke-guide > .stroke-guide-strip:last-child { margin-bottom: 0; }
 .detail-sheet .practice-header .practice-pills { display: contents; }
 
-/* Primary navigation on full record cards; small reference-card arrows are unchanged. */
+/* Peer navigation on full record cards; small reference-card arrows are unchanged. */
 .word-card-bottom :is(.card-footer-actions, .card-labelled-actions) { width: 100%; flex: 1 1 auto; min-width: 0; flex-wrap: wrap; }
-.card-details-action { background: var(--primary); color: var(--primary-foreground); border-color: var(--primary); margin-left: auto; }
-.card-details-action:hover { background: color-mix(in oklch, var(--primary) 90%, var(--foreground)); color: var(--primary-foreground); }
 @media (min-width: 701px) {
   .discovery-card-top > .discovery-record-bookmark { margin-left: 0; }
 }

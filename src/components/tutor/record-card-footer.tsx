@@ -1,4 +1,4 @@
-import { ArrowRight, ArrowUpRight, Bookmark, PenLine } from 'lucide-react';
+import { List, ArrowUpRight, Bookmark, PenLine } from 'lucide-react';
 import { useRef } from 'react';
 import { ExpertPracticeIcon, PracticeIcon } from './practice-icons';
 import { useRailHanziTop } from './use-rail-hanzi-top';
@@ -88,15 +88,15 @@ export function CardSideRail({ hanzi, bookmarked, onBookmark, indicators }: {
   </div>;
 }
 
-/** Shared filled Usage action for full library and discovery cards.
+/** Shared Usage action, styled as a peer of Trace and Recall.
  * Callers retain exact destinations/return trails via a link renderer or callback;
- * the label, arrow and filled button are never recreated by individual pages. */
+ * the label, list icon and outline button are never recreated by individual pages. */
 export function CardDetailsAction({ hanzi, onDetails, renderLink, className = '' }: {
   hanzi: string;
   className?: string;
 } & ({ onDetails: () => void; renderLink?: never } | { renderLink: (content: ReactNode) => ReactElement; onDetails?: never })) {
-  const content = <>Usage<ArrowRight aria-hidden="true"/></>;
-  return <Button asChild={Boolean(renderLink)} size="sm" className={`card-details-action ${className}`} title={`Open usage for ${hanzi}`} aria-label={`Open usage for ${hanzi}`} onClick={onDetails}>{renderLink ? renderLink(content) : content}</Button>;
+  const content = <><List aria-hidden="true"/>Usage</>;
+  return <Button asChild={Boolean(renderLink)} variant="outline" size="sm" className={`card-details-action card-practice-action ${className}`} title={`Open usage for ${hanzi}`} aria-label={`Open usage for ${hanzi}`} onClick={onDetails}>{renderLink ? renderLink(content) : content}</Button>;
 }
 
 /** One writing action for every card and detail panel. Callers keep exact glyph,
@@ -123,7 +123,7 @@ export function CardPracticeActions({ hanzi, practice, onNavigate }: {
   return <><CardPracticeAction hanzi={hanzi} mode="trace" practice={practice} onNavigate={onNavigate}/><CardPracticeAction hanzi={hanzi} mode="recall" practice={practice} onNavigate={onNavigate}/></>;
 }
 
-/** Full record cards share Trace/Recall, optional Web and the primary Usage action.
+/** Full record cards share Usage, Trace, Recall and optional Web in that order.
  * onDetails opens the exact existing record; small reference/hint cards keep their own arrows.
  * The caller owns bookmark state, and hides the footer bookmark when a top rail/header owns it. */
 export function RecordCardFooter({ metadata, hanzi, bookmarked, onBookmark, practice, comfortable = false, footerRef, internetSearch, hideBookmark = false, hidePractice = false, onDetails }: {
@@ -141,9 +141,9 @@ export function RecordCardFooter({ metadata, hanzi, bookmarked, onBookmark, prac
   onDetails?: () => void;
 }) {
   return <div className="word-card-bottom" ref={footerRef}><span>{metadata}</span><div className={comfortable ? 'daily-hero-actions card-labelled-actions' : 'word-actions card-footer-actions'}>
+    {onDetails && <CardDetailsAction hanzi={hanzi} onDetails={onDetails}/>}
     {!hidePractice && <CardPracticeActions hanzi={hanzi} practice={practice}/>}
     {internetSearch && <WebSearchAction source={internetSearch} hanzi={hanzi}/>}
-    {onDetails && <CardDetailsAction hanzi={hanzi} onDetails={onDetails}/>}
   </div>{!hideBookmark && <Button variant="ghost" size="icon" className="card-bookmark-action card-footer-bookmark" title={bookmarkHint(bookmarked)} aria-label={bookmarkLabel(bookmarked, hanzi)} aria-pressed={bookmarked} onClick={onBookmark}><Bookmark className={bookmarked ? 'bookmark-saved' : ''}/></Button>}</div>;
 }
 
