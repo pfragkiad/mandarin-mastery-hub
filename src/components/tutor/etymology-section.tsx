@@ -89,7 +89,8 @@ function ShuowenReviewNotes({ entries }: { entries: EtymologyEntry[] }) {
   const editorial = translated.some(entry => entry.translation?.editorialReview);
   const many = translated.length > 1;
   return <SourceInfo inline className="detail-footnote">
-    {editorial ? 'English · AI-generated draft, partly reviewed; not verified modern etymology' : 'English · AI-generated draft, not reviewed; not verified modern etymology'}
+    Not verified modern etymology.<br/>
+    {editorial ? 'English · AI-generated draft, partly reviewed' : 'English · AI-generated draft, not reviewed'}
     {translated.map((entry, index) => {
       const review = entry.translation!.editorialReview;
       const reading = review?.sourceReading;
