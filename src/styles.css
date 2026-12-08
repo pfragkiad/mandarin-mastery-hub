@@ -1248,8 +1248,8 @@ html .global-search.global-search-expanded { --detail-sheet-default-width: 1040p
    graphical part itself has no lexical pronunciation. */
 .word-card.babelstone-tile { --card-ink: var(--graphical-ink); }
 .babelstone-reference-line { min-height: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
-.babelstone-ref-char { width: 28px; height: 28px; font-family: var(--font-hanzi); font-size: 18px; }
-.library-list-view .babelstone-ref-char { width: 34px; height: 34px; font-size: 22px; }
+.babelstone-ref-char { width: 30px; height: 30px; font-family: var(--font-hanzi); font-size: 20px; }
+.library-list-view .babelstone-ref-char { width: 36px; height: 36px; font-size: 24px; }
 .babelstone-reference-line .tile-absent { white-space: normal; }
 /* Graphical grid card: "part of" is always the first text line and the related forms follow.
    Both use the translation row's typography and the same tile + pinyin + speaker value. */
@@ -1264,8 +1264,10 @@ html .global-search.global-search-expanded { --detail-sheet-default-width: 1040p
 .babelstone-variant-lines .graphical-structural-words { color: inherit; }
 .babelstone-part-ref { display: inline-flex; align-items: center; gap: 6px; margin-left: 4px; vertical-align: middle; }
 .babelstone-part-ref + .babelstone-part-ref { margin-left: 8px; }
-.babelstone-part-of .babelstone-ref-char { border-radius: 6px; }
-.babelstone-part-of .babelstone-ref-char strong { font-size: inherit; font-weight: 400; }
+/* Both reference rows share this exact bordered tile: the value, not its label, owns
+   the corners and inner glyph size, so "part of" and "structural variant of" cannot drift. */
+.babelstone-part-ref .babelstone-ref-char { border-radius: 6px; }
+.babelstone-part-ref .babelstone-ref-char strong { font-size: inherit; font-weight: 400; }
 .babelstone-part-ref .pinyin { font-size: 0.9em; font-weight: 500; }
 /* Nested readings are not the card's own reading line: keep them centred on their tile. */
 .library-page .word-card .word-open :is(.babelstone-part-ref, .graphical-structural-reading) .pinyin { align-self: center; grid-column: auto; grid-row: auto; }

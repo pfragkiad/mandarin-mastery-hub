@@ -1,3 +1,6 @@
+# Graphical reference tile consistency
+- [x] Give “part of” and “structural variant of” the same shared hanzi border, corner radius and glyph size; enlarge both slightly and verify the rendered card.
+
 # Quick-card header alignment
 - [x] Add shared Trace/Recall/Web hint footer targeting Word → Character → Component; 21 tests pass and a revealed course flashcard opens the exact word in Trace. Web respects Preferences.
 - [x] Centre “As a …” labels, plain ranks and pills with a shared text size and vertical centre.
