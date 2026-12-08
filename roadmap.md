@@ -856,3 +856,5 @@
 - [x] Reuse the existing stacked-card fit when a variant value would separate from its label; verified wide/narrow preview cards, 38 focused tests and typechecking.
 - [x] Graphical grid cards: four columns at desktop widths; compact line reads "variant of" (no "structural").
 - [x] Comfortable graphical grid uses two wider cards per row, falling back to one when needed; Compact remains unchanged.
+- [x] Search box: Pinyin and Exact buttons share one flex group (no overlap)
+- [x] Practice Strokes panel scrolls in its own box and follows the current stroke (Trace and Play)

@@ -43,7 +43,7 @@ export function PinyinSearchInput({ value, onChange, py, onPyChange, ariaLabel, 
     const end = input.selectionEnd ?? start;
     onChange(normalizeHanziWhitespace(value.slice(0, start) + clean + value.slice(end)));
     requestAnimationFrame(() => input.setSelectionRange(start + clean.length, start + clean.length));
-  }} onKeyDown={onKeyDown}/><Button type="button" variant="ghost" className={`search-toggle${py ? ' on' : ''}`} aria-pressed={Boolean(py)} title="Search pinyin only" onClick={() => onPyChange(py ? undefined : 'pinyin')}>Pinyin</Button>{py && <Button type="button" variant="ghost" className={`search-toggle${py === 'exact' ? ' on' : ''}`} aria-pressed={py === 'exact'} title="Match the exact pinyin reading only" onClick={() => onPyChange(py === 'exact' ? 'pinyin' : 'exact')}>Exact</Button>}</div>;
+  }} onKeyDown={onKeyDown}/>{/* One flex group holds the mode buttons, so their gap never depends on measured button widths. */}<div className="search-modes"><Button type="button" variant="ghost" className={`search-toggle${py ? ' on' : ''}`} aria-pressed={Boolean(py)} title="Search pinyin only" onClick={() => onPyChange(py ? undefined : 'pinyin')}>Pinyin</Button>{py && <Button type="button" variant="ghost" className={`search-toggle${py === 'exact' ? ' on' : ''}`} aria-pressed={py === 'exact'} title="Match the exact pinyin reading only" onClick={() => onPyChange(py === 'exact' ? 'pinyin' : 'exact')}>Exact</Button>}</div></div>;
 }
 
 /** Draft edits never change the applied URL or result pool. History restores the form. */

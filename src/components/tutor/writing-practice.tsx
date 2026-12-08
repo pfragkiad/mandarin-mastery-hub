@@ -349,6 +349,28 @@ type PanelDrawer = { info: ReactNode; body: ReactNode };
 export type PracticePanel = '' | 'strokes' | 'decomposition' | 'etymology';
 function StrokeGuide({ etymology = null, cardKey, embedded = false, decomposition = null, panel, onPanelChange, locked = false, derivedSource = null, strokes, onPlay, activeStroke, componentIndices = [], scores = [], groups, selectedGroup, onGroupSelect, mapped = false, playing = false, interactive = true, mode = 'watch', outlineSource }: { decomposition?: PanelDrawer | null; panel: PracticePanel; onPanelChange: (panel: PracticePanel) => void; locked?: boolean; derivedSource?: string | null; outlineSource?: OutlineSource | undefined; selectedGroup: string; onGroupSelect: (id: string) => void; mapped?: boolean; strokes: StrokeInfo[]; onPlay: (index: number) => void; activeStroke: number | null; componentIndices?: number[]; scores?: (number | null)[]; groups: PracticeStrokeGroup[]; playing?: boolean; interactive?: boolean; mode?: PracticeMode; /** Unified record card: the exact etymology request(s) for the Etymology tab (a list = one block per character of a word). */ etymology?: EtymologyRequest | EtymologyRequest[] | null; /** The card's identity, so an Etymology tile link can ask the next card to open on Etymology. */ cardKey?: string | undefined; /** Rendered as the record card's shared drawer (below Details or Practice) rather than inside the writing card. */ embedded?: boolean }) {
   const drawerId = `stroke-drawer-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
+  // The stroke tiles scroll inside their own box (styles.css .stroke-component-groups). When the
+  // current stroke changes (the next one to trace, or the one being played) its row is brought
+  // to the top of that box. Only the box's own scrollTop moves, never scrollIntoView, so the
+  // page and the writing canvas above stay exactly where they are.
+  const tilesRef = useRef<HTMLDivElement | null>(null);
+  const tilesOpen = !locked && panel === 'strokes';
+  useEffect(() => {
+    const box = tilesRef.current;
+    if (!tilesOpen || !box || activeStroke === null) return;
+    const item = box.querySelector<HTMLElement>(`[data-stroke-index="${activeStroke}"]`);
+    const group = item?.closest<HTMLElement>('.stroke-component-group');
+    if (!item || !group) return;
+    const frame = box.getBoundingClientRect();
+    const row = item.getBoundingClientRect();
+    if (row.top >= frame.top && row.bottom <= frame.bottom) return; // already fully in view
+    // A group's first row keeps its heading (glyph, stroke range, reading) in view with it.
+    const first = group.querySelector<HTMLElement>('[data-stroke-index]');
+    const anchor = first && Math.abs(first.getBoundingClientRect().top - row.top) < 2 ? group : item;
+    const top = anchor.getBoundingClientRect().top - frame.top + box.scrollTop - 4;
+    const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    box.scrollTo({ top: Math.max(0, top), behavior: calm ? 'auto' : 'smooth' });
+  }, [activeStroke, tilesOpen]);
   // One shared glow filter for every tile's current stroke (ids must be valid in url(#…)).
   const glowId = `stroke-glow-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
   const hasStrokes = strokes.length > 0;
@@ -423,12 +445,12 @@ function StrokeGuide({ etymology = null, cardKey, embedded = false, decompositio
       {showEtymology && <div className="stroke-drawer detail-drawer-etymology etymology-section" id={drawerId} role="tabpanel" aria-labelledby={tabId('etymology')}>{wordList ? <WordEtymologyPanel requests={requests} views={views}/> : <EtymologyPanel view={view}/>}</div>}
       {showStrokes && (
         <div className="stroke-drawer" id={drawerId} role="tabpanel" aria-labelledby={tabId('strokes')}>
-          <div className="stroke-component-groups">
+          <div className="stroke-component-groups" ref={tilesRef}>
           {strokeGroupRuns(groups, strokes.length).map((run, runIndex) => <div className="stroke-component-group" key={`${run.group.id}-${runIndex}`} data-component-group={run.group.id}>
             <div className="stroke-component-heading"><Button variant="ghost" size="sm" className="stroke-component-label" disabled={mode === 'recall' || playing} aria-label={`Highlight ${run.group.glyph ?? 'unrecorded part'} strokes ${run.group.strokeIndices.map(i => i + 1).join(', ')}`} aria-pressed={mode === 'trace' ? run.group.strokeIndices.every(i => componentIndices.includes(i)) : selectedGroup === run.group.id} onClick={() => onGroupSelect(mode === 'watch' && selectedGroup === run.group.id ? '' : run.group.id)}><span className="component-color-marker" style={{ background: componentInk(run.group.palette) }}/><span lang="zh-CN">{run.group.glyph ?? '—'}</span><span className="stroke-component-indices">{formatStrokeIndices(run.indices)}</span></Button>{run.group.glyph && <ComponentPronunciation glyph={run.group.glyph} position={run.group.position} owner={run.group.owner}/>}</div>
             <ol className="stroke-guide-strip">
             {run.indices.map(i => { const stroke = strokes[i]; if (!stroke) return null; return (
-              <li key={i}>
+              <li key={i} data-stroke-index={i}>
                 <Button variant="ghost"
                    type="button"
                    disabled={!interactive || playing}
