@@ -39,6 +39,15 @@ export function groupScriptForms<T extends { id: string; hanzi: string }>(rows: 
   return out;
 }
 
+/** Every "In a character" / "In a component" grid (owner's rule): a simplified ↔ traditional
+ *  pair shares one small card when both forms are in the list and record the same
+ *  translation and the same reading (so one meaning line and one speaker serve both).
+ *  A pair with a different translation or reading keeps two cards; each form keeps its own
+ *  record, rank and link. */
+export function pairScriptForms<T extends { id: string; hanzi: string; meaning: string; pinyin: string }>(rows: T[]): SyllableRow<T>[] {
+  return groupScriptForms(rows, row => `${row.meaning.trim()}\u0000${row.pinyin.trim()}`);
+}
+
 /** Sound-card presentation only: combine existing script rows when every form resolves
  * to the same exact sourced radical card and records the same meaning for this sound.
  * The caller supplies already tone-filtered records; both glyphs retain their own hints,

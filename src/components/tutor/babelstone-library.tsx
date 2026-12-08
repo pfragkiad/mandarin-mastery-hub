@@ -31,6 +31,8 @@ import { useSideFit } from './use-side-fit';
 import { useCardTopRowFit } from './use-card-top-row-fit';
 import { useCardFooterFit } from './use-card-footer-fit';
 import { ExpandableCharacterGrid } from './expandable-character-grid';
+import { CharacterSmallCard } from './character-small-card';
+import { pairScriptForms } from '@/lib/syllable-characters';
 import { DetailExampleReference } from './detail-example-reference';
 import { SoundExampleGlyph } from './sound-example-glyph';
 import { MultiReadingSpeakers, isMultiReading } from './reading-speakers';
@@ -313,25 +315,9 @@ function GraphicalParentSection({ parents, backLabel, partId, combined = [] }: {
   const onlyUnidentified = mine === UNIDENTIFIED && unidentified.length > 0;
   const showAll = !active && !onlyUnidentified;
   const shownEntries = active ? active.entries : onlyUnidentified ? unidentified : parentEntries;
-  const cards = shownEntries.map(parent => {
-    const rank = usageRank(parent, 'Characters', preferences.includeTraditional);
-    const hint = openDetailsHint(parent.hanzi, 'Characters');
-    return <div key={parent.id} className="glyph-usage-example glyph-parent-card">
-      <ExampleCardMeta
-        identity={<><UsageLabel rank={rank} kind="Characters" compact/>{parent.script === 'Traditional' && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}</>}
-        link={<Link to="/characters" search={{ tab: 'Characters', id: parent.id }} resetScroll={false} className="detail-arrow-link small-card-target" title={hint} aria-label={hint}><ChevronRight aria-hidden="true"/></Link>}
-      />
-      <DetailExampleReference>
-        <SoundExampleGlyph glyph={parent.hanzi} className={`${parent.script === 'Traditional' ? 'traditional-character' : ''}${glyphRadicalLinks(parent.hanzi).length ? ' is-radical' : ''}`} fallback={<Button asChild variant="ghost" className={`decomposition-glyph${parent.script === 'Traditional' ? ' traditional-character' : ''}${glyphRadicalLinks(parent.hanzi).length ? ' is-radical' : ''}`}><Link to="/characters" search={{ tab: 'Characters', id: parent.id }} resetScroll={false} title={hint} aria-label={hint}><strong lang="zh-CN">{parent.hanzi}</strong></Link></Button>}/>
-        <span className="glyph-usage-facts">
-          {preferences.pinyin && parent.pinyin && <span className="glyph-usage-facts-row">
-            <span className="example-pinyin-row">{isMultiReading(parent.pinyin) ? <MultiReadingSpeakers spoken={parent.hanzi} reading={parent.pinyin} variant="example"/> : <><span className="pinyin">{parent.pinyin}</span><ExamplePronunciation request={characterAudioRequest(parent.hanzi, parent.pinyin)} label={`character ${parent.hanzi}`}/></>}</span>
-          </span>}
-          <SmallGridMeaning text={parent.meaning}/>
-        </span>
-      </DetailExampleReference>
-    </div>;
-  });
+  // The shared small card; a simplified ↔ traditional pair with the same translation and
+  // reading shares one (pairScriptForms). Counts above still count characters.
+  const cards = pairScriptForms(shownEntries).map(({ key, forms }) => <CharacterSmallCard key={key} entry={forms[0]!} partners={forms.slice(1)} kind="Characters"/>);
   return <section className="glyph-usage-section" aria-label="In a character">
     {forms.length > 0 && <div className="lesson-view-switch writer-speed-options graphical-form-filter" role="group" aria-label="Show characters">
       <Button variant="ghost" size="sm" type="button" className={showAll ? 'active' : ''} aria-pressed={showAll} onClick={() => setPicked(null)}>All with this part ({parentEntries.length})</Button>
@@ -340,7 +326,7 @@ function GraphicalParentSection({ parents, backLabel, partId, combined = [] }: {
     </div>}
     <h3 className="babelstone-section-heading"><Puzzle aria-hidden="true" size={16}/>In a character <span className="section-count">({shownEntries.length})</span></h3>
     {parentEntries.length > 0
-      ? <SentenceHints backLabel={backLabel}><ExpandableCharacterGrid key={active?.glyph ?? (onlyUnidentified ? UNIDENTIFIED : 'all')} cards={cards} initialCount={12} totalCount={shownEntries.length} label="All characters containing this component" /></SentenceHints>
+      ? <SentenceHints backLabel={backLabel}><ExpandableCharacterGrid key={active?.glyph ?? (onlyUnidentified ? UNIDENTIFIED : 'all')} cards={cards} initialCount={12} label="All characters containing this component" /></SentenceHints>
       : <div className="empty-state"><Search/><p>No recorded catalogue characters contain this component in their direct-G breakdown.</p></div>}
   </section>;
 }

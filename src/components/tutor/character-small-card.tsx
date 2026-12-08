@@ -27,22 +27,35 @@ import { DetailExampleReference } from './detail-example-reference';
  *  would hint at the hidden character. Reading, speaker and meaning stay (as in the heading).
  *  `navigable={false}` (the Trace/Recall selector row) drops the open-details arrow and its
  *  reserved right-hand strip, so the card cannot navigate away by accident; the hanzi tile
- *  still opens the character quick card. */
-export function CharacterSmallCard({ entry, kind, sameLabel, masked = false, navigable = true, className = '' }: { entry: LibraryEntry; kind: 'Characters' | 'Components'; sameLabel?: string | undefined; masked?: boolean; navigable?: boolean; className?: string }) {
+ *  still opens the character quick card.
+ *  `partners` are the other script forms sharing this card (see pairScriptForms: same
+ *  translation and reading, both listed): each gets its own tile, quick card, link and rank
+ *  beside `entry`; the reading, speaker and meaning line are `entry`'s and serve them all. */
+const NO_PARTNERS: LibraryEntry[] = [];
+export function CharacterSmallCard({ entry, kind, sameLabel, masked = false, navigable = true, className = '', partners = NO_PARTNERS }: { entry: LibraryEntry; kind: 'Characters' | 'Components'; sameLabel?: string | undefined; masked?: boolean; navigable?: boolean; className?: string; partners?: LibraryEntry[] }) {
   const { preferences } = useWorkspace();
-  const rank = usageOrder.loaded ? usageRank(entry, kind, preferences.includeTraditional) : null;
+  const forms = [entry, ...partners];
+  const ranks = forms.map(form => usageOrder.loaded ? usageRank(form, kind, preferences.includeTraditional) : null);
+  const rank = ranks[0] ?? null;
+  const sameRank = ranks.every(item => item === rank);
+  const onlyTraditional = forms.every(form => form.script === 'Traditional');
   const hint = openDetailsHint(entry.hanzi, kind);
   // Traditional keeps the purple tile used everywhere else (exact record metadata, never shape
   // inference); a glyph that is itself a sourced Kangxi radical wears the gold 部 stamp.
-  const tileInk = masked ? '' : `${entry.script === 'Traditional' ? ' traditional-character' : ''}${glyphRadicalLinks(entry.hanzi).length ? ' is-radical' : ''}`;
+  const inkOf = (form: LibraryEntry) => masked ? '' : `${form.script === 'Traditional' ? ' traditional-character' : ''}${glyphRadicalLinks(form.hanzi).length ? ' is-radical' : ''}`;
+  const tile = (form: LibraryEntry) => {
+    const ink = inkOf(form);
+    const formHint = openDetailsHint(form.hanzi, kind);
+    return <SoundExampleGlyph key={form.id} glyph={form.hanzi} className={ink.trim()} fallback={!navigable ? <span className={`decomposition-glyph${ink}`}><strong lang="zh-CN">{form.hanzi}</strong></span> : <Button asChild variant="ghost" className={`decomposition-glyph${ink}`}><Link to="/characters" search={{ tab: kind, id: form.id }} resetScroll={false} title={formHint} aria-label={formHint}><strong lang="zh-CN">{form.hanzi}</strong></Link></Button>}/>;
+  };
   return <div className={`glyph-usage-example glyph-parent-card${sameLabel ? ' is-exact-glyph' : ''}${masked ? ' is-masked' : ''}${className ? ` ${className}` : ''}`}>
     <ExampleCardMeta
-      identity={<><UsageLabel rank={rank} kind={kind} compact/>{!masked && entry.script === 'Traditional' && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}{sameLabel && <span className="example-card-topic exact-glyph-label">{sameLabel}</span>}</>}
+      identity={<>{sameRank ? <UsageLabel rank={rank} kind={kind} compact/> : <span className="pinyin-character-ranks">{forms.map((form, i) => <span key={form.id}>{i > 0 && <span className="pinyin-character-rank-sep" aria-hidden="true">/</span>}<UsageLabel rank={ranks[i] ?? null} kind={kind} compact/></span>)}</span>}{!masked && onlyTraditional && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}{sameLabel && <span className="example-card-topic exact-glyph-label">{sameLabel}</span>}</>}
       link={masked || !navigable ? undefined : <Link to="/characters" search={{ tab: kind, id: entry.id }} resetScroll={false} className="detail-arrow-link small-card-target" title={hint} aria-label={hint}><ChevronRight aria-hidden="true"/></Link>}/>
     <DetailExampleReference>
       {masked
         ? <span className="decomposition-glyph small-card-masked-glyph" aria-hidden="true"><strong lang="zh-CN" className="is-blurred">{entry.hanzi}</strong></span>
-        : <SoundExampleGlyph glyph={entry.hanzi} className={tileInk.trim()} fallback={!navigable ? <span className={`decomposition-glyph${tileInk}`}><strong lang="zh-CN">{entry.hanzi}</strong></span> : <Button asChild variant="ghost" className={`decomposition-glyph${tileInk}`}><Link to="/characters" search={{ tab: kind, id: entry.id }} resetScroll={false} title={hint} aria-label={hint}><strong lang="zh-CN">{entry.hanzi}</strong></Link></Button>}/>}
+        : partners.length ? <span className="pinyin-character-glyphs">{forms.map(tile)}</span> : tile(entry)}
       {/* Two lines beside the tile: reading + speaker on top, meaning below. */}
       <span className="glyph-usage-facts">
         {preferences.pinyin && entry.pinyin && <span className="glyph-usage-facts-row">

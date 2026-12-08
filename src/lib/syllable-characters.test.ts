@@ -4,7 +4,7 @@ import fs from 'fs';
 import { hydrateCatalog } from './catalog-store';
 import { hydrateUsageOrder } from './usage-frequency';
 import { libraryEntries } from './character-library';
-import { characterDestinations, groupScriptForms, groupSoundForms, radicalDestinations, radicalsFirst, syllableCharacters } from './syllable-characters';
+import { characterDestinations, pairScriptForms, groupScriptForms, groupSoundForms, radicalDestinations, radicalsFirst, syllableCharacters } from './syllable-characters';
 import { hydrateCharacterVariants } from './character-variants';
 import { usageRank } from './usage-frequency';
 
@@ -96,5 +96,21 @@ describe('Sound chart groups script forms only for the same meaning', () => {
     hydrateCharacterVariants(read('character-variants-v1.4.0.json'));
     const real = groupScriptForms([{ id: '1', hanzi: '了', meaning: 'x' }, { id: '2', hanzi: '瞭', meaning: 'x' }, { id: '3', hanzi: '书', meaning: 'book' }, { id: '4', hanzi: '書', meaning: 'book' }], r => r.meaning);
     expect(real.map(row => row.forms.length)).toEqual([1, 1, 2]);
+  });
+});
+
+// Owner's rule for every "In a character" grid: a simplified/traditional pair shares one card
+// only when both are listed with the same translation and reading.
+describe('"In a character" script pairs', () => {
+  const pick = (glyphs: string) => libraryEntries('Characters').filter(entry => glyphs.includes(entry.hanzi));
+  const shape = (glyphs: string) => pairScriptForms(pick(glyphs)).map(row => row.forms.map(form => form.hanzi).join('')).sort();
+  it('puts 现 and 現 (same translation and reading) on one card', () => {
+    expect(shape('现現理')).toEqual(['现現', '理'].sort());
+  });
+  it('keeps 顼 and 頊 apart because their recorded translations differ', () => {
+    expect(shape('顼頊')).toEqual(['顼', '頊'].sort());
+  });
+  it('never pairs a form whose counterpart is not in the list', () => {
+    expect(shape('现理')).toEqual(['现', '理'].sort());
   });
 });
