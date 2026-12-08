@@ -6663,4 +6663,10 @@ html[data-display-size] .practice-progress-row .stroke-progress-picture .word-st
 .graphical-relationship-group { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
 .graphical-relationship-parents { font-size: 13px; line-height: 1.7; letter-spacing: 0.12em; overflow-wrap: anywhere; }
 .catalog-detail > .graphical-relationship { margin-top: 14px; }
+/* One wrapping line under "Graphical component": words, linked form, (reading + speaker), meaning, (i). */
+.graphical-structural-variant { display: flex; flex-wrap: wrap; align-items: center; column-gap: 0.4em; row-gap: 2px; min-width: 0; }
+.graphical-structural-target { color: var(--primary); font-weight: 600; font-size: 1.25em; line-height: 1; text-decoration: none; }
+/* Brackets hug the reading and speaker: no gap after ( or before ). */
+.graphical-structural-reading { display: inline-flex; align-items: center; }
+.graphical-structural-reading > .pinyin { margin-right: 2px; }
 .babelstone-tile > .graphical-relationship { padding: 0 16px 10px; }

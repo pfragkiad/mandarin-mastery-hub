@@ -10,7 +10,7 @@ import { characterRecording, playCharacter } from '@/lib/catalog-store';
 import { MultiReadingSpeakers, isMultiReading } from './reading-speakers';
 import { useWorkspace } from './workspace';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
-import { childOwner, contextualRadical } from '@/lib/radical-context';
+import { childOwner, contextualRadical, occurrenceContext } from '@/lib/radical-context';
 import { radicalFamily } from '@/lib/radical-strokes';
 import { strokeSpeech } from '@/lib/stroke-names';
 import { BabelStoneComponent } from './babelstone-component';
@@ -22,13 +22,16 @@ import { usageRank } from '@/lib/usage-frequency';
 import { HintChar, useLessonHints } from './lesson-hints';
 import { DetailExampleReference } from './detail-example-reference';
 import { SentenceHints } from './sentence-section';
-import { GraphicalRelationshipNotes } from './graphical-relationship';
+import { GraphicalRelationshipNotes, GraphicalStructuralVariant } from './graphical-relationship';
 import type { GraphicalRelationshipQuery } from '@/lib/graphical-relationships';
 
 /** The exact recorded source tree a row belongs to. Only BabelStone direct-G trees pass it,
  *  so approved related-form links attach to one occurrence (parent, expression, qualifiers,
  *  path) and never to the Hanzi structure or to a look-alike part elsewhere. */
-export type DecompositionScope = { parent: string; expression: string; qualifiers: string };
+/** `hanziTree` is the same character's Hanzi graphical structure, when recorded: a G-source
+ *  graphical leaf may only read as a structural variant of the radical that tree records at
+ *  the very same place (see structuralRadicalAt). */
+export type DecompositionScope = { parent: string; expression: string; qualifiers: string; hanziTree?: DecompositionNode | undefined };
 
 const IDS_LAYOUTS: Record<string, string> = { '⿰': 'Left–right', '⿱': 'Top–bottom', '⿲': 'Left–middle–right', '⿳': 'Top–middle–bottom', '⿴': 'Surround', '⿵': 'Open below', '⿶': 'Open above', '⿷': 'Open right', '⿸': 'Upper-left wrap', '⿹': 'Upper-right wrap', '⿺': 'Lower-left wrap', '⿻': 'Overlaid', '⿼': 'Open left', '⿽': 'Lower-right wrap', '⿾': 'Mirrored', '⿿': 'Rotated', '㇯': 'Subtracted' };
 
@@ -125,6 +128,19 @@ function useUnicodeGraphicalPseudoTranslation(glyph: string, enabled: boolean, i
 }
 
 const ROOT_PATH: readonly number[] = [];
+/** The Kangxi radical the Hanzi graphical structure records at `path` of the same character,
+ *  only when that node is a leaf resolved by the character's own declared (Unihan) radical:
+ *  王 on the left of 现 is 玉 #96. Anything else (no tree, a different shape, a position
+ *  guess, several candidates) yields null, so nothing is inferred from how a part looks. */
+function structuralRadicalAt(scope: DecompositionScope | undefined, path: readonly number[]): string | null {
+  if (!scope?.hanziTree) return null;
+  let node: DecompositionNode | undefined = scope.hanziTree;
+  for (const step of path) node = node?.children?.[step];
+  const place = occurrenceContext(scope.hanziTree, scope.parent, [...path]);
+  if (!node || node.children?.length || !place) return null;
+  const context = contextualRadical(node.glyph, place.position, place.owner);
+  return context.basis === 'declared' && context.radicals.length === 1 ? context.radicals[0]!.glyph : null;
+}
 function DecompositionNodeRow({ node, owner, scope, path }: { node: DecompositionNode; owner?: string | undefined; scope?: DecompositionScope | undefined; path: readonly number[] }) {
   const { preferences } = useWorkspace();
   const hints = useLessonHints();
@@ -255,5 +271,5 @@ function DecompositionNodeRow({ node, owner, scope, path }: { node: Decompositio
     // outer span and the glyph-fit scale only ever touches the inner <strong>, so an
     // unlinked part (ノ in 丷) never grows its border and matches its linked siblings.
     : <span lang="zh-CN" className={`decomposition-glyph decomposition-glyph-static${traditional ? ' traditional-character' : ''}${isRadical ? ' is-radical' : ''}${unknownPart ? ' decomposition-glyph-unknown' : ''}`} title={unknownPart ? 'Part not recorded in the source data' : undefined} aria-label={unknownPart ? 'Unknown or missing part' : undefined}><strong ref={tileTextRef} style={glyphFitStyle}>{unknownPart ? <UnknownPartMark glyph={shownGlyph}/> : shownGlyph}</strong></span>;
-  return <li><div className="decomposition-node"><span>{node.position}</span>{IDS_LAYOUTS[node.glyph] ? <div className="decomposition-layout" aria-label={`${IDS_LAYOUTS[node.glyph]} structure`}><LayoutIcon operator={node.glyph}/><small>{IDS_LAYOUTS[node.glyph]}</small></div> : <div className="decomposition-part">{glyph}<small className="decomposition-facts"><span className="decomposition-facts-row">{/* Omit the empty pronunciation slot so its flex gap never indents a classification-only row. */}{(pinyin || spoken) ? <span className="decomposition-pronunciation">{spoken && reading && pinyin === reading && isMultiReading(reading) ? <MultiReadingSpeakers spoken={spoken} reading={reading} variant="inline"/> : <>{pinyin ? <span className="pinyin">{pinyin}</span> : null}{spoken ? <NodeAudio glyph={node.glyph} spoken={spoken} reading={reading} recording={Boolean(recording)} available={available}/> : null}</>}</span> : null}{context.radicals.length ? context.radicals.map(radical => <span key={radical.id} className="word-hsk-id radical-tag" title={radicalTitle}>Radical #{radical.number}</span>) : !dictionary ? <span className="decomposition-classification">{classification}</span> : null}{traditional && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}</span>{(dictionary || fallback?.meaning) ? <span className="decomposition-meaning"><MeaningText text={dictionary || fallback?.meaning || ''}/></span> : null}{isUnlistedUnicode && <GraphicalRelationshipNotes query={relationshipQuery}/>}</small></div>}</div>{node.children?.length ? <ul>{node.children.map((child, i) => <DecompositionNodeRow key={`${child.position}-${i}`} node={child} owner={childOwner(node, owner)} scope={scope} path={[...path, i]}/> )}</ul> : null}</li>;
+  return <li><div className="decomposition-node"><span>{node.position}</span>{IDS_LAYOUTS[node.glyph] ? <div className="decomposition-layout" aria-label={`${IDS_LAYOUTS[node.glyph]} structure`}><LayoutIcon operator={node.glyph}/><small>{IDS_LAYOUTS[node.glyph]}</small></div> : <div className="decomposition-part">{glyph}<small className="decomposition-facts"><span className="decomposition-facts-row">{/* Omit the empty pronunciation slot so its flex gap never indents a classification-only row. */}{(pinyin || spoken) ? <span className="decomposition-pronunciation">{spoken && reading && pinyin === reading && isMultiReading(reading) ? <MultiReadingSpeakers spoken={spoken} reading={reading} variant="inline"/> : <>{pinyin ? <span className="pinyin">{pinyin}</span> : null}{spoken ? <NodeAudio glyph={node.glyph} spoken={spoken} reading={reading} recording={Boolean(recording)} available={available}/> : null}</>}</span> : null}{context.radicals.length ? context.radicals.map(radical => <span key={radical.id} className="word-hsk-id radical-tag" title={radicalTitle}>Radical #{radical.number}</span>) : !dictionary ? <span className="decomposition-classification">{classification}</span> : null}{traditional && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}</span>{(dictionary || fallback?.meaning) ? <span className="decomposition-meaning"><MeaningText text={dictionary || fallback?.meaning || ''}/></span> : null}{isUnlistedUnicode && <GraphicalStructuralVariant query={relationshipQuery} partId={unicodeGraphicalId(node.glyph)} structuralRadical={structuralRadicalAt(scope, path)}/>}</small></div>}</div>{node.children?.length ? <ul>{node.children.map((child, i) => <DecompositionNodeRow key={`${child.position}-${i}`} node={child} owner={childOwner(node, owner)} scope={scope} path={[...path, i]}/> )}</ul> : null}</li>;
 }

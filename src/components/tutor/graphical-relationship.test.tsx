@@ -1,13 +1,14 @@
 import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import type { ReactNode } from 'react';
-import { GraphicalRelationshipNotes } from './graphical-relationship';
+import { GraphicalRelationshipNotes, GraphicalStructuralVariant } from './graphical-relationship';
 
 const listen = vi.hoisted(() => vi.fn());
-const rows = vi.hoisted(() => ({ current: [] as unknown[] }));
+const rows = vi.hoisted(() => ({ current: [] as unknown[], occurrence: [] as unknown[] }));
 vi.mock('@/lib/graphical-relationships', () => ({
-  graphicalRelationshipQueryKey: (query: { partId?: string } | null) => query?.partId ?? '',
-  graphicalRelationships: async () => rows.current,
+  graphicalRelationshipQueryKey: (query: { partId?: string } | null) => query?.partId ?? (query ? 'occurrence' : ''),
+  // Part-wide lookups and exact-occurrence lookups answer separately.
+  graphicalRelationships: async (query: { partId?: string }) => query.partId ? rows.current : rows.occurrence,
 }));
 vi.mock('@tanstack/react-router', () => ({
   Link: ({ children, search, resetScroll: _reset, to, ...props }: { children: ReactNode; search: { tab: string; id: string }; resetScroll?: boolean; to: string }) =>
@@ -17,7 +18,7 @@ vi.mock('./example-pronunciation', () => ({
   ExamplePronunciation: ({ request, label }: { request: { text: string; reading: string }; label: string }) =>
     <button onClick={() => listen(request)} aria-label={`Listen to ${label}`}>Listen</button>,
 }));
-afterEach(() => { cleanup(); listen.mockClear(); rows.current = []; });
+afterEach(() => { cleanup(); listen.mockClear(); rows.current = []; rows.occurrence = []; });
 
 const link = { id: 'a', partId: 'Unicode:20087', token: '𠂇', parent: { glyph: '有', recordId: 'Characters:有' },
   expression: '⿸𠂇⺝', qualifiers: 'GHJKPV[S]', path: [0], target: { glyph: '又', recordId: 'Characters:又', row: [] }, targetReading: 'yòu',
@@ -59,5 +60,42 @@ describe('related historical form note', () => {
     await screen.findByRole('link', { name: "Click to open 又's character usage" });
     expect(container.querySelectorAll('.graphical-relationship-row')).toHaveLength(2);
     expect(container).toHaveTextContent('+1 more in the component card');
+  });
+});
+
+describe('structural variant line on a breakdown tile', () => {
+  const jade = { ...link, partId: 'Unicode:248E9', token: '𤣩', parent: { glyph: '現', recordId: 'Characters:現' },
+    target: { glyph: '玉', recordId: 'Characters:玉', row: ['玉', 'yù', 'jade, precious stone, gem'] }, targetReading: 'yù' };
+  const occurrence = { parent: '现', token: '𤣩', expression: '⿰𤣩见', qualifiers: 'G', path: [0] };
+
+  it('shows an approved occurrence as "structural variant of 玉 (yù) jade…"', async () => {
+    rows.occurrence = [jade];
+    const { container } = render(<GraphicalStructuralVariant query={occurrence} partId="Unicode:248E9" structuralRadical={null}/>);
+    await screen.findByRole('link', { name: "Click to open 玉's character usage" });
+    const line = container.querySelector('.graphical-structural-variant')!;
+    expect(line).toHaveAttribute('data-basis', 'approved');
+    expect(line.textContent).toMatch(/^structural variant of玉\(yùListen\)jade, precious stone, gem/);
+  });
+
+  it('shows an unapproved occurrence only when the Hanzi structure radical matches a form approved elsewhere', async () => {
+    rows.current = [jade];
+    const { container } = render(<GraphicalStructuralVariant query={occurrence} partId="Unicode:248E9" structuralRadical="玉"/>);
+    await screen.findByRole('link', { name: "Click to open 玉's character usage" });
+    expect(container.querySelector('.graphical-structural-variant')).toHaveAttribute('data-basis', 'indirect');
+  });
+
+  it('stays empty when the Hanzi structure records a different radical (聽) or none', async () => {
+    rows.current = [jade];
+    const ear = render(<GraphicalStructuralVariant query={occurrence} partId="Unicode:248E9" structuralRadical="耳"/>);
+    const none = render(<GraphicalStructuralVariant query={occurrence} partId="Unicode:248E9" structuralRadical={null}/>);
+    await new Promise(resolve => setTimeout(resolve, 20));
+    expect(ear.container).toBeEmptyDOMElement();
+    expect(none.container).toBeEmptyDOMElement();
+  });
+
+  it('stays empty when the radical matches but nothing is approved for the part', async () => {
+    const { container } = render(<GraphicalStructuralVariant query={occurrence} partId="Unicode:248E9" structuralRadical="玉"/>);
+    await new Promise(resolve => setTimeout(resolve, 20));
+    expect(container).toBeEmptyDOMElement();
   });
 });

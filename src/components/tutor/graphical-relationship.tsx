@@ -6,6 +6,7 @@ import { graphicalRelationshipQueryKey, graphicalRelationships, type GraphicalRe
 import { openDetailsHint } from '@/lib/tile-hints';
 import { ExamplePronunciation } from './example-pronunciation';
 import { SourceInfo } from './source-info';
+import { MeaningText } from './meaning-text';
 
 /** Owner-approved links for one graphical part (`{ partId }`) or one exact occurrence in a
  *  breakdown. Empty until the lazy adapter has re-verified every binding, and again whenever
@@ -93,4 +94,39 @@ export function GraphicalRelationshipNotes({ query, limit }: { query: GraphicalR
     })}
     {shown.length < groups.length && <span className="graphical-relationship-more">+{groups.length - shown.length} more in the component card</span>}
   </div>;
+}
+
+/** The one-line description under a breakdown tile's "Graphical component" line:
+ *  "structural variant of 玉 (yù 🔊) jade, precious stone, gem".
+ *
+ *  Inputs: `query` is the tile's exact occurrence, `partId` the part as a whole, and
+ *  `structuralRadical` the radical the same character's Hanzi graphical structure records at
+ *  this very place (or null). The line appears in exactly two cases, otherwise nothing:
+ *  1. this exact occurrence is owner-approved; or
+ *  2. it is not, but both independent records agree: the Hanzi structure resolves this place
+ *     to the character's declared radical AND the owner has approved this same part as that
+ *     same form in other characters (现 has no Howell entry of its own; 現 does).
+ *  The reading, speaker and meaning are the linked character's own and are worded as such;
+ *  the part itself gets none of them. The (i) keeps the "not verified" warning and says
+ *  which of the two cases applies. */
+export function GraphicalStructuralVariant({ query, partId, structuralRadical }: { query: GraphicalRelationshipQuery | null; partId: string; structuralRadical: string | null }) {
+  const exact = useGraphicalRelationships(query);
+  const elsewhere = useGraphicalRelationships(!exact.length && structuralRadical ? { partId } : null);
+  const indirect = exact.length ? [] : elsewhere.filter(row => row.target.glyph === structuralRadical);
+  const row = exact[0] ?? indirect[0];
+  if (!row) return null;
+  const meaning = row.target.row[2] ?? '';
+  return <span className="decomposition-meaning graphical-structural-variant" data-basis={exact.length ? 'approved' : 'indirect'}>
+    <span>structural variant of</span>
+    <Link to="/characters" search={{ tab: 'Characters', id: row.target.recordId }} resetScroll={false} className="graphical-structural-target" lang="zh-CN" title={openDetailsHint(row.target.glyph, 'Characters')} aria-label={openDetailsHint(row.target.glyph, 'Characters')}>{row.target.glyph}</Link>
+    {row.targetReading && <span className="graphical-structural-reading">(<span className="pinyin">{row.targetReading}</span><ExamplePronunciation request={characterAudioRequest(row.target.glyph, row.targetReading)} label={`${row.target.glyph} (${row.targetReading})`}/>)</span>}
+    {meaning && <MeaningText text={meaning}/>}
+    <SourceInfo inline className="detail-footnote">
+      Not verified modern etymology.<br/>
+      {exact.length
+        ? <>Approved for this exact place in <span lang="zh-CN">{row.parent.glyph}</span> ({row.entry.sourceId === 'howell' ? 'Howell' : 'Shuowen jiezi'}, entry for <span lang="zh-CN">{row.source.headword}</span>).<br/>{englishStatus(row)}<br/></>
+        : <>Not approved for this character on its own. Shown because two records agree: the Hanzi graphical structure records the <span lang="zh-CN">{row.target.glyph}</span> radical at this place (this character’s dictionary radical), and this part is approved as <span lang="zh-CN">{row.target.glyph}</span> in {unique(indirect.map(item => item.parent.glyph)).length} other characters.<br/></>}
+      The reading, speaker and meaning belong to <span lang="zh-CN">{row.target.glyph}</span>. This part keeps its own shape, with no borrowed reading, meaning, radical or strokes.
+    </SourceInfo>
+  </span>;
 }
