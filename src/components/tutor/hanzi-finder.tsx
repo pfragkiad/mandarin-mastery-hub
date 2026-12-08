@@ -1,4 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type PointerEvent as ReactPointerEvent } from 'react';
+import { HintChar, useLessonHints } from './lesson-hints';
+import { SentenceHints } from './sentence-section';
 import { useNavigate } from '@tanstack/react-router';
 import { PenLine, Check, Eraser, Radio, Search, Undo2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -244,9 +246,12 @@ export function RecordReading({ glyph, kind, entry, textClassName }: { glyph: st
  *  pinned to the tile's top-right corner (`finder-hit-similar`) makes this match the
  *  finder's reference instead — the same action a detail card's "Find similar" performs, so the board
  *  takes this glyph's recorded strokes and the results become "Similar to <glyph>".
- *  The same tile is used beside the board and in the list below it. */
+ *  The same tile is used beside the board and in the list below it.
+ *  When the page's quick cards are on (useLessonHints), the character box opens the shared
+ *  quick card instead of the record; the text block keeps opening the record. */
 export function FinderHitTile({ hit, onOpen, onSimilar }: { hit: FinderHit; onOpen: () => void; onSimilar: () => void }) {
   const { preferences } = useWorkspace();
+  const hints = useLessonHints();
   const ink = glyphCardInk(hit.kind, hit.entry.script, isRadicalGlyph(hit.entry, hit.kind));
   const rank = usageOrder.loaded ? usageRank(hit.entry, hit.kind, preferences.includeTraditional) : null;
   return <div className={`finder-hit ${ink}`}>
@@ -258,7 +263,12 @@ export function FinderHitTile({ hit, onOpen, onSimilar }: { hit: FinderHit; onOp
     {/* The pen is a sibling of both open buttons (a button cannot hold another) and is
         pinned to the header's right edge, so it never shares the card's clickable target. */}
     <button type="button" className="finder-hit-similar" title={`Find similar to ${hit.glyph}`} aria-label={`Find similar to ${hit.glyph}`} onClick={onSimilar}><PenLine size={16} aria-hidden="true"/></button>
-    <button type="button" className="finder-hit-open finder-hit-glyph-open" title={`Open ${hit.glyph} in ${hit.kind}`} onClick={onOpen}><FinderHitGlyph glyph={hit.glyph} traditional={hit.entry.script === 'Traditional'}/></button>
+    {/* With "Glyph quick cards" on, the character box is a hint target (the same quick card as
+        the library grids) instead of an open button; the reading/meaning block below still
+        opens the glyph's card, so the record stays one click away. */}
+    {hints?.enabled
+      ? <HintChar glyph={hit.glyph} className="finder-hit-open finder-hit-glyph-open"><FinderHitGlyph glyph={hit.glyph} traditional={hit.entry.script === 'Traditional'}/></HintChar>
+      : <button type="button" className="finder-hit-open finder-hit-glyph-open" title={`Open ${hit.glyph} in ${hit.kind}`} onClick={onOpen}><FinderHitGlyph glyph={hit.glyph} traditional={hit.entry.script === 'Traditional'}/></button>}
     <button type="button" className="finder-hit-open finder-hit-text" title={`Open ${hit.glyph} in ${hit.kind}`} onClick={onOpen}>
     <RecordReading glyph={hit.glyph} kind={hit.kind} entry={hit.entry} textClassName="finder-hit-pinyin"/>
     <span className="finder-hit-meaning">{(() => { const split = cardReadingSplit(hit.glyph, hit.entry.pinyin, hit.entry.meaning); return split ? <InlineReadingMeanings items={split}/> : (hit.kind === 'Characters' ? characterMeaning : cardMeaning)(hit.glyph, hit.entry.pinyin, hit.entry.meaning); })()}</span>
@@ -445,7 +455,7 @@ export function HanziFinderPage({ scope, similar, subStrokes = false, onSubStrok
   const tile = (hit: (typeof hits)[number]) => <FinderHitTile key={hit.glyph} hit={hit} onOpen={() => open(hit)} onSimilar={() => onSimilar(hit.glyph)}/>;
   const status = loadError ? null : !index ? 'Loading stroke data…' : similar && !reference ? `${similar} has no recorded stroke data, so the finder can’t compare it. Draw it on the board instead.` : strokes.length === 0 ? 'Draw a character on the board, one stroke at a time.' : stale ? 'Press Find to compare this drawing.' : hits.length === 0 ? `No glyph matches ${cap}% or more yet. Keep drawing, or Clear and try again.` : null;
 
-  return <div className="finder-page library-page">
+  return <SentenceHints backLabel="Hanzi finder"><div className="finder-page library-page">
     <div className="page-heading library-heading"><div><div className="eyebrow">DRAW · COMPARE · OPEN</div><h1>Hanzi finder<SourceInfo inline className="detail-footnote">Compared with recorded stroke data from Hanzi Writer Data (Make Me a Hanzi), plus AnimCJK outlines for a few radical forms<br/>Glyphs without recorded strokes can’t be found<br/>Percentages show similarity, not certainty</SourceInfo></h1><p className="finder-intro">Draw a character to find it. Each match shows how similar it looks.</p></div></div>
     <div className="lesson-filter finder-scope">
       <GameChoices label="Search in" value={scope} options={FINDER_SCOPES.map(s => ({ value: s.key, label: s.label }))} onChange={value => onScope(value as FinderScope)}/>
@@ -493,5 +503,5 @@ export function HanziFinderPage({ scope, similar, subStrokes = false, onSubStrok
         <IncrementalList items={hits.slice(beside)} resetKey={results} chunk={60} renderItem={hit => tile(hit)}/>
       </section>}
     </div>
-  </div>;
+  </div></SentenceHints>;
 }

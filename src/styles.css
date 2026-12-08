@@ -5339,6 +5339,8 @@ html[data-display-size='comfortable'] .card-rail-bookmark svg { width: 18px; hei
    as a tile-level action rather than part of the character. It wears the same white as a recording's
    speaker (.tile-speaker), never the muted grey of a disabled control. */
 .finder-hit-glyph-open { width: auto; flex: none; }
+/* Quick-card target: the shared white hint frame sits just inside the match square, as in breakdown boxes. */
+.finder-hit-glyph-open.lesson-hint-char::before { inset: 3px; width: auto; height: auto; transform: none; }
 .finder-hit-text { margin-top: 6px; }
 .finder-hit-similar { position: absolute; top: 4px; right: 5px; display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; padding: 0; border: 1px solid transparent; border-radius: var(--control-radius); background: none; color: var(--foreground); cursor: pointer; outline-offset: 1px; transition: border-color .2s, color .2s; }
 .finder-hit-similar:is(:hover, :focus-visible) { border-color: var(--card-ink, var(--primary)); color: var(--card-ink, var(--primary)); }
