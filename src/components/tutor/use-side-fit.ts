@@ -251,6 +251,10 @@ function sideLayoutFits(open: HTMLElement): boolean {
   const text = open.querySelector<HTMLElement>('.pinyin-text');
   if (text) {
     if (lineCount(text) > 1) return false;
+    // The reading is squeezed narrower than its own letters (icons to its right — speaker, sound
+    // link, memory picture — or the card's right-hand icon column took the room): the letters
+    // then spill under the speaker, so the side layout does not fit.
+    if (text.scrollWidth > text.clientWidth + 1) return false;
     // The speaker wrapped under the reading.
     const speaker = open.querySelector<HTMLElement>('.pinyin .tile-speaker');
     if (speaker && speaker.getBoundingClientRect().top >= text.getBoundingClientRect().bottom - 1) return false;
