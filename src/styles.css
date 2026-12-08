@@ -3970,6 +3970,26 @@ html[data-display-size='comfortable'] .word-strip-pinyin { font-size: 16px; }
 .stroke-tab:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; border-radius: var(--control-radius); }
 .stroke-tabs-collapse { flex-shrink: 0; align-self: flex-start; color: var(--muted-foreground); }
 .stroke-tabs-collapse:hover { color: var(--primary); background: color-mix(in srgb, var(--primary) 12%, transparent); }
+/* "In a…" tab row: the three labels belong on one line. The row measures its own width
+   (not the screen's, since the detail window is resizable) and tightens in two steps before
+   it would wrap: first the gaps between tabs and before the collapse arrow, then the wide
+   letter tracking and the decorative icons. Only a row too narrow even for that still wraps. */
+.stroke-guide.example-tabs { container: example-tabs / inline-size; }
+@container example-tabs (max-width: 520px) {
+  .stroke-tabs { gap: 6px; }
+  .stroke-tab-list { column-gap: 12px; }
+}
+@container example-tabs (max-width: 440px) {
+  .stroke-tabs { gap: 2px; }
+  .stroke-tab-list { column-gap: 10px; }
+  .stroke-tab { letter-spacing: .6px; padding-inline: 0; }
+  .stroke-tab > svg { display: none; }
+  .stroke-tabs-collapse { width: 28px; }
+}
+@container example-tabs (max-width: 335px) {
+  .stroke-tab-list { column-gap: 8px; }
+  .stroke-tab { letter-spacing: 0; }
+}
 
 
 /* Start page search: the Pinyin | English switch (joined segments) and the
