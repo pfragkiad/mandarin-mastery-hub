@@ -38,3 +38,7 @@ export const strokeExamples: Record<string, StrokeExample> = {
   '㇤': { code: 'HXG', character: '飞', strokeIndex: 0 },
   '㇥': { code: 'SZP', character: '专', strokeIndex: 2 },
 };
+
+/** A stroke can be traced or recalled only when an exact recorded occurrence exists for it.
+ * Cards and the detail window offer no writing actions otherwise; nothing is inferred. */
+export const strokeWritable = (glyph: string) => Object.hasOwn(strokeExamples, glyph);

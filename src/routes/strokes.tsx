@@ -28,16 +28,19 @@ function StrokesRoute() {
   // - one character → its exact catalogue record (libraryDestination);
   // - several characters → the vocabulary record with exactly this headword.
   // `undefined` = still loading the data that decides; `null` = no library record (a lesson
-  // word outside the vocabulary, a single stroke): the standalone practice window stays.
+  // word outside the vocabulary, a stroke symbol outside the library): the standalone window stays.
   const single = character ? Array.from(character).length === 1 : false;
   const glyphTarget = (() => {
-    if (stroke || !character) return null;
+    if (!stroke && !character) return null;
     if (!catalogVersion) return undefined;
+    type Target = { tab: 'Characters' | 'Components' | 'Radicals' | 'Strokes'; id: string; variant?: string; page?: number };
+    // A single stroke opens its own Strokes record card (its Learn & Practice face).
+    if (stroke) { const record = libraryEntries('Strokes').find(entry => entry.hanzi === stroke); return record ? { tab: 'Strokes', id: record.id } satisfies Target as Target : null; }
+    if (!character) return null;
     const heading = family ? libraryEntries('Radicals').find(entry => entry.kangxiIndex === family) : undefined;
-    type Target = { tab: 'Characters' | 'Components' | 'Radicals'; id: string; variant?: string; page?: number };
     if (heading) return { tab: 'Radicals', id: heading.id, ...(variant ? { variant } : {}) } satisfies Target as Target;
     const hit = single ? libraryDestination(character, preferences.includeTraditional) : undefined;
-    // Stroke records have no Practice face; they keep the single-stroke window.
+    // A stroke symbol passed as `character` is not a character record.
     return hit && hit.tab !== 'Strokes' ? { tab: hit.tab, id: hit.id, ...(hit.page ? { page: hit.page } : {}) } satisfies Target as Target : null;
   })();
   const needsWord = glyphTarget === null && Boolean(character) && !stroke;

@@ -26,8 +26,11 @@ const toHex = (value: string) => {
   return `#${Array.from(ctx.getImageData(0, 0, 1, 1).data).slice(0, 3).map(c => c.toString(16).padStart(2, '0')).join('')}`;
 };
 
-/** Watch and trace the real Hanzi Writer outline of one stroke, taken from an explicit representative character. */
-export function StrokePractice({ glyph, mode: selectedMode, onModeChange }: { glyph: string; mode?: PracticeMode | undefined; onModeChange?: (mode: PracticeMode) => void }) {
+/** Watch and trace the real Hanzi Writer outline of one stroke, taken from an explicit representative character.
+ * `embedded`: the Learn & Practice face of the stroke's own record card (characters-page.tsx), like
+ * StrokesPage `embedded` for characters — no heading of its own (the card's title is shared) and
+ * the card's footer row leads with Print sheet, with no Usage/Trace/Recall buttons. */
+export function StrokePractice({ glyph, mode: selectedMode, onModeChange, embedded = false }: { glyph: string; mode?: PracticeMode | undefined; onModeChange?: (mode: PracticeMode) => void; embedded?: boolean }) {
   const [localMode, setLocalMode] = useState<PracticeMode>('trace');
   const practiceMode = selectedMode ?? localMode;
   const changeMode = (next: PracticeMode) => { setLocalMode(next); onModeChange?.(next); };
@@ -134,28 +137,41 @@ export function StrokePractice({ glyph, mode: selectedMode, onModeChange }: { gl
 
   if (!entry) return <p className="library-note">{catalogVersion ? 'This stroke is not in the library.' : 'Loading stroke data…'}</p>;
   const readingLine = <>{entry.pinyin ? <span className="pinyin">{entry.pinyin}</span> : <span className="pinyin">Pinyin not recorded</span>}<Button variant="ghost" size="icon" className={`practice-listen${audioAvailable ? '' : ' audio-tts-only'}`} disabled={!audioAvailable} aria-label={audioAvailable ? `Listen to ${strokeName ?? glyph}` : `No audio available for ${strokeName ?? glyph}`} title={audioAvailable ? recording ? 'Listen to pronunciation' : 'Browser speech · no recording for this stroke name' : undefined} onClick={listen}><Volume2/></Button></>;
+  const writing = <>
+  {/* One centred column like character Practice: the writing card holds the canvas and the
+      Play/Reset row with the Arrows switch beside them, and nothing below that row. */}
+  <section className="writing-tool writing-tool-tabbed"><PracticeModeTabs mode={practiceMode} onChange={changeMode}/>
+    {example ? <>
+      <div className="writer-board"><div className="writing-grid"><div ref={target} className="hanzi-target" aria-label={`Stroke ${glyph} writing area`}/>{ready && arrows && <StrokeDirectionHints medians={[median]}/>}</div></div>
+      <p className="writer-status" role="status">{message}</p>
+      <div className="writer-controls writer-controls-arranged"><div className="writer-playback">
+        {practiceMode !== 'recall' && <Button disabled={!ready} onClick={mode === 'watch' ? () => { void writer.current?.pauseAnimation(); setMode('paused'); setMessage('Paused. Resume to continue this stroke.'); } : watch}>{mode === 'watch' ? <Pause/> : <Play/>}<span className="writer-play-label">{mode === 'watch' ? 'Pause' : mode === 'paused' ? 'Resume' : 'Play'}</span></Button>}
+        <Button disabled={!ready} variant="outline" title="Reset stroke" aria-label="Reset stroke" onClick={reset}><RotateCcw/>Reset</Button>
+        {practiceMode === 'watch' && <AnimationSpeedControl speed={speed} onChange={setSpeedValue}/>}</div>
+        {/* Arrows is the only switch that applies to one stroke: Next stroke and Names describe
+            a sequence of strokes. Recall keeps it off so the direction stays the learner's. */}
+        {practiceMode !== 'recall' && <div className="writer-toggles"><Button variant="ghost" size="sm" className={`stroke-pill canvas-switch${arrows ? ' is-on' : ''}`} aria-pressed={arrows} title={arrows ? 'Hide direction arrows' : 'Show direction arrows'} disabled={!ready || median.length < 2} onClick={() => setArrows(!arrows)}>{arrows ? <Check size={16} aria-hidden="true"/> : <MoveUpRight size={16} aria-hidden="true"/>}Arrows</Button></div>}
+      </div>
+    </> : <div className="record-gap"><p>No representative brush outline is recorded for this stroke yet, so it can’t be animated. None is inferred.</p></div>}
+  </section>
+  </>;
+  const printSheet = sheet && outline && <PracticeSheet text={glyph} pinyin={entry.pinyin || undefined} meaning={entry.meaning || undefined} outlines={{ [glyph]: { strokes: [outline] } }} onClose={() => setSheet(false)}/>;
+  // Record card: same wrappers as StrokesPage `embedded`, so the frame, tabs and footer match every other card.
+  if (embedded) return <>
+    <div className="practice-page-content practice-embedded">
+      {audioError && <p role="status" className="meaning-missing">Audio isn’t available in this browser.</p>}
+      <div className="practice-layout practice-layout-single">{writing}</div>
+    </div>
+    <PracticePrintAction onPrint={() => setSheet(true)} disabled={!outline}/>
+    {printSheet}
+  </>;
   return <div className="page-enter practice-page-content"><PracticeHeader glyph={glyph} hideGlyph={practiceMode === 'recall'} reading={readingLine} meaning={entry.meaning || <span className="meaning-missing">No English meaning recorded yet</span>} pills={<span className="practice-pills"><span className="practice-kind">Stroke</span></span>} after={audioError ? <p role="status" className="meaning-missing">Audio isn’t available in this browser.</p> : undefined}/><div className="practice-layout practice-layout-single">
-    {/* One centred column like character Practice: the writing card holds the canvas and the
-        Play/Reset row with the Arrows switch beside them, and nothing below that row. */}
-    <section className="writing-tool writing-tool-tabbed"><PracticeModeTabs mode={practiceMode} onChange={changeMode}/>
-      {example ? <>
-        <div className="writer-board"><div className="writing-grid"><div ref={target} className="hanzi-target" aria-label={`Stroke ${glyph} writing area`}/>{ready && arrows && <StrokeDirectionHints medians={[median]}/>}</div></div>
-        <p className="writer-status" role="status">{message}</p>
-        <div className="writer-controls writer-controls-arranged"><div className="writer-playback">
-          {practiceMode !== 'recall' && <Button disabled={!ready} onClick={mode === 'watch' ? () => { void writer.current?.pauseAnimation(); setMode('paused'); setMessage('Paused. Resume to continue this stroke.'); } : watch}>{mode === 'watch' ? <Pause/> : <Play/>}<span className="writer-play-label">{mode === 'watch' ? 'Pause' : mode === 'paused' ? 'Resume' : 'Play'}</span></Button>}
-          <Button disabled={!ready} variant="outline" title="Reset stroke" aria-label="Reset stroke" onClick={reset}><RotateCcw/>Reset</Button>
-          {practiceMode === 'watch' && <AnimationSpeedControl speed={speed} onChange={setSpeedValue}/>}</div>
-          {/* Arrows is the only switch that applies to one stroke: Next stroke and Names describe
-              a sequence of strokes. Recall keeps it off so the direction stays the learner's. */}
-          {practiceMode !== 'recall' && <div className="writer-toggles"><Button variant="ghost" size="sm" className={`stroke-pill canvas-switch${arrows ? ' is-on' : ''}`} aria-pressed={arrows} title={arrows ? 'Hide direction arrows' : 'Show direction arrows'} disabled={!ready || median.length < 2} onClick={() => setArrows(!arrows)}>{arrows ? <Check size={16} aria-hidden="true"/> : <MoveUpRight size={16} aria-hidden="true"/>}Arrows</Button></div>}
-        </div>
-      </> : <div className="record-gap"><p>No representative brush outline is recorded for this stroke yet, so it can’t be animated. None is inferred.</p></div>}
-    </section>
+    {writing}
     {/* Footer action row: printing is an action on the record, so it sits below the writing
         card in the shared detail action row. A stroke with no recorded outline stays disabled. */}
     <PracticePrintAction onPrint={() => setSheet(true)} disabled={!outline}>
       <CardDetailsAction hanzi={glyph} renderLink={content => <Link to="/characters" search={{ tab: 'Strokes', id: entry.id }}>{content}</Link>}/>
     </PracticePrintAction>
-    {sheet && outline && <PracticeSheet text={glyph} pinyin={entry.pinyin || undefined} meaning={entry.meaning || undefined} outlines={{ [glyph]: { strokes: [outline] } }} onClose={() => setSheet(false)}/>}
+    {printSheet}
   </div></div>;
 }

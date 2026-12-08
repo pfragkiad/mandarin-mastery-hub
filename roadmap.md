@@ -858,3 +858,4 @@
 - [x] Comfortable graphical grid uses two wider cards per row, falling back to one when needed; Compact remains unchanged.
 - [x] Search box: Pinyin and Exact buttons share one flex group (no overlap)
 - [x] Practice Strokes panel scrolls in its own box and follows the current stroke (Trace and Play)
+- [x] Strokes: no Trace/Recall without a recorded outline; stroke detail uses the unified card (tabs, pill, Print sheet footer)

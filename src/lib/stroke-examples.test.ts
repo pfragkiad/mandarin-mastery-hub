@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { strokeExamples } from './stroke-examples';
+import { strokeExamples, strokeWritable } from './stroke-examples';
 import { cncharStrokeNames } from './stroke-names';
 
 describe('exact representative stroke occurrences', () => {
@@ -18,5 +18,14 @@ describe('exact representative stroke occurrences', () => {
   });
   it('does not lend 肅’s vertical stroke to unverified ㇘', () => {
     expect(strokeExamples['㇘']).toBeUndefined();
+  });
+});
+
+describe('which strokes offer Trace and Recall', () => {
+  it('offers writing for a stroke with a recorded occurrence', () => {
+    expect(strokeWritable('㇐')).toBe(true);
+  });
+  it.each(['㇅', '㇘', '㇢', '㇣'])('offers no writing for %s, which has no recorded outline', glyph => {
+    expect(strokeWritable(glyph)).toBe(false);
   });
 });
