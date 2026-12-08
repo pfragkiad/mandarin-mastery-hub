@@ -1,5 +1,6 @@
 # Graphical reference tile consistency
 - [x] Give “part of” and “structural variant of” the same shared hanzi border, corner radius and glyph size; enlarge both slightly and verify the rendered card.
+- [x] In Compact, wrap the complete reference value below “structural variant of” without forcing the whole card body to stack; verify the live grid.
 
 # Quick-card header alignment
 - [x] Add shared Trace/Recall/Web hint footer targeting Word → Character → Component; 21 tests pass and a revealed course flashcard opens the exact word in Trace. Web respects Preferences.

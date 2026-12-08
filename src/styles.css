@@ -1261,7 +1261,7 @@ html .global-search.global-search-expanded { --detail-sheet-default-width: 1040p
 .library-page .word-card.babelstone-tile .word-open .babelstone-variant-lines { display: flex; grid-column: 2; grid-row: 2; align-self: start; margin: 0; }
 .library-page .word-card.babelstone-tile .word-open[data-stacked] .babelstone-part-of { grid-column: 1; grid-row: 2; }
 .library-page .word-card.babelstone-tile .word-open[data-stacked] .babelstone-variant-lines { grid-column: 1; grid-row: 3; }
-.babelstone-variant-lines .graphical-structural-words { color: inherit; }
+.babelstone-variant-lines .graphical-structural-words { color: inherit; white-space: nowrap; }
 .babelstone-part-ref { display: inline-flex; align-items: center; gap: 6px; margin-left: 4px; vertical-align: middle; }
 .babelstone-part-ref + .babelstone-part-ref { margin-left: 8px; }
 /* Both reference rows share this exact bordered tile: the value, not its label, owns
