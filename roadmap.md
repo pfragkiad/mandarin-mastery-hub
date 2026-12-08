@@ -830,3 +830,7 @@
 # Peer record actions
 - [x] Place Usage before Trace/Recall across shared card rows, using their outline style and a list icon.
 - [x] Verify card rows and Usage navigation at wide and narrow widths; 13 shared navigation tests passed.
+
+# BabelStone contextual meat form
+- [x] Resolve ⺝ through the owning character's declared radical, with direct-G source evidence; preserve moon and standalone identities, source trees and stroke bindings.
+- [x] Verify 胃 and related meat forms, moon counterexamples and strict source disagreement; 102 focused tests passed.

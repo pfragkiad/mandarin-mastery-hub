@@ -38,6 +38,22 @@ describe('Contextual radical resolution', () => {
     expect(contextualRadical('月', 'left', '胧')).toMatchObject({ radicals: [{ number: 130 }], form: { family: 130, glyph: '⺼' } });
     expect(numbers('月', 'left', '朋')).toEqual([74]);
   });
+  it('reads BabelStone ⺝ in 胃 as 肉 #130 with its recorded meat form', () => {
+    expect(contextualRadical('⺝', 'bottom', '胃')).toMatchObject({
+      radicals: [{ number: 130, glyph: '肉' }], form: { family: 130, glyph: '⺼' }, basis: 'declared',
+    });
+  });
+  it.each(['育', '背', '肯', '肖', '膏', '肾', '脊', '臂'])('keeps the BabelStone meat context in %s', owner => {
+    expect(numbers('⺝', 'bottom', owner)).toEqual([130]);
+  });
+  it.each(['有', '朗', '望', '期', '朝'])('keeps BabelStone ⺝ as 月 #74 in %s', owner => {
+    expect(numbers('⺝', 'bottom', owner)).toEqual([74]);
+  });
+  it('does not change standalone ⺝ or guess a meat identity without a declared radical', () => {
+    expect(numbers('⺝', 'bottom')).toEqual([74]);
+    expect(numbers('⺝', 'bottom', 'unknown')).toEqual([74]);
+    expect(radicalIdentity('⺝').radicals.map(radical => radical.number)).toEqual([74]);
+  });
   it('reads 日 in 曹 as 曰 #73 and 夂 in 夏 as 夊 #35', () => {
     expect(contextualRadical('日', 'bottom', '曹')).toMatchObject({ radicals: [{ number: 73 }], form: { glyph: '曰' } });
     expect(contextualRadical('夂', 'bottom', '夏')).toMatchObject({ radicals: [{ number: 35 }], form: { glyph: '夊' } });
@@ -128,6 +144,14 @@ describe('Radical variant cards use contextual forms', () => {
 // is the same breakdown, so the duplicate "Hanzi graphical structure" is hidden.
 describe('Breakdown agreement through contextual radical forms', () => {
   const tree = (character: string) => JSON.parse(fs.readFileSync('public/data/catalog.json', 'utf8')).trees[character];
+  it('consolidates 胃 direct-G ⺝ and recorded ⺼ without altering source equality', async () => {
+    const { gSourceDecompositions, matchesRecordedGSource, sameDecompositionTree } = await import('./character-enrichment');
+    const g = gSourceDecompositions(await readEnrichment('胃'))[0]?.tree;
+    expect(g?.children?.[1]?.glyph).toBe('⺝');
+    expect(matchesRecordedGSource(g ?? undefined, tree('胃'), '胃')).toBe(true);
+    expect(sameDecompositionTree(g ?? undefined, tree('胃'))).toBe(false);
+    expect(matchesRecordedGSource(g ?? undefined, tree('胃'))).toBe(false);
+  });
   it('treats 胖 G-source ⿰月半 as the recorded ⿰⺼半 because 胖 declares 肉 #130', async () => {
     const { matchesRecordedGSource } = await import('./character-enrichment');
     const { parseIdsTree } = await import('./ids-tree');

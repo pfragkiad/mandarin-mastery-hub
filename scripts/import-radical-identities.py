@@ -146,6 +146,9 @@ assert identities['釒']['radicals'] == [{'id': 'kangxi-167', 'number': 167, 'gl
 SHARED_FORMS = {
     '阝': {'families': {163: '⻏', 170: '阝'}, 'positions': {'right': 163, 'left': 170}},
     '月': {'families': {74: '月', 130: '⺼'}},
+    # BabelStone's exact U+2E9D token is moon standalone, but also writes the meat
+    # form in 胃 and other owners declaring 肉. Evidence below is direct-G only.
+    '⺝': {'families': {74: '月', 130: '⺼'}, 'evidenceSource': 'BabelStone direct-G'},
     '日': {'families': {72: '日', 73: '曰'}},
     '夂': {'families': {34: '夂', 35: '夊'}},
     # One-family look-alikes: a recorded family form whose code point is also an ordinary
@@ -179,8 +182,10 @@ strokes = json.loads((ROOT / 'public/data/radical-strokes.json').read_text(encod
 family_forms = {family['id']: {form['character'] for form in family['forms']} for family in strokes['families']}
 evidence = {glyph: {'declared': {}, 'positional': 0, 'contradictions': []} for glyph in SHARED_FORMS}
 
-def walk(node, owner):
+def walk(node, owner, source=None):
     shared = SHARED_FORMS.get(node['glyph'])
+    if shared and shared.get('evidenceSource') != source:
+        shared = None
     if shared:
         record = evidence[node['glyph']]
         number = declared.get(owner)
@@ -194,10 +199,67 @@ def walk(node, owner):
     # Descending into a real component changes whose declared radical applies.
     child_owner = owner if node['glyph'] in OPERATORS or node['position'] == 'root' else node['glyph']
     for child in node.get('children', []):
-        walk(child, child_owner)
+        walk(child, child_owner, source)
 
 for character, tree in catalog['trees'].items():
     walk(tree, character)
+
+# Parse only complete recorded prefix expressions, retaining opaque numbered tokens.
+# Unsupported notation contributes no evidence. This mirrors src/lib/ids-tree.ts;
+# neither the tree nor its source bindings is rewritten by this presentation audit.
+POSITIONS = {
+    '⿰': ('left', 'right'), '⿱': ('top', 'bottom'),
+    '⿲': ('left', 'middle', 'right'), '⿳': ('top', 'middle', 'bottom'),
+    **{op: ('outer', 'inner') for op in '⿴⿵⿶⿷⿸⿹⿺⿼⿽'},
+    '⿻': ('first', 'second'), '⿾': ('original',), '⿿': ('original',),
+    '㇯': ('base', 'removed'),
+}
+def parse_ids(expression):
+    tokens = re.findall(r'\{\d+\}|.', expression)
+    cursor = 0
+    def read(position):
+        nonlocal cursor
+        if cursor >= len(tokens):
+            raise ValueError('Incomplete IDS')
+        glyph = tokens[cursor]
+        cursor += 1
+        node = {'glyph': glyph, 'position': position}
+        if glyph in POSITIONS:
+            node['children'] = [read(slot) for slot in POSITIONS[glyph]]
+        elif not (re.fullmatch(r'\{\d+\}', glyph) or glyph in '?？'
+                  or any(lo <= ord(glyph) <= hi for lo, hi in
+                         [(0x2E80, 0x2EFF), (0x31C0, 0x31EF), (0x3400, 0x4DBF),
+                          (0x4E00, 0x9FFF), (0xF900, 0xFAFF), (0x20000, 0x323AF)])):
+            raise ValueError('Unsupported IDS')
+        return node
+    try:
+        tree = read('root')
+        return tree if cursor == len(tokens) else None
+    except ValueError:
+        return None
+
+def tree_encoding(node):
+    if node is None:
+        return None
+    if node.get('children'):
+        return [node['glyph'], *[tree_encoding(child) for child in node['children']]]
+    return None if node['glyph'] in '?？' else node['glyph']
+
+for path in sorted((ROOT / 'public/data/character-enrichment').glob('*.json')):
+    envelope = json.loads(path.read_text(encoding='utf8'))
+    owner = envelope.get('character')
+    if not owner:
+        continue
+    # Accept annotations only while their recorded tree binding matches the catalogue,
+    # just as the browser does; stale handoffs cannot authorize contextual presentation.
+    encoded = json.dumps(tree_encoding(catalog['trees'].get(owner)), ensure_ascii=False, separators=(',', ':')) + '\n'
+    if hashlib.sha256(encoded.encode('utf8')).hexdigest() != envelope['record']['bindings']['treeChecksum']:
+        continue
+    for alternative in envelope['record']['comparison']['alternatives']:
+        if alternative['directG'] and '⺝' in alternative['expression']:
+            tree = parse_ids(alternative['expression'])
+            if tree:
+                walk(tree, owner, 'BabelStone direct-G')
 shared_forms = {}
 for glyph, shared in SHARED_FORMS.items():
     for number, form in shared['families'].items():
@@ -211,6 +273,7 @@ for glyph, shared in SHARED_FORMS.items():
         **({'positions': shared['positions']} if 'positions' in shared else {}),
         'evidence': {'declaredOccurrences': record['declared'], 'positionalOccurrences': record['positional']},
         'basis': 'Character declared radical (Unihan kRSUnicode via catalogue)' + (' · position rule with zero contradictions' if 'positions' in shared else ''),
+        **({'evidenceSource': shared['evidenceSource']} if 'evidenceSource' in shared else {}),
     }
 assert shared_forms['阝']['evidence']['declaredOccurrences'] == {'163': 77, '170': 80}
 
