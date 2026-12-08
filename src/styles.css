@@ -1251,6 +1251,20 @@ html .global-search.global-search-expanded { --detail-sheet-default-width: 1040p
 .babelstone-ref-char { width: 28px; height: 28px; font-family: var(--font-hanzi); font-size: 18px; }
 .library-list-view .babelstone-ref-char { width: 34px; height: 34px; font-size: 22px; }
 .babelstone-reference-line .tile-absent { white-space: normal; }
+/* Graphical grid card: the reading slot lists the related forms (collapsed when there are
+   none); the "part of" line carries the reference character as a hint tile with its reading. */
+.babelstone-variant-lines { flex-direction: column; align-items: flex-start; gap: 4px; min-height: 0; font-size: 13px; font-weight: 500; line-height: 1.4; }
+.babelstone-variant-lines:empty { display: none; }
+/* Same grid slot as a glyph card's reading line (beside the box; second row once stacked). */
+.library-page .word-card .word-open .babelstone-variant-lines { grid-column: 2; grid-row: 1; align-self: start; margin: 0; }
+.library-page .word-card .word-open[data-stacked] .babelstone-variant-lines { grid-column: 1; grid-row: 2; }
+.babelstone-part-ref { display: inline-flex; align-items: center; gap: 6px; margin-left: 4px; vertical-align: middle; }
+.babelstone-part-ref + .babelstone-part-ref { margin-left: 8px; }
+.babelstone-part-of .babelstone-ref-char { border-radius: 6px; }
+.babelstone-part-of .babelstone-ref-char strong { font-size: inherit; font-weight: 400; }
+.babelstone-part-ref .pinyin { font-size: 0.9em; font-weight: 500; }
+/* Nested readings are not the card's own reading line: keep them centred on their tile. */
+.library-page .word-card .word-open :is(.babelstone-part-ref, .graphical-structural-reading) .pinyin { align-self: center; grid-column: auto; grid-row: auto; }
 .babelstone-card-glyph { line-height: 1; color: var(--graphical-ink); }
 .babelstone-id-pill, .lesson-hint-pill.babelstone-id-pill { color: var(--graphical-ink); border-color: color-mix(in oklch, var(--graphical-ink) 40%, var(--border)); }
 .catalog-detail-glyph-row > .babelstone-detail-title-glyph { font-size: 56px; line-height: 1; color: var(--graphical-ink); }

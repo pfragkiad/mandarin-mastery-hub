@@ -170,7 +170,8 @@ type VariantTarget = { glyph: string; recordId: string; reading: string; meaning
  *  "structural variant of 玉 (yù 🔊) jade, precious stone, gem · in 74 characters (i)".
  *  The form opens the usual character quick card when quick cards are on (otherwise it
  *  links to its exact record); the reading, speaker and meaning are that form's own. */
-function VariantLine({ target, scope, basis, children }: { target: VariantTarget; scope?: ReactNode; basis?: string; children: ReactNode }) {
+/** `compact` (graphical grid cards): just the words, the boxed form, its reading and speaker. */
+function VariantLine({ target, scope, basis, compact = false, children }: { target: VariantTarget; scope?: ReactNode; basis?: string; compact?: boolean; children?: ReactNode }) {
   const hints = useLessonHints();
   const label = openDetailsHint(target.glyph, 'Characters');
   return <span className="graphical-structural-variant" data-basis={basis}>
@@ -178,12 +179,12 @@ function VariantLine({ target, scope, basis, children }: { target: VariantTarget
     {hints?.enabled
       ? <HintChar glyph={target.glyph} className="graphical-structural-target" lang="zh-CN">{target.glyph}</HintChar>
       : <Link to="/characters" search={{ tab: 'Characters', id: target.recordId }} resetScroll={false} className="graphical-structural-target" lang="zh-CN" title={label} aria-label={label}>{target.glyph}</Link>}
-    {target.reading && <span className="graphical-structural-reading">(<span className="pinyin">{target.reading}</span><ExamplePronunciation request={characterAudioRequest(target.glyph, target.reading)} label={`${target.glyph} (${target.reading})`}/>)</span>}
-    {target.meaning && <MeaningText text={target.meaning}/>}
-    {scope && <span className="graphical-structural-words">· {scope}</span>}
-    <SourceInfo inline className="detail-footnote">
+    {target.reading && <span className="graphical-structural-reading">{!compact && '('}<span className="pinyin">{target.reading}</span><ExamplePronunciation request={characterAudioRequest(target.glyph, target.reading)} label={`${target.glyph} (${target.reading})`}/>{!compact && ')'}</span>}
+    {!compact && target.meaning && <MeaningText text={target.meaning}/>}
+    {!compact && scope && <span className="graphical-structural-words">· {scope}</span>}
+    {!compact && <SourceInfo inline className="detail-footnote">
       {children}
-    </SourceInfo>
+    </SourceInfo>}
   </span>;
 }
 
@@ -201,7 +202,7 @@ function VariantLine({ target, scope, basis, children }: { target: VariantTarget
 /** Detail card (no `limit`): the related forms sit in their own "Structural variants"
  *  section as ordinary small character cards (count in each header, arrow to the record).
  *  Filtering by a form lives in the "In a character" selector row, not here. */
-export function GraphicalRelationshipNotes({ query, limit, combined = NO_COMBINED }: { query: GraphicalRelationshipQuery | null; limit?: number | undefined; combined?: CombinedReasonParent[] | undefined }) {
+export function GraphicalRelationshipNotes({ query, limit, combined = NO_COMBINED, compact = false }: { query: GraphicalRelationshipQuery | null; limit?: number | undefined; combined?: CombinedReasonParent[] | undefined; compact?: boolean }) {
   const rows = useGraphicalRelationships(query);
   // One group per related form: its approved rows plus the characters that hold by the
   // combined reason (never counted twice when a character is also approved).
@@ -245,6 +246,8 @@ export function GraphicalRelationshipNotes({ query, limit, combined = NO_COMBINE
     return { group, row, parents, scope, hint, entry: entryOf(group.target.glyph) };
   });
   const cards = parts.filter(part => part.entry);
+  // Grid card: bare lines for the card's own reading slot (the card supplies the hint scope).
+  if (compact) return <>{parts.map(part => <VariantLine key={part.group.target.recordId} compact basis={part.row ? 'approved' : 'combined'} target={part.group.target}/>)}{shown.length < all.length && <span className="graphical-relationship-more">+{all.length - shown.length} more</span>}</>;
   return <SentenceHints backLabel="Component"><div className="graphical-relationship" data-relationship-count={rows.length}>
     {/* Detail card: one section, one shared small character card per related form. */}
     {cards.length > 0 && <div className="graphical-variant-card">

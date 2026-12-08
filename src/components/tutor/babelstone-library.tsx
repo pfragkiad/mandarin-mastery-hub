@@ -249,12 +249,10 @@ export function BabelStoneCard({ item, selected, charMap, onDetails }: {
     </span></div>
     <div ref={tileRef} className="word-open catalog-entry">
       <span className="word-character">
+        {/* Reading slot: the related forms this part stands for (form, reading, speaker); empty
+            and collapsed for parts with none. */}
         <SentenceHints backLabel={backLabel}>
-          <span className="pinyin babelstone-reference-line" aria-label={references.length ? `Reference characters ${references.join(' ')}` : 'No reference character recorded'}>
-            {references.length
-              ? references.map(char => <ReferenceCharTile key={char} char={char} charMap={charMap}/>)
-              : <span className="tile-absent">No reference character recorded</span>}
-          </span>
+          <span className="babelstone-reference-line babelstone-variant-lines"><GraphicalRelationshipNotes query={{ partId: detailId }} limit={2} compact/></span>
         </SentenceHints>
         <span className="tile-hanzi-row" style={{ '--forms-per-row': 1 } as CSSProperties}>
           <strong lang="zh-CN" className="tile-form" aria-label={ariaGlyphLabel}>
@@ -266,10 +264,20 @@ export function BabelStoneCard({ item, selected, charMap, onDetails }: {
           </strong>
         </span>
       </span>
-      <span className="word-meaning catalog-entry-meaning">{meaningText}</span>
+      {/* "part of 现": each reference character named in the text becomes its hint tile with
+          its own reading and speaker; the words around it stay as recorded. */}
+      <SentenceHints backLabel={backLabel}>
+        <span className="word-meaning catalog-entry-meaning babelstone-part-of" aria-label={meaningText}>
+          {[...meaningText].map((ch, i) => {
+            if (!references.includes(ch)) return ch;
+            const target = charMap.get(ch);
+            return <span key={i} className="babelstone-part-ref"><ReferenceCharTile char={ch} charMap={charMap}/>{preferences.pinyin && target?.pinyin && <><span className="pinyin">{target.pinyin}</span><ExamplePronunciation request={characterAudioRequest(ch, target.pinyin)} label={`character ${ch}`}/></>}</span>;
+          })}
+          {/* A reference character the text does not name still gets its tile. */}
+          {references.filter(ch => !meaningText.includes(ch)).map(ch => <span key={ch} className="babelstone-part-ref"><ReferenceCharTile char={ch} charMap={charMap}/></span>)}
+        </span>
+      </SentenceHints>
     </div>
-    {/* Approved related historical forms only; absent (no box, no gap) for every other part. */}
-    <GraphicalRelationshipNotes query={{ partId: detailId }} limit={2}/>
     <RecordCardFooter metadata={countLabel} hanzi={ariaGlyphLabel} bookmarked={false} onBookmark={() => undefined} comfortable={preferences.libraryView === 'list'} footerRef={footerRef} hideBookmark hidePractice onDetails={() => onDetails(detailId)}/>
   </article>;
 }
