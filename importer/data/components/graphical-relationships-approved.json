@@ -2,6 +2,2079 @@
   "schemaVersion": 1,
   "attribution": "Owner-approved runtime relationships for graphical components. Authored by hand; one row per exact parent occurrence. Empty until the owner approves a candidate from graphical-relationships-review.json.",
   "sourcePriority": "howell-over-shuowen-on-conflict",
-  "rowFields": ["partId", "parentGlyph", "token", "expression", "qualifiers", "path", "treeChecksum", "targetGlyph", "sourceEntryId", "sourceTextSha256", "approvedBy", "approvedOn", "note"],
-  "approvals": []
+  "rowFields": [
+    "partId",
+    "parentGlyph",
+    "token",
+    "expression",
+    "qualifiers",
+    "path",
+    "treeChecksum",
+    "targetGlyph",
+    "sourceEntryId",
+    "sourceTextSha256",
+    "approvedBy",
+    "approvedOn",
+    "note"
+  ],
+  "approvals": [
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "斑",
+      "token": "𤣩",
+      "expression": "⿲𤣩文王",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "9adc87450dfb4d21ede0da403f34a349b3a4c58eeda1b1e8c61e66e2765f7987",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:6591",
+      "sourceTextSha256": "8ae316e4062bb43013cf747d3c6f855e9df7479ab8ced049d6b1453fab07b91c",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "玎",
+      "token": "𤣩",
+      "expression": "⿰𤣩丁",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "c02049caf782b379e2edbde0e230b4bc171852f33791fa771a017b26c6192fbe",
+      "targetGlyph": "玉",
+      "sourceEntryId": "shuowen:152",
+      "sourceTextSha256": "284618cd1ef60a79937571ab81712aa177ad47132f8818fd705f4a1ffb999e5e",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "玓",
+      "token": "𤣩",
+      "expression": "⿰𤣩勺",
+      "qualifiers": "GHTK",
+      "path": [
+        0
+      ],
+      "treeChecksum": "a3b53283e202008bf07373cf8389ba0ae71985080635ddbf9513bed22f26f032",
+      "targetGlyph": "玉",
+      "sourceEntryId": "shuowen:190",
+      "sourceTextSha256": "ffe54bfd5efc38605cad9895c2dbe7f3cf23a224a81167e417c49999fe7fcad8",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "玖",
+      "token": "𤣩",
+      "expression": "⿰𤣩久",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "ba16acea8ff0c04b553a91385d0673dab7bbaebe6328cf04bdc05b98d6e73d98",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:7396",
+      "sourceTextSha256": "dda395b653a953ddc0fb2fbe384a8118d8b10e196971e287e7006f1bfb154738",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "玗",
+      "token": "𤣩",
+      "expression": "⿰𤣩于",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "8c0fb80cc0f94ac9e7b6569c644fc177106ece923c9aa58d50eb845a8c96e11b",
+      "targetGlyph": "玉",
+      "sourceEntryId": "shuowen:182",
+      "sourceTextSha256": "726942cccc69768f6c373c605f175235676e0e52e1cb281b5717e3c853f3e356",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "玟",
+      "token": "𤣩",
+      "expression": "⿰𤣩文",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "180bab9d55f02afe96ef5544c0c5be5d1cd184a06e4ff0ded0fac35c3268f63d",
+      "targetGlyph": "玉",
+      "sourceEntryId": "shuowen:195",
+      "sourceTextSha256": "61cf414ef68436d15c2e2e9b400148691783aeb33b8b35852bb346122bc6da54",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "玨",
+      "token": "𤣩",
+      "expression": "⿰𤣩王",
+      "qualifiers": "GHTJP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "1cccaff9250dbaf9ed0703f7886d710a692c22386b5405b656fdccc8cb478854",
+      "targetGlyph": "玉",
+      "sourceEntryId": "shuowen:221",
+      "sourceTextSha256": "b7cd4b2094d3f757e142cca13d8e70985a162f311eb0191862e302a5e02149cb",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "玩",
+      "token": "𤣩",
+      "expression": "⿰𤣩元",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "9a24b9ee2da3446566124ef5263f5975eb9367db52be1acb8cc7055c15d123fa",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:73a9",
+      "sourceTextSha256": "3b0f0a821a2d88d7511f29479c97c247191bc85d673d902e80ed854e206ab098",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "玫",
+      "token": "𤣩",
+      "expression": "⿰𤣩攵",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "21288371b7e033354e252084d64c221440135d216627b941229eafd09ea00098",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:73ab",
+      "sourceTextSha256": "08c2f2674061e0c1fe93d1e4eba14bd1d2e6d958fb4b876f57b0178d3ebbd753",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "玲",
+      "token": "𤣩",
+      "expression": "⿰𤣩令",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "906a750d81c8b5621585021a9e1c53a1840cc9541e60b4c29f5076c428fef761",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:73b2",
+      "sourceTextSha256": "9d6020e0fc34e45707cf258edac97f8f10959092ca8c9164be132a0dfd83e5dd",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "玷",
+      "token": "𤣩",
+      "expression": "⿰𤣩占",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "2ea422c6e9f07f0752d4820f525e909201db6bbb5d2387a004d1bb4598f74d7e",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:73b7",
+      "sourceTextSha256": "1421a36de2a157f405990181daa08f50f806eb27eeb31a934283cf9eedf392de",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "玻",
+      "token": "𤣩",
+      "expression": "⿰𤣩皮",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "cbf9e35be55df3ebd6d82c2de6a54320f929ee6361b928b291782cb0b3fc65b4",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:73bb",
+      "sourceTextSha256": "9207b0bed5a88323cf9103358df3ddf6abcc613021a96d2f3030c91296687ee6",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "珀",
+      "token": "𤣩",
+      "expression": "⿰𤣩白",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "3777789f30a2cbaea91bdadcd3520e264649e001040cee017d1f037626a1b1e6",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:73c0",
+      "sourceTextSha256": "f5349d52325613b31dde307edc0ae14596cbdc485a3262bc87409de86ea89b3e",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "珂",
+      "token": "𤣩",
+      "expression": "⿰𤣩可",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "53b20ff00652549cafd1b2678ab10ead58e6c39c91c817e498792c7ce106b3d9",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:73c2",
+      "sourceTextSha256": "f7f02dbf74642f28a3784d18e7d0e433513542081567190559dd8dfff086875a",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "珈",
+      "token": "𤣩",
+      "expression": "⿰𤣩加",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "e8375d032c10b64f55e7906a3611f03db720aeec1b9440a629a47c7d2288de0e",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:73c8",
+      "sourceTextSha256": "0e7ff7ca89a330a923252b255baf59a8425763c1681d1867a4401c315a45dc2e",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "珉",
+      "token": "𤣩",
+      "expression": "⿰𤣩民",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "bc0930ca4f2fce392d0a1b9a8b09cfa2898fb6d5424fbf8d5cfc2334ae6b22ba",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:73c9",
+      "sourceTextSha256": "6f8a3d00cbe8f384a9f6d8cf0822c0ad898dce63bab78a52ddfaeba18f7f14f4",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "珊",
+      "token": "𤣩",
+      "expression": "⿰𤣩册",
+      "qualifiers": "GPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "fc9ba64d001dc63f98c1fa26e32cbdc789038337f0701ed8d69d8a19f3685831",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:73ca",
+      "sourceTextSha256": "da36e7eb2f8d0e7366757c084808a3d77d7df033dfcbf74569495c6dcde1a363",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "珍",
+      "token": "𤣩",
+      "expression": "⿰𤣩㐱",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "d11621fad4c7ad422509337b6c40d476ce94504fedbd9055fced0bb850d613e7",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:73cd",
+      "sourceTextSha256": "f0fe934cdfd85e07ac71b0a542ff12047dcb7a88a3f88e1c243d51c1e9def2a9",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "珙",
+      "token": "𤣩",
+      "expression": "⿰𤣩共",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "f788e3ef73d9bef217a0dbe44aeb491c4d3dbb90a55f19ecaec8874a16233050",
+      "targetGlyph": "玉",
+      "sourceEntryId": "shuowen:220",
+      "sourceTextSha256": "14bd4da2741c1ca44963e65ba3fc963f46b3451ffc6639df287f9973aca03446",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "珠",
+      "token": "𤣩",
+      "expression": "⿰𤣩朱",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "2ce27c0fcddd3de8a0eb8ada5af5fccffdca7d7e126c72712b49d1b6ac95cf74",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:73e0",
+      "sourceTextSha256": "ffe919ff5521a78df771ecb88eebab5abc782db9f4f612853c9109bf7a0305e4",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "珥",
+      "token": "𤣩",
+      "expression": "⿰𤣩耳",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "0593c50a8e7933e6d178fddc382e43073f9f68ab260e5b0de7d4f8d3ac56d842",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:73e5",
+      "sourceTextSha256": "87e4ca665640f536f9d5ceff77cb5647b9334a4b0b0e58bc09fda6540529605d",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "珧",
+      "token": "𤣩",
+      "expression": "⿰𤣩兆",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "d3dd0409c6ffaf8c98968138b05ebbfd8eb0d8bd658220498c35041813cd7522",
+      "targetGlyph": "玉",
+      "sourceEntryId": "shuowen:194",
+      "sourceTextSha256": "3994a4190151ed398303f923b7f99216f2a997393215d0f5eb9bd4448ae3732a",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "珩",
+      "token": "𤣩",
+      "expression": "⿰𤣩行",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "cecf0f1888cffd1779eb4897292b257dff76f389cd794ef2b36c42afd6e68d38",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:73e9",
+      "sourceTextSha256": "26db4aab473617acaa4702d667044ac2711c03e5ad9bd5883f2076fd96859f2a",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "班",
+      "token": "𤣩",
+      "expression": "⿲𤣩⿰丶丿王",
+      "qualifiers": "GHTKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "b5344b4ca8a96549e1b9a3e0bca8d2eabfa8209f1a05eaf4e1be09cd27ec8635",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:73ed",
+      "sourceTextSha256": "b7580efd986aa269c6459a657633be734c1b4bdfa87455dfa834137922d1f962",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "珮",
+      "token": "𤣩",
+      "expression": "⿰𤣩𫥞",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "a78d3d1f0207ed48075e077c1d8e4e6d10d83cdd3c45310e391912b0194285fe",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:73ee",
+      "sourceTextSha256": "d12ce95ade740a4d6324ed3d1b601c3691a67f33f02c85c01a7ecf1b649e9325",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "現",
+      "token": "𤣩",
+      "expression": "⿰𤣩見",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "2c3ebcef8b2a31af3ef40817118bbe183a39491fb0f658de49794741bec8219a",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:73fe",
+      "sourceTextSha256": "0ff2257c822bf46548d18abe0507aca81683a5840ea2d22e066ed98e33d06890",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "球",
+      "token": "𤣩",
+      "expression": "⿰𤣩求",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "dfd6e812d90dbeaeb64a747af110cc1f816d223617b8047c97e42e5686113463",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:7403",
+      "sourceTextSha256": "55b7138c33fa95906f71bc22ea12d96fed8f05ad46016b49d637c8d5c241cbdf",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "琅",
+      "token": "𤣩",
+      "expression": "⿰𤣩良",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "730323eb8c08ffd59a5d80189645fc29f86a95cae2a50b2a89e391ef401afb91",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:7405",
+      "sourceTextSha256": "42436ab7212edb559ddd2a4687a58e1c363797018754010823c11a2b26a3d84a",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "理",
+      "token": "𤣩",
+      "expression": "⿰𤣩里",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "0d7392634325c61ee0f5ccc8ba2bfa6b1f84e1726121f91fad8bbe7ea824796f",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:7406",
+      "sourceTextSha256": "a1e59489780eaaa4c285f028e5216d05306fdd48118917143228848fd97fcc99",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "琉",
+      "token": "𤣩",
+      "expression": "⿰𤣩㐬",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "6d3066331ae62ce0d4f6ef084a2fae916c9f6381898bd51f0bdb5d22aa71af00",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:7409",
+      "sourceTextSha256": "48f40069172910a7f8543e1bb88268c4bb81ca0d55fcc2536faa2252a568a223",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "琚",
+      "token": "𤣩",
+      "expression": "⿰𤣩居",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "31f515a9c7fb89cd6b024f137c5c8d877681237895fafeca5749fe4d3c1e5d28",
+      "targetGlyph": "玉",
+      "sourceEntryId": "shuowen:160",
+      "sourceTextSha256": "0f78a7236141131d79fe4f21a028bc1538331f176adeecf6cc2d28c4e1730aec",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "琛",
+      "token": "𤣩",
+      "expression": "⿰𤣩罙",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "5073b9fd3a2e96872c1c56c7c29d4dbab5fcafdfcc7978418e4babb5430adf87",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:741b",
+      "sourceTextSha256": "3942d6040f04c8bc32c1caf782304fe8e4b6aed42b29f397291019246e21695f",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "琢",
+      "token": "𤣩",
+      "expression": "⿰𤣩豖",
+      "qualifiers": "GHTKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "97f5206e6cb046546873556ef5edc70928ed1ce99e92079e360372536e5260a4",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:7422",
+      "sourceTextSha256": "6762eb0c1f2e74c492d6bc7c66ce450b92a4739585a799bb9318a33188f27b37",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "琥",
+      "token": "𤣩",
+      "expression": "⿰𤣩虎",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "925bdcf0ba06d31f819680b51dfac2c2a32bbd69eeba7df089c095944a6dbd8c",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:7425",
+      "sourceTextSha256": "c7153de08a0c4092ab3e7f688445aceb284c4e26688b914a00cf5040b4cbeb1c",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "琦",
+      "token": "𤣩",
+      "expression": "⿰𤣩奇",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "6003b6571d3c0f8475ee887829254cd9af4e8009f5c821955f8cd4c3066fb94f",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:7426",
+      "sourceTextSha256": "abb49bde0936a1915a5e0460aa59ceabae3f7091f11c1580d21e609f0faddf2b",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "琨",
+      "token": "𤣩",
+      "expression": "⿰𤣩昆",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "3178d7adb4b9620833ebd4b363b38e177a6cb675ec4803a16733a6f089a74dd2",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:7428",
+      "sourceTextSha256": "bdb1ef839f7818ed8fdf1a0b9c5e4dec3688c4506326a334bee7a1112fd33001",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "琪",
+      "token": "𤣩",
+      "expression": "⿰𤣩其",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "b4169dcbb7d9074c8906635c01351944889834bf6dcddc9cc0c887d992ad0210",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:742a",
+      "sourceTextSha256": "a546f09c7e24b67a0373d2fdd585f4830e0dc124dfc223cf022520bbf5ecbed3",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "琬",
+      "token": "𤣩",
+      "expression": "⿰𤣩宛",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "b9b1626b16d3c679df12da30d05e13bc7d75eaf3aac9902b4532cc257e47b889",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:742c",
+      "sourceTextSha256": "f92ec188b94bd65a19bfd176f9ff28717bb86d1686296f60e051e049d41066a4",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "琮",
+      "token": "𤣩",
+      "expression": "⿰𤣩宗",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "8b766c4c4230259379c84e8314e62789809528e064dfb74d93ceea9b066f4da0",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:742e",
+      "sourceTextSha256": "87db9a2c32065d8ea445b8fa4083b23a4246ff193eeaaf3c6c86105b1004ef0a",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "琰",
+      "token": "𤣩",
+      "expression": "⿰𤣩炎",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "2a7cdba97a8e5430d9dfaaf38bd56e709c575e4d355ed4d5366f13a97d913e0a",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:7430",
+      "sourceTextSha256": "89406530684cb4cf24ef4d829762da47d0ae2c248f8615608e099f8e64ce4808",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "琳",
+      "token": "𤣩",
+      "expression": "⿰𤣩林",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "7f5c8e041d393145d049e3c3b5cd017b2fdb26df77b0726c85f1186fa90e3fa8",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:7433",
+      "sourceTextSha256": "33449b9891c6f8c1a76b3c9dfd8a7957c0d851547208e677d4459f7fcd8423d7",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "瑁",
+      "token": "𤣩",
+      "expression": "⿰𤣩冒",
+      "qualifiers": "GHTKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "1504c54928a1965d3948ebb9a3229d777be746dff395edfec03cbc543f1ce847",
+      "targetGlyph": "玉",
+      "sourceEntryId": "shuowen:120",
+      "sourceTextSha256": "b6b947b2d88cd1bd172183a6cbb0374b77b1e4fa54d556b3172998e1bac3c400",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "瑄",
+      "token": "𤣩",
+      "expression": "⿰𤣩宣",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "38d7ac38b6d796d29b0ffeaf796a71cc1f25f6eb7e9bd7a1a19bfccdb5303886",
+      "targetGlyph": "玉",
+      "sourceEntryId": "shuowen:219",
+      "sourceTextSha256": "a89bb39f326b8f41e2f1398533968d43c766466a5a0fad5048d6ced19a10c484",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "瑕",
+      "token": "𤣩",
+      "expression": "⿰𤣩叚",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "57a89258e9b989108e5def011231c8a6480d901dc38a8ab5f745aab76fa160d2",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:7455",
+      "sourceTextSha256": "82599e3712321bc6552e0f069dd9e69070ca7adbe1512e68f4831305a1f3b1b3",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "瑗",
+      "token": "𤣩",
+      "expression": "⿰𤣩爰",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "db2e2515582dba50fd35ef60e51b8e1f940c36e85685ae031e0841538632db00",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:7457",
+      "sourceTextSha256": "83f895bb110f787ac58ec1660ed5729fc07f9fa703b4615875dc60187329e471",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "瑙",
+      "token": "𤣩",
+      "expression": "⿰𤣩𡿺",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "b83703a88ae9e98a63ff4104c3c5cae5bf33e8ad1259a2cf2c702db9f488979a",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:7459",
+      "sourceTextSha256": "ac6207bce80c4f4d28dad281c3e209644ee317c62dd271d6e17040b093cc0ae2",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "瑚",
+      "token": "𤣩",
+      "expression": "⿰𤣩胡",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "d9c4ac9a223cb2aec0b32c812306023838427ef6e8bc7ba418d418944c84d5f9",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:745a",
+      "sourceTextSha256": "2d7b30ef6e7e744c8fcde2b2ff3603eb69b980c345a7f6702640b06a808c2b7e",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "瑛",
+      "token": "𤣩",
+      "expression": "⿰𤣩英",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "a3cc22018ab0e1334e0cb2949de0527e43a99bd00e643681d6574b232b8abb64",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:745b",
+      "sourceTextSha256": "d27323780d303fb0e6fb2a29bd2d4e6e6eaec1cba48be3b58991f2f54379ebbc",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "瑜",
+      "token": "𤣩",
+      "expression": "⿰𤣩俞",
+      "qualifiers": "GHT",
+      "path": [
+        0
+      ],
+      "treeChecksum": "9b5f7b9fc1f5bf355720600b59724e16c9b4245196f87938918a4cfae9cf017c",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:745c",
+      "sourceTextSha256": "9e1fa419923cf972d7bcb10170fe5cee0d161b5ebf6982516eddcab294f2d9ac",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "瑞",
+      "token": "𤣩",
+      "expression": "⿰𤣩耑",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "d2c4089ecfa484285d31140832b7fbf3f720acdcb84166095fb207a54e929ab5",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:745e",
+      "sourceTextSha256": "123c113226f78d355c20cb733d215a7f2201061a7d9a0dacd528b9fadcf8ebae",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "瑣",
+      "token": "𤣩",
+      "expression": "⿰𤣩𧴪",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "41114c8d662ea4de9f3aeebd620e30a4d75ae5034c4b58dc6c1352406dcdc948",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:7463",
+      "sourceTextSha256": "34c0d01c4a8a80899261a8ad85591090cfc8380880470a10278629ca3bd2346b",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "瑤",
+      "token": "𤣩",
+      "expression": "⿰𤣩⿱𱼀缶",
+      "qualifiers": "G",
+      "path": [
+        0
+      ],
+      "treeChecksum": "013272afc1da821fec237a73f70b5274538b3f25efe05c13f5fb57f0c19763ca",
+      "targetGlyph": "玉",
+      "sourceEntryId": "shuowen:188",
+      "sourceTextSha256": "3f2ca8b775041f5dddfc09f37560414965248372862ecd0261a5f608899080a5",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "瑪",
+      "token": "𤣩",
+      "expression": "⿰𤣩馬",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "acad3ee54201d410b0c6816b32d6a8fffc4f03bdf25d70630535fe798fd91ba5",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:746a",
+      "sourceTextSha256": "c223b2d870b6b441f6f88d8a6ea46c90c88a1a6d97941f278a41b186c0148139",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "瑰",
+      "token": "𤣩",
+      "expression": "⿰𤣩鬼",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "2c06dc22cbfb00f26726e5e2ad6467483736d4141c2e08da2919fdc6a0d584d5",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:7470",
+      "sourceTextSha256": "9dae9ed1394f463b6e9601ea468a16bfaa7008adde8a4ddf4f6482b8d4104745",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "瑱",
+      "token": "𤣩",
+      "expression": "⿰𤣩真",
+      "qualifiers": "GHT",
+      "path": [
+        0
+      ],
+      "treeChecksum": "157cecb60cdcda2b8cda6091325b681edeafabf327b0a95c86971e9ebc7d21b3",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:7471",
+      "sourceTextSha256": "4f7e86777f1553d0def91586fd6436c8a59beea17110817ee540c45d74319bb5",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "瑶",
+      "token": "𤣩",
+      "expression": "⿰𤣩䍃",
+      "qualifiers": "G",
+      "path": [
+        0
+      ],
+      "treeChecksum": "013272afc1da821fec237a73f70b5274538b3f25efe05c13f5fb57f0c19763ca",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:7476",
+      "sourceTextSha256": "e49c5389e565add50a94537895e25b5fd80ace96a2230407cc9dd6c1939180cd",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "瑾",
+      "token": "𤣩",
+      "expression": "⿰𤣩堇",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "4602ba09bee58404241b9198f484b3cdeed4e070160f8e90fb2c8a7a3f32714d",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:747e",
+      "sourceTextSha256": "17f70455a8eab3e010a458cfc529d07884312249f9efa218b94cd4366fd4e575",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "璀",
+      "token": "𤣩",
+      "expression": "⿰𤣩崔",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "ed9065da92f74c49d6495a255e62d11c8a3fb13de395f4270db54169e78584ac",
+      "targetGlyph": "玉",
+      "sourceEntryId": "shuowen:216",
+      "sourceTextSha256": "41c8eaa843676a034e99bffcdc08f0ab8667e34ad90103dc1738387740666c12",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "璁",
+      "token": "𤣩",
+      "expression": "⿰𤣩悤",
+      "qualifiers": "GHJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "8e64826e1868cbdc31ee3b9101ba088bd3934a21e51ee1901edd582ca86f9a61",
+      "targetGlyph": "玉",
+      "sourceEntryId": "shuowen:169",
+      "sourceTextSha256": "246e43e76e17df515519618d58ed9936d4328d724fcc934919bc763e7a071514",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "璃",
+      "token": "𤣩",
+      "expression": "⿰𤣩离",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "6be2b5bef542ad5bc72769a8aa9a0424605bbe2a3137ca9b138ebd1f3c3dde13",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:7483",
+      "sourceTextSha256": "2c5be064760ed414c2db5acd3a0ae3590c692650aa3f21da4afbbe4cd76b071e",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "璇",
+      "token": "𤣩",
+      "expression": "⿰𤣩旋",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "e3492afa4d8dc83e6a96291c9845cb73e64593f709b17d2a33a38f21f7aff8e9",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:7487",
+      "sourceTextSha256": "e57843c8a16cf714a0ef8d77e656d5ec12725e933aaea3e8f643b49095080c5d",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "璋",
+      "token": "𤣩",
+      "expression": "⿰𤣩章",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "e1b7de188c24e68bbb69ee55607961b5a966fe4bd0f4597033827ffee34e7ca2",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:748b",
+      "sourceTextSha256": "f3d140792109e9e14d580206d33f1762cd506daf5a3e4785bbd176d145072768",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "璐",
+      "token": "𤣩",
+      "expression": "⿰𤣩路",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "d0060b0df092ef1592f1aea77fc3c4dcbca49f67cb4fb59979de4cd069b04673",
+      "targetGlyph": "玉",
+      "sourceEntryId": "shuowen:98",
+      "sourceTextSha256": "3fa274734776e5993642ab828d1a0a47baeab7905ec36a0df8cb77549c54e281",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "璜",
+      "token": "𤣩",
+      "expression": "⿰𤣩黄",
+      "qualifiers": "G",
+      "path": [
+        0
+      ],
+      "treeChecksum": "2b16446d52a531b5f9663bc33a45f03172673b8155dfd9da4e92f3350f35a678",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:749c",
+      "sourceTextSha256": "13b2bc90aa73a735d33c13b5132589c27dcede2b3b537e63b7901cc09f395071",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "璞",
+      "token": "𤣩",
+      "expression": "⿰𤣩菐",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "540fa1d85499095df09ce6f9a6f1bb7e6bd8f5da8c7ff6e717184491b3ca7b17",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:749e",
+      "sourceTextSha256": "ea45f58abd873d0eda1f1e3c1cce89a436af73da970542890ccf74e4eca50ce8",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "璣",
+      "token": "𤣩",
+      "expression": "⿰𤣩幾",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "100c1beda4f3da4f829a621db60eafdeecb8693e116139b951766982973b1beb",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:74a3",
+      "sourceTextSha256": "b5b894b8a5d1e9e9efeda3fcb0bcbbfeb7f27b6dc98d6ff610c4d9f30e115d7c",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "璨",
+      "token": "𤣩",
+      "expression": "⿰𤣩粲",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "4a681d913dc7bff3ba443f049863d6b780755bfcbf8cd441467fd671109ebb8e",
+      "targetGlyph": "玉",
+      "sourceEntryId": "shuowen:217",
+      "sourceTextSha256": "8371645537e4c1b0b152bd1aa443f505d9903f2c2736390987a04392e683fd1c",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "璩",
+      "token": "𤣩",
+      "expression": "⿰𤣩豦",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "eb83a2fd0b431962b1663ded7c2ad6d78dd98001e997b0661a7f9c23680deed0",
+      "targetGlyph": "玉",
+      "sourceEntryId": "shuowen:208",
+      "sourceTextSha256": "7d0e3ef4b4946ce30a6591389b809de33fa8462868308cbe1e02ee6bba6ff782",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "環",
+      "token": "𤣩",
+      "expression": "⿰𤣩睘",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "8d537e2f2be6d1abf4da061acd40ffaf65d6ceaaef9a948f61a5eace9a83d196",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:74b0",
+      "sourceTextSha256": "d5e80fe29390582f054167f5a812598697ad9c08dd96719ccae0976d633758f1",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "瓅",
+      "token": "𤣩",
+      "expression": "⿰𤣩樂",
+      "qualifiers": "GHTKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "0b865bc751582f609a22f8b1185e4e51402a0ac037b8ad4e5e84b9b341a2ac1c",
+      "targetGlyph": "玉",
+      "sourceEntryId": "shuowen:191",
+      "sourceTextSha256": "ef2f8a989a902edbe35609324c27103ea16da4b9d0c623f72e91c402e28d2371",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "瓊",
+      "token": "𤣩",
+      "expression": "⿰𤣩夐",
+      "qualifiers": "GJK",
+      "path": [
+        0
+      ],
+      "treeChecksum": "e01006bcc353de4eba2e7e0d7dbeb160847f4121ee22a32a2d273e18cd71e552",
+      "targetGlyph": "玉",
+      "sourceEntryId": "shuowen:94",
+      "sourceTextSha256": "4631f207faa6aeaf46562fe669bc30d8fc85cd89b22d7c98de929cbe15776411",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "瓏",
+      "token": "𤣩",
+      "expression": "⿰𤣩龍",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "d14cbe482cd00e7c647be4dec2872ae8ec38feb23007b5ac7949f3ce1972684e",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:74cf",
+      "sourceTextSha256": "10b735cbfa53d90a6f79bbf4aa9ff3a8a2d06f14a3c47808b74a614fdd0cf375",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "瓔",
+      "token": "𤣩",
+      "expression": "⿰𤣩嬰",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "81bdefa392a87a2f293d0b3b624ef8170adb40c5b1548a2cce0323bcd3b16dd3",
+      "targetGlyph": "玉",
+      "sourceEntryId": "howell:74d4",
+      "sourceTextSha256": "50bbdebf9e318503a85f47b98aa1a70c178e23e5c8557fc745ba15b387417d0c",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:248E9",
+      "parentGlyph": "頊",
+      "token": "𤣩",
+      "expression": "⿰𤣩頁",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "7ee1fc1a61f24c1f223e02890f5b301ac7feb25aebc48274015dfa5353fc4f3e",
+      "targetGlyph": "玉",
+      "sourceEntryId": "shuowen:5628",
+      "sourceTextSha256": "d48891277ee4c84e52c6199b7d7fb39d258a839c787ba7c3f3d3c62a8c3ef54a",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Positional jade radical variant (excluding 聽)"
+    },
+    {
+      "partId": "Unicode:27607",
+      "parentGlyph": "哀",
+      "token": "𧘇",
+      "expression": "⿳亠口𧘇",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        2
+      ],
+      "treeChecksum": "deed0f216e96ba5049572ab6c9b1dc9f5f6a5a448146d8f5555330d163596800",
+      "targetGlyph": "衣",
+      "sourceEntryId": "howell:54c0",
+      "sourceTextSha256": "183590f491770ff23e8b0b05e95eab7bacbdde6101352c5167da4bbc1f78f60d",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Split surrounding 衣 form (excluding 农)"
+    },
+    {
+      "partId": "Unicode:27607",
+      "parentGlyph": "睘",
+      "token": "𧘇",
+      "expression": "⿳罒𠮛𧘇",
+      "qualifiers": "GHTJKP",
+      "path": [
+        2
+      ],
+      "treeChecksum": "71d6e7b0158fc6b410c684fa98c32d2c57301635a53268d9653c74e2415ed4d0",
+      "targetGlyph": "衣",
+      "sourceEntryId": "shuowen:2127",
+      "sourceTextSha256": "40acb5829aa45300d3d5ccb9063454009f80e8c651d57740c2687997b4485ade",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Split surrounding 衣 form (excluding 农)"
+    },
+    {
+      "partId": "Unicode:27607",
+      "parentGlyph": "衣",
+      "token": "𧘇",
+      "expression": "⿱亠𧘇",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        1
+      ],
+      "treeChecksum": "23d24b8b86961a617efc7506e52b10ff0db7770994cc51ffe1c2348843298082",
+      "targetGlyph": "衣",
+      "sourceEntryId": "howell:8863",
+      "sourceTextSha256": "9383107def67d210d719f076aeb49682b4aa2a724556dab3476bea29d4debe68",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Split surrounding 衣 form (excluding 农)"
+    },
+    {
+      "partId": "Unicode:27607",
+      "parentGlyph": "表",
+      "token": "𧘇",
+      "expression": "⿱龶𧘇",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        1
+      ],
+      "treeChecksum": "9e46fb9aa170cea3833695c0ae977d403748bab820e567da7809a94b3552eb43",
+      "targetGlyph": "衣",
+      "sourceEntryId": "howell:8868",
+      "sourceTextSha256": "729f6fd2f58d129010dd7125435a5dd568ed3a6eff5b581ecbf558d27491fae0",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Split surrounding 衣 form (excluding 农)"
+    },
+    {
+      "partId": "Unicode:27607",
+      "parentGlyph": "衮",
+      "token": "𧘇",
+      "expression": "⿳亠公𧘇",
+      "qualifiers": "GHTKP",
+      "path": [
+        2
+      ],
+      "treeChecksum": "1b4e8164360768b76faccc3ca9f4006214591cac9609d626fb91441e22f98ee3",
+      "targetGlyph": "衣",
+      "sourceEntryId": "shuowen:5232",
+      "sourceTextSha256": "8e1754d6ab41cf636a8a7d596aab786982a0df49a7b823db35fe0d03d9e86edb",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Split surrounding 衣 form (excluding 农)"
+    },
+    {
+      "partId": "Unicode:27607",
+      "parentGlyph": "衰",
+      "token": "𧘇",
+      "expression": "⿳亠⿻口一𧘇",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        2
+      ],
+      "treeChecksum": "0d7532286f773b0c83a1bbbc4beb56f60a072159abcf970a2a619f3f5cb8b1f1",
+      "targetGlyph": "衣",
+      "sourceEntryId": "howell:8870",
+      "sourceTextSha256": "d6a9f936ef484c9ccc2cb0ab3179896b2439862d0d1106e08102e27187f743a1",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Split surrounding 衣 form (excluding 农)"
+    },
+    {
+      "partId": "Unicode:27607",
+      "parentGlyph": "衷",
+      "token": "𧘇",
+      "expression": "⿳亠中𧘇",
+      "qualifiers": "GHT",
+      "path": [
+        2
+      ],
+      "treeChecksum": "83a3777a6c5b7bcf58601923ff2b0dded9bb44dc3e9a6fa1cbcd38b794ad0aa6",
+      "targetGlyph": "衣",
+      "sourceEntryId": "howell:8877",
+      "sourceTextSha256": "1ae4855d5a7e8bcb603e8f578716c1efe879c7ceab1f65789223af4b623be5ae",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Split surrounding 衣 form (excluding 农)"
+    },
+    {
+      "partId": "Unicode:27607",
+      "parentGlyph": "袁",
+      "token": "𧘇",
+      "expression": "⿱𠮷𧘇",
+      "qualifiers": "GHTJKP",
+      "path": [
+        1
+      ],
+      "treeChecksum": "deed0f216e96ba5049572ab6c9b1dc9f5f6a5a448146d8f5555330d163596800",
+      "targetGlyph": "衣",
+      "sourceEntryId": "howell:8881",
+      "sourceTextSha256": "138cca0fab11bf263744ba4cf19cbe71f360f1716de9db022ecdcfabd3211728",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Split surrounding 衣 form (excluding 农)"
+    },
+    {
+      "partId": "Unicode:27607",
+      "parentGlyph": "袞",
+      "token": "𧘇",
+      "expression": "⿳亠㕣𧘇",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        2
+      ],
+      "treeChecksum": "0afa700dafd5ec1e497edfd296880021e3dd430d5eeab17a442d1d47197da53c",
+      "targetGlyph": "衣",
+      "sourceEntryId": "howell:889e",
+      "sourceTextSha256": "a290ea635370e7aed79f9770b89dd166870aaa0397594375f0cbcd6576b6bba1",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Split surrounding 衣 form (excluding 农)"
+    },
+    {
+      "partId": "Unicode:27607",
+      "parentGlyph": "袤",
+      "token": "𧘇",
+      "expression": "⿳亠矛𧘇",
+      "qualifiers": "GHTJKP",
+      "path": [
+        2
+      ],
+      "treeChecksum": "500076d64216d18f076b5c3a2971ad59cedc2350df28051542b8c989909d67e4",
+      "targetGlyph": "衣",
+      "sourceEntryId": "shuowen:5252",
+      "sourceTextSha256": "60a98042549a9b789d35ce6ca226bfb9187c23da524b4c6d4c5641d4b7e803b9",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Split surrounding 衣 form (excluding 农)"
+    },
+    {
+      "partId": "Unicode:27607",
+      "parentGlyph": "裏",
+      "token": "𧘇",
+      "expression": "⿳亠里𧘇",
+      "qualifiers": "GHTJKP",
+      "path": [
+        2
+      ],
+      "treeChecksum": "d1878eacb19adc9b3e127f9e3dfa1248fdfdfc0b7af1549548aee9315aabe653",
+      "targetGlyph": "衣",
+      "sourceEntryId": "howell:88cf",
+      "sourceTextSha256": "1a4ea75b0648c626c5a6281719685ac2df16543aab22345a3e4658c1302fe47d",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Split surrounding 衣 form (excluding 农)"
+    },
+    {
+      "partId": "Unicode:27607",
+      "parentGlyph": "裒",
+      "token": "𧘇",
+      "expression": "⿳亠臼𧘇",
+      "qualifiers": "GKPV",
+      "path": [
+        2
+      ],
+      "treeChecksum": "541240eca811b999c5feb1357f8d904d86a1c4d7a38bcc4c570fb2ade2f9a5ef",
+      "targetGlyph": "衣",
+      "sourceEntryId": "howell:88d2",
+      "sourceTextSha256": "06475a4dde20456d56fa07d98232135b7ee5f183dde44d5c85307d9ee76e53bd",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Split surrounding 衣 form (excluding 农)"
+    },
+    {
+      "partId": "Unicode:27607",
+      "parentGlyph": "裹",
+      "token": "𧘇",
+      "expression": "⿳亠果𧘇",
+      "qualifiers": "GHTJKP",
+      "path": [
+        2
+      ],
+      "treeChecksum": "3ef225753bb074a355147b6f6d09d81f18bab6333d6589cf21ca6a7a8bf38a86",
+      "targetGlyph": "衣",
+      "sourceEntryId": "howell:88f9",
+      "sourceTextSha256": "765d27f51064c9a5f3a3251feabef4fbf0e7be043c47a2f0ff87ae52c1d44fd4",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Split surrounding 衣 form (excluding 农)"
+    },
+    {
+      "partId": "Unicode:27607",
+      "parentGlyph": "褒",
+      "token": "𧘇",
+      "expression": "⿳亠保𧘇",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        2
+      ],
+      "treeChecksum": "ee2a78acd7cb55388714d1f8eb7ddd053c549974f0efe8579a9f8e687c14a534",
+      "targetGlyph": "衣",
+      "sourceEntryId": "howell:8912",
+      "sourceTextSha256": "7e430f2a7b2f2323f64284ed6d298f68408314fd230d01c0a815b7123f633a53",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Split surrounding 衣 form (excluding 农)"
+    },
+    {
+      "partId": "Unicode:27607",
+      "parentGlyph": "褱",
+      "token": "𧘇",
+      "expression": "⿳亠⿱罒⿴{11}丨𧘇",
+      "qualifiers": "GHTP[V][B]",
+      "path": [
+        2
+      ],
+      "treeChecksum": "45838191d5a606accbc5699b53081ba10651f54c687d19d650cb6f6dc3783757",
+      "targetGlyph": "衣",
+      "sourceEntryId": "shuowen:5264",
+      "sourceTextSha256": "a0646eea31de692b2f5f2139c439c73958aa75108c585aa3c1096165256ccf2b",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Split surrounding 衣 form (excluding 农)"
+    },
+    {
+      "partId": "Unicode:27607",
+      "parentGlyph": "褻",
+      "token": "𧘇",
+      "expression": "⿳亠埶𧘇",
+      "qualifiers": "GHTJP",
+      "path": [
+        2
+      ],
+      "treeChecksum": "24d0fe145de4cd826543b1e1b8a6517edefb44c593746ae50a2c8e7fe4d1917d",
+      "targetGlyph": "衣",
+      "sourceEntryId": "howell:893b",
+      "sourceTextSha256": "ece83f61d72969da89a16feb9470c87ea699221356248b9abed00b128217152b",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Split surrounding 衣 form (excluding 农)"
+    },
+    {
+      "partId": "Unicode:5405",
+      "parentGlyph": "僉",
+      "token": "吅",
+      "expression": "⿳{88}吅从",
+      "qualifiers": "GHTJKP",
+      "path": [
+        1
+      ],
+      "treeChecksum": "e52c4cf3b0bbe81d467971f73cbd7c034a1d1a6974eb1582d7ba549c7231c093",
+      "targetGlyph": "口",
+      "sourceEntryId": "howell:50c9",
+      "sourceTextSha256": "8990ff24db467761639996dd4598cafa2fe289d0e8cc3e0a573014564df5d46a",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Double 口 historical component"
+    },
+    {
+      "partId": "Unicode:5405",
+      "parentGlyph": "咢",
+      "token": "吅",
+      "expression": "⿱吅亏",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "954a95d554844f39ad55b6297dabd8d1a17d4d01906f283f1e7e74d5f977a5b0",
+      "targetGlyph": "口",
+      "sourceEntryId": "howell:54a2",
+      "sourceTextSha256": "ebba515790ab144e2359ff0d6a12e948e5a02a3d36c1658ec0332f8bd721e29b",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Double 口 historical component"
+    },
+    {
+      "partId": "Unicode:5405",
+      "parentGlyph": "品",
+      "token": "吅",
+      "expression": "⿱口吅",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        1
+      ],
+      "treeChecksum": "3052b7c36269ee618348656d52efec5904186002f81e0204259b95e2e55b5d1f",
+      "targetGlyph": "口",
+      "sourceEntryId": "howell:54c1",
+      "sourceTextSha256": "31a112868585c5a20f6c203df50127e574ac867f41cb5b5fe8aa54e0fbf0f657",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Double 口 historical component"
+    },
+    {
+      "partId": "Unicode:5405",
+      "parentGlyph": "哭",
+      "token": "吅",
+      "expression": "⿱吅犬",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "2bc15cbee5f85bf2fe1370156033d9c85c247fafafdd0726596069479966c780",
+      "targetGlyph": "口",
+      "sourceEntryId": "howell:54ed",
+      "sourceTextSha256": "af8d3c01a80603d922764bb323d2a12358a44b4204d73a08415ea907aab29980",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Double 口 historical component"
+    },
+    {
+      "partId": "Unicode:5405",
+      "parentGlyph": "喪",
+      "token": "吅",
+      "expression": "⿱⿻土吅{25}",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0,
+        1
+      ],
+      "treeChecksum": "81fe397b1da5380677bc193a8125dc456287832eefa1b7aa6011c1cc7ebd9e51",
+      "targetGlyph": "口",
+      "sourceEntryId": "howell:55aa",
+      "sourceTextSha256": "7e7a0612ad00a60134ba5b21e021d062a364b8193141479ca9ea7e62ccad0089",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Double 口 historical component"
+    },
+    {
+      "partId": "Unicode:5405",
+      "parentGlyph": "單",
+      "token": "吅",
+      "expression": "⿱吅⿻甲一",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "571dddd7cb1d959b4ff5426eecbf6e8dbc557fd9a752e9fd9b642a55bd155e69",
+      "targetGlyph": "口",
+      "sourceEntryId": "howell:55ae",
+      "sourceTextSha256": "18fb2e6d436cc89e79baa7450ae56aef95bc413e851c3a454b8530dcc009f0c7",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Double 口 historical component"
+    },
+    {
+      "partId": "Unicode:5405",
+      "parentGlyph": "器",
+      "token": "吅",
+      "expression": "⿳吅犬吅",
+      "qualifiers": "GHTKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "d35f5bf6bbb0c7030beaa0cc77ea2357c926bdacd20371c6a3964306f751711c",
+      "targetGlyph": "口",
+      "sourceEntryId": "howell:5668",
+      "sourceTextSha256": "515718c8b56b5dbd14aa7dbab0cc05e2f1321639b59a9fa48bd60cdb8cb0bd82",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Double 口 historical component"
+    },
+    {
+      "partId": "Unicode:5405",
+      "parentGlyph": "器",
+      "token": "吅",
+      "expression": "⿳吅犬吅",
+      "qualifiers": "GHTKPV",
+      "path": [
+        2
+      ],
+      "treeChecksum": "d35f5bf6bbb0c7030beaa0cc77ea2357c926bdacd20371c6a3964306f751711c",
+      "targetGlyph": "口",
+      "sourceEntryId": "howell:5668",
+      "sourceTextSha256": "515718c8b56b5dbd14aa7dbab0cc05e2f1321639b59a9fa48bd60cdb8cb0bd82",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Double 口 historical component"
+    },
+    {
+      "partId": "Unicode:5405",
+      "parentGlyph": "嚴",
+      "token": "吅",
+      "expression": "⿱吅𠪚",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "a17cad48f1b30fe11b12ea4e92f0a13bc0353c487a4cb4fae49f3f2519f2bf79",
+      "targetGlyph": "口",
+      "sourceEntryId": "howell:56b4",
+      "sourceTextSha256": "e410ea6012f0c8c7adbd2a0c63483d6b6a77bd0b8ff953781b84b47af59fc4f0",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Double 口 historical component"
+    },
+    {
+      "partId": "Unicode:5405",
+      "parentGlyph": "囂",
+      "token": "吅",
+      "expression": "⿳吅頁吅",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "8ea9462ac752625323c035cbe8197efc8a1c30bc6d89ab38e82b1b492b8841ff",
+      "targetGlyph": "口",
+      "sourceEntryId": "shuowen:1433",
+      "sourceTextSha256": "e149bc7131b532dcc79fa5ab4e09d036a0b4fc7b9d32f25f2586a14c0fffc319",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Double 口 historical component"
+    },
+    {
+      "partId": "Unicode:5405",
+      "parentGlyph": "囂",
+      "token": "吅",
+      "expression": "⿳吅頁吅",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        2
+      ],
+      "treeChecksum": "8ea9462ac752625323c035cbe8197efc8a1c30bc6d89ab38e82b1b492b8841ff",
+      "targetGlyph": "口",
+      "sourceEntryId": "shuowen:1433",
+      "sourceTextSha256": "e149bc7131b532dcc79fa5ab4e09d036a0b4fc7b9d32f25f2586a14c0fffc319",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Double 口 historical component"
+    },
+    {
+      "partId": "Unicode:45B5",
+      "parentGlyph": "蝨",
+      "token": "䖵",
+      "expression": "⿱卂䖵",
+      "qualifiers": "GHP",
+      "path": [
+        1
+      ],
+      "treeChecksum": "50ff0c3caaf7bd9b9b3d72bf846a4f589647745d0f52c481bd1831d2d46265a2",
+      "targetGlyph": "虫",
+      "sourceEntryId": "howell:8768",
+      "sourceTextSha256": "acfef496f27e6ac3d72823e472ad63232d12950f9622411eb5046100d56a6f66",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Double 虫 historical component"
+    },
+    {
+      "partId": "Unicode:45B5",
+      "parentGlyph": "螽",
+      "token": "䖵",
+      "expression": "⿱冬䖵",
+      "qualifiers": "GHTJKP",
+      "path": [
+        1
+      ],
+      "treeChecksum": "b5971d505345cf7de35071d2a1dc239485382b24d65e09d5794063aad07dc5b3",
+      "targetGlyph": "虫",
+      "sourceEntryId": "howell:87bd",
+      "sourceTextSha256": "3de975031909cf9e30ecdb8b696aeb1d1072504c1aba48c2bc78734f4a5d1727",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Double 虫 historical component"
+    },
+    {
+      "partId": "Unicode:45B5",
+      "parentGlyph": "蟊",
+      "token": "䖵",
+      "expression": "⿱矛䖵",
+      "qualifiers": "GHTJKP",
+      "path": [
+        1
+      ],
+      "treeChecksum": "9d3aa232d62d7225fe8df79397b52a84c81bbd77fff41fc12c1006e90351f3a2",
+      "targetGlyph": "虫",
+      "sourceEntryId": "shuowen:8910",
+      "sourceTextSha256": "54452ab3b74f71d4f96842ef68d6d062f5d85aaf64b399aad046c510d1438a75",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Double 虫 historical component"
+    },
+    {
+      "partId": "Unicode:45B5",
+      "parentGlyph": "蟲",
+      "token": "䖵",
+      "expression": "⿱虫䖵",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        1
+      ],
+      "treeChecksum": "dd81d4eef102baa3fdda81a2e37e55f94d4b1cf8c608834954c0f73972c4d828",
+      "targetGlyph": "虫",
+      "sourceEntryId": "howell:87f2",
+      "sourceTextSha256": "a1f6a6f2045929c9becc05ec40bb64d176461025fd0c276a7e5a99a696ed2d48",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Double 虫 historical component"
+    },
+    {
+      "partId": "Unicode:45B5",
+      "parentGlyph": "蠡",
+      "token": "䖵",
+      "expression": "⿱彖䖵",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        1
+      ],
+      "treeChecksum": "5660c76662e38fae6aae4639087d974515ea1120e9d20905c2a4779073429dfd",
+      "targetGlyph": "虫",
+      "sourceEntryId": "howell:8821",
+      "sourceTextSha256": "f238c8f08e58e7677f4fed0bbed614ae4a65f6b843bcf65b2e542a01f3078073",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Double 虫 historical component"
+    },
+    {
+      "partId": "Unicode:45B5",
+      "parentGlyph": "蠢",
+      "token": "䖵",
+      "expression": "⿱春䖵",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        1
+      ],
+      "treeChecksum": "a25d7457bec1987ed32ffb0a94a5480b3ed804070f387c697d188fe41ccabb00",
+      "targetGlyph": "虫",
+      "sourceEntryId": "howell:8822",
+      "sourceTextSha256": "055b680237bd7ab27fa5f83b9991583f95c8411e9d70007cfbddfc08bbc6f54d",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Double 虫 historical component"
+    },
+    {
+      "partId": "Unicode:45B5",
+      "parentGlyph": "蠶",
+      "token": "䖵",
+      "expression": "⿱朁䖵",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        1
+      ],
+      "treeChecksum": "61540d2d80856891a5390d9efddc0dd8e64d78697635db93f703ede33f400b42",
+      "targetGlyph": "虫",
+      "sourceEntryId": "shuowen:8902",
+      "sourceTextSha256": "c9de2253dd22b306c3c3d5961c3f2b69c529bca2c267d59d3d5d4acbcd2f8693",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Double 虫 historical component"
+    },
+    {
+      "partId": "Unicode:2298F",
+      "parentGlyph": "哉",
+      "token": "𢦏",
+      "expression": "⿹𢦏口",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "bc4ca67a50563f746a30dbbbbae8ff652e750291702489f7a04f07f5b030c2a4",
+      "targetGlyph": "哉",
+      "sourceEntryId": "howell:54c9",
+      "sourceTextSha256": "11d741d86ad314faed609271fbd06ab8e8a1318c4044c1a09793d9f7cd6e8bb7",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Phonetic series anchor 哉"
+    },
+    {
+      "partId": "Unicode:2298F",
+      "parentGlyph": "截",
+      "token": "𢦏",
+      "expression": "⿹𢦏隹",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "7417407c9273787eb7c082645b502a259f9264288f4728c23ec000e3851aac48",
+      "targetGlyph": "哉",
+      "sourceEntryId": "howell:622a",
+      "sourceTextSha256": "3c82039d19782b24e34b1875afa6c12be7e9ccf21be0da04ae5ac267238c2eaa",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Phonetic series anchor 哉"
+    },
+    {
+      "partId": "Unicode:2298F",
+      "parentGlyph": "戴",
+      "token": "𢦏",
+      "expression": "⿹𢦏異",
+      "qualifiers": "GHTJKP",
+      "path": [
+        0
+      ],
+      "treeChecksum": "2812ba7108ce1cd31b5382cc909b1b9069c4c043664b9d52836e4bd6931bcc86",
+      "targetGlyph": "哉",
+      "sourceEntryId": "howell:6234",
+      "sourceTextSha256": "8e54fbea293e76e486c06e0a5a8259e9642060a65ab2dd61ae51a43f94d93ab1",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Phonetic series anchor 哉"
+    },
+    {
+      "partId": "Unicode:2298F",
+      "parentGlyph": "栽",
+      "token": "𢦏",
+      "expression": "⿹𢦏木",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "f4571f126f9baf1fd0512e3a016a48c2fbe800667d1181b2425f5cf4ffd78633",
+      "targetGlyph": "哉",
+      "sourceEntryId": "howell:683d",
+      "sourceTextSha256": "c20d80c0d5476b81abafd87caaba87b78f36880d340c0c45b0edc3b0bdb34fd4",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Phonetic series anchor 哉"
+    },
+    {
+      "partId": "Unicode:2298F",
+      "parentGlyph": "裁",
+      "token": "𢦏",
+      "expression": "⿹𢦏衣",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "fab5751870d32bc985e292f889172df4912ff31bc849c1d250948156cf3bcd6c",
+      "targetGlyph": "哉",
+      "sourceEntryId": "howell:88c1",
+      "sourceTextSha256": "90a0c9e037ca3fafb4e00ceaf05863161d491e4f7b5daf533bade2900c1cd2d7",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Phonetic series anchor 哉"
+    },
+    {
+      "partId": "Unicode:2298F",
+      "parentGlyph": "載",
+      "token": "𢦏",
+      "expression": "⿹𢦏車",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "db318f7b29791fb66ad385099a3d91cb18814ea1ae02b5946182a8100823f6a5",
+      "targetGlyph": "哉",
+      "sourceEntryId": "howell:8f09",
+      "sourceTextSha256": "cfae5a2bf73355a3426a9e355880204a02e987eae82de960bc257b623cc1fe7e",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Phonetic series anchor 哉"
+    },
+    {
+      "partId": "Unicode:20B36",
+      "parentGlyph": "侵",
+      "token": "𠬶",
+      "expression": "⿰亻𠬶",
+      "qualifiers": "GHTKPV",
+      "path": [
+        1
+      ],
+      "treeChecksum": "8a26894d3e40699dfb0c432bb9cd66c4c1658beddee0c1a419c60b491b6c8bbe",
+      "targetGlyph": "侵",
+      "sourceEntryId": "howell:4fb5",
+      "sourceTextSha256": "a75e67bbd4912ee9e1474b574911c6ab352a10198653eb00b640321eb74eb230",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Phonetic series anchor 侵"
+    },
+    {
+      "partId": "Unicode:20B36",
+      "parentGlyph": "浸",
+      "token": "𠬶",
+      "expression": "⿰氵𠬶",
+      "qualifiers": "GHTKPV",
+      "path": [
+        1
+      ],
+      "treeChecksum": "734a666ad0f3614364648aa034f1b9e20223db1b79710c1693b1a069fd9bc0e6",
+      "targetGlyph": "侵",
+      "sourceEntryId": "howell:6d78",
+      "sourceTextSha256": "86a83cdc5fc1c50a450981aa7245673a72e54ad0c9607c55d3f6eeac7a8b0822",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Phonetic series anchor 侵"
+    },
+    {
+      "partId": "Unicode:26407",
+      "parentGlyph": "塌",
+      "token": "𦐇",
+      "expression": "⿰土𦐇",
+      "qualifiers": "GHTKP",
+      "path": [
+        1
+      ],
+      "treeChecksum": "03b7a144fbb4b37e2ae0059ba736e473d2183b4abc231ac95f8e1bb2a0f15398",
+      "targetGlyph": "榻",
+      "sourceEntryId": "howell:584c",
+      "sourceTextSha256": "e5b0431b8b15df80a62bf352cd219b92b2030734c116f5f39318b73762d740ec",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Phonetic series anchor 榻"
+    },
+    {
+      "partId": "Unicode:26407",
+      "parentGlyph": "榻",
+      "token": "𦐇",
+      "expression": "⿰木𦐇",
+      "qualifiers": "GHTP",
+      "path": [
+        1
+      ],
+      "treeChecksum": "1f35730ee0edbae2470284b9b4671a472d2ab96abe34d64d16168df6bc5c31fd",
+      "targetGlyph": "榻",
+      "sourceEntryId": "howell:69bb",
+      "sourceTextSha256": "357fb36b56e24a13248c6514da6257ee9f47da34990a7a5ad2833f34dc81362f",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Phonetic series anchor 榻"
+    },
+    {
+      "partId": "Unicode:26407",
+      "parentGlyph": "蹋",
+      "token": "𦐇",
+      "expression": "⿰𧾷𦐇",
+      "qualifiers": "GHTKP",
+      "path": [
+        1
+      ],
+      "treeChecksum": "eac06ae325769c8774b874c52b542012ef7c379ebf0991e996274e46656ac136",
+      "targetGlyph": "榻",
+      "sourceEntryId": "howell:8e4b",
+      "sourceTextSha256": "61b5b7a7c48aaad8456282294fa9ac499a9cb696fcacca74b9d3528efe00aae8",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Phonetic series anchor 榻"
+    },
+    {
+      "partId": "BabelStone:7",
+      "parentGlyph": "專",
+      "token": "{7}",
+      "expression": "⿱{7}寸",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "da00f5e137bf3ec482468e2af8e8d8a1b5941c033e54a2f735278abcfe3011aa",
+      "targetGlyph": "叀",
+      "sourceEntryId": "howell:5c08",
+      "sourceTextSha256": "4aee2531756af2577ac9d2ff78e7d303b04d4848638c47d79462a9287d9cb7e6",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Top portion of 叀 in 專/惠"
+    },
+    {
+      "partId": "BabelStone:7",
+      "parentGlyph": "惠",
+      "token": "{7}",
+      "expression": "⿱{7}心",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "5bfab9aa28497d01b5e566c475b37e766e4eea2fa490937e38ce8a2408fe05a4",
+      "targetGlyph": "叀",
+      "sourceEntryId": "howell:60e0",
+      "sourceTextSha256": "fc40b2d1e628c4fb783f79c563337aed23cbb1fb6e06500a5026f1fb0166792e",
+      "approvedBy": "owner-starter-batch",
+      "approvedOn": "2026-12-08",
+      "note": "Top portion of 叀 in 專/惠"
+    }
+  ]
 }
