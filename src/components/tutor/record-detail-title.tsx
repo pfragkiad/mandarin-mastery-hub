@@ -4,12 +4,15 @@ import type { CharacterScript } from '@/lib/learning-preferences';
 import { DetailExampleReference } from './detail-example-reference';
 import { MeaningText } from './meaning-text';
 import { SourceInfo } from './source-info';
+import { CopyHanzi } from './copy-hanzi';
 
 /** Shared heading for every detail column: the main hanzi first (identity pills at its top
  *  right), then the pinyin line, then the English meaning. Stacking keeps a long phrase from squeezing the translation
  *  into a one-letter-wide column, and the glyph scales down to fit the panel so
  *  a full sentence still reads on one line. */
-export function RecordDetailTitle({ hanzi, glyphContent, pinyin, meaning, meaningNote, script, audio, chartLink, pinyinContent, meaningContent, readingsInMeaning = false, pinyinFallback = 'Pinyin not recorded', meaningFallback = 'No English meaning recorded yet', forms, formSwitch, glyphClassName = '', pill, source, glyphAside, stateControl, layout = 'record' }: {
+export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyin, meaning, meaningNote, script, audio, chartLink, pinyinContent, meaningContent, readingsInMeaning = false, pinyinFallback = 'Pinyin not recorded', meaningFallback = 'No English meaning recorded yet', forms, formSwitch, glyphClassName = '', pill, source, glyphAside, stateControl, layout = 'record' }: {
+  /** Recall masks the answer; never expose it through clipboard controls. */
+  hideCopy?: boolean;
   /** Entry state, e.g. its bookmark; always last in the right-aligned identity group. */
   stateControl?: ReactNode;
   /** Shown right after the main hanzi and its source ⓘ (e.g. the memory-picture preview). */
@@ -64,6 +67,8 @@ export function RecordDetailTitle({ hanzi, glyphContent, pinyin, meaning, meanin
   // content decides the count when it replaces the plain hanzi text, because a numbered
   // BabelStone tile shows either one private-use glyph or its `{id}` label.
   const singleGlyph = Array.from(typeof glyphContent === 'string' ? glyphContent : hanzi).length === 1;
+  // Numbered BabelStone IDs/PUA drawings are not copyable lexical hanzi.
+  const copyStamp = !hideCopy && /[\p{Script=Han}]/u.test(hanzi) ? <CopyHanzi text={hanzi}/> : null;
   // Identity and saved state share the heading's right edge, even on pill-less entries.
   const pillsGroup = (traditional || pill || stateControl) && <span className={`catalog-detail-pills${stateControl ? ' has-state-control' : ''}`}>
     {traditional && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}
@@ -81,7 +86,7 @@ export function RecordDetailTitle({ hanzi, glyphContent, pinyin, meaning, meanin
         {glyphAside}
       </div>
       <DetailExampleReference className="catalog-detail-glyph-row">
-        {forms ?? <strong lang="zh-CN" data-single-glyph={singleGlyph ? '' : undefined} className={[traditional ? 'traditional-character' : '', glyphClassName].filter(Boolean).join(' ') || undefined}>{glyphContent ?? hanzi}</strong>}
+        {forms ?? <strong lang="zh-CN" data-single-glyph={singleGlyph ? '' : undefined} className={[traditional ? 'traditional-character' : '', glyphClassName].filter(Boolean).join(' ') || undefined}>{glyphContent ?? hanzi}{copyStamp}</strong>}
         {source && <SourceInfo inline className="detail-footnote">{source}</SourceInfo>}
         <div className="glyph-usage-facts">
           {!readingsInMeaning && <span className="catalog-detail-pinyin-row">
@@ -99,7 +104,7 @@ export function RecordDetailTitle({ hanzi, glyphContent, pinyin, meaning, meanin
       {/* Glyph row: the main hanzi (or form tiles) with the record's source ⓘ beside it and the
           identity pills pushed to the far right, so they keep the heading's top-right corner. */}
       <div className="catalog-detail-glyph-row">
-        {forms ?? <strong lang="zh-CN" data-single-glyph={singleGlyph ? '' : undefined} className={[traditional ? 'traditional-character' : '', glyphClassName].filter(Boolean).join(' ') || undefined}>{glyphContent ?? hanzi}</strong>}
+        {forms ?? <strong lang="zh-CN" data-single-glyph={singleGlyph ? '' : undefined} className={[traditional ? 'traditional-character' : '', glyphClassName].filter(Boolean).join(' ') || undefined}>{glyphContent ?? hanzi}{copyStamp}</strong>}
         {source && <SourceInfo inline className="detail-footnote">{source}</SourceInfo>}
         {glyphAside}
         {pillsGroup}

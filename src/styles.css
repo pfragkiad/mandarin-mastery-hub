@@ -1112,7 +1112,7 @@ this keeps the number right beside the stroke tile. */
    tile, mirroring the 繁/部 stamps on the top-right, so it never covers the glyph. One per tile:
    a multi-character word or phrase box carries a single stamp for the whole headword. :where()
    keeps the positioning at zero specificity so tiles that already position themselves win. */
-:where(.tile-form, .word-hanzi-tile, .decomposition-glyph, .word-example-glyphs):has(> .tile-copy) { position: relative; }
+:where(.tile-form, .word-hanzi-tile, .decomposition-glyph, .word-example-glyphs, .catalog-detail-glyph-row > strong):has(> .tile-copy) { position: relative; }
 .tile-copy {
   position: absolute;
   right: 0;

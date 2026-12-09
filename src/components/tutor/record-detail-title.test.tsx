@@ -1,10 +1,31 @@
-import { render } from '@testing-library/react';
-import { describe, expect, it } from 'vitest';
+import { fireEvent, render, waitFor } from '@testing-library/react';
+import { describe, expect, it, vi } from 'vitest';
 import { RecordDetailTitle } from './record-detail-title';
 
 const head = (container: HTMLElement) => container.querySelector('.catalog-detail-head') as HTMLElement;
 
 describe('Record detail heading', () => {
+  it('copies the whole headword once without activating its glyph hint', async () => {
+    const writeText = vi.fn().mockResolvedValue(undefined);
+    Object.defineProperty(navigator, 'clipboard', { configurable: true, value: { writeText } });
+    const openHint = vi.fn();
+    const { getByRole, getAllByRole } = render(<RecordDetailTitle hanzi="可以" glyphContent={<span onClick={openHint}>可以</span>}/>);
+    expect(getAllByRole('button', { name: 'Copy 可以' })).toHaveLength(1);
+    fireEvent.click(getByRole('button', { name: 'Copy 可以' }));
+    await waitFor(() => expect(writeText).toHaveBeenCalledWith('可以'));
+    expect(openHint).not.toHaveBeenCalled();
+  });
+
+  it('does not expose Recall answers through copying', () => {
+    const { queryByRole } = render(<RecordDetailTitle hanzi="以" hideCopy/>);
+    expect(queryByRole('button', { name: 'Copy 以' })).toBeNull();
+  });
+
+  it('does not copy numbered BabelStone component identities or their PUA drawings', () => {
+    const { queryByRole } = render(<RecordDetailTitle hanzi="{48}" glyphContent="\uE000"/>);
+    expect(queryByRole('button', { name: 'Copy {48}' })).toBeNull();
+  });
+
   it('puts the characters first, then the pinyin line, then the meaning', () => {
     const { container } = render(<RecordDetailTitle hanzi="今天天气怎么样？" pinyin="Jīntiān tiānqì zěnmeyàng?" meaning="How is the weather today?"/>);
     const order = [...head(container).children].map(node => node.className);
