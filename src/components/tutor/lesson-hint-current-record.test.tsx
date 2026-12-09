@@ -119,13 +119,14 @@ describe('quick-card footer target priority', () => {
 });
 
 describe('quick-card rows for the record already open', () => {
-  it('disables the character row and marks it Current on the open character card', () => {
+  it.each(['details', 'practice'])('disables the exact character row on the same card with face %s', cardFace => {
     route.pathname = '/characters';
-    route.search = { tab: 'Characters', id: 'Characters:今' };
+    route.search = { tab: 'Characters', id: 'Characters:今', card: cardFace };
     const card = openPopupFor('今');
     const row = rowByLabel(card, 'As a character');
     expectDisabledCurrentRow(row, 'As a character');
-    expectClickHidesForm(row!, '今');
+    if (!row) throw new Error('Missing character row');
+    expectClickHidesForm(row, '今');
   });
 
   it('keeps every other row linked, arrowed and unmarked from the same detail card', () => {
@@ -142,14 +143,15 @@ describe('quick-card rows for the record already open', () => {
     expect(link?.getAttribute('data-search')).toContain('jintian');
   });
 
-  it('disables the word row on the open Vocabulary card and hides the form on click', () => {
+  it.each(['details', 'practice'])('disables the exact word row on the same card with face %s', cardFace => {
     route.pathname = '/vocabulary';
-    route.search = { tab: 'word', word: 'jintian' };
+    route.search = { tab: 'word', word: 'jintian', card: cardFace };
     const card = openPopupFor('今');
     const row = rowByLabel(card, 'In the word');
     expectDisabledCurrentRow(row, 'In the word');
     // The row names the record it stands for: the word 今天, not the clicked character.
-    expectClickHidesForm(row!, '今天');
+    if (!row) throw new Error('Missing word row');
+    expectClickHidesForm(row, '今天');
   });
 
   it('keeps the link when a different record is open', () => {

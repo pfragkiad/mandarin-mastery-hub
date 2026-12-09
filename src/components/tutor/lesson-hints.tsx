@@ -186,11 +186,10 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
   const hints = useLessonHints();
   const location = useLocation();
   const currentSearch = location.search as Record<string, unknown>;
-  // The unified card's Practice face (card=practice) is a writing view, not a record detail:
-  // nothing is "Current" there and every hint row keeps its own details link.
-  const practiceFace = currentSearch['card'] === 'practice';
+  // Usage and Learn & Practice are faces of the SAME exact library record.
+  // The face/mode never changes whether its destination is already open.
   const wordIsCurrent = (entry: HintWord) =>
-    !practiceFace && location.pathname === '/vocabulary' && currentSearch['word'] === entry.search.word;
+    location.pathname === '/vocabulary' && currentSearch['word'] === entry.search.word;
   // A row whose destination is the card the detail window already shows must not navigate to a
   // copy of itself: it is disabled and marked "Current" (owner rule 2026-12-05). Comparison is
   // by exact URL identity only — the Characters record ID, the Vocabulary record ID, with its kind — never by shape, reading or translation, so any other record
@@ -198,9 +197,8 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
   const glyphIsCurrent = (row: LessonGlyphHint) => {
     // Compare the exact destination, including the family form key: a variant and its
     // heading share an ID in the URL but remain distinct records.
-    if (location.pathname === '/characters') return !practiceFace && currentSearch['id'] === row.search.id && currentSearch['variant'] === row.search.variant;
-    // Practice is a writing view, not a library record detail: every hint row
-    // keeps its own details link there, even for the glyph being practised.
+    if (location.pathname === '/characters') return currentSearch['id'] === row.search.id && currentSearch['variant'] === row.search.variant;
+    // Standalone writing has no open library record to mark as Current.
 
     return false;
   };
