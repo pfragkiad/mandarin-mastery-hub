@@ -640,6 +640,28 @@ it('opens Strokes when a record card arrives directly on Trace practice', async 
   expect(document.querySelectorAll('.stroke-chip')).toHaveLength(3);
 });
 
+it('yields two animation frames before rendering a newly selected decomposition', async () => {
+  localStorage.setItem('tutor-practice-panel', '');
+  const frames: FrameRequestCallback[] = [];
+  vi.spyOn(window, 'requestAnimationFrame').mockImplementation(callback => { frames.push(callback); return frames.length; });
+  vi.spyOn(window, 'cancelAnimationFrame').mockImplementation(() => {});
+  const renderBreakdown = vi.fn();
+  function Breakdown() { renderBreakdown(); return null; }
+  render(<WritingPractice character="我" mode="trace" decomposition={{ info: null, body: <Breakdown/> }}/>);
+  await waitFor(() => expect(fake.quiz).toHaveBeenCalled());
+  frames.length = 0;
+  fireEvent.click(screen.getByRole('tab', { name: 'Decomposition' }));
+  expect(renderBreakdown).not.toHaveBeenCalled();
+  const first = frames.shift();
+  if (!first) throw new Error('The first paint was not scheduled');
+  act(() => first(0));
+  expect(renderBreakdown).not.toHaveBeenCalled();
+  const second = frames.shift();
+  if (!second) throw new Error('The second paint was not scheduled');
+  act(() => second(16));
+  expect(renderBreakdown).toHaveBeenCalled();
+});
+
 it('the Strokes tab opens every stroke tile and the chevron collapses the drawer', async () => {
   localStorage.setItem('tutor-practice-panel', '');
   render(<WritingPractice character="我" mode="trace"/>);

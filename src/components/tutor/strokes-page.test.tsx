@@ -91,19 +91,19 @@ describe('character practice sections by mode', () => {
   afterEach(() => { cleanup(); localStorage.clear(); });
   const decompositionPill = () => screen.queryByRole('tab', { name: 'Decomposition' });
 
-  it('keeps the breakdown closed until the Decomposition tab opens it', () => {
+  it('keeps the breakdown closed until the Decomposition tab opens it', async () => {
     render(<StrokesPage initialCharacter="学" mode="watch"/>);
     expect(screen.queryByText('Hanzi graphical structure')).toBeNull();
     fireEvent.click(decompositionPill()!);
     expect(decompositionPill()).toHaveAttribute('aria-selected', 'true');
-    expect(screen.getByText('Hanzi graphical structure')).toBeInTheDocument();
+    expect(await screen.findByText('Hanzi graphical structure')).toBeInTheDocument();
     expect(titleGlyph()).not.toHaveClass('sr-only');
     expect(visibleHeadingGlyphs()).toEqual(['学']);
     // The character practice reading panel has no strokes/radical/script facts row.
     expect(document.querySelector('.practice-facts')).toBeNull();
   });
 
-  it('puts the title above one writing card, with the breakdown inside its Strokes panel', () => {
+  it('puts the title above one writing card, with the breakdown inside its Strokes panel', async () => {
     render(<StrokesPage initialCharacter="学" mode="watch"/>);
     const page = document.querySelector('.practice-page-content')!;
     expect(page.firstElementChild).toHaveClass('practice-header');
@@ -114,7 +114,7 @@ describe('character practice sections by mode', () => {
     expect(blocks[1]).toHaveClass('detail-reference-row');
     expect(document.querySelector('.practice-detail')).toBeNull();
     fireEvent.click(decompositionPill()!);
-    expect(blocks[0]?.querySelector('.stroke-drawer-decomposition')?.textContent).toContain('Hanzi graphical structure');
+    await waitFor(() => expect(blocks[0]?.querySelector('.stroke-drawer-decomposition')?.textContent).toContain('Hanzi graphical structure'));
   });
 
   it('shows Strokes and Decomposition one at a time in the same drawer', async () => {
@@ -125,15 +125,15 @@ describe('character practice sections by mode', () => {
     expect(screen.getByRole('button', { name: 'Next stroke' }).closest('.writer-controls')).not.toBeNull();
     fireEvent.click(strokesPill);
     expect(strokesPill).toHaveAttribute('aria-selected', 'true');
-    expect(document.querySelector('.stroke-drawer .stroke-guide-strip')).not.toBeNull();
+    await waitFor(() => expect(document.querySelector('.stroke-drawer .stroke-guide-strip')).not.toBeNull());
     fireEvent.click(decompositionPill()!);
     expect(strokesPill).toHaveAttribute('aria-selected', 'false');
     expect(document.querySelector('.stroke-guide-strip')).toBeNull();
-    expect(screen.getByText('Hanzi graphical structure')).toBeInTheDocument();
+    expect(await screen.findByText('Hanzi graphical structure')).toBeInTheDocument();
     fireEvent.click(strokesPill);
     expect(decompositionPill()).toHaveAttribute('aria-selected', 'false');
     expect(screen.queryByText('Hanzi graphical structure')).toBeNull();
-    expect(document.querySelector('.stroke-drawer .stroke-guide-strip')).not.toBeNull();
+    await waitFor(() => expect(document.querySelector('.stroke-drawer .stroke-guide-strip')).not.toBeNull());
   });
 
   it('shows no form tiles for a simplified-only character', () => {
@@ -160,13 +160,13 @@ describe('character practice sections by mode', () => {
     expect(writer.create.mock.calls[0]?.[2]).toMatchObject({ showCharacter: false, showOutline: false });
   });
 
-  it('shows the radical family and its recorded graphical breakdown, never a stroke breakdown', () => {
+  it('shows the radical family and its recorded graphical breakdown, never a stroke breakdown', async () => {
     hydrateCatalog(catalogData, undefined, familyFile);
     render(<StrokesPage initialCharacter="冂" mode="watch"/>);
     expect(screen.getByRole('group', { name: 'Forms of Kangxi radical 17' })).toBeInTheDocument();
     // A radical with a recorded tree gets the same Decomposition tab as characters.
     fireEvent.click(decompositionPill()!);
-    expect(screen.getByText('Hanzi graphical structure')).toBeInTheDocument();
+    expect(await screen.findByText('Hanzi graphical structure')).toBeInTheDocument();
     expect(document.body.textContent).not.toContain('RADICAL FAMILY');
     expect(document.body.textContent).not.toContain('STROKE DECOMPOSITION');
   });

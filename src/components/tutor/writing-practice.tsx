@@ -379,6 +379,19 @@ type PanelDrawer = { info: ReactNode; body: ReactNode };
 export type PracticePanel = '' | 'strokes' | 'decomposition' | 'etymology';
 function StrokeGuide({ etymology = null, cardKey, embedded = false, decomposition = null, panel, onPanelChange, locked = false, ready = false, derivedSource = null, strokes, onPlay, activeStroke, componentIndices = [], scores = [], groups, selectedGroup, onGroupSelect, mapped = false, playing = false, interactive = true, mode = 'watch', outlineSource }: { decomposition?: PanelDrawer | null; panel: PracticePanel; onPanelChange: (panel: PracticePanel) => void; locked?: boolean; /** Recall finished/revealed: a collapsed drawer gets the Ready pill. */ ready?: boolean; derivedSource?: string | null; outlineSource?: OutlineSource | undefined; selectedGroup: string; onGroupSelect: (id: string) => void; mapped?: boolean; strokes: StrokeInfo[]; onPlay: (index: number) => void; activeStroke: number | null; componentIndices?: number[]; scores?: (number | null)[]; groups: PracticeStrokeGroup[]; playing?: boolean; interactive?: boolean; mode?: PracticeMode; /** Unified record card: the exact etymology request(s) for the Etymology tab (a list = one block per character of a word). */ etymology?: EtymologyRequest | EtymologyRequest[] | null; /** The card's identity, so an Etymology tile link can ask the next card to open on Etymology. */ cardKey?: string | undefined; /** Rendered as the record card's shared drawer (below Details or Practice) rather than inside the writing card. */ embedded?: boolean }) {
   const drawerId = `stroke-drawer-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
+  // Select the tab immediately, then yield a painted placeholder before mounting its
+  // potentially expensive trees/tiles. Two frames avoid doing the work before paint.
+  // Changing tabs or closing cancels the previous request; Recall never mounts answers.
+  const [pendingPanel, setPendingPanel] = useState<PracticePanel>('');
+  useEffect(() => {
+    if (!pendingPanel || locked) return;
+    let secondFrame = 0;
+    const firstFrame = requestAnimationFrame(() => {
+      secondFrame = requestAnimationFrame(() => setPendingPanel(''));
+    });
+    return () => { cancelAnimationFrame(firstFrame); cancelAnimationFrame(secondFrame); };
+  }, [pendingPanel, locked]);
+  const panelReady = !pendingPanel;
   // The stroke tiles scroll inside their own box (styles.css .stroke-component-groups). The box
   // is exactly as tall as the tallest stroke group (measured, and re-measured when tiles wrap),
   // so it stays as short as possible while any one group always fits in it completely. When the
@@ -386,7 +399,7 @@ function StrokeGuide({ etymology = null, cardKey, embedded = false, decompositio
   // brought to the top of that box. Only the box's own scrollTop moves, never scrollIntoView,
   // so the page and the writing canvas above stay exactly where they are.
   const tilesRef = useRef<HTMLDivElement | null>(null);
-  const tilesOpen = !locked && panel === 'strokes';
+  const tilesOpen = !locked && panelReady && panel === 'strokes';
   useEffect(() => {
     const box = tilesRef.current;
     if (!tilesOpen || !box || typeof ResizeObserver === 'undefined') return;
@@ -449,7 +462,7 @@ function StrokeGuide({ etymology = null, cardKey, embedded = false, decompositio
     card.addEventListener('character-grid-expand', collapse);
     return () => card.removeEventListener('character-grid-expand', collapse);
   });
-  const choose = (next: PracticePanel) => { setSuppressed(false); onPanelChange(next); };
+  const choose = (next: PracticePanel) => { setSuppressed(false); setPendingPanel(next); onPanelChange(next); };
   // Ready pulses only on the locked → unlocked transition, not every time the learner collapses.
   const wasLocked = useRef(locked);
   const [pulseReady, setPulseReady] = useState(false);
@@ -499,9 +512,10 @@ function StrokeGuide({ etymology = null, cardKey, embedded = false, decompositio
         <Button variant="ghost" size="icon" className="stroke-tabs-collapse" aria-label={open ? 'Collapse details' : 'Expand details'} title={open ? 'Collapse' : locked ? 'Show lock status' : 'Expand'} aria-expanded={open} onClick={() => choose(open ? '' : reopenPanel)}>{open ? <ChevronUp size={18} aria-hidden="true"/> : <ChevronDown size={18} aria-hidden="true"/>}</Button>
       </div>
       {locked && open && <div className="stroke-drawer stroke-drawer-locked" id={drawerId} role="tabpanel" aria-label="Locked character details"><span>Unlocks when you finish or reveal</span><span className="stroke-lock-count">{strokes.length} strokes</span></div>}
-      {showDecomposition && decomposition && <div className="stroke-drawer stroke-drawer-decomposition" id={drawerId} role="tabpanel" aria-labelledby={tabId('decomposition')}>{decomposition.body}</div>}
-      {showEtymology && <div className="stroke-drawer detail-drawer-etymology etymology-section" id={drawerId} role="tabpanel" aria-labelledby={tabId('etymology')}>{wordList ? <WordEtymologyPanel requests={requests} views={views}/> : <EtymologyPanel view={view}/>}</div>}
-      {showStrokes && (
+      {!locked && open && !panelReady && <div className="stroke-drawer" id={drawerId} role="tabpanel" aria-labelledby={tabId(panel)} aria-busy="true"><div className="section-placeholder" role="status"><span className="sr-only">Loading {panel}…</span><div className="section-placeholder-lines" aria-hidden="true"><span className="section-placeholder-block"/><span className="section-placeholder-block"/><span className="section-placeholder-block"/></div></div></div>}
+      {panelReady && showDecomposition && decomposition && <div className="stroke-drawer stroke-drawer-decomposition" id={drawerId} role="tabpanel" aria-labelledby={tabId('decomposition')}>{decomposition.body}</div>}
+      {panelReady && showEtymology && <div className="stroke-drawer detail-drawer-etymology etymology-section" id={drawerId} role="tabpanel" aria-labelledby={tabId('etymology')}>{wordList ? <WordEtymologyPanel requests={requests} views={views}/> : <EtymologyPanel view={view}/>}</div>}
+      {panelReady && showStrokes && (
         <div className="stroke-drawer" id={drawerId} role="tabpanel" aria-labelledby={tabId('strokes')}>
           <div className="stroke-component-groups" ref={tilesRef}>
           {strokeGroupRuns(groups, strokes.length).map((run, runIndex) => <div className="stroke-component-group" key={`${run.group.id}-${runIndex}`} data-component-group={run.group.id}>

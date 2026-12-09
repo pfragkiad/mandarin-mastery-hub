@@ -1,3 +1,7 @@
+# Immediate reference-tab feedback
+- [x] Select Strokes, Decomposition and Etymology immediately and paint a shared placeholder before rendering the selected content; preserve Recall locks and canvas scroll.
+- [x] Verified all three selected/loading states at 2551px and 420px, then real content; no page errors and 95 writing-practice tests pass.
+
 # Recall locked reference drawer
 - [x] Keep Strokes, Decomposition and Etymology visible with lock icons; locked expansion contains no answer content.
 - [x] Add Reveal, unlock on completion, show Ready when collapsed, and preserve one open/closed setting across modes.
