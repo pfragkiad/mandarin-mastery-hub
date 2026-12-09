@@ -1,4 +1,6 @@
 import { Volume2 } from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
+import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip';
 import { Button } from '@/components/ui/button';
 import { glyphIndex, radicalVariantFallback } from '@/lib/character-library';
 import { glyphPresentation } from '@/lib/glyph-presentation';
@@ -9,6 +11,32 @@ import { sharedFormPresentation } from './decomposition-tree';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { MultiReadingSpeakers, isMultiReading } from './reading-speakers';
 import { MeaningText } from './meaning-text';
+
+/** Keep the recorded gloss intact; offer the shared full-text hint only when the
+ * two-line presentation actually clips, including after the group is resized. */
+function StrokeGroupMeaning({ meaning }: { meaning: string }) {
+  const ref = useRef<HTMLSpanElement>(null);
+  const [clipped, setClipped] = useState(false);
+  const [open, setOpen] = useState(false);
+  useEffect(() => {
+    const element = ref.current;
+    if (!element) return;
+    const measure = () => {
+      if (element.isConnected) setClipped(element.scrollHeight > element.clientHeight + 1 || element.scrollWidth > element.clientWidth + 1);
+    };
+    measure();
+    const observer = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(measure);
+    observer?.observe(element);
+    document.fonts?.ready.then(measure).catch(() => undefined);
+    return () => observer?.disconnect();
+  }, [meaning, clipped]);
+  const text = <span ref={ref} className="stroke-component-meaning" tabIndex={clipped ? 0 : undefined} onClick={() => { if (clipped) setOpen(value => !value); }}><MeaningText text={meaning}/></span>;
+  if (!clipped) return text;
+  return <Tooltip open={open} onOpenChange={setOpen}>
+    <TooltipTrigger asChild>{text}</TooltipTrigger>
+    {clipped && <TooltipContent side="top" className="tile-tooltip"><p className="tile-tooltip-meaning"><MeaningText text={meaning}/></p></TooltipContent>}
+  </Tooltip>;
+}
 
 /** Exact component readings only; optional stroke-heading meanings use the same resolved
  * identity as speech. Other callers retain their own existing meaning presentation. */
@@ -29,7 +57,7 @@ export function ComponentPronunciation({ glyph, position, owner, showMeaning = f
   const available = usePronunciationAvailability(Boolean(recording), reading);
   const meaning = shared?.meaning ?? fallback?.meaning ?? (exact ? presentation?.meaning : null);
   const translation = showMeaning && pinyin && meaning
-    ? <span className="stroke-component-meaning"><MeaningText text={meaning}/></span>
+    ? <StrokeGroupMeaning meaning={meaning}/>
     : null;
   const withMeaning = (pronunciation: React.ReactNode) => translation
     ? <span className="stroke-component-reading-meaning">{pronunciation}{translation}</span>

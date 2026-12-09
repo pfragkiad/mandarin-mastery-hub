@@ -1,4 +1,5 @@
 # Stroke-group translations
+- [x] Offer full clipped translations on hover, focus or tap; verified hints at 320/360px and shared stroke-range/pinyin/audio centres at 899/1518px. All 36 pronunciation/writing tests pass.
 - [x] Show the exact meaning on the pinyin/audio line, trimmed after two lines.
 - [x] Let short stroke groups grow only into spare row space; verified 到 at wide/narrow widths and after resizing, with six focused tests passing.
 

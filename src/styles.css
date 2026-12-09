@@ -982,9 +982,9 @@ html[data-display-size='comfortable'] .decomposition-trees > p.enrichment-expres
 .stroke-component-reading-meaning { min-width: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 8px; }
 .stroke-component-reading-meaning > .component-pronunciation { flex-shrink: 0; }
 .stroke-component-meaning { min-width: 0; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; font-size: 12px; line-height: 1.4; color: var(--foreground); }
-.stroke-component-indices { font-size: 10px; color: var(--muted-foreground); margin-left: 5px; letter-spacing: .02em; }
+.stroke-component-indices { display: inline-flex; align-items: center; min-height: var(--reference-audio-size); line-height: var(--reference-line-height); font-size: 10px; color: var(--muted-foreground); margin-left: 5px; letter-spacing: 0; }
 .stroke-component-label { display: flex; align-items: center; gap: 7px; font-size: 10px; color: var(--muted-foreground); min-height: 24px; }
-.stroke-component-label [lang] { font-size: 19px; color: var(--foreground); }
+.stroke-component-label [lang] { display: inline-flex; align-items: center; min-height: var(--reference-audio-size); line-height: 1; font-size: 19px; color: var(--foreground); }
 .stroke-component-label[aria-pressed='true'], .stroke-component-label[aria-pressed='true']:hover { background: var(--stroke-selection-surface); color: var(--stroke-selection-ink); border-radius: var(--control-radius); box-shadow: 0 0 0 1px var(--stroke-selection-border), 0 0 7px var(--stroke-selection-glow); }
 .stroke-component-group .stroke-guide-strip { margin-top: 7px; }
 /* Inert Recall tiles and Watch-only group headings remain readable. */
