@@ -33,11 +33,6 @@ const SOURCE_LABEL: Record<EtymologyEntry['sourceId'], { name: string; kind: str
   howell: { name: 'Lawrence J. Howell', kind: 'author interpretation' },
   shuowen: { name: 'Shuowen Jiezi 說文解字', kind: 'historical dictionary · Classical Chinese' },
 };
-const COVERAGE: Record<string, string> = {
-  both: 'Both sources have this headword · their agreement has not been reviewed',
-  'howell-only': 'Only Howell has this headword',
-  'shuowen-only': 'Only Shuowen Jiezi has this headword',
-};
 
 // The original Chinese starts folded; opening it once is
 // remembered on this device, read after mount so server and first client render agree.
@@ -191,14 +186,13 @@ export function etymologyHasContent(view: EtymologyView | null): view is Etymolo
   return false;
 }
 
-/** The tab's source note: disclaimer, coverage, each entry's source link, licences and import date. */
+/** The tab's source note: each entry's attribution, source link and licences only. */
 export function EtymologyInfo({ view }: { view: EtymologyView }) {
   return <EtymologySourcesInfo views={[view]}/>;
 }
 
 /** Source note for one or several resolved views. `perCharacter` (word cards) prefixes each
- *  coverage line and source link with its own character and states that the notes belong to
- *  the characters, never to the word, so no word history is implied. */
+ * source link with its own character; source interpretations receive no review commentary. */
 export function EtymologySourcesInfo({ views, perCharacter = false }: { views: EtymologyView[]; perCharacter?: boolean }) {
   const meta = views[0]?.metadata;
   if (!meta) return null;
@@ -206,9 +200,6 @@ export function EtymologySourcesInfo({ views, perCharacter = false }: { views: E
   const licenses = [...new Set(meta.license_notices.map(notice => `${notice.source_id === 'howell' ? 'Howell' : notice.source_id === 'shuowen' ? 'Shuowen Jiezi' : notice.source_id} · ${notice.license}`))];
   const prefix = (glyph: string) => perCharacter ? <><span lang="zh-CN">{glyph}</span> · </> : null;
   return <SourceInfo inline className="detail-footnote">
-    {meta.disclaimer}<br/>
-    {perCharacter && <>Each note belongs to its own character, not to the history of this word.<br/></>}
-    {views.map(view => COVERAGE[view.coverage] && <span key={view.glyph}>{prefix(view.glyph)}{COVERAGE[view.coverage]}<br/></span>)}
     {entries.map(entry => <span key={entry.id}>{prefix(entry.headword)}{SOURCE_LABEL[entry.sourceId].name} · <a href={entry.sourceUrl} target="_blank" rel="noopener noreferrer">Source entry</a><br/></span>)}
     {licenses.join(' · ')}
   </SourceInfo>;
