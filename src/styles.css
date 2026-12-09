@@ -1357,6 +1357,10 @@ html .global-search.global-search-expanded { --detail-sheet-default-width: 1040p
 .decomposition-glyph-static:hover, .decomposition-glyph-static:focus-visible { border-color: var(--border); }
 
 .decomposition-part { display: flex; align-items: center; gap: 12px; min-width: 0; flex: 1; }
+/* Practice read-outs reuse decomposition spacing, including the metadata radical entry.
+   Keep speaker targets equal so the visible reading-to-pill distance also agrees. */
+:root { --decomposition-part-gap: 12px; --decomposition-reading-gap: 8px; }
+.decomposition-part { gap: var(--decomposition-part-gap); }
 /* The Kangxi number stays a plain label outside the character's own box, so every box keeps one size. */
 /* Identity rows reuse the "In a character" layout (.glyph-usage-reference/.glyph-usage-facts):
    tile, then reading + speaker + Radical #N, with the meaning on the line below. */
@@ -3900,10 +3904,10 @@ html[data-display-size='comfortable'] .practice-page-content .stroke-progress-ti
 .stroke-progress-tile.is-selected { border-color: var(--card-ink, var(--primary)); background: color-mix(in oklab, var(--card-ink, var(--primary)) 10%, var(--card)); }
 /* Title line: reading + speaker as one pair, a dot, then the count ("bāo 🔊 · 3 / 5"), or
    "Stroke 3 / 12" for a single character. */
-.stroke-progress-head { grid-area: head; display: flex; align-items: center; gap: 6px; min-width: 0; min-height: 26px; font-size: 15px; font-weight: 600; line-height: 1.2; white-space: nowrap; }
+.stroke-progress-head { grid-area: head; display: flex; align-items: center; gap: var(--decomposition-reading-gap); min-width: 0; min-height: 26px; font-size: 15px; font-weight: 600; line-height: 1.2; white-space: nowrap; }
 html .practice-progress-row .stroke-progress-head .stroke-index { font-size: inherit; color: var(--foreground); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .stroke-progress-sep { color: var(--muted-foreground); font-weight: 400; }
-.stroke-progress-head .word-strip-reading { display: inline-flex; align-items: center; gap: 2px; font-weight: 500; }
+.stroke-progress-head .word-strip-reading { display: inline-flex; align-items: center; gap: var(--decomposition-reading-gap); font-weight: 500; }
 /* Status line: the next stroke's name, "Preview hidden", "not started" or "done". */
 /* The status line always keeps one line of height, even while empty (before the first stroke),
    so the tile and the canvas below never shift when its text appears. */
@@ -3918,7 +3922,7 @@ html[data-display-size='comfortable'] .practice-progress-row .stroke-progress-ti
   html[data-display-size] .practice-progress-row .stroke-progress-picture { width: var(--practice-progress-picture, 42px); height: var(--practice-progress-picture, 42px); }
   html[data-display-size] .practice-page-content .stroke-progress-tile .stroke-shape { width: calc(var(--practice-progress-picture, 42px) * .8); height: calc(var(--practice-progress-picture, 42px) * .8); }
   html[data-display-size] .practice-progress-row .stroke-progress-picture .word-strip-glyph { font-size: calc(var(--practice-progress-picture, 42px) * .74); }
-  html[data-display-size] .practice-progress-row .stroke-progress-head { flex-wrap: wrap; column-gap: 5px; row-gap: 0; font-size: 13px; min-height: 22px; }
+  html[data-display-size] .practice-progress-row .stroke-progress-head { flex-wrap: wrap; column-gap: var(--decomposition-reading-gap); row-gap: 0; font-size: 13px; min-height: 22px; }
   html .stroke-progress-sep { display: none; }
   /* The rank and word position take their own line under the reading, left-aligned. */
   html[data-display-size] .practice-progress-row .stroke-progress-tile .stroke-pinyin { font-size: 12px; white-space: normal; text-overflow: clip; }
@@ -6682,7 +6686,7 @@ html:is(:root, [data-display-size='comfortable']) .daily-hero-copy > p {
 .word-strip-picker-trigger:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
 .practice-progress-row > .stroke-progress-tile,
 .word-strip-picker > :is(.stroke-progress-tile, .word-strip-tile) {
-  align-content: start; align-items: start; column-gap: var(--grid-card-inner-gap); row-gap: 2px;
+  align-content: start; align-items: start; column-gap: var(--decomposition-part-gap); row-gap: 2px;
   padding: var(--small-card-edge-gap); border-radius: var(--form-radius);
   background: color-mix(in oklch, var(--secondary) 40%, transparent);
 }
@@ -6695,6 +6699,15 @@ html :is(.practice-progress-row > .stroke-progress-tile, .word-strip-picker > :i
 /* Title line: reading, speaker and stroke count on the left; rank and word position pushed to
    the right, dropping to their own line when the card is too narrow (small screens). */
 html .practice-progress-row .stroke-progress-head { flex-wrap: wrap; row-gap: 0; }
+/* One shared reading rhythm for decomposition, radical metadata and practice cards. */
+.decomposition-facts-row, .decomposition-pronunciation { gap: var(--decomposition-reading-gap); }
+html .practice-progress-row .stroke-progress-head .tile-speaker {
+  width: var(--reference-audio-size); height: var(--reference-audio-size);
+  min-width: var(--reference-audio-size); margin: 0;
+}
+html .practice-progress-row .stroke-progress-head .tile-speaker svg {
+  width: var(--reference-audio-icon-size); height: var(--reference-audio-icon-size);
+}
 /* Only a word position needs the optional top row; rank follows the speaker below. */
 .word-strip-tile, .stroke-progress-tile { grid-template-areas: "meta meta" "pic head" "pic mean" "pic sub" "pic bar"; grid-template-rows: auto auto auto auto auto; }
 .stroke-progress-meta { grid-area: meta; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; min-width: 0; margin-bottom: 4px; font-weight: 400; }
