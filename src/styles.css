@@ -1139,7 +1139,7 @@ this keeps the number right beside the stroke tile. */
 .tile-copy:focus-visible { outline: none; }
 .library-list-view .tile-copy, html[data-display-size='comfortable'] .tile-copy { --tile-copy-size: 18px; }
 /* Detail hero stamps follow the larger reference-control scale, not tiny grid stamps. */
-html .catalog-detail-glyph-row > strong > .tile-copy { --tile-copy-size: var(--reference-audio-size); }
+html .catalog-detail-glyph-row > strong > .tile-copy { --tile-copy-size: calc(var(--reference-audio-size) - 6px); }
 /* In dark mode the card is already near-black, so a light purple tint of it is almost
    invisible: the stamp takes a stronger purple fill and border there so it reads as its own
    chip rather than a faint outline on the tile. */
@@ -2473,7 +2473,9 @@ html :is(.game-setup, .game-range-popover) .game-range-done[data-ui-button]:hove
 .catalog-detail-glyph-row > .catalog-detail-pills { order: 1; }
 /* Pills keep the heading's top-right corner now that the pinyin line sits below the hanzi. */
 .catalog-detail-glyph-row > .catalog-detail-pills { align-self: flex-start; margin-top: 2px; }
-.catalog-detail-glyph-row + .catalog-detail-pinyin-row { margin-top: 4px; }
+/* With the head's 2px gap this gives 16px above the reading line, the same as the gap
+   between that line and the divider under it. */
+.catalog-detail-glyph-row + .catalog-detail-pinyin-row { margin-top: 14px; }
 /* Source ⓘ pins to the top right of the glyph (or form tiles), larger than the inline variant. */
 .catalog-detail-glyph-row > .source-info-trigger { flex: none; width: 28px; height: 28px; margin-top: 2px; }
 .catalog-detail-glyph-row > .source-info-trigger svg { width: 18px; height: 18px; }
