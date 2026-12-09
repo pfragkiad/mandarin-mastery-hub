@@ -4018,16 +4018,11 @@ html[data-display-size='comfortable'] .word-strip-pinyin { font-size: 16px; }
    lock explanation; finishing or Reveal unlocks the same remembered open/closed choice. */
 .stroke-guide.is-locked .stroke-tab:disabled { opacity: .68; }
 .stroke-lock-note { margin-left: auto; max-width: 190px; color: var(--muted-foreground); font-size: 11px; line-height: 1.4; text-align: right; }
-.stroke-ready-pill { margin-left: auto; display: inline-flex; align-items: center; gap: 6px; flex: none; padding: 2px 8px; border: 1px solid color-mix(in srgb, var(--primary) 34%, transparent); border-radius: 999px; background: color-mix(in srgb, var(--primary) 8%, transparent); color: var(--primary); font-size: 10px; line-height: 1.5; }
-.stroke-ready-pill > span { width: 5px; height: 5px; border-radius: 50%; background: currentColor; }
-.stroke-ready-pill.is-new { animation: stroke-ready-pulse 1.1s ease-out 1; }
-@keyframes stroke-ready-pulse { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--primary) 28%, transparent); } 100% { box-shadow: 0 0 0 8px transparent; } }
 .stroke-drawer-locked { min-height: 92px; margin-top: 16px; padding: 18px; border: 1px dashed var(--border); border-radius: var(--form-radius); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; color: var(--muted-foreground); text-align: center; font-size: 13px; line-height: 1.5; }
 .stroke-lock-count { font-size: 12px; }
 @container practice-card (max-width: 560px) {
   .stroke-lock-note { display: none; }
 }
-@media (prefers-reduced-motion: reduce) { .stroke-ready-pill.is-new { animation: none; } }
 .stroke-tab:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; border-radius: var(--control-radius); }
 .stroke-tabs-collapse { flex-shrink: 0; align-self: flex-start; color: var(--muted-foreground); }
 .stroke-tabs-collapse:hover { color: var(--primary); background: color-mix(in srgb, var(--primary) 12%, transparent); }

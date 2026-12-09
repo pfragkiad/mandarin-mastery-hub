@@ -876,3 +876,4 @@
 - [x] Clear legacy leftovers: remove the unused classic word card layout; strokes never get quick cards (drop stroke handling from hint cards)
 - [x] Direct Trace/Recall entry aligns the writing card at the detail window's content top; Trace opens Strokes by default, Recall keeps it hidden; 90 focused checks pass and glyph/word entries are browser-verified.
 - [x] Grid hint Trace/Recall opens the exact containing word card with the clicked character selected; verified both modes from 包子’s 子 hint.
+- [x] Remove Recall's Ready pill; restore hero character hints only at full completion and hide them after Reset or Reset all; 98 focused checks and live single/multi-character flows pass.

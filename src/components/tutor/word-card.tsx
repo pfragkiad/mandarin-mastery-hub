@@ -1,7 +1,7 @@
 import { isPlainCardDoubleClick } from './card-peek';
 import { MeaningText } from './meaning-text';
 import { useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
-import { RecallHeadword } from './practice-header';
+import { RecallHeadword, recallHeadwordComplete } from './practice-header';
 import { Volume2, Quote } from 'lucide-react';
 import { Link } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
@@ -105,6 +105,9 @@ export function WordDetailContent({ word, onNavigate }: { word: Word; onNavigate
   const [audioError, setAudioError] = useState<string | null>(null);
   // Characters finished in Recall (reported by the embedded practice): revealed in the hidden headword.
   const [recallRevealed, setRecallRevealed] = useState('');
+  // Only a fully completed record restores its ordinary per-character quick-card targets.
+  // Reset/Reset all reports an incomplete set immediately, removing every hero hint again.
+  const recallComplete = recall && recallHeadwordComplete(word.hanzi, recallRevealed);
   const [canTts, setCanTts] = useState(false);
   const request = { ...characterAudioRequest(word.hanzi, word.pinyin), audio: word.audio ?? null };
   const source = audioCandidates(request)[0]?.label ?? 'Browser TTS';
@@ -152,7 +155,7 @@ export function WordDetailContent({ word, onNavigate }: { word: Word; onNavigate
   // One hints provider for the whole card: the heading and "In a phrase" share one popup.
   return <SentenceHints backLabel={word.hanzi}>
     {/* Owner-created file metadata stays internal; only genuine public sources and audio credits belong in this hint. */}
-    <RecordDetailTitle hideCopy={recall} stateControl={<DetailBookmark hanzi={word.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(word.id)}/>} hanzi={word.hanzi} {...(recall ? { glyphContent: <RecallHeadword text={word.hanzi} revealed={recallRevealed}/> } : headwordHints ? { glyphContent: <HeadwordGlyphs word={word} pairing={pairing}/> } : {})} {...(idiomTraditional && !recall ? { glyphAside: <strong lang="zh-Hant" className="traditional-character tile-stamp-traditional idiom-traditional-glyph" title="Traditional form"><HeadwordGlyphs word={word} text={idiomTraditional} pairing={pairing}/><CopyHanzi text={idiomTraditional}/></strong> } : {})} {...(pairing.paired ? { pinyinContent: <><span className="pinyin">{pairing.pinyinText}</span>{speaker}{vocabularyKind(word) === 'word' && <TonePairLink word={word} variant="header"/>}</> } : {})} source={<>{idiom?.source ? <>{idiom.source} · </> : !word.entry ? <>Added this session · </> : null}{source}{word.variantNote && <><br/>Recorded meaning: {word.variantNote.note}<br/>{word.variantNote.source}</>}</>} {...(idiom ? { pill: <span className="practice-kind">Idiom</span> } : hasPills ? { pill: <WordIdentityPills word={word} traditional={false}/> } : {})} glyphClassName="vocabulary-hanzi" pinyin={word.pinyin} meaning={word.meaning} {...(usageNote ? { meaningNote: usageNote } : {})} script={word.script} audio={speaker} chartLink={vocabularyKind(word) === 'word' ? (Array.from(word.hanzi).length === 1 ? <SoundChartLink reading={word.pinyin} from={word.hanzi} variant="header"/> : <TonePairLink word={word} variant="header"/>) : undefined}/>
+    <RecordDetailTitle hideCopy={recall} stateControl={<DetailBookmark hanzi={word.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(word.id)}/>} hanzi={word.hanzi} {...(recall ? { glyphContent: recallComplete ? <HeadwordGlyphs word={word} pairing={pairing}/> : <RecallHeadword text={word.hanzi} revealed={recallRevealed}/> } : headwordHints ? { glyphContent: <HeadwordGlyphs word={word} pairing={pairing}/> } : {})} {...(idiomTraditional && !recall ? { glyphAside: <strong lang="zh-Hant" className="traditional-character tile-stamp-traditional idiom-traditional-glyph" title="Traditional form"><HeadwordGlyphs word={word} text={idiomTraditional} pairing={pairing}/><CopyHanzi text={idiomTraditional}/></strong> } : {})} {...(pairing.paired ? { pinyinContent: <><span className="pinyin">{pairing.pinyinText}</span>{speaker}{vocabularyKind(word) === 'word' && <TonePairLink word={word} variant="header"/>}</> } : {})} source={<>{idiom?.source ? <>{idiom.source} · </> : !word.entry ? <>Added this session · </> : null}{source}{word.variantNote && <><br/>Recorded meaning: {word.variantNote.note}<br/>{word.variantNote.source}</>}</>} {...(idiom ? { pill: <span className="practice-kind">Idiom</span> } : hasPills ? { pill: <WordIdentityPills word={word} traditional={false}/> } : {})} glyphClassName="vocabulary-hanzi" pinyin={word.pinyin} meaning={word.meaning} {...(usageNote ? { meaningNote: usageNote } : {})} script={word.script} audio={speaker} chartLink={vocabularyKind(word) === 'word' ? (Array.from(word.hanzi).length === 1 ? <SoundChartLink reading={word.pinyin} from={word.hanzi} variant="header"/> : <TonePairLink word={word} variant="header"/>) : undefined}/>
     {audioError && <p role="status" className="library-note">{audioError}{canTts && <> <Button variant="link" size="sm" className="h-auto p-0" onClick={() => listen(true)}>Use Browser TTS</Button></>}</p>}
     {/* Facts use the grid's and filters' names: the HSK level lives in the top-right pill, so the
         row reads Part of speech and Topic(s); only records without an HSK pill keep a Level fact. */}

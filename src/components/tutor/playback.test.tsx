@@ -353,14 +353,14 @@ it('Recall can reveal with the drawer collapsed and retains the action after unl
   expect(screen.getByRole('tab', { name: 'Strokes' })).toBeDisabled();
 });
 
-it('finishing Recall unlocks a collapsed drawer with Ready but does not open it', async () => {
+it('finishing Recall unlocks a collapsed drawer without a Ready pill or opening it', async () => {
   localStorage.setItem('tutor-practice-panel', '');
   render(<WritingPractice character="我" mode="recall"/>);
   await waitFor(() => expect(fake.quiz).toHaveBeenCalled());
   const callbacks = fake.quiz.mock.calls.at(-1)?.[0];
   for (const strokeNum of [0, 1, 2]) act(() => callbacks.onCorrectStroke({ strokeNum, mistakesOnStroke: 0 }));
   act(() => callbacks.onComplete({ totalMistakes: 0 }));
-  expect(screen.getByText('Ready', { selector: '.stroke-ready-pill' })).toBeInTheDocument();
+  expect(screen.queryByText('Ready', { selector: '.stroke-ready-pill' })).not.toBeInTheDocument();
   expect(screen.getByRole('tab', { name: 'Strokes' })).toBeEnabled();
   expect(screen.getByRole('tab', { name: 'Strokes' })).toHaveAttribute('aria-selected', 'false');
   expect(screen.queryByRole('tabpanel')).toBeNull();

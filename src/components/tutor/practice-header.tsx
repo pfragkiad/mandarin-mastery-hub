@@ -26,6 +26,14 @@ export function PracticeHeader({ glyph, glyphNode, glyphClassName = '', hideGlyp
   </header>;
 }
 
+/** Full Recall completion is record-wide: every distinct Han character must be finished.
+ *  Repeated characters count once; punctuation never substitutes for an unfinished character. */
+export function recallHeadwordComplete(text: string, revealed: string) {
+  const han = Array.from(text).filter(char => /\p{Script=Han}/u.test(char));
+  const shown = new Set(Array.from(revealed));
+  return han.length > 0 && han.every(char => shown.has(char));
+}
+
 /** Recall's hidden headword. Everything is blurred past reading until a character is finished;
  *  `revealed` (the distinct characters written from memory) then shows every occurrence of
  *  each of them at once, so a repeated character (爸爸) never stays half hidden. Punctuation
@@ -35,7 +43,7 @@ export function RecallHeadword({ text, revealed }: { text: string; revealed: str
   const han = chars.filter(char => /\p{Script=Han}/u.test(char));
   const shown = new Set(Array.from(revealed));
   if (!han.some(char => shown.has(char))) return <span className="practice-title-glyph is-blurred" aria-hidden="true">{text}</span>;
-  const all = han.every(char => shown.has(char));
+  const all = recallHeadwordComplete(text, revealed);
   return <span className="practice-title-glyph" aria-hidden="true">{chars.map((char, index) => all || shown.has(char)
     ? <span key={index} className="recall-revealed-glyph">{char}</span>
     : <span key={index} className="practice-title-glyph is-blurred">{char}</span>)}</span>;

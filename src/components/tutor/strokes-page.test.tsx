@@ -467,6 +467,36 @@ describe('multi-character practice tile filtering', () => {
     expect(document.querySelectorAll('.practice-title-glyph .lesson-hint-char')).toHaveLength(0);
   });
 
+  it('restores hero hints only after full Recall completion and hides them after either reset', async () => {
+    writer.create.mockImplementation((_el: unknown, _glyph: string, options: { onLoadCharDataSuccess?: () => void }) => {
+      queueMicrotask(() => options.onLoadCharDataSuccess?.());
+      return writer;
+    });
+    const { rerender } = render(<StrokesPage initialCharacter="学乙" focus={0} mode="recall"/>);
+    const firstQuiz = writer.quiz.mock.calls.length;
+    await waitFor(() => expect(writer.quiz.mock.calls.length).toBeGreaterThanOrEqual(firstQuiz + 1));
+    const heroHints = () => document.querySelectorAll('.practice-title-glyph .lesson-hint-char');
+    const complete = (call: number) => {
+      const callbacks = writer.quiz.mock.calls[call]?.[0];
+      for (const strokeNum of [0, 1]) act(() => callbacks.onCorrectStroke({ strokeNum, mistakesOnStroke: 0 }));
+      act(() => callbacks.onComplete({ totalMistakes: 0 }));
+    };
+    expect(heroHints()).toHaveLength(0);
+    complete(firstQuiz);
+    expect(heroHints()).toHaveLength(0); // one finished character is not full-word completion
+    rerender(<StrokesPage initialCharacter="学乙" focus={1} mode="recall"/>);
+    await waitFor(() => expect(writer.quiz.mock.calls.length).toBeGreaterThanOrEqual(firstQuiz + 2));
+    complete(firstQuiz + 1);
+    await waitFor(() => expect(heroHints()).toHaveLength(2));
+    fireEvent.click(screen.getByRole('button', { name: 'Reset character' }));
+    await waitFor(() => expect(heroHints()).toHaveLength(0));
+    complete(writer.quiz.mock.calls.length - 1);
+    await waitFor(() => expect(heroHints()).toHaveLength(2));
+    fireEvent.click(screen.getByRole('button', { name: 'Reset all characters' }));
+    await waitFor(() => expect(heroHints()).toHaveLength(0));
+    writer.create.mockReturnValue(writer);
+  });
+
   it('replaces the history entry and keeps grid/record search state when switching characters in a word', () => {
     navigateSpy.mockClear();
     render(<StrokesPage initialCharacter="学乙" focus={0} mode="trace"/>);
