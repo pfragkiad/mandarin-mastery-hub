@@ -2047,6 +2047,12 @@ html[data-display-size='comfortable'] .source-info-popover > p { font-size: 13px
    space below its label, against the tallest cell (the radical glyph box). */
 .catalog-detail .catalog-facts { display: flex; flex-wrap: wrap; gap: 16px 28px; }
 .catalog-detail .catalog-facts > div { flex: none; display: flex; flex-direction: column; }
+/* Hairline separators sit inside the existing column gap without changing fact widths. */
+.detail-sheet .catalog-facts > div { position: relative; }
+.detail-sheet .catalog-facts > div:not(:last-child)::after {
+  content: ''; position: absolute; inset-block: 0; inset-inline-end: -14px;
+  border-inline-end: 1px solid var(--border); pointer-events: none;
+}
 .catalog-detail .catalog-facts dd { flex: 1; display: flex; align-items: center; }
 .catalog-facts .catalog-rank-label .source-info-trigger { margin-top: 0; width: 16px; height: 16px; }
 .catalog-facts .catalog-rank-label .source-info-trigger svg { width: 13px; height: 13px; }
