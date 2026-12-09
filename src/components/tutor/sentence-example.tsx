@@ -16,6 +16,7 @@ import { SourceInfo } from './source-info';
 import { DetailExampleReference } from './detail-example-reference';
 import { SentenceStylePill } from './word-identity-pills';
 import { learnerNote } from '@/lib/learner-note';
+import { CopyHanzi } from './copy-hanzi';
 
 /**
  * One recorded example sentence: pinyin line with its speaker, the hanzi line
@@ -132,7 +133,8 @@ export function SentenceExample({ sentence, pinyin, translation, note, heading =
   const translated = translation ? (pinyin ? alignSentenceEnding(pinyin, translation) : translation) : undefined;
 
   if (smallCard) return <DetailExampleReference className="sentence detail-sentence-example">
-    <div className="sentence-hanzi-row sentence-example-glyphs"><p className="sentence-hanzi" lang="zh-CN">{glyphs}</p></div>
+    {/* One copy stamp for the whole example: it copies the exact Hanzi shown in the box. */}
+    <div className="sentence-hanzi-row sentence-example-glyphs"><p className="sentence-hanzi" lang="zh-CN">{glyphs}</p><CopyHanzi text={sentence}/></div>
     <span className="sentence-reading glyph-usage-facts">
       {pinyinLine}
       {/* With no visible reading, keep recorded accessories in the facts column
