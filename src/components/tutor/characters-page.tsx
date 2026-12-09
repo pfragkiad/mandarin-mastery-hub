@@ -62,7 +62,7 @@ import { cardMeaningPointers, meaningPointers } from '@/lib/meaning-pointers';
 import { CharacterDecomposition, useCharacterEnrichment } from './character-enrichment';
 import { decompositionHasContent } from '@/lib/character-enrichment';
 import { hasKnownDecomposition } from '@/lib/ids-tree';
-import { RadicalIdentityNote } from './radical-identity';
+import { RadicalIdentityCards, RadicalIdentityNote } from './radical-identity';
 import { RadicalVariantEtymology } from './radical-variant-etymology';
 import { EtymologyIndicator } from './etymology-section';
 import { radicalIdentity } from '@/lib/radical-identities';
@@ -248,16 +248,10 @@ export function CharacterDetails({ entry: input, kind, variant }: { entry: Libra
   const kangxiNumber = kind === 'Radicals' ? heading.kangxiIndex : radicalIdentity(entry.hanzi).radicals[0]?.number ?? info.characterRadical?.number;
   const radicalFact = (() => {
     if (kind === 'Strokes') return null;
-    if (ownRadicals.length) return <>{ownRadicals.map(radical => <span key={radical.id} className="word-hsk-id radical-tag">Radical #{radical.number}</span>)}</>;
-    if (noteRadical) {
-      const identity = radicalIdentity(entry.hanzi).radicals.find(radical => radical.glyph === noteRadical);
-      const destination = libraryDestination(noteRadical, preferences.includeTraditional);
-      // Dictionary radicals use the shared exact-glyph quick card; the original link
-      // remains only when the universal quick-card preference is off.
-      return <SentenceHints backLabel={entry.hanzi}><span className="facts-radical"><SoundExampleGlyph glyph={noteRadical} className="is-radical" fallback={destination
-        ? <Button asChild variant="ghost" className="decomposition-glyph is-radical"><Link to="/characters" search={destination} resetScroll={false} title={openDetailsHint(noteRadical, destination.tab)} aria-label={identity ? `Open Kangxi radical ${identity.number}` : `Open radical ${noteRadical}`}><strong lang="zh-CN">{noteRadical}</strong></Link></Button>
-        : <strong lang="zh-CN" className="decomposition-glyph decomposition-glyph-static is-radical">{noteRadical}</strong>}/></span></SentenceHints>;
-    }
+    // Keep the existing identity precedence; dictionary assignments use only the
+    // exact sourced form's links, never a decomposition or look-alike match.
+    const radicals = ownRadicals.length ? ownRadicals : noteRadical ? glyphRadicalLinks(noteRadical) : [];
+    if (radicals.length) return <RadicalIdentityCards radicals={radicals}/>;
     return (info.canonicalRadical?.number ?? kangxiNumber) ? <span className="word-hsk-id radical-tag">Radical #{kangxiNumber}</span> : null;
   })();
   const strokeNameFact = (() => {

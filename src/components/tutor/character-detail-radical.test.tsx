@@ -49,7 +49,7 @@ describe('Radical forms own their top-level family', () => {
     hintPreference.enabled = true;
     const { row } = radicalFact('过');
     const before = window.location.href;
-    expect(within(row).queryByRole('link')).toBeNull();
+    expect(within(row).getByRole('link', { name: "Click to open 辵's radical usage" }).getAttribute('href')).toContain('id=Radicals%3A%E8%BE%B5');
     fireEvent.click(within(row).getByRole('button', { name: '辵: quick card' }));
     const popup = screen.getByRole('dialog', { name: 'Quick card for 辵' });
     expect(within(popup).getByRole('link', { name: "Click to open 辵's radical usage" }).getAttribute('href')).toContain('id=Radicals%3A%E8%BE%B5');
@@ -58,28 +58,28 @@ describe('Radical forms own their top-level family', () => {
 
   it('shows 卤 as family #197, never its imported 卜 (#25) index', () => {
     const { row } = radicalFact('卤');
-    expect(row.textContent).toBe('RadicalRadical #197');
+    expect(within(row).getByText('Radical #197')).toBeTruthy();
     expect(within(row).queryByText('卜')).toBeNull();
   });
 
   it('keeps 鹵 in family #197', () => {
-    expect(radicalFact('鹵').row.textContent).toBe('RadicalRadical #197');
+    expect(within(radicalFact('鹵').row).getByText('Radical #197')).toBeTruthy();
   });
 
   it('applies the same family priority to the 卤 component record', () => {
-    expect(radicalFact('卤', 'Components').row.textContent).toBe('RadicalRadical #197');
+    expect(within(radicalFact('卤', 'Components').row).getByText('Radical #197')).toBeTruthy();
   });
 
   it('retains the recorded dictionary radical for non-radical 滷', () => {
-    expect(within(radicalFact('滷').row).getByRole('link').textContent).toBe('水');
+    expect(within(radicalFact('滷').row).getByRole('link', { name: /^Kangxi radical 85 ·/ }).textContent).toBe('水');
   });
 
   it.each(['卤', '鹵'])('includes the owning Kangxi identity section for %s', glyph => {
     const { container } = radicalFact(glyph);
     expect(within(container).getByRole('heading', { name: /KANGXI IDENTITY/ })).toBeTruthy();
-    const link = within(container).getByRole('link', { name: /^Kangxi radical 197 ·/ });
-    expect(link.textContent).toBe('鹵');
-    expect(link.getAttribute('href')).toContain('id=Radicals%3A%E9%B9%B5');
+    const link = within(container).getAllByRole('link', { name: /^Kangxi radical 197 ·/ })[0];
+    expect(link?.textContent).toBe('鹵');
+    expect(link?.getAttribute('href')).toContain('id=Radicals%3A%E9%B9%B5');
   });
 
   it.each(['Characters', 'Components'] as const)('covers every recorded radical in %s through the same detail code', kind => {
@@ -91,11 +91,11 @@ describe('Radical forms own their top-level family', () => {
       const expected = recorded.identities[entry.hanzi]?.radicals;
       if (!expected?.length) continue;
       const { row, container } = radicalFact(entry.hanzi, kind);
-      expect(row.textContent, `${kind}:${entry.hanzi}`).toBe(`Radical${expected.map(radical => `Radical #${radical.number}`).join('')}`);
+      for (const radical of expected) expect(within(row).getByText(`Radical #${radical.number}`), `${kind}:${entry.hanzi}`).toBeTruthy();
       expect(within(container).getByRole('heading', { name: /KANGXI IDENTITY/ })).toBeTruthy();
       for (const radical of expected) {
         families.add(radical.number);
-        expect(within(container).getByRole('link', { name: new RegExp(`^Kangxi radical ${radical.number} ·`) }).textContent).toBe(radical.glyph);
+        expect(within(row).getByRole('link', { name: new RegExp(`^Kangxi radical ${radical.number} ·`) }).textContent).toBe(radical.glyph);
       }
       cleanup();
     }
