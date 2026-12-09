@@ -255,6 +255,9 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
   const actionGlyph = allHints.find(row => row.kind === 'Characters')
     ?? allHints.find(row => row.kind === 'Components') ?? hint;
   const actionHanzi = actionWord?.hanzi ?? actionGlyph?.glyph ?? glyph;
+  // Focus is a Han-character position in the original word, not a UTF-16 offset
+  // or a deduplicated selector index. Repeated characters resolve to their first entry.
+  const actionFocus = Array.from(actionHanzi).filter(char => /\p{Script=Han}/u.test(char)).indexOf(glyph);
   // The open record already provides these actions; any visible Current row
   // suppresses the entire duplicate footer, not just its individual buttons.
   const hasCurrent = Boolean(word && !wordLeads && wordIsCurrent(word))
@@ -379,7 +382,7 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
     </div>
     {/* Shared footer preserves the originating page. Strokes never have a quick card. */}
     {!hasCurrent && <div className="detail-reference-row">
-      <DetailRecordActions hanzi={actionHanzi} practice={{ character: actionHanzi }}
+      <DetailRecordActions hanzi={actionHanzi} practice={{ character: actionHanzi, ...(actionWord ? { word: actionWord.search.word } : {}), ...(actionFocus > 0 ? { focus: actionFocus } : {}) }}
         onNavigate={() => { rememberReturn(); onClose(); }}
         internetSearch={preferences.cardExamplesLinks === true ? externalExampleSources(actionHanzi)[0] : undefined}/>
     </div>}

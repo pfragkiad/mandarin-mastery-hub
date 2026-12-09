@@ -100,9 +100,16 @@ describe('quick-card loading', () => {
 describe('quick-card footer target priority', () => {
   it('targets the containing word before its character for Trace, Recall and Web search', () => {
     const card = openPopupFor('今');
-    expect(card.querySelector('[aria-label="Trace 今天"]')?.getAttribute('data-search')).toBe(JSON.stringify({ character: '今天', mode: 'trace' }));
-    expect(card.querySelector('[aria-label="Recall 今天"]')?.getAttribute('data-search')).toBe(JSON.stringify({ character: '今天', mode: 'recall' }));
+    expect(card.querySelector('[aria-label="Trace 今天"]')?.getAttribute('data-search')).toBe(JSON.stringify({ word: 'jintian', card: 'practice' }));
+    expect(card.querySelector('[aria-label="Recall 今天"]')?.getAttribute('data-search')).toBe(JSON.stringify({ word: 'jintian', card: 'practice', mode: 'recall' }));
     expect(decodeURIComponent(card.querySelector('.detail-internet-action')?.getAttribute('href') ?? '')).toContain('今天');
+  });
+
+  it.each(['Trace', 'Recall'])('opens the exact word with the clicked second character selected for %s', label => {
+    const card = openPopupFor('天');
+    const link = card.querySelector(`[aria-label="${label} 今天"]`);
+    expect(link?.getAttribute('data-to')).toBe('/vocabulary');
+    expect(JSON.parse(link?.getAttribute('data-search') ?? '{}')).toEqual({ word: 'jintian', card: 'practice', focus: 1, ...(label === 'Recall' ? { mode: 'recall' } : {}) });
   });
 
   it('targets the character when no word is available', () => {

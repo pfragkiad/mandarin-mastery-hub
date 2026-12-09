@@ -14,7 +14,7 @@ function WebSearchAction({ source, hanzi, detail = false }: { source: WebSearchS
   return <Button asChild variant="outline" size="sm" className="detail-internet-action"><a href={source.url} target="_blank" rel="noopener noreferrer" title={`Search ${source.name} for example phrases with ${hanzi} (opens in a new window)`}><ArrowUpRight aria-hidden="true"/>{detail ? 'Web search' : 'Web'}</a></Button>;
 }
 
-export type PracticeSearch = { character?: string; stroke?: string; family?: number; variant?: string; mode?: PracticeMode };
+export type PracticeSearch = { character?: string; stroke?: string; family?: number; variant?: string; mode?: PracticeMode; word?: string; focus?: number };
 
 /**
  * CardTopMeta repeats the footer metadata (rank · strokes, word type) inside the
@@ -111,6 +111,9 @@ export function CardPracticeAction({ hanzi, mode, practice, onNavigate }: {
   const recall = mode === 'recall';
   const label = recall ? 'Recall' : 'Trace';
   const Icon = recall ? ExpertPracticeIcon : PracticeIcon;
+  // Hints know the exact containing vocabulary record; bypass headword resolution
+  // so duplicate spellings retain their identity and the tapped character's position.
+  if (practice?.word) return <Button asChild variant="outline" size="sm" className={recall ? 'card-expert-action' : 'card-practice-action'}><Link to="/vocabulary" search={{ word: practice.word, card: 'practice', ...(recall ? { mode: 'recall' as const } : {}), ...(practice.focus ? { focus: practice.focus } : {}) }} title={`${label} ${hanzi}`} aria-label={`${label} ${hanzi}`} onClick={onNavigate}><Icon aria-hidden="true"/>{label}</Link></Button>;
   return <Button asChild variant="outline" size="sm" className={recall ? 'card-expert-action' : 'card-practice-action'}><Link to="/strokes" search={{ ...(practice ?? { character: hanzi }), mode }} title={`${label} ${hanzi}`} aria-label={`${label} ${hanzi}`} onClick={onNavigate}><Icon aria-hidden="true"/>{label}</Link></Button>;
 }
 
