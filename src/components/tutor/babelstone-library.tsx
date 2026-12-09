@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { Link } from '@tanstack/react-router';
 import { ChevronRight, Puzzle, Search } from 'lucide-react';
+import { CopyHanzi } from './copy-hanzi';
 import { Button } from '@/components/ui/button';
 import {
   babelStoneDescriptionText,
@@ -229,6 +230,8 @@ export function BabelStoneCard({ item, selected, charMap, onDetails }: {
                 ? <span className="babelstone-pua-glyph babelstone-card-glyph">{babelGlyph}</span>
                 : <span className="babelstone-component-id">{`{${item.id}}`}</span>)
               : <span className="babelstone-card-glyph">{item.glyph}</span>}
+            {/* Numbered BabelStone parts have no Unicode character to copy, so only real code points get the stamp. */}
+            {item.kind !== 'babelstone' && <CopyHanzi text={item.glyph}/>}
           </strong>
         </span>
       </span>

@@ -26,6 +26,7 @@ import { ExampleCardMeta, SentenceHints } from './sentence-section';
 import { ExamplePronunciation } from './example-pronunciation';
 import { splitReadings } from './reading-speakers';
 import { SoundExampleGlyph } from './sound-example-glyph';
+import { CopyHanzi } from './copy-hanzi';
 import { useWorkspace } from './workspace';
 import { ExpandableCharacterGrid } from './expandable-character-grid';
 import { DetailExampleReference } from './detail-example-reference';
@@ -144,9 +145,9 @@ export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: s
               aria-label={`${entry.hanzi}${traditional && forms.length > 1 ? ' (traditional form)' : ''}${meaning ? `, ${meaning}` : ''} · open its ${target}`}
               // The details window's Back returns to this exact sound (syllable + tone in the URL).
               onClick={() => { onLeave(); rememberSoundDetail(backLabel); }}>
-              <strong>{entry.hanzi}</strong>
+              <strong>{entry.hanzi}</strong><CopyHanzi text={entry.hanzi}/>
             </Link></Button>;
-            return <SoundExampleGlyph key={entry.id} glyph={entry.hanzi} className={className} fallback={fallback}/>;
+            return <SoundExampleGlyph key={entry.id} glyph={entry.hanzi} className={className} copy fallback={fallback}/>;
           })}</span>
           <span className="glyph-usage-facts">
             {/* Reading + speaker above the meaning, the same row the parent-character cards use. */}

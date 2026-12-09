@@ -1108,6 +1108,36 @@ this keeps the number right beside the stroke tile. */
   color: var(--traditional);
   pointer-events: none;
 }
+/* Copy stamp (CopyHanzi): a small clickable chip straddling the bottom-right corner of a hanzi
+   tile, mirroring the 繁/部 stamps on the top-right, so it never covers the glyph. One per tile:
+   a multi-character word or phrase box carries a single stamp for the whole headword. :where()
+   keeps the positioning at zero specificity so tiles that already position themselves win. */
+:where(.tile-form, .word-hanzi-tile, .decomposition-glyph, .word-example-glyphs):has(> .tile-copy) { position: relative; }
+.tile-copy {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  transform: translate(46%, 46%);
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--tile-copy-size, 16px);
+  height: var(--tile-copy-size, 16px);
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--muted-foreground);
+  cursor: pointer;
+  filter: none;
+  transition: color .15s ease, border-color .15s ease;
+}
+/* A larger invisible hit area, so the small stamp stays easy to tap. */
+.tile-copy::before { content: ""; position: absolute; inset: -5px; }
+.tile-copy svg { width: 62%; height: 62%; stroke-width: 2; }
+.tile-copy:hover, .tile-copy:focus-visible, .tile-copy.is-copied { color: var(--foreground); border-color: var(--glyph-hint-ink, var(--foreground)); }
+.tile-copy:focus-visible { outline: none; }
+.library-list-view .tile-copy, html[data-display-size='comfortable'] .tile-copy { --tile-copy-size: 18px; }
 /* In dark mode the card is already near-black, so a light purple tint of it is almost
    invisible: the stamp takes a stronger purple fill and border there so it reads as its own
    chip rather than a faint outline on the tile. */
