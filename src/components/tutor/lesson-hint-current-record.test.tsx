@@ -125,6 +125,9 @@ describe('quick-card rows for the record already open', () => {
     const card = openPopupFor('今');
     const row = rowByLabel(card, 'As a character');
     expectDisabledCurrentRow(row, 'As a character');
+    expect(card.querySelector('[aria-label^="Trace "]')).toBeNull();
+    expect(card.querySelector('[aria-label^="Recall "]')).toBeNull();
+    expect(card.querySelector('.detail-internet-action')).toBeNull();
     if (!row) throw new Error('Missing character row');
     expectClickHidesForm(row, '今');
   });
@@ -149,6 +152,9 @@ describe('quick-card rows for the record already open', () => {
     const card = openPopupFor('今');
     const row = rowByLabel(card, 'In the word');
     expectDisabledCurrentRow(row, 'In the word');
+    expect(card.querySelector('[aria-label^="Trace "]')).toBeNull();
+    expect(card.querySelector('[aria-label^="Recall "]')).toBeNull();
+    expect(card.querySelector('.detail-internet-action')).toBeNull();
     // The row names the record it stands for: the word 今天, not the clicked character.
     if (!row) throw new Error('Missing word row');
     expectClickHidesForm(row, '今天');

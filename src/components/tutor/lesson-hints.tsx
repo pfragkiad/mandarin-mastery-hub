@@ -255,6 +255,10 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
   const actionGlyph = allHints.find(row => row.kind === 'Characters')
     ?? allHints.find(row => row.kind === 'Components') ?? hint;
   const actionHanzi = actionWord?.hanzi ?? actionGlyph?.glyph ?? glyph;
+  // The open record already provides these actions; any visible Current row
+  // suppresses the entire duplicate footer, not just its individual buttons.
+  const hasCurrent = Boolean(word && !wordLeads && wordIsCurrent(word))
+    || matchingWords.some(wordIsCurrent) || allHints.some(glyphIsCurrent);
   // Wait for the real catalogue and all vocabulary parts, not a timed delay or the
   // summary seed: otherwise word rows prepend themselves to an already visible card.
   if (vocabularyReady === false || !catalogVersion) return <div className="lesson-hint-body" aria-busy="true">
@@ -374,10 +378,10 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
       })}
     </div>
     {/* Shared footer preserves the originating page. Strokes never have a quick card. */}
-    <div className="detail-reference-row">
+    {!hasCurrent && <div className="detail-reference-row">
       <DetailRecordActions hanzi={actionHanzi} practice={{ character: actionHanzi }}
         onNavigate={() => { rememberReturn(); onClose(); }}
         internetSearch={preferences.cardExamplesLinks === true ? externalExampleSources(actionHanzi)[0] : undefined}/>
-    </div>
+    </div>}
   </div>;
 }
