@@ -1,6 +1,6 @@
 import { z } from 'zod';
 import { catalog } from './catalog-store';
-import { loadRecord, sha256 } from './character-enrichment';
+import { loadRecord, sha256, treeChecksum } from './character-enrichment';
 import { parseIdsTree } from './ids-tree';
 import { loadEtymologyEntry, type EtymologyEntry } from './etymology';
 import type { DecompositionNode } from './character-library';
@@ -65,6 +65,7 @@ export async function verifyGraphicalRelationship(relationship: GraphicalRelatio
   if (!targetRow || !sameRow(targetRow, target.row)) return null;
   const record = await loadRecord(parent.glyph);
   if (!record || record.bindings.treeChecksum !== relationship.treeChecksum) return null;
+  if (await treeChecksum(catalog.trees[parent.glyph]) !== relationship.treeChecksum) return null;
   const alternative = record.comparison.alternatives.find(item => item.directG && item.expression === relationship.expression && item.qualifiers === relationship.qualifiers);
   if (!alternative || nodeAt(parseIdsTree(relationship.expression), relationship.path)?.glyph !== relationship.token) return null;
   const entry = await loadEtymologyEntry(source.headword, source.entryId);
@@ -75,8 +76,9 @@ export async function verifyGraphicalRelationship(relationship: GraphicalRelatio
 
 const verified = new Map<string, Promise<VerifiedGraphicalRelationship | null>>();
 function verifiedOnce(relationship: GraphicalRelationship) {
-  let hit = verified.get(relationship.id);
-  if (!hit) { hit = verifyGraphicalRelationship(relationship).catch(() => null); verified.set(relationship.id, hit); }
+  const key = `${catalog.version}|${relationship.id}`;
+  let hit = verified.get(key);
+  if (!hit) { hit = verifyGraphicalRelationship(relationship).catch(() => null); verified.set(key, hit); }
   return hit;
 }
 const samePath = (left: readonly number[], right: readonly number[]) => left.length === right.length && left.every((step, index) => step === right[index]);

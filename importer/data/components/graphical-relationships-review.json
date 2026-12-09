@@ -89,7 +89,7 @@
     },
     "src/lib/radical-context.ts": {
       "file": "src/lib/radical-context.ts",
-      "sha256": "b7fe5281f31cc944203091273e4d482afdccbcdfcfd2c9694c9fd81b1c244656",
+      "sha256": "4438ca93549d56d4c47886d127624f380134949b67f671970e0e2040954a3a08",
       "checksumPolicy": "LF-normalized-UTF8"
     },
     "src/lib/radical-identities.ts": {
@@ -116,7 +116,7 @@
     "public/data/character-enrichment/THIRD_PARTY_NOTICES.md": "e70868eeeb4d7533af24c34eced29cdc6b95735e84d4f21abe628ab977e8d13a",
     "src/data/babelstone-components.json": "47d36a272393e5234aed0fb5031ab65e795025b0c431b02c8eb67b6d96950958",
     "src/data/radical-contextual-identities.json": "2bd30e629c875c7512ee027b15a5ad9df35a6fe6edd6a27bbb934b2f5d9bca6b",
-    "src/lib/character-library.ts": "72b90b3aca4bc1d7a1d314288e3b5e2c4bd43b1e7d66f9dd4de1e158f0f38670",
+    "src/lib/character-library.ts": "69b9a2af9d49a32eaf20936aa1a18b05531e886f5f52d55e3466d3052dd626f4",
     "src/lib/catalog-store.ts": "4d2148a99fd48834534a2136228ec4a43189c0b133adf4be00dfcc5314f4a98b",
     "src/lib/glyph-presentation.ts": "8fe3739203f69e907ab83d895beba4d820895599d95b55a11a81de60bb20adf7",
     "src/lib/radical-strokes.ts": "5e76dba44ee5d2d1b54f694813cac0a20995612a0d03a37baf6c63fd0ac76379",

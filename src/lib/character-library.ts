@@ -152,6 +152,20 @@ export function libraryPage<T extends { id: string | number }>(entries: T[], pag
 }
 
 type IndexedGlyph = { kind: LibraryKind; id: string; pinyin: string; meaning: string; script?: CharacterScript };
+/** Exact catalogue forms, including recorded radical variants. Graphical-part cards and
+ * contextual identification share this boundary so neither relabels a lexical leaf. */
+export function knownCatalogueGlyphs(): Set<string> {
+  const known = new Set<string>();
+  for (const kind of ['Characters', 'Components', 'Radicals', 'Strokes'] as const) {
+    for (const entry of libraryEntries(kind)) {
+      known.add(entry.hanzi);
+      if (kind === 'Radicals' && entry.kangxiIndex) {
+        for (const form of radicalFamily(entry.kangxiIndex)?.forms ?? []) known.add(form.character);
+      }
+    }
+  }
+  return known;
+}
 const glyphCache = { version: -1, index: null as null | Record<string, IndexedGlyph> };
 // Glyphs inside a sourced tree point at real library records. This resolves a glyph to
 // its card; when a glyph exists as several records, the radical card wins.

@@ -10,6 +10,7 @@
 <!-- LOVABLE:END -->
 
 ## Application architecture
+- Graphical structural-variant identification and visual stand-ins follow the owner's consolidated [rules](importer/data/components/STRUCTURAL_VARIANTS.md), including independently derived evidence tiers as well as exact approvals. This reference supersedes older approval-only or combined-only summaries. Keep Howell's priority, confirmed absence versus unavailable notes, parent-radical agreement and exact occurrence scope across all shared surfaces; never turn derived identifications into owner approvals.
 - Glyph catalogue storage and importer handoff are documented beside the data in [public/data/catalog.md](public/data/catalog.md): section rows live in characters.json, components.json, radicals.json and strokes.json; catalog.json retains shared metadata. Keep the unified browser catalogue and exact record identities.
 - Importer-only source files belong under importer/data (see importer/README.md); standalone reports belong under reports. Preserve source bytes/checksums and shared runtime data URLs when reorganizing inputs.
 - Keep a usage README.md in every active data directory and maintain its file purposes, consumers, generators and relative links when files move. The main README links the data guides; keep the catalogue guide beside catalog.json rather than at the repository root.

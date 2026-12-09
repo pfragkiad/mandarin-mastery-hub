@@ -18,8 +18,8 @@ import {
   type BabelStoneComponent as ComponentDefinition,
 } from '@/lib/babelstone-components';
 import { loadGSourceParentsIndex } from '@/lib/character-enrichment';
-import { libraryEntries, type LibraryEntry } from '@/lib/character-library';
-import { radicalFamily } from '@/lib/radical-strokes';
+import { knownCatalogueGlyphs, libraryEntries, type LibraryEntry } from '@/lib/character-library';
+export { knownCatalogueGlyphs } from '@/lib/character-library';
 import { usageRank } from '@/lib/usage-frequency';
 import { glyphRadicalLinks } from '@/lib/glyph-presentation';
 import { useBabelStoneGlyph } from './babelstone-component';
@@ -71,21 +71,6 @@ export type GraphicalItem = BabelStoneItem | UnicodeGraphicalItem;
  * break ties without regrouping sources or changing the supplied records. */
 export function sortGraphicalItems(items: GraphicalItem[]): GraphicalItem[] {
   return [...items].sort((a, b) => b.parents.length - a.parents.length || a.detailId.localeCompare(b.detailId, 'en', { numeric: true }));
-}
-
-/** Exact glyph set across every catalogue section (including radical variant forms)
- * so Unicode graphical parts never duplicate a Standard component or other card. */
-export function knownCatalogueGlyphs(): Set<string> {
-  const known = new Set<string>();
-  for (const kind of ['Characters', 'Components', 'Radicals', 'Strokes'] as const) {
-    for (const entry of libraryEntries(kind)) {
-      known.add(entry.hanzi);
-      if (kind === 'Radicals' && entry.kangxiIndex) {
-        for (const form of radicalFamily(entry.kangxiIndex)?.forms ?? []) known.add(form.character);
-      }
-    }
-  }
-  return known;
 }
 
 /** Build unlisted standard Unicode graphical parts from the direct-G parent index,

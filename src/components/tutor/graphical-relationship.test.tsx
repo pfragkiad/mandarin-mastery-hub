@@ -29,6 +29,8 @@ const accounts: Record<string, unknown> = {
   '顼': { glyph: '顼', status: 'no-exact-headword', entries: [], related: [{ glyph: '頊', recordId: 'Characters:頊' }] },
   '頊': { glyph: '頊', status: 'exact-headword', entries: [{ id: 'shuowen:頊', sourceId: 'shuowen', headword: '頊', text: '頭頊頊謹皃。从頁玉聲。' }], related: [] },
   '聽': howell('聽', '耳 ear + 悳# virtue → *listen*. Compare 玉 in prose only.'),
+  // Known absence is a resolved no-exact-headword view, not a failed lookup.
+  '琏': { glyph: '琏', status: 'no-exact-headword', entries: [], related: [] },
 };
 vi.mock('@/lib/etymology', async original => ({ ...await original<typeof import('@/lib/etymology')>(),
   resolveEtymology: async ({ glyph }: { glyph: string }) => accounts[glyph] ?? null }));

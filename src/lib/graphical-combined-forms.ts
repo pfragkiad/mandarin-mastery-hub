@@ -1,6 +1,8 @@
-import { glyphScript, type DecompositionNode } from './character-library';
-import { resolveEnrichment, visibleGSourceDecompositions } from './character-enrichment';
-import { inheritableCounterpart, resolveEtymology } from './etymology';
+import { glyphScript, knownCatalogueGlyphs, type DecompositionNode } from './character-library';
+import { isExcludedGraphicalCodePoint } from './babelstone-components';
+import { catalog } from './catalog-store';
+import { resolveEnrichment, treeEncoding, visibleGSourceDecompositions } from './character-enrichment';
+import { inheritableCounterpart, resolveEtymology, type EtymologyView } from './etymology';
 import { howellInline, howellPresentation } from './howell-structure';
 import { hasKnownDecomposition } from './ids-tree';
 import { contextualRadical, declaredRadicalHeading, occurrenceContext, sharedFamilyHeadings } from './radical-context';
@@ -38,7 +40,7 @@ function alignedLeaf(hanziTree: DecompositionNode | undefined, gTree: Decomposit
     if (!node || !mirror || node.glyph !== mirror.glyph || node.children?.length !== mirror.children?.length) return null;
     node = node.children?.[step]; mirror = mirror.children?.[step];
   }
-  return node && !node.children?.length ? node : null;
+  return node && mirror && !node.children?.length && !mirror.children?.length ? node : null;
 }
 
 /** The Kangxi radical the Hanzi graphical structure records at `path` of the same character.
@@ -51,7 +53,12 @@ export function structuralRadicalAt(parent: string, hanziTree: DecompositionNode
   const place = node && hanziTree ? occurrenceContext(hanziTree, parent, [...path]) : null;
   if (!node || !place) return null;
   const context = contextualRadical(node.glyph, place.position, place.owner);
-  return context.basis === 'declared' && context.radicals.length === 1 ? context.radicals[0]!.glyph : null;
+  const declared = declaredRadicalHeading(parent);
+  // A canonical radical already has its exact identity and needs no contextual
+  // conversion flag. The enclosing component's radical cannot replace the
+  // parent character's required dictionary leg; position-only guesses also fail.
+  return declared && context.basis !== 'position' && context.radicals.length === 1
+    && context.radicals[0]!.glyph === declared ? declared : null;
 }
 
 /** Which source supplied the etymology leg, and under which headword. */
@@ -66,13 +73,18 @@ function shuowenNames(text: string, target: string) {
     return at >= 0 && (sentence.slice(at + 1).split(/讀|一曰/u)[0] ?? '').includes(target);
   });
 }
-/** The notes the Etymology tab shows for `parent`: its own, or its single plain traditional
- *  counterpart's. Null when there are none. */
-async function etymologyNotes(parent: string) {
+/** Applicable notes: a verified view when present, null for confirmed absence,
+ *  undefined when lookup/integrity failed. Only confirmed absence permits Tier D. */
+async function etymologyNotes(parent: string): Promise<EtymologyView | null | undefined> {
   const own = await resolveEtymology({ recordId: `Characters:${parent}`, glyph: parent });
+  if (!own) return undefined;
+  if (own.entries.length) return own;
+  if (own.status !== 'no-exact-headword') return undefined;
   const form = inheritableCounterpart(own, glyph => glyphScript(glyph) === 'Traditional');
-  const view = own?.entries.length ? own : form ? await resolveEtymology({ recordId: form.recordId, glyph: form.glyph }) : null;
-  return view?.entries.length ? view : null;
+  if (!form) return null;
+  const view = await resolveEtymology({ recordId: form.recordId, glyph: form.glyph });
+  if (!view) return undefined;
+  return view.entries.length ? view : view.status === 'no-exact-headword' ? null : undefined;
 }
 
 /** Etymology leg: do the notes shown for `parent` name `target` as one of its elements? It
@@ -112,14 +124,15 @@ const approvedCache = new Map<string, Promise<{ forms: string[]; parents: Set<st
 /** The owner-approved links of this exact part token, re-verified against live data by the
  *  relationships adapter: the forms it is approved as, and the characters approved. */
 function approvedLinks(part: string) {
-  let hit = approvedCache.get(part);
+  const key = `${catalog.version}|${part}`;
+  let hit = approvedCache.get(key);
   if (!hit) {
     hit = (async () => {
       const partIds = [...new Set((await loadGraphicalRelationships()).filter(row => row.token === part).map(row => row.partId))];
       const rows = (await Promise.all(partIds.map(partId => graphicalRelationships({ partId })))).flat().filter(row => row.token === part);
       return { forms: [...new Set(rows.map(row => row.target.glyph))], parents: new Set(rows.map(row => row.parent.glyph)) };
     })().catch(() => ({ forms: [], parents: new Set<string>() }));
-    approvedCache.set(part, hit);
+    approvedCache.set(key, hit);
   }
   return hit;
 }
@@ -154,7 +167,7 @@ export async function occurrenceForm(part: string, parent: string, structuralRad
   }
   if (named.length) return named.length === 1 ? named[0]! : null;
   // 3. radical alone, only where no etymology notes exist to ask.
-  if (await etymologyNotes(parent)) return null;
+  if (await etymologyNotes(parent) !== null) return null;
   if (structuralRadical) return { form: structuralRadical, basis: 'radical' };
   const declared = declaredRadicalHeading(parent);
   return declared && approved.includes(declared) ? { form: declared, basis: 'radical' } : null;
@@ -176,7 +189,7 @@ const cache = new Map<string, Promise<CombinedReasonParent | null>>();
 /** Checks one character: `tree` is its recorded Hanzi graphical structure. The G-source tree
  *  comes only from the checksum-validated enrichment, so a stale sidecar fails closed. */
 export function combinedReasonParent(part: string, parent: string, tree: DecompositionNode | undefined): Promise<CombinedReasonParent | null> {
-  const key = `${part}|${parent}`;
+  const key = `${catalog.version}|${part}|${parent}|${JSON.stringify(treeEncoding(tree))}`;
   const cached = cache.get(key);
   if (cached) return cached;
   const promise = (async () => {
@@ -211,15 +224,26 @@ export async function identifiedHanziForms(parent: string, hanziTree: Decomposit
   const found: Record<string, string> = {};
   const dropped = new Set<string>();
   if (!hanziTree) return found;
+  const known = knownCatalogueGlyphs();
+  const hanziLeaves = allLeafPaths(hanziTree);
   for (const alternative of alternatives) {
-    if (!alternative.tree) continue;
-    for (const leaf of allLeafPaths(alternative.tree)) {
-      if (!alignedLeaf(hanziTree, alternative.tree, leaf.path) || !(await approvedForms(leaf.glyph)).length) continue;
+    if (!alternative.tree) return {};
+    const gLeaves = new Map(allLeafPaths(alternative.tree).map(leaf => [leaf.path.join('.'), leaf]));
+    for (const place of hanziLeaves) {
+      const key = place.path.join('.');
+      const leaf = gLeaves.get(key);
+      if (!leaf || !alignedLeaf(hanziTree, alternative.tree, leaf.path)) { delete found[key]; dropped.add(key); continue; }
+      // Only a numbered or unlisted Unicode graphical component can supply this
+      // contextual pointer; an ordinary lexical G leaf keeps its own identity.
+      const graphical = /^\{\d+\}$/.test(leaf.glyph) || ([...leaf.glyph].length === 1
+        && !known.has(leaf.glyph) && !isExcludedGraphicalCodePoint(leaf.glyph.codePointAt(0)!));
+      if (!graphical) { delete found[key]; dropped.add(key); continue; }
+      const structural = structuralRadicalAt(parent, hanziTree, alternative.tree, leaf.path);
       const exact = (await graphicalRelationships({ parent, token: leaf.glyph, expression: alternative.expression, qualifiers: alternative.qualifiers, path: leaf.path }))[0];
       const form = exact?.target.glyph
-        ?? (await occurrenceForm(leaf.glyph, parent, structuralRadicalAt(parent, hanziTree, alternative.tree, leaf.path), alternative.tree))?.form;
-      const key = leaf.path.join('.');
-      if (!form || dropped.has(key)) continue;
+        ?? (await occurrenceForm(leaf.glyph, parent, structural, alternative.tree))?.form;
+      if (!form) { delete found[key]; dropped.add(key); continue; }
+      if (dropped.has(key)) continue;
       if (found[key] && found[key] !== form) { delete found[key]; dropped.add(key); } else found[key] = form;
     }
   }
@@ -242,7 +266,7 @@ const standInCache = new Map<string, Promise<StandIn | null>>();
  *  those forms. Callers ask only for places that are neither approved nor identified. A
  *  character without notes is never a stand-in: it stays "not identified yet". */
 export function standInOccurrence(part: string, parent: string): Promise<StandIn | null> {
-  const key = `${part}|${parent}`;
+  const key = `${catalog.version}|${part}|${parent}`;
   let hit = standInCache.get(key);
   if (!hit) {
     hit = (async () => {
@@ -266,23 +290,32 @@ export function standInOccurrence(part: string, parent: string): Promise<StandIn
  *  reading and meaning (王 in 聽 is not "king"). Matching is by recorded family forms only. */
 export async function hanziStandIns(parent: string, hanziTree: DecompositionNode | undefined, alternatives: readonly { tree?: DecompositionNode | null | undefined; expression: string; qualifiers: string }[]): Promise<Record<string, StandIn>> {
   const found: Record<string, StandIn> = {};
+  const dropped = new Set<string>();
   if (!hanziTree) return found;
-  const standIns: StandIn[] = [];
+  const hanziLeaves = allLeafPaths(hanziTree);
   for (const alternative of alternatives) {
-    if (!alternative.tree) continue;
-    for (const leaf of allLeafPaths(alternative.tree)) {
-      if (!(await approvedForms(leaf.glyph)).length) continue;
-      if ((await graphicalRelationships({ parent, token: leaf.glyph, expression: alternative.expression, qualifiers: alternative.qualifiers, path: leaf.path })).length) continue;
-      if (await occurrenceForm(leaf.glyph, parent, structuralRadicalAt(parent, hanziTree, alternative.tree, leaf.path), alternative.tree)) continue;
-      const standIn = await standInOccurrence(leaf.glyph, parent);
-      if (standIn) standIns.push(standIn);
+    if (!alternative.tree) return {};
+    const gLeaves = new Map(allLeafPaths(alternative.tree).map(leaf => [leaf.path.join('.'), leaf]));
+    for (const place of hanziLeaves) {
+      const key = place.path.join('.');
+      const leaf = gLeaves.get(key);
+      let standIn: StandIn | null = null;
+      if (leaf && alignedLeaf(hanziTree, alternative.tree, leaf.path) && (await approvedForms(leaf.glyph)).length
+        && !(await graphicalRelationships({ parent, token: leaf.glyph, expression: alternative.expression, qualifiers: alternative.qualifiers, path: leaf.path })).length
+        && !(await occurrenceForm(leaf.glyph, parent, structuralRadicalAt(parent, hanziTree, alternative.tree, leaf.path), alternative.tree))) {
+        const candidate = await standInOccurrence(leaf.glyph, parent);
+        const families = sharedFamilyHeadings(place.glyph);
+        if (candidate?.notForms.some(form => families.includes(form))) standIn = candidate;
+      }
+      // Suppression belongs only to this aligned occurrence. A different or
+      // unsupported alternative must not suppress a look-alike at another slot.
+      if (!standIn) { delete found[key]; dropped.add(key); }
+      else if (!dropped.has(key)) {
+        if (found[key] && [...found[key]!.notForms].sort().join('|') !== [...standIn.notForms].sort().join('|')) {
+          delete found[key]; dropped.add(key);
+        } else found[key] = standIn;
+      }
     }
-  }
-  if (!standIns.length) return found;
-  for (const leaf of allLeafPaths(hanziTree)) {
-    const families = sharedFamilyHeadings(leaf.glyph);
-    const standIn = standIns.find(item => item.notForms.some(form => families.includes(form)));
-    if (standIn) found[leaf.path.join('.')] = standIn;
   }
   return found;
 }

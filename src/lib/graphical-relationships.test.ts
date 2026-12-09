@@ -54,6 +54,15 @@ describe('approved graphical relationships', () => {
     expect(await graphicalRelationships({ partId: 'Unicode:20087' })).toEqual([]);
   });
 
+  it('rejects stale approvals when the current catalogue tree changes but the sidecar does not', async () => {
+    const original = catalog.trees['有'];
+    serve(envelope([approved()]));
+    try {
+      catalog.trees['有'] = { glyph: '有', position: 'root' };
+      expect(await graphicalRelationships({ partId: 'Unicode:20087' })).toEqual([]);
+    } finally { catalog.trees['有'] = original!; }
+  });
+
   it('shows an approved link only for its exact part and occurrence, with the target’s own reading', async () => {
     serve(envelope([approved()]));
     const [link] = await graphicalRelationships({ partId: 'Unicode:20087' });

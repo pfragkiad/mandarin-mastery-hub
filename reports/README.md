@@ -46,6 +46,18 @@ reference-set differences are screening flags; the
 document reviewed interpretation differences separately, without treating either
 source as verified history or changing dictionary/graphical identities.
 
+[Structural variant validation](graphical-variant-validation.md) and its
+[exact-case JSON](graphical-variant-validation.json) evaluate every browser-index
+part/parent case through the current runtime adapters, including approved, combined,
+etymology-only, radical-only, stand-in and unresolved outcomes. The run uses original
+checksum-pinned Hanzi Writer 2.0.1 geometry bytes in a temporary external cache and
+the unchanged local public source files. It independently checks live-tree approval
+bindings and compares the structure leg with STRUCTURAL_VARIANTS.md. These reports
+measure current implementation coverage and rule discrepancies; they do not create
+approvals, repair runtime behavior or verify historical claims. Generate/check with
+`node scripts/validate-graphical-variants.mjs --geometry-dir <cache> --write` / `--check`.
+Prepare the cache using `scripts/prepare-graphical-validation-cache.py`.
+
 The [character reading audit](character-reading-meanings-audit.md) and its
 [JSON evidence](character-reading-meanings-audit.json) cover all 75 explicitly
 multi-reading Characters records, now all with source-backed dispositions.

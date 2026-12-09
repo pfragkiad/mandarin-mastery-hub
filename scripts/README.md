@@ -82,6 +82,17 @@ extracts exact evidence from externally downloaded, checksum-pinned originals;
 its `--check` mode reproduces the excerpt. Normal review generation makes no
 network requests. See the [component source guide](../importer/data/components/README.md).
 
+`validate-graphical-variants.mjs --geometry-dir <cache> --write` / `--check` evaluates
+every current graphical part/parent case through the real runtime rules and writes
+the [full validation report](../reports/graphical-variant-validation.md) and JSON.
+It serves original local source bytes to the shared browser adapters, independently
+checks live approval tree checksums and compares the combined structure leg with
+the documented parent-radical rule. It never writes runtime data or approvals.
+`prepare-graphical-validation-cache.py --package <hanzi-writer-data-2.0.1.tgz> --out <temporary-cache> --write`
+creates the required external cache from the repository-pinned original npm archive;
+`--check` verifies it without writing. Both tools run offline and preserve original
+geometry bytes. Cache preparation rejects an archive whose SHA-256 differs.
+
 Validate changed outputs with the relevant data, pronunciation, geometry, and font-coverage tests. For the full app run `npm test` and `npx tsc --noEmit`; Windows PowerShell may require `npm.cmd` and `npx.cmd`. Importer output comparisons should use temporary output directories when checking a path-only change.
 
 - `import-component-strokes.py` — fills `public/data/components.json` rows that record no stroke count with Unicode Unihan 17.0.0 `kTotalStrokes` (single-valued only); radical supplement symbols Unihan doesn't cover stay uncounted. Run before `import-radical-strokes.ts`, which uses these counts for family forms its source leaves at null.
