@@ -2554,6 +2554,10 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
    Its card also carries .glyph-parent-card, so pill, reading, meaning, tile and arrow
    metrics come from those shared rules rather than a second, drifting definition. */
 .detail-sheet .kangxi-identity-card { min-width: 0; }
+/* No separate family header: metadata keeps decomposition's tile and reading row,
+   with smaller shared insets while retaining the navigation strip's right clearance. */
+.detail-sheet .catalog-facts .kangxi-identity-card { padding-block: var(--grid-card-inner-gap); padding-left: var(--grid-card-inner-gap); }
+.detail-sheet .kangxi-identity-card > .example-card-meta { display: contents; }
 .detail-sheet .kangxi-identity-rows { min-width: 0; }
 /* Metadata reuses the identity small card, with a content-sized single column
    so surrounding facts wrap rather than compress its tile and pronunciation. */
