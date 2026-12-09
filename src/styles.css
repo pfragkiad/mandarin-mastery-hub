@@ -1122,8 +1122,8 @@ this keeps the number right beside the stroke tile. */
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: var(--tile-copy-size, 16px);
-  height: var(--tile-copy-size, 16px);
+  width: var(--tile-copy-size, 18px);
+  height: var(--tile-copy-size, 18px);
   border-radius: 999px;
   border: 1px solid var(--border);
   background: var(--card);
@@ -1137,7 +1137,7 @@ this keeps the number right beside the stroke tile. */
 .tile-copy svg { width: 62%; height: 62%; stroke-width: 2; }
 .tile-copy:hover, .tile-copy:focus-visible, .tile-copy.is-copied { color: var(--foreground); border-color: var(--glyph-hint-ink, var(--foreground)); }
 .tile-copy:focus-visible { outline: none; }
-.library-list-view .tile-copy, html[data-display-size='comfortable'] .tile-copy { --tile-copy-size: 18px; }
+.library-list-view .tile-copy, html[data-display-size='comfortable'] .tile-copy { --tile-copy-size: 20px; }
 /* Detail hero stamps follow the larger reference-control scale, not tiny grid stamps. */
 html .catalog-detail-glyph-row > strong > .tile-copy { --tile-copy-size: calc(var(--reference-audio-size) - 6px); }
 /* In dark mode the card is already near-black, so a light purple tint of it is almost
