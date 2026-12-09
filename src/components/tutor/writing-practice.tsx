@@ -156,29 +156,18 @@ function useRememberedChoice<T extends string>(key: string, initial: T, allowed:
  *  writing card (including the Trace/Recall tabs) with the detail window's content top,
  *  scrolling only that window; the library page behind it must not move. Hidden writers
  *  kept mounted for a word's other characters have no layout box and are ignored. */
-function alignPracticeEntry(node: HTMLElement | null): { content: HTMLElement; padding: string } | null {
-  if (!node || node.getClientRects().length === 0) return null;
+function alignPracticeEntry(node: HTMLElement | null): void {
+  if (!node || node.getClientRects().length === 0) return;
   const body = node.closest('.detail-sheet-body');
   if (body instanceof HTMLElement) {
     const padding = parseFloat(getComputedStyle(body).paddingTop) || 0;
     const top = Math.max(0, node.getBoundingClientRect().top - body.getBoundingClientRect().top + body.scrollTop - padding);
-    // Recall starts with its drawer locked, so its shorter card can otherwise hit the scroll
-    // bottom with the writer still too low. Add only the missing scroll room; the entry effect restores it when
-    // Usage opens or the card unmounts. This is spacing below the footer, never a content shift.
-    const max = body.scrollHeight - body.clientHeight;
-    const content = body.firstElementChild;
-    if (top > max && content instanceof HTMLElement) {
-      const previous = content.style.paddingBottom;
-      const current = parseFloat(getComputedStyle(content).paddingBottom) || 0;
-      content.style.paddingBottom = `${current + top - max}px`;
-      body.scrollTo({ top, behavior: 'auto' });
-      return { content, padding: previous };
-    }
+    // Let native scrolling clamp to the real content height. Artificial trailing room
+    // would remain visible when Recall collapses a previously expanded answer drawer.
     body.scrollTo({ top, behavior: 'auto' });
-    return null;
+    return;
   }
   node.scrollIntoView?.({ block: 'start', behavior: 'auto' });
-  return null;
 }
 function useRememberedFlag(key: string, initial: boolean): [boolean, (next: boolean | ((v: boolean) => boolean)) => void] {
   const [value, setValue] = useState(initial);
@@ -367,8 +356,8 @@ function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyp
 // recorded breakdown, `decomposition`, built by StrokesPage) — or '' when collapsed, which shows
 // the tab row and a down chevron. Clicking a tab (or that chevron) opens it; the up chevron collapses the section. WritingPractice
 // owns and remembers `panel`. The Decomposition tab is absent when there is no breakdown (e.g.
-// radical practice). In Recall (`locked`) the tabs stay visible with lock icons and the chevron
-// opens only an answer-safe locked placeholder; finishing or revealing unlocks the same shared
+// radical practice). In Recall (`locked`) the tabs stay visible with lock icons, but the drawer
+// stays collapsed; finishing or revealing unlocks the same shared
 // open/closed panel choice without forcing a collapsed drawer open. Without stroke data only the
 // Decomposition tab is offered. The canvas switches
 // (Arrows, Next stroke, Names) are not here: they sit beside Play/Reset because they change the
@@ -465,13 +454,12 @@ function StrokeGuide({ etymology = null, cardKey, embedded = false, decompositio
   const choose = (next: PracticePanel) => { setSuppressed(false); setPendingPanel(next); onPanelChange(next); };
   if (!hasStrokes && !decomposition && !hasEtymology) return null;
   const closed = suppressed;
-  // While locked, an expanded drawer shows only the lock explanation. The real answer panels
-  // never mount, so a remembered open tab cannot leak strokes, decomposition or etymology.
+  // Locking temporarily collapses the drawer without changing the remembered selection.
+  // Reveal/completion restores that selection; Reset collapses it again without leaking answers.
   const showDecomposition = !locked && Boolean(decomposition) && panel === 'decomposition' && !closed;
   const showStrokes = !locked && hasStrokes && panel === 'strokes' && !closed;
   const showEtymology = !locked && hasEtymology && panel === 'etymology' && !closed;
-  const requestedOpen = !closed && ((panel === 'strokes' && hasStrokes) || (panel === 'decomposition' && Boolean(decomposition)) || (panel === 'etymology' && hasEtymology));
-  const open = locked ? requestedOpen : showStrokes || showDecomposition || showEtymology;
+  const open = showStrokes || showDecomposition || showEtymology;
   const reopenPanel: PracticePanel = (lastPanel.current === 'decomposition' && decomposition) || (lastPanel.current === 'etymology' && hasEtymology) ? lastPanel.current : hasStrokes ? 'strokes' : decomposition ? 'decomposition' : 'etymology';
   const strokesInfo = <SourceInfo inline className="detail-footnote">Stroke order powered by Hanzi Writer · character data loads online{outlineSource && <><br/>Outline: {outlineSource.name} · {outlineSource.style} {outlineSource.recordedAs}, {outlineSource.exact ? 'this exact form' : 'linked to this form by review'} · {outlineSource.license}</>}{mapped && <><br/>Make Me a Hanzi · Hanzi Writer Data 2.0.1<br/>Unreviewed mapping · actual character strokes, not substituted component outlines</>}</SourceInfo>;
   const tabId = (name: string) => `${drawerId}-${name}`;
@@ -495,11 +483,8 @@ function StrokeGuide({ etymology = null, cardKey, embedded = false, decompositio
           </span>}
         </div>
         {locked && !open && <span className="stroke-lock-note">Locked until you finish or reveal</span>}
-        {/* The open/closed choice is shared with Trace. Locked expansion shows only the lock
-            explanation; the chevron therefore remains useful without exposing any answer. */}
-        <Button variant="ghost" size="icon" className="stroke-tabs-collapse" aria-label={open ? 'Collapse details' : 'Expand details'} title={open ? 'Collapse' : locked ? 'Show lock status' : 'Expand'} aria-expanded={open} onClick={() => choose(open ? '' : reopenPanel)}>{open ? <ChevronUp size={18} aria-hidden="true"/> : <ChevronDown size={18} aria-hidden="true"/>}</Button>
+        <Button variant="ghost" size="icon" className="stroke-tabs-collapse" disabled={locked} aria-label={open ? 'Collapse details' : 'Expand details'} title={locked ? 'Locked until you finish or reveal' : open ? 'Collapse' : 'Expand'} aria-expanded={open} onClick={() => choose(open ? '' : reopenPanel)}>{open ? <ChevronUp size={18} aria-hidden="true"/> : <ChevronDown size={18} aria-hidden="true"/>}</Button>
       </div>
-      {locked && open && <div className="stroke-drawer stroke-drawer-locked" id={drawerId} role="tabpanel" aria-label="Locked character details"><span>Unlocks when you finish or reveal</span><span className="stroke-lock-count">{strokes.length} strokes</span></div>}
       {!locked && open && !panelReady && <div className="stroke-drawer" id={drawerId} role="tabpanel" aria-labelledby={tabId(panel)} aria-busy="true"><div className="section-placeholder" role="status"><span className="sr-only">Loading {panel}…</span><div className="section-placeholder-lines" aria-hidden="true"><span className="section-placeholder-block"/><span className="section-placeholder-block"/><span className="section-placeholder-block"/></div></div></div>}
       {panelReady && showDecomposition && decomposition && <div className="stroke-drawer stroke-drawer-decomposition" id={drawerId} role="tabpanel" aria-labelledby={tabId('decomposition')}>{decomposition.body}</div>}
       {panelReady && showEtymology && <div className="stroke-drawer detail-drawer-etymology etymology-section" id={drawerId} role="tabpanel" aria-labelledby={tabId('etymology')}>{wordList ? <WordEtymologyPanel requests={requests} views={views}/> : <EtymologyPanel view={view}/>}</div>}
@@ -637,18 +622,17 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
   // "Next stroke" switch: the progress tile's picture of the stroke to draw next. Remembered, off
   // on a first visit like the other switches, and never shown in Recall (it would be the answer).
   const [nextPref, setNextPref] = useRememberedFlag('tutor-stroke-next-preview', false);
-  // One remembered open drawer choice across Watch/Trace/Recall. Recall can expand only its lock
-  // placeholder until the round is finished or explicitly revealed; unlocking never changes it.
+  // One remembered open drawer choice across Watch/Trace/Recall. Recall temporarily collapses
+  // until the round is finished or revealed, without erasing that choice.
   const [panelPref, setPanelPref] = useRememberedChoice<PracticePanel>('tutor-practice-panel', '', ['', 'strokes', 'decomposition', 'etymology']);
   // Explicitly revealed Recall answers are scoped to this exact character; a fresh quiz relocks.
   const [recallReveal, setRecallReveal] = useState('');
   // A grid/quick-card Trace or Recall action lands here with Practice already selected.
   // Scroll once after the detail window's own mount effects; ordinary Usage → Practice tab
   // switches keep their position. Trace opens Strokes even if the remembered drawer was closed;
-  // Recall keeps that choice but mounts only the locked placeholder until finish or Reveal.
+  // Recall keeps that choice but collapses the drawer until finish or Reveal.
   const practiceEntry = useRef(view === 'practice');
   const openStrokesOnEntry = useRef(view === 'practice' && mode !== 'recall');
-  const entrySpacing = useRef<{ content: HTMLElement; padding: string } | null>(null);
   useEffect(() => {
     if (openStrokesOnEntry.current && panelOverride === undefined) setPanelPref('strokes');
     if (!practiceEntry.current) return;
@@ -658,8 +642,7 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
       cancelAnimationFrame(frame);
       frame = requestAnimationFrame(() => {
         if (!practiceEntry.current) return;
-        const spacing = alignPracticeEntry(practiceRoot.current);
-        if (spacing && !entrySpacing.current) entrySpacing.current = spacing;
+        alignPracticeEntry(practiceRoot.current);
       });
     };
     align();
@@ -679,18 +662,11 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
       cancelAnimationFrame(frame);
       body?.removeEventListener('wheel', stop);
       body?.removeEventListener('touchstart', stop);
-      if (entrySpacing.current) {
-        entrySpacing.current.content.style.paddingBottom = entrySpacing.current.padding;
-        entrySpacing.current = null;
-      }
     };
   }, []); // Entry-only behavior: mode/tab changes must not scroll or reopen the drawer.
   useEffect(() => {
     if (view !== 'details') return;
     practiceEntry.current = false;
-    if (!entrySpacing.current) return;
-    entrySpacing.current.content.style.paddingBottom = entrySpacing.current.padding;
-    entrySpacing.current = null;
   }, [view]);
   const arrows = arrowsPref && mode !== 'recall';
   const [medians, setMedians] = useState<MedianPoint[][]>([]);
