@@ -19,6 +19,7 @@ import { detailTrail } from '@/lib/detail-trail';
 // The route the popup sits on is what decides whether a row is "already open", so the
 // location is a mutable fixture: each test moves the popup onto a different detail window.
 const route = vi.hoisted(() => ({ pathname: '/lessons', search: {} as Record<string, unknown> }));
+const loading = vi.hoisted(() => ({ vocabularyReady: true, catalogVersion: 1, ensureVocabulary: vi.fn() }));
 
 vi.mock('@tanstack/react-router', () => ({
   // Links keep their destination as data attributes so a test can see which exact record the
@@ -36,7 +37,7 @@ vi.mock('./workspace', () => ({
     ],
     saved: [], toggleSaved: () => {},
     preferences: { includeTraditional: false, pinyin: true, slow: false, cardExamplesLinks: true },
-    catalogVersion: 1, theme: 'light',
+    catalogVersion: loading.catalogVersion, vocabularyReady: loading.vocabularyReady, ensureVocabulary: loading.ensureVocabulary, theme: 'light',
   }),
 }));
 vi.mock('./use-pronunciation-availability', () => ({ usePronunciationAvailability: (recording: boolean, reading: string | null) => recording || Boolean(reading) }));
@@ -76,7 +77,25 @@ function expectClickHidesForm(row: HTMLElement, hanzi: string) {
   expect(detailTrail.get()).toEqual([]);
 }
 
-afterEach(() => { cleanup(); detailTrail.clear(); route.pathname = '/lessons'; route.search = {}; });
+afterEach(() => { cleanup(); detailTrail.clear(); route.pathname = '/lessons'; route.search = {}; loading.vocabularyReady = true; loading.catalogVersion = 1; loading.ensureVocabulary.mockClear(); });
+
+describe('quick-card loading', () => {
+  it('waits for full vocabulary before exposing any record destinations', () => {
+    loading.vocabularyReady = false;
+    const tree = <LessonHintsProvider enabled><HintGlyphs text="今天"/></LessonHintsProvider>;
+    const view = render(tree);
+    fireEvent.click(screen.getByRole('button', { name: '今: quick card' }));
+    const card = screen.getByRole('dialog', { name: 'Quick card for 今' });
+    expect(loading.ensureVocabulary).toHaveBeenCalled();
+    expect(card.querySelector('[aria-busy="true"]')).not.toBeNull();
+    expect(card.querySelector('a[data-search]')).toBeNull();
+    loading.vocabularyReady = true;
+    view.rerender(<LessonHintsProvider enabled><HintGlyphs text="今天"/></LessonHintsProvider>);
+    expect(card.querySelector('[aria-busy="true"]')).toBeNull();
+    expect(card.querySelector('a[data-search*="jintian"]')).not.toBeNull();
+    expect(card.querySelector('a[data-search*="Characters:今"]')).not.toBeNull();
+  });
+});
 
 describe('quick-card footer target priority', () => {
   it('targets the containing word before its character for Trace, Recall and Web search', () => {

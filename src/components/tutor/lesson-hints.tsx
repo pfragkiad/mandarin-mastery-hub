@@ -179,7 +179,7 @@ function CurrentMarker() {
  *  stroke count only.
  *  A one-character word (我) is the head entry itself; glyph rank/strokes sit on their own row. */
 function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: HintWord | null; radicals?: number[] | undefined; onClose: () => void }) {
-  const { preferences, catalogVersion, ensureVocabulary } = useWorkspace();
+  const { preferences, catalogVersion, vocabularyReady, ensureVocabulary } = useWorkspace();
   // Quick cards can open on a direct glyph detail visit before full vocabulary
   // has loaded; trigger it so single-character word entries (e.g. 地) appear.
   useEffect(() => { ensureVocabulary?.(); }, [ensureVocabulary]);
@@ -257,6 +257,21 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
   const actionGlyph = allHints.find(row => row.kind === 'Characters')
     ?? allHints.find(row => row.kind === 'Components') ?? hint;
   const actionHanzi = actionWord?.hanzi ?? actionGlyph?.glyph ?? glyph;
+  // Wait for the real catalogue and all vocabulary parts, not a timed delay or the
+  // summary seed: otherwise word rows prepend themselves to an already visible card.
+  if (vocabularyReady === false || !catalogVersion) return <div className="lesson-hint-body" aria-busy="true">
+    <button type="button" className="lesson-hint-close" aria-label="Close" onClick={onClose}><X size={14} aria-hidden="true"/></button>
+    <div className="section-placeholder" role="status">
+      <span className="sr-only">Loading hint…</span>
+      <div className="lesson-hint-head section-placeholder-row" aria-hidden="true">
+        <span className="section-placeholder-block section-placeholder-tile"/>
+        <div className="section-placeholder-lines"><span className="section-placeholder-block"/><span className="section-placeholder-block"/></div>
+      </div>
+      <div className="section-placeholder-cards" aria-hidden="true">
+        {[0, 1, 2].map(index => <div className="section-placeholder-card" key={index}><span className="section-placeholder-block"/><span className="section-placeholder-block"/></div>)}
+      </div>
+    </div>
+  </div>;
   return <div className="lesson-hint-body">
     <button type="button" className="lesson-hint-close" aria-label="Close" onClick={onClose}><X size={14} aria-hidden="true"/></button>
     <div className="lesson-hint-head">
