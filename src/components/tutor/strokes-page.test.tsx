@@ -141,10 +141,10 @@ describe('character practice sections by mode', () => {
     expect(document.querySelector('.practice-header-forms')).toBeNull();
   });
 
-  it('hides the breakdown in recall, keeping the reading and meaning', () => {
+  it('locks the breakdown in recall, keeping its tab, the reading and the meaning', () => {
     render(<StrokesPage initialCharacter="学" mode="recall"/>);
-    // Recall removes the tab itself, so the breakdown never gives the answer away.
-    expect(decompositionPill()).toBeNull();
+    // The locked tab remains visible, but its recorded breakdown never mounts.
+    expect(decompositionPill()).toBeDisabled();
     expect(screen.queryByText('Hanzi graphical structure')).toBeNull();
     // Recall keeps "Write" but the glyph is only read aloud by screen readers.
     expect(titleGlyph()).toHaveClass('sr-only');
@@ -195,7 +195,7 @@ describe('character practice sections by mode', () => {
     expect(screen.getByRole('heading', { name: 'Write 乙' })).toBeInTheDocument();
   });
 
-  it('keeps the radical form tiles in recall with their hanzi blurred past reading, and no detail card', () => {
+  it('keeps the radical form tiles blurred and the breakdown tab locked in recall', () => {
     hydrateCatalog(catalogData, undefined, familyFile);
     render(<StrokesPage initialCharacter="冂" mode="recall"/>);
     const group = screen.getByRole('group', { name: 'Forms of Kangxi radical 17' });
@@ -208,8 +208,8 @@ describe('character practice sections by mode', () => {
       expect(tile).toHaveAttribute('aria-hidden', 'true');
       expect(tile).toHaveAttribute('lang', 'zh-CN');
     });
-    // Recall removes the radical's breakdown tab, like characters.
-    expect(decompositionPill()).toBeNull();
+    // Recall keeps the radical's breakdown tab visible but locked, like characters.
+    expect(decompositionPill()).toBeDisabled();
     expect(screen.queryByText('Hanzi graphical structure')).toBeNull();
   });
 

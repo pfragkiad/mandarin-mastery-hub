@@ -10,7 +10,7 @@ import { accuracyGrade, type AccuracyGrade } from '@/lib/accuracy-grade';
 import { componentInk, practiceStrokeGroups, strokeGroupAt, strokeGroupRuns, DEFAULT_GROUPING_SOURCE, type PracticeStrokeGroup } from '@/lib/practice-stroke-groups';
 import { decompositionHasContent, type CharacterEnrichment } from '@/lib/character-enrichment';
 import { Link, useNavigate } from '@tanstack/react-router';
-import { Check, ChevronLeft, ChevronRight, ChevronUp, ChevronDown, GitBranch, History, PenTool, Play, Pause, RotateCcw, Eye, MoveUpRight, Volume2, StepForward, TriangleAlert } from 'lucide-react';
+import { Check, ChevronLeft, ChevronRight, ChevronUp, ChevronDown, GitBranch, History, Lock, PenTool, Play, Pause, RotateCcw, Eye, MoveUpRight, Volume2, StepForward, TriangleAlert } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { PracticeModeTabs } from './practice-mode-tabs';
@@ -162,8 +162,8 @@ function alignPracticeEntry(node: HTMLElement | null): { content: HTMLElement; p
   if (body instanceof HTMLElement) {
     const padding = parseFloat(getComputedStyle(body).paddingTop) || 0;
     const top = Math.max(0, node.getBoundingClientRect().top - body.getBoundingClientRect().top + body.scrollTop - padding);
-    // Recall hides its drawer, so its shorter card can otherwise hit the scroll bottom with the
-    // writer still too low. Add only the missing scroll room; the entry effect restores it when
+    // Recall starts with its drawer locked, so its shorter card can otherwise hit the scroll
+    // bottom with the writer still too low. Add only the missing scroll room; the entry effect restores it when
     // Usage opens or the card unmounts. This is spacing below the footer, never a content shift.
     const max = body.scrollHeight - body.clientHeight;
     const content = body.firstElementChild;
@@ -367,16 +367,17 @@ function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyp
 // recorded breakdown, `decomposition`, built by StrokesPage) — or '' when collapsed, which shows
 // the tab row and a down chevron. Clicking a tab (or that chevron) opens it; the up chevron collapses the section. WritingPractice
 // owns and remembers `panel`. The Decomposition tab is absent when there is no breakdown (e.g.
-// radical practice). In Recall (`locked`) the whole section (tabs, chevron and drawer) is
-// not rendered, so neither the stroke tiles nor the breakdown can give the answer away;
-// without stroke data only the Decomposition tab is offered. The canvas switches
+// radical practice). In Recall (`locked`) the tabs stay visible with lock icons and the chevron
+// opens only an answer-safe locked placeholder; finishing or revealing unlocks the same shared
+// open/closed panel choice without forcing a collapsed drawer open. Without stroke data only the
+// Decomposition tab is offered. The canvas switches
 // (Arrows, Next stroke, Names) are not here: they sit beside Play/Reset because they change the
 // canvas rather than open something.
 /** The breakdown the Decomposition tab opens: `info` is its source note (shown beside the tab
  *  while it is open, like the Strokes tab's own note) and `body` fills the drawer. */
 type PanelDrawer = { info: ReactNode; body: ReactNode };
 export type PracticePanel = '' | 'strokes' | 'decomposition' | 'etymology';
-function StrokeGuide({ etymology = null, cardKey, embedded = false, decomposition = null, panel, onPanelChange, locked = false, derivedSource = null, strokes, onPlay, activeStroke, componentIndices = [], scores = [], groups, selectedGroup, onGroupSelect, mapped = false, playing = false, interactive = true, mode = 'watch', outlineSource }: { decomposition?: PanelDrawer | null; panel: PracticePanel; onPanelChange: (panel: PracticePanel) => void; locked?: boolean; derivedSource?: string | null; outlineSource?: OutlineSource | undefined; selectedGroup: string; onGroupSelect: (id: string) => void; mapped?: boolean; strokes: StrokeInfo[]; onPlay: (index: number) => void; activeStroke: number | null; componentIndices?: number[]; scores?: (number | null)[]; groups: PracticeStrokeGroup[]; playing?: boolean; interactive?: boolean; mode?: PracticeMode; /** Unified record card: the exact etymology request(s) for the Etymology tab (a list = one block per character of a word). */ etymology?: EtymologyRequest | EtymologyRequest[] | null; /** The card's identity, so an Etymology tile link can ask the next card to open on Etymology. */ cardKey?: string | undefined; /** Rendered as the record card's shared drawer (below Details or Practice) rather than inside the writing card. */ embedded?: boolean }) {
+function StrokeGuide({ etymology = null, cardKey, embedded = false, decomposition = null, panel, onPanelChange, locked = false, ready = false, onReveal, derivedSource = null, strokes, onPlay, activeStroke, componentIndices = [], scores = [], groups, selectedGroup, onGroupSelect, mapped = false, playing = false, interactive = true, mode = 'watch', outlineSource }: { decomposition?: PanelDrawer | null; panel: PracticePanel; onPanelChange: (panel: PracticePanel) => void; locked?: boolean; /** Recall finished/revealed: a collapsed drawer gets the Ready pill. */ ready?: boolean; onReveal?: (() => void) | undefined; derivedSource?: string | null; outlineSource?: OutlineSource | undefined; selectedGroup: string; onGroupSelect: (id: string) => void; mapped?: boolean; strokes: StrokeInfo[]; onPlay: (index: number) => void; activeStroke: number | null; componentIndices?: number[]; scores?: (number | null)[]; groups: PracticeStrokeGroup[]; playing?: boolean; interactive?: boolean; mode?: PracticeMode; /** Unified record card: the exact etymology request(s) for the Etymology tab (a list = one block per character of a word). */ etymology?: EtymologyRequest | EtymologyRequest[] | null; /** The card's identity, so an Etymology tile link can ask the next card to open on Etymology. */ cardKey?: string | undefined; /** Rendered as the record card's shared drawer (below Details or Practice) rather than inside the writing card. */ embedded?: boolean }) {
   const drawerId = `stroke-drawer-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
   // The stroke tiles scroll inside their own box (styles.css .stroke-component-groups). The box
   // is exactly as tall as the tallest stroke group (measured, and re-measured when tiles wrap),
@@ -436,7 +437,7 @@ function StrokeGuide({ etymology = null, cardKey, embedded = false, decompositio
     if (!cardKey || locked) return;
     const requested = takeRequestedTab(historyKey, cardKey);
     if (requested) onPanelChange(requested);
-  }, [historyKey, cardKey]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [historyKey, cardKey, locked]); // eslint-disable-line react-hooks/exhaustive-deps
   // An expanded example grid in the same card closes the drawer below it for now, giving the
   // tile scroller room, without changing the remembered tab.
   const rootRef = useRef<HTMLDivElement>(null);
@@ -449,43 +450,55 @@ function StrokeGuide({ etymology = null, cardKey, embedded = false, decompositio
     return () => card.removeEventListener('character-grid-expand', collapse);
   });
   const choose = (next: PracticePanel) => { setSuppressed(false); onPanelChange(next); };
-  // Recall removes the whole drawer row (tabs and arrow), so nothing hints at the answer.
-  if (locked || (!hasStrokes && !decomposition && !hasEtymology)) return null;
+  // Ready pulses only on the locked → unlocked transition, not every time the learner collapses.
+  const wasLocked = useRef(locked);
+  const [pulseReady, setPulseReady] = useState(false);
+  useEffect(() => {
+    const newlyReady = wasLocked.current && !locked && ready;
+    wasLocked.current = locked;
+    if (!newlyReady) return;
+    setPulseReady(true);
+    const timer = window.setTimeout(() => setPulseReady(false), 1200);
+    return () => window.clearTimeout(timer);
+  }, [locked, ready]);
+  if (!hasStrokes && !decomposition && !hasEtymology) return null;
   const closed = suppressed;
-  const showDecomposition = Boolean(decomposition) && panel === 'decomposition' && !closed;
-  const showStrokes = hasStrokes && panel === 'strokes' && !closed;
-  const showEtymology = hasEtymology && panel === 'etymology' && !closed;
-  const open = showStrokes || showDecomposition || showEtymology;
+  // While locked, an expanded drawer shows only the lock explanation. The real answer panels
+  // never mount, so a remembered open tab cannot leak strokes, decomposition or etymology.
+  const showDecomposition = !locked && Boolean(decomposition) && panel === 'decomposition' && !closed;
+  const showStrokes = !locked && hasStrokes && panel === 'strokes' && !closed;
+  const showEtymology = !locked && hasEtymology && panel === 'etymology' && !closed;
+  const requestedOpen = !closed && ((panel === 'strokes' && hasStrokes) || (panel === 'decomposition' && Boolean(decomposition)) || (panel === 'etymology' && hasEtymology));
+  const open = locked ? requestedOpen : showStrokes || showDecomposition || showEtymology;
   const reopenPanel: PracticePanel = (lastPanel.current === 'decomposition' && decomposition) || (lastPanel.current === 'etymology' && hasEtymology) ? lastPanel.current : hasStrokes ? 'strokes' : decomposition ? 'decomposition' : 'etymology';
   const strokesInfo = <SourceInfo inline className="detail-footnote">Stroke order powered by Hanzi Writer · character data loads online{outlineSource && <><br/>Outline: {outlineSource.name} · {outlineSource.style} {outlineSource.recordedAs}, {outlineSource.exact ? 'this exact form' : 'linked to this form by review'} · {outlineSource.license}</>}{mapped && <><br/>Make Me a Hanzi · Hanzi Writer Data 2.0.1<br/>Unreviewed mapping · actual character strokes, not substituted component outlines</>}</SourceInfo>;
   const tabId = (name: string) => `${drawerId}-${name}`;
   return (
-    <div ref={rootRef} className={`stroke-guide${embedded ? ' detail-tabs' : ''}${interactive ? '' : ' stroke-guide-readonly'}${open ? ' is-open' : ''}`}>
+    <div ref={rootRef} className={`stroke-guide${embedded ? ' detail-tabs' : ''}${interactive ? '' : ' stroke-guide-readonly'}${open ? ' is-open' : ''}${locked ? ' is-locked' : ''}`}>
       <StrokeGlowFilter id={glowId}/>
       <div className="stroke-tabs">
         <div className="stroke-tab-list" role="tablist" aria-label="Character details">
           {hasStrokes && <span className="stroke-tab-item">
-            <button type="button" role="tab" id={tabId('strokes')} className="stroke-tab" aria-selected={showStrokes} aria-controls={showStrokes ? drawerId : undefined} disabled={locked} title={locked ? 'Stroke tiles are hidden in Recall so they can’t give the answer away' : `Show all ${strokes.length} stroke tiles`} onClick={() => choose(showStrokes ? '' : 'strokes')}><PenTool size={13} aria-hidden="true"/>Strokes</button>
+            <button type="button" role="tab" id={tabId('strokes')} className="stroke-tab" aria-selected={showStrokes} aria-controls={showStrokes ? drawerId : undefined} disabled={locked} title={locked ? 'Locked until you finish or reveal' : `Show all ${strokes.length} stroke tiles`} onClick={() => choose(showStrokes ? '' : 'strokes')}>{locked ? <Lock size={13} aria-hidden="true"/> : <PenTool size={13} aria-hidden="true"/>}Strokes</button>
             {showStrokes && strokesInfo}
             {showStrokes && derivedSource && <span className="stroke-derived-pill" title={`Stroke names assembled from this form's parts by ${derivedSource}; not checked against the official standard`}>Derived · unverified</span>}
           </span>}
           {decomposition && <span className="stroke-tab-item">
-            <button type="button" role="tab" id={tabId('decomposition')} className="stroke-tab" aria-selected={showDecomposition} aria-controls={showDecomposition ? drawerId : undefined} disabled={locked} title={locked ? 'Decomposition is hidden in Recall so it can’t give the answer away' : 'Show the decomposition'} onClick={() => choose(showDecomposition ? '' : 'decomposition')}><GitBranch size={13} aria-hidden="true"/>Decomposition</button>
+            <button type="button" role="tab" id={tabId('decomposition')} className="stroke-tab" aria-selected={showDecomposition} aria-controls={showDecomposition ? drawerId : undefined} disabled={locked} title={locked ? 'Locked until you finish or reveal' : 'Show the decomposition'} onClick={() => choose(showDecomposition ? '' : 'decomposition')}>{locked ? <Lock size={13} aria-hidden="true"/> : <GitBranch size={13} aria-hidden="true"/>}Decomposition</button>
             {showDecomposition && decomposition.info}
           </span>}
           {hasEtymology && <span className="stroke-tab-item">
-            <button type="button" role="tab" id={tabId('etymology')} className="stroke-tab" aria-selected={showEtymology} aria-controls={showEtymology ? drawerId : undefined} disabled={locked} title={locked ? 'Etymology is hidden in Recall so it can’t give the answer away' : 'Show the etymology notes'} onClick={() => choose(showEtymology ? '' : 'etymology')}><History size={13} aria-hidden="true"/>Etymology</button>
+            <button type="button" role="tab" id={tabId('etymology')} className="stroke-tab" aria-selected={showEtymology} aria-controls={showEtymology ? drawerId : undefined} disabled={locked} title={locked ? 'Locked until you finish or reveal' : 'Show the etymology notes'} onClick={() => choose(showEtymology ? '' : 'etymology')}>{locked ? <Lock size={13} aria-hidden="true"/> : <History size={13} aria-hidden="true"/>}Etymology</button>
             {showEtymology && views && (wordList ? <WordEtymologyInfo views={views}/> : view && <EtymologyInfo view={view}/>)}
           </span>}
         </div>
-        {/* Recall keeps the chevron in its place, disabled, so the row looks the same but can't open. */}
-        {/* Collapsed (Trace/Watch) keeps the chevron too, pointing down, so the row never loses its
-            control — with a single tab (radical practice has no Decomposition) the tab label alone
-            didn't read as something to open. It reopens the last tab shown, else the first offered. */}
-        {locked ? <Button variant="ghost" size="icon" className="stroke-tabs-collapse" aria-label="Details are closed in Recall" title="Details stay closed in Recall" disabled><ChevronDown size={18} aria-hidden="true"/></Button>
-          : open ? <Button variant="ghost" size="icon" className="stroke-tabs-collapse" aria-label="Collapse details" title="Collapse" aria-expanded="true" onClick={() => choose('')}><ChevronUp size={18} aria-hidden="true"/></Button>
-          : <Button variant="ghost" size="icon" className="stroke-tabs-collapse" aria-label="Expand details" title="Expand" aria-expanded="false" onClick={() => choose(reopenPanel)}><ChevronDown size={18} aria-hidden="true"/></Button>}
+        {locked && !open && <span className="stroke-lock-note">Locked until you finish or reveal</span>}
+        {ready && !locked && !open && <span className={`stroke-ready-pill${pulseReady ? ' is-new' : ''}`} title="Recall complete · details unlocked"><span aria-hidden="true"/>Ready</span>}
+        {/* The open/closed choice is shared with Trace. Locked expansion shows only the lock
+            explanation; the chevron therefore remains useful without exposing any answer. */}
+        <Button variant="ghost" size="icon" className="stroke-tabs-collapse" aria-label={open ? 'Collapse details' : 'Expand details'} title={open ? 'Collapse' : locked ? 'Show lock status' : 'Expand'} aria-expanded={open} onClick={() => choose(open ? '' : reopenPanel)}>{open ? <ChevronUp size={18} aria-hidden="true"/> : <ChevronDown size={18} aria-hidden="true"/>}</Button>
       </div>
+      {locked && open && <div className="stroke-drawer stroke-drawer-locked" id={drawerId} role="tabpanel" aria-label="Locked character details"><span>Unlocks when you finish or reveal</span><span className="stroke-lock-count">{strokes.length} strokes</span>{onReveal && <Button variant="outline" size="sm" className="stroke-reveal-button" aria-label="Reveal answer and unlock details" onClick={onReveal}><Eye size={15} aria-hidden="true"/>Reveal</Button>}</div>}
       {showDecomposition && decomposition && <div className="stroke-drawer stroke-drawer-decomposition" id={drawerId} role="tabpanel" aria-labelledby={tabId('decomposition')}>{decomposition.body}</div>}
       {showEtymology && <div className="stroke-drawer detail-drawer-etymology etymology-section" id={drawerId} role="tabpanel" aria-labelledby={tabId('etymology')}>{wordList ? <WordEtymologyPanel requests={requests} views={views}/> : <EtymologyPanel view={view}/>}</div>}
       {showStrokes && (
@@ -622,14 +635,15 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
   // "Next stroke" switch: the progress tile's picture of the stroke to draw next. Remembered, off
   // on a first visit like the other switches, and never shown in Recall (it would be the answer).
   const [nextPref, setNextPref] = useRememberedFlag('tutor-stroke-next-preview', false);
-  // The open drawer tab under the controls (Strokes / Decomposition / '' collapsed). Remembered
-  // in Watch/Trace; Recall starts collapsed each time it is entered so nothing reveals the answer.
+  // One remembered open drawer choice across Watch/Trace/Recall. Recall can expand only its lock
+  // placeholder until the round is finished or explicitly revealed; unlocking never changes it.
   const [panelPref, setPanelPref] = useRememberedChoice<PracticePanel>('tutor-practice-panel', '', ['', 'strokes', 'decomposition', 'etymology']);
-  const [recallPanel, setRecallPanel] = useState<PracticePanel>('');
+  // Explicitly revealed Recall answers are scoped to this exact character; a fresh quiz relocks.
+  const [recallReveal, setRecallReveal] = useState('');
   // A grid/quick-card Trace or Recall action lands here with Practice already selected.
   // Scroll once after the detail window's own mount effects; ordinary Usage → Practice tab
   // switches keep their position. Trace opens Strokes even if the remembered drawer was closed;
-  // Recall still renders no drawer because its tiles would reveal the answer.
+  // Recall keeps that choice but mounts only the locked placeholder until finish or Reveal.
   const practiceEntry = useRef(view === 'practice');
   const openStrokesOnEntry = useRef(view === 'practice' && mode !== 'recall');
   const entrySpacing = useRef<{ content: HTMLElement; padding: string } | null>(null);
@@ -676,7 +690,6 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
     entrySpacing.current.content.style.paddingBottom = entrySpacing.current.padding;
     entrySpacing.current = null;
   }, [view]);
-  useEffect(() => { setRecallPanel(''); }, [mode]);
   const arrows = arrowsPref && mode !== 'recall';
   const [medians, setMedians] = useState<MedianPoint[][]>([]);
   // Non-Hanzi-Writer outline provenance (reviewed supplementary source), shown in the Strokes (i).
@@ -944,6 +957,8 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
   const quiz = (startStroke = 0, restored?: { scores: (number | null)[]; mistakes: (number | null)[]; prefix: number; message: string }) => {
     const instance = writer.current;
     if (!instance) return;
+    // A new Recall attempt (including Reset and draw-again) hides a manually revealed answer.
+    if (mode === 'recall' && startStroke === 0) setRecallReveal('');
     tracePos.current = startStroke;
     const run = ++animationRun.current;
     instance.cancelQuiz();
@@ -1120,12 +1135,29 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
   };
   const highlighted = ready && mode !== 'recall' ? selected?.strokeIndices ?? component?.strokeIndices ?? [] : [];
   // Recall hides the answer only while practising; the Details face of the same card shows it.
-  const recallLock = mode === 'recall' && view !== 'details';
-  const panel = recallLock ? recallPanel : panelOverride ?? panelPref;
-  const setPanel = recallLock ? setRecallPanel : onPanelChange ?? setPanelPref;
+  const recallMode = mode === 'recall' && view !== 'details';
   const nextPreview = nextPref && mode !== 'recall';
   // Next undrawn stroke, the same position reported through onProgress (Watch: the Step position).
   const nextStroke = mode === 'watch' ? Math.min(stepIndex, strokes.length) : Math.min(tracePos.current, strokes.length);
+  const recallUnlocked = recallMode && strokes.length > 0 && (nextStroke >= strokes.length || recallReveal === character);
+  const recallLock = recallMode && !recallUnlocked;
+  const panel = panelOverride ?? panelPref;
+  const setPanel = onPanelChange ?? setPanelPref;
+  // Reveal is an explicit answer action: finish the visual round without inventing scores, unlock
+  // this character's drawer, and leave its open/closed setting untouched. A new drag re-arms quiz().
+  const revealRecall = () => {
+    const instance = writer.current;
+    if (!recallMode || !instance || !ready || !strokes.length) return;
+    animationRun.current += 1;
+    instance.cancelQuiz();
+    tracePos.current = strokes.length;
+    needsRearm.current = true;
+    setPlaying(false); setPaused(false); setActiveStroke(null); setStepMode(false); setTracePrefix(0);
+    setScores(strokes.map(() => null)); setMistakes(strokes.map(() => null));
+    setRecallReveal(character);
+    void instance.showCharacter({ duration: 0 });
+    setMessage('Shown. Draw again to start over.');
+  };
   // The progress tile stands alone for a single character; in word practice the strip
   // receives it as a renderer and shows it in the focused character's place.
   const progressTile = ready && strokes.length > 0
@@ -1146,7 +1178,7 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
     {canvasSwitch('Next stroke', nextPreview, <Eye size={16} aria-hidden="true"/>, mode === 'recall' ? 'The next stroke stays hidden in Recall' : nextPreview ? 'Hide the next-stroke preview' : 'Preview the next stroke in the progress tile', () => setNextPref(!nextPref), mode === 'recall')}
     {canvasSwitch('Names', !muted, <Volume2 size={16} aria-hidden="true"/>, muted ? 'Speak stroke names aloud' : 'Stop speaking stroke names', () => setMuted(m => !m))}
   </div>;
-  const guide = <StrokeGuide etymology={etymology} cardKey={cardKey} embedded={view !== undefined} decomposition={decomposition} panel={panel} onPanelChange={setPanel} locked={recallLock} outlineSource={outlineSource} derivedSource={derivedSource} selectedGroup={selectedGroup} onGroupSelect={selectGroup} mapped={groups.some(group => group.id !== 'whole')} key={mode} strokes={strokes} onPlay={playStroke} activeStroke={activeStroke} componentIndices={mode === 'trace' ? strokes.flatMap((_, i) => i < tracePrefix || scores[i] != null ? [i] : []) : highlighted} scores={scores} groups={groups} playing={playing} interactive={mode !== 'recall' && view !== 'details'} mode={mode}/>;
+  const guide = <StrokeGuide etymology={etymology} cardKey={cardKey} embedded={view !== undefined} decomposition={decomposition} panel={panel} onPanelChange={setPanel} locked={recallLock} ready={recallUnlocked} onReveal={revealRecall} outlineSource={outlineSource} derivedSource={derivedSource} selectedGroup={selectedGroup} onGroupSelect={selectGroup} mapped={groups.some(group => group.id !== 'whole')} key={mode} strokes={strokes} onPlay={playStroke} activeStroke={activeStroke} componentIndices={mode === 'trace' ? strokes.flatMap((_, i) => i < tracePrefix || scores[i] != null ? [i] : []) : highlighted} scores={scores} groups={groups} playing={playing} interactive={mode !== 'recall' && view !== 'details'} mode={mode}/>;
   // The Strokes | Decomposition | Etymology drawer belongs to the writing card, so in the
   // unified record card it shows on the Learn & Practice face only (hidden with the card on
   // In Context) and stays reachable while the Trace | Recall drawer is folded.

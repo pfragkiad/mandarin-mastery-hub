@@ -1,3 +1,8 @@
+# Recall locked reference drawer
+- [x] Keep Strokes, Decomposition and Etymology visible with lock icons; locked expansion contains no answer content.
+- [x] Add Reveal, unlock on completion, show Ready when collapsed, and preserve one open/closed setting across modes.
+- [x] Verified 到 locked collapsed/expanded, Reveal and Ready in the browser; no answer tiles mounted while locked, no page errors, and 93 focused tests pass.
+
 # Stroke-group translations
 - [x] Offer full clipped translations on hover, focus or tap; verified hints at 320/360px and shared stroke-range/pinyin/audio centres at 899/1518px. All 36 pronunciation/writing tests pass.
 - [x] Show the exact meaning on the pinyin/audio line, trimmed after two lines.

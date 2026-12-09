@@ -231,8 +231,9 @@ it('Recall starts without outline or component overlays, shows a hint after 3 mi
   expect(screen.getByText(/Stroke 1:/)).toHaveTextContent('Stroke 1: 0% accuracy.');
   const guide = container.querySelector('.stroke-guide');
   expect(guide).not.toBeNull();
-  // Recall hides the drawer row entirely, even though Strokes was open in Trace.
-  expect(screen.queryByRole('tab', { name: 'Strokes' })).toBeNull();
+  // The remembered open drawer expands only its lock placeholder, never the answer tiles.
+  expect(screen.getByRole('tab', { name: 'Strokes' })).toBeDisabled();
+  expect(screen.getByRole('tabpanel', { name: 'Locked character details' })).toHaveTextContent('3 strokes');
   expect(container.querySelector('.stroke-guide-strip')).toBeNull();
 });
 
@@ -303,19 +304,64 @@ it('watch mode keeps stroke tiles and component headings clickable', async () =>
   expect(document.querySelector('.stroke-guide')).not.toHaveClass('stroke-guide-readonly');
 });
 
-it('recall hides the Strokes, Decomposition and Etymology tabs and the drawer arrow completely', async () => {
-  render(<WritingPractice character="学" mode="recall" enrichment={selectionRecord()}/>);
+it('recall keeps answer tabs visible and locked, with an answer-safe expandable placeholder', async () => {
+  render(<WritingPractice character="学" mode="recall" enrichment={selectionRecord()} decomposition={{ info: null, body: <div>Hanzi graphical structure</div> }}/>);
   await waitFor(() => expect(fake.quiz).toHaveBeenCalledTimes(1));
-  expect(screen.queryByRole('tab', { name: 'Strokes' })).toBeNull();
-  expect(screen.queryByRole('tab', { name: 'Decomposition' })).toBeNull();
-  expect(screen.queryByRole('tab', { name: 'Etymology' })).toBeNull();
-  expect(document.querySelector('.stroke-guide:not(.practice-mode-tabs)')).toBeNull();
+  expect(screen.getByRole('tab', { name: 'Strokes' })).toBeDisabled();
+  expect(screen.getByRole('tab', { name: 'Decomposition' })).toBeDisabled();
+  expect(document.querySelectorAll('.stroke-guide.is-locked .stroke-tab svg.lucide-lock')).toHaveLength(2);
   expect(screen.queryByRole('button', { name: 'Play stroke 1' })).toBeNull();
+  expect(screen.queryByText('Hanzi graphical structure')).toBeNull();
+  expect(screen.getByRole('tabpanel', { name: 'Locked character details' })).toHaveTextContent('Unlocks when you finish or reveal');
+  fireEvent.click(screen.getByRole('button', { name: 'Collapse details' }));
   expect(screen.queryByRole('tabpanel')).toBeNull();
+  expect(screen.getByText('Locked until you finish or reveal')).toBeInTheDocument();
+  expect(localStorage.getItem('tutor-practice-panel')).toBe('');
+  fireEvent.click(screen.getByRole('button', { name: 'Expand details' }));
+  expect(screen.getByRole('tabpanel', { name: 'Locked character details' })).toBeInTheDocument();
   expect(fake.animateStroke).not.toHaveBeenCalled();
   expect(screen.getByRole('button', { name: 'Names' })).toBeEnabled();
   // Recall never shows direction arrows, so the Arrows switch is disabled there.
   expect(screen.getByRole('button', { name: 'Arrows' })).toBeDisabled();
+});
+
+it('Reveal shows the Recall answer and unlocks the remembered drawer without changing its open state', async () => {
+  render(<WritingPractice character="我" mode="recall"/>);
+  await waitFor(() => expect(fake.quiz).toHaveBeenCalled());
+  fireEvent.click(screen.getByRole('button', { name: 'Reveal answer and unlock details' }));
+  expect(fake.showCharacter).toHaveBeenCalledWith({ duration: 0 });
+  expect(screen.getByRole('tab', { name: 'Strokes' })).toBeEnabled();
+  expect(screen.getByRole('tab', { name: 'Strokes' })).toHaveAttribute('aria-selected', 'true');
+  expect(document.querySelectorAll('.stroke-chip')).toHaveLength(3);
+  expect(localStorage.getItem('tutor-practice-panel')).toBe('strokes');
+  expect(document.querySelector('.writer-status')?.textContent).toContain('Shown. Draw again to start over.');
+});
+
+it('finishing Recall unlocks a collapsed drawer with Ready but does not open it', async () => {
+  localStorage.setItem('tutor-practice-panel', '');
+  render(<WritingPractice character="我" mode="recall"/>);
+  await waitFor(() => expect(fake.quiz).toHaveBeenCalled());
+  const callbacks = fake.quiz.mock.calls.at(-1)?.[0];
+  for (const strokeNum of [0, 1, 2]) act(() => callbacks.onCorrectStroke({ strokeNum, mistakesOnStroke: 0 }));
+  act(() => callbacks.onComplete({ totalMistakes: 0 }));
+  expect(screen.getByText('Ready', { selector: '.stroke-ready-pill' })).toBeInTheDocument();
+  expect(screen.getByRole('tab', { name: 'Strokes' })).toBeEnabled();
+  expect(screen.getByRole('tab', { name: 'Strokes' })).toHaveAttribute('aria-selected', 'false');
+  expect(screen.queryByRole('tabpanel')).toBeNull();
+  expect(localStorage.getItem('tutor-practice-panel')).toBe('');
+});
+
+it('Recall and Trace share the drawer’s open or closed setting', async () => {
+  const { rerender } = render(<WritingPractice character="我" mode="trace"/>);
+  await waitFor(() => expect(fake.quiz).toHaveBeenCalled());
+  expect(document.querySelectorAll('.stroke-chip')).toHaveLength(3);
+  rerender(<WritingPractice character="我" mode="recall"/>);
+  expect(screen.getByRole('tabpanel', { name: 'Locked character details' })).toBeInTheDocument();
+  expect(document.querySelectorAll('.stroke-chip')).toHaveLength(0);
+  fireEvent.click(screen.getByRole('button', { name: 'Collapse details' }));
+  rerender(<WritingPractice character="我" mode="trace"/>);
+  expect(screen.getByRole('tab', { name: 'Strokes' })).toHaveAttribute('aria-selected', 'false');
+  expect(screen.queryByRole('tabpanel')).toBeNull();
 });
 
 it('Step after a component selection clears the highlight and draws the next group\'s first stroke', async () => {
