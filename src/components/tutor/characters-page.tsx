@@ -62,7 +62,7 @@ import { cardMeaningPointers, meaningPointers } from '@/lib/meaning-pointers';
 import { CharacterDecomposition, useCharacterEnrichment } from './character-enrichment';
 import { decompositionHasContent } from '@/lib/character-enrichment';
 import { hasKnownDecomposition } from '@/lib/ids-tree';
-import { RadicalIdentityCards, RadicalIdentityNote } from './radical-identity';
+import { RadicalIdentityCards, RadicalIdentityInfo } from './radical-identity';
 import { RadicalVariantEtymology } from './radical-variant-etymology';
 import { EtymologyIndicator } from './etymology-section';
 import { radicalIdentity } from '@/lib/radical-identities';
@@ -337,9 +337,9 @@ export function CharacterDetails({ entry: input, kind, variant }: { entry: Libra
       // Beside the speaker: this exact reading's Sound chart card (Glyphs only, never Strokes).
       chartLink={kind !== 'Strokes' && reading ? <SoundChartLink reading={reading} from={entry.hanzi} variant="header"/> : undefined}/>
     {audioError && <p role="status" className="library-note">{audioError}</p>}
-    {/* Facts follow the title's variant selector; owning Kangxi identity follows facts,
-        before related characters. All exact script forms share this one detail template. */}
-    <dl className="catalog-facts">{radicalFact && kind !== 'Radicals' && <div><dt>Radical</dt><dd>{radicalFact}</dd></div>}<div><dt>Stroke count</dt><dd>{entry.strokes ?? (kind === 'Strokes' ? 1 : 'Not recorded')}</dd></div>{strokeNameFact}{(kind === 'Characters' || kind === 'Components' || kind === 'Radicals') && usageOrder.loaded && <div><dt className="catalog-rank-label">Rank<SourceInfo inline className="detail-footnote">{kind === 'Characters' ? 'Corpus frequency rank' : `Estimated ${kind === 'Radicals' ? 'radical assignment' : 'component exposure'} rank, derived from character frequencies`} · {usageOrder.data?.source.provider ?? 'Jun Da Modern Chinese corpus'}{kind === 'Characters' ? ' · Percentage is this character’s share of corpus tokens.' : kind === 'Components' ? ' · Percentage is this component’s share of weighted known-leaf occurrences; not character corpus coverage.' : kind === 'Radicals' ? ' · Share of matched corpus tokens assigned to this Kangxi family, not graphical radical occurrences.' : ''}</SourceInfo></dt><dd><UsageLabel rank={usageRank(heading, kind, preferences.includeTraditional)} kind={kind}/></dd></div>}{percentage !== null && <div><dt>{kind === 'Characters' ? 'Corpus frequency' : kind === 'Radicals' ? 'Radical assignment share' : 'Occurrence share'}</dt><dd>{formatUsagePercentage(percentage)}</dd></div>}</dl>
+    {/* Facts follow the title's variant selector; exact Kangxi provenance lives on
+        the Radical label above its card. All script forms share this template. */}
+    <dl className="catalog-facts">{radicalFact && kind !== 'Radicals' && <div><dt className="catalog-rank-label">Radical{ownRadicals.length > 0 && <RadicalIdentityInfo glyph={entry.hanzi} fallbackRadical={ownRadicals[0]}/>}</dt><dd>{radicalFact}</dd></div>}<div><dt>Stroke count</dt><dd>{entry.strokes ?? (kind === 'Strokes' ? 1 : 'Not recorded')}</dd></div>{strokeNameFact}{(kind === 'Characters' || kind === 'Components' || kind === 'Radicals') && usageOrder.loaded && <div><dt className="catalog-rank-label">Rank<SourceInfo inline className="detail-footnote">{kind === 'Characters' ? 'Corpus frequency rank' : `Estimated ${kind === 'Radicals' ? 'radical assignment' : 'component exposure'} rank, derived from character frequencies`} · {usageOrder.data?.source.provider ?? 'Jun Da Modern Chinese corpus'}{kind === 'Characters' ? ' · Percentage is this character’s share of corpus tokens.' : kind === 'Components' ? ' · Percentage is this component’s share of weighted known-leaf occurrences; not character corpus coverage.' : kind === 'Radicals' ? ' · Share of matched corpus tokens assigned to this Kangxi family, not graphical radical occurrences.' : ''}</SourceInfo></dt><dd><UsageLabel rank={usageRank(heading, kind, preferences.includeTraditional)} kind={kind}/></dd></div>}{percentage !== null && <div><dt>{kind === 'Characters' ? 'Corpus frequency' : kind === 'Radicals' ? 'Radical assignment share' : 'Occurrence share'}</dt><dd>{formatUsagePercentage(percentage)}</dd></div>}</dl>
     {/* Usage | Practice: the same card, heading and facts; switching replaces the history entry. */}
     {unified && <CardViewTabs view={view} onChange={card.setView} usageEmpty={usageEmpty}/>}
     {strokePractice && <CardViewTabs view="practice" onChange={() => undefined} usageEmpty/>}
@@ -347,7 +347,6 @@ export function CharacterDetails({ entry: input, kind, variant }: { entry: Libra
     {/* Usage face only (Practice shows the writing card instead), framed like the Practice
         face so the shared drawer below clearly sits outside both tabs. */}
     {unified && (!practising || usageEmpty) && <div className="card-view-panel" ref={usage.ref} hidden={practising}>
-    {(kind === 'Components' || kind === 'Characters') && ownRadicals.length > 0 && <RadicalIdentityNote glyph={entry.hanzi} fallbackRadical={ownRadicals[0]}/>}
     {/* Context-dependent simplified/traditional associations keep separate cards; Related characters links them with the recorded explanation. */}
     {(kind === 'Characters' || kind === 'Components') && <RelatedWrittenForms glyph={entry.hanzi} kind={kind}/>}
     {/* Etymology audit notes belong to radical variant cards only (below the facts), never the family's main form. */}

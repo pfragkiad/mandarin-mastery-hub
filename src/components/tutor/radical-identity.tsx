@@ -10,26 +10,20 @@ import { stripKangxiLabel } from './characters-page';
 import { ExampleCardMeta } from './sentence-section';
 import { DetailExampleReference } from './detail-example-reference';
 import { radicalIdentity, type RadicalLink } from '@/lib/radical-identities';
-// The Radicals library icon (section-icons.ts), so this heading's mark matches the
-// sidebar/Start card mark for the same section instead of inventing a second one.
-import { sectionIcons } from '@/lib/section-icons';
-
-const RadicalIcon = sectionIcons.Radicals;
 import { cardMeaning } from '@/lib/glyph-presentation';
 import { useWorkspace } from './workspace';
 import { CopyHanzi } from './copy-hanzi';
 import { SoundExampleGlyph } from './sound-example-glyph';
 import { SentenceHints } from './sentence-section';
 
-export function RadicalIdentityNote({ glyph, fallbackRadical }: { glyph: string; fallbackRadical?: RadicalLink | undefined }) {
-  const { preferences } = useWorkspace();
+/** Exact-form identity provenance beside the metadata Radical label; no duplicate card.
+ * The supplied fallback is already sourced by the caller, never inferred here. */
+export function RadicalIdentityInfo({ glyph, fallbackRadical }: { glyph: string; fallbackRadical?: RadicalLink | undefined }) {
   const identity = radicalIdentity(glyph);
   const radicals = identity.radicals.length ? identity.radicals : fallbackRadical ? [fallbackRadical] : [];
   const sources = identity.sourceIds.flatMap(id => catalog.radicalIdentities.sources[id] ? [catalog.radicalIdentities.sources[id]] : []);
-  return <div className="decomposition-section">
-    <h3 className="eyebrow"><RadicalIcon size={13} aria-hidden="true"/>KANGXI IDENTITY{radicals.length ? <SourceInfo inline className="detail-footnote identity-footnote">{identity.kind === 'canonical' ? 'Canonical Kangxi radical.' : 'Sourced Kangxi radical form.'}{identity.equivalentGlyphs.length > 0 && <><br/>Unicode-equivalent forms · <span lang="zh-CN">{identity.equivalentGlyphs.join(' · ')}</span></>}<br/>Source · {sources.length ? `${[...new Set(sources.map(source => `${source.provider} ${source.version}`))].join(' · ')} · Unicode License V3` : 'Radical families'}</SourceInfo> : null}</h3>
-    {radicals.length ? <RadicalIdentityCards radicals={radicals}/> : <div className="record-gap"><p>Graphical component; no sourced Kangxi radical identity in the imported mappings.</p></div>}
-  </div>;
+  if (!radicals.length) return null;
+  return <SourceInfo inline label="Kangxi identity" className="detail-footnote identity-footnote">{identity.kind === 'canonical' ? 'Canonical Kangxi radical.' : 'Sourced Kangxi radical form.'}{identity.equivalentGlyphs.length > 0 && <><br/>Unicode-equivalent forms · <span lang="zh-CN">{identity.equivalentGlyphs.join(' · ')}</span></>}<br/>Source · {sources.length ? `${[...new Set(sources.map(source => `${source.provider} ${source.version}`))].join(' · ')} · Unicode License V3` : 'Radical families'}</SourceInfo>;
 }
 
 /** Shared exact-identity radical cards for Kangxi identity and the metadata row.

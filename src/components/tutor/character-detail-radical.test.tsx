@@ -25,7 +25,7 @@ vi.mock('./workspace', () => ({
   useWorkspace: () => ({
     items: [], saved: [], toggleSaved: () => {},
     preferences: { includeTraditional: true, pinyin: true, slow: false, gridHints: hintPreference.enabled },
-    catalogVersion: 0, theme: 'light',
+    catalogVersion: 1, theme: 'light',
   }),
 }));
 
@@ -74,10 +74,9 @@ describe('Radical forms own their top-level family', () => {
     expect(within(radicalFact('滷').row).getByRole('link', { name: /^Kangxi radical 85 ·/ }).textContent).toBe('水');
   });
 
-  it.each(['卤', '鹵'])('includes the owning Kangxi identity section for %s', glyph => {
-    const { container } = radicalFact(glyph);
-    expect(within(container).getByRole('heading', { name: /KANGXI IDENTITY/ })).toBeTruthy();
-    const link = within(container).getAllByRole('link', { name: /^Kangxi radical 197 ·/ })[0];
+  it.each(['卤', '鹵'])('retains the owning family navigation for %s', glyph => {
+    const { row } = radicalFact(glyph);
+    const link = within(row).getByRole('link', { name: /^Kangxi radical 197 ·/ });
     expect(link?.textContent).toBe('鹵');
     expect(link?.getAttribute('href')).toContain('id=Radicals%3A%E9%B9%B5');
   });
@@ -90,9 +89,8 @@ describe('Radical forms own their top-level family', () => {
     for (const entry of libraryEntries(kind)) {
       const expected = recorded.identities[entry.hanzi]?.radicals;
       if (!expected?.length) continue;
-      const { row, container } = radicalFact(entry.hanzi, kind);
+      const { row } = radicalFact(entry.hanzi, kind);
       for (const radical of expected) expect(within(row).getByText(`Radical #${radical.number}`), `${kind}:${entry.hanzi}`).toBeTruthy();
-      expect(within(container).getByRole('heading', { name: /KANGXI IDENTITY/ })).toBeTruthy();
       for (const radical of expected) {
         families.add(radical.number);
         expect(within(row).getByRole('link', { name: new RegExp(`^Kangxi radical ${radical.number} ·`) }).textContent).toBe(radical.glyph);
