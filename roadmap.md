@@ -1,3 +1,7 @@
+# Stroke-group translations
+- [x] Show the exact meaning on the pinyin/audio line, trimmed after two lines.
+- [x] Let short stroke groups grow only into spare row space; verified 到 at wide/narrow widths and after resizing, with six focused tests passing.
+
 # Graphical reference tile consistency
 - [x] Give “part of” and “structural variant of” the same shared hanzi border, corner radius and glyph size; enlarge both slightly and verify the rendered card.
 - [x] In Compact, wrap the complete reference value below “structural variant of” without forcing the whole card body to stack; verify the live grid.

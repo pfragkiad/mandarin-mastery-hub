@@ -8,9 +8,11 @@ import { contextualRadical } from '@/lib/radical-context';
 import { sharedFormPresentation } from './decomposition-tree';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { MultiReadingSpeakers, isMultiReading } from './reading-speakers';
+import { MeaningText } from './meaning-text';
 
-/** Exact component readings only; family speech is used only for recorded variant fallback. */
-export function ComponentPronunciation({ glyph, position, owner }: { glyph: string; position?: string | undefined; owner?: string | undefined }) {
+/** Exact component readings only; optional stroke-heading meanings use the same resolved
+ * identity as speech. Other callers retain their own existing meaning presentation. */
+export function ComponentPronunciation({ glyph, position, owner, showMeaning = false }: { glyph: string; position?: string | undefined; owner?: string | undefined; showMeaning?: boolean }) {
   const { preferences } = useWorkspace();
   // With its breakdown occurrence, a look-alike follows the owner's declared radical exactly
   // as its breakdown row does (王 in 理 reads 玉 yù, never the character 王 wáng).
@@ -25,7 +27,14 @@ export function ComponentPronunciation({ glyph, position, owner }: { glyph: stri
   const pinyin = shared ? shared.pinyin : fallback?.pinyin ?? (exact ? presentation?.reading || '' : '');
   const recording = spoken ? characterRecording(spoken, reading) : null;
   const available = usePronunciationAvailability(Boolean(recording), reading);
+  const meaning = shared?.meaning ?? fallback?.meaning ?? (exact ? presentation?.meaning : null);
+  const translation = showMeaning && pinyin && meaning
+    ? <span className="stroke-component-meaning"><MeaningText text={meaning}/></span>
+    : null;
+  const withMeaning = (pronunciation: React.ReactNode) => translation
+    ? <span className="stroke-component-reading-meaning">{pronunciation}{translation}</span>
+    : pronunciation;
   // Several recorded readings (" / ") each get their own speaker for that exact reading.
-  if (spoken && reading && pinyin === reading && isMultiReading(reading)) return <span className="component-pronunciation"><MultiReadingSpeakers spoken={spoken} reading={reading} variant="inline"/></span>;
-  return <span className="component-pronunciation">{pinyin && <span className="pinyin">{pinyin}</span>}<Button variant="ghost" size="icon" className={`decomposition-listen${recording ? '' : ' audio-tts-only'}`} disabled={!available} aria-label={available ? `Listen to ${spoken ?? glyph}` : `No audio available for ${glyph}`} title={available ? 'Listen to component pronunciation' : 'No recorded component pronunciation'} onClick={() => { if (spoken) void playCharacter(spoken, preferences.slow, reading); }}><Volume2 size={13}/></Button></span>;
+  if (spoken && reading && pinyin === reading && isMultiReading(reading)) return withMeaning(<span className="component-pronunciation"><MultiReadingSpeakers spoken={spoken} reading={reading} variant="inline"/></span>);
+  return withMeaning(<span className="component-pronunciation">{pinyin && <span className="pinyin">{pinyin}</span>}<Button variant="ghost" size="icon" className={`decomposition-listen${recording ? '' : ' audio-tts-only'}`} disabled={!available} aria-label={available ? `Listen to ${spoken ?? glyph}` : `No audio available for ${glyph}`} title={available ? 'Listen to component pronunciation' : 'No recorded component pronunciation'} onClick={() => { if (spoken) void playCharacter(spoken, preferences.slow, reading); }}><Volume2 size={13}/></Button></span>);
 }
