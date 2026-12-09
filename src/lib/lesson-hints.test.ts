@@ -42,6 +42,22 @@ describe('lessonGlyphHintById', () => {
 
 // Owner rule: popup rows keep each record's identity colour; 八 is a radical, so every row is gold.
 describe('lessonGlyphHints ink', () => {
+  it('includes 车 as the exact simplified form of radical #159, not as 車', () => {
+    const row = lessonGlyphHints('车', false).find(hint => hint.kind === 'Radicals');
+    expect(row?.glyph).toBe('车');
+    expect(row?.radicalNumber).toBe(159);
+    expect(row?.pinyin).toBe('chē');
+    expect(row?.search.tab).toBe('Radicals');
+    expect(row?.search.id).toBe('Radicals:車');
+    expect(row?.search.variant).toBe('159-0');
+    expect(row?.ink).toBe('card-ink-radical');
+  });
+  it('does not offer an ordinary character as its dictionary radical', () => {
+    expect(lessonGlyphHints('你', false).some(row => row.kind === 'Radicals')).toBe(false);
+  });
+  it('preserves 西’s own reading on its radical-family form', () => {
+    expect(lessonGlyphHints('西', false).find(row => row.kind === 'Radicals')?.pinyin).toBe('xī');
+  });
   it('colours every 八 record (character, component, radical) radical gold', () => {
     const rows = lessonGlyphHints('八', false);
     expect(rows.map(row => row.kind)).toEqual(['Characters', 'Components', 'Radicals']);

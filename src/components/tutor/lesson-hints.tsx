@@ -196,9 +196,9 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
   // by exact URL identity only — the Characters record ID, the Vocabulary record ID, with its kind — never by shape, reading or translation, so any other record
   // keeps its own link.
   const glyphIsCurrent = (row: LessonGlyphHint) => {
-    // /characters: the open card's exact record ID. A family-qualified variant URL shows a
-    // different form than this row's plain destination, so that row still navigates.
-    if (location.pathname === '/characters') return !practiceFace && !currentSearch['variant'] && currentSearch['id'] === row.id;
+    // Compare the exact destination, including the family form key: a variant and its
+    // heading share an ID in the URL but remain distinct records.
+    if (location.pathname === '/characters') return !practiceFace && currentSearch['id'] === row.search.id && currentSearch['variant'] === row.search.variant;
     // Practice is a writing view, not a library record detail: every hint row
     // keeps its own details link there, even for the glyph being practised.
 

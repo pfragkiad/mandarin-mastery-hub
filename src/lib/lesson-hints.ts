@@ -1,6 +1,7 @@
 import { catalog } from './catalog-store';
-import { libraryEntries, radicalVariantFallback, type LibraryKind } from './character-library';
-import { glyphPresentation } from './glyph-presentation';
+import { libraryEntries, radicalVariantEntry, radicalVariantFallback, savedGlyphDestination, type LibraryKind } from './character-library';
+import { glyphPresentation, glyphRadicalLinks } from './glyph-presentation';
+import { radicalForms } from './radical-strokes';
 import { characterMeaning } from './vocabulary-meaning';
 import { usageRank } from './usage-frequency';
 import { glyphRecordInk } from './record-ink';
@@ -34,7 +35,7 @@ export type LessonGlyphHint = {
   /** Kangxi number when the record is (or is the canonical form of) a radical. */
   radicalNumber?: number | undefined;
   /** Full-card destination: the exact record ID (an explicit ID beats any page number). */
-  search: { tab: LibraryKind; id: string };
+  search: { tab: LibraryKind; id: string; variant?: string };
   /** The record's identity ink, the same one its library card wears (record-ink.ts). */
   ink: CardInk;
 };
@@ -49,7 +50,9 @@ function hintForEntry(kind: LibraryKind, entry: ReturnType<typeof libraryEntries
   const row = (kind === 'Characters' ? catalog.characters : kind === 'Components' ? catalog.components : catalog.radicals).find(item => item[0] === glyph);
   const info = glyphPresentation(glyph, kind, row?.[1] ?? '', row?.[2] ?? '');
   // Components with no own reading inherit their radical family's reading, as in reference cards.
-  const fallback = kind === 'Components' && !entry.pinyin ? radicalVariantFallback(glyph, '') : null;
+  const fallback = kind === 'Radicals' && entry.radicalVariant
+    ? radicalVariantFallback(glyph, entry.pinyin, entry.kangxiIndex, entry.radicalVariant)
+    : kind === 'Components' && !entry.pinyin ? radicalVariantFallback(glyph, '') : null;
   const meaning = kind === 'Characters' && row ? characterMeaning(glyph, row[1], row[2]) : fallback ? `${fallback.meaning}; component form of ${fallback.headingGlyph}` : entry.meaning;
   return {
     glyph, kind, id: entry.id,
@@ -61,7 +64,7 @@ function hintForEntry(kind: LibraryKind, entry: ReturnType<typeof libraryEntries
     rank: usageRank(entry, kind, includeTraditional),
     script: entry.script,
     radicalNumber: entry.kangxiIndex ?? info.characterRadical?.number,
-    search: { tab: kind, id: entry.id },
+    search: { ...savedGlyphDestination(entry), tab: kind },
     ink: glyphRecordInk(entry, kind),
   };
 }
@@ -75,15 +78,23 @@ export function lessonGlyphHint(glyph: string, includeTraditional: boolean): Les
   return null;
 }
 
-/** Every exact record for one written form, one per library that has it (Characters,
- *  Components, Radicals) — 八 exists in all three. Same exact-form lookup rules as
- *  lessonGlyphHint, so no identity is inferred across kinds; presentation only. */
+/** Exact records plus sourced radical-family forms. Variants keep the clicked glyph and
+ *  their family-qualified destination; neither appearance nor a dictionary radical assignment
+ *  authorizes a row. Duplicate recorded form keys remain independently selectable. */
 export function lessonGlyphHints(glyph: string, includeTraditional: boolean): LessonGlyphHint[] {
   if (Array.from(glyph).length !== 1) return [];
   const out: LessonGlyphHint[] = [];
   for (const kind of ORDER) {
     const entry = libraryEntries(kind).find(item => item.hanzi === glyph);
     if (entry) out.push(hintForEntry(kind, entry, includeTraditional));
+  }
+  const identities = glyphRadicalLinks(glyph);
+  for (const { family, form } of radicalForms(glyph)) {
+    if (!identities.some(identity => identity.number === family.id)) continue;
+    const heading = libraryEntries('Radicals').find(entry => entry.kangxiIndex === family.id && entry.hanzi === family.kangxiHeading);
+    if (!heading) continue;
+    const entry = radicalVariantEntry(heading, form);
+    if (!out.some(row => row.id === entry.id)) out.push(hintForEntry('Radicals', entry, includeTraditional));
   }
   return out;
 }
