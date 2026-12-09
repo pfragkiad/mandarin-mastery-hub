@@ -6683,15 +6683,13 @@ html:is(:root, [data-display-size='comfortable']) .daily-hero-copy > p {
 .word-strip-picker > :is(.stroke-progress-tile, .word-strip-tile) { pointer-events: none; padding-right: 46px; }
 .word-strip-picker > :is(.stroke-progress-tile, .word-strip-tile) :is(.tile-speaker, .lesson-hint-char) { pointer-events: auto; }
 .word-strip-picker > :is(.stroke-progress-tile, .word-strip-tile) > .word-strip-select { display: none; }
-/* A finished single character keeps its tick clear of the rank at the end of the title line. */
-.practice-progress-row > .stroke-progress-tile.is-done { padding-right: 36px; }
-:is(.practice-progress-row > .stroke-progress-tile, .word-strip-picker > :is(.stroke-progress-tile, .word-strip-tile)) > .word-strip-done { top: calc(var(--small-card-edge-gap) + 3px); right: var(--small-card-edge-gap); }
+/* Completion belongs to the reading row, not the card corner. */
+.stroke-progress-head > .word-strip-done { position: static; flex: 0 0 15px; margin-left: auto; align-self: center; }
 html :is(.practice-progress-row > .stroke-progress-tile, .word-strip-picker > :is(.stroke-progress-tile, .word-strip-tile)) .pinyin { font-size: var(--small-card-pinyin-size); line-height: var(--small-card-pinyin-line); }
 /* Title line: reading, speaker and stroke count on the left; rank and word position pushed to
    the right, dropping to their own line when the card is too narrow (small screens). */
 html .practice-progress-row .stroke-progress-head { flex-wrap: wrap; row-gap: 0; }
-/* Header row, like the small grid card's: rank at the top left, the character's position in
-   the word at the top right, above the picture and the reading line. */
+/* Only a word position needs the optional top row; rank follows the speaker below. */
 .word-strip-tile, .stroke-progress-tile { grid-template-areas: "meta meta" "pic head" "pic mean" "pic sub" "pic bar"; grid-template-rows: auto auto auto auto auto; }
 .stroke-progress-meta { grid-area: meta; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; min-width: 0; margin-bottom: 4px; font-weight: 400; }
 .stroke-progress-meta > .stroke-progress-position { margin-left: auto; }
@@ -6703,7 +6701,7 @@ html .practice-progress-row .stroke-progress-head { flex-wrap: wrap; row-gap: 0;
 .practice-title-glyph .practice-title-glyph.is-blurred { display: inline-block; }
 /* Rank, stroke counter, character position and next-stroke text share the grid header role.
    Explicit scope defeats the older canvas/readout sizes, including narrow-screen overrides. */
-html .practice-progress-row .stroke-progress-meta :is(.component-reuse-label, .stroke-index, .stroke-progress-position),
+html .practice-progress-row :is(.stroke-progress-meta, .stroke-progress-head) :is(.component-reuse-label, .stroke-index, .stroke-progress-position),
 html[data-display-size] .practice-progress-row .stroke-progress-tile .stroke-pinyin {
   font-size: var(--small-card-pill-size);
   font-weight: var(--small-card-pill-weight);

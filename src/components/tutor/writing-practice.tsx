@@ -253,9 +253,9 @@ type SingleReading = { spoken: string; reading: string; onError?: ((message: str
 // for every character of the word.
 type TileFact = { meaning?: string | undefined; rank?: ReactNode; identity?: ReactNode; position?: string | undefined; sizers?: string[] | undefined };
 function TileMeta({ fact, count, identity }: { fact?: TileFact | undefined; count?: ReactNode; identity?: ReactNode }) {
-  if (!fact?.rank && !fact?.position && !count && !identity) return null;
-  // Same header roles as small grid cards; progress is secondary to the recorded rank.
-  return <span className="stroke-progress-meta example-card-meta">{fact?.rank}{identity}{count}{fact?.position && <span className="stroke-progress-position">{fact.position}</span>}</span>;
+  if (!fact?.position && !count && !identity) return null;
+  // Only word position stays above the tile; rank follows its reading and speaker.
+  return <span className="stroke-progress-meta example-card-meta">{identity}{count}{fact?.position && <span className="stroke-progress-position">{fact.position}</span>}</span>;
 }
 /** "×2" on a character's picture box when the practised text holds it more than once: Practice
  *  lists each distinct character a single time, so the badge says the list is not missing one. */
@@ -333,14 +333,12 @@ function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyp
     // stays a plain image read-out.
     <div className={`stroke-progress-tile${tileInk ? ` ${tileInk}` : ''}${done ? ' is-done' : ''}${showStroke || wordGlyph || singleGlyph ? '' : ' is-blank'}${word ? ' is-word is-selected' : ''}`} role={word || reading ? 'group' : 'img'} aria-label={label} aria-current={word ? 'true' : undefined} title={label}>
       {showStroke && <StrokeGlowFilter id={glowId}/>}
-      {done && <Check className="word-strip-done" aria-hidden="true"/>}
       {/* The picture box is the character's quick-card target whenever the hanzi may be seen
           (Trace, or a finished Recall character); it never navigates away by itself. */}
       {hintGlyph
         ? <HintChar glyph={hintGlyph} className="stroke-progress-picture">{picture}<RepeatBadge repeat={word?.repeat}/></HintChar>
         : <span className="stroke-progress-picture" aria-hidden="true">{picture}<RepeatBadge repeat={word?.repeat}/></span>}
-      {/* Header row (like the small grid card's): rank on the left, the character's position
-          in the word on the right. */}
+      {/* Word position stays separate; rank and completion share the reading row. */}
       {meta}
       {/* Reading and speaker stay separate from the completed-stroke status below. */}
       {word ? <span className="stroke-progress-head">
@@ -348,13 +346,15 @@ function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyp
           <span className="pinyin word-strip-pinyin" aria-hidden="true">{word.reading}</span>
           {word.glyph && <GlyphReadingSpeaker spoken={word.glyph} reading={word.reading} variant="tile" onError={word.onError}/>}
         </span>}
-        {identity}
+        {fact?.rank}{identity}
+        {done && <Check className="word-strip-done" aria-hidden="true"/>}
       </span> : reading ? <span className="stroke-progress-head">
         <span className="word-strip-reading">{isMultiReading(reading.reading)
           ? <MultiReadingSpeakers spoken={reading.spoken} reading={reading.reading} variant="tile" textClassName="pinyin word-strip-pinyin" onError={reading.onError}/>
           : <><span className="pinyin word-strip-pinyin" aria-hidden="true">{reading.reading}</span><GlyphReadingSpeaker spoken={reading.spoken} reading={reading.reading} variant="tile" onError={reading.onError}/></>}</span>
-        {identity}
-      </span> : <span className="stroke-progress-head">{identity}</span>}
+        {fact?.rank}{identity}
+        {done && <Check className="word-strip-done" aria-hidden="true"/>}
+      </span> : <span className="stroke-progress-head">{fact?.rank}{identity}{done && <Check className="word-strip-done" aria-hidden="true"/>}</span>}
       {fact && <TileMeaning fact={fact}/>}
       <span className="stroke-pinyin" aria-hidden="true">{subLine}</span>
       <span className="word-strip-progress" aria-hidden="true"><span style={{ width: `${Math.round(fraction * 100)}%` }}/></span>
@@ -1576,15 +1576,15 @@ function WordCharacterStrip({ characters, repeats, focus, hideGlyphs, mode, prog
       // button laid under the head (styles.css .word-strip-select), and the reading's speaker is
       // a real control above it, so hearing one character never selects another.
       return <div key={`${c}-${i}`} className={`word-strip-tile stroke-progress-tile is-word${shownInk ? ` ${shownInk}` : ''}${loading || (menu && i === focus) ? ' is-selected' : ''}${revealed ? '' : ' is-blank'}${done ? ' is-done' : ''}`}>
-        {done && <Check className="word-strip-done" aria-hidden="true"/>}
         <span className="stroke-progress-picture" aria-hidden="true">{hidden ? !revealed && !loading ? <span className="stroke-progress-unknown">?</span> : null : <span lang="zh-CN" className="word-strip-glyph">{c}</span>}<RepeatBadge repeat={repeat}/></span>
-        <TileMeta fact={menu ? { rank: cardFact.rank } : cardFact} identity={menu && revealed ? identity : null}/>
+        <TileMeta fact={menu ? undefined : cardFact}/>
         <span className="stroke-progress-head">
           {single && <span className="word-strip-reading">
             <span className="pinyin word-strip-pinyin" aria-hidden="true">{single}</span>
             <GlyphReadingSpeaker spoken={c} reading={single} variant="tile" onError={onError}/>
           </span>}
-          {!menu && revealed && identity}
+          {cardFact.rank}{revealed && identity}
+          {done && <Check className="word-strip-done" aria-hidden="true"/>}
         </span>
         {/* The menu lists a short one-line translation; the closed card keeps the whole one. */}
         {menu ? cardFact.meaning && <span className="stroke-progress-meaning is-brief" title={cardFact.meaning}><span className="glyph-usage-meaning"><MeaningText text={cardFact.meaning}/></span></span> : <TileMeaning fact={cardFact}/>}
