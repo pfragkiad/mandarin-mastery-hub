@@ -1372,7 +1372,6 @@ html[data-display-size='comfortable'] .kangxi-identity-rows { margin-top: 8px; }
 .kangxi-identity-item .decomposition-glyph strong { transform: translateY(-0.025em); }
 .kangxi-identity-item .component-pronunciation { display: inline-flex; align-items: center; gap: 6px; min-width: 0; }
 .kangxi-identity-item .pinyin { min-width: 0; overflow-wrap: anywhere; }
-.kangxi-identity-item small { font-size: 10px; color: var(--muted-foreground); }
 .kangxi-identity-meaning { font-size: 13px; color: var(--foreground); }
 .kangxi-identity-badge { font-size: 8px; }
 .decomposition-facts { flex: 1; min-width: 0; font-size: 0.78rem; color: var(--muted-foreground); line-height: 1.4; display: flex; flex-direction: column; gap: 2px; align-items: flex-start; }.decomposition-facts-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }.decomposition-facts .pinyin { font-size: inherit; color: var(--terracotta); }.decomposition-facts .decomposition-meaning { color: var(--foreground); }.decomposition-pronunciation { display: inline-flex; align-items: center; gap: 8px; vertical-align: baseline; white-space: nowrap; }.decomposition-pronunciation .decomposition-listen { transform: translateY(-1px); }.decomposition-listen { width: 30px; height: 30px; min-width: 30px; margin-left: 0; color: var(--foreground); }.decomposition-listen svg { width: 13px; height: 13px; }.decomposition-listen:not(:disabled):hover { color: var(--primary); }
@@ -2535,8 +2534,7 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
    .lesson-link) so each example's hanzi, pinyin and translation read as one clear unit. */
 .detail-sheet .sentence-section > .sentence-section-head { margin-bottom: 8px; }
 .detail-sheet .sentence-section .glyph-usage-example,
-:is(.detail-sheet, .pinyin-characters) .glyph-parent-card,
-.detail-sheet .kangxi-identity-card {
+:is(.detail-sheet, .pinyin-characters) .glyph-parent-card {
   /* Small example grids share the view's inner gap and balanced outer insets. */
   --detail-example-gap: var(--grid-card-inner-gap);
   display: grid;
@@ -2550,16 +2548,8 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
   border-radius: var(--form-radius);
   background: color-mix(in oklch, var(--secondary) 40%, transparent);
 }
-/* Kangxi identity uses the same two-column small-card grid as the detail examples.
-   Its card also carries .glyph-parent-card, so pill, reading, meaning, tile and arrow
-   metrics come from those shared rules rather than a second, drifting definition. */
-.detail-sheet .kangxi-identity-card { min-width: 0; }
-/* No separate family header: metadata keeps decomposition's tile and reading row,
-   with smaller shared insets while retaining the navigation strip's right clearance. */
-.detail-sheet .catalog-facts .kangxi-identity-card { padding-block: var(--grid-card-inner-gap); padding-left: var(--grid-card-inner-gap); }
-.detail-sheet .kangxi-identity-card > .example-card-meta { display: contents; }
 .detail-sheet .kangxi-identity-rows { min-width: 0; }
-/* Metadata reuses the identity small card, with a content-sized single column
+/* Metadata reuses the bare decomposition entry, with a content-sized single column
    so surrounding facts wrap rather than compress its tile and pronunciation. */
 .catalog-facts .kangxi-identity-rows {
   grid-template-columns: minmax(0, 1fr);
@@ -2581,7 +2571,7 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
   flex-wrap: wrap;
   gap: 8px;
 }
-:is(.detail-sheet, .pinyin-characters) :is(.glyph-parent-card, .kangxi-identity-card) > .glyph-usage-reference {
+:is(.detail-sheet, .pinyin-characters) .glyph-parent-card > .glyph-usage-reference {
   align-items: flex-start;
 }
 /* Every small In a… card shares header clearance and tile-to-text spacing;
@@ -2832,7 +2822,7 @@ html[data-display-size='comfortable'] .detail-examples { --detail-example-min-wi
 html[data-display-size='comfortable'] .detail-sheet .catalog-detail-head .pinyin { font-size: 20px; line-height: 1.5; }
 html[data-display-size='comfortable'] .detail-sheet .catalog-detail-head :is(h2, .catalog-detail-meaning-note) { line-height: 1.5; }
 html[data-display-size='comfortable'] .detail-sheet :is(.decomposition-note, .decomposition-layout small, .catalog-facts dd) { font-size: 16px; line-height: 1.6; }
-html[data-display-size='comfortable'] .detail-sheet :is(.decomposition-node > span, .catalog-facts dt, .catalog-record-note, .detail-footnote, .source-note, .glyph-usage-relation, .babelstone-component-source, .kangxi-identity-item small, .detail-sheet-position, .detail-neighbour-label) { font-size: 13px; line-height: 1.6; }
+html[data-display-size='comfortable'] .detail-sheet :is(.decomposition-node > span, .catalog-facts dt, .catalog-record-note, .detail-footnote, .source-note, .glyph-usage-relation, .babelstone-component-source, .detail-sheet-position, .detail-neighbour-label) { font-size: 13px; line-height: 1.6; }
 html[data-display-size='comfortable'] .detail-sheet .radical-form-choice > span { font-size: 14px; }
 html[data-display-size='comfortable'] .detail-sheet .radical-form-choice small { font-size: 12px; }
 html[data-display-size='comfortable'] .detail-sheet .radical-form-choice { height: auto; min-height: 112px; }
@@ -6206,7 +6196,7 @@ html:is(:root, [data-display-size='comfortable']) .catalog-detail-pills :is(.wor
 html .practice-progress-row :is(.stroke-progress-head, .stroke-progress-meta) .word-hsk-id,
 :is(.detail-sheet, .pinyin-characters) .glyph-parent-card > .example-card-meta :is(.word-hsk-id, .component-reuse-label, .exact-glyph-label, .example-card-topic, .sentence-style-pill),
 :is(.detail-sheet, .pinyin-characters) .glyph-parent-card :is(.word-hsk-id, .sentence-style-pill, .practice-kind),
-html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-page-content) :is(.decomposition-tree .decomposition-facts-row, .vocabulary-parts) :is(.word-hsk-id, .kangxi-identity-badge) {
+html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-page-content) :is(.decomposition-tree .decomposition-facts-row, .kangxi-identity-rows .decomposition-facts-row, .vocabulary-parts) :is(.word-hsk-id, .kangxi-identity-badge) {
   font-size: var(--small-card-pill-size);
   font-weight: var(--small-card-pill-weight);
   line-height: var(--small-card-pill-line);
@@ -6217,17 +6207,17 @@ html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-p
    colour rules remain independent; plain rank/topic labels stay unframed. */
 html .practice-progress-row :is(.stroke-progress-head, .stroke-progress-meta) .word-hsk-id,
 :is(.detail-sheet, .pinyin-characters) .glyph-parent-card :is(.word-hsk-id, .sentence-style-pill, .practice-kind),
-html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-page-content) :is(.decomposition-tree .decomposition-facts-row, .vocabulary-parts) :is(.word-hsk-id, .kangxi-identity-badge) {
+html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-page-content) :is(.decomposition-tree .decomposition-facts-row, .kangxi-identity-rows .decomposition-facts-row, .vocabulary-parts) :is(.word-hsk-id, .kangxi-identity-badge) {
   padding: var(--card-pill-pad-y) var(--card-pill-pad-x);
   text-transform: none;
 }
 :is(.detail-sheet, .pinyin-characters) .glyph-parent-card .glyph-usage-reference .pinyin,
-html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-page-content) :is(.decomposition-tree .decomposition-facts, .vocabulary-parts .vocabulary-part-facts) .pinyin {
+html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-page-content) :is(.decomposition-tree .decomposition-facts, .kangxi-identity-rows .decomposition-facts, .vocabulary-parts .vocabulary-part-facts) .pinyin {
   font-size: var(--small-card-pinyin-size);
   line-height: var(--small-card-pinyin-line);
 }
 :is(.detail-sheet, .pinyin-characters) .glyph-parent-card .glyph-usage-reference .glyph-usage-meaning,
-html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-page-content) :is(.decomposition-tree .decomposition-facts .decomposition-meaning, .decomposition-tree .decomposition-facts .decomposition-classification, .decomposition-tree .decomposition-layout small, .vocabulary-parts .vocabulary-part-facts small) {
+html:is(:root, [data-display-size='comfortable']) :is(.detail-sheet, .practice-page-content) :is(.decomposition-tree .decomposition-facts .decomposition-meaning, .kangxi-identity-rows .decomposition-facts .decomposition-meaning, .decomposition-tree .decomposition-facts .decomposition-classification, .decomposition-tree .decomposition-layout small, .vocabulary-parts .vocabulary-part-facts small) {
   font-size: var(--small-card-meaning-size);
   font-weight: var(--small-card-meaning-weight);
   line-height: var(--small-card-meaning-line);

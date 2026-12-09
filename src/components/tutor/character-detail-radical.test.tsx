@@ -49,7 +49,7 @@ describe('Radical forms own their top-level family', () => {
     hintPreference.enabled = true;
     const { row } = radicalFact('过');
     const before = window.location.href;
-    expect(within(row).getByRole('link', { name: "Click to open 辵's radical usage" }).getAttribute('href')).toContain('id=Radicals%3A%E8%BE%B5');
+    expect(within(row).queryByRole('link', { name: "Click to open 辵's radical usage" })).toBeNull();
     fireEvent.click(within(row).getByRole('button', { name: '辵: quick card' }));
     const popup = screen.getByRole('dialog', { name: 'Quick card for 辵' });
     expect(within(popup).getByRole('link', { name: "Click to open 辵's radical usage" }).getAttribute('href')).toContain('id=Radicals%3A%E8%BE%B5');

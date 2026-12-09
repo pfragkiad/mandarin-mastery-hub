@@ -1,5 +1,4 @@
 import { SourceInfo } from '@/components/tutor/source-info';
-import { ChevronRight } from 'lucide-react';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { Link } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
@@ -7,13 +6,12 @@ import { catalog } from '@/lib/catalog-store';
 import { glyphIndex, libraryDestination } from '@/lib/character-library';
 import { ComponentPronunciation } from './component-pronunciation';
 import { stripKangxiLabel } from './characters-page';
-import { DetailExampleReference } from './detail-example-reference';
 import { radicalIdentity, type RadicalLink } from '@/lib/radical-identities';
 import { cardMeaning } from '@/lib/glyph-presentation';
 import { useWorkspace } from './workspace';
-import { CopyHanzi } from './copy-hanzi';
 import { SoundExampleGlyph } from './sound-example-glyph';
 import { SentenceHints } from './sentence-section';
+import { MeaningText } from './meaning-text';
 
 /** Exact-form identity provenance beside the metadata Radical label; no duplicate card.
  * The supplied fallback is already sourced by the caller, never inferred here. */
@@ -25,7 +23,7 @@ export function RadicalIdentityInfo({ glyph, fallbackRadical }: { glyph: string;
   return <SourceInfo inline label="Kangxi identity" className="detail-footnote identity-footnote">{identity.kind === 'canonical' ? 'Canonical Kangxi radical.' : 'Sourced Kangxi radical form.'}{identity.equivalentGlyphs.length > 0 && <><br/>Unicode-equivalent forms · <span lang="zh-CN">{identity.equivalentGlyphs.join(' · ')}</span></>}<br/>Source · {sources.length ? `${[...new Set(sources.map(source => `${source.provider} ${source.version}`))].join(' · ')} · Unicode License V3` : 'Radical families'}</SourceInfo>;
 }
 
-/** Shared exact-identity radical cards for Kangxi identity and the metadata row.
+/** Shared exact-identity radical entries for the metadata row, matching Decomposition.
  * Callers supply sourced family links; this presentation never infers a family. */
 export function RadicalIdentityCards({ radicals }: { radicals: RadicalLink[] }) {
   const { preferences } = useWorkspace();
@@ -35,16 +33,9 @@ export function RadicalIdentityCards({ radicals }: { radicals: RadicalLink[] }) 
       // fails closed to the recorded text); no related-character pointers on a radical.
       const record = glyphIndex()[radical.glyph];
       const meaning = record?.meaning ? cardMeaning(radical.glyph, record.pinyin, record.meaning) : undefined;
-      // Reuse decomposition's tile/facts layout: the family pill follows the speaker,
-      // avoiding a separate header while keeping the exact radical navigation target.
-      return <div key={radical.id} className="glyph-usage-example glyph-parent-card kangxi-identity-card">
-        <div className="example-card-meta">{destination
-          // The shared card-wide target opens the same radical card the tile does.
-          ? <Link to="/characters" search={destination} resetScroll={false} className="detail-arrow-link small-card-target" title={openDetailsHint(radical.glyph, destination.tab)} aria-label={openDetailsHint(radical.glyph, destination.tab)}><ChevronRight aria-hidden="true"/></Link>
-          : null}</div>
-        <SentenceHints backLabel={radical.glyph}><DetailExampleReference className="kangxi-identity-item"><SoundExampleGlyph glyph={radical.glyph} copy className="is-radical" fallback={destination
-          ? <Button asChild variant="ghost" className="decomposition-glyph is-radical"><Link to="/characters" search={destination} resetScroll={false} title={openDetailsHint(radical.glyph, destination.tab)} aria-label={`Kangxi radical ${radical.number} · ${openDetailsHint(radical.glyph, destination.tab)}`}><strong lang="zh-CN">{radical.glyph}</strong><CopyHanzi text={radical.glyph}/></Link></Button>
-          : <strong lang="zh-CN" className="decomposition-glyph decomposition-glyph-static is-radical">{radical.glyph}<CopyHanzi text={radical.glyph}/></strong>}/><span className="glyph-usage-facts"><span className="glyph-usage-facts-row decomposition-facts-row"><ComponentPronunciation glyph={radical.glyph}/><span className="word-hsk-id radical-tag">Radical #{radical.number}</span></span>{meaning && <span className="glyph-usage-meaning kangxi-identity-meaning">{stripKangxiLabel(meaning)}</span>}</span></DetailExampleReference></SentenceHints>
-      </div>;
+      // Render the bare decomposition entry (tile + reading/audio/pill + meaning) without a card wrapper or chevron.
+      return <SentenceHints key={radical.id} backLabel={radical.glyph}><div className="decomposition-part kangxi-identity-item"><SoundExampleGlyph glyph={radical.glyph} className="is-radical" fallback={destination
+          ? <Button asChild variant="ghost" className="decomposition-glyph is-radical"><Link to="/characters" search={destination} resetScroll={false} title={openDetailsHint(radical.glyph, destination.tab)} aria-label={`Kangxi radical ${radical.number} · ${openDetailsHint(radical.glyph, destination.tab)}`}><strong lang="zh-CN">{radical.glyph}</strong></Link></Button>
+          : <span lang="zh-CN" className="decomposition-glyph decomposition-glyph-static is-radical"><strong>{radical.glyph}</strong></span>}/><small className="decomposition-facts"><span className="decomposition-facts-row"><ComponentPronunciation glyph={radical.glyph}/><span className="word-hsk-id radical-tag">Radical #{radical.number}</span></span>{meaning && <span className="decomposition-meaning"><MeaningText text={stripKangxiLabel(meaning)}/></span>}</small></div></SentenceHints>;
     })}</div>;
 }
