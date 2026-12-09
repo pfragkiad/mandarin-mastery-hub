@@ -56,6 +56,10 @@ function CharacterHeading({ glyph, hasNotes, counterpart }: { glyph: string; has
 
 export function WordEtymologyPanel({ requests, views }: { requests: readonly EtymologyRequest[]; views: (EtymologyView | null)[] | undefined }) {
   if (views === undefined) return <EtymologyPanel view={undefined}/>;
+  // A single character is already identified by its practice progress tile. Use the
+  // same source-only body as the selected character of a multi-character record;
+  // EtymologyPanel still retains any sourced traditional-form forwarding context.
+  if (requests.length === 1) return <EtymologyPanel view={views[0] ?? null}/>;
   return <ul className="decomposition-tree etymology-word-parts">{requests.map((request, index) => <WordEtymologyPart key={request.recordId} request={request} view={views[index] ?? null}/>)}</ul>;
 }
 

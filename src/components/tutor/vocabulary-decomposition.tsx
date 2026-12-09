@@ -69,7 +69,9 @@ export function VocabularyDecomposition({ word, bare = false }: { word: Word; ba
       {!catalogVersion && <p className="library-note">Loading character data…</p>}
       <ul className="decomposition-tree vocabulary-parts">{characters.map((part, index) => {
         const tree = catalog.trees[part.text];
-        return <li key={index}><VocabularyCharacterHeading glyph={part.text} pinyin={part.pinyin}/>{tree ? <CharacterDecomposition character={part.text} tree={tree} source={TREE_SOURCE}/> : Boolean(catalogVersion) && <p className="library-note">No recorded character breakdown.</p>}</li>;
+        // The practice progress tile already introduces a single character, just as it
+        // introduces the selected character in a multi-character record's drawer.
+        return <li key={index}>{!(bare && characters.length === 1) && <VocabularyCharacterHeading glyph={part.text} pinyin={part.pinyin}/>}{tree ? <CharacterDecomposition character={part.text} tree={tree} source={TREE_SOURCE}/> : Boolean(catalogVersion) && <p className="library-note">No recorded character breakdown.</p>}</li>;
       })}</ul>
     </>}
   </div>;
