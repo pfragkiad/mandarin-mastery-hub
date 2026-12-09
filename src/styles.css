@@ -3977,7 +3977,6 @@ html[data-display-size='comfortable'] .word-strip-pinyin { font-size: 16px; }
 @keyframes stroke-ready-pulse { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--primary) 28%, transparent); } 100% { box-shadow: 0 0 0 8px transparent; } }
 .stroke-drawer-locked { min-height: 92px; margin-top: 16px; padding: 18px; border: 1px dashed var(--border); border-radius: var(--form-radius); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; color: var(--muted-foreground); text-align: center; font-size: 13px; line-height: 1.5; }
 .stroke-lock-count { font-size: 12px; }
-.stroke-reveal-button { margin-top: 9px; }
 @container practice-card (max-width: 560px) {
   .stroke-lock-note { display: none; }
 }

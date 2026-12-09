@@ -337,6 +337,22 @@ it('Reveal shows the Recall answer and unlocks the remembered drawer without cha
   expect(document.querySelector('.writer-status')?.textContent).toContain('Shown. Draw again to start over.');
 });
 
+it('Recall can reveal with the drawer collapsed and retains the action after unlocking until Reset', async () => {
+  localStorage.setItem('tutor-practice-panel', '');
+  render(<WritingPractice character="我" mode="recall"/>);
+  await waitFor(() => expect(fake.quiz).toHaveBeenCalled());
+  const reveal = screen.getByRole('button', { name: 'Reveal answer and unlock details' });
+  expect(reveal).toBeEnabled();
+  fireEvent.click(reveal);
+  expect(fake.showCharacter).toHaveBeenCalledWith({ duration: 0 });
+  expect(reveal).toBeDisabled();
+  expect(localStorage.getItem('tutor-practice-panel')).toBe('');
+  expect(screen.queryByRole('tabpanel')).toBeNull();
+  fireEvent.click(screen.getByRole('button', { name: 'Reset character' }));
+  await waitFor(() => expect(reveal).toBeEnabled());
+  expect(screen.getByRole('tab', { name: 'Strokes' })).toBeDisabled();
+});
+
 it('finishing Recall unlocks a collapsed drawer with Ready but does not open it', async () => {
   localStorage.setItem('tutor-practice-panel', '');
   render(<WritingPractice character="我" mode="recall"/>);
