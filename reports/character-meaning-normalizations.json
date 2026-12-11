@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "reviewSha256": "872b8d809077d034d8f2d0df7b34a82a6a8076f99a1d48cf9f7a1e4e78562fe0",
+  "reviewSha256": "ab969c4e1789c78b755d8d7cd1b637fbd70bb7b876e4a92e7ae658052ea8cf51",
   "suppliedAuditSha256": "ef5b3f2bf5db60f61941b09e2e5b8bcb3aa7ce599a00e7921bb248b8f2c5ac72",
   "suppliedCandidates": 52,
-  "normalizedPairs": 73,
+  "normalizedPairs": 74,
   "deferred": [
     {
       "simplified": "哒",
@@ -542,6 +542,13 @@
       "meaning": "alone; without friends or relatives",
       "reason": "English infinitive/copula wording, for/in wording, luster/lustre spelling or no/without wording only; retain the same senses.",
       "category": "additional-english-cosmetics"
+    },
+    {
+      "simplified": "纰",
+      "traditional": "紕",
+      "meaning": "spoiled silk; hem of dress; mistake",
+      "reason": "Unicode Unihan's own definition of 纰 ends in the cut-off word \"mista\" (verified in the Unihan database); 紕 records the same two senses without it. The cut-off word is completed as \"mistake\"; CC-CEDICT lists \"error\" for this exact pair (紕 纰 [pi1] /error/carelessness/spoiled silk/). Original tuples are retained and disclosed in source details.",
+      "category": "truncated-source-gloss"
     }
   ],
   "associationAudit": {
@@ -6027,7 +6034,7 @@
           []
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "normalized"
       },
       {
         "simplified": "线",

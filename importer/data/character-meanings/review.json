@@ -2059,6 +2059,31 @@
           ]
         ]
       }
+    },
+    {
+      "simplified": "纰",
+      "traditional": "紕",
+      "meaning": "spoiled silk; hem of dress; mistake",
+      "reason": "Unicode Unihan's own definition of 纰 ends in the cut-off word \"mista\" (verified in the Unihan database); 紕 records the same two senses without it. The cut-off word is completed as \"mistake\"; CC-CEDICT lists \"error\" for this exact pair (紕 纰 [pi1] /error/carelessness/spoiled silk/). Original tuples are retained and disclosed in source details.",
+      "category": "truncated-source-gloss",
+      "recordedRows": {
+        "Characters": [
+          [
+            "纰",
+            "pī",
+            "spoiled silk; hem of dress; mista",
+            "7 strokes · 糸 radical",
+            "Simplified"
+          ],
+          [
+            "紕",
+            "pī",
+            "spoiled silk; hem of dress",
+            "10 strokes · 糸 radical",
+            "Traditional"
+          ]
+        ]
+      }
     }
   ],
   "deferred": [

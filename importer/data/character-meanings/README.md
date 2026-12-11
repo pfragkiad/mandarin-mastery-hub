@@ -11,9 +11,10 @@ Glyphs, Practice, Sound examples, Finder, lessons and games.
 | `review.json` | Explicit canonical English glosses, reasons, exact source tuples in every affected section, plus five deferred supplied pairs. | Maintained editorially; consumed by `scripts/import-character-meaning-normalizations.py`. |
 | `.gitattributes` | Preserves checksum-bound audit/review bytes across checkouts. | Git. |
 
-The 73 accepted pairs comprise 47 supplied cosmetic/order cases, 12 additional
-hexagram-only cases, nine element-annotation cases and five additional English wording
-cases. Fuller recorded hexagram and element annotations remain in the common definition;
+The 74 accepted pairs comprise 47 supplied cosmetic/order cases, 12 additional
+hexagram-only cases, nine element-annotation cases, five additional English wording
+cases and one cut-off source gloss (纰/紕: Unihan's own 纰 definition ends in "mista";
+completed as "mistake", with CC-CEDICT listing "error" for the exact pair). Fuller recorded hexagram and element annotations remain in the common definition;
 they are not discarded. No new historical, chemical or dictionary facts are inferred.
 
 The five deferred supplied pairs are 哒/噠 (a separately reviewed dā/dá split),

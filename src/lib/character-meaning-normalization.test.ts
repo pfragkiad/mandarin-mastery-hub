@@ -16,8 +16,8 @@ beforeEach(() => {
 });
 
 describe('persistent exact-pair English gloss normalization', () => {
-  it('gives all 73 reviewed pairs matching meanings across shared adapters and Sound rows', () => {
-    expect(catalog.meaningNormalizations).toHaveLength(73);
+  it('gives all 74 reviewed pairs matching meanings across shared adapters and Sound rows', () => {
+    expect(catalog.meaningNormalizations).toHaveLength(74);
     const characters = libraryEntries('Characters');
     for (const pair of catalog.meaningNormalizations) {
       const entries = [pair.simplified, pair.traditional].map(glyph => characters.find(entry => entry.hanzi === glyph)!);

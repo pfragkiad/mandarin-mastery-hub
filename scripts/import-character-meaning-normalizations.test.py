@@ -36,7 +36,7 @@ class MeaningNormalizationTests(unittest.TestCase):
         for path, content in sources.items():
             self.assertEqual(path.read_bytes(), content)
         report = json.loads(first[self.root / 'reports/character-meaning-normalizations.json'])
-        self.assertEqual((report['suppliedCandidates'], report['normalizedPairs'], len(report['deferred'])), (52, 73, 5))
+        self.assertEqual((report['suppliedCandidates'], report['normalizedPairs'], len(report['deferred'])), (52, 74, 5))
         self.assertEqual(report['associationAudit']['hexagramAnnotationOnlyPairs'], 13)
 
     def test_changed_source_refuses_to_regenerate(self):

@@ -51,7 +51,7 @@ export function CharacterSmallCard({ entry, kind, sameLabel, headerNote, masked 
   const tile = (form: LibraryEntry) => {
     const ink = inkOf(form);
     const formHint = openDetailsHint(form.hanzi, kind);
-    const stamp = masked ? null : <TileStampHint radicals={glyphRadicalLinks(form.hanzi).map(radical => radical.number)} traditional={form.script === 'Traditional'}/>;
+    const stamp = masked ? null : <TileStampHint radicals={glyphRadicalLinks(form.hanzi).map(radical => radical.number)} traditional={form.script === 'Traditional'} glyph={form.hanzi}/>;
     return <SoundExampleGlyph key={form.id} glyph={form.hanzi} className={ink.trim()} copy stamp={stamp} fallback={!navigable ? <span className={`decomposition-glyph${ink}`}><strong lang="zh-CN">{form.hanzi}</strong><CopyHanzi text={form.hanzi}/>{stamp}</span> : <Button asChild variant="ghost" className={`decomposition-glyph${ink}`}><Link to="/characters" search={{ tab: kind, id: form.id }} resetScroll={false} title={formHint} aria-label={formHint}><strong lang="zh-CN">{form.hanzi}</strong><CopyHanzi text={form.hanzi}/>{stamp}</Link></Button>}/>;
   };
   return <div className={`glyph-usage-example glyph-parent-card${sameLabel ? ' is-exact-glyph' : ''}${masked ? ' is-masked' : ''}${className ? ` ${className}` : ''}`}>

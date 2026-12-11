@@ -132,7 +132,7 @@ apply its glosses only while both Characters tuples, all affected lexical siblin
 readings and ordinary script associations still match. Source popups retain original
 definitions. Explicit equivalent pairs share the simplified form's existing vocabulary
 lead for the same reading; arbitrary script forms never borrow vocabulary or pronunciation.
-The sidecar covers 73 pairs, including 12 identical lexical glosses whose recorded
+The sidecar covers 74 pairs, including 12 identical lexical glosses whose recorded
 hexagram annotation is retained on both forms. Extra lexical senses and contextual
 correspondences remain separate; see the full
 [association audit](../../reports/character-meaning-normalizations.json).
