@@ -1171,6 +1171,11 @@ html :is(.word-card, .glyph-parent-card) .tile-copy { --tile-copy-size: 20px; --
 /* Comfortable matches the surrounding 17–18px control icons; Compact keeps the smaller stamp. */
 html[data-display-size='comfortable'] :is(.word-card, .glyph-parent-card) .tile-copy,
 html .library-list-view :is(.word-card, .glyph-parent-card) .tile-copy { --tile-copy-size: 28px; }
+/* Small reference cards need less corner overhang than full library cards. Keep the
+   invisible tap area generous without letting the visible stamp touch the card edge. */
+html :is(.glyph-parent-card, .glyph-usage-example) .tile-copy,
+html[data-display-size] :is(.glyph-parent-card, .glyph-usage-example) .tile-copy,
+html .library-list-view :is(.glyph-parent-card, .glyph-usage-example) .tile-copy { --tile-copy-size: 18px; --tile-copy-hit-area: 9px; }
 /* Detail hero stamps follow the larger reference-control scale, not tiny grid stamps. */
 html .catalog-detail-glyph-row > strong > .tile-copy { --tile-copy-size: calc(var(--reference-audio-size) - 6px); }
 /* The stamp hangs below the hero tile's corner: reserve its overhang plus breathing room, so it
