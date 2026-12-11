@@ -206,7 +206,7 @@ export function GlyphUsageExamples({ entry, kind, familyGlyph }: { entry: Librar
     // links; its own speaker/source controls and existing Hanzi quick cards still work.
     const hsk = wordHskPill(word);
     return <div className="glyph-usage-example glyph-parent-card detail-sentence-card" key={word.id}>
-      <ExampleCardMeta identity={hsk && <span className="word-hsk-id hsk-level-pill" title={hsk.title}>{hsk.label}</span>} topic={primarySubtopicLabel(word)}/>
+      <ExampleCardMeta identity={hsk && <span className="word-hsk-id hsk-level-pill" title={hsk.title}>{hsk.label}</span>}/>
       <SentenceExample smallCard heading="" sentence={sentence ? word.sentence : word.hanzi} pinyin={sentence ? word.sentencePinyin : word.pinyin} translation={sentence ? word.translation : word.meaning} audioRequest={sentence ? { text: word.sentence, reading: word.sentencePinyin ?? null, audio: word.entry?.examples[0]?.audio ?? null } : { ...characterAudioRequest(word.hanzi, word.pinyin), audio: word.audio ?? null }}/>
     </div>;
   });

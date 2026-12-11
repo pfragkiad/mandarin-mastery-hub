@@ -146,9 +146,8 @@ describe('Absent-record notes', () => {
     expect(loadCharacterHskExample).not.toHaveBeenCalled();
   });
 
-  it('puts the record\'s HSK index in the shared small-card header and keeps its primary subtopic beside it', () => {
-    // Only recorded values: hskLevel/hskId come from the entry, the subtopic from its
-    // studyMetadata — the card must echo exactly those, never an inferred label.
+  it('puts the record\'s HSK index in the shared small-card header', () => {
+    // The HSK identity remains sourced from the entry even when topic metadata exists.
     workspaceState.items = [{
       id: 'recorded-word', hanzi: '中文', pinyin: 'Zhōngwén', meaning: 'Chinese', type: '', collection: '', level: '',
       sentence: '我在大学学习中文。', sentencePinyin: 'wǒ zài dàxué xuéxí Zhōngwén.', translation: 'I study Chinese at university.',
@@ -163,8 +162,7 @@ describe('Absent-record notes', () => {
     expect(pill?.textContent).toBe('HSK L1/#18');
     expect(pill?.closest('.example-card-meta')).toBe(meta);
     expect(pill?.closest('.sentence-pinyin')).toBeNull();
-    expect(meta?.querySelector('.example-card-topic')?.textContent).toBe('· Arts & Entertainment');
-    // The topic and identity sit above the same static tile/facts body used by In a word.
+    // The identity shares the static tile/facts body used by In a word.
     expect(meta?.parentElement?.className).toContain('detail-sentence-card');
     expect(meta?.nextElementSibling?.classList.contains('detail-example-reference')).toBe(true);
     expect(meta?.nextElementSibling?.querySelector('.sentence-hanzi')?.textContent).toBe('我在大学学习中文。');
