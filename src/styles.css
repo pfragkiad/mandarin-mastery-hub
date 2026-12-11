@@ -1165,11 +1165,12 @@ html[data-display-size='comfortable'] .catalog-detail-state > .detail-bookmark-a
 .tile-copy:hover, .tile-copy:focus-visible, .tile-copy.is-copied { color: var(--foreground); border-color: var(--glyph-hint-ink, var(--foreground)); }
 .tile-copy:focus-visible { outline: none; }
 .library-list-view .tile-copy, html[data-display-size='comfortable'] .tile-copy { --tile-copy-size: 20px; }
-/* Main and small grid cards get a slightly larger stamp and a 36–38px tap target. Scope this
+/* Main and small grid cards get a slightly larger stamp and a 36–44px tap target. Scope this
    to cards so decomposition rows and detail heroes retain their own established sizes. */
 html :is(.word-card, .glyph-parent-card) .tile-copy { --tile-copy-size: 20px; --tile-copy-hit-area: 8px; }
+/* Comfortable matches the surrounding 17–18px control icons; Compact keeps the smaller stamp. */
 html[data-display-size='comfortable'] :is(.word-card, .glyph-parent-card) .tile-copy,
-html .library-list-view :is(.word-card, .glyph-parent-card) .tile-copy { --tile-copy-size: 22px; }
+html .library-list-view :is(.word-card, .glyph-parent-card) .tile-copy { --tile-copy-size: 28px; }
 /* Detail hero stamps follow the larger reference-control scale, not tiny grid stamps. */
 html .catalog-detail-glyph-row > strong > .tile-copy { --tile-copy-size: calc(var(--reference-audio-size) - 6px); }
 /* In dark mode the card is already near-black, so a light purple tint of it is almost
