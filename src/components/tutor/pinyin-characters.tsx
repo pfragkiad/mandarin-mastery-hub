@@ -136,7 +136,7 @@ export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: s
             const kind = radicalCard(entry.hanzi) ? 'Radicals' : 'Characters';
             const target = kind === 'Radicals' ? 'radical details' : 'character details';
             const className = `${traditional ? 'traditional-character' : ''}${kind === 'Radicals' ? ' is-radical' : ''}`;
-            const stamp = <TileStampHint radicals={glyphRadicalLinks(entry.hanzi).map(radical => radical.number)} traditional={traditional} glyph={entry.hanzi}/>;
+            const stamp = <TileStampHint radicals={glyphRadicalLinks(entry.hanzi).map(radical => radical.number)} traditional={traditional} glyph={entry.hanzi} kind={kind}/>;
             const fallback = <Button asChild variant="ghost" className={`decomposition-glyph ${className}`}><Link to="/characters" search={destinationFor(entry)} resetScroll={false} lang={traditional ? 'zh-TW' : 'zh-CN'}
               title={openDetailsHint(entry.hanzi, kind)}
               aria-label={`${entry.hanzi}${traditional && forms.length > 1 ? ' (traditional form)' : ''}${meaning ? `, ${meaning}` : ''} · open its ${target}`}
