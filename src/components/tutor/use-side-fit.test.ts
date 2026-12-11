@@ -1,5 +1,15 @@
 import { describe, expect, it } from 'vitest';
-import { MAX_TRAILING_WORDS, MEANING_FONT_FLOOR, MEANING_FONT_STEPS, meaningFontSize, trailingWordCount, synchronizedRowStacks } from './use-side-fit';
+import { MAX_TRAILING_WORDS, MEANING_FONT_FLOOR, MEANING_FONT_STEPS, meaningFontSize, trailingWordCount, synchronizedRowStacks, smallCardMetadataItems } from './use-side-fit';
+
+describe('small-card metadata placement', () => {
+  it('moves single and paired ranks together with every pill, not topics or navigation', () => {
+    const header = document.createElement('div');
+    header.innerHTML = '<span class="component-reuse-label">Written #12</span><span class="pinyin-character-ranks"><span>Written #12 / #40</span></span><span class="word-hsk-id traditional-pill">Traditional</span><span class="sentence-style-pill">Written</span><span class="example-card-topic">Same as character</span><a class="detail-arrow-link">Details</a>';
+    expect(smallCardMetadataItems(header).map(item => item.textContent)).toEqual([
+      'Written #12', 'Written #12 / #40', 'Traditional', 'Written',
+    ]);
+  });
+});
 
 describe('shared grid row stacking', () => {
   it('stacks every companion of a wrapped card without changing other rows', () => {

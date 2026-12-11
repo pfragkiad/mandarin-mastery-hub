@@ -1,3 +1,7 @@
+# Small sound/reference card metadata
+- [x] Move the complete rank and pill metadata beside pinyin only when every card in the visual row fits; otherwise keep all metadata in every header.
+- [x] Keep common library grid-card metadata layout unchanged; verified ordinary, Traditional and paired-form Sound cards, narrow fallback, common grid ranks and shared pinyin/audio spacing.
+
 # Vocabulary word frequency (SUBTLEX & Chipola)
 - [x] Use one polished, structured rank hint across glyphs and vocabulary, with exact source-rank context; browser-verified on character, component and word cards, five rank tests and five vocabulary tests pass.
 - [x] Format the word rank hint above its label and explain shared frequency across meanings/readings; verified above 会’s rank.

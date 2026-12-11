@@ -626,9 +626,14 @@ html .workspace.is-collapsed .help-link svg:last-child { display: none; }
 .example-card-topic { font-size: 11px; line-height: 14px; color: var(--muted-foreground); }
 html[data-display-size='comfortable'] :is(.glyph-usage-facts-row, .example-card-meta) :is(.component-reuse-label, .example-card-topic) { font-size: 13px; line-height: 1.4; }
 .example-card-meta { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; text-align: left; }
-/* Recorded pills stay in the shared header unless the entire visual row fits them
-   beside pinyin. Measured coordinates retain their original controls and tooltips. */
-.glyph-parent-card > .example-card-meta[data-pills-inline] :is(.word-hsk-id, .sentence-style-pill) { position: absolute; left: var(--small-pill-left); top: var(--small-pill-top); transform: translateY(-50%); margin: 0; }
+/* Small-card rank and pills stay in the shared header unless the entire visual row
+   fits them beside pinyin. Only their visual position changes: exact rank tooltips,
+   pill colours, navigation and the common library cards remain untouched. */
+.glyph-parent-card:has(> .example-card-meta[data-metadata-inline]) { position: relative; }
+.glyph-parent-card > .example-card-meta[data-metadata-inline] > :is(.component-reuse-label, .pinyin-character-ranks, .word-hsk-id, .sentence-style-pill) { position: absolute; left: var(--small-metadata-left); top: var(--small-metadata-top); transform: translateY(-50%); margin: 0; }
+/* Once the rank and pills join the reading, an otherwise empty header must not leave
+   a blank line above the Hanzi. A remaining topic/note keeps the ordinary header row. */
+.glyph-parent-card > .example-card-meta[data-metadata-inline][data-header-empty] { display: contents; }
 /* The shared detail arrow (styles.css .detail-arrow-link) rides at the far right of a small
    grid card's header row, vertically centred on the label line, in both display sizes.
    Its square hit target is taller than the label line, so negative block margins keep it from

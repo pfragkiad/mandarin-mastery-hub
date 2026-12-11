@@ -6,7 +6,7 @@ import { ExampleSection, useExampleTab } from './example-tabs';
 import { ExpandableCharacterGrid } from './expandable-character-grid';
 import { exampleSearchText } from '@/lib/example-search';
 import { fitDetailExample } from './detail-example-reference';
-import { layoutSmallCardPills, resetSmallCardPills, synchronizedRowStacks } from './use-side-fit';
+import { layoutSmallCardMetadata, resetSmallCardMetadata, synchronizedRowStacks } from './use-side-fit';
 import { detailResizeActive, onDetailResizeEnd } from './detail-resize';
 
 /**
@@ -38,7 +38,7 @@ export function useSentenceSectionLayout(recordKey: string, content: unknown) {
       if (!alive || detailResizeActive(section)) return;
       if (forceAll) measuredOwn = new WeakMap<HTMLElement, boolean>();
       const sentences = Array.from(section.querySelectorAll<HTMLElement>('.glyph-usage-example > .sentence'));
-      resetSmallCardPills(sentences);
+      resetSmallCardMetadata(sentences);
       const own = sentences.map(sentence => {
         const cached = measuredOwn.get(sentence);
         if (cached !== undefined) return cached;
@@ -56,7 +56,7 @@ export function useSentenceSectionLayout(recordKey: string, content: unknown) {
           sentence.querySelectorAll<HTMLElement>('.sentence-pinyin > span:first-child, .sentence-meaning').forEach(node => node.style.removeProperty('font-size'));
         }
       });
-      layoutSmallCardPills(sentences);
+      layoutSmallCardMetadata(sentences);
     };
     const remeasureAll = () => measure(true);
     measure(true);

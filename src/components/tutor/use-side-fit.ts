@@ -181,7 +181,7 @@ function flushRows() {
   for (const grid of grids) {
     if (detailResizeActive(grid)) { pendingGrids.add(grid); continue; }
     const cards = Array.from(rowCards).filter(c => c.el.isConnected && gridOf(c.el) === grid);
-    resetSmallCardPills(cards.map(c => c.el));
+    resetSmallCardMetadata(cards.map(c => c.el));
     const own = new Map(cards.map(c => [c, fitSelf(c)] as const));
     const natural = cards.map(c => ({ top: rowKey(c), stacked: own.get(c) ?? false }));
     // Every grid (libraries and detail-example grids alike) synchronizes stacking
@@ -191,63 +191,77 @@ function flushRows() {
       if (!own.get(c) && stacked[index]) { c.el.dataset['stacked'] = ''; resetTextFonts(c.el); }
     }
     for (const c of cards) if (!c.fit) finishFit(c.el);
-    layoutSmallCardPills(cards.map(c => c.el));
+    layoutSmallCardMetadata(cards.map(c => c.el));
   }
 }
 
-/** Keep recorded pills in React's header DOM; only their visual position changes.
- * Measure once after the shared body fit, then move every pill beside the reading
- * only when every card in that visual row can keep it on one line. No cloning,
+/** Keep rank and pills in React's header DOM; only their visual position changes.
+ * Measure after the shared body fit, then place the complete metadata beside the
+ * reading only when every card in that visual row can keep it on one line. No cloning,
  * reparenting, pronunciation changes or per-card React updates are involved. */
-const SMALL_CARD_PILLS = '.word-hsk-id, .sentence-style-pill';
+const SMALL_CARD_METADATA = ':scope > .component-reuse-label, :scope > .pinyin-character-ranks, :scope > .word-hsk-id, :scope > .sentence-style-pill';
 function smallCardHeader(body: HTMLElement): HTMLElement | null {
   return body.closest('.glyph-usage-example, .glyph-parent-card')?.querySelector<HTMLElement>(':scope > .example-card-meta') ?? null;
 }
 
-export function resetSmallCardPills(bodies: readonly HTMLElement[]) {
+/** The movable metadata is deliberately direct header content: paired ranks move as
+ * one unit, while topics, Same-as notes and the details arrow keep their own places. */
+export function smallCardMetadataItems(header: HTMLElement): HTMLElement[] {
+  return Array.from(header.querySelectorAll<HTMLElement>(SMALL_CARD_METADATA));
+}
+
+export function resetSmallCardMetadata(bodies: readonly HTMLElement[]) {
   for (const body of bodies) {
     const header = smallCardHeader(body);
     if (!header) continue;
-    delete header.dataset['pillsInline'];
-    for (const pill of header.querySelectorAll<HTMLElement>(SMALL_CARD_PILLS)) {
-      pill.style.removeProperty('--small-pill-left');
-      pill.style.removeProperty('--small-pill-top');
+    delete header.dataset['metadataInline'];
+    delete header.dataset['headerEmpty'];
+    for (const item of smallCardMetadataItems(header)) {
+      item.style.removeProperty('--small-metadata-left');
+      item.style.removeProperty('--small-metadata-top');
     }
   }
 }
 
-export function layoutSmallCardPills(bodies: readonly HTMLElement[]) {
+export function layoutSmallCardMetadata(bodies: readonly HTMLElement[]) {
   const candidates = bodies.map(body => {
     const header = smallCardHeader(body);
-    const pills = header ? Array.from(header.querySelectorAll<HTMLElement>(SMALL_CARD_PILLS)) : [];
+    const metadata = header ? smallCardMetadataItems(header) : [];
     const reading = body.querySelector<HTMLElement>('.example-pinyin-row, .sentence-pinyin');
     const facts = reading?.closest<HTMLElement>('.glyph-usage-facts, .sentence-reading');
     const readingBox = reading?.getBoundingClientRect();
     const available = facts?.getBoundingClientRect();
-    const widths = pills.map(pill => pill.getBoundingClientRect().width);
+    const widths = metadata.map(item => item.getBoundingClientRect().width);
     const gap = header ? parseFloat(getComputedStyle(header).columnGap) || 6 : 6;
     const needed = widths.reduce((sum, width) => sum + width + gap, 0);
-    const blocked = body.hasAttribute('data-stacked') || (pills.length > 0 && (
+    const blocked = body.hasAttribute('data-stacked') || (metadata.length > 0 && (
       !reading || !readingBox || !available || readingBox.width <= 0 ||
       lineCount(reading) > 1 || readingBox.right + needed > available.right + 1
     ));
-    return { body, header, pills, reading, readingBox, widths, gap, top: rowKey({ el: body, shrinkText: false }), stacked: blocked };
+    return { body, header, metadata, reading, widths, gap, top: rowKey({ el: body, shrinkText: false }), stacked: blocked };
   });
   const headersOnly = synchronizedRowStacks(candidates);
   for (const [index, candidate] of candidates.entries()) {
-    const { header, pills, reading, widths, gap } = candidate;
-    if (headersOnly[index] || !header || !pills.length || !reading) continue;
-    header.dataset['pillsInline'] = '';
-    // Removing a wrapped header's pills may shorten it; use the final reading position.
+    const { body, header, metadata, reading, widths, gap } = candidate;
+    if (headersOnly[index] || !header || !metadata.length || !reading) continue;
+    header.dataset['metadataInline'] = '';
+    const onlyMetadataAndArrow = Array.from(header.children).every(child => metadata.some(item => item === child) || child.classList.contains('detail-arrow-link'))
+      && Array.from(header.childNodes).every(node => node.nodeType !== Node.TEXT_NODE || !node.textContent?.trim());
+    if (onlyMetadataAndArrow) header.dataset['headerEmpty'] = '';
+    // Removing an empty header may move the reading up; measure its final position.
     const readingBox = reading.getBoundingClientRect();
-    const card = candidate.body.closest<HTMLElement>('.glyph-parent-card');
-    if (!card) { delete header.dataset['pillsInline']; continue; }
+    const card = body.closest<HTMLElement>('.glyph-parent-card');
+    if (!card) {
+      delete header.dataset['metadataInline'];
+      delete header.dataset['headerEmpty'];
+      continue;
+    }
     const origin = card.getBoundingClientRect();
     let left = readingBox.right - origin.left - card.clientLeft + gap;
-    for (const [pillIndex, pill] of pills.entries()) {
-      pill.style.setProperty('--small-pill-left', `${left}px`);
-      pill.style.setProperty('--small-pill-top', `${readingBox.top + readingBox.height / 2 - origin.top - card.clientTop}px`);
-      left += (widths[pillIndex] ?? 0) + gap;
+    for (const [itemIndex, item] of metadata.entries()) {
+      item.style.setProperty('--small-metadata-left', `${left}px`);
+      item.style.setProperty('--small-metadata-top', `${readingBox.top + readingBox.height / 2 - origin.top - card.clientTop}px`);
+      left += (widths[itemIndex] ?? 0) + gap;
     }
   }
 }
