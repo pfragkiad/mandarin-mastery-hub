@@ -33,7 +33,7 @@ export type ChartFilters = { q: string; initial: string; final: string };
  */
 export function InitialSelect({ value, onChange, available }: { value: string; onChange: (value: string) => void; available?: ReadonlySet<string | null> }) {
   const offered = (initial: string | null) => !available || available.has(initial) || value === (initial ?? 'none');
-  const items: FilterSelectItem[] = [{ value: '', label: 'All initials' }];
+  const items: FilterSelectItem[] = [{ value: '', label: 'All initials', className: 'pinyin-filter-option' }];
   INITIAL_GROUPS.forEach((group, index) => {
     const groupValue = `group:${index}`;
     const initials = group.initials.filter(offered);
@@ -41,8 +41,8 @@ export function InitialSelect({ value, onChange, available }: { value: string; o
     // Same explicit parent/child hierarchy as TopicSelect: one selectable group
     // heading, then indented exact initials, without a second nonselectable label.
     items.push(
-      { value: groupValue, label: `${group.label}${group.initials[0] ? ` · ${group.initials.join(' ')}` : ''}`, parent: true },
-      ...(group.initials[0] !== null ? initials.map(initial => ({ value: initial ?? 'none', label: initial ?? 'none', nested: true })) : []),
+      { value: groupValue, label: `${group.label}${group.initials[0] ? ` · ${group.initials.join(' ')}` : ''}`, parent: true, className: 'pinyin-filter-option' },
+      ...(group.initials[0] !== null ? initials.map(initial => ({ value: initial ?? 'none', label: initial ?? 'none', nested: true, className: 'pinyin-filter-option' })) : []),
     );
   });
   return <FilterSelect ariaLabel="Filter by initial" value={value} onValueChange={onChange} items={items} />;
@@ -50,14 +50,14 @@ export function InitialSelect({ value, onChange, available }: { value: string; o
 /** Final dropdown; `available` narrows it exactly as for InitialSelect. */
 export function FinalSelect({ value, onChange, available }: { value: string; onChange: (value: string) => void; available?: ReadonlySet<string> }) {
   const offered = (final: string) => !available || available.has(final) || value === final;
-  const items: FilterSelectItem[] = [{ value: '', label: 'All finals' }];
+  const items: FilterSelectItem[] = [{ value: '', label: 'All finals', className: 'pinyin-filter-option' }];
   FINAL_GROUPS.forEach((group, index) => {
     const groupValue = `group:${index}`;
     const finals = group.finals.filter(offered);
     if (!finals.length && value !== groupValue) return;
     items.push(
-      { value: groupValue, label: `Finals with ${group.label}`, parent: true },
-      ...finals.map(final => ({ value: final, label: final, nested: true })),
+      { value: groupValue, label: `Finals with ${group.label}`, parent: true, className: 'pinyin-filter-option' },
+      ...finals.map(final => ({ value: final, label: final, nested: true, className: 'pinyin-filter-option' })),
     );
   });
   return <FilterSelect ariaLabel="Filter by final" value={value} onValueChange={onChange} items={items} />;

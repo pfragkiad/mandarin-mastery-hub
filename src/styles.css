@@ -1657,6 +1657,10 @@ button.filter-select { padding-right: var(--select-arrow-inset); }
 .filter-option-nested { color: var(--select-subtopic); }
 .filter-option-parent { font-weight: 600; color: var(--select-topic); }
 .filter-option-unclassified { font-style: italic; }
+/* Syllable menus keep the shared hierarchy and type size with tighter rows;
+   target the portalled options, never the matching-height closed triggers. */
+html[data-display-size] [role='option'].pinyin-filter-option { min-height: 30px; padding-block: 4px; line-height: 1.4; }
+html[data-display-size='comfortable'] [role='option'].pinyin-filter-option { min-height: 32px; }
 .practice-preview-meta { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 20px; font-size: 11px; color: var(--muted-foreground); }
 .practice-preview-meta > span { display: flex; align-items: center; gap: 7px; font-weight: 500; color: var(--foreground); }
 .practice-preview-meta p { line-height: 1.6; }
