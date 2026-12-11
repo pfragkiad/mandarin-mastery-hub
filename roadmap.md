@@ -923,3 +923,4 @@
 
 ## Sound chart initial subgroups
 - [x] Keep articulation sections and add thin outlined exact-initial groups; verified filtering, sound selection and 2128px/390px layouts; 20 sound-chart tests pass.
+- [x] Add URL-backed By initials / By finals organisation with the same section/subgroup layout and exact recorded membership; verified 407 sounds, filters, reload, Back and sound cards at 2128px/390px; 23 tests pass.

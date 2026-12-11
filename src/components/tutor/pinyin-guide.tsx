@@ -17,6 +17,8 @@ import { PinyinChart, type ChartFilters } from './pinyin-chart';
 import { SoundAlikeDrill, ToneDrill, TypeDrill, type DrillFilters, type DrillMode } from './pinyin-drills';
 import { usePinyinPlayer, type PinyinPlayer } from './pinyin-shared';
 import { usePublishSections } from '@/lib/section-switch';
+import { FINAL_GROUPS } from '@/lib/pinyin-guide';
+import type { SoundGrouping } from '@/lib/pinyin-chart-groups';
 
 export type PinyinMode = 'chart' | DrillMode;
 const headings: Record<PinyinMode, string> = { chart: 'Every sound of Mandarin.', tones: 'Hear the tone.', alikes: 'Tell sound-alikes apart.', type: 'Write what you hear.' };
@@ -37,7 +39,7 @@ function neutralCredits(data: PinyinData) {
   return [...bySource.values()];
 }
 
-function PinyinShell({ mode, children }: { mode: PinyinMode; children: (ctx: PinyinContext) => ReactNode }) {
+function PinyinShell({ mode, children, grouping = 'initials' }: { mode: PinyinMode; children: (ctx: PinyinContext) => ReactNode; grouping?: SoundGrouping }) {
   const { preferences, setPreferences } = useWorkspace();
   const [data, setData] = useState<PinyinData | null>(null);
   // failed: 'load' = sidecars couldn't be fetched; 'stale' = recording list doesn't cover the inventory (reload needed).
@@ -70,7 +72,7 @@ function PinyinShell({ mode, children }: { mode: PinyinMode; children: (ctx: Pin
     </div>
     {/* Chart only: the same label/count style the tone pages use, with numbers read
         from the loaded inventory so the line can never drift from the grid below. */}
-    {mode === 'chart' && summary && <h2 className="pinyin-group-title">Syllables and tones <span>{summary.groups} groups · {summary.syllables} syllables · {summary.sounds.toLocaleString('en-US')} recorded sounds</span></h2>}
+    {mode === 'chart' && summary && <h2 className="pinyin-group-title">Syllables and tones <span>{grouping === 'finals' ? FINAL_GROUPS.length : summary.groups} groups · {summary.syllables} syllables · {summary.sounds.toLocaleString('en-US')} recorded sounds</span></h2>}
     <div className="pinyin-body">
       {failed === 'stale' ? <div className="record-gap pinyin-absent"><p>This page is holding an out-of-date list of recordings. <Button variant="link" size="sm" onClick={() => window.location.reload()}>Reload the page</Button></p></div>
       : failed ? <div className="record-gap pinyin-absent"><p>The pronunciation guide couldn’t load. <Button variant="link" size="sm" onClick={() => setAttempt(a => a + 1)}>Try again</Button></p></div>
@@ -81,11 +83,12 @@ function PinyinShell({ mode, children }: { mode: PinyinMode; children: (ctx: Pin
 }
 
 /** Sound chart page (/pinyin): syllable and tone stay in URL search (s, t). */
-export function PinyinChartPage({ selected, tone, filters, onSelect, onTone, onFilters }: {
+export function PinyinChartPage({ selected, tone, filters, onSelect, onTone, onFilters, grouping, onGrouping }: {
+  grouping: SoundGrouping; onGrouping: (mode: SoundGrouping) => void;
   selected?: string | undefined; tone: Tone | null; filters: ChartFilters;
   onSelect: (base: string | undefined, tone?: Tone) => void; onTone: (tone: Tone | undefined) => void; onFilters: (f: ChartFilters, pick?: { base: string; tone: Tone }) => void;
 }) {
-  return <PinyinShell mode="chart">{ctx => <PinyinChart data={ctx.data} player={ctx.player} filters={filters} selected={selected} tone={tone} slow={ctx.slow} onSlow={ctx.onSlow} onSelect={onSelect} onTone={onTone} onFilters={onFilters} />}</PinyinShell>;
+  return <PinyinShell mode="chart" grouping={grouping}>{ctx => <PinyinChart data={ctx.data} player={ctx.player} filters={filters} selected={selected} tone={tone} slow={ctx.slow} onSlow={ctx.onSlow} onSelect={onSelect} onTone={onTone} onFilters={onFilters} grouping={grouping} onGrouping={onGrouping} />}</PinyinShell>;
 }
 
 /** One quiz game page (/pinyin/tone-quiz, /pinyin/sound-alikes, /pinyin/type-what-you-hear). */

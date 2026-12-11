@@ -20,6 +20,7 @@ import { SoundDetailHeading } from './sound-detail-heading';
 import { focusRecordCard, soundOrigin } from '@/lib/selection-scroll';
 import { historyEntry, historyPosition, rememberSoundDetail, soundTrail, visitAt } from '@/lib/detail-trail';
 import { Search } from 'lucide-react';
+import { soundChartGroups, type SoundGrouping } from '@/lib/pinyin-chart-groups';
 
 /** The Sound card's five fixed tone slots, in column order. */
 const ALL_TONES: readonly Tone[] = [1, 2, 3, 4, 5];
@@ -102,7 +103,8 @@ let chartMounts = 0;
 let leftForCharacter = false;
 // A Back step is identified by its history entry (historyEntry), not just its URL.
 
-export function PinyinChart({ data, player, filters, selected, tone: requestedTone, slow, onSlow, onSelect, onTone, onFilters }: {
+export function PinyinChart({ data, player, filters, selected, tone: requestedTone, slow, onSlow, onSelect, onTone, onFilters, grouping = 'initials', onGrouping }: {
+  grouping?: SoundGrouping; onGrouping?: (mode: SoundGrouping) => void;
   data: PinyinData; player: PinyinPlayer; filters: ChartFilters; selected?: string | undefined; tone: Tone | null; slow: import('@/lib/audio').PronunciationSpeed;
   onSlow: (slow: import('@/lib/audio').PronunciationSpeed) => void; onSelect: (base: string | undefined, tone?: Tone) => void; onTone: (tone: Tone | undefined) => void;
   /** `pick`: the sound the applied search names outright (see directSoundMatch), selected in the same history step. */
@@ -110,11 +112,7 @@ export function PinyinChart({ data, player, filters, selected, tone: requestedTo
 }) {
   const sorted = useMemo(() => sortSyllables(data.syllables), [data]);
   const visible = useMemo(() => sorted.filter(s => matchesSyllable(s, filters.q) && matchesInitial(s, filters.initial) && matchesFinal(s, filters.final)), [sorted, filters]);
-  // Subgroups use recorded initials, not spelling prefixes (zh/ch/sh are distinct).
-  // Filtering removes empty subgroups without changing the inventory's tile order.
-  const groups = useMemo(() => INITIAL_GROUPS.map(group => ({ ...group,
-    subgroups: group.initials.map(initial => ({ initial, items: visible.filter(s => s.initial === initial) })).filter(subgroup => subgroup.items.length),
-  })).filter(group => group.subgroups.length), [visible]);
+  const groups = useMemo(() => soundChartGroups(visible, grouping), [visible, grouping]);
   const active = Boolean(filters.q || filters.initial || filters.final);
   const syllable = selected ? findSyllable(data, selected) : undefined;
   // Resolve the default synchronously from the recorded inventory, never through a
@@ -239,10 +237,14 @@ export function PinyinChart({ data, player, filters, selected, tone: requestedTo
         filterFields={({ draft, patch }) => { const options = chartFilterOptions(sorted, filters.q, draft.initial, draft.final); return <><InitialSelect value={draft.initial} available={options.initials} onChange={initial => patch({ initial })} /><FinalSelect value={draft.final} available={options.finals} onChange={final => patch({ final })} /></>; }}>
         {({ draft, patch }) => <div className="search-field"><Search /><input type="search" aria-label="Search syllables" placeholder="Find a syllable: rén, ren2, ren…" value={draft.q} onChange={e => patch({ q: e.target.value })} /></div>}
       </DraftFilterForm>
+      {onGrouping && <div className="lesson-view-switch writer-speed-options" role="group" aria-label="Organise sounds">
+        <Button variant="ghost" size="sm" type="button" className={grouping === 'initials' ? 'active' : ''} aria-pressed={grouping === 'initials'} onClick={() => onGrouping('initials')}>By initials</Button>
+        <Button variant="ghost" size="sm" type="button" className={grouping === 'finals' ? 'active' : ''} aria-pressed={grouping === 'finals'} onClick={() => onGrouping('finals')}>By finals</Button>
+      </div>}
       {groups.length === 0 ? <div className="record-gap pinyin-absent"><p>No syllable matches this search.</p></div> : groups.map(group => <section key={group.label} className="pinyin-group" aria-label={group.label}>
-        <h2 className="pinyin-group-title">{group.label}{group.initials[0] !== null && <span>{group.initials.join(' ')}</span>}</h2>
-        {group.subgroups.map(subgroup => <fieldset key={subgroup.initial ?? 'none'} className="pinyin-initial-group">
-          <legend className="pinyin-initial-title">{subgroup.initial ?? 'No initial'}</legend>
+        <h2 className="pinyin-group-title">{group.label}{group.summary && <span>{group.summary}</span>}</h2>
+        {group.subgroups.map(subgroup => <fieldset key={subgroup.label} className="pinyin-initial-group">
+          <legend className="pinyin-initial-title">{subgroup.label}</legend>
         <div className="pinyin-tiles">{subgroup.items.map(s => {
           const recorded = s.tones.filter(t => hasRecording(data, s.base, t)).length;
           return <button key={s.base} type="button" data-base={s.base} className={`pinyin-tile${s.base === selected ? ' is-selected' : ''}${s.base === recent ? ' is-recent' : ''}`}

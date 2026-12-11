@@ -7,11 +7,12 @@ import { exampleTabSearch, type ExampleTabSearch } from '@/lib/detail-example-ta
 // The Sound chart's own page. URL search keeps the selected syllable (s), its
 // chosen tone (t) and the applied chart filters, so history and shared links
 // restore exactly. The three quiz games live on their own routes under /pinyin.
-export type PinyinSearch = { examples?: ExampleTabSearch | undefined; focus?: string | undefined; s?: string | undefined; t?: Tone | undefined; q?: string | undefined; initial?: string | undefined; final?: string | undefined };
+export type PinyinSearch = { group?: 'finals' | undefined; examples?: ExampleTabSearch | undefined; focus?: string | undefined; s?: string | undefined; t?: Tone | undefined; q?: string | undefined; initial?: string | undefined; final?: string | undefined };
 const text = (v: unknown) => (typeof v === 'string' && v.trim() ? v : undefined);
 export const Route = createFileRoute('/pinyin')({
   validateSearch: (search: Record<string, unknown>): PinyinSearch => {
     const out: PinyinSearch = {};
+    if (search['group'] === 'finals') out.group = 'finals';
     const examples = exampleTabSearch(search['examples']); if (examples) out.examples = examples;
     for (const key of ['s', 'focus', 'q', 'initial', 'final'] as const) { const v = text(search[key]); if (v) out[key] = v; }
     // The router may parse ?t=3 as a number; accept either form, tones 1–5 only, and only with a syllable.
@@ -27,6 +28,8 @@ function PinyinRoute() {
   const search = Route.useSearch();
   const navigate = Route.useNavigate();
   return <PinyinChartPage
+    grouping={search.group === 'finals' ? 'finals' : 'initials'}
+    onGrouping={mode => navigate({ search: prev => ({ ...prev, group: mode === 'finals' ? 'finals' : undefined }), resetScroll: false })}
     selected={search.s}
     tone={search.t ?? null}
     filters={{ q: search.q ?? '', initial: search.initial ?? '', final: search.final ?? '' }}
