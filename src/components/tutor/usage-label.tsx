@@ -2,7 +2,7 @@
 // chart's "In a character" rows. Inputs: the exact supplied rank (null = unranked),
 // the library kind (for the group name) and `compact` ("Rank #12" instead of
 // "#12 · group"). Colour tiers come from the exact rank only, never estimated.
-import { usageGroupFor } from '@/lib/usage-frequency';
+import { RANK_SOURCES, usageGroupFor, type RankSource } from '@/lib/usage-frequency';
 import type { LibraryKind } from '@/lib/character-library';
 
 /** Exact rank colour tier: glyphs use ≤300 / ≤500 / ≤1000; idioms have a flatter head
@@ -21,9 +21,11 @@ export function rankTierClass(rank: number | null, scale: 'default' | 'idiom' = 
   return tier === 'none' ? undefined : `usage-${tier}`;
 }
 
-export function UsageLabel({ rank, kind, scale = 'default', compact = false, prefix, groupLabel, title }: { rank: number | null; kind?: LibraryKind; scale?: 'default' | 'idiom'; compact?: boolean; prefix?: string; groupLabel?: string | undefined; title?: string }) {
+export function UsageLabel({ rank, kind, scale = 'default', compact = false, prefix, groupLabel, title, source }: { rank: number | null; kind?: LibraryKind; scale?: 'default' | 'idiom'; compact?: boolean; prefix?: string; groupLabel?: string | undefined; title?: string; source?: RankSource | undefined }) {
   const group = groupLabel ?? (kind ? usageGroupFor(kind, rank)?.label : undefined);
   const tier = usageRankTier(rank, scale);
-  const formatted = rank === null ? 'Unranked' : prefix !== undefined ? `${prefix}${rank.toLocaleString('en-US')}` : compact ? `Rank #${rank.toLocaleString('en-US')}` : group ? `#${rank.toLocaleString('en-US')} · ${group}` : `#${rank.toLocaleString('en-US')}`;
+  // Only source-aware character grid cards opt in; other shared surfaces keep their labels.
+  const sourceName = RANK_SOURCES.find(item => item.id === source)?.label;
+  const formatted = sourceName ? rank === null ? `${sourceName} · unranked` : `${sourceName} #${rank.toLocaleString('en-US')}` : rank === null ? 'Unranked' : prefix !== undefined ? `${prefix}${rank.toLocaleString('en-US')}` : compact ? `Rank #${rank.toLocaleString('en-US')}` : group ? `#${rank.toLocaleString('en-US')} · ${group}` : `#${rank.toLocaleString('en-US')}`;
   return <span className={`component-reuse-label usage-${tier}`} title={title}>{formatted}</span>;
 }
