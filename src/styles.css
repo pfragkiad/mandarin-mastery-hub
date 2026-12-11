@@ -6738,10 +6738,12 @@ html:is(:root, [data-display-size='comfortable']) .daily-hero-copy > p {
 .detail-sheet .catalog-detail .card-view-panel > :last-child { margin-bottom: 0; }
 /* Decomposition and Etymology faces (card-faces.tsx): the source (i) floats top right so the
    content starts on the frame's first line; a multi-character record leads with its character
-   card selector (word-character-picker.tsx), sized to its card, never stretched. */
+   card selector (word-character-picker.tsx), sized to its largest card, never stretched.
+   The selector always reserves the same 34px for that corner, even where Etymology has no (i),
+   so changing tabs or characters cannot change its width. */
 .card-face::after { content: ''; display: block; clear: both; }
 .card-face-info { float: right; margin-left: 10px; }
-.card-face-selector { display: flex; min-width: 0; margin-bottom: var(--detail-section-gap, 16px); }
+.card-face-selector { display: flex; width: calc(100% - 34px); min-width: 0; margin-bottom: var(--detail-section-gap, 16px); }
 .card-face .decomposition-section, .card-face .etymology-section { margin-top: 0; }
 /* Four tabs must stay on one line on phones: trim the side padding and let the type step down. */
 .card-view-tabs [role='tab'] { min-width: 0; padding-inline: 6px; }
@@ -6855,10 +6857,15 @@ html[data-display-size] .practice-progress-row .stroke-progress-picture .word-st
 /* Gap only between two visible guides: in Practice the earlier characters are hidden, and a
    plain sibling gap would push the selected one (and its Trace | Recall row) down. */
 .word-character-guide:not([hidden]) + .word-character-guide { margin-top: var(--detail-section-gap, 16px); }
-/* The character picker (word-character-picker.tsx; currently unmounted, kept for reuse). Its closed state is the chosen
-   character's small card with a drop-down arrow; the menu lists the same cards. The card-wide
-   trigger button lies under the content, so only the speaker sits above it as its own control. */
+/* The character picker (word-character-picker.tsx). Its closed state is the chosen character's
+   small card with a drop-down arrow; the menu lists the same cards. Hidden copies measure every
+   option so the closed card keeps the largest option's width and height between selections.
+   The card-wide trigger lies under the content, so only the speaker sits above it as a control. */
 .word-character-select { display: flex; min-width: 0; margin-top: var(--detail-section-gap, 16px); }
+.word-character-picker-layout { position: relative; display: inline-flex; min-width: 0; max-width: 100%; }
+.word-character-picker-layout > .word-character-picker { width: 100%; }
+.word-character-picker-measure-list { position: absolute; inset: 0 auto auto 0; width: 0; height: 0; overflow: hidden; visibility: hidden; pointer-events: none; }
+.word-character-picker.word-character-picker-measure { flex: none; width: max-content; min-width: 260px; max-width: none; }
 .word-character-picker { position: relative; display: inline-flex; align-items: center; gap: 12px; min-width: min(100%, 260px); max-width: 100%; padding: 8px 12px 8px 8px; border: 1px solid var(--border); border-radius: var(--form-radius); background: var(--card); transition: border-color .15s ease; }
 .word-character-picker:not(.is-single):is(:hover, .is-open) { border-color: var(--primary); }
 .word-character-picker-trigger { position: absolute; inset: 0; border: 0; background: transparent; border-radius: inherit; cursor: pointer; }

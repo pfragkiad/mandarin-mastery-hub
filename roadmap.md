@@ -1,3 +1,7 @@
+# Stable character selector and decomposition hints
+- [x] Keep the Decomposition/Etymology character selector fixed at its largest card's size; verified across characters and both tabs on desktop and narrow layouts with no overflow.
+- [x] Move decomposition source/version details into License information while retaining structural cautions in hints; verified both popovers and the licence entries.
+
 # Reviewed sentence examples
 - [x] Validate the 445 new application-checked Pass rows, the 1,079 total Tatoeba attachments and exact word-frequency bindings.
 - [x] Refresh generated vocabulary/search outputs and verify new examples in live word details, phrase search and glyph usage.

@@ -27,10 +27,10 @@ export const LICENSE_GROUPS: LicenseGroup[] = [
     { name: 'CC-CEDICT (MDBG)', url: 'https://www.mdbg.net/chinese/dictionary?page=cc-cedict', use: 'Reading-specific meanings, variant-form glosses and the pinyin syllable list. English glosses are adapted.', credits: ['CEDICT by Paul Denisowski and community contributors'], license: 'CC BY-SA 4.0', licenseUrl: CC('licenses/by-sa/4.0/') },
   ] },
   { id: 'structure', title: 'Character structure and strokes', entries: [
-    { name: 'Make Me a Hanzi', url: 'https://github.com/skishore/makemeahanzi', use: 'Character breakdowns and stroke outlines.', license: 'LGPL (dictionary) · Arphic Public License (outlines)' },
+    { name: 'Make Me a Hanzi', url: 'https://github.com/skishore/makemeahanzi', use: 'Character breakdowns (IDS bddc96d) and stroke outlines.', license: 'LGPL (dictionary) · Arphic Public License (outlines)' },
     { name: 'Hanzi Writer and Hanzi Writer Data 2.0.1', url: 'https://hanziwriter.org', use: 'Stroke animation, tracing and the handwriting finder.', license: 'MIT (software) · Arphic Public License (outlines)' },
     { name: 'AnimCJK', url: 'https://github.com/parsimonhi/animCJK', use: 'Stroke outlines for radical forms missing from Hanzi Writer Data.', license: 'Arphic Public License' },
-    { name: 'BabelStone IDS', url: 'https://www.babelstone.co.uk/CJK/IDS.HTML', use: 'Graphical breakdowns and graphical components.', license: 'Personal and commercial use permitted by the maintainer' },
+    { name: 'BabelStone IDS', url: 'https://www.babelstone.co.uk/CJK/IDS.HTML', use: 'Graphical breakdowns and graphical components (IDS 2025-06-27 · Unicode 16.0).', license: 'Personal and commercial use permitted by the maintainer' },
     { name: 'cjklib', url: 'https://github.com/cburgmer/cjklib', use: 'Radical family forms and stroke names.', license: 'LGPL-3.0-or-later' },
     { name: 'cnchar-order 3.2.6', url: 'https://github.com/theajack/cnchar', use: 'Stroke order names.', license: 'MIT' },
   ] },
