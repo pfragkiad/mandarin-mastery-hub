@@ -7,6 +7,9 @@ import { vocabularyFacetOptions, vocabularyKind, words } from './mandarin';
 const raw = readFileSync('importer/hsk/hsk3_level6_1.0.1.json');
 const source = JSON.parse(raw.toString());
 const level6 = vocabularyData.entries.filter(e => e.hskLevel === 6);
+const tatoebaImport = JSON.parse(readFileSync('reports/tatoeba-word-review/import.json', 'utf8'));
+const acceptedTatoeba = new Set<string>(tatoebaImport.historical.acceptedIds);
+const addedTatoeba = new Set<string>(tatoebaImport.batch002.acceptedIds);
 
 describe('Level 6 imported vocabulary', () => {
   it('loads both compact parts below 9 MB with all current official IDs', () => {
@@ -39,21 +42,40 @@ describe('Level 6 imported vocabulary', () => {
         expect(entry.audio.recordingKind).toBe('word');
         expect(entry.audio.url).toMatch(/^\/__l5e\/assets-v1\//);
       }
-      for (const [j, ex] of entry.examples.entries()) {
-        const original = recorded.examples[j];
+      for (const ex of entry.examples) {
+        expect(ex.tokens.map(t => t.text).join('')).toBe(ex.simplified);
+        expect(ex.audio).toBeNull();
+        if (addedTatoeba.has(ex.id)) {
+          expect(ex.linguisticSource).toBe('tatoeba');
+          expect(ex.reviewStatus).toBe('ai_review_pass');
+          expect(ex.sourceReference?.review).toMatchObject({ kind: 'ai', status: 'Pass', batch: '002' });
+          continue;
+        }
+        // The Pass-only overlay can remove a source example; match the exact
+        // retained text rather than its old array position.
+        const original = recorded.examples.find((row: { hanzi: string }) => row.hanzi.replace(/^\u00ad/, '') === ex.simplified);
+        expect(original).toBeDefined();
         expect(ex.simplified).toBe(original.hanzi.replace(/^\u00ad/, ''));
         expect(ex.pinyinDisplay).toBe(original.pinyin.replace(/^\u00ad /, ''));
         expect(ex.english).toBe(original.english);
-        expect(ex.reviewStatus).toBe(original.review_status);
+        expect(ex.reviewStatus).toBe(acceptedTatoeba.has(ex.id) ? 'ai_review_pass' : original.review_status);
         const reference = { ...original.source_reference };
         if (reference.handoff) delete reference.entry_id;
-        expect(ex.sourceReference).toEqual(original.source_reference ? reference : undefined);
+        if (acceptedTatoeba.has(ex.id)) {
+          const { review, ...retainedReference } = ex.sourceReference!;
+          expect(review).toMatchObject({ kind: 'ai', status: 'Pass', version: 'v2-secondary-review' });
+          expect(retainedReference).toEqual(reference);
+        } else {
+          expect(ex.sourceReference).toEqual(original.source_reference ? reference : undefined);
+        }
         expect(ex.revision).toEqual(original.revision);
         expect(ex.tokens.map(t => t.text).join('')).toBe(ex.simplified);
         expect(ex.audio).toBeNull();
       }
     }
-    expect(level6.flatMap(e => e.examples)).toHaveLength(3600);
+    expect(level6.flatMap(e => e.examples)).toHaveLength(3348);
+    const exampleIds = new Set(vocabularyData.entries.flatMap(e => e.examples.map(ex => ex.id)));
+    for (const row of tatoebaImport.historical.heldRows) expect(exampleIds.has(row.id)).toBe(false);
     // 1,313 originals + 65 first-round reviews + 13 second-round sandhi + 17 third-round global missing-audio clips.
     expect(level6.filter(e => e.audio).length).toBe(1408);
     const review = JSON.parse(readFileSync('importer/data/missing-audio/listening-review.json', 'utf8'));

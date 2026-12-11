@@ -1,0 +1,101 @@
+row	status	spoken	pinyin	findings
+1	Pass	context_dependent	Nánnǚ dāpèi, gànhuó bú lèi.	Proverb-like generalization; the pairing sense and English align. Text and pinyin checked; the generalization is not certified as fact.
+2	Minor_Review	everyday_conversation		English omits fountain and adds a past-perfect context not present in the Chinese.
+3	Minor_Review	everyday_conversation		Check the regional construction with malfunction directly as a predicate; a learner example normally uses a malfunction occurring.
+4	Needs_Fix	everyday_conversation		Chinese longs to attend university; English yearn for the university does not convey attending.
+5	Pass	everyday_conversation	Fēilìpǔ yǒu liǎng liàng qìchē hé yì tái mótuōchē.	Natural ownership statement; target vehicle sense, direct English and sentence pinyin checked.
+6	Pass	formal_or_specialist	Mùcái kěrán.	Concise material-property statement; wood sense, English and pinyin checked.
+7	Pass	everyday_conversation	Chē qǔdài le zìxíngchē.	The contrast with bicycles supports the car interpretation; replace sense, translation and pinyin checked.
+8	Needs_Fix	everyday_conversation		Typhoon sense conflicts with the target entry's stage-presence sense. Do not assign by form alone.
+9	Minor_Review	context_dependent		The target is inside lottery machine; check the description of arbitrary numbers and its English wording.
+10	Pass	everyday_conversation	Wǒmen yǒu nǐ de chǐcùn, dànshì méiyǒu nàge yánsè.	Natural shopping dialogue; size sense, English ellipsis and pinyin checked.
+11	Pass	everyday_conversation	Wǒ gē zhù zài yí zuò xiǎo cūnzhuāng lǐ.	Natural residence statement; village sense, translation and pinyin checked.
+12	Pass	everyday_conversation	Zhè ràng wǒ dàchī-yìjīng.	Natural reaction using the complete target idiom; translation and contextual pinyin checked.
+13	Pass	everyday_conversation	Mǎlì xuānbù hé Tāngmǔ dìnghūn.	Engagement announcement is natural; target sense, English and pinyin checked.
+14	Minor_Review	formal_or_specialist		Chinese combines more-than expressions redundantly. Population claim also needs dating if retained.
+15	Minor_Review	formal_or_specialist		Target occurs inside send-a-telegram; English billing by word differs from the Chinese billing by character. Historical context needed.
+16	Minor_Review	everyday_conversation		Target is embedded in engine rather than independently demonstrating start or launch.
+17	Minor_Review	context_dependent		Bare adjective predicate needs contrastive context or more natural conversational wording.
+18	Pass	everyday_conversation	Yàobúshì dāngchū yǒu nèizhàn, tāmen xiànzài yīnggāi tǐng fùyù le.	Natural counterfactual; prosperity sense, English tense relationship and pinyin checked.
+19	Minor_Review	context_dependent		Check the adjective-object construction for suitability; the generalization about young girls requires situational context.
+20	Pass	written_or_literary	Qìdí shēng xiǎngqǐ, chuán kāishǐ mànmàn de shǐlí gǎngkǒu.	Natural narrative; port sense, English sequence and pinyin checked.
+21	Needs_Fix	awkward		Chinese construction about the public expressing opinions about opinions is awkward and differs from English public feeling becoming vocal.
+22	Pass	everyday_conversation	Shéi dōu xīwàng shìjiè hépíng.	Natural wish for peace; translation and pinyin checked.
+23	Pass	everyday_conversation	Bú yòng, xièxie, wǒ huáiyùn le.	Natural refusal with explanation; pregnancy sense, English and pinyin checked.
+24	Minor_Review	everyday_conversation		Target occurs in sketchbook, rather than as the reference draw or paint verb.
+25	Minor_Review	everyday_conversation		Chinese full of vitality is more specific than English very much alive; verify intended vigor meaning.
+26	Needs_Fix	everyday_conversation		The example uses a noun lesson, whereas this entry specifies the lecture or upbraid verb sense.
+27	Pass	everyday_conversation	Chōngmǎn xīwàng bǐ juéwàng hǎo.	Natural general comparison; despair sense, English and pinyin checked.
+28	Pass	everyday_conversation	Tā xǐhuan màoxiǎn.	Natural statement about liking adventure or risk-taking; English and pinyin checked.
+29	Pass	everyday_conversation	Sāi'ěrwéiyàyǔ shì tā de mǔyǔ.	Natural mother-tongue statement; direct English equivalent and pinyin checked.
+30	Minor_Review	everyday_conversation		Comma separates expect from its complement unnaturally; preserve original punctuation pending correction.
+31	Pass	everyday_conversation	Qūfēn shàn'è bù róngyì.	Natural statement about distinguishing good and evil; target verb, English and pinyin checked.
+32	Needs_Fix	context_dependent		Substring belongs to the respectful address old person, not the target other-people pronoun.
+33	Pass	everyday_conversation	Tāngmǔ lìng rén nányǐ rěnshòu.	Natural unbearable-person statement; endure sense, English and pinyin checked.
+34	Pass	formal_or_specialist	Tāmen shìtú chōngpò díjūn fángxiàn.	Natural military narrative; attempt sense, English and pinyin checked.
+35	Pass	everyday_conversation	Tā de shǒubì hěn yǒulì.	Natural description of strong arms; target noun, translation and pinyin checked.
+36	Pass	everyday_conversation	Wǒ bǎ qián dōu huā zài yīfu, shíwù hé shūjí shàng le.	Natural spending statement; books sense, list translation and pinyin checked.
+37	Minor_Review	formal_or_specialist		Target is embedded in diplomat; does not independently model diplomacy.
+38	Pass	everyday_conversation	Wángzǐ jìchéng le wángwèi.	Natural succession statement; prince sense, English and pinyin checked.
+39	Minor_Review	everyday_conversation		Missing final question punctuation and an embedded Latin name require separate display/alignment handling.
+40	Minor_Review	written_or_literary		Translated political aphorism needs quotation context; Chinese we tried versus English impersonal have been tried also merits checking.
+41	Needs_Fix	everyday_conversation		The example is learn to, while the entry denotes a scholarly association. Wrong lexical sense.
+42	Pass	formal_or_specialist	Měi cì xuésheng bǎ zǒuláng nòng de yìtuánzāo de shíhou, xiàozhǎng dōu huì yánlì de xùnchì tāmen.	Natural school narrative; severely sense, English habitual action and pinyin checked.
+43	Pass	everyday_conversation	Zhèlǐ xiàtiān fēicháng yánrè.	Natural weather description; intense heat sense, English and pinyin checked.
+44	Minor_Review	context_dependent		Ulterior motives differs from generic inner thoughts; Chinese nominalization also needs checking.
+45	Minor_Review	everyday_conversation		Chinese says in the bathroom; English in the bath may mean bathing rather than being in the room.
+46	Pass	context_dependent	Míngtiān, tā jiāng dēngshàng yuèqiú.	Grammatical future or fictional statement; moon sense, English and pinyin checked. Not a verified mission claim.
+47	Pass	everyday_conversation	Zhège rén zhǐgù zìjǐ, bú gù biéren, nǐ yào tā bāngmáng, zhǔn děi pèngdīngzi.	Natural colloquial criticism with an idiom; target focus-only sense, translation and pinyin checked, including modal dei.
+48	Minor_Review	everyday_conversation		Source uses a traditional-script father character; this batch does not silently convert exact source Chinese into simplified text.
+49	Minor_Review	context_dependent		Relationship ambiguity can suggest romantic involvement; English dubious may convey suspicion instead. Check intended nuance.
+50	Minor_Review	everyday_conversation		Chinese explicitly says press the button; English touch may weaken the required action.
+51	Needs_Fix	everyday_conversation		False word boundary: disposal marker plus hands, not the reference shake-hands entry.
+52	Minor_Review	formal_or_specialist		Chinese impeding the economy is stronger than English affected; check collocation and translation precision.
+53	Pass	everyday_conversation	Zhè piàn sēnlín de shù zhǔyào shì bǎishù.	Natural local forest description; cypress sense, English and recorded mainland reading checked.
+54	Minor_Review	everyday_conversation		Chinese that book and English this book differ in demonstrative reference.
+55	Pass	everyday_conversation	Yìdàlì shì yí ge bàndǎo.	Simple geographical statement; peninsula sense, English and pinyin checked.
+56	Pass	everyday_conversation	Tā wèi wǒ zuò gāngqín bànzòu.	Natural musical accompaniment statement; verb sense, English and pinyin checked.
+57	Pass	everyday_conversation	Nàge háizi kěnéng zài huíjiā de lùshang bèi bǎngjià le.	Natural statement of possibility; kidnapping sense, English and pinyin checked.
+58	Pass	everyday_conversation	Tā yòng bēngdài bāozā le shāngkǒu.	The recorded variant reference denotes bandaging; verbal usage, direct translation and contextual pinyin checked.
+59	Pass	everyday_conversation	Bǎoshǒu mìmì.	Natural instruction using the keep sense, not conservative; English and pinyin checked.
+60	Pass	formal_or_specialist	Tāmen dǐyù rùqīnzhě, bǎowèi le guójiā.	Natural defense narrative; safeguard sense, English and pinyin checked.
+61	Pass	context_dependent	Shàngdì bǎoyòu nǐmen!	Established religious well-wishing formula; target blessing sense, translation and pinyin checked.
+62	Pass	everyday_conversation	Wǒ zài hǎitān shàng fāxiàn le yí ge piàoliang de bèiké.	Natural beach discovery statement; shell sense, English and pinyin checked, including ke rather than qiao.
+63	Pass	everyday_conversation	Tā wèile qián bèipàn le tā de péngyoumen.	Natural betrayal statement; target verb, English and pinyin checked.
+64	Pass	everyday_conversation	Wǒ zuì tǎoyàn bèisòng kèwén le.	Natural complaint about reciting lessons; target memory-recitation sense, English and pinyin checked.
+65	Pass	everyday_conversation	Nà bú shì wǒ de běnyì.	Natural denial of intent; reference intention sense, English and pinyin checked.
+66	Pass	everyday_conversation	Shuō shéi bèndàn ne?!	Natural confrontational dialogue; insult sense, rhetorical English and pinyin checked.
+67	Pass	everyday_conversation	Tā biānzào le yí ge jièkǒu.	Natural invented-excuse statement; fabricate sense, English and pinyin checked.
+68	Pass	everyday_conversation	Wǒ de zìjì nányǐ biànbié.	Natural handwriting complaint; discern sense, English illegible equivalent and pinyin checked.
+69	Minor_Review	everyday_conversation		Debating and general arguing can differ; check whether the direct English reflects the intended activity.
+70	Pass	everyday_conversation	Tā lián zì dōu bú huì niàn, gèng biéshuō xiě le.	Natural let-alone construction; full target lexical sense, English and pinyin checked.
+71	Pass	everyday_conversation	Xià bīngbáo le!	Natural weather exclamation; hail sense, English and pinyin checked.
+72	Pass	formal_or_specialist	Zhège jìhuà néngfǒu chénggōng hái bùdé'érzhī.	Natural formal uncertainty statement; complete target idiom, translation and pinyin checked.
+73	Minor_Review	awkward		Check the nonstandard forced-with-no-choice phrase and ellipsis context; no rewritten Chinese is imported.
+74	Minor_Review	everyday_conversation		Target is embedded in too-late compound; check whether this assignment independently illustrates the reference entry.
+75	Pass	formal_or_specialist	Xiāoshòu bùmén hé yíngxiāo bùmén de mùbiāo bújiàndé yíyàng.	Natural workplace comparison; not-necessarily sense, English and pinyin checked.
+76	Needs_Fix	everyday_conversation		False substring match: not followed by easy, rather than the target cannot-tolerate or must-not expression.
+77	Minor_Review	everyday_conversation		Arabic number needs explicit reviewed reading and token alignment; source numeric pinyin is not sufficient for this import.
+78	Pass	everyday_conversation	Wǒ kěndìng nǐ huì xǐhuan wǒmen jīnwǎn de càiyáo.	Natural dinner reassurance; dishes sense, idiomatic menu translation and pinyin checked.
+79	Minor_Review	context_dependent		For animals and when it comes to animals may convey different perspectives; surrounding context is needed.
+80	Needs_Fix	context_dependent		English crippled face is unnatural; Chinese damaged or incomplete face also needs narrative context.
+81	Pass	everyday_conversation	Wǒ duì wǒ zìjǐ gǎndào cánkuì.	Natural shame statement; target feeling, English and pinyin checked.
+82	Pass	everyday_conversation	Nǐ jīntiān kànshangqu hěn cāngbái.	Natural appearance observation; pale sense, English and pinyin checked.
+83	Minor_Review	written_or_literary		Immersed in singing is more specific than English enjoy; check whether the translation preserves the target image.
+84	Pass	formal_or_specialist	Jùshuō Měiguórén bǎ yí ge rén de shōurù shìwéi píngpàn tā nénglì de zhòngyào chǐdù.	Natural reported generalization; criterion sense, English and pinyin checked. The reported sociological claim is not verified.
+85	Minor_Review	context_dependent		Chinese conditional needs past counterfactual context to justify the English could-have-done form.
+86	Pass	everyday_conversation	Bǎ chōuti qīngkōng.	Natural instruction; drawer sense, English and pinyin checked.
+87	Pass	everyday_conversation	Yí ge zhēnzhèng de shēnshì bú huì chūmài tā de péngyou.	Natural general statement; betray sense, English and pinyin checked.
+88	Pass	everyday_conversation	Wǒ chūshēn pínhán.	Natural statement of poor family background; English grew up in a poor family is an ordinary contextual equivalent. Pinyin checked.
+89	Pass	everyday_conversation	Zài wǒ shí suì de shíhou, wǒ gēge líjiā-chūzǒu le.	Natural childhood narrative; leaving-home sense, English and pinyin checked.
+90	Needs_Fix	everyday_conversation		Reading and POS mismatch: wear plus aspect particle chuan zhe, whereas the target is attire chuanzhuo.
+91	Pass	everyday_conversation	Tā duǒ zài chuānglián hòu.	Natural hiding statement; curtain sense, English and pinyin checked.
+92	Needs_Fix	everyday_conversation		From head to toe is not the entry's anew or from-the-start sense.
+93	Pass	context_dependent	Cuīhuǐ zhège sìmiào.	Grammatical imperative suitable to a fictional or reported command; destroy sense, English and pinyin checked.
+94	Pass	formal_or_specialist	Zhōngxiǎo qǐyè yào lēijǐn kùdài cái néng cúnhuó.	Natural business statement using figurative survival; belt-tightening idiom, English and pinyin checked.
+95	Pass	everyday_conversation	Bié dǎchà!	Natural interruption warning; exact target sense, English and pinyin checked.
+96	Pass	formal_or_specialist	Wǒ duì tā de dàgōng-wúsī huáiyǒu jìngyì.	Natural formal respect statement; selflessness sense, English and pinyin checked.
+97	Needs_Fix	context_dependent		General land or continent is not this entry's mainland-China sense.
+98	Pass	everyday_conversation	Kōngzhōng yǒu yí dàpiàn wūyún.	Natural weather description; large-expanse sense, English and pinyin checked.
+99	Pass	everyday_conversation	Wǒ dānshēn.	Natural statement of relationship status; single sense, English and pinyin checked.
+100	Pass	context_dependent	Kěnéng wǒ de sūnzi huì shì dēnglù Huǒxīng de dì-yī rén.	Natural speculative statement; land-on sense, English and pinyin checked. No actual mission claim is made.

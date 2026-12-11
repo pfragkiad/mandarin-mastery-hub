@@ -14,6 +14,7 @@ layout exceeded once Level 5 arrived. The Node twin writes byte-identical files.
 """
 import json
 import math
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -87,7 +88,10 @@ def write_vocabulary(data, path=DIRECTORY):
         raise ValueError('Vocabulary entries must have unique string IDs')
     grouped = [entry['id'] for entries in parts.values() for entry in entries]
     path.mkdir(parents=True, exist_ok=True)
-    for stale in set(p.name for p in path.glob('*.json')) - set(parts) - {'index.json'}:
+    # Auxiliary JSON sidecars share this directory. Only obsolete vocabulary
+    # level parts belong to this writer's cleanup scope (match the Node twin).
+    level_files = {p.name for p in path.glob('*.json') if re.fullmatch(r'(?:level-\d+(?:-part-\d+)?|unlevelled)\.json', p.name)}
+    for stale in level_files - set(parts):
         (path / stale).unlink()
     for name, entries in parts.items():
         target, content = path / name, dump_entries(entries)

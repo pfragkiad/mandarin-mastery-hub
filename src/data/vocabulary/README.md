@@ -18,6 +18,24 @@ The HSK and audio importers use `scripts/vocabulary-store.mjs` or
 `scripts/vocabulary_store.py` to read and write the same shape. A `.json` path
 passed to an importer remains a single combined file. Preserve record IDs,
 source metadata, examples, and CDN audio attachments when updating the data.
+Writers clean up only obsolete level parts and preserve auxiliary JSON sidecars.
+Tatoeba examples use the owner's Pass-only AI selection: 574 unchanged original
+examples plus 60 additional source pairs and 445 later application-checked Pass
+rows; 277 unresolved original assignments
+stay offline. After base vocabulary imports, run
+`python scripts/import-tatoeba-word-examples.py --write`, then
+`python scripts/import-tatoeba-reviewed-500.py --write` before the lesson-summary,
+public-data sync, vocabulary-summary/search and word-frequency generators.
+Verify with `--check`; see [the selection audit](../../../reports/tatoeba-word-review/README.md).
+This is AI assessment with Tatoeba reference attribution, not external certification.
+The [shared-corpus expansion](../../../importer/data/spoken-frequency/word-expansion/README.md)
+adds 1,412 unlevelled draft dictionary records for 1,176 forms ranked within the
+top 10,000 in both SUBTLEX and Chipola. Exact CC-CEDICT script/reading tuples and
+attribution are retained, with null HSK/POS/category/audio and no examples. A
+separate [500-example review handoff](../../../reports/tatoeba-word-review/review-500/README.md)
+preserves the original 500 candidates/review versions; 445 Pass rows are now
+imported and 55 remain held. Eleven unpaired dictionary source
+readings retain recorded pinyin and empty token arrays; no reading is guessed.
 Empirical word frequencies are a separate lazily fetchable runtime sidecar,
 `public/data/word-frequency.json`, generated from exact recorded word headwords
 and unchanged record IDs. HSK levels/indices stay curriculum metadata. After

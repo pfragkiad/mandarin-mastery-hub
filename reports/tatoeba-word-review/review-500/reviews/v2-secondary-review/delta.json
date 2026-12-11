@@ -1,0 +1,136 @@
+{
+  "parentVersion": "v1-primary-review",
+  "changesCount": 8,
+  "changes": [
+    {
+      "rowIndex": 94,
+      "id": "1bf9ba45-0a7e-570b-bde1-c36d96934ee1",
+      "entry_id": "50ed83a8-260d-5d16-9138-362f2245dfaa",
+      "headword": "每天",
+      "before": {
+        "reviewer_notes": "Natural sentence and accurate translation; spelled out 30 as sānshí in display pinyin.",
+        "reviewer_proposed_pinyin": "Tā měitiān zhēng sānshí Měiyuán."
+      },
+      "after": {
+        "reviewer_notes": "V2 secondary audit: natural sentence and accurate translation; fixed polyphone 挣 in display pinyin to zhèng (to earn) and spelled out 30 as sānshí.",
+        "reviewer_proposed_pinyin": "Tā měitiān zhèng sānshí Měiyuán."
+      }
+    },
+    {
+      "rowIndex": 207,
+      "id": "61340357-6067-55ec-b842-04b6945c93dc",
+      "entry_id": "d5bf5ac2-eb9e-5eab-a903-e14af2d6c0c6",
+      "headword": "每年",
+      "before": {
+        "reviewer_status": "Needs_Fix",
+        "reviewer_notes": "English 'elected' is unnatural for movies (should be 'selected') and PY_DRAFT leaves numeral '10' untranscribed."
+      },
+      "after": {
+        "reviewer_status": "Minor_Review",
+        "reviewer_notes": "V2 secondary audit: downgraded Needs_Fix to Minor_Review for consistency — Chinese is grammatical; EN 'elected' -> 'selected' and numeral '10' -> 'shí'."
+      }
+    },
+    {
+      "rowIndex": 215,
+      "id": "62396240-154b-5a11-8ab7-af4e6c31822f",
+      "entry_id": "dba899e1-c987-5f86-b10c-7df6681a6517",
+      "headword": "来着",
+      "before": {
+        "reviewer_notes": "Colloquial '的来着' after AABB mimetic is awkward without a main verb/object, and PY_DRAFT mis-segments '咕咕哝哝'.",
+        "reviewer_proposed_sentence": "",
+        "reviewer_proposed_pinyin": "Nǐ gūgunōngnōng de láizhe.",
+        "reviewer_proposed_translation": ""
+      },
+      "after": {
+        "reviewer_notes": "V2 secondary audit: added full ZH/PY/EN proposal resolving missing main verb after 咕咕哝哝 (gūgunóngnóng).",
+        "reviewer_proposed_sentence": "你刚才咕咕哝哝地说什么来着？",
+        "reviewer_proposed_pinyin": "Nǐ gāngcái gūgunóngnóng de shuō shénme láizhe?",
+        "reviewer_proposed_translation": "What were you mumbling just now?"
+      }
+    },
+    {
+      "rowIndex": 405,
+      "id": "2cae290e-cf35-51f8-973d-4909a75ecf8e",
+      "entry_id": "f484ebe1-3394-4075-a570-1f7e0e8c3bcd",
+      "headword": "考试",
+      "before": {
+        "reviewer_spoken_suitability": "context_dependent",
+        "reviewer_notes": "Chinese sentence is tenseless and defaults to present/future unless past context is supplied, whereas English uses past tense."
+      },
+      "after": {
+        "reviewer_spoken_suitability": "everyday_conversation",
+        "reviewer_notes": "V2 secondary audit: aligned suitability to everyday_conversation (consistent with [312]); Chinese sentence is tenseless while EN uses past tense."
+      }
+    },
+    {
+      "rowIndex": 407,
+      "id": "19a5a5d6-cf72-5648-85ae-eda55f681f12",
+      "entry_id": "e410e086-b557-4490-890e-3997d6d9c98e",
+      "headword": "快要",
+      "before": {
+        "reviewer_notes": "Contains explicit profanity in both languages, so learner display requires register awareness.",
+        "reviewer_proposed_sentence": "",
+        "reviewer_proposed_pinyin": "Wèishénme zhège tāmāde fángzi méiyǒu shuāngcéng bōli, wǒ kuàiyào lěng sǐ le.",
+        "reviewer_proposed_translation": ""
+      },
+      "after": {
+        "reviewer_notes": "V2 secondary audit: added learner-safe ZH/PY/EN proposal with proper question punctuation and without profanity/calque.",
+        "reviewer_proposed_sentence": "为什么这间房子没有双层玻璃？我快要冷死了。",
+        "reviewer_proposed_pinyin": "Wèishénme zhè jiān fángzi méiyǒu shuāngcéng bōli? Wǒ kuàiyào lěng sǐ le.",
+        "reviewer_proposed_translation": "Why doesn't this apartment have double-glazing? I'm freezing."
+      }
+    },
+    {
+      "rowIndex": 419,
+      "id": "b2f76897-c150-53f7-9c60-5705ac994336",
+      "entry_id": "aaf2a684-3c5e-48e1-b7e0-a40b3ede767e",
+      "headword": "身体",
+      "before": {
+        "reviewer_notes": "The collocation 他的身体太瘦了 sounds translationese compared to natural 他太瘦了 or 他的身体太瘦弱了.",
+        "reviewer_proposed_sentence": "",
+        "reviewer_proposed_pinyin": "Tā de shēntǐ tài shòu le.",
+        "reviewer_proposed_translation": ""
+      },
+      "after": {
+        "reviewer_notes": "V2 secondary audit: added ZH/PY/EN proposal for stiff collocation 他的身体太瘦了.",
+        "reviewer_proposed_sentence": "他的身体太瘦弱了。",
+        "reviewer_proposed_pinyin": "Tā de shēntǐ tài shòuruò le.",
+        "reviewer_proposed_translation": "His body is too frail."
+      }
+    },
+    {
+      "rowIndex": 445,
+      "id": "2e95b75b-f383-5d6c-a422-c2d9ce467f77",
+      "entry_id": "75595c8f-1bd9-568d-aa9b-5c9f90e01e17",
+      "headword": "安全",
+      "before": {
+        "reviewer_status": "Minor_Review",
+        "reviewer_notes": "Natural sentence, but 安全 only appears inside the compound noun 安全带 (seat belt) rather than as the standalone adjective or stative verb.",
+        "reviewer_proposed_sentence": "",
+        "reviewer_proposed_pinyin": "Méi rén jì ānquándài.",
+        "reviewer_proposed_translation": ""
+      },
+      "after": {
+        "reviewer_status": "Needs_Fix",
+        "reviewer_notes": "V2 secondary audit: upgraded to Needs_Fix (consistent with [379]) — 安全 (Adjective/Stative Verb) only appears inside compound noun 安全带.",
+        "reviewer_proposed_sentence": "这里很安全。",
+        "reviewer_proposed_pinyin": "Zhèlǐ hěn ānquán.",
+        "reviewer_proposed_translation": "It is very safe here."
+      }
+    },
+    {
+      "rowIndex": 496,
+      "id": "4dc45b19-afbb-5841-bfcf-a0f431bea9c2",
+      "entry_id": "4add507a-fbbc-50ec-88eb-16931019fdea",
+      "headword": "好多",
+      "before": {
+        "reviewer_notes": "Natural sentence, accurate translation, valid headword match, and clean pinyin.",
+        "reviewer_proposed_pinyin": "Tāngmǔ nǔlì gōngzuò zhēng le hǎoduō qián."
+      },
+      "after": {
+        "reviewer_notes": "V2 secondary audit: natural sentence and accurate translation; fixed polyphone 挣 in display pinyin to zhèng (to earn).",
+        "reviewer_proposed_pinyin": "Tāngmǔ nǔlì gōngzuò zhèng le hǎoduō qián."
+      }
+    }
+  ]
+}

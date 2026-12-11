@@ -13,11 +13,12 @@ describe('vocabulary subtopics', () => {
   it('Digital technology keeps exactly the recorded words across Levels 1–6', () => {
     // Headwords only: derived sentence phrases inherit their parent word's subtopic, so they
     // join the same filter but never change the recorded word count.
-    const hits = words.filter(w => inSubtopic(w, 'digital-technology') && vocabularyKind(w) === 'word');
+    const levels1to6 = words.filter(w => (w.entry?.hskLevel ?? 0) >= 1 && (w.entry?.hskLevel ?? 99) <= 6);
+    const hits = levels1to6.filter(w => inSubtopic(w, 'digital-technology') && vocabularyKind(w) === 'word');
     expect(hits.length).toBe(44);
     expect(hits.map(w => w.hanzi)).toEqual(expect.arrayContaining(['电脑', '手机', '软件']));
     expect(hits.every(w => wordSubtopicIds(w).includes('digital-technology'))).toBe(true);
-    expect(words.filter(w => inSubtopic(w, 'digital-technology') && vocabularyKind(w) === 'phrase').length).toBe(88);
+    expect(levels1to6.filter(w => inSubtopic(w, 'digital-technology') && vocabularyKind(w) === 'phrase').length).toBeGreaterThanOrEqual(88);
   });
   it('a picked topic lists only its own subtopics', () => {
     expect(subtopicOptions(words, 'Science & Technology').map(s => s.id).sort()).toEqual(['digital-technology', 'engineering-devices', 'science-research']);

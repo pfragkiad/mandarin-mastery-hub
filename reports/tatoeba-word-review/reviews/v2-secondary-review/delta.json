@@ -1,0 +1,334 @@
+{
+  "parentVersion": "v1-primary-review",
+  "changesCount": 19,
+  "changes": [
+    {
+      "rowIndex": 10,
+      "id": "6b0f0a57-81dd-5db6-8523-bd6a8b665f6a",
+      "entry_id": "d83cd7fe-2b0c-52dc-87ac-cd5f2e343f37",
+      "headword": "场地",
+      "before": {
+        "reviewer_status": "Pass",
+        "reviewer_notes": "Natural Chinese, accurate English, target noun 场地 used cleanly. Pinyin OK.",
+        "reviewer_proposed_translation": ""
+      },
+      "after": {
+        "reviewer_status": "Minor_Review",
+        "reviewer_notes": "V2 secondary audit: English 'wasn't renovated too long ago' is slightly awkward/ambiguous; 'was renovated not long ago' is clearer. Chinese and Pinyin OK.",
+        "reviewer_proposed_translation": "Our venue was renovated not long ago."
+      }
+    },
+    {
+      "rowIndex": 44,
+      "id": "0c801486-5f54-5a7d-895c-220abcf4d2ad",
+      "entry_id": "09062985-f9d8-56e4-bc7c-4e0a265de49e",
+      "headword": "除非",
+      "before": {
+        "reviewer_status": "Minor_Review",
+        "reviewer_notes": "Agree with AI: 除非……才…… is grammatical but 除非……否则不…… is clearer for 'unless' in learner examples. Pinyin OK."
+      },
+      "after": {
+        "reviewer_status": "Pass",
+        "reviewer_notes": "V2 secondary audit (overrides V1): 除非……才…… is standard, natural Chinese and English 'won't go out unless it stops raining' is an accurate equivalent. Pinyin OK."
+      }
+    },
+    {
+      "rowIndex": 108,
+      "id": "b0e87fed-260c-5fdd-81dc-2ae861e9ae1c",
+      "entry_id": "0b26c5a0-f681-5442-aa1c-a8e0e3074953",
+      "headword": "抵抗",
+      "before": {
+        "reviewer_status": "Needs_Fix",
+        "reviewer_spoken_suitability": "awkward",
+        "reviewer_notes": "Agree with AI: 难以抵抗给句子押韵的愿望 is stiff translationese. Pinyin OK for original.",
+        "reviewer_proposed_sentence": "我很难抵抗把句子押韵的冲动。",
+        "reviewer_proposed_pinyin": "Wǒ hěn nán dǐkàng bǎ jùzi yāyùn de chōngdòng.",
+        "reviewer_proposed_translation": "It's hard to resist the urge to make the sentence rhyme."
+      },
+      "after": {
+        "reviewer_status": "Needs_Fix",
+        "reviewer_spoken_suitability": "awkward",
+        "reviewer_notes": "V2 secondary audit: original Chinese is stiff translationese, and V1's rewrite (把句子押韵 / 抵抗……冲动) was also unidiomatic; replaced with natural collocation for 抵抗.",
+        "reviewer_proposed_sentence": "我们必须抵抗这种诱惑。",
+        "reviewer_proposed_pinyin": "Wǒmen bìxū dǐkàng zhè zhǒng yòuhuò.",
+        "reviewer_proposed_translation": "We must resist this temptation."
+      }
+    },
+    {
+      "rowIndex": 158,
+      "id": "14f73bf6-e965-5922-86d4-17bd93db0909",
+      "entry_id": "e110c196-2775-5089-8d89-eedadc43ed17",
+      "headword": "尴尬",
+      "before": {
+        "reviewer_status": "Minor_Review",
+        "reviewer_spoken_suitability": "everyday_conversation",
+        "reviewer_notes": "Agree with AI: missing 在 before 观众面前 (在观众面前唱歌...). Pinyin OK.",
+        "reviewer_proposed_sentence": "",
+        "reviewer_proposed_pinyin": "",
+        "reviewer_proposed_translation": ""
+      },
+      "after": {
+        "reviewer_status": "Needs_Fix",
+        "reviewer_spoken_suitability": "everyday_conversation",
+        "reviewer_notes": "V2 secondary audit: upgraded V1 Minor_Review to Needs_Fix — missing preposition 在 before 观众面前 is ungrammatical.",
+        "reviewer_proposed_sentence": "在观众面前唱歌让我们大家都感到尴尬。",
+        "reviewer_proposed_pinyin": "Zài guānzhòng miànqián chànggē ràng wǒmen dàjiā dōu gǎndào gāngà.",
+        "reviewer_proposed_translation": "We all felt embarrassed to sing a song in public."
+      }
+    },
+    {
+      "rowIndex": 220,
+      "id": "6fdf66f1-276e-590f-b5b5-46dc5cd4e5c3",
+      "entry_id": "775b4903-1750-570e-a6cc-49e34b2bbab6",
+      "headword": "和平",
+      "before": {
+        "reviewer_status": "Pass",
+        "reviewer_notes": "Natural rhetorical Chinese; English 'even' is a minor typo for 'ever'. Pinyin OK.",
+        "reviewer_proposed_translation": ""
+      },
+      "after": {
+        "reviewer_status": "Minor_Review",
+        "reviewer_notes": "V2 secondary audit: Chinese and Pinyin OK, but English 'even' is a typo for 'ever' (永远无法降临).",
+        "reviewer_proposed_translation": "Will peace never ever come?"
+      }
+    },
+    {
+      "rowIndex": 286,
+      "id": "34dfff18-2b25-5fc4-80f1-2942d4bb8d7a",
+      "entry_id": "6903d406-d4d4-53c4-a697-f4595ec4fa3d",
+      "headword": "酱油",
+      "before": {
+        "reviewer_status": "Pass",
+        "reviewer_spoken_suitability": "formal_or_specialist",
+        "reviewer_notes": "Recipe register; grammatical and accurate (拌一下 is slightly more idiomatic than 混一下). Pinyin OK (hùnyī xià -> hùn yíxià).",
+        "reviewer_proposed_pinyin": ""
+      },
+      "after": {
+        "reviewer_status": "Minor_Review",
+        "reviewer_spoken_suitability": "everyday_conversation",
+        "reviewer_notes": "V2 secondary audit: broken word boundary in pinyin (hùnyī xià -> hùn yíxià); suitability updated to everyday_conversation for a simple cooking instruction.",
+        "reviewer_proposed_pinyin": "Bǎ mǐfàn hé jīdàn jí jiàngyóu hùn yíxià."
+      }
+    },
+    {
+      "rowIndex": 290,
+      "id": "15039f6c-361a-5084-acd4-82e1d05b0cd4",
+      "entry_id": "8f1516ef-ce07-5132-b6fc-bc3b84104f71",
+      "headword": "角落",
+      "before": {
+        "reviewer_status": "Pass",
+        "reviewer_notes": "Natural literary Chinese, accurate English, target 角落 used cleanly. Pinyin OK (zàijiào shì -> zài jiàoshì).",
+        "reviewer_proposed_pinyin": ""
+      },
+      "after": {
+        "reviewer_status": "Minor_Review",
+        "reviewer_notes": "V2 secondary audit: Chinese and English OK, but sentence_pinyin has broken word boundary zàijiào shì instead of zài jiàoshì.",
+        "reviewer_proposed_pinyin": "Nǚhái zài jiàoshì de jiǎoluò chuòqì."
+      }
+    },
+    {
+      "rowIndex": 435,
+      "id": "1e773e83-f041-5de1-8ea0-abb8e2d078ff",
+      "entry_id": "90ea5adc-6ed7-5e39-9514-fb74bc19705f",
+      "headword": "平凡",
+      "before": {
+        "reviewer_status": "Pass",
+        "reviewer_notes": "Natural Chinese, accurate English, target 平凡 used cleanly. Pinyin OK (xiǎonǚ hái -> xiǎo nǚhái).",
+        "reviewer_proposed_pinyin": ""
+      },
+      "after": {
+        "reviewer_status": "Minor_Review",
+        "reviewer_notes": "V2 secondary audit: Chinese and English OK, but sentence_pinyin has broken word boundary xiǎonǚ hái instead of xiǎo nǚhái.",
+        "reviewer_proposed_pinyin": "Tā zhǐshì yīge píngfán de xiǎo nǚhái."
+      }
+    },
+    {
+      "rowIndex": 449,
+      "id": "8a5c67cb-0ba7-5647-9186-f6da07b3246d",
+      "entry_id": "be4d6fac-8530-5fb9-9226-2654925cc7e7",
+      "headword": "起初",
+      "before": {
+        "reviewer_status": "Pass",
+        "reviewer_notes": "Natural Chinese, accurate English, target 起初 used cleanly. Pinyin OK.",
+        "reviewer_proposed_pinyin": ""
+      },
+      "after": {
+        "reviewer_status": "Minor_Review",
+        "reviewer_notes": "V2 secondary audit: Chinese and English OK, but sentence_pinyin has polyphone error wèi instead of wéi in 演变为 (yǎnbiàn wéi).",
+        "reviewer_proposed_pinyin": "Qǐchū de tiānzāi xùnsù yǎnbiàn wéi le rénhuò."
+      }
+    },
+    {
+      "rowIndex": 555,
+      "id": "ab957c87-dc23-553f-8935-a8cce803c8a2",
+      "entry_id": "fa745dd3-766d-5443-894d-2aef1ac98092",
+      "headword": "水稻",
+      "before": {
+        "reviewer_status": "Pass",
+        "reviewer_notes": "Natural Chinese, accurate English, target 水稻 used cleanly. Pinyin OK.",
+        "reviewer_proposed_pinyin": ""
+      },
+      "after": {
+        "reviewer_status": "Minor_Review",
+        "reviewer_notes": "V2 secondary audit: Chinese and English OK, but sentence_pinyin has polyphone error zhǒng instead of verb zhòng ('to grow/plant') in 种水稻.",
+        "reviewer_proposed_pinyin": "Wǒ bà zhòng shuǐdào."
+      }
+    },
+    {
+      "rowIndex": 613,
+      "id": "65c8ff5a-135e-55e7-a634-6d2b4f16102e",
+      "entry_id": "fea0fdb5-5667-5c31-9aa2-4633c3773728",
+      "headword": "推测",
+      "before": {
+        "reviewer_status": "Pass",
+        "reviewer_notes": "Natural Chinese, accurate English, target 推测 used cleanly. Pinyin OK.",
+        "reviewer_proposed_sentence": "",
+        "reviewer_proposed_pinyin": ""
+      },
+      "after": {
+        "reviewer_status": "Minor_Review",
+        "reviewer_notes": "V2 secondary audit: 我在推测…… uses progressive 在 awkwardly from English 'I am speculating that...'. Pinyin OK.",
+        "reviewer_proposed_sentence": "我推测他可能会赢得比赛。",
+        "reviewer_proposed_pinyin": "Wǒ tuīcè tā kěnéng huì yíngdé bǐsài."
+      }
+    },
+    {
+      "rowIndex": 686,
+      "id": "585a5f63-2a35-55fd-b916-76d3c3befac0",
+      "entry_id": "5198ed44-7ead-5459-98ea-e69d26248d2e",
+      "headword": "信赖",
+      "before": {
+        "reviewer_status": "Pass",
+        "reviewer_notes": "Natural UI/community prompt, accurate English, target 信赖 used cleanly. Pinyin OK (yàobù yào -> yào bu yào).",
+        "reviewer_proposed_pinyin": ""
+      },
+      "after": {
+        "reviewer_status": "Minor_Review",
+        "reviewer_notes": "V2 secondary audit: Chinese and English OK, but sentence_pinyin splits 要不要 awkwardly as yàobù yào instead of yàobùyào / yào bù yào.",
+        "reviewer_proposed_pinyin": "Nǐ yàobùyào chéngwéi kě xìnlài yònghù?"
+      }
+    },
+    {
+      "rowIndex": 705,
+      "id": "d7eae051-8f29-5484-ac06-c89e45d5f164",
+      "entry_id": "bed23202-39a3-5867-9a7c-50acacb65a15",
+      "headword": "炎热",
+      "before": {
+        "reviewer_status": "Pass",
+        "reviewer_notes": "Natural Chinese, accurate English, target 炎热 used cleanly. Pinyin OK.",
+        "reviewer_proposed_sentence": "",
+        "reviewer_proposed_pinyin": ""
+      },
+      "after": {
+        "reviewer_status": "Minor_Review",
+        "reviewer_notes": "V2 secondary audit: bare adjective predicate 夏天炎热 sounds slightly clipped without 很 (西西里的夏天很炎热). Pinyin OK.",
+        "reviewer_proposed_sentence": "西西里的夏天很炎热。",
+        "reviewer_proposed_pinyin": "Xīxīlǐ de xiàtiān hěn yánrè."
+      }
+    },
+    {
+      "rowIndex": 712,
+      "id": "3e83a4dc-834f-56bd-8c1c-b1586c57ac4b",
+      "entry_id": "37a45e1e-c152-5303-a7b8-1c93d3889ed1",
+      "headword": "要么",
+      "before": {
+        "reviewer_status": "Pass",
+        "reviewer_notes": "Natural Chinese, accurate English, target 要么 used cleanly. Pinyin OK (biéshuō huà -> bié shuōhuà).",
+        "reviewer_proposed_pinyin": ""
+      },
+      "after": {
+        "reviewer_status": "Minor_Review",
+        "reviewer_notes": "V2 secondary audit: Chinese and English OK, but sentence_pinyin has broken word boundary biéshuō huà instead of bié shuōhuà.",
+        "reviewer_proposed_pinyin": "Zánmen yàome shuō Hànyǔ, yàome jiù bié shuōhuà."
+      }
+    },
+    {
+      "rowIndex": 745,
+      "id": "d6f68a99-cb7d-5eb8-9553-5d705166f6a8",
+      "entry_id": "db469c70-7798-5cd4-a4f2-24e96d88adee",
+      "headword": "浴室",
+      "before": {
+        "reviewer_status": "Pass",
+        "reviewer_notes": "Natural Chinese, accurate English, target 浴室 used cleanly. Pinyin OK.",
+        "reviewer_proposed_pinyin": ""
+      },
+      "after": {
+        "reviewer_status": "Minor_Review",
+        "reviewer_notes": "V2 secondary audit: Chinese and English OK, but sentence_pinyin has polyphone error liàng instead of liáng ('to measure') in 量了体重.",
+        "reviewer_proposed_pinyin": "Wǒ yòng yùshì de tǐzhòngjì liáng le tǐzhòng."
+      }
+    },
+    {
+      "rowIndex": 778,
+      "id": "779f246f-6e48-5dba-8a45-717f9bcb6289",
+      "entry_id": "c1b97605-2092-5a96-ae3b-66aedc34f49a",
+      "headword": "账单",
+      "before": {
+        "reviewer_status": "Pass",
+        "reviewer_notes": "Natural Chinese, accurate English, target 账单 used cleanly. Pinyin OK (yàokàn -> yào kàn).",
+        "reviewer_proposed_sentence": "",
+        "reviewer_proposed_pinyin": ""
+      },
+      "after": {
+        "reviewer_status": "Minor_Review",
+        "reviewer_notes": "V2 secondary audit: 我认为你要看账单 is stiff translationese for 'I guess you want to see the bill', and pinyin has yàokàn instead of yào kàn.",
+        "reviewer_proposed_sentence": "我猜你是想看账单吧。",
+        "reviewer_proposed_pinyin": "Wǒ cāi nǐ shì xiǎng kàn zhàngdān ba."
+      }
+    },
+    {
+      "rowIndex": 780,
+      "id": "5b040060-eb43-5af4-b37c-434dc20b43ab",
+      "entry_id": "34b63543-e993-51bc-a453-190ea59d1211",
+      "headword": "招手",
+      "before": {
+        "reviewer_status": "Minor_Review",
+        "reviewer_spoken_suitability": "everyday_conversation",
+        "reviewer_notes": "Agree with AI: 笑眯眯的 should use adverbial 地 (笑眯眯地对我招手). Pinyin OK.",
+        "reviewer_proposed_sentence": "",
+        "reviewer_proposed_pinyin": "",
+        "reviewer_proposed_translation": ""
+      },
+      "after": {
+        "reviewer_status": "Needs_Fix",
+        "reviewer_spoken_suitability": "everyday_conversation",
+        "reviewer_notes": "V2 secondary audit: upgraded V1 Minor_Review to Needs_Fix (matching [141]) — 笑眯眯的对我招手 should use adverbial 地.",
+        "reviewer_proposed_sentence": "她笑眯眯地对我招手。",
+        "reviewer_proposed_pinyin": "Tā xiàomīmī de duì wǒ zhāoshǒu.",
+        "reviewer_proposed_translation": "She waved her hand to me, smiling brightly."
+      }
+    },
+    {
+      "rowIndex": 821,
+      "id": "d2c5ac03-b967-5d6e-8a7a-09beb98ecb5b",
+      "entry_id": "de3c4e17-a956-5645-ac87-32d78bdee8b0",
+      "headword": "主管",
+      "before": {
+        "reviewer_status": "Pass",
+        "reviewer_notes": "Natural Chinese, accurate English, target 主管 used cleanly. Pinyin OK.",
+        "reviewer_proposed_pinyin": ""
+      },
+      "after": {
+        "reviewer_status": "Minor_Review",
+        "reviewer_notes": "V2 secondary audit: Chinese and English OK, but sentence_pinyin has polyphone error wèi instead of wéi in 升为 (shēng wéi).",
+        "reviewer_proposed_pinyin": "Bàba shuō tā míngnián jiùyào bèi shēng wéi bùmén zhǔguǎn le."
+      }
+    },
+    {
+      "rowIndex": 844,
+      "id": "f3080c29-42b2-5082-a429-3d222984c192",
+      "entry_id": "95ece18b-f46b-504f-9c91-aad5d62c28bc",
+      "headword": "总裁",
+      "before": {
+        "reviewer_status": "Pass",
+        "reviewer_notes": "Natural business phrasing; 执行总裁 is standard for CEO. Pinyin OK.",
+        "reviewer_proposed_pinyin": ""
+      },
+      "after": {
+        "reviewer_status": "Minor_Review",
+        "reviewer_notes": "V2 secondary audit: Chinese and English OK, but sentence_pinyin has polyphone error wèi instead of wéi in 任命她为 (rènmìng tā wéi).",
+        "reviewer_proposed_pinyin": "Dǒngshìhuì yízhì juédìng rènmìng tā wéi zhíxíng zǒngcái."
+      }
+    }
+  ]
+}

@@ -1,16 +1,25 @@
 import { describe, expect, it } from 'vitest';
-import { words } from './mandarin';
+import { words, vocabularyKind } from './mandarin';
 import { phraseParts, wordCharacters } from './vocabulary-decomposition';
 
 describe('vocabulary decomposition', () => {
   it('keeps 意思 as its exact word record within 有意思, with separate constituent characters', () => {
-    const phrase = words.find(item => item.hanzi === '有意思');
+    const phrase = words.find(item => item.hanzi === '有意思' && vocabularyKind(item) === 'phrase');
     const meaningWord = words.find(item => item.hanzi === '意思');
     if (!phrase || !meaningWord) throw new Error('Missing 有意思 or 意思');
-    const matched = phraseParts(phrase, words).find(part => part.text === '意思');
+    // Check partial-word decomposition when the full headword is unavailable;
+    // the new dictionary now also records 有意思 as its own complete word.
+    const partialPool = words.filter(item => item.hanzi === '有' || item.id === meaningWord.id);
+    const matched = phraseParts(phrase, partialPool).find(part => part.text === '意思');
     expect(matched?.word?.id).toBe(meaningWord.id);
     expect(matched?.word?.pinyin).toBe('yìsi');
     expect(matched?.word && wordCharacters(matched.word).map(part => part.text)).toEqual(['意', '思']);
+  });
+  it('prefers the exact recorded complete word when the dictionary provides 有意思', () => {
+    const phrase = words.find(item => item.hanzi === '有意思' && vocabularyKind(item) === 'phrase');
+    const complete = words.find(item => item.hanzi === '有意思' && vocabularyKind(item) === 'word');
+    if (!phrase || !complete) throw new Error('Missing complete-word/phrase records');
+    expect(phraseParts(phrase, words)).toEqual([{ text: '有意思', word: complete }]);
   });
   it('offers the exact verified recording for neutral-tone 了 in 我受够了', () => {
     const phrase = words.find(item => item.hanzi === '我受够了');

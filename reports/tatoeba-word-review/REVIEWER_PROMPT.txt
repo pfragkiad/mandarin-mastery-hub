@@ -1,0 +1,32 @@
+Review the attached Tatoeba vocabulary-example CSV or TSV independently.
+
+Scope: every row, including rows marked no_obvious_text_issue. The AI notes are
+preliminary hypotheses; accept or reject them using your own judgment. Do not
+treat them or the original conversational/written labels as prior approval.
+
+For each exact id and entry_id:
+1. Assess Chinese grammar, naturalness and usefulness as a learner example.
+2. Check that the English matches the Chinese, including idioms and nuance.
+3. Check the target headword's lexical boundaries, reading and sense against
+   reference_pinyin and reference_meanings. Distinguish an incorrect example
+   match from an incomplete headword gloss. Flag compound-only or proper-name
+   usage separately; a substring match alone does not establish word usage.
+4. Assess everyday conversational suitability independently of textual quality.
+   A correct formal, technical or literary sentence is not automatically wrong.
+5. Review sentence pinyin against the exact Chinese, including polyphones and
+   word boundaries. Say explicitly if you did not review pinyin.
+
+Preserve all original columns, IDs, source attribution and binding_sha256.
+Fill reviewer_status with Pass, Minor_Review, Needs_Fix or Uncertain; fill
+reviewer_spoken_suitability with everyday_conversation, formal_or_specialist,
+written_or_literary, context_dependent or awkward. Explain findings and any
+disagreement with the AI in reviewer_notes. Put suggested replacements only in
+reviewer_proposed_sentence, reviewer_proposed_pinyin and
+reviewer_proposed_translation. Do not overwrite the original Tatoeba text or
+translation. A rewritten sentence is an editorial proposal, not a Tatoeba quote.
+
+Do not infer recorded spoken origin, audio availability, native-speaker review
+or factual accuracy from a Tatoeba source link. State uncertainties explicitly.
+If reviewing only a subset, return its exact IDs and identify the remaining rows
+as unreviewed. Return the updated flat file and a brief count of dispositions.
+This review alone does not approve or automatically change app content.

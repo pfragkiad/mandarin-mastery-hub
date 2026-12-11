@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "version": "v2-secondary-review",
+  "parentVersion": "v1-primary-review",
+  "parentOutputsSha256": {
+    "review.csv": {
+      "sha256": "79dde7d30b5543d69c237104c6a1575d42e7805cfcbedc4f511f9947236e2f2a",
+      "bytes": 381201
+    },
+    "review.tsv": {
+      "sha256": "bc3327c358924ccc2b8519b67ad0d798dff621d8af858490e44e23a02294ed83",
+      "bytes": 380384
+    }
+  },
+  "reviewDate": "2026-12-11",
+  "reviewer": "Antigravity secondary audit subagents (3 independent passes over all 500 rows)",
+  "stage": "independent_secondary_review",
+  "rows": 500,
+  "wordRecords": 500,
+  "changesFromParent": 8,
+  "reviewerStatus": {
+    "Minor_Review": 48,
+    "Pass": 445,
+    "Needs_Fix": 7
+  },
+  "reviewerSpokenSuitability": {
+    "everyday_conversation": 432,
+    "context_dependent": 28,
+    "formal_or_specialist": 17,
+    "written_or_literary": 15,
+    "awkward": 8
+  },
+  "proposals": {
+    "sentence": 23,
+    "pinyin": 484,
+    "translation": 34
+  },
+  "pinyinReviewed": true,
+  "notCertified": [
+    "native-speaker certification",
+    "actual recorded spoken origin",
+    "audio",
+    "owner approval"
+  ],
+  "outputs": {
+    "review.csv": {
+      "sha256": "d63de14bb382e2d5e1d610a601ecc0afd1a079c629fa02a65d55ac93518a09a2",
+      "bytes": 381650
+    },
+    "review.tsv": {
+      "sha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+      "bytes": 380845
+    }
+  }
+}

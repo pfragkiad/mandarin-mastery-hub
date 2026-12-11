@@ -2,14 +2,14 @@
 
 Two independent word-frequency sources: SUBTLEX-CH and Chipola. There is no Written/Jun Da word-frequency source. HSK metadata is unchanged.
 
-The runtime export binds 10,996 existing word record IDs and 10,892 distinct recorded written forms. Verbs are included; ranks remain global word ranks, not verb-only ranks.
+The runtime export binds 12,408 existing word record IDs and 12,738 distinct recorded written forms. Verbs are included; ranks remain global word ranks, not verb-only ranks.
 
 ## Coverage
 
 | Source | Full source word types | Word token denominator | Matched exact forms | Form coverage | Matched record IDs | Corpus token coverage |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| subtlex | 99,121 | 33,546,516 | 10,721 | 98.4300% | 10,825 | 89.089433% |
-| chipola | 88,085 | 31,207,184 | 10,679 | 98.0444% | 10,783 | 88.887117% |
+| subtlex | 99,121 | 33,546,516 | 11,933 | 93.6803% | 12,237 | 94.028778% |
+| chipola | 88,085 | 31,207,184 | 11,896 | 93.3899% | 12,195 | 94.302171% |
 
 Form coverage uses distinct recorded written forms; record counts keep duplicate headwords/readings as separate IDs. Corpus token coverage counts each matched form once, divided by the full corpus token denominator.
 
@@ -30,7 +30,7 @@ These are measured word ranks. Character ranks, HSK levels and HSK indices are n
 | 爸爸 | Yes | 190 | 845 |
 | 苹果 | Yes | 2,938 | 1,194 |
 | 铅笔 | Yes | 6,613 | 13,187 |
-| 啥 | No | 726 | 326 |
+| 啥 | Yes | 726 | 326 |
 | 哎 | Yes | 2,415 | 331 |
 
 ## Data contract and limits
@@ -48,7 +48,7 @@ The runtime file exports only exact app headword matches, keeping it below 10 MB
 
 The supplied context's approximate claims should not be used as data: for example, 啥 is word rank #726 in SUBTLEX and #326 in Chipola, not top 50–300. See measured values above rather than assuming any relationship between HSK ordering and corpus ordering.
 
-Runtime: `public/data/word-frequency.json` (4,724,502 bytes), SHA-256 `1db897141aa24d0e3a0e5226e3dd785020e5ad989b9f339d053c98e095d34db3`.
+Runtime: `public/data/word-frequency.json` (5,276,289 bytes), SHA-256 `46fb5f2e5b675d14e1065a20cc4e0a35e8722b47b8416877f83e7ab7b227b042`.
 
 Source metadata and original attribution/reuse notices remain in the runtime JSON. Full input bindings, missing forms/record IDs and examples are in [word-import.json](word-import.json). The frontend contract is in [WORD_FREQUENCY.md](../../public/data/WORD_FREQUENCY.md).
 

@@ -66,3 +66,9 @@ not assert a new license or resolve the source notices above. Preserve the
 existing Jun Da data and component/radical exposure method; these sources do not
 supply standalone component/radical frequencies. Frontend changes require an
 explicit owner request.
+
+The [word-expansion plan](word-expansion/README.md) separately imports 1,176
+previously missing forms (1,412 dictionary tuples) within the top 10,000 in both
+corpora. CC-CEDICT supplies exact readings and meanings; corpus measurements
+remain form-wide. This is the owner's word-import priority before new Tatoeba
+sentences. No HSK tier, word POS, recording or example is inferred.

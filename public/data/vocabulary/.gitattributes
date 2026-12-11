@@ -1,0 +1,3 @@
+# Runtime mirrors retain the exact bytes of their compact source level parts.
+level-*.json -text
+unlevelled.json -text

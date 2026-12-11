@@ -4,3 +4,5 @@ stats.json -text
 comparison.md -text
 word-import.json -text
 word-import.md -text
+word-expansion.json -text
+font-coverage-handoff.json -text

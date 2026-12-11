@@ -1261,16 +1261,16 @@
   ],
   "applicationInputSha256": {
     "public/data/characters.json": "f1db684baeb28187efec27a667d1a86ceb7ac827e45d94e0e517b17ddf681fb7",
-    "src/data/vocabulary/index.json": "5242d7f8899ac0e816311950c377b2400afe4783651adafc07314e4ce07708f9",
-    "src/data/vocabulary/level-1.json": "454356059f12673e7b0ff43f87e455bdbbc756658ca35558f02a3ba52bf67860",
-    "src/data/vocabulary/unlevelled.json": "000831ecc88317ca1df2c5ff6ee6beb720181e79b4dd06573ed4d572f0a3645b",
-    "src/data/vocabulary/level-2.json": "5e039ccdcb07c96355ae31c4ad8c3c718528a497351d6cd0697d9fefd9888813",
-    "src/data/vocabulary/level-3.json": "d197a946566332130c9681f62609e0bec9e5433fcc0c5534bf6a8eb267459b73",
+    "src/data/vocabulary/index.json": "35f8eb9b45901f9799fee2e8e3cd732d17b37f88a091eea13214af9d985a7d3f",
+    "src/data/vocabulary/level-1.json": "c1e224fcce77cea332aeb47d59de9fb7f66bba32c667b0107a89619e9095069b",
+    "src/data/vocabulary/unlevelled.json": "15ec1c138b76d812835f22b8d13ee2ae2b0e5800557c799ee91f16cb18b801e5",
+    "src/data/vocabulary/level-2.json": "fee68fbb550ddd8020d70fed8bf9b434f1a261919d9257e049841a69ad5eedcc",
+    "src/data/vocabulary/level-3.json": "6042381ba58d8b471931bd0beeb5fe65fceb00aa325702a186ca630226798e0c",
     "src/data/vocabulary/level-4.json": "313d426e3691e96201fb7924ab7e85e7be52232bcd99524a77b1d265e43ce033",
     "src/data/vocabulary/level-5.json": "7ccb766d259e9fe63e27067c11497824528e434dff664bdf620e0ba7f0158e56",
-    "src/data/vocabulary/level-6-part-1.json": "9b607573f51c3509dc5ec2b5ebe9510e1f04f760082eed65d0be6624a8f9f50c",
-    "src/data/vocabulary/level-6-part-2.json": "2be97cc1d797b8c56fefc44c610e3a194f62c1b7431f1e775aa210e4b2b0f91b",
-    "src/data/vocabulary/level-7-part-1.json": "7dd95aa6c4d77a37aede9d68388a2816eee670ecced20790866218af04f2a695",
+    "src/data/vocabulary/level-6-part-1.json": "919ab033e69a35d9b44196dec6bcab46b872baf266b91928b4f5336cd15f6608",
+    "src/data/vocabulary/level-6-part-2.json": "776b5be4c4da719cabef3c2cda4e83cf8a0e49bedef1fda5f494def60deda1a9",
+    "src/data/vocabulary/level-7-part-1.json": "20dfc9eec72b5542062aff5ba9cbe2ad6e4728cf394b22173fe6e6a8fee25165",
     "src/data/vocabulary/level-7-part-2.json": "cabd9ab71ec610fbccc6256f565c65813456b474c0f60b6b87c4d3b9ad636df0",
     "src/data/vocabulary/level-7-part-3.json": "435105620d702b738f036f1676d1e2fc669646c0a81a28dad51c52388337505d",
     "public/data/usage-order.json": "e7b4fe65a8dbea5478a845a587d46fe597c7128e613e4705ebd6c12119b189f7"
@@ -1296,21 +1296,21 @@
       }
     },
     "words": {
-      "recordIds": 10996,
-      "uniqueExactForms": 10892,
-      "bindingRows": 10996,
+      "recordIds": 12408,
+      "uniqueExactForms": 12738,
+      "bindingRows": 13820,
       "sources": {
         "subtlex": {
-          "exactFormMatches": 10721,
-          "unmatchedForms": 171,
-          "matchedRecordIds": 10825,
-          "corpusTokenCoveragePercent": 89.08943331
+          "exactFormMatches": 11933,
+          "unmatchedForms": 805,
+          "matchedRecordIds": 12237,
+          "corpusTokenCoveragePercent": 94.02877783
         },
         "chipola": {
-          "exactFormMatches": 10679,
-          "unmatchedForms": 213,
-          "matchedRecordIds": 10783,
-          "corpusTokenCoveragePercent": 88.8871165
+          "exactFormMatches": 11896,
+          "unmatchedForms": 842,
+          "matchedRecordIds": 12195,
+          "corpusTokenCoveragePercent": 94.30217094
         }
       }
     }
@@ -1636,12 +1636,12 @@
       "bytes": 1083650
     },
     "words-comparison.csv": {
-      "sha256": "a1b892a7f292bfe94e085eea90f73627a4b49be64702846cc72a3a035a8a6ec5",
-      "bytes": 9577441
+      "sha256": "179e12b87f4bbf95273921b9efbff745e6fa7888b17c9fef8b906aa521ad6e93",
+      "bytes": 9587628
     },
     "application-words.csv": {
-      "sha256": "522be1877a56b5bc0d1c705ca0be5d637d48d292924d1d4e6ac976f373d49be5",
-      "bytes": 1565071
+      "sha256": "264b546d11227a2707817f091640cd4ce4d4fb7b2f17249cdd486a0bc446ef9b",
+      "bytes": 1915919
     }
   }
 }

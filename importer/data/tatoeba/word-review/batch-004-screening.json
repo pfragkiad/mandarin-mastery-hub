@@ -1,0 +1,2045 @@
+{
+  "schemaVersion": 1,
+  "batch": "004",
+  "date": "2026-12-11",
+  "reviewer": "Codex AI",
+  "scope": "Preliminary boundary/reading/sense and bilingual screening only. Selected rows remain pending user review; sentence pinyin not fully reviewed.",
+  "candidateFileSha256": "b36d4a8cec4c09bc2cae45a3632272b79ee3091c8079ac03c5a8168628f56b8d",
+  "decisions": {
+    "1862954b-ff7a-52ed-9bac-8ec41f9b840a": {
+      "binding_sha256": "930008a4494e28db4c36a520fa7769d179f7402f7af135d1b8fd2c8555ba3f88",
+      "include": true,
+      "notes": "English staying versus Chinese living or residing needs nuance review."
+    },
+    "1c2bc6ad-5a33-53ce-9fdb-29585d3bfad5": {
+      "binding_sha256": "9ff675b4a10af9f2f0bb2174f5834a02cb6d91e7fac86c16baad7c3588d20a5c",
+      "include": true,
+      "notes": ""
+    },
+    "2db5ac3b-b5d4-554f-8c00-ce2e372dd1e8": {
+      "binding_sha256": "5ce64029b36fd0b53f8f67d66ea67b87f2122038d9a1bc656d52eb3ec1922f36",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "2c29b506-031f-56da-b3ef-0a2be50e7805": {
+      "binding_sha256": "f1195b9d7ef5d904ed9f26f4b1a88d6a71781d7c54e53ad98c573d26ed30ea86",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "76210d81-7e02-5af2-af3b-bb5acdb97c12": {
+      "binding_sha256": "5813c62ed2564e4f55944e1c363a5ef0bd15728bfe9002a2de43819654675ff7",
+      "include": true,
+      "notes": ""
+    },
+    "b4930481-4a0e-5686-9953-95acdda2b3d0": {
+      "binding_sha256": "6136a99e28db06ff9fad250350cfd5e8fa24dfdc158848ea820f97051b86bd2b",
+      "include": true,
+      "notes": "Fixed idiom; assess whether it adequately illustrates the bound commerce sense."
+    },
+    "ae41c4b6-bb35-506d-9272-54c9f5d873ee": {
+      "binding_sha256": "c741e10830e917f6d2f6493b23ae7e787234caf422dda53f1c17bc3d4520d6ee",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "f440f232-d31f-5fd9-b07d-d8e166e4093d": {
+      "binding_sha256": "008996d75c26b4ed0c3b4fde0706dac63f73f666d9be783749b2370c4c169513",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "6f9e3a43-545f-5400-a31d-b8d0c6be33f7": {
+      "binding_sha256": "f805c6f3f3f88607f57a85971159eb2a9078985c72da1bb450a2de37dc736bd9",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "3b9f8d39-21e2-590f-82be-19529bd75e44": {
+      "binding_sha256": "9b419b61d33125647fd4fc51b6dc0d1aabca73190c5fce744498bee7d3936ef0",
+      "include": true,
+      "notes": ""
+    },
+    "6513a97a-4f27-51dc-8806-3bfa5a3a6a0f": {
+      "binding_sha256": "1e4c88ffafb97bee0f3438f0f1412f812e969d8f265f464979d13662b853dcf0",
+      "include": true,
+      "notes": ""
+    },
+    "1bfc04f0-1b9e-5e7c-bcb7-77130fad55bb": {
+      "binding_sha256": "2b3426f9c751bd78e8a085a41f776fb2e0c0d01f7926a9bc7d064a31a68fe57b",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "f74a4179-9b26-5e26-bd83-8d4e5f75ca6d": {
+      "binding_sha256": "77423ec3d680c53a86b4229db511576e5596677d17e173fea9083f63346ed5fa",
+      "include": true,
+      "notes": "Formal language-teaching example; assess conversational suitability."
+    },
+    "08192492-d01c-5f83-9822-1a54f5576d6a": {
+      "binding_sha256": "bb2c80b2bff82d37267bd6070433ea4078cd45ae08a39ad7ba93c23de9247c79",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "68261802-931e-5fcd-9737-0271bc06542b": {
+      "binding_sha256": "f4e092599f6064c32a447c84d8d6d0f649241331d30dd7cfc340e55913160970",
+      "include": true,
+      "notes": ""
+    },
+    "dada4d37-2dba-5774-b346-8f4bdea80cad": {
+      "binding_sha256": "f370598259ab257e7970b9b1d2b8fc424c60d39c0089b2846df1f6f78a0a7129",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "3f65f6f4-01d0-5060-bf4b-0779ffd9e547": {
+      "binding_sha256": "879a1771ade8d07cb6dc000b767b29cd8fdda2588adbe12f0a0ea04f0788ebf1",
+      "include": true,
+      "notes": ""
+    },
+    "2d9c5ca6-b91b-5fa6-a20c-eae004b103a7": {
+      "binding_sha256": "e4ee30e63d16f2f0b12f334f6ec601c32a0d18345760fe154a90bc0914083ad9",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "298c4d7d-edc6-5d7c-b589-5f03621f038b": {
+      "binding_sha256": "9b5734c959532236e285797094d7fab8de9a301c67e4b530ca318cedc51a36c7",
+      "include": true,
+      "notes": ""
+    },
+    "e6ab117d-40dd-51cc-bf68-0494a67da6ea": {
+      "binding_sha256": "e7b9ca770dede45224b28e4a1c9249bc5949aeed0f4bcbe1b8bbf6b480f79a6f",
+      "include": false,
+      "notes": "Platform-censorship joke with Latin text; hold for a more ordinary target example."
+    },
+    "41074afc-000e-5e7c-b918-fed598c31397": {
+      "binding_sha256": "7f0060bee51ea34f67d1969fbf88d8486ee98a980826f5ebe34e78eebd3e3631",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "06324888-55f6-5696-95f5-ab0b25be1a90": {
+      "binding_sha256": "f703c68112411e6f743c100ecc86eeec37d996b39cc8e73e99c40dbe224176bb",
+      "include": true,
+      "notes": ""
+    },
+    "9a4661e0-3200-56fa-ba97-d2692d6cc987": {
+      "binding_sha256": "96b4c2a68eb677b3984251a6fff28226227afea3024e7cdf038956bacccfa1d4",
+      "include": true,
+      "notes": ""
+    },
+    "fe181445-f21f-52de-a0a6-dd7e17bb49c5": {
+      "binding_sha256": "75d8c367b8bf812726573839abb8d8f8b5dcb048084e8e1b3045c178e23fa50f",
+      "include": true,
+      "notes": ""
+    },
+    "1dbab843-e2c5-5e0d-907e-2d33b476675f": {
+      "binding_sha256": "55deaf17e54510aa9920fa06f6c9d32fbf34fbf8ca89e098c7b6802bed89b4a4",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "4fa184df-c7de-58e1-a328-34dde369f33c": {
+      "binding_sha256": "06f61097b2d37829d96c5fe32059db2d58cd89bda15f8fad8166cea916faa7f8",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "e9bbb607-ac0b-5911-a183-4dc064ffdccc": {
+      "binding_sha256": "e615f0ff209d9ee6a6d0fb7ea0694c993ef007a54cd31296b8372f22675613c1",
+      "include": true,
+      "notes": ""
+    },
+    "b9717f87-a349-53ac-bce1-642dbec0aff9": {
+      "binding_sha256": "5dd4df98fb836d7fb38d6c7dfa4f4fb8ea596aec2edc7c7211fb9a52561bbb5c",
+      "include": true,
+      "notes": ""
+    },
+    "29485861-3812-581f-a67c-9dea277ed13c": {
+      "binding_sha256": "17f0980e9ce151ccc581b84b749a1832e38a83029c5f323b3f04c290ac7bbcd3",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "686092b8-525e-5696-a49b-a10b36ee780c": {
+      "binding_sha256": "4459d5b6483a5a330448022df99a18c473c471d696b470fc3e93d734fe147e51",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "1c5adac7-e850-50be-8955-c44e20bd9d42": {
+      "binding_sha256": "0b56786e45e9707bfe7d6eac9593876f4a9573ef7abb6caa7a6703cd1bc3bb7b",
+      "include": true,
+      "notes": "Colloquial hyperbole; not a literal prediction."
+    },
+    "d70091ea-d376-5eef-8e78-2a30dad03c10": {
+      "binding_sha256": "5caf0f7466dca50afe80eb4587032ed17c90661b4ffac98930dcd542893894a0",
+      "include": true,
+      "notes": ""
+    },
+    "34641c9c-8261-5015-b848-24d8dd42e64c": {
+      "binding_sha256": "1e08de59a9552c5e78d02167d553df3300c715f6c24cd6e85bb42156ef7ed7f9",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "ee0912fa-45ae-5790-8c0a-25a279fafef6": {
+      "binding_sha256": "907b6b7c2cc40b8e87dcd0f08c0bd51db1d0a638702d2177a6b9d4e845590154",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "50f1ac9f-838c-5d7e-a96e-e238d80ac466": {
+      "binding_sha256": "05e8ad82af071a34bda8287460517bb69c109fbb11c5452800b303dd4f559897",
+      "include": true,
+      "notes": ""
+    },
+    "001e2979-98b3-5a50-93e9-61858cfacc0a": {
+      "binding_sha256": "3e4a90c7b9d45844ad1a557f02f3233436b466b925d4bb2572259c4a32b13e19",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "9f2120a2-7635-53be-a4ef-ecd369d3ba4f": {
+      "binding_sha256": "5fcda5a4ad4e9e4c8052a453f885feaca93255a69beefab61254b25bde1fceef",
+      "include": true,
+      "notes": "Country name appears within nationality noun; review contextual scope."
+    },
+    "1b1f2990-4000-553d-95c5-c6a8da5c822b": {
+      "binding_sha256": "9aa63917c942fbc00b75b03f6be8c031b2b1ba9b38e77225686bafd5d32b530f",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "01dcdcc7-3d74-502f-98a0-57eb3fd7e9db": {
+      "binding_sha256": "4d4e0e7b2bd8b7f1a00c362ced325c4a61567251f0c63e659fb7135c0868f9d8",
+      "include": true,
+      "notes": ""
+    },
+    "72ee98b3-d878-567d-be70-d4ab237a086d": {
+      "binding_sha256": "1033a0070fb7fcb9536d9ba8bafb7a2f9ba957a7f47c6163eb3d135a51760731",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "9e946ec9-040a-574e-81ae-807876984388": {
+      "binding_sha256": "06b8e6baf775aa685236dd74b07516d0a70a28354c847a2e3d4e0c6b4efcac42",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "b1c1d041-ec78-5ce2-9b5c-fc6f334f6828": {
+      "binding_sha256": "de1943d726f656edd04ffdc0a06e5b905e42911c3e1ca97a0e7c6b5806326826",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "9628e830-a9f7-5434-9edc-4c38eb7b2e80": {
+      "binding_sha256": "aaa833af25673f02912d5dfe69994c0829a21a423769c8eee5a3467adf1e6c2b",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "17528687-d76f-5da3-9776-f1dbff0e64f9": {
+      "binding_sha256": "e757a7ef7b5c7d9489326e1662fbba1810857327892eb245276ba88f3acb078f",
+      "include": true,
+      "notes": ""
+    },
+    "cc12098e-30b8-5a86-9f47-3655fd0df8f5": {
+      "binding_sha256": "bf596c7ffcccb8c6e8e0de5ba9dec3d16d149ac1d11d10438bffb9d666578ff2",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "cc0d1ddc-3249-50c0-8281-a9af203e06dd": {
+      "binding_sha256": "d13429381bf73f6082ad441deb0fb0e32dd3e483f2d77985d74eff1c1209ab7d",
+      "include": true,
+      "notes": "Colloquial what sense fits; verify sentence pinyin and register."
+    },
+    "f7759de2-20d7-5e58-ad06-cd8bb4c2815c": {
+      "binding_sha256": "32e5e923eb38d95fb67536ba8bd806ac1c6a401c562aaeb5b72d8c50d4bf964a",
+      "include": true,
+      "notes": ""
+    },
+    "7b75248d-23f9-5d9d-9447-5e26554daf02": {
+      "binding_sha256": "79042a42afaa25e25254f5f1f44593a3825884d68cc744a3798532115cb22eb9",
+      "include": true,
+      "notes": ""
+    },
+    "fefc9a90-d7a2-5614-baf0-8dbfe87c03d4": {
+      "binding_sha256": "31cfeb63e40c4b3f119c0605694bb50dafde7609d85ec94570d8460dc5e7a65c",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "73c300a4-ba67-5728-aa3c-bac8fdd2b836": {
+      "binding_sha256": "1dfc0ca1ce21b5ce3a41c050326877ece5f1bad3e8252f581f5fec58167e4c3d",
+      "include": true,
+      "notes": "Quantified subset paraphrase needs final English review."
+    },
+    "d36621c2-b617-59cd-98ec-dee8f62600cf": {
+      "binding_sha256": "d3eee91e95dcf043a8fc660b6a1c5e57166dabad573d1b7a3abb5d87f21d02be",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "528b3b68-985a-5e31-933e-57f3df2b44c7": {
+      "binding_sha256": "10932f3550f6e9335b6610454a1a0df342254b9c1916c278e21e819ecbf7ba23",
+      "include": false,
+      "notes": "Highly context-dependent personal question; hold for a more general example of this word."
+    },
+    "0b562225-4b3e-5a5f-a580-ccfcaff31dfb": {
+      "binding_sha256": "6d20798edc136413b8046fe0816017d6518f0056d7222f54fcd374dce9f90e5c",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "0ea942f7-061a-540d-9af2-d275c4acaf0f": {
+      "binding_sha256": "7d922913b58d1cbb98ec3ee5f0e6695ed70da8a71efce2463984dc02ee88d724",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "9b9429a3-9c49-56a6-8814-351f97a9feca": {
+      "binding_sha256": "423498659a9d22c1cf40ccaa8d7be2191af162f81c8b12e93993b778880b2005",
+      "include": true,
+      "notes": "Good appears in not-good-health expression; English prohibited may imply a rule."
+    },
+    "57542558-dc72-52bc-bc2d-739472efcdb3": {
+      "binding_sha256": "52f9d2b7651c3d5c5b6346a33af76b31bcf07dd2a536f8bf1446edddb8fcb83d",
+      "include": true,
+      "notes": ""
+    },
+    "660ef4cb-6311-5ef5-9d31-360621fb402f": {
+      "binding_sha256": "c3f2e8285b0e1414c8458d9b875dda1dda010d93f8756fc0c7f950e616371316",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "b2fc832f-abd9-5565-aedb-d62171650d87": {
+      "binding_sha256": "3adfbb0bac51766144eef198e391cdafa84b780cd4b96f5d39e04cf2721e73ec",
+      "include": true,
+      "notes": ""
+    },
+    "88de93c6-dcbd-531d-88fc-66ac507e6c7f": {
+      "binding_sha256": "1b4f120ecc3952af7c565786b9902211afbe7caf5738b5c32868b1fa258a7809",
+      "include": false,
+      "notes": "False numeral boundary: twenty-two is not twelve."
+    },
+    "28a4b2de-e5e3-5aad-b131-8f787bee7846": {
+      "binding_sha256": "c7a982ed545ec07c73276c1762f5d0747c0a148057ae158deb20f849ec7b303f",
+      "include": true,
+      "notes": "Target appears in table compound; review contextual scope."
+    },
+    "d71cef99-631e-5295-b754-c0e5cc088d49": {
+      "binding_sha256": "bb13836b795bfe1bd904d7bdc16032d3ab26b870ebf2c84f3193e493b9a12d81",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "b025f4ce-bdef-5802-9cb4-7dc48344e706": {
+      "binding_sha256": "03429105809a25d40b0246e93f3749f55ca752c09cf510aa34b1138180e5eae9",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "2ed62d02-a23c-5d74-9ecd-ca336cd3a003": {
+      "binding_sha256": "1f18ee56350286cbc6e5c55c66a91f42632b0b04921640a47191e50dc659752f",
+      "include": true,
+      "notes": "English moderation in the temperature is awkward."
+    },
+    "0c84783d-b649-5d61-93c3-b1268fc0e3b1": {
+      "binding_sha256": "eced15a69c113034b979a2114e3014a678d89b0ef97adcc965712510a742bb31",
+      "include": true,
+      "notes": "Bound wood form appears within wood compound; review contextual scope."
+    },
+    "51f6227f-34d8-5754-a12a-e5f01b84fa9c": {
+      "binding_sha256": "70050abc78179d291d10efed49f052fdbba8e50ad658f62d20f2b824218f8242",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "4f2c4bc7-fecc-5d29-80a0-5389ff1b3950": {
+      "binding_sha256": "65c6be8a496dd3b7fb87e9927df832200780ad8e396ae1bc2b5db9f57d5895e1",
+      "include": true,
+      "notes": ""
+    },
+    "e036ced4-a4bb-56aa-9e23-100fceebef3a": {
+      "binding_sha256": "e3c286af87231ec9bf7afe3b305919c63953d396d4dda9d3f1255d322c79304d",
+      "include": true,
+      "notes": ""
+    },
+    "2108f9e7-c425-5f90-850a-a45e69efec7d": {
+      "binding_sha256": "b8f6edb006127a420d34b1c7498ea0f68b857c227a9d10d13a8cb05792461d66",
+      "include": true,
+      "notes": ""
+    },
+    "eca5dc86-54ad-5a65-8cdc-4f15a709daf9": {
+      "binding_sha256": "b754659b277f6448b572133af9b7e148f1c8d747bc47caf41aeff9f44b4147ac",
+      "include": true,
+      "notes": ""
+    },
+    "16fa9628-faa1-5d2a-b744-a67ad0716306": {
+      "binding_sha256": "8b48a0995cedfc08909778cf2b1796e62242e8a69ee207f99008e6a587e96a8c",
+      "include": true,
+      "notes": "Chinese attend religious service is more general than church attendance."
+    },
+    "d1fb35fc-02b4-5738-b498-187851a34e79": {
+      "binding_sha256": "d2112bfc6ab3deb8bcb53fc79ab5a801a112a51375f1ad5aedbb8bd7bd884071",
+      "include": true,
+      "notes": ""
+    },
+    "f332804d-45dc-509d-bf03-42e9e40c1643": {
+      "binding_sha256": "d8895994f4048155d4f3a7801c045a3383f11000694bf3f2a0f84407ad0f165c",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "1e03cc79-b373-5975-bfc6-91fa6d3766ab": {
+      "binding_sha256": "6a56f997560bbfcd44c66e9ce3a9a713be2d159c5631dadfbb994f3b07fb09cd",
+      "include": true,
+      "notes": "English chooses past return; Chinese may also describe future return."
+    },
+    "23cf4a38-5e4d-5192-a64e-7169bb26617f": {
+      "binding_sha256": "afc493d23f2aa696c93673e2dabcb748bab6fff02c86764039443a6b90b7fbc4",
+      "include": true,
+      "notes": ""
+    },
+    "1c07e5b5-8615-5e29-ae97-e07bda6c1162": {
+      "binding_sha256": "ca7e61b357de82af61bd2cd6d8385a2c0398fd5df278975fff049ef9300e4ee8",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "7074c7d7-8f77-5859-916e-6a4fbfcb456b": {
+      "binding_sha256": "7bfb865b0248cbc81111556fb98e7257755a726977cd5cc8dce8fcfab5f38d6f",
+      "include": true,
+      "notes": "Bound house form appears within house compound; review contextual scope."
+    },
+    "34c4e195-e3d8-5655-ae94-4a951ec78129": {
+      "binding_sha256": "fe2f871fe2eda9324d292f3bc16ab8cec739dbad202a5f8f8af2380e16de7382",
+      "include": true,
+      "notes": ""
+    },
+    "3fc6a6a6-5745-5ed9-a321-66b89f2d8117": {
+      "binding_sha256": "e9e47acff8f51069e3a3db7c15bb794563022fd06ec95ef3176cbf77831e6464",
+      "include": true,
+      "notes": "Source directional ending requires contextual pinyin and scope review."
+    },
+    "022db50e-32be-5037-87cc-9299f20db3ce": {
+      "binding_sha256": "d2bda05b2479389f05b6deda9d433235c05524d1d815b098a755f9f3206fb7e8",
+      "include": true,
+      "notes": ""
+    },
+    "064940ac-47c6-5201-95fb-4e92d4a8f96a": {
+      "binding_sha256": "45d3e95369bb00820c4c38ce429a25a071d6df6260a3c57d538d9705ab3e6e05",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "3952758c-009f-583d-abc8-d733aff4ea37": {
+      "binding_sha256": "d2644302f68c27364b515c8e5e80c609a6857bef1b45ea8078053b0e7c47a62f",
+      "include": true,
+      "notes": "English is vulgar; assess register against the Chinese expression."
+    },
+    "42946550-f7e3-5210-813a-a4d4da840cf5": {
+      "binding_sha256": "d3f51ce6511c36a17776e21e8f2bb5c2931747d7610717784986c095943204a2",
+      "include": true,
+      "notes": ""
+    },
+    "bd48496c-9390-55be-bcbd-1eaa88b4bce8": {
+      "binding_sha256": "1e88fdcb5b1adb2122bd1fc8e8f7f0463b8e074e16b14ff409333e1e1b163709",
+      "include": true,
+      "notes": "Colloquial warning idiom requires contextual English alignment review."
+    },
+    "e602ace5-5ed1-5df9-8d74-e79225c26863": {
+      "binding_sha256": "ba40be8a63087b6d17822fd442d9ab71b0457acada48df09361c1e7bc41a4807",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "b1ff3525-839f-5b4c-9b4a-f9f552538ab2": {
+      "binding_sha256": "dc7f2129f3ba6c951ac36bdc3fd2f235995d73efdaa7235e9f040bb818899ce4",
+      "include": true,
+      "notes": "Target occurs within know; review bound-form scope."
+    },
+    "91db4cb1-43f2-5eac-a29a-a1c1fc0016df": {
+      "binding_sha256": "4a8e1c1666921f429e23303194657c3d64a7f0973df6cb36bb45a625f933ad3f",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "fa14602e-c100-5110-8e66-1e352c104300": {
+      "binding_sha256": "77ae37b905de7aad8a6a7f3db2879b8cdd57a4bed18be15528a42ee7c2a0876d",
+      "include": true,
+      "notes": "Long culture-specific statement; not independently fact-checked."
+    },
+    "dbafeda6-b9e9-57d2-bc80-f495115ed267": {
+      "binding_sha256": "0a30996fccb251a78fdb9d1fec783d6ddbe29acbfb91a1bbaf0fa6e385985a98",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "d1876f97-5432-574e-81b3-f37a2e489a29": {
+      "binding_sha256": "a2cfe7b9f66230c33c4001e8f022b8b59aa937f7e0aa4d6dc3bf3fd1a34542ef",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "882a5e50-cd42-57da-a985-4bfcb3829acd": {
+      "binding_sha256": "a369d900ec862a4dec581fc31c1214c91987b4bcfa793b1c08973b82685fbfc2",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "0d43b68b-54ac-5d2e-9606-9b3636f1721d": {
+      "binding_sha256": "59c12694d5e9416a97454b96a3c60eff4525f33bdda47406d7c22708f0082ee4",
+      "include": true,
+      "notes": "English omits explicit hurry nuance."
+    },
+    "e7b93d77-7020-59d8-88ef-af7362816682": {
+      "binding_sha256": "17e473dadae46c3296179ff4ba871141cb431eb848eebb138a59831183be3d23",
+      "include": true,
+      "notes": ""
+    },
+    "22296ec5-8fcb-5257-9778-dd6c3d447aff": {
+      "binding_sha256": "46e4a7ce4280139dbd96c9be5fbc91eef013272b4ea16ea533ba8c826f92498b",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "16bf6a36-3bc4-5418-9966-e938d6e1a9c9": {
+      "binding_sha256": "462db05cdae96c1c688b82c05d9154ad0a30f63dcc2c398f5515eadeade12735",
+      "include": true,
+      "notes": "Comparative a-bit usage; contextual tone sandhi needs review."
+    },
+    "9e501976-cdca-5944-8051-fbedbf903b6e": {
+      "binding_sha256": "f4eb38282d61235d6c613b7a455e3b5bbdf61f9e8cdf466caf47a5bf783d9f26",
+      "include": true,
+      "notes": "Target occurs inside brave compound; review bound-form scope."
+    },
+    "fffb392f-2a12-5519-9a10-7ae8648b955b": {
+      "binding_sha256": "f7dfb1a48f0502a3976aea5ebc3bba09cc4e6b3a5e2d37cb819bbec1e83f3c52",
+      "include": true,
+      "notes": ""
+    },
+    "cb9036c0-2469-5dcb-8562-4416f82c99dd": {
+      "binding_sha256": "ed64a58b0e11c5ab0bdb1832c74a166de1302fe29bc3dd746673ae260d9c5e43",
+      "include": true,
+      "notes": "Target occurs inside silver-coin compound; review contextual scope."
+    },
+    "5d0970ba-9958-5bfc-a544-708444bb3d8b": {
+      "binding_sha256": "bf3328a2b51d7abf875d93cf079361672a87cab35ac79f85bb1cd8c262a86a68",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "234f0925-1af5-5695-9b4d-767ad365e1ca": {
+      "binding_sha256": "4104d981f6ae301887c39f041728df80ac83f9c1197125f14708fde76c96bc19",
+      "include": true,
+      "notes": ""
+    },
+    "8f88859a-f841-5e91-ac00-424f5dd90de0": {
+      "binding_sha256": "f9f0643ec6f22361f74601e4e2d73a025e40b36b85a6d67c662857091d1218bd",
+      "include": true,
+      "notes": ""
+    },
+    "833800ce-4ea1-54a1-911e-a57fc30692f6": {
+      "binding_sha256": "2c64e06f56bd16e436e7c0c880515330a503918a87bd7f156bcac944cb837592",
+      "include": true,
+      "notes": ""
+    },
+    "4f093ac0-fa86-57e6-9c02-d072c2c1831d": {
+      "binding_sha256": "10bb5d0b8ea01f971b2105e76e7182a68d7337ef1ff8cc86b28a34cd32996a1f",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "8f630c3c-8995-5650-b01c-29bf7578f305": {
+      "binding_sha256": "2b7aab1dc58fa407209d654543214467e7cca11e86f1a0292d25f6b8122d842a",
+      "include": true,
+      "notes": ""
+    },
+    "8d12349b-9555-584d-a613-a39b1537152a": {
+      "binding_sha256": "1bd618bda687c23c1e8e50431cfdd933a3fc90e860177b63ad66cd990bab1b95",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "069ee8a6-2eb1-5de4-9f74-9f900b9575b2": {
+      "binding_sha256": "f2a3a0535fdd16e0b9f46f2f10a16f1861f1ede43c027475e306fadaa8568d22",
+      "include": false,
+      "notes": "Little-brother expression has an ambiguous anatomical slang reading; does not safely model the target."
+    },
+    "6c12e6c4-5f77-5e0a-8ca7-c81af29820c5": {
+      "binding_sha256": "fd38060f85826fffe59889515350eb493e6e6d34208c85b5604c65e024f7d192",
+      "include": true,
+      "notes": ""
+    },
+    "3fb38a9f-622c-5e4f-a520-59c8d21725d4": {
+      "binding_sha256": "2380821af55d7fcddd9a1aa6ec6dcc26abca7a683da774368a4847aaeb24a244",
+      "include": false,
+      "notes": "Eleven o-clock is not the target National Day meaning."
+    },
+    "d174d93d-9bc8-52fe-8625-9f54af906239": {
+      "binding_sha256": "6d9173a9765787b4d3fdd3d2e8afa09222cbacfa36e79d89661a9f4c9f7e596f",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "34390075-fa90-5063-9112-01f7914703a8": {
+      "binding_sha256": "e8a4ed99b4643efe2c1e50e25a8da7d4d96aef6f30c235c221c499e8e4225b8a",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "7c25bd24-53e1-5a62-a92f-806abcb08e2a": {
+      "binding_sha256": "ac0d2ced4fbc5d6e6eeb20dd5d4fadf88750d30eb961a284e1cf8f8c7cd576d1",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "4120e37c-396c-535f-80b4-618d4a3e5c6e": {
+      "binding_sha256": "90d8c5a4c68e56ac8f8331acf549f7aeed528d9c1eaa436c72cdbee6248c29e1",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "f48afc51-4f71-509d-ad6c-90129355eb2c": {
+      "binding_sha256": "383268bebee6e53d445e7a647aa1effadd498a9146090c92843336d2f9211aaf",
+      "include": true,
+      "notes": ""
+    },
+    "99588ad6-7d85-5290-bd9f-2c2c07e49d24": {
+      "binding_sha256": "2120933e6d244e417eb2d88f2aa83a206f9fa6b78fe18ca3f054fa9c472f56c4",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "4caab8a9-a17e-5e90-91c4-274859297b1a": {
+      "binding_sha256": "28d46bff91c71ad576b86d036ff927e088848d11891b8bfcb8ab35f68866d5d3",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "0a3d7312-5678-52d1-a0d1-2360cfa1a459": {
+      "binding_sha256": "db68b7dd5fa3b3a009227d513a186f201ffed6c2ce89a077d6c5e423c8fbfbe1",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "5fd4e80a-ab01-5ee6-89a6-13dfac133d31": {
+      "binding_sha256": "5f9517631c50641f1d5223893f8d3a88c680c275b01e08efa9e75f7acac76e3d",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "0983485f-39c7-518c-81b7-2760faf0326d": {
+      "binding_sha256": "5f251bd7b41fc858ecd7f9036ddd6bfe522a03e26bfefa8ec8f33c0ffa0ab1ed",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "bd4cdce0-21e3-54a9-abe6-d1aa41251185": {
+      "binding_sha256": "1abf4125f5715dd759b755de1e2859c7d48a6e81f826f456ac7482d1424521f8",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "b8b2e7d6-2fe4-5850-9e01-160dbe71c61d": {
+      "binding_sha256": "f5aea94a7335537a6c8281a4dd2f05401a9ba7326be9e225bf39f87a53b415cc",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "8b8a9bec-09ff-537c-9a46-d19115ec23d2": {
+      "binding_sha256": "92db974756d2657f7e6ade624d1203daa05c59a1a2680103948bd68b7e963035",
+      "include": true,
+      "notes": ""
+    },
+    "a6a481e7-d0cf-518d-83e2-7911ab74f963": {
+      "binding_sha256": "b3d5bd9172d32dd5acc4575820bde0ffc296e7765f065e6f662103b1a8d4efb2",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "fc301d2d-3aed-5bd4-b0a5-c5700293606e": {
+      "binding_sha256": "683eecb8e670ec8174efe774dc168c2818e575b7a68b245084f4a1a2e76b8576",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "8127294f-647e-5ed8-acc6-9d5cee5bf372": {
+      "binding_sha256": "293d9742c69855a688dc564e0049566fbea35c26b049defb9f0cc1ccad4757a7",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "66429f73-1a4c-51a9-a5b4-013be0c1c5d3": {
+      "binding_sha256": "31fa0cb996eaf1d8dee2135f4124bb43ee355396ab58e781700cd323908f087b",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "7662742d-4b8e-5ac5-8f97-67b752bc1661": {
+      "binding_sha256": "43368f82e1e0f49cbd7a4d9858c135b10de32cf9ca7d8600a51da0e60b253cea",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "52734ac3-927a-5835-b3ee-e0cf48cf091e": {
+      "binding_sha256": "ddeb8288f9282975e5d9290de06d1cdf841a25f2eb0fd911bc57383804c68a4c",
+      "include": true,
+      "notes": ""
+    },
+    "0d55c307-e885-5b9f-ae97-24da0ca0cec0": {
+      "binding_sha256": "30bb428c8ba69c3b0e030859f8d9dec8778e0cbf08a67c9afcb2cb18cfc90427",
+      "include": true,
+      "notes": ""
+    },
+    "6c68bd3a-2863-54ae-acf1-74c91db82301": {
+      "binding_sha256": "25d9aa299bf5cff89ac69640fc9d4717c1a7473f7df81f7636c8b076c8883100",
+      "include": true,
+      "notes": "Bound autumn form appears within autumn compound; review contextual scope."
+    },
+    "95856086-4576-5f90-9214-63ca237072c3": {
+      "binding_sha256": "f6681f6fe0732cb4be674da20b50b0f6a3c80049529e686139af7bd338127405",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "1e861fbd-f1f5-5713-9d2b-e72818982b2d": {
+      "binding_sha256": "0521e19ac6f287a65158da8063df98f6975a1f45b68e4ec3d113c53d1484571b",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "fb402984-433c-556f-aca2-f8e12d3e4be7": {
+      "binding_sha256": "44f58b3a0492015f47418a6fe514d37842cf02b8be3e8b449873483c34cd4e37",
+      "include": true,
+      "notes": ""
+    },
+    "dacb8f3b-d5f4-5a82-9d25-3fcea60b26ee": {
+      "binding_sha256": "b1c7594df48a1a5f5db9ff0f63ca71ae9ac33445a1b090f583cfd381522514b1",
+      "include": true,
+      "notes": "Abstract statement needs conversational-suitability review."
+    },
+    "ba78dc33-7d20-5950-a802-4e72d6caae42": {
+      "binding_sha256": "bf124852c5d30dd52580fed6a9169af6e150f9b20d983949a600245189ef2ba3",
+      "include": true,
+      "notes": "Place name appears in resident adjective; review contextual scope."
+    },
+    "5bce3d2b-c4c7-543f-936a-081e8b1c1e5e": {
+      "binding_sha256": "a92f13102e4b2493216174d71a5cb97bc935b798594331da3ca53ce6a14ba00e",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "15cd4945-7eae-5da1-9436-ab53773a997e": {
+      "binding_sha256": "cd8e35a0624559b6f3007676a7938e7913b78ca1de329ebcd70180da8518dace",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "9c1e5e6c-5463-565d-9126-2f5f07c8e609": {
+      "binding_sha256": "7564c526b4e48aabf3f54e0639e8ba99bcbabc64dabab2e86351d001e21e3395",
+      "include": true,
+      "notes": "Bound strange form appears inside strange compound; review contextual scope."
+    },
+    "9846e29b-56dc-52e7-b46a-ec8204f2693d": {
+      "binding_sha256": "3fe36cd288778e0ad34a45b96e128916450c97cd66ef031dc85334d34893ff68",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "21dce7b5-5d05-5f4d-bd88-930deed212fe": {
+      "binding_sha256": "2601db719699c3944afaa8649477a5274bfd8ed4ead15f73c98b01c706c6f0da",
+      "include": false,
+      "notes": "Substring within not-understand does not independently model the unclear/unknown entry."
+    },
+    "1c634e5e-8ccc-5769-8e8f-91e4a3349b20": {
+      "binding_sha256": "2f03f6794f8af2234df83f371d60a4d712850dc31dfd1781649eec846de69c7c",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "dba000ab-abdb-5b97-a114-c72eda59136b": {
+      "binding_sha256": "7ff33e2052e94a6c25be63fe7d0179a5ef1ee8d670200a634a137bdd54f10bc9",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "b2f65bbc-78b7-5823-901c-e913753eb7f0": {
+      "binding_sha256": "da8cb106b6156fd14e244bb918f0eebe7a674f7c957c8f2e94019fa5382819fa",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "83570bbb-ed72-5a5f-86e7-1cdcf24d8e91": {
+      "binding_sha256": "f8a9049ad600629f474e59c7ea22fc875d90ca4a7477d4ccc3c0f3239e13b0f9",
+      "include": true,
+      "notes": ""
+    },
+    "29e9aacb-b832-51da-9aec-bc0744e67a37": {
+      "binding_sha256": "037049d01ac6caba27f0554bde0a1a9a300e8c2187f4b23bf65fc5628535ac97",
+      "include": true,
+      "notes": ""
+    },
+    "0ad4a1c4-4a22-5eb6-8ff2-35753c68d172": {
+      "binding_sha256": "e1a7f6ea5e983bd3b9d56254f06265769c070dd4e607eb80007bcbae010170f2",
+      "include": true,
+      "notes": ""
+    },
+    "7f106e69-1806-57d5-aca3-1d65a5eac9d2": {
+      "binding_sha256": "6703fafde7422cfd5b0c00a30f3f076f69861a2f98157111ba2ab05b9051c104",
+      "include": true,
+      "notes": "Bound clothes form appears within clothes; English tense differs."
+    },
+    "c8c659ec-8aed-5a7d-a3fb-2d17f936887b": {
+      "binding_sha256": "4e523ba8ccde99afa15602c0cfcb6ccf913ce9e0d81e6fb652beed83ed065bd9",
+      "include": true,
+      "notes": ""
+    },
+    "0c76eb0f-d09d-5de3-a178-dbea71f3bd9a": {
+      "binding_sha256": "c3a469a5de3164c3f97bb5f209a094ee60d8ef013174b9b3ea8fb35edfffa537",
+      "include": true,
+      "notes": "Proverb-like statement; keep figurative context."
+    },
+    "107508ce-3342-578b-87a4-f5b7152fc96f": {
+      "binding_sha256": "280dd35da4fb06d4b0dd1b75913247d09727ee886a554aeccb5fc2ef476eaf4c",
+      "include": false,
+      "notes": "Sunday is not this entry's dialect weekday sense."
+    },
+    "736f0438-75c5-58f5-ba3a-434d96012935": {
+      "binding_sha256": "c4517ebab96f3cdb24e17ad5dd717adcb43b4ee09eebf0e8612a0af83dfc9318",
+      "include": false,
+      "notes": "One-character assignment held for focused lexical-boundary and reading/sense review."
+    },
+    "793aabc7-0e6d-51e6-bf86-2552e38b5c0f": {
+      "binding_sha256": "126525d8e80ddf5ab0882027778c774bad296fbf09e420c9525d726767ce95ea",
+      "include": true,
+      "notes": "Sentence-final particle and its reading need final review."
+    },
+    "830fceab-f976-56be-8218-7888a5e6b263": {
+      "binding_sha256": "7cb799c56a9eff6c2e7187cc439a7a13842d9aa39907f79b009a07c5f36ce598",
+      "include": true,
+      "notes": "English adds progressively more towns; Chinese says some towns increasingly deteriorate."
+    },
+    "6922a327-147e-5554-b85f-ffc495c8b9ac": {
+      "binding_sha256": "c6f97f006cef80240b2aa97791a6c2b7caeebccac370942dbc70bb631f5a32fe",
+      "include": true,
+      "notes": ""
+    },
+    "977b0682-63c6-5864-8f1a-04f219c935c7": {
+      "binding_sha256": "ab7fcbcbce3576ae5fbaec91c218ff212d7637d2e621b4b3c5dd5949dbafb403",
+      "include": true,
+      "notes": ""
+    },
+    "39a45feb-a040-56bc-9580-cd48b19d6958": {
+      "binding_sha256": "9e9c78d9b15e7dab7c515f83e9e604cb84da9ff124fa3ceb305f0a53b06d1e4b",
+      "include": true,
+      "notes": "Proper name occurs within the university name; review scope."
+    },
+    "d58060da-9786-550d-8d99-99b5b8d73333": {
+      "binding_sha256": "bcb2d3da97f85532ad1f36f7a6efb282ccfe6260d2eae599190c953646767409",
+      "include": true,
+      "notes": "Broad opinion about Japanese animation; assess usefulness and register."
+    },
+    "03d501f8-1a20-5676-b3ed-fb6fbe2eb454": {
+      "binding_sha256": "5c1eabfa5439c5b67a0eb5a158d0522a0fe395241aa9ea8e67781c364a2fbb67",
+      "include": true,
+      "notes": ""
+    },
+    "23c29241-4d47-5613-b206-0f39b4d7330f": {
+      "binding_sha256": "ba754b194e92a875e8d7cc976f368b429f37df87fd4fb343fc8b5424c1ef2f29",
+      "include": true,
+      "notes": ""
+    },
+    "e23b221b-bd38-50c7-a72d-bad2a0ef9fd6": {
+      "binding_sha256": "076806fb17cc18810e0e40818e2af8ca8609c9a592d86baf23f23f918f22e145",
+      "include": true,
+      "notes": "English many thousands differs from Chinese several thousand."
+    },
+    "ae250d8d-b722-50b9-9244-9e94a702c3f7": {
+      "binding_sha256": "46ca1ddeb5a4e7ce4c24db2a5b337d185726113b93226d5dd36145ccffaa290a",
+      "include": true,
+      "notes": ""
+    },
+    "f6e543d2-ad78-55d3-af79-56f1c2814987": {
+      "binding_sha256": "afe2d9d9922c18d775f36306d94faa593bff1e3a6fcfa8cee8d9733423018cad",
+      "include": true,
+      "notes": ""
+    },
+    "8124b891-4acd-5674-b5d8-2a3b3b715220": {
+      "binding_sha256": "ca7c0c2cf85de4189016db5ff547e8689f264134998e54aeac7664ffd2c2b78a",
+      "include": true,
+      "notes": ""
+    },
+    "263dfa99-66d5-5d3b-b3cb-31bfe3a02435": {
+      "binding_sha256": "0f449d6776161c66bce2f436cfe6f7f1966a3fe43c074efb3ba35ba86f7cef96",
+      "include": true,
+      "notes": "Number and contextual tone need review."
+    },
+    "bcd75459-c43c-5105-851a-52cc48894b1b": {
+      "binding_sha256": "8e8b25ae30ecf301cd955b01020726125c7464250b7ad60db232ee6a51d2c7f8",
+      "include": true,
+      "notes": "Chinese repeats morning/early; assess naturalness."
+    },
+    "f2c335f7-4cff-59ff-8878-c4265499869c": {
+      "binding_sha256": "38b17260380e23cf15e6bbcd8bf83613e1ebe3060b62885245751b1434465c8d",
+      "include": true,
+      "notes": ""
+    },
+    "8b4d4bad-d068-565f-adc4-2292c94b1933": {
+      "binding_sha256": "70dadff18beea59a1f1de08cc8bfa564b946432ce81d1414979cd009052dc263",
+      "include": false,
+      "notes": "Unfinished XXX template; not a complete learner sentence."
+    },
+    "23baf6de-8d39-5290-9fa4-b7dca3907f26": {
+      "binding_sha256": "16efb41f08e29486ddf3183dbde945c04a0419c859a24de9c8c3ca655a132fd7",
+      "include": true,
+      "notes": ""
+    },
+    "410a6593-7860-5750-b305-1653e8c4d801": {
+      "binding_sha256": "6487147e344687f61d24911a0082ede09313c8bd4ebd68e3f39226c4c96b1fff",
+      "include": true,
+      "notes": "Target occurs within besides-this construction; review reference sense."
+    },
+    "aafd48e1-76f2-59e3-8565-c3918c77b2fd": {
+      "binding_sha256": "3cf58dead29f54dc12617ff01f6b50dc686072b00c5e38f1ebce5375dc2c91c8",
+      "include": true,
+      "notes": "General population statement is not externally verified."
+    },
+    "88de1c4b-a905-5d8d-a02b-a691cf687baf": {
+      "binding_sha256": "31887322f474e08c2b93585bdc7732da68e0f2fadb6febe35dfa65575d77b2b6",
+      "include": true,
+      "notes": ""
+    },
+    "f58e3ab9-faf5-5f55-92b4-6987bff5fd37": {
+      "binding_sha256": "91faa1ee758f73b03d7b44ff422be2b3f0c22373df293380b6df71e7219e20fe",
+      "include": true,
+      "notes": ""
+    },
+    "1bf9ba45-0a7e-570b-bde1-c36d96934ee1": {
+      "binding_sha256": "57ebb0e573f78cd77e01636dbc6a0090969cf489b4ab505adfa2a24ed4a84e91",
+      "include": true,
+      "notes": "Numeric amount and contextual reading need review."
+    },
+    "8173e3da-e217-5d11-9070-8ceb73fe46fb": {
+      "binding_sha256": "5deaa1084dcb7493f3bcca7b430f142a57ae86bb61c36ac3dcc25ae9b9102db8",
+      "include": true,
+      "notes": ""
+    },
+    "95d3a00d-28bd-5f13-8933-695ea131ca65": {
+      "binding_sha256": "9015d6fce77be8b49dd164aea961f85488cd186eb237ef8eb3c0feeb9f5fdef4",
+      "include": true,
+      "notes": "Greeting punctuation needs review."
+    },
+    "af61d951-eeee-5c18-8d3e-d97cfce09cfb": {
+      "binding_sha256": "c2dcbf969972e688df3bd4fd89a00e5c1b49cf1708399da15bf9ba27bf81c914",
+      "include": true,
+      "notes": ""
+    },
+    "6dc90998-ad0d-5c31-a161-92d83c0700f8": {
+      "binding_sha256": "b039e2c0dd856f2b9128733f253ca1923cd4f25b94333e4745ed31a8566aba09",
+      "include": true,
+      "notes": "Long conclusion construction may sound translated; assess naturalness."
+    },
+    "51ac9c30-b1dc-5f21-b27f-9d9f28951c66": {
+      "binding_sha256": "b20fa4da584e974819972adcbbe8649feddbcabc8cf6b5203fbac3cddce42899",
+      "include": true,
+      "notes": ""
+    },
+    "630bc26d-843c-5028-9ad9-d1166c6e1d11": {
+      "binding_sha256": "c9f195e01dffa6d5b67d3cc0290974afec4a65341241d2c597272bc8c526277f",
+      "include": true,
+      "notes": "Normative statement about manliness; review tone and context."
+    },
+    "c3b4765c-082d-5229-8e2d-5ad22f5997aa": {
+      "binding_sha256": "aee7f36ba6779f121141a8a923db16fcdf0bafdfa9454189128795c0175a498f",
+      "include": true,
+      "notes": "Specific medical term needs pinyin and terminology review."
+    },
+    "06cb9ec1-5e89-5185-80c2-e735489a4478": {
+      "binding_sha256": "89932bd332e207c09b7e5242986a01e2460551e84a51913d086ea5d1293562c5",
+      "include": true,
+      "notes": ""
+    },
+    "2b291d81-d54e-567f-8a74-798fc759a651": {
+      "binding_sha256": "f33e6a9593cb34426fec9589fcf63dd72b9b901c8579a413f0eb7c005a1cf447",
+      "include": true,
+      "notes": ""
+    },
+    "b8efa5ab-0216-5d8b-9e2e-ef21403defea": {
+      "binding_sha256": "bb66f6083db95f7ce0a6997506f0c172815362e979acdb8f595a1abf4e040cfa",
+      "include": true,
+      "notes": ""
+    },
+    "ef664783-e3ae-5b9a-830f-78dca9a2c185": {
+      "binding_sha256": "2054c552973ae4e5e172c805c820eeab91fce900fb0b63c09a574b019325de5b",
+      "include": true,
+      "notes": "Reduplicated wait-for-me construction; verify sense against wait-a-minute entry."
+    },
+    "0744d331-a21f-51b3-b8d1-893934b39037": {
+      "binding_sha256": "29aa9d10c1c6c61e2dc4d43931344983911e3fce75424ff60af76608dae5822e",
+      "include": true,
+      "notes": ""
+    },
+    "ff3f7fc3-63e4-5abd-980d-e0c761f7f889": {
+      "binding_sha256": "6c95b947d0a0bd2aa0c8c58c60f10a97f4135badf19c547f43608927e04ab499",
+      "include": true,
+      "notes": "Numeric fee requires contextual pinyin review."
+    },
+    "7cce2427-5126-5249-a97c-e2e155001858": {
+      "binding_sha256": "5e91ae769a02f922c5213a4b53a2f2dc3c252b08c7b23c54c221cd0160224529",
+      "include": true,
+      "notes": ""
+    },
+    "081702a3-1b09-5193-ac62-9ef5898d6779": {
+      "binding_sha256": "7efae0acf870b308d8c2534876270597fb9287a91129d2c29c712fac8287bd5d",
+      "include": true,
+      "notes": ""
+    },
+    "e5aa9f75-a250-5042-a0e0-2cb661cab86b": {
+      "binding_sha256": "5448516b7ad2aad075bfb89df434af399442861da13ae03ffe3648fd0e2a0f79",
+      "include": true,
+      "notes": ""
+    },
+    "5c1858ac-7e2c-5acb-a924-db8e618a9b33": {
+      "binding_sha256": "13b8bd78733c16ef6aa49f8ff1e2e9668e54bca94ffc480f75cffe7121abf9e2",
+      "include": true,
+      "notes": "Country name occurs within a language name; review scope."
+    },
+    "92d4e28a-8af7-5487-bf14-e02671e061ae": {
+      "binding_sha256": "1290773d1705cbc392f260afebef83480f738c8009ae2c436dee5beffe783e9b",
+      "include": true,
+      "notes": ""
+    },
+    "201600c7-600c-542b-a090-321c5288d0c2": {
+      "binding_sha256": "42feafeef30e351c27c51792bc1765e23889d745fee78614c6220e4a73ebfb80",
+      "include": true,
+      "notes": ""
+    },
+    "4fec2044-0311-5e79-9deb-ac7fb8f73e31": {
+      "binding_sha256": "1c803a8e8d5dde961bc6d6052f521ff2db38a4447918ae9628456197607e71b0",
+      "include": true,
+      "notes": "English Diet assumes a specific legislature."
+    },
+    "1d6cfe76-f1b3-5a7d-9a0d-ac1a86115dd6": {
+      "binding_sha256": "08d502543c64716b3908364459d111ef0c291a43b2ed2b9a34fd919187b8fc35",
+      "include": true,
+      "notes": "Country name occurs within a language name; review scope."
+    },
+    "60715fbc-aec3-5571-85ba-8643405760c5": {
+      "binding_sha256": "b83943269dbb8eea492e091120893a609205375c6d1642aa545f56723c24d415",
+      "include": true,
+      "notes": "English paraphrase omits in-my-presence framing."
+    },
+    "5655b5cd-134a-5fef-983e-6ba0931f5b22": {
+      "binding_sha256": "84550f20b0bf4072fa7f70ea18127f2e8a5ce76b1d04df7b9497fcc952f650f4",
+      "include": true,
+      "notes": ""
+    },
+    "a51b0d6c-9f18-597d-a04c-26dce5d87f4a": {
+      "binding_sha256": "31326bbebf06526c21e705d7eae978f4402fa74a8056be3f873e049ea6e4039b",
+      "include": true,
+      "notes": ""
+    },
+    "e38eb7e0-b865-57ea-be07-6f2ed1248a4b": {
+      "binding_sha256": "e4167ed8836574664ae68b0f970df2605a6f3e3778ce8daa9124b5e2d6a58507",
+      "include": true,
+      "notes": "English brother does not retain younger."
+    },
+    "664576d9-a437-5618-8d4e-04f508ce6ed3": {
+      "binding_sha256": "11fb7397bf3864e37555f14d0366ac0a6fb02bb849c39cc58c5df05a79a85630",
+      "include": true,
+      "notes": "English omits explicit away."
+    },
+    "a5650234-d8fa-5ad9-9c38-2f5500458b7d": {
+      "binding_sha256": "b9bb7aa98b845797b11b028c25060215b54517a5cbde814fcb83b3b1a2b07407",
+      "include": true,
+      "notes": "English adds first-person agency to Chinese no-next-time statement."
+    },
+    "ddc1a9c9-fbd6-5a27-b0e0-97449ad69c1b": {
+      "binding_sha256": "4237a1eac1aac3889a41523fc154f61a7ddc15d250bca4dc9678d2f46003a239",
+      "include": true,
+      "notes": "Proverb-like statement needs figurative context."
+    },
+    "d441d15e-e42b-55c4-bd88-fb3df833d68b": {
+      "binding_sha256": "096c6c4c4dd07a8cd241fcf48f997fbdefd374f89109dd9d3c1294ffca95ffa0",
+      "include": true,
+      "notes": "Religious maxim, not a verified factual claim."
+    },
+    "6d5cb49a-f015-565a-bd84-5303656be15b": {
+      "binding_sha256": "e17cf82eada1e4a1f109d143c0658f0635e95d9cdffc76673cf27b6836064382",
+      "include": true,
+      "notes": ""
+    },
+    "f79be998-61b3-58ae-862f-ae2f5e1cff2b": {
+      "binding_sha256": "106ed78f4307758533157135a00de6306343889801a1660988a6c165d2f25c84",
+      "include": true,
+      "notes": "Source contains traditional-script characters; preserve exact text pending script review."
+    },
+    "3159c6c8-3049-5356-b164-fee1bb53079b": {
+      "binding_sha256": "6f19e37710f21b7f99bc6d1fb0792e5475ca141677c11381e803d3ee5db9b6b1",
+      "include": false,
+      "notes": "False boundary: want followed by go-to, not think-of."
+    },
+    "94d8e02d-321e-5279-8b69-db023a786456": {
+      "binding_sha256": "fd4b9d770b4a5043dcce0e3bcccb7a68f78921b48038de903f1e1889fdbaebc6",
+      "include": true,
+      "notes": ""
+    },
+    "fbf04a55-711f-5910-958b-a11c536e5008": {
+      "binding_sha256": "679f12cc24aecf9c5fd8451fb9e44fc8f9bc0f766b2c2a520c6a77481157efc8",
+      "include": true,
+      "notes": ""
+    },
+    "9c60a11c-58d9-5982-9529-e42fdbebcda6": {
+      "binding_sha256": "cf65e47354dfb37571441ad36af0861d714f288ec7200b1be4be207cdcfd28e8",
+      "include": true,
+      "notes": "Bare evaluative statement about a country; assess situational context."
+    },
+    "4b03738b-ba10-518b-846e-26010549a023": {
+      "binding_sha256": "d4500fe7ed6d8adedccd363bd349a13ed8af38ca58d62223c63087d6abc796e0",
+      "include": true,
+      "notes": "Chinese certain and English convinced may differ slightly."
+    },
+    "32c0cc91-4c3f-584e-b1a4-87a40df59b3c": {
+      "binding_sha256": "d5db8c60dc9d74661aae11e1233c6363810ef9f5f47690e93bb2a999209a5d75",
+      "include": true,
+      "notes": "Colloquial old-man wording; assess tone."
+    },
+    "faa52466-cbb1-521c-9fa1-cb097163be6f": {
+      "binding_sha256": "0b75fc08a00b5c729f3bed045572c556b157854becfaf469d6f2980320dbf002",
+      "include": true,
+      "notes": ""
+    },
+    "d1ded7a5-bd5c-53f6-bcc8-a85341da14e2": {
+      "binding_sha256": "27892f893893481ed554f5c6747ed75bc3c364643e886507897246b113814b35",
+      "include": true,
+      "notes": ""
+    },
+    "0ec18b4e-980e-5df2-b767-dc82da9d278c": {
+      "binding_sha256": "ed0a31cbb489479958696fb21de9d442b2b14641b288839be6cf746ca8031180",
+      "include": true,
+      "notes": ""
+    },
+    "0bd13027-e874-56b5-b440-a0d99fec099e": {
+      "binding_sha256": "10d9d7c8853d3de25d1a581e915b9b43e164e9a5f9175552fe61e7013c46554d",
+      "include": true,
+      "notes": "Elliptical agreement needs surrounding discourse."
+    },
+    "48b452fa-8634-53b1-9587-6f32b419c474": {
+      "binding_sha256": "85a6a1703011e7006321df99afb4b4b8a7c0d81a0a6d93fef665103fb6a903e4",
+      "include": true,
+      "notes": ""
+    },
+    "3cadbfe2-f87a-55e0-872c-5e7b1b97affa": {
+      "binding_sha256": "6443b6689bd2682c48914875771013ee5ef8637747ceb028f0fc57cb53b552fe",
+      "include": true,
+      "notes": ""
+    },
+    "b34f367d-ceb1-508e-8967-43dbb699a6b2": {
+      "binding_sha256": "ab10ea32ea64fa8e7023724a2acf7ebd234fef63b429bae5467e659e6f4b2f28",
+      "include": false,
+      "notes": "Chinese uses the wrong character in the lie idiom; source correction required."
+    },
+    "a6e8ce33-ca9e-5900-80fe-13b3763bc3ab": {
+      "binding_sha256": "3651d0a9f8539b7873f16898165ebee2939c31b0dd12e51f461dfc8fd7cb919a",
+      "include": true,
+      "notes": "English never versus Chinese not-yet should be checked."
+    },
+    "5da90fca-fa4f-5f8c-8536-ff0e446c00a7": {
+      "binding_sha256": "56f8eb8f0f4427ec4f98d405aec3cef354108f3dd122f5f8b2386a916cfd4ec4",
+      "include": true,
+      "notes": ""
+    },
+    "e6c188bf-d227-5ee3-bf60-3eb0544432d0": {
+      "binding_sha256": "f6a6800db875fa885cc181a5c1e713c14f96d760a69fbaa2c514cd0e9168fa19",
+      "include": true,
+      "notes": "Chinese time construction is stiff; assess naturalness."
+    },
+    "a36efc50-0a78-56a5-9601-2f7eefd7b5c0": {
+      "binding_sha256": "823db5610186c5541f8cff4b07cc7ef8c7e8d53f41c26ee6acf128dd38bc053b",
+      "include": true,
+      "notes": ""
+    },
+    "7c2d51a0-1822-55a9-90d7-cf4319e36eed": {
+      "binding_sha256": "4dc9dd89b8d7afb346b6b3fdb2c5e8a9f3bd57bdf24e8215f49795d52a3c9274",
+      "include": true,
+      "notes": ""
+    },
+    "5eb4a3d0-efa5-54e1-81f8-f1d7919dbe60": {
+      "binding_sha256": "775f3213d9633d45f591772fc40b35e133ca5a8be37baf207d414eabb3bcacff",
+      "include": false,
+      "notes": "False numeral scope: twenty-one is not twenty."
+    },
+    "8fa31390-d3ed-5eb9-b5c7-cd72409f5f15": {
+      "binding_sha256": "991bc0aa44961409fb60733b89369d1dee95fdd80987ba793bc9fd2b3e779e10",
+      "include": true,
+      "notes": ""
+    },
+    "ff922b04-a21c-5762-9047-8f5e63f0f609": {
+      "binding_sha256": "50d2faf33804eb698f51d96fef4278e84c36f7ab10362b555dab66213d45cb68",
+      "include": true,
+      "notes": ""
+    },
+    "ff7c0b51-a2cc-5939-9b1a-83d0f96148bc": {
+      "binding_sha256": "6f88912760f061991997dedd8df2302e04393d59fc0c850abe481ad4b84a6479",
+      "include": false,
+      "notes": "As-soon-as-I-arrived construction is not the reference firstly."
+    },
+    "8cf19740-1eae-594d-b3f7-e1d0ea07e00d": {
+      "binding_sha256": "1c6ac2a3da1617c191f647181d39eacb65337d3ac19a419f0b79427ed3032cc0",
+      "include": false,
+      "notes": "Correct-answer verb plus aspect is not the reference exclamation or discourse marker."
+    },
+    "528c57bc-4afe-5a1a-9c66-8b831ca3d542": {
+      "binding_sha256": "5a26a4ba7685d90846821c1e1121e4c8637f383da2b0b6824f6bf7245a961344",
+      "include": false,
+      "notes": "Can-or-cannot question is not the reference emphatic expression."
+    },
+    "b5efd73b-bceb-5257-bff6-a009fdeb13ac": {
+      "binding_sha256": "9b202e3ec83b44c3c72b07898ba1db95bc2ab0fcb92efc049a67c040c4c5d987",
+      "include": true,
+      "notes": "English play and Chinese work/play-with-clay need contextual review."
+    },
+    "a898e729-9887-5cab-99a2-d965096bc547": {
+      "binding_sha256": "f14a70e1306b5f885b6272683d6fbe2cac32c78e20030debd95faea8f522fbc5",
+      "include": true,
+      "notes": ""
+    },
+    "9c7eda21-ad05-56d5-8de0-05456957f7f6": {
+      "binding_sha256": "4e519ed673c27631e7d69f786a4fdf5bfe2d72c41d06856b4e4335e133645b3f",
+      "include": true,
+      "notes": "Classifier-family construction; verify target word boundary."
+    },
+    "92739cdd-21a3-590b-bbd2-edf74f7d7b50": {
+      "binding_sha256": "77874760629cba1d976457bfde6f20a23ea27149c0ee4e32d7834395b930b151",
+      "include": false,
+      "notes": "Ambiguous boundary across give-a-name plus called; choose a standalone called-by-name example."
+    },
+    "d7206db3-c081-5362-80db-1d3a52335f02": {
+      "binding_sha256": "1f99dc9f83419a9d3286c98a9e2f0325bf1685040449fa65c121ebff3c771a40",
+      "include": true,
+      "notes": ""
+    },
+    "649f97ef-a363-54fe-8339-db1d7c3a8d95": {
+      "binding_sha256": "5007f3c4a22189aa0e5f6664e32e6b44b367eb12f9bb991cbd9a0b87d959eed2",
+      "include": true,
+      "notes": "Target occurs within the longer synonymous that-time expression."
+    },
+    "d7b32b54-fde9-50d1-9122-6eb3567dc33f": {
+      "binding_sha256": "aa4d9448981c3fabb53204abc5d55bd973ea1b3a22848e38002bc08503343ea3",
+      "include": true,
+      "notes": ""
+    },
+    "e692d9f3-6df7-5a19-8e1c-f66545c4afc5": {
+      "binding_sha256": "6af7f76b2d9250df0b5cc11212290f982b1cc617969e4e5f90c65ba16ecdfc89",
+      "include": true,
+      "notes": ""
+    },
+    "e1162858-ca2a-5387-ac8f-340868f7c7de": {
+      "binding_sha256": "4376a93c742b63f44aafb4493e0bd95eaf250c8188d1c9de081a18ec5ed73038",
+      "include": true,
+      "notes": ""
+    },
+    "660655bf-98a4-5160-8791-8e2c5a29e6f0": {
+      "binding_sha256": "6016b25fdaad710c0a6ea6c050fc1b071e2d3a7b8a304e51c1cb750086373098",
+      "include": true,
+      "notes": ""
+    },
+    "2c7b44d7-676b-5d80-a596-264a698077df": {
+      "binding_sha256": "791ef42e85ad6cd24b19e170551ddad9f2730e21d6f5906f223653d469633843",
+      "include": true,
+      "notes": ""
+    },
+    "5443d070-2f95-5afc-a3db-665553f9e9bc": {
+      "binding_sha256": "45ba514762bd543f37cb1f25fa1bcb250ca9ce08478d1d3913702f690cb0efb8",
+      "include": true,
+      "notes": ""
+    },
+    "f52b66c8-a4fe-5d11-b6aa-260454bf7848": {
+      "binding_sha256": "2aef866a88b61ceb331e23ebfe47d488ad6aa1f8ad91db235352db4c88d7fae1",
+      "include": true,
+      "notes": ""
+    },
+    "ca8e9016-30ee-5bfc-9b79-bd8d38e088cd": {
+      "binding_sha256": "a5ff33ad0a613f8f4bb84e3cd42e58ba83377b6bddc7a53463eda516bb242745",
+      "include": false,
+      "notes": "Ambiguous boundary inside hand-over-to; choose a standalone give-to example."
+    },
+    "d45dc830-bfd8-581a-9a69-e17616f4d48a": {
+      "binding_sha256": "cf86126c7283adc5b0bfa7eacab7b8feddba78f8686952f85a2ebeadfb4ac091",
+      "include": true,
+      "notes": "Chinese contextual action question versus English habitual interpretation needs review."
+    },
+    "d6918556-4957-5854-a2af-74da2cba0a51": {
+      "binding_sha256": "7e0863591ff2b849d22ef9c09eda7b7d2f5a355d775a488c19376b2960786917",
+      "include": true,
+      "notes": ""
+    },
+    "4ed735bb-fce5-5a6b-82a4-a4b163752737": {
+      "binding_sha256": "c4c0d6c3e67f47c0cb36a939a650f0aeb1261035139fe1e1979e51e7e0c390ee",
+      "include": true,
+      "notes": "English sister does not retain older."
+    },
+    "df51bc9f-2fd0-5da1-aa2c-5d8bca30587c": {
+      "binding_sha256": "454f0bd9c6370025c8a312df349ffc2aad0e796b2c4b1c2afaa48e61387f0564",
+      "include": true,
+      "notes": "Ana versus Anna name spelling needs review."
+    },
+    "ed510993-d8dc-5432-b51d-2909bd3ace90": {
+      "binding_sha256": "9e39d980a1ac0b0e19e3f1298cffed53dba238153ff166b409f5ec757c12ee28",
+      "include": true,
+      "notes": "Bare grab command and English catch need situational context."
+    },
+    "5a470e64-27be-56ba-8564-79416885e490": {
+      "binding_sha256": "cf4330800412d2be0524a2ba83923fc261d136c17f4f8ae06cb7ed5ce301e831",
+      "include": true,
+      "notes": ""
+    },
+    "fbc12e29-8835-54f8-a32f-bfe7e54ddfba": {
+      "binding_sha256": "2cdda881d6a8ae4dc87b3cab44cc1e79e7cbd8bd3c7a67cb42a94182fdce9ccb",
+      "include": true,
+      "notes": "English not-to-mention and target needless-to-say may differ in construction."
+    },
+    "d8be4734-0804-56c8-a79a-c8037eb2135e": {
+      "binding_sha256": "c051b09fd4a8556ed66cc4f304d643f76b2f26724d95c826c4b8aed817c77ad8",
+      "include": true,
+      "notes": ""
+    },
+    "488a6d7b-c048-593d-a2df-370f10276f8e": {
+      "binding_sha256": "dba00cde74e81b1cec1f4e526a282bead2b2b8d80ad1d5b46481e90eafa9b1e1",
+      "include": true,
+      "notes": "Generalized weapons statement is not independently fact-checked."
+    },
+    "5ef28cf9-5e97-559e-9415-d8af8a657768": {
+      "binding_sha256": "80a2d2ea25924a18151fed2b126f64364aef2ab8216cd908404e10e363f6a371",
+      "include": true,
+      "notes": ""
+    },
+    "27bfc7f0-06f0-55ca-b508-701f0b9d8924": {
+      "binding_sha256": "4806c69894fe5cab316a09508c437d84a436c734b5ba2b4d785125dfbcf4909c",
+      "include": true,
+      "notes": ""
+    },
+    "84aaede7-d3b7-5264-842d-bed57f01d387": {
+      "binding_sha256": "3658ad09482a6842d3085ecb8aada9c4c5076b6445112f9ac81e0f332b0bbc71",
+      "include": true,
+      "notes": "Maxim translated idiomatically; assess all-men versus everyone wording."
+    },
+    "3932911d-3e91-5a12-835d-28b3485fbd77": {
+      "binding_sha256": "c8a6c81e615ff2823875b49e6ade47f81315139fd66abf8de580557b590c82d4",
+      "include": true,
+      "notes": ""
+    },
+    "6c2969fb-56dd-555b-8372-54daf87c4e6f": {
+      "binding_sha256": "b1f5045354a27787cf39299c2a0fe69fff7ca1b14dab6c7cd64b8bae07fe37f3",
+      "include": true,
+      "notes": ""
+    },
+    "f18a5f1c-3dcd-5dcf-866c-443cf73c78a5": {
+      "binding_sha256": "f0bf51f725806ef9c761acee459a1496caae17cedb4d1580aace3caebe59aeca",
+      "include": true,
+      "notes": "Country name occurs within language name; review scope."
+    },
+    "0b9aa235-82d7-5487-931b-80720552a86c": {
+      "binding_sha256": "cc63e68be3e0a04c34d106e697738b3a083bbad7048bc60b05f62926827e819e",
+      "include": true,
+      "notes": ""
+    },
+    "b931330e-109d-59f6-aee3-76f29bde9936": {
+      "binding_sha256": "c941fb68e7bb5a58d996858f271782be65550cdd94d5a4317f651565dba0728f",
+      "include": true,
+      "notes": ""
+    },
+    "350a72ea-e98d-53cd-8434-77b2f6289a12": {
+      "binding_sha256": "c6b4e8908090207cfb6d927439096c2b416ef726a975399d930dda69d57d4f5b",
+      "include": false,
+      "notes": "Conjunction plus speak in a maxim is not the reference as-far-as construction."
+    },
+    "fa237ef6-8d29-52c5-8f7a-3f29c6e41763": {
+      "binding_sha256": "a7e3809a18d3b3fd2f2357a047325b0b698ae0b15a9d184dddbc0b2fe5aa970b",
+      "include": true,
+      "notes": "Source has an attached erhua suffix; review contextual pinyin."
+    },
+    "c831538a-d3c7-5152-99cc-cadb2717d1ad": {
+      "binding_sha256": "c9b830c277871ad31dbce5a5a4dd216c223ef3768333b045015cc68beb184947",
+      "include": true,
+      "notes": ""
+    },
+    "8ddf5a92-21c9-5ba7-962c-b46276cb8ba3": {
+      "binding_sha256": "bd73703dc7443eb56b41be63e6d7f99bbc7934bde267adaf8609987f05039e62",
+      "include": true,
+      "notes": ""
+    },
+    "68ba1fcb-33d7-57bd-9e4e-e5d7857879f0": {
+      "binding_sha256": "9bc316fa0399a6edeffeca72e2ddec12b7c4d4c170a6df0926696f89ec8906f6",
+      "include": true,
+      "notes": ""
+    },
+    "a6b6fd08-0f63-5b42-967f-3b2fef8ebd2b": {
+      "binding_sha256": "80829160829565304ac6114abbeec2a9f48eff2fbc1e16d88ef533ad344681c1",
+      "include": true,
+      "notes": ""
+    },
+    "70aebd2e-d002-5009-bf0b-5add3fde8e13": {
+      "binding_sha256": "eeaf279ce2ef571db1b77314a4ad35a0b70a16596ecf9e767a1dd4984c9b741a",
+      "include": true,
+      "notes": ""
+    },
+    "a0ef63c1-8934-5dff-8bf9-4c5956c12ed2": {
+      "binding_sha256": "5b94013c540b74dbacf0f5cb915a35d61881e3f1f35bd076a177450aa31da90f",
+      "include": true,
+      "notes": ""
+    },
+    "5594f72e-cfc7-5966-b762-a7df19624c44": {
+      "binding_sha256": "971bacd33edd622be9fe1c7a56b8dd8cb6de4b7be4bc46326ff122217d7515a2",
+      "include": true,
+      "notes": "English always paraphrases each-time."
+    },
+    "9a8aed57-a067-5fdf-b35e-ce3d4ae800a7": {
+      "binding_sha256": "59fe8aa8c9ed0e19e4433de61e2a5b674231fa2e01132346027f0a7c9204f793",
+      "include": true,
+      "notes": ""
+    },
+    "b5af6b7c-5706-5e72-a083-1033d0514d6c": {
+      "binding_sha256": "f5452c474c6aa84e5a5a46db9ca89c38d53ff6e5fff677c2188243e660378e20",
+      "include": true,
+      "notes": "English brother does not retain younger."
+    },
+    "c0c81548-2f15-594f-82ab-98a1e3a363dc": {
+      "binding_sha256": "f39fd7e22f285d7d978221df23b8ff1918e880545b4ef02b74662e9466e0f4f6",
+      "include": true,
+      "notes": "Public-transport abbreviation occurs inside bus; review scope."
+    },
+    "1544c70b-7b7b-55bb-b44b-783683917da5": {
+      "binding_sha256": "904936b5b1be68e90802aac0db5ed692e89c394ba7dcd20bd2911f55f575babe",
+      "include": true,
+      "notes": ""
+    },
+    "d17a3f61-8243-563a-a835-7c7c36c868f8": {
+      "binding_sha256": "55b8795345a9931aef69bf22985134e476c71a24221d4e3802df95b6a558db91",
+      "include": true,
+      "notes": "Check Chinese-food versus lunch reading and noodles versus pasta translation."
+    },
+    "999cdada-6053-5349-9d9e-9eda0711a87f": {
+      "binding_sha256": "74ed725a7ceacee29fe5ea46b0e7712f8e7e473119d0b6e8a64e28b49e55668f",
+      "include": true,
+      "notes": "Currency classifier phrasing is awkward; number reading also needs review."
+    },
+    "8b79698e-9791-5965-b24e-d8918e04a209": {
+      "binding_sha256": "85197a058120f683631bbacd950a799d4f9af47df7e17d6b9743dfded31a2e29",
+      "include": true,
+      "notes": ""
+    },
+    "cf437394-2d9b-5dac-8b6c-8042817edc96": {
+      "binding_sha256": "352069f688d94fe0e7945af53e8b60b1ed670e8de87d7c80b85fc2de18186fba",
+      "include": true,
+      "notes": ""
+    },
+    "779f9e43-c42e-5974-89b6-9a86f9529078": {
+      "binding_sha256": "3a32b091d2343d77d18663600cbbdf0fddb49d2be5e3d114e8a72f7e6d1a8a4e",
+      "include": true,
+      "notes": "Historical claim and English omission of cannot-shirk wording need review."
+    },
+    "9edb2c67-b073-593d-b9f3-2adfaaa689e7": {
+      "binding_sha256": "833f0b06b19af69823369fbc2e9696a802c729d14e08cf1a57dfa414e11a8c66",
+      "include": true,
+      "notes": ""
+    },
+    "6a340e42-56fb-544a-916f-71a80df13a4b": {
+      "binding_sha256": "a79f5de9b3b68c3588139e032028af849f47ed50c4fac92f70b8d150182ff0cb",
+      "include": true,
+      "notes": ""
+    },
+    "305ef3ab-a986-5236-b85b-17f2ebfe2fed": {
+      "binding_sha256": "c04e81febf2aca981dd71e3fa2fdf572eb4fd449f377a96c6b17f1f64364f76d",
+      "include": true,
+      "notes": ""
+    },
+    "6aef44b1-1b0e-5e1e-b1ff-96b5187762dc": {
+      "binding_sha256": "618cd5439bbb0abd18c011a3a52a3430fbed39c06971ac745efef094260967be",
+      "include": true,
+      "notes": "English this differs from Chinese here."
+    },
+    "abcb5814-acd0-553c-886b-894ee208a00f": {
+      "binding_sha256": "4a2ce67c438718a75cdd083a3e866a88112c5876ec12c2de55292a59145451dd",
+      "include": true,
+      "notes": ""
+    },
+    "08abd062-0cba-545d-a061-edd44ebc1390": {
+      "binding_sha256": "8b0095aac4d9130c81a4773b6a7e0a54ce3630ab0731204a17dec689760ceb2e",
+      "include": true,
+      "notes": "Part-of-a-fixed-phrase use; review how it models some kind."
+    },
+    "928ef49a-7256-5c9a-a44d-476a909c6cd4": {
+      "binding_sha256": "1f3bdf8cc5a6e04359e0d74bfb829fa5151ba2aaf0e1e8dfc8e00657f1e78935",
+      "include": true,
+      "notes": "Broad national-character stereotype; review situational usefulness and tone."
+    },
+    "4a1601db-538e-5d9b-a6ae-79770289907d": {
+      "binding_sha256": "dfc4990d3bc617d18e09e1c6db9622880604b59ef346477159387e0689914d65",
+      "include": true,
+      "notes": ""
+    },
+    "cd353acb-f2c3-5b40-b615-6d229a303a5f": {
+      "binding_sha256": "9a3d5fbf4ff52654fce6139d251e5f4fb2666b30673ba0f4555d119ab9eb38d9",
+      "include": false,
+      "notes": "False boundary across meadow plus on; not the on-the-ground expression."
+    },
+    "429416af-746e-5af5-838a-cdb3338aa3be": {
+      "binding_sha256": "a5dbf89c24943c28a120b341b72dd9383d9b307ccffc3532e34d58b4eb6616c9",
+      "include": true,
+      "notes": ""
+    },
+    "67c77418-b33a-57f7-9db0-8d53631b9ce9": {
+      "binding_sha256": "86a2aa617e900c54be31cd49eb8015170abc8c11dd611238eb1bc9417eabd53f",
+      "include": true,
+      "notes": ""
+    },
+    "8f5657e5-1aab-5005-a16f-b5b1fd5fda43": {
+      "binding_sha256": "fca7256d4a4a6e3a73ce443ac4daa61dbce7ef1079565577385d39b6d70cd2ec",
+      "include": true,
+      "notes": ""
+    },
+    "828287ba-65c5-5cfb-9235-200515c7bc42": {
+      "binding_sha256": "94346058a7d15920c023706b281828ce97df77401ec7104d995e9aa0184c7e07",
+      "include": true,
+      "notes": "Literary imagery rather than ordinary dialogue."
+    },
+    "24f87ce8-5140-528d-a448-a8cb6e78288f": {
+      "binding_sha256": "ca8045711ca38feea86a911ea764fd5dcc536a3c97fafe1a17eb55bfb71c78b8",
+      "include": true,
+      "notes": ""
+    },
+    "31233137-97fe-5c6b-9a62-ced45630df91": {
+      "binding_sha256": "06dc3f8d4408a1e510caba69b50684d214313ed95e8d0040e78bff57827d6e9f",
+      "include": false,
+      "notes": "Substring inside not-know longer form needs lexical review; choose a standalone reference expression."
+    },
+    "ed72b769-d96f-5c9f-bcd1-04ea8dfa8b6f": {
+      "binding_sha256": "188c78e1a3cdc2672e28b247c2bf7dc884b4ab3f97fb5b3415ff2ba2c229812f",
+      "include": true,
+      "notes": ""
+    },
+    "8b135b46-3801-5db3-b715-70039946853e": {
+      "binding_sha256": "7e5aa13371f0cceef554235c543403770091bbe897754ef556812ed35f956aa5",
+      "include": true,
+      "notes": ""
+    },
+    "59efd165-a1cc-54da-81df-128b254a579b": {
+      "binding_sha256": "0bdbb6ad4c807f2caec0888ca6968dd9da2a1aa4729b81bc2530888e014fa03e",
+      "include": true,
+      "notes": "Chinese can mean allowed or asked to attend; English selects asked."
+    },
+    "a624783b-09f1-51dc-a8fd-ed1f625e5d00": {
+      "binding_sha256": "252c6d46c23ffba46fe580ae5ecfbe0346d0ba7cb9b1ab25a270905969a06ca7",
+      "include": true,
+      "notes": ""
+    },
+    "61340357-6067-55ec-b842-04b6945c93dc": {
+      "binding_sha256": "53c92e5f426fc8e9e4b9b47d5cd14369f67d0aa2fb9d876db0e8a3c3dca7b777",
+      "include": true,
+      "notes": "English elected should probably be selected for films; numeric reading needs review."
+    },
+    "c1dda02a-2808-5073-9661-4e2d7dd2d3fc": {
+      "binding_sha256": "65c7ff8a7fcaf6e03d85c1fd0079f1e160e63ec4ef312e1fffa4a13ea80eac89",
+      "include": true,
+      "notes": ""
+    },
+    "94c216ff-5e85-50fa-964a-bdf262a680e2": {
+      "binding_sha256": "459681eb9defd4326b005ec461ba9d2bde53db94f0485da3a5f603892a04382b",
+      "include": true,
+      "notes": ""
+    },
+    "fd3ccd3a-c315-5d46-83c5-575001753f87": {
+      "binding_sha256": "18803e94eb29b6a8e8f47a54490e5c071a9b8a690b2279f87280a8082015e611",
+      "include": true,
+      "notes": ""
+    },
+    "546a7fa3-c5bc-50f2-a8cd-cbe6419ae3e6": {
+      "binding_sha256": "82477079160f5b82d82ddb152bde052b2d20d4e8697c834d3e87f34fc664dced",
+      "include": true,
+      "notes": "Loanword for pie needs lexical/pinyin review."
+    },
+    "62ff3225-5261-540b-9215-87acba2c115e": {
+      "binding_sha256": "1251c3e655f0b244f1cd9526a34d52fe18583e1ad665593b1f91f82232527172",
+      "include": true,
+      "notes": ""
+    },
+    "30a10064-f386-589d-a98f-142bbb80428d": {
+      "binding_sha256": "f2faba494c3ea93e42b68d40ff357188c3035e49d173ab9f34af8d827baf63f7",
+      "include": true,
+      "notes": ""
+    },
+    "3bfccbbb-f8ae-59af-9bbc-c0398eefa1ca": {
+      "binding_sha256": "da56a79cab41596fa0e9f5145d62c6c67677d6b549188fdacee4d582fdf2326d",
+      "include": true,
+      "notes": ""
+    },
+    "62396240-154b-5a11-8ab7-af4e6c31822f": {
+      "binding_sha256": "2f73a725f21eafe5e7119497491ebd9b4990ca90c97cf3f2d669ba7b3b2969ae",
+      "include": true,
+      "notes": "Colloquial mumbling expression and aspect marker need naturalness review."
+    },
+    "c8500eea-0dd0-57d1-863b-200ccc49216e": {
+      "binding_sha256": "541d30cd362711149127f536564a8ff7a7b74b145a9bebcea31169a070c13e68",
+      "include": true,
+      "notes": ""
+    },
+    "9480c2e8-0a99-5da0-9a1c-5c0cc8955adf": {
+      "binding_sha256": "472fbe68afa8e414cc8ff54b30c2dc7f9dad0a45155e602f7b1f4ce4f2c13494",
+      "include": true,
+      "notes": "Numeric class size requires a contextual reading."
+    },
+    "1319f487-aca9-56c3-a550-7c4f9045af79": {
+      "binding_sha256": "09597668a0c6dc5d313353f47d864bc602e86be8e653672fce87af3ac3143728",
+      "include": true,
+      "notes": "Chinese bird-feather collocation needs naturalness review."
+    },
+    "4e5ef1f3-2ec0-5d99-9e65-b57b27010279": {
+      "binding_sha256": "a6ccdfe129480d5ac3e38d6e362a588d0f6943b2bceb5ad333d12de399621ea8",
+      "include": true,
+      "notes": "Source has directional come ending after sit-down; review scope."
+    },
+    "203d8d5e-9441-5abf-83dd-7e9c3f973d02": {
+      "binding_sha256": "81f587b02fb0ece19a03dbd2c1dab4a5baa5af9c58fb08a01184c204c1742d81",
+      "include": false,
+      "notes": "Entry gives jin4 while the referenced ordinary expression is jin3; pronunciation needs explicit reconciliation before assignment."
+    },
+    "d22d6295-e3b3-59c3-9309-8516a93358fa": {
+      "binding_sha256": "b49299bab0caac9c3ac648d0a61cecde207ce0238aaaeaea1683d0ef227cb186",
+      "include": true,
+      "notes": "Political slogan with missing final punctuation; evaluate context."
+    },
+    "4a1e3f66-7250-5790-807b-fa74d7501736": {
+      "binding_sha256": "e77f899bd58fbdec7051ad83494d54e82fc9f52283cb7ea641170945b09f28fc",
+      "include": true,
+      "notes": "Chinese question wording sounds translated."
+    },
+    "5d6f524e-7658-5770-90cf-1f9c99537475": {
+      "binding_sha256": "1dfb53fe7ceac9deaec41a1b25b2cbcd9e188756635768d80bac2fd1cf0692ec",
+      "include": false,
+      "notes": "Ordinary negative existential use does not match the listed reassuring-response senses."
+    },
+    "a2c49fd8-8c16-568d-ab2a-3dd44521be13": {
+      "binding_sha256": "f7b7b94386e5a7eb877426d126977d2e87f8a44f6628bd62776e599b25d8e1cb",
+      "include": true,
+      "notes": ""
+    },
+    "420ad814-ea7e-56a9-86e8-b17bdff4af2b": {
+      "binding_sha256": "f713ffe15356df0975ec65ff67853dc90adf39012b5cdbdec747bb94fdbc2782",
+      "include": true,
+      "notes": "Chinese asks how many were poisoned; English says how many people, with a specific accusatory context."
+    },
+    "90bd4d30-338b-5f20-845d-d33def304e55": {
+      "binding_sha256": "409f7eac9ceab894a30406e45bbf917db5c21dd650524101b060193f2729d783",
+      "include": true,
+      "notes": "Chinese direct restaurant object is colloquial; assess naturalness."
+    },
+    "913dde8f-7792-5d97-bb0f-747df39b1cef": {
+      "binding_sha256": "e746aaf22ff69fc03f24f8e25156b5bee8735ea962edbe6e6e328e0085592a12",
+      "include": true,
+      "notes": "Target appears in last weekend; English omits last."
+    },
+    "0ecc9f38-1651-5a2c-b1b5-74aad418aae1": {
+      "binding_sha256": "9d51225206e0b0aa589ab10065e1cc7acfb8efefac964eedbc2f36154387a8a1",
+      "include": true,
+      "notes": ""
+    },
+    "a3557666-a8ef-5ce6-8420-de0a798aa3d6": {
+      "binding_sha256": "1dfc9f5402f306c6d4c54dd0f07db6af80d61c37ec4ee98f63e49d4462b9f6d7",
+      "include": true,
+      "notes": ""
+    },
+    "37cd83ad-8ed3-53ff-8e9e-fb8de95d140e": {
+      "binding_sha256": "2a65b45994f46f4712e18ae5da98079d01463fef72f10fa16cd4038f5b370ce8",
+      "include": true,
+      "notes": ""
+    },
+    "fbaa65bb-4075-5674-aad3-ca0bc23e7515": {
+      "binding_sha256": "9edb31bcadaefa43d02c9aec208d62713311f31add5716c48e32205452438a0f",
+      "include": true,
+      "notes": ""
+    },
+    "3ea3bbbd-db97-5aef-8970-b6ea50518153": {
+      "binding_sha256": "97039074753b1669c2e1356c8ca53b53dd753ecac62221c131fe8aee5a07e03a",
+      "include": false,
+      "notes": "Earlier bedtime is not the target breakfast noun."
+    },
+    "f65e4531-2847-54bf-bf44-ddeb16ffd251": {
+      "binding_sha256": "7eb0dcd8976fb88efa0f53dd2a94a75cdd1dd08e1a6298e854978e3447730566",
+      "include": true,
+      "notes": "Attached erhua and colloquial action question require pinyin review."
+    },
+    "7496a1b2-1f90-51ef-9845-e5b9f53d7f6b": {
+      "binding_sha256": "2a10a451974e780cd6d3af19649f9344cec03c745dc12ff9b85b5962f7769291",
+      "include": true,
+      "notes": ""
+    },
+    "f8cafd04-6eb6-5d5e-a63b-5e780ffa411b": {
+      "binding_sha256": "54b49ea1646c985ce424a3c22cd21fa31ff22d30d6b26b4df5709fd051a05dbd",
+      "include": true,
+      "notes": ""
+    },
+    "fc1d33c5-fb3f-595a-a680-e85eede6b716": {
+      "binding_sha256": "27b88319a9024702a7b0a361049f609938970b2099a40b4216aa579a4bce8acb",
+      "include": true,
+      "notes": "Generic claim about boys; no independent fact certification."
+    },
+    "15f7530c-e988-55e3-9530-4106802b165d": {
+      "binding_sha256": "25163342c659e08b2c44d8a001a4a7e24284e65897a113f00654bfd1d34ceb0a",
+      "include": true,
+      "notes": "English Christmas is soon is stiff."
+    },
+    "bec23462-a30d-55e8-a405-b831ff8b8d90": {
+      "binding_sha256": "90b695d205b46b2512b0e4f671dd5d77d9450422f6e6f8da4abc24fe3a76e293",
+      "include": true,
+      "notes": ""
+    },
+    "729639bc-e6f7-58e5-86a6-3fa8ee478684": {
+      "binding_sha256": "f3e2719c13d2787f16e795f98755fb2421b329a44fa848f3307ef0b873c773e8",
+      "include": true,
+      "notes": ""
+    },
+    "9c9f1a07-7e33-51bc-a09a-419bbecdc571": {
+      "binding_sha256": "8bd7f6590ad3cd006a06c3065f80fa3b581349d336c4c1b6a40bbff60b7cabd4",
+      "include": true,
+      "notes": ""
+    },
+    "0a80fc2a-0fc6-5aa5-a4b8-d063eb6e7c9b": {
+      "binding_sha256": "01067af6611d861729997eb7abedbc561783d23632120d94d7ebd7b3c5f3b3ae",
+      "include": true,
+      "notes": ""
+    },
+    "6d615197-ed4b-5d5d-8291-452150988299": {
+      "binding_sha256": "e68246b3d4b30390710310fe99166de2fef6788c3ab6f0108f7a742ef7308200",
+      "include": true,
+      "notes": "Portuguese Guilherme corresponds to William; verify intended name identity and reading."
+    },
+    "42823e10-ae7d-5d2c-b45e-08d9966116c7": {
+      "binding_sha256": "3c7c7ac24aae6b925a7ef2082713cea39cbeb15a72e1c2dd7b07717ab934839d",
+      "include": true,
+      "notes": ""
+    },
+    "9cd33b1b-e30c-507b-a93c-bd1786972524": {
+      "binding_sha256": "0c44d709c4c0380dddb80e2c1230812e3e3226647c459e42c4e21048d1050bdf",
+      "include": true,
+      "notes": "Percentage construction requires reviewed numeric pronunciation."
+    },
+    "890e66ee-d804-53cf-b2af-66679a8d53b8": {
+      "binding_sha256": "e9c11aac939a3ea409dec755c204383b04c94a12ff2a411b39a653db97b33078",
+      "include": false,
+      "notes": "Month-name usage does not independently model the reference eleven numeral."
+    },
+    "6b7f8ced-ba5d-5454-8320-7aad8cc4a160": {
+      "binding_sha256": "9dc9a1d2cfec955ca7ed1190da99d0a25bf18fc90ba1ec473bda09a3b45ef717",
+      "include": true,
+      "notes": ""
+    },
+    "9022efaf-063c-5b3f-aafc-6739a148c0d6": {
+      "binding_sha256": "f3b9fbb281dcad211b2220fc505fc012d8ed7a69d98404ef67fc54b952941780",
+      "include": true,
+      "notes": ""
+    },
+    "1a9eb1a2-fb26-5874-a955-51fa207d3471": {
+      "binding_sha256": "8828d88b1d23bdda1fac8e7dc852e0d1c2cead12e15b4ce56e2c0f95f318754c",
+      "include": true,
+      "notes": "Target occurs within a-short-while expression; review bound scope and erhua."
+    },
+    "c3b8776a-628c-585b-80ac-dbf1a960ac25": {
+      "binding_sha256": "8babd629cd48e6e64c9f8bd102ad55ff3aad325f7ea713f78dd1802d99b304aa",
+      "include": true,
+      "notes": "City nicknames and transliterated English need cultural/contextual review."
+    },
+    "a03866ca-c7b8-5472-91e3-3a9c5b6e60ad": {
+      "binding_sha256": "0c1794084c5fed0dce8ce57cc6178d8577731fb585db267f3d41f038ace5e4d3",
+      "include": true,
+      "notes": ""
+    },
+    "568b5ca1-039d-54f7-8078-56923a7da020": {
+      "binding_sha256": "39e9a06f5d9507362b7bd39767ef33873c772abb0c72b7d972444fa1540a5a80",
+      "include": true,
+      "notes": "Fixed second-nature idiom; retain figurative context."
+    },
+    "5f21d0fc-0353-5041-ab41-a6e913246854": {
+      "binding_sha256": "041eafe1041ad31eca0054765a5feaf2d388149b64b3be9a1bf8de96cf8d8c03",
+      "include": true,
+      "notes": "Arabic occurs inside Arabic language; review scope."
+    },
+    "3704acb3-e11a-57ad-a20c-143f12ea22e4": {
+      "binding_sha256": "198c0a60eb2361145e8dcff89d55a288a01b9e4ced32685f9845414fe384ef13",
+      "include": true,
+      "notes": ""
+    },
+    "55593032-518c-509c-9f23-82419c784a77": {
+      "binding_sha256": "81e84a798d25cc9f5485f8e3310196bffca5fc235187cf6d4b0156258e6eaa0a",
+      "include": true,
+      "notes": "Russia occurs in Russian-pop modifier; review scope."
+    },
+    "1068f8df-9896-5b3c-b5cb-1f85b0c05565": {
+      "binding_sha256": "021ed2f10dfcae9b64995aa255b43511a61d0aa9cdc28db9e12f7b88f4762b62",
+      "include": true,
+      "notes": ""
+    },
+    "adc79612-abee-5499-bd8b-ba39ef5bac05": {
+      "binding_sha256": "3bab62513dd9916dac3d8311579c5e6598cb238450940be1aac18c521a216e02",
+      "include": true,
+      "notes": ""
+    },
+    "cf723e9b-1b23-5149-9fc1-6b311c2a754f": {
+      "binding_sha256": "f30315f15ab1e2807f46caafbffa12e340cb514af05aa58017ec1f297ef4f370",
+      "include": true,
+      "notes": ""
+    },
+    "251c3dce-ecb4-5288-94d4-b24b99e07efe": {
+      "binding_sha256": "c781b467cb38b8d54f96e025ed0828627fb53168ecd14e9b66b3f75bb0d20e6e",
+      "include": true,
+      "notes": "Time-sensitive geographical ranking is not independently verified."
+    },
+    "ff6c6dfd-910e-531a-96b9-28bde18476d9": {
+      "binding_sha256": "799bb8d50e352e5bb4c57e75f01d3f105730e1807a5692f6699d2170b94afbf6",
+      "include": true,
+      "notes": ""
+    },
+    "8f09e8b8-c0e0-5b72-840e-1718f5808ffd": {
+      "binding_sha256": "cdad67027b5b9233f13290cd37f99618e03224d5795c871b9e50c460ae59ca64",
+      "include": true,
+      "notes": "Check the negated adjective construction and two-sentence contrast."
+    },
+    "0cd1c282-62fc-5807-8bcf-a1a95fdd10eb": {
+      "binding_sha256": "c9014f0795709ed00205432aa534d2f0e8c1804db32e6b43e14aa7780abe2747",
+      "include": true,
+      "notes": "English wrap-it omits explicit take-away wording."
+    },
+    "caf398c3-c0c1-5ac0-9755-2b525bd418ee": {
+      "binding_sha256": "663b9ea90807798db72d93b30614dba796f9c212ca3f48786c58e60b4b1f1d10",
+      "include": true,
+      "notes": ""
+    },
+    "100bfad9-e909-5d3c-8f95-5387349618f0": {
+      "binding_sha256": "8b4900815c195845c5c0bae41e11e697c69eefada0135d1ddcf3f0276b30ef6d",
+      "include": true,
+      "notes": ""
+    },
+    "16691c3e-0bb8-54b9-984f-d34466107f02": {
+      "binding_sha256": "9580a80836eb4480a08393e8f323126c72844e80f6117ee5f7dc2c97bc8699b2",
+      "include": true,
+      "notes": ""
+    },
+    "9fb095fc-dabe-5c52-acb3-ca5a785bd3f3": {
+      "binding_sha256": "28f227f7adf019fd03a03c249545fdcb4cc00e2a92eeaf71dad67cd850a18d70",
+      "include": true,
+      "notes": ""
+    },
+    "6db1ba8a-4fc1-5917-8498-a8cd0f806d83": {
+      "binding_sha256": "035a870385eb22d1ac4d1949922d325d5c047f7ee978334542a8b23542bcbe56",
+      "include": false,
+      "notes": "False boundary: large family is not everyone."
+    },
+    "6617c20a-f8a6-5b47-a718-5ad756676b60": {
+      "binding_sha256": "8e2c5837fbbecd89406c635bd020fcda8ffb3d38ad57453bebf4a2ac56d03bd9",
+      "include": true,
+      "notes": ""
+    },
+    "55b2acdc-9dbb-5ca8-8d4b-f4efdeb38d6a": {
+      "binding_sha256": "0edce4e20581a649c16d5ce3ee978d1cc9fe48e4fd3beb7d5e0250d9724df441",
+      "include": true,
+      "notes": ""
+    },
+    "8ecd9a2e-7026-5ccb-9472-4ce996432390": {
+      "binding_sha256": "0ffe629b5df067763332ffc965fe1e4408a262790b615ba9a495eb1070d66eec",
+      "include": true,
+      "notes": ""
+    },
+    "cd1970a1-dde1-5157-bab5-49227719d388": {
+      "binding_sha256": "29603cacc5794be3b28f6a25d030d6eb6a43322183a9b2945e8569a5a12b014d",
+      "include": true,
+      "notes": ""
+    },
+    "428f9113-92a9-56d4-b004-e7a2caf70026": {
+      "binding_sha256": "309848a79902c06d1e66d73c2b6cb877633b5a8ec8a752937c199d6ac6bf6dab",
+      "include": true,
+      "notes": ""
+    },
+    "3cf4a807-5cb7-58cc-905c-d34a1f4564a9": {
+      "binding_sha256": "3586328d0d571aebb8e6194313a49c572293416cea170e3cdfc38dd0d01e0588",
+      "include": true,
+      "notes": ""
+    },
+    "8d048cf0-e683-5840-a4ca-0a9ddc5d80dc": {
+      "binding_sha256": "812ed1f9f6b10ae093ef36755675e5fdef68cfaa3c7ca5c88f6da60dcfdd46ce",
+      "include": true,
+      "notes": ""
+    },
+    "ec14c2ed-ca60-5967-b56a-509e0fab3514": {
+      "binding_sha256": "4470c4387c74f7b9aa52164bb20d75eb3088f649a61adbb2c0c37c6f53225c51",
+      "include": true,
+      "notes": ""
+    },
+    "615decb7-b73e-5cd6-bf0e-2cfed97ec0aa": {
+      "binding_sha256": "c5604681f04531da85a047aac1267faa11ca911a6305764b75f1d0a6f169b1c8",
+      "include": true,
+      "notes": ""
+    },
+    "e289bafa-4cee-5c00-9117-9151e8411d09": {
+      "binding_sha256": "3e8968234d8955e3686a4244274e27809c25e69c7ad29dc33c7bef7880774cbc",
+      "include": false,
+      "notes": "Study-at-school use does not match the displayed read-books sense."
+    },
+    "3dc70b58-4c1f-5f92-9067-49aeb61cd54e": {
+      "binding_sha256": "fb13a3e392e4e8845564d63f1d943e37b314bae17b62f269d56b628c3b14ba84",
+      "include": true,
+      "notes": ""
+    },
+    "966e4b70-9b4a-5d51-9607-39d18659786c": {
+      "binding_sha256": "1aa82895a4371047b76568928df8dadad8082b0c8442d3081312bb513c222a0c",
+      "include": true,
+      "notes": ""
+    },
+    "0de97588-1fe3-5ccc-b3c0-32a7a5c582f5": {
+      "binding_sha256": "3ce1d6d780d51c1409a6791bbce7a6dfa00a6d8545f0927c995599aa7981495a",
+      "include": true,
+      "notes": ""
+    },
+    "26999518-198d-5aa6-b009-5a7f2ac9f498": {
+      "binding_sha256": "def43a965cc03f2668548b60f00198354c8ff60cf60c091db146560fef97f8d0",
+      "include": true,
+      "notes": ""
+    },
+    "1f955fed-bda2-5eb7-a0df-c2bc43dd409e": {
+      "binding_sha256": "4c762ba71731c91d809c7226ec9349cb1e06ab052a2737fde1d032cd85d910a4",
+      "include": true,
+      "notes": "Numeric delay requires reviewed contextual pronunciation."
+    },
+    "fe4995f2-8184-5f79-a5dd-9e857c1d4111": {
+      "binding_sha256": "c1080731b4798ee5ba02e3bddec5b694d2857ad18cb0fcbeddf6a4943a24fc29",
+      "include": true,
+      "notes": ""
+    },
+    "bf567eee-f877-5c0a-a486-1fcfc7789cb1": {
+      "binding_sha256": "d8aa738f05a28afb823a5e7b301888b5e59798f636a890737827cd1f044a4cac",
+      "include": true,
+      "notes": ""
+    },
+    "be9124eb-b7f1-5f95-9b2c-3e234b2e22ff": {
+      "binding_sha256": "96821f4bbf584c0191f7cc6a1cbdd443c473b6acdbe3c8b02eae6110d9e9ef2c",
+      "include": true,
+      "notes": ""
+    },
+    "280f7be7-10e3-5e4d-bbe9-fbb9366fec4c": {
+      "binding_sha256": "70c53984ce32ec5a11ae1564833ac55c34157283b995b1742b1fdcbd9d894866",
+      "include": true,
+      "notes": "English brother does not retain older."
+    },
+    "e190fa15-d0e8-5db4-8575-1c479695d005": {
+      "binding_sha256": "44ddde6a6e834dc21134467c5a4087d30e46d3edc68db35486086593bcbe84fd",
+      "include": true,
+      "notes": ""
+    },
+    "25427044-d831-5636-a918-8d752dab4fec": {
+      "binding_sha256": "4c23706675c5fca36cf22046331eb3ed0912184e4985fbcf55999156d6ef8448",
+      "include": true,
+      "notes": "Chinese company-location phrasing needs naturalness review."
+    },
+    "ee6d8bdb-43b4-5c86-9f0f-c338323eb119": {
+      "binding_sha256": "6d237ce679102996d5bb606d2e306a2f4d947391d0f0cb06f2dd4e636159e60f",
+      "include": true,
+      "notes": ""
+    },
+    "d335a2ac-b5b5-5ddb-9a9b-67ec663cc1e6": {
+      "binding_sha256": "dc8d43e2ab042a6fbbc39828a384b5d2daf1266e5b9479f4862bc156f5204f18",
+      "include": true,
+      "notes": "Chinese ends with an ASCII full stop; preserve original punctuation."
+    },
+    "5ccdd14e-ef38-57fe-8549-983269a54b26": {
+      "binding_sha256": "e5ec8374b109fabdf5fac9949237d8f0baeecc3611f80b8f360295840893ce0c",
+      "include": true,
+      "notes": ""
+    },
+    "34facbb7-90d9-5cf6-bfec-92067041960d": {
+      "binding_sha256": "867bb4c508115d756897fe92932f60867d7e42e51fc217098fdb61b4e5962a37",
+      "include": false,
+      "notes": "False boundary: look carefully is not good-looking."
+    },
+    "3bb1a851-1197-5f0e-8c5e-7e4d89541a05": {
+      "binding_sha256": "2e42d9a6394b83bdad4442835f2945aaa392dbc2c8f80f859f5111db21283907",
+      "include": true,
+      "notes": "Cultural song description needs suitable context."
+    },
+    "e2313b77-724a-511b-910f-4d428bf734c5": {
+      "binding_sha256": "6475d7e80a6c34764f6024e2bd30740303f025d72ba8fde8b49f055954ccaa18",
+      "include": true,
+      "notes": "Numeric departure time requires reviewed reading."
+    },
+    "a6accddb-b522-5e0f-b99a-ac7ecc937933": {
+      "binding_sha256": "dc0ceebe022bc7a2de4375e6da2c38b52873bc9d5c9e640cf80a599140224f11",
+      "include": true,
+      "notes": ""
+    },
+    "bb250052-8be1-5494-a856-9a10cb7ed41f": {
+      "binding_sha256": "b095d9210b94362f6e72c203c70a8c629515c566757e707d123bc76a8c545223",
+      "include": true,
+      "notes": ""
+    },
+    "574db8cc-cc5b-5e9b-9f03-f58d59647525": {
+      "binding_sha256": "7eb4b4cf31aa7bd5223ade19bc468737b5f5e41491f7fdd0c0e1c48f3b80e93c",
+      "include": true,
+      "notes": "English sister does not retain older."
+    },
+    "938756c2-4981-5b48-a4fc-9496ca5b1138": {
+      "binding_sha256": "804c01ca0efa7ffd5d4158a8a0eabd0b38844c96b7eb0b4c88acf87eb5d6f32a",
+      "include": true,
+      "notes": ""
+    },
+    "61e635a3-b667-5708-958c-58ea861a1f53": {
+      "binding_sha256": "c63cd2fa6eaba6fd7cbb0d8d3f8af97ec15e0688e1887a50fce0b193d18ff5f0",
+      "include": true,
+      "notes": ""
+    },
+    "dbc0bbab-e076-5924-b235-4efbf2d93b54": {
+      "binding_sha256": "0c96833a9f9d5cd48775aaa1176a5649ea8e5ef116fee859779b13284abf0a22",
+      "include": true,
+      "notes": "English paraphrases feeling stressed without an explicit feel verb."
+    },
+    "9045232e-b0e9-5cd6-9f7f-871f9a1c7f83": {
+      "binding_sha256": "b8d58b22fbd8831b04c14e01a68a6a9e68ab45435c5428c4f9620c3f93bc5a48",
+      "include": true,
+      "notes": ""
+    },
+    "667ab592-9ca8-5f63-a1e4-8bdd201387fb": {
+      "binding_sha256": "e37803afc52434346e1da353b12ef7a423b369e5b0255c8acdda15b68962197a",
+      "include": true,
+      "notes": ""
+    },
+    "0744fafe-a03b-5c95-b354-a7c489e04a83": {
+      "binding_sha256": "aedc604a460c422773adf42f8e3ab554781a2797626cf03df5d1d28049985980",
+      "include": true,
+      "notes": ""
+    },
+    "d978777c-5daf-57d3-a631-1d097f125f6f": {
+      "binding_sha256": "334f24ed8f5e8dea9eeb179b901bff827b5e833b36fddde2213ad56e4637cbdb",
+      "include": true,
+      "notes": ""
+    },
+    "da5f07d6-4094-5cd0-bddb-c465d3fdc26c": {
+      "binding_sha256": "6d3041bba7b0d5c99e6e6d483b63c6fc7343054377500ed7ba1da6f4169b179a",
+      "include": true,
+      "notes": "English follows-an-example is more specific than Chinese learn-from."
+    },
+    "d08c9bf0-6649-5ba3-89dd-e3dc8a295303": {
+      "binding_sha256": "ff645ae188f134ee44f68a50c03e295e77be0f5e0361d0913095205190e8f6a0",
+      "include": false,
+      "notes": "Negative perfect auxiliary does not clearly model the displayed do-not-have possession sense."
+    },
+    "a9d60701-2882-5050-b70d-deb79b63b4dd": {
+      "binding_sha256": "c219cc7b5bbd24db89d52fff121d0e543f740572f52f2359e8c16773bb34f122",
+      "include": true,
+      "notes": ""
+    },
+    "e4993084-6039-539f-b283-4eeb15e13fda": {
+      "binding_sha256": "a5b42999396d787bfe8662eb1e96b5e245af552717f4d1ac4b0dc7e2c81028bc",
+      "include": true,
+      "notes": "General dietary statement is not independently verified."
+    },
+    "573589ae-354a-569c-9ff3-c75d4b48a6f1": {
+      "binding_sha256": "94bd713932a55f2ca6c9ee111085e08d658676c10d9e5bee6ede230d1fd4deaf",
+      "include": true,
+      "notes": ""
+    },
+    "8b2520dd-cc63-5344-924f-8c6bc1a5223a": {
+      "binding_sha256": "4e4b68e875c99dac03013ee73606a0d4379ff9486722b982a6f5428501f227d3",
+      "include": true,
+      "notes": ""
+    },
+    "3d711146-f7af-57ce-9f71-8dd1cbd23d5d": {
+      "binding_sha256": "1fd3fd25e643938fb1db7629d2858dff79ed4e379d61401596bc8c0377e31cc6",
+      "include": true,
+      "notes": "Chinese obligation is present; English gives past obligation."
+    },
+    "f761e38c-654b-51cd-924d-54c07ff076ae": {
+      "binding_sha256": "e8462ff47070d7bbec30e29249dde22ee628b1be23b734121ae48d76f1e75912",
+      "include": true,
+      "notes": ""
+    },
+    "736d4245-bb1d-5db8-a6ff-5e1b649d192e": {
+      "binding_sha256": "d07aebe3eb870b16c00dbda8a1a5959c560feae4fec45ef8f176c3a9dbbf5af1",
+      "include": true,
+      "notes": ""
+    },
+    "191dd7e2-f240-558d-84a9-8fc5a4b63ee2": {
+      "binding_sha256": "abab48e90bafd38bbe0d24cc7b91bf4d43939e4311d71260b0f334f2dfc6c037",
+      "include": true,
+      "notes": ""
+    },
+    "2750e553-ecba-5245-8722-0ea1b31ca935": {
+      "binding_sha256": "8a7cc42851bf50cce0284c026dcfcc1e062ed91156746325e28a926fa99fd754",
+      "include": true,
+      "notes": "English omits over-there location."
+    },
+    "6a1f87bf-c9b9-5d3a-8732-8d30b5ad2acd": {
+      "binding_sha256": "bf14058118144004bbf43f1300421c76aa353829070697eedaf6b80ef3ddca79",
+      "include": true,
+      "notes": "Target is a demonstrative before a person noun rather than standalone that-one."
+    },
+    "22d5e317-2a0e-5ca0-a136-8880918f5c5d": {
+      "binding_sha256": "9f5924de09a4cdfa5eee04df1ddb0bb8842fd3fd7c72a00b44b641623202b684",
+      "include": true,
+      "notes": ""
+    },
+    "de5453ab-ecae-5e9f-ab10-f181011d9b79": {
+      "binding_sha256": "2f4ad9b37d7590e45003079b34d4b7de41799567f297ddff4ae289e708ad4b82",
+      "include": true,
+      "notes": ""
+    },
+    "a9d3faa1-9a14-5948-b022-20df1cec3ecd": {
+      "binding_sha256": "dbe13ffc8ed0099b6d85ae33f90925d4e0ad9c0b595b6cb1dd33937f26a1856d",
+      "include": true,
+      "notes": ""
+    },
+    "221718aa-a12c-5700-9248-73ea9759a20c": {
+      "binding_sha256": "affb073f1cbe6fdfc5b5f8cda781e1c10165e9647eeca598566e24208bae37cb",
+      "include": true,
+      "notes": ""
+    }
+  }
+}

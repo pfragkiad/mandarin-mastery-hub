@@ -37,12 +37,13 @@ describe('Versioned Level 2 replacement', () => {
     }
   });
 
-  it('uses only the 400 supplied examples with original whole readings and aligned, unreviewed tokens', () => {
+  it('retains the 400 supplied examples alongside separately checked Tatoeba additions', () => {
     const ids = new Set<string>();
     for (const recorded of source.entries) {
       const entry = level2.find(e => e.hsk_index === recorded.id)!;
-      expect(entry.examples).toHaveLength(2);
-      for (const [index, example] of entry.examples.entries()) {
+      const sourceExamples = entry.examples.filter(ex => ex.source?.sourceName !== 'Tatoeba');
+      expect(sourceExamples).toHaveLength(2);
+      for (const [index, example] of sourceExamples.entries()) {
         const supplied = recorded.examples[index]!;
         expect(example.simplified).toBe(supplied.hanzi);
         expect(examplePinyin(example)).toBe(supplied.pinyin);
@@ -76,7 +77,7 @@ describe('Versioned Level 2 replacement', () => {
       const entries = level2.filter(e => e.simplified === hanzi);
       expect(entries.map(e => e.hsk_index)).toEqual(indexes);
       expect(new Set(entries.map(e => e.id)).size).toBe(2);
-      expect(new Set(entries.flatMap(e => e.examples.map(ex => ex.id))).size).toBe(4);
+      expect(new Set(entries.flatMap(e => e.examples.filter(ex => ex.source?.sourceName !== 'Tatoeba').map(ex => ex.id))).size).toBe(4);
     }
   });
 });

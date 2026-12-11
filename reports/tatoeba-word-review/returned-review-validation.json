@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-11",
+  "scope": "Structural verification of returned AI reviews: coverage, exact original/source bindings, CSV/TSV equivalence, checksums, predecessor links, counts and deltas. Not a new linguistic review, independent external certification or publication.",
+  "chains": [
+    {
+      "path": "reports/tatoeba-word-review",
+      "chainSha256": "debf7912cf6b5b4762d570ccfb79663ba1c30137af674e357813b172fc0bebaf",
+      "latestVersion": "v2-secondary-review",
+      "versions": [
+        {
+          "version": "v0-preliminary-ai",
+          "rows": 851,
+          "outputHashesVerified": true
+        },
+        {
+          "version": "v1-primary-review",
+          "rows": 851,
+          "outputHashesVerified": true,
+          "statuses": {
+            "Pass": 588,
+            "Minor_Review": 205,
+            "Needs_Fix": 58
+          },
+          "proposals": {
+            "pinyin": 64,
+            "sentence": 36,
+            "translation": 71
+          },
+          "originalBindingsPreserved": true,
+          "passRowsWithChineseOrEnglishChanges": 0
+        },
+        {
+          "version": "v2-secondary-review",
+          "rows": 851,
+          "outputHashesVerified": true,
+          "changesFromParent": 19,
+          "statuses": {
+            "Pass": 574,
+            "Minor_Review": 217,
+            "Needs_Fix": 60
+          },
+          "proposals": {
+            "sentence": 41,
+            "pinyin": 79,
+            "translation": 75
+          },
+          "originalBindingsPreserved": true,
+          "passRowsWithChineseOrEnglishChanges": 0
+        }
+      ]
+    },
+    {
+      "path": "reports/tatoeba-word-review/batch-002",
+      "chainSha256": "fa7e9baee8667c8cbfd2297e3cd2a3a676d5c92aff0753d5564db88efab81a31",
+      "latestVersion": "v2-secondary-review",
+      "versions": [
+        {
+          "version": "v0-preliminary-ai",
+          "rows": 100,
+          "outputHashesVerified": true
+        },
+        {
+          "version": "v1-primary-review",
+          "rows": 100,
+          "outputHashesVerified": true,
+          "statuses": {
+            "Pass": 60,
+            "Minor_Review": 27,
+            "Needs_Fix": 13
+          },
+          "proposals": {
+            "pinyin": 72,
+            "translation": 16,
+            "sentence": 8
+          },
+          "originalBindingsPreserved": true,
+          "passRowsWithChineseOrEnglishChanges": 0
+        },
+        {
+          "version": "v2-secondary-review",
+          "rows": 100,
+          "outputHashesVerified": true,
+          "changesFromParent": 2,
+          "statuses": {
+            "Pass": 60,
+            "Minor_Review": 28,
+            "Needs_Fix": 12
+          },
+          "proposals": {
+            "sentence": 8,
+            "pinyin": 72,
+            "translation": 16
+          },
+          "originalBindingsPreserved": true,
+          "passRowsWithChineseOrEnglishChanges": 0
+        }
+      ]
+    },
+    {
+      "path": "reports/tatoeba-word-review/review-500",
+      "chainSha256": "a86a52fb9bb93c398dc15dffa2de22b76abdb3948153dfcedb5e2092c491ef86",
+      "latestVersion": "v2-secondary-review",
+      "versions": [
+        {
+          "version": "v0-candidates",
+          "rows": 500,
+          "outputHashesVerified": true
+        },
+        {
+          "version": "v1-primary-review",
+          "rows": 500,
+          "outputHashesVerified": true,
+          "statuses": {
+            "Minor_Review": 48,
+            "Pass": 445,
+            "Needs_Fix": 7
+          },
+          "proposals": {
+            "translation": 30,
+            "pinyin": 484,
+            "sentence": 19
+          },
+          "originalBindingsPreserved": true,
+          "passRowsWithChineseOrEnglishChanges": 0
+        },
+        {
+          "version": "v2-secondary-review",
+          "rows": 500,
+          "outputHashesVerified": true,
+          "changesFromParent": 8,
+          "statuses": {
+            "Minor_Review": 48,
+            "Pass": 445,
+            "Needs_Fix": 7
+          },
+          "proposals": {
+            "sentence": 23,
+            "pinyin": 484,
+            "translation": 34
+          },
+          "originalBindingsPreserved": true,
+          "passRowsWithChineseOrEnglishChanges": 0
+        }
+      ]
+    }
+  ],
+  "runtimeChanges": false,
+  "proposalsApplied": false
+}

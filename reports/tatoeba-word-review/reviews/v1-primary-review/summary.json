@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "version": "v1-primary-review",
+  "parentVersion": "v0-preliminary-ai",
+  "reviewDate": "2026-12-11",
+  "reviewer": "Antigravity (primary independent review)",
+  "stage": "independent_primary_review",
+  "rows": 851,
+  "wordRecords": 673,
+  "reviewerStatus": {
+    "Pass": 588,
+    "Minor_Review": 205,
+    "Needs_Fix": 58
+  },
+  "reviewerSpokenSuitability": {
+    "everyday_conversation": 521,
+    "formal_or_specialist": 181,
+    "awkward": 50,
+    "written_or_literary": 28,
+    "context_dependent": 71
+  },
+  "proposals": {
+    "pinyin": 64,
+    "sentence": 36,
+    "translation": 71
+  },
+  "pinyinReviewed": true,
+  "notCertified": [
+    "native-speaker certification",
+    "actual recorded spoken origin",
+    "audio",
+    "owner approval"
+  ],
+  "outputs": {
+    "review.csv": {
+      "sha256": "675612e9b807ee11f6ae5f6e59e7c11cf43e48306b0b725b7b2c355219ef04eb",
+      "bytes": 718678
+    },
+    "review.tsv": {
+      "sha256": "67abdde07142bca1665357c9a487ba3404f2a794d143c46396e66138635080f3",
+      "bytes": 716659
+    }
+  }
+}

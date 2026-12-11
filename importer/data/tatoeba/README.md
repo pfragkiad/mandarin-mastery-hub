@@ -11,6 +11,7 @@ under `public/data`, with explicit review flags and attribution.
 | `.gitattributes` | Preserves manifest and generated JSONL/TSV bytes across platform checkouts, including bounded part sizes. |
 | [raw/](raw/README.md) | Original download bytes; local and excluded from Git. Read by `scripts/prepare-tatoeba.py`. |
 | [selected/](selected/README.md) | Exact positive-mark inventory and filtered review spreadsheets, with source text/attribution, reviews/tags, raw pinyin/conversions, direct English links and audio licence metadata. |
+| [word-review/](word-review/README.md) | Source-bound preliminary AI assessments of all 851 existing Tatoeba vocabulary examples; generates the separate CSV/TSV reviewer handoff without changing runtime data or approving content. |
 | `teaching-excerpts.json` | Individually assistant-checked complete Chinese clauses and matching English spans from reviewed Pass parents; pinned parent hashes, stable excerpt IDs and explicit check authorship. Consumed by `scripts/import-tatoeba-examples.py`, never loaded by the app directly. Only terminal punctuation/capitalization may change. |
 | [reports/](reports/README.md) | Owner-created supplied-review directory and consolidated review report for the 375-row OK batch, with consecutive reviewer history and separate proposals and partial Round 3 feedback. Generated/checked by `scripts/reconcile-tatoeba-reviews.py`; no app import or final approval. |
 

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "batch": "002",
+  "date": "2026-12-11",
+  "reviewer": "Codex AI",
+  "method": "Row-by-row Chinese, direct English and target reading/sense review; contextual sentence pinyin checked for each Pass. No independent external review.",
+  "rows": 100,
+  "wordRecords": 100,
+  "status": {
+    "Pass": 60,
+    "Minor_Review": 28,
+    "Needs_Fix": 12
+  },
+  "spokenSuitability": {
+    "context_dependent": 15,
+    "everyday_conversation": 67,
+    "formal_or_specialist": 13,
+    "written_or_literary": 3,
+    "awkward": 2
+  },
+  "inputsSha256": {
+    "batch-002-candidates.json": "d4b5ce28cd1b07133bd7202195f1ed629ccffa658dc47fb28c23d0ccc27d5517",
+    "batch-002-review.json": "01e3f1abb10558326dda5880acbfd944f1a014f9d9adc0781313661582760746"
+  },
+  "outputs": {
+    "review.csv": {
+      "sha256": "0723f0fbfdcb0e5c1a0525c44665013f4a83063474ce51d399ecad07e26b2b10",
+      "bytes": 84132
+    },
+    "review.tsv": {
+      "sha256": "d7129fedb0f2878d5dd9027d6294eb56573ca677d3f2ff334d5bb71908a27fd4",
+      "bytes": 83771
+    }
+  }
+}

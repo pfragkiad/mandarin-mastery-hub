@@ -59,8 +59,8 @@ Character bindings refer to raw Characters catalogue rows; pure component presen
 | --- | ---: | --- | ---: | ---: | ---: |
 | characters | 9,575 | SUBTLEX-CH | 5,683 | 5,683 | 99.997186% |
 | characters | 9,575 | Chipola | 4,596 | 4,596 | 99.999537% |
-| words | 10,892 | SUBTLEX-CH | 10,721 | 10,825 | 89.089433% |
-| words | 10,892 | Chipola | 10,679 | 10,783 | 88.887117% |
+| words | 12,738 | SUBTLEX-CH | 11,933 | 12,237 | 94.028778% |
+| words | 12,738 | Chipola | 11,896 | 12,195 | 94.302171% |
 
 ## Method and limitations
 

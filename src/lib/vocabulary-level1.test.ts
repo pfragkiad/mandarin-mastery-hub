@@ -33,8 +33,10 @@ describe('Versioned Level 1 handoff', () => {
     const exampleIds = new Set<string>();
     for (const recorded of source.entries) {
       const entry = level1.find(e => e.hsk_index === recorded.id)!;
-      expect(entry.examples).toHaveLength(2);
-      for (const [index, example] of entry.examples.entries()) {
+      // Reviewed Tatoeba additions are verified separately; retain all source pairs.
+      const sourceExamples = entry.examples.filter(ex => ex.source?.sourceName !== 'Tatoeba');
+      expect(sourceExamples).toHaveLength(2);
+      for (const [index, example] of sourceExamples.entries()) {
         const original = recorded.examples[index]!;
         expect(example.simplified).toBe(original.hanzi);
         expect(example.english).toBe(original.english);

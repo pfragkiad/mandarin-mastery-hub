@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "latestVersion": "v2-secondary-review",
+  "versions": [
+    {
+      "version": "v0-candidates",
+      "parentVersion": null,
+      "path": "..",
+      "stage": "candidate_handoff_pending_review",
+      "reviewer": "Codex AI screening (needs_review throughout; all reviewer_* blank)",
+      "reviewDate": "2026-12-11",
+      "rows": 500,
+      "outputs": {
+        "review.csv": {
+          "sha256": "c7db5e66318df907737c12498e30b43ad8bf0db03bc054c2f2986ff4c0271749",
+          "bytes": 310687
+        },
+        "review.tsv": {
+          "sha256": "5f64497e90cfa98901f55dbfb8734e83ca9f410af9894b660805b253fcc33bbc",
+          "bytes": 310430
+        },
+        "parts/review-01.tsv": {
+          "sha256": "74550b5cf9404b37f135e2d343b18a9d01ce2153af3e0d5bed77c0567292fea6",
+          "bytes": 64053
+        },
+        "parts/review-02.tsv": {
+          "sha256": "9561ce3aafc29b4c20596c55a8654581bc05fd64a07b18999913642079219523",
+          "bytes": 64637
+        },
+        "parts/review-03.tsv": {
+          "sha256": "30ec3bd623f4da1babe008d430f77f88279dd12e07b540f688dca77adbe91920",
+          "bytes": 62796
+        },
+        "parts/review-04.tsv": {
+          "sha256": "264c022ee007e0ca0af60f0e032920fd3af28558f7dbf38cc3780e57fffe3125",
+          "bytes": 59802
+        },
+        "parts/review-05.tsv": {
+          "sha256": "7e51c4a6a9bceef07e296c06fe2b9ccd29f2e15d973e20ea25d3936c558a9756",
+          "bytes": 61706
+        }
+      }
+    },
+    {
+      "version": "v1-primary-review",
+      "parentVersion": "v0-candidates",
+      "parentOutputsSha256": {
+        "review.csv": {
+          "sha256": "c7db5e66318df907737c12498e30b43ad8bf0db03bc054c2f2986ff4c0271749",
+          "bytes": 310687
+        },
+        "review.tsv": {
+          "sha256": "5f64497e90cfa98901f55dbfb8734e83ca9f410af9894b660805b253fcc33bbc",
+          "bytes": 310430
+        },
+        "parts/review-01.tsv": {
+          "sha256": "74550b5cf9404b37f135e2d343b18a9d01ce2153af3e0d5bed77c0567292fea6",
+          "bytes": 64053
+        },
+        "parts/review-02.tsv": {
+          "sha256": "9561ce3aafc29b4c20596c55a8654581bc05fd64a07b18999913642079219523",
+          "bytes": 64637
+        },
+        "parts/review-03.tsv": {
+          "sha256": "30ec3bd623f4da1babe008d430f77f88279dd12e07b540f688dca77adbe91920",
+          "bytes": 62796
+        },
+        "parts/review-04.tsv": {
+          "sha256": "264c022ee007e0ca0af60f0e032920fd3af28558f7dbf38cc3780e57fffe3125",
+          "bytes": 59802
+        },
+        "parts/review-05.tsv": {
+          "sha256": "7e51c4a6a9bceef07e296c06fe2b9ccd29f2e15d973e20ea25d3936c558a9756",
+          "bytes": 61706
+        }
+      },
+      "path": "v1-primary-review",
+      "stage": "independent_primary_review",
+      "reviewer": "Antigravity primary independent review (5 parallel 100-row reviewers)",
+      "reviewDate": "2026-12-11",
+      "rows": 500,
+      "reviewerStatus": {
+        "Minor_Review": 48,
+        "Pass": 445,
+        "Needs_Fix": 7
+      },
+      "outputs": {
+        "review.csv": {
+          "sha256": "79dde7d30b5543d69c237104c6a1575d42e7805cfcbedc4f511f9947236e2f2a",
+          "bytes": 381201
+        },
+        "review.tsv": {
+          "sha256": "bc3327c358924ccc2b8519b67ad0d798dff621d8af858490e44e23a02294ed83",
+          "bytes": 380384
+        }
+      }
+    },
+    {
+      "version": "v2-secondary-review",
+      "parentVersion": "v1-primary-review",
+      "parentOutputsSha256": {
+        "review.csv": {
+          "sha256": "79dde7d30b5543d69c237104c6a1575d42e7805cfcbedc4f511f9947236e2f2a",
+          "bytes": 381201
+        },
+        "review.tsv": {
+          "sha256": "bc3327c358924ccc2b8519b67ad0d798dff621d8af858490e44e23a02294ed83",
+          "bytes": 380384
+        }
+      },
+      "path": "v2-secondary-review",
+      "stage": "independent_secondary_review",
+      "reviewer": "Antigravity secondary audit subagents (3 independent passes over all 500 rows)",
+      "reviewDate": "2026-12-11",
+      "rows": 500,
+      "changesFromParent": 8,
+      "reviewerStatus": {
+        "Minor_Review": 48,
+        "Pass": 445,
+        "Needs_Fix": 7
+      },
+      "outputs": {
+        "review.csv": {
+          "sha256": "d63de14bb382e2d5e1d610a601ecc0afd1a079c629fa02a65d55ac93518a09a2",
+          "bytes": 381650
+        },
+        "review.tsv": {
+          "sha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+          "bytes": 380845
+        }
+      }
+    }
+  ]
+}

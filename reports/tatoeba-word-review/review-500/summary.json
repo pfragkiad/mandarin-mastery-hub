@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-11",
+  "status": "pending_user_review_not_published",
+  "rows": 500,
+  "newSharedCorpusWordRecords": 258,
+  "selectionPolicy": "New shared-SUBTLEX/Chipola word records first; one candidate per word record; distinct source Chinese; no existing runtime sentence or previous 851/100-row source; exact source text/translation.",
+  "inputsSha256": {
+    "importer/data/tatoeba/word-review/batch-004-candidates.json": "b36d4a8cec4c09bc2cae45a3632272b79ee3091c8079ac03c5a8168628f56b8d",
+    "importer/data/tatoeba/word-review/batch-004-screening.json": "7178d6ce0c81fd4c04078097f05e633415b9e5784775a4ebfe1961839bdbeadd",
+    "importer/data/tatoeba/word-review/batch-003-candidates.json": "2c78630847e76e9187c25d6d482eccc16bffc619369811c0d138868b8e134068",
+    "importer/data/tatoeba/word-review/batch-003-screening.json": "e069cb0a77b86a23ad55adb46e251ba866798df6a5eb034f93aa91016cfd68a0",
+    "reports/spoken-frequency/word-expansion.json": "917d4649a373ba8c1a47440cd7eca66cbedf9d74d0782209a4aa15e557cd9e46"
+  },
+  "exclusionsDuringSelection": {
+    "one_example_per_word_record": 17,
+    "duplicate_source_text": 64,
+    "already_in_runtime_elsewhere": 1
+  },
+  "selectionSha256": "2f11670a4158404420a34724373252a3276b88b49927ec9d48a2c8d13ad2aaa7",
+  "reviewerStatus": "All 500 pending; blank reviewer columns; not imported",
+  "source": "Tatoeba contributors, CC BY 2.0 FR",
+  "pinyin": "Original exported transcription only; final contextual review outstanding",
+  "spokenOriginVerified": false,
+  "outputs": {
+    "review.csv": {
+      "sha256": "c7db5e66318df907737c12498e30b43ad8bf0db03bc054c2f2986ff4c0271749",
+      "bytes": 310687
+    },
+    "review.tsv": {
+      "sha256": "5f64497e90cfa98901f55dbfb8734e83ca9f410af9894b660805b253fcc33bbc",
+      "bytes": 310430
+    },
+    "parts/review-01.tsv": {
+      "sha256": "74550b5cf9404b37f135e2d343b18a9d01ce2153af3e0d5bed77c0567292fea6",
+      "bytes": 64053
+    },
+    "parts/review-02.tsv": {
+      "sha256": "9561ce3aafc29b4c20596c55a8654581bc05fd64a07b18999913642079219523",
+      "bytes": 64637
+    },
+    "parts/review-03.tsv": {
+      "sha256": "30ec3bd623f4da1babe008d430f77f88279dd12e07b540f688dca77adbe91920",
+      "bytes": 62796
+    },
+    "parts/review-04.tsv": {
+      "sha256": "264c022ee007e0ca0af60f0e032920fd3af28558f7dbf38cc3780e57fffe3125",
+      "bytes": 59802
+    },
+    "parts/review-05.tsv": {
+      "sha256": "7e51c4a6a9bceef07e296c06fe2b9ccd29f2e15d973e20ea25d3936c558a9756",
+      "bytes": 61706
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-12-11",
+  "reviewer": "Codex AI; preliminary text assessment, not native-speaker certification",
+  "stage": "preliminary_ai_text_review",
+  "rows": 851,
+  "wordRecords": 673,
+  "textAssessment": {
+    "no_obvious_text_issue": 555,
+    "needs_review": 227,
+    "needs_correction": 69
+  },
+  "spokenSuitability": {
+    "everyday_conversation": 518,
+    "formal_or_specialist": 179,
+    "awkward": 55,
+    "written_or_literary": 28,
+    "context_dependent": 71
+  },
+  "originalStyle": {
+    "conversational": 623,
+    "written": 228
+  },
+  "reviewDecisionsSha256": "e42c13180bb5393c715fe567e4c1e330d6dc4079009e264a2b4ef4a78856532f",
+  "scope": [
+    "Chinese naturalness",
+    "English alignment",
+    "target headword/meaning fit",
+    "conversational suitability"
+  ],
+  "notCertified": [
+    "native-speaker review",
+    "full sentence pinyin",
+    "actual recorded spoken origin",
+    "audio",
+    "owner approval"
+  ],
+  "outputs": {
+    "review.csv": {
+      "sha256": "ba7e025e9e638502a232d1ba1b216c5dd18fd05957236db4704ef7e269a94c1a",
+      "bytes": 609260
+    },
+    "review.tsv": {
+      "sha256": "4c24f8b7fbae12f7c1c95c17e29d1be5be611ec77677bee7a85081cdb7af88f5",
+      "bytes": 608555
+    }
+  }
+}

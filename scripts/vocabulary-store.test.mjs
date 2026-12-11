@@ -18,6 +18,10 @@ test('split storage round-trips interleaved levels and rejects an invalid order'
     ],
   };
   writeVocabulary(directory, data);
+  const sidecar = join(directory, 'variant-glosses.json');
+  writeFileSync(sidecar, '{"preserved":"exact sidecar bytes"}\n');
+  writeVocabulary(directory, data);
+  assert.equal(readFileSync(sidecar, 'utf8'), '{"preserved":"exact sidecar bytes"}\n');
   assert.deepEqual(readVocabulary(directory), data);
   const indexPath = join(directory, 'index.json');
   const index = JSON.parse(readFileSync(indexPath, 'utf8'));

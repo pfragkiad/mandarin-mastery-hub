@@ -1,5 +1,19 @@
 # Audit and review reports
 
+[Tatoeba vocabulary-example review](tatoeba-word-review/README.md) contains all
+851 existing examples with exact app/source IDs, word context, original text and
+attribution, preliminary AI assessments and blank independent-review columns.
+CSV, TSV and a reviewer prompt are included. These findings do not approve or
+modify app content; generate/check with `scripts/export-tatoeba-word-review.py`.
+
+The [shared-corpus lexical expansion](spoken-frequency/word-expansion.json) imports
+1,176 missing forms / 1,412 exact dictionary tuples ranked in the top 10,000 in
+both sources before further example work. The [500 new Tatoeba candidates](tatoeba-word-review/review-500/README.md)
+prioritize those new words; 445 returned Pass rows are now published after
+application review and 55 are held (see [the audit](tatoeba-word-review/review-500/import.json)). The separate
+[Pass-only example import](tatoeba-word-review/import.json) publishes the original
+574 unchanged Pass rows plus 60 earlier new Pass examples; other proposals stay offline.
+
 [Spoken-frequency rankings and statistics](spoken-frequency/README.md) contain
 independent SUBTLEX-CH and Chipola character/word rankings, full source comparison
 CSVs, exact app-record bindings and cumulative corpus coverage. Start with the

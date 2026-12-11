@@ -1358,6 +1358,1378 @@
         "source_entry": "做主 做主 [zuo4 zhu3] /variant of 作主[zuo4 zhu3]/",
         "adaptation": "POS-focused editorial gloss; dictionary readings do not replace the recorded syllabus reading."
       }
+    },
+    {
+      "id": "7dd4f096-575e-5068-b41a-d975afc1aa02",
+      "hsk_index": null,
+      "headword": "专",
+      "recordedMeanings": [
+        "variant of 專|专[zhuan1]"
+      ],
+      "variants": [
+        {
+          "headword": "專",
+          "simplified": "专",
+          "pinyin": "zhuan1",
+          "glosses": [
+            "for a particular person, occasion, purpose",
+            "focused on one thing",
+            "special",
+            "expert",
+            "particular (to sth)",
+            "concentrated",
+            "specialized"
+          ],
+          "sourceEntry": "專 专 [zhuan1] /for a particular person, occasion, purpose/focused on one thing/special/expert/particular (to sth)/concentrated/specialized/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "耑 专 [zhuan1] /variant of 專|专[zhuan1]/",
+        "source_numbered_pinyin": "zhuan1"
+      }
+    },
+    {
+      "id": "d716cc23-b815-5b03-9fcc-0850193f4f1f",
+      "hsk_index": null,
+      "headword": "仙",
+      "recordedMeanings": [
+        "variant of 仙[xian1]"
+      ],
+      "variants": [
+        {
+          "headword": "仙",
+          "simplified": "仙",
+          "pinyin": "xian1",
+          "glosses": [
+            "immortal"
+          ],
+          "sourceEntry": "仙 仙 [xian1] /immortal/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "僊 仙 [xian1] /variant of 仙[xian1]/",
+        "source_numbered_pinyin": "xian1"
+      }
+    },
+    {
+      "id": "4976d4cd-2938-5d75-a814-872d0943a072",
+      "hsk_index": null,
+      "headword": "众",
+      "recordedMeanings": [
+        "variant of 眾|众[zhong4]"
+      ],
+      "variants": [
+        {
+          "headword": "眾",
+          "simplified": "众",
+          "pinyin": "zhong4",
+          "glosses": [
+            "(bound form) crowd; multitude",
+            "(bound form) many; numerous"
+          ],
+          "sourceEntry": "眾 众 [zhong4] /(bound form) crowd; multitude/(bound form) many; numerous/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "衆 众 [zhong4] /variant of 眾|众[zhong4]/",
+        "source_numbered_pinyin": "zhong4"
+      }
+    },
+    {
+      "id": "34d37933-944d-5679-9584-6eb9b7b37aa0",
+      "hsk_index": null,
+      "headword": "兔",
+      "recordedMeanings": [
+        "variant of 兔[tu4]"
+      ],
+      "variants": [
+        {
+          "headword": "兔",
+          "simplified": "兔",
+          "pinyin": "tu4",
+          "glosses": [
+            "rabbit"
+          ],
+          "sourceEntry": "兔 兔 [tu4] /rabbit/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "兎 兔 [tu4] /variant of 兔[tu4]/",
+        "source_numbered_pinyin": "tu4"
+      }
+    },
+    {
+      "id": "ebddb318-e4a2-5daf-80eb-9905af372d44",
+      "hsk_index": null,
+      "headword": "凡",
+      "recordedMeanings": [
+        "variant of 凡[fan2]"
+      ],
+      "variants": [
+        {
+          "headword": "凡",
+          "simplified": "凡",
+          "pinyin": "fan2",
+          "glosses": [
+            "ordinary",
+            "commonplace",
+            "mundane",
+            "temporal",
+            "of the material world (as opposed to supernatural or immortal levels)",
+            "every",
+            "all",
+            "whatever",
+            "altogether",
+            "gist",
+            "outline",
+            "note of Chinese musical scale"
+          ],
+          "sourceEntry": "凡 凡 [fan2] /ordinary/commonplace/mundane/temporal/of the material world (as opposed to supernatural or immortal levels)/every/all/whatever/altogether/gist/outline/note of Chinese musical scale/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "凢 凡 [fan2] /variant of 凡[fan2]/",
+        "source_numbered_pinyin": "fan2"
+      }
+    },
+    {
+      "id": "7deaead1-eb75-5cd8-b054-0e8bb83bfe25",
+      "hsk_index": null,
+      "headword": "分子",
+      "recordedMeanings": [
+        "variant of 分子[fen4 zi3]"
+      ],
+      "variants": [
+        {
+          "headword": "分子",
+          "simplified": "分子",
+          "pinyin": "fen4 zi3",
+          "glosses": [
+            "member of a class or group; people of a certain type"
+          ],
+          "sourceEntry": "分子 分子 [fen4 zi3] /member of a class or group; people of a certain type/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "份子 分子 [fen4 zi3] /variant of 分子[fen4 zi3]/",
+        "source_numbered_pinyin": "fen4 zi3"
+      }
+    },
+    {
+      "id": "b7e703dc-9dd8-5b5a-8674-c4168e844350",
+      "hsk_index": null,
+      "headword": "启",
+      "recordedMeanings": [
+        "variant of 啟|启[qi3]"
+      ],
+      "variants": [
+        {
+          "headword": "啟",
+          "simplified": "启",
+          "pinyin": "qi3",
+          "glosses": [
+            "to open",
+            "to start",
+            "to initiate",
+            "to enlighten or awaken",
+            "to state",
+            "to inform"
+          ],
+          "sourceEntry": "啟 启 [qi3] /to open/to start/to initiate/to enlighten or awaken/to state/to inform/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "唘 启 [qi3] /variant of 啟|启[qi3]/",
+        "source_numbered_pinyin": "qi3"
+      }
+    },
+    {
+      "id": "136f7f7b-980a-519e-81f0-6a774339eba9",
+      "hsk_index": null,
+      "headword": "启",
+      "recordedMeanings": [
+        "variant of 啟|启[qi3]"
+      ],
+      "variants": [
+        {
+          "headword": "啟",
+          "simplified": "启",
+          "pinyin": "qi3",
+          "glosses": [
+            "to open",
+            "to start",
+            "to initiate",
+            "to enlighten or awaken",
+            "to state",
+            "to inform"
+          ],
+          "sourceEntry": "啟 启 [qi3] /to open/to start/to initiate/to enlighten or awaken/to state/to inform/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "啓 启 [qi3] /variant of 啟|启[qi3]/",
+        "source_numbered_pinyin": "qi3"
+      }
+    },
+    {
+      "id": "510b5086-cebd-5d48-9783-7d8caa402194",
+      "hsk_index": null,
+      "headword": "咱",
+      "recordedMeanings": [
+        "variant of 咱[zan2]"
+      ],
+      "variants": [
+        {
+          "headword": "咱",
+          "simplified": "咱",
+          "pinyin": "zan2",
+          "glosses": [
+            "I or me",
+            "we (including both the speaker and the person spoken to)"
+          ],
+          "sourceEntry": "咱 咱 [zan2] /I or me/we (including both the speaker and the person spoken to)/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "偺 咱 [zan2] /variant of 咱[zan2]/",
+        "source_numbered_pinyin": "zan2"
+      }
+    },
+    {
+      "id": "a2970430-4610-5878-8bca-bda9973fdc70",
+      "hsk_index": null,
+      "headword": "咱",
+      "recordedMeanings": [
+        "variant of 咱[zan2]"
+      ],
+      "variants": [
+        {
+          "headword": "咱",
+          "simplified": "咱",
+          "pinyin": "zan2",
+          "glosses": [
+            "I or me",
+            "we (including both the speaker and the person spoken to)"
+          ],
+          "sourceEntry": "咱 咱 [zan2] /I or me/we (including both the speaker and the person spoken to)/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "喒 咱 [zan2] /variant of 咱[zan2]/",
+        "source_numbered_pinyin": "zan2"
+      }
+    },
+    {
+      "id": "6c02c225-71f5-5ba1-a8bc-990d19b5af76",
+      "hsk_index": null,
+      "headword": "坐标",
+      "recordedMeanings": [
+        "variant of 座標|坐标[zuo4 biao1]"
+      ],
+      "variants": [
+        {
+          "headword": "座標",
+          "simplified": "坐标",
+          "pinyin": "zuo4 biao1",
+          "glosses": [
+            "(geometry) coordinate",
+            "(fig.) point of reference; frame of reference; guidepost"
+          ],
+          "sourceEntry": "座標 坐标 [zuo4 biao1] /(geometry) coordinate/(fig.) point of reference; frame of reference; guidepost/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "坐標 坐标 [zuo4 biao1] /variant of 座標|坐标[zuo4 biao1]/",
+        "source_numbered_pinyin": "zuo4 biao1"
+      }
+    },
+    {
+      "id": "19320949-0d74-5d47-9653-624336b83e5b",
+      "hsk_index": null,
+      "headword": "大伙",
+      "recordedMeanings": [
+        "variant of 大夥|大伙[da4 huo3]"
+      ],
+      "variants": [
+        {
+          "headword": "大夥",
+          "simplified": "大伙",
+          "pinyin": "da4 huo3",
+          "glosses": [
+            "everyone; all of us; all of you"
+          ],
+          "sourceEntry": "大夥 大伙 [da4 huo3] /everyone; all of us; all of you/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "大伙 大伙 [da4 huo3] /variant of 大夥|大伙[da4 huo3]/",
+        "source_numbered_pinyin": "da4 huo3"
+      }
+    },
+    {
+      "id": "33651efc-881f-5b15-9e99-cf9eec5994f6",
+      "hsk_index": null,
+      "headword": "妆",
+      "recordedMeanings": [
+        "variant of 妝|妆[zhuang1]"
+      ],
+      "variants": [
+        {
+          "headword": "妝",
+          "simplified": "妆",
+          "pinyin": "zhuang1",
+          "glosses": [
+            "(of a woman) to adorn oneself",
+            "makeup",
+            "adornment",
+            "trousseau",
+            "stage makeup and costume"
+          ],
+          "sourceEntry": "妝 妆 [zhuang1] /(of a woman) to adorn oneself/makeup/adornment/trousseau/stage makeup and costume/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "粧 妆 [zhuang1] /variant of 妝|妆[zhuang1]/",
+        "source_numbered_pinyin": "zhuang1"
+      }
+    },
+    {
+      "id": "c4e9ee85-914e-5126-b113-c75b4bee7e37",
+      "hsk_index": null,
+      "headword": "巨",
+      "recordedMeanings": [
+        "variant of 巨[ju4]"
+      ],
+      "variants": [
+        {
+          "headword": "巨",
+          "simplified": "巨",
+          "pinyin": "ju4",
+          "glosses": [
+            "very large; huge; tremendous; gigantic",
+            "(coll.) very; extremely"
+          ],
+          "sourceEntry": "巨 巨 [ju4] /very large; huge; tremendous; gigantic/(coll.) very; extremely/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "鉅 巨 [ju4] /variant of 巨[ju4]/",
+        "source_numbered_pinyin": "ju4"
+      }
+    },
+    {
+      "id": "a0dab21b-ccb8-5a76-860b-e46c851ede32",
+      "hsk_index": null,
+      "headword": "弟",
+      "recordedMeanings": [
+        "variant of 悌[ti4]"
+      ],
+      "variants": [
+        {
+          "headword": "悌",
+          "simplified": "悌",
+          "pinyin": "ti4",
+          "glosses": [
+            "to do one's duty as a younger brother"
+          ],
+          "sourceEntry": "悌 悌 [ti4] /to do one's duty as a younger brother/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "弟 弟 [ti4] /variant of 悌[ti4]/",
+        "source_numbered_pinyin": "ti4"
+      }
+    },
+    {
+      "id": "9bb65587-3774-5a53-8a88-7e20c776a7f6",
+      "hsk_index": null,
+      "headword": "德",
+      "recordedMeanings": [
+        "variant of 德[de2]"
+      ],
+      "variants": [
+        {
+          "headword": "德",
+          "simplified": "德",
+          "pinyin": "de2",
+          "glosses": [
+            "virtue",
+            "goodness",
+            "morality",
+            "ethics",
+            "kindness",
+            "favor",
+            "character",
+            "kind"
+          ],
+          "sourceEntry": "德 德 [de2] /virtue/goodness/morality/ethics/kindness/favor/character/kind/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "悳 德 [de2] /variant of 德[de2]/",
+        "source_numbered_pinyin": "de2"
+      }
+    },
+    {
+      "id": "87330de5-ceb2-5bf5-a30e-23a4902d9aa8",
+      "hsk_index": null,
+      "headword": "德",
+      "recordedMeanings": [
+        "variant of 德[de2]"
+      ],
+      "variants": [
+        {
+          "headword": "德",
+          "simplified": "德",
+          "pinyin": "de2",
+          "glosses": [
+            "virtue",
+            "goodness",
+            "morality",
+            "ethics",
+            "kindness",
+            "favor",
+            "character",
+            "kind"
+          ],
+          "sourceEntry": "德 德 [de2] /virtue/goodness/morality/ethics/kindness/favor/character/kind/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "惪 德 [de2] /variant of 德[de2]/",
+        "source_numbered_pinyin": "de2"
+      }
+    },
+    {
+      "id": "611a5019-cf19-5d5e-978a-34da57f903eb",
+      "hsk_index": null,
+      "headword": "恤",
+      "recordedMeanings": [
+        "variant of 恤[xu4]"
+      ],
+      "variants": [
+        {
+          "headword": "恤",
+          "simplified": "恤",
+          "pinyin": "xu4",
+          "glosses": [
+            "anxiety",
+            "sympathy",
+            "to sympathize",
+            "to give relief",
+            "to compensate"
+          ],
+          "sourceEntry": "恤 恤 [xu4] /anxiety/sympathy/to sympathize/to give relief/to compensate/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "䘏 恤 [xu4] /variant of 恤[xu4]/",
+        "source_numbered_pinyin": "xu4"
+      }
+    },
+    {
+      "id": "27c4451c-11dd-5f85-b249-a6b0a1999f1f",
+      "hsk_index": null,
+      "headword": "恤",
+      "recordedMeanings": [
+        "variant of 恤[xu4]"
+      ],
+      "variants": [
+        {
+          "headword": "恤",
+          "simplified": "恤",
+          "pinyin": "xu4",
+          "glosses": [
+            "anxiety",
+            "sympathy",
+            "to sympathize",
+            "to give relief",
+            "to compensate"
+          ],
+          "sourceEntry": "恤 恤 [xu4] /anxiety/sympathy/to sympathize/to give relief/to compensate/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "賉 恤 [xu4] /variant of 恤[xu4]/",
+        "source_numbered_pinyin": "xu4"
+      }
+    },
+    {
+      "id": "d67e2b23-8c59-5360-9258-fc35a0fade10",
+      "hsk_index": null,
+      "headword": "抽烟",
+      "recordedMeanings": [
+        "variant of 抽菸|抽烟[chou1 yan1]"
+      ],
+      "variants": [
+        {
+          "headword": "抽菸",
+          "simplified": "抽烟",
+          "pinyin": "chou1 yan1",
+          "glosses": [
+            "to smoke (tobacco)"
+          ],
+          "sourceEntry": "抽菸 抽烟 [chou1 yan1] /to smoke (tobacco)/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "抽煙 抽烟 [chou1 yan1] /variant of 抽菸|抽烟[chou1 yan1]/",
+        "source_numbered_pinyin": "chou1 yan1"
+      }
+    },
+    {
+      "id": "a4f15501-254c-56a0-8311-1aa90c85a383",
+      "hsk_index": null,
+      "headword": "拿破仑",
+      "recordedMeanings": [
+        "variant of 拿破崙|拿破仑[Na2 po4 lun2]"
+      ],
+      "variants": [
+        {
+          "headword": "拿破崙",
+          "simplified": "拿破仑",
+          "pinyin": "Na2 po4 lun2",
+          "glosses": [
+            "Napoleon (name)",
+            "Napoleon Bonaparte (1769-1821), Emperor of France 1804-1815"
+          ],
+          "sourceEntry": "拿破崙 拿破仑 [Na2 po4 lun2] /Napoleon (name)/Napoleon Bonaparte (1769-1821), Emperor of France 1804-1815/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "拿破侖 拿破仑 [Na2 po4 lun2] /variant of 拿破崙|拿破仑[Na2 po4 lun2]/",
+        "source_numbered_pinyin": "Na2 po4 lun2"
+      }
+    },
+    {
+      "id": "25875055-db6e-5d3a-8284-0a31bb698427",
+      "hsk_index": null,
+      "headword": "操",
+      "recordedMeanings": [
+        "variant of 肏[cao4]"
+      ],
+      "variants": [
+        {
+          "headword": "肏",
+          "simplified": "肏",
+          "pinyin": "cao4",
+          "glosses": [
+            "to fuck (vulgar)"
+          ],
+          "sourceEntry": "肏 肏 [cao4] /to fuck (vulgar)/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "操 操 [cao4] /variant of 肏[cao4]/",
+        "source_numbered_pinyin": "cao4"
+      }
+    },
+    {
+      "id": "c6052399-39bc-5f35-ab68-2928e7e63516",
+      "hsk_index": null,
+      "headword": "暴",
+      "recordedMeanings": [
+        "variant of 曝[pu4]"
+      ],
+      "variants": [
+        {
+          "headword": "曝",
+          "simplified": "曝",
+          "pinyin": "pu4",
+          "glosses": [
+            "to air",
+            "to sun"
+          ],
+          "sourceEntry": "曝 曝 [pu4] /to air/to sun/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "暴 暴 [pu4] /variant of 曝[pu4]/",
+        "source_numbered_pinyin": "pu4"
+      }
+    },
+    {
+      "id": "0cc331d0-a11f-54c8-8c03-568b91b3e61d",
+      "hsk_index": null,
+      "headword": "杯",
+      "recordedMeanings": [
+        "variant of 杯[bei1]"
+      ],
+      "variants": [
+        {
+          "headword": "杯",
+          "simplified": "杯",
+          "pinyin": "bei1",
+          "glosses": [
+            "cup",
+            "trophy cup",
+            "classifier for certain containers of liquids: glass, cup"
+          ],
+          "sourceEntry": "杯 杯 [bei1] /cup/trophy cup/classifier for certain containers of liquids: glass, cup/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "桮 杯 [bei1] /variant of 杯[bei1]/",
+        "source_numbered_pinyin": "bei1"
+      }
+    },
+    {
+      "id": "99c633df-af0f-59a1-8189-283738f64e03",
+      "hsk_index": null,
+      "headword": "杯",
+      "recordedMeanings": [
+        "variant of 杯[bei1] (e.g. 獎盃|奖杯[jiang3 bei1], 世界盃|世界杯[shi4 jie4 bei1])"
+      ],
+      "variants": [
+        {
+          "headword": "杯",
+          "simplified": "杯",
+          "pinyin": "bei1",
+          "glosses": [
+            "cup",
+            "trophy cup",
+            "classifier for certain containers of liquids: glass, cup"
+          ],
+          "sourceEntry": "杯 杯 [bei1] /cup/trophy cup/classifier for certain containers of liquids: glass, cup/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "盃 杯 [bei1] /variant of 杯[bei1] (e.g. 獎盃|奖杯[jiang3 bei1], 世界盃|世界杯[shi4 jie4 bei1])/",
+        "source_numbered_pinyin": "bei1"
+      }
+    },
+    {
+      "id": "066bf991-3f20-5f58-8801-ebd10014be9b",
+      "hsk_index": null,
+      "headword": "梅",
+      "recordedMeanings": [
+        "variant of 梅[mei2]"
+      ],
+      "variants": [
+        {
+          "headword": "梅",
+          "simplified": "梅",
+          "pinyin": "mei2",
+          "glosses": [
+            "plum",
+            "plum flower",
+            "Japanese apricot (Prunus mume)"
+          ],
+          "sourceEntry": "梅 梅 [mei2] /plum/plum flower/Japanese apricot (Prunus mume)/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "楳 梅 [mei2] /variant of 梅[mei2]/",
+        "source_numbered_pinyin": "mei2"
+      }
+    },
+    {
+      "id": "6e03abd6-ce74-58a4-99da-8358fb8009a8",
+      "hsk_index": null,
+      "headword": "棋",
+      "recordedMeanings": [
+        "variant of 棋[qi2]"
+      ],
+      "variants": [
+        {
+          "headword": "棋",
+          "simplified": "棋",
+          "pinyin": "qi2",
+          "glosses": [
+            "chess",
+            "chess-like game",
+            "a game of chess",
+            "CL:盤|盘[pan2]",
+            "chess piece",
+            "CL:個|个[ge4],顆|颗[ke1]"
+          ],
+          "sourceEntry": "棋 棋 [qi2] /chess/chess-like game/a game of chess/CL:盤|盘[pan2]/chess piece/CL:個|个[ge4],顆|颗[ke1]/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "棊 棋 [qi2] /variant of 棋[qi2]/",
+        "source_numbered_pinyin": "qi2"
+      }
+    },
+    {
+      "id": "37282746-3a64-5a1e-9489-10e7b79c7042",
+      "hsk_index": null,
+      "headword": "棋",
+      "recordedMeanings": [
+        "variant of 棋[qi2]"
+      ],
+      "variants": [
+        {
+          "headword": "棋",
+          "simplified": "棋",
+          "pinyin": "qi2",
+          "glosses": [
+            "chess",
+            "chess-like game",
+            "a game of chess",
+            "CL:盤|盘[pan2]",
+            "chess piece",
+            "CL:個|个[ge4],顆|颗[ke1]"
+          ],
+          "sourceEntry": "棋 棋 [qi2] /chess/chess-like game/a game of chess/CL:盤|盘[pan2]/chess piece/CL:個|个[ge4],顆|颗[ke1]/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "碁 棋 [qi2] /variant of 棋[qi2]/",
+        "source_numbered_pinyin": "qi2"
+      }
+    },
+    {
+      "id": "09a6dfd2-c594-572c-9d88-85feff3acc51",
+      "hsk_index": null,
+      "headword": "瓶",
+      "recordedMeanings": [
+        "variant of 瓶[ping2]"
+      ],
+      "variants": [
+        {
+          "headword": "瓶",
+          "simplified": "瓶",
+          "pinyin": "ping2",
+          "glosses": [
+            "bottle",
+            "vase",
+            "pitcher",
+            "CL:個|个[ge4]",
+            "classifier for wine and liquids"
+          ],
+          "sourceEntry": "瓶 瓶 [ping2] /bottle/vase/pitcher/CL:個|个[ge4]/classifier for wine and liquids/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "缾 瓶 [ping2] /variant of 瓶[ping2]/",
+        "source_numbered_pinyin": "ping2"
+      }
+    },
+    {
+      "id": "3b555e9b-9c65-5a04-baf0-feb87d0fae2e",
+      "hsk_index": null,
+      "headword": "甚",
+      "recordedMeanings": [
+        "variant of 什[shen2]"
+      ],
+      "variants": [
+        {
+          "headword": "什",
+          "simplified": "什",
+          "pinyin": "shen2",
+          "glosses": [
+            "what"
+          ],
+          "sourceEntry": "什 什 [shen2] /what/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "甚 甚 [shen2] /variant of 什[shen2]/",
+        "source_numbered_pinyin": "shen2"
+      }
+    },
+    {
+      "id": "423051db-ac34-5425-b4a6-1f8f0e324504",
+      "hsk_index": null,
+      "headword": "稿",
+      "recordedMeanings": [
+        "variant of 稿[gao3]"
+      ],
+      "variants": [
+        {
+          "headword": "稿",
+          "simplified": "稿",
+          "pinyin": "gao3",
+          "glosses": [
+            "manuscript",
+            "draft",
+            "stalk of grain"
+          ],
+          "sourceEntry": "稿 稿 [gao3] /manuscript/draft/stalk of grain/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "稾 稿 [gao3] /variant of 稿[gao3]/",
+        "source_numbered_pinyin": "gao3"
+      }
+    },
+    {
+      "id": "7e67a29f-a521-591b-81f8-38039c4872b4",
+      "hsk_index": null,
+      "headword": "腌",
+      "recordedMeanings": [
+        "variant of 醃|腌[yan1]"
+      ],
+      "variants": [
+        {
+          "headword": "醃",
+          "simplified": "腌",
+          "pinyin": "yan1",
+          "glosses": [
+            "to salt",
+            "to pickle",
+            "to cure (meat)",
+            "to marinate"
+          ],
+          "sourceEntry": "醃 腌 [yan1] /to salt/to pickle/to cure (meat)/to marinate/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "腌 腌 [yan1] /variant of 醃|腌[yan1]/",
+        "source_numbered_pinyin": "yan1"
+      }
+    },
+    {
+      "id": "5d173792-eb2a-561d-93f2-6f111edb5bc7",
+      "hsk_index": null,
+      "headword": "虫",
+      "recordedMeanings": [
+        "variant of 蟲|虫[chong2]"
+      ],
+      "variants": [
+        {
+          "headword": "蟲",
+          "simplified": "虫",
+          "pinyin": "chong2",
+          "glosses": [
+            "lower form of animal life, including insects, insect larvae, worms and similar creatures",
+            "CL:條|条[tiao2],隻|只[zhi1]",
+            "(fig.) person with a particular undesirable characteristic"
+          ],
+          "sourceEntry": "蟲 虫 [chong2] /lower form of animal life, including insects, insect larvae, worms and similar creatures/CL:條|条[tiao2],隻|只[zhi1]/(fig.) person with a particular undesirable characteristic/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "虫 虫 [chong2] /variant of 蟲|虫[chong2]/",
+        "source_numbered_pinyin": "chong2"
+      }
+    },
+    {
+      "id": "058ab945-5e80-581f-af78-39ada3e5c58f",
+      "hsk_index": null,
+      "headword": "蛋",
+      "recordedMeanings": [
+        "variant of 蜑[Dan4]"
+      ],
+      "variants": [
+        {
+          "headword": "蜑",
+          "simplified": "蜑",
+          "pinyin": "Dan4",
+          "glosses": [
+            "Tanka people"
+          ],
+          "sourceEntry": "蜑 蜑 [Dan4] /Tanka people/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "蛋 蛋 [Dan4] /variant of 蜑[Dan4]/",
+        "source_numbered_pinyin": "Dan4"
+      }
+    },
+    {
+      "id": "a3ec99c9-6a85-5577-8731-c72f1ff7c11a",
+      "hsk_index": null,
+      "headword": "蟹",
+      "recordedMeanings": [
+        "variant of 蟹[xie4]"
+      ],
+      "variants": [
+        {
+          "headword": "蟹",
+          "simplified": "蟹",
+          "pinyin": "xie4",
+          "glosses": [
+            "crab"
+          ],
+          "sourceEntry": "蟹 蟹 [xie4] /crab/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "蠏 蟹 [xie4] /variant of 蟹[xie4]/",
+        "source_numbered_pinyin": "xie4"
+      }
+    },
+    {
+      "id": "2c3064b4-f9ab-5f18-b530-46d2867b5bd5",
+      "hsk_index": null,
+      "headword": "裤",
+      "recordedMeanings": [
+        "variant of 褲|裤[ku4]"
+      ],
+      "variants": [
+        {
+          "headword": "褲",
+          "simplified": "裤",
+          "pinyin": "ku4",
+          "glosses": [
+            "underpants",
+            "trousers",
+            "pants"
+          ],
+          "sourceEntry": "褲 裤 [ku4] /underpants/trousers/pants/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "袴 裤 [ku4] /variant of 褲|裤[ku4]/",
+        "source_numbered_pinyin": "ku4"
+      }
+    },
+    {
+      "id": "ecdf6387-2373-55a9-abd7-cf17be70bd2b",
+      "hsk_index": null,
+      "headword": "诶",
+      "recordedMeanings": [
+        "variant of 欸[ei1]"
+      ],
+      "variants": [
+        {
+          "headword": "欸",
+          "simplified": "欸",
+          "pinyin": "ei1",
+          "glosses": [
+            "hey (used to draw attention)"
+          ],
+          "sourceEntry": "欸 欸 [ei1] /hey (used to draw attention)/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "誒 诶 [ei1] /variant of 欸[ei1]/",
+        "source_numbered_pinyin": "ei1"
+      }
+    },
+    {
+      "id": "50b31649-30c8-5689-8601-d1315b3ceaa5",
+      "hsk_index": null,
+      "headword": "诶",
+      "recordedMeanings": [
+        "variant of 欸[ei2]"
+      ],
+      "variants": [
+        {
+          "headword": "欸",
+          "simplified": "欸",
+          "pinyin": "ei2",
+          "glosses": [
+            "eh; huh (used to express surprise)"
+          ],
+          "sourceEntry": "欸 欸 [ei2] /eh; huh (used to express surprise)/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "誒 诶 [ei2] /variant of 欸[ei2]/",
+        "source_numbered_pinyin": "ei2"
+      }
+    },
+    {
+      "id": "139ec980-35c3-5374-bce7-e1d1c4ed9629",
+      "hsk_index": null,
+      "headword": "诶",
+      "recordedMeanings": [
+        "variant of 欸[ei3]"
+      ],
+      "variants": [
+        {
+          "headword": "欸",
+          "simplified": "欸",
+          "pinyin": "ei3",
+          "glosses": [
+            "hmm (used to express disapproval)"
+          ],
+          "sourceEntry": "欸 欸 [ei3] /hmm (used to express disapproval)/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "誒 诶 [ei3] /variant of 欸[ei3]/",
+        "source_numbered_pinyin": "ei3"
+      }
+    },
+    {
+      "id": "63811c9c-f617-5151-8884-61bb53b9caa2",
+      "hsk_index": null,
+      "headword": "诶",
+      "recordedMeanings": [
+        "variant of 欸[ei4]"
+      ],
+      "variants": [
+        {
+          "headword": "欸",
+          "simplified": "欸",
+          "pinyin": "ei4",
+          "glosses": [
+            "yes (used to express agreement)"
+          ],
+          "sourceEntry": "欸 欸 [ei4] /yes (used to express agreement)/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "誒 诶 [ei4] /variant of 欸[ei4]/",
+        "source_numbered_pinyin": "ei4"
+      }
+    },
+    {
+      "id": "4bcc9acf-8462-54f7-8b65-f889b13bdc09",
+      "hsk_index": null,
+      "headword": "赞",
+      "recordedMeanings": [
+        "variant of 讚|赞[zan4]"
+      ],
+      "variants": [
+        {
+          "headword": "讚",
+          "simplified": "赞",
+          "pinyin": "zan4",
+          "glosses": [
+            "(bound form) to praise; to laud (variant of 贊|赞[zan4])"
+          ],
+          "sourceEntry": "讚 赞 [zan4] /(bound form) to praise; to laud (variant of 贊|赞[zan4])/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "讃 赞 [zan4] /variant of 讚|赞[zan4]/",
+        "source_numbered_pinyin": "zan4"
+      }
+    },
+    {
+      "id": "6e8f14f3-03b6-5f78-a477-ca4091737f68",
+      "hsk_index": null,
+      "headword": "赞",
+      "recordedMeanings": [
+        "variant of 贊|赞[zan4]"
+      ],
+      "variants": [
+        {
+          "headword": "贊",
+          "simplified": "赞",
+          "pinyin": "zan4",
+          "glosses": [
+            "(bound form) to patronize; to support; to aid",
+            "(bound form) to praise; to laud"
+          ],
+          "sourceEntry": "贊 赞 [zan4] /(bound form) to patronize; to support; to aid/(bound form) to praise; to laud/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "賛 赞 [zan4] /variant of 贊|赞[zan4]/",
+        "source_numbered_pinyin": "zan4"
+      }
+    },
+    {
+      "id": "11df6181-5b73-5795-806c-30b5432887c4",
+      "hsk_index": null,
+      "headword": "馆",
+      "recordedMeanings": [
+        "variant of 館|馆[guan3]"
+      ],
+      "variants": [
+        {
+          "headword": "館",
+          "simplified": "馆",
+          "pinyin": "guan3",
+          "glosses": [
+            "building",
+            "shop",
+            "term for certain service establishments",
+            "embassy or consulate",
+            "schoolroom (old)",
+            "CL:家[jia1]"
+          ],
+          "sourceEntry": "館 馆 [guan3] /building/shop/term for certain service establishments/embassy or consulate/schoolroom (old)/CL:家[jia1]/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "舘 馆 [guan3] /variant of 館|馆[guan3]/",
+        "source_numbered_pinyin": "guan3"
+      }
+    },
+    {
+      "id": "4e890834-5cd8-5c9c-9283-e69cefb0e82c",
+      "hsk_index": null,
+      "headword": "驴",
+      "recordedMeanings": [
+        "variant of 驢|驴[lu:2]"
+      ],
+      "variants": [
+        {
+          "headword": "驢",
+          "simplified": "驴",
+          "pinyin": "lu:2",
+          "glosses": [
+            "donkey",
+            "CL:頭|头[tou2]"
+          ],
+          "sourceEntry": "驢 驴 [lu:2] /donkey/CL:頭|头[tou2]/"
+        }
+      ],
+      "meaningSource": {
+        "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+        "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+        "name": "CC-CEDICT (MDBG); Paul Denisowski and community contributors",
+        "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_entry": "馿 驴 [lu:2] /variant of 驢|驴[lu:2]/",
+        "source_numbered_pinyin": "lu:2"
+      }
     }
   ]
 }

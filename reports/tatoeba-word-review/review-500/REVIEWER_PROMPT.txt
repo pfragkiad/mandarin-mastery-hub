@@ -1,0 +1,26 @@
+Review the attached 500 Tatoeba word-example candidates, or an explicitly named
+100-row part. These have not been published or approved. Preliminary AI findings
+are screening notes; all reviewer columns are blank.
+
+For every exact id and entry_id:
+- Check Chinese grammar/naturalness and the direct English translation.
+- Check the exact reference headword's lexical boundary, reading and sense.
+  A substring inside a different word, surname, numeral or grammatical sequence
+  is not sufficient. Distinguish genuine bound-form usage from a false match.
+- Assess conversational suitability without assuming actual spoken origin.
+- Review full sentence pinyin, including polyphones, boundaries, proper names,
+  numerals, neutral tones and contextual tone conventions. sentence_pinyin is
+  raw exported transcription, not a checked display line.
+- State ambiguity, factual/contextual uncertainty or incomplete review explicitly.
+
+Preserve original and AI columns, IDs, binding_sha256 and individual Tatoeba
+source IDs/authors/URLs/licence. Fill reviewer_status (Pass, Minor_Review,
+Needs_Fix, Uncertain), reviewer_spoken_suitability, reviewer_notes and any
+reviewer_proposed_* fields. Spoken labels may be everyday_conversation,
+formal_or_specialist, written_or_literary, context_dependent or awkward.
+
+Keep proposed rewrites separate from original quotations. Do not mark Pass while
+leaving a required correction unresolved. If only a subset is reviewed, identify
+the exact reviewed IDs and leave the rest blank. Return the updated TSV/CSV and
+disposition counts. This workflow does not claim independent external or native-
+speaker certification and does not authorize automatic publication of rewrites.

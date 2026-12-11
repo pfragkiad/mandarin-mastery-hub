@@ -66,7 +66,9 @@ export function writeVocabulary(path = VOCABULARY_DIRECTORY, data) {
   }
   const interleaved = grouped.some((entry, index) => entry.id !== entryOrder[index]);
   if (!existsSync(path)) mkdirSync(path, { recursive: true });
-  for (const stale of readdirSync(path).filter(name => name.endsWith('.json') && name !== 'index.json' && !parts.has(name))) unlinkSync(join(path, stale));
+  // Keep auxiliary sidecars such as variant-glosses.json; clean up only obsolete
+  // vocabulary level parts, matching the Python writer's ownership scope.
+  for (const stale of readdirSync(path).filter(name => /^(?:level-\d+(?:-part-\d+)?|unlevelled)\.json$/.test(name) && !parts.has(name))) unlinkSync(join(path, stale));
   for (const [name, entries] of parts) {
     const target = join(path, name), content = dumpEntries(entries);
     // Avoid rewriting untouched levels just to change checkout line endings.

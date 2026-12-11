@@ -7,6 +7,21 @@ in the existing [usage-order.json](../../public/data/usage-order.json) under
 `characterFrequencySources`. See the [runtime field contract](../../public/data/README.md#three-character-frequency-sources).
 Application ranking behavior and controls are unchanged.
 
+The owner-selected [word expansion](word-expansion.json) adds **1,176 missing
+forms / 1,412 separate dictionary records**, ranked within the top 10,000 in both
+sources. Exact CC-CEDICT tuples supply readings and glosses; HSK/POS/category/
+audio/examples are not inferred. See [the frozen input guide](../../importer/data/spoken-frequency/word-expansion/README.md).
+[missing-words.csv](missing-words.csv) preserves the complete pre-import 27,515-form
+overlap queue, source ranks/counts, dictionary coverage and selection flags.
+Generate/check the separate lexical import with `scripts/import-shared-spoken-words.py`.
+New Tatoeba examples are prepared after the word import in the
+[500-row pending handoff](../tatoeba-word-review/review-500/README.md).
+
+[Frontend handoff](frontend-handoff.md) records the current data counts,
+form-versus-sense frequency scope and the remaining font/CSS refresh, with a
+baseline-versus-current [coverage audit](font-coverage-handoff.json). Frontend
+behavior/assets are unchanged; the two existing font-coverage checks still fail.
+
 The separate [word-frequency import report](word-import.md) and [JSON audit](word-import.json)
 describe `public/data/word-frequency.json`: exact existing Vocabulary word matches
 from both empirical word tables, including verbs, with full-source ranks and

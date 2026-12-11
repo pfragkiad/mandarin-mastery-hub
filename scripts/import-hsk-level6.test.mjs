@@ -10,6 +10,12 @@ import { readVocabulary, writeVocabulary } from './vocabulary-store.mjs';
 const sourcePath = 'importer/hsk/hsk3_level6_1.0.1.json';
 const source = JSON.parse(readFileSync(sourcePath, 'utf8'));
 const vocabulary = readVocabulary();
+// Test the base HSK importer against its original example layer. The separately
+// tested Tatoeba Pass-only overlay runs after a base import in the release flow.
+const baselineExamples = new Map(JSON.parse(readFileSync('importer/data/tatoeba/word-review/baseline-vocabulary.json', 'utf8')).entries.map(e => [e.id, e.examples]));
+for (const entry of vocabulary.entries) {
+  if (entry.hskLevel === 6 && baselineExamples.has(entry.id)) entry.examples = structuredClone(baselineExamples.get(entry.id));
+}
 function fixture(t, edit = () => {}) {
   const directory = mkdtempSync(join(tmpdir(), 'mandarin-hsk6-import-'));
   t.after(() => rmSync(directory, { recursive: true, force: true }));

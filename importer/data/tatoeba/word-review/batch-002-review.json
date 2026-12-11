@@ -1,0 +1,710 @@
+{
+  "schemaVersion": 1,
+  "batch": "002",
+  "date": "2026-12-11",
+  "reviewer": "Codex AI",
+  "method": "Row-by-row Chinese, direct English and target reading/sense review; contextual sentence pinyin checked for each Pass. No independent external review.",
+  "candidateFileSha256": "d4b5ce28cd1b07133bd7202195f1ed629ccffa658dc47fb28c23d0ccc27d5517",
+  "decisions": {
+    "c1890e2d-40dd-55d6-9a78-0b76f1fdcffa": {
+      "binding_sha256": "15793e1310aff8a9db055fbfee581ec4b5823f5246fb839a76ab10a9471fa7d5",
+      "status": "Pass",
+      "spoken_suitability": "context_dependent",
+      "pinyin": "Nánnǚ dāpèi, gànhuó bú lèi.",
+      "findings": "Proverb-like generalization; the pairing sense and English align. Text and pinyin checked; the generalization is not certified as fact."
+    },
+    "cbb47119-7567-551d-a43c-e01b79311fa1": {
+      "binding_sha256": "d85f58f2311db14efda95009dfe5733c83448aad22f68b38ae1f17b5360a0a92",
+      "status": "Minor_Review",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "",
+      "findings": "English omits fountain and adds a past-perfect context not present in the Chinese."
+    },
+    "39496372-ea73-5698-83dd-dc35e5a42a06": {
+      "binding_sha256": "39eb26c99fdb969242d37a973f79e205b578e7f879b86f982a9d9d5034144375",
+      "status": "Minor_Review",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "",
+      "findings": "Check the regional construction with malfunction directly as a predicate; a learner example normally uses a malfunction occurring."
+    },
+    "4bc64232-0190-5953-97d9-ef1b6a3aa0a0": {
+      "binding_sha256": "7c9cc5ee460981e6da68caf320e0044563627e0c43cb5ad5c3237218ec418a4d",
+      "status": "Needs_Fix",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "",
+      "findings": "Chinese longs to attend university; English yearn for the university does not convey attending."
+    },
+    "dc776220-dce0-58aa-91d6-6e3ba55dd554": {
+      "binding_sha256": "4427c9ebd023c38933fe9015c224977ee5d1c1b9a36f4297d5e14081ce38c761",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Fēilìpǔ yǒu liǎng liàng qìchē hé yì tái mótuōchē.",
+      "findings": "Natural ownership statement; target vehicle sense, direct English and sentence pinyin checked."
+    },
+    "ffa6cb63-659b-5e5f-aebe-20141c8cb180": {
+      "binding_sha256": "981449766f88e1402bbd86706ddc32001be0e8d6001f608ae105222def52345c",
+      "status": "Pass",
+      "spoken_suitability": "formal_or_specialist",
+      "pinyin": "Mùcái kěrán.",
+      "findings": "Concise material-property statement; wood sense, English and pinyin checked."
+    },
+    "ddca0790-2b09-5212-bc98-b74469d816ff": {
+      "binding_sha256": "7feb6385d44d07e0bed222acdad5f11bba1751650afa835b0da071f00e75db54",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Chē qǔdài le zìxíngchē.",
+      "findings": "The contrast with bicycles supports the car interpretation; replace sense, translation and pinyin checked."
+    },
+    "8c1627d3-208c-5eca-821e-4ad042010181": {
+      "binding_sha256": "15ea7b225115088d1829fe6a179e0c6e6f719bb7f6b6bc3b70d5bed6d34fcaac",
+      "status": "Needs_Fix",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "",
+      "findings": "Typhoon sense conflicts with the target entry's stage-presence sense. Do not assign by form alone."
+    },
+    "2a1e22ec-c745-5367-994e-914c49b27941": {
+      "binding_sha256": "726aa765da65e667a1730ffc5a0288346cafe1155f22533ad6d057b81f42b095",
+      "status": "Minor_Review",
+      "spoken_suitability": "context_dependent",
+      "pinyin": "",
+      "findings": "The target is inside lottery machine; check the description of arbitrary numbers and its English wording."
+    },
+    "dd867a20-81f4-52c8-a4d6-157576870a44": {
+      "binding_sha256": "e17655a2b1a26f5d10533bf75a852b38535be7f661340568d997e7770cf2046f",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Wǒmen yǒu nǐ de chǐcùn, dànshì méiyǒu nàge yánsè.",
+      "findings": "Natural shopping dialogue; size sense, English ellipsis and pinyin checked."
+    },
+    "5f022b5f-1eb7-5f65-a0f0-a24eb3438b03": {
+      "binding_sha256": "6fc9927f0a49fe6679d157b70756b47b174c7c0b374b26fd447b053c0736b9b3",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Wǒ gē zhù zài yí zuò xiǎo cūnzhuāng lǐ.",
+      "findings": "Natural residence statement; village sense, translation and pinyin checked."
+    },
+    "ea3d1588-13e5-58be-bdea-d20fd417e26a": {
+      "binding_sha256": "2f8df30d43766bf4baf2e5fb2acc0359739de83fc6970ed18b0b4dcdff92a764",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Zhè ràng wǒ dàchī-yìjīng.",
+      "findings": "Natural reaction using the complete target idiom; translation and contextual pinyin checked."
+    },
+    "8f32d79e-9c90-52f0-890e-94bfc5de076f": {
+      "binding_sha256": "b9774480b8c504a1e6d94979f2ba5e0b09c0a2210e2d0029a0e4bb885c425b34",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Mǎlì xuānbù hé Tāngmǔ dìnghūn.",
+      "findings": "Engagement announcement is natural; target sense, English and pinyin checked."
+    },
+    "d32637c1-7155-5307-9b2f-155e6a4d03db": {
+      "binding_sha256": "94514b2b2660832995631959719c6a76d9d01e15e3a0574ed050d38052f804f7",
+      "status": "Minor_Review",
+      "spoken_suitability": "formal_or_specialist",
+      "pinyin": "",
+      "findings": "Chinese combines more-than expressions redundantly. Population claim also needs dating if retained."
+    },
+    "ecc9c563-33e3-55b7-8f88-5fb60c911988": {
+      "binding_sha256": "131b3e21286103fac2db3d1fe6d15d40fadd2e99f8cd7c55f99ba9a6cb0c9bd4",
+      "status": "Minor_Review",
+      "spoken_suitability": "formal_or_specialist",
+      "pinyin": "",
+      "findings": "Target occurs inside send-a-telegram; English billing by word differs from the Chinese billing by character. Historical context needed."
+    },
+    "fc1ee897-0018-58a3-9ed9-bdf14bb76576": {
+      "binding_sha256": "3b1258d477dd340737c42dfe875da7ed9783f5dd0a9fa7540e47654816b75ed7",
+      "status": "Minor_Review",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "",
+      "findings": "Target is embedded in engine rather than independently demonstrating start or launch."
+    },
+    "4feb658b-2070-5562-b430-023c63ff3d90": {
+      "binding_sha256": "7f02a72d2bf5507db91cb399655f436e68495452d221dc463a7fda3de7bf02dc",
+      "status": "Minor_Review",
+      "spoken_suitability": "context_dependent",
+      "pinyin": "",
+      "findings": "Bare adjective predicate needs contrastive context or more natural conversational wording."
+    },
+    "b385d0dd-4840-5aec-85bd-aedf6879b830": {
+      "binding_sha256": "e8bf23cdd089e922d52e3bc435ea0b86bcd140a22a97cef2dbb492f87e9aa84a",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Yàobúshì dāngchū yǒu nèizhàn, tāmen xiànzài yīnggāi tǐng fùyù le.",
+      "findings": "Natural counterfactual; prosperity sense, English tense relationship and pinyin checked."
+    },
+    "135ca6ad-13c4-56ff-8c80-91a6317e77b9": {
+      "binding_sha256": "aebdd770809b7fa6ffc4c676fa7a7ac35117b6ae60a2b3b1180ad678592807c1",
+      "status": "Minor_Review",
+      "spoken_suitability": "context_dependent",
+      "pinyin": "",
+      "findings": "Check the adjective-object construction for suitability; the generalization about young girls requires situational context."
+    },
+    "bf95fe15-e681-5109-8230-3a8eb8a783d0": {
+      "binding_sha256": "98a323458845ad7f1bab88f817ec2df1630f3c8521166a9c944a90ff570d2a5f",
+      "status": "Pass",
+      "spoken_suitability": "written_or_literary",
+      "pinyin": "Qìdí shēng xiǎngqǐ, chuán kāishǐ mànmàn de shǐlí gǎngkǒu.",
+      "findings": "Natural narrative; port sense, English sequence and pinyin checked."
+    },
+    "b1d7b7ef-2e87-57c3-87e6-36a47200c9a6": {
+      "binding_sha256": "4e645e9538a03d4d962c573df7604cb51f65c8eb9a983e20bf26a14014ba921a",
+      "status": "Needs_Fix",
+      "spoken_suitability": "awkward",
+      "pinyin": "",
+      "findings": "Chinese construction about the public expressing opinions about opinions is awkward and differs from English public feeling becoming vocal."
+    },
+    "37cacb67-3051-5e7b-a0f5-be7f1444e8b4": {
+      "binding_sha256": "3e886ee6d1453bfddb8b5811e22d7e40924f276568238226ae60cb3ab45c443c",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Shéi dōu xīwàng shìjiè hépíng.",
+      "findings": "Natural wish for peace; translation and pinyin checked."
+    },
+    "59a4b17d-6e31-5b97-8def-ec8aac3767b2": {
+      "binding_sha256": "b8d4705b074108276d5a89b8e2a9815e8246dab1d42de1c57e820153e46b8f84",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Bú yòng, xièxie, wǒ huáiyùn le.",
+      "findings": "Natural refusal with explanation; pregnancy sense, English and pinyin checked."
+    },
+    "f58d1be8-a238-5d0c-929c-99ceb5dfec72": {
+      "binding_sha256": "e215ca746b288cd5efbdb220f988f1f4fc3780d0caa6e30bac5944674c40cd39",
+      "status": "Minor_Review",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "",
+      "findings": "Target occurs in sketchbook, rather than as the reference draw or paint verb."
+    },
+    "185fda04-b292-5569-a25e-db7711457cac": {
+      "binding_sha256": "d54e68b368c24e1d068f61b5ea54d3945711ea8958cc7dbff89ef77180ac83fd",
+      "status": "Minor_Review",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "",
+      "findings": "Chinese full of vitality is more specific than English very much alive; verify intended vigor meaning."
+    },
+    "f67beb5a-8bce-5b5f-9d47-532f57c32ad1": {
+      "binding_sha256": "4814bd9510d93440b24cc6198045fc5f0e1a13bda67f0ecac4338192285154b1",
+      "status": "Needs_Fix",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "",
+      "findings": "The example uses a noun lesson, whereas this entry specifies the lecture or upbraid verb sense."
+    },
+    "977c114b-638b-57c1-b147-62326db19f0a": {
+      "binding_sha256": "8373981a4f257a9d1145bc48e814ee7e10d78ccd1b3ed3ad64a49668f35ced4e",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Chōngmǎn xīwàng bǐ juéwàng hǎo.",
+      "findings": "Natural general comparison; despair sense, English and pinyin checked."
+    },
+    "c91f0d75-3b63-5749-846a-87c451297bf0": {
+      "binding_sha256": "7732e36f97b8e74301a49a2b75dfb7c7a58ba0c6f7eedb5a04fad21f074de798",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Tā xǐhuan màoxiǎn.",
+      "findings": "Natural statement about liking adventure or risk-taking; English and pinyin checked."
+    },
+    "4d897dfe-7d3b-54fc-ac4f-ee4d3d25dbf7": {
+      "binding_sha256": "9e6e5a03eb0a4d5533ffd78da8687dc159c24aed0d4d074796f0dc8217b5a93d",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Sāi'ěrwéiyàyǔ shì tā de mǔyǔ.",
+      "findings": "Natural mother-tongue statement; direct English equivalent and pinyin checked."
+    },
+    "9e095ee3-4542-5525-be14-f9ce01d215e5": {
+      "binding_sha256": "e7d73e50d81b8fda26acef230c4f9f58ef6a6f62a522cf90cc948178972e2f8b",
+      "status": "Minor_Review",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "",
+      "findings": "Comma separates expect from its complement unnaturally; preserve original punctuation pending correction."
+    },
+    "a7ba7246-1522-583b-8325-3fb0ecde08a8": {
+      "binding_sha256": "57e00f3900d0362dd422de28097956684be9ba8141f7ab6562a2dc27a9632116",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Qūfēn shàn'è bù róngyì.",
+      "findings": "Natural statement about distinguishing good and evil; target verb, English and pinyin checked."
+    },
+    "6d2d535a-e17f-503a-8612-7f5294487c54": {
+      "binding_sha256": "646945406172673fb405d2ce109b1407541f5a8e656ef5babdb5ff28409db8a1",
+      "status": "Needs_Fix",
+      "spoken_suitability": "context_dependent",
+      "pinyin": "",
+      "findings": "Substring belongs to the respectful address old person, not the target other-people pronoun."
+    },
+    "32c1dd47-8516-56aa-bf9a-4ea96d823b17": {
+      "binding_sha256": "e4c7f32f2c5add62382b93cc451a9080ea0b1b32edffe617e06567439060965c",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Tāngmǔ lìng rén nányǐ rěnshòu.",
+      "findings": "Natural unbearable-person statement; endure sense, English and pinyin checked."
+    },
+    "cd2275a1-e2f5-5440-8c7d-57d313c81549": {
+      "binding_sha256": "1778634e868050872bb5aab57315f16c2819f0bc3db2d20ffaa2de7e859238e8",
+      "status": "Pass",
+      "spoken_suitability": "formal_or_specialist",
+      "pinyin": "Tāmen shìtú chōngpò díjūn fángxiàn.",
+      "findings": "Natural military narrative; attempt sense, English and pinyin checked."
+    },
+    "07ed9b6a-5875-5462-935f-f93654928caf": {
+      "binding_sha256": "daadc5b5a852be236598799db06fb86468aa330596b46e226af5d1196e0f3bb3",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Tā de shǒubì hěn yǒulì.",
+      "findings": "Natural description of strong arms; target noun, translation and pinyin checked."
+    },
+    "655c267f-baf8-5a30-8c88-1e4ee88a283c": {
+      "binding_sha256": "cb763876afb154d6620a16c808f15d8fbe63d4c9840604c423c705c3bdb06ded",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Wǒ bǎ qián dōu huā zài yīfu, shíwù hé shūjí shàng le.",
+      "findings": "Natural spending statement; books sense, list translation and pinyin checked."
+    },
+    "9330cf41-3079-5570-98dd-dd58dc65dc96": {
+      "binding_sha256": "756e3555e6be723efbdf5a2be6de0adad2832f4cde3a9f460901bad2a6406a7e",
+      "status": "Minor_Review",
+      "spoken_suitability": "formal_or_specialist",
+      "pinyin": "",
+      "findings": "Target is embedded in diplomat; does not independently model diplomacy."
+    },
+    "cd5943d6-86a4-5698-a13f-40da3e506ebf": {
+      "binding_sha256": "0d9ef2642bfa560b3d87c83beb84314d1a6fc91004f471d0ba26dfb728a52320",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Wángzǐ jìchéng le wángwèi.",
+      "findings": "Natural succession statement; prince sense, English and pinyin checked."
+    },
+    "c3cc407f-f0d8-5929-a754-5023f9c3c5f0": {
+      "binding_sha256": "29308c5d6e0907b872b01561ef54c0e8f086078396bfdecc44d26e479da94821",
+      "status": "Minor_Review",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "",
+      "findings": "Missing final question punctuation and an embedded Latin name require separate display/alignment handling."
+    },
+    "7db8f032-287e-57d7-816e-21a63863fa41": {
+      "binding_sha256": "9542e3679b0417e58080c00321f0424f53ebb1f5970d507938a29b64736da723",
+      "status": "Minor_Review",
+      "spoken_suitability": "written_or_literary",
+      "pinyin": "",
+      "findings": "Translated political aphorism needs quotation context; Chinese we tried versus English impersonal have been tried also merits checking."
+    },
+    "6aca71c1-6f7d-5a11-af4d-e7bacdd67b46": {
+      "binding_sha256": "253387af7647d0db2e8a27ac073410d966237cabccbbbc4375d857e00917a2bc",
+      "status": "Needs_Fix",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "",
+      "findings": "The example is learn to, while the entry denotes a scholarly association. Wrong lexical sense."
+    },
+    "bc6909bd-bdc2-5260-aaaf-87bf722ccc4f": {
+      "binding_sha256": "77e8801d98f05f99c906fc84f57de3e3a7bf492847ed84a13c4aa860fbce2d00",
+      "status": "Pass",
+      "spoken_suitability": "formal_or_specialist",
+      "pinyin": "Měi cì xuésheng bǎ zǒuláng nòng de yìtuánzāo de shíhou, xiàozhǎng dōu huì yánlì de xùnchì tāmen.",
+      "findings": "Natural school narrative; severely sense, English habitual action and pinyin checked."
+    },
+    "acf970bb-892a-576b-8a62-2fc5d0f16afb": {
+      "binding_sha256": "4788f7cac5c480e3085ac1563440693049f9089c16cecdb37a3610394ebb8e4d",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Zhèlǐ xiàtiān fēicháng yánrè.",
+      "findings": "Natural weather description; intense heat sense, English and pinyin checked."
+    },
+    "b226f189-14ef-5d40-9bb7-50262de6fd22": {
+      "binding_sha256": "636dcab4347f17ae46f9b40a4e38475dc7c5fae81dd2bf9a88fca846144dd513",
+      "status": "Minor_Review",
+      "spoken_suitability": "context_dependent",
+      "pinyin": "",
+      "findings": "Ulterior motives differs from generic inner thoughts; Chinese nominalization also needs checking."
+    },
+    "57c98bec-fa57-5cab-ad59-37efb2926283": {
+      "binding_sha256": "95be1a19e1363c5cb2758506f8d0dbeed6e75e57964d5f37723b61bb4cb43606",
+      "status": "Minor_Review",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "",
+      "findings": "Chinese says in the bathroom; English in the bath may mean bathing rather than being in the room."
+    },
+    "e99e3069-27de-506e-802a-cf4875512af4": {
+      "binding_sha256": "5066d64eecb1d7ce444b00d8055d9ff107604663ebb4b5d5cecac8e52e8dc1c0",
+      "status": "Pass",
+      "spoken_suitability": "context_dependent",
+      "pinyin": "Míngtiān, tā jiāng dēngshàng yuèqiú.",
+      "findings": "Grammatical future or fictional statement; moon sense, English and pinyin checked. Not a verified mission claim."
+    },
+    "f65c0dcc-8ff2-5e6a-b44d-9c58af82cdf9": {
+      "binding_sha256": "576c96daa337761387cf7d8d20d0bb92168620cc7a56e15388a9e5b0aa844fd8",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Zhège rén zhǐgù zìjǐ, bú gù biéren, nǐ yào tā bāngmáng, zhǔn děi pèngdīngzi.",
+      "findings": "Natural colloquial criticism with an idiom; target focus-only sense, translation and pinyin checked, including modal dei."
+    },
+    "d9022c4b-1d81-501f-a35a-b440c0adc2b3": {
+      "binding_sha256": "8ecb153d1fd29245690a24cdaf3afcd5357e3db13bdbf2eeaebb6b8d398cf4d7",
+      "status": "Minor_Review",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "",
+      "findings": "Source uses a traditional-script father character; this batch does not silently convert exact source Chinese into simplified text."
+    },
+    "cd86778e-6403-5598-a304-f73dbdcf9329": {
+      "binding_sha256": "43f834583b7dc0b43ce14fa4f5f3384507a361af6f86924c621157ebc8d1299c",
+      "status": "Minor_Review",
+      "spoken_suitability": "context_dependent",
+      "pinyin": "",
+      "findings": "Relationship ambiguity can suggest romantic involvement; English dubious may convey suspicion instead. Check intended nuance."
+    },
+    "6ed38ebb-9485-53dd-962f-991299fcdae5": {
+      "binding_sha256": "4dbaf5031d13c3f30a37519883cc6bb4c570ac4779ce2d41bedae7c4bb9b2711",
+      "status": "Minor_Review",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "",
+      "findings": "Chinese explicitly says press the button; English touch may weaken the required action."
+    },
+    "1fa68957-8721-56a5-94b6-73c34cc19ec2": {
+      "binding_sha256": "fe8c3d3721b2ad7a1592a7c97b40f08c6aa0e97cabe4626d05fc5dfc39800f1d",
+      "status": "Needs_Fix",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "",
+      "findings": "False word boundary: disposal marker plus hands, not the reference shake-hands entry."
+    },
+    "3cb17bf8-a252-5066-b73c-7310ade9c051": {
+      "binding_sha256": "32b289dd54b0d5dff795d167064fdb5b6d66665c3f5ed393a0d72bb8ccf2e556",
+      "status": "Minor_Review",
+      "spoken_suitability": "formal_or_specialist",
+      "pinyin": "",
+      "findings": "Chinese impeding the economy is stronger than English affected; check collocation and translation precision."
+    },
+    "41f8a94d-488c-5189-a0f0-756337758f37": {
+      "binding_sha256": "fac0ccb2156db976d78485a7dd514ff0d275b974ad4c8b2d8945c5cb311a9f76",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Zhè piàn sēnlín de shù zhǔyào shì bǎishù.",
+      "findings": "Natural local forest description; cypress sense, English and recorded mainland reading checked."
+    },
+    "dfe81c2a-1caf-5e3f-a590-a3a3a27c2e56": {
+      "binding_sha256": "4c23bdd8418f09124e3fab4cb22e4944dfd8e7182c1865526d1e12ce93b3ff87",
+      "status": "Minor_Review",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "",
+      "findings": "Chinese that book and English this book differ in demonstrative reference."
+    },
+    "4718af11-9a38-5670-92da-7a520a292044": {
+      "binding_sha256": "7e0f6cc3b16ab1a7a7a82d03b389140b7f1527ae2d1183f0d2c6e279d6184ed6",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Yìdàlì shì yí ge bàndǎo.",
+      "findings": "Simple geographical statement; peninsula sense, English and pinyin checked."
+    },
+    "3369bb88-f5d6-5a0d-bb00-274d1092e065": {
+      "binding_sha256": "9830fd19b85a385e17654f068cf4f140f9d775f41df0933c5e4bce6da76e702d",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Tā wèi wǒ zuò gāngqín bànzòu.",
+      "findings": "Natural musical accompaniment statement; verb sense, English and pinyin checked."
+    },
+    "810775ef-b925-5cd4-9b68-74768f1e2716": {
+      "binding_sha256": "02aa569f86aa04622d7cc6ac765ad6d6eee2e856378cba7be69e61ff3db98b56",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Nàge háizi kěnéng zài huíjiā de lùshang bèi bǎngjià le.",
+      "findings": "Natural statement of possibility; kidnapping sense, English and pinyin checked."
+    },
+    "df79263d-8407-56cc-a638-52b3b7804ed6": {
+      "binding_sha256": "4fed0790bc9264737bb019dfed4e14ed0cbce03684b8ba4fe42fcae6ba838d1f",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Tā yòng bēngdài bāozā le shāngkǒu.",
+      "findings": "The recorded variant reference denotes bandaging; verbal usage, direct translation and contextual pinyin checked."
+    },
+    "5ffd1aff-8e94-53a4-9e88-94630027a952": {
+      "binding_sha256": "da30c783b8203379eeaa4472f641991286fb562c862981a3f05e19bb9a9a4020",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Bǎoshǒu mìmì.",
+      "findings": "Natural instruction using the keep sense, not conservative; English and pinyin checked."
+    },
+    "2c77bc9f-b2e2-5a21-8c7a-73f339389c4a": {
+      "binding_sha256": "385aa504c20909322dac7e036938e3abf8c43e373ae28d312da1a77ff6ca02ea",
+      "status": "Pass",
+      "spoken_suitability": "formal_or_specialist",
+      "pinyin": "Tāmen dǐyù rùqīnzhě, bǎowèi le guójiā.",
+      "findings": "Natural defense narrative; safeguard sense, English and pinyin checked."
+    },
+    "d50c0c97-e311-59a9-b73b-d265a51831eb": {
+      "binding_sha256": "90491e5fe795d7f3f67498ea9c74388d544184df6a2effceb7cdbcdc949989f5",
+      "status": "Pass",
+      "spoken_suitability": "context_dependent",
+      "pinyin": "Shàngdì bǎoyòu nǐmen!",
+      "findings": "Established religious well-wishing formula; target blessing sense, translation and pinyin checked."
+    },
+    "a16610d9-f6c8-5fa9-881f-7703cbb0267f": {
+      "binding_sha256": "c51102a08096f330bb284bca8baa046c555fdac732233a429579416c78d2e564",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Wǒ zài hǎitān shàng fāxiàn le yí ge piàoliang de bèiké.",
+      "findings": "Natural beach discovery statement; shell sense, English and pinyin checked, including ke rather than qiao."
+    },
+    "ec2c0e8b-3ea9-5967-bf05-8c75a1eb9792": {
+      "binding_sha256": "bb3015431364ce0f5746a77939b1b01fda13180833c0831ac60505d52dfcd3c4",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Tā wèile qián bèipàn le tā de péngyoumen.",
+      "findings": "Natural betrayal statement; target verb, English and pinyin checked."
+    },
+    "0c0ea73e-38e0-59a7-a762-5e0a5dcd8cbb": {
+      "binding_sha256": "166fcad355b1d561a1d802c947309d6f5cda623eef8e74de9f12904fb3d79913",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Wǒ zuì tǎoyàn bèisòng kèwén le.",
+      "findings": "Natural complaint about reciting lessons; target memory-recitation sense, English and pinyin checked."
+    },
+    "c635558f-5b7f-5201-88af-70ea4df77c7b": {
+      "binding_sha256": "4ebf07d453b973f42e3d00f26fd42442c7688b7294e7437963c674087f3c283e",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Nà bú shì wǒ de běnyì.",
+      "findings": "Natural denial of intent; reference intention sense, English and pinyin checked."
+    },
+    "c75f4a68-1384-535c-9e89-58c8c61b5575": {
+      "binding_sha256": "d19983881b0fdda185b6841a1cbc1c5741a4ce0fee0b576e493dd282637c35a5",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Shuō shéi bèndàn ne?!",
+      "findings": "Natural confrontational dialogue; insult sense, rhetorical English and pinyin checked."
+    },
+    "444aef00-5391-589c-90a3-3f82f59d0ffb": {
+      "binding_sha256": "9a124cd4d114be62a830811511193372fc0b6684511c2443cb0ff54e8c93082d",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Tā biānzào le yí ge jièkǒu.",
+      "findings": "Natural invented-excuse statement; fabricate sense, English and pinyin checked."
+    },
+    "761d3d2f-fed5-5477-ac30-fedaba49b11b": {
+      "binding_sha256": "f9ef5c5eee759ba523a4e33760d4b51875c998eae382d56afc55a73d629e5f44",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Wǒ de zìjì nányǐ biànbié.",
+      "findings": "Natural handwriting complaint; discern sense, English illegible equivalent and pinyin checked."
+    },
+    "f23e3f14-5ed2-5113-ae55-1511a8f3be6d": {
+      "binding_sha256": "89d5db989cda60a4c4978d4b693eb05b90c571f010ebd55030904e4476d920c1",
+      "status": "Minor_Review",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "",
+      "findings": "Debating and general arguing can differ; check whether the direct English reflects the intended activity."
+    },
+    "f7fed59c-6801-5b39-afc4-c1dfb259b845": {
+      "binding_sha256": "7001e67a776d37d3b4e05e49ebe08e55d8e0d115d13bf84ebb158e039f5ea530",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Tā lián zì dōu bú huì niàn, gèng biéshuō xiě le.",
+      "findings": "Natural let-alone construction; full target lexical sense, English and pinyin checked."
+    },
+    "b31d2a8d-ff56-5b3d-976d-4ef3bf5c3e8b": {
+      "binding_sha256": "40084b6ebfc66e0c0e4ec83a7ca0226d074fb28e6c1ae2a6c9adcc6b3f96f642",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Xià bīngbáo le!",
+      "findings": "Natural weather exclamation; hail sense, English and pinyin checked."
+    },
+    "fe544554-fa11-5dce-a120-febf953ea3f7": {
+      "binding_sha256": "f7dd35ed8c75f1d4d2b1ec1c7f8abfd2e25e5828e670cc3454a7f9a94a25514d",
+      "status": "Pass",
+      "spoken_suitability": "formal_or_specialist",
+      "pinyin": "Zhège jìhuà néngfǒu chénggōng hái bùdé'érzhī.",
+      "findings": "Natural formal uncertainty statement; complete target idiom, translation and pinyin checked."
+    },
+    "8f2d56cd-586d-5273-a7a1-77f960803525": {
+      "binding_sha256": "716189d6b5dbdf82ed3305c5040f0d190e3a4e04b4fe31e9961e746ad50e5bc5",
+      "status": "Minor_Review",
+      "spoken_suitability": "awkward",
+      "pinyin": "",
+      "findings": "Check the nonstandard forced-with-no-choice phrase and ellipsis context; no rewritten Chinese is imported."
+    },
+    "2a4fa60d-572d-51fe-ad67-8da49d735f00": {
+      "binding_sha256": "ef88305d1b26df175ec72df0a7ca471ee9f24fe798992a08f556f81d8c3a361b",
+      "status": "Minor_Review",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "",
+      "findings": "Target is embedded in too-late compound; check whether this assignment independently illustrates the reference entry."
+    },
+    "aa0fddd7-a6b7-5473-a68a-4303cd7f537c": {
+      "binding_sha256": "752292a3c6e1d86536ceed5b418bb0d1ef8ab075493573d945b0b206615bf597",
+      "status": "Pass",
+      "spoken_suitability": "formal_or_specialist",
+      "pinyin": "Xiāoshòu bùmén hé yíngxiāo bùmén de mùbiāo bújiàndé yíyàng.",
+      "findings": "Natural workplace comparison; not-necessarily sense, English and pinyin checked."
+    },
+    "4914906b-2f53-5f9b-b960-a1a3748643ad": {
+      "binding_sha256": "d9fbaaae3d6e4c8196c9d6107de045e1869d45fa13a599196dafa956699560a9",
+      "status": "Needs_Fix",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "",
+      "findings": "False substring match: not followed by easy, rather than the target cannot-tolerate or must-not expression."
+    },
+    "dbcf05ad-4102-5b69-b5fa-8c48b7f4e92a": {
+      "binding_sha256": "bb1a4c09f6713b39bb85a3c5617f783732be8dd68b2eb4a57ab4a013f29a2f92",
+      "status": "Minor_Review",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "",
+      "findings": "Arabic number needs explicit reviewed reading and token alignment; source numeric pinyin is not sufficient for this import."
+    },
+    "4c23378b-1c1c-5dda-9b27-7332151b72d6": {
+      "binding_sha256": "e20034703237251bd428a10cb71768729e3eb4a465977c2d2e09163c94c16a99",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Wǒ kěndìng nǐ huì xǐhuan wǒmen jīnwǎn de càiyáo.",
+      "findings": "Natural dinner reassurance; dishes sense, idiomatic menu translation and pinyin checked."
+    },
+    "86fbe90a-4401-502d-a344-2acdff3d9de5": {
+      "binding_sha256": "47ef44b9369906252df96e77d408658236b3330a68523324ec14999f08cda7e3",
+      "status": "Minor_Review",
+      "spoken_suitability": "context_dependent",
+      "pinyin": "",
+      "findings": "For animals and when it comes to animals may convey different perspectives; surrounding context is needed."
+    },
+    "fe153ce2-8539-51b1-84d3-b17c4712276f": {
+      "binding_sha256": "d49c2951cb311c5dd4108806937db047038572fb110d2d42ad68961fd73505f3",
+      "status": "Needs_Fix",
+      "spoken_suitability": "context_dependent",
+      "pinyin": "",
+      "findings": "English crippled face is unnatural; Chinese damaged or incomplete face also needs narrative context."
+    },
+    "e9581068-e64d-55a4-a0f3-ed7416738741": {
+      "binding_sha256": "eb4e6f628157f6213aac27abe4d2e5f411f6a7054dce6b5e0d18c505350e2ede",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Wǒ duì wǒ zìjǐ gǎndào cánkuì.",
+      "findings": "Natural shame statement; target feeling, English and pinyin checked."
+    },
+    "6f33afe3-11d2-5ae9-810c-0f357b666c43": {
+      "binding_sha256": "42d1d4381cf0e6e2455e5bb906198dcc129d77fff79067694a8c8db23a3c6ea2",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Nǐ jīntiān kànshangqu hěn cāngbái.",
+      "findings": "Natural appearance observation; pale sense, English and pinyin checked."
+    },
+    "593b29d8-eceb-5b5c-81ef-3992155679d1": {
+      "binding_sha256": "ece79fbfdb859df24a49b9c6d90c18ad229fa8d0fc228a4356b2ec730de31adc",
+      "status": "Minor_Review",
+      "spoken_suitability": "written_or_literary",
+      "pinyin": "",
+      "findings": "Immersed in singing is more specific than English enjoy; check whether the translation preserves the target image."
+    },
+    "a9294f9e-230a-53b2-a463-93685650d83e": {
+      "binding_sha256": "945642defc429e8ec0e90342a354c8ee22ae4d4bd2f533f2ead4ad45cac241c8",
+      "status": "Pass",
+      "spoken_suitability": "formal_or_specialist",
+      "pinyin": "Jùshuō Měiguórén bǎ yí ge rén de shōurù shìwéi píngpàn tā nénglì de zhòngyào chǐdù.",
+      "findings": "Natural reported generalization; criterion sense, English and pinyin checked. The reported sociological claim is not verified."
+    },
+    "00bdf55d-e5fe-548e-8799-b0a9127fefae": {
+      "binding_sha256": "fe49baf49869257a9b6df9fb9e37ec0a836cac53e0e02720d8cd5f1b81239b09",
+      "status": "Minor_Review",
+      "spoken_suitability": "context_dependent",
+      "pinyin": "",
+      "findings": "Chinese conditional needs past counterfactual context to justify the English could-have-done form."
+    },
+    "1b61de94-e9d1-51e5-b0ef-7894659c0d5d": {
+      "binding_sha256": "d1c974d9a251ad9e3e47e404b478c2f40a30818c1850c8dd0e1700c7e7d30a20",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Bǎ chōuti qīngkōng.",
+      "findings": "Natural instruction; drawer sense, English and pinyin checked."
+    },
+    "d2658a9c-a37d-5e7d-9ec8-b38692866f6f": {
+      "binding_sha256": "08981a350096a697a4d2fe11bf77b47448a0e8499c66340695becdf393c0a446",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Yí ge zhēnzhèng de shēnshì bú huì chūmài tā de péngyou.",
+      "findings": "Natural general statement; betray sense, English and pinyin checked."
+    },
+    "4a067bab-97b0-5c4e-a1f1-87bf65530b34": {
+      "binding_sha256": "de1036757f00e433c3cc495bf857a7b6d157b2ebcee1897ea3bf83a872137a0a",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Wǒ chūshēn pínhán.",
+      "findings": "Natural statement of poor family background; English grew up in a poor family is an ordinary contextual equivalent. Pinyin checked."
+    },
+    "3bfe56ab-b3b3-55f2-a0c0-50f0c782b9ac": {
+      "binding_sha256": "db277ebd141e06838b1d64fedf03a0bb6c444c5f70b7e8d3a153814191cc373c",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Zài wǒ shí suì de shíhou, wǒ gēge líjiā-chūzǒu le.",
+      "findings": "Natural childhood narrative; leaving-home sense, English and pinyin checked."
+    },
+    "f6d80dd3-cd94-5577-a1fc-0863fc04d0c2": {
+      "binding_sha256": "856fee70aed6906fd60f8d7d8dde62ef5d982b6b9b0e235a225aebeade4d869f",
+      "status": "Needs_Fix",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "",
+      "findings": "Reading and POS mismatch: wear plus aspect particle chuan zhe, whereas the target is attire chuanzhuo."
+    },
+    "fd5a88e1-201c-5c33-b35c-36beb0b53733": {
+      "binding_sha256": "df2bad33a8ef2b53654a3d1a42a3cd3506c273046b61197da71b66eb28a29189",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Tā duǒ zài chuānglián hòu.",
+      "findings": "Natural hiding statement; curtain sense, English and pinyin checked."
+    },
+    "ca96e45c-9743-5291-8680-da31129b7be7": {
+      "binding_sha256": "ca443f39849191481358d61fde4833cab4787aad24987520b13137f5cbbbf4c9",
+      "status": "Needs_Fix",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "",
+      "findings": "From head to toe is not the entry's anew or from-the-start sense."
+    },
+    "a997accd-2ad0-51ba-adef-e497bc2f5380": {
+      "binding_sha256": "da21746fc9d4cc45bd3a2f2f38181cabdaf97448789c31620c9a807865fbfd26",
+      "status": "Pass",
+      "spoken_suitability": "context_dependent",
+      "pinyin": "Cuīhuǐ zhège sìmiào.",
+      "findings": "Grammatical imperative suitable to a fictional or reported command; destroy sense, English and pinyin checked."
+    },
+    "3d0b69f0-0d6d-5fe7-99ad-1e3ca7d35dbc": {
+      "binding_sha256": "f4ab3cafcbc40a2570774b6b3ce017bfd347350b1f1ae645919dd85aabdf00a2",
+      "status": "Pass",
+      "spoken_suitability": "formal_or_specialist",
+      "pinyin": "Zhōngxiǎo qǐyè yào lēijǐn kùdài cái néng cúnhuó.",
+      "findings": "Natural business statement using figurative survival; belt-tightening idiom, English and pinyin checked."
+    },
+    "7bde97be-dd5a-5715-9330-2a86d608cee0": {
+      "binding_sha256": "83472a8c46f4299d64323e839be35bc0ac557d38cb0cb3190cc8a15cb399c269",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Bié dǎchà!",
+      "findings": "Natural interruption warning; exact target sense, English and pinyin checked."
+    },
+    "97b10fe4-ca81-5a59-9bc3-5dbe1cc639cd": {
+      "binding_sha256": "7339e3095cc8e6c436698b7805613f28f1f0cb34300bc5e38babd845571d2592",
+      "status": "Pass",
+      "spoken_suitability": "formal_or_specialist",
+      "pinyin": "Wǒ duì tā de dàgōng-wúsī huáiyǒu jìngyì.",
+      "findings": "Natural formal respect statement; selflessness sense, English and pinyin checked."
+    },
+    "c0e775a0-1f12-541c-baa1-82b32772ab6e": {
+      "binding_sha256": "9fc0a4c98f821d65e4f893de943abced54f144b77525d09664db7d5de2846747",
+      "status": "Needs_Fix",
+      "spoken_suitability": "context_dependent",
+      "pinyin": "",
+      "findings": "General land or continent is not this entry's mainland-China sense."
+    },
+    "8adde25c-22e3-5b4b-a156-3f97d583627c": {
+      "binding_sha256": "9797cbf25ef510bbf4202af31bdf0737746969e56e05214c227a3add994bb1a1",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Kōngzhōng yǒu yí dàpiàn wūyún.",
+      "findings": "Natural weather description; large-expanse sense, English and pinyin checked."
+    },
+    "dbb72da4-3399-5638-bf56-c53c4331b351": {
+      "binding_sha256": "7078cdbdc13ed8ad1bb2ea74bb0ddc39d4ad1d04c0c6800d0ae8a8601693d266",
+      "status": "Pass",
+      "spoken_suitability": "everyday_conversation",
+      "pinyin": "Wǒ dānshēn.",
+      "findings": "Natural statement of relationship status; single sense, English and pinyin checked."
+    },
+    "d9ca6054-da24-5e3f-9cdb-1ae3632a17f7": {
+      "binding_sha256": "462fb75477f01030e5da14559ada27e8e03c78c50145869bc10dcdeaf9bab941",
+      "status": "Pass",
+      "spoken_suitability": "context_dependent",
+      "pinyin": "Kěnéng wǒ de sūnzi huì shì dēnglù Huǒxīng de dì-yī rén.",
+      "findings": "Natural speculative statement; land-on sense, English and pinyin checked. No actual mission claim is made."
+    }
+  }
+}

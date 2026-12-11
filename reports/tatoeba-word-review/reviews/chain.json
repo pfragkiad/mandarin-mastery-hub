@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "latestVersion": "v2-secondary-review",
+  "versions": [
+    {
+      "version": "v0-preliminary-ai",
+      "parentVersion": null,
+      "path": "..",
+      "stage": "preliminary_ai_text_review",
+      "reviewer": "Codex AI; preliminary text assessment, not native-speaker certification",
+      "reviewDate": "2026-12-11",
+      "rows": 851,
+      "outputs": {
+        "review.csv": {
+          "sha256": "ba7e025e9e638502a232d1ba1b216c5dd18fd05957236db4704ef7e269a94c1a",
+          "bytes": 609260
+        },
+        "review.tsv": {
+          "sha256": "4c24f8b7fbae12f7c1c95c17e29d1be5be611ec77677bee7a85081cdb7af88f5",
+          "bytes": 608555
+        }
+      }
+    },
+    {
+      "version": "v1-primary-review",
+      "parentVersion": "v0-preliminary-ai",
+      "parentOutputsSha256": {
+        "review.csv": {
+          "sha256": "ba7e025e9e638502a232d1ba1b216c5dd18fd05957236db4704ef7e269a94c1a",
+          "bytes": 609260
+        },
+        "review.tsv": {
+          "sha256": "4c24f8b7fbae12f7c1c95c17e29d1be5be611ec77677bee7a85081cdb7af88f5",
+          "bytes": 608555
+        }
+      },
+      "path": "v1-primary-review",
+      "stage": "independent_primary_review",
+      "reviewer": "Antigravity (primary independent review)",
+      "reviewDate": "2026-12-11",
+      "rows": 851,
+      "reviewerStatus": {
+        "Pass": 588,
+        "Minor_Review": 205,
+        "Needs_Fix": 58
+      },
+      "outputs": {
+        "review.csv": {
+          "sha256": "675612e9b807ee11f6ae5f6e59e7c11cf43e48306b0b725b7b2c355219ef04eb",
+          "bytes": 718678
+        },
+        "review.tsv": {
+          "sha256": "67abdde07142bca1665357c9a487ba3404f2a794d143c46396e66138635080f3",
+          "bytes": 716659
+        }
+      }
+    },
+    {
+      "version": "v2-secondary-review",
+      "parentVersion": "v1-primary-review",
+      "parentOutputsSha256": {
+        "review.csv": {
+          "sha256": "675612e9b807ee11f6ae5f6e59e7c11cf43e48306b0b725b7b2c355219ef04eb",
+          "bytes": 718678
+        },
+        "review.tsv": {
+          "sha256": "67abdde07142bca1665357c9a487ba3404f2a794d143c46396e66138635080f3",
+          "bytes": 716659
+        }
+      },
+      "path": "v2-secondary-review",
+      "stage": "independent_secondary_review",
+      "reviewer": "Antigravity secondary audit subagents (3 independent passes over all 851 rows)",
+      "reviewDate": "2026-12-11",
+      "rows": 851,
+      "changesFromParent": 19,
+      "reviewerStatus": {
+        "Pass": 574,
+        "Minor_Review": 217,
+        "Needs_Fix": 60
+      },
+      "outputs": {
+        "review.csv": {
+          "sha256": "2570fdc9bc3945d650be54b418185e32e4b91f51da0f4a0b1ba238584ca53d4a",
+          "bytes": 720757
+        },
+        "review.tsv": {
+          "sha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+          "bytes": 718732
+        }
+      }
+    }
+  ]
+}
