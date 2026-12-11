@@ -602,7 +602,7 @@ html .workspace.is-collapsed .help-link svg:last-child { display: none; }
 .glyph-usage-parents { display: grid; gap: var(--record-tile-gap); margin-top: var(--record-tile-gap); }
 /* Show all uses the remaining screen height to grow the card, but only the tile
    grid scrolls; its surrounding headings and Show fewer stay outside that area. */
-.expandable-character-grid.is-expanded { max-height: var(--character-grid-available-height, 60dvh); overflow-y: auto; align-content: start; scrollbar-gutter: stable; border-radius: var(--form-radius); padding: 10px; animation: character-grid-expand .25s ease; }
+.expandable-character-grid.is-expanded { max-height: var(--character-grid-available-height, 60dvh); overflow-x: hidden; overflow-y: auto; align-content: start; scrollbar-gutter: stable; border-radius: var(--form-radius); padding: 10px; animation: character-grid-expand .25s ease; }
 /* The framed box and its recessed background appear only while the list actually
    scrolls (see the measured is-scrollable state): a short expanded list that shows
    every row without a scrollbar reads as the ordinary card grid instead. Dropping
