@@ -73,6 +73,14 @@ export function exposureFrequencyBand(kind: 'Components' | 'Radicals', rank: num
   const [top, common, uncommon] = kind === 'Components' ? [100, 300, 1000] : [25, 100, 200];
   return rank <= top ? 'Very common' : rank <= common ? 'Common' : rank <= uncommon ? 'Uncommon' : 'Rare';
 }
+/** Concise detail-card explanation of an estimated exposure rank. Source attribution lives in
+ * Preferences → License information, and rank-band thresholds stay out of this learner hint. */
+export function exposureFrequencyHint(kind: 'Components' | 'Radicals'): string {
+  const estimate = `Estimated ${kind === 'Radicals' ? 'radical assignment' : 'component exposure'} rank, derived from character frequencies`;
+  return kind === 'Radicals'
+    ? `${estimate} · Share of matched corpus tokens assigned to this Kangxi family, not graphical radical occurrences.`
+    : `${estimate} · Percentage is this component’s share of weighted known-leaf occurrences; not character corpus coverage.`;
+}
 /** Largest recorded written share among components or radical families: the bar anchor for
  * their single Written row. Null when no shares are recorded (the bar then stays empty). */
 export function exposureTopPercent(kind: 'Components' | 'Radicals', includeTraditional: boolean): number | null {

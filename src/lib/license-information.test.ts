@@ -5,6 +5,7 @@ import audio from '@/data/pinyin/audio.json';
 
 const entries = LICENSE_GROUPS.flatMap(group => group.entries);
 const licenseOf = (name: string) => entries.find(entry => entry.name.includes(name))?.license;
+const useOf = (name: string) => entries.find(entry => entry.name.includes(name))?.use;
 
 describe('license information', () => {
   it('lists the licence recorded with each audio source', () => {
@@ -14,6 +15,9 @@ describe('license information', () => {
   it('never assigns a licence to sources that publish none', () => {
     expect(licenseOf('Chipola')).toBe('No licence published by the authors');
     expect(licenseOf('Jun Da')).toContain('commercial use needs');
+  });
+  it('records Jun Da as the basis for component and radical estimates', () => {
+    expect(useOf('Jun Da')).toContain('estimated component exposure and radical assignment ranks');
   });
   it('gives every entry a use line and a licence', () => {
     for (const entry of entries) { expect(entry.use.length).toBeGreaterThan(0); expect(entry.license.length).toBeGreaterThan(0); }

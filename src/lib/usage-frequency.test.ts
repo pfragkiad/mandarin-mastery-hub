@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import usage from '../../public/data/usage-order.json';
-import { hydrateUsageOrder, usageGroups, usageGroupLabel, usageCumulative, usagePercentage, formatUsagePercentage, usageGroupFor, usageRank, usageRankMatches, sortByUsage, type UsageOrderFile } from './usage-frequency';
+import { hydrateUsageOrder, usageGroups, usageGroupLabel, usageCumulative, usagePercentage, formatUsagePercentage, usageGroupFor, usageRank, usageRankMatches, sortByUsage, exposureFrequencyHint, type UsageOrderFile } from './usage-frequency';
 
 hydrateUsageOrder(usage as UsageOrderFile);
 describe('frequency ranks', () => {
@@ -50,6 +50,15 @@ describe('frequency ranks', () => {
     expect(usagePercentage('人', 'Radicals', true, 9)).toBeCloseTo(14237989 / 193491251 * 100);
     expect(usagePercentage('亻', 'Radicals', true, 9)).toBe(usagePercentage('人', 'Radicals', true, 9));
     expect(usagePercentage('人', 'Radicals', true)).toBeNull();
+  });
+  it('keeps exact exposure scope in hints without source or rank-band analysis', () => {
+    expect(exposureFrequencyHint('Radicals')).toContain('Share of matched corpus tokens assigned to this Kangxi family, not graphical radical occurrences.');
+    expect(exposureFrequencyHint('Components')).toContain('Percentage is this component’s share of weighted known-leaf occurrences; not character corpus coverage.');
+    for (const kind of ['Radicals', 'Components'] as const) {
+      expect(exposureFrequencyHint(kind)).not.toContain('Jun Da');
+      expect(exposureFrequencyHint(kind)).not.toContain('Very common');
+      expect(exposureFrequencyHint(kind)).not.toContain('Common:');
+    }
   });
   it('preserves all eight character corpus coverage percentages from the supplied table', () => {
     expect(Object.values((usage as UsageOrderFile).scopes.all.groupCumulative?.characters ?? {}).map(n => n.toFixed(2))).toEqual(['41.77', '64.64', '75.81', '89.14', '97.13', '99.54', '99.92', '100.00']);
