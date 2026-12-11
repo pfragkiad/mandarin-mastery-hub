@@ -62,14 +62,14 @@ const corrected = (entry: EtymologyEntry) => entry.translation?.editorialReview?
 const DECISION_LABEL = { clear: 'uncertainty flag cleared', revised_retained: 'English revised, uncertainty retained', checked_retained: 'checked, English unchanged, uncertainty retained' } as const;
 
 /** Warning triangle before an uncertain English passage (owner-requested, replacing the
- *  visible uncertainty sentence). Its popup says whether the latest review checked the
- *  passage, so checked and unchecked uncertainties stay distinguishable. */
+ *  visible uncertainty sentence). Keep the learner-facing caution and comparison;
+ *  unchecked review bookkeeping stays in the source data, not the hint. */
 function UncertainMark({ checked }: { checked: boolean }) {
   return <Popover>
     <PopoverTrigger className="etymology-uncertain-trigger" aria-label="Uncertain translation"><TriangleAlert aria-hidden="true"/></PopoverTrigger>
     <PopoverContent className="source-info-popover" align="start"><HintBody>
       Uncertain translation<br/>
-      {checked ? 'The latest review checked this passage and kept the flag.' : 'Not checked in the latest review.'}<br/>
+      {checked && <>The latest review checked this passage and kept the flag.<br/></>}
       Compare with the original Chinese under Advanced.
     </HintBody></PopoverContent>
   </Popover>;
@@ -85,13 +85,13 @@ function ShuowenReviewNotes({ entries }: { entries: EtymologyEntry[] }) {
   const many = translated.length > 1;
   return <SourceInfo inline className="detail-footnote">
     Not verified modern etymology.<br/>
-    {editorial ? 'English · AI-generated draft, partly reviewed' : 'English · AI-generated draft, not reviewed'}
+    {editorial ? 'English · AI-generated draft, partly reviewed' : 'English · AI-generated draft'}
     {translated.map((entry, index) => {
-      const review = entry.translation!.editorialReview;
+      const review = entry.translation?.editorialReview;
       const reading = review?.sourceReading;
       const prefix = many ? `Passage ${index + 1}: ` : '';
       return <Fragment key={entry.id}>
-        {editorial && <><br/>{prefix}{corrected(entry) ? 'English partly corrected in a supplied editorial review.' : review ? 'English unchanged by the supplied editorial review.' : 'Not reviewed.'}</>}
+        {editorial && review && <><br/>{prefix}{corrected(entry) ? 'English partly corrected in a supplied editorial review.' : 'English unchanged by the supplied editorial review.'}</>}
         {reading && reading.headword !== entry.headword && <><br/>{prefix}Translated for the review headword <span lang="lzh">{reading.headword}</span>, not <span lang="lzh">{entry.headword}</span>.</>}
         {reading && <><br/>{prefix}Editorial reading (shown under Advanced): {reading.note}</>}
         {review?.caseEvidence && <><br/>{prefix}Supplied reviewer assessment · {DECISION_LABEL[review.caseEvidence.decision]}. {review.caseEvidence.reviewerNote}</>}
