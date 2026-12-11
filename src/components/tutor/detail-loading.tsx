@@ -1,6 +1,6 @@
-import { useMemo, useSyncExternalStore, type ReactNode } from 'react';
+import { useMemo, useRef, useSyncExternalStore, type ReactNode } from 'react';
 import { useNavigate } from '@tanstack/react-router';
-import { DetailCardPlaceholder, SectionPlaceholder } from './section-placeholder';
+import { DetailCardPlaceholder, GridCardPlaceholder, SectionPlaceholder } from './section-placeholder';
 
 const painted = () => new Promise<void>(resolve => requestAnimationFrame(() => requestAnimationFrame(() => resolve())));
 
@@ -48,9 +48,15 @@ export function useDetailLoading() {
  * Internal record links also yield a paint before navigation; modified clicks and
  * external/other-page links keep their native behavior.
  */
-export function DetailLoading({ loading, children, variant = 'record' }: { loading: ReturnType<typeof useDetailLoading>; children: ReactNode; variant?: 'record' | 'examples' | 'grid' }) {
+export function DetailLoading({ loading, children, variant = 'record', gridClassName = 'catalog-entry-grid' }: { loading: ReturnType<typeof useDetailLoading>; children: ReactNode; variant?: 'record' | 'examples' | 'grid'; gridClassName?: string }) {
   const navigate = useNavigate();
   const busy = useSyncExternalStore(loading.subscribe, loading.snapshot, () => false);
+  const contentRef = useRef<HTMLDivElement>(null);
+  // Mirror any column override set by useFooterFitColumns on the underlying grid so
+  // the single top-left placeholder card keeps the exact same column width while sorting.
+  const gridColumns = busy && variant === 'grid'
+    ? (contentRef.current?.firstElementChild as HTMLElement | null)?.style.gridTemplateColumns || undefined
+    : undefined;
   return <div className="detail-loading-boundary" aria-busy={busy} onClickCapture={event => {
     // Grid feedback is driven only by sort actions; record links keep their own handlers.
     if (variant === 'grid') return;
@@ -69,9 +75,16 @@ export function DetailLoading({ loading, children, variant = 'record' }: { loadi
   }}>
     {/* Keep every nested badge/pseudo-element in one layer below the loading cover,
         without unmounting the current record or changing its retained dimensions. */}
-    <div className="detail-loading-content" inert={busy} aria-hidden={busy ? true : undefined}>{children}</div>
-    {busy && <div className="detail-loading-placeholder">{variant === 'record'
+    <div ref={contentRef} className="detail-loading-content" inert={busy} aria-hidden={busy ? true : undefined}>{children}</div>
+    {busy && <div className={`detail-loading-placeholder${variant === 'grid' ? ' is-grid' : ''}`}>{variant === 'record'
       ? <DetailCardPlaceholder/>
-      : <SectionPlaceholder heading={null} label={variant === 'grid' ? 'Sorting cards' : 'Examples'} shape="cards" rows={3}/>}</div>}
+      : variant === 'grid'
+      ? <div role="status" aria-label="Sorting cards">
+          <span className="sr-only">Sorting cards…</span>
+          <div className={`${gridClassName} is-loading`} style={gridColumns ? { gridTemplateColumns: gridColumns } : undefined}>
+            <GridCardPlaceholder/>
+          </div>
+        </div>
+      : <SectionPlaceholder heading={null} label="Examples" shape="cards" rows={3}/>}</div>}
   </div>;
 }

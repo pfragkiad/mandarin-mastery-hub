@@ -17,7 +17,9 @@ it.each(['Frequency', 'Pinyin', 'Shuffle', 'Reshuffle'])('paints grid feedback b
   const boundary = container.querySelector('.detail-loading-boundary');
   expect(boundary).toHaveAttribute('aria-busy', 'true');
   expect(container.querySelector('.detail-loading-content')).toHaveAttribute('inert');
-  expect(container.querySelector('.detail-loading-placeholder .section-placeholder')).toHaveAttribute('aria-label', 'Sorting cards');
+  expect(container.querySelector('.detail-loading-placeholder [role="status"]')).toHaveAttribute('aria-label', 'Sorting cards');
+  expect(container.querySelectorAll('.detail-loading-placeholder .grid-card-placeholder')).toHaveLength(1);
+  expect(container.querySelector('.detail-loading-placeholder .example-list')).toBeNull();
   expect(update).not.toHaveBeenCalled();
   await waitFor(() => expect(update).toHaveBeenCalledOnce());
   expect(boundary).toHaveAttribute('aria-busy', 'true');
