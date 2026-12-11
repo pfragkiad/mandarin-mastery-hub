@@ -1,3 +1,8 @@
+# Reviewed sentence examples
+- [x] Validate the 445 new application-checked Pass rows, the 1,079 total Tatoeba attachments and exact word-frequency bindings.
+- [x] Refresh generated vocabulary/search outputs and verify new examples in live word details, phrase search and glyph usage.
+- [x] Keep compact sentence results until live phrases are ready, and load live phrases when Search opens after Words or the compact index is unavailable; three loading-state tests and live word → character → search → phrase navigation pass.
+
 # Small sound/reference card metadata
 - [x] Move the complete rank and pill metadata beside pinyin only when every card in the visual row fits; otherwise keep all metadata in every header.
 - [x] Keep common library grid-card metadata layout unchanged; verified ordinary, Traditional and paired-form Sound cards, narrow fallback, common grid ranks and shared pinyin/audio spacing.

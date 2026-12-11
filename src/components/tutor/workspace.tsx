@@ -45,9 +45,15 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
     loadWordFrequency().then(() => setWordFrequencyVersion(wordFrequencyStore.version)).catch(() => { /* word frequency unavailable; cards omit rank */ });
   }, []);
   const ensureVocabularySearch = useCallback(() => {
-    if (isVocabularyLoaded() || searchWords) return;
-    loadVocabularySearchIndex().then(loaded => setSearchWords(loaded)).catch(() => { ensureVocabulary(); });
-  }, [searchWords, ensureVocabulary]);
+    // The compact index already contains sentence phrases. Keep using it until the
+    // separately loaded live phrases are ready; full Words alone would make every
+    // sentence disappear from Search after visiting Vocabulary. If that index is
+    // unavailable (or Words arrived first), load the real phrases rather than
+    // falling back to a Words-only result set.
+    if ((isVocabularyLoaded() && isSentencePhrasesLoaded()) || searchWords) return;
+    if (isVocabularyLoaded()) { ensureSentencePhrases(); return; }
+    loadVocabularySearchIndex().then(loaded => setSearchWords(loaded)).catch(() => { ensureSentencePhrases(); });
+  }, [searchWords, ensureSentencePhrases]);
   useEffect(() => { loadCatalog().then(() => setCatalogVersion(catalog.version)).catch(() => { /* catalogue unavailable; screens show loading/empty states */ }); }, []);
   useEffect(() => {
     if (isVocabularyLoaded()) return;
@@ -82,7 +88,7 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
   useEffect(() => { document.documentElement.dataset['displaySize'] = preferences.libraryView === 'list' ? 'comfortable' : 'compact'; }, [preferences.libraryView]);
   const vocabularyReady = isVocabularyLoaded();
   const sentencePhrasesReady = isSentencePhrasesLoaded();
-  const vocabularySearchWords = vocabularyReady ? items : searchWords ? [...searchWords, ...sessionItems].filter(w => includeScript(w.script, preferences.includeTraditional)) : null;
+  const vocabularySearchWords = vocabularyReady && sentencePhrasesReady ? items : searchWords ? [...searchWords, ...sessionItems].filter(w => includeScript(w.script, preferences.includeTraditional)) : null;
   return <WorkspaceContext.Provider value={{ items: items.filter(w => includeScript(w.script, preferences.includeTraditional)), addWord: w => setSessionItems(prev => [...prev, w]), saved, toggleSaved: id => setSaved(prev => prev.includes(id) ? prev.filter(x => x !== id) : [...prev, id]), preferences, setPreferences, theme, setTheme, catalogVersion, vocabularyVersion, wordFrequencyVersion, vocabularyReady, sentencePhrasesReady, vocabularySummary, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency, vocabularySearchWords, ensureVocabularySearch }}><CardRevealsContext.Provider value={{ revealed, setRevealed }}><DrawingSessionProvider><FlashcardSessionProvider>{children}</FlashcardSessionProvider></DrawingSessionProvider></CardRevealsContext.Provider></WorkspaceContext.Provider>;
 }
 export function useWorkspace() { const value = useContext(WorkspaceContext); if (!value) throw new Error('WorkspaceProvider is required'); return value; }

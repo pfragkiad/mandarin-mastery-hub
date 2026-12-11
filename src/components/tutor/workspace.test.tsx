@@ -1,14 +1,30 @@
 import { act, cleanup, render } from '@testing-library/react';
 import { afterEach, expect, it, vi } from 'vitest';
-import { getVocabularySummary, isVocabularyLoaded, words, type Word } from '@/lib/mandarin';
+import { getVocabularySearchWords, getVocabularySummary, isSentencePhrasesLoaded, isVocabularyLoaded, loadSentencePhrases, loadVocabularySearchIndex, words, type Word } from '@/lib/mandarin';
 import { WorkspaceProvider, useWorkspace } from './workspace';
 
 vi.mock('@/lib/catalog-store', () => ({ loadCatalog: () => Promise.resolve(), catalog: { version: 1 } }));
 vi.mock('@/lib/mandarin', async importOriginal => {
   const actual = await importOriginal<typeof import('@/lib/mandarin')>();
-  return { ...actual, isVocabularyLoaded: vi.fn(() => true), getVocabularySummary: vi.fn(() => null) };
+  return {
+    ...actual,
+    isVocabularyLoaded: vi.fn(() => true),
+    isSentencePhrasesLoaded: vi.fn(() => true),
+    getVocabularySummary: vi.fn(() => null),
+    getVocabularySearchWords: vi.fn(() => null),
+    loadVocabularySearchIndex: vi.fn(async () => []),
+    loadSentencePhrases: vi.fn(async () => []),
+  };
 });
-afterEach(() => { cleanup(); vi.mocked(isVocabularyLoaded).mockReturnValue(true); vi.mocked(getVocabularySummary).mockReturnValue(null); });
+afterEach(() => {
+  cleanup();
+  vi.mocked(isVocabularyLoaded).mockReturnValue(true);
+  vi.mocked(isSentencePhrasesLoaded).mockReturnValue(true);
+  vi.mocked(getVocabularySummary).mockReturnValue(null);
+  vi.mocked(getVocabularySearchWords).mockReturnValue(null);
+  vi.mocked(loadVocabularySearchIndex).mockReset().mockResolvedValue([]);
+  vi.mocked(loadSentencePhrases).mockReset().mockResolvedValue([]);
+});
 
 it('shows all 300 loaded records rather than the 20 Start seeds before all levels are loaded', async () => {
   const original = [...words];
@@ -46,4 +62,55 @@ it('replaces a stale disputed 了 recording with the current exact import withou
     expect(workspace?.items.find(word => word.id === original.id)?.audio?.url).not.toBe('/disputed-le.mp3');
     expect(workspace?.items.find(word => word.id === sessionWord.id)).toEqual(sessionWord);
   } finally { words[index] = original; }
+});
+
+it('keeps compact sentence results until the separately loaded live phrases are ready', async () => {
+  const original = [...words];
+  const phrases = original.filter(word => word.id.startsWith('sentence-'));
+  const compact = phrases[0];
+  const live = phrases[1];
+  if (!compact || !live) throw new Error('Missing recorded sentence phrases');
+  vi.mocked(isVocabularyLoaded).mockReturnValue(false);
+  vi.mocked(isSentencePhrasesLoaded).mockReturnValue(false);
+  vi.mocked(loadVocabularySearchIndex).mockResolvedValue([compact]);
+  words.splice(0, words.length, live);
+  let workspace: ReturnType<typeof useWorkspace> | undefined;
+  function Probe() { workspace = useWorkspace(); return null; }
+  try {
+    const view = render(<WorkspaceProvider><Probe /></WorkspaceProvider>);
+    await act(async () => { workspace?.ensureVocabularySearch(); });
+    expect(workspace?.vocabularySearchWords?.map(word => word.id)).toEqual([compact.id]);
+
+    // Full Words arriving must not replace the compact index with a Words-only list.
+    vi.mocked(isVocabularyLoaded).mockReturnValue(true);
+    view.rerender(<WorkspaceProvider><Probe /></WorkspaceProvider>);
+    expect(workspace?.vocabularySearchWords?.map(word => word.id)).toEqual([compact.id]);
+
+    vi.mocked(isSentencePhrasesLoaded).mockReturnValue(true);
+    view.rerender(<WorkspaceProvider><Probe /></WorkspaceProvider>);
+    expect(workspace?.vocabularySearchWords?.map(word => word.id)).toEqual([live.id]);
+  } finally { words.splice(0, words.length, ...original); }
+});
+
+it('loads live phrases when Search opens after the full Words list', async () => {
+  vi.mocked(isVocabularyLoaded).mockReturnValue(true);
+  vi.mocked(isSentencePhrasesLoaded).mockReturnValue(false);
+  let workspace: ReturnType<typeof useWorkspace> | undefined;
+  function Probe() { workspace = useWorkspace(); return null; }
+  render(<WorkspaceProvider><Probe /></WorkspaceProvider>);
+  await act(async () => { workspace?.ensureVocabularySearch(); });
+  expect(loadSentencePhrases).toHaveBeenCalledOnce();
+  expect(loadVocabularySearchIndex).not.toHaveBeenCalled();
+});
+
+it('loads live phrases when the compact search index is unavailable', async () => {
+  vi.mocked(isVocabularyLoaded).mockReturnValue(false);
+  vi.mocked(isSentencePhrasesLoaded).mockReturnValue(false);
+  vi.mocked(loadVocabularySearchIndex).mockRejectedValue(new Error('index unavailable'));
+  let workspace: ReturnType<typeof useWorkspace> | undefined;
+  function Probe() { workspace = useWorkspace(); return null; }
+  render(<WorkspaceProvider><Probe /></WorkspaceProvider>);
+  await act(async () => { workspace?.ensureVocabularySearch(); });
+  expect(loadVocabularySearchIndex).toHaveBeenCalledOnce();
+  expect(loadSentencePhrases).toHaveBeenCalledOnce();
 });
