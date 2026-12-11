@@ -1,3 +1,7 @@
+# Shared grid-card clearance and small copy icons
+- [x] Reserve visible copy-stamp overhang in shared vertical gaps across grid cards and both display sizes; glyph and vocabulary grids pass at 390/950/1280px.
+- [x] Increase small reference-card copy icons to 22px without losing lower clearance; verified copying and narrow layouts in both display sizes.
+
 # Title hints, finder spacing, etymology/decomposition hints
 - [x] Remove the (i) from library titles (characters/components/radicals/strokes/words/phrases/idioms) and Hanzi finder; record their sources in License information.
 - [x] Hanzi finder: fold the two remaining hint sentences into the line below the title; same sentence format on the graphical components note; larger consistent gaps.

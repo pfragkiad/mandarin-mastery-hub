@@ -1165,17 +1165,24 @@ html[data-display-size='comfortable'] .catalog-detail-state > .detail-bookmark-a
 .tile-copy:hover, .tile-copy:focus-visible, .tile-copy.is-copied { color: var(--foreground); border-color: var(--glyph-hint-ink, var(--foreground)); }
 .tile-copy:focus-visible { outline: none; }
 .library-list-view .tile-copy, html[data-display-size='comfortable'] .tile-copy { --tile-copy-size: 20px; }
+/* Card spacing and its copy stamp use the same size, so the visible corner overhang
+   is part of the card's content envelope rather than consuming its lower clear gap. */
+.word-card { --grid-card-copy-size: 20px; }
+html[data-display-size='comfortable'] .word-card, .library-list-view .word-card { --grid-card-copy-size: 28px; }
+:is(.glyph-parent-card, .glyph-usage-example) { --grid-card-copy-size: 22px; }
+:is(.word-card, .glyph-parent-card, .glyph-usage-example) { --grid-card-copy-overhang: 0px; }
+:is(.word-card, .glyph-parent-card, .glyph-usage-example):has(.tile-copy) { --grid-card-copy-overhang: calc(var(--grid-card-copy-size) * .46); }
 /* Main and small grid cards get a slightly larger stamp and a 36–44px tap target. Scope this
    to cards so decomposition rows and detail heroes retain their own established sizes. */
-html :is(.word-card, .glyph-parent-card) .tile-copy { --tile-copy-size: 20px; --tile-copy-hit-area: 8px; }
+html :is(.word-card, .glyph-parent-card) .tile-copy { --tile-copy-size: var(--grid-card-copy-size); --tile-copy-hit-area: 8px; }
 /* Comfortable matches the surrounding 17–18px control icons; Compact keeps the smaller stamp. */
 html[data-display-size='comfortable'] :is(.word-card, .glyph-parent-card) .tile-copy,
-html .library-list-view :is(.word-card, .glyph-parent-card) .tile-copy { --tile-copy-size: 28px; }
+html .library-list-view :is(.word-card, .glyph-parent-card) .tile-copy { --tile-copy-size: var(--grid-card-copy-size); }
 /* Small reference cards need less corner overhang than full library cards. Keep the
    invisible tap area generous without letting the visible stamp touch the card edge. */
 html :is(.glyph-parent-card, .glyph-usage-example) .tile-copy,
 html[data-display-size] :is(.glyph-parent-card, .glyph-usage-example) .tile-copy,
-html .library-list-view :is(.glyph-parent-card, .glyph-usage-example) .tile-copy { --tile-copy-size: 18px; --tile-copy-hit-area: 9px; }
+html .library-list-view :is(.glyph-parent-card, .glyph-usage-example) .tile-copy { --tile-copy-size: var(--grid-card-copy-size); --tile-copy-hit-area: 9px; }
 /* Detail hero stamps follow the larger reference-control scale, not tiny grid stamps. */
 html .catalog-detail-glyph-row > strong > .tile-copy { --tile-copy-size: calc(var(--reference-audio-size) - 6px); }
 /* The stamp hangs below the hero tile's corner: reserve its overhang plus breathing room, so it
@@ -2619,6 +2626,7 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
   /* Every small-grid outer edge matches the Hanzi tile's left inset. The
      right-edge navigation strip still supplies its own reserved width. */
   padding: var(--small-card-edge-gap);
+  padding-bottom: calc(var(--small-card-edge-gap) + var(--grid-card-copy-overhang));
   border: 1px solid var(--border);
   border-radius: var(--form-radius);
   background: color-mix(in oklch, var(--secondary) 40%, transparent);
@@ -4664,7 +4672,7 @@ html .game-setup :is(.filter-select, .saved-filter-toggle) { height: var(--game-
 /* Side layout keeps the stacked 2px pinyin-to-translation gap (the older Compact catalog
    rule `.catalog-entry { gap: 7px }` would otherwise widen it). Comfortable sets its own below. */
 .library-page .word-card .word-open:not([data-stacked]) { row-gap: 2px; }
-.library-page .word-card .word-open[data-stacked] :is(.tile-hanzi-row, .word-hanzi-tile) { grid-column: 1; grid-row: 1; margin-bottom: 8px; }
+.library-page .word-card .word-open[data-stacked] :is(.tile-hanzi-row, .word-hanzi-tile) { grid-column: 1; grid-row: 1; margin-bottom: calc(var(--grid-card-inner-gap) + var(--grid-card-copy-overhang)); }
 .library-page .word-card .word-open[data-stacked] .tile-hanzi-row { width: 100%; font-size: min(1em, calc((100cqi - (var(--forms) - 1) * var(--form-gap)) / var(--forms) / var(--form-ratio))); }
 .library-page .word-card .word-open[data-stacked] .pinyin { grid-column: 1; grid-row: 2; align-self: auto; }
 .library-page .word-card .word-open[data-stacked] :is(.word-meaning, .catalog-entry-meaning) { grid-column: 1; grid-row: 3; }
@@ -5342,9 +5350,11 @@ html[data-display-size='comfortable'] .lesson-hint-word > .lesson-hint-word-arro
 html[data-display-size='comfortable'] { --grid-card-edge-gap: 18px; --grid-card-inner-gap: 14px; --card-head-size: 15px; --card-head-line: 20px; --card-foot-size: 15px; --card-pill-pad-y: 2px; --card-pill-pad-x: 9px; }
 /* One spacing contract for every library/discovery grid, independent of record kind and
    viewport. Preserve horizontal insets; equal outer edges frame content-sized bodies.
-   Extra height from longer neighbours stays in the body, keeping tiles and footers aligned. */
+   Extra height from longer neighbours stays in the body, keeping tiles and footers aligned.
+   Reserve the copy stamp below the content: the clear tile-to-action gap must never be
+   smaller than the header-to-tile gap, including when the tile is taller than its text. */
 html :is(.word-grid, .catalog-entry-grid) .word-card.word-card > .word-card-top { padding-top: var(--grid-card-edge-gap); }
-html :is(.word-grid, .catalog-entry-grid) .word-card.word-card > .word-open.word-open { height: auto; padding-top: var(--grid-card-inner-gap); padding-bottom: var(--grid-card-inner-gap); }
+html :is(.word-grid, .catalog-entry-grid) .word-card.word-card > .word-open.word-open { height: auto; padding-top: var(--grid-card-inner-gap); padding-bottom: calc(var(--grid-card-inner-gap) + var(--grid-card-copy-overhang)); }
 html :is(.word-grid, .catalog-entry-grid) .word-card.word-card > .word-card-bottom { padding-bottom: var(--grid-card-edge-gap); }
 html :is(.word-grid, .catalog-entry-grid) .word-card.word-card.stroke-card > .word-open { padding-top: var(--grid-card-edge-gap); }
 html :is(.catalog-entry-grid, .vocab-grid) .word-card.word-card .word-card-top :is(.word-level-wrap, .card-top-meta, .component-reuse-label, .usage-strokes, .usage-strokes *, .card-top-pos, .word-level, .word-hsk-id, .practice-kind) { font-size: var(--card-head-size); line-height: var(--card-head-line); letter-spacing: 0; }
