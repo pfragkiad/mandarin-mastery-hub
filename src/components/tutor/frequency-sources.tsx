@@ -16,7 +16,7 @@ import { rankTierClass } from './usage-label';
 export function FrequencySourcesLabel() {
   return <dt className="catalog-rank-label">Frequency rank<SourceInfo inline className="detail-footnote">
     {RANK_SOURCES.map(source => <span key={source.id} className="frequency-source-note"><strong>{source.label}</strong> · {source.register} · {source.provider}</span>)}
-    <span className="frequency-source-note">Relative to #1, log scale: a full bar is that source’s own most common character, so a bar shows how common this character is within its source, not against the other sources. The tooltip gives its individual share of the source’s text.</span>
+    <span className="frequency-source-note">Full bar = the most common character in that source. Log scale; hover for exact frequency.</span>
     <span className="frequency-source-note">Very common: ranks 1–300; Common: 301–1,000; Uncommon: 1,001–3,500; Rare: above 3,500. Each label uses that source’s rank.</span>
     <span className="frequency-source-note">A dashed empty bar means the source has no record of this exact character.</span>
   </SourceInfo></dt>;
