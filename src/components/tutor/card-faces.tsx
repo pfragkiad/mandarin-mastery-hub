@@ -5,8 +5,8 @@ import { noteDetailEntry, takeRequestedTab } from '@/lib/detail-tab-memory';
 import type { EtymologyRequest, EtymologyView } from '@/lib/etymology';
 import type { CardView } from './card-view';
 import { useCharacterEnrichment } from './character-enrichment';
-import { EtymologyInfo, EtymologyPanel, etymologyHasContent, useEtymologyViews } from './etymology-section';
-import { WordEtymologyInfo, WordEtymologyPanel } from './word-etymology';
+import { EtymologyPanel, etymologyHasContent, useEtymologyViews } from './etymology-section';
+import { WordEtymologyPanel } from './word-etymology';
 import { WordCharacterPicker } from './word-character-picker';
 import { characterDecompositionPanel, type PanelDrawer } from './writing-practice';
 
@@ -67,7 +67,7 @@ function CharacterDecompositionFace({ glyph, selector }: { glyph: string; select
 /** The selected character's own notes, or the plain "no entry" line the word list used. */
 function CharacterEtymologyFace({ glyph, view, selector }: { glyph: string; view: EtymologyView | null | undefined; selector: ReactNode }) {
   const has = view !== undefined && etymologyHasContent(view);
-  return <Face label={`Etymology of ${glyph}`} info={has ? <EtymologyInfo view={view}/> : undefined}>
+  return <Face label={`Etymology of ${glyph}`}>
     {selector}
     <div className="etymology-section">
       {view === undefined || has ? <EtymologyPanel view={view}/> : <p className="glyph-usage-meaning">No entry for <span lang="zh-CN">{glyph}</span> in Howell or Shuowen Jiezi.</p>}
@@ -96,7 +96,7 @@ export function CardFaces({ view, decomposition, etymology, characters }: { view
   if (view === 'decomposition') return decomposition ? <Face label="Decomposition" info={decomposition.info}><div className="card-face-body">{decomposition.body}</div></Face> : null;
   const { views, requests, list } = etymology;
   const first = views === undefined ? undefined : views[0] ?? null;
-  return <Face label="Etymology" info={views && (list ? <WordEtymologyInfo views={views}/> : first && <EtymologyInfo view={first}/>)}>
+  return <Face label="Etymology">
     <div className="etymology-section">{list ? <WordEtymologyPanel requests={requests} views={views}/> : <EtymologyPanel view={first}/>}</div>
   </Face>;
 }

@@ -18,7 +18,9 @@ import { MultiReadingSpeakers, isMultiReading } from './reading-speakers';
  *  cards) exactly as the glyph cards show theirs. Phrases and words carry different notes. */
 export function VocabularyDecompositionInfo({ word }: { word: Word }) {
   const phrase = vocabularyKind(word) === 'phrase';
-  return <SourceInfo inline className="detail-footnote decomposition-footnote">{phrase ? <>Text matched to vocabulary records · not a verified grammatical analysis</> : <>Breakdowns follow source priority · BabelStone G-source first, then the recorded Hanzi graphical structure when it differs.<br/>IDS describes graphical structure only · not verified etymology or stroke geometry.<br/>Components link to their library cards.</>}</SourceInfo>;
+  // Words: the single merged note sits beside each character's breakdown heading (RecordedDecomposition).
+  if (!phrase) return null;
+  return <SourceInfo inline className="detail-footnote decomposition-footnote"><>Text matched to vocabulary records · not a verified grammatical analysis</></SourceInfo>;
 }
 
 /** One vocabulary character's heading: its exact record link, context reading + audio and

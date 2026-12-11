@@ -99,11 +99,10 @@ import { CardFaces, useCardEtymology, useRequestedCardTab } from './card-faces';
 import { StrokesPage } from './writing-practice';
 
 const kinds: LibraryKind[] = ['Characters', 'Components', 'Radicals', 'Strokes'];
-const kindNotes: Record<LibraryKind, string> = { Characters: 'Traditional forms marked from Unihan variant data', Radicals: 'Kangxi families · Unihan 17.0.0 · variants: cjklib C-locale', Components: 'Make Me a Hanzi components', Strokes: 'Unicode 18.0 stroke inventory' };
-// Motivational small-caps line shared by every tab of the Glyphs section;
-// per-tab provenance stays in the (i) beside the title (kindNotes).
+// Motivational small-caps line shared by every tab of the Glyphs section; per-tab sources
+// are listed in License information (Preferences), so the title carries no (i).
 const glyphsMotto = 'STUDY THE BLOCKS · ONE CHARACTER AT A TIME';
-// One explanation for the graphical view's visible note and title information.
+// The graphical view's visible intro sentence above the search.
 const graphicalComponentsNote = 'Graphical components include numbered BabelStone private-use forms (IDs follow BabelStone’s identifiers) and standard Unicode parts that appear in breakdowns without a card of their own.';
 /** Strokes speak their recorded Chinese name (㇐ → 横); other glyphs speak themselves. */
 /** Hint for the purple "+N" tab count: `shared` Traditional forms folded into a
@@ -376,7 +375,7 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource }: { 
         Characters, Components and Radicals (each form its own exact tree) — offers the same
         BabelStone + Hanzi graphical structure breakdown; strokes never do. */}
     {unified && <CardFaces view={view} etymology={cardEtymology}
-      decomposition={cardDecomposition ? { info: <SourceInfo inline className="detail-footnote decomposition-footnote">Breakdowns follow source priority · BabelStone G-source first, then the recorded Hanzi graphical structure when it differs.<br/>IDS describes graphical structure only · not verified etymology or stroke geometry.<br/>Components link to their library cards.</SourceInfo>, body: <div className="decomposition-section"><CharacterDecomposition character={entry.hanzi} tree={cardDecomposition.root} source={cardDecomposition.source} status={cardDecomposition.status}/></div> } : null}/>}
+      decomposition={cardDecomposition ? { info: null, body: <div className="decomposition-section"><CharacterDecomposition character={entry.hanzi} tree={cardDecomposition.root} source={cardDecomposition.source} status={cardDecomposition.status}/></div> } : null}/>}
     {/* Practice face + footer (StrokesPage `embedded`): the writing card and its Strokes drawer
         show on Practice only; the footer leads with Print sheet, then Similar glyphs and Web search. */}
     {unified && <StrokesPage initialCharacter={entry.hanzi} family={form ? heading.kangxiIndex : undefined} variant={form?.key} mode={card.mode} onModeChange={card.setMode}
@@ -894,7 +893,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   // Modal arrows traverse the full filtered order, not just the visible page.
   // Store the target page with the selection so closing reveals that record.
   const stepTo = (index: number) => { const target = filtered[index]; if (target) void detailLoading.run(target.id, () => set({ ...savedGlyphDestination(target), variant: target.radicalVariant, page: Math.floor(index / density.size) + 1 })); };
-  return <div className={`page-enter library-page${isGraphical ? ' graphical-components-page' : ''}`}><div className="page-heading library-heading"><div><div className="eyebrow library-eyebrow">{catalogReady ? (kind === 'Characters' && !preferences.includeTraditional ? 'Traditional forms hidden · enable them in Preferences.' : glyphsMotto) : `Loading ${plannedCounts[kind].toLocaleString('en-US')} records…`}</div><h1 ref={titleRef}>Get to know the {kind.toLowerCase()}.<SourceInfo inline className="detail-footnote">{isGraphical ? graphicalComponentsNote : catalogReady ? (kind === 'Characters' && !preferences.includeTraditional ? 'Traditional forms hidden · enable them in Preferences.' : kindNotes[kind]) : `Loading ${plannedCounts[kind].toLocaleString('en-US')} records…`}</SourceInfo></h1></div><span className="heading-hanzi">汉字<span>hàn zì</span></span></div>
+  return <div className={`page-enter library-page${isGraphical ? ' graphical-components-page' : ''}`}><div className="page-heading library-heading"><div><div className="eyebrow library-eyebrow">{catalogReady ? (kind === 'Characters' && !preferences.includeTraditional ? 'Traditional forms hidden · enable them in Preferences.' : glyphsMotto) : `Loading ${plannedCounts[kind].toLocaleString('en-US')} records…`}</div><h1 ref={titleRef}>Get to know the {kind.toLowerCase()}.</h1></div><span className="heading-hanzi">汉字<span>hàn zì</span></span></div>
     <Tabs value={kind} className="catalog-tabs">
       {kinds.map(k => <TabsContent value={k} key={k}>
         {k === 'Components' && <div className="lesson-view-switch writer-speed-options components-view-switch" role="group" aria-label="Component type">
@@ -902,7 +901,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
           <Button variant="ghost" size="sm" type="button" className={isGraphical ? 'active' : ''} aria-pressed={isGraphical} onClick={() => set({ view: 'graphical', page: 1, id: '', q: '', strokes: '', usage: undefined, status: undefined, hideRadicals: undefined })}>Graphical components{babelStone.loaded ? ` (${graphicalPool.length})` : ''}</Button>
         </div>}
         {k === 'Components' && isGraphical ? <>
-          <p className="library-note">{graphicalComponentsNote}</p>
+          <p className="page-intro">{graphicalComponentsNote}</p>
           <DraftFilterForm showCount={false} searchKey="q" applied={{ q: query }} active={Boolean(query)} count={graphicalItems.length} resetLabel="Reset" onApply={draft => set({ q: draft.q, page: 1, id: '' })} onClear={() => { set({ q: '', page: 1, id: '' }); return { q: '' }; }}>{({ draft, patch }) => <>
             <div className="search-field babelstone-search-field"><Search aria-hidden="true"/><input type="search" value={draft.q} onChange={e => patch({ q: e.target.value })} aria-label="Search graphical components" placeholder="Search #number, U+code, description or host character…"/></div>
             <FilterWideningToggle active={showUnicode} onToggle={() => set({ unicode: showUnicode ? undefined : '1', page: 1, id: '' })} label={`Unicode parts${babelStone.loaded ? ` (+${babelStone.unicodeItems.length})` : ''}`} title="Include standard Unicode graphical parts that have no card in Standard components"/>

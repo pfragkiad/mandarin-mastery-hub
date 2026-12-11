@@ -57,8 +57,8 @@ import { usePerfectCelebration } from './perfect-celebration';
 import { shownGlyph } from '@/lib/radical-display-glyph';
 import { toSentenceWord } from './use-sentence-words';
 import type { EtymologyRequest } from '@/lib/etymology';
-import { EtymologyInfo, EtymologyPanel, etymologyHasContent, useEtymologyViews } from './etymology-section';
-import { WordEtymologyInfo, WordEtymologyPanel } from './word-etymology';
+import { EtymologyPanel, etymologyHasContent, useEtymologyViews } from './etymology-section';
+import { WordEtymologyPanel } from './word-etymology';
 import { historyPosition } from '@/lib/detail-trail';
 import { noteDetailEntry, takeRequestedTab } from '@/lib/detail-tab-memory';
 import type { CardView } from './card-view';
@@ -479,7 +479,6 @@ function StrokeGuide({ etymology = null, cardKey, embedded = false, decompositio
           </span>}
           {hasEtymology && <span className="stroke-tab-item">
             <button type="button" role="tab" id={tabId('etymology')} className="stroke-tab" aria-selected={showEtymology} aria-controls={showEtymology ? drawerId : undefined} disabled={locked} title={locked ? 'Locked until you finish or reveal' : 'Show the etymology notes'} onClick={() => choose(showEtymology ? '' : 'etymology')}>{locked ? <Lock size={13} aria-hidden="true"/> : <History size={13} aria-hidden="true"/>}Etymology</button>
-            {showEtymology && views && (wordList ? <WordEtymologyInfo views={views}/> : view && <EtymologyInfo view={view}/>)}
           </span>}
         </div>
         {locked && !open && <span className="stroke-lock-note">Locked until you finish or reveal</span>}
@@ -1202,7 +1201,7 @@ function decompositionFor(glyph: string): LibraryEntry['decomposition'] {
 export function characterDecompositionPanel(character: string, enrichment: CharacterEnrichment | null): PanelDrawer | null {
   const decomposition = decompositionFor(character);
   return decomposition && decompositionHasContent(decomposition.root, enrichment)
-    ? { info: <SourceInfo inline className="detail-footnote decomposition-footnote">Breakdowns follow source priority · BabelStone G-source first, then the recorded Hanzi graphical structure when it differs.<br/>IDS describes graphical structure only · not verified etymology or stroke geometry.<br/>Components link to their library cards.</SourceInfo>, body: <div className="decomposition-section"><RecordedDecomposition character={character} tree={decomposition.root} source={decomposition.source} status={decomposition.status} record={enrichment}/></div> }
+    ? { info: null, body: <div className="decomposition-section"><RecordedDecomposition character={character} tree={decomposition.root} source={decomposition.source} status={decomposition.status} record={enrichment}/></div> }
     : null;
 }
 

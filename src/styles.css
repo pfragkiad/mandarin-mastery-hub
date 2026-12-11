@@ -1338,8 +1338,10 @@ html .meaning-reading.pinyin { display: inline; font-size: inherit; font-style: 
 /* This view has no range controls to stabilize: use the existing library top
    rhythm and collapse the empty action slot, as Vocabulary does. */
 .graphical-components-page .components-view-switch { margin-bottom: 0; }
-.graphical-components-page [role='tabpanel'] > .library-note { margin-block: var(--library-top-gap, 16px) 0; }
-.library-page.graphical-components-page .filter-bar.shared-filter-form { margin-block: var(--library-top-gap, 16px); }
+.graphical-components-page [role='tabpanel'] > .page-intro { margin-block: var(--page-intro-gap) 0; }
+html .library-page.graphical-components-page [role='tabpanel'] > .components-view-switch { margin-bottom: 0; }
+.library-page.graphical-components-page .filter-bar.shared-filter-form { margin-block: var(--page-intro-gap) var(--library-top-gap, 16px); }
+html .library-page.graphical-components-page .mobile-library-filters > form { margin-top: var(--page-intro-gap) !important; }
 .graphical-components-page .shared-filter-form > .filter-submit:empty { display: none; }
 /* Graphical components use the standard catalog-card shell, body grid, typography,
    density tokens and footer. Their reference values name exact Characters records; the
@@ -5457,7 +5459,7 @@ html[data-display-size='comfortable'] .card-rail-bookmark svg { width: 18px; hei
    small tiles used below, the rest below at full width. useFinderLayout sets the board column's
    width from the chosen size, capped to reserve a full match tile; these halves are only the
    pre-measurement default. Column gap = SIDE_GAP, tile gap = TILE_GAP in hanzi-finder.tsx. */
-.finder-scope { margin: 0 0 18px; }
+.finder-scope { margin: 0 0 calc(var(--page-intro-gap) + 6px); }
 /* Align the unlabelled Sub-stroke matching toggle with the segmented pill bars of Search in / Similarity rather than stretching it across their labels. */
 .finder-scope { align-items: flex-end; gap: 8px; }
 .finder-cap { display: inline-flex; flex-wrap: wrap; gap: 8px; }
@@ -5485,8 +5487,12 @@ html[data-display-size='comfortable'] .card-rail-bookmark svg { width: 18px; hei
 /* The message under Matches (start hint, no-matches note) reads as a full line, not a caption;
    the .record-gap prefix outranks the shared small-muted note rule. */
 .record-gap > p.finder-status { font-size: 16px; line-height: 1.55; color: var(--foreground); }
-/* The finder's one-line intro: short and readable (the page-heading default is a small muted caption). */
-.page-heading p.finder-intro { font-size: 15px; line-height: 1.5; color: var(--foreground); max-width: none; }
+/* Page intro sentence (Hanzi finder under its title, graphical components above the search):
+   one readable format, with the same --page-intro-gap above it and before the controls below. */
+.library-page { --page-intro-gap: 20px; }
+.page-heading p.page-intro, p.page-intro { font-size: 15px; line-height: 1.5; color: var(--foreground); max-width: none; margin: 0; }
+.page-heading p.page-intro { margin-top: var(--page-intro-gap); }
+.library-page.finder-page .library-heading { min-height: 0; margin-bottom: var(--page-intro-gap); }
 .finder-hits { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--finder-tile-min)), 1fr)); gap: var(--finder-tile-gap); }
 .finder-hit { position: relative; display: flex; flex-direction: column; align-items: center; min-width: 0; padding: 32px 8px 12px; border: 1px solid var(--border); border-radius: var(--control-radius); background: var(--card); color: var(--foreground); text-align: center; transition: border-color .2s; }
 .finder-hit:is(:hover, :focus-within) { border-color: var(--card-ink, var(--primary)); }

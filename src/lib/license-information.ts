@@ -23,20 +23,26 @@ const HOWELL_LICENSES = 'https://github.com/conscientiousCode/Etymological-Dicti
 
 export const LICENSE_GROUPS: LicenseGroup[] = [
   { id: 'dictionary', title: 'Dictionary and character data', entries: [
-    { name: 'Unicode Unihan and Character Database 17.0.0', url: 'https://www.unicode.org/reports/tr38/', use: 'Character readings, meanings, radicals, stroke counts and simplified/traditional links.', credits: ['© Unicode, Inc.'], license: 'Unicode License V3', licenseUrl: 'https://www.unicode.org/license.txt' },
-    { name: 'CC-CEDICT (MDBG)', url: 'https://www.mdbg.net/chinese/dictionary?page=cc-cedict', use: 'Reading-specific meanings, variant-form glosses and the pinyin syllable list. English glosses are adapted.', credits: ['CEDICT by Paul Denisowski and community contributors'], license: 'CC BY-SA 4.0', licenseUrl: CC('licenses/by-sa/4.0/') },
+    { name: 'Unicode Unihan and Character Database 17.0.0', url: 'https://www.unicode.org/reports/tr38/', use: 'Character readings, meanings, radicals, stroke counts, simplified/traditional links and the list of basic strokes.', credits: ['© Unicode, Inc.'], license: 'Unicode License V3', licenseUrl: 'https://www.unicode.org/license.txt' },
+    { name: 'CC-CEDICT (MDBG)', url: 'https://www.mdbg.net/chinese/dictionary?page=cc-cedict', use: 'Reading-specific meanings, variant-form glosses, idiom meanings and the pinyin syllable list. English glosses are adapted.', credits: ['CEDICT by Paul Denisowski and community contributors'], license: 'CC BY-SA 4.0', licenseUrl: CC('licenses/by-sa/4.0/') },
+  ] },
+  { id: 'vocabulary', title: 'Words, phrases and idioms', entries: [
+    { name: 'HSK 3.0 vocabulary syllabus', use: 'The Words list with its levels and syllabus numbers; Phrases come from the example sentences of these words. Examples include reviewed material and drafts, and are not native-speaker certified.', license: 'No licence recorded' },
+    { name: 'THUOCL chengyu frequency list', url: 'https://github.com/thunlp/THUOCL', use: 'The Idioms list and its frequency ranks.', license: 'No licence recorded' },
+    { name: 'English Wiktionary', url: 'https://en.wiktionary.org', use: 'Idiom meanings. English glosses are unreviewed; some are assistant drafts.', license: 'CC BY-SA 4.0', licenseUrl: 'https://en.wiktionary.org/wiki/Wiktionary:Copyrights' },
+    { name: 'PETCI', url: 'https://github.com/kenantang/petci', use: 'Idiom meanings (dictionary translations only).', license: 'Apache-2.0', licenseUrl: 'https://www.apache.org/licenses/LICENSE-2.0' },
   ] },
   { id: 'structure', title: 'Character structure and strokes', entries: [
-    { name: 'Make Me a Hanzi', url: 'https://github.com/skishore/makemeahanzi', use: 'Character breakdowns (IDS bddc96d) and stroke outlines.', license: 'LGPL (dictionary) · Arphic Public License (outlines)' },
-    { name: 'Hanzi Writer and Hanzi Writer Data 2.0.1', url: 'https://hanziwriter.org', use: 'Stroke animation, tracing and the handwriting finder.', license: 'MIT (software) · Arphic Public License (outlines)' },
-    { name: 'AnimCJK', url: 'https://github.com/parsimonhi/animCJK', use: 'Stroke outlines for radical forms missing from Hanzi Writer Data.', license: 'Arphic Public License' },
+    { name: 'Make Me a Hanzi', url: 'https://github.com/skishore/makemeahanzi', use: 'The Components list, character breakdowns (IDS bddc96d) and stroke outlines.', license: 'LGPL (dictionary) · Arphic Public License (outlines)' },
+    { name: 'Hanzi Writer and Hanzi Writer Data 2.0.1', url: 'https://hanziwriter.org', use: 'Stroke animation, tracing and the stroke data the Hanzi finder compares drawings with.', license: 'MIT (software) · Arphic Public License (outlines)' },
+    { name: 'AnimCJK', url: 'https://github.com/parsimonhi/animCJK', use: 'Stroke outlines for radical forms missing from Hanzi Writer Data, in practice and the Hanzi finder.', license: 'Arphic Public License' },
     { name: 'BabelStone IDS', url: 'https://www.babelstone.co.uk/CJK/IDS.HTML', use: 'Graphical breakdowns and graphical components (IDS 2025-06-27 · Unicode 16.0).', license: 'Personal and commercial use permitted by the maintainer' },
-    { name: 'cjklib', url: 'https://github.com/cburgmer/cjklib', use: 'Radical family forms and stroke names.', license: 'LGPL-3.0-or-later' },
+    { name: 'cjklib', url: 'https://github.com/cburgmer/cjklib', use: 'Radical family forms on the Radicals list and stroke names.', license: 'LGPL-3.0-or-later' },
     { name: 'cnchar-order 3.2.6', url: 'https://github.com/theajack/cnchar', use: 'Stroke order names.', license: 'MIT' },
   ] },
   { id: 'etymology', title: 'Etymology', entries: [
-    { name: 'Etymological Dictionary of Han/Chinese Characters', url: 'https://github.com/conscientiousCode/Etymological-Dictionary-of-Han-Chinese-Characters-Database', use: 'Howell etymology notes.', credits: ['Copyright (c) 2024 Lawrence J. Howell', 'Parser and output: Copyright (c) 2024 Daniel B. Herman'], license: 'MIT', licenseUrl: HOWELL_LICENSES },
-    { name: 'Shuowen Jiezi (Shuowen.org)', url: 'https://github.com/shuowenjiezi/shuowen', use: 'Shuowen Jiezi entries in Chinese.', credits: ['Copyright 2019 Shuowen.org'], license: 'Apache-2.0', licenseUrl: 'https://www.apache.org/licenses/LICENSE-2.0' },
+    { name: 'Etymological Dictionary of Han/Chinese Characters', url: 'https://github.com/conscientiousCode/Etymological-Dictionary-of-Han-Chinese-Characters-Database', use: 'Lawrence J. Howell’s etymology notes on the Etymology tab.', credits: ['Copyright (c) 2024 Lawrence J. Howell', 'Parser and output: Copyright (c) 2024 Daniel B. Herman'], license: 'MIT', licenseUrl: HOWELL_LICENSES },
+    { name: 'Shuowen Jiezi (Shuowen.org)', url: 'https://github.com/shuowenjiezi/shuowen', use: 'Shuowen Jiezi entries on the Etymology tab, in the original Chinese. The English beside them is an AI-generated draft.', credits: ['Copyright 2019 Shuowen.org'], license: 'Apache-2.0', licenseUrl: 'https://www.apache.org/licenses/LICENSE-2.0' },
   ] },
   { id: 'audio', title: 'Audio recordings', note: 'Recordings play unchanged, apart from the playback speed you choose.', entries: [
     { name: 'audio-cmn syllable recordings', url: 'https://github.com/hugolpz/audio-cmn', use: 'Single-syllable recordings on the Sound chart and character cards.', credits: ['Chen Wang 王琛, Hugo Lopez, Nicolas Vion'], license: 'CC BY-SA 3.0', licenseUrl: CC('licenses/by-sa/3.0/') },

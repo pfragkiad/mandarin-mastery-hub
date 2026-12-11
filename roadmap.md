@@ -1,3 +1,9 @@
+# Title hints, finder spacing, etymology/decomposition hints
+- [x] Remove the (i) from library titles (characters/components/radicals/strokes/words/phrases/idioms) and Hanzi finder; record their sources in License information.
+- [x] Hanzi finder: fold the two remaining hint sentences into the line below the title; same sentence format on the graphical components note; larger consistent gaps.
+- [x] Etymology: drop the far-right source hint (Howell + Shuowen sources into License information); keep the Howell legend (i).
+- [x] Decomposition: merge the two (i) hints into one.
+
 # Stable character selector and decomposition hints
 - [x] Keep the Decomposition/Etymology character selector fixed at its largest card's size; verified across characters and both tabs on desktop and narrow layouts with no overflow.
 - [x] Move decomposition source/version details into License information while retaining structural cautions in hints; verified both popovers and the licence entries.

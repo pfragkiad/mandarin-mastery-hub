@@ -22,7 +22,7 @@ import { hasAnyOwnEtymologyText, inheritableCounterpart, loadEtymologyIndex, res
  *   resolved yet; `null` = no entry, or any identity/integrity check failed (fail closed).
  * - etymologyHasContent(view): the owner's rule — only source text or a record to link counts;
  *   the tab hides when the resolved view has neither.
- * - EtymologyInfo / EtymologyPanel: the source ⓘ shown beside the tab and the tab's body.
+ * - EtymologyPanel: the tab body. Sources are credited in License information, not in a tab (i).
  * Display rules follow public/data/etymology/README.md: source text is never altered or spoken
  * (Howell's note is only laid out from its own notation, see howell-entry.tsx, with its hanzi as
  * exact-form tiles), each entry keeps its own attribution, and components and radicals only
@@ -187,22 +187,6 @@ export function etymologyHasContent(view: EtymologyView | null): view is Etymolo
 }
 
 /** The tab's source note: each entry's attribution and source link (licences are listed in Preferences). */
-export function EtymologyInfo({ view }: { view: EtymologyView }) {
-  return <EtymologySourcesInfo views={[view]}/>;
-}
-
-/** Source note for one or several resolved views. `perCharacter` (word cards) prefixes each
- * source link with its own character; source interpretations receive no review commentary. */
-export function EtymologySourcesInfo({ views, perCharacter = false }: { views: EtymologyView[]; perCharacter?: boolean }) {
-  const meta = views[0]?.metadata;
-  if (!meta) return null;
-  const entries = views.flatMap(view => view.entries);
-  const prefix = (glyph: string) => perCharacter ? <><span lang="zh-CN">{glyph}</span> · </> : null;
-  return <SourceInfo inline className="detail-footnote">
-    {entries.map(entry => <span key={entry.id}>{prefix(entry.headword)}{SOURCE_LABEL[entry.sourceId].name} · <a href={entry.sourceUrl} target="_blank" rel="noopener noreferrer">Source entry</a><br/></span>)}
-  </SourceInfo>;
-}
-
 /** Exact record link tile: the recorded ID wins; the glyph index only supplies its page.
  *  Opening it asks the next card to show its Etymology tab. Inputs: record ID and its glyph. */
 export function EtymologyRecordLink({ id, glyph }: { id: string; glyph: string }) {
