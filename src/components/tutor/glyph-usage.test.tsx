@@ -20,16 +20,19 @@ vi.mock('@/lib/character-tatoeba-examples', async () => ({
 
 vi.mock('@/lib/character-hsk-examples', () => ({ loadCharacterHskExample: vi.fn(async () => null) }));
 
+/** URL search the card reads (its open tab); reset before every test. */
+const routerSearch = vi.hoisted(() => ({ value: {} as Record<string, unknown> }));
 vi.mock('@tanstack/react-router', () => ({
   // Forward props so Button asChild classes (e.g. traditional-character) reach the anchor,
   // and fold `search` into the href the way the real router does, so link assertions can
   // check the destination's filters (e.g. the phrase section's "Search in phrases").
   Link: ({ children, to, params, search, ...props }: { children?: ReactNode; to?: string; params?: { lessonId?: string }; search?: Record<string, unknown> } & Record<string, unknown>) => <a href={`${to?.replace('$lessonId', params?.lessonId ?? '')}${search ? `?${new URLSearchParams(Object.entries(search).map(([k, v]) => [k, String(v)]))}` : ''}`} {...props}>{children}</a>,
   useNavigate: () => () => {},
-  useSearch: () => ({}),
+  useSearch: () => routerSearch.value,
 }));
 const workspaceState = vi.hoisted(() => ({ includeTraditional: false, cardExamplesLinks: false, items: [] as Word[] }));
 beforeEach(() => {
+  routerSearch.value = {};
   vi.mocked(loadCharacterHskExample).mockReset().mockResolvedValue(null);
   vi.mocked(loadCharacterTatoebaExample).mockReset().mockResolvedValue(null);
   workspaceState.items = [];
@@ -218,16 +221,17 @@ describe('Absent-record notes', () => {
   it('shows the recorded breakdown on a radical card, like characters and components', () => {
     const mai: LibraryEntry = { id: 'Radicals:麥', hanzi: '麥', pinyin: 'mài', meaning: 'wheat', note: '11 strokes · Radical #199', kangxiIndex: 199, strokes: 11,
       decomposition: { root: { glyph: '⿱', position: 'root', children: [{ glyph: '來', position: 'top' }, { glyph: '夂', position: 'bottom' }] }, source: 'test', status: 'test' } };
+    // Decomposition is one of the card's four tabs; the URL names the open one.
+    routerSearch.value = { card: 'decomposition' };
     render(<CharacterDetails entry={mai} kind="Radicals" />);
-    // The drawer starts collapsed on a first visit, so the learner opens the breakdown tab.
-    fireEvent.click(screen.getByRole('tab', { name: 'Decomposition' }));
-    expect(screen.getByRole('tab', { name: 'Decomposition', selected: true })).toBeInTheDocument();
+    expect(screen.getByRole('tab', { name: 'Decomposition', selected: true })).toBeEnabled();
     expect(screen.getByRole('list', { name: 'Hanzi graphical structure' }).textContent).toContain('來');
   });
 
   it('omits the decomposition section for individual strokes', () => {
     render(<CharacterDetails entry={strokeForm} kind="Strokes" />);
-    expect(screen.queryByRole('tab', { name: 'Decomposition' })).toBeNull();
+    // The tab row keeps its four positions; a stroke's Decomposition tab is greyed out.
+    expect(screen.getByRole('tab', { name: 'Decomposition' })).toBeDisabled();
     expect(screen.queryByText('Decomposition does not apply to an individual stroke.')).toBeNull();
   });
 });

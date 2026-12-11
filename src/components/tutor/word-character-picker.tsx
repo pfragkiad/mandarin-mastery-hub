@@ -30,7 +30,7 @@ function CharacterCardBody({ option, speaker }: { option: WordCharacterOption; s
 }
 
 /**
- * Character picker for a word's shared Strokes | Decomposition | Etymology drawer.
+ * Character picker of a multi-character record's Decomposition and Etymology tabs (card-faces.tsx).
  * The closed control IS the chosen character's card (glyph, reading with its speaker,
  * meaning) with a drop-down arrow, so the character is never shown twice; opening it lists
  * every character of the word as the same small card.
@@ -49,7 +49,7 @@ export function WordCharacterPicker({ options, value, onChange }: { options: Wor
   return <Popover open={open} onOpenChange={setOpen}>
     <div className={`word-character-picker${open ? ' is-open' : ''}`}>
       <PopoverTrigger asChild>
-        <button type="button" className="word-character-picker-trigger" aria-haspopup="listbox" aria-label={`Character shown in Strokes, Decomposition and Etymology: ${current.glyph}. Choose another character`}/>
+        <button type="button" className="word-character-picker-trigger" aria-haspopup="listbox" aria-label={`Character shown: ${current.glyph}. Choose another character`}/>
       </PopoverTrigger>
       <CharacterCardBody option={current} speaker/>
       <ChevronDown className="word-character-picker-arrow" size={16} aria-hidden="true"/>

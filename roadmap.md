@@ -943,3 +943,7 @@
 ## License information in Preferences
 - [x] Remove licence/credit text from learner hints (recording titles, source notes, etymology, Tatoeba, tone pairs, pinyin guide, strokes, radical forms)
 - [x] Add a "License information" section at the bottom of Preferences, grouped by content type
+- [x] Record card: four tabs (Usage, Practice, Decomposition, Etymology); Decomposition/Etymology get their own character card selector on multi-character records
+- [x] Preferences: License information behind a button that opens a scrollable popup form
+- [x] License information: Jun Da row says the restriction once (no repeated commercial-permission sentence)
+- [x] License information: links go to a source's main or license page, never a data file/download

@@ -94,7 +94,8 @@ import { collapseScriptForms, scriptGroup, scriptHead } from '@/lib/character-va
 import { usePublishSections } from '@/lib/section-switch';
 import { useOneLineTitle } from './one-line-title';
 import { shownGlyph } from '@/lib/radical-display-glyph';
-import { CardViewTabs, useCardView, useEmptyUsage } from './card-view';
+import { CardViewTabs, resolveCardView, useCardView, useEmptyUsage } from './card-view';
+import { CardFaces, useCardEtymology, useRequestedCardTab } from './card-faces';
 import { StrokesPage } from './writing-practice';
 
 const kinds: LibraryKind[] = ['Characters', 'Components', 'Radicals', 'Strokes'];
@@ -219,23 +220,32 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource }: { 
   const { preferences, saved, toggleSaved } = useWorkspace();
   // One card, two faces (card-view.tsx): Usage, or writing Practice with Trace/Recall. Stroke
   // records have no usage examples, so a stroke with a recorded outline shows the same switch
-  // with Usage greyed out and always opens on Learn & Practice (StrokePractice `embedded`); a
+  // with Usage greyed out and always opens on Practice (StrokePractice `embedded`); a
   // stroke with no recorded outline (strokeWritable) offers no writing at all.
   const card = useCardView();
   const unified = kind !== 'Strokes';
   // An empty Usage face (nothing recorded to show) opens Learn & Practice directly.
   const usage = useEmptyUsage(`${heading.id}:${form?.key ?? ''}`);
   const usageEmpty = unified && usage.empty;
-  const view = usageEmpty ? 'practice' : card.view;
   const strokePractice = kind === 'Strokes' && strokeWritable(entry.hanzi);
-  const practising = unified ? view === 'practice' : strokePractice;
-  // Recall hides the answer wherever the card would show it: hero, form tiles, memory picture.
-  const recall = practising && card.mode === 'recall';
   const [recallRevealed, setRecallRevealed] = useState('');
-  const recallComplete = recall && recallHeadwordComplete(entry.hanzi, recallRevealed);
   // Resolve alternatives only for an otherwise unknown tree; raw trees stay checksum-bound.
   const unknownTreeRecord = useCharacterEnrichment(entry.hanzi, entry.decomposition && !hasKnownDecomposition(entry.decomposition.root) ? entry.decomposition.root : undefined);
   const hasBreakdown = decompositionHasContent(entry.decomposition?.root, unknownTreeRecord);
+  // Decomposition and Etymology are tabs of this card (card-faces.tsx). Etymology looks up this
+  // exact record or family-qualified radical form: the selected form's own ID, never the heading's.
+  const etymologyKey = form ? radicalVariantEntry(heading, form).id : heading.id;
+  const etymologyFamily = kind === 'Radicals' && heading.kangxiIndex ? radicalFamily(heading.kangxiIndex) : undefined;
+  const etymologyFormKey = form?.key ?? etymologyFamily?.forms.find(item => item.character === heading.hanzi)?.key;
+  const etymologyRequest = useMemo(() => unified ? { recordId: etymologyKey, glyph: entry.hanzi, familyId: etymologyFamily?.id, formKey: etymologyFormKey } : null, [unified, etymologyKey, entry.hanzi, etymologyFamily?.id, etymologyFormKey]);
+  const cardEtymology = useCardEtymology(etymologyRequest);
+  const cardDecomposition = unified && entry.decomposition && hasBreakdown ? entry.decomposition : null;
+  const view = resolveCardView(card.view, { usageEmpty, decomposition: cardDecomposition !== null, etymology: cardEtymology.available });
+  const practising = unified ? view === 'practice' : strokePractice;
+  // Recall hides the answer wherever the card would show it: hero, form tiles, memory picture.
+  const recall = practising && card.mode === 'recall';
+  const recallComplete = recall && recallHeadwordComplete(entry.hanzi, recallRevealed);
+  useRequestedCardTab(heading.id, card.setView);
   const info = glyphPresentation(entry.hanzi, kind, entry.pinyin, entry.meaning);
   // Every radical character/form shows its own family pill, like the canonical Traditional
   // form. Dictionary indexing and decomposition cannot replace that top-level identity.
@@ -342,12 +352,12 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource }: { 
         the Radical label above its card. All script forms share this template. */}
     <dl className="catalog-facts">{radicalFact && kind !== 'Radicals' && <div><dt className="catalog-rank-label">Radical{ownRadicals.length > 0 && <RadicalIdentityInfo glyph={entry.hanzi} fallbackRadical={ownRadicals[0]}/>}</dt><dd>{radicalFact}</dd></div>}<div><dt>Stroke count</dt><dd>{entry.strokes ?? (kind === 'Strokes' ? 1 : 'Not recorded')}</dd></div>{strokeNameFact}{/* Characters: one block lists all three recorded sources (rank + individual share each). */}{kind === 'Characters' && usageOrder.loaded && <div className="catalog-frequency-fact"><FrequencySourcesLabel/><dd><FrequencySources glyph={heading.hanzi} includeTraditional={preferences.includeTraditional} active={rankSource ?? parseRankSource(preferences.rankSource)}/></dd></div>}{(kind === 'Components' || kind === 'Radicals') && usageOrder.loaded && <div className="catalog-frequency-fact"><dt className="catalog-rank-label">Frequency rank<SourceInfo inline className="detail-footnote">{exposureFrequencyHint(kind)}</SourceInfo></dt><dd>{(() => { const rank = usageRank(heading, kind, preferences.includeTraditional); return <WrittenRankBar rank={rank} percent={percentage} topPercent={exposureTopPercent(kind, preferences.includeTraditional)} band={exposureFrequencyBand(kind, rank)} group={usageGroupFor(kind, rank)?.label}/>; })()}</dd></div>}{percentage !== null && kind !== 'Characters' && <div><dt>{kind === 'Radicals' ? 'Radical assignment share' : 'Occurrence share'}</dt><dd>{formatUsagePercentage(percentage)}</dd></div>}</dl>
     {/* Usage | Practice: the same card, heading and facts; switching replaces the history entry. */}
-    {unified && <CardViewTabs view={view} onChange={card.setView} usageEmpty={usageEmpty}/>}
+    {unified && <CardViewTabs view={view} onChange={card.setView} usageEmpty={usageEmpty} decomposition={cardDecomposition !== null} etymology={cardEtymology.available}/>}
     {strokePractice && <CardViewTabs view="practice" onChange={() => undefined} usageEmpty/>}
     {(kind === 'Characters' || kind === 'Components') && !recall && <ComponentFormReference glyph={entry.hanzi}/>}
     {/* Usage face only (Practice shows the writing card instead), framed like the Practice
         face so the shared drawer below clearly sits outside both tabs. */}
-    {unified && (!practising || usageEmpty) && <div className="card-view-panel" ref={usage.ref} hidden={practising}>
+    {unified && (view === 'details' || usageEmpty) && <div className="card-view-panel" ref={usage.ref} hidden={view !== 'details'}>
     {/* Context-dependent simplified/traditional associations keep separate cards; Related characters links them with the recorded explanation. */}
     {(kind === 'Characters' || kind === 'Components') && <RelatedWrittenForms glyph={entry.hanzi} kind={kind}/>}
     {/* Etymology audit notes belong to radical variant cards only (below the facts), never the family's main form. */}
@@ -362,18 +372,15 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource }: { 
       {kind === 'Characters' && <CharacterLessonsSection recordId={entry.id} hanzi={entry.hanzi}/>}
     </ExampleTabs>}
     </div>}
-    {/* Decomposition | Etymology drawer tabs (StrokeGuide, writing-practice.tsx), like Practice's Strokes | Decomposition.
-        Every glyph card with a recorded tree — Characters, Components and Radicals (each form its own
-        exact tree) — offers the same BabelStone + Hanzi graphical structure breakdown; strokes never do.
-        Etymology looks up this exact record or family-qualified radical form: bookmarkId is the
-        selected form's own ID (…:variant:146-2), never the heading's. */}
-    {/* Practice face + shared drawer + footer (StrokesPage `embedded`): the writing card shows on
-        Practice only; Strokes | Decomposition | Etymology sit below either face (closed in
-        Recall); the footer leads with Print sheet, then Similar glyphs and Web search. */}
+    {/* Decomposition and Etymology tabs (card-faces.tsx). Every glyph card with a recorded tree —
+        Characters, Components and Radicals (each form its own exact tree) — offers the same
+        BabelStone + Hanzi graphical structure breakdown; strokes never do. */}
+    {unified && <CardFaces view={view} etymology={cardEtymology}
+      decomposition={cardDecomposition ? { info: <SourceInfo inline className="detail-footnote decomposition-footnote">Breakdowns follow source priority · BabelStone G-source first, then the recorded Hanzi graphical structure when it differs.<br/>IDS describes graphical structure only · not verified etymology or stroke geometry.<br/>Components link to their library cards.</SourceInfo>, body: <div className="decomposition-section"><CharacterDecomposition character={entry.hanzi} tree={cardDecomposition.root} source={cardDecomposition.source} status={cardDecomposition.status}/></div> } : null}/>}
+    {/* Practice face + footer (StrokesPage `embedded`): the writing card and its Strokes drawer
+        show on Practice only; the footer leads with Print sheet, then Similar glyphs and Web search. */}
     {unified && <StrokesPage initialCharacter={entry.hanzi} family={form ? heading.kangxiIndex : undefined} variant={form?.key} mode={card.mode} onModeChange={card.setMode}
-      embedded={{ view, cardKey: heading.id, component: kind === 'Components', onRecallRevealed: setRecallRevealed,
-        decomposition: entry.decomposition && hasBreakdown ? { info: <SourceInfo inline className="detail-footnote decomposition-footnote">Breakdowns follow source priority · BabelStone G-source first, then the recorded Hanzi graphical structure when it differs.<br/>IDS describes graphical structure only · not verified etymology or stroke geometry.<br/>Components link to their library cards.</SourceInfo>, body: <div className="decomposition-section"><CharacterDecomposition character={entry.hanzi} tree={entry.decomposition.root} source={entry.decomposition.source} status={entry.decomposition.status}/></div> } : null,
-        etymology: { recordId: bookmarkId, glyph: entry.hanzi, familyId: radicalFamilyRecord?.id, formKey: form?.key ?? radicalFamilyRecord?.forms.find(item => item.character === heading.hanzi)?.key },
+      embedded={{ view, cardKey: heading.id, component: kind === 'Components', onRecallRevealed: setRecallRevealed, decomposition: null, etymology: null,
         footer: <DetailExtraActions hanzi={entry.hanzi} similar={finderCoversGlyph(entry.hanzi) ? entry.hanzi : undefined} internetSearch={kind === 'Characters' && preferences.cardExamplesLinks === true ? externalExampleSources(entry.hanzi)[0] : undefined}/> }}/>}
     {/* Stroke records: the single-stroke writer is this card's Learn & Practice face, with the
         shared Print sheet footer. Without a recorded outline nothing can be written, so the card
@@ -608,7 +615,7 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
 
 const MemoCatalogTile = memo(CatalogTile, (a, b) => a.entry === b.entry && a.kind === b.kind && a.selected === b.selected && a.onSelect === b.onSelect && a.revealed === b.revealed && a.onDetails === b.onDetails && a.rankSource === b.rankSource);
 
-export type CharactersSearch = { /** Unified record card: 'practice' shows the writing face; `mode` is its Trace/Recall tab. */ card?: 'practice' | undefined; mode?: 'recall' | undefined; examples?: ExampleTabSearch | undefined; sort?: Sort | undefined; seed?: number | undefined; character?: string; tab?: LibraryKind; view?: 'graphical' | undefined; unicode?: '1' | undefined; q?: string; strokes?: string; usage?: string | undefined; page?: number; id?: string; status?: 'saved' | undefined; py?: 'pinyin' | 'exact' | undefined; variant?: string | undefined; /** '1' widens the rank group to rank 1..group end ("include lower ranks"). */ usageUpTo?: '1' | undefined; /** '1' widens the stroke count to 1..count ("include fewer strokes"). */ strokesUpTo?: '1' | undefined; /** '1' hides cards whose glyph is a Kangxi radical (Characters and Components tabs). */ hideRadicals?: '1' | undefined; /** Characters tab: spoken frequency source for ranks, rank sorting and the rank filter (absent = Written). */ rank?: 'written' | 'subtlex' | 'chipola' | undefined };
+export type CharactersSearch = { /** Unified record card: 'practice' shows the writing face; `mode` is its Trace/Recall tab. */ card?: 'practice' | 'decomposition' | 'etymology' | undefined; mode?: 'recall' | undefined; examples?: ExampleTabSearch | undefined; sort?: Sort | undefined; seed?: number | undefined; character?: string; tab?: LibraryKind; view?: 'graphical' | undefined; unicode?: '1' | undefined; q?: string; strokes?: string; usage?: string | undefined; page?: number; id?: string; status?: 'saved' | undefined; py?: 'pinyin' | 'exact' | undefined; variant?: string | undefined; /** '1' widens the rank group to rank 1..group end ("include lower ranks"). */ usageUpTo?: '1' | undefined; /** '1' widens the stroke count to 1..count ("include fewer strokes"). */ strokesUpTo?: '1' | undefined; /** '1' hides cards whose glyph is a Kangxi radical (Characters and Components tabs). */ hideRadicals?: '1' | undefined; /** Characters tab: spoken frequency source for ranks, rank sorting and the rank filter (absent = Written). */ rank?: 'written' | 'subtlex' | 'chipola' | undefined };
 
 /** All library state lives in the URL so browser back/forward restores tab, filters, page and selection. */
 export function CharactersPage({ search, onSearch }: { search: CharactersSearch; onSearch: (next: CharactersSearch, replace?: boolean) => void }) {

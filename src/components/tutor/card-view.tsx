@@ -3,12 +3,24 @@ import { useNavigate, useSearch } from '@tanstack/react-router';
 import { Tabs, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { practiceMode, type PracticeMode } from '@/lib/practice-mode';
 
-/** The two faces of one record card: its reference details, or writing practice. */
-export type CardView = 'details' | 'practice';
+/** The four faces of one record card: usage examples, writing practice, the recorded
+ *  breakdown and the etymology notes. `details` is the Usage tab's URL-era name. */
+export type CardView = 'details' | 'practice' | 'decomposition' | 'etymology';
+const CARD_VIEWS: readonly CardView[] = ['details', 'practice', 'decomposition', 'etymology'];
+/** Reads a URL `card` value; anything unknown (or absent) is the Usage face. */
+export function parseCardView(value: unknown): CardView {
+  return CARD_VIEWS.find(view => view === value) ?? 'details';
+}
+/** The face a card actually shows. A requested face with nothing recorded falls back to Usage
+ *  (so an old or hand-typed link never opens an empty tab), and an empty Usage opens Practice. */
+export function resolveCardView(requested: CardView, available: { usageEmpty: boolean; decomposition: boolean; etymology: boolean }): CardView {
+  const view = (requested === 'decomposition' && !available.decomposition) || (requested === 'etymology' && !available.etymology) ? 'details' : requested;
+  return view === 'details' && available.usageEmpty ? 'practice' : view;
+}
 
 /**
  * URL state of the unified record card (Glyphs and Vocabulary detail windows).
- * - `view`: `card=practice` shows the writing practice; absent means Details.
+ * - `view`: `card=practice|decomposition|etymology` picks that face; absent means Usage.
  * - `mode`: Trace (default) or Recall inside Practice.
  * - `focus`: the practised character's position inside a word (0 when absent).
  * Every change REPLACES the current history entry: Details, Practice, Trace, Recall and the
@@ -18,7 +30,7 @@ export type CardView = 'details' | 'practice';
 export function useCardView() {
   const search = useSearch({ strict: false }) as Record<string, unknown>;
   const navigate = useNavigate();
-  const view: CardView = search['card'] === 'practice' ? 'practice' : 'details';
+  const view = parseCardView(search['card']);
   const mode = practiceMode(search['mode']);
   const focus = Number.isInteger(search['focus']) && (search['focus'] as number) > 0 ? search['focus'] as number : 0;
   const patch = (next: Record<string, unknown>) => {
@@ -27,7 +39,7 @@ export function useCardView() {
   return {
     view, mode, focus,
     // The word position and chosen mode stay: Practice keeps them across face switches.
-    setView: (next: CardView) => patch({ card: next === 'practice' ? 'practice' : undefined }),
+    setView: (next: CardView) => patch({ card: next === 'details' ? undefined : next }),
     setMode: (next: PracticeMode) => patch({ mode: next === 'recall' ? 'recall' : undefined }),
     setFocus: (index: number) => patch({ focus: index > 0 ? index : undefined }),
   };
@@ -35,7 +47,7 @@ export function useCardView() {
 
 /**
  * Tells a card whether its Usage face rendered nothing (an idiom with no recorded example,
- * idiom or lesson), so the card can open Learn & Practice directly instead of an empty tab.
+ * idiom or lesson), so the card can open Practice directly instead of an empty tab.
  * Input: `key` = the record's identity (the answer resets when the record changes).
  * Returns `ref` for the Usage panel element and `empty`.
  * Tricky part: the "In a…" sections register only after their sources load, so the panel is
@@ -63,14 +75,18 @@ export function useEmptyUsage(key: string) {
   return { ref: setNode, empty };
 }
 
-/** Usage | Learn & Practice switch under the card's heading, form selector and facts
- *  row. Those are the learner-facing labels; the URL/state values stay `details`/`practice`.
- *  `usageEmpty` disables Usage: the card then shows Learn & Practice whatever the URL says. */
-export function CardViewTabs({ view, onChange, usageEmpty = false }: { view: CardView; onChange: (view: CardView) => void; usageEmpty?: boolean }) {
-  return <Tabs value={view} onValueChange={value => onChange(value === 'practice' ? 'practice' : 'details')} className="practice-mode-tabs card-view-tabs">
-    <TabsList aria-label="Card view" className="grid w-full grid-cols-2">
+/** Usage | Practice | Decomposition | Etymology switch under the card's heading, form selector
+ *  and facts row. Those are the learner-facing labels; the Usage URL/state value stays `details`.
+ *  `usageEmpty` disables Usage (the card then opens Practice). `decomposition` / `etymology` say
+ *  whether the record has a breakdown / notes; a tab with nothing recorded is greyed out the same
+ *  way, so the row keeps four fixed positions on every card. */
+export function CardViewTabs({ view, onChange, usageEmpty = false, decomposition = false, etymology = false }: { view: CardView; onChange: (view: CardView) => void; usageEmpty?: boolean; decomposition?: boolean; etymology?: boolean }) {
+  return <Tabs value={view} onValueChange={value => onChange(parseCardView(value))} className="practice-mode-tabs card-view-tabs">
+    <TabsList aria-label="Card view" className="grid w-full grid-cols-4">
       <TabsTrigger value="details" disabled={usageEmpty} title={usageEmpty ? 'No usage examples recorded' : undefined}>Usage</TabsTrigger>
-      <TabsTrigger value="practice">Learn &amp; Practice</TabsTrigger>
+      <TabsTrigger value="practice">Practice</TabsTrigger>
+      <TabsTrigger value="decomposition" disabled={!decomposition} title={decomposition ? undefined : 'No breakdown recorded'}>Decomposition</TabsTrigger>
+      <TabsTrigger value="etymology" disabled={!etymology} title={etymology ? undefined : 'No etymology notes recorded'}>Etymology</TabsTrigger>
     </TabsList>
   </Tabs>;
 }

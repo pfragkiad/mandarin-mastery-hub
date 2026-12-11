@@ -6735,6 +6735,18 @@ html:is(:root, [data-display-size='comfortable']) .daily-hero-copy > p {
 .detail-sheet .catalog-detail .card-view-panel:empty { display: none; }
 .detail-sheet .catalog-detail .card-view-panel > :first-child { margin-top: 0; }
 .detail-sheet .catalog-detail .card-view-panel > :last-child { margin-bottom: 0; }
+/* Decomposition and Etymology faces (card-faces.tsx): the source (i) floats top right so the
+   content starts on the frame's first line; a multi-character record leads with its character
+   card selector (word-character-picker.tsx), sized to its card, never stretched. */
+.card-face::after { content: ''; display: block; clear: both; }
+.card-face-info { float: right; margin-left: 10px; }
+.card-face-selector { display: flex; min-width: 0; margin-bottom: var(--detail-section-gap, 16px); }
+.card-face .decomposition-section, .card-face .etymology-section { margin-top: 0; }
+/* Four tabs must stay on one line on phones: trim the side padding and let the type step down. */
+.card-view-tabs [role='tab'] { min-width: 0; padding-inline: 6px; }
+/* The longest label (Decomposition) gets a wider share so no label is cut on small screens. */
+.card-view-tabs [role='tablist'] { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.45fr) minmax(0, 1fr); }
+@media (max-width: 460px) { .card-view-tabs [role='tab'], html[data-display-size='comfortable'] .card-view-tabs [role='tab'] { font-size: 12px; padding-inline: 2px; letter-spacing: 0; } }
 .practice-embedded { min-width: 0; }
 .practice-embedded .writing-tool[hidden] { display: none; }
 .practice-embedded .practice-layout.practice-layout-single { margin-top: 0; }
@@ -6943,8 +6955,12 @@ html:is(:root, [data-display-size]) :is(.tile-speaker, .example-listen, .decompo
    (source and use on the left, licence on the right; the licence drops below when the
    row is too narrow to hold both). */
 .license-intro, .license-group-note { font-size: 11px; color: var(--muted-foreground); line-height: 1.7; }
-.license-intro { margin-top: -12px; }
 .license-group { margin-top: 24px; }
+.license-group:first-child { margin-top: 0; }
+/* License popup (license-information.tsx): heading and close button stay put; only the list scrolls. */
+.license-dialog { display: flex; flex-direction: column; gap: 10px; width: min(760px, calc(100vw - 24px)); max-width: none; max-height: min(86vh, 900px); }
+.license-dialog-body { flex: 1 1 auto; min-height: 0; overflow-y: auto; overflow-x: hidden; margin-top: 6px; padding-right: 10px; }
+.license-dialog-body:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
 .license-group-note { margin-top: 6px; }
 .license-list { list-style: none; margin: 8px 0 0; padding: 0; }
 .license-row { align-items: start; padding: 11px 0; border-top: 1px solid var(--border); grid-template-columns: minmax(0, 1fr) minmax(0, 220px); }

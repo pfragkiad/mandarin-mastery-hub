@@ -1,25 +1,40 @@
+import { Scale } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import { Dialog, DialogContent, DialogDescription, DialogTitle, DialogTrigger } from '@/components/ui/dialog';
 import { LICENSE_GROUPS } from '@/lib/license-information';
 
-/** Preferences' closing section: every licence and credit the app owes, grouped by type of
- *  content. It is the only place licence terms are shown; hints elsewhere stay about the
- *  content itself. No inputs or state: rows come from the static register in
- *  src/lib/license-information.ts and reuse the settings-row layout (name and use on the
- *  left, licence on the right). */
+/** Preferences' closing section: one row with a "View licenses" button. The licences and
+ *  credits themselves open in a popup form whose list scrolls inside the window (title and
+ *  close button stay in place), so the Preferences page itself stays short. This is the only
+ *  place licence terms are shown; hints elsewhere stay about the content itself.
+ *  No inputs; the dialog owns its open state. Rows come from the static register in
+ *  src/lib/license-information.ts, grouped by type of content. */
 export function LicenseInformation() {
-  return <section className="settings-section license-section" aria-labelledby="license-information-title">
-    <h2 id="license-information-title">License information</h2>
-    <p className="license-intro">The app builds on these open collections. Each keeps its own licence.</p>
-    {LICENSE_GROUPS.map(group => <div className="license-group" key={group.id}>
-      <h3 className="eyebrow">{group.title}</h3>
-      {group.note && <p className="license-group-note">{group.note}</p>}
-      <ul className="license-list">{group.entries.map(entry => <li className="settings-row license-row" key={entry.name}>
-        <div>
-          <span className="license-name">{entry.url ? <a href={entry.url} target="_blank" rel="noopener noreferrer">{entry.name}</a> : entry.name}</span>
-          <p>{entry.use}</p>
-          {entry.credits?.map(credit => <p className="license-credit" key={credit}>{credit}</p>)}
-        </div>
-        <span className="license-terms">{entry.licenseUrl ? <a href={entry.licenseUrl} target="_blank" rel="noopener noreferrer">{entry.license}</a> : entry.license}</span>
-      </li>)}</ul>
-    </div>)}
+  return <section className="settings-section license-section">
+    <h2>License information</h2>
+    <div className="settings-row">
+      <div><label>Sources and licenses</label><p>Dictionaries, recordings, example sentences, frequency lists and fonts the app builds on.</p></div>
+      <Dialog>
+        <DialogTrigger asChild><Button variant="outline" size="sm"><Scale/>View licenses</Button></DialogTrigger>
+        <DialogContent className="license-dialog">
+          <DialogTitle>License information</DialogTitle>
+          <DialogDescription>The app builds on these open collections. Each keeps its own licence.</DialogDescription>
+          <div className="license-dialog-body" tabIndex={0}>
+            {LICENSE_GROUPS.map(group => <div className="license-group" key={group.id}>
+              <h3 className="eyebrow">{group.title}</h3>
+              {group.note && <p className="license-group-note">{group.note}</p>}
+              <ul className="license-list">{group.entries.map(entry => <li className="settings-row license-row" key={entry.name}>
+                <div>
+                  <span className="license-name">{entry.url ? <a href={entry.url} target="_blank" rel="noopener noreferrer">{entry.name}</a> : entry.name}</span>
+                  <p>{entry.use}</p>
+                  {entry.credits?.map(credit => <p className="license-credit" key={credit}>{credit}</p>)}
+                </div>
+                <span className="license-terms">{entry.licenseUrl ? <a href={entry.licenseUrl} target="_blank" rel="noopener noreferrer">{entry.license}</a> : entry.license}</span>
+              </li>)}</ul>
+            </div>)}
+          </div>
+        </DialogContent>
+      </Dialog>
+    </div>
   </section>;
 }

@@ -23,7 +23,7 @@ const HOWELL_LICENSES = 'https://github.com/conscientiousCode/Etymological-Dicti
 
 export const LICENSE_GROUPS: LicenseGroup[] = [
   { id: 'dictionary', title: 'Dictionary and character data', entries: [
-    { name: 'Unicode Unihan and Character Database 17.0.0', url: 'https://www.unicode.org/Public/17.0.0/ucd/', use: 'Character readings, meanings, radicals, stroke counts and simplified/traditional links.', credits: ['© Unicode, Inc.'], license: 'Unicode License V3', licenseUrl: 'https://www.unicode.org/license.txt' },
+    { name: 'Unicode Unihan and Character Database 17.0.0', url: 'https://www.unicode.org/reports/tr38/', use: 'Character readings, meanings, radicals, stroke counts and simplified/traditional links.', credits: ['© Unicode, Inc.'], license: 'Unicode License V3', licenseUrl: 'https://www.unicode.org/license.txt' },
     { name: 'CC-CEDICT (MDBG)', url: 'https://www.mdbg.net/chinese/dictionary?page=cc-cedict', use: 'Reading-specific meanings, variant-form glosses and the pinyin syllable list. English glosses are adapted.', credits: ['CEDICT by Paul Denisowski and community contributors'], license: 'CC BY-SA 4.0', licenseUrl: CC('licenses/by-sa/4.0/') },
   ] },
   { id: 'structure', title: 'Character structure and strokes', entries: [
@@ -50,7 +50,7 @@ export const LICENSE_GROUPS: LicenseGroup[] = [
     { name: 'Tatoeba', url: 'https://tatoeba.org', use: 'Character example sentences. Each sentence keeps links to its own contributors in its source note; some are shortened or edited.', license: 'CC BY 2.0 FR', licenseUrl: CC('licenses/by/2.0/fr/') },
   ] },
   { id: 'frequency', title: 'Frequency lists', entries: [
-    { name: 'Jun Da · Modern Chinese character frequency list (2004)', url: 'https://lingua.mtsu.edu/chinese-computing/statistics/char/download.php?Which=MO', use: 'Written ranks for characters, and the character-frequency basis for estimated component exposure and radical assignment ranks.', license: 'Research, teaching and learning only; commercial use needs Jun Da’s written permission' },
+    { name: 'Jun Da · Modern Chinese character frequency list (2004)', url: 'https://lingua.mtsu.edu/chinese-computing/', use: 'Written ranks for characters, and the character-frequency basis for estimated component exposure and radical assignment ranks.', license: 'Research, teaching and learning only' },
     { name: 'SUBTLEX-CH (2010)', url: 'https://www.ugent.be/pp/experimentele-psychologie/en/research/documents/subtlexch/overview.htm', use: 'SUBTLEX ranks for characters and words.', credits: ['Cai, Qing & Brysbaert, Marc (2010). SUBTLEX-CH: Chinese Word and Character Frequencies Based on Film Subtitles. PLOS ONE 5(6), e10729.'], license: 'Published for research use' },
     { name: 'Chipola (2025)', url: 'https://osf.io/mu7r2/', use: 'Chipola ranks for characters and words.', credits: ['Zhao, Ning & Lei, Lei (2025). Chipola: A Chinese Podcast Lexical Database for capturing spoken language nuances and predicting behavioral data. Behavior Research Methods 57, 166.'], license: 'No licence published by the authors' },
   ] },

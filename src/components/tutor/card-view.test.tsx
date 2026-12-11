@@ -5,7 +5,7 @@ const navigate = vi.fn();
 let search: Record<string, unknown> = {};
 vi.mock('@tanstack/react-router', () => ({ useNavigate: () => navigate, useSearch: () => search }));
 
-import { useCardView } from './card-view';
+import { parseCardView, resolveCardView, useCardView } from './card-view';
 
 /** Owner rule: Details, Practice, Trace, Recall and a word's characters are one card, so
  *  switching between them must never add a history entry. */
@@ -20,6 +20,8 @@ describe('unified record card URL state', () => {
 
   it.each([
     ['Details → Practice', (card: ReturnType<typeof useCardView>) => card.setView('practice'), { word: 'w1', card: 'practice' }],
+    ['Usage → Decomposition', (card: ReturnType<typeof useCardView>) => card.setView('decomposition'), { word: 'w1', card: 'decomposition' }],
+    ['Usage → Etymology', (card: ReturnType<typeof useCardView>) => card.setView('etymology'), { word: 'w1', card: 'etymology' }],
     ['Trace → Recall', (card: ReturnType<typeof useCardView>) => card.setMode('recall'), { word: 'w1', mode: 'recall' }],
     ['next character of a word', (card: ReturnType<typeof useCardView>) => card.setFocus(1), { word: 'w1', focus: 1 }],
   ])('replaces the history entry for %s', (_name, act, expected) => {
@@ -40,7 +42,22 @@ describe('unified record card URL state', () => {
   });
 });
 
-/** Owner rule: a card whose Usage tab has nothing to show opens Learn & Practice directly. */
+/** Owner rule: the card has four tabs — Usage, Practice, Decomposition, Etymology. */
+describe('four card tabs', () => {
+  it('reads each tab from the URL and treats anything else as Usage', () => {
+    expect(['practice', 'decomposition', 'etymology', undefined, 'strokes'].map(parseCardView)).toEqual(['practice', 'decomposition', 'etymology', 'details', 'details']);
+  });
+  it('never opens a tab with nothing recorded', () => {
+    const all = { usageEmpty: false, decomposition: true, etymology: true };
+    expect(resolveCardView('etymology', all)).toBe('etymology');
+    expect(resolveCardView('etymology', { ...all, etymology: false })).toBe('details');
+    expect(resolveCardView('decomposition', { ...all, decomposition: false })).toBe('details');
+    expect(resolveCardView('decomposition', { usageEmpty: true, decomposition: false, etymology: true })).toBe('practice');
+    expect(resolveCardView('decomposition', { ...all, usageEmpty: true })).toBe('decomposition');
+  });
+});
+
+/** Owner rule: a card whose Usage tab has nothing to show opens Practice directly. */
 describe('empty Usage face', () => {
   it.each([
     ['nothing recorded', false, true],

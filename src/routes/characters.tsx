@@ -34,7 +34,7 @@ export const Route = createFileRoute('/characters')({
     const variant = str(search['variant']); if (variant) out.variant = variant;
     const id = str(search['id']); if (id) out.id = id;
     // Unified record card: Practice face and its Recall tab (Trace is the default).
-    if (search['card'] === 'practice') out.card = 'practice';
+    if (search['card'] === 'practice' || search['card'] === 'decomposition' || search['card'] === 'etymology') out.card = search['card'];
     if (search['mode'] === 'recall') out.mode = 'recall';
     return out;
   },
