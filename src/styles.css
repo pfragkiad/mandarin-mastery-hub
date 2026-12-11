@@ -1173,6 +1173,9 @@ html[data-display-size='comfortable'] :is(.word-card, .glyph-parent-card) .tile-
 html .library-list-view :is(.word-card, .glyph-parent-card) .tile-copy { --tile-copy-size: 28px; }
 /* Detail hero stamps follow the larger reference-control scale, not tiny grid stamps. */
 html .catalog-detail-glyph-row > strong > .tile-copy { --tile-copy-size: calc(var(--reference-audio-size) - 6px); }
+/* The stamp hangs below the hero tile's corner: reserve its overhang plus breathing room, so it
+   never crowds the divider or section underneath. */
+html .catalog-detail-glyph-row > strong:has(> .tile-copy) { margin-bottom: calc((var(--reference-audio-size) - 6px) * .46 + 6px); }
 /* In dark mode the card is already near-black, so a light purple tint of it is almost
    invisible: the stamp takes a stronger purple fill and border there so it reads as its own
    chip rather than a faint outline on the tile. */
@@ -4943,6 +4946,8 @@ html[data-display-size='comfortable'] .lesson-hints-toggle.is-toolbar strong { f
 /* The hero hanzi carries the same bottom-right copy stamp as grid-card tiles. */
 .lesson-hint-glyph:has(> .tile-copy) { position: relative; }
 .lesson-hint-glyph > .tile-copy { --tile-copy-size: 20px; --tile-copy-hit-area: 8px; font-size: 12px; }
+/* Same breathing room under the hint hero's hanging stamp. */
+.lesson-hint-head:not(:last-child):has(.lesson-hint-glyph > .tile-copy) { margin-bottom: 10px; }
 .lesson-hint-glyph:is(.card-ink-radical, .card-ink-character, .card-ink-component, .card-ink-substitute):not(.traditional-character) { color: var(--card-ink); }
 .lesson-hint-word-hanzi:is(.card-ink-radical, .card-ink-character, .card-ink-component, .card-ink-substitute, .is-traditional) { color: var(--card-ink); }
 .lesson-hint-reading { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
