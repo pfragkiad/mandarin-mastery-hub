@@ -38,7 +38,7 @@ import { referenceCatalog, libraryEntries, savedGlyphEntry, savedGlyphDestinatio
 import { cardMeaning } from '@/lib/glyph-presentation';
 import { characterMeaning } from '@/lib/vocabulary-meaning';
 import { useWorkspace } from './workspace';
-import { UNRANKED, usageGroupLabel, usageGroups, usageRank, usageRankMatches, parseGameUsageFilter, usageRankMaximum } from '@/lib/usage-frequency';
+import { RANK_SOURCES, UNRANKED, kindRankSource, parseRankSource, usageGroupLabel, usageGroups, usageRank, usageRankMatches, parseGameUsageFilter, usageRankMaximum, type RankSource } from '@/lib/usage-frequency';
 
 type Card = FlashCard;
 const libraryKinds: Record<ReferenceKind, LibraryKind> = { Radical: 'Radicals', Component: 'Components', Character: 'Characters' };
@@ -47,12 +47,12 @@ const shuffle = <T,>(a: T[]) => { const b = [...a]; for (let i = b.length - 1; i
 const deckSizes = ROUND_SIZES; // shared with every game
 
 /** `category` is a flashcardKinds value (glyph kind or Words/Phrases); `collection` narrows vocabulary ('' = all collections). */
-export type FlashcardFilters = { category: string; collection?: string | undefined; subtopic?: string | undefined; level: string; pos: string; usage: string; strokes?: string | undefined; saved?: boolean | undefined; /** '1' widens the rank group to rank 1..group end ("include lower ranks"). */ usageUpTo?: '1' | undefined; /** '1' widens the stroke count to 1..count ("include fewer strokes"). */ strokesUpTo?: '1' | undefined; /** Phrases only: recorded sentence style (Conversational / Written / Unclassified); empty = all styles. */ style?: string | undefined; /** Custom collection: a course ID (e.g. conversational-mandarin). */ course?: string | undefined; /** Legacy single-lesson ID for Characters. */ lesson?: string | undefined; /** Comma-separated lesson IDs within `course` (empty = all lessons in that course). */ lessons?: string | undefined; /** Which recorded lesson items to include: both, vocabulary, or expressions. */ lessonContent?: LessonFlashcardContent | undefined };
+export type FlashcardFilters = { category: string; collection?: string | undefined; subtopic?: string | undefined; level: string; pos: string; usage: string; strokes?: string | undefined; saved?: boolean | undefined; /** '1' widens the rank group to rank 1..group end ("include lower ranks"). */ usageUpTo?: '1' | undefined; /** '1' widens the stroke count to 1..count ("include fewer strokes"). */ strokesUpTo?: '1' | undefined; /** Phrases only: recorded sentence style (Conversational / Written / Unclassified); empty = all styles. */ style?: string | undefined; /** Custom collection: a course ID (e.g. conversational-mandarin). */ course?: string | undefined; /** Legacy single-lesson ID for Characters. */ lesson?: string | undefined; /** Comma-separated lesson IDs within `course` (empty = all lessons in that course). */ lessons?: string | undefined; /** Which recorded lesson items to include: both, vocabulary, or expressions. */ lessonContent?: LessonFlashcardContent | undefined; /** Characters only: the frequency source the Rank filter uses (absent = the Preferences default). */ rank?: RankSource | undefined };
 /** Last answer → results: the bar's 0.3s fill to 100% plus a short hold before the switch. */
 const FINISH_PAUSE_MS = 450;
 const idiomBandRangeLabel = (band: IdiomRankClass) => `${band.from.toLocaleString('en-US')}–${band.to.toLocaleString('en-US')}`;
 
-export function FlashcardsPage({ category: controlledCategory, collection: controlledCollection, subtopic: controlledSubtopic, level: controlledLevel, pos: controlledPos, usage: controlledUsage, strokes: controlledStrokes, saved: controlledSaved, usageUpTo: controlledUsageUpTo, strokesUpTo: controlledStrokesUpTo, style: controlledStyle, course: controlledCourse, lesson: controlledLesson, lessons: controlledLessons, lessonContent: controlledLessonContent, onFiltersChange }: Partial<FlashcardFilters> & { onFiltersChange?: (filters: FlashcardFilters) => void } = {}) {
+export function FlashcardsPage({ category: controlledCategory, collection: controlledCollection, subtopic: controlledSubtopic, level: controlledLevel, pos: controlledPos, usage: controlledUsage, strokes: controlledStrokes, saved: controlledSaved, usageUpTo: controlledUsageUpTo, strokesUpTo: controlledStrokesUpTo, style: controlledStyle, course: controlledCourse, lesson: controlledLesson, lessons: controlledLessons, lessonContent: controlledLessonContent, rank: controlledRank, onFiltersChange }: Partial<FlashcardFilters> & { onFiltersChange?: (filters: FlashcardFilters) => void } = {}) {
   const { items, preferences, saved, toggleSaved, catalogVersion, ensureVocabulary, ensureSentencePhrases } = useWorkspace();
   const wantedLevels = !controlledCourse && !controlledLesson && controlledCategory !== 'Phrases' && controlledLevel && controlledLevel !== 'All levels' ? parseSelectedLevels(controlledLevel) : undefined;
   const wantedKey = wantedLevels?.join(',') ?? '';
@@ -60,7 +60,9 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
   const [idiomWords, setIdiomWords] = useState<Word[]>([]);
   const [idiomRankClasses, setIdiomRankClasses] = useState<IdiomRankClass[]>([]);
   const [localFilters, setLocalFilters] = useState<FlashcardFilters>({ category: DEFAULT_FLASHCARD_KIND, collection: '', level: 'All levels', pos: 'All types', usage: '', strokes: '' });
-  const applied: FlashcardFilters = { category: controlledCategory ?? localFilters.category, collection: controlledCollection ?? localFilters.collection ?? '', subtopic: controlledSubtopic ?? localFilters.subtopic ?? '', level: controlledLevel ?? localFilters.level, pos: controlledPos ?? localFilters.pos, usage: controlledUsage ?? localFilters.usage, strokes: controlledStrokes ?? localFilters.strokes, saved: controlledSaved ?? localFilters.saved, usageUpTo: controlledUsageUpTo ?? localFilters.usageUpTo, strokesUpTo: controlledStrokesUpTo ?? localFilters.strokesUpTo, style: controlledStyle ?? localFilters.style, course: controlledCourse ?? localFilters.course, lesson: controlledLesson ?? localFilters.lesson, lessons: controlledLessons ?? localFilters.lessons, lessonContent: controlledLessonContent ?? localFilters.lessonContent };
+  const applied: FlashcardFilters = { category: controlledCategory ?? localFilters.category, collection: controlledCollection ?? localFilters.collection ?? '', subtopic: controlledSubtopic ?? localFilters.subtopic ?? '', level: controlledLevel ?? localFilters.level, pos: controlledPos ?? localFilters.pos, usage: controlledUsage ?? localFilters.usage, strokes: controlledStrokes ?? localFilters.strokes, saved: controlledSaved ?? localFilters.saved, usageUpTo: controlledUsageUpTo ?? localFilters.usageUpTo, strokesUpTo: controlledStrokesUpTo ?? localFilters.strokesUpTo, style: controlledStyle ?? localFilters.style, course: controlledCourse ?? localFilters.course, lesson: controlledLesson ?? localFilters.lesson, lessons: controlledLessons ?? localFilters.lessons, lessonContent: controlledLessonContent ?? localFilters.lessonContent, rank: controlledRank ?? localFilters.rank };
+  // Rank source for a filter set: only Characters have spoken-source ranks; absent = Preferences default.
+  const rankSourceOf = (f: Pick<FlashcardFilters, 'rank'>, refKind: LibraryKind | undefined) => kindRankSource(refKind, f.rank ?? preferences.rankSource);
   const { category, level, pos, usage, strokes, usageUpTo, strokesUpTo } = applied;
   useEffect(() => {
     if (category === 'Phrases') ensureSentencePhrases?.();
@@ -164,7 +166,7 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
     const entries = inLesson ? libraryEntries(refKind).filter(entry => inLesson.has(entry.id)) : libraryEntries(refKind);
     const allStrokes = [...new Set(entries.flatMap(entry => entry.strokes ? [entry.strokes] : []))].sort((a, b) => a - b);
     if (refKind !== 'Characters' && refKind !== 'Components' && refKind !== 'Radicals') return { strokes: allStrokes, ranks: usageGroups(refKind) };
-    const options = libraryFilterOptions(entries, refKind, preferences.includeTraditional, parseGameUsageFilter(refKind, draft.usage), draft.strokes ?? '', draft.usageUpTo === '1', draft.strokesUpTo === '1');
+    const options = libraryFilterOptions(entries, refKind, preferences.includeTraditional, parseGameUsageFilter(refKind, draft.usage), draft.strokes ?? '', draft.usageUpTo === '1', draft.strokesUpTo === '1', false, rankSourceOf(draft, refKind));
     const current = parseGameUsageFilter(refKind, draft.usage);
     // Stroke range bounds come from records matching the other applied filters only
     // (never appended with Number(draft.strokes), which turns range strings like "1-6" into NaN).
@@ -194,7 +196,7 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
       // recorded count never matches a stroke filter (fail closed).
       const strokeMap = new Map(refKind ? libraryEntries(refKind).map(entry => [entry.hanzi, entry.strokes] as const) : []);
       base = referenceCards(f.category.slice(4) as ReferenceKind)
-        .filter(card => !group || !refKind || usageRankMatches(refKind, usageRank({ ...card, ...(kangxi.get(card.hanzi) ? { kangxiIndex: kangxi.get(card.hanzi) as number } : {}) }, refKind, preferences.includeTraditional), group, f.usageUpTo === '1'))
+        .filter(card => !group || !refKind || usageRankMatches(refKind, usageRank({ ...card, ...(kangxi.get(card.hanzi) ? { kangxiIndex: kangxi.get(card.hanzi) as number } : {}) }, refKind, preferences.includeTraditional, rankSourceOf(f, refKind)), group, f.usageUpTo === '1'))
         .filter(card => matchesStrokeFilter(strokeMap.get(card.hanzi), f.strokes, f.strokesUpTo === '1'));
       if (savedFilter && refKind === 'Radicals') base = [...base, ...saved.flatMap(id => {
         const entry = id.includes(':variant:') ? savedGlyphEntry(id) : undefined;
@@ -217,7 +219,7 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
     if (inLesson) base = base.filter(card => inLesson.has(card.id));
     return savedFilter ? base.filter(card => saved.includes(card.id)) : base;
   };
-  const poolDeps = [items, idiomWords, idiomRankClasses, category, collection, subtopic, level, pos, savedOnly, saved, usage, strokes, usageUpTo, strokesUpTo, style, course, lesson, preferences.includeTraditional, catalogVersion, useCourseCollection, courseDeck, useSavedCollection];
+  const poolDeps = [applied.rank, preferences.rankSource, items, idiomWords, idiomRankClasses, category, collection, subtopic, level, pos, savedOnly, saved, usage, strokes, usageUpTo, strokesUpTo, style, course, lesson, preferences.includeTraditional, catalogVersion, useCourseCollection, courseDeck, useSavedCollection];
   const pool = useMemo(() => useSavedCollection ? [...new Map(flashcardKinds.flatMap(k => poolFor({ category: k.value, collection: '', level: 'All levels', pos: 'All types', usage: '', strokes: '' }, true)).map(c => [c.id, c])).values()] : useCourseCollection ? (savedOnly ? courseDeck.filter(c => saved.includes(c.id)) : courseDeck) : poolFor({ ...applied, style, course, lesson }, savedOnly), poolDeps);
   // Count shown on the Saved half of the All/Saved switch: bookmarks in this category.
   const savedCount = useMemo(() => useCourseCollection ? courseDeck.filter(c => saved.includes(c.id)).length : poolFor({ ...applied, style, course, lesson }, true).length, poolDeps);
@@ -243,7 +245,7 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
     const filters = JSON.parse(appliedKey) as FlashcardFilters;
     const refKind = filters.category.startsWith('Ref:') ? libraryKinds[filters.category.slice(4) as ReferenceKind] : undefined;
     return { facets: vocabularyFacets(filters), glyph: refKind ? glyphFacets(filters, refKind) : undefined, ...lessonChoices(filters) };
-  }, [appliedKey, items, idiomWords, saved, catalogVersion, preferences.includeTraditional]);
+  }, [appliedKey, items, idiomWords, saved, catalogVersion, preferences.includeTraditional, preferences.rankSource]);
 
   const roundSize = deckSize === 'all' ? pool.length : Math.min(deckSize, pool.length);
   const cardsUnit = (n: number) => `${n} ${n === 1 ? 'card' : 'cards'}`;
@@ -257,7 +259,7 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
     const selectedLevels = parseSelectedLevels(level);
     const parts = useSavedCollection ? ['Saved collection', direction === 'zh' ? 'Chinese → English' : 'English → Chinese'] : useCourseCollection
       ? [...(savedOnly ? ['Saved'] : []), courseCollectionSummary(customCourseId, customLessonIds, customLessonContent), direction === 'zh' ? 'Chinese → English' : 'English → Chinese']
-      : [...(savedOnly ? ['Saved'] : []), flashcardKindLabel(category), ...(!isReference && collection ? [collection] : []), ...(!isReference && subtopicLabel ? [subtopicLabel] : []), ...(!isReference && selectedLevels.length ? [selectedLevels.join(', ')] : []), ...(!isReference && pos !== 'All types' ? [pos] : []), ...(style ? [style] : []), ...(course ? [courseLabel(course)] : []), ...(lesson ? [lessonDeckTitle(lesson) ?? lesson] : []), ...(idiomBand ? [usageUpTo === '1' ? `Rank 1–${idiomBand.to.toLocaleString('en-US')}` : `Rank ${idiomBandRangeLabel(idiomBand)}`] : []), ...(refKind && groupInfo ? [usageUpTo === '1' && groupInfo.value !== UNRANKED ? `Rank 1–${groupInfo.max.toLocaleString('en-US')}` : usageGroupLabel(groupInfo, refKind, preferences.includeTraditional)] : []), ...(refKind && strokes ? [formatStrokeRangeLabel(strokes, strokesUpTo === '1')] : []), direction === 'zh' ? 'Chinese → English' : 'English → Chinese'];
+      : [...(savedOnly ? ['Saved'] : []), flashcardKindLabel(category), ...(!isReference && collection ? [collection] : []), ...(!isReference && subtopicLabel ? [subtopicLabel] : []), ...(!isReference && selectedLevels.length ? [selectedLevels.join(', ')] : []), ...(!isReference && pos !== 'All types' ? [pos] : []), ...(style ? [style] : []), ...(course ? [courseLabel(course)] : []), ...(lesson ? [lessonDeckTitle(lesson) ?? lesson] : []), ...(idiomBand ? [usageUpTo === '1' ? `Rank 1–${idiomBand.to.toLocaleString('en-US')}` : `Rank ${idiomBandRangeLabel(idiomBand)}`] : []), ...(refKind && groupInfo ? [usageUpTo === '1' && groupInfo.value !== UNRANKED ? `Rank 1–${groupInfo.max.toLocaleString('en-US')}` : usageGroupLabel(groupInfo, refKind, preferences.includeTraditional, rankSourceOf(applied, refKind))] : []), ...(refKind === 'Characters' && rankSourceOf(applied, refKind) !== 'written' ? [RANK_SOURCES.find(item => item.id === rankSourceOf(applied, refKind))?.label ?? ''] : []), ...(refKind && strokes ? [formatStrokeRangeLabel(strokes, strokesUpTo === '1')] : []), direction === 'zh' ? 'Chinese → English' : 'English → Chinese'];
     const customRange = parseRankRange(usage);
     return [...parts, ...(customRange ? [`Rank ${rankRangeLabel(customRange)}`] : [])].join(' · ');
   };
@@ -345,8 +347,9 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
           maxRank={Math.max(0, ...idiomWords.map(word => word.idiomMeta?.rank ?? 0))}
           onChange={(usage, upTo) => patch({ usage, usageUpTo: upTo ? '1' : undefined })}/>}
         {draftReference && draftRefKind && <FrequencyRangeControl value={parseGameUsageFilter(draftRefKind, draft.usage) ?? ''} upTo={draft.usageUpTo === '1'}
-          groups={(glyph?.ranks ?? usageGroups(draftRefKind)).map(group => ({ ...group, label: usageGroupLabel(group, draftRefKind, preferences.includeTraditional) }))}
-          maxRank={usageRankMaximum(draftRefKind, preferences.includeTraditional)}
+          source={draftRefKind === 'Characters' ? { value: rankSourceOf(draft, draftRefKind), defaultValue: parseRankSource(preferences.rankSource), onChange: next => patch({ rank: next === parseRankSource(preferences.rankSource) ? undefined : next }) } : undefined}
+          groups={(glyph?.ranks ?? usageGroups(draftRefKind)).map(group => ({ ...group, label: usageGroupLabel(group, draftRefKind, preferences.includeTraditional, rankSourceOf(draft, draftRefKind)) }))}
+          maxRank={usageRankMaximum(draftRefKind, preferences.includeTraditional, rankSourceOf(draft, draftRefKind))}
           onChange={(usage, upTo) => patch({ usage, usageUpTo: upTo ? '1' : undefined })}/>}
         {draftReference && draftRefKind && <StrokeRangeControl value={draft.strokes ?? ''} strokesUpTo={draft.strokesUpTo === '1'} minStrokes={glyph?.strokes[0]} maxStrokes={glyph?.strokes[glyph.strokes.length - 1]} onChange={strokes => patch({ strokes, strokesUpTo: undefined })} />}
         {draftCourse && <CourseLessonPickerBody inline

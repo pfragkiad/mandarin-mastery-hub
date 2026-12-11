@@ -37,6 +37,23 @@ describe('expandable game ranges', () => {
     expect(screen.getByRole('spinbutton', { name: 'From rank' })).toHaveValue(37);
     expect(screen.getByRole('spinbutton', { name: 'To rank' })).toHaveValue(300);
   });
+  it('offers the rank source inside the Rank filter and names a non-default source on its trigger', () => {
+    const pick = vi.fn();
+    const { rerender } = render(<FrequencyRangeControl value="" groups={[]} maxRank={9933} source={{ value: 'written', defaultValue: 'written', onChange: pick }} onChange={() => undefined}/>);
+    expect(screen.getByRole('button', { name: 'Rank: Any' })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Rank: Any' }));
+    const group = screen.getByRole('group', { name: 'Rank source' });
+    expect(Array.from(group.querySelectorAll('button')).map(button => button.textContent)).toEqual(['Written', 'SUBTLEX', 'Chipola']);
+    fireEvent.click(screen.getByRole('button', { name: 'SUBTLEX' }));
+    expect(pick).toHaveBeenCalledExactlyOnceWith('subtlex');
+    rerender(<FrequencyRangeControl value="" groups={[]} maxRank={9933} source={{ value: 'subtlex', defaultValue: 'written', onChange: pick }} onChange={() => undefined}/>);
+    expect(screen.getByRole('button', { name: 'Rank: Any (SUBTLEX)' })).toBeInTheDocument();
+  });
+  it('has no rank source choice where only Written ranks exist', () => {
+    render(<FrequencyRangeControl value="" groups={[]} maxRank={300} onChange={() => undefined}/>);
+    fireEvent.click(screen.getByRole('button', { name: /^Rank:/ }));
+    expect(screen.queryByRole('group', { name: 'Rank source' })).toBeNull();
+  });
   it('clears only the stroke draft', () => {
     const change = vi.fn();
     render(<StrokeRangeControl value="9-15" onChange={change}/>);

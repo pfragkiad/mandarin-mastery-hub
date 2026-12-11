@@ -8,7 +8,6 @@ import { Switch } from '@/components/ui/switch';
 import { faceViewToReveal, revealToFaceView, type FaceView } from '@/lib/face-view';
 import { CharacterHintsToggle, FaceToggles } from './face-toggles';
 import { LibrarySort, type LibrarySortControl } from './library-sort';
-import { RankSourceSwitch, type RankSourceControl } from './frequency-sources';
 
 /**
  * Glyphs/Vocabulary display controls: the shared Hanzi · Pinyin · EN buttons (FaceToggles,
@@ -22,7 +21,7 @@ const FLIP_KEYS: Record<string, keyof FaceView> = { '1': 'translations', '2': 'h
 const JUMP_KEYS: Record<string, CardReveal> = { '0': 'all', '4': 'pinyin-meaning', '5': 'hanzi-pinyin', '6': 'hanzi-meaning' };
 
 /** Shared hidden-face buttons and optional remembered-reveal toggle for both libraries. */
-export function CardRevealToggle({ study, sort, rankSource, play }: { study?: boolean; sort?: LibrarySortControl | undefined; rankSource?: RankSourceControl | undefined; play?: ReactNode } = {}) {
+export function CardRevealToggle({ study, sort, play }: { study?: boolean; sort?: LibrarySortControl | undefined; play?: ReactNode } = {}) {
   const { preferences, setPreferences } = useWorkspace();
   const [open, setOpen] = useState(false);
   const current = preferences.cardReveal;
@@ -33,7 +32,6 @@ export function CardRevealToggle({ study, sort, rankSource, play }: { study?: bo
   const resetView = () => {
     setPreferences({ ...preferences, cardReveal: defaultPreferences.cardReveal, gridHints: defaultPreferences.gridHints === true, rememberCardReveals: false });
     sort?.onChange('rank');
-    rankSource?.onChange(rankSource.defaultValue ?? 'written');
   };
 
   useEffect(() => {
@@ -57,13 +55,12 @@ export function CardRevealToggle({ study, sort, rankSource, play }: { study?: bo
   // The universal Glyph quick cards switch (gridHints, absent = off), beside the face buttons as in lessons.
   const hints = (size: 'sheet' | 'toolbar') => <CharacterHintsToggle checked={preferences.gridHints === true} onChange={gridHints => setPreferences({ ...preferences, gridHints })} size={size}/>;
   if (study) {
-    const nonDefaultSort = (sort !== undefined && sort.value !== 'rank' && sort.value !== 'hsk') || (rankSource !== undefined && rankSource.value !== (rankSource.defaultValue ?? 'written'));
+    const nonDefaultSort = (sort !== undefined && sort.value !== 'rank' && sort.value !== 'hsk');
     return <>
-      <span className="study-mode-group"><Button variant="outline" size="sm" aria-label="View" title={nonDefaultSort ? 'View — non-default sort or rank source active' : 'View and display settings'} onClick={() => setOpen(true)}><Eye/>View{nonDefaultSort && <span className="view-state-dot" aria-hidden="true"/>}<ChevronDown/></Button></span>
+      <span className="study-mode-group"><Button variant="outline" size="sm" aria-label="View" title={nonDefaultSort ? 'View — non-default sort active' : 'View and display settings'} onClick={() => setOpen(true)}><Eye/>View{nonDefaultSort && <span className="view-state-dot" aria-hidden="true"/>}<ChevronDown/></Button></span>
       <Sheet open={open} onOpenChange={setOpen}><SheetContent side="bottom" className="library-control-sheet" aria-describedby={undefined}>
         <SheetTitle>View</SheetTitle>
         {sort && <section className="library-study-section"><h3>Sort</h3><LibrarySort {...sort} layout="sheet"/></section>}
-        {rankSource && <section className="library-study-section"><h3>Rank source</h3><RankSourceSwitch {...rankSource} layout="sheet"/></section>}
         <section className="library-study-section"><h3>Show</h3>{toggles('toolbar')}{hints('sheet')}</section>
         {current !== 'all' && <label className="library-remember-row">Remember revealed cards<Switch checked={Boolean(preferences.rememberCardReveals)} onCheckedChange={rememberCardReveals => setPreferences({ ...preferences, rememberCardReveals })}/></label>}
         <div className="library-sheet-actions"><Button type="button" variant="ghost" onClick={resetView}><RotateCcw/>Reset</Button></div>

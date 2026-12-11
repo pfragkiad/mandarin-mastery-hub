@@ -7,8 +7,8 @@
 //   zero and never another source's number. The bar is relative to that source's own #1
 //   character on a log scale (frequencyBarFraction); source-specific rank words sit beside
 //   it, while the exact individual share stays in the tooltip. Axis labels share its column.
-// - RankSourceSwitch: the grid's "Rank source" segmented choice (same segments as Sort). The
-//   caller owns the URL value; nothing is stored here.
+// - RankSourceSegments: the Written/SUBTLEX/Chipola choice shown at the top of the Rank filter
+//   panel (grids and games). The caller owns the drafted/URL value; nothing is stored here.
 import { RANK_SOURCES, characterFrequency, characterFrequencyBand, formatUsagePercentage, frequencyBarFraction, sourceTopPercent, type RankSource } from '@/lib/usage-frequency';
 import { SourceInfo } from './source-info';
 import { rankTierClass } from './usage-label';
@@ -40,10 +40,9 @@ export function FrequencySources({ glyph, includeTraditional, active = 'written'
 /** `defaultValue` is the Preferences default the grid falls back to (absent = Written). */
 export type RankSourceControl = { value: RankSource; defaultValue?: RankSource; onChange: (source: RankSource) => void };
 
-export function RankSourceSwitch({ value, onChange, layout = 'toolbar' }: RankSourceControl & { layout?: 'toolbar' | 'sheet' }) {
-  const segments = <div className="face-toggles is-toolbar library-sort-segments" role="group" aria-label="Rank source">
+/** The three source segments on their own; the Rank filter panel places them at its top. */
+export function RankSourceSegments({ value, onChange }: Pick<RankSourceControl, 'value' | 'onChange'>) {
+  return <div className="library-sort-segmented rank-source-segments"><div className="face-toggles is-toolbar library-sort-segments" role="group" aria-label="Rank source">
     {RANK_SOURCES.map(source => <button key={source.id} type="button" className="face-toggle" aria-pressed={value === source.id} title={`Rank by ${source.label} — ${source.register}`} onClick={() => onChange(source.id)}>{source.label}</button>)}
-  </div>;
-  if (layout === 'sheet') return <div className="library-sort-segmented">{segments}</div>;
-  return <div className="library-sort-toolbar rank-source-toolbar"><span className="rank-source-label">Rank source</span>{segments}</div>;
+  </div></div>;
 }

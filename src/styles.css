@@ -6842,6 +6842,8 @@ html[data-display-size] .practice-progress-row .stroke-progress-picture .word-st
 .frequency-source-note { display: block; }
 .frequency-source-note + .frequency-source-note { margin-top: 6px; }
 .catalog-detail .catalog-facts > .catalog-frequency-fact { flex: 0 1 auto; min-width: 0; }
-/* Grid "Rank source" switch: the purpose label sits before the same segments Sort uses. */
-.rank-source-label { color: var(--muted-foreground); font-size: 11px; white-space: nowrap; }
-html[data-display-size='comfortable'] .rank-source-label { font-size: 13px; }
+/* Rank filter: the source choice fills the panel's top row; a non-default source is a small
+   neutral pill after the value on the trigger. */
+.rank-source-segments, .rank-source-segments .library-sort-segments { width: 100%; }
+html[data-display-size] .rank-source-segments .face-toggles.is-toolbar > .face-toggle { flex: 1 1 0; min-width: 0; justify-content: center; text-align: center; }
+.game-range-source { margin-inline-start: 8px; padding: 1px 7px; border-radius: 6px; background: color-mix(in oklab, var(--foreground) 12%, transparent); color: var(--muted-foreground); font-size: 0.82em; letter-spacing: 0.04em; text-transform: uppercase; }

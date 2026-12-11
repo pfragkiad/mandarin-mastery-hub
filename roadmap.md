@@ -889,3 +889,5 @@
 # Default rank source preference
 - [x] Preferences "Default rank source"; Characters grid, small cards, hints, Practice, form tiles, finder and parent-list order follow it and name the source; other kinds stay Written.
 - [ ] Games rank filter: waiting on the owner's answer (kept on Written).
+- [x] Merge the rank source choice into the Rank filter component, at its top (grids and games); remove the separate toolbar/sheet switch
+- [x] Rank source buttons in the Rank filter: all three the same width, spanning the row

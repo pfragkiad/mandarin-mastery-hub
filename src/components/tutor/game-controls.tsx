@@ -1,4 +1,6 @@
 import { createContext, useContext, useId, useState, type ReactNode } from 'react';
+import { RankSourceSegments, type RankSourceControl } from './frequency-sources';
+import { RANK_SOURCES } from '@/lib/usage-frequency';
 import * as SliderPrimitive from '@radix-ui/react-slider';
 import { Check, ChevronDown, SlidersHorizontal } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -87,16 +89,16 @@ function GameRangeDone() {
  * parent-owned drafts, and Done closes it the same way from inside. Secondary
  * disclosure state lives above the unmounted panel. `summaryClass` tints only the value
  * part of the trigger, so a selected frequency range reads in its own rank colour. */
-function GameRangeDisclosure({ label, summary, active, labelled = true, summaryClass, children }: {
-  label: string; summary: string; active: boolean; labelled?: boolean; summaryClass?: string; children: ReactNode;
+function GameRangeDisclosure({ label, summary, active, labelled = true, summaryClass, badge, children }: {
+  label: string; summary: string; active: boolean; labelled?: boolean; summaryClass?: string; /** Small pill after the value, e.g. a non-default rank source. */ badge?: string | undefined; children: ReactNode;
 }) {
   const [open, setOpen] = useState(false);
   const close = () => setOpen(false);
   const popover = <Popover open={open} onOpenChange={setOpen}>
     <PopoverTrigger asChild><Button type="button" variant="outline" size="sm"
       className={`filter-select game-range-trigger${active ? ' filter-select-active' : ''}`}
-      aria-label={`${label}: ${summary}`}>
-      <span>{label}: <span className={summaryClass}>{summary}</span></span><ChevronDown className={open ? 'is-open' : ''}/>
+      aria-label={`${label}: ${summary}${badge ? ` (${badge})` : ''}`}>
+      <span>{label}: <span className={summaryClass}>{summary}</span>{badge && <span className="game-range-source">{badge}</span>}</span><ChevronDown className={open ? 'is-open' : ''}/>
     </Button></PopoverTrigger>
     <PopoverContent side="bottom" align="start" sideOffset={4} collisionPadding={12}
       className="game-range-popover" aria-label={`${label} filter`}>
@@ -113,10 +115,12 @@ export type GameRankGroup = { value: string; label: string; min: number; max: nu
  * The parent owns URL-backed drafts and Apply; panel state never changes the pool.
  * `scale` selects the colour bands (`'idiom'` has the flatter head recorded for chengyu):
  * every choice, the trigger and the presets take the colour of the least frequent rank
- * inside them, exactly like the rank labels on the cards they filter. */
-export function FrequencyRangeControl({ value, upTo = false, groups, maxRank, allowUnranked = true, labelled = true, scale = 'default', onChange }: {
+ * inside them, exactly like the rank labels on the cards they filter.
+ * `source` (Characters only) merges the rank-source choice into this filter: its segments
+ * sit at the top of the panel and a non-default source is named on the trigger. */
+export function FrequencyRangeControl({ value, upTo = false, groups, maxRank, allowUnranked = true, labelled = true, scale = 'default', source, onChange }: {
   value: string; upTo?: boolean; groups: readonly GameRankGroup[]; maxRank: number;
-  allowUnranked?: boolean; labelled?: boolean; scale?: 'default' | 'idiom'; onChange: (value: string, upTo: boolean) => void;
+  allowUnranked?: boolean; labelled?: boolean; scale?: 'default' | 'idiom'; source?: RankSourceControl | undefined; onChange: (value: string, upTo: boolean) => void;
 }) {
   const [advanced, setAdvanced] = useState(false);
   const advancedId = useId();
@@ -142,13 +146,15 @@ export function FrequencyRangeControl({ value, upTo = false, groups, maxRank, al
   const groupTone = (g: GameRankGroup) => g.value === 'unranked' ? undefined : rankTierClass(g.max, scale);
   const customTone = custom ? rankTierClass(custom.max, scale) : undefined;
   const summaryTone = custom ? customTone : group && group.value !== 'unranked' ? rankTierClass(group.max, scale) : undefined;
-  return <GameRangeDisclosure label="Rank" summary={summary} active={Boolean(value)} labelled={labelled}
+  const sourceBadge = source && source.value !== (source.defaultValue ?? 'written') ? RANK_SOURCES.find(item => item.id === source.value)?.label : undefined;
+  return <GameRangeDisclosure label="Rank" summary={summary} active={Boolean(value)} labelled={labelled} badge={sourceBadge}
     {...(summaryTone ? { summaryClass: summaryTone } : {})}>
     <div className={`stroke-range-card${value ? ' is-active' : ''}`}>
       <div className="stroke-range-header"><span className="stroke-range-label">Frequency rank · <span className={summaryTone}>{summary}</span></span>
         {/* Clear appears only while a range is drafted; All ranks has nothing to clear. */}
         {value ? <Button type="button" variant="ghost" className="stroke-range-any" onClick={() => onChange('', false)}>Clear</Button> : null}
       </div>
+      {source && <GameField label="Source"><RankSourceSegments value={source.value} onChange={source.onChange}/></GameField>}
       <GameField label="Frequency"><FilterSelect ariaLabel="Frequency" value={value} onValueChange={v => onChange(v, false)}
         items={[{ value: '', label: 'All ranks' }, ...groups.map(g => { const tone = groupTone(g); return { value: g.value, label: g.label, ...(tone ? { className: tone } : {}) }; }), ...(custom ? [{ value, label: `Rank ${rankRangeLabel(custom)}`, ...(customTone ? { className: customTone } : {}) }] : [])]}/></GameField>
       {group && group.value !== 'unranked' && <FilterWideningToggle active={upTo} onToggle={() => onChange(value, !upTo)} label="+ lower ranks" title="Also include every more frequent rank above the selected group"/>}
