@@ -35,7 +35,7 @@ export function RadicalForms({ familyId, selectedKey, destination = 'reference',
   return <div className={`radical-family-section${layout === 'switch' ? ' form-switch' : ''}`}>
     {/* Practice renders the tiles inside its reading panel, where the Kangxi ID
         already appears as a pill — hideLabel drops the redundant heading there. */}
-    {!hideLabel && <h3 className="eyebrow flex-wrap"><span>RADICAL FAMILY · KANGXI #{family.id}</span><SourceInfo inline className="detail-footnote">Family meaning · Unicode Unihan 17.0.0<br/>Forms · cjklib C-locale · cnchar-order 3.2.6<br/>Family readings are shared with variant forms that lack their own recorded name.<br/><a href="/data/radical-families-source.json" target="_blank" rel="noreferrer">Source records and license notices</a></SourceInfo></h3>}
+    {!hideLabel && <h3 className="eyebrow flex-wrap"><span>RADICAL FAMILY · KANGXI #{family.id}</span><SourceInfo inline className="detail-footnote">Family meaning · Unicode Unihan 17.0.0<br/>Forms · cjklib C-locale · cnchar-order 3.2.6<br/>Family readings are shared with variant forms that lack their own recorded name.</SourceInfo></h3>}
     {/* Switch trays carry --form-switch-cols (formSwitchColumns: five forms wrap 3+2, never
         4+1) so the tray's CSS cap — one maximum width per tile — matches its own widest row:
         the picker stops growing there instead of stretching every form into a banner across a

@@ -338,7 +338,7 @@ export function PinyinPlayerPanel({ data, player, syllable, tone, slow, onSlow, 
   // A neutral tone sounds through one word's own recording (吧 for ba): say which word is
   // heard and credit its speaker, so the clip never reads as a syllable-set recording.
   const neutral = current === 5 ? neutralRecording(data, syllable.base) : null;
-  const neutralNote = neutral && <> · <span title={`${neutral.source} · ${neutral.license}`}>recorded in <span lang="zh-CN">{neutral.word}</span></span></>;
+  const neutralNote = neutral && <> · <span title={neutral.source}>recorded in <span lang="zh-CN">{neutral.word}</span></span></>;
   return <aside className={`pinyin-player${inSheet ? ' in-sheet' : ''}`} aria-label="Selected syllable">
     {/* Head, laid out like the other details windows: Back at the top left (the small-screen
         window's own bar carries it there instead). The row exists only while there is a Back. */}

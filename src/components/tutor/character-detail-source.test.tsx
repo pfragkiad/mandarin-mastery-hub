@@ -62,11 +62,12 @@ describe('Sources for reading-specific character meanings', () => {
     }
   });
 
-  it('shows dictionary/license links and retains the original historical definition', () => {
+  it('shows dictionary links without licence terms and retains the original historical definition', () => {
     const container = openSource('麃');
     expect(container.querySelectorAll('.reading-meaning')).toHaveLength(2);
     expect(screen.getByRole('link', { name: 'CC-CEDICT entry' }).getAttribute('href')).toContain(encodeURIComponent('麃'));
-    expect(screen.getByRole('link', { name: 'CC BY-SA 4.0' })).toHaveAttribute('href', 'https://creativecommons.org/licenses/by-sa/4.0/');
+    expect(screen.queryByRole('link', { name: 'CC BY-SA 4.0' })).toBeNull();
+    expect(container.textContent).not.toContain('CC BY-SA');
     expect(screen.getByText('Original Unihan definition: till, plow')).toBeVisible();
     expect(container.textContent).toContain('a kind of deer (archaic)');
   });

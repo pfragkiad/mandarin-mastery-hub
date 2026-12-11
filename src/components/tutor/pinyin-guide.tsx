@@ -60,12 +60,9 @@ function PinyinShell({ mode, children, grouping = 'initials' }: { mode: PinyinMo
 
   return <div className={`page-enter library-page pinyin-page${mode === 'chart' ? '' : ' game-page'}`}>
     <div className="page-heading library-heading"><div><div className="eyebrow library-eyebrow">LISTEN · COMPARE · REPEAT</div><h1 ref={titleRef}>{headings[mode]}{data && <SourceInfo inline className="detail-footnote pinyin-source">
-        Recordings · <a href={data.audioSource.url} target="_blank" rel="noreferrer">audio-cmn{data.audioSource.commit ? ` (${String(data.audioSource.commit).slice(0, 7)})` : ''}</a> · {data.audioSource.license}<br/>
-        {data.audioSource.credits}<br/>
-        {data.audioSource.accent} · not listening-reviewed<br/>
-        Neutral tones withdrawn by audio-cmn; heard instead in these word recordings:<br/>
-        {neutralCredits(data).map(line => <Fragment key={line.source}>{line.source} · {line.license} · <span lang="zh-CN">{line.words.join(' ')}</span><br/></Fragment>)}
-        Syllables and tones · <a href={data.inventorySource.url} target="_blank" rel="noreferrer">CC-CEDICT</a> · {data.inventorySource.license}
+        Recordings · <a href={data.audioSource.url} target="_blank" rel="noreferrer">audio-cmn</a> · {data.audioSource.accent}<br/>
+        Neutral tones are heard in whole-word recordings · <span lang="zh-CN">{neutralCredits(data).flatMap(line => line.words).join(' ')}</span><br/>
+        Syllables and tones · <a href={data.inventorySource.url} target="_blank" rel="noreferrer">CC-CEDICT</a>
       </SourceInfo>}</h1></div>
       {/* Games only (like the Hanzi games' 记/写); the Sound chart keeps its plain title. */}
       {mode !== 'chart' && <span className="heading-hanzi">听<span>tīng</span></span>}

@@ -939,3 +939,7 @@
 - [x] Small cards: no Radical #N / Traditional pill; the tile's 部 / 繁 corner stamp shows that as a hover hint.
 - [x] Hint card hero: Traditional / Radical pills beside the speaker; copy stamp on the hero hanzi.
 - [x] Simplified/traditional pair cards show only the simplified form's rank.
+
+## License information in Preferences
+- [x] Remove licence/credit text from learner hints (recording titles, source notes, etymology, Tatoeba, tone pairs, pinyin guide, strokes, radical forms)
+- [x] Add a "License information" section at the bottom of Preferences, grouped by content type

@@ -12,6 +12,7 @@ import { CharacterStyleToggle } from './character-style-toggle';
 import { FilterSelect } from './filter-select';
 import { RANK_SOURCES, parseRankSource } from '@/lib/usage-frequency';
 import { WORD_RANK_SOURCES, defaultWordRankSource } from '@/lib/word-frequency';
+import { LicenseInformation } from './license-information';
 
 // Preferences groups existing workspace settings by display, sources, study,
 // handwriting and audio. All controls read/write the shared saved preferences;
@@ -55,5 +56,7 @@ export function PreferencesPage() {
   <section className="settings-section"><h2>Reset preferences</h2>
    <div className="settings-row"><div><label>Restore defaults</label><p>Restore the default preferences.</p></div><Button variant="outline" size="sm" onClick={() => setPreferences(defaultPreferences)}>Reset preferences</Button></div>
   </section>
+  {/* Licences and credits for every source, kept here instead of in hints. */}
+  <LicenseInformation/>
  </div>;
 }

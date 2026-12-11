@@ -21,7 +21,7 @@ export type PronunciationSpeed = boolean | 'slowest';
 export const pronunciationRate = (speed: PronunciationSpeed = false) => speed === 'slowest' ? SLOWEST_RATE : speed === true ? SLOW_RATE : NORMAL_RATE;
 export const clampRate = (rate: number) => Math.min(RATE_MAX, Math.max(RATE_MIN, Number.isFinite(rate) ? rate : NORMAL_RATE));
 
-const recordingLabel = (a: AudioAttachment) => `${a.recordingKind ? 'Recording' : 'Attached recording'}${a.via ? ` · ${a.via}` : ''} · ${a.source} · ${a.license}`;
+const recordingLabel = (a: AudioAttachment) => `Recording${a.via ? ` · ${a.via}` : ''}`;
 
 export function audioCandidates(req: AudioRequest): AudioCandidate[] {
   const list: AudioCandidate[] = [];

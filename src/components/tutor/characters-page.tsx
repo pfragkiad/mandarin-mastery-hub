@@ -329,8 +329,8 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource }: { 
   // cannot leave an obsolete reading attribution attached to the combined definition.
   const readingSource = perReading ? catalog.readingMeanings[entry.hanzi] : undefined;
   const sourceNote = <>{info.source ?? 'Unicode Unihan 17.0.0 readings and meanings.'}
-    {readingSource && <><br/>Reading-specific meanings: {readingSource.source}
-      {readingSource.sourceLinks?.length ? readingSource.sourceLinks.map(link => <Fragment key={link.url}> <a href={link.url} target="_blank" rel="noopener noreferrer">{link.label}</a></Fragment>) : readingSource.sourceUrl && <> <a href={readingSource.sourceUrl} target="_blank" rel="noopener noreferrer">Dictionary source</a></>}
+    {readingSource && <><br/>Reading-specific meanings: {readingSource.source.replace(/; adapted English glosses under CC BY-SA [\d.]+/, '')}
+      {readingSource.sourceLinks?.length ? readingSource.sourceLinks.filter(link => !link.url.includes('creativecommons.org')).map(link => <Fragment key={link.url}> <a href={link.url} target="_blank" rel="noopener noreferrer">{link.label}</a></Fragment>) : readingSource.sourceUrl && <> <a href={readingSource.sourceUrl} target="_blank" rel="noopener noreferrer">Dictionary source</a></>}
       {readingSource.note && <><br/>{readingSource.note}</>}
       {readingSource.combined && <><br/>Original Unihan definition: {readingSource.combined}</>}
     </>}

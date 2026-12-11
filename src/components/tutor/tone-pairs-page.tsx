@@ -188,9 +188,8 @@ export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMod
     <div className="page-heading library-heading"><div>
       <div className="eyebrow library-eyebrow">PINYIN SOUNDS · {mode === 'pairs' ? 'TONE PAIRS' : 'TONE CHANGES'}</div>
       <h1 ref={titleRef}>{headings[mode]}{data && <SourceInfo inline className="detail-footnote pinyin-source">
-        Whole-word recordings · {data.source.speaker} · {data.source.copyright} / Shtooka<br/>
-        <a href={data.source.licenseUrl} target="_blank" rel="noreferrer">{data.source.license}</a> · MP3 processing: {data.source.processingCredits}<br/>
-        <a href={`${data.source.repository}/tree/${data.source.commit}`} target="_blank" rel="noreferrer">audio-cmn ({data.source.commit.slice(0, 7)})</a> · each the word card’s own recording, unchanged<br/>
+        Whole-word recordings · {data.source.speaker}<br/>
+        <a href={`${data.source.repository}/tree/${data.source.commit}`} target="_blank" rel="noreferrer">audio-cmn</a> · each the word card’s own recording, unchanged<br/>
         Syllable chips play the Sound chart’s own recordings; Slower pronunciation (Preferences) slows the same files
       </SourceInfo>}</h1>
     </div></div>

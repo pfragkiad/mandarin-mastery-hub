@@ -6933,3 +6933,20 @@ html[data-display-size] .rank-source-segments .face-toggles.is-toolbar > .face-t
 html:is(:root, [data-display-size]) :is(.word-character .pinyin, .example-pinyin-row, .sentence-pinyin, .catalog-detail-reading, .reading-meaning-reading, .multi-reading-part, .component-pronunciation, .decomposition-pronunciation, .discovery-record-pinyin, .daily-hero-pinyin, .flash-pinyin-row, .practice-reading, .practice-reading-line, .word-strip-reading, .lesson-hint-pinyin, .lesson-hint-word-pronunciation, .lesson-term-reading, .lesson-headword-reading, .finder-hit-pinyin, .finder-heading-pinyin, .howell-glyph-reading) { column-gap: var(--pronunciation-gap); }
 html:is(:root, [data-display-size]) :is(.tile-speaker, .example-listen, .decomposition-listen, .practice-listen, .catalog-detail-reading > button:has(> .lucide-volume-2), .reading-meaning-reading > button:has(> .lucide-volume-2), .catalog-detail-pinyin-row > button:has(> .lucide-volume-2), .daily-hero-pinyin > button:has(> .lucide-volume-2), .flash-pinyin-row > button:has(> .lucide-volume-2)) { width: var(--pronunciation-control-size); min-width: var(--pronunciation-control-size); height: var(--pronunciation-control-size); margin-inline: 0; padding-inline: 0; }
 html:is(:root, [data-display-size]) :is(.tile-speaker, .example-listen, .decomposition-listen, .practice-listen, .catalog-detail-reading > button, .reading-meaning-reading > button, .catalog-detail-pinyin-row > button, .daily-hero-pinyin > button, .flash-pinyin-row > button) > svg.lucide-volume-2 { width: var(--pronunciation-icon-size); height: var(--pronunciation-icon-size); }
+
+/* Preferences · License information: grouped credit rows reusing the settings-row grid
+   (source and use on the left, licence on the right; the licence drops below when the
+   row is too narrow to hold both). */
+.license-intro, .license-group-note { font-size: 11px; color: var(--muted-foreground); line-height: 1.7; }
+.license-intro { margin-top: -12px; }
+.license-group { margin-top: 24px; }
+.license-group-note { margin-top: 6px; }
+.license-list { list-style: none; margin: 8px 0 0; padding: 0; }
+.license-row { align-items: start; padding: 11px 0; border-top: 1px solid var(--border); grid-template-columns: minmax(0, 1fr) minmax(0, 220px); }
+.license-name { font-size: 13px; font-weight: 500; }
+.license-name a, .license-terms a { color: var(--primary); }
+.license-row .license-credit { margin-top: 3px; }
+.license-terms { font-size: 11px; line-height: 1.6; text-align: right; color: var(--foreground); }
+@media (max-width: 580px) { .license-row { grid-template-columns: minmax(0, 1fr); gap: 6px; } .license-terms { text-align: left; } }
+html[data-display-size='comfortable'] :is(.license-intro, .license-group-note, .license-terms) { font-size: 14px; }
+html[data-display-size='comfortable'] .license-name { font-size: 16px; }

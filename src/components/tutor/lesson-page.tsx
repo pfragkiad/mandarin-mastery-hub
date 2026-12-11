@@ -461,7 +461,7 @@ export function LessonPage({ lesson, priority, onPriority }: { lesson: LessonDoc
       <p className="lesson-footnote">{plain(s.evidence_type)} · {plain(s.verification_status)}{s.url && <> · <a href={s.url} target="_blank" rel="noopener noreferrer">Open source<ExternalLink size={10} aria-hidden="true"/></a></>}</p>
     </div>)}</div>
     {S.sources.example_provenance && <p className="lesson-note"><LessonText text={S.sources.example_provenance}/></p>}
-    {(S.sources.editorial_status || S.sources.licensing) && <p className="lesson-note">{[S.sources.editorial_status, S.sources.licensing].filter(Boolean).join(' ')}</p>}
+    {S.sources.editorial_status && <p className="lesson-note">{S.sources.editorial_status}</p>}
   </> });
 
   const ids = sections.map(s => s.id);

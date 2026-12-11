@@ -20,7 +20,7 @@ export function RadicalIdentityInfo({ glyph, fallbackRadical }: { glyph: string;
   const radicals = identity.radicals.length ? identity.radicals : fallbackRadical ? [fallbackRadical] : [];
   const sources = identity.sourceIds.flatMap(id => catalog.radicalIdentities.sources[id] ? [catalog.radicalIdentities.sources[id]] : []);
   if (!radicals.length) return null;
-  return <SourceInfo inline label="Kangxi identity" className="detail-footnote identity-footnote">{identity.kind === 'canonical' ? 'Canonical Kangxi radical.' : 'Sourced Kangxi radical form.'}{identity.equivalentGlyphs.length > 0 && <><br/>Unicode-equivalent forms · <span lang="zh-CN">{identity.equivalentGlyphs.join(' · ')}</span></>}<br/>Source · {sources.length ? `${[...new Set(sources.map(source => `${source.provider} ${source.version}`))].join(' · ')} · Unicode License V3` : 'Radical families'}</SourceInfo>;
+  return <SourceInfo inline label="Kangxi identity" className="detail-footnote identity-footnote">{identity.kind === 'canonical' ? 'Canonical Kangxi radical.' : 'Sourced Kangxi radical form.'}{identity.equivalentGlyphs.length > 0 && <><br/>Unicode-equivalent forms · <span lang="zh-CN">{identity.equivalentGlyphs.join(' · ')}</span></>}<br/>Source · {sources.length ? `${[...new Set(sources.map(source => `${source.provider} ${source.version}`))].join(' · ')}` : 'Radical families'}</SourceInfo>;
 }
 
 /** Shared exact-identity radical entries for the metadata row, matching Decomposition.

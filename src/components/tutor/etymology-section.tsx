@@ -186,7 +186,7 @@ export function etymologyHasContent(view: EtymologyView | null): view is Etymolo
   return false;
 }
 
-/** The tab's source note: each entry's attribution, source link and licences only. */
+/** The tab's source note: each entry's attribution and source link (licences are listed in Preferences). */
 export function EtymologyInfo({ view }: { view: EtymologyView }) {
   return <EtymologySourcesInfo views={[view]}/>;
 }
@@ -197,11 +197,9 @@ export function EtymologySourcesInfo({ views, perCharacter = false }: { views: E
   const meta = views[0]?.metadata;
   if (!meta) return null;
   const entries = views.flatMap(view => view.entries);
-  const licenses = [...new Set(meta.license_notices.map(notice => `${notice.source_id === 'howell' ? 'Howell' : notice.source_id === 'shuowen' ? 'Shuowen Jiezi' : notice.source_id} · ${notice.license}`))];
   const prefix = (glyph: string) => perCharacter ? <><span lang="zh-CN">{glyph}</span> · </> : null;
   return <SourceInfo inline className="detail-footnote">
     {entries.map(entry => <span key={entry.id}>{prefix(entry.headword)}{SOURCE_LABEL[entry.sourceId].name} · <a href={entry.sourceUrl} target="_blank" rel="noopener noreferrer">Source entry</a><br/></span>)}
-    {licenses.join(' · ')}
   </SourceInfo>;
 }
 
