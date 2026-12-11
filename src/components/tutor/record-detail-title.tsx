@@ -26,8 +26,8 @@ export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyi
   formSwitch?: ReactNode;
   /** Identity ink for the single hanzi (e.g. card-ink-radical for a radical form's gold). */
   glyphClassName?: string;
-  /** Record source note (e.g. "Unicode Unihan 17.0.0 readings and meanings."), shown behind an ⓘ
-   *  right beside the main glyph (or the form tiles), replacing the old bottom "… REFERENCE" label. */
+  /** Record-specific source or gloss note (e.g. per-reading dictionary attribution or BabelStone
+   *  identifier), shown behind an ⓘ in the top-right pills row rather than on the hanzi hero. */
   source?: ReactNode;
   /** Replaces the pinyin text + single speaker, e.g. one speaker per reading (MultiReadingSpeakers). */
   pinyinContent?: ReactNode;
@@ -103,19 +103,19 @@ export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyi
   </div>;
    return <div className="catalog-detail-title">
     <div className="catalog-detail-head" style={headStyle}>
-      {/* Hero row: the main hanzi (with optional source ⓘ / aside) on the left; beside it,
-          pinyin + audio + identity pills consecutively on the top line, the bookmark alone at
-          the far right, and the translation directly underneath. */}
+      {/* Hero row: the main hanzi (with optional aside) on the left; beside it, pinyin + audio +
+          identity pills (+ optional record-specific source ⓘ) consecutively on the top line, the
+          bookmark alone at the far right, and the translation directly underneath. */}
       <div className="catalog-detail-glyph-row">
         {forms ?? <strong lang="zh-CN" data-single-glyph={singleGlyph ? '' : undefined} className={[traditional ? 'traditional-character' : '', glyphClassName].filter(Boolean).join(' ') || undefined}>{glyphContent ?? hanzi}{copyStamp}</strong>}
-        {source && <SourceInfo inline className="detail-footnote">{source}</SourceInfo>}
         {glyphAside}
         <div className="catalog-detail-info">
-          {(!readingsInMeaning || identityPills || stateControl) && <div className="catalog-detail-top-row">
-            {(!readingsInMeaning || identityPills) && <div className="catalog-detail-pinyin-row">
-              {/* Pinyin and its audio controls stay together, followed directly by identity pills. */}
+          {(!readingsInMeaning || identityPills || source || stateControl) && <div className="catalog-detail-top-row">
+            {(!readingsInMeaning || identityPills || source) && <div className="catalog-detail-pinyin-row">
+              {/* Pinyin and its audio controls stay together, followed directly by identity pills and any record-specific source ⓘ. */}
               {!readingsInMeaning && <span className="catalog-detail-reading">{pinyinContent ?? <><span className="pinyin">{pinyin || pinyinFallback}</span>{audioControls}</>}</span>}
               {identityPills}
+              {source && <SourceInfo inline className="detail-footnote">{source}</SourceInfo>}
             </div>}
             {stateControl && <span className="catalog-detail-state">{stateControl}</span>}
           </div>}

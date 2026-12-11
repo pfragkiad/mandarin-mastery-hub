@@ -85,7 +85,7 @@ import { HintChar, LessonHintsProvider, useLessonHints } from './lesson-hints';
 import { useCardPeek, isPlainCardDoubleClick } from './card-peek';
 import { libraryFilterOptions } from '@/lib/library-filter-options';
 import { RadicalForms } from './radical-forms';
-import { useScriptFormsSourceNote, ScriptForms, RelatedWrittenForms, cardFormRecords } from './script-forms';
+import { ScriptForms, RelatedWrittenForms, cardFormRecords } from './script-forms';
 import { GlyphReadingSpeaker, MultiReadingSpeakers, isMultiReading, splitReadings } from './reading-speakers';
 import { SoundChartLink } from './sound-chart-link';
 import { InlineReadingMeanings, ReadingMeanings } from './reading-meanings';
@@ -311,12 +311,9 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource }: { 
   const radicalTitleInk = substituteSelected ? 'card-ink-substitute' : radicalFamilyRecord ? (historicalRadicalHeading(entry.hanzi, radicalFamilyRecord.id) || glyphScript(entry.hanzi) === 'Traditional' ? 'traditional-character card-ink-radical' : 'card-ink-radical') : '';
   const radicalSwitch = radicalFamilyRecord && orderedRadicalForms(radicalFamilyRecord).length > 1 ? <RadicalForms familyId={radicalFamilyRecord.id} selectedKey={form?.key ?? radicalFamilyRecord.forms.find(item => item.character === heading.hanzi)?.key} hideLabel layout="switch" hideGlyph={recall}/> : undefined;
   // Characters/Components with other script (or component-family) forms follow the same
-  // pattern: the record's own hanzi in the title, Practice's form switch below the meaning
-  // (each tile opens that form's own record), and the group's provenance merged into the
-  // title's single source ⓘ instead of a second ⓘ on a SCRIPT FORMS heading.
+  // pattern: the record's own hanzi in the title and Practice's form switch below the meaning
+  // (each tile opens that form's own record); any form-group note sits beside the switch.
   const scriptGrouped = (kind === 'Characters' || kind === 'Components') && cardFormRecords(entry.hanzi, kind, preferences.includeTraditional).length > 1;
-  const groupNote = useScriptFormsSourceNote(entry.hanzi, kind === 'Components' ? 'Components' : 'Characters');
-  const scriptNote = scriptGrouped ? groupNote : null;
   const scriptSwitch = scriptGrouped ? <ScriptForms glyph={entry.hanzi} kind={kind as 'Characters' | 'Components'} grouping="card" hideLabel layout="switch" hideGlyph={recall}/> : undefined;
   // Memory picture: the shown form's own picture first; otherwise a radical family shares its one
   // picture across every form (owner's choice: #162 shows 辶's picture on 辵 too), labelled with the
@@ -327,15 +324,15 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource }: { 
   const detailMnemonicFacts: MnemonicFacts = { pinyin: fallback ? fallback.pinyin : info.reading || undefined, meaning: detailMnemonicMeaning || undefined, ...(audioAvailable ? { onListen: () => { void listen(); } } : {}) };
   // The source popup follows the validated split actually shown, so later corrections
   // cannot leave an obsolete reading attribution attached to the combined definition.
+  // Default Unihan 17.0.0 readings/meanings attribution lives in Preferences → License information.
   const readingSource = perReading ? catalog.readingMeanings[entry.hanzi] : undefined;
-  const sourceNote = <>{info.source ?? 'Unicode Unihan 17.0.0 readings and meanings.'}
-    {readingSource && <><br/>Reading-specific meanings: {readingSource.source.replace(/; adapted English glosses under CC BY-SA [\d.]+/, '')}
+  const sourceNote = info.source || readingSource ? <>{info.source}
+    {readingSource && <>{info.source && <br/>}Reading-specific meanings: {readingSource.source.replace(/; adapted English glosses under CC BY-SA [\d.]+/, '')}
       {readingSource.sourceLinks?.length ? readingSource.sourceLinks.filter(link => !link.url.includes('creativecommons.org')).map(link => <Fragment key={link.url}> <a href={link.url} target="_blank" rel="noopener noreferrer">{link.label}</a></Fragment>) : readingSource.sourceUrl && <> <a href={readingSource.sourceUrl} target="_blank" rel="noopener noreferrer">Dictionary source</a></>}
       {readingSource.note && <><br/>{readingSource.note}</>}
       {readingSource.combined && <><br/>Original Unihan definition: {readingSource.combined}</>}
     </>}
-    {scriptNote && <><br/>{scriptNote}</>}
-  </>;
+  </> : undefined;
   return <section className={`catalog-detail ${kind === 'Radicals' && historicalRadicalHeading(entry.hanzi, heading.kangxiIndex) ? 'historical-radical-detail' : ''}`} aria-label={`Details for ${entry.hanzi}`}>
     <RecordDetailTitle hideCopy={recall} stateControl={<DetailBookmark hanzi={entry.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(bookmarkId)}/>} glyphContent={recall && !recallComplete ? <span className="practice-title-glyph is-blurred" aria-hidden="true">{kind === 'Radicals' ? shownGlyph(entry.hanzi) : entry.hanzi}</span> : kind !== 'Strokes' ? <SentenceHints backLabel={entry.hanzi}><DetailGlyphHint glyph={entry.hanzi} display={kind === 'Radicals' ? shownGlyph(entry.hanzi) : entry.hanzi}/></SentenceHints> : undefined} glyphAside={mnemonic && !recall ? <MnemonicPreview mnemonic={mnemonic} labelled={mnemonic.glyph !== entry.hanzi} facts={detailMnemonicFacts} family={kind === 'Radicals' && !substituteSelected ? radicalMnemonicFamily(heading, preferences.slow, setAudioError, { glyph: entry.hanzi, facts: detailMnemonicFacts }) : undefined}/> : undefined} hanzi={kind === 'Radicals' ? shownGlyph(entry.hanzi) : entry.hanzi} source={sourceNote} pill={kind === 'Radicals' && kangxiNumber ? <span className="word-hsk-id" title="Official Kangxi radical index">Radical #{kangxiNumber}</span> : kind === 'Characters' || kind === 'Components' ? <>{/* Characters and Components detail cards always name their own kind; a sourced radical identity (and Traditional, added by RecordDetailTitle) is only an additional pill beside it. */}{kangxiNumber ? <span className="word-hsk-id" title="Official Kangxi radical index">Radical #{kangxiNumber}</span> : null}<span className="practice-kind">{kind === 'Components' ? 'Component' : info.label}</span></> : kind === 'Strokes' ? /* Like every other card, a stroke names its kind in the top-right pill, not in a facts column. */ <span className="practice-kind">{info.label}</span> : undefined}  glyphClassName={recall && !recallComplete ? '' : radicalTitleInk || glyphTitleInk(entry, kind)} formSwitch={radicalSwitch ?? scriptSwitch} pinyin={fallback ? fallback.pinyin : info.componentName ? `Component name · ${info.reading}` : info.reading} pinyinFallback={fallback ? '' : info.readingFallback} meaning={kind === 'Radicals' && form && fallback ? `${fallback.meaning}; component form of ${fallback.headingGlyph}` : kind === 'Radicals' && form ? radicalVariantMeaning(entry.hanzi, info.meaning, heading.kangxiIndex) ?? info.meaning : kind === 'Components' && fallback?.meaning ? (/component form of/i.test(info.meaning) ? info.meaning : `${fallback.meaning}; ${info.meaning}`) : kind === 'Components' ? stripKangxiLabel(info.meaning) : shownMeaning} script={entry.script} readingsInMeaning={readingsInMeaning} meaningContent={perReading ? <ReadingMeanings items={perReading.map(item => ({ ...item, parts: kind === 'Radicals' ? null : meaningPointers(entry.hanzi, entry.meaning, item.meaning, item.reading) }))} speaker={readingsInMeaning && spoken ? reading => <><GlyphReadingSpeaker spoken={spoken} reading={reading} variant="header" onError={setAudioError}/><SoundChartLink reading={reading} from={entry.hanzi} variant="header"/></> : undefined}/> : pointedMeaning ? <PointedMeaning parts={pointedMeaning}/> : undefined} pinyinContent={spoken && reading && isMultiReading(reading) ? <MultiReadingSpeakers spoken={spoken} reading={reading} variant="header" prefix={!fallback && info.componentName ? 'Component name · ' : undefined} onError={setAudioError} chartFrom={kind !== 'Strokes' ? entry.hanzi : undefined}/> : undefined} audio={<Button variant="ghost" size="icon" className={recording ? '' : 'audio-tts-only'} disabled={!audioAvailable} aria-label={audioAvailable ? `Listen to ${spoken ?? entry.hanzi}` : `No audio available for ${spoken ?? entry.hanzi}`} title={audioAvailable ? recording ? 'Listen to pronunciation' : 'Browser speech · no recording for this character' : undefined} onClick={listen}><Volume2/></Button>}
       // Beside the speaker: this exact reading's Sound chart card (Glyphs only, never Strokes).

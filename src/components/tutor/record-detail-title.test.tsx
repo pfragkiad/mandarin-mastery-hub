@@ -99,4 +99,11 @@ describe('Record detail heading', () => {
     const label = render(<RecordDetailTitle hanzi="{48}" glyphContent="{48}" meaning="bottom of 年"/>);
     expect(head(label.container).querySelector('.catalog-detail-glyph-row > strong')?.hasAttribute('data-single-glyph')).toBe(false);
   });
+
+  it('keeps a record-specific source ⓘ in the top-right pills row rather than beside the hanzi', () => {
+    const { container } = render(<RecordDetailTitle hanzi="地" pinyin="dì / de" meaning="earth" pill={<span>Character</span>} source="Reading-specific meanings: Taiwan MOE"/>);
+    expect(head(container).querySelector('.catalog-detail-glyph-row > .source-info-trigger')).toBeNull();
+    const pinyinRow = head(container).querySelector('.catalog-detail-pinyin-row') as HTMLElement;
+    expect(pinyinRow.querySelector('.source-info-trigger')?.getAttribute('aria-label')).toBe('Source details');
+  });
 });

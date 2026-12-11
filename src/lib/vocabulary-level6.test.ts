@@ -48,7 +48,7 @@ describe('Level 6 imported vocabulary', () => {
         if (addedTatoeba.has(ex.id)) {
           expect(ex.linguisticSource).toBe('tatoeba');
           expect(ex.reviewStatus).toBe('ai_review_pass');
-          expect(ex.sourceReference?.review).toMatchObject({ kind: 'ai', status: 'Pass', batch: '002' });
+          expect(ex.sourceReference?.['review']).toMatchObject({ kind: 'ai', status: 'Pass', batch: '002' });
           continue;
         }
         // The Pass-only overlay can remove a source example; match the exact

@@ -56,51 +56,48 @@ export function ScriptForms({ glyph, kind = 'Characters', destination = 'referen
   const family = grouping === 'card' && kind === 'Components' ? componentFamilyGroup(glyph) : undefined;
   if (forms.length < 2) return null;
   const formLabel = (hanzi: string, script: string | undefined) => script === 'Traditional' ? 'Traditional' : family ? (hanzi === family.head ? 'Main form' : 'Variant') : 'Simplified';
+  const switchNote = layout === 'switch' && hideLabel ? scriptFormsSwitchNote(forms, family) : null;
+  const formList = <div className={`radical-form-list${layout === 'switch' && forms.length > 4 ? ' is-balanced' : ''}`} role="group" aria-label={`Script forms of ${glyph}`} style={layout === 'switch' ? { '--form-switch-cols': formSwitchColumns(forms.length) } as CSSProperties : undefined}>
+    {/* Practice's tray: one frame that slides to the chosen form instead of a border appearing. */}
+    {layout === 'switch' && <FormSwitchThumb/>}
+    {forms.map(entry => {
+      const selected = entry.hanzi === glyph;
+      const rankSource = kindRankSource(kind, preferences.rankSource);
+      const rankName = RANK_SOURCES.find(item => item.id === rankSource)?.label ?? 'Written';
+      const rank = usageOrder.loaded ? usageRank(entry, kind, preferences.includeTraditional, rankSource) : null;
+      const scriptName = formLabel(entry.hanzi, entry.script).toLowerCase();
+      const strokes = entry.strokes !== undefined ? `${entry.strokes} ${entry.strokes === 1 ? 'stroke' : 'strokes'}` : 'Strokes not recorded';
+      const content = layout === 'switch'
+        ? <><FormSwitchGlyph glyph={entry.hanzi} hidden={hideGlyph}/><span className="form-switch-text"><b>{formLabel(entry.hanzi, entry.script)}</b><small>{strokes}</small></span></>
+        : <><strong lang="zh-CN">{entry.hanzi}</strong><span>{strokes}</span><small>{formLabel(entry.hanzi, entry.script)}{usageOrder.loaded && <> · {rank === null ? 'Unranked' : `${rankName} #${rank.toLocaleString('en-US')}`}</>}</small></>;
+      return <Button key={entry.id} asChild variant="ghost" className={`radical-form-choice ${entry.script === 'Traditional' ? 'is-traditional' : ''} ${selected ? 'is-selected' : ''}`}>
+        {destination === 'practice'
+          ? <Link to="/strokes" search={prev => { const { focus: _focus, family: _family, variant: _variant, ...rest } = prev as Record<string, unknown>; return { ...rest, character: entry.hanzi, ...(mode ? { mode } : {}) }; }} replace resetScroll={false} aria-current={selected ? 'true' : undefined} title={practiceHint(entry.hanzi, selected)} aria-label={`${scriptName} form · ${practiceHint(entry.hanzi, selected)}`}>{content}</Link>
+          : <Link to="/characters" search={prev => { const { variant: _variant, ...rest } = prev as CharactersSearch; return { ...rest, id: entry.id }; }} replace resetScroll={false} data-replace="true" aria-current={selected ? 'true' : undefined} title={switchFormHint(entry.hanzi, selected)} aria-label={`${scriptName} form · ${switchFormHint(entry.hanzi, selected)}`}>{content}</Link>}
+      </Button>;
+    })}
+  </div>;
   return <div className={`radical-family-section script-forms${layout === 'switch' ? ' form-switch' : ''}`}>
     {!hideLabel && <h3 className="eyebrow flex-wrap"><span>{family ? 'COMPONENT FORMS' : 'SCRIPT FORMS'}</span><SourceInfo inline className="detail-footnote"><ScriptFormsNote forms={forms} family={family}/></SourceInfo></h3>}
-    {/* Switch trays carry --form-switch-cols (formSwitchColumns: five forms wrap 3+2, never
-        4+1) so the tray's CSS cap — one maximum width per tile — matches its own widest row:
-        the selector stops growing there instead of stretching two forms into banners across a
-        wide (resized) detail window. Trays with more forms than fit one row (.is-balanced)
-        become an equal-width grid whose column count balances the rows. */}
-    <div className={`radical-form-list${layout === 'switch' && forms.length > 4 ? ' is-balanced' : ''}`} role="group" aria-label={`Script forms of ${glyph}`} style={layout === 'switch' ? { '--form-switch-cols': formSwitchColumns(forms.length) } as CSSProperties : undefined}>
-      {/* Practice's tray: one frame that slides to the chosen form instead of a border appearing. */}
-      {layout === 'switch' && <FormSwitchThumb/>}
-      {forms.map(entry => {
-        const selected = entry.hanzi === glyph;
-        const rankSource = kindRankSource(kind, preferences.rankSource);
-        const rankName = RANK_SOURCES.find(item => item.id === rankSource)?.label ?? 'Written';
-        const rank = usageOrder.loaded ? usageRank(entry, kind, preferences.includeTraditional, rankSource) : null;
-        const scriptName = formLabel(entry.hanzi, entry.script).toLowerCase();
-        const strokes = entry.strokes !== undefined ? `${entry.strokes} ${entry.strokes === 1 ? 'stroke' : 'strokes'}` : 'Strokes not recorded';
-        const content = layout === 'switch'
-          ? <><FormSwitchGlyph glyph={entry.hanzi} hidden={hideGlyph}/><span className="form-switch-text"><b>{formLabel(entry.hanzi, entry.script)}</b><small>{strokes}</small></span></>
-          : <><strong lang="zh-CN">{entry.hanzi}</strong><span>{strokes}</span><small>{formLabel(entry.hanzi, entry.script)}{usageOrder.loaded && <> · {rank === null ? 'Unranked' : `${rankName} #${rank.toLocaleString('en-US')}`}</>}</small></>;
-        return <Button key={entry.id} asChild variant="ghost" className={`radical-form-choice ${entry.script === 'Traditional' ? 'is-traditional' : ''} ${selected ? 'is-selected' : ''}`}>
-          {destination === 'practice'
-            ? <Link to="/strokes" search={prev => { const { focus: _focus, family: _family, variant: _variant, ...rest } = prev as Record<string, unknown>; return { ...rest, character: entry.hanzi, ...(mode ? { mode } : {}) }; }} replace resetScroll={false} aria-current={selected ? 'true' : undefined} title={practiceHint(entry.hanzi, selected)} aria-label={`${scriptName} form · ${practiceHint(entry.hanzi, selected)}`}>{content}</Link>
-            : <Link to="/characters" search={prev => { const { variant: _variant, ...rest } = prev as CharactersSearch; return { ...rest, id: entry.id }; }} replace resetScroll={false} data-replace="true" aria-current={selected ? 'true' : undefined} title={switchFormHint(entry.hanzi, selected)} aria-label={`${scriptName} form · ${switchFormHint(entry.hanzi, selected)}`}>{content}</Link>}
-        </Button>;
-      })}
-    </div>
+    {switchNote ? <div className="form-switch-row">{formList}<SourceInfo inline align="end" className="detail-footnote" label="About these forms">{switchNote}</SourceInfo></div> : formList}
     {!family && <AssociationNotes forms={forms.map(entry => entry.hanzi)}/>}
   </div>;
 }
 
-/** Provenance of a form group (script links, or the radical family behind component forms).
- *  Shown in the SCRIPT/COMPONENT FORMS heading's ⓘ, or — when the heading is hidden, as on
- *  the detail card's form switch — merged into the title's single source ⓘ via
- *  scriptFormsSourceNote, so a card never shows two separate ⓘ for one record. */
-function ScriptFormsNote({ forms, family }: { forms: LibraryEntry[]; family: ReturnType<typeof componentFamilyGroup> }) {
-  return <>{family ? <>Forms of Kangxi radical #{family.familyId} that share its reading · {catalog.radicalStrokes.source}{forms.some(entry => entry.script === 'Traditional') ? <><br/>Simplified ↔ traditional links · {VARIANT_LINK_SOURCE}</> : null}</> : <>Simplified ↔ traditional links · {VARIANT_LINK_SOURCE}{forms.slice(1).some(entry => !associationNote(forms[0]!.hanzi, entry.hanzi)) && <><br/>No usage qualification is recorded for this pair. That does not prove the forms are interchangeable in every context.</>}</>}</>;
+/** Caveat/provenance shown beside the form-switch tray (top right) when applicable:
+ *  script pairs without a recorded usage qualification, or component-family groups. */
+function scriptFormsSwitchNote(forms: LibraryEntry[], family: ReturnType<typeof componentFamilyGroup>) {
+  const missingQualification = forms.slice(1).some(entry => !associationNote(forms[0]!.hanzi, entry.hanzi));
+  if (family) {
+    return <>Forms of Kangxi radical #{family.familyId} that share its reading · {catalog.radicalStrokes.source}{forms.some(entry => entry.script === 'Traditional') && missingQualification ? <><br/>No usage qualification is recorded for this pair. That does not prove the forms are interchangeable in every context.</> : null}</>;
+  }
+  if (!missingQualification) return null;
+  return <>No usage qualification is recorded for this pair. That does not prove the forms are interchangeable in every context.</>;
 }
 
-/** The form-group note for `glyph`'s card group, or null when the group has a single form. */
-export function useScriptFormsSourceNote(glyph: string, kind: ScriptFormKind) {
-  const { preferences } = useWorkspace();
-  const forms = cardFormRecords(glyph, kind, preferences.includeTraditional);
-  if (forms.length < 2) return null;
-  return <ScriptFormsNote forms={forms} family={kind === 'Components' ? componentFamilyGroup(glyph) : undefined}/>;
+/** Provenance of a form group (shown in the SCRIPT/COMPONENT FORMS heading's ⓘ). */
+function ScriptFormsNote({ forms, family }: { forms: LibraryEntry[]; family: ReturnType<typeof componentFamilyGroup> }) {
+  return <>{family ? <>Forms of Kangxi radical #{family.familyId} that share its reading · {catalog.radicalStrokes.source}{forms.some(entry => entry.script === 'Traditional') ? <><br/>Simplified ↔ traditional links · {VARIANT_LINK_SOURCE}</> : null}</> : <>Simplified ↔ traditional links · {VARIANT_LINK_SOURCE}{forms.slice(1).some(entry => !associationNote(forms[0]!.hanzi, entry.hanzi)) && <><br/>No usage qualification is recorded for this pair. That does not prove the forms are interchangeable in every context.</>}</>}</>;
 }
 
 /** Hanzi of a form-switch tile. In Recall the glyph stays on its tile but carries the same

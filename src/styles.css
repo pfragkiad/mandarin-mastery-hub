@@ -3894,6 +3894,9 @@ html .practice-title-glyph.is-radical.is-traditional { color: var(--trad-radical
    so every form in the tray is exactly as wide as its siblings. */
 .radical-family-section { --form-switch-tile-max: 300px; }
 .form-switch .radical-form-list { max-width: calc(var(--form-switch-cols, 2) * (var(--form-switch-tile-max) + 6px) + 8px); }
+.form-switch-row { display: flex; align-items: flex-start; gap: 10px; max-width: 100%; }
+.form-switch-row > .radical-form-list { flex: 1 1 auto; min-width: 0; }
+.form-switch-row > .source-info-trigger { flex: none; margin-top: 2px; }
 html[data-display-size='comfortable'] .radical-family-section { --form-switch-tile-max: 340px; }
 /* Trays with more forms than fit one row (form-switch-columns.ts) become an equal-width grid
    whose column count balances the rows, so five forms wrap 3+2 instead of 4+1 and no tile

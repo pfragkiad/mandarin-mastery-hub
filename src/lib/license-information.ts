@@ -23,7 +23,7 @@ const HOWELL_LICENSES = 'https://github.com/conscientiousCode/Etymological-Dicti
 
 export const LICENSE_GROUPS: LicenseGroup[] = [
   { id: 'dictionary', title: 'Dictionary and character data', entries: [
-    { name: 'Unicode Unihan and Character Database 17.0.0', url: 'https://www.unicode.org/Public/17.0.0/ucd/', use: 'Character readings, meanings, radicals and stroke counts.', credits: ['© Unicode, Inc.'], license: 'Unicode License V3', licenseUrl: 'https://www.unicode.org/license.txt' },
+    { name: 'Unicode Unihan and Character Database 17.0.0', url: 'https://www.unicode.org/Public/17.0.0/ucd/', use: 'Character readings, meanings, radicals, stroke counts and simplified/traditional links.', credits: ['© Unicode, Inc.'], license: 'Unicode License V3', licenseUrl: 'https://www.unicode.org/license.txt' },
     { name: 'CC-CEDICT (MDBG)', url: 'https://www.mdbg.net/chinese/dictionary?page=cc-cedict', use: 'Reading-specific meanings, variant-form glosses and the pinyin syllable list. English glosses are adapted.', credits: ['CEDICT by Paul Denisowski and community contributors'], license: 'CC BY-SA 4.0', licenseUrl: CC('licenses/by-sa/4.0/') },
   ] },
   { id: 'structure', title: 'Character structure and strokes', entries: [

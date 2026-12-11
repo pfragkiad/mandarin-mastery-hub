@@ -41,22 +41,21 @@ describe('Sources for reading-specific character meanings', () => {
     expect(screen.getByText(/Reviewed English gloss shared by 车 \/ 車/)).toBeVisible();
     expect(screen.getByText(/Original recorded definition: cart, vehicle; carry in a cart; Kangxi radical 159/)).toBeVisible();
   });
-  it('retains Unihan and adds the recorded Taiwan MOE attribution and link in the actual detail popup', () => {
+  it('adds the recorded Taiwan MOE attribution and link without repeating the default Unihan boilerplate', () => {
     openSource();
-    expect(screen.getByText('Unicode Unihan 17.0.0 readings and meanings.')).toBeVisible();
+    expect(screen.queryByText('Unicode Unihan 17.0.0 readings and meanings.')).toBeNull();
     expect(screen.getByText(/Reading-specific meanings:.*Taiwan MOE/)).toBeVisible();
     expect(screen.getByRole('link', { name: 'Dictionary source' })).toHaveAttribute('href', 'https://dict.concised.moe.edu.tw/dictView.jsp?ID=7455');
   });
 
-  it('omits the extra source when a changed definition invalidates the split', () => {
+  it('omits the source button altogether when a changed definition invalidates the split', () => {
     const row = catalog.characters.find(item => item[0] === '地')!;
     const original = row[2];
     row[2] = 'corrected definition';
     try {
-      openSource();
-      expect(screen.getByText('Unicode Unihan 17.0.0 readings and meanings.')).toBeVisible();
-      expect(screen.queryByText(/Reading-specific meanings:/)).toBeNull();
-      expect(screen.queryByRole('link', { name: 'Dictionary source' })).toBeNull();
+      const entry: LibraryEntry = { id: 'Characters:地', hanzi: row[0], pinyin: row[1], meaning: row[2], note: row[3] };
+      const { container } = render(<CharacterDetails entry={entry} kind="Characters"/>);
+      expect(within(container.querySelector('.catalog-detail-title') as HTMLElement).queryByRole('button', { name: 'Source details' })).toBeNull();
     } finally {
       row[2] = original;
     }
