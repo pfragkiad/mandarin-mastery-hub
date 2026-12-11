@@ -1,3 +1,7 @@
+# Sort loading feedback
+- [x] Show the shared placeholder before library sorting and reshuffling, then restore the updated cards.
+- [x] Verified Frequency/HSK index, Pinyin, Shuffle and Reshuffle in live Glyphs and Vocabulary; 8 feedback tests pass, no page errors, preview build OK.
+
 # Immediate reference-tab feedback
 - [x] Select Strokes, Decomposition and Etymology immediately and paint a shared placeholder before rendering the selected content; preserve Recall locks and canvas scroll.
 - [x] Verified all three selected/loading states at 2551px and 420px, then real content; no page errors and 95 writing-practice tests pass.

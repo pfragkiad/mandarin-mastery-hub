@@ -1,8 +1,32 @@
 import { act, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { expect, it, vi } from 'vitest';
 import { DetailLoading, useDetailLoading } from './detail-loading';
+import { LibrarySort } from './library-sort';
 const router = vi.hoisted(() => ({ navigate: vi.fn() }));
 vi.mock('@tanstack/react-router', () => ({ useNavigate: () => router.navigate }));
+
+it.each(['Frequency', 'Pinyin', 'Shuffle', 'Reshuffle'])('paints grid feedback before %s and keeps it until sorting resolves', async choice => {
+  let finish: (() => void) | undefined;
+  const update = vi.fn(() => new Promise<void>(resolve => { finish = resolve; }));
+  function Example() {
+    const loading = useDetailLoading();
+    return <><LibrarySort value="random" onChange={() => { void loading.run('', update); }} onReshuffle={() => { void loading.run('', update); }}/><DetailLoading loading={loading} variant="grid"><p>Current cards</p></DetailLoading></>;
+  }
+  const { container, unmount } = render(<Example/>);
+  fireEvent.click(screen.getByRole('button', { name: new RegExp(`^${choice}$`) }));
+  const boundary = container.querySelector('.detail-loading-boundary');
+  expect(boundary).toHaveAttribute('aria-busy', 'true');
+  expect(container.querySelector('.detail-loading-content')).toHaveAttribute('inert');
+  expect(container.querySelector('.detail-loading-placeholder .section-placeholder')).toHaveAttribute('aria-label', 'Sorting cards');
+  expect(update).not.toHaveBeenCalled();
+  await waitFor(() => expect(update).toHaveBeenCalledOnce());
+  expect(boundary).toHaveAttribute('aria-busy', 'true');
+  await act(async () => { finish?.(); });
+  await waitFor(() => expect(boundary).toHaveAttribute('aria-busy', 'false'));
+  expect(container.querySelector('.detail-loading-placeholder')).toBeNull();
+  expect(screen.getByText('Current cards')).toBeInTheDocument();
+  unmount();
+});
 
 it('selects the exact card before navigation and keeps the current detail visible until the new one commits', async () => {
   let finish: (() => void) | undefined;

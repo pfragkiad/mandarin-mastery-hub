@@ -48,10 +48,12 @@ export function useDetailLoading() {
  * Internal record links also yield a paint before navigation; modified clicks and
  * external/other-page links keep their native behavior.
  */
-export function DetailLoading({ loading, children, variant = 'record' }: { loading: ReturnType<typeof useDetailLoading>; children: ReactNode; variant?: 'record' | 'examples' }) {
+export function DetailLoading({ loading, children, variant = 'record' }: { loading: ReturnType<typeof useDetailLoading>; children: ReactNode; variant?: 'record' | 'examples' | 'grid' }) {
   const navigate = useNavigate();
   const busy = useSyncExternalStore(loading.subscribe, loading.snapshot, () => false);
   return <div className="detail-loading-boundary" aria-busy={busy} onClickCapture={event => {
+    // Grid feedback is driven only by sort actions; record links keep their own handlers.
+    if (variant === 'grid') return;
     if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     const link = (event.target as Element).closest<HTMLAnchorElement>('a[href]');
     if (!link || link.target === '_blank' || link.hasAttribute('download')) return;
@@ -70,6 +72,6 @@ export function DetailLoading({ loading, children, variant = 'record' }: { loadi
     <div className="detail-loading-content" inert={busy} aria-hidden={busy ? true : undefined}>{children}</div>
     {busy && <div className="detail-loading-placeholder">{variant === 'record'
       ? <DetailCardPlaceholder/>
-      : <SectionPlaceholder heading={null} label="Examples" shape="cards" rows={3}/>}</div>}
+      : <SectionPlaceholder heading={null} label={variant === 'grid' ? 'Sorting cards' : 'Examples'} shape="cards" rows={3}/>}</div>}
   </div>;
 }

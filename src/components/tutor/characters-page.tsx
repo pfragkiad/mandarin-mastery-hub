@@ -617,6 +617,8 @@ export type CharactersSearch = { /** Unified record card: 'practice' shows the w
 export function CharactersPage({ search, onSearch }: { search: CharactersSearch; onSearch: (next: CharactersSearch, replace?: boolean) => void }) {
   const { preferences, catalogVersion, saved } = useWorkspace();
   const catalogReady = catalogVersion > 0;
+  // Subscribe only the feedback boundary so the skeleton paints before expensive sorting.
+  const sortLoading = useDetailLoading();
   const glyphHit = search.character && !search.id ? glyphIndex()[search.character] : undefined;
   const selectedKind = kinds.find(k => search.id?.startsWith(`${k}:`));
   const selectedBabelStoneId = parseBabelStoneId(search.id);
@@ -874,10 +876,10 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   useOneLineTitle(titleRef, kind);
   void catalogVersion;
   // One URL-backed sort contract feeds the desktop dropdown, mobile View sheet and pager action.
-  const reshuffle = () => set({ sort: 'random', seed: newShuffleSeed(seed), page: 1, id: '', variant: undefined });
+  const reshuffle = () => { void sortLoading.run('', () => set({ sort: 'random', seed: newShuffleSeed(seed), page: 1, id: '', variant: undefined })); };
   const sortControl: LibrarySortControl | undefined = hasUsage ? {
     value: sort,
-    onChange: next => set({ sort: next, seed: next === 'random' ? newShuffleSeed(seed) : undefined, page: 1, id: '', variant: undefined }),
+    onChange: next => { if (next === sort && next !== 'random') return; void sortLoading.run('', () => set({ sort: next, seed: next === 'random' ? newShuffleSeed(seed) : undefined, page: 1, id: '', variant: undefined })); },
     onReshuffle: reshuffle,
   } : undefined;
   // Characters only: the source that ranks cards, orders the Frequency sort and feeds the rank
@@ -921,9 +923,9 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
           <PinyinSearchInput value={draft.q} onChange={q => patch({ q })} py={draft.py} onPyChange={py => patch({ py })} ariaLabel="Search character library" placeholder="Search Chinese, pinyin or English…"/>
         </>}</DraftFilterForm>
         <LibraryTools sort={sortControl} flashcards={k !== 'Strokes' ? { category: `Ref:${k.slice(0, -1)}`, ...(savedOnly ? { saved: true } : {}) } : undefined} drawing={k !== 'Strokes' ? { kind: k, ...(savedOnly ? { saved: true } : {}) } : undefined}/>
-        <div className={`catalog-workspace ${cardRevealClass(preferences.cardReveal)}`}>{/* Grid character hints (own `gridHints` switch, apart from lessons and detail cards, which sit outside this provider; disabled on Strokes). */}<LessonHintsProvider enabled={k !== 'Strokes' && preferences.gridHints === true} backLabel={k}><section className="catalog-results" aria-label={`${k} results`} aria-busy={!catalogReady}>{filtered.length > 0 && <StickyPagination key={`sticky-${k}`} label={stickyLabel} current={paged.current} pages={paged.pages} onPageChange={setPage} watchRef={topPaginationRef}/>}{filtered.length > 0 && <CatalogPagination top innerRef={topPaginationRef} {...paginationProps} totalExtra={traditionalTotalExtra} mobileAction={sort === 'random' ? <ReshuffleButton onReshuffle={reshuffle}/> : undefined} />}<div ref={gridFit} onClickCapture={capturePractice} className={`catalog-entry-grid ${preferences.libraryView === 'list' ? 'library-list-view' : ''}${catalogReady ? '' : ' is-loading'}`}>{!catalogReady && <GridCardPlaceholder/>}{paged.entries.map(entry => <MemoCatalogTile key={entry.id} entry={entry} kind={k} selected={selectedBookmarkId === entry.id} onSelect={selectTile} revealed={peek.revealed.has(entry.id)} onDetails={setSelectedId} rankSource={rankSource}/>)}</div>{!filtered.length && catalogReady && <div className="empty-state"><Search/><h3>No matching records.</h3><Button variant="outline" onClick={clearFilters}>Clear filters</Button></div>}
+        <DetailLoading loading={sortLoading} variant="grid"><div className={`catalog-workspace ${cardRevealClass(preferences.cardReveal)}`}>{/* Grid character hints (own `gridHints` switch, apart from lessons and detail cards, which sit outside this provider; disabled on Strokes). */}<LessonHintsProvider enabled={k !== 'Strokes' && preferences.gridHints === true} backLabel={k}><section className="catalog-results" aria-label={`${k} results`} aria-busy={!catalogReady}>{filtered.length > 0 && <StickyPagination key={`sticky-${k}`} label={stickyLabel} current={paged.current} pages={paged.pages} onPageChange={setPage} watchRef={topPaginationRef}/>}{filtered.length > 0 && <CatalogPagination top innerRef={topPaginationRef} {...paginationProps} totalExtra={traditionalTotalExtra} mobileAction={sort === 'random' ? <ReshuffleButton onReshuffle={reshuffle}/> : undefined} />}<div ref={gridFit} onClickCapture={capturePractice} className={`catalog-entry-grid ${preferences.libraryView === 'list' ? 'library-list-view' : ''}${catalogReady ? '' : ' is-loading'}`}>{!catalogReady && <GridCardPlaceholder/>}{paged.entries.map(entry => <MemoCatalogTile key={entry.id} entry={entry} kind={k} selected={selectedBookmarkId === entry.id} onSelect={selectTile} revealed={peek.revealed.has(entry.id)} onDetails={setSelectedId} rankSource={rankSource}/>)}</div>{!filtered.length && catalogReady && <div className="empty-state"><Search/><h3>No matching records.</h3><Button variant="outline" onClick={clearFilters}>Clear filters</Button></div>}
           <CatalogPagination {...paginationProps} />
-        </section></LessonHintsProvider></div>
+        </section></LessonHintsProvider></div></DetailLoading>
         </>}
       </TabsContent>)}
     </Tabs>{selected && <DetailSheet open originFromHistory title={`Details for ${selected.hanzi} ${search.variant ?? ''}`} label={/* Back shows the exact form glyph, never its internal form key (140-1). */ selectedForm?.character ?? selected.hanzi} position={sheetIndex} total={filtered.length} previousLabel={sheetIndex > 0 ? filtered[sheetIndex - 1]?.hanzi : undefined} nextLabel={sheetIndex >= 0 ? filtered[sheetIndex + 1]?.hanzi : undefined} gridAction={gridShortcut} onClose={showSelectedInGrid} onPrevious={sheetIndex > 0 ? () => stepTo(sheetIndex - 1) : undefined} onNext={sheetIndex >= 0 && sheetIndex < filtered.length - 1 ? () => stepTo(sheetIndex + 1) : undefined}><DetailLoading loading={detailLoading}><MemoCharacterDetails key={`${selected.id}:${search.variant ?? ''}`} entry={selected} kind={kind} variant={search.variant} rankSource={rankSource} /></DetailLoading></DetailSheet>}
