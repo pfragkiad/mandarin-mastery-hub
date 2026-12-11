@@ -90,7 +90,7 @@ function GameRangeDone() {
  * disclosure state lives above the unmounted panel. `summaryClass` tints only the value
  * part of the trigger, so a selected frequency range reads in its own rank colour. */
 function GameRangeDisclosure({ label, summary, active, labelled = true, summaryClass, badge, children }: {
-  label: string; summary: string; active: boolean; labelled?: boolean; summaryClass?: string; /** Small pill after the value, e.g. a non-default rank source. */ badge?: string | undefined; children: ReactNode;
+  label: string; summary: string; active: boolean; labelled?: boolean; summaryClass?: string; /** Small pill naming the rank source, including the default. */ badge?: string | undefined; children: ReactNode;
 }) {
   const [open, setOpen] = useState(false);
   const close = () => setOpen(false);
@@ -116,8 +116,8 @@ export type GameRankGroup = { value: string; label: string; min: number; max: nu
  * `scale` selects the colour bands (`'idiom'` has the flatter head recorded for chengyu):
  * every choice, the trigger and the presets take the colour of the least frequent rank
  * inside them, exactly like the rank labels on the cards they filter.
- * `source` (Characters only) merges the rank-source choice into this filter: its segments
- * sit at the top of the panel and a non-default source is named on the trigger. */
+ * `source` merges the character or word rank-source choice into this filter: its segments
+ * sit at the top of the panel and the current source is always named on the trigger. */
 export function FrequencyRangeControl<S extends string = RankSource>({ value, upTo = false, groups, maxRank, allowUnranked = true, labelled = true, scale = 'default', source, onChange }: {
   value: string; upTo?: boolean; groups: readonly GameRankGroup[]; maxRank: number;
   allowUnranked?: boolean; labelled?: boolean; scale?: 'default' | 'idiom'; source?: RankSourceControl<S> | undefined; onChange: (value: string, upTo: boolean) => void;
@@ -147,7 +147,7 @@ export function FrequencyRangeControl<S extends string = RankSource>({ value, up
   const customTone = custom ? rankTierClass(custom.max, scale) : undefined;
   const summaryTone = custom ? customTone : group && group.value !== 'unranked' ? rankTierClass(group.max, scale) : undefined;
   const sourceOptions = source?.sources ?? RANK_SOURCES;
-  const sourceBadge = source && source.value !== (source.defaultValue ?? sourceOptions[0]?.id ?? 'written') ? sourceOptions.find(item => item.id === source.value)?.label : undefined;
+  const sourceBadge = source ? sourceOptions.find(item => item.id === source.value)?.label : 'Written';
   return <GameRangeDisclosure label="Rank" summary={summary} active={Boolean(value)} labelled={labelled} badge={sourceBadge}
     {...(summaryTone ? { summaryClass: summaryTone } : {})}>
     <div className={`stroke-range-card${value ? ' is-active' : ''}`}>

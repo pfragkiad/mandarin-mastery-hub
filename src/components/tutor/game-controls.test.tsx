@@ -37,11 +37,11 @@ describe('expandable game ranges', () => {
     expect(screen.getByRole('spinbutton', { name: 'From rank' })).toHaveValue(37);
     expect(screen.getByRole('spinbutton', { name: 'To rank' })).toHaveValue(300);
   });
-  it('offers the rank source inside the Rank filter and names a non-default source on its trigger', () => {
+  it('offers the rank source inside the Rank filter without changing the selected source on open', () => {
     const pick = vi.fn();
     const { rerender } = render(<FrequencyRangeControl value="" groups={[]} maxRank={9933} source={{ value: 'written', defaultValue: 'written', onChange: pick }} onChange={() => undefined}/>);
-    expect(screen.getByRole('button', { name: 'Rank: Any' })).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: 'Rank: Any' }));
+    fireEvent.click(screen.getByRole('button', { name: /^Rank: Any/ }));
+    expect(pick).not.toHaveBeenCalled();
     const group = screen.getByRole('group', { name: 'Rank source' });
     expect(Array.from(group.querySelectorAll('button')).map(button => button.textContent)).toEqual(['Written', 'SUBTLEX', 'Chipola']);
     fireEvent.click(screen.getByRole('button', { name: 'SUBTLEX' }));
