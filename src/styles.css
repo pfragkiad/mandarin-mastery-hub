@@ -2719,9 +2719,16 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
   gap: 2px;
 }
 /* Sentence/idiom examples use the shared measured policy, synchronized per row. */
-.detail-sheet .sentence-section .glyph-usage-example > .sentence[data-stacked] > :is(.sentence-hanzi-row, .sentence-reading) {
+.detail-sheet .sentence-section .glyph-usage-example > .sentence[data-stacked] > .sentence-reading {
   flex-basis: 100%;
   width: 100%;
+}
+/* The reading takes the next full line, but the Hanzi frame keeps its natural width.
+   Long phrases still wrap within the available card width rather than overflowing. */
+.detail-sheet .sentence-section .glyph-usage-example > .sentence[data-stacked] > .sentence-hanzi-row {
+  flex: 0 1 auto;
+  width: fit-content;
+  max-width: 100%;
 }
 .detail-sheet .sentence-section .more-examples-panel {
   display: grid;
