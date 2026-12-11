@@ -1,3 +1,4 @@
+import { CopyHanzi } from './copy-hanzi';
 import { MeaningText } from './meaning-text';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { useEffect, useRef, useState } from 'react';
@@ -213,10 +214,12 @@ function DecompositionNodeRow({ node, owner, scope, identified, standIns, path }
             return <div className="lesson-hint-body">
               <Button variant="ghost" className="lesson-hint-close" aria-label="Close" onClick={onClose}><X aria-hidden="true"/></Button>
               <div className="lesson-hint-head">
-                <span lang="zh-CN" className="lesson-hint-glyph card-ink-radical">{shownGlyph}</span>
+                <span lang="zh-CN" className="lesson-hint-glyph card-ink-radical">{shownGlyph}<CopyHanzi text={shownGlyph}/></span>
                 <div className="lesson-hint-reading">
-                  <span className="lesson-hint-pills"><span className="lesson-hint-pill is-radical" title={radicalTitle}>Radical #{radical.number}</span></span>
-                  {shared.pinyin && <span className="lesson-hint-pinyin"><span className="pinyin">{shared.pinyin}</span>{spoken && <NodeAudio glyph={node.glyph} spoken={spoken} reading={reading} recording={Boolean(recording)} available={available}/>}</span>}
+                  <span className="lesson-hint-reading-row">
+                    {shared.pinyin && <span className="lesson-hint-pinyin"><span className="pinyin">{shared.pinyin}</span>{spoken && <NodeAudio glyph={node.glyph} spoken={spoken} reading={reading} recording={Boolean(recording)} available={available}/>}</span>}
+                    <span className="lesson-hint-pills"><span className="lesson-hint-pill is-radical" title={radicalTitle}>Radical #{radical.number}</span></span>
+                  </span>
                 </div>
               </div>
               <div className="lesson-hint-records">

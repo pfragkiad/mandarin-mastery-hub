@@ -1120,6 +1120,16 @@ this keeps the number right beside the stroke tile. */
   color: var(--traditional);
   pointer-events: none;
 }
+/* Corner-stamp hint (TileStampHint): an invisible hover target lying exactly over a tile's
+   部 / 繁 stamp. Small grid cards show no Radical #N / Traditional pill, so the stamp explains
+   itself on hover. The stamps are pseudo-elements and cannot hold a hint themselves. */
+.tile-stamp-hint { position: absolute; top: -9px; right: -11px; width: 24px; height: 22px; z-index: 3; border-radius: 999px; cursor: help; }
+.tile-stamp-hint.is-wide { width: 40px; }
+.tile-stamp-tooltip-row { display: flex; flex-direction: column; gap: 2px; }
+.tile-stamp-tooltip-row strong { font-weight: 600; }
+.tile-stamp-tooltip-row strong.is-radical { color: var(--hsk-id); }
+.tile-stamp-tooltip-row strong.is-traditional { color: var(--traditional); }
+.tile-stamp-tooltip-row span { color: var(--muted-foreground); }
 /* Copy stamp (CopyHanzi): a small clickable chip straddling the bottom-right corner of a hanzi
    tile, mirroring the 繁/部 stamps on the top-right, so it never covers the glyph. One per tile:
    a multi-character word or phrase box carries a single stamp for the whole headword. :where()
@@ -4922,10 +4932,17 @@ html[data-display-size='comfortable'] .lesson-hints-toggle.is-toolbar strong { f
 /* Popup glyph and row hanzi wear their record's identity ink (record-ink.ts): gold radicals,
    green characters, foreground components, purple traditional — linked or not (a row for the
    card you are on keeps its colour, it just isn't a link). */
+/* The hero hanzi carries the same bottom-right copy stamp as grid-card tiles. */
+.lesson-hint-glyph:has(> .tile-copy) { position: relative; }
+.lesson-hint-glyph > .tile-copy { --tile-copy-size: 20px; --tile-copy-hit-area: 8px; font-size: 12px; }
 .lesson-hint-glyph:is(.card-ink-radical, .card-ink-character, .card-ink-component, .card-ink-substitute):not(.traditional-character) { color: var(--card-ink); }
 .lesson-hint-word-hanzi:is(.card-ink-radical, .card-ink-character, .card-ink-component, .card-ink-substitute, .is-traditional) { color: var(--card-ink); }
 .lesson-hint-reading { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
 .lesson-hint-pills { display: flex; flex-wrap: wrap; gap: 4px; }
+/* Hero reading line: pinyin + speaker, then the Traditional / Radical #N pills beside the
+   speaker (as in decomposition rows); the pills wrap below only when the card is too narrow. */
+.lesson-hint-reading-row { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; min-width: 0; }
+.lesson-hint-reading-row:empty { display: none; }
 .lesson-hint-pill { font-size: 11px; font-weight: 500; line-height: 16px; padding: 0 7px; border-radius: 999px; border: 1px solid var(--border); color: var(--muted-foreground); white-space: nowrap; }
 .lesson-hint-pill.is-traditional { color: var(--traditional); border-color: color-mix(in oklab, var(--traditional) 40%, transparent); }
 .lesson-hint-pill.is-radical { color: var(--hsk-id); border-color: color-mix(in oklab, var(--hsk-id) 40%, transparent); }

@@ -1,3 +1,4 @@
+import { CopyHanzi } from './copy-hanzi';
 import { useCallback, useContext, useEffect, useMemo, useRef, useState, type HTMLAttributes, type KeyboardEvent, type MouseEvent, type ReactNode } from 'react';
 import { stableContext } from '@/lib/stable-context';
 import { Link, useLocation } from '@tanstack/react-router';
@@ -284,12 +285,11 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
     <div className="lesson-hint-head">
       {/* The glyph wears its record's identity ink (record-ink.ts), the same as its library card:
           八 is gold whichever record the popup describes. */}
-      <span lang="zh-CN" className={`lesson-hint-glyph${traditional ? ' traditional-character' : ''} ${headInk}`.trim()}>{glyph}</span>
+      <span lang="zh-CN" className={`lesson-hint-glyph${traditional ? ' traditional-character' : ''} ${headInk}`.trim()}>{glyph}<CopyHanzi text={glyph}/></span>
       <div className="lesson-hint-reading">
-        {(traditional || radicalNumbers.length > 0) && <span className="lesson-hint-pills">
-          {traditional && <span className="lesson-hint-pill is-traditional">Traditional</span>}
-          {radicalNumbers.map(number => <span key={number} className="lesson-hint-pill is-radical">Radical #{number}</span>)}
-        </span>}
+        {/* Reading + speaker, then the identity pills on the same line (as in decomposition
+            rows) to save a row; the pills wrap below only when the line is too narrow. */}
+        <span className="lesson-hint-reading-row">
         {wordLeads && word
           ? <span className="lesson-hint-pinyin">
             {/* The hero is reading only: it never navigates (owner rule 2026-12-07). The word's
@@ -302,6 +302,11 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
             ? <span className="lesson-hint-pinyin"><MultiReadingSpeakers spoken={hint.spoken} reading={hint.pinyin} variant="example"/></span>
             : <span className="lesson-hint-pinyin"><span className="pinyin">{hint.pinyin}</span><GlyphReadingSpeaker spoken={hint.spoken} reading={hint.pinyin} variant="example"/></span>)
             : hint?.componentName ? <span className="lesson-hint-pinyin"><span className="pinyin">Name · {hint.componentName}</span></span> : null}
+        {(traditional || radicalNumbers.length > 0) && <span className="lesson-hint-pills">
+          {traditional && <span className="lesson-hint-pill is-traditional">Traditional</span>}
+          {radicalNumbers.map(number => <span key={number} className="lesson-hint-pill is-radical">Radical #{number}</span>)}
+        </span>}
+        </span>
         {!hint && <p className="lesson-hint-meaning is-absent">{catalogVersion ? 'No Glyphs card for this character yet.' : 'Loading…'}</p>}
         {facts && <p className="lesson-hint-facts">{facts}</p>}
       </div>

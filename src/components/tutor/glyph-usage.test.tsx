@@ -1,3 +1,4 @@
+import { TooltipProvider } from '@/components/ui/tooltip';
 import { act, fireEvent, render, screen } from '@testing-library/react';
 import { readFileSync } from 'node:fs';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
@@ -236,16 +237,20 @@ describe('Traditional parent characters', () => {
     workspaceState.includeTraditional = true;
     // 鮮 is a recorded Traditional character whose dictionary radical is 魚 (Kangxi #195).
     const radical: LibraryEntry = { id: 'Radicals:魚', hanzi: '魚', pinyin: 'yú', meaning: 'fish; surname', note: '11 strokes · Radical #195', kangxiIndex: 195 };
-    render(<GlyphUsageExamples entry={radical} kind="Radicals" familyGlyph="魚" />);
+    render(<TooltipProvider><GlyphUsageExamples entry={radical} kind="Radicals" familyGlyph="魚" /></TooltipProvider>);
     const tile = (await screen.findByText('鮮')).closest('.decomposition-glyph');
     expect(tile).toHaveClass('traditional-character');
+    // Owner rule: small cards carry no Traditional pill; the tile's 繁 stamp explains it as a hint.
+    const card = tile?.closest('.glyph-parent-card');
+    expect(card?.querySelector('.traditional-pill')).toBeNull();
+    expect(tile?.querySelector('.tile-stamp-hint')).toHaveAttribute('aria-label', 'Traditional character');
     workspaceState.includeTraditional = false;
   });
 
   it('gives the parent card its shared detail arrow to that exact character record', async () => {
     workspaceState.includeTraditional = true;
     const radical: LibraryEntry = { id: 'Radicals:魚', hanzi: '魚', pinyin: 'yú', meaning: 'fish; surname', note: '11 strokes · Radical #195', kangxiIndex: 195 };
-    render(<GlyphUsageExamples entry={radical} kind="Radicals" familyGlyph="魚" />);
+    render(<TooltipProvider><GlyphUsageExamples entry={radical} kind="Radicals" familyGlyph="魚" /></TooltipProvider>);
     const card = (await screen.findByText('鮮')).closest('.glyph-parent-card');
     // The arrow is the shared no-background detail link, and it names the exact record it opens.
     const arrow = card?.querySelector('.example-card-meta > a.detail-arrow-link');

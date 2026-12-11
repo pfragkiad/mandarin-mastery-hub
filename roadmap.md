@@ -934,3 +934,8 @@
 - [x] Place small-grid pills beside pinyin only when every card in the visual row fits; otherwise retain all pills in that row's headers.
 - [x] Use the same pinyin-to-audio spacing across all card cases, including full cards, details and hints.
 - [x] Verified wide/narrow rows, header fallback and resize recovery, matching visible audio spacing in Vocabulary/Glyphs grids, details, Practice and hints, and independent grid audio; 58 focused tests pass and preview build is clean.
+
+## Small-card stamps, single pair rank and hint hero
+- [x] Small cards: no Radical #N / Traditional pill; the tile's 部 / 繁 corner stamp shows that as a hover hint.
+- [x] Hint card hero: Traditional / Radical pills beside the speaker; copy stamp on the hero hanzi.
+- [x] Simplified/traditional pair cards show only the simplified form's rank.

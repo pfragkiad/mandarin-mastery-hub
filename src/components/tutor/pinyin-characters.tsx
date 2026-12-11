@@ -27,6 +27,7 @@ import { ExamplePronunciation } from './example-pronunciation';
 import { splitReadings } from './reading-speakers';
 import { SoundExampleGlyph } from './sound-example-glyph';
 import { CopyHanzi } from './copy-hanzi';
+import { TileStampHint } from './tile-stamp-hint';
 import { useWorkspace } from './workspace';
 import { ExpandableCharacterGrid } from './expandable-character-grid';
 import { DetailExampleReference } from './detail-example-reference';
@@ -99,11 +100,10 @@ export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: s
           const first = forms[0];
           if (!first) return null;
           const meaning = shownMeaning(first);
-          const onlyTraditional = forms.every(form => form.script === 'Traditional');
-          const radicals = [...new Map(forms.flatMap(form => glyphRadicalLinks(form.hanzi)).map(radical => [radical.id, radical])).values()];
-          const ranks = usageOrder.loaded ? forms.map(entry => { const r = rankOf(entry); return { id: entry.id, glyph: entry.hanzi, ...r, source: kindRankSource(r.kind, preferences.rankSource) }; }) : [];
-          const firstRank = ranks[0];
-          const sameRank = ranks.every(({ kind, rank }) => kind === firstRank?.kind && rank === firstRank?.rank);
+          // One rank per card: a simplified/traditional pair shows the simplified form's only
+          // (owner rule — the traditional rank stays reachable in its details).
+          const ranked = forms.find(form => form.script !== 'Traditional') ?? first;
+          const rankInfo = usageOrder.loaded ? rankOf(ranked) : null;
           // Reuse the parent-example header and tile/facts layout exactly, reading line and
           // speaker included: the sound card supplies the same reading, but the cards keep
           // the shared look (owner choice, for consistency with the other "In a…" cards).
@@ -111,12 +111,8 @@ export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: s
           // Prefer the primary form's own recorded spelling of this reading, so the speaker
           // requests the exact character-reading recording instead of a re-marked syllable.
           const spokenReading = splitReadings(first.pinyin).find(part => part.normalize('NFC') === reading) ?? reading;
-          const metadata = <>
-            {firstRank ? (sameRank ? <UsageLabel rank={firstRank.rank} kind={firstRank.kind} source={firstRank.source} glyph={firstRank.glyph} includeTraditional={includeTraditional} compact/>
-              : <span className="pinyin-character-ranks">{ranks.map(({ id, kind, rank, glyph, source }, i) => <span key={id}>{i > 0 && <span className="pinyin-character-rank-sep" aria-hidden="true">/</span>}<UsageLabel rank={rank} kind={kind} source={source} glyph={glyph} includeTraditional={includeTraditional} omitSource={i > 0 && source === ranks[i - 1]?.source} compact/></span>)}</span>) : <UsageLabel rank={null} compact/>}
-            {radicals.map(radical => <span key={radical.id} className="word-hsk-id radical-tag">Radical #{radical.number}</span>)}
-            {onlyTraditional && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}
-          </>;
+          // No Radical/Traditional pills here: each tile's corner stamp carries them as a hint.
+          const metadata = rankInfo ? <UsageLabel rank={rankInfo.rank} kind={rankInfo.kind} source={kindRankSource(rankInfo.kind, preferences.rankSource)} glyph={ranked.hanzi} includeTraditional={includeTraditional} compact/> : <UsageLabel rank={null} compact/>;
           // The card-wide link and centred arrow open the primary form (whose rank heads
           // the card), so the hint names exactly that glyph. It records the same return trail
           // as the tile links, so the details window's Back comes back to this sound.
@@ -140,14 +136,15 @@ export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: s
             const kind = radicalCard(entry.hanzi) ? 'Radicals' : 'Characters';
             const target = kind === 'Radicals' ? 'radical details' : 'character details';
             const className = `${traditional ? 'traditional-character' : ''}${kind === 'Radicals' ? ' is-radical' : ''}`;
+            const stamp = <TileStampHint radicals={glyphRadicalLinks(entry.hanzi).map(radical => radical.number)} traditional={traditional}/>;
             const fallback = <Button asChild variant="ghost" className={`decomposition-glyph ${className}`}><Link to="/characters" search={destinationFor(entry)} resetScroll={false} lang={traditional ? 'zh-TW' : 'zh-CN'}
               title={openDetailsHint(entry.hanzi, kind)}
               aria-label={`${entry.hanzi}${traditional && forms.length > 1 ? ' (traditional form)' : ''}${meaning ? `, ${meaning}` : ''} · open its ${target}`}
               // The details window's Back returns to this exact sound (syllable + tone in the URL).
               onClick={() => { onLeave(); rememberSoundDetail(backLabel); }}>
-              <strong>{entry.hanzi}</strong><CopyHanzi text={entry.hanzi}/>
+              <strong>{entry.hanzi}</strong><CopyHanzi text={entry.hanzi}/>{stamp}
             </Link></Button>;
-            return <SoundExampleGlyph key={entry.id} glyph={entry.hanzi} className={className} copy fallback={fallback}/>;
+            return <SoundExampleGlyph key={entry.id} glyph={entry.hanzi} className={className} copy stamp={stamp} fallback={fallback}/>;
           })}</span>
           <span className="glyph-usage-facts">
             {/* Reading + speaker above the meaning, the same row the parent-character cards use. */}
