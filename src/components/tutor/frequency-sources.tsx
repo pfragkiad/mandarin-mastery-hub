@@ -39,16 +39,16 @@ export function FrequencySources({ glyph, includeTraditional, active = 'written'
 
 /** Components and radicals have only the Written list: the same block as characters with a
  * single row. Inputs: the recorded rank, its recorded share and the kind's largest share (bar
- * anchor), plus the recorded rank group shown where characters show their rank word. A missing
+ * anchor), plus the kind's own frequency word; the recorded rank group and share stay in the tooltip. A missing
  * rank reads "Unranked" with a dashed empty track; a missing share leaves the bar empty. */
-export function WrittenRankBar({ rank, percent, topPercent, group }: { rank: number | null; percent: number | null; topPercent: number | null; group?: string | undefined }) {
+export function WrittenRankBar({ rank, percent, topPercent, band, group }: { rank: number | null; percent: number | null; topPercent: number | null; band: string | null; group?: string | undefined }) {
   const bar = rank !== null ? frequencyBarFraction(percent, topPercent) : null;
   return <span className="frequency-sources"><span className="frequency-source-axis" aria-hidden="true"><span>rare</span><span>common</span></span><span className="frequency-source-list" role="list">
-    <span role="listitem" className={`frequency-source${rank !== null ? '' : ' is-unranked'}`} title={percent !== null ? `${formatUsagePercentage(percent)} share` : undefined}>
+    <span role="listitem" className={`frequency-source${rank !== null ? '' : ' is-unranked'}`} title={[group, percent !== null ? `${formatUsagePercentage(percent)} share` : ''].filter(Boolean).join(' · ') || undefined}>
       <span className="frequency-source-name">Written</span>
       <span className="frequency-source-bar" aria-hidden="true">{bar !== null && <span style={{ width: `${(bar * 100).toFixed(1)}%` }}/>}</span>
       {rank !== null
-        ? <><span className={`frequency-source-rank ${rankTierClass(rank) ?? ''}`}>#{rank.toLocaleString('en-US')}</span><span className="frequency-source-percent">{group?.replace(/^Rank /, '') ?? ''}</span></>
+        ? <><span className={`frequency-source-rank ${rankTierClass(rank) ?? ''}`}>#{rank.toLocaleString('en-US')}</span><span className="frequency-source-percent">{band ?? ''}</span></>
         : <><span className="frequency-source-rank frequency-source-missing" aria-hidden="true">—</span><span className="frequency-source-percent frequency-source-missing">Unranked</span></>}
     </span>
   </span></span>;

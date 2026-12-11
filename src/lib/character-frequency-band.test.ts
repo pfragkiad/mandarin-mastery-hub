@@ -1,6 +1,6 @@
 // Concrete owner-selected boundaries, independent of bar geometry and source percentages.
 import { describe, expect, it } from 'vitest';
-import { characterFrequencyBand } from './usage-frequency';
+import { characterFrequencyBand, exposureFrequencyBand } from './usage-frequency';
 
 describe('character frequency words', () => {
   it('uses Very common through rank 300', () => {
@@ -43,5 +43,10 @@ describe('kindRankSource', () => {
     expect(kindRankSource('Components', 'subtlex')).toBe('written');
     expect(kindRankSource('Radicals', 'chipola')).toBe('written');
     expect(kindRankSource(undefined, 'chipola')).toBe('written');
+  });
+  it('grades components and radicals on their own shorter lists', () => {
+    expect([100, 101, 300, 301, 1000, 1001].map(rank => exposureFrequencyBand('Components', rank))).toEqual(['Very common', 'Common', 'Common', 'Uncommon', 'Uncommon', 'Rare']);
+    expect([25, 26, 100, 101, 200, 201].map(rank => exposureFrequencyBand('Radicals', rank))).toEqual(['Very common', 'Common', 'Common', 'Uncommon', 'Uncommon', 'Rare']);
+    expect(exposureFrequencyBand('Radicals', null)).toBeNull();
   });
 });

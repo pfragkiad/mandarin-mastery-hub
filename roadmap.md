@@ -892,3 +892,5 @@
 - [x] Merge the rank source choice into the Rank filter component, at its top (grids and games); remove the separate toolbar/sheet switch
 - [x] Rank source buttons in the Rank filter: all three the same width, spanning the row
 - [x] Components/Radicals detail metadata: top label 'Rank' (not 'Written'); single Written bar row matching the character Frequency block
+- [x] Components/Radicals Frequency rank: single bar with a frequency word (Very common…) like characters
+- [ ] Idioms: no bar yet (only cumulative coverage is recorded, no individual share); awaiting owner direction

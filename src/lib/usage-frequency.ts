@@ -65,6 +65,14 @@ export function sourceTopPercent(source: RankSource, includeTraditional: boolean
   topShares.set(key, result);
   return result;
 }
+/** Frequency word for a component or radical rank. Their lists are far shorter than the
+ * character list (about 1,570 components, 214 radical families), so the limits follow each
+ * kind's own recorded rank groups: Components 100 / 300 / 1,000, Radicals 25 / 100 / 200. */
+export function exposureFrequencyBand(kind: 'Components' | 'Radicals', rank: number | null): 'Very common' | 'Common' | 'Uncommon' | 'Rare' | null {
+  if (rank === null || !Number.isFinite(rank) || rank < 1) return null;
+  const [top, common, uncommon] = kind === 'Components' ? [100, 300, 1000] : [25, 100, 200];
+  return rank <= top ? 'Very common' : rank <= common ? 'Common' : rank <= uncommon ? 'Uncommon' : 'Rare';
+}
 /** Largest recorded written share among components or radical families: the bar anchor for
  * their single Written row. Null when no shares are recorded (the bar then stays empty). */
 export function exposureTopPercent(kind: 'Components' | 'Radicals', includeTraditional: boolean): number | null {
