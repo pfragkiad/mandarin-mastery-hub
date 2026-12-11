@@ -83,7 +83,7 @@ export function FinalSelect({ value, onChange, available }: { value: string; onC
 
 /**
  * Five fixed tone positions on every tile: recorded tones filled, unrecorded attested
- * tones hollow, and unavailable tones empty. The neutral slot stays reserved even when
+ * tones hollow, and unavailable tones marked with muted crosses. The neutral slot stays reserved even when
  * the syllable has no neutral tone, so tone 4 never shifts left between neighbouring tiles.
  * A neutral dot is filled only by an exact word recording in that neutral reading (吗 for ma).
  */
@@ -99,11 +99,11 @@ const BADGE_MARKS: Record<Exclude<Tone, 5>, string> = { 1: 'M5 10 L15 10', 2: 'M
  * One tone position on a grid tile. Inputs: the tone and its state — 'on' (recorded:
  * solid tone-coloured circle, light mark), 'off' (the tone exists but has no
  * recording: hollow ring with the mark in the tone's colour; the neutral tone is
- * grey) or 'none' (the syllable has no such tone: an empty slot that keeps the
+ * grey) or 'none' (the syllable has no such tone: a bare cross that keeps the
  * five positions aligned).
  */
 function TileToneBadge({ tone, state }: { tone: Tone; state: 'on' | 'off' | 'none' }) {
-  if (state === 'none') return <span className={`pinyin-tile-badge tone-${tone} none`} />;
+  if (state === 'none') return <svg viewBox="0 0 20 20" className={`pinyin-tile-badge tone-${tone} none`} focusable="false"><path d="M6 6 L14 14 M14 6 L6 14" className="pinyin-tile-badge-mark" /></svg>;
   return <svg viewBox="0 0 20 20" className={`pinyin-tile-badge tone-${tone} ${state}`} focusable="false">
     <circle cx="10" cy="10" r="9" className="pinyin-tile-badge-ring" />
     {tone === 5 ? <circle cx="10" cy="10" r="3.4" className="pinyin-tile-badge-dot" /> : <path d={BADGE_MARKS[tone]} className="pinyin-tile-badge-mark" />}
