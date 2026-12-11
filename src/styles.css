@@ -470,6 +470,10 @@ html .workspace.is-collapsed .sidebar-collapse { align-self: center; }
 html .workspace.is-collapsed .sidebar :is(.nav-item, .help-link) { flex-direction: column; align-items: center; justify-content: center; gap: 5px; min-height: 0; padding: 9px 2px 8px; text-align: center; border-radius: var(--control-radius); }
 html .workspace.is-collapsed .sidebar .nav-item svg { width: 22px; height: 22px; }
 html .workspace.is-collapsed .sidebar :is(.nav-item, .help-link) > span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; font-size: 11px; line-height: 1.2; }
+/* Preferences is the longest single-word rail label. Give its selected pill a little
+   more room and step only this label down slightly, instead of shrinking every rail item. */
+html .workspace.is-collapsed .sidebar-bottom-row .nav-item { margin-inline: -4px; padding-inline: 6px; }
+html .workspace.is-collapsed .sidebar-bottom-row .nav-item > span { font-size: 10px; }
 html .workspace.is-collapsed .help-link svg:last-child { display: none; }
 /* Strip flyout: a labelled panel beside the strip holding one group's sub-items
    (fixed, so the scrolling strip never clips it; top/left set inline). Same pill
