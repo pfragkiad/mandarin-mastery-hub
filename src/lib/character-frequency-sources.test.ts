@@ -2,7 +2,7 @@
 // by exact glyph, and a glyph a source does not list is unranked there (never zero/borrowed).
 import { describe, expect, it } from 'vitest';
 import usage from '../../public/data/usage-order.json';
-import { characterFrequency, hydrateUsageOrder, parseRankSource, sortByUsage, usageRank, usageRankMatches, type UsageOrderFile } from './usage-frequency';
+import { FREQUENCY_BAR_FLOOR, characterFrequency, frequencyBarFraction, sourceTopPercent, hydrateUsageOrder, parseRankSource, sortByUsage, usageRank, usageRankMatches, type UsageOrderFile } from './usage-frequency';
 
 hydrateUsageOrder(usage as unknown as UsageOrderFile);
 const entry = (hanzi: string) => ({ id: `Characters:${hanzi}`, hanzi });
@@ -39,5 +39,38 @@ describe('character frequency sources', () => {
     expect(sortByUsage([entry('我'), entry('的')], 'Characters', true, 'written').map(e => e.hanzi)).toEqual(['的', '我']);
     const component = { id: 'Components:口', hanzi: '口' };
     expect(usageRank(component, 'Components', true, 'chipola')).toBe(usageRank(component, 'Components', true));
+  });
+  it('fills the bar only for the #1 character of each source', () => {
+    for (const [source, top] of [['written', '的'], ['subtlex', '我'], ['chipola', '的']] as const) {
+      const share = characterFrequency(top, source, true)!.percent;
+      expect(sourceTopPercent(source, true)).toBe(share);
+      expect(frequencyBarFraction(share, sourceTopPercent(source, true))).toBe(1);
+    }
+  });
+  it('draws ranked characters on a log scale that never reaches an empty bar', () => {
+    const sources = (usage as unknown as UsageOrderFile).characterFrequencySources!;
+    for (const source of ['written', 'subtlex', 'chipola'] as const) {
+      const top = sourceTopPercent(source, true);
+      for (const glyph of Object.keys(sources[source]!.characters)) {
+        const record = characterFrequency(glyph, source, true);
+        if (!record) continue;
+        const bar = frequencyBarFraction(record.percent, top)!;
+        expect(bar).toBeGreaterThanOrEqual(FREQUENCY_BAR_FLOOR);
+        expect(bar).toBeLessThanOrEqual(1);
+      }
+    }
+    // A character with 1% of the top share sits well above a linear 1% sliver.
+    expect(frequencyBarFraction(0.04, 4)).toBeCloseTo(FREQUENCY_BAR_FLOOR + (1 - FREQUENCY_BAR_FLOOR) * (5 / 7), 9);
+  });
+  it('draws no bar for a character the source does not list', () => {
+    expect(frequencyBarFraction(null, 4)).toBeNull();
+    expect(frequencyBarFraction(0, 4)).toBeNull();
+  });
+  it('sorts characters a spoken source does not list last, in Written order', () => {
+    const sources = (usage as unknown as UsageOrderFile).characterFrequencySources!;
+    const missing = Object.keys(sources.written!.characters).filter(glyph => !(glyph in sources.chipola!.characters) && usageRank(entry(glyph), 'Characters', true) !== null).slice(0, 4);
+    const byWritten = [...missing].sort((a, b) => usageRank(entry(a), 'Characters', true)! - usageRank(entry(b), 'Characters', true)!);
+    const sorted = sortByUsage([...[...byWritten].reverse().map(entry), entry('杈')], 'Characters', true, 'chipola').map(e => e.hanzi);
+    expect(sorted).toEqual(['杈', ...byWritten]);
   });
 });

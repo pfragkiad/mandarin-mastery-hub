@@ -38,6 +38,37 @@ export function characterFrequency(glyph: string, source: RankSource, includeTra
   return record && typeof record.rank === 'number' ? { rank: record.rank, percent: typeof record.percent === 'number' ? record.percent : null } : null;
 }
 
+// The largest individual share a source records: its #1 character. Cached per loaded file and
+// scope, because the Frequency block asks for it on every row.
+const topShares = new Map<string, number | null>();
+let topSharesFor: UsageOrderFile | null = null;
+/** Individual share (0–100) of the source's own most frequent character, or null when the
+ * source records no shares. Each source has its own #1; they are never compared or merged. */
+export function sourceTopPercent(source: RankSource, includeTraditional: boolean): number | null {
+  if (topSharesFor !== usageOrder.data) { topShares.clear(); topSharesFor = usageOrder.data; }
+  const key = source === 'written' ? `written:${scopeFor(includeTraditional)}` : source;
+  if (topShares.has(key)) return topShares.get(key) ?? null;
+  let top = 0;
+  if (source === 'written') for (const share of Object.values(usageOrder.data?.scopes[scopeFor(includeTraditional)]?.individual?.characters ?? {})) { if (share > top) top = share; }
+  else for (const record of Object.values(spoken(source)?.characters ?? {})) { if (typeof record.percent === 'number' && record.percent > top) top = record.percent; }
+  const result = top > 0 ? top : null;
+  topShares.set(key, result);
+  return result;
+}
+/** Presentation-only bar scale, identical for all three sources so rows stay comparable: the
+ * bar is full at the source's own #1 character and falls on a log scale over
+ * FREQUENCY_BAR_DECADES powers of ten. A ranked character never drops below
+ * FREQUENCY_BAR_FLOOR, so an empty track can only mean "not in this source". */
+export const FREQUENCY_BAR_FLOOR = 0.04;
+export const FREQUENCY_BAR_DECADES = 7;
+/** Bar length (0–1) for an individual share relative to its source's top share. Returns null
+ * when either number is unavailable: no bar is drawn, never a guessed length. */
+export function frequencyBarFraction(percent: number | null, topPercent: number | null): number | null {
+  if (percent === null || topPercent === null || !(percent > 0) || !(topPercent > 0)) return null;
+  const position = 1 - Math.log10(topPercent / percent) / FREQUENCY_BAR_DECADES;
+  return FREQUENCY_BAR_FLOOR + (1 - FREQUENCY_BAR_FLOOR) * Math.min(1, Math.max(0, position));
+}
+
 const empty: ScopeRanks = { characters: {}, components: {}, radicals: {} };
 export const usageOrder: { loaded: boolean; data: UsageOrderFile | null } = { loaded: false, data: null };
 export function hydrateUsageOrder(data: UsageOrderFile) { usageOrder.data = data; usageOrder.loaded = true; }
@@ -127,10 +158,16 @@ export function usageRankMatches(kind: string, rank: number | null, usage: strin
   if (upTo && group.value !== UNRANKED && Number.isFinite(group.max)) return rank !== null && rank <= group.max;
   return usageGroupFor(kind as LibraryKind, rank)?.value === usage;
 }
-/** Most frequent first; unranked last; otherwise the existing catalogue order is kept (stable sort). */
+/** Most frequent first; unranked last. Under a spoken source, records it does not list follow
+ * its rarest ranked character in their Written order (a stable tie-break only: they stay
+ * unranked there and never receive a number). Otherwise catalogue order is kept (stable sort). */
 export function sortByUsage<T extends Pick<LibraryEntry, 'hanzi' | 'kangxiIndex' | 'id'>>(entries: T[], kind: LibraryKind, includeTraditional: boolean, source: RankSource = 'written'): T[] {
   if (!hasUsageGroups(kind) || !usageOrder.data) return entries;
   const rank = (entry: T) => usageRank(entry, kind, includeTraditional, source) ?? Infinity;
-  return [...entries].sort((a, b) => rank(a) - rank(b));
+  if (kind !== 'Characters' || source === 'written') return [...entries].sort((a, b) => rank(a) - rank(b));
+  const written = (entry: T) => usageRank(entry, kind, includeTraditional, 'written') ?? Infinity;
+  // Infinity - Infinity is NaN, so compare instead of subtracting.
+  const order = (x: number, y: number) => x === y ? 0 : x < y ? -1 : 1;
+  return [...entries].sort((a, b) => order(rank(a), rank(b)) || order(written(a), written(b)));
 }
 export function kindFromId(id: string): LibraryKind | undefined { const k = id.split(':')[0]; return k === 'Characters' || k === 'Radicals' || k === 'Components' || k === 'Strokes' ? k : undefined; }

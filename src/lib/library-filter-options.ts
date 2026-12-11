@@ -12,6 +12,8 @@ import { matchesStrokeFilter } from './stroke-range';
 export function libraryFilterOptions(entries: readonly LibraryEntry[], kind: LibraryKind, includeTraditional: boolean, usage?: string, strokes = '', usageUpTo = false, strokesUpTo = false, hideRadicals = false, rankSource: RankSource = 'written') {
   const counts = new Set<number>();
   const ranks = new Set<string>();
+  // Records with no rank in the chosen source, counted so the Unranked band can say how many.
+  let unrankedCount = 0;
   for (const entry of entries) {
     if (!includeScript(entry.script, includeTraditional)) continue;
     // The "hide radicals" switch is an applied pick too, so a hidden radical card can never
@@ -23,9 +25,11 @@ export function libraryFilterOptions(entries: readonly LibraryEntry[], kind: Lib
     const strokesOk = matchesStrokeFilter(entry.strokes, strokes, strokesUpTo);
     if (usageOk && entry.strokes) counts.add(entry.strokes);
     if (strokesOk && group) ranks.add(group.value);
+    if (strokesOk && rank === null) unrankedCount += 1;
   }
   return {
     strokes: [...counts].sort((a, b) => a - b),
     ranks: usageGroups(kind).filter(group => ranks.has(group.value)),
+    unrankedCount,
   };
 }

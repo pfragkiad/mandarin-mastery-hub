@@ -6830,7 +6830,13 @@ html[data-display-size] .practice-progress-row .stroke-progress-picture .word-st
 .frequency-source-bar > span { display: block; height: 100%; border-radius: inherit; background: var(--primary); }
 .frequency-source-rank { justify-self: end; font-variant-numeric: tabular-nums; }
 .frequency-source-percent { justify-self: end; color: var(--muted-foreground); font-variant-numeric: tabular-nums; }
-.frequency-source-missing { grid-column: 3 / -1; justify-self: end; color: var(--muted-foreground); }
+.frequency-source-missing { color: var(--muted-foreground); }
+/* Not in this source: a dashed empty track, clearly different from the small sliver every
+   ranked character keeps. */
+.frequency-source.is-unranked .frequency-source-bar { background: none; border: 1px dashed color-mix(in oklab, var(--foreground) 32%, transparent); box-sizing: border-box; }
+/* Unranked rank label on grid cards: stays visible with a dashed outline so it is clear why
+   the card sorts last under the chosen source. */
+.catalog-entry-grid .word-card .component-reuse-label.usage-none { border: 1px dashed color-mix(in oklab, var(--foreground) 32%, transparent); border-radius: 999px; padding-inline: 6px; }
 .frequency-source-note { display: block; }
 .frequency-source-note + .frequency-source-note { margin-top: 6px; }
 .catalog-detail .catalog-facts > .catalog-frequency-fact { flex: 0 1 auto; min-width: 0; }
