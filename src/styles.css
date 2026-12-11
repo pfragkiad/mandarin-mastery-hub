@@ -6826,7 +6826,7 @@ html[data-display-size] .practice-progress-row .stroke-progress-picture .word-st
 .frequency-source-list { display: grid; grid-template-columns: subgrid; grid-column: 1 / -1; row-gap: 2px; }
 .frequency-source { display: grid; grid-template-columns: subgrid; grid-column: 1 / -1; align-items: center; padding: 1px 8px; margin-inline: -8px; border-radius: 8px; }
 .frequency-source.is-active { background: color-mix(in oklab, var(--primary) 10%, transparent); }
-.frequency-source-name { color: var(--muted-foreground); }
+.frequency-source-name { color: var(--muted-foreground); font-size: var(--small-card-pill-size); }
 .frequency-source.is-active .frequency-source-name { color: var(--primary); }
 .frequency-source-bar { display: block; height: 4px; border-radius: 999px; background: color-mix(in oklab, var(--foreground) 12%, transparent); overflow: hidden; }
 .frequency-source-bar > span { display: block; height: 100%; border-radius: inherit; background: var(--primary); }
