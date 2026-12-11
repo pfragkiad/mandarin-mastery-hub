@@ -25,6 +25,12 @@ export const RANK_SOURCES: readonly { id: RankSource; label: string; register: s
 ];
 /** URL value → source; anything else (including the default) is Written. */
 export function parseRankSource(value: unknown): RankSource { return value === 'subtlex' || value === 'chipola' ? value : 'written'; }
+/** Owner-confirmed presentation bands, applied independently to each source's exact rank.
+ * Missing ranks have no category; these words never change measurements or filter bands. */
+export function characterFrequencyBand(rank: number | null): string | null {
+  if (rank === null || !Number.isFinite(rank) || rank < 1) return null;
+  return rank <= 300 ? 'Very common' : rank <= 1000 ? 'Common' : rank <= 3500 ? 'Uncommon' : 'Rare';
+}
 const spoken = (source: RankSource) => source === 'written' ? undefined : usageOrder.data?.characterFrequencySources?.[source];
 /** One character's rank and individual frequency in one source, by exact glyph. Null when the
  * source does not list the glyph (or the data is not loaded): unavailable, never zero. */

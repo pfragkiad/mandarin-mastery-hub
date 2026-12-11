@@ -878,3 +878,6 @@
 - [x] Grid hint Trace/Recall opens the exact containing word card with the clicked character selected; verified both modes from 包子’s 子 hint.
 - [x] Remove Recall's Ready pill; restore hero character hints only at full completion and hide them after Reset or Reset all; 98 focused checks and live single/multi-character flows pass.
 - [x] Collapse Recall's drawer until completion/Reveal without erasing the selected tab; removed artificial trailing space and verified Etymology → Recall → Reveal → Reset at wide and narrow sizes.
+
+# Frequency mockup labels
+- [x] Add rare/common axis labels and confirmed per-source rank words; retain exact individual shares in tooltips. Verified 啥, 的 and missing-source 歼 at 2016/390px; 29 tests pass. New filter image differs from the confirmed word thresholds, so filter and grid labels remain unchanged.

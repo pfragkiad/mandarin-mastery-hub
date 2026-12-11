@@ -6818,10 +6818,12 @@ html[data-display-size] .practice-progress-row .stroke-progress-picture .word-st
 .babelstone-tile > .graphical-relationship { padding: 0 16px 10px; }
 
 /* Character frequency across the three recorded sources (frequency-sources.tsx). One fact in
-   the detail facts row: a row per source sharing one column grid (name, bar, rank, share), so
-   ranks and percentages line up. The grid's chosen source is marked by a soft tint and accent
+   the detail facts row: a row per source sharing one column grid (name, bar, rank, band), so
+   ranks and frequency words line up. The grid's chosen source is marked by a soft tint and accent
    name; an unlisted source keeps its row with an empty bar and a muted note. */
 .frequency-sources { display: grid; grid-template-columns: max-content minmax(48px, 140px) max-content max-content; column-gap: 12px; row-gap: 2px; align-items: center; max-width: 100%; }
+.frequency-source-axis { grid-column: 2; display: flex; justify-content: space-between; color: var(--muted-foreground); font-size: 10px; }
+.frequency-source-list { display: grid; grid-template-columns: subgrid; grid-column: 1 / -1; row-gap: 2px; }
 .frequency-source { display: grid; grid-template-columns: subgrid; grid-column: 1 / -1; align-items: center; padding: 1px 8px; margin-inline: -8px; border-radius: 8px; }
 .frequency-source.is-active { background: color-mix(in oklab, var(--primary) 10%, transparent); }
 .frequency-source-name { color: var(--muted-foreground); }
