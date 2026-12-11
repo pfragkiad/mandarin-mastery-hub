@@ -1,15 +1,15 @@
-import { useRef, type CSSProperties, type ReactNode } from 'react';
-import { useMeaningPlacement } from './use-meaning-placement';
+import { type CSSProperties, type ReactNode } from 'react';
 import type { CharacterScript } from '@/lib/learning-preferences';
 import { DetailExampleReference } from './detail-example-reference';
 import { MeaningText } from './meaning-text';
 import { SourceInfo } from './source-info';
 import { CopyHanzi } from './copy-hanzi';
 
-/** Shared heading for every detail column: the main hanzi first (identity pills at its top
- *  right), then the pinyin line, then the English meaning. Stacking keeps a long phrase from squeezing the translation
- *  into a one-letter-wide column, and the glyph scales down to fit the panel so
- *  a full sentence still reads on one line. */
+/** Shared heading for every detail form: the main hanzi hero on the left, with pinyin, audio
+ *  controls and identity pills consecutively along its top-right line, the bookmark alone at
+ *  the far right, and the translation directly below (wrapping cleanly without the pinyin).
+ *  Long phrases or narrow viewports wrap the right-hand info block cleanly underneath the hero
+ *  so the translation never gets squeezed. */
 export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyin, meaning, meaningNote, script, audio, chartLink, pinyinContent, meaningContent, readingsInMeaning = false, pinyinFallback = 'Pinyin not recorded', meaningFallback = 'No English meaning recorded yet', forms, formSwitch, glyphClassName = '', pill, source, glyphAside, stateControl, layout = 'record' }: {
   /** Recall masks the answer; never expose it through clipboard controls. */
   hideCopy?: boolean;
@@ -55,10 +55,6 @@ export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyi
   meaningFallback?: string;
 }) {
   const traditional = script === 'Traditional';
-  const rowRef = useRef<HTMLDivElement>(null);
-  const readingRef = useRef<HTMLSpanElement>(null);
-  const meaningRef = useRef<HTMLHeadingElement>(null);
-  const placement = useMeaningPlacement(rowRef, readingRef, meaningRef, meaning || meaningFallback);
   const headStyle = { '--detail-chars': String(hanzi.length || 1) } as CSSProperties;
   // A tile holding one glyph is always drawn as a square box (styles.css
   // .catalog-detail-glyph-row > strong[data-single-glyph]): its side follows the glyph size,
@@ -69,7 +65,13 @@ export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyi
   const singleGlyph = Array.from(typeof glyphContent === 'string' ? glyphContent : hanzi).length === 1;
   // Numbered BabelStone IDs/PUA drawings are not copyable lexical hanzi.
   const copyStamp = !hideCopy && /[\p{Script=Han}]/u.test(hanzi) ? <CopyHanzi text={hanzi}/> : null;
-  // Identity and saved state share the heading's right edge, even on pill-less entries.
+  // Identity pills sit immediately after the pinyin + audio controls; the bookmark stays alone
+  // at the far right of the top row.
+  const identityPills = (traditional || pill) && <span className="catalog-detail-pills">
+    {traditional && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}
+    {pill && <span className="catalog-detail-pill">{pill}</span>}
+  </span>;
+  const audioControls = (audio || chartLink) && <span className="catalog-detail-audio-group">{audio}{chartLink}</span>;
   const pillsGroup = (traditional || pill || stateControl) && <span className={`catalog-detail-pills${stateControl ? ' has-state-control' : ''}`}>
     {traditional && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}
     {pill && <span className="catalog-detail-pill">{pill}</span>}
@@ -101,23 +103,26 @@ export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyi
   </div>;
    return <div className="catalog-detail-title">
     <div className="catalog-detail-head" style={headStyle}>
-      {/* Glyph row: the main hanzi (or form tiles) with the record's source ⓘ beside it and the
-          identity pills pushed to the far right, so they keep the heading's top-right corner. */}
+      {/* Hero row: the main hanzi (with optional source ⓘ / aside) on the left; beside it,
+          pinyin + audio + identity pills consecutively on the top line, the bookmark alone at
+          the far right, and the translation directly underneath. */}
       <div className="catalog-detail-glyph-row">
         {forms ?? <strong lang="zh-CN" data-single-glyph={singleGlyph ? '' : undefined} className={[traditional ? 'traditional-character' : '', glyphClassName].filter(Boolean).join(' ') || undefined}>{glyphContent ?? hanzi}{copyStamp}</strong>}
         {source && <SourceInfo inline className="detail-footnote">{source}</SourceInfo>}
         {glyphAside}
-        {pillsGroup}
+        <div className="catalog-detail-info">
+          {(!readingsInMeaning || identityPills || stateControl) && <div className="catalog-detail-top-row">
+            {(!readingsInMeaning || identityPills) && <div className="catalog-detail-pinyin-row">
+              {/* Pinyin and its audio controls stay together, followed directly by identity pills. */}
+              {!readingsInMeaning && <span className="catalog-detail-reading">{pinyinContent ?? <><span className="pinyin">{pinyin || pinyinFallback}</span>{audioControls}</>}</span>}
+              {identityPills}
+            </div>}
+            {stateControl && <span className="catalog-detail-state">{stateControl}</span>}
+          </div>}
+          {meaningContent ?? <h2><MeaningText text={meaning || meaningFallback}/></h2>}
+          {meaningNote && <p className="catalog-detail-meaning-note">{meaningNote}</p>}
+        </div>
       </div>
-      {!readingsInMeaning && <div ref={rowRef} className="catalog-detail-pinyin-row" data-meaning={meaningContent ? undefined : placement}>
-        {/* Pinyin and its audio controls form one unbreakable unit, so a speaker never wraps away from its reading. */}
-        <span ref={readingRef} className="catalog-detail-reading">{pinyinContent ?? <><span className="pinyin">{pinyin || pinyinFallback}</span>{audio}{chartLink}</>}</span>
-        {/* Translation beside the pinyin when it fits, whole on the next line when it fits a full
-            line, otherwise flowing on and wrapping underneath (useMeaningPlacement). */}
-        {!meaningContent && <h2 ref={meaningRef}><MeaningText text={meaning || meaningFallback}/></h2>}
-      </div>}
-      {(meaningContent || readingsInMeaning) && (meaningContent ?? <h2><MeaningText text={meaning || meaningFallback}/></h2>)}
-      {meaningNote && <p className="catalog-detail-meaning-note">{meaningNote}</p>}
     </div>
     {/* Kept outside the head so the head's large-glyph sizing never reaches the switch tiles. */}
     {formSwitch && <div className="catalog-detail-forms">{formSwitch}</div>}

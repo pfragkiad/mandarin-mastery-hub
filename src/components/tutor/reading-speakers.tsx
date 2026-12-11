@@ -54,7 +54,12 @@ export function MultiReadingSpeakers({ spoken, reading, variant, textClassName =
   return <span className="multi-reading" role="group" aria-label={`Readings of ${spoken}`}>
     {parts.map((part, index) => <Fragment key={`${part}-${index}`}>
       {index > 0 && <span className={`multi-reading-separator ${textClassName}`} aria-hidden="true">/</span>}
-      <span className="multi-reading-part"><span className={textClassName}>{index === 0 && prefix ? prefix : ''}{part}</span><GlyphReadingSpeaker spoken={spoken} reading={part} variant={variant} onError={onError}/>{chartFrom && (variant === 'tile' || variant === 'header') && <SoundChartLink reading={part} from={chartFrom} variant={variant}/>}</span>
+      <span className="multi-reading-part">
+        <span className={textClassName}>{index === 0 && prefix ? prefix : ''}{part}</span>
+        {variant === 'header'
+          ? <span className="catalog-detail-audio-group"><GlyphReadingSpeaker spoken={spoken} reading={part} variant={variant} onError={onError}/>{chartFrom && <SoundChartLink reading={part} from={chartFrom} variant={variant}/>}</span>
+          : <><GlyphReadingSpeaker spoken={spoken} reading={part} variant={variant} onError={onError}/>{chartFrom && variant === 'tile' && <SoundChartLink reading={part} from={chartFrom} variant={variant}/>}</>}
+      </span>
     </Fragment>)}
   </span>;
 }
