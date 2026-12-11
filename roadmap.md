@@ -920,3 +920,6 @@
 ## Third pronunciation pace
 - [x] Add shared Normal / Slower / Slowest selection, preserving older saves and using the third pace for recordings and Mandarin speech everywhere.
 - [x] Verified saved Slowest after reload, real 可以 recording naturally completing at 0.5 speed, and 1605/390/320px controls without overflow or page errors; 60 regression tests pass and preview build is clean.
+
+## Sound chart initial subgroups
+- [x] Keep articulation sections and add thin outlined exact-initial groups; verified filtering, sound selection and 2128px/390px layouts; 20 sound-chart tests pass.

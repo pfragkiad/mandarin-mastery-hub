@@ -110,7 +110,11 @@ export function PinyinChart({ data, player, filters, selected, tone: requestedTo
 }) {
   const sorted = useMemo(() => sortSyllables(data.syllables), [data]);
   const visible = useMemo(() => sorted.filter(s => matchesSyllable(s, filters.q) && matchesInitial(s, filters.initial) && matchesFinal(s, filters.final)), [sorted, filters]);
-  const groups = useMemo(() => INITIAL_GROUPS.map(group => ({ ...group, items: visible.filter(s => group.initials.includes(s.initial)) })).filter(g => g.items.length), [visible]);
+  // Subgroups use recorded initials, not spelling prefixes (zh/ch/sh are distinct).
+  // Filtering removes empty subgroups without changing the inventory's tile order.
+  const groups = useMemo(() => INITIAL_GROUPS.map(group => ({ ...group,
+    subgroups: group.initials.map(initial => ({ initial, items: visible.filter(s => s.initial === initial) })).filter(subgroup => subgroup.items.length),
+  })).filter(group => group.subgroups.length), [visible]);
   const active = Boolean(filters.q || filters.initial || filters.final);
   const syllable = selected ? findSyllable(data, selected) : undefined;
   // Resolve the default synchronously from the recorded inventory, never through a
@@ -206,7 +210,7 @@ export function PinyinChart({ data, player, filters, selected, tone: requestedTo
   const backSteps = backTrailSteps(trail, historyPosition().index);
   // Previous/Next in the window walk the cards the grid shows, in grid order;
   // like a grid click they start a fresh Back trail.
-  const ordered = useMemo(() => groups.flatMap(group => group.items), [groups]);
+  const ordered = useMemo(() => groups.flatMap(group => group.subgroups.flatMap(subgroup => subgroup.items)), [groups]);
   const position = syllable ? ordered.findIndex(s => s.base === syllable.base) : -1;
   const step = (index: number) => { const target = ordered[index]; if (!target) return; player.stop(); soundTrail.clear(); revealRef.current = target.base; onSelect(target.base); };
   const closedBase = useRef<string | null>(null);
@@ -237,7 +241,9 @@ export function PinyinChart({ data, player, filters, selected, tone: requestedTo
       </DraftFilterForm>
       {groups.length === 0 ? <div className="record-gap pinyin-absent"><p>No syllable matches this search.</p></div> : groups.map(group => <section key={group.label} className="pinyin-group" aria-label={group.label}>
         <h2 className="pinyin-group-title">{group.label}{group.initials[0] !== null && <span>{group.initials.join(' ')}</span>}</h2>
-        <div className="pinyin-tiles">{group.items.map(s => {
+        {group.subgroups.map(subgroup => <fieldset key={subgroup.initial ?? 'none'} className="pinyin-initial-group">
+          <legend className="pinyin-initial-title">{subgroup.initial ?? 'No initial'}</legend>
+        <div className="pinyin-tiles">{subgroup.items.map(s => {
           const recorded = s.tones.filter(t => hasRecording(data, s.base, t)).length;
           return <button key={s.base} type="button" data-base={s.base} className={`pinyin-tile${s.base === selected ? ' is-selected' : ''}${s.base === recent ? ' is-recent' : ''}`}
             onPointerEnter={() => { if (recent && recent !== s.base) setRecent(null); }} aria-pressed={s.base === selected}
@@ -253,6 +259,7 @@ export function PinyinChart({ data, player, filters, selected, tone: requestedTo
             <TileTones data={data} syllable={s} />
           </button>;
         })}</div>
+        </fieldset>)}
       </section>)}
     </div>
     {/* The chosen syllable always opens in the floating window (the same top-anchored

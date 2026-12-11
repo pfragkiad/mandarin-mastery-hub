@@ -3327,6 +3327,8 @@ html[data-display-size='comfortable'] .practice-intro .practice-meaning:has(> .p
    margin; give the wrapper the same gap so the first syllable group never touches Filters. */
 .pinyin-chart-main .mobile-library-filters { margin-bottom: 18px; }
 .pinyin-group { margin-bottom: 22px; }
+.pinyin-initial-group { min-width: 0; margin: 0 0 12px; padding: 8px 12px 12px; border: 1px solid var(--border); border-radius: var(--form-radius); }
+.pinyin-initial-title { padding-inline: 6px; font-size: var(--ui-label-size); font-weight: 600; color: var(--terracotta); }
 .pinyin-group-title { display: flex; align-items: baseline; gap: 10px; font-size: 10px; letter-spacing: 1.4px; text-transform: uppercase; font-weight: 600; color: var(--muted-foreground); margin-bottom: 10px; }
 .pinyin-group-title span { letter-spacing: .5px; text-transform: none; font-weight: 400; font-size: 12px; color: var(--terracotta); }
 .pinyin-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); gap: 8px; }
