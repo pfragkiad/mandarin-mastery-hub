@@ -18,6 +18,12 @@ The HSK and audio importers use `scripts/vocabulary-store.mjs` or
 `scripts/vocabulary_store.py` to read and write the same shape. A `.json` path
 passed to an importer remains a single combined file. Preserve record IDs,
 source metadata, examples, and CDN audio attachments when updating the data.
+Empirical word frequencies are a separate lazily fetchable runtime sidecar,
+`public/data/word-frequency.json`, generated from exact recorded word headwords
+and unchanged record IDs. HSK levels/indices stay curriculum metadata. After
+vocabulary/index changes, regenerate with `python scripts/import-word-frequency.py --write`
+and verify with `--check`; see [the word-frequency contract](../../../public/data/WORD_FREQUENCY.md).
+This import does not add fields to these lexical records or implement frontend behavior.
 See the [HSK handoff guide](../../../importer/hsk/README.md) and
 [importer guide](../../../scripts/README.md).
 

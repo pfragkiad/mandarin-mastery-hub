@@ -2,3 +2,5 @@
 *.csv -text
 stats.json -text
 comparison.md -text
+word-import.json -text
+word-import.md -text

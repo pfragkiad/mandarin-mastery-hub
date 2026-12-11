@@ -11,6 +11,7 @@ Start with [catalog.md](public/data/catalog.md) for the split glyph catalogue, J
 | Directory | Usage guide |
 | --- | --- |
 | `public/data/` | [Public JSON datasets and lazy sidecars](public/data/README.md) |
+| `public/data/word-frequency.json` | [Independent SUBTLEX/Chipola word-frequency handoff](public/data/WORD_FREQUENCY.md), separate from HSK curriculum metadata |
 | `src/data/` | [Data imported through TypeScript](src/data/README.md) |
 | `src/assets/mnemonics/` | [Memory pictures and their naming](src/assets/mnemonics/README.md) |
 | `importer/data/` | [Importer-only source inputs](importer/data/README.md) |

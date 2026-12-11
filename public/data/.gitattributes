@@ -4,3 +4,4 @@ character-hsk-examples.json -text
 character-tatoeba-examples.json -text
 character-sentence-index.json -text
 usage-order.json -text
+word-frequency.json -text

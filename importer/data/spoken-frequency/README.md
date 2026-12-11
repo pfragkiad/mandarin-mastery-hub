@@ -18,6 +18,9 @@ Offline generator: [build-spoken-frequency.py](../../../scripts/build-spoken-fre
 The character-only [runtime importer](../../../scripts/import-character-frequency-sources.py)
 shares its checksum verification and source parsers, updating the existing
 [usage-order.json](../../../public/data/usage-order.json) with all three sources.
+The [word-frequency importer](../../../scripts/import-word-frequency.py) uses the
+same verified parsers for a separate, exact-vocabulary [runtime handoff](../../../public/data/WORD_FREQUENCY.md)
+containing only SUBTLEX and Chipola word measurements, including verbs.
 Results and their column contract: [reports/spoken-frequency](../../../reports/spoken-frequency/README.md).
 The upstream archives are verified in memory; the five extracted members are
 preserved byte-for-byte, including their original encodings and line endings.
@@ -30,6 +33,7 @@ From the repository root:
 ```sh
 python scripts/build-spoken-frequency.py --download --write
 python scripts/import-character-frequency-sources.py --write
+python scripts/import-word-frequency.py --write
 python scripts/build-spoken-frequency.py --write
 python scripts/import-character-frequency-sources.py --check
 python scripts/build-spoken-frequency.py --check
@@ -55,8 +59,9 @@ Attribution and reuse:
   not assumed. The GitHub README's advertised Releases page was empty, so OSF is
   the preserved source.
 
-Raw source inputs and word rankings remain offline. The owner-requested character
-import retains the source attribution/reuse status in the public JSON; it does
+Raw source inputs and complete word rankings remain offline; exact app word
+matches are exported separately to `public/data/word-frequency.json`. Both the
+character and word imports retain attribution/reuse status in the public JSON; this does
 not assert a new license or resolve the source notices above. Preserve the
 existing Jun Da data and component/radical exposure method; these sources do not
 supply standalone component/radical frequencies. Frontend changes require an

@@ -1,6 +1,6 @@
 # Spoken-frequency dataset comparison
 
-Source snapshot: 2026-12-11. Offline analysis; character data is also available in the existing usage-order.json. Frontend behavior is unchanged.
+Source snapshot: 2026-12-11. Offline analysis; character data is also available in usage-order.json and exact vocabulary word matches in word-frequency.json. These data imports do not implement frontend behavior.
 
 Both sources provide **character and word tables**. Character counts include occurrences inside words; word counts follow each source's segmentation. Never use one as the other.
 
@@ -74,7 +74,7 @@ Character bindings refer to raw Characters catalogue rows; pure component presen
 - Chipola's paper abstract reports 41.7 million characters. The downloaded character table sums to 46,679,524; its supplied perMILL values agree with that sum. Use the table denominator, not the abstract estimate.
 - Chipola_char.csv is not sorted by numeric frequency. Source row positions are not character ranks.
 - Subtitles and podcasts approximate spoken exposure; neither is a representative sample of all spontaneous conversation.
-- Word rankings remain offline. Character ranks are separately imported into the existing public/data/usage-order.json; source reuse notices remain attached and do not assert additional permissions.
+- Complete word rankings remain offline; exact vocabulary word matches are separately exported to public/data/word-frequency.json. Character ranks are imported into usage-order.json. Source reuse notices remain attached and do not assert additional permissions.
 
 SUBTLEX context counts refer to 6,243 films/episodes; Chipola counts refer to 5,175 transcript rows. Their context percentages describe different sampling units and should not be pooled.
 

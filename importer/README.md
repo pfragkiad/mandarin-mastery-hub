@@ -3,8 +3,11 @@
 The [spoken-frequency snapshots](data/spoken-frequency/README.md) preserve separate
 SUBTLEX-CH and Chipola character/word tables for the [offline ranking comparison](../reports/spoken-frequency/README.md).
 The character-only import augments the existing `public/data/usage-order.json`
-with independent Written, SUBTLEX and Chipola measurements; word tables remain
-offline and frontend ranking behavior is unchanged. See the [runtime contract](../public/data/README.md#three-character-frequency-sources).
+with independent Written, SUBTLEX and Chipola measurements. The word-only importer
+exports exact existing Vocabulary matches to `public/data/word-frequency.json`
+with SUBTLEX/Chipola word ranks; complete source tables remain offline. These data
+imports do not change frontend behavior. See the [character contract](../public/data/README.md#three-character-frequency-sources)
+and [word contract](../public/data/WORD_FREQUENCY.md).
 
 Store importer-only source files under `importer/data/`, grouped by dataset. Importer scripts currently remain under `scripts/`; generated application data remains under `public/data/` or `src/data/` according to its loading method. Standalone analysis reports and notes remain under `reports/`.
 
