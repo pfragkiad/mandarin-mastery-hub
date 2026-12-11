@@ -16,6 +16,7 @@ import { HintGlyphs, LessonHintsProvider } from './lesson-hints';
 import { ROUND_SIZES, mixedRound } from '@/lib/pinyin-round';
 import { MeaningText } from './meaning-text';
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { WORD_RANK_SOURCES, WORD_USAGE_GROUPS, defaultWordRankSource, parseWordRankSource, parseWordUsageFilter, wordFrequencyStore, wordRank, wordRankMaximum, wordRankMatches, wordUsageGroupLabel } from '@/lib/word-frequency';
 import { useFlashcardSession, type FlashCard } from './flashcard-session';
 import { detailTrail } from '@/lib/detail-trail';
 import { RotateCcw, Volume2, Check, X, Play, Target, BookText, Bookmark, BookOpen } from 'lucide-react';
@@ -53,7 +54,7 @@ const FINISH_PAUSE_MS = 450;
 const idiomBandRangeLabel = (band: IdiomRankClass) => `${band.from.toLocaleString('en-US')}–${band.to.toLocaleString('en-US')}`;
 
 export function FlashcardsPage({ category: controlledCategory, collection: controlledCollection, subtopic: controlledSubtopic, level: controlledLevel, pos: controlledPos, usage: controlledUsage, strokes: controlledStrokes, saved: controlledSaved, usageUpTo: controlledUsageUpTo, strokesUpTo: controlledStrokesUpTo, style: controlledStyle, course: controlledCourse, lesson: controlledLesson, lessons: controlledLessons, lessonContent: controlledLessonContent, rank: controlledRank, onFiltersChange }: Partial<FlashcardFilters> & { onFiltersChange?: (filters: FlashcardFilters) => void } = {}) {
-  const { items, preferences, saved, toggleSaved, catalogVersion, ensureVocabulary, ensureSentencePhrases } = useWorkspace();
+  const { items, preferences, saved, toggleSaved, catalogVersion, wordFrequencyVersion, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency } = useWorkspace();
   const wantedLevels = !controlledCourse && !controlledLesson && controlledCategory !== 'Phrases' && controlledLevel && controlledLevel !== 'All levels' ? parseSelectedLevels(controlledLevel) : undefined;
   const wantedKey = wantedLevels?.join(',') ?? '';
   useEffect(() => { ensureVocabulary?.(wantedLevels); }, [ensureVocabulary, wantedKey]);
@@ -63,10 +64,12 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
   const applied: FlashcardFilters = { category: controlledCategory ?? localFilters.category, collection: controlledCollection ?? localFilters.collection ?? '', subtopic: controlledSubtopic ?? localFilters.subtopic ?? '', level: controlledLevel ?? localFilters.level, pos: controlledPos ?? localFilters.pos, usage: controlledUsage ?? localFilters.usage, strokes: controlledStrokes ?? localFilters.strokes, saved: controlledSaved ?? localFilters.saved, usageUpTo: controlledUsageUpTo ?? localFilters.usageUpTo, strokesUpTo: controlledStrokesUpTo ?? localFilters.strokesUpTo, style: controlledStyle ?? localFilters.style, course: controlledCourse ?? localFilters.course, lesson: controlledLesson ?? localFilters.lesson, lessons: controlledLessons ?? localFilters.lessons, lessonContent: controlledLessonContent ?? localFilters.lessonContent, rank: controlledRank ?? localFilters.rank };
   // Rank source for a filter set: only Characters have spoken-source ranks; absent = Preferences default.
   const rankSourceOf = (f: Pick<FlashcardFilters, 'rank'>, refKind: LibraryKind | undefined) => kindRankSource(refKind, f.rank ?? preferences.rankSource);
+  const wordRankSourceOf = (f: Pick<FlashcardFilters, 'rank'>) => parseWordRankSource(f.rank, defaultWordRankSource(preferences.wordRankSource));
   const { category, level, pos, usage, strokes, usageUpTo, strokesUpTo } = applied;
   useEffect(() => {
     if (category === 'Phrases') ensureSentencePhrases?.();
-  }, [category, ensureSentencePhrases]);
+    if (category === 'Words') ensureWordFrequency?.();
+  }, [category, ensureSentencePhrases, ensureWordFrequency]);
   // Custom course-lesson collection: when `applied.course` is set (without legacy single `lesson`),
   // load the selected lessons' Vocabulary and/or Key expressions as the flashcard deck.
   const customCourseId = applied.category === 'Course' ? applied.course || allCourses[0]?.id || '' : '';
@@ -212,14 +215,16 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
       if (vocabKind === 'idiom') {
         base = filterIdioms(idiomWords, idiomRankClasses, '', f.usage || ALL_IDIOM_BANDS, 'All words', [], false, false, f.usageUpTo === '1', f.collection || 'All collections', f.subtopic || ALL_SUBTOPICS);
       } else {
-        base = items.filter(w => vocabularyKind(w) === vocabKind && matchesTopic(w, f.collection || '') && inSubtopic(w, f.subtopic || ALL_SUBTOPICS) && matchesLevel(w.level, f.level) && (f.pos === 'All types' || partOfSpeechList(w).includes(f.pos)) && matchesPhraseStyle(w.entry, fStyle));
+        const wordUsage = vocabKind === 'word' ? parseWordUsageFilter(f.usage) : undefined;
+        const wordSource = wordRankSourceOf(f);
+        base = items.filter(w => vocabularyKind(w) === vocabKind && (!wordUsage || !wordFrequencyStore.loaded || wordRankMatches(wordRank(w, wordSource), wordUsage, f.usageUpTo === '1')) && matchesTopic(w, f.collection || '') && inSubtopic(w, f.subtopic || ALL_SUBTOPICS) && matchesLevel(w.level, f.level) && (f.pos === 'All types' || partOfSpeechList(w).includes(f.pos)) && matchesPhraseStyle(w.entry, fStyle));
       }
     }
     const inLesson = lessonIds(f);
     if (inLesson) base = base.filter(card => inLesson.has(card.id));
     return savedFilter ? base.filter(card => saved.includes(card.id)) : base;
   };
-  const poolDeps = [applied.rank, preferences.rankSource, items, idiomWords, idiomRankClasses, category, collection, subtopic, level, pos, savedOnly, saved, usage, strokes, usageUpTo, strokesUpTo, style, course, lesson, preferences.includeTraditional, catalogVersion, useCourseCollection, courseDeck, useSavedCollection];
+  const poolDeps = [applied.rank, preferences.rankSource, preferences.wordRankSource, wordFrequencyVersion, items, idiomWords, idiomRankClasses, category, collection, subtopic, level, pos, savedOnly, saved, usage, strokes, usageUpTo, strokesUpTo, style, course, lesson, preferences.includeTraditional, catalogVersion, useCourseCollection, courseDeck, useSavedCollection];
   const pool = useMemo(() => useSavedCollection ? [...new Map(flashcardKinds.flatMap(k => poolFor({ category: k.value, collection: '', level: 'All levels', pos: 'All types', usage: '', strokes: '' }, true)).map(c => [c.id, c])).values()] : useCourseCollection ? (savedOnly ? courseDeck.filter(c => saved.includes(c.id)) : courseDeck) : poolFor({ ...applied, style, course, lesson }, savedOnly), poolDeps);
   // Count shown on the Saved half of the All/Saved switch: bookmarks in this category.
   const savedCount = useMemo(() => useCourseCollection ? courseDeck.filter(c => saved.includes(c.id)).length : poolFor({ ...applied, style, course, lesson }, true).length, poolDeps);
@@ -259,7 +264,7 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
     const selectedLevels = parseSelectedLevels(level);
     const parts = useSavedCollection ? ['Saved collection', direction === 'zh' ? 'Chinese → English' : 'English → Chinese'] : useCourseCollection
       ? [...(savedOnly ? ['Saved'] : []), courseCollectionSummary(customCourseId, customLessonIds, customLessonContent), direction === 'zh' ? 'Chinese → English' : 'English → Chinese']
-      : [...(savedOnly ? ['Saved'] : []), flashcardKindLabel(category), ...(!isReference && collection ? [collection] : []), ...(!isReference && subtopicLabel ? [subtopicLabel] : []), ...(!isReference && selectedLevels.length ? [selectedLevels.join(', ')] : []), ...(!isReference && pos !== 'All types' ? [pos] : []), ...(style ? [style] : []), ...(course ? [courseLabel(course)] : []), ...(lesson ? [lessonDeckTitle(lesson) ?? lesson] : []), ...(idiomBand ? [usageUpTo === '1' ? `Rank 1–${idiomBand.to.toLocaleString('en-US')}` : `Rank ${idiomBandRangeLabel(idiomBand)}`] : []), ...(refKind && groupInfo ? [usageUpTo === '1' && groupInfo.value !== UNRANKED ? `Rank 1–${groupInfo.max.toLocaleString('en-US')}` : usageGroupLabel(groupInfo, refKind, preferences.includeTraditional, rankSourceOf(applied, refKind))] : []), ...(refKind === 'Characters' && rankSourceOf(applied, refKind) !== 'written' ? [RANK_SOURCES.find(item => item.id === rankSourceOf(applied, refKind))?.label ?? ''] : []), ...(refKind && strokes ? [formatStrokeRangeLabel(strokes, strokesUpTo === '1')] : []), direction === 'zh' ? 'Chinese → English' : 'English → Chinese'];
+      : [...(savedOnly ? ['Saved'] : []), flashcardKindLabel(category), ...(!isReference && collection ? [collection] : []), ...(!isReference && subtopicLabel ? [subtopicLabel] : []), ...(!isReference && selectedLevels.length ? [selectedLevels.join(', ')] : []), ...(!isReference && pos !== 'All types' ? [pos] : []), ...(style ? [style] : []), ...(course ? [courseLabel(course)] : []), ...(lesson ? [lessonDeckTitle(lesson) ?? lesson] : []), ...(idiomBand ? [usageUpTo === '1' ? `Rank 1–${idiomBand.to.toLocaleString('en-US')}` : `Rank ${idiomBandRangeLabel(idiomBand)}`] : []), ...(category === 'Words' && usage ? (() => { const wg = WORD_USAGE_GROUPS.find(g => g.value === usage); return wg ? [usageUpTo === '1' && wg.value !== UNRANKED && Number.isFinite(wg.max) ? `Rank 1–${wg.max.toLocaleString('en-US')}` : wg.label] : []; })() : []), ...(category === 'Words' && wordRankSourceOf(applied) !== defaultWordRankSource(preferences.wordRankSource) ? [WORD_RANK_SOURCES.find(item => item.id === wordRankSourceOf(applied))?.label ?? ''] : []), ...(refKind && groupInfo ? [usageUpTo === '1' && groupInfo.value !== UNRANKED ? `Rank 1–${groupInfo.max.toLocaleString('en-US')}` : usageGroupLabel(groupInfo, refKind, preferences.includeTraditional, rankSourceOf(applied, refKind))] : []), ...(refKind === 'Characters' && rankSourceOf(applied, refKind) !== 'written' ? [RANK_SOURCES.find(item => item.id === rankSourceOf(applied, refKind))?.label ?? ''] : []), ...(refKind && strokes ? [formatStrokeRangeLabel(strokes, strokesUpTo === '1')] : []), direction === 'zh' ? 'Chinese → English' : 'English → Chinese'];
     const customRange = parseRankRange(usage);
     return [...parts, ...(customRange ? [`Rank ${rankRangeLabel(customRange)}`] : [])].join(' · ');
   };
@@ -342,6 +347,11 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
             {facets.styles.length > 0 && <GameField label="Sentence style"><FilterSelect ariaLabel="Sentence style" value={draft.style ?? ''} onValueChange={v => patch({ style: v || undefined })} items={[{ value: '', label: 'All styles' }, ...facets.styles.map(st => ({ value: st, label: st }))]} /></GameField>}
           </>}
         {/* Rank filter retains its exact recorded groups; stroke count uses a dual-thumb range. */}
+        {draft.category === 'Words' && <FrequencyRangeControl value={parseWordUsageFilter(draft.usage) ?? ''} upTo={draft.usageUpTo === '1'}
+          source={{ value: wordRankSourceOf(draft), defaultValue: defaultWordRankSource(preferences.wordRankSource), sources: WORD_RANK_SOURCES, onChange: next => patch({ rank: next === defaultWordRankSource(preferences.wordRankSource) ? undefined : next }) }}
+          groups={WORD_USAGE_GROUPS.map(group => ({ ...group, label: wordUsageGroupLabel(group, wordRankSourceOf(draft)) }))}
+          maxRank={wordRankMaximum(wordRankSourceOf(draft))}
+          onChange={(usage, upTo) => patch({ usage, usageUpTo: upTo ? '1' : undefined })}/>}
         {draftIdiom && <FrequencyRangeControl scale="idiom" value={draft.usage === ALL_IDIOM_BANDS ? '' : draft.usage} upTo={draft.usageUpTo === '1'} allowUnranked={false}
           groups={idiomRankClasses.map(c => ({ value: c.id, min: c.from, max: c.to, label: `${idiomBandRangeLabel(c)} · ${c.cumulativePct.toFixed(1)}%` }))}
           maxRank={Math.max(0, ...idiomWords.map(word => word.idiomMeta?.rank ?? 0))}

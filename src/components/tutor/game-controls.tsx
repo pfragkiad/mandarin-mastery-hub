@@ -1,6 +1,6 @@
 import { createContext, useContext, useId, useState, type ReactNode } from 'react';
 import { RankSourceSegments, type RankSourceControl } from './frequency-sources';
-import { RANK_SOURCES } from '@/lib/usage-frequency';
+import { RANK_SOURCES, type RankSource } from '@/lib/usage-frequency';
 import * as SliderPrimitive from '@radix-ui/react-slider';
 import { Check, ChevronDown, SlidersHorizontal } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -118,9 +118,9 @@ export type GameRankGroup = { value: string; label: string; min: number; max: nu
  * inside them, exactly like the rank labels on the cards they filter.
  * `source` (Characters only) merges the rank-source choice into this filter: its segments
  * sit at the top of the panel and a non-default source is named on the trigger. */
-export function FrequencyRangeControl({ value, upTo = false, groups, maxRank, allowUnranked = true, labelled = true, scale = 'default', source, onChange }: {
+export function FrequencyRangeControl<S extends string = RankSource>({ value, upTo = false, groups, maxRank, allowUnranked = true, labelled = true, scale = 'default', source, onChange }: {
   value: string; upTo?: boolean; groups: readonly GameRankGroup[]; maxRank: number;
-  allowUnranked?: boolean; labelled?: boolean; scale?: 'default' | 'idiom'; source?: RankSourceControl | undefined; onChange: (value: string, upTo: boolean) => void;
+  allowUnranked?: boolean; labelled?: boolean; scale?: 'default' | 'idiom'; source?: RankSourceControl<S> | undefined; onChange: (value: string, upTo: boolean) => void;
 }) {
   const [advanced, setAdvanced] = useState(false);
   const advancedId = useId();
@@ -146,7 +146,8 @@ export function FrequencyRangeControl({ value, upTo = false, groups, maxRank, al
   const groupTone = (g: GameRankGroup) => g.value === 'unranked' ? undefined : rankTierClass(g.max, scale);
   const customTone = custom ? rankTierClass(custom.max, scale) : undefined;
   const summaryTone = custom ? customTone : group && group.value !== 'unranked' ? rankTierClass(group.max, scale) : undefined;
-  const sourceBadge = source && source.value !== (source.defaultValue ?? 'written') ? RANK_SOURCES.find(item => item.id === source.value)?.label : undefined;
+  const sourceOptions = source?.sources ?? RANK_SOURCES;
+  const sourceBadge = source && source.value !== (source.defaultValue ?? sourceOptions[0]?.id ?? 'written') ? sourceOptions.find(item => item.id === source.value)?.label : undefined;
   return <GameRangeDisclosure label="Rank" summary={summary} active={Boolean(value)} labelled={labelled} badge={sourceBadge}
     {...(summaryTone ? { summaryClass: summaryTone } : {})}>
     <div className={`stroke-range-card${value ? ' is-active' : ''}`}>
@@ -154,7 +155,7 @@ export function FrequencyRangeControl({ value, upTo = false, groups, maxRank, al
         {/* Clear appears only while a range is drafted; All ranks has nothing to clear. */}
         {value ? <Button type="button" variant="ghost" className="stroke-range-any" onClick={() => onChange('', false)}>Clear</Button> : null}
       </div>
-      {source && <GameField label="Source"><RankSourceSegments value={source.value} onChange={source.onChange}/></GameField>}
+      {source && <GameField label="Source"><RankSourceSegments<S> value={source.value} {...(source.sources ? { sources: source.sources } : {})} onChange={source.onChange}/></GameField>}
       <GameField label="Frequency"><FilterSelect ariaLabel="Frequency" value={value} onValueChange={v => onChange(v, false)}
         items={[{ value: '', label: 'All ranks' }, ...groups.map(g => { const tone = groupTone(g); return { value: g.value, label: g.label, ...(tone ? { className: tone } : {}) }; }), ...(custom ? [{ value, label: `Rank ${rankRangeLabel(custom)}`, ...(customTone ? { className: customTone } : {}) }] : [])]}/></GameField>
       {group && group.value !== 'unranked' && <FilterWideningToggle active={upTo} onToggle={() => onChange(value, !upTo)} label="+ lower ranks" title="Also include every more frequent rank above the selected group"/>}

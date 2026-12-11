@@ -1,6 +1,6 @@
 import { isPlainCardDoubleClick } from './card-peek';
 import { MeaningText } from './meaning-text';
-import { useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
+import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { RecallHeadword, recallHeadwordComplete } from './practice-header';
 import { Volume2, Quote } from 'lucide-react';
 import { Link } from '@tanstack/react-router';
@@ -33,8 +33,10 @@ import { CardViewTabs, useCardView, useEmptyUsage } from './card-view';
 import { StrokesPage } from './writing-practice';
 import { WordIdentityPills, wordHskPill, SentenceStylePill } from './word-identity-pills';
 import { UsageLabel } from './usage-label';
+import { WordFrequencySources, WordFrequencySourcesLabel } from './frequency-sources';
 import { SourceInfo } from './source-info';
 import { formatUsagePercentage } from '@/lib/usage-frequency';
+import { defaultWordRankSource, wordFrequencyStore, wordRank, type WordRankSource } from '@/lib/word-frequency';
 import { idiomRankBandLabel } from '@/lib/idioms';
 import { wordInk, wordRadicalNumber } from '@/lib/card-ink';
 import { useSideFit } from './use-side-fit';
@@ -93,7 +95,7 @@ function useCardHintGlyph(word: Word, pairing: ReturnType<typeof usePhrasePairin
 /** Always the unified record card (its URL carries the card's face): the Usage | Learn &
  *  Practice switch, the shared Strokes | Decomposition | Etymology drawer and the Print sheet
  *  footer (card-view.tsx, StrokesPage `embedded`). There is no other word detail layout. */
-export function WordDetailContent({ word, onNavigate }: { word: Word; onNavigate?: () => void }) {
+export function WordDetailContent({ word, onNavigate, rankSource }: { word: Word; onNavigate?: () => void; /** The grid's chosen word frequency source; its row is marked in the Frequency block. */ rankSource?: WordRankSource | undefined }) {
   const card = useCardView();
   // An empty Usage face (nothing recorded to show) opens Learn & Practice directly.
   const usage = useEmptyUsage(word.id);
@@ -113,7 +115,11 @@ export function WordDetailContent({ word, onNavigate }: { word: Word; onNavigate
   const source = audioCandidates(request)[0]?.label ?? 'Browser TTS';
   const hasRecording = audioCandidates(request).some(c => c.kind === 'recording');
   const audioAvailable = usePronunciationAvailability(hasRecording, word.pinyin);
-  const { saved, toggleSaved, preferences } = useWorkspace();
+  const { saved, toggleSaved, preferences, wordFrequencyVersion, ensureWordFrequency } = useWorkspace();
+  const isWordRecord = vocabularyKind(word) === 'word';
+  useEffect(() => { if (isWordRecord) ensureWordFrequency(); }, [isWordRecord, ensureWordFrequency]);
+  const activeWordSource = rankSource ?? defaultWordRankSource(preferences.wordRankSource);
+  const showWordFrequency = isWordRecord && wordFrequencyStore.loaded && wordFrequencyVersion >= 0;
   const bookmarked = saved.includes(word.id);
   const listen = async (preferTts = false) => { const r = await playPronunciation(request, preferences.slow, preferTts); setAudioError(audioMessage(r)); setCanTts(!r.ok && r.canUseTts); };
   const close = onNavigate ?? (() => {});
@@ -159,9 +165,10 @@ export function WordDetailContent({ word, onNavigate }: { word: Word; onNavigate
     {audioError && <p role="status" className="library-note">{audioError}{canTts && <> <Button variant="link" size="sm" className="h-auto p-0" onClick={() => listen(true)}>Use Browser TTS</Button></>}</p>}
     {/* Facts use the grid's and filters' names: the HSK level lives in the top-right pill, so the
         row reads Part of speech and Topic(s); only records without an HSK pill keep a Level fact. */}
-    {(showType || topics.length > 0 || (!hskPill && word.level) || idiom) && <dl className="catalog-facts">
+    {(showType || topics.length > 0 || (!hskPill && word.level) || idiom || showWordFrequency) && <dl className="catalog-facts">
       {idiom && <div><dt className="catalog-rank-label">Frequency rank<SourceInfo inline className="detail-footnote">Corpus frequency rank · THUOCL chengyu frequency list · Percentage is the cumulative share of idiom occurrences up to this rank.</SourceInfo></dt><dd><UsageLabel rank={idiom.rank} scale="idiom" groupLabel={idiomBand}/></dd></div>}
       {idiom?.cumPct != null && <div><dt>Corpus frequency</dt><dd>{formatUsagePercentage(idiom.cumPct)}</dd></div>}
+      {showWordFrequency && <div className="catalog-frequency-fact"><WordFrequencySourcesLabel/><dd><WordFrequencySources word={word} active={activeWordSource}/></dd></div>}
       {!hskPill && !idiom && word.level && <div><dt>Level</dt><dd className="catalog-record-value">{word.level}</dd></div>}
       {showType && <div><dt>Part of speech</dt><dd className="catalog-record-value">{word.type}</dd></div>}
       {topics.length > 0 && <div><dt>{topics.length > 1 ? 'Topics' : 'Topic'}</dt><dd className="catalog-record-value">{topics.join(' · ')}</dd></div>}
@@ -234,7 +241,7 @@ export function wordTileFit(hanzi: string): { lines: 1 | 2; style: CSSProperties
 // with the caller's own row (section link + shuffle); body and footer stay the exact grid card.
 // `hideInternetSearch` (Start's random tone-pair card) drops the external example-search link
 // from the footer while leaving every other card action, including the preference, untouched.
-export function WordCard({ word, list = false, initiallyOpen = false, open: controlledOpen, onOpenChange, revealed = false, hidePractice = false, hideInternetSearch = false, onDetails, header }: { word: Word; list?: boolean; initiallyOpen?: boolean; open?: boolean; onOpenChange?: (open: boolean) => void; revealed?: boolean; hidePractice?: boolean; hideInternetSearch?: boolean; onDetails?: () => void; header?: ReactNode }) {
+export function WordCard({ word, list = false, initiallyOpen = false, open: controlledOpen, onOpenChange, revealed = false, hidePractice = false, hideInternetSearch = false, onDetails, header, rankSource }: { word: Word; list?: boolean; initiallyOpen?: boolean; open?: boolean; onOpenChange?: (open: boolean) => void; revealed?: boolean; hidePractice?: boolean; hideInternetSearch?: boolean; onDetails?: () => void; header?: ReactNode; /** Words grid: the source whose rank the card shows. */ rankSource?: WordRankSource | undefined }) {
   const [internalOpen, setInternalOpen] = useState(initiallyOpen);
   const open = controlledOpen ?? internalOpen;
   const setOpen = onOpenChange ?? setInternalOpen;
@@ -242,7 +249,8 @@ export function WordCard({ word, list = false, initiallyOpen = false, open: cont
   const source = audioCandidates(request)[0]?.label ?? 'Browser TTS';
   const hasRecording = audioCandidates(request).some(c => c.kind === 'recording');
   const audioAvailable = usePronunciationAvailability(hasRecording, word.pinyin);
-  const { saved, toggleSaved, preferences } = useWorkspace();
+  const { saved, toggleSaved, preferences, wordFrequencyVersion } = useWorkspace();
+  const activeWordSource = rankSource ?? defaultWordRankSource(preferences.wordRankSource);
   const bookmarked = saved.includes(word.id);
   const listen = async () => { await playPronunciation(request, preferences.slow); };
   // Word and phrase cards use the same top-row labels in Compact and Comfortable;
@@ -304,7 +312,7 @@ export function WordCard({ word, list = false, initiallyOpen = false, open: cont
   // step; the rest use the font steps alone.
   const rowRef = useRef<HTMLSpanElement>(null);
   const footerRef = useRef<HTMLDivElement>(null);
-  useCardTopRowFit(rowRef, radicalNumber !== undefined, [word.id, word.type, idiomTopicLabel, phraseTopicLabel, word.hskId, hskLevel, word.script, wordStyleTop, preferences.libraryView, preferences.font, preferences.pinyin, preferences.meaning]);
+  useCardTopRowFit(rowRef, radicalNumber !== undefined, [word.id, word.type, idiomTopicLabel, phraseTopicLabel, word.hskId, hskLevel, word.script, wordStyleTop, preferences.libraryView, preferences.font, preferences.pinyin, preferences.meaning, wordFrequencyVersion, activeWordSource]);
   // The button row gets its own, independent attempt: a smaller button font before Recall and
   // the bookmark drop to a second line.
   useCardFooterFit(footerRef, [word.id, word.type, word.hskId, hskLevel, word.script, wordStyleTop, comfortableView, preferences.libraryView, preferences.font, preferences.pinyin, preferences.meaning]);
@@ -315,7 +323,7 @@ export function WordCard({ word, list = false, initiallyOpen = false, open: cont
   return <><article data-entry-id={word.id} className={`word-card ${hasSideRail ? 'has-side-rail' : ''} ${wordStyleTop ? 'headword-card' : ''} ${comfortableWord ? 'comfortable-word-card' : ''} ${list ? 'word-list-item' : ''} ${ink ? `${ink} card-ink` : ''} ${open ? 'is-selected' : ''} ${revealed ? 'is-revealed' : ''}`} onDoubleClick={event => { if (onDetails && isPlainCardDoubleClick(preferences.cardReveal, event.target)) onDetails(); }}>
     {/* Word cards (Compact and Comfortable): the top row shows the HSK/identity pills on the left;
         lesson/sentence indicators sit in the right side rail above the bookmark. */}
-    {header !== undefined ? header : <div className="word-card-top"><span className="word-level-wrap" ref={rowRef}>{levelLabel && <span className="word-level">{levelLabel}</span>}{phraseTopicLabel && <CardTopMeta lead={!levelLabel}><span className="card-top-pos">{phraseTopicLabel}</span></CardTopMeta>}<WordIdentityPills word={word}/>{vocabularyKind(word) === 'idiom' && idiomTopicLabel && <CardTopMeta><span className="card-top-pos">{idiomTopicLabel}</span></CardTopMeta>}</span></div>}
+    {header !== undefined ? header : <div className="word-card-top"><span className="word-level-wrap" ref={rowRef}>{levelLabel && <span className="word-level">{levelLabel}</span>}{phraseTopicLabel && <CardTopMeta lead={!levelLabel}><span className="card-top-pos">{phraseTopicLabel}</span></CardTopMeta>}<WordIdentityPills word={word}/>{headword && wordFrequencyStore.loaded && <UsageLabel rank={wordRank(word, activeWordSource)} source={activeWordSource} compact/>}{vocabularyKind(word) === 'idiom' && idiomTopicLabel && <CardTopMeta><span className="card-top-pos">{idiomTopicLabel}</span></CardTopMeta>}</span></div>}
     <Button ref={bodyRef} variant="ghost" className="word-open" onClick={() => setOpen(true)} aria-label={`Study ${word.hanzi}`}><span className="word-character">{preferences.pinyin && <span className="pinyin"><span className="pinyin-text">{pairing.pinyinText ?? word.pinyin}</span><TileSpeaker available={audioAvailable} hasRecording={hasRecording} label={`Listen to ${word.hanzi}`} unavailableLabel={`No audio available for ${word.hanzi}`} title={`Listen · ${source}`} onActivate={() => { void listen(); }}/>{/* Single-character words read exactly like their glyph, so they get the same
     Sound chart link as Glyphs cards (the link renders only for one attested
     syllable + tone, and honours the "Sound chart links on cards" setting). */}

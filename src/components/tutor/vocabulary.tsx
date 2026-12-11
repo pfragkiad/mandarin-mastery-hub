@@ -16,6 +16,7 @@ import { useWorkspace } from './workspace';
 import { WordCard, WordDetailContent } from './word-card';
 import { ALL_VOCABULARY_LEVELS, collections, filterWords, isSentencePhrasesLoaded, isVocabularyLoaded, parseSelectedLevels, vocabularyFacetOptions, vocabularyKind } from '@/lib/mandarin';
 import { ALL_IDIOM_BANDS, filterIdioms, loadIdioms, type IdiomDataset } from '@/lib/idioms';
+import { WORD_RANK_SOURCES, WORD_USAGE_GROUPS, defaultWordRankSource, parseWordUsageFilter, sortWordsByFrequency, wordFrequencyStore, wordRank, wordRankMaximum, wordRankMatches, wordUsageGroupLabel, type WordRankSource } from '@/lib/word-frequency';
 import { ALL_SUBTOPICS, inSubtopic, subtopicById, subtopicOptions } from '@/lib/vocabulary-subtopics';
 import { matchesPhraseStyle } from '@/lib/data-contract';
 import { Tabs, TabsContent } from '@/components/ui/tabs';
@@ -38,20 +39,23 @@ import { usePracticeGrid } from './use-practice-grid';
 // Motivational small-caps line shared by Words and Phrases; the per-kind
 // provenance note stays in the (i) beside the title.
 const vocabularyMotto = 'WORDS BUILT FROM THE CHARACTERS YOU KNOW';
-type Filters = { sort?: Sort | undefined; seed?: number | undefined; q?: string; collection?: string; subtopic?: string; level?: string; status?: string; py?: 'pinyin' | 'exact' | undefined; pos?: string; style?: string; band?: string; /** '1' widens the idiom rank band to rank 1..band end ("include lower ranks"). */ bandUpTo?: '1' | undefined };
+type Filters = { sort?: Sort | undefined; seed?: number | undefined; q?: string; collection?: string; subtopic?: string; level?: string; status?: string; py?: 'pinyin' | 'exact' | undefined; pos?: string; style?: string; band?: string; /** '1' widens the rank band to rank 1..band end ("include lower ranks"). */ bandUpTo?: '1' | undefined; /** Words tab: spoken frequency source for ranks, frequency sorting and the rank filter. */ rank?: WordRankSource | undefined };
 /** Route callbacks own applied filters and selection; local state only owns the add-entry dialog. */
 // Adding words is hidden: without storage or accounts, additions would vanish on reload.
 // The dialog and session-only addWord stay in place so it can return when storage exists.
 const ADD_WORD_ENABLED = false;
 
-export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId = '', tab, page, sort = 'rank', seed = 1, collection = 'All collections', subtopic = ALL_SUBTOPICS, level = 'All levels', status = 'All words', py = undefined, pos = 'All types', style = 'All styles', band = ALL_IDIOM_BANDS, bandUpTo = undefined, onWordOpen, onPageChange, onFiltersChange }: { revealId?: string; initialQuery?: string; initialWordId?: string; sort?: Sort | undefined; seed?: number | undefined; tab?: 'word' | 'idiom' | 'phrase'; page?: number; collection?: string; subtopic?: string; level?: string; status?: string; py?: 'pinyin' | 'exact' | undefined; pos?: string; style?: string; band?: string; bandUpTo?: '1' | undefined; onWordOpen?: (id: string | null, page?: number) => void; onPageChange?: (page: number) => void; onFiltersChange?: (filters: Filters, replace?: boolean) => void } = {}) {
+export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId = '', tab, page, sort = 'rank', seed = 1, collection = 'All collections', subtopic = ALL_SUBTOPICS, level = 'All levels', status = 'All words', py = undefined, pos = 'All types', style = 'All styles', band = ALL_IDIOM_BANDS, bandUpTo = undefined, rank = undefined, onWordOpen, onPageChange, onFiltersChange }: { revealId?: string; initialQuery?: string; initialWordId?: string; sort?: Sort | undefined; seed?: number | undefined; tab?: 'word' | 'idiom' | 'phrase'; page?: number; collection?: string; subtopic?: string; level?: string; status?: string; py?: 'pinyin' | 'exact' | undefined; pos?: string; style?: string; band?: string; bandUpTo?: '1' | undefined; rank?: WordRankSource | undefined; onWordOpen?: (id: string | null, page?: number) => void; onPageChange?: (page: number) => void; onFiltersChange?: (filters: Filters, replace?: boolean) => void } = {}) {
   const wantedLevels = !initialWordId && tab !== 'phrase' && level !== 'All levels' ? parseSelectedLevels(level) : undefined;
   const wantedKey = wantedLevels?.join(',') ?? '';
-  const { items, saved, addWord, preferences, ensureVocabulary, ensureSentencePhrases, vocabularySummary } = useWorkspace();
+  const { items, saved, addWord, preferences, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency, wordFrequencyVersion, vocabularySummary } = useWorkspace();
   useEffect(() => { ensureVocabulary?.(wantedLevels); }, [ensureVocabulary, wantedKey]);
   useEffect(() => {
     if (tab === 'phrase' || initialWordId.startsWith('sentence-')) ensureSentencePhrases?.();
   }, [tab, initialWordId, ensureSentencePhrases]);
+  useEffect(() => {
+    if (tab !== 'phrase' && tab !== 'idiom') ensureWordFrequency?.();
+  }, [tab, ensureWordFrequency]);
   const detailLoading = useDetailLoading();
   // Keep sort feedback independent of the full vocabulary render until navigation settles.
   const sortLoading = useDetailLoading();
@@ -59,7 +63,9 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
   const [idiomsState, setIdiomsState] = useState<{ dataset: IdiomDataset; words: typeof items } | null>(null);
   const [idiomsError, setIdiomsError] = useState<string | null>(null);
   const isIdiomId = initialWordId.startsWith('idiom-');
-  const appliedFilters = { q: query, collection, subtopic, level, pos, py, style, band, bandUpTo };
+  const defaultWordSource = defaultWordRankSource(preferences.wordRankSource);
+  const wordRankSource: WordRankSource = rank ?? defaultWordSource;
+  const appliedFilters = { q: query, collection, subtopic, level, pos, py, style, band, bandUpTo, rank };
   const activeFilters = Boolean(query || collection !== 'All collections' || subtopic !== ALL_SUBTOPICS || level !== 'All levels' || pos !== 'All types' || style !== 'All styles' || band !== ALL_IDIOM_BANDS || py || status !== 'All words');
   const setStatus = (status: string) => onFiltersChange?.({ status });
   const [adding, setAdding] = useState(false);
@@ -107,12 +113,20 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
   const idiomRankClasses = idiomsState?.dataset.rankClasses ?? [];
   const idiomMaxRank = useMemo(() => kind === 'idiom' ? Math.max(0, ...kindItems.map(word => word.idiomMeta?.rank ?? 0)) : 0, [kind, kindItems]);
   const facetBase = useMemo(() => kind === 'idiom' ? [] : filterWords(kindItems, query, 'All collections', 'All levels', status, saved, Boolean(py), 'All types', py === 'exact'), [kind, kindItems, query, status, saved, py]);
+  const appliedWordRank = kind === 'word' ? parseWordUsageFilter(band === ALL_IDIOM_BANDS ? '' : band) : undefined;
   const unordered = kind === 'idiom'
     ? includeSelectedRecord(kindItems, filterIdioms(kindItems, idiomRankClasses, query, band, status, saved, Boolean(py), py === 'exact', bandUpTo === '1', collection, subtopic), initialWordId)
-    : includeSelectedRecord(categoryItems, filterWords(categoryItems, query, collection, level, status, saved, Boolean(py), pos, py === 'exact').filter(w => inSubtopic(w, subtopic)), initialWordId);
-  // Legacy URLs may still carry sort=hsk; that is now simply the default order.
-  const wordSort = sort === 'pinyin' || sort === 'random' ? sort : 'rank';
-  const filtered = kind === 'idiom' ? orderLibrary(unordered, wordSort, seed) : orderVocabulary(unordered, wordSort, seed);
+    : includeSelectedRecord(categoryItems, filterWords(categoryItems, query, collection, level, status, saved, Boolean(py), pos, py === 'exact').filter(w => inSubtopic(w, subtopic) && (!appliedWordRank || !wordFrequencyStore.loaded || wordRankMatches(wordRank(w, wordRankSource), appliedWordRank, bandUpTo === '1'))), initialWordId);
+  // Words: empirical word frequency is the default ('rank'), with HSK index ('hsk') beside it.
+  // Phrases keep HSK index as 'rank' (no empirical phrase frequency); Idioms keep THUOCL rank.
+  const wordSort: Sort = kind === 'word'
+    ? (sort === 'hsk' || sort === 'pinyin' || sort === 'random' ? sort : 'rank')
+    : (sort === 'pinyin' || sort === 'random' ? sort : 'rank');
+  const filtered = useMemo(() => {
+    if (kind === 'idiom') return orderLibrary(unordered, wordSort, seed);
+    if (kind === 'word' && wordSort === 'rank') return sortWordsByFrequency(orderVocabulary(unordered, 'rank', seed), wordRankSource);
+    return orderVocabulary(unordered, wordSort === 'hsk' ? 'rank' : wordSort, seed);
+  }, [kind, unordered, wordSort, seed, wordRankSource, wordFrequencyVersion]);
   // Subtopic dropdown wherever this tab's records carry subtopics (Words, Idioms, and derived Phrases).
   const appliedSubtopic = subtopicById(subtopic);
   // Keep a directly linked entry reachable even when old browsing filters would
@@ -138,11 +152,12 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
   const sortControl: LibrarySortControl = {
     value: wordSort,
     words: kind !== 'idiom',
-    onChange: next => { if (next === wordSort && next !== 'random') return; void sortLoading.run('', () => onFiltersChange?.({ sort: next, seed: next === 'random' ? newShuffleSeed(seed) : undefined })); },
+    wordFrequency: kind === 'word',
+    onChange: next => { if (next === wordSort && next !== 'random') return; void sortLoading.run('', () => onFiltersChange?.({ sort: next === 'rank' ? undefined : next, seed: next === 'random' ? newShuffleSeed(seed) : undefined })); },
     onReshuffle: reshuffle,
   };
   // Hide modes: a click toggles the card's peek (reveal, then click again to hide); reset on tab/page/filter change.
-  const peek = useCardPeek(preferences.cardReveal, `${kind}|${paged.current}|${filtered.length}|${status}|${JSON.stringify(appliedFilters)}|${wordSort}|${seed}`, preferences.rememberCardReveals);
+  const peek = useCardPeek(preferences.cardReveal, `${kind}|${paged.current}|${filtered.length}|${status}|${JSON.stringify(appliedFilters)}|${wordSort}|${seed}|${wordRankSource}`, preferences.rememberCardReveals);
   // An absent selection is an empty string, not undefined; block paging only
   // while the same conditions below actually render the floating reference.
   const detailOpen = Boolean(onWordOpen && linkedWord);
@@ -164,15 +179,16 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
     if (previous === null || previous === (page ?? 1) || initialWordId) return;
     topPaginationRef.current?.scrollIntoView({ block: 'start', behavior: 'instant' });
   }, [page, initialWordId]);
-  const reset = () => { const empty = { q: '', collection: 'All collections', subtopic: ALL_SUBTOPICS, level: 'All levels', py: undefined, pos: 'All types', style: 'All styles', band: ALL_IDIOM_BANDS, bandUpTo: undefined }; onFiltersChange?.({ ...empty, status: 'All words' }); return empty; };
+  const reset = () => { const empty = { q: '', collection: 'All collections', subtopic: ALL_SUBTOPICS, level: 'All levels', py: undefined, pos: 'All types', style: 'All styles', band: ALL_IDIOM_BANDS, bandUpTo: undefined, rank: appliedFilters.rank }; onFiltersChange?.({ ...empty, status: 'All words' }); return empty; };
   const appliedBand = idiomRankClasses.find(c => c.id === band);
+  const appliedWordGroup = kind === 'word' && appliedWordRank ? WORD_USAGE_GROUPS.find(g => g.value === appliedWordRank) : undefined;
   const appliedCustomBand = parseRankRange(band);
   const bandRangeLabel = (c: { from: number; to: number }) => `Rank ${c.from.toLocaleString('en-US')}–${c.to.toLocaleString('en-US')}`;
   const gridKindClass = kind === 'idiom' ? 'vocab-phrase-grid' : `vocab-${kind}-grid`;
   return <div className="page-enter library-page"><div className="page-heading library-heading"><div><div className="eyebrow library-eyebrow">{vocabularyMotto}</div><h1 ref={titleRef}>Get to know the {label}.<SourceInfo inline className="detail-footnote">{kind === 'phrase' ? 'Phrases · levels and syllabus IDs as recorded in the source' : kind === 'idiom' ? (idiomsState?.dataset.source ?? 'THUOCL chengyu frequency list · unreviewed English glosses') : <>HSK 3.0 vocabulary · levels as recorded in the source<br/>Examples include editorially reviewed material and drafts; they are not native-speaker certified.</>}</SourceInfo></h1></div>{ADD_WORD_ENABLED && <Button onClick={() => setAdding(true)}><Plus/>Add word</Button>}</div>
     <Tabs className="catalog-tabs vocabulary-tabs" value={kind}>
     <TabsContent value={kind}>
-    <DraftFilterForm showCount={false} searchKey="q" searchModeKey="py" saved={{ on: status === 'Saved words', count: categoryItems.filter(w => saved.includes(w.id)).length, onToggle: () => setStatus(status === 'Saved words' ? 'All words' : 'Saved words'), noun: label }} applied={appliedFilters} active={activeFilters} count={filtered.length} resetLabel="Reset" onApply={draft => onFiltersChange?.(draft)} onClear={reset} chips={[...(kind === 'idiom' && band !== ALL_IDIOM_BANDS ? [{ label: appliedCustomBand ? `Rank ${rankRangeLabel(appliedCustomBand)}` : appliedBand ? (bandUpTo === '1' ? bandRangeLabel({ from: 1, to: appliedBand.to }) : bandRangeLabel(appliedBand)) : band, clear: { band: ALL_IDIOM_BANDS, bandUpTo: undefined } }] : []), ...(collection !== 'All collections' ? [{ label: collection, clear: { collection: 'All collections', subtopic: ALL_SUBTOPICS } }] : []), ...(subtopic !== ALL_SUBTOPICS ? [{ label: appliedSubtopic?.label ?? subtopic, clear: { subtopic: ALL_SUBTOPICS } }] : []), ...(kind !== 'idiom' && level !== 'All levels' ? [{ label: level, clear: { level: 'All levels' } }] : []), ...(kind !== 'idiom' && pos !== 'All types' ? [{ label: pos, clear: { pos: 'All types' } }] : []), ...(kind === 'phrase' && style !== 'All styles' ? [{ label: style, clear: { style: 'All styles' } }] : [])]} filterFields={({ draft, patch }) => {
+    <DraftFilterForm showCount={false} searchKey="q" searchModeKey="py" saved={{ on: status === 'Saved words', count: categoryItems.filter(w => saved.includes(w.id)).length, onToggle: () => setStatus(status === 'Saved words' ? 'All words' : 'Saved words'), noun: label }} applied={appliedFilters} active={activeFilters} count={filtered.length} resetLabel="Reset" onApply={draft => onFiltersChange?.(draft)} onClear={reset} chips={[...(kind === 'idiom' && band !== ALL_IDIOM_BANDS ? [{ label: appliedCustomBand ? `Rank ${rankRangeLabel(appliedCustomBand)}` : appliedBand ? (bandUpTo === '1' ? bandRangeLabel({ from: 1, to: appliedBand.to }) : bandRangeLabel(appliedBand)) : band, clear: { band: ALL_IDIOM_BANDS, bandUpTo: undefined } }] : []), ...(kind === 'word' && appliedWordRank ? [{ label: appliedCustomBand ? `Rank ${rankRangeLabel(appliedCustomBand)}` : appliedWordGroup ? (bandUpTo === '1' && Number.isFinite(appliedWordGroup.max) ? `Rank 1–${appliedWordGroup.max.toLocaleString('en-US')}` : appliedWordGroup.label) : appliedWordRank, clear: { band: ALL_IDIOM_BANDS, bandUpTo: undefined } }] : []), ...(collection !== 'All collections' ? [{ label: collection, clear: { collection: 'All collections', subtopic: ALL_SUBTOPICS } }] : []), ...(subtopic !== ALL_SUBTOPICS ? [{ label: appliedSubtopic?.label ?? subtopic, clear: { subtopic: ALL_SUBTOPICS } }] : []), ...(kind !== 'idiom' && level !== 'All levels' ? [{ label: level, clear: { level: 'All levels' } }] : []), ...(kind !== 'idiom' && pos !== 'All types' ? [{ label: pos, clear: { pos: 'All types' } }] : []), ...(kind === 'phrase' && style !== 'All styles' ? [{ label: style, clear: { style: 'All styles' } }] : [])]} filterFields={({ draft, patch }) => {
       if (kind === 'idiom') {
         const draftTopic = draft.collection || 'All collections';
         const draftSubtopic = draft.subtopic || ALL_SUBTOPICS;
@@ -195,6 +211,17 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
       const topicFacets = vocabularyFacetOptions(facetBase, { collection: 'All collections', level: draft.level || 'All levels', pos: draft.pos || 'All types', style: kind === 'phrase' ? draft.style || facetStyle : 'All styles' });
       const subtopics = subtopicOptions(filterWords(facetBase, '', 'All collections', draft.level || 'All levels', 'All words', [], false, draft.pos || 'All types').filter(w => matchesPhraseStyle(w.entry, kind === 'phrase' ? draft.style || facetStyle : 'All styles')), 'All collections', draftSubtopic);
       return <>
+      {kind === 'word' && (() => {
+        const draftWordSource: WordRankSource = draft.rank ?? defaultWordSource;
+        const wordUnrankedCount = wordFrequencyStore.loaded ? categoryItems.filter(w => wordRank(w, draftWordSource) === null).length : 0;
+        return <span className="filter-field-row"><FrequencyRangeControl labelled={false}
+          source={{ value: draftWordSource, defaultValue: defaultWordSource, sources: WORD_RANK_SOURCES, onChange: next => patch({ rank: next === defaultWordSource ? undefined : next }) }}
+          value={parseWordUsageFilter(draft.band === ALL_IDIOM_BANDS ? '' : draft.band) ?? ''}
+          upTo={draft.bandUpTo === '1'}
+          groups={WORD_USAGE_GROUPS.map(group => ({ ...group, label: group.value === 'unranked' && wordFrequencyStore.loaded ? `Unranked · ${wordUnrankedCount.toLocaleString('en-US')}` : wordUsageGroupLabel(group, draftWordSource) }))}
+          maxRank={wordRankMaximum(draftWordSource)}
+          onChange={(nextBand, upTo) => patch({ band: nextBand || ALL_IDIOM_BANDS, bandUpTo: upTo ? '1' : undefined })}/></span>;
+      })()}
       <TopicSelect topics={topicFacets.collections} subtopics={subtopics} collection={draftTopic} subtopic={draftSubtopic} onChange={patch}/>
       <FilterSelect ariaLabel="HSK level" value={draft.level || 'All levels'} onValueChange={level => patch({ level })} items={[{ value: 'All levels', label: 'All levels' }, ...(isVocabularyLoaded() ? facets.levels : ALL_VOCABULARY_LEVELS).map(l => ({ value: l, label: l }))]} />
       <FilterSelect ariaLabel="Part of speech" value={draft.pos || 'All types'} onValueChange={pos => patch({ pos })} items={[{ value: 'All types', label: 'All types' }, ...facets.pos.map(p => ({ value: p, label: p }))]} />
@@ -202,18 +229,18 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
     </>; }}>{({ draft, patch }) => <>
       <PinyinSearchInput value={draft.q} onChange={q => patch({ q })} py={draft.py} onPyChange={py => patch({ py })} ariaLabel="Search vocabulary" placeholder="Search Chinese, pinyin, or meaning…"/>
     </>}</DraftFilterForm>
-    <LibraryTools sort={sortControl} flashcards={kind === 'idiom' ? { category: 'Idioms', ...(status === 'Saved words' ? { saved: true } : {}), ...(collection !== 'All collections' ? { collection } : {}), ...(subtopic !== ALL_SUBTOPICS ? { subtopic } : {}), ...(band !== ALL_IDIOM_BANDS ? { usage: band } : {}), ...(band !== ALL_IDIOM_BANDS && bandUpTo === '1' ? { usageUpTo: '1' as const } : {}) } : { category: kind === 'phrase' ? 'Phrases' : 'Words', ...(status === 'Saved words' ? { saved: true } : {}), ...(collection !== 'All collections' ? { collection } : {}), ...(subtopic !== ALL_SUBTOPICS ? { subtopic } : {}), ...(level !== 'All levels' ? { level } : {}), ...(pos !== 'All types' ? { pos } : {}), ...(kind === 'phrase' && style && style !== 'All styles' ? { style } : {}) }} drawing={kind === 'word' ? { kind: 'Words', ...(status === 'Saved words' ? { saved: true } : {}), ...(collection !== 'All collections' ? { collection } : {}), ...(level !== 'All levels' ? { level } : {}), ...(pos !== 'All types' ? { pos } : {}) } : undefined}/>
+    <LibraryTools sort={sortControl} flashcards={kind === 'idiom' ? { category: 'Idioms', ...(status === 'Saved words' ? { saved: true } : {}), ...(collection !== 'All collections' ? { collection } : {}), ...(subtopic !== ALL_SUBTOPICS ? { subtopic } : {}), ...(band !== ALL_IDIOM_BANDS ? { usage: band } : {}), ...(band !== ALL_IDIOM_BANDS && bandUpTo === '1' ? { usageUpTo: '1' as const } : {}) } : { category: kind === 'phrase' ? 'Phrases' : 'Words', ...(status === 'Saved words' ? { saved: true } : {}), ...(collection !== 'All collections' ? { collection } : {}), ...(subtopic !== ALL_SUBTOPICS ? { subtopic } : {}), ...(level !== 'All levels' ? { level } : {}), ...(pos !== 'All types' ? { pos } : {}), ...(kind === 'word' && appliedWordRank ? { usage: appliedWordRank, ...(bandUpTo === '1' ? { usageUpTo: '1' as const } : {}) } : {}), ...(kind === 'word' && rank ? { rank } : {}), ...(kind === 'phrase' && style && style !== 'All styles' ? { style } : {}) }} drawing={kind === 'word' ? { kind: 'Words', ...(status === 'Saved words' ? { saved: true } : {}), ...(collection !== 'All collections' ? { collection } : {}), ...(level !== 'All levels' ? { level } : {}), ...(pos !== 'All types' ? { pos } : {}), ...(appliedWordRank ? { usage: appliedWordRank, ...(bandUpTo === '1' ? { usageUpTo: '1' as const } : {}) } : {}), ...(rank ? { rank } : {}) } : undefined}/>
     <div className={`vocabulary-workspace ${cardRevealClass(preferences.cardReveal)}`}>{/* Grid character hints (own `gridHints` switch, apart from lessons and detail cards, which sit outside this provider). */}<LessonHintsProvider enabled={preferences.gridHints === true} backLabel={label}><section className="catalog-results" aria-label={`${label} results`} aria-busy={!resultsReady}>
       {!resultsReady ? <div ref={gridFit} className={`word-grid vocab-grid ${gridKindClass} ${preferences.libraryView === 'list' ? 'list-view library-list-view' : ''}`}><GridCardPlaceholder/></div>
       : kind === 'idiom' && idiomsError ? <div className="empty-state"><BookOpen size={32}/><h3>Could not load idioms.</h3><p>{idiomsError}</p></div>
       : filtered.length ? <>
       <StickyPagination key={`sticky-${kind}`} label={`Page ${paged.current} / ${paged.pages}`} current={paged.current} pages={paged.pages} onPageChange={onPageChange ?? (() => undefined)} watchRef={topPaginationRef}/>
       <CatalogPagination top innerRef={topPaginationRef} {...paginationProps} mobileAction={wordSort === 'random' ? <ReshuffleButton onReshuffle={reshuffle}/> : undefined} />
-      <DetailLoading loading={sortLoading} variant="grid" gridClassName={`word-grid vocab-grid ${gridKindClass} ${preferences.libraryView === 'list' ? 'list-view library-list-view' : ''}`}><div ref={gridFit} onClickCapture={capturePractice} className={`word-grid vocab-grid ${gridKindClass} ${preferences.libraryView === 'list' ? 'list-view library-list-view' : ''}`}>{paged.entries.map(w => <WordCard word={w} key={w.id} initiallyOpen={w.id === initialWordId} revealed={peek.revealed.has(w.id)} {...(onWordOpen ? { open: w.id === selectedWord?.id, // Card clicks only peek in a Hide mode; the panel opens solely via the details button.
+      <DetailLoading loading={sortLoading} variant="grid" gridClassName={`word-grid vocab-grid ${gridKindClass} ${preferences.libraryView === 'list' ? 'list-view library-list-view' : ''}`}><div ref={gridFit} onClickCapture={capturePractice} className={`word-grid vocab-grid ${gridKindClass} ${preferences.libraryView === 'list' ? 'list-view library-list-view' : ''}`}>{paged.entries.map(w => <WordCard word={w} key={w.id} rankSource={kind === 'word' ? wordRankSource : undefined} initiallyOpen={w.id === initialWordId} revealed={peek.revealed.has(w.id)} {...(onWordOpen ? { open: w.id === selectedWord?.id, // Card clicks only peek in a Hide mode; the panel opens solely via the details button.
         onOpenChange: next => { if (next) peek.reveal(w.id); else onWordOpen(null, paged.current); }, onDetails: () => void detailLoading.run(w.id, () => onWordOpen(w.id, paged.current)) } : {})}/>)}</div></DetailLoading>
       <CatalogPagination {...paginationProps} />
     </> : <div className="empty-state"><BookOpen size={32}/><h3>{status === 'Saved words' ? 'A place for your favorite words.' : `No ${label} found.`}</h3><p>{status === 'Saved words' ? 'Your bookmarked vocabulary will be right here.' : 'Try another meaning, Chinese character, or pinyin.'}</p><Button variant="outline" onClick={reset}>Clear filters</Button></div>}
-    </section></LessonHintsProvider></div>{onWordOpen && linkedWord && (() => { const index = filtered.findIndex(w => w.id === linkedWord.id); const step = (i: number) => { const target = filtered[i]; if (target) void detailLoading.run(target.id, () => onWordOpen(target.id, Math.floor(i / paged.size) + 1)); }; return <DetailSheet open originFromHistory title={`Details for ${linkedWord.hanzi}`} label={linkedWord.hanzi} position={index} total={filtered.length} previousLabel={kind !== 'phrase' && index > 0 ? filtered[index - 1]?.hanzi : undefined} nextLabel={kind !== 'phrase' && index >= 0 ? filtered[index + 1]?.hanzi : undefined} gridAction={gridShortcut} onClose={() => { onWordOpen(null, paged.current); focusRecordCard(linkedWord.id); }} onPrevious={index > 0 ? () => step(index - 1) : undefined} onNext={index >= 0 && index < filtered.length - 1 ? () => step(index + 1) : undefined}><DetailLoading loading={detailLoading}><section className="catalog-detail word-detail-panel"><WordDetailContent key={linkedWord.id} word={linkedWord}/></section></DetailLoading></DetailSheet>; })()}
+    </section></LessonHintsProvider></div>{onWordOpen && linkedWord && (() => { const index = filtered.findIndex(w => w.id === linkedWord.id); const step = (i: number) => { const target = filtered[i]; if (target) void detailLoading.run(target.id, () => onWordOpen(target.id, Math.floor(i / paged.size) + 1)); }; return <DetailSheet open originFromHistory title={`Details for ${linkedWord.hanzi}`} label={linkedWord.hanzi} position={index} total={filtered.length} previousLabel={kind !== 'phrase' && index > 0 ? filtered[index - 1]?.hanzi : undefined} nextLabel={kind !== 'phrase' && index >= 0 ? filtered[index + 1]?.hanzi : undefined} gridAction={gridShortcut} onClose={() => { onWordOpen(null, paged.current); focusRecordCard(linkedWord.id); }} onPrevious={index > 0 ? () => step(index - 1) : undefined} onNext={index >= 0 && index < filtered.length - 1 ? () => step(index + 1) : undefined}><DetailLoading loading={detailLoading}><section className="catalog-detail word-detail-panel"><WordDetailContent key={linkedWord.id} word={linkedWord} rankSource={kind === 'word' ? wordRankSource : undefined}/></section></DetailLoading></DetailSheet>; })()}
     </TabsContent></Tabs>
     <Dialog open={adding} onOpenChange={setAdding}><DialogContent><DialogTitle className="font-display text-2xl">A new word to know.</DialogTitle><DialogDescription>Add to your collection for this session.</DialogDescription><form onSubmit={e => { e.preventDefault(); const data = new FormData(e.currentTarget); const hanzi = String(data.get('hanzi')).trim(); const meaning = String(data.get('meaning')).trim(); if (!hanzi || !meaning) return; addWord({ id: `custom-${Date.now()}`, hanzi, pinyin: String(data.get('pinyin')).trim(), meaning, type: String(data.get('kind')) === 'phrase' ? 'Personal phrase' : 'Personal word', entryKind: String(data.get('kind')) === 'phrase' ? 'phrase' : 'word', collection: String(data.get('collection')), level: 'Unclassified', sentence: '', translation: '' }); setAdding(false); }}><div className="form-grid"><label className="form-field full">Entry type<select name="kind" defaultValue={kind}><option value="word">Word</option><option value="phrase">Phrase / expression</option></select></label><label className="form-field">Chinese<input name="hanzi" lang="zh-CN" required maxLength={12} placeholder="学习"/></label><label className="form-field">Pinyin<input name="pinyin" placeholder="xué xí"/></label><label className="form-field full">Meaning<input name="meaning" required placeholder="To learn"/></label><label className="form-field full">Topic<select name="collection">{collections.map(c => <option key={c}>{c}</option>)}</select></label></div><Button type="submit" className="mt-6 w-full"><Check/>Add to collection</Button></form></DialogContent></Dialog>
   </div>;

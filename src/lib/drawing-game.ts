@@ -5,6 +5,7 @@ import { includeScript } from './learning-preferences';
 import { isValidStrokeFilter } from './stroke-range';
 import { ALL_SUBTOPICS, inSubtopic } from './vocabulary-subtopics';
 import { lessonCourseIds, lessonDeckIds } from './flashcard-lessons';
+import { defaultWordRankSource, parseWordRankSource, parseWordUsageFilter, wordFrequencyStore, wordRank, wordRankMatches } from './word-frequency';
 
 export const drawingKinds = ['Characters', 'Components', 'Radicals', 'Words'] as const;
 export type DrawingKind = typeof drawingKinds[number];
@@ -14,7 +15,7 @@ export type DrawingResult = 'correct' | 'guided' | 'passed' | 'unavailable';
 
 export function drawingSearch(search: Record<string, unknown>): DrawingSearch {
   const kind = drawingKinds.find(value => value === search['kind']);
-  const usage = kind !== 'Words' ? parseGameUsageFilter(kind ?? 'Characters', search['usage']) : undefined;
+  const usage = kind === 'Words' ? parseWordUsageFilter(search['usage']) : parseGameUsageFilter(kind ?? 'Characters', search['usage']);
   const strokes = String(search['strokes'] ?? '');
   const filtered = kind !== 'Words';
   const validStrokes = filtered && isValidStrokeFilter(strokes);
@@ -30,6 +31,7 @@ export function drawingSearch(search: Record<string, unknown>): DrawingSearch {
     ...(usage && (search['usageUpTo'] === '1' || search['usageUpTo'] === true) ? { usageUpTo: '1' as const } : {}),
     ...(validStrokes && (search['strokesUpTo'] === '1' || search['strokesUpTo'] === true) ? { strokesUpTo: '1' as const } : {}),
     ...((kind === undefined || kind === 'Characters') && (search['rank'] === 'written' || search['rank'] === 'subtlex' || search['rank'] === 'chipola') ? { rank: search['rank'] } : {}),
+    ...(kind === 'Words' && (search['rank'] === 'subtlex' || search['rank'] === 'chipola') ? { rank: search['rank'] } : {}),
     ...(search['saved'] === true || search['saved'] === '1' ? { saved: true } : {}) };
 }
 
@@ -63,11 +65,14 @@ export function drawingWordClues(card: DrawingCard) {
 }
 
 /** Keep words and exact vocabulary IDs; sample words first, then character occurrences. */
-export function drawingWordPool(items: Word[], search: DrawingSearch, includeTraditional: boolean, savedIds?: readonly string[]): DrawingCard[] {
+export function drawingWordPool(items: Word[], search: DrawingSearch, includeTraditional: boolean, savedIds?: readonly string[], /** Preferences default word rank source, used when `search.rank` is absent. */ defaultWordRank?: unknown): DrawingCard[] {
   const inLesson = drawingLessonIds({ ...search, kind: 'Words' }, items);
+  const wordUsage = parseWordUsageFilter(search.usage);
+  const wordSource = parseWordRankSource(search.rank, defaultWordRankSource(defaultWordRank));
   return items.filter(word => vocabularyKind(word) === 'word' && includeScript(word.script, includeTraditional)
     && (!search.saved || (savedIds ?? []).includes(word.id))
     && (!inLesson || inLesson.has(word.id))
+    && (!wordUsage || !wordFrequencyStore.loaded || wordRankMatches(wordRank(word, wordSource), wordUsage, search.usageUpTo === '1'))
     && matchesTopic(word, search.collection || '') && inSubtopic(word, search.subtopic || ALL_SUBTOPICS)
     && matchesLevel(word.level, search.level)
     && (!search.pos || partOfSpeechList(word).includes(search.pos))

@@ -35,6 +35,7 @@ import { characterAudioRequest } from "@/lib/catalog-store";
 import { ROUND_SIZES, mixedRound } from "@/lib/pinyin-round";
 import { DrawingBoard } from "./drawing-board";
 import { useWorkspace } from "./workspace";
+import { WORD_RANK_SOURCES, WORD_USAGE_GROUPS, defaultWordRankSource, parseWordRankSource, parseWordUsageFilter, wordRankMaximum, wordUsageGroupLabel } from "@/lib/word-frequency";
 import { useDrawingSession } from "./drawing-session";
 
 const deckSizes = ROUND_SIZES; // shared with every game
@@ -45,10 +46,11 @@ export function DrawingGamePage({
   search: DrawingSearch;
   onSearch: (search: DrawingSearch) => void;
 }) {
-  const { items, catalogVersion, preferences, saved, toggleSaved, ensureVocabulary } = useWorkspace();
+  const { items, catalogVersion, wordFrequencyVersion, preferences, saved, toggleSaved, ensureVocabulary, ensureWordFrequency } = useWorkspace();
   const wantedLevels = !search.course && !search.lesson && search.kind === 'Words' && search.level && search.level !== 'All levels' ? parseSelectedLevels(search.level) : undefined;
   const wantedKey = wantedLevels?.join(',') ?? '';
   useEffect(() => { ensureVocabulary?.(wantedLevels); }, [ensureVocabulary, wantedKey]);
+  useEffect(() => { if (search.kind === 'Words') ensureWordFrequency?.(); }, [search.kind, ensureWordFrequency]);
   const kind = search.kind ?? "Characters";
   const appliedFilters: DrawingSearch = {
     kind,
@@ -67,6 +69,7 @@ export function DrawingGamePage({
   };
   // Rank source for a filter set: only Characters have spoken-source ranks; absent = Preferences default.
   const rankSourceOf = (f: DrawingSearch) => kindRankSource(f.kind ?? "Characters", f.rank ?? preferences.rankSource);
+  const wordRankSourceOf = (f: DrawingSearch) => parseWordRankSource(f.rank, defaultWordRankSource(preferences.wordRankSource));
   const activeFilters = Boolean(
     search.collection || search.subtopic || search.level || search.pos || search.course || search.lesson || search.strokes || search.usage || search.saved,
   );
@@ -111,7 +114,7 @@ export function DrawingGamePage({
     const baseSearch: DrawingSearch = { ...draft, kind: draftKind, course: undefined, lesson: undefined };
     const others = new Set(
       (draftKind === "Words"
-        ? drawingWordPool(words, baseSearch, preferences.includeTraditional, saved)
+        ? drawingWordPool(words, baseSearch, preferences.includeTraditional, saved, preferences.wordRankSource)
         : drawingPool(libraryEntries(draftKind), baseSearch, preferences.includeTraditional, saved, preferences.rankSource)
       ).map((card) => card.id),
     );
@@ -127,20 +130,20 @@ export function DrawingGamePage({
     const selectedKind = filters.kind ?? "Characters";
     return { facets: selectedKind === "Words" ? wordFacets(filters) : undefined,
       glyph: selectedKind === "Words" ? undefined : glyphFacets(filters, selectedKind), ...lessonChoices(filters) };
-  }, [appliedKey, words, saved, catalogVersion, preferences.includeTraditional, preferences.rankSource]);
+  }, [appliedKey, words, saved, catalogVersion, wordFrequencyVersion, preferences.includeTraditional, preferences.rankSource, preferences.wordRankSource]);
   const pool = useMemo(
     () =>
       kind === "Words"
-        ? drawingWordPool(words, search, preferences.includeTraditional, saved)
+        ? drawingWordPool(words, search, preferences.includeTraditional, saved, preferences.wordRankSource)
         : drawingPool(entries, search, preferences.includeTraditional, saved, preferences.rankSource),
-    [kind, words, entries, search, preferences.includeTraditional, preferences.rankSource, saved],
+    [kind, words, entries, search, preferences.includeTraditional, preferences.rankSource, preferences.wordRankSource, wordFrequencyVersion, saved],
   );
   const savedCount = useMemo(
     () =>
       kind === "Words"
-        ? drawingWordPool(words, { ...search, saved: true }, preferences.includeTraditional, saved).length
+        ? drawingWordPool(words, { ...search, saved: true }, preferences.includeTraditional, saved, preferences.wordRankSource).length
         : drawingPool(entries, { ...search, saved: true }, preferences.includeTraditional, saved, preferences.rankSource).length,
-    [kind, words, entries, search, preferences.includeTraditional, preferences.rankSource, saved],
+    [kind, words, entries, search, preferences.includeTraditional, preferences.rankSource, preferences.wordRankSource, wordFrequencyVersion, saved],
   );
   const done = deck !== null && (session.ended === true || answers.length >= deck.length);
   const card = done ? undefined : deck?.[answers.length];
@@ -179,7 +182,9 @@ export function DrawingGamePage({
       ...(search.lesson ? [lessonDeckTitle(search.lesson) ?? search.lesson] : []),
       // Only the rank range ("Rank 1–100"); the dropdown's coverage share would crowd the chip.
       ...(group ? [search.usageUpTo === '1' && group.value !== UNRANKED ? `Rank 1–${group.max.toLocaleString("en-US")}` : usageGroupLabel(group, kind as Exclude<typeof kind, "Words">, preferences.includeTraditional).split(" · ")[0]] : []),
+      ...(kind === "Words" && search.usage ? (() => { const wg = WORD_USAGE_GROUPS.find(g => g.value === search.usage); return wg ? [search.usageUpTo === '1' && wg.value !== UNRANKED && Number.isFinite(wg.max) ? `Rank 1–${wg.max.toLocaleString("en-US")}` : wg.label] : []; })() : []),
       ...(kind === "Characters" && rankSourceOf(search) !== "written" ? [RANK_SOURCES.find((item) => item.id === rankSourceOf(search))?.label ?? ""] : []),
+      ...(kind === "Words" && wordRankSourceOf(search) !== defaultWordRankSource(preferences.wordRankSource) ? [WORD_RANK_SOURCES.find((item) => item.id === wordRankSourceOf(search))?.label ?? ""] : []),
       ...(() => { const range = parseRankRange(search.usage); return range ? [`Rank ${rankRangeLabel(range)}`] : []; })(),
       ...(search.strokes ? [formatStrokeRangeLabel(search.strokes, search.strokesUpTo === '1')] : []),
     ].join(" · ");
@@ -311,6 +316,16 @@ export function DrawingGamePage({
                       </>
                     )}
                     {/* Both range panels edit drafts only; Apply commits them together. */}
+                    {draftKind === "Words" && (
+                      <FrequencyRangeControl
+                        value={parseWordUsageFilter(draft.usage) ?? ""}
+                        upTo={draft.usageUpTo === "1"}
+                        source={{ value: wordRankSourceOf(draft), defaultValue: defaultWordRankSource(preferences.wordRankSource), sources: WORD_RANK_SOURCES, onChange: (next) => patch({ rank: next === defaultWordRankSource(preferences.wordRankSource) ? undefined : next }) }}
+                        groups={WORD_USAGE_GROUPS.map(group => ({ ...group, label: wordUsageGroupLabel(group, wordRankSourceOf(draft)) }))}
+                        maxRank={wordRankMaximum(wordRankSourceOf(draft))}
+                        onChange={(usage, upTo) => patch({ usage: usage || undefined, usageUpTo: upTo ? "1" : undefined })}
+                      />
+                    )}
                     {draftKind !== "Words" && (
                       <FrequencyRangeControl value={draft.usage ?? ""} upTo={draft.usageUpTo === "1"}
                         source={draftKind === "Characters" ? { value: rankSourceOf(draft), defaultValue: parseRankSource(preferences.rankSource), onChange: (next) => patch({ rank: next === parseRankSource(preferences.rankSource) ? undefined : next }) } : undefined}

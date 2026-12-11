@@ -3,10 +3,10 @@ import { createFileRoute } from '@tanstack/react-router';
 import { VocabularyPage } from '@/components/tutor/vocabulary';
 import { pageHead } from '@/lib/mandarin';
 import { exampleTabSearch, type ExampleTabSearch } from '@/lib/detail-example-tabs';
-export type VocabularySearch = { /** Unified record card: Practice face, its Recall tab and the practised character's position in the word. */ card?: 'practice'; mode?: 'recall'; focus?: number; examples?: ExampleTabSearch | undefined; sort?: LibrarySort | undefined; seed?: number | undefined; q?: string; word?: string; tab?: 'word' | 'idiom' | 'phrase'; page?: number; /** Exact word whose grid card to show (paging to it) without opening its details. */ show?: string; collection?: string; subtopic?: string; level?: string; status?: string; py?: 'pinyin' | 'exact' | undefined; pos?: string; style?: string; band?: string; /** '1' widens the idiom rank band to rank 1..band end ("include lower ranks"). */ bandUpTo?: '1' | undefined };
+export type VocabularySearch = { /** Unified record card: Practice face, its Recall tab and the practised character's position in the word. */ card?: 'practice'; mode?: 'recall'; focus?: number; examples?: ExampleTabSearch | undefined; sort?: LibrarySort | undefined; seed?: number | undefined; q?: string; word?: string; tab?: 'word' | 'idiom' | 'phrase'; page?: number; /** Exact word whose grid card to show (paging to it) without opening its details. */ show?: string; collection?: string; subtopic?: string; level?: string; status?: string; py?: 'pinyin' | 'exact' | undefined; pos?: string; style?: string; band?: string; /** '1' widens the rank band to rank 1..band end ("include lower ranks"). */ bandUpTo?: '1' | undefined; /** Words tab: spoken frequency source for ranks, frequency sorting and the rank filter (absent = Preferences default). */ rank?: 'subtlex' | 'chipola' | undefined };
 export const Route = createFileRoute('/vocabulary')({ validateSearch: (search: Record<string, unknown>): VocabularySearch => ({
   ...(exampleTabSearch(search['examples']) ? { examples: exampleTabSearch(search['examples']) } : {}),
-  ...(search['sort'] === 'pinyin' || search['sort'] === 'hsk' || search['sort'] === 'random' ? { sort: search['sort'] } : {}),
+  ...(search['sort'] === 'rank' || search['sort'] === 'pinyin' || search['sort'] === 'hsk' || search['sort'] === 'random' ? { sort: search['sort'] } : {}),
   ...(shuffleSeed(search['seed']) ? { seed: shuffleSeed(search['seed']) } : {}),
   ...(search['tab'] === 'word' || search['tab'] === 'idiom' || search['tab'] === 'phrase' ? { tab: search['tab'] } : {}),
   ...(search['py'] === 'pinyin' || search['py'] === 'exact' ? { py: search['py'] } : {}),
@@ -28,6 +28,7 @@ export const Route = createFileRoute('/vocabulary')({ validateSearch: (search: R
   // TanStack parses bare URL numbers into JS numbers and quotes numeric-looking
   // strings, so the flag can arrive as 1, '1' or '"1"'; all three mean "widen".
   ...(search['bandUpTo'] === 1 || search['bandUpTo'] === '1' || search['bandUpTo'] === '"1"' || search['bandUpTo'] === true ? { bandUpTo: '1' as const } : {}),
+  ...(search['rank'] === 'subtlex' || search['rank'] === 'chipola' ? { rank: search['rank'] } : {}),
 }), head: () => pageHead('Vocabulary', 'Discover Mandarin words and phrases, listen to pronunciation, and collect vocabulary for everyday life.'), component: VocabularyRoute });
 function VocabularyRoute() {
   const search = Route.useSearch();

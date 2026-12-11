@@ -1,3 +1,11 @@
+# Vocabulary word frequency (SUBTLEX & Chipola)
+- [x] Load `/data/word-frequency.json` lazily via `src/lib/word-frequency.ts` and expose readiness in workspace.
+- [x] Add the Frequency rank block (SUBTLEX + Chipola bars) to word detail cards (`word-card.tsx`), matching Characters.
+- [x] Add Rank filter with integrated SUBTLEX/Chipola source switcher, Frequency-first default sort (with HSK index beside it), and card rank label on Vocabulary → Words.
+- [x] Add separate "Default word rank source" setting in Preferences (SUBTLEX default, Chipola option).
+- [x] Add Word Rank filter (with SUBTLEX/Chipola switcher) to Flashcards and Drawing game for Words.
+- [x] Add focused unit tests and browser-verify Vocabulary Words, 其实 Frequency rank block, Preferences, Flashcards, and Drawing.
+
 # Sort loading feedback
 - [x] Show the shared placeholder before library sorting and reshuffling, then restore the updated cards.
 - [x] Verified Frequency/HSK index, Pinyin, Shuffle and Reshuffle in live Glyphs and Vocabulary; 8 feedback tests pass, no page errors, preview build OK.
