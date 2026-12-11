@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "snapshotDate": "2026-12-11",
+  "sources": {
+    "subtlex": {
+      "name": "SUBTLEX-CH",
+      "version": "2010",
+      "register": "Film and TV subtitles",
+      "url": "https://www.ugent.be/pp/experimentele-psychologie/en/research/documents/subtlexch/overview.htm",
+      "publication": "https://doi.org/10.1371/journal.pone.0010729",
+      "attribution": "Cai, Qing & Brysbaert, Marc (2010). SUBTLEX-CH: Chinese Word and Character Frequencies Based on Film Subtitles. PLOS ONE 5(6), e10729.",
+      "reuseStatus": "Review before application redistribution: the publication is CC Attribution, but its dataset availability text expressly describes research use; no commercial permission is asserted here."
+    },
+    "chipola": {
+      "name": "Chipola",
+      "version": "2025-05-07 OSF archive, version 1",
+      "register": "Chinese podcast transcripts",
+      "url": "https://osf.io/mu7r2/",
+      "publication": "https://doi.org/10.3758/s13428-025-02697-0",
+      "attribution": "Zhao, Ning & Lei, Lei (2025). Chipola: A Chinese Podcast Lexical Database for capturing spoken language nuances and predicting behavioral data. Behavior Research Methods 57, 166.",
+      "reuseStatus": "No explicit license in checked OSF node metadata or GitHub repository. Public download is not treated as permission to redistribute in the application."
+    }
+  },
+  "files": {
+    "subtlex-characters.tsv": {
+      "source": "subtlex",
+      "archiveUrl": "https://www.ugent.be/pp/experimentele-psychologie/en/research/documents/subtlexch/subtlexchchr.zip",
+      "archiveSha256": "ac5f26c497bf3975bec52895cef039cdb72b667dc3c95f05e4ee35ca8cb97a1f",
+      "archiveMember": "SUBTLEX-CH-CHR",
+      "sha256": "03ffacc65c4d14530338c1bffb72b2e98d06ee23bed14546dc8001ab4bcbb415",
+      "bytes": 204719
+    },
+    "subtlex-words.tsv": {
+      "source": "subtlex",
+      "archiveUrl": "https://www.ugent.be/pp/experimentele-psychologie/en/research/documents/subtlexch/subtlexchwf.zip",
+      "archiveSha256": "72d4b18a53488da97dd63becef429fd626f9be3f1940e5463b9cd692c2ff15f5",
+      "archiveMember": "SUBTLEX-CH-WF",
+      "sha256": "086536450b1f77d0c7ff3ac0fc8375897162ace807d3167bec48b4c493434077",
+      "bytes": 3230773
+    },
+    "chipola-characters.csv": {
+      "source": "chipola",
+      "archiveUrl": "https://osf.io/download/9aj4h/?direct",
+      "archiveSha256": "ce079f0fbb9dda0471529333588a3684000f7d52edce15c35f00f7ff8d92fc21",
+      "archiveMember": "Chipola_data/Chipola_frequency_and_statistic_data/Chipola_char.csv",
+      "sha256": "779e5a8324a455cc3ed317adb3b40b2f8d385b3364e20b46441cd20480820bec",
+      "bytes": 406586
+    },
+    "chipola-words.csv": {
+      "source": "chipola",
+      "archiveUrl": "https://osf.io/download/9aj4h/?direct",
+      "archiveSha256": "ce079f0fbb9dda0471529333588a3684000f7d52edce15c35f00f7ff8d92fc21",
+      "archiveMember": "Chipola_data/Chipola_frequency_and_statistic_data/Chipola_word.csv",
+      "sha256": "59cd1d561b97a42e35387e8366e9bb21ad85ddf759679d84e440dcfc277a0a81",
+      "bytes": 9717384
+    },
+    "chipola-texts.csv": {
+      "source": "chipola",
+      "archiveUrl": "https://osf.io/download/9aj4h/?direct",
+      "archiveSha256": "ce079f0fbb9dda0471529333588a3684000f7d52edce15c35f00f7ff8d92fc21",
+      "archiveMember": "Chipola_data/Chipola_frequency_and_statistic_data/Chipola_text.csv",
+      "sha256": "1b0ae44b37d2d45431516acc483155f9866c63d13135e1857ea6979a39f862d1",
+      "bytes": 460274
+    }
+  }
+}

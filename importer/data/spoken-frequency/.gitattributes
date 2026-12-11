@@ -1,0 +1,4 @@
+# Preserve exact archive-member bytes; the offline builder verifies SHA-256.
+*.tsv -text -whitespace
+*.csv -text -whitespace
+sources.json -text

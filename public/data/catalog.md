@@ -51,6 +51,12 @@ The shared `catalog.json` fields are:
 
 Section membership belongs to the section file. Shared fields must not be copied into each section file. Keep independent sidecars such as `radical-identities.json`, `radical-strokes.json`, `usage-order.json`, `character-variants-v1.4.0.json`, and per-glyph enrichment files in their existing roles. In particular, `radicals.json` contains library headings; `radical-strokes.json` contains family-qualified exact forms, variants, stroke sequences, and provenance.
 
+`usage-order.json` also holds three independent character frequency sources under
+`characterFrequencySources`: `written`, `subtlex` and `chipola`. Preserve these on
+base imports; frequency additions do not change section rows or record IDs. See
+the [frequency field contract](README.md#three-character-frequency-sources) for
+rank/individual/cumulative percentages, source denominators and missing values.
+
 ## Row format and identities
 
 Each section uses the same `CatalogRow` tuple:

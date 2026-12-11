@@ -1,5 +1,11 @@
 # Audit and review reports
 
+[Spoken-frequency rankings and statistics](spoken-frequency/README.md) contain
+independent SUBTLEX-CH and Chipola character/word rankings, full source comparison
+CSVs, exact app-record bindings and cumulative corpus coverage. Start with the
+[comparison report](spoken-frequency/comparison.md); regenerate/check with
+`python scripts/build-spoken-frequency.py --write` / `--check`.
+
 [Component meaning audit](component-meaning-audit.json) checks all 1,843 Components
 records through the shared frontend adapters. Of 223 recorded script pairs, 148 already
 match and ten receive the existing reviewed normalization. There are no additional

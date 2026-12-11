@@ -1,0 +1,1647 @@
+{
+  "schemaVersion": 1,
+  "snapshotDate": "2026-12-11",
+  "sourceManifestSha256": "fb6bf2d86a1e4d75eda2e0b08c32a290a53a03d8a11e73ea18112b027af18679",
+  "sources": {
+    "subtlex": {
+      "name": "SUBTLEX-CH",
+      "version": "2010",
+      "register": "Film and TV subtitles",
+      "url": "https://www.ugent.be/pp/experimentele-psychologie/en/research/documents/subtlexch/overview.htm",
+      "publication": "https://doi.org/10.1371/journal.pone.0010729",
+      "attribution": "Cai, Qing & Brysbaert, Marc (2010). SUBTLEX-CH: Chinese Word and Character Frequencies Based on Film Subtitles. PLOS ONE 5(6), e10729.",
+      "reuseStatus": "Review before application redistribution: the publication is CC Attribution, but its dataset availability text expressly describes research use; no commercial permission is asserted here."
+    },
+    "chipola": {
+      "name": "Chipola",
+      "version": "2025-05-07 OSF archive, version 1",
+      "register": "Chinese podcast transcripts",
+      "url": "https://osf.io/mu7r2/",
+      "publication": "https://doi.org/10.3758/s13428-025-02697-0",
+      "attribution": "Zhao, Ning & Lei, Lei (2025). Chipola: A Chinese Podcast Lexical Database for capturing spoken language nuances and predicting behavioral data. Behavior Research Methods 57, 166.",
+      "reuseStatus": "No explicit license in checked OSF node metadata or GitHub repository. Public download is not treated as permission to redistribute in the application."
+    }
+  },
+  "method": {
+    "rank": "Descending token count, competition ranks (1, 2, 2, 4); source-row order within ties.",
+    "cumulative": "All corpus tokens through the entire tied count group, divided by the full source token denominator.",
+    "identity": "Exact written forms only. No script conversion, Unicode normalization, reading-specific inference, character-to-word aggregation, or cross-source blending.",
+    "missing": "Null/empty CSV cell means absent from that source table, not a measured zero.",
+    "contexts": "SUBTLEX: films/TV episodes. Chipola: transcript rows in Chipola_text.csv. Context percentages are not token frequencies.",
+    "wordUnits": "Each source's recorded word segmentation; word ranks are not directly interchangeable across tokenizers.",
+    "baseline": "Jun Da all-forms source ranks/percentages, unchanged; no spoken component/radical exposure is derived."
+  },
+  "datasets": {
+    "subtlex-characters": {
+      "types": 5936,
+      "tokenDenominator": 46841097,
+      "listedTokenCount": 46841097,
+      "listedTokenPercent": 100.0,
+      "contextDenominator": 6243,
+      "maxRank": 5356,
+      "tiedCountGroups": 586,
+      "topRankCoverage": {
+        "100": {
+          "typesIncludingTies": 100,
+          "cumulativePercent": 58.16738664
+        },
+        "300": {
+          "typesIncludingTies": 300,
+          "cumulativePercent": 77.32841953
+        },
+        "500": {
+          "typesIncludingTies": 500,
+          "cumulativePercent": 85.02409327
+        },
+        "1000": {
+          "typesIncludingTies": 1000,
+          "cumulativePercent": 93.9678078
+        },
+        "2000": {
+          "typesIncludingTies": 2000,
+          "cumulativePercent": 98.86185415
+        },
+        "3500": {
+          "typesIncludingTies": 3504,
+          "cumulativePercent": 99.92370589
+        },
+        "5000": {
+          "typesIncludingTies": 5104,
+          "cumulativePercent": 99.99768793
+        },
+        "10000": {
+          "typesIncludingTies": 5936,
+          "cumulativePercent": 100.0
+        }
+      },
+      "top20": [
+        {
+          "form": "我",
+          "count": 2058980,
+          "contextCount": 6242,
+          "sourceRow": 1,
+          "sourcePerMillion": 43956.7,
+          "sourceContextPercent": 99.98,
+          "rank": 1,
+          "perMillion": 43956.69896459,
+          "percent": 4.3956698965,
+          "cumulativePercent": 4.3956699,
+          "contextPercent": 99.98398206
+        },
+        {
+          "form": "的",
+          "count": 1762079,
+          "contextCount": 6243,
+          "sourceRow": 2,
+          "sourcePerMillion": 37618.23,
+          "sourceContextPercent": 100.0,
+          "rank": 2,
+          "perMillion": 37618.22657569,
+          "percent": 3.7618226576,
+          "cumulativePercent": 8.15749255,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "你",
+          "count": 1444831,
+          "contextCount": 6242,
+          "sourceRow": 3,
+          "sourcePerMillion": 30845.37,
+          "sourceContextPercent": 99.98,
+          "rank": 3,
+          "perMillion": 30845.37067951,
+          "percent": 3.084537068,
+          "cumulativePercent": 11.24202962,
+          "contextPercent": 99.98398206
+        },
+        {
+          "form": "是",
+          "count": 1172098,
+          "contextCount": 6243,
+          "sourceRow": 4,
+          "sourcePerMillion": 25022.86,
+          "sourceContextPercent": 100.0,
+          "rank": 4,
+          "perMillion": 25022.85546387,
+          "percent": 2.5022855464,
+          "cumulativePercent": 13.74431517,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "了",
+          "count": 993990,
+          "contextCount": 6243,
+          "sourceRow": 5,
+          "sourcePerMillion": 21220.47,
+          "sourceContextPercent": 100.0,
+          "rank": 5,
+          "perMillion": 21220.46800057,
+          "percent": 2.1220468001,
+          "cumulativePercent": 15.86636197,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "不",
+          "count": 904675,
+          "contextCount": 6243,
+          "sourceRow": 6,
+          "sourcePerMillion": 19313.7,
+          "sourceContextPercent": 100.0,
+          "rank": 6,
+          "perMillion": 19313.70223887,
+          "percent": 1.9313702239,
+          "cumulativePercent": 17.79773219,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "们",
+          "count": 701754,
+          "contextCount": 6243,
+          "sourceRow": 7,
+          "sourcePerMillion": 14981.59,
+          "sourceContextPercent": 100.0,
+          "rank": 7,
+          "perMillion": 14981.58764301,
+          "percent": 1.4981587643,
+          "cumulativePercent": 19.29589096,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "这",
+          "count": 633842,
+          "contextCount": 6243,
+          "sourceRow": 8,
+          "sourcePerMillion": 13531.75,
+          "sourceContextPercent": 100.0,
+          "rank": 8,
+          "perMillion": 13531.74969408,
+          "percent": 1.3531749694,
+          "cumulativePercent": 20.64906593,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "一",
+          "count": 604056,
+          "contextCount": 6240,
+          "sourceRow": 9,
+          "sourcePerMillion": 12895.86,
+          "sourceContextPercent": 99.95,
+          "rank": 9,
+          "perMillion": 12895.85510775,
+          "percent": 1.2895855108,
+          "cumulativePercent": 21.93865144,
+          "contextPercent": 99.95194618
+        },
+        {
+          "form": "他",
+          "count": 564477,
+          "contextCount": 6242,
+          "sourceRow": 10,
+          "sourcePerMillion": 12050.89,
+          "sourceContextPercent": 99.98,
+          "rank": 10,
+          "perMillion": 12050.89197633,
+          "percent": 1.2050891976,
+          "cumulativePercent": 23.14374063,
+          "contextPercent": 99.98398206
+        },
+        {
+          "form": "么",
+          "count": 557804,
+          "contextCount": 6227,
+          "sourceRow": 11,
+          "sourcePerMillion": 11908.43,
+          "sourceContextPercent": 99.74,
+          "rank": 11,
+          "perMillion": 11908.43160654,
+          "percent": 1.1908431607,
+          "cumulativePercent": 24.3345838,
+          "contextPercent": 99.74371296
+        },
+        {
+          "form": "在",
+          "count": 546367,
+          "contextCount": 6242,
+          "sourceRow": 12,
+          "sourcePerMillion": 11664.27,
+          "sourceContextPercent": 99.98,
+          "rank": 12,
+          "perMillion": 11664.26567678,
+          "percent": 1.1664265677,
+          "cumulativePercent": 25.50101036,
+          "contextPercent": 99.98398206
+        },
+        {
+          "form": "有",
+          "count": 533631,
+          "contextCount": 6243,
+          "sourceRow": 13,
+          "sourcePerMillion": 11392.37,
+          "sourceContextPercent": 100.0,
+          "rank": 13,
+          "perMillion": 11392.36768942,
+          "percent": 1.1392367689,
+          "cumulativePercent": 26.64024713,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "个",
+          "count": 452923,
+          "contextCount": 6242,
+          "sourceRow": 14,
+          "sourcePerMillion": 9669.35,
+          "sourceContextPercent": 99.98,
+          "rank": 14,
+          "perMillion": 9669.35082669,
+          "percent": 0.9669350827,
+          "cumulativePercent": 27.60718221,
+          "contextPercent": 99.98398206
+        },
+        {
+          "form": "好",
+          "count": 412760,
+          "contextCount": 6242,
+          "sourceRow": 15,
+          "sourcePerMillion": 8811.92,
+          "sourceContextPercent": 99.98,
+          "rank": 15,
+          "perMillion": 8811.92001118,
+          "percent": 0.8811920011,
+          "cumulativePercent": 28.48837422,
+          "contextPercent": 99.98398206
+        },
+        {
+          "form": "来",
+          "count": 377902,
+          "contextCount": 6242,
+          "sourceRow": 16,
+          "sourcePerMillion": 8067.74,
+          "sourceContextPercent": 99.98,
+          "rank": 16,
+          "perMillion": 8067.74444245,
+          "percent": 0.8067744442,
+          "cumulativePercent": 29.29514866,
+          "contextPercent": 99.98398206
+        },
+        {
+          "form": "人",
+          "count": 373292,
+          "contextCount": 6240,
+          "sourceRow": 17,
+          "sourcePerMillion": 7969.33,
+          "sourceContextPercent": 99.95,
+          "rank": 17,
+          "perMillion": 7969.3265937,
+          "percent": 0.7969326594,
+          "cumulativePercent": 30.09208132,
+          "contextPercent": 99.95194618
+        },
+        {
+          "form": "那",
+          "count": 365024,
+          "contextCount": 6239,
+          "sourceRow": 18,
+          "sourcePerMillion": 7792.81,
+          "sourceContextPercent": 99.94,
+          "rank": 18,
+          "perMillion": 7792.81492916,
+          "percent": 0.7792814929,
+          "cumulativePercent": 30.87136281,
+          "contextPercent": 99.93592824
+        },
+        {
+          "form": "要",
+          "count": 355730,
+          "contextCount": 6243,
+          "sourceRow": 19,
+          "sourcePerMillion": 7594.4,
+          "sourceContextPercent": 100.0,
+          "rank": 19,
+          "perMillion": 7594.39942237,
+          "percent": 0.7594399422,
+          "cumulativePercent": 31.63080275,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "会",
+          "count": 321488,
+          "contextCount": 6242,
+          "sourceRow": 20,
+          "sourcePerMillion": 6863.37,
+          "sourceContextPercent": 99.98,
+          "rank": 20,
+          "perMillion": 6863.3746985,
+          "percent": 0.6863374699,
+          "cumulativePercent": 32.31714022,
+          "contextPercent": 99.98398206
+        }
+      ]
+    },
+    "subtlex-words": {
+      "types": 99121,
+      "tokenDenominator": 33546516,
+      "listedTokenCount": 33546516,
+      "listedTokenPercent": 100.0,
+      "contextDenominator": 6243,
+      "maxRank": 69006,
+      "tiedCountGroups": 1249,
+      "topRankCoverage": {
+        "100": {
+          "typesIncludingTies": 100,
+          "cumulativePercent": 56.08772011
+        },
+        "300": {
+          "typesIncludingTies": 300,
+          "cumulativePercent": 69.63679328
+        },
+        "500": {
+          "typesIncludingTies": 500,
+          "cumulativePercent": 74.90172154
+        },
+        "1000": {
+          "typesIncludingTies": 1000,
+          "cumulativePercent": 81.51136768
+        },
+        "2000": {
+          "typesIncludingTies": 2000,
+          "cumulativePercent": 87.29482966
+        },
+        "3500": {
+          "typesIncludingTies": 3500,
+          "cumulativePercent": 91.18937716
+        },
+        "5000": {
+          "typesIncludingTies": 5003,
+          "cumulativePercent": 93.30965397
+        },
+        "10000": {
+          "typesIncludingTies": 10026,
+          "cumulativePercent": 96.52277155
+        }
+      },
+      "top20": [
+        {
+          "form": "的",
+          "count": 1682530,
+          "contextCount": 6243,
+          "sourceRow": 1,
+          "sourcePerMillion": 50155.13,
+          "sourceContextPercent": 100.0,
+          "rank": 1,
+          "perMillion": 50155.1338446,
+          "percent": 5.0155133845,
+          "cumulativePercent": 5.01551338,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "我",
+          "count": 1682285,
+          "contextCount": 6242,
+          "sourceRow": 2,
+          "sourcePerMillion": 50147.83,
+          "sourceContextPercent": 99.98,
+          "rank": 2,
+          "perMillion": 50147.83055266,
+          "percent": 5.0147830553,
+          "cumulativePercent": 10.03029644,
+          "contextPercent": 99.98398206
+        },
+        {
+          "form": "你",
+          "count": 1329424,
+          "contextCount": 6242,
+          "sourceRow": 3,
+          "sourcePerMillion": 39629.27,
+          "sourceContextPercent": 99.98,
+          "rank": 3,
+          "perMillion": 39629.27178489,
+          "percent": 3.9629271785,
+          "cumulativePercent": 13.99322362,
+          "contextPercent": 99.98398206
+        },
+        {
+          "form": "是",
+          "count": 947807,
+          "contextCount": 6243,
+          "sourceRow": 4,
+          "sourcePerMillion": 28253.52,
+          "sourceContextPercent": 100.0,
+          "rank": 4,
+          "perMillion": 28253.51520855,
+          "percent": 2.8253515209,
+          "cumulativePercent": 16.81857514,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "了",
+          "count": 946365,
+          "contextCount": 6243,
+          "sourceRow": 5,
+          "sourcePerMillion": 28210.53,
+          "sourceContextPercent": 100.0,
+          "rank": 5,
+          "perMillion": 28210.53011884,
+          "percent": 2.8210530119,
+          "cumulativePercent": 19.63962815,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "不",
+          "count": 689161,
+          "contextCount": 6242,
+          "sourceRow": 6,
+          "sourcePerMillion": 20543.44,
+          "sourceContextPercent": 99.98,
+          "rank": 6,
+          "perMillion": 20543.44480959,
+          "percent": 2.054344481,
+          "cumulativePercent": 21.69397263,
+          "contextPercent": 99.98398206
+        },
+        {
+          "form": "在",
+          "count": 429766,
+          "contextCount": 6242,
+          "sourceRow": 7,
+          "sourcePerMillion": 12811.05,
+          "sourceContextPercent": 99.98,
+          "rank": 7,
+          "perMillion": 12811.04720383,
+          "percent": 1.2811047204,
+          "cumulativePercent": 22.97507735,
+          "contextPercent": 99.98398206
+        },
+        {
+          "form": "他",
+          "count": 397653,
+          "contextCount": 6237,
+          "sourceRow": 8,
+          "sourcePerMillion": 11853.78,
+          "sourceContextPercent": 99.9,
+          "rank": 8,
+          "perMillion": 11853.77939098,
+          "percent": 1.1853779391,
+          "cumulativePercent": 24.16045529,
+          "contextPercent": 99.90389236
+        },
+        {
+          "form": "我们",
+          "count": 371696,
+          "contextCount": 6241,
+          "sourceRow": 9,
+          "sourcePerMillion": 11080.02,
+          "sourceContextPercent": 99.97,
+          "rank": 9,
+          "perMillion": 11080.01796669,
+          "percent": 1.1080017967,
+          "cumulativePercent": 25.26845709,
+          "contextPercent": 99.96796412
+        },
+        {
+          "form": "好",
+          "count": 334698,
+          "contextCount": 6241,
+          "sourceRow": 10,
+          "sourcePerMillion": 9977.13,
+          "sourceContextPercent": 99.97,
+          "rank": 10,
+          "perMillion": 9977.13145532,
+          "percent": 0.9977131455,
+          "cumulativePercent": 26.26617023,
+          "contextPercent": 99.96796412
+        },
+        {
+          "form": "有",
+          "count": 289109,
+          "contextCount": 6242,
+          "sourceRow": 11,
+          "sourcePerMillion": 8618.15,
+          "sourceContextPercent": 99.98,
+          "rank": 11,
+          "perMillion": 8618.15277628,
+          "percent": 0.8618152776,
+          "cumulativePercent": 27.12798551,
+          "contextPercent": 99.98398206
+        },
+        {
+          "form": "这",
+          "count": 286987,
+          "contextCount": 6241,
+          "sourceRow": 12,
+          "sourcePerMillion": 8554.9,
+          "sourceContextPercent": 99.97,
+          "rank": 12,
+          "perMillion": 8554.89732525,
+          "percent": 0.8554897325,
+          "cumulativePercent": 27.98347524,
+          "contextPercent": 99.96796412
+        },
+        {
+          "form": "就",
+          "count": 276636,
+          "contextCount": 6243,
+          "sourceRow": 13,
+          "sourcePerMillion": 8246.34,
+          "sourceContextPercent": 100.0,
+          "rank": 13,
+          "perMillion": 8246.34069302,
+          "percent": 0.8246340693,
+          "cumulativePercent": 28.80810931,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "会",
+          "count": 265929,
+          "contextCount": 6242,
+          "sourceRow": 14,
+          "sourcePerMillion": 7927.17,
+          "sourceContextPercent": 99.98,
+          "rank": 14,
+          "perMillion": 7927.17193046,
+          "percent": 0.792717193,
+          "cumulativePercent": 29.60082651,
+          "contextPercent": 99.98398206
+        },
+        {
+          "form": "吗",
+          "count": 249187,
+          "contextCount": 6107,
+          "sourceRow": 15,
+          "sourcePerMillion": 7428.1,
+          "sourceContextPercent": 97.82,
+          "rank": 15,
+          "perMillion": 7428.10371128,
+          "percent": 0.7428103711,
+          "cumulativePercent": 30.34363688,
+          "contextPercent": 97.82156015
+        },
+        {
+          "form": "要",
+          "count": 238656,
+          "contextCount": 6242,
+          "sourceRow": 16,
+          "sourcePerMillion": 7114.18,
+          "sourceContextPercent": 99.98,
+          "rank": 16,
+          "perMillion": 7114.18139517,
+          "percent": 0.7114181395,
+          "cumulativePercent": 31.05505502,
+          "contextPercent": 99.98398206
+        },
+        {
+          "form": "什么",
+          "count": 236517,
+          "contextCount": 6224,
+          "sourceRow": 17,
+          "sourcePerMillion": 7050.42,
+          "sourceContextPercent": 99.7,
+          "rank": 17,
+          "perMillion": 7050.41918511,
+          "percent": 0.7050419185,
+          "cumulativePercent": 31.76009694,
+          "contextPercent": 99.69565914
+        },
+        {
+          "form": "说",
+          "count": 226955,
+          "contextCount": 6242,
+          "sourceRow": 18,
+          "sourcePerMillion": 6765.38,
+          "sourceContextPercent": 99.98,
+          "rank": 18,
+          "perMillion": 6765.38213387,
+          "percent": 0.6765382134,
+          "cumulativePercent": 32.43663515,
+          "contextPercent": 99.98398206
+        },
+        {
+          "form": "她",
+          "count": 221420,
+          "contextCount": 6134,
+          "sourceRow": 19,
+          "sourcePerMillion": 6600.39,
+          "sourceContextPercent": 98.25,
+          "rank": 19,
+          "perMillion": 6600.38735468,
+          "percent": 0.6600387355,
+          "cumulativePercent": 33.09667388,
+          "contextPercent": 98.25404453
+        },
+        {
+          "form": "想",
+          "count": 212185,
+          "contextCount": 6240,
+          "sourceRow": 20,
+          "sourcePerMillion": 6325.1,
+          "sourceContextPercent": 99.95,
+          "rank": 20,
+          "perMillion": 6325.09796248,
+          "percent": 0.6325097962,
+          "cumulativePercent": 33.72918368,
+          "contextPercent": 99.95194618
+        }
+      ]
+    },
+    "chipola-characters": {
+      "types": 4613,
+      "tokenDenominator": 46679524,
+      "listedTokenCount": 46679524,
+      "listedTokenPercent": 100.0,
+      "contextDenominator": 5175,
+      "maxRank": 4500,
+      "tiedCountGroups": 567,
+      "topRankCoverage": {
+        "100": {
+          "typesIncludingTies": 100,
+          "cumulativePercent": 62.47361905
+        },
+        "300": {
+          "typesIncludingTies": 300,
+          "cumulativePercent": 81.07107305
+        },
+        "500": {
+          "typesIncludingTies": 500,
+          "cumulativePercent": 88.09943735
+        },
+        "1000": {
+          "typesIncludingTies": 1000,
+          "cumulativePercent": 95.50167435
+        },
+        "2000": {
+          "typesIncludingTies": 2001,
+          "cumulativePercent": 99.17199027
+        },
+        "3500": {
+          "typesIncludingTies": 3516,
+          "cumulativePercent": 99.96156987
+        },
+        "5000": {
+          "typesIncludingTies": 4613,
+          "cumulativePercent": 100.0
+        },
+        "10000": {
+          "typesIncludingTies": 4613,
+          "cumulativePercent": 100.0
+        }
+      },
+      "top20": [
+        {
+          "form": "的",
+          "count": 2240540,
+          "contextCount": 5175,
+          "sourceRow": 1,
+          "sourcePerMillion": 47998.3471982276,
+          "sourceContextPercent": 100.0,
+          "rank": 1,
+          "perMillion": 47998.34719823,
+          "percent": 4.7998347198,
+          "cumulativePercent": 4.79983472,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "是",
+          "count": 1674284,
+          "contextCount": 5175,
+          "sourceRow": 2,
+          "sourcePerMillion": 35867.6322406372,
+          "sourceContextPercent": 100.0,
+          "rank": 2,
+          "perMillion": 35867.63224064,
+          "percent": 3.5867632241,
+          "cumulativePercent": 8.38659794,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "我",
+          "count": 1298546,
+          "contextCount": 5175,
+          "sourceRow": 3,
+          "sourcePerMillion": 27818.3213693439,
+          "sourceContextPercent": 100.0,
+          "rank": 3,
+          "perMillion": 27818.32136934,
+          "percent": 2.7818321369,
+          "cumulativePercent": 11.16843008,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "个",
+          "count": 1220316,
+          "contextCount": 5175,
+          "sourceRow": 11,
+          "sourcePerMillion": 26142.4259596135,
+          "sourceContextPercent": 100.0,
+          "rank": 4,
+          "perMillion": 26142.42595961,
+          "percent": 2.614242596,
+          "cumulativePercent": 13.78267268,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "一",
+          "count": 1105211,
+          "contextCount": 5175,
+          "sourceRow": 10,
+          "sourcePerMillion": 23676.5696239747,
+          "sourceContextPercent": 100.0,
+          "rank": 5,
+          "perMillion": 23676.56962397,
+          "percent": 2.3676569624,
+          "cumulativePercent": 16.15032964,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "就",
+          "count": 1074976,
+          "contextCount": 5175,
+          "sourceRow": 4,
+          "sourcePerMillion": 23028.8552214029,
+          "sourceContextPercent": 100.0,
+          "rank": 6,
+          "perMillion": 23028.8552214,
+          "percent": 2.3028855221,
+          "cumulativePercent": 18.45321516,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "这",
+          "count": 992312,
+          "contextCount": 5175,
+          "sourceRow": 21,
+          "sourcePerMillion": 21257.9716965409,
+          "sourceContextPercent": 100.0,
+          "rank": 7,
+          "perMillion": 21257.97169654,
+          "percent": 2.1257971697,
+          "cumulativePercent": 20.57901233,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "有",
+          "count": 625536,
+          "contextCount": 5175,
+          "sourceRow": 14,
+          "sourcePerMillion": 13400.6507864133,
+          "sourceContextPercent": 100.0,
+          "rank": 8,
+          "perMillion": 13400.65078641,
+          "percent": 1.3400650786,
+          "cumulativePercent": 21.91907741,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "你",
+          "count": 599820,
+          "contextCount": 5174,
+          "sourceRow": 6,
+          "sourcePerMillion": 12849.7454258531,
+          "sourceContextPercent": 99.9806763285024,
+          "rank": 9,
+          "perMillion": 12849.74542585,
+          "percent": 1.2849745426,
+          "cumulativePercent": 23.20405195,
+          "contextPercent": 99.98067633
+        },
+        {
+          "form": "了",
+          "count": 576746,
+          "contextCount": 5175,
+          "sourceRow": 5,
+          "sourcePerMillion": 12355.438757259,
+          "sourceContextPercent": 100.0,
+          "rank": 10,
+          "perMillion": 12355.43875726,
+          "percent": 1.2355438757,
+          "cumulativePercent": 24.43959583,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "他",
+          "count": 563838,
+          "contextCount": 5175,
+          "sourceRow": 7,
+          "sourcePerMillion": 12078.91494352,
+          "sourceContextPercent": 100.0,
+          "rank": 11,
+          "perMillion": 12078.91494352,
+          "percent": 1.2078914944,
+          "cumulativePercent": 25.64748732,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "那",
+          "count": 539518,
+          "contextCount": 5175,
+          "sourceRow": 28,
+          "sourcePerMillion": 11557.9156291311,
+          "sourceContextPercent": 100.0,
+          "rank": 12,
+          "perMillion": 11557.91562913,
+          "percent": 1.1557915629,
+          "cumulativePercent": 26.80327889,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "不",
+          "count": 518464,
+          "contextCount": 5175,
+          "sourceRow": 9,
+          "sourcePerMillion": 11106.8827522749,
+          "sourceContextPercent": 100.0,
+          "rank": 13,
+          "perMillion": 11106.88275227,
+          "percent": 1.1106882752,
+          "cumulativePercent": 27.91396716,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "在",
+          "count": 499304,
+          "contextCount": 5175,
+          "sourceRow": 17,
+          "sourcePerMillion": 10696.4244108402,
+          "sourceContextPercent": 100.0,
+          "rank": 14,
+          "perMillion": 10696.42441084,
+          "percent": 1.0696424411,
+          "cumulativePercent": 28.9836096,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "说",
+          "count": 456227,
+          "contextCount": 5175,
+          "sourceRow": 16,
+          "sourcePerMillion": 9773.60009069501,
+          "sourceContextPercent": 100.0,
+          "rank": 15,
+          "perMillion": 9773.6000907,
+          "percent": 0.9773600091,
+          "cumulativePercent": 29.96096961,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "后",
+          "count": 425416,
+          "contextCount": 5175,
+          "sourceRow": 20,
+          "sourcePerMillion": 9113.54623067707,
+          "sourceContextPercent": 100.0,
+          "rank": 16,
+          "perMillion": 9113.54623068,
+          "percent": 0.9113546231,
+          "cumulativePercent": 30.87232423,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "们",
+          "count": 423351,
+          "contextCount": 5175,
+          "sourceRow": 8,
+          "sourcePerMillion": 9069.30841882621,
+          "sourceContextPercent": 100.0,
+          "rank": 17,
+          "perMillion": 9069.30841883,
+          "percent": 0.9069308419,
+          "cumulativePercent": 31.77925508,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "然",
+          "count": 353799,
+          "contextCount": 5175,
+          "sourceRow": 19,
+          "sourcePerMillion": 7579.31893221533,
+          "sourceContextPercent": 100.0,
+          "rank": 18,
+          "perMillion": 7579.31893222,
+          "percent": 0.7579318932,
+          "cumulativePercent": 32.53718697,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "人",
+          "count": 350117,
+          "contextCount": 5175,
+          "sourceRow": 54,
+          "sourcePerMillion": 7500.44066430497,
+          "sourceContextPercent": 100.0,
+          "rank": 19,
+          "perMillion": 7500.4406643,
+          "percent": 0.7500440664,
+          "cumulativePercent": 33.28723104,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "么",
+          "count": 323980,
+          "contextCount": 5175,
+          "sourceRow": 57,
+          "sourcePerMillion": 6940.51636002115,
+          "sourceContextPercent": 100.0,
+          "rank": 20,
+          "perMillion": 6940.51636002,
+          "percent": 0.694051636,
+          "cumulativePercent": 33.98128267,
+          "contextPercent": 100.0
+        }
+      ]
+    },
+    "chipola-words": {
+      "types": 88085,
+      "tokenDenominator": 31207184,
+      "listedTokenCount": 31207184,
+      "listedTokenPercent": 100.0,
+      "contextDenominator": 5175,
+      "maxRank": 71823,
+      "tiedCountGroups": 1166,
+      "topRankCoverage": {
+        "100": {
+          "typesIncludingTies": 100,
+          "cumulativePercent": 58.71176329
+        },
+        "300": {
+          "typesIncludingTies": 300,
+          "cumulativePercent": 71.80446656
+        },
+        "500": {
+          "typesIncludingTies": 500,
+          "cumulativePercent": 76.7870789
+        },
+        "1000": {
+          "typesIncludingTies": 1000,
+          "cumulativePercent": 83.00981274
+        },
+        "2000": {
+          "typesIncludingTies": 2000,
+          "cumulativePercent": 88.2910999
+        },
+        "3500": {
+          "typesIncludingTies": 3500,
+          "cumulativePercent": 91.79287372
+        },
+        "5000": {
+          "typesIncludingTies": 5005,
+          "cumulativePercent": 93.61342247
+        },
+        "10000": {
+          "typesIncludingTies": 10011,
+          "cumulativePercent": 96.30542442
+        }
+      },
+      "top20": [
+        {
+          "form": "的",
+          "count": 2163126,
+          "contextCount": 5175,
+          "sourceRow": 1,
+          "sourcePerMillion": 69315.00131508181,
+          "sourceContextPercent": 100.0,
+          "rank": 1,
+          "perMillion": 69315.00131508,
+          "percent": 6.9315001315,
+          "cumulativePercent": 6.93150013,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "是",
+          "count": 1123067,
+          "contextCount": 5175,
+          "sourceRow": 2,
+          "sourcePerMillion": 35987.45083824289,
+          "sourceContextPercent": 100.0,
+          "rank": 2,
+          "perMillion": 35987.45083824,
+          "percent": 3.5987450838,
+          "cumulativePercent": 10.53024522,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "我",
+          "count": 1025155,
+          "contextCount": 5175,
+          "sourceRow": 3,
+          "sourcePerMillion": 32849.96813554213,
+          "sourceContextPercent": 100.0,
+          "rank": 3,
+          "perMillion": 32849.96813554,
+          "percent": 3.2849968136,
+          "cumulativePercent": 13.81524203,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "就",
+          "count": 757839,
+          "contextCount": 5175,
+          "sourceRow": 4,
+          "sourcePerMillion": 24284.119964172354,
+          "sourceContextPercent": 100.0,
+          "rank": 4,
+          "perMillion": 24284.11996417,
+          "percent": 2.4284119964,
+          "cumulativePercent": 16.24365403,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "你",
+          "count": 569226,
+          "contextCount": 5174,
+          "sourceRow": 5,
+          "sourcePerMillion": 18240.2231486186,
+          "sourceContextPercent": 99.98067632850241,
+          "rank": 5,
+          "perMillion": 18240.22314862,
+          "percent": 1.8240223149,
+          "cumulativePercent": 18.06767634,
+          "contextPercent": 99.98067633
+        },
+        {
+          "form": "了",
+          "count": 546093,
+          "contextCount": 5175,
+          "sourceRow": 6,
+          "sourcePerMillion": 17498.951523469725,
+          "sourceContextPercent": 100.0,
+          "rank": 6,
+          "perMillion": 17498.95152347,
+          "percent": 1.7498951523,
+          "cumulativePercent": 19.81757149,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "他",
+          "count": 448477,
+          "contextCount": 5174,
+          "sourceRow": 7,
+          "sourcePerMillion": 14370.953816275123,
+          "sourceContextPercent": 99.98067632850241,
+          "rank": 7,
+          "perMillion": 14370.95381628,
+          "percent": 1.4370953816,
+          "cumulativePercent": 21.25466687,
+          "contextPercent": 99.98067633
+        },
+        {
+          "form": "这个",
+          "count": 447246,
+          "contextCount": 5175,
+          "sourceRow": 8,
+          "sourcePerMillion": 14331.507770774831,
+          "sourceContextPercent": 100.0,
+          "rank": 8,
+          "perMillion": 14331.50777077,
+          "percent": 1.4331507771,
+          "cumulativePercent": 22.68781765,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "一个",
+          "count": 410270,
+          "contextCount": 5175,
+          "sourceRow": 9,
+          "sourcePerMillion": 13146.652386194151,
+          "sourceContextPercent": 100.0,
+          "rank": 9,
+          "perMillion": 13146.65238619,
+          "percent": 1.3146652386,
+          "cumulativePercent": 24.00248289,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "在",
+          "count": 392354,
+          "contextCount": 5175,
+          "sourceRow": 10,
+          "sourcePerMillion": 12572.5538068414,
+          "sourceContextPercent": 100.0,
+          "rank": 10,
+          "perMillion": 12572.55380684,
+          "percent": 1.2572553807,
+          "cumulativePercent": 25.25973827,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "不",
+          "count": 362391,
+          "contextCount": 5175,
+          "sourceRow": 11,
+          "sourcePerMillion": 11612.42231916856,
+          "sourceContextPercent": 100.0,
+          "rank": 11,
+          "perMillion": 11612.42231917,
+          "percent": 1.1612422319,
+          "cumulativePercent": 26.4209805,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "有",
+          "count": 316977,
+          "contextCount": 5175,
+          "sourceRow": 12,
+          "sourcePerMillion": 10157.180474854766,
+          "sourceContextPercent": 100.0,
+          "rank": 12,
+          "perMillion": 10157.18047485,
+          "percent": 1.0157180475,
+          "cumulativePercent": 27.43669855,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "说",
+          "count": 315272,
+          "contextCount": 5175,
+          "sourceRow": 13,
+          "sourcePerMillion": 10102.545618983117,
+          "sourceContextPercent": 100.0,
+          "rank": 13,
+          "perMillion": 10102.54561898,
+          "percent": 1.0102545619,
+          "cumulativePercent": 28.44695311,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "一",
+          "count": 285313,
+          "contextCount": 5175,
+          "sourceRow": 14,
+          "sourcePerMillion": 9142.542306925228,
+          "sourceContextPercent": 100.0,
+          "rank": 14,
+          "perMillion": 9142.54230693,
+          "percent": 0.9142542307,
+          "cumulativePercent": 29.36120734,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "然后",
+          "count": 281840,
+          "contextCount": 5170,
+          "sourceRow": 15,
+          "sourcePerMillion": 9031.253829246498,
+          "sourceContextPercent": 99.90338164251207,
+          "rank": 15,
+          "perMillion": 9031.25382925,
+          "percent": 0.9031253829,
+          "cumulativePercent": 30.26433273,
+          "contextPercent": 99.90338164
+        },
+        {
+          "form": "就是",
+          "count": 281410,
+          "contextCount": 5174,
+          "sourceRow": 16,
+          "sourcePerMillion": 9017.47495063957,
+          "sourceContextPercent": 99.98067632850241,
+          "rank": 16,
+          "perMillion": 9017.47495064,
+          "percent": 0.9017474951,
+          "cumulativePercent": 31.16608022,
+          "contextPercent": 99.98067633
+        },
+        {
+          "form": "也",
+          "count": 280406,
+          "contextCount": 5175,
+          "sourceRow": 17,
+          "sourcePerMillion": 8985.302871287586,
+          "sourceContextPercent": 100.0,
+          "rank": 17,
+          "perMillion": 8985.30287129,
+          "percent": 0.8985302871,
+          "cumulativePercent": 32.06461051,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "我们",
+          "count": 263737,
+          "contextCount": 5170,
+          "sourceRow": 18,
+          "sourcePerMillion": 8451.163039894916,
+          "sourceContextPercent": 99.90338164251207,
+          "rank": 18,
+          "perMillion": 8451.16303989,
+          "percent": 0.845116304,
+          "cumulativePercent": 32.90972681,
+          "contextPercent": 99.90338164
+        },
+        {
+          "form": "会",
+          "count": 242839,
+          "contextCount": 5175,
+          "sourceRow": 19,
+          "sourcePerMillion": 7781.509539598318,
+          "sourceContextPercent": 100.0,
+          "rank": 19,
+          "perMillion": 7781.5095396,
+          "percent": 0.778150954,
+          "cumulativePercent": 33.68787777,
+          "contextPercent": 100.0
+        },
+        {
+          "form": "这",
+          "count": 232126,
+          "contextCount": 5175,
+          "sourceRow": 20,
+          "sourcePerMillion": 7438.223198863441,
+          "sourceContextPercent": 100.0,
+          "rank": 20,
+          "perMillion": 7438.22319886,
+          "percent": 0.7438223199,
+          "cumulativePercent": 34.43170009,
+          "contextPercent": 100.0
+        }
+      ]
+    }
+  },
+  "warnings": [
+    "Chipola's paper abstract reports 41.7 million characters. The downloaded character table sums to 46,679,524; its supplied perMILL values agree with that sum. Use the table denominator, not the abstract estimate.",
+    "Chipola_char.csv is not sorted by numeric frequency. Source row positions are not character ranks.",
+    "Subtitles and podcasts approximate spoken exposure; neither is a representative sample of all spontaneous conversation.",
+    "Word rankings remain offline. Character ranks are separately imported into the existing public/data/usage-order.json; source reuse notices remain attached and do not assert additional permissions."
+  ],
+  "applicationInputSha256": {
+    "public/data/characters.json": "f1db684baeb28187efec27a667d1a86ceb7ac827e45d94e0e517b17ddf681fb7",
+    "src/data/vocabulary/index.json": "5242d7f8899ac0e816311950c377b2400afe4783651adafc07314e4ce07708f9",
+    "src/data/vocabulary/level-1.json": "454356059f12673e7b0ff43f87e455bdbbc756658ca35558f02a3ba52bf67860",
+    "src/data/vocabulary/unlevelled.json": "000831ecc88317ca1df2c5ff6ee6beb720181e79b4dd06573ed4d572f0a3645b",
+    "src/data/vocabulary/level-2.json": "5e039ccdcb07c96355ae31c4ad8c3c718528a497351d6cd0697d9fefd9888813",
+    "src/data/vocabulary/level-3.json": "d197a946566332130c9681f62609e0bec9e5433fcc0c5534bf6a8eb267459b73",
+    "src/data/vocabulary/level-4.json": "313d426e3691e96201fb7924ab7e85e7be52232bcd99524a77b1d265e43ce033",
+    "src/data/vocabulary/level-5.json": "7ccb766d259e9fe63e27067c11497824528e434dff664bdf620e0ba7f0158e56",
+    "src/data/vocabulary/level-6-part-1.json": "9b607573f51c3509dc5ec2b5ebe9510e1f04f760082eed65d0be6624a8f9f50c",
+    "src/data/vocabulary/level-6-part-2.json": "2be97cc1d797b8c56fefc44c610e3a194f62c1b7431f1e775aa210e4b2b0f91b",
+    "src/data/vocabulary/level-7-part-1.json": "7dd95aa6c4d77a37aede9d68388a2816eee670ecced20790866218af04f2a695",
+    "src/data/vocabulary/level-7-part-2.json": "cabd9ab71ec610fbccc6256f565c65813456b474c0f60b6b87c4d3b9ad636df0",
+    "src/data/vocabulary/level-7-part-3.json": "435105620d702b738f036f1676d1e2fc669646c0a81a28dad51c52388337505d",
+    "public/data/usage-order.json": "e7b4fe65a8dbea5478a845a587d46fe597c7128e613e4705ebd6c12119b189f7"
+  },
+  "applicationCoverage": {
+    "characters": {
+      "recordIds": 9575,
+      "uniqueExactForms": 9575,
+      "bindingRows": 9575,
+      "sources": {
+        "subtlex": {
+          "exactFormMatches": 5683,
+          "unmatchedForms": 3892,
+          "matchedRecordIds": 5683,
+          "corpusTokenCoveragePercent": 99.99718623
+        },
+        "chipola": {
+          "exactFormMatches": 4596,
+          "unmatchedForms": 4979,
+          "matchedRecordIds": 4596,
+          "corpusTokenCoveragePercent": 99.99953727
+        }
+      }
+    },
+    "words": {
+      "recordIds": 10996,
+      "uniqueExactForms": 10892,
+      "bindingRows": 10996,
+      "sources": {
+        "subtlex": {
+          "exactFormMatches": 10721,
+          "unmatchedForms": 171,
+          "matchedRecordIds": 10825,
+          "corpusTokenCoveragePercent": 89.08943331
+        },
+        "chipola": {
+          "exactFormMatches": 10679,
+          "unmatchedForms": 213,
+          "matchedRecordIds": 10783,
+          "corpusTokenCoveragePercent": 88.8871165
+        }
+      }
+    }
+  },
+  "examples": {
+    "characters": [
+      {
+        "form": "啥",
+        "junDaRank": 2082,
+        "junDaPerMillion": 32.71766688,
+        "subtlexRank": 1060,
+        "subtlexCount": 4369,
+        "subtlexPerMillion": 93.27279419,
+        "subtlexCumulativePercent": 94.5618289,
+        "subtlexContextPercent": 24.50744834,
+        "subtlexRankGainVsJunDa": 1022,
+        "subtlexRateRatioVsJunDa": 2.850839,
+        "chipolaRank": 568,
+        "chipolaCount": 10327,
+        "chipolaPerMillion": 221.23190459,
+        "chipolaCumulativePercent": 89.72780228,
+        "chipolaContextPercent": 55.5942029,
+        "chipolaRankGainVsJunDa": 1514,
+        "chipolaRateRatioVsJunDa": 6.761848
+      },
+      {
+        "form": "吗",
+        "junDaRank": 453,
+        "junDaPerMillion": 473.57672955,
+        "subtlexRank": 26,
+        "subtlexCount": 253338,
+        "subtlexPerMillion": 5408.45574133,
+        "subtlexCumulativePercent": 36.03238413,
+        "subtlexContextPercent": 98.28608041,
+        "subtlexRankGainVsJunDa": 427,
+        "subtlexRateRatioVsJunDa": 11.420442,
+        "chipolaRank": 132,
+        "chipolaCount": 60598,
+        "chipolaPerMillion": 1298.1709068,
+        "chipolaCumulativePercent": 67.53370921,
+        "chipolaContextPercent": 98.22222222,
+        "chipolaRankGainVsJunDa": 321,
+        "chipolaRateRatioVsJunDa": 2.741205
+      },
+      {
+        "form": "呢",
+        "junDaRank": 383,
+        "junDaPerMillion": 579.75540332,
+        "subtlexRank": 104,
+        "subtlexCount": 77341,
+        "subtlexPerMillion": 1651.13554023,
+        "subtlexCumulativePercent": 58.83143813,
+        "subtlexContextPercent": 99.24715682,
+        "subtlexRankGainVsJunDa": 279,
+        "subtlexRateRatioVsJunDa": 2.847986,
+        "chipolaRank": 90,
+        "chipolaCount": 95270,
+        "chipolaPerMillion": 2040.93769251,
+        "chipolaCumulativePercent": 60.50437232,
+        "chipolaContextPercent": 99.67149758,
+        "chipolaRankGainVsJunDa": 293,
+        "chipolaRateRatioVsJunDa": 3.520343
+      },
+      {
+        "form": "嗯",
+        "junDaRank": 2042,
+        "junDaPerMillion": 34.66077898,
+        "subtlexRank": 237,
+        "subtlexCount": 34639,
+        "subtlexPerMillion": 739.5001872,
+        "subtlexCumulativePercent": 73.36824114,
+        "subtlexContextPercent": 71.29585135,
+        "subtlexRankGainVsJunDa": 1805,
+        "subtlexRateRatioVsJunDa": 21.33536,
+        "chipolaRank": 793,
+        "chipolaCount": 5785,
+        "chipolaPerMillion": 123.93014119,
+        "chipolaCumulativePercent": 93.44373135,
+        "chipolaContextPercent": 53.02415459,
+        "chipolaRankGainVsJunDa": 1249,
+        "chipolaRateRatioVsJunDa": 3.575515
+      },
+      {
+        "form": "吧",
+        "junDaRank": 470,
+        "junDaPerMillion": 452.37303548,
+        "subtlexRank": 40,
+        "subtlexCount": 197159,
+        "subtlexPerMillion": 4209.10295931,
+        "subtlexCumulativePercent": 42.71326096,
+        "subtlexContextPercent": 99.9199103,
+        "subtlexRankGainVsJunDa": 430,
+        "subtlexRateRatioVsJunDa": 9.304496,
+        "chipolaRank": 109,
+        "chipolaCount": 79134,
+        "chipolaPerMillion": 1695.26150267,
+        "chipolaCumulativePercent": 64.24406556,
+        "chipolaContextPercent": 99.74879227,
+        "chipolaRankGainVsJunDa": 361,
+        "chipolaRateRatioVsJunDa": 3.747486
+      },
+      {
+        "form": "哦",
+        "junDaRank": 1913,
+        "junDaPerMillion": 41.23945375,
+        "subtlexRank": 122,
+        "subtlexCount": 69380,
+        "subtlexPerMillion": 1481.17794936,
+        "subtlexCumulativePercent": 61.61926566,
+        "subtlexContextPercent": 86.94537882,
+        "subtlexRankGainVsJunDa": 1791,
+        "subtlexRateRatioVsJunDa": 35.916527,
+        "chipolaRank": 664,
+        "chipolaCount": 7746,
+        "chipolaPerMillion": 165.93999545,
+        "chipolaCumulativePercent": 91.59085041,
+        "chipolaContextPercent": 58.28019324,
+        "chipolaRankGainVsJunDa": 1249,
+        "chipolaRateRatioVsJunDa": 4.023817
+      },
+      {
+        "form": "啊",
+        "junDaRank": 753,
+        "junDaPerMillion": 249.31782037,
+        "subtlexRank": 58,
+        "subtlexCount": 131345,
+        "subtlexPerMillion": 2804.05473851,
+        "subtlexCumulativePercent": 48.97931831,
+        "subtlexContextPercent": 98.12590101,
+        "subtlexRankGainVsJunDa": 695,
+        "subtlexRateRatioVsJunDa": 11.246909,
+        "chipolaRank": 74,
+        "chipolaCount": 121318,
+        "chipolaPerMillion": 2598.95537924,
+        "chipolaCumulativePercent": 56.91064673,
+        "chipolaContextPercent": 98.76328502,
+        "chipolaRankGainVsJunDa": 679,
+        "chipolaRateRatioVsJunDa": 10.424266
+      }
+    ],
+    "words": [
+      {
+        "form": "啥",
+        "subtlexRank": 726,
+        "subtlexCount": 4366,
+        "subtlexPerMillion": 130.14764335,
+        "subtlexCumulativePercent": 78.55957084,
+        "subtlexContextPercent": 24.4914304,
+        "chipolaRank": 326,
+        "chipolaCount": 9575,
+        "chipolaPerMillion": 306.82037828,
+        "chipolaCumulativePercent": 72.62574541,
+        "chipolaContextPercent": 54.08695652
+      },
+      {
+        "form": "吗",
+        "subtlexRank": 15,
+        "subtlexCount": 249187,
+        "subtlexPerMillion": 7428.10371128,
+        "subtlexCumulativePercent": 30.34363688,
+        "subtlexContextPercent": 97.82156015,
+        "chipolaRank": 79,
+        "chipolaCount": 60569,
+        "chipolaPerMillion": 1940.86720545,
+        "chipolaCumulativePercent": 55.27666642,
+        "chipolaContextPercent": 98.22222222
+      },
+      {
+        "form": "呢",
+        "subtlexRank": 59,
+        "subtlexCount": 76752,
+        "subtlexPerMillion": 2287.92760476,
+        "subtlexCumulativePercent": 49.30689971,
+        "subtlexContextPercent": 99.24715682,
+        "chipolaRank": 53,
+        "chipolaCount": 95270,
+        "chipolaPerMillion": 3052.82270903,
+        "chipolaCumulativePercent": 49.12018976,
+        "chipolaContextPercent": 99.67149758
+      },
+      {
+        "form": "嗯",
+        "subtlexRank": 128,
+        "subtlexCount": 34639,
+        "subtlexPerMillion": 1032.56624324,
+        "subtlexCumulativePercent": 59.33064107,
+        "subtlexContextPercent": 71.29585135,
+        "chipolaRank": 509,
+        "chipolaCount": 5785,
+        "chipolaPerMillion": 185.37398312,
+        "chipolaCumulativePercent": 76.9558958,
+        "chipolaContextPercent": 53.02415459
+      },
+      {
+        "form": "吧",
+        "subtlexRank": 25,
+        "subtlexCount": 194084,
+        "subtlexPerMillion": 5785.51883003,
+        "subtlexCumulativePercent": 36.68016971,
+        "subtlexContextPercent": 99.9199103,
+        "chipolaRank": 63,
+        "chipolaCount": 78076,
+        "chipolaPerMillion": 2501.85982817,
+        "chipolaCumulativePercent": 51.81813585,
+        "chipolaContextPercent": 99.74879227
+      },
+      {
+        "form": "哦",
+        "subtlexRank": 63,
+        "subtlexCount": 69380,
+        "subtlexPerMillion": 2068.17304068,
+        "subtlexCumulativePercent": 50.16648227,
+        "subtlexContextPercent": 86.94537882,
+        "chipolaRank": 401,
+        "chipolaCount": 7540,
+        "chipolaPerMillion": 241.61103418,
+        "chipolaCumulativePercent": 74.64663585,
+        "chipolaContextPercent": 57.97101449
+      },
+      {
+        "form": "啊",
+        "subtlexRank": 38,
+        "subtlexCount": 130963,
+        "subtlexPerMillion": 3903.92254146,
+        "subtlexCumulativePercent": 42.76713266,
+        "subtlexContextPercent": 98.12590101,
+        "chipolaRank": 40,
+        "chipolaCount": 121318,
+        "chipolaPerMillion": 3887.50231357,
+        "chipolaCumulativePercent": 44.74027198,
+        "chipolaContextPercent": 98.76328502
+      },
+      {
+        "form": "什么",
+        "subtlexRank": 17,
+        "subtlexCount": 236517,
+        "subtlexPerMillion": 7050.41918511,
+        "subtlexCumulativePercent": 31.76009694,
+        "subtlexContextPercent": 99.69565914,
+        "chipolaRank": 36,
+        "chipolaCount": 130005,
+        "chipolaPerMillion": 4165.86770533,
+        "chipolaCumulativePercent": 43.15813948,
+        "chipolaContextPercent": 99.94202899
+      },
+      {
+        "form": "然后",
+        "subtlexRank": 145,
+        "subtlexCount": 29752,
+        "subtlexPerMillion": 886.88792601,
+        "subtlexCumulativePercent": 60.93598214,
+        "subtlexContextPercent": 92.08713759,
+        "chipolaRank": 15,
+        "chipolaCount": 281840,
+        "chipolaPerMillion": 9031.25382925,
+        "chipolaCumulativePercent": 30.26433273,
+        "chipolaContextPercent": 99.90338164
+      },
+      {
+        "form": "就是",
+        "subtlexRank": 152,
+        "subtlexCount": 28137,
+        "subtlexPerMillion": 838.7458179,
+        "subtlexCumulativePercent": 61.53975274,
+        "subtlexContextPercent": 94.13743393,
+        "chipolaRank": 16,
+        "chipolaCount": 281410,
+        "chipolaPerMillion": 9017.47495064,
+        "chipolaCumulativePercent": 31.16608022,
+        "chipolaContextPercent": 99.98067633
+      },
+      {
+        "form": "其实",
+        "subtlexRank": 476,
+        "subtlexCount": 7067,
+        "subtlexPerMillion": 210.66271085,
+        "subtlexCumulativePercent": 74.41204327,
+        "subtlexContextPercent": 53.51593785,
+        "chipolaRank": 28,
+        "chipolaCount": 177892,
+        "chipolaPerMillion": 5700.35412359,
+        "chipolaCumulativePercent": 39.4512975,
+        "chipolaContextPercent": 99.98067633
+      },
+      {
+        "form": "觉得",
+        "subtlexRank": 87,
+        "subtlexCount": 51047,
+        "subtlexPerMillion": 1521.6781379,
+        "subtlexCumulativePercent": 54.25861213,
+        "subtlexContextPercent": 95.40285119,
+        "chipolaRank": 21,
+        "chipolaCount": 215131,
+        "chipolaPerMillion": 6893.63705485,
+        "chipolaCumulativePercent": 35.12106379,
+        "chipolaContextPercent": 99.84541063
+      }
+    ]
+  },
+  "outputFiles": {
+    "subtlex-characters.csv": {
+      "sha256": "5dfc425a7216150aadd5635e2f9d5d9c5da79c84b656e3d478c480eb4450d5c5",
+      "bytes": 463045
+    },
+    "subtlex-words.csv": {
+      "sha256": "de0711a70c58cb5713926da4c86d9a9749f2ae2f61f933478daf5a2c13a15cb5",
+      "bytes": 7943947
+    },
+    "chipola-characters.csv": {
+      "sha256": "28e5e49dee99b6791b98efff9e6ce0c0f00403f2abf035805f3f2101d3ab506d",
+      "bytes": 475935
+    },
+    "chipola-words.csv": {
+      "sha256": "4d866deb9d57c3686907576c2509faa398abc6dda937dc522bf9f946a17092a6",
+      "bytes": 9370290
+    },
+    "characters-comparison.csv": {
+      "sha256": "e47ab6fea4ab06a5a2692f196577ebda304fb614d7ec0d96e9795811595771b4",
+      "bytes": 820308
+    },
+    "application-characters.csv": {
+      "sha256": "346c32cafccf1f1a193531666b9f0ce1197c87c557913f095e890dc22b657561",
+      "bytes": 1083650
+    },
+    "words-comparison.csv": {
+      "sha256": "a1b892a7f292bfe94e085eea90f73627a4b49be64702846cc72a3a035a8a6ec5",
+      "bytes": 9577441
+    },
+    "application-words.csv": {
+      "sha256": "522be1877a56b5bc0d1c705ca0be5d637d48d292924d1d4e6ac976f373d49be5",
+      "bytes": 1565071
+    }
+  }
+}

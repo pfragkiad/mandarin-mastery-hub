@@ -1,5 +1,11 @@
 # Importer data
 
+The [spoken-frequency snapshots](data/spoken-frequency/README.md) preserve separate
+SUBTLEX-CH and Chipola character/word tables for the [offline ranking comparison](../reports/spoken-frequency/README.md).
+The character-only import augments the existing `public/data/usage-order.json`
+with independent Written, SUBTLEX and Chipola measurements; word tables remain
+offline and frontend ranking behavior is unchanged. See the [runtime contract](../public/data/README.md#three-character-frequency-sources).
+
 Store importer-only source files under `importer/data/`, grouped by dataset. Importer scripts currently remain under `scripts/`; generated application data remains under `public/data/` or `src/data/` according to its loading method. Standalone analysis reports and notes remain under `reports/`.
 
 The [Tatoeba review collection](data/tatoeba/README.md) preserves an official

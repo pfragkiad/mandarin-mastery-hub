@@ -1,6 +1,6 @@
 """Builds public/data/usage-order.json from the supplied usage-order export (Jun Da Modern
 frequency list + derived component/radical exposure). Usage: python3 scripts/import-usage-order.py <usage-order dir> [component-classes dir]"""
-import json, sys, pathlib
+import json, sys, pathlib, runpy
 root = pathlib.Path(sys.argv[1])
 component_root = pathlib.Path(sys.argv[2]) if len(sys.argv) > 2 else None
 out = {"schemaVersion": 2, "scopes": {}}
@@ -36,4 +36,12 @@ for scope, key in (("all-forms", "all"), ("non-traditional", "simplified")):
             "components": {f'{b["minRank"]}-{b["maxRank"] if b["maxRank"] is not None else "plus"}': b["cumulativeExposurePercent"] for b in classes["bins"]} if classes else {},
         },
     }
-json.dump(out, open("public/data/usage-order.json", "w"), ensure_ascii=False, separators=(",", ":"))
+# Spoken character counts are independent of this supplied written/exposure
+# export. Preserve them on base reimports and refresh the mirrored written view.
+output_path = pathlib.Path("public/data/usage-order.json")
+if output_path.exists():
+    previous = json.loads(output_path.read_bytes())
+    if "characterFrequencySources" in previous:
+        frequency = runpy.run_path(str(pathlib.Path(__file__).with_name("import-character-frequency-sources.py")))
+        out = frequency["preserve_character_sources"](previous, out)
+output_path.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":"), allow_nan=False) + "\n", encoding="utf-8")
