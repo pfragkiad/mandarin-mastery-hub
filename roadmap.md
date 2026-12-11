@@ -891,3 +891,4 @@
 - [ ] Games rank filter: waiting on the owner's answer (kept on Written).
 - [x] Merge the rank source choice into the Rank filter component, at its top (grids and games); remove the separate toolbar/sheet switch
 - [x] Rank source buttons in the Rank filter: all three the same width, spanning the row
+- [x] Components/Radicals detail metadata: top label 'Rank' (not 'Written'); single Written bar row matching the character Frequency block

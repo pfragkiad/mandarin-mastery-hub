@@ -65,6 +65,14 @@ export function sourceTopPercent(source: RankSource, includeTraditional: boolean
   topShares.set(key, result);
   return result;
 }
+/** Largest recorded written share among components or radical families: the bar anchor for
+ * their single Written row. Null when no shares are recorded (the bar then stays empty). */
+export function exposureTopPercent(kind: 'Components' | 'Radicals', includeTraditional: boolean): number | null {
+  const individual = usageOrder.data?.scopes[scopeFor(includeTraditional)]?.individual;
+  let top = 0;
+  for (const share of Object.values((kind === 'Components' ? individual?.components : individual?.radicals) ?? {})) if (share > top) top = share;
+  return top > 0 ? top : null;
+}
 /** Presentation-only bar scale, identical for all three sources so rows stay comparable: the
  * bar is full at the source's own #1 character and falls on a log scale over
  * FREQUENCY_BAR_DECADES powers of ten. A ranked character never drops below
