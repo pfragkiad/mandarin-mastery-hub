@@ -2634,6 +2634,12 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
   border-radius: var(--form-radius);
   background: color-mix(in oklch, var(--secondary) 40%, transparent);
 }
+/* With no in-flow header, mirror the established lower inset above the Hanzi.
+   Keep the copy stamp and lower clearance unchanged, including collapsed headers. */
+.detail-sheet .sentence-section .glyph-usage-example:not(:has(> .example-card-meta:not([data-header-empty]))),
+:is(.detail-sheet, .pinyin-characters) .glyph-parent-card:not(:has(> .example-card-meta:not([data-header-empty]))) {
+  padding-top: calc(var(--small-card-edge-gap) + var(--grid-card-copy-overhang));
+}
 .detail-sheet .kangxi-identity-rows { min-width: 0; }
 /* Metadata reuses the bare decomposition entry, with a content-sized single column
    so surrounding facts wrap rather than compress its tile and pronunciation. */
