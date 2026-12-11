@@ -6,7 +6,7 @@
 // The chosen syllable always opens in the floating window (PinyinSoundSheet) — at every
 // width — so the grid below keeps its full width and the card only ever grows downward.
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
-import { ArrowLeft, ListMusic, Square, Volume2, VolumeX } from 'lucide-react';
+import { ArrowLeft, ChevronDown, ListMusic, Square, Volume2, VolumeX } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { SoundPlaybackRow } from './sound-playback-row';
 import { FINAL_GROUPS, INITIAL_GROUPS, SPOKEN_TONES, chartFilterOptions, TONE_HINTS, TONE_NAMES, directSoundMatch, findSyllable, hasRecording, neutralRecording, matchesFinal, matchesInitial, matchesSyllable, soundAlikes, soundId, syllableTonesHint, sortSyllables, toneMark, type PinyinData, type PinyinSyllable, type Tone } from '@/lib/pinyin-guide';
@@ -21,6 +21,23 @@ import { focusRecordCard, soundOrigin } from '@/lib/selection-scroll';
 import { historyEntry, historyPosition, rememberSoundDetail, soundTrail, visitAt } from '@/lib/detail-trail';
 import { Search } from 'lucide-react';
 import { soundChartGroups, type SoundGrouping } from '@/lib/pinyin-chart-groups';
+import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/components/ui/collapsible';
+import type { ReactNode } from 'react';
+
+/** Main sound drawer: starts open, keeps its own fold state, and reopens when
+ * navigation selects one of its sounds. Folding never changes the sound sequence. */
+function SoundChartSection({ label, summary, selected, children }: { label: string; summary: string; selected: boolean; children: ReactNode }) {
+  const [open, setOpen] = useState(true);
+  useEffect(() => { if (selected) setOpen(true); }, [selected]);
+  return <Collapsible open={open} onOpenChange={setOpen} asChild>
+    <section className="pinyin-group" aria-label={summary && label === 'Finals with' ? `${label} ${summary}` : label}>
+      <h2 className="pinyin-group-title"><CollapsibleTrigger asChild>
+        <Button variant="ghost" type="button" className="pinyin-group-toggle"><ChevronDown aria-hidden="true"/><span className="pinyin-group-label">{label}</span>{summary && <span>{summary}</span>}</Button>
+      </CollapsibleTrigger></h2>
+      <CollapsibleContent>{children}</CollapsibleContent>
+    </section>
+  </Collapsible>;
+}
 
 /** The Sound card's five fixed tone slots, in column order. */
 const ALL_TONES: readonly Tone[] = [1, 2, 3, 4, 5];
@@ -241,8 +258,7 @@ export function PinyinChart({ data, player, filters, selected, tone: requestedTo
         <Button variant="ghost" size="sm" type="button" className={grouping === 'initials' ? 'active' : ''} aria-pressed={grouping === 'initials'} onClick={() => onGrouping('initials')}>By initials</Button>
         <Button variant="ghost" size="sm" type="button" className={grouping === 'finals' ? 'active' : ''} aria-pressed={grouping === 'finals'} onClick={() => onGrouping('finals')}>By finals</Button>
       </div>}
-      {groups.length === 0 ? <div className="record-gap pinyin-absent"><p>No syllable matches this search.</p></div> : groups.map(group => <section key={group.label} className="pinyin-group" aria-label={group.label}>
-        <h2 className="pinyin-group-title">{group.label}{group.summary && <span>{group.summary}</span>}</h2>
+      {groups.length === 0 ? <div className="record-gap pinyin-absent"><p>No syllable matches this search.</p></div> : groups.map(group => <SoundChartSection key={`${grouping}:${group.label}`} label={grouping === 'finals' ? 'Finals with' : group.label} summary={grouping === 'finals' ? group.label.replace('Finals with ', '') : group.summary} selected={group.subgroups.some(subgroup => subgroup.items.some(s => s.base === selected))}>
         {group.subgroups.map(subgroup => <fieldset key={subgroup.label} className="pinyin-initial-group">
           <legend className="pinyin-initial-title">{subgroup.label}</legend>
         <div className="pinyin-tiles">{subgroup.items.map(s => {
@@ -262,7 +278,7 @@ export function PinyinChart({ data, player, filters, selected, tone: requestedTo
           </button>;
         })}</div>
         </fieldset>)}
-      </section>)}
+      </SoundChartSection>)}
     </div>
     {/* The chosen syllable always opens in the floating window (the same top-anchored
         modal as the Glyphs details), at every width, so the grid keeps its full width.
