@@ -238,7 +238,10 @@ export function layoutSmallCardMetadata(bodies: readonly HTMLElement[]) {
     const widths = metadata.map(item => item.getBoundingClientRect().width);
     const gap = header ? parseFloat(getComputedStyle(header).columnGap) || 6 : 6;
     const needed = widths.reduce((sum, width) => sum + width + gap, 0);
-    const blocked = body.hasAttribute('data-stacked') || (metadata.length > 0 && (
+    // Phrase/idiom readings can take a full-width line below Hanzi and still have
+    // room for metadata. Judge that line's actual space, not the Hanzi's stacking.
+    const stackedHeader = body.hasAttribute('data-stacked') && !body.closest('.detail-sentence-card');
+    const blocked = stackedHeader || (metadata.length > 0 && (
       !reading || !readingBox || !available || readingBox.width <= 0 ||
       lineCount(reading) > 1 || readingBox.right + needed > available.right + 1
     ));
