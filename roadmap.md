@@ -1,4 +1,5 @@
 # Vocabulary word frequency (SUBTLEX & Chipola)
+- [x] Explain frequency rank labels with the same native hint as HSK grid pills; verified Chipola #1 in live Vocabulary and four rank-label tests pass.
 - [x] Display numbered translation readings as parenthesised tone-marked pinyin with independent speakers, preserving source text.
 - [x] Keep the selected word source visible after Apply and narrow HSK/topic/type choices through the same exact-source rank pool; 24 focused tests and live SUBTLEX → Chipola → SUBTLEX checks pass.
 - [x] Load `/data/word-frequency.json` lazily via `src/lib/word-frequency.ts` and expose readiness in workspace.

@@ -25,7 +25,15 @@ export function UsageLabel({ rank, kind, scale = 'default', compact = false, pre
   const group = groupLabel ?? (kind ? usageGroupFor(kind, rank)?.label : undefined);
   const tier = usageRankTier(rank, scale);
   // Character grids may select a source; all other recorded ranks use written corpora.
-  const sourceName = RANK_SOURCES.find(item => item.id === source)?.label;
+  const sourceInfo = RANK_SOURCES.find(item => item.id === (source ?? 'written'));
+  const sourceName = source ? sourceInfo?.label : undefined;
+  // Match the HSK pill's native title hint without adding another icon or click target.
+  const sourceText = sourceInfo?.id === 'chipola' ? 'Chipola podcast transcripts' : sourceInfo?.id === 'subtlex' ? 'SUBTLEX film and TV subtitles' : 'written texts (books, news and web pages)';
+  const rankHint = rank === null
+    ? `Not ranked in ${sourceText}.`
+    : kind === 'Components' || kind === 'Radicals'
+      ? 'Estimated frequency rank based on character frequency in written texts. A lower number means more common.'
+      : `Frequency rank in ${sourceText}. A lower number means more common; #1 is the most frequent. This is not an HSK level or syllabus ID.`;
   const formatted = sourceName ? rank === null ? `${sourceName} · unranked` : `${sourceName} #${rank.toLocaleString('en-US')}` : rank === null ? 'Unranked' : prefix !== undefined ? `${prefix}${rank.toLocaleString('en-US')}` : compact ? `Written #${rank.toLocaleString('en-US')}` : group ? `Written #${rank.toLocaleString('en-US')} · ${group.replace(/^Rank /, '')}` : `Written #${rank.toLocaleString('en-US')}`;
-  return <span className={`component-reuse-label usage-${tier}`} title={title}>{formatted}</span>;
+  return <span className={`component-reuse-label usage-${tier}`} title={title ?? rankHint}>{formatted}</span>;
 }
