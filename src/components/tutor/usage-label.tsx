@@ -50,9 +50,23 @@ type UsageLabelProps = {
   rankings?: readonly RankContext[];
   /** Extra learner-facing scope, such as all senses of a written word being counted together. */
   note?: string;
+  /** Omit the leading source name when an earlier rank in the same row already states it. */
+  omitSource?: boolean;
 };
 
-export function UsageLabel({ rank, kind, scale = 'default', compact = false, prefix, groupLabel, title, source, glyph, includeTraditional, subject, rankings, note }: UsageLabelProps) {
+/** Visible text for one frequency rank label; `omitSource` drops the repeated source prefix on paired forms. */
+export function formatUsageLabelText(rank: number | null, { sourceName, prefix, compact = false, group, omitSource = false }: { sourceName?: string | undefined; prefix?: string | undefined; compact?: boolean; group?: string | undefined; omitSource?: boolean } = {}): string {
+  if (omitSource) return rank === null ? 'unranked' : `#${rank.toLocaleString('en-US')}`;
+  return sourceName
+    ? rank === null ? `${sourceName} · unranked` : `${sourceName} #${rank.toLocaleString('en-US')}`
+    : rank === null ? 'Unranked'
+    : prefix !== undefined ? `${prefix}${rank.toLocaleString('en-US')}`
+    : compact ? `Written #${rank.toLocaleString('en-US')}`
+    : group ? `Written #${rank.toLocaleString('en-US')} · ${group.replace(/^Rank /, '')}`
+    : `Written #${rank.toLocaleString('en-US')}`;
+}
+
+export function UsageLabel({ rank, kind, scale = 'default', compact = false, prefix, groupLabel, title, source, glyph, includeTraditional, subject, rankings, note, omitSource = false }: UsageLabelProps) {
   const group = groupLabel ?? (kind ? usageGroupFor(kind, rank)?.label : undefined);
   const tier = usageRankTier(rank, scale);
   // Character grids may select a source; all other recorded ranks use written corpora.
@@ -69,7 +83,7 @@ export function UsageLabel({ rank, kind, scale = 'default', compact = false, pre
     ? characterRankContext(glyph, includeTraditional)
     : undefined);
   const scopeNote = note ?? (kind === 'Characters' ? 'All meanings and readings of this exact character are counted together.' : kind === 'Components' || kind === 'Radicals' ? `Based on character frequency, not a separate ${kind === 'Radicals' ? 'radical' : 'component'} corpus.` : undefined);
-  const formatted = sourceName ? rank === null ? `${sourceName} · unranked` : `${sourceName} #${rank.toLocaleString('en-US')}` : rank === null ? 'Unranked' : prefix !== undefined ? `${prefix}${rank.toLocaleString('en-US')}` : compact ? `Written #${rank.toLocaleString('en-US')}` : group ? `Written #${rank.toLocaleString('en-US')} · ${group.replace(/^Rank /, '')}` : `Written #${rank.toLocaleString('en-US')}`;
+  const formatted = formatUsageLabelText(rank, { sourceName, prefix, compact, group, omitSource });
   const rankValue = rank === null ? 'Unranked' : `#${rank.toLocaleString('en-US')}`;
   return <Tooltip><TooltipTrigger asChild><span className={`component-reuse-label usage-${tier}`} tabIndex={0}>{formatted}</span></TooltipTrigger><TooltipContent side="top" className="tile-tooltip rank-tooltip">
     <span className="rank-tooltip-header"><span>Frequency rank</span><strong className={`usage-${tier}`}>{title || (!source && !kind) ? rankValue : `${sourceInfo?.label ?? 'Rank'} · ${rankValue}`}</strong></span>

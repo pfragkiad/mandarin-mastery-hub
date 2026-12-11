@@ -101,7 +101,7 @@ export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: s
           const meaning = shownMeaning(first);
           const onlyTraditional = forms.every(form => form.script === 'Traditional');
           const radicals = [...new Map(forms.flatMap(form => glyphRadicalLinks(form.hanzi)).map(radical => [radical.id, radical])).values()];
-          const ranks = usageOrder.loaded ? forms.map(entry => ({ id: entry.id, glyph: entry.hanzi, ...rankOf(entry) })) : [];
+          const ranks = usageOrder.loaded ? forms.map(entry => { const r = rankOf(entry); return { id: entry.id, glyph: entry.hanzi, ...r, source: kindRankSource(r.kind, preferences.rankSource) }; }) : [];
           const firstRank = ranks[0];
           const sameRank = ranks.every(({ kind, rank }) => kind === firstRank?.kind && rank === firstRank?.rank);
           // Reuse the parent-example header and tile/facts layout exactly, reading line and
@@ -112,8 +112,8 @@ export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: s
           // requests the exact character-reading recording instead of a re-marked syllable.
           const spokenReading = splitReadings(first.pinyin).find(part => part.normalize('NFC') === reading) ?? reading;
           const metadata = <>
-            {firstRank ? (sameRank ? <UsageLabel rank={firstRank.rank} kind={firstRank.kind} source={kindRankSource(firstRank.kind, preferences.rankSource)} glyph={firstRank.glyph} includeTraditional={includeTraditional} compact/>
-              : <span className="pinyin-character-ranks">{ranks.map(({ id, kind, rank, glyph }, i) => <span key={id}>{i > 0 && <span className="pinyin-character-rank-sep" aria-hidden="true">/</span>}<UsageLabel rank={rank} kind={kind} source={kindRankSource(kind, preferences.rankSource)} glyph={glyph} includeTraditional={includeTraditional} compact/></span>)}</span>) : <UsageLabel rank={null} compact/>}
+            {firstRank ? (sameRank ? <UsageLabel rank={firstRank.rank} kind={firstRank.kind} source={firstRank.source} glyph={firstRank.glyph} includeTraditional={includeTraditional} compact/>
+              : <span className="pinyin-character-ranks">{ranks.map(({ id, kind, rank, glyph, source }, i) => <span key={id}>{i > 0 && <span className="pinyin-character-rank-sep" aria-hidden="true">/</span>}<UsageLabel rank={rank} kind={kind} source={source} glyph={glyph} includeTraditional={includeTraditional} omitSource={i > 0 && source === ranks[i - 1]?.source} compact/></span>)}</span>) : <UsageLabel rank={null} compact/>}
             {radicals.map(radical => <span key={radical.id} className="word-hsk-id radical-tag">Radical #{radical.number}</span>)}
             {onlyTraditional && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}
           </>;

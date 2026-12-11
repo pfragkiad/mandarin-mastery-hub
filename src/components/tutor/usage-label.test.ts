@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import usage from '../../../public/data/usage-order.json';
 import { hydrateUsageOrder, type UsageOrderFile } from '@/lib/usage-frequency';
-import { characterRankContext, rankTierClass, usageRankTier } from './usage-label';
+import { characterRankContext, formatUsageLabelText, rankTierClass, usageRankTier } from './usage-label';
 
 hydrateUsageOrder(usage as UsageOrderFile);
 
@@ -50,5 +50,14 @@ describe('rank colour classes (cards, rank dropdowns and range controls)', () =>
     expect(rankTierClass(2000, 'idiom')).toBe('usage-inter');
     expect(rankTierClass(3500, 'idiom')).toBe('usage-mid');
     expect(rankTierClass(8519, 'idiom')).toBe('usage-low');
+  });
+});
+
+describe('formatUsageLabelText', () => {
+  it('omits the repeated source prefix on paired forms while keeping the rank number', () => {
+    expect(formatUsageLabelText(2430, { sourceName: 'Written', compact: true })).toBe('Written #2,430');
+    expect(formatUsageLabelText(7657, { sourceName: 'Written', compact: true, omitSource: true })).toBe('#7,657');
+    expect(formatUsageLabelText(null, { sourceName: 'Written', compact: true, omitSource: true })).toBe('unranked');
+    expect(formatUsageLabelText(568, { sourceName: 'Chipola', compact: true, omitSource: true })).toBe('#568');
   });
 });
