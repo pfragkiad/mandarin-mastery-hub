@@ -6830,8 +6830,9 @@ html[data-display-size] .practice-progress-row .stroke-progress-picture .word-st
 .frequency-source.is-active .frequency-source-name { color: var(--primary); }
 .frequency-source-bar { display: block; height: 4px; border-radius: 999px; background: color-mix(in oklab, var(--foreground) 12%, transparent); overflow: hidden; }
 .frequency-source-bar > span { display: block; height: 100%; border-radius: inherit; background: var(--primary); }
-.frequency-source-rank { justify-self: end; font-variant-numeric: tabular-nums; }
-.frequency-source-percent { justify-self: end; color: var(--muted-foreground); font-variant-numeric: tabular-nums; }
+/* Ranks and their words are centred in their own columns; the word matches the source name's size. */
+.frequency-source-rank { justify-self: center; text-align: center; font-variant-numeric: tabular-nums; }
+.frequency-source-percent { justify-self: center; text-align: center; color: var(--muted-foreground); font-size: var(--small-card-pill-size); }
 .frequency-source-missing { color: var(--muted-foreground); }
 /* Not in this source: a dashed empty track, clearly different from the small sliver every
    ranked character keeps. */
