@@ -925,3 +925,8 @@
 - [x] Keep articulation sections and add thin outlined exact-initial groups; verified filtering, sound selection and 2128px/390px layouts; 20 sound-chart tests pass.
 - [x] Add URL-backed By initials / By finals organisation with the same section/subgroup layout and exact recorded membership; verified 407 sounds, filters, reload, Back and sound cards at 2128px/390px; 23 tests pass.
 - [x] Match orange lowercase final-family labels, tighten space above search, increase space below the grouping switch, and make main sections collapsible; checked both grouping modes at 2128px/390px and 15 tests pass.
+
+## Small-card pills and shared pronunciation spacing
+- [x] Place small-grid pills beside pinyin only when every card in the visual row fits; otherwise retain all pills in that row's headers.
+- [x] Use the same pinyin-to-audio spacing across all card cases, including full cards, details and hints.
+- [x] Verified wide/narrow rows, header fallback and resize recovery, matching visible audio spacing in Vocabulary/Glyphs grids, details, Practice and hints, and independent grid audio; 58 focused tests pass and preview build is clean.

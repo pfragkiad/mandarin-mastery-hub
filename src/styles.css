@@ -626,6 +626,9 @@ html .workspace.is-collapsed .help-link svg:last-child { display: none; }
 .example-card-topic { font-size: 11px; line-height: 14px; color: var(--muted-foreground); }
 html[data-display-size='comfortable'] :is(.glyph-usage-facts-row, .example-card-meta) :is(.component-reuse-label, .example-card-topic) { font-size: 13px; line-height: 1.4; }
 .example-card-meta { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; text-align: left; }
+/* Recorded pills stay in the shared header unless the entire visual row fits them
+   beside pinyin. Measured coordinates retain their original controls and tooltips. */
+.glyph-parent-card > .example-card-meta[data-pills-inline] :is(.word-hsk-id, .sentence-style-pill) { position: absolute; left: var(--small-pill-left); top: var(--small-pill-top); transform: translateY(-50%); margin: 0; }
 /* The shared detail arrow (styles.css .detail-arrow-link) rides at the far right of a small
    grid card's header row, vertically centred on the label line, in both display sizes.
    Its square hit target is taller than the label line, so negative block margins keep it from
@@ -6897,3 +6900,10 @@ html[data-display-size] .practice-progress-row .stroke-progress-picture .word-st
 .rank-source-segments, .rank-source-segments .library-sort-segments { width: 100%; }
 html[data-display-size] .rank-source-segments .face-toggles.is-toolbar > .face-toggle { flex: 1 1 0; min-width: 0; justify-content: center; text-align: center; }
 .game-range-source { margin-inline-start: 8px; padding: 1px 7px; border-radius: 6px; background: color-mix(in oklab, var(--foreground) 12%, transparent); color: var(--muted-foreground); font-size: 0.82em; letter-spacing: 0; text-transform: uppercase; }
+
+/* One pinyin/speaker spacing policy for full cards, small cards, detail headings,
+   Practice, hints and recorded sentences. Keep the tap target independent of the icon. */
+:root { --pronunciation-gap: 2px; --pronunciation-control-size: 32px; --pronunciation-icon-size: 16px; }
+html:is(:root, [data-display-size]) :is(.word-character .pinyin, .example-pinyin-row, .sentence-pinyin, .catalog-detail-reading, .reading-meaning-reading, .multi-reading-part, .component-pronunciation, .decomposition-pronunciation, .discovery-record-pinyin, .daily-hero-pinyin, .flash-pinyin-row, .practice-reading, .practice-reading-line, .word-strip-reading, .lesson-hint-pinyin, .lesson-hint-word-pronunciation, .lesson-term-reading, .lesson-headword-reading, .finder-hit-pinyin, .finder-heading-pinyin, .howell-glyph-reading) { column-gap: var(--pronunciation-gap); }
+html:is(:root, [data-display-size]) :is(.tile-speaker, .example-listen, .decomposition-listen, .practice-listen, .catalog-detail-reading > button:has(> .lucide-volume-2), .reading-meaning-reading > button:has(> .lucide-volume-2), .catalog-detail-pinyin-row > button:has(> .lucide-volume-2), .daily-hero-pinyin > button:has(> .lucide-volume-2), .flash-pinyin-row > button:has(> .lucide-volume-2)) { width: var(--pronunciation-control-size); min-width: var(--pronunciation-control-size); height: var(--pronunciation-control-size); margin-inline: 0; padding-inline: 0; }
+html:is(:root, [data-display-size]) :is(.tile-speaker, .example-listen, .decomposition-listen, .practice-listen, .catalog-detail-reading > button, .reading-meaning-reading > button, .catalog-detail-pinyin-row > button, .daily-hero-pinyin > button, .flash-pinyin-row > button) > svg.lucide-volume-2 { width: var(--pronunciation-icon-size); height: var(--pronunciation-icon-size); }

@@ -9,6 +9,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import type { ReactNode } from 'react';
 import { SyllableCharacters } from './pinyin-characters';
 import type { LibraryEntry } from '@/lib/character-library';
+import { TooltipProvider } from '@/components/ui/tooltip';
 
 const soundSearch = vi.hoisted(() => ({ focus: '' }));
 vi.mock('@tanstack/react-router', () => ({
@@ -36,7 +37,7 @@ vi.mock('@/lib/character-library', async importOriginal => ({
 
 afterEach(() => { cleanup(); vi.clearAllMocks(); localStorage.clear(); entries.splice(2); soundSearch.focus = ''; });
 
-const renderCard = () => render(<SyllableCharacters base="bao" tone={1} backLabel="Sound chart" onLeave={() => {}}/>);
+const renderCard = () => render(<TooltipProvider><SyllableCharacters base="bao" tone={1} backLabel="Sound chart" onLeave={() => {}}/></TooltipProvider>);
 
 describe('Sound card "In a character" reading lines', () => {
   it('reveals and focuses 絲 beyond the first five sound entries on arrival', async () => {
@@ -49,7 +50,7 @@ describe('Sound card "In a character" reading lines', () => {
         entries.push({ id: `Characters:${glyph}`, hanzi: glyph, pinyin: 'sī', meaning: glyph, note: '', script: 'Simplified' } as LibraryEntry);
       }
       soundSearch.focus = '絲';
-      const { container } = render(<SyllableCharacters base="si" tone={1} backLabel="絲" onLeave={() => {}}/>);
+      const { container } = render(<TooltipProvider><SyllableCharacters base="si" tone={1} backLabel="絲" onLeave={() => {}}/></TooltipProvider>);
       await waitFor(() => expect(container.querySelectorAll('.glyph-parent-card')).toHaveLength(6));
       await waitFor(() => expect(document.activeElement).toBe(container.querySelector('.glyph-parent-card.is-selected')));
       expect(scroll).toHaveBeenCalledWith({ block: 'nearest', inline: 'nearest', behavior: 'instant' });
@@ -64,7 +65,7 @@ describe('Sound card "In a character" reading lines', () => {
       entries.push({ id: `Characters:${glyph}`, hanzi: glyph, pinyin: 'sī', meaning: glyph, note: '', script: 'Simplified' } as LibraryEntry);
     }
     soundSearch.focus = '青';
-    const { container } = render(<SyllableCharacters base="si" tone={1} backLabel="青" onLeave={() => {}}/>);
+    const { container } = render(<TooltipProvider><SyllableCharacters base="si" tone={1} backLabel="青" onLeave={() => {}}/></TooltipProvider>);
     await waitFor(() => expect(container.querySelectorAll('.glyph-parent-card')).toHaveLength(5));
     expect(container.querySelector('.is-selected')).toBeNull();
   });
