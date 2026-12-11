@@ -71,6 +71,7 @@ export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyi
     {traditional && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}
     {pill && <span className="catalog-detail-pill">{pill}</span>}
   </span>;
+  const audioControls = (audio || chartLink) && <span className="catalog-detail-audio-group">{audio}{chartLink}</span>;
   const pillsGroup = (traditional || pill || stateControl) && <span className={`catalog-detail-pills${stateControl ? ' has-state-control' : ''}`}>
     {traditional && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}
     {pill && <span className="catalog-detail-pill">{pill}</span>}
@@ -113,7 +114,7 @@ export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyi
           {(!readingsInMeaning || identityPills || stateControl) && <div className="catalog-detail-top-row">
             {(!readingsInMeaning || identityPills) && <div className="catalog-detail-pinyin-row">
               {/* Pinyin and its audio controls stay together, followed directly by identity pills. */}
-              {!readingsInMeaning && <span className="catalog-detail-reading">{pinyinContent ?? <><span className="pinyin">{pinyin || pinyinFallback}</span>{audio}{chartLink}</>}</span>}
+              {!readingsInMeaning && <span className="catalog-detail-reading">{pinyinContent ?? <><span className="pinyin">{pinyin || pinyinFallback}</span>{audioControls}</>}</span>}
               {identityPills}
             </div>}
             {stateControl && <span className="catalog-detail-state">{stateControl}</span>}

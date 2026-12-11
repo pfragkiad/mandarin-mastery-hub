@@ -1075,13 +1075,13 @@ this keeps the number right beside the stroke tile. */
 .settings-row .examples-switch[data-state='checked'] { background-color: var(--examples-link); }
 /* Detail heading pills sit consecutively right after the pinyin + audio controls; only the
    bookmark (.catalog-detail-state) pins to the far right. */
-.catalog-detail-pills { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; flex-shrink: 0; }
+.catalog-detail-pills { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px; flex-shrink: 0; }
 .catalog-detail-pills.has-state-control { flex-wrap: wrap; justify-content: flex-end; max-width: 100%; }
-.catalog-detail-state { margin-left: auto; flex: none; display: inline-flex; align-items: center; }
-/* Prominent top-right bookmark on detail forms (grid cards use their own sizing). */
-html .catalog-detail-state > .detail-bookmark-action { flex: none; width: 38px; height: 38px; }
+.catalog-detail-state { margin-left: auto; flex: none; display: inline-flex; align-items: flex-start; }
+/* Prominent top-right bookmark on detail forms, top-aligned with the pinyin + pills row. */
+html .catalog-detail-state > .detail-bookmark-action { flex: none; width: 30px; height: 28px; padding: 0; }
 html .catalog-detail-state > .detail-bookmark-action > svg { width: 22px; height: 22px; }
-html[data-display-size='comfortable'] .catalog-detail-state > .detail-bookmark-action { width: 42px; height: 42px; }
+html[data-display-size='comfortable'] .catalog-detail-state > .detail-bookmark-action { width: 34px; height: 32px; }
 html[data-display-size='comfortable'] .catalog-detail-state > .detail-bookmark-action > svg { width: 24px; height: 24px; }
 .tile-traditional-badge { position: absolute; top: 6px; right: 32px; font-size: 9px; line-height: 14px; padding: 0 5px; letter-spacing: .2px; border-radius: 999px; border: 1px solid color-mix(in oklch, var(--traditional) 45%, transparent); background: var(--card); z-index: 1; }
 .catalog-entry:has(.tile-traditional-badge) > strong { margin-top: 10px; }
@@ -2536,7 +2536,7 @@ html :is(.game-setup, .game-range-popover) .game-range-done[data-ui-button]:hove
 /* Title hero row: main hanzi (with optional source ⓘ / aside) on the left and the reading +
    pills + translation column beside it; wraps cleanly below for long phrases or narrow cards. */
 .catalog-detail-glyph-row { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 10px 14px; width: 100%; max-width: 100%; }
-.catalog-detail-info { flex: 1 1 200px; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.catalog-detail-info { flex: 1 1 200px; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
 .catalog-detail-top-row { display: flex; align-items: flex-start; gap: 8px; width: 100%; min-width: 0; }
 .catalog-detail-info > :is(h2, .catalog-detail-meaning-note) { margin-top: 0; max-width: none; }
 /* Source ⓘ stays snug against the glyph box rather than taking the full info-column gap. */
@@ -2842,7 +2842,7 @@ html[data-display-size='comfortable'] .library-page .filter-bar .search-field .s
 .practice-intro .practice-text .pinyin { align-self: center; line-height: 1.2; }
 .practice-intro .practice-listen { align-self: center; margin-top: 0; }
 .practice-intro .practice-listen { transform: translateY(-3px); }
-.catalog-detail-pill { display: inline-flex; align-items: center; gap: 6px; }
+.catalog-detail-pill { display: inline-flex; align-items: center; gap: 8px; }
 
 /* Large library rows reuse exact record content and reveal rules. The body
    always stacks pinyin, hanzi and meaning in that order at every width.
@@ -4700,11 +4700,19 @@ html .game-setup :is(.filter-select, .saved-filter-toggle) { height: var(--game-
    above, where the box has to follow the headword's length. */
 .catalog-detail-glyph-row > strong[data-single-glyph] { width: calc(1em + 26px); height: calc(1em + 26px); padding: 12px; display: inline-flex; align-items: center; justify-content: center; }
 /* Top-right line beside the hero: pinyin + audio icons followed directly by identity pills. */
-.catalog-detail-pinyin-row { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; flex: 1 1 0; width: auto; min-width: 0; }
+.catalog-detail-pinyin-row { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; flex: 1 1 0; width: auto; min-width: 0; min-height: 28px; }
+html[data-display-size='comfortable'] .catalog-detail-pinyin-row { min-height: 32px; }
 .catalog-detail-pinyin-row > button, .catalog-detail-pinyin-row > a, .catalog-detail-pinyin-row > .multi-reading { align-self: center; }
 /* Reading unit: pinyin + speaker + chart link stay together on short readings, wrapping cleanly on long sentences. */
-.catalog-detail-reading { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; max-width: 100%; vertical-align: baseline; }
+.catalog-detail-reading { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px; max-width: 100%; vertical-align: baseline; }
 .catalog-detail-reading > :is(button, a) { flex-shrink: 0; }
+/* Thin rounded capsule grouping the detail form's audio icon(s) beside the pinyin. */
+.catalog-detail-audio-group { display: inline-flex; align-items: center; gap: var(--pronunciation-gap, 2px); height: 28px; padding: 0 5px; border: 1px solid var(--border); border-radius: 999px; flex-shrink: 0; }
+html[data-display-size='comfortable'] .catalog-detail-audio-group { height: 32px; padding: 0 6px; }
+.catalog-detail-audio-group > :is(button, a) { width: 24px; min-width: 24px; height: 24px; padding: 0; margin: 0; flex-shrink: 0; }
+html[data-display-size='comfortable'] .catalog-detail-audio-group > :is(button, a) { width: 26px; min-width: 26px; height: 26px; }
+.catalog-detail-audio-group > button > svg.lucide-volume-2 { width: 15px; height: 15px; }
+html[data-display-size='comfortable'] .catalog-detail-audio-group > button > svg.lucide-volume-2 { width: 17px; height: 17px; }
 .catalog-detail-info > h2 { text-wrap: pretty; }
 
 .game-setup .shared-filter-form { flex-wrap: wrap; }
@@ -6924,7 +6932,7 @@ html[data-display-size] .rank-source-segments .face-toggles.is-toolbar > .face-t
 /* One pinyin/speaker spacing policy for full cards, small cards, detail headings,
    Practice, hints and recorded sentences. Keep the tap target independent of the icon. */
 :root { --pronunciation-gap: 2px; --pronunciation-control-size: 32px; --pronunciation-icon-size: 16px; }
-html:is(:root, [data-display-size]) :is(.word-character .pinyin, .example-pinyin-row, .sentence-pinyin, .catalog-detail-reading, .reading-meaning-reading, .multi-reading-part, .component-pronunciation, .decomposition-pronunciation, .discovery-record-pinyin, .daily-hero-pinyin, .flash-pinyin-row, .practice-reading, .practice-reading-line, .word-strip-reading, .lesson-hint-pinyin, .lesson-hint-word-pronunciation, .lesson-term-reading, .lesson-headword-reading, .finder-hit-pinyin, .finder-heading-pinyin, .howell-glyph-reading) { column-gap: var(--pronunciation-gap); }
+html:is(:root, [data-display-size]) :is(.word-character .pinyin, .example-pinyin-row, .sentence-pinyin, .reading-meaning-reading, .multi-reading-part, .component-pronunciation, .decomposition-pronunciation, .discovery-record-pinyin, .daily-hero-pinyin, .flash-pinyin-row, .practice-reading, .practice-reading-line, .word-strip-reading, .lesson-hint-pinyin, .lesson-hint-word-pronunciation, .lesson-term-reading, .lesson-headword-reading, .finder-hit-pinyin, .finder-heading-pinyin, .howell-glyph-reading) { column-gap: var(--pronunciation-gap); }
 html:is(:root, [data-display-size]) :is(.tile-speaker, .example-listen, .decomposition-listen, .practice-listen, .catalog-detail-reading > button:has(> .lucide-volume-2), .reading-meaning-reading > button:has(> .lucide-volume-2), .catalog-detail-pinyin-row > button:has(> .lucide-volume-2), .daily-hero-pinyin > button:has(> .lucide-volume-2), .flash-pinyin-row > button:has(> .lucide-volume-2)) { width: var(--pronunciation-control-size); min-width: var(--pronunciation-control-size); height: var(--pronunciation-control-size); margin-inline: 0; padding-inline: 0; }
 html:is(:root, [data-display-size]) :is(.tile-speaker, .example-listen, .decomposition-listen, .practice-listen, .catalog-detail-reading > button, .reading-meaning-reading > button, .catalog-detail-pinyin-row > button, .daily-hero-pinyin > button, .flash-pinyin-row > button) > svg.lucide-volume-2 { width: var(--pronunciation-icon-size); height: var(--pronunciation-icon-size); }
 
