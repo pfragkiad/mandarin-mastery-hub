@@ -4895,7 +4895,10 @@ html[data-display-size='comfortable'] .lesson-hints-toggle.is-toolbar strong { f
    (.lesson-hint-word-hanzi) are untouched by this token. */
 .lesson-hint-card { --hint-text-size: 13px; --hint-text-line: 1.45; }
 .lesson-hint-card.lesson-hint-card { width: max-content; min-width: min(320px, calc(100vw - 24px)); max-width: min(480px, calc(100vw - 24px)); padding: 0; border-radius: var(--form-radius); border: 1px solid color-mix(in oklab, var(--border) 80%, var(--primary) 20%); background: var(--card); box-shadow: var(--shadow-popover); outline: none; }
-.lesson-hint-body { position: relative; display: flex; flex-direction: column; gap: 12px; padding: 16px 16px 14px; }
+.lesson-hint-body { position: relative; display: flex; flex-direction: column; gap: 12px; padding: 16px; }
+/* The body's gap already separates the small record card from the footer divider,
+   matching its gap below the heading; do not add the detail sheet's section margin. */
+.lesson-hint-body > .detail-reference-row { margin-top: 0; }
 /* Hint records fit their own content in a top-aligned single column. Unlike the
    multi-column detail grids, a short hint must not inherit a longer sibling's height. */
 .lesson-hint-records { display: grid; grid-template-columns: minmax(0, 1fr); grid-auto-rows: auto; align-items: start; gap: 12px; }
