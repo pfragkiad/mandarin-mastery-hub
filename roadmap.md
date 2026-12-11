@@ -950,6 +950,7 @@
 - [x] Match orange lowercase final-family labels, tighten space above search, increase space below the grouping switch, and make main sections collapsible; checked both grouping modes at 2128px/390px and 15 tests pass.
 
 ## Small-card pills and shared pronunciation spacing
+- [x] Extend the existing row-wide rank/pill placement to phrase and idiom categories; verified inline fit, header fallback and resize recovery in Compact/Comfortable at 950px/390px; 37 focused tests pass.
 - [x] Place small-grid pills beside pinyin only when every card in the visual row fits; otherwise retain all pills in that row's headers.
 - [x] Use the same pinyin-to-audio spacing across all card cases, including full cards, details and hints.
 - [x] Verified wide/narrow rows, header fallback and resize recovery, matching visible audio spacing in Vocabulary/Glyphs grids, details, Practice and hints, and independent grid audio; 58 focused tests pass and preview build is clean.

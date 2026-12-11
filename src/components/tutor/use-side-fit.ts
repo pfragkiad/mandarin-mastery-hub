@@ -205,9 +205,13 @@ function smallCardHeader(body: HTMLElement): HTMLElement | null {
 }
 
 /** The movable metadata is deliberately direct header content: paired ranks move as
- * one unit, while topics, Same-as notes and the details arrow keep their own places. */
+ * one unit. Phrase/idiom categories travel with their ranks; other cards' contextual
+ * topics, Same-as notes and the details arrow keep their own places. */
 export function smallCardMetadataItems(header: HTMLElement): HTMLElement[] {
-  return Array.from(header.querySelectorAll<HTMLElement>(SMALL_CARD_METADATA));
+  const selector = header.closest('.detail-sentence-card')
+    ? `${SMALL_CARD_METADATA}, :scope > .example-card-topic`
+    : SMALL_CARD_METADATA;
+  return Array.from(header.querySelectorAll<HTMLElement>(selector));
 }
 
 export function resetSmallCardMetadata(bodies: readonly HTMLElement[]) {

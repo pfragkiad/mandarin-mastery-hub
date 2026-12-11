@@ -635,6 +635,9 @@ html[data-display-size='comfortable'] :is(.glyph-usage-facts-row, .example-card-
    pill colours, navigation and the common library cards remain untouched. */
 .glyph-parent-card:has(> .example-card-meta[data-metadata-inline]) { position: relative; }
 .glyph-parent-card > .example-card-meta[data-metadata-inline] > :is(.component-reuse-label, .pinyin-character-ranks, .word-hsk-id, .sentence-style-pill) { position: absolute; left: var(--small-metadata-left); top: var(--small-metadata-top); transform: translateY(-50%); margin: 0; }
+/* Phrase/idiom categories are part of the same measured metadata unit, not a
+   second header after their rank and pills move beside the reading. */
+.detail-sentence-card > .example-card-meta[data-metadata-inline] > .example-card-topic { position: absolute; left: var(--small-metadata-left); top: var(--small-metadata-top); transform: translateY(-50%); margin: 0; white-space: nowrap; }
 /* Once the rank and pills join the reading, an otherwise empty header must not leave
    a blank line above the Hanzi. A remaining topic/note keeps the ordinary header row. */
 .glyph-parent-card > .example-card-meta[data-metadata-inline][data-header-empty] { display: contents; }
@@ -2709,7 +2712,9 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
 /* Notes alone sit beside the speaker; recorded style pills carry their note with
    them to the reading's right edge, just like other sentence presentations. */
 .detail-sentence-example .sentence-pinyin .sentence-card-tail:not(:has(.sentence-style-pill)) { margin-left: 0; }
-.detail-sheet .sentence-section .glyph-usage-example > .sentence > .sentence-reading > .sentence-pinyin { align-self: stretch; }
+/* Measure the actual reading + speaker + accessories, not a stretched empty line,
+   so the shared row-wide fit can use the remaining space for rank/category/pills. */
+.detail-sheet .sentence-section .glyph-usage-example > .sentence > .sentence-reading > .sentence-pinyin { align-self: flex-start; width: fit-content; max-width: 100%; }
 .detail-sheet .sentence-section .glyph-usage-example > .sentence > .sentence-reading {
   flex: 1 1 200px;
   min-width: 0;
