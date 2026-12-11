@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
-import { audioCandidates, pickMandarinVoice, clampRate, SLOW_RATE, pronunciationAvailable } from './audio';
+import { audioCandidates, pickMandarinVoice, clampRate, SLOW_RATE, pronunciationRate, pronunciationAvailable } from './audio';
 import { characterAudioRequest, characterRecording, hydrateCatalog, isNeutralReading } from './catalog-store';
 const rec = { url: '/api/media/a.mp3', source: 'Shtooka', license: 'CC BY-SA 3.0 US', recordingKind: 'word' };
 const char = { url: '/api/media/zhong1.mp3', source: 'audio-cmn', license: 'CC BY-SA 3.0', recordingKind: 'syllable', glyph: '中', reading: 'zhōng' };
@@ -101,5 +101,15 @@ describe('Neutral-tone character readings', () => {
     expect(characterRecording('头', 'tou')?.url).toMatch(/missing-/);
     expect(characterRecording('子', 'zi')?.url).toMatch(/missing-/);
     expect(characterRecording('呀', 'ya')).toBeNull();
+  });
+});
+
+// The third pace must be genuinely slower; older boolean saves keep their rates.
+describe('Three pronunciation speeds', () => {
+  it('preserves Normal at full speed', () => expect(pronunciationRate(false)).toBe(1));
+  it('preserves Slower at 0.65', () => expect(pronunciationRate(true)).toBe(0.65));
+  it('plays Slowest more slowly than Slower', () => {
+    expect(pronunciationRate('slowest')).toBe(0.5);
+    expect(pronunciationRate('slowest')).toBeLessThan(pronunciationRate(true));
   });
 });

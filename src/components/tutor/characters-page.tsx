@@ -138,7 +138,7 @@ function radicalCardForms(familyId: number) {
  * component-form meaning), so a variant never borrows another form's facts. The opening card's
  * own glyph keeps exactly the facts that card shows (`own`). Built lazily, when the popup opens.
  */
-function radicalMnemonicFamily(heading: LibraryEntry, slow: boolean, onError: (error: string | null) => void, own: { glyph: string; facts: MnemonicFacts | undefined }): MnemonicFamily | undefined {
+function radicalMnemonicFamily(heading: LibraryEntry, slow: import('@/lib/audio').PronunciationSpeed, onError: (error: string | null) => void, own: { glyph: string; facts: MnemonicFacts | undefined }): MnemonicFamily | undefined {
   const family = heading.kangxiIndex ? radicalFamily(heading.kangxiIndex) : undefined;
   if (!family) return undefined;
   const seen = new Set<string>();

@@ -25,7 +25,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from '@tanstack/react-router';
 import { ArrowDown, ChevronRight, BookOpen, Play } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { playRecordingAt, stopRecording, NORMAL_RATE, SLOW_RATE, type RecordingSettle } from '@/lib/audio';
+import { playRecordingAt, stopRecording, pronunciationRate, type RecordingSettle } from '@/lib/audio';
 import { words as vocabularyWords } from '@/lib/mandarin';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { usePublishSections } from '@/lib/section-switch';
@@ -141,7 +141,7 @@ export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMod
     if (status.kind === 'loading' || status.kind === 'playing') return;
     chipStop.current(); chipPlayer.clearError();
     const mine = ++generation.current;
-    const rate = slow ? SLOW_RATE : NORMAL_RATE;
+    const rate = pronunciationRate(slow);
     const changed = tonesChanged(row);
     setStatus({ kind: 'loading', text: '' });
     const playClip = (url: string) => new Promise<RecordingSettle>(resolve => {
@@ -291,7 +291,7 @@ export function RuleList({ rule, onPick }: { rule: ToneRule; onPick: (rule: Tone
 function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onPick, chips, slow, onSlow }: {
   row: TonePairExample; pool: TonePairExample[]; mode: ToneSoundsMode; hidden: boolean; status: Status; activeCard: ActiveToneCard;
   onPlay: () => void; onPick: (id: string) => void; chips: SyllableChips;
-  slow: boolean; onSlow: (slow: boolean) => void;
+  slow: import('@/lib/audio').PronunciationSpeed; onSlow: (slow: import('@/lib/audio').PronunciationSpeed) => void;
 }) {
   const { vocabularyVersion, ensureVocabulary } = useWorkspace();
   useEffect(() => { ensureVocabulary?.(); }, [ensureVocabulary]);

@@ -1,7 +1,7 @@
 import type { CharacterScript } from "./learning-preferences";
 import { normalizeHanziWhitespace } from './hanzi-whitespace';
 import { pinyinReadingMatches } from "./pinyin-tones";
-import { speakTts, SLOW_RATE, NORMAL_RATE, type AudioAttachment } from "./audio";
+import { speakTts, pronunciationRate, type PronunciationSpeed, type AudioAttachment } from "./audio";
 import { ALL_VOCABULARY_LEVELS, entryToWord, categoryName, loadVocabularyData, sentencePhraseEntries, phraseStyle, PHRASE_STYLES, vocabularyData, vocabularyPartsForLevels, type Entry } from "./data-contract";
 export { ALL_VOCABULARY_LEVELS };
 export type Word = {
@@ -282,8 +282,8 @@ export function vocabularyFacetOptions(items: Word[], selection: { collection: s
   };
 }
 /** Browser TTS only (last fallback); validated Mandarin voice. Prefer playPronunciation from ./audio. */
-export function speak(text: string, slow = false) {
-  return speakTts(text, slow ? SLOW_RATE : NORMAL_RATE).ok;
+export function speak(text: string, slow: PronunciationSpeed = false) {
+  return speakTts(text, pronunciationRate(slow)).ok;
 }
 export const pageHead = (title: string, description: string) => ({
   meta: [

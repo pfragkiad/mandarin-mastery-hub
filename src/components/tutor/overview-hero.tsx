@@ -125,7 +125,7 @@ export function DailyCharacterHero({ children }: { children?: React.ReactNode })
 
 /** The reading and its audio control on one line, above the character. `chartLinks` (the
  *  "Sound chart links on cards" setting) adds each reading's Sound chart link after its speaker. */
-function DailyPinyin({ entry, slow, showPinyin, chartLinks }: { entry: LibraryEntry; slow: boolean; showPinyin: boolean; chartLinks: boolean }) {
+function DailyPinyin({ entry, slow, showPinyin, chartLinks }: { entry: LibraryEntry; slow: import('@/lib/audio').PronunciationSpeed; showPinyin: boolean; chartLinks: boolean }) {
   const [error, setError] = useState<string | null>(null);
   const available = usePronunciationAvailability(Boolean(characterRecording(entry.hanzi, entry.pinyin)), entry.pinyin);
   // Several readings: each beside its own speaker (hidden pinyin keeps one per reading too).

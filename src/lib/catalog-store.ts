@@ -238,6 +238,6 @@ export function characterRecording(glyph: string, reading?: string | null): Audi
 }
 
 /** Plays a character (exact-reading recording first, then validated Mandarin TTS); returns an error message or null. */
-export async function playCharacter(glyph: string, slow = false, reading?: string | null) {
+export async function playCharacter(glyph: string, slow: import('./audio').PronunciationSpeed = false, reading?: string | null) {
   return audioMessage(await playPronunciation(characterAudioRequest(glyph, reading), slow));
 }

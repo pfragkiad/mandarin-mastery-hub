@@ -916,3 +916,7 @@
 ## Preferences organisation
 - [x] Replace the outdated heading and group existing controls into display, linguistic sources, study/reference, handwriting, pronunciation and reset sections without changing settings or defaults.
 - [x] Verified all 17 setting rows at 1746/390/320px without page errors or horizontal overflow; word source changes survive reload, all seven existing preference tests pass and preview build is clean.
+
+## Third pronunciation pace
+- [x] Add shared Normal / Slower / Slowest selection, preserving older saves and using the third pace for recordings and Mandarin speech everywhere.
+- [x] Verified saved Slowest after reload, real 可以 recording naturally completing at 0.5 speed, and 1605/390/320px controls without overflow or page errors; 60 regression tests pass and preview build is clean.

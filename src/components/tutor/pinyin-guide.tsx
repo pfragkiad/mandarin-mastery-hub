@@ -22,7 +22,7 @@ export type PinyinMode = 'chart' | DrillMode;
 const headings: Record<PinyinMode, string> = { chart: 'Every sound of Mandarin.', tones: 'Hear the tone.', alikes: 'Tell sound-alikes apart.', type: 'Write what you hear.' };
 
 /** Everything a mode page needs from the shell: loaded data, player and the slow preference. */
-type PinyinContext = { data: PinyinData; player: PinyinPlayer; slow: boolean; onSlow: (slow: boolean) => void };
+type PinyinContext = { data: PinyinData; player: PinyinPlayer; slow: import('@/lib/audio').PronunciationSpeed; onSlow: (slow: import('@/lib/audio').PronunciationSpeed) => void };
 
 // Older versions remembered answers in this browser; drop that leftover once.
 const RETIRED_PROGRESS_KEY = 'mandarin-pinyin-progress-v2';
@@ -51,7 +51,7 @@ function PinyinShell({ mode, children }: { mode: PinyinMode; children: (ctx: Pin
   // The title must stay on one line at every width; the hook lowers its font size as needed.
   const titleRef = useRef<HTMLHeadingElement>(null);
   useOneLineTitle(titleRef, headings[mode]);
-  const onSlow = (slow: boolean) => setPreferences({ ...preferences, slow });
+  const onSlow = (slow: import('@/lib/audio').PronunciationSpeed) => setPreferences({ ...preferences, slow });
   // The header switcher (section-picker.tsx) stops this player before moving on: the
   // game switcher in a quiz, the Pinyin sounds switcher on the Sound chart.
   usePublishSections(mode === 'chart' ? 'pinyin-sounds' : 'games', null, { beforeSwitch: () => player.stop() });

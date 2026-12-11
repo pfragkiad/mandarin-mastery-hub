@@ -15,6 +15,10 @@ export const RATE_MIN = 0.5;
 export const RATE_MAX = 1.2;
 export const SLOW_RATE = 0.65;
 export const NORMAL_RATE = 1;
+export const SLOWEST_RATE = 0.5;
+/** Keep legacy boolean saves: false = Normal, true = Slower. */
+export type PronunciationSpeed = boolean | 'slowest';
+export const pronunciationRate = (speed: PronunciationSpeed = false) => speed === 'slowest' ? SLOWEST_RATE : speed === true ? SLOW_RATE : NORMAL_RATE;
 export const clampRate = (rate: number) => Math.min(RATE_MAX, Math.max(RATE_MIN, Number.isFinite(rate) ? rate : NORMAL_RATE));
 
 const recordingLabel = (a: AudioAttachment) => `${a.recordingKind ? 'Recording' : 'Attached recording'}${a.via ? ` · ${a.via}` : ''} · ${a.source} · ${a.license}`;
@@ -134,11 +138,11 @@ async function playRecording(c: Extract<AudioCandidate, { kind: 'recording' }>, 
  * speaker). `onEnded` fires only when this clip finishes naturally, so callers
  * can chain clips (e.g. all four tones). Never falls back to TTS.
  */
-export async function playRecordingUrl(url: string, slow = false, onEnded?: () => void): Promise<boolean> {
+export async function playRecordingUrl(url: string, slow: PronunciationSpeed = false, onEnded?: () => void): Promise<boolean> {
   try {
     current?.pause();
     const el = new Audio(url);
-    el.playbackRate = slow ? SLOW_RATE : NORMAL_RATE;
+    el.playbackRate = pronunciationRate(slow);
     current = el;
     if (onEnded) el.addEventListener('ended', () => { if (current === el) onEnded(); }, { once: true });
     await el.play();
@@ -192,8 +196,8 @@ export function stopAllAudio() {
   if (typeof window !== 'undefined' && 'speechSynthesis' in window) window.speechSynthesis.cancel();
 }
 
-export async function playPronunciation(req: AudioRequest, slow = false, preferTts = false): Promise<PlayResult> {
-  const rate = slow ? SLOW_RATE : NORMAL_RATE;
+export async function playPronunciation(req: AudioRequest, slow: PronunciationSpeed = false, preferTts = false): Promise<PlayResult> {
+  const rate = pronunciationRate(slow);
   const first = preferTts ? { kind: 'tts', label: 'Browser TTS' } as const : audioCandidates(req)[0];
   if (first && first.kind === 'recording') return playRecording(first, rate);
   return speakTts(req.text, rate);

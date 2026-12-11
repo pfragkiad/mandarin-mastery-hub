@@ -1,3 +1,4 @@
+import { PronunciationSpeedControl } from './pronunciation-speed-control';
 import { SLOW_SPEED } from '@/lib/practice-speed';
 import { STRICTNESS_LEVELS, leniency } from '@/lib/handwriting-strictness';
 import { Info, Moon, Sun, Volume2 } from 'lucide-react';
@@ -48,7 +49,7 @@ export function PreferencesPage() {
    <div className="settings-row settings-row-try"><div><label>Try handwriting</label><p>Write 大 to feel the strictness you picked.</p></div><HandwritingTryPad/></div>
   </section>
   <section className="settings-section"><h2>Pronunciation & audio</h2>
-   <div className="settings-row"><div><label htmlFor="slow-setting">Slower pronunciation</label><p>More time to hear each tone.</p></div><Switch id="slow-setting" checked={preferences.slow} onCheckedChange={slow => setPreferences({...preferences,slow})}/></div>
+   <div className="settings-row"><div><label id="slow-setting-label">Pronunciation speed</label><p>Choose normal speed, slower playback or the slowest pace for recordings and Mandarin speech.</p></div><PronunciationSpeedControl id="slow-setting" value={preferences.slow} onChange={slow => setPreferences({...preferences,slow})}/></div>
    <div className="settings-row"><div><label>Mandarin audio</label><p>Uses your device’s Chinese voices.</p></div><Button variant="outline" size="sm" onClick={() => speak('你好，欢迎学习中文。',preferences.slow)}><Volume2/>Try audio</Button></div>
   </section>
   <section className="settings-section"><h2>Reset preferences</h2>

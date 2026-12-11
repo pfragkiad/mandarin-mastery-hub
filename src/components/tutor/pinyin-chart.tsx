@@ -103,8 +103,8 @@ let leftForCharacter = false;
 // A Back step is identified by its history entry (historyEntry), not just its URL.
 
 export function PinyinChart({ data, player, filters, selected, tone: requestedTone, slow, onSlow, onSelect, onTone, onFilters }: {
-  data: PinyinData; player: PinyinPlayer; filters: ChartFilters; selected?: string | undefined; tone: Tone | null; slow: boolean;
-  onSlow: (slow: boolean) => void; onSelect: (base: string | undefined, tone?: Tone) => void; onTone: (tone: Tone | undefined) => void;
+  data: PinyinData; player: PinyinPlayer; filters: ChartFilters; selected?: string | undefined; tone: Tone | null; slow: import('@/lib/audio').PronunciationSpeed;
+  onSlow: (slow: import('@/lib/audio').PronunciationSpeed) => void; onSelect: (base: string | undefined, tone?: Tone) => void; onTone: (tone: Tone | undefined) => void;
   /** `pick`: the sound the applied search names outright (see directSoundMatch), selected in the same history step. */
   onFilters: (filters: ChartFilters, pick?: { base: string; tone: Tone }) => void;
 }) {
@@ -291,8 +291,8 @@ function toneTileHint(base: string, tone: Tone, playable: boolean): string {
 
 /** Selected-syllable player: Back, tone buttons (neutral selectable but never playable), play-all, slow, parts, sound-alikes and characters. Exported for tests. */
 export function PinyinPlayerPanel({ data, player, syllable, tone, slow, onSlow, onTone, onPlayAll, onSelect, onLeave, inSheet = false }: {
-  data: PinyinData; player: PinyinPlayer; syllable?: PinyinSyllable | undefined; tone: Tone | null; slow: boolean;
-  onSlow: (slow: boolean) => void; onTone: (tone: Tone) => void; onPlayAll: () => void; onSelect: (base: string, label: string, current: Tone | null) => void; onLeave: () => void;
+  data: PinyinData; player: PinyinPlayer; syllable?: PinyinSyllable | undefined; tone: Tone | null; slow: import('@/lib/audio').PronunciationSpeed;
+  onSlow: (slow: import('@/lib/audio').PronunciationSpeed) => void; onTone: (tone: Tone) => void; onPlayAll: () => void; onSelect: (base: string, label: string, current: Tone | null) => void; onLeave: () => void;
   /** Inside the small-screen window, whose bar already carries Back and Close. */
   inSheet?: boolean;
 }) {

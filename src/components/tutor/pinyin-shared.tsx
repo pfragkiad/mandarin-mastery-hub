@@ -18,7 +18,7 @@ export function ToneContour({ tone, className = '' }: { tone: Tone; className?: 
  * Play exact recordings only. Inputs: the loaded data and the slow preference. State: the sound id now playing, whether a
  * multi-clip sequence is running, and the last error. `sequence` chains clips (all tones) and is cancelled by any new play/stop.
  */
-export function usePinyinPlayer(data: PinyinData | null, slow: boolean) {
+export function usePinyinPlayer(data: PinyinData | null, slow: import('@/lib/audio').PronunciationSpeed) {
   const [playing, setPlaying] = useState<string | null>(null);
   // True only while a chain of several clips (Play all) runs, so callers can offer
   // Stop for a sequence without flashing it during a short single-tone clip.

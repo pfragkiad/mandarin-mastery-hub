@@ -11,7 +11,7 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { ArrowRight, Check, Play, RotateCcw, Target, Volume2, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { GameChoices, GameFilters, GameField } from './game-controls';
-import { Switch } from '@/components/ui/switch';
+import { PronunciationSpeedControl } from './pronunciation-speed-control';
 import { SPOKEN_TONES, TONE_NAMES, allSounds, checkTyped, finalFilterLabel, findSyllable, initialFilterLabel, hasRecording, isScored, matchesFinal, matchesInitial, soundAlikes, toneMark, type PinyinData, type PinyinSound, type Tone, type TypedVerdict } from '@/lib/pinyin-guide';
 import { ROUND_SIZES, dealRound, mixedRound, reviewRound, shuffle, type RoundSize } from '@/lib/pinyin-round';
 import { DraftFilterForm } from './filter-form';
@@ -22,7 +22,7 @@ import { ToneContour, sound, type PinyinPlayer } from './pinyin-shared';
 
 export type DrillMode = 'tones' | 'alikes' | 'type';
 export type DrillFilters = { initial: string; final: string };
-type DrillProps = { data: PinyinData; player: PinyinPlayer; filters: DrillFilters; onFilters: (filters: DrillFilters) => void; slow: boolean; onSlow: (slow: boolean) => void };
+type DrillProps = { data: PinyinData; player: PinyinPlayer; filters: DrillFilters; onFilters: (filters: DrillFilters) => void; slow: import('@/lib/audio').PronunciationSpeed; onSlow: (slow: import('@/lib/audio').PronunciationSpeed) => void };
 
 const editable = (target: EventTarget | null) => { const el = target as HTMLElement | null; return Boolean(el && (el.isContentEditable || /^(input|textarea|select)$/i.test(el.tagName))); };
 
@@ -140,7 +140,7 @@ function DrillFrame({ data: _data, mode: _mode, filters, onFilters, pool, round,
       </GameFilters>}
     </DraftFilterForm>}>
     <GameChoices label="Sounds" value={String(size)} onChange={v => { const next = ROUND_SIZES.find(n => String(n) === v); if (next) onSize(next); }} options={ROUND_SIZES.map(n => ({ value: String(n), label: String(n) }))} />
-    <label className="pinyin-slow"><Switch checked={slow} onCheckedChange={onSlow} aria-label="Slower pronunciation" />Slower</label>
+    <PronunciationSpeedControl value={slow} onChange={onSlow}/>
   </GameSetup>;
   const poolSummary = pool.length ? `${unit(roundLength)} of ${pool.length.toLocaleString('en-US')}` : 'No sounds match';
 
@@ -179,7 +179,7 @@ function DrillFrame({ data: _data, mode: _mode, filters, onFilters, pool, round,
   }
 
   return <section className="game-play" aria-label="Game">
-    <GamePlayBar summary={<>{round.label}{slow ? ' · Slower' : ''}</>} settingsOpen={settingsOpen} onToggleSettings={() => setSettingsOpen(o => !o)}
+    <GamePlayBar summary={<>{round.label}{slow === 'slowest' ? ' · Slowest' : slow ? ' · Slower' : ''}</>} settingsOpen={settingsOpen} onToggleSettings={() => setSettingsOpen(o => !o)}
       onRestart={round.review ? restartReview : startNew} restartDisabled={!round.review && !pool.length} end={end} />
     {settingsOpen && setup(<Button onClick={startNew} disabled={!pool.length} aria-label={`Restart · ${unit(roundLength)}`}><RotateCcw />Restart with these</Button>, `Changes apply to the next round · ${poolSummary}`)}
     {current && <div className="pinyin-drill">
