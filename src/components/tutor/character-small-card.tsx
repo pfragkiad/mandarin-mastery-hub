@@ -5,7 +5,7 @@ import type { LibraryEntry } from '@/lib/character-library';
 import { glyphRadicalLinks } from '@/lib/glyph-presentation';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { characterAudioRequest } from '@/lib/catalog-store';
-import { usageOrder, usageRank } from '@/lib/usage-frequency';
+import { kindRankSource, usageOrder, usageRank } from '@/lib/usage-frequency';
 import { useWorkspace } from './workspace';
 import { ExampleCardMeta } from './sentence-section';
 import { ExamplePronunciation } from './example-pronunciation';
@@ -37,7 +37,9 @@ const NO_PARTNERS: LibraryEntry[] = [];
 export function CharacterSmallCard({ entry, kind, sameLabel, headerNote, masked = false, navigable = true, className = '', partners = NO_PARTNERS }: { entry: LibraryEntry; kind: 'Characters' | 'Components'; sameLabel?: string | undefined; headerNote?: string | undefined; masked?: boolean; navigable?: boolean; className?: string; partners?: LibraryEntry[] }) {
   const { preferences } = useWorkspace();
   const forms = [entry, ...partners];
-  const ranks = forms.map(form => usageOrder.loaded ? usageRank(form, kind, preferences.includeTraditional) : null);
+  // Characters follow the Preferences rank source; Components only have written exposure ranks.
+  const rankSource = kindRankSource(kind, preferences.rankSource);
+  const ranks = forms.map(form => usageOrder.loaded ? usageRank(form, kind, preferences.includeTraditional, rankSource) : null);
   const rank = ranks[0] ?? null;
   const sameRank = ranks.every(item => item === rank);
   const onlyTraditional = forms.every(form => form.script === 'Traditional');
@@ -52,7 +54,7 @@ export function CharacterSmallCard({ entry, kind, sameLabel, headerNote, masked 
   };
   return <div className={`glyph-usage-example glyph-parent-card${sameLabel ? ' is-exact-glyph' : ''}${masked ? ' is-masked' : ''}${className ? ` ${className}` : ''}`}>
     <ExampleCardMeta
-      identity={<>{sameRank ? <UsageLabel rank={rank} kind={kind} compact/> : <span className="pinyin-character-ranks">{forms.map((form, i) => <span key={form.id}>{i > 0 && <span className="pinyin-character-rank-sep" aria-hidden="true">/</span>}<UsageLabel rank={ranks[i] ?? null} kind={kind} compact/></span>)}</span>}{!masked && onlyTraditional && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}{sameLabel && <span className="example-card-topic exact-glyph-label">{sameLabel}</span>}{headerNote && <span className="example-card-topic"><span aria-hidden="true">· </span>{headerNote}</span>}</>}
+      identity={<>{sameRank ? <UsageLabel rank={rank} kind={kind} source={rankSource} compact/> : <span className="pinyin-character-ranks">{forms.map((form, i) => <span key={form.id}>{i > 0 && <span className="pinyin-character-rank-sep" aria-hidden="true">/</span>}<UsageLabel rank={ranks[i] ?? null} kind={kind} source={rankSource} compact/></span>)}</span>}{!masked && onlyTraditional && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}{sameLabel && <span className="example-card-topic exact-glyph-label">{sameLabel}</span>}{headerNote && <span className="example-card-topic"><span aria-hidden="true">· </span>{headerNote}</span>}</>}
       link={masked || !navigable ? undefined : <Link to="/characters" search={{ tab: kind, id: entry.id }} resetScroll={false} className="detail-arrow-link small-card-target" title={hint} aria-label={hint}><ChevronRight aria-hidden="true"/></Link>}/>
     <DetailExampleReference>
       {masked

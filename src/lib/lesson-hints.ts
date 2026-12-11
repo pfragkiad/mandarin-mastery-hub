@@ -3,7 +3,7 @@ import { libraryEntries, radicalVariantEntry, radicalVariantFallback, savedGlyph
 import { glyphPresentation, glyphRadicalLinks } from './glyph-presentation';
 import { radicalForms } from './radical-strokes';
 import { characterMeaning } from './vocabulary-meaning';
-import { usageRank } from './usage-frequency';
+import { kindRankSource, usageRank, type RankSource } from './usage-frequency';
 import { glyphRecordInk } from './record-ink';
 import type { CardInk } from './card-ink';
 import type { CharacterScript } from './learning-preferences';
@@ -45,7 +45,7 @@ export type LessonGlyphHint = {
 const ORDER: LibraryKind[] = ['Characters', 'Components', 'Radicals'];
 const KINDS = new Set<LibraryKind>(ORDER);
 
-function hintForEntry(kind: LibraryKind, entry: ReturnType<typeof libraryEntries>[number], includeTraditional: boolean): LessonGlyphHint {
+function hintForEntry(kind: LibraryKind, entry: ReturnType<typeof libraryEntries>[number], includeTraditional: boolean, rankSource: RankSource = 'written'): LessonGlyphHint {
   const glyph = entry.hanzi;
   const row = (kind === 'Characters' ? catalog.characters : kind === 'Components' ? catalog.components : catalog.radicals).find(item => item[0] === glyph);
   const info = glyphPresentation(glyph, kind, row?.[1] ?? '', row?.[2] ?? '');
@@ -61,7 +61,8 @@ function hintForEntry(kind: LibraryKind, entry: ReturnType<typeof libraryEntries
     componentName: !fallback && info.componentName ? info.componentName.pinyin : undefined,
     meaning,
     strokes: entry.strokes,
-    rank: usageRank(entry, kind, includeTraditional),
+    // Characters use the caller's (Preferences) source; other kinds only have written ranks.
+    rank: usageRank(entry, kind, includeTraditional, kindRankSource(kind, rankSource)),
     script: entry.script,
     radicalNumber: entry.kangxiIndex ?? info.characterRadical?.number,
     search: { ...savedGlyphDestination(entry), tab: kind },
@@ -69,11 +70,11 @@ function hintForEntry(kind: LibraryKind, entry: ReturnType<typeof libraryEntries
   };
 }
 
-export function lessonGlyphHint(glyph: string, includeTraditional: boolean): LessonGlyphHint | null {
+export function lessonGlyphHint(glyph: string, includeTraditional: boolean, rankSource: RankSource = 'written'): LessonGlyphHint | null {
   if (Array.from(glyph).length !== 1) return null;
   for (const kind of ORDER) {
     const entry = libraryEntries(kind).find(item => item.hanzi === glyph);
-    if (entry) return hintForEntry(kind, entry, includeTraditional);
+    if (entry) return hintForEntry(kind, entry, includeTraditional, rankSource);
   }
   return null;
 }
@@ -81,12 +82,12 @@ export function lessonGlyphHint(glyph: string, includeTraditional: boolean): Les
 /** Exact records plus sourced radical-family forms. Variants keep the clicked glyph and
  *  their family-qualified destination; neither appearance nor a dictionary radical assignment
  *  authorizes a row. Duplicate recorded form keys remain independently selectable. */
-export function lessonGlyphHints(glyph: string, includeTraditional: boolean): LessonGlyphHint[] {
+export function lessonGlyphHints(glyph: string, includeTraditional: boolean, rankSource: RankSource = 'written'): LessonGlyphHint[] {
   if (Array.from(glyph).length !== 1) return [];
   const out: LessonGlyphHint[] = [];
   for (const kind of ORDER) {
     const entry = libraryEntries(kind).find(item => item.hanzi === glyph);
-    if (entry) out.push(hintForEntry(kind, entry, includeTraditional));
+    if (entry) out.push(hintForEntry(kind, entry, includeTraditional, rankSource));
   }
   const identities = glyphRadicalLinks(glyph);
   for (const { family, form } of radicalForms(glyph)) {
@@ -94,7 +95,7 @@ export function lessonGlyphHints(glyph: string, includeTraditional: boolean): Le
     const heading = libraryEntries('Radicals').find(entry => entry.kangxiIndex === family.id && entry.hanzi === family.kangxiHeading);
     if (!heading) continue;
     const entry = radicalVariantEntry(heading, form);
-    if (!out.some(row => row.id === entry.id)) out.push(hintForEntry('Radicals', entry, includeTraditional));
+    if (!out.some(row => row.id === entry.id)) out.push(hintForEntry('Radicals', entry, includeTraditional, rankSource));
   }
   return out;
 }
@@ -102,11 +103,11 @@ export function lessonGlyphHints(glyph: string, includeTraditional: boolean): Le
 /** Hint for a lesson's recorded catalog_character_refs ID ("Characters:次"). The ID's kind
  *  and glyph must match a real entry exactly; anything else fails closed to null so the
  *  caller can fall back to the written-form lookup. */
-export function lessonGlyphHintById(recordId: string, includeTraditional: boolean): LessonGlyphHint | null {
+export function lessonGlyphHintById(recordId: string, includeTraditional: boolean, rankSource: RankSource = 'written'): LessonGlyphHint | null {
   const sep = recordId.indexOf(':');
   const kind = recordId.slice(0, sep) as LibraryKind;
   const glyph = recordId.slice(sep + 1);
   if (sep <= 0 || !KINDS.has(kind) || Array.from(glyph).length !== 1) return null;
   const entry = libraryEntries(kind).find(item => item.id === recordId && item.hanzi === glyph);
-  return entry ? hintForEntry(kind, entry, includeTraditional) : null;
+  return entry ? hintForEntry(kind, entry, includeTraditional, rankSource) : null;
 }

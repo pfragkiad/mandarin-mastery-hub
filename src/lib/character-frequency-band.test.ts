@@ -27,3 +27,21 @@ describe('character frequency words', () => {
     expect(characterFrequencyBand(0)).toBeNull();
   });
 });
+// Owner rule: the Preferences default rank source applies to Characters only; every other
+// kind keeps Written, because no other source records component, radical or idiom ranks.
+import { kindRankSource } from './usage-frequency';
+describe('kindRankSource', () => {
+  it('uses the preferred source for Characters', () => {
+    expect(kindRankSource('Characters', 'subtlex')).toBe('subtlex');
+    expect(kindRankSource('Characters', 'chipola')).toBe('chipola');
+  });
+  it('defaults to Written when nothing valid is saved', () => {
+    expect(kindRankSource('Characters', undefined)).toBe('written');
+    expect(kindRankSource('Characters', 'spoken')).toBe('written');
+  });
+  it('keeps Components, Radicals and unknown kinds on Written', () => {
+    expect(kindRankSource('Components', 'subtlex')).toBe('written');
+    expect(kindRankSource('Radicals', 'chipola')).toBe('written');
+    expect(kindRankSource(undefined, 'chipola')).toBe('written');
+  });
+});

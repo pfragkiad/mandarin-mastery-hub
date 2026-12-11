@@ -13,6 +13,7 @@ import { GlyphReadingSpeaker, MultiReadingSpeakers, isMultiReading } from './rea
 import { ExamplePronunciation } from './example-pronunciation';
 import { MeaningText } from './meaning-text';
 import { UsageLabel } from './usage-label';
+import { kindRankSource, parseRankSource } from '@/lib/usage-frequency';
 import { DetailExampleReference } from './detail-example-reference';
 import { DetailRecordActions } from './record-card-footer';
 import { externalExampleSources } from '@/lib/external-examples';
@@ -220,18 +221,19 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
   // eslint-disable-next-line react-hooks/exhaustive-deps
   // A recorded catalog_character_refs ID names the exact record; without one the exact
   // written form is looked up. Either way the card never shows another glyph's data.
+  const hintRankSource = parseRankSource(preferences.rankSource);
   const hint = useMemo(() => {
     const refId = hints?.refFor(glyph);
-    return (refId ? lessonGlyphHintById(refId, preferences.includeTraditional) : null) ?? lessonGlyphHint(glyph, preferences.includeTraditional);
+    return (refId ? lessonGlyphHintById(refId, preferences.includeTraditional, hintRankSource) : null) ?? lessonGlyphHint(glyph, preferences.includeTraditional, hintRankSource);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [glyph, preferences.includeTraditional, catalogVersion, hints]);
+  }, [glyph, preferences.includeTraditional, hintRankSource, catalogVersion, hints]);
   const traditional = hint?.script === 'Traditional';
   // Rank moves onto each glyph small card's label row below; the top head keeps only strokes.
   const facts = hint?.strokes ? `${hint.strokes} ${hint.strokes === 1 ? 'stroke' : 'strokes'}` : '';
   // Every exact record for this written form (八: character + component + radical).
   // catalogVersion: the catalogue loads lazily; recompute once it arrives.
   // eslint-disable-next-line react-hooks/exhaustive-deps
-  const allHints = useMemo(() => lessonGlyphHints(glyph, preferences.includeTraditional), [glyph, preferences.includeTraditional, catalogVersion]);
+  const allHints = useMemo(() => lessonGlyphHints(glyph, preferences.includeTraditional, hintRankSource), [glyph, preferences.includeTraditional, hintRankSource, catalogVersion]);
   // List every exact single-character word entry (whether one like 我 or multiple like 地)
   // as its own "As a word" small card below, with its HSK pill and translation.
   const matchingWords = !word || (Array.from(word.hanzi).length === 1 && word.hanzi === glyph) ? (hints?.wordsMatching(glyph) ?? (word ? [word] : [])) : [];
@@ -367,7 +369,7 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
           {current
             ? <HintCloseTarget name={row.glyph} onClose={onClose}/>
             : <Link to="/characters" search={row.search} className="lesson-hint-word-target" title={rowLabel} aria-label={rowLabel} onClick={rememberReturn}/>}
-          <span className="lesson-hint-word-label"><span>{kindLabel(row.kind)}</span>{row.rank != null && <UsageLabel rank={row.rank} kind={row.kind} compact/>}{current && <CurrentMarker/>}</span>
+          <span className="lesson-hint-word-label"><span>{kindLabel(row.kind)}</span>{row.rank != null && <UsageLabel rank={row.rank} kind={row.kind} source={kindRankSource(row.kind, hintRankSource)} compact/>}{current && <CurrentMarker/>}</span>
           {/* Same centred navigation mark as the other small reference cards. */}
           {!current && <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ChevronRight/></span>}
           <span className="lesson-hint-word-row">

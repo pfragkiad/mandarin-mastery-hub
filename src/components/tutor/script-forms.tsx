@@ -10,7 +10,7 @@ import { componentCardGlyphs, componentFamilyGroup } from '@/lib/component-famil
 import { FormSwitchThumb } from './form-switch-thumb';
 import { catalog } from '@/lib/catalog-store';
 import { libraryEntries, type LibraryEntry } from '@/lib/character-library';
-import { usageOrder, usageRank } from '@/lib/usage-frequency';
+import { RANK_SOURCES, kindRankSource, usageOrder, usageRank } from '@/lib/usage-frequency';
 import type { PracticeMode } from '@/lib/practice-mode';
 import { useWorkspace } from './workspace';
 import type { CharactersSearch } from './characters-page';
@@ -68,12 +68,14 @@ export function ScriptForms({ glyph, kind = 'Characters', destination = 'referen
       {layout === 'switch' && <FormSwitchThumb/>}
       {forms.map(entry => {
         const selected = entry.hanzi === glyph;
-        const rank = usageOrder.loaded ? usageRank(entry, kind, preferences.includeTraditional) : null;
+        const rankSource = kindRankSource(kind, preferences.rankSource);
+        const rankName = RANK_SOURCES.find(item => item.id === rankSource)?.label ?? 'Written';
+        const rank = usageOrder.loaded ? usageRank(entry, kind, preferences.includeTraditional, rankSource) : null;
         const scriptName = formLabel(entry.hanzi, entry.script).toLowerCase();
         const strokes = entry.strokes !== undefined ? `${entry.strokes} ${entry.strokes === 1 ? 'stroke' : 'strokes'}` : 'Strokes not recorded';
         const content = layout === 'switch'
           ? <><FormSwitchGlyph glyph={entry.hanzi} hidden={hideGlyph}/><span className="form-switch-text"><b>{formLabel(entry.hanzi, entry.script)}</b><small>{strokes}</small></span></>
-          : <><strong lang="zh-CN">{entry.hanzi}</strong><span>{strokes}</span><small>{formLabel(entry.hanzi, entry.script)}{usageOrder.loaded && <> · {rank === null ? 'Unranked' : `Written #${rank.toLocaleString('en-US')}`}</>}</small></>;
+          : <><strong lang="zh-CN">{entry.hanzi}</strong><span>{strokes}</span><small>{formLabel(entry.hanzi, entry.script)}{usageOrder.loaded && <> · {rank === null ? 'Unranked' : `${rankName} #${rank.toLocaleString('en-US')}`}</>}</small></>;
         return <Button key={entry.id} asChild variant="ghost" className={`radical-form-choice ${entry.script === 'Traditional' ? 'is-traditional' : ''} ${selected ? 'is-selected' : ''}`}>
           {destination === 'practice'
             ? <Link to="/strokes" search={prev => { const { focus: _focus, family: _family, variant: _variant, ...rest } = prev as Record<string, unknown>; return { ...rest, character: entry.hanzi, ...(mode ? { mode } : {}) }; }} replace resetScroll={false} aria-current={selected ? 'true' : undefined} title={practiceHint(entry.hanzi, selected)} aria-label={`${scriptName} form · ${practiceHint(entry.hanzi, selected)}`}>{content}</Link>
@@ -221,10 +223,12 @@ export function RelatedWrittenForms({ glyph, kind = 'Characters' }: { glyph: str
     <div className="radical-form-list" role="group" aria-label={`Related characters of ${glyph}`}>
       {forms.map(entry => {
         const selected = entry.hanzi === glyph;
-        const rank = usageOrder.loaded ? usageRank(entry, kind, preferences.includeTraditional) : null;
+        const rankSource = kindRankSource(kind, preferences.rankSource);
+        const rankName = RANK_SOURCES.find(item => item.id === rankSource)?.label ?? 'Written';
+        const rank = usageOrder.loaded ? usageRank(entry, kind, preferences.includeTraditional, rankSource) : null;
         // "Also traditional" only when a note documents the key unchanged in traditional writing.
         const alsoTraditional = entry.hanzi === head && entry.script === 'Simplified' && characterVariants.alsoTraditional.has(head);
-        const content = <><strong lang="zh-CN">{entry.hanzi}</strong><span className="form-switch-text"><b>{entry.pinyin || 'Pinyin not recorded'}</b><small>{label(entry)}{usageOrder.loaded && <> · {rank === null ? 'Unranked' : `Written #${rank.toLocaleString('en-US')}`}</>}{alsoTraditional && <><br/>Simplified &amp; Traditional</>}</small></span></>;
+        const content = <><strong lang="zh-CN">{entry.hanzi}</strong><span className="form-switch-text"><b>{entry.pinyin || 'Pinyin not recorded'}</b><small>{label(entry)}{usageOrder.loaded && <> · {rank === null ? 'Unranked' : `${rankName} #${rank.toLocaleString('en-US')}`}</>}{alsoTraditional && <><br/>Simplified &amp; Traditional</>}</small></span></>;
         return <Button key={entry.id} asChild variant="ghost" className={`radical-form-choice related-form-choice ${entry.script === 'Traditional' ? 'is-traditional' : ''} ${selected ? 'is-selected' : ''}`}>
           {selected
             ? <span aria-current="true" title={switchFormHint(entry.hanzi, true)}>{content}</span>

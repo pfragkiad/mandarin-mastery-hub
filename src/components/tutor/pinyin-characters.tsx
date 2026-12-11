@@ -20,7 +20,7 @@ import { rememberSoundDetail } from '@/lib/detail-trail';
 import { characterAudioRequest, readingMeaning } from '@/lib/catalog-store';
 import { toneMark, type Tone } from '@/lib/pinyin-guide';
 import { characterDestinations, groupSoundForms, radicalDestinations, radicalsFirst, syllableCharacters } from '@/lib/syllable-characters';
-import { usageOrder, usageRank } from '@/lib/usage-frequency';
+import { kindRankSource, usageOrder, usageRank } from '@/lib/usage-frequency';
 import { UsageLabel } from './usage-label';
 import { ExampleCardMeta, SentenceHints } from './sentence-section';
 import { ExamplePronunciation } from './example-pronunciation';
@@ -67,7 +67,7 @@ export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: s
   // character-corpus rank; radical rows come first, then ordinary characters by their rank.
   const rankFor = (entry: (typeof entries)[number]) => {
     const radical = radicalCard(entry.hanzi);
-    return radical ? { kind: 'Radicals' as const, rank: usageRank(radical.entry, 'Radicals', includeTraditional) } : { kind: 'Characters' as const, rank: usageRank(entry, 'Characters', includeTraditional) };
+    return radical ? { kind: 'Radicals' as const, rank: usageRank(radical.entry, 'Radicals', includeTraditional) } : { kind: 'Characters' as const, rank: usageRank(entry, 'Characters', includeTraditional, kindRankSource('Characters', preferences.rankSource)) };
   };
   const usageLoaded = usageOrder.loaded;
   const matches = useMemo(() => {
@@ -112,8 +112,8 @@ export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: s
           // requests the exact character-reading recording instead of a re-marked syllable.
           const spokenReading = splitReadings(first.pinyin).find(part => part.normalize('NFC') === reading) ?? reading;
           const metadata = <>
-            {firstRank ? (sameRank ? <UsageLabel rank={firstRank.rank} kind={firstRank.kind} compact/>
-              : <span className="pinyin-character-ranks">{ranks.map(({ id, kind, rank }, i) => <span key={id}>{i > 0 && <span className="pinyin-character-rank-sep" aria-hidden="true">/</span>}<UsageLabel rank={rank} kind={kind} compact/></span>)}</span>) : <UsageLabel rank={null} compact/>}
+            {firstRank ? (sameRank ? <UsageLabel rank={firstRank.rank} kind={firstRank.kind} source={kindRankSource(firstRank.kind, preferences.rankSource)} compact/>
+              : <span className="pinyin-character-ranks">{ranks.map(({ id, kind, rank }, i) => <span key={id}>{i > 0 && <span className="pinyin-character-rank-sep" aria-hidden="true">/</span>}<UsageLabel rank={rank} kind={kind} source={kindRankSource(kind, preferences.rankSource)} compact/></span>)}</span>) : <UsageLabel rank={null} compact/>}
             {radicals.map(radical => <span key={radical.id} className="word-hsk-id radical-tag">Radical #{radical.number}</span>)}
             {onlyTraditional && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}
           </>;

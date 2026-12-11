@@ -885,3 +885,7 @@
 # Written rank labels across shared cards
 - [x] Name written-only ranks in hints, small grids, decomposition, Practice and metadata; preserve the selected Characters grid source.
 - [x] Verified live 是 component metadata, hint and small grid cards; 20 shared rank/hint tests pass. An older radical-breakdown test still expects a Decomposition tab directly in Usage and is outside this text change.
+
+# Default rank source preference
+- [x] Preferences "Default rank source"; Characters grid, small cards, hints, Practice, form tiles, finder and parent-list order follow it and name the source; other kinds stay Written.
+- [ ] Games rank filter: waiting on the owner's answer (kept on Written).

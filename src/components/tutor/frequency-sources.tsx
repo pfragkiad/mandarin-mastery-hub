@@ -37,7 +37,8 @@ export function FrequencySources({ glyph, includeTraditional, active = 'written'
   })}</span></span>;
 }
 
-export type RankSourceControl = { value: RankSource; onChange: (source: RankSource) => void };
+/** `defaultValue` is the Preferences default the grid falls back to (absent = Written). */
+export type RankSourceControl = { value: RankSource; defaultValue?: RankSource; onChange: (source: RankSource) => void };
 
 export function RankSourceSwitch({ value, onChange, layout = 'toolbar' }: RankSourceControl & { layout?: 'toolbar' | 'sheet' }) {
   const segments = <div className="face-toggles is-toolbar library-sort-segments" role="group" aria-label="Rank source">

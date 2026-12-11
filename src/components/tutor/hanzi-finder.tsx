@@ -15,7 +15,7 @@ import { characterMeaning } from '@/lib/vocabulary-meaning';
 import { radicalVariantFallback, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
 import { characterRecording, playCharacter } from '@/lib/catalog-store';
 import { detailTrail } from '@/lib/detail-trail';
-import { usageOrder, usageRank } from '@/lib/usage-frequency';
+import { RANK_SOURCES, kindRankSource, usageOrder, usageRank } from '@/lib/usage-frequency';
 import { IncrementalList } from './incremental-list';
 import { TileSpeaker } from './tile-speaker';
 import { MultiReadingSpeakers, isMultiReading } from './reading-speakers';
@@ -253,10 +253,11 @@ export function FinderHitTile({ hit, onOpen, onSimilar }: { hit: FinderHit; onOp
   const { preferences } = useWorkspace();
   const hints = useLessonHints();
   const ink = glyphCardInk(hit.kind, hit.entry.script, isRadicalGlyph(hit.entry, hit.kind));
-  const rank = usageOrder.loaded ? usageRank(hit.entry, hit.kind, preferences.includeTraditional) : null;
+  const rankSource = kindRankSource(hit.kind, preferences.rankSource);
+  const rank = usageOrder.loaded ? usageRank(hit.entry, hit.kind, preferences.includeTraditional, rankSource) : null;
   return <div className={`finder-hit ${ink}`}>
     {/* Frequency rank of the exact record the tile opens (sourced usage order only; unranked shows nothing). */}
-    {rank !== null && <span className="finder-hit-rank" title={`${hit.kind === 'Characters' ? 'Corpus frequency' : hit.kind === 'Radicals' ? 'Radical assignment' : 'Component exposure'} rank`}>#{rank.toLocaleString('en-US')}</span>}
+    {rank !== null && <span className="finder-hit-rank" title={`${hit.kind === 'Characters' ? `${RANK_SOURCES.find(item => item.id === rankSource)?.label ?? 'Written'} frequency` : hit.kind === 'Radicals' ? 'Radical assignment' : 'Component exposure'} rank`}>#{rank.toLocaleString('en-US')}</span>}
     {/* The match percentage sits centred in the tile's header row, between the rank
         (top-left) and the reference pen (top-right). */}
     <span className={`accuracy-grade accuracy-grade-${accuracyGrade(hit.score)} finder-hit-score`}>{hit.score}%</span>

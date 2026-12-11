@@ -25,6 +25,10 @@ export const RANK_SOURCES: readonly { id: RankSource; label: string; register: s
 ];
 /** URL value → source; anything else (including the default) is Written. */
 export function parseRankSource(value: unknown): RankSource { return value === 'subtlex' || value === 'chipola' ? value : 'written'; }
+/** The source a rank display uses: the learner's Preferences default for Characters, and
+ * Written for every other kind, because component, radical and idiom ranks exist for the
+ * written list alone (never relabelled or borrowed from another source). */
+export function kindRankSource(kind: string | undefined, preferred: unknown): RankSource { return kind === 'Characters' ? parseRankSource(preferred) : 'written'; }
 /** Owner-confirmed presentation bands, applied independently to each source's exact rank.
  * Missing ranks have no category; these words never change measurements or filter bands. */
 export function characterFrequencyBand(rank: number | null): string | null {

@@ -33,7 +33,7 @@ export function CardRevealToggle({ study, sort, rankSource, play }: { study?: bo
   const resetView = () => {
     setPreferences({ ...preferences, cardReveal: defaultPreferences.cardReveal, gridHints: defaultPreferences.gridHints === true, rememberCardReveals: false });
     sort?.onChange('rank');
-    rankSource?.onChange('written');
+    rankSource?.onChange(rankSource.defaultValue ?? 'written');
   };
 
   useEffect(() => {
@@ -57,7 +57,7 @@ export function CardRevealToggle({ study, sort, rankSource, play }: { study?: bo
   // The universal Glyph quick cards switch (gridHints, absent = off), beside the face buttons as in lessons.
   const hints = (size: 'sheet' | 'toolbar') => <CharacterHintsToggle checked={preferences.gridHints === true} onChange={gridHints => setPreferences({ ...preferences, gridHints })} size={size}/>;
   if (study) {
-    const nonDefaultSort = (sort !== undefined && sort.value !== 'rank' && sort.value !== 'hsk') || (rankSource !== undefined && rankSource.value !== 'written');
+    const nonDefaultSort = (sort !== undefined && sort.value !== 'rank' && sort.value !== 'hsk') || (rankSource !== undefined && rankSource.value !== (rankSource.defaultValue ?? 'written'));
     return <>
       <span className="study-mode-group"><Button variant="outline" size="sm" aria-label="View" title={nonDefaultSort ? 'View — non-default sort or rank source active' : 'View and display settings'} onClick={() => setOpen(true)}><Eye/>View{nonDefaultSort && <span className="view-state-dot" aria-hidden="true"/>}<ChevronDown/></Button></span>
       <Sheet open={open} onOpenChange={setOpen}><SheetContent side="bottom" className="library-control-sheet" aria-describedby={undefined}>

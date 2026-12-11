@@ -17,7 +17,7 @@ import { wordHskPill } from './word-identity-pills';
 import { ExamplePronunciation } from './example-pronunciation';
 import { MultiReadingSpeakers, isMultiReading } from './reading-speakers';
 import { catalog, characterAudioRequest } from '@/lib/catalog-store';
-import { usageOrder, usageRank } from '@/lib/usage-frequency';
+import { parseRankSource, sortByUsage, usageOrder, usageRank } from '@/lib/usage-frequency';
 import { UsageLabel } from './usage-label';
 import { SectionPlaceholder } from './section-placeholder';
 import { loadCharacterHskExample, type CharacterHskExample } from '@/lib/character-hsk-examples';
@@ -146,8 +146,13 @@ export function GlyphUsageExamples({ entry, kind, familyGlyph }: { entry: Librar
   const fallbackLoading = kind === 'Characters' && (!vocabularyReady || !sentencePhrasesReady || (examples.length === 0 && !fallback?.done));
   const hskExample = fallback?.hsk;
   const tatoeba = fallback?.tatoeba && isLearningExample(fallback.tatoeba) ? fallback.tatoeba : null;
-  const gSourceParents = useGSourceParents(entry, kind, preferences.includeTraditional, catalogVersion);
-  const radicalParents = useRadicalParents(entry, kind, preferences.includeTraditional, catalogVersion, familyGlyph);
+  // Parent characters arrive in Written order; a spoken Preferences source re-orders the same
+  // exact records by its own ranks (unranked last), so the list matches the ranks its cards show.
+  const parentRankSource = parseRankSource(preferences.rankSource);
+  const gSourceParentsWritten = useGSourceParents(entry, kind, preferences.includeTraditional, catalogVersion);
+  const radicalParentsWritten = useRadicalParents(entry, kind, preferences.includeTraditional, catalogVersion, familyGlyph);
+  const gSourceParents = useMemo(() => gSourceParentsWritten && parentRankSource !== 'written' ? sortByUsage(gSourceParentsWritten, 'Characters', preferences.includeTraditional, parentRankSource) : gSourceParentsWritten, [gSourceParentsWritten, parentRankSource, preferences.includeTraditional]);
+  const radicalParents = useMemo(() => radicalParentsWritten && parentRankSource !== 'written' ? sortByUsage(radicalParentsWritten, 'Characters', preferences.includeTraditional, parentRankSource) : radicalParentsWritten, [radicalParentsWritten, parentRankSource, preferences.includeTraditional]);
   // Resolve only recorded component candidates when a radical detail opens;
   // sidecars remain lazy, and a record change cancels the previous result.
   const [componentParents, setComponentParents] = useState<LibraryEntry[] | null>(null);
