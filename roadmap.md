@@ -881,3 +881,7 @@
 
 # Frequency mockup labels
 - [x] Add rare/common axis labels and confirmed per-source rank words; retain exact individual shares in tooltips. Verified 啥, 的 and missing-source 歼 at 2016/390px; 29 tests pass. New filter image differs from the confirmed word thresholds, so filter and grid labels remain unchanged.
+
+# Written rank labels across shared cards
+- [x] Name written-only ranks in hints, small grids, decomposition, Practice and metadata; preserve the selected Characters grid source.
+- [x] Verified live 是 component metadata, hint and small grid cards; 20 shared rank/hint tests pass. An older radical-breakdown test still expects a Decomposition tab directly in Usage and is outside this text change.
