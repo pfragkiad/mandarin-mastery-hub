@@ -369,7 +369,7 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
           {current
             ? <HintCloseTarget name={row.glyph} onClose={onClose}/>
             : <Link to="/characters" search={row.search} className="lesson-hint-word-target" title={rowLabel} aria-label={rowLabel} onClick={rememberReturn}/>}
-          <span className="lesson-hint-word-label"><span>{kindLabel(row.kind)}</span>{row.rank != null && <UsageLabel rank={row.rank} kind={row.kind} source={kindRankSource(row.kind, hintRankSource)} compact/>}{current && <CurrentMarker/>}</span>
+          <span className="lesson-hint-word-label"><span>{kindLabel(row.kind)}</span>{row.rank != null && <UsageLabel rank={row.rank} kind={row.kind} source={kindRankSource(row.kind, hintRankSource)} glyph={row.glyph} includeTraditional={preferences.includeTraditional} compact/>}{current && <CurrentMarker/>}</span>
           {/* Same centred navigation mark as the other small reference cards. */}
           {!current && <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ChevronRight/></span>}
           <span className="lesson-hint-word-row">

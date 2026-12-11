@@ -1,8 +1,10 @@
-// Coloured frequency-rank label shared by glyph cards, glyph details and the Sound
-// chart's "In a character" rows. Inputs: the exact supplied rank (null = unranked),
-// the library kind (for the group name) and `compact` ("Written #12" instead of
-// "Written #12 · group"). Colour tiers come from the exact rank only, never estimated.
-import { RANK_SOURCES, usageGroupFor, type RankSource } from '@/lib/usage-frequency';
+// Coloured frequency-rank label shared by glyph cards, glyph details, vocabulary and the Sound
+// chart's "In a character" rows. Inputs: the exact supplied rank (null = unranked), the library
+// kind (for the group name) and `compact` ("Written #12" instead of "Written #12 · group").
+// Every label opens the same formatted hint above it. Optional exact-glyph context adds the other
+// recorded character sources; word callers pass their two recorded word sources. Colour tiers and
+// ranks come only from the supplied measurements, never estimates or cross-source substitutions.
+import { RANK_SOURCES, characterFrequency, usageGroupFor, type RankSource } from '@/lib/usage-frequency';
 import type { LibraryKind } from '@/lib/character-library';
 import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip';
 
@@ -22,22 +24,58 @@ export function rankTierClass(rank: number | null, scale: 'default' | 'idiom' = 
   return tier === 'none' ? undefined : `usage-${tier}`;
 }
 
-export function UsageLabel({ rank, kind, scale = 'default', compact = false, prefix, groupLabel, title, source, wordForm, wordRanks }: { rank: number | null; kind?: LibraryKind; scale?: 'default' | 'idiom'; compact?: boolean; prefix?: string; groupLabel?: string | undefined; title?: string; source?: RankSource | undefined; wordForm?: string; wordRanks?: readonly { label: string; rank: number | null }[] }) {
+export type RankContext = { label: string; rank: number | null };
+
+/** All recorded ranks for one exact character. Missing sources stay null; no script-form
+ * conversion, averaging or fallback to another source is allowed in this display context. */
+export function characterRankContext(glyph: string, includeTraditional: boolean): RankContext[] {
+  return RANK_SOURCES.map(item => ({ label: item.label, rank: characterFrequency(glyph, item.id, includeTraditional)?.rank ?? null }));
+}
+
+type UsageLabelProps = {
+  rank: number | null;
+  kind?: LibraryKind;
+  scale?: 'default' | 'idiom';
+  compact?: boolean;
+  prefix?: string;
+  groupLabel?: string | undefined;
+  /** A caller-supplied corpus description (for example, the THUOCL idiom list). */
+  title?: string;
+  source?: RankSource | undefined;
+  /** Exact character whose other source ranks should appear in the hint. */
+  glyph?: string;
+  includeTraditional?: boolean;
+  /** Exact written word or other subject named in the explanation. */
+  subject?: string;
+  rankings?: readonly RankContext[];
+  /** Extra learner-facing scope, such as all senses of a written word being counted together. */
+  note?: string;
+};
+
+export function UsageLabel({ rank, kind, scale = 'default', compact = false, prefix, groupLabel, title, source, glyph, includeTraditional, subject, rankings, note }: UsageLabelProps) {
   const group = groupLabel ?? (kind ? usageGroupFor(kind, rank)?.label : undefined);
   const tier = usageRankTier(rank, scale);
   // Character grids may select a source; all other recorded ranks use written corpora.
   const sourceInfo = RANK_SOURCES.find(item => item.id === (source ?? 'written'));
   const sourceName = source ? sourceInfo?.label : undefined;
-  // Match the HSK pill's native title hint without adding another icon or click target.
   const sourceText = sourceInfo?.id === 'chipola' ? 'Chipola podcast transcripts' : sourceInfo?.id === 'subtlex' ? 'SUBTLEX film and TV subtitles' : 'written texts (books, news and web pages)';
-  const rankHint = rank === null
-    ? `Not ranked in ${sourceText}.`
+  const name = subject ?? glyph;
+  const description = title ?? (rank === null
+    ? name || source ? `No rank recorded${name ? ` for ${name}` : ''} in ${sourceText}.` : 'No frequency rank is recorded for this record.'
     : kind === 'Components' || kind === 'Radicals'
-      ? 'Estimated frequency rank based on character frequency in written texts. A lower number means more common.'
-      : `Frequency rank in ${sourceText}. A lower number means more common; #1 is the most frequent. This is not an HSK level or syllabus ID.`;
+      ? `Estimated from how often characters with this ${kind === 'Radicals' ? 'radical' : 'component'} appear in written texts.`
+      : `How often ${name ?? 'this record'} appears in ${sourceText}.`);
+  const contextRanks = rankings ?? (kind === 'Characters' && glyph && includeTraditional !== undefined
+    ? characterRankContext(glyph, includeTraditional)
+    : undefined);
+  const scopeNote = note ?? (kind === 'Characters' ? 'All meanings and readings of this exact character are counted together.' : kind === 'Components' || kind === 'Radicals' ? `Based on character frequency, not a separate ${kind === 'Radicals' ? 'radical' : 'component'} corpus.` : undefined);
   const formatted = sourceName ? rank === null ? `${sourceName} · unranked` : `${sourceName} #${rank.toLocaleString('en-US')}` : rank === null ? 'Unranked' : prefix !== undefined ? `${prefix}${rank.toLocaleString('en-US')}` : compact ? `Written #${rank.toLocaleString('en-US')}` : group ? `Written #${rank.toLocaleString('en-US')} · ${group.replace(/^Rank /, '')}` : `Written #${rank.toLocaleString('en-US')}`;
-  // Word statistics belong to the written form, not a card's individual sense or reading.
-  // Reuse the existing tile tooltip above the rank; other callers retain their native hints.
-  if (wordForm && !title) return <Tooltip><TooltipTrigger asChild><span className={`component-reuse-label usage-${tier}`} tabIndex={0}>{formatted}</span></TooltipTrigger><TooltipContent side="top" className="tile-tooltip"><span className="tile-tooltip-head">Frequency rank · {sourceInfo?.label}</span><p className="tile-tooltip-meaning">{rank === null ? `No rank recorded for ${wordForm} in ${sourceText}.` : `How often ${wordForm} appears in ${sourceText}. Lower numbers mean more common; #1 is most frequent.`}</p>{wordRanks?.map(item => <p key={item.label} className="tile-tooltip-meaning"><strong>{item.label}</strong> · {item.rank === null ? 'Not in source' : `#${item.rank.toLocaleString('en-US')}`}</p>)}<p className="tile-tooltip-meaning">Across all meanings and readings—not this meaning alone.</p></TooltipContent></Tooltip>;
-  return <span className={`component-reuse-label usage-${tier}`} title={title ?? rankHint}>{formatted}</span>;
+  const rankValue = rank === null ? 'Unranked' : `#${rank.toLocaleString('en-US')}`;
+  return <Tooltip><TooltipTrigger asChild><span className={`component-reuse-label usage-${tier}`} tabIndex={0}>{formatted}</span></TooltipTrigger><TooltipContent side="top" className="tile-tooltip rank-tooltip">
+    <span className="rank-tooltip-header"><span>Frequency rank</span><strong className={`usage-${tier}`}>{title || (!source && !kind) ? rankValue : `${sourceInfo?.label ?? 'Rank'} · ${rankValue}`}</strong></span>
+    <p className="rank-tooltip-description">{description}</p>
+    {contextRanks && contextRanks.length > 1 && <span className="rank-tooltip-sources" role="list" aria-label="Ranks by source">{contextRanks.map(item => <span key={item.label} role="listitem" className={item.label === sourceInfo?.label ? 'is-active' : undefined}><span>{item.label}</span><strong>{item.rank === null ? 'Not in source' : `#${item.rank.toLocaleString('en-US')}`}</strong></span>)}</span>}
+    <p className="rank-tooltip-foot">{rank === null ? 'Unavailable ranks stay unranked; another source’s rank is never substituted.' : 'Lower numbers mean more common; #1 is most frequent.'}</p>
+    {scopeNote && <p className="rank-tooltip-note">{scopeNote}</p>}
+  </TooltipContent></Tooltip>;
 }

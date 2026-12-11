@@ -1267,6 +1267,20 @@ html .meaning-reading.pinyin { display: inline; font-size: inherit; font-style: 
 .tile-tooltip-head strong { font-family: var(--font-hanzi); font-size: 21px; font-weight: 400; line-height: 1.2; }
 .tile-tooltip-head .pinyin { font-size: 11px; }
 .tile-tooltip-meaning { font-size: 11px; line-height: 1.5; color: var(--foreground); white-space: normal; }
+/* One structured frequency hint for every glyph and vocabulary rank label. The source table
+   aligns names and exact ranks; the selected source is tinted, never given a different number. */
+.rank-tooltip { width: min(310px, calc(100vw - 24px)); max-width: none; gap: 9px; padding: 13px 14px; }
+.rank-tooltip-header { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 5px 14px; width: 100%; }
+.rank-tooltip-header > span { color: var(--muted-foreground); font-size: 11px; font-weight: 600; }
+.rank-tooltip-header > strong { font-size: 15px; font-weight: 650; line-height: 1.3; }
+.rank-tooltip-description { color: var(--foreground); font-size: 12px; line-height: 1.55; white-space: normal; }
+.rank-tooltip-sources { display: flex; flex-direction: column; gap: 3px; width: 100%; padding-block: 7px; border-block: 1px solid var(--border); }
+.rank-tooltip-sources > span { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 23px; padding-inline: 7px; border-radius: var(--control-radius); color: var(--muted-foreground); font-size: 11px; }
+.rank-tooltip-sources > span.is-active { background: color-mix(in oklab, var(--primary) 9%, transparent); color: var(--foreground); }
+.rank-tooltip-sources strong { color: var(--foreground); font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.rank-tooltip-foot, .rank-tooltip-note { font-size: 11px; line-height: 1.5; white-space: normal; }
+.rank-tooltip-foot { color: var(--foreground); }
+.rank-tooltip-note { margin-top: -4px; color: var(--muted-foreground); }
 .tile-tooltip .traditional-label { font-size: 9px; }
 /* Every character in a breakdown sits in its own thin-bordered box, like the form tiles on a glyph card. */
 .decomposition-glyph { display: inline-flex; align-items: center; justify-content: center; gap: 4px; background: none; border: 1px solid var(--border); padding: 0; margin: 0; width: 46px; height: 46px; text-align: center; flex-shrink: 0; cursor: pointer; border-radius: var(--form-radius); line-height: 1; transition: border-color .15s ease, color .15s ease; }

@@ -18,7 +18,7 @@ vi.mock('./workspace', () => ({
   useWorkspace: () => ({
     items: [], saved: [], toggleSaved: () => {},
     preferences: { includeTraditional: true, pinyin: true, meaning: true, slow: false, cardExamplesLinks: false },
-    catalogVersion: 0, theme: 'light',
+    catalogVersion: 0, theme: 'light', wordFrequencyVersion: 0, ensureWordFrequency: vi.fn(),
   }),
 }));
 // The detail body's own chrome is not under test here: only the example cards' header row is.

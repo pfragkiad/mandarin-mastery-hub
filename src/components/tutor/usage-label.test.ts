@@ -1,5 +1,9 @@
 import { describe, expect, it } from 'vitest';
-import { rankTierClass, usageRankTier } from './usage-label';
+import usage from '../../../public/data/usage-order.json';
+import { hydrateUsageOrder, type UsageOrderFile } from '@/lib/usage-frequency';
+import { characterRankContext, rankTierClass, usageRankTier } from './usage-label';
+
+hydrateUsageOrder(usage as UsageOrderFile);
 
 describe('usageRankTier', () => {
   it('uses the default glyph thresholds (300 / 500 / 1000)', () => {
@@ -23,6 +27,16 @@ describe('usageRankTier', () => {
     expect(usageRankTier(3501, 'idiom')).toBe('low');
   });
 });
+describe('character rank context', () => {
+  it('keeps 啥’s three exact source ranks together without cross-source substitution', () => {
+    expect(characterRankContext('啥', true)).toEqual([
+      { label: 'Written', rank: 2082 },
+      { label: 'SUBTLEX', rank: 1060 },
+      { label: 'Chipola', rank: 568 },
+    ]);
+  });
+});
+
 describe('rank colour classes (cards, rank dropdowns and range controls)', () => {
   it('names the class for every glyph tier and leaves unranked records plain', () => {
     expect(rankTierClass(300)).toBe('usage-top');

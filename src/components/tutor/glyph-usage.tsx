@@ -249,7 +249,7 @@ export function WrittenFormIdiomsSection({ entry }: { entry: { id: string; hanzi
         const display = showTrad ? (idiom.idiomMeta?.traditional ?? idiom.hanzi) : idiom.hanzi;
         const topicLabel = primarySubtopicLabel(idiom) ?? idiom.collection;
         return <div className="glyph-usage-example glyph-parent-card detail-sentence-card" key={idiom.id}>
-          <ExampleCardMeta identity={<UsageLabel rank={idiom.idiomMeta?.rank ?? null} scale="idiom" compact/>} topic={topicLabel}/>
+          <ExampleCardMeta identity={<UsageLabel rank={idiom.idiomMeta?.rank ?? null} scale="idiom" compact title={`How often ${idiom.hanzi} appears in the THUOCL chengyu corpus.`}/>} topic={topicLabel}/>
           <SentenceExample
             smallCard
             heading=""

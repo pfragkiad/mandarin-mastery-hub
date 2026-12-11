@@ -1,4 +1,5 @@
 # Vocabulary word frequency (SUBTLEX & Chipola)
+- [x] Use one polished, structured rank hint across glyphs and vocabulary, with exact source-rank context; browser-verified on character, component and word cards, five rank tests and five vocabulary tests pass.
 - [x] Format the word rank hint above its label and explain shared frequency across meanings/readings; verified above 会’s rank.
 - [x] Include both already-loaded word source rankings in the hint without additional requests; verified SUBTLEX #14 and Chipola #19, no page errors, four rank tests pass.
 - [x] Explain frequency rank labels with the same native hint as HSK grid pills; verified Chipola #1 in live Vocabulary and four rank-label tests pass.
