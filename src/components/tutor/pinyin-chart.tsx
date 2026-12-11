@@ -9,7 +9,7 @@ import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'reac
 import { ArrowLeft, ChevronDown, ListMusic, Square, Volume2, VolumeX } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { SoundPlaybackRow } from './sound-playback-row';
-import { FINAL_GROUPS, INITIAL_GROUPS, SPOKEN_TONES, chartFilterOptions, TONE_HINTS, TONE_NAMES, directSoundMatch, findSyllable, hasRecording, neutralRecording, matchesFinal, matchesInitial, matchesSyllable, soundAlikes, soundId, syllableTonesHint, sortSyllables, toneMark, type PinyinData, type PinyinSyllable, type Tone } from '@/lib/pinyin-guide';
+import { FINAL_GROUPS, INITIAL_GROUPS, chartFilterOptions, TONE_HINTS, TONE_NAMES, directSoundMatch, findSyllable, hasRecording, neutralRecording, matchesFinal, matchesInitial, matchesSyllable, soundAlikes, soundId, syllableTonesHint, sortSyllables, toneMark, type PinyinData, type PinyinSyllable, type Tone } from '@/lib/pinyin-guide';
 import { DraftFilterForm } from './filter-form';
 import { FilterSelect, type FilterSelectItem } from './filter-select';
 import { ToneContour, sound, type PinyinPlayer } from './pinyin-shared';
@@ -82,15 +82,13 @@ export function FinalSelect({ value, onChange, available }: { value: string; onC
 }
 
 /**
- * The tones a tile shows as dots: recorded tones filled, unrecorded attested tones hollow.
- * A fifth grey dot appears only when the dictionary attests a neutral tone for this
- * syllable (ma, le…); it is filled only when a word recorded in that neutral reading gives it a
- * sound (吗 for ma), otherwise hollow. Syllables
- * without a neutral tone (ping…) get no fifth dot at all.
+ * Five fixed tone positions on every tile: recorded tones filled, unrecorded attested
+ * tones hollow, and unavailable tones empty. The neutral slot stays reserved even when
+ * the syllable has no neutral tone, so tone 4 never shifts left between neighbouring tiles.
+ * A neutral dot is filled only by an exact word recording in that neutral reading (吗 for ma).
  */
 function TileTones({ data, syllable }: { data: PinyinData; syllable: PinyinSyllable }) {
-  const tones: Tone[] = syllable.tones.includes(5) ? [...SPOKEN_TONES, 5] : [...SPOKEN_TONES];
-  return <span className="pinyin-tile-tones" aria-hidden="true">{tones.map(t => <TileToneBadge key={t} tone={t} state={hasRecording(data, syllable.base, t) ? 'on' : syllable.tones.includes(t) ? 'off' : 'none'} />)}</span>;
+  return <span className="pinyin-tile-tones" aria-hidden="true">{ALL_TONES.map(t => <TileToneBadge key={t} tone={t} state={hasRecording(data, syllable.base, t) ? 'on' : syllable.tones.includes(t) ? 'off' : 'none'} />)}</span>;
 }
 
 // Pitch mark drawn inside a tile badge, in a 20×20 box: level, rising, dip-and-rise,

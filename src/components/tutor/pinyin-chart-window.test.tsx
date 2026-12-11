@@ -48,7 +48,7 @@ afterAll(() => {
 const data: PinyinData = {
   syllables: [
     { base: 'ba', initial: 'b', final: 'a', tones: [1, 2, 3, 4], note: null },
-    { base: 'pa', initial: 'p', final: 'a', tones: [2, 3, 4], note: null },
+    { base: 'pa', initial: 'p', final: 'a', tones: [2, 3, 4, 5], note: null },
   ],
   recordings: {
     ba1: { url: 'https://cdn/ba1.mp3', ms: 400 },
@@ -68,6 +68,16 @@ function Harness({ selected = 'ba', tone = 1, onTone = () => {} }: { selected?: 
 afterEach(() => { cleanup(); vi.clearAllMocks(); localStorage.clear(); soundTrail.clear(); });
 
 describe('Sound chart selected-syllable window', () => {
+  it('reserves all five tone positions whether or not a syllable has neutral tone', () => {
+    render(<Harness />);
+    const slots = (base: string) => [...document.querySelectorAll(`.pinyin-tile[data-base="${base}"] .pinyin-tile-badge`)]
+      .map(slot => [...slot.classList].filter(name => name.startsWith('tone-') || name === 'none').join(' '));
+    // ba has no neutral tone; pa does. Both still put tone 4 in the fourth column,
+    // and ba's empty fifth column prevents that neutral-tone difference moving it.
+    expect(slots('ba')).toEqual(['tone-1', 'tone-2', 'tone-3', 'tone-4', 'tone-5 none']);
+    expect(slots('pa')).toEqual(['tone-1 none', 'tone-2', 'tone-3', 'tone-4', 'tone-5']);
+  });
+
   it('defaults to tone 1 when it is available without changing history or playing audio', () => {
     const onTone = vi.fn();
     render(<Harness tone={null} onTone={onTone} />);
