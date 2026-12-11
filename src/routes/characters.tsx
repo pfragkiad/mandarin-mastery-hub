@@ -21,6 +21,7 @@ export const Route = createFileRoute('/characters')({
     const rawUsage = str(search['usage']);
     const usage = rawUsage && (parseRankRange(rawUsage) || (['Characters', 'Radicals', 'Components'] as const).flatMap(k => usageGroups(k)).some(group => group.value === rawUsage)) ? rawUsage : undefined;
     if (usage) out.usage = usage;
+    if (search['rank'] === 'subtlex' || search['rank'] === 'chipola') out.rank = search['rank'];
     if (search['status'] === 'saved') out.status = 'saved';
     if (search['py'] === 'pinyin' || search['py'] === 'exact') out.py = search['py'];
     if (search['usageUpTo'] === '1' || search['usageUpTo'] === true) out.usageUpTo = '1';

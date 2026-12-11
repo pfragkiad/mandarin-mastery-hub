@@ -6,7 +6,37 @@ import { parseRankRange, rankRangeMatches } from './rank-range';
 
 export type UsageScope = 'all' | 'simplified';
 type ScopeRanks = { characters: Record<string, number>; components: Record<string, number>; radicals: Record<string, number>; individual?: { characters: Record<string, number>; components: Record<string, number>; radicals?: Record<string, number> }; cumulative?: { characters: Record<string, number>; components: Record<string, number> }; groupCumulative?: { characters: Record<string, number>; components: Record<string, number>; radicals?: Record<string, number> } };
-export type UsageOrderFile = { schemaVersion: number; source: { provider: string; version: string; sourceUrl: string; license: string }; method: string; scopes: Record<UsageScope, ScopeRanks> };
+/** One exact-glyph measurement inside a character-frequency source (public/data/README.md).
+ * `percent` is the character's individual share (0–100); `cumulativePercent` is corpus coverage. */
+export type FrequencyMeasurement = { rank: number | null; percent: number | null; cumulativePercent?: number | null; perMillion?: number | null };
+type FrequencySourceFile = { label?: string; statistics?: { maxRank?: number; groupCumulative?: Record<string, number> }; characters: Record<string, FrequencyMeasurement> };
+export type UsageOrderFile = { schemaVersion: number; source: { provider: string; version: string; sourceUrl: string; license: string }; method: string; scopes: Record<UsageScope, ScopeRanks>; characterFrequencySources?: Partial<Record<RankSource, FrequencySourceFile>> };
+
+// Three independent character-frequency sources. They are never averaged, and a glyph missing
+// from one source is unranked there: no zero, no other source's rank, no script-form alias.
+// Written keeps reading the legacy scopes (which decide all/simplified eligibility); the two
+// spoken sources are corpus-wide tables that no script filter renumbers. Only Characters have
+// source choices: component and radical exposure exist for the written list alone.
+export type RankSource = 'written' | 'subtlex' | 'chipola';
+export const RANK_SOURCES: readonly { id: RankSource; label: string; register: string; provider: string }[] = [
+  { id: 'written', label: 'Written', register: 'Written texts: books, news and web pages', provider: 'Jun Da Modern Chinese character frequency list' },
+  { id: 'subtlex', label: 'SUBTLEX', register: 'Spoken: film and TV subtitles', provider: 'SUBTLEX-CH (Cai & Brysbaert 2010)' },
+  { id: 'chipola', label: 'Chipola', register: 'Spoken: podcast transcripts', provider: 'Chipola (Zhao & Lei 2025)' },
+];
+/** URL value → source; anything else (including the default) is Written. */
+export function parseRankSource(value: unknown): RankSource { return value === 'subtlex' || value === 'chipola' ? value : 'written'; }
+const spoken = (source: RankSource) => source === 'written' ? undefined : usageOrder.data?.characterFrequencySources?.[source];
+/** One character's rank and individual frequency in one source, by exact glyph. Null when the
+ * source does not list the glyph (or the data is not loaded): unavailable, never zero. */
+export function characterFrequency(glyph: string, source: RankSource, includeTraditional: boolean): { rank: number; percent: number | null } | null {
+  if (source === 'written') {
+    const scope = usageOrder.data?.scopes[scopeFor(includeTraditional)];
+    const rank = scope?.characters[glyph];
+    return typeof rank === 'number' ? { rank, percent: scope?.individual?.characters[glyph] ?? null } : null;
+  }
+  const record = spoken(source)?.characters[glyph];
+  return record && typeof record.rank === 'number' ? { rank: record.rank, percent: typeof record.percent === 'number' ? record.percent : null } : null;
+}
 
 const empty: ScopeRanks = { characters: {}, components: {}, radicals: {} };
 export const usageOrder: { loaded: boolean; data: UsageOrderFile | null } = { loaded: false, data: null };
@@ -30,7 +60,8 @@ export function parseGameUsageFilter(kind: string, value: unknown): string | und
 }
 
 /** Slider bounds come from the selected scope's recorded ranks, never catalogue size. */
-export function usageRankMaximum(kind: string, includeTraditional: boolean): number {
+export function usageRankMaximum(kind: string, includeTraditional: boolean, source: RankSource = 'written'): number {
+  if (kind === 'Characters' && source !== 'written') return spoken(source)?.statistics?.maxRank ?? 0;
   const scope = usageOrder.data?.scopes[scopeFor(includeTraditional)];
   const ranks = kind === 'Characters' ? scope?.characters : kind === 'Components' ? scope?.components : kind === 'Radicals' ? scope?.radicals : undefined;
   return ranks ? Math.max(0, ...Object.values(ranks)) : 0;
@@ -53,7 +84,15 @@ export function usageCumulative(glyph: string, kind: LibraryKind, includeTraditi
   if (kind !== 'Characters' && kind !== 'Components') return null;
   return usageOrder.data?.scopes[scopeFor(includeTraditional)].cumulative?.[kind === 'Characters' ? 'characters' : 'components'][glyph] ?? null;
 }
-export function usageGroupLabel(group: UsageGroup, kind: string, includeTraditional: boolean): string {
+export function usageGroupLabel(group: UsageGroup, kind: string, includeTraditional: boolean, source: RankSource = 'written'): string {
+  if (kind === 'Characters' && source !== 'written') {
+    // The shared band boundaries end at the written list's last rank; a spoken source's final
+    // band is named by that source's own last recorded rank instead.
+    const last = spoken(source)?.statistics?.maxRank;
+    const label = last && group.min > 0 && group.min <= last && group.max > last ? `Rank ${group.min.toLocaleString('en-US')}–${last.toLocaleString('en-US')}` : group.label;
+    const percent = spoken(source)?.statistics?.groupCumulative?.[group.value];
+    return percent === undefined ? label : `${label} · ${formatUsagePercentage(percent)}`;
+  }
   if (kind === 'Radicals') {
     const percent = usageOrder.data?.scopes[scopeFor(includeTraditional)].groupCumulative?.radicals?.[group.value];
     return percent === undefined ? group.label : `${group.label} · ${formatUsagePercentage(percent)}`;
@@ -62,7 +101,9 @@ export function usageGroupLabel(group: UsageGroup, kind: string, includeTraditio
   const percent = usageOrder.data?.scopes[scopeFor(includeTraditional)].groupCumulative?.[kind === 'Characters' ? 'characters' : 'components'][group.value];
   return percent === undefined ? group.label : `${group.label} · ${formatUsagePercentage(percent)}`;
 }
-export function usageRank(entry: Pick<LibraryEntry, 'hanzi' | 'kangxiIndex' | 'id'>, kind: LibraryKind, includeTraditional: boolean): number | null {
+export function usageRank(entry: Pick<LibraryEntry, 'hanzi' | 'kangxiIndex' | 'id'>, kind: LibraryKind, includeTraditional: boolean, source: RankSource = 'written'): number | null {
+  // A spoken source applies to Characters only, by exact glyph; other kinds keep written exposure.
+  if (kind === 'Characters' && source !== 'written') return characterFrequency(entry.hanzi, source, includeTraditional)?.rank ?? null;
   // Radical frequency is family-indexed, unlike exact-glyph character/component
   // ranks. Never use catalogue row position as a replacement rank.
   const ranks = usageOrder.data?.scopes[scopeFor(includeTraditional)] ?? empty;
@@ -87,9 +128,9 @@ export function usageRankMatches(kind: string, rank: number | null, usage: strin
   return usageGroupFor(kind as LibraryKind, rank)?.value === usage;
 }
 /** Most frequent first; unranked last; otherwise the existing catalogue order is kept (stable sort). */
-export function sortByUsage<T extends Pick<LibraryEntry, 'hanzi' | 'kangxiIndex' | 'id'>>(entries: T[], kind: LibraryKind, includeTraditional: boolean): T[] {
+export function sortByUsage<T extends Pick<LibraryEntry, 'hanzi' | 'kangxiIndex' | 'id'>>(entries: T[], kind: LibraryKind, includeTraditional: boolean, source: RankSource = 'written'): T[] {
   if (!hasUsageGroups(kind) || !usageOrder.data) return entries;
-  const rank = (entry: T) => usageRank(entry, kind, includeTraditional) ?? Infinity;
+  const rank = (entry: T) => usageRank(entry, kind, includeTraditional, source) ?? Infinity;
   return [...entries].sort((a, b) => rank(a) - rank(b));
 }
 export function kindFromId(id: string): LibraryKind | undefined { const k = id.split(':')[0]; return k === 'Characters' || k === 'Radicals' || k === 'Components' || k === 'Strokes' ? k : undefined; }

@@ -1,6 +1,6 @@
 import { catalog, type CatalogRow } from './catalog-store';
 import { includeScript, type CharacterScript } from './learning-preferences';
-import { kindFromId, sortByUsage, usageOrder, usageRank, usageRankMatches } from './usage-frequency';
+import { kindFromId, sortByUsage, usageOrder, usageRank, usageRankMatches, type RankSource } from './usage-frequency';
 import { radicalIdentity, radicalSearchGlyphs } from './radical-identities';
 import { radicalFamily, radicalForms, radicalForm, radicalFormStrokeCount, type RadicalForm } from './radical-strokes';
 import { displayMeaning, glyphPresentation, pureComponentForm } from './glyph-presentation';
@@ -109,7 +109,7 @@ export function radicalCardRecord(entry: LibraryEntry, kind: LibraryKind, all: r
 // pinyinExact (only with pinyinOnly) requires a whole tone-stripped reading to
 // equal the query — "qi" matches 七 (qī) but not readings merely containing it.
 // Tone numbers are accepted too: "shi1" matches only shī, never shí/shǐ/shì.
-export function filterLibrary(entries: LibraryEntry[], query: string, strokeCount = '', sourceOnly = false, includeTraditional = false, usage?: string, savedIds?: readonly string[], pinyinOnly = false, pinyinExact = false, usageUpTo = false, strokesUpTo = false) {
+export function filterLibrary(entries: LibraryEntry[], query: string, strokeCount = '', sourceOnly = false, includeTraditional = false, usage?: string, savedIds?: readonly string[], pinyinOnly = false, pinyinExact = false, usageUpTo = false, strokesUpTo = false, rankSource: RankSource = 'written') {
   // Only Saved browsing expands family-qualified variant bookmarks. The normal
   // radical catalogue remains one card per family instead of duplicating forms.
   const saved = savedIds ? new Set(savedIds) : undefined;
@@ -134,11 +134,11 @@ export function filterLibrary(entries: LibraryEntry[], query: string, strokeCoun
   };
   // "Include lower ranks" widens a rank group into rank 1..group.max (usage-frequency
   // usageRankMatches); unranked records have no rank and stay out.
-  const matchesUsage = (entry: LibraryEntry) => !usage || !kind || usageRankMatches(kind, usageRank(entry, kind, includeTraditional), usage, usageUpTo);
+  const matchesUsage = (entry: LibraryEntry) => !usage || !kind || usageRankMatches(kind, usageRank(entry, kind, includeTraditional, rankSource), usage, usageUpTo);
   // "Include fewer strokes" widens an exact stroke count into 1..count.
   const matchesStrokes = (entry: LibraryEntry) => matchesStrokeFilter(entry.strokes, strokeCount, strokesUpTo);
   const matched = [...entries, ...variants].filter(entry => (!saved || saved.has(entry.id)) && includeScript(entry.script, includeTraditional) && matchesQuery(entry) && matchesStrokes(entry) && (!sourceOnly || Boolean(entry.decomposition)) && matchesUsage(entry));
-  return kind ? sortByUsage(matched, kind, includeTraditional) : matched;
+  return kind ? sortByUsage(matched, kind, includeTraditional, rankSource) : matched;
 }
 export const LIBRARY_PAGE_SIZE = 48;
 export function libraryPage<T extends { id: string | number }>(entries: T[], page: number, size = LIBRARY_PAGE_SIZE, selectedId: string | number = '') {

@@ -7,12 +7,13 @@ import type { FlashcardFilters } from './flashcards';
 import { CardRevealToggle } from './card-reveal-toggle';
 import { LibraryPlayMenu } from './library-play-menu';
 import { LibrarySort, type LibrarySortControl } from './library-sort';
+import { RankSourceSwitch, type RankSourceControl } from './frequency-sources';
 import { useSmallLibraryScreen } from './use-small-library-screen';
 
 /** Shared library actions. Small screens keep Filters/Saved beside one View sheet and an
  * icon-only Play action; desktop shows the same segmented Sort beside labelled Play/Show.
  * Every game link preserves the library's exact filters. */
-export function LibraryTools({ flashcards, drawing, sort }: { flashcards?: Partial<FlashcardFilters> | undefined; drawing?: DrawingSearch | undefined; sort?: LibrarySortControl | undefined }) {
+export function LibraryTools({ flashcards, drawing, sort, rankSource }: { flashcards?: Partial<FlashcardFilters> | undefined; drawing?: DrawingSearch | undefined; sort?: LibrarySortControl | undefined; /** Characters only: which frequency source ranks the grid. */ rankSource?: RankSourceControl | undefined }) {
   const small = useSmallLibraryScreen();
   const desktopPlay = drawing
     ? <LibraryPlayMenu flashcards={flashcards} drawing={drawing}/>
@@ -26,6 +27,7 @@ export function LibraryTools({ flashcards, drawing, sort }: { flashcards?: Parti
       : null;
   return <div className="catalog-tools-row">
     {!small && sort && <LibrarySort {...sort} layout="toolbar"/>}
-    {small ? <><CardRevealToggle study sort={sort}/>{mobilePlay}</> : <CardRevealToggle play={desktopPlay}/>}
+    {!small && rankSource && <RankSourceSwitch {...rankSource} layout="toolbar"/>}
+    {small ? <><CardRevealToggle study sort={sort} rankSource={rankSource}/>{mobilePlay}</> : <CardRevealToggle play={desktopPlay}/>}
   </div>;
 }

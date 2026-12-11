@@ -1,6 +1,6 @@
 import { radicalCardRecord, type LibraryEntry, type LibraryKind } from './character-library';
 import { includeScript } from './learning-preferences';
-import { usageGroupFor, usageGroups, usageRank, usageRankMatches } from './usage-frequency';
+import { usageGroupFor, usageGroups, usageRank, usageRankMatches, type RankSource } from './usage-frequency';
 import { matchesStrokeFilter } from './stroke-range';
 
 /** Available opposite-filter choices from recorded entries, not pages or selected
@@ -9,7 +9,7 @@ import { matchesStrokeFilter } from './stroke-range';
  * usageUpTo/strokesUpTo mirror filterLibrary's cumulative widening ("include
  * lower ranks" / "include fewer strokes"), so availability never offers a
  * choice the widened filter would empty. */
-export function libraryFilterOptions(entries: readonly LibraryEntry[], kind: LibraryKind, includeTraditional: boolean, usage?: string, strokes = '', usageUpTo = false, strokesUpTo = false, hideRadicals = false) {
+export function libraryFilterOptions(entries: readonly LibraryEntry[], kind: LibraryKind, includeTraditional: boolean, usage?: string, strokes = '', usageUpTo = false, strokesUpTo = false, hideRadicals = false, rankSource: RankSource = 'written') {
   const counts = new Set<number>();
   const ranks = new Set<string>();
   for (const entry of entries) {
@@ -17,7 +17,7 @@ export function libraryFilterOptions(entries: readonly LibraryEntry[], kind: Lib
     // The "hide radicals" switch is an applied pick too, so a hidden radical card can never
     // keep a rank group or stroke count alive that the visible list no longer offers.
     if (hideRadicals && radicalCardRecord(entry, kind, entries, includeTraditional)) continue;
-    const rank = usageRank(entry, kind, includeTraditional);
+    const rank = usageRank(entry, kind, includeTraditional, rankSource);
     const group = usageGroupFor(kind, rank);
     const usageOk = !usage || usageRankMatches(kind, rank, usage, usageUpTo);
     const strokesOk = matchesStrokeFilter(entry.strokes, strokes, strokesUpTo);
