@@ -191,6 +191,15 @@ export function wordRankMatches(rank: number | null, usage: string, upTo = false
   return wordUsageGroupFor(rank)?.value === usage;
 }
 
+/** Shared results/facet pool: exact ranks from the selected source, with no changes
+ * to HSK or topic metadata. Until the sidecar arrives, keep the existing loading pool. */
+export function filterWordsByRank<T extends Pick<Word, 'id' | 'hanzi' | 'script' | 'entryKind' | 'entry'>>(
+  entries: readonly T[], source: WordRankSource, usage: string | undefined, upTo = false,
+): T[] {
+  if (!usage || !wordFrequencyStore.loaded) return [...entries];
+  return entries.filter(word => wordRankMatches(wordRank(word, source), usage, upTo));
+}
+
 /** Most frequent words first; unranked words follow in their existing order (stable sort). */
 export function sortWordsByFrequency<T extends Pick<Word, 'id' | 'hanzi' | 'script' | 'entryKind' | 'entry'>>(
   entries: readonly T[],

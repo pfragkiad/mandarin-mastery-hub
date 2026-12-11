@@ -6,6 +6,7 @@ import fs from 'fs';
 import {
   WORD_USAGE_GROUPS,
   defaultWordRankSource,
+  filterWordsByRank,
   hydrateWordFrequency,
   parseWordRankSource,
   sortWordsByFrequency,
@@ -18,7 +19,7 @@ import {
   type WordFrequencyFile,
 } from './word-frequency';
 import { drawingSearch, drawingWordPool } from './drawing-game';
-import type { Word } from './mandarin';
+import { collections, vocabularyFacetOptions, type Word } from './mandarin';
 
 const data = JSON.parse(fs.readFileSync('public/data/word-frequency.json', 'utf8')) as WordFrequencyFile;
 hydrateWordFrequency(data);
@@ -65,7 +66,8 @@ describe('word frequency handoff contract', () => {
   it('uses full-source topPercent anchors and recorded topRankCoverage labels', () => {
     expect(wordSourceTopPercent('subtlex')).toBeCloseTo(5.0155, 3);
     expect(wordSourceTopPercent('chipola')).toBeCloseTo(6.9315, 3);
-    const top100 = WORD_USAGE_GROUPS[0]!;
+    const top100 = WORD_USAGE_GROUPS[0];
+    if (!top100) throw new Error('Missing top-100 word band');
     expect(wordUsageGroupLabel(top100, 'subtlex')).toContain('56.1%');
     expect(wordUsageGroupLabel(top100, 'chipola')).toContain('58.7%');
     expect(wordFrequencyBand(18)).toBe('Very common');
@@ -93,5 +95,21 @@ describe('word frequency handoff contract', () => {
     expect(drawingSearch({ kind: 'Words', rank: 'written' })).toEqual({ kind: 'Words' });
     const pool = drawingWordPool([makeWord('其实'), makeWord('铅笔')], { kind: 'Words', usage: '1-100', rank: 'chipola' }, false);
     expect(pool.map(card => card.word?.hanzi)).toEqual(['其实']);
+  });
+
+  it('narrows HSK levels and topics to the selected exact word rank source', () => {
+    const [firstTopic, secondTopic, thirdTopic] = collections.filter(topic => topic !== 'All collections');
+    if (!firstTopic || !secondTopic || !thirdTopic) throw new Error('Missing recorded taxonomy topics');
+    const words = [makeWord('说', { level: 'HSK 3.0 · 1', collection: firstTopic }), makeWord('其实', { level: 'HSK 3.0 · 5', collection: secondTopic }), makeWord('铅笔', { level: 'HSK 3.0 · 2', collection: thirdTopic })];
+    const selection = { collection: 'All collections', level: 'All levels', pos: 'All types' };
+    const subtlex = filterWordsByRank(words, 'subtlex', '1-100');
+    const chipola = filterWordsByRank(words, 'chipola', '1-100');
+    expect(subtlex.map(w => w.hanzi)).toEqual(['说']);
+    expect(chipola.map(w => w.hanzi)).toEqual(['说', '其实']);
+    expect(vocabularyFacetOptions(subtlex, selection).levels).toEqual(['HSK 3.0 · 1']);
+    expect(vocabularyFacetOptions(chipola, selection).levels).toEqual(['HSK 3.0 · 1', 'HSK 3.0 · 5']);
+    expect(vocabularyFacetOptions(subtlex, selection).collections).toEqual([firstTopic]);
+    expect(vocabularyFacetOptions(chipola, selection).collections).toEqual([firstTopic, secondTopic]);
+    expect(filterWordsByRank(words, 'subtlex', undefined)).toEqual(words);
   });
 });

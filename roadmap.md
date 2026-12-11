@@ -1,4 +1,5 @@
 # Vocabulary word frequency (SUBTLEX & Chipola)
+- [x] Keep the selected word source visible after Apply and narrow HSK/topic/type choices through the same exact-source rank pool; 24 focused tests and live SUBTLEX → Chipola → SUBTLEX checks pass.
 - [x] Load `/data/word-frequency.json` lazily via `src/lib/word-frequency.ts` and expose readiness in workspace.
 - [x] Add the Frequency rank block (SUBTLEX + Chipola bars) to word detail cards (`word-card.tsx`), matching Characters.
 - [x] Add Rank filter with integrated SUBTLEX/Chipola source switcher, Frequency-first default sort (with HSK index beside it), and card rank label on Vocabulary → Words.
