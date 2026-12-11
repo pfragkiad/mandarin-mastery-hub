@@ -1,4 +1,26 @@
 import { vocabularyData } from '@/lib/data-contract';
+import { parsePinyin, toneMark } from '@/lib/pinyin-guide';
+import { MeaningReading } from './meaning-reading';
+import { Fragment } from 'react';
+
+/** Display-only conversion of explicitly numbered dictionary readings. Unsupported
+ * bracket content stays literal; no reading is derived from a neighbouring glyph. */
+export function meaningReadings(text: string): Array<{ text: string; reading?: string; glyph?: string }> {
+  const parts: Array<{ text: string; reading?: string; glyph?: string }> = [];
+  let start = 0;
+  for (const match of text.matchAll(/\[([^\[\]\n]+)\]/g)) {
+    const raw = match[1];
+    if (!raw || !/^(?:[a-züÜvV:]+[1-5][\s'’-]*)+$/i.test(raw)) continue;
+    const syllables = [...raw.matchAll(/[a-züÜvV:]+[1-5]/gi)].map(token => parsePinyin(token[0]));
+    if (syllables.some(syllable => !syllable?.tone)) continue;
+    const reading = syllables.map(syllable => syllable?.tone ? toneMark(syllable.base, syllable.tone) : '').join(' ');
+    const glyph = text.slice(0, match.index).match(/([\p{Script=Han}]+)\s*$/u)?.[1] ?? '';
+    parts.push({ text: text.slice(start, match.index) }, { text: match[0], reading, glyph });
+    start = match.index + match[0].length;
+  }
+  parts.push({ text: text.slice(start) });
+  return parts;
+}
 
 /** Split points: form descriptions and parenthesised spans are not lexical translations. */
 const SPLIT = /(component form of[^;·\n]*|[（(](?:[^（）()·\n]|[（(][^（）()·\n]*[）)])*[）)])/gi;
@@ -43,7 +65,12 @@ export function trimTranslationPeriod(text: string): string {
  * `sentence` keeps a full-sentence translation (example sentences) exactly as recorded.
  */
 export function MeaningText({ text, sentence = false }: { text: string; sentence?: boolean }) {
-  return <>{meaningParts(sentence ? text : trimTranslationPeriod(text)).map((part, index) => /^component form of/i.test(part) || /^[（(]/.test(part)
-    ? <em key={index} className="italic">{part}</em>
-    : part)}</>;
+  return <>{meaningParts(sentence ? text : trimTranslationPeriod(text)).map((part, index) => {
+    const content = meaningReadings(part).map((piece, i) => piece.reading
+      ? <MeaningReading key={i} reading={piece.reading} glyph={piece.glyph ?? ''}/>
+      : piece.text);
+    return /^component form of/i.test(part) || /^[（(]/.test(part)
+      ? <em key={index} className="italic">{content}</em>
+      : <Fragment key={index}>{content}</Fragment>;
+  })}</>;
 }

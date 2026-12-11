@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { meaningParts, trimTranslationPeriod } from '@/components/tutor/meaning-text';
+import { meaningParts, meaningReadings, trimTranslationPeriod } from '@/components/tutor/meaning-text';
 import { vocabularyData } from '@/lib/data-contract';
 
 describe('meaningParts', () => {
@@ -24,6 +24,22 @@ describe('meaningParts', () => {
 
   it('treats text without parentheses or descriptions as a single part', () => {
     expect(meaningParts('friend, companion; fraternity')).toEqual(['friend, companion; fraternity']);
+  });
+});
+
+describe('numbered readings in translations', () => {
+  it('converts [he2] to hé and keeps its exact referenced 和', () => {
+    const text = 'old variant of 和[he2]';
+    expect(meaningReadings(text)).toEqual([{ text: 'old variant of 和' }, { text: '[he2]', reading: 'hé', glyph: '和' }, { text: '' }]);
+    expect(meaningReadings(text).map(piece => piece.text).join('')).toBe(text);
+  });
+  it('marks multi-syllable readings and ü without changing the reference', () => {
+    expect(meaningReadings('中国[Zhong1 guo2]')[1]?.reading).toBe('zhōng guó');
+    expect(meaningReadings('女[nu:3]')[1]?.reading).toBe('nǚ');
+    expect(meaningReadings('吗[ma5]')[1]?.reading).toBe('ma');
+  });
+  it('leaves other brackets and unsupported tone numbers unchanged', () => {
+    expect(meaningReadings('note [archaic]; [he6]; [123]')).toEqual([{ text: 'note [archaic]; [he6]; [123]' }]);
   });
 });
 

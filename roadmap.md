@@ -1,4 +1,5 @@
 # Vocabulary word frequency (SUBTLEX & Chipola)
+- [x] Display numbered translation readings as parenthesised tone-marked pinyin with independent speakers, preserving source text.
 - [x] Keep the selected word source visible after Apply and narrow HSK/topic/type choices through the same exact-source rank pool; 24 focused tests and live SUBTLEX → Chipola → SUBTLEX checks pass.
 - [x] Load `/data/word-frequency.json` lazily via `src/lib/word-frequency.ts` and expose readiness in workspace.
 - [x] Add the Frequency rank block (SUBTLEX + Chipola bars) to word detail cards (`word-card.tsx`), matching Characters.

@@ -1,0 +1,24 @@
+import { useState } from 'react';
+import { characterAudioRequest } from '@/lib/catalog-store';
+import { audioMessage, playPronunciation, recordingCandidates } from '@/lib/audio';
+import { useWorkspace } from './workspace';
+import { usePronunciationAvailability } from './use-pronunciation-availability';
+import { TileSpeaker } from './tile-speaker';
+import { pinyinNumbered } from '@/lib/pinyin-tones';
+
+/** Inline source reading, independent of card navigation. TileSpeaker works inside
+ * card buttons too; exact-reading recordings and normal speech availability apply. */
+export function MeaningReading({ reading, glyph }: { reading: string; glyph: string }) {
+  const { preferences, items } = useWorkspace();
+  const [error, setError] = useState<string | null>(null);
+  const word = items.find(item => item.hanzi === glyph && pinyinNumbered(item.pinyin) === pinyinNumbered(reading) && item.audio);
+  const request = { ...characterAudioRequest(glyph || reading, reading), audio: word?.audio ?? null };
+  const hasRecording = recordingCandidates(request).length > 0;
+  const available = usePronunciationAvailability(hasRecording, reading);
+  return <span className="meaning-reading pinyin"> ({reading}<TileSpeaker
+    available={available} hasRecording={hasRecording} label={`Listen to ${glyph ? `${glyph} ${reading}` : reading}`}
+    unavailableLabel={`No audio available for ${reading}`} title={hasRecording ? 'Listen · Recording' : 'Browser speech · no recording'}
+    onActivate={() => { void playPronunciation(request, preferences.slow).then(result => setError(audioMessage(result))); }}/>)
+    {error && <span role="status" className="example-audio-error">{error}</span>}
+  </span>;
+}
