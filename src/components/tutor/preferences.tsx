@@ -12,27 +12,32 @@ import { FilterSelect } from './filter-select';
 import { RANK_SOURCES, parseRankSource } from '@/lib/usage-frequency';
 import { WORD_RANK_SOURCES, defaultWordRankSource } from '@/lib/word-frequency';
 
-// Preferences: Reading & display, Handwriting & strokes (with a mini 大 pad to
-// test strictness), Listening (with Try audio) and Your workspace.
+// Preferences groups existing workspace settings by display, sources, study,
+// handwriting and audio. All controls read/write the shared saved preferences;
+// regrouping them does not change their defaults or practice behaviour.
 export function PreferencesPage() {
  const { preferences, setPreferences, theme, setTheme } = useWorkspace();
  return <div className="page-enter settings-layout">
-  <div className="page-heading"><div><div className="eyebrow">MAKE SPACE FOR YOUR WAY OF LEARNING</div><h1>A little more you.</h1><p>Small adjustments for a more comfortable learning rhythm.</p></div></div>
+  <div className="page-heading"><div><div className="eyebrow">WORKSPACE & STUDY PREFERENCES</div><h1>Preferences</h1><p>Adjust character display, frequency sources, study cards, handwriting and audio.</p></div></div>
   <div className="settings-notice"><Info size={16} className="shrink-0"/>Your preferences are saved in this browser and stay set when you come back.</div>
-  <section className="settings-section"><h2>Reading & display</h2>
+  <section className="settings-section"><h2>Display & typography</h2>
    {/* The same 永 picker the topbar used to carry; the preview sits right under it so a tap shows the face at once. */}
    <div className="settings-row"><div><label id="font-setting-label">Character style</label><p>Handwritten, clean sans or print: the font for hanzi everywhere except stroke practice.</p></div><CharacterStyleToggle id="font-setting"/></div>
    <div className="font-preview" lang="zh-CN">学无止境，一步一步。</div>
    {/* Theme and display size mirror the topbar controls, so phones (whose slim header shows only Search) can change them too. Both reuse the shared segmented-button look. */}
    <div className="settings-row"><div><label id="theme-setting-label">Theme</label><p>Light or dark colours for the whole app.</p></div><span className="writer-speed-options" role="group" aria-labelledby="theme-setting-label">{(['light', 'dark'] as const).map(t => <Button key={t} variant="ghost" size="sm" type="button" className={theme === t ? 'active' : ''} aria-pressed={theme === t} onClick={() => setTheme(t)}>{t === 'light' ? <Sun/> : <Moon/>}{t === 'light' ? 'Light' : 'Dark'}</Button>)}</span></div>
    <div className="settings-row"><div><label id="display-size-setting-label">Display size</label><p>Compact fits more cards; Comfortable makes cards, text and controls larger.</p></div><span className="writer-speed-options" role="group" aria-labelledby="display-size-setting-label">{(['grid', 'list'] as const).map(v => { const on = (preferences.libraryView === 'list' ? 'list' : 'grid') === v; return <Button key={v} variant="ghost" size="sm" type="button" className={on ? 'active' : ''} aria-pressed={on} onClick={() => setPreferences({...preferences,libraryView:v})}>{v === 'grid' ? 'Compact' : 'Comfortable'}</Button>; })}</span></div>
-   {/* Stacked on phones (settings-row-stacked): the longest option ("Show only translation") would squeeze the label into one-word lines, so the select drops to its own full-width line. */}
-   <div className="settings-row settings-row-stacked"><div><label htmlFor="card-reveal-setting">Default card visibility</label><p>What cards hide at first, for self-testing.</p></div><FilterSelect id="card-reveal-setting" value={preferences.cardReveal} onValueChange={v => setPreferences({...preferences,cardReveal:v as Preferences['cardReveal']})} items={[{ value: 'all', label: 'Show all' }, { value: 'meaning', label: 'Hide translation' }, { value: 'hanzi', label: 'Hide hanzi' }, { value: 'pinyin', label: 'Hide pronunciation' }, { value: 'pinyin-meaning', label: 'Show only Hanzi' }, { value: 'hanzi-pinyin', label: 'Show only translation' }, { value: 'hanzi-meaning', label: 'Show only pinyin' }]}/></div>
+  </section>
+  <section className="settings-section"><h2>Linguistic sources & script</h2>
    <div className="settings-row"><div><label htmlFor="traditional-setting">Include <span className="traditional-character">traditional characters</span></label><p>Show traditional forms, marked in violet.</p></div><Switch id="traditional-setting" className="traditional-switch" checked={preferences.includeTraditional} onCheckedChange={includeTraditional => setPreferences({...preferences,includeTraditional})}/></div>
    {/* Default frequency source for character ranks everywhere (grid, small cards, hints, Practice); the Characters grid can still switch per visit. Other glyph kinds only have Written ranks. */}
-   <div className="settings-row"><div><label id="rank-source-setting-label">Default character rank source</label><p>Which frequency list ranks characters: Written (books, news, web), SUBTLEX (film and TV subtitles) or Chipola (podcasts). Components, radicals and idioms only have Written ranks.</p></div><span className="writer-speed-options" role="group" aria-labelledby="rank-source-setting-label">{RANK_SOURCES.map(source => { const on = parseRankSource(preferences.rankSource) === source.id; return <Button key={source.id} variant="ghost" size="sm" type="button" className={on ? 'active' : ''} aria-pressed={on} title={source.register} onClick={() => setPreferences({...preferences,rankSource:source.id})}>{source.label}</Button>; })}</span></div>
+   <div className="settings-row"><div><label id="rank-source-setting-label">Default character rank source</label><p>Which frequency list ranks characters: Written (books, news, web), SUBTLEX (film and TV subtitles) or Chipola (podcasts). Component and radical ranks are estimated from written character frequency.</p></div><span className="writer-speed-options" role="group" aria-labelledby="rank-source-setting-label">{RANK_SOURCES.map(source => { const on = parseRankSource(preferences.rankSource) === source.id; return <Button key={source.id} variant="ghost" size="sm" type="button" className={on ? 'active' : ''} aria-pressed={on} title={source.register} onClick={() => setPreferences({...preferences,rankSource:source.id})}>{source.label}</Button>; })}</span></div>
    {/* Separate default for Vocabulary words (which only have spoken SUBTLEX and Chipola corpora, no Written list). */}
    <div className="settings-row"><div><label id="word-rank-source-setting-label">Default word rank source</label><p>Which frequency list ranks Vocabulary words: SUBTLEX (film and TV subtitles) or Chipola (podcasts). Words have no Written list.</p></div><span className="writer-speed-options" role="group" aria-labelledby="word-rank-source-setting-label">{WORD_RANK_SOURCES.map(source => { const on = defaultWordRankSource(preferences.wordRankSource) === source.id; return <Button key={source.id} variant="ghost" size="sm" type="button" className={on ? 'active' : ''} aria-pressed={on} title={source.register} onClick={() => setPreferences({...preferences,wordRankSource:source.id})}>{source.label}</Button>; })}</span></div>
+  </section>
+  <section className="settings-section"><h2>Study cards & reference tools</h2>
+   {/* Stacked on phones (settings-row-stacked): the longest option ("Show only translation") would squeeze the label into one-word lines, so the select drops to its own full-width line. */}
+   <div className="settings-row settings-row-stacked"><div><label htmlFor="card-reveal-setting">Default card visibility</label><p>What cards hide at first, for self-testing.</p></div><FilterSelect id="card-reveal-setting" value={preferences.cardReveal} onValueChange={v => setPreferences({...preferences,cardReveal:v as Preferences['cardReveal']})} items={[{ value: 'all', label: 'Show all' }, { value: 'meaning', label: 'Hide translation' }, { value: 'hanzi', label: 'Hide hanzi' }, { value: 'pinyin', label: 'Hide pronunciation' }, { value: 'pinyin-meaning', label: 'Show only Hanzi' }, { value: 'hanzi-pinyin', label: 'Show only translation' }, { value: 'hanzi-meaning', label: 'Show only pinyin' }]}/></div>
    <div className="settings-row"><div><label htmlFor="sound-chart-links-setting">Sound links on cards</label><p>Show the sound-wave link beside glyph and word sound buttons, including on Start. Single characters open Sound chart; recorded two-character words open Tone pairs. Details windows always keep it.</p></div><Switch id="sound-chart-links-setting" checked={preferences.soundChartLinks !== false} onCheckedChange={soundChartLinks => setPreferences({...preferences,soundChartLinks})}/></div>
    <div className="settings-row"><div><label htmlFor="card-examples-links-setting">Web search links</label><p>Show purple Web buttons in character and word card action rows, and Web search in detail cards. Searches open Purple Culture in a new window.</p></div><Switch id="card-examples-links-setting" className="examples-switch" checked={preferences.cardExamplesLinks === true} onCheckedChange={cardExamplesLinks => setPreferences({...preferences,cardExamplesLinks})}/></div>
   </section>
@@ -42,12 +47,12 @@ export function PreferencesPage() {
    <div className="settings-row"><div><label htmlFor="confetti-setting">Show confetti</label><p>Celebrate a character drawn with 100% accuracy on every stroke.</p></div><Switch id="confetti-setting" checked={preferences.confetti !== false} onCheckedChange={confetti => setPreferences({...preferences,confetti})}/></div>
    <div className="settings-row settings-row-try"><div><label>Try handwriting</label><p>Write 大 to feel the strictness you picked.</p></div><HandwritingTryPad/></div>
   </section>
-  <section className="settings-section"><h2>Listening</h2>
+  <section className="settings-section"><h2>Pronunciation & audio</h2>
    <div className="settings-row"><div><label htmlFor="slow-setting">Slower pronunciation</label><p>More time to hear each tone.</p></div><Switch id="slow-setting" checked={preferences.slow} onCheckedChange={slow => setPreferences({...preferences,slow})}/></div>
    <div className="settings-row"><div><label>Mandarin audio</label><p>Uses your device’s Chinese voices.</p></div><Button variant="outline" size="sm" onClick={() => speak('你好，欢迎学习中文。',preferences.slow)}><Volume2/>Try audio</Button></div>
   </section>
-  <section className="settings-section"><h2>Your workspace</h2>
-   <div className="settings-row"><div><label>Start fresh</label><p>Restore the default preferences.</p></div><Button variant="outline" size="sm" onClick={() => setPreferences(defaultPreferences)}>Reset preferences</Button></div>
+  <section className="settings-section"><h2>Reset preferences</h2>
+   <div className="settings-row"><div><label>Restore defaults</label><p>Restore the default preferences.</p></div><Button variant="outline" size="sm" onClick={() => setPreferences(defaultPreferences)}>Reset preferences</Button></div>
   </section>
  </div>;
 }

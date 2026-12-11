@@ -912,3 +912,7 @@
 - [x] Components/Radicals detail metadata: top label 'Rank' (not 'Written'); single Written bar row matching the character Frequency block
 - [x] Components/Radicals Frequency rank: single bar with a frequency word (Very common…) like characters
 - [ ] Idioms: no bar yet (only cumulative coverage is recorded, no individual share); awaiting owner direction
+
+## Preferences organisation
+- [x] Replace the outdated heading and group existing controls into display, linguistic sources, study/reference, handwriting, pronunciation and reset sections without changing settings or defaults.
+- [x] Verified all 17 setting rows at 1746/390/320px without page errors or horizontal overflow; word source changes survive reload, all seven existing preference tests pass and preview build is clean.
