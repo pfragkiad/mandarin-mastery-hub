@@ -119,7 +119,7 @@ export function ExampleCardMeta({ identity, topic, link }: { identity?: ReactNod
  * Source-ordered phrase examples, using the same expansion, border and bounded
  * scrollbar as character/word grids. A single column preserves sentence layout.
  */
-export function MoreExamples({ examples, initialCount = 1 }: { examples: ReactNode[]; initialCount?: number }) {
+export function MoreExamples({ examples, initialCount = 2 }: { examples: ReactNode[]; initialCount?: number }) {
   return <ExpandableCharacterGrid cards={examples} searchTexts={examples.map(exampleSearchText)} initialCount={initialCount} layout="list" label="All phrase examples"/>;
 }
 
