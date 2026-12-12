@@ -10,6 +10,7 @@
  */
 import { Select, SelectContent, SelectGroup, SelectItem, SelectLabel, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { cn } from '@/lib/utils';
+import { missingMetadataClass } from './metadata-presentation';
 
 const EMPTY_SENTINEL = '__empty__';
 
@@ -57,7 +58,7 @@ export function orderedFilterItems(items: FilterSelectItem[]): FilterSelectItem[
 
 const optionClassName = (option: FilterSelectOption) => cn(
   option.nested && 'filter-option-nested', option.parent && 'filter-option-parent',
-  option.label === 'Unclassified' && 'filter-option-unclassified', option.className,
+  missingMetadataClass(option.label) && 'filter-option-unclassified', option.className,
 );
 
 function encode(value: string) {

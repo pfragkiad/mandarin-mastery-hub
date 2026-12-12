@@ -1016,3 +1016,7 @@
 ## Detail metadata and category position
 - [x] Move HSK into plain detail metadata before Part of speech, keeping only the value red.
 - [x] Keep the category label at the top immediately left of the bookmark, independently of wrapping pills; verified wide/narrow cards and view switching.
+
+## Narrow detail heading and missing classifications
+- [x] Match narrow detail-heading pinyin and translation to the Level/Topic value size; verified 情 at narrow/wide widths.
+- [x] Render Unclassified, Unspecified and Uncategorized labels consistently in grey italics across details, card metadata and shared filter choices.
