@@ -82,6 +82,17 @@ export function FormSwitchThumb() {
       && (Math.abs(start.x - first.box.x) > 1 || Math.abs(start.y - first.box.y) > 1
         || Math.abs(start.w - first.box.w) > 1 || Math.abs(start.h - first.box.h) > 1);
     let last: Box & { at: number } = { ...first.box, at: Date.now() };
+    // The tray can finish fitting while a new view's frame is gliding. Resize
+    // notifications are deferred during that glide, so always read the final tile
+    // again when it ends; otherwise the frame can retain the old, larger box.
+    const refresh = () => {
+      const next = measure();
+      if (!next) return;
+      last = { ...next.box, at: Date.now() };
+      setBox(next.box);
+      setInk(next.ink);
+      outgoing = last;
+    };
     let timer = 0;
     if (slides && start) {
       // Write the outgoing box straight onto the element and force a style flush: React's own
@@ -95,7 +106,7 @@ export function FormSwitchThumb() {
         if (!live) return;
         setGliding(true);
         setBox(first.box);
-        timer = window.setTimeout(() => { settled = true; setGliding(false); }, GLIDE_MS + 60);
+        timer = window.setTimeout(() => { settled = true; setGliding(false); refresh(); }, GLIDE_MS + 60);
       });
     } else {
       setBox(first.box);
@@ -104,12 +115,7 @@ export function FormSwitchThumb() {
     outgoing = last;
     const observer = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(() => {
       if (!settled) return;
-      const next = measure();
-      if (!next) return;
-      last = { ...next.box, at: Date.now() };
-      setBox(next.box);
-      setInk(next.ink);
-      outgoing = last;
+      refresh();
     });
     observer?.observe(list);
     list.querySelectorAll('.radical-form-choice').forEach(tile => observer?.observe(tile));
