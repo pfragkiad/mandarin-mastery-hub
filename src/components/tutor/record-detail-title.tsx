@@ -11,7 +11,8 @@ import { CopyHanzi } from './copy-hanzi';
  *  Long phrases or narrow viewports wrap the right-hand info block cleanly underneath the hero
  *  so the translation never gets squeezed.
  *  When the identity pills no longer fit on the reading line (they would wrap under the
- *  pinyin, above the translation), they move as one group below the translation instead. */
+ *  pinyin, above the translation), they move as one group below the translation instead.
+ *  Usage notes follow the entire hero row, below both the hanzi and any wrapped pills. */
 export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyin, meaning, meaningNote, script, audio, chartLink, pinyinContent, meaningContent, readingsInMeaning = false, pinyinFallback = 'Pinyin not recorded', meaningFallback = 'No English meaning recorded yet', forms, formSwitch, glyphClassName = '', pill, source, glyphAside, stateControl, layout = 'record' }: {
   /** Recall masks the answer; never expose it through clipboard controls. */
   hideCopy?: boolean;
@@ -47,7 +48,7 @@ export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyi
   glyphContent?: ReactNode;
   pinyin?: string | null;
   meaning?: string | null;
-  /** Usage/grammar note shown directly below the translation line in the same font (detail cards only). */
+  /** Grey italic usage/grammar note spanning the heading below the hero and wrapped pills. */
   meaningNote?: ReactNode;
   script?: CharacterScript | undefined;
   audio?: ReactNode;
@@ -150,10 +151,10 @@ export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyi
             {stateControl && <span className="catalog-detail-state">{stateControl}</span>}
           </div>}
           {meaningContent ?? <h2><MeaningText text={meaning || meaningFallback}/></h2>}
-          {meaningNote && <p className="catalog-detail-meaning-note">{meaningNote}</p>}
           {pillsBelow && canMovePills && identityPills}
         </div>
       </div>
+      {meaningNote && <p className="catalog-detail-meaning-note">{meaningNote}</p>}
     </div>
     {/* Kept outside the head so the head's large-glyph sizing never reaches the switch tiles. */}
     {formSwitch && <div className="catalog-detail-forms">{formSwitch}</div>}
