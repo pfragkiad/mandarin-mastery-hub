@@ -7062,21 +7062,18 @@ html:root .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-p
   height: calc(var(--practice-progress-picture) * .82);
 }
 
-/* Draw layout. The canvas switches (Arrows, Next stroke, Names) are a toolbar under the
-   Trace | Recall row; Play/Reset stay under the square. On a record card the body becomes two
-   columns as soon as the card is wide enough: medium cards keep the progress card as a banner
-   over square | stroke tiles, wide cards put the progress card (also the word's character
-   selector) over the square and give the whole right half to the stroke tiles. Small screens
-   keep the single stacked column. Widths are the card's own (container query), never a device. */
-.writing-tool-tabbed .writer-toolbar,
-.detail-sheet .writing-tool .writer-toolbar { display: flex; flex-wrap: wrap; justify-content: flex-start; margin: 14px 0 0; }
-.writer-toolbar > .writer-toggles { max-width: 100%; min-width: 0; }
-@container practice-card (max-width: 360px) {
-  .writer-toolbar > .writer-toggles { gap: 4px; }
-  .writer-toolbar > .writer-toggles > .stroke-pill { padding-left: 8px; padding-right: 9px; gap: 5px; }
-}
+/* Draw layout. The canvas switches (Arrows, Next stroke, Names) are small icon buttons stacked
+   in the writing square's top-right corner, so no row is reserved for them; Play/Reset stay
+   under the square. On a record card the body becomes two columns as soon as the card is wide
+   enough: medium cards keep the progress card as a banner over square | stroke tiles, wide
+   cards put the progress card (also the word's character selector) over the square. The left
+   column stops growing at --practice-left-max; past that only the stroke tiles get wider.
+   Small screens keep the single stacked column. Widths are the card's own (container query). */
+.writing-grid > .writer-toggles-overlay { position: absolute; top: 8px; right: 8px; z-index: 2; flex-direction: column; gap: 4px; padding: 4px; border: 1px solid var(--border); border-radius: calc(var(--control-radius) + 4px); background: color-mix(in oklab, var(--card) 82%, transparent); }
+.writing-grid > .writer-toggles-overlay > .stroke-pill { width: 28px; height: 28px; min-width: 0; padding: 0; gap: 0; border-color: transparent; border-radius: var(--control-radius); justify-content: center; }
+.writing-grid > .writer-toggles-overlay > .stroke-pill svg { width: 15px; height: 15px; }
 @container practice-card (min-width: 600px) {
-  .practice-embedded .practice-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: auto auto auto auto 1fr; column-gap: 24px; grid-template-areas: "card card" "stage guide" "status guide" "controls guide" ". guide"; }
+  .practice-embedded .practice-body { display: grid; grid-template-columns: min(calc(50% - 12px), var(--practice-left-max, 520px)) minmax(0, 1fr); grid-template-rows: auto auto auto auto 1fr; column-gap: 24px; grid-template-areas: "card card" "stage guide" "status guide" "controls guide" ". guide"; }
   .practice-embedded .practice-body > .practice-progress-row { grid-area: card; min-width: 0; }
   .practice-embedded .practice-body > .writer-stage { grid-area: stage; justify-content: flex-start; }
   .practice-embedded .practice-body > .writer-status { grid-area: status; justify-content: flex-start; text-align: left; }

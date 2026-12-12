@@ -265,7 +265,7 @@ it('the Arrows switch sits with Play/Reset, not in the drawer, and draws the dir
   render(<WritingPractice character="我" mode="trace"/>);
   await waitFor(() => expect(screen.getByRole('button', { name: 'Continue tracing after stroke 3' })).toBeEnabled());
   const arrows = screen.getByRole('button', { name: 'Arrows' });
-  expect(arrows.closest('.writer-controls')).not.toBeNull();
+  expect(arrows.closest('.writing-grid')).not.toBeNull();
   expect(document.querySelector('.stroke-guide')?.contains(arrows)).toBe(false);
   expect(document.querySelector('.stroke-direction-overlay')).toBeNull();
   fireEvent.click(arrows);

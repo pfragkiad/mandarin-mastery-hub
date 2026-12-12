@@ -120,9 +120,9 @@ describe('character practice sections by mode', () => {
   it('shows Strokes and Decomposition one at a time in the same drawer', async () => {
     render(<StrokesPage initialCharacter="学" mode="watch"/>);
     const strokesPill = await screen.findByRole('tab', { name: 'Strokes' });
-    // The drawer tabs are not canvas switches: Arrows, Next stroke and Names sit by Play/Reset.
+    // The drawer tabs are not canvas switches: Arrows, Next stroke and Names sit in the writing square.
     expect(screen.queryByRole('button', { name: 'Strokes' })).toBeNull();
-    expect(screen.getByRole('button', { name: 'Next stroke' }).closest('.writer-controls')).not.toBeNull();
+    expect(screen.getByRole('button', { name: 'Next stroke' }).closest('.writing-grid')).not.toBeNull();
     fireEvent.click(strokesPill);
     expect(strokesPill).toHaveAttribute('aria-selected', 'true');
     await waitFor(() => expect(document.querySelector('.stroke-drawer .stroke-guide-strip')).not.toBeNull());
