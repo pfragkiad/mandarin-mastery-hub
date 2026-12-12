@@ -4639,7 +4639,9 @@ html:root .catalog-detail-pinyin-row { min-height: 32px; }
 .catalog-detail-reading { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px; max-width: 100%; vertical-align: baseline; }
 .catalog-detail-reading > :is(button, a) { flex-shrink: 0; }
 /* Thin rounded capsule grouping the detail form's audio icon(s) beside the pinyin. */
-.catalog-detail-audio-group { display: inline-flex; align-items: center; gap: var(--pronunciation-gap, 2px); border: 1px solid var(--border); border-radius: 999px; flex-shrink: 0; }
+/* Speaker and sound-chart link inside the detail pill sit slightly apart (owner request); the
+   pinyin-to-speaker gap outside the pill keeps the shared --pronunciation-gap. */
+.catalog-detail-audio-group { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--border); border-radius: 999px; flex-shrink: 0; }
 html:root .catalog-detail-audio-group { height: 32px; padding: 0 6px; }
 .catalog-detail-audio-group > :is(button, a) { padding: 0; margin: 0; flex-shrink: 0; }
 html:root .catalog-detail-audio-group > :is(button, a) { width: 26px; min-width: 26px; height: 26px; }
