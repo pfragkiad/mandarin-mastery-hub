@@ -1,6 +1,7 @@
 import { useMemo, useState, type HTMLAttributes, type ReactNode } from 'react';
 import { alignPhrasePinyin } from '@/lib/phrase-pinyin-align';
 import { useSyllableInventory } from './use-syllable-inventory';
+import { spokenPinyin, useSpokenRange } from './spoken-word';
 
 /**
  * Character ↔ syllable hover pairing for a phrase headword (phrase cards' hanzi box and
@@ -15,8 +16,11 @@ import { useSyllableInventory } from './use-syllable-inventory';
  * the plain recorded text.
  * `groups` (optional, one key per Array.from(hanzi) index): glyphs sharing a key — the lessons'
  * identified words — ring together with all their syllables, so 对不起 lights as one word.
+ * `spoken` (lessons): while browser speech reads exactly this hanzi, `spokenRange` is the glyph
+ * range of the word being said (for the caller to wrap in one border, wrapSpoken) and
+ * `pinyinText` carries the matching single border around its syllables.
  */
-export function usePhrasePairing(hanzi: string, pinyin: string | null | undefined, enabled: boolean, allowSpaces = false, groups?: readonly (number | null)[]) {
+export function usePhrasePairing(hanzi: string, pinyin: string | null | undefined, enabled: boolean, allowSpaces = false, groups?: readonly (number | null)[], spoken = false) {
   const syllables = useSyllableInventory();
   const inventory = useMemo(() => (syllables ? new Set(syllables.map(s => s.base)) : null), [syllables]);
   const pairing = useMemo(
@@ -53,8 +57,15 @@ export function usePhrasePairing(hanzi: string, pinyin: string | null | undefine
     return pair == null ? {} : props(pair, 'phrase-pair-glyph');
   };
 
+  // Lesson speakers sit apart from the text, so the spoken line is matched by its exact text.
+  const range = useSpokenRange(spoken ? hanzi : '', null, groups);
+  const spokenRange = spoken && pairing ? range : null;
+  const spokenPairs = new Set((spokenRange && pairing ? pairing.glyphPairs.slice(spokenRange[0], spokenRange[1]) : []).filter((p): p is number => p != null));
+
   /** The recorded pinyin with each syllable hoverable, or the plain reading without a pairing. */
-  const pinyinText: ReactNode = pairing
+  const pinyinText: ReactNode = pairing && spokenPairs.size
+    ? spokenPinyin(pairing.tokens, spokenPairs, (piece, key) => <span key={key} {...props(piece.pair!, 'phrase-pair-syllable')}>{piece.text}</span>)
+    : pairing
     ? pairing.tokens.map((token, t) => <span key={t}>
         {t > 0 && ' '}
         {token.leading}
@@ -63,5 +74,5 @@ export function usePhrasePairing(hanzi: string, pinyin: string | null | undefine
       </span>)
     : pinyin;
 
-  return { paired: pairing != null, glyph, glyphProps, pinyinText };
+  return { paired: pairing != null, glyph, glyphProps, pinyinText, spokenRange };
 }

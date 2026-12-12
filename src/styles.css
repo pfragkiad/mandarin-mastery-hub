@@ -3077,8 +3077,18 @@ html:root {
 .sentence-syllable { border-radius: var(--control-radius); padding: 0 1px; cursor: default; }
 .sentence-char-plain { border-radius: var(--control-radius); padding: 0 1px; }
 .sentence-pair-hover {
-  box-shadow: 0 0 0 1px var(--primary);
+  box-shadow: 0 0 0 1px var(--muted-foreground);
   border-radius: var(--control-radius);
+}
+/* Hover is a quiet grey inspection frame in sentences and lesson lines (characters and
+   syllables alike); the bright single border is reserved for the word browser speech is
+   reading (spoken-word.tsx), one frame per word that follows it across wrapped lines. */
+:is(.sentence-hanzi, .lesson-hanzi, .lesson-inline-hanzi) { --glyph-hint-ink: color-mix(in oklab, var(--muted-foreground) 85%, transparent); --glyph-hint-glow: none; }
+.sentence-word-speaking {
+  box-shadow: 0 0 0 1.5px var(--foreground);
+  border-radius: var(--control-radius);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 /* Phrase headword pairing (cards' hanzi box, detail heading): ring only, no padding, so the
    fitted box, word-grouped pinyin spelling and side-fit measurements never move. */
