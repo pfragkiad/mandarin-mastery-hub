@@ -122,6 +122,9 @@ export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyi
       const gap = parseFloat(getComputedStyle(row).columnGap) || 0;
       head.style.setProperty('--detail-state-reserve', `${Math.min(160, state.offsetWidth + gap)}px`);
       head.style.setProperty('--detail-hero-height', `${hero.offsetHeight}px`);
+      // Uncapped corner width: the translation and anything else under the reading line stop
+      // short of it, so the column below the view tag and bookmark stays empty.
+      head.style.setProperty('--detail-state-column', `${state.offsetWidth + gap}px`);
       // One rule for both arrangements: the reading block sits beside the hanzi exactly when
       // the hanzi (and any aside) leave it its 200px starting width, as the row's own wrapping
       // decides while the corner is inside that block. Never read back from where the block
