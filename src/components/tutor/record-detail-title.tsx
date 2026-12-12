@@ -1,4 +1,4 @@
-import { type CSSProperties, type ReactNode } from 'react';
+import { useLayoutEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import type { CharacterScript } from '@/lib/learning-preferences';
 import { DetailExampleReference } from './detail-example-reference';
 import { MeaningText } from './meaning-text';
@@ -9,7 +9,9 @@ import { CopyHanzi } from './copy-hanzi';
  *  controls and identity pills consecutively along its top-right line, the bookmark alone at
  *  the far right, and the translation directly below (wrapping cleanly without the pinyin).
  *  Long phrases or narrow viewports wrap the right-hand info block cleanly underneath the hero
- *  so the translation never gets squeezed. */
+ *  so the translation never gets squeezed.
+ *  When the identity pills no longer fit on the reading line (they would wrap under the
+ *  pinyin, above the translation), they move as one group below the translation instead. */
 export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyin, meaning, meaningNote, script, audio, chartLink, pinyinContent, meaningContent, readingsInMeaning = false, pinyinFallback = 'Pinyin not recorded', meaningFallback = 'No English meaning recorded yet', forms, formSwitch, glyphClassName = '', pill, source, glyphAside, stateControl, layout = 'record' }: {
   /** Recall masks the answer; never expose it through clipboard controls. */
   hideCopy?: boolean;
@@ -65,9 +67,37 @@ export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyi
   const singleGlyph = Array.from(typeof glyphContent === 'string' ? glyphContent : hanzi).length === 1;
   // Numbered BabelStone IDs/PUA drawings are not copyable lexical hanzi.
   const copyStamp = !hideCopy && /[\p{Script=Han}]/u.test(hanzi) ? <CopyHanzi text={hanzi}/> : null;
+  // Pills-fit check (record layout): compares the reading line's free width with the pills'
+  // one-line width, measured where they currently sit, so the decision is the same whether
+  // they are beside the reading or already below the translation and never flips back and
+  // forth. Re-measured on every render and whenever the line, reading or pills resize.
+  const rowRef = useRef<HTMLDivElement>(null);
+  const pillsRef = useRef<HTMLSpanElement>(null);
+  const [pillsBelow, setPillsBelow] = useState(false);
+  const canMovePills = layout === 'record' && !readingsInMeaning && Boolean(traditional || pill);
+  useLayoutEffect(() => {
+    if (!canMovePills) { setPillsBelow(false); return; }
+    const measure = () => {
+      const row = rowRef.current; const pills = pillsRef.current;
+      if (!row || !pills) return;
+      const gapOf = (el: Element) => parseFloat(getComputedStyle(el).columnGap) || 0;
+      const lineWidth = (el: Element, skip?: Element) => {
+        const items = Array.from(el.children).filter((c): c is HTMLElement => c instanceof HTMLElement && c !== skip);
+        return items.reduce((sum, c) => sum + c.offsetWidth, 0) + gapOf(el) * Math.max(0, items.length - 1);
+      };
+      const others = lineWidth(row, pills);
+      const needed = others + (others > 0 ? gapOf(row) : 0) + lineWidth(pills);
+      setPillsBelow(needed > row.clientWidth + 0.5);
+    };
+    measure();
+    if (typeof ResizeObserver === 'undefined') return;
+    const observer = new ResizeObserver(measure);
+    for (const el of [rowRef.current, pillsRef.current, ...(rowRef.current ? Array.from(rowRef.current.children) : [])]) if (el) observer.observe(el);
+    return () => observer.disconnect();
+  });
   // Identity pills sit immediately after the pinyin + audio controls; the bookmark stays alone
   // at the far right of the top row.
-  const identityPills = (traditional || pill) && <span className="catalog-detail-pills">
+  const identityPills = (traditional || pill) && <span ref={pillsRef} className={`catalog-detail-pills${pillsBelow && canMovePills ? ' is-below' : ''}`}>
     {traditional && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}
     {pill && <span className="catalog-detail-pill">{pill}</span>}
   </span>;
@@ -111,16 +141,17 @@ export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyi
         {glyphAside}
         <div className="catalog-detail-info">
           {(!readingsInMeaning || identityPills || source || stateControl) && <div className="catalog-detail-top-row">
-            {(!readingsInMeaning || identityPills || source) && <div className="catalog-detail-pinyin-row">
+            {(!readingsInMeaning || identityPills || source) && <div className="catalog-detail-pinyin-row" ref={rowRef}>
               {/* Pinyin and its audio controls stay together, followed directly by identity pills and any record-specific source ⓘ. */}
               {!readingsInMeaning && <span className="catalog-detail-reading">{pinyinContent ?? <><span className="pinyin">{pinyin || pinyinFallback}</span>{audioControls}</>}</span>}
-              {identityPills}
+              {!(pillsBelow && canMovePills) && identityPills}
               {source && <SourceInfo inline className="detail-footnote">{source}</SourceInfo>}
             </div>}
             {stateControl && <span className="catalog-detail-state">{stateControl}</span>}
           </div>}
           {meaningContent ?? <h2><MeaningText text={meaning || meaningFallback}/></h2>}
           {meaningNote && <p className="catalog-detail-meaning-note">{meaningNote}</p>}
+          {pillsBelow && canMovePills && identityPills}
         </div>
       </div>
     </div>

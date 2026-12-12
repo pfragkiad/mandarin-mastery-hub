@@ -6886,3 +6886,10 @@ html:root .practice-kind.practice-kind {
   box-shadow: 0 0 5px color-mix(in oklab, currentColor 38%, transparent), inset 0 0 4px color-mix(in oklab, currentColor 18%, transparent);
   text-shadow: 0 0 6px color-mix(in oklab, currentColor 45%, transparent);
 }
+
+/* Identity pills that no longer fit beside the reading sit below the translation
+   (record-detail-title.tsx), keeping pinyin + audio directly above the meaning. */
+.catalog-detail-info > .catalog-detail-pills.is-below { align-self: flex-start; flex-shrink: 1; max-width: 100%; margin-top: 6px; }
+/* The detail bookmark wears the same thin border as the audio capsule and the card-side buttons. */
+html:root .catalog-detail-state > .detail-bookmark-action { width: 36px; height: 36px; border: 1px solid var(--border); }
+html:root .catalog-detail-state > .detail-bookmark-action > svg { width: 20px; height: 20px; }
