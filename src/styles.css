@@ -6900,15 +6900,17 @@ html:root button.practice-kind.record-kind-switch { gap: 3px; background: transp
 html:root button.practice-kind.record-kind-switch > svg { width: 12px; height: 12px; flex: none; }
 html:root button.practice-kind.record-kind-switch:is(:hover, [data-state="open"]) { background: color-mix(in oklab, currentColor 12%, transparent); }
 html:root button.practice-kind.record-kind-switch:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
-.record-kind-menu { display: grid; grid-template-columns: 16px auto minmax(0, 1fr); column-gap: 10px; min-width: 0; max-width: min(360px, calc(100vw - 24px)); padding: 6px; }
+.record-kind-menu { display: grid; grid-template-columns: auto minmax(0, 1fr) 16px; column-gap: 10px; min-width: 8rem; max-width: min(360px, calc(100vw - 24px)); padding: 4px; }
 /* Rows share the menu's columns, so every kind name and every reading starts on the same
    vertical line; each row's content is centred in the row. */
-.record-kind-menu .record-kind-option { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; align-items: center; min-height: 36px; padding: 6px 10px; line-height: 1.25; }
+.record-kind-menu .record-kind-option { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; align-items: center; padding: 6px 8px; line-height: 1.25; }
 .record-kind-menu .record-kind-option[data-disabled] { opacity: 1; }
-.record-kind-option-check { display: inline-flex; align-items: center; justify-content: center; width: 16px; }
+.record-kind-option-check { grid-column: 3; display: inline-flex; align-items: center; justify-content: center; width: 16px; }
 /* Same check mark as the other dropdowns (ui/select.tsx): 16px, full ink. */
-html:root .record-kind-menu .record-kind-option-check > svg { flex: none; width: 16px; height: 16px; color: var(--foreground); opacity: 1; stroke-width: 2; }
-.record-kind-option-label { font-weight: 600; line-height: 1.25; }
+html:root .record-kind-menu .record-kind-option-check > svg { flex: none; width: 16px; height: 16px; color: currentColor; opacity: 1; }
+/* Like the shared Select, the chosen row is the tinted one until another row is pointed at. */
+.record-kind-menu:not(:has([data-highlighted])) .record-kind-option[data-current] { background: var(--accent); color: var(--color-accent-foreground); }
+.record-kind-option-label { grid-column: 1; line-height: 1.25; }
 .record-kind-option-note { display: flex; align-items: center; gap: 6px; min-width: 0; color: var(--muted-foreground); font-size: 0.85em; line-height: 1.25; }
 .record-kind-option-note > .pinyin { flex: none; line-height: inherit; }
 .record-kind-option-meaning { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -6925,3 +6927,11 @@ html:root .record-kind-menu .record-kind-option-check > svg { flex: none; width:
    so "the only card" is a first child directly followed by that placeholder. */
 :is(.detail-sheet, .detail-examples) .expandable-character-grid > :is(.glyph-usage-example, .glyph-parent-card):first-child:has(+ .resize-grid-placeholder:last-child),
 .detail-sheet .sentence-section > :is(.glyph-usage-example, .glyph-parent-card):only-of-type { justify-self: start; width: fit-content; max-width: 100%; }
+/* Never narrower than the column such a card would get in a full row, so its reading still
+   sits beside the hanzi exactly as it does among other cards. */
+:is(.detail-sheet, .detail-examples) .expandable-character-grid > :is(.glyph-usage-example, .glyph-parent-card):first-child:has(+ .resize-grid-placeholder:last-child) { min-width: min(100%, var(--detail-example-min-width, 300px)); }
+:is(.detail-sheet, .detail-examples) .expandable-character-grid.example-list > :is(.glyph-usage-example, .glyph-parent-card):first-child:has(+ .resize-grid-placeholder:last-child),
+.detail-sheet .sentence-section > :is(.glyph-usage-example, .glyph-parent-card):only-of-type { min-width: min(100%, var(--detail-sentence-min-width, 440px)); }
+/* The reading block asks for 200px beside the hanzi; a content-sized card must count that
+   in its own width, or the block would always drop below however much room the row has. */
+:is(.detail-sheet, .detail-examples) :is(.expandable-character-grid > :is(.glyph-usage-example, .glyph-parent-card):first-child:has(+ .resize-grid-placeholder:last-child), .sentence-section > :is(.glyph-usage-example, .glyph-parent-card):only-of-type) .detail-example-reference:not([data-stacked]) > :is(.glyph-usage-facts, .sentence-reading) { min-width: 200px; }

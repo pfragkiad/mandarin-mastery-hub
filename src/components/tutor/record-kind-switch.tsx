@@ -138,12 +138,13 @@ export function RecordKindSwitch({ glyph, label, current, hideWhenAlone = false 
       <button type="button" className="practice-kind record-kind-switch" title="Show this form's other entries" aria-label={`${label}: show this form's other entries`}>{label}<ChevronDown aria-hidden="true"/></button>
     </DropdownMenuTrigger>
     <DropdownMenuContent align="start" className="record-kind-menu">
-      {options.map(option => <DropdownMenuItem key={option.key} disabled={option.current} className="record-kind-option" onSelect={() => open(option)}>
-        <span className="record-kind-option-check" aria-hidden="true">{option.current && <Check/>}</span>
+      {options.map(option => <DropdownMenuItem key={option.key} disabled={option.current} data-current={option.current || undefined} className="record-kind-option" onSelect={() => open(option)}>
         <span className="record-kind-option-label">{option.label}</span>
         {/* Kind names only (owner). Reading and meaning appear solely to tell apart entries
             that share a kind name, such as a form recorded as several words (会). */}
         {repeated.has(option.label) && <span className="record-kind-option-note">{option.reading && <span className="pinyin">{option.reading}</span>}<span className="record-kind-option-meaning"><MeaningText text={option.note}/></span></span>}
+        {/* Same place and size as the shared Select's indicator: after the name, at the right edge. */}
+        <span className="record-kind-option-check" aria-hidden="true">{option.current && <Check/>}</span>
       </DropdownMenuItem>)}
     </DropdownMenuContent>
   </DropdownMenu>;
