@@ -1052,3 +1052,6 @@
 ## Page title marks
 - [x] Decorative Hanzi title mark (faint background on small screens) on Vocabulary (词语/成语/句子), Lessons (课), Sound chart (拼音), Tone pairs (声调), Tone changes (变调); games already had 记/写/听.
 - [x] Sound page title hints simplified; recording sources only in License information.
+
+## Keyboard hints
+- [x] Keyboard icon buttons removed from paging rows and detail cards; the shortcut hint (with a keyboard icon in its heading) shows on hovering the navigation arrows.

@@ -4,7 +4,6 @@ import * as DialogPrimitive from '@radix-ui/react-dialog';
 import { Dialog, DialogPortal, DialogOverlay, DialogTitle, DialogDescription } from '@/components/ui/dialog';
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from '@/components/ui/dropdown-menu';
 import { Button } from '@/components/ui/button';
-import { NavigationShortcuts } from './navigation-shortcuts';
 import { DetailNeighbours } from './detail-neighbours';
 import { detailForward, detailTrail, historyEntry, historyPosition, visitAt, type TrailStep } from '@/lib/detail-trail';
 import { beginDetailResize, cancelDetailResize, finishDetailResize } from './detail-resize';
@@ -232,9 +231,8 @@ export function DetailSheetBar({ back, forward, onForward, backSteps, backLang, 
       </div>}
       {forward && onForward && <Button variant="ghost" size="sm" className="detail-sheet-back" title={`Forward to ${forward.label}`} aria-label={`Forward to ${forward.label}`} onClick={onForward}><span lang={backLang}>{forward.label}</span><ArrowRight/></Button>}
     </div>
-    {inList && <DetailNeighbours position={position} total={total} neighbourLabel={neighbourLabel} previousLabel={previousLabel} nextLabel={nextLabel} labelKind={neighbourKind} onPrevious={onPrevious} onNext={onNext}/>}
+    {inList && <DetailNeighbours shortcuts={showShortcuts} position={position} total={total} neighbourLabel={neighbourLabel} previousLabel={previousLabel} nextLabel={nextLabel} labelKind={neighbourKind} onPrevious={onPrevious} onNext={onNext}/>}
     <div className="detail-sheet-end">
-      {showShortcuts && inList && <NavigationShortcuts context="records"/>}
       {gridAction && <Button variant="ghost" size="icon" className="close-x" aria-label={gridAction.label} title={gridAction.label} onClick={gridAction.onSelect}><LayoutGrid aria-hidden="true"/></Button>}
       <Button variant="ghost" size="icon" className="close-x" aria-label={closeLabel} title={closeTitle ?? closeLabel} onClick={onClose}><X/></Button>
     </div>
