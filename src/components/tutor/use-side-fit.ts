@@ -59,10 +59,13 @@ export function useSideFit(ref: RefObject<HTMLElement | null>, enabled: boolean,
     const card: FitCard = { el, shrinkText, ...(options.fit ? { fit: options.fit } : {}) };
     let alive = true;
     // Row-synced cards are laid out together per grid (see flushRows); others measure alone.
-    const measure = () => { if (!alive || detailResizeActive(el)) return; if (rowSync) scheduleRow(card); else { fitSelf(card); finishFit(el); } };
+    const measure = () => { if (!alive || detailResizeActive(el)) return; if (rowSync) { card.dirty = true; scheduleRow(card); } else { fitSelf(card); finishFit(el); } };
     if (rowSync) { rowCards.add(card); sharedObserver()?.observe(el); }
     measure();
-    void document.fonts?.ready.then(measure);
+    // Fonts already settled when this card was measured change nothing: only re-measure
+    // when a font really finished loading since (fontEpoch), not once more per card.
+    const epoch = fontEpoch();
+    void document.fonts?.ready.then(() => { if (!rowSync || epoch !== fontEpoch()) measure(); });
     // The card's handwritten web font can load lazily AFTER fonts.ready resolved; without
     // this, a card that failed the fit check in the wider fallback font stayed stacked forever.
     document.fonts?.addEventListener('loadingdone', measure);
@@ -86,7 +89,21 @@ export function useSideFit(ref: RefObject<HTMLElement | null>, enabled: boolean,
   }, [enabled, shrinkText, rowSync, ...deps]);
 }
 
-type FitCard = { el: HTMLElement; shrinkText: boolean; fit?: (el: HTMLElement) => boolean };
+/** `dirty`, `width`, `own` and `rowStacked` are flushRows' cache for cards with a custom
+ *  `fit`: a card whose content and width did not change keeps its measured result, so adding
+ *  cards to a long list measures the new cards instead of every card again. */
+type FitCard = { el: HTMLElement; shrinkText: boolean; fit?: (el: HTMLElement) => boolean; dirty?: boolean; width?: number; own?: boolean; rowStacked?: boolean };
+
+/** Counts finished web-font loads, so cards can tell whether fonts changed since their fit. */
+let fontLoads = 0;
+let fontListening = false;
+function fontEpoch(): number {
+  if (!fontListening && typeof document !== 'undefined' && document.fonts?.addEventListener) {
+    fontListening = true;
+    document.fonts.addEventListener('loadingdone', () => { fontLoads += 1; });
+  }
+  return fontLoads;
+}
 
 /**
  * One card's own best layout, starting from the side layout: keep it as is, else a smaller
@@ -152,7 +169,15 @@ function sharedObserver(): ResizeObserver | null {
   observer = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(entries => {
     for (const entry of entries) {
       const card = Array.from(rowCards).find(c => c.el === entry.target);
-      if (card && !detailResizeActive(card.el)) scheduleRow(card);
+      if (!card || detailResizeActive(card.el)) continue;
+      // A height change is the fit's own result; only a new width can change the fit.
+      const width = entry.contentRect.width;
+      const previous = card.width;
+      card.width = width;
+      // The first report after mounting only records the width the card was already fitted at.
+      if (card.fit && !card.dirty && card.own !== undefined && (previous === undefined || Math.abs(previous - width) < 0.5)) continue;
+      card.dirty = true;
+      scheduleRow(card);
     }
   });
   return observer;
@@ -182,13 +207,21 @@ function flushRows() {
     if (detailResizeActive(grid)) { pendingGrids.add(grid); continue; }
     const cards = Array.from(rowCards).filter(c => c.el.isConnected && gridOf(c.el) === grid);
     resetSmallCardMetadata(cards.map(c => c.el));
-    const own = new Map(cards.map(c => [c, fitSelf(c)] as const));
+    // Cards with a custom fit reuse their measured result while content and width are
+    // unchanged; a card that was stacked only for its row is measured again, because its own
+    // side layout (and font steps) must come back if the row no longer stacks.
+    const own = new Map(cards.map(c => {
+      if (c.fit && !c.dirty && !c.rowStacked && c.own !== undefined) return [c, c.own] as const;
+      const stacked = fitSelf(c);
+      c.dirty = false; c.own = stacked; c.rowStacked = false;
+      return [c, stacked] as const;
+    }));
     const natural = cards.map(c => ({ top: rowKey(c), stacked: own.get(c) ?? false }));
     // Every grid (libraries and detail-example grids alike) synchronizes stacking
     // per visual row so a tall card in one row does not force other rows to stack.
     const stacked = synchronizedRowStacks(natural);
     for (const [index, c] of cards.entries()) {
-      if (!own.get(c) && stacked[index]) { c.el.dataset['stacked'] = ''; resetTextFonts(c.el); }
+      if (!own.get(c) && stacked[index]) { c.el.dataset['stacked'] = ''; resetTextFonts(c.el); c.rowStacked = true; }
     }
     for (const c of cards) if (!c.fit) finishFit(c.el);
     layoutSmallCardMetadata(cards.map(c => c.el));
@@ -249,28 +282,32 @@ export function layoutSmallCardMetadata(bodies: readonly HTMLElement[]) {
     return { body, header, metadata, reading, widths, gap, top: rowKey({ el: body, shrinkText: false }), stacked: blocked };
   });
   const headersOnly = synchronizedRowStacks(candidates);
-  for (const [index, candidate] of candidates.entries()) {
-    const { body, header, metadata, reading, widths, gap } = candidate;
-    if (headersOnly[index] || !header || !metadata.length || !reading) continue;
+  // Three passes — write the header state, read every final position, write the offsets —
+  // so a long list is laid out once here instead of once per card.
+  const placed = candidates.filter((candidate, index) => {
+    const { body, header, metadata, reading } = candidate;
+    if (headersOnly[index] || !header || !metadata.length || !reading) return false;
+    if (!body.closest('.glyph-parent-card')) return false;
     header.dataset['metadataInline'] = '';
     const onlyMetadataAndArrow = Array.from(header.children).every(child => metadata.some(item => item === child) || child.classList.contains('detail-arrow-link')
       // The Same-as note leaves the header for the card footer once the rank sits beside the reading.
       || child.classList.contains('exact-glyph-label'))
       && Array.from(header.childNodes).every(node => node.nodeType !== Node.TEXT_NODE || !node.textContent?.trim());
     if (onlyMetadataAndArrow) header.dataset['headerEmpty'] = '';
-    // Removing an empty header may move the reading up; measure its final position.
-    const readingBox = reading.getBoundingClientRect();
-    const card = body.closest<HTMLElement>('.glyph-parent-card');
-    if (!card) {
-      delete header.dataset['metadataInline'];
-      delete header.dataset['headerEmpty'];
-      continue;
-    }
-    const origin = card.getBoundingClientRect();
-    let left = readingBox.right - origin.left - card.clientLeft + gap;
+    return true;
+  });
+  // Removing an empty header may move the reading up; measure its final position.
+  const boxes = placed.map(({ body, reading }) => {
+    const card = body.closest<HTMLElement>('.glyph-parent-card')!;
+    return { readingBox: reading!.getBoundingClientRect(), origin: card.getBoundingClientRect(), clientLeft: card.clientLeft, clientTop: card.clientTop };
+  });
+  for (const [index, { metadata, widths, gap }] of placed.entries()) {
+    const box = boxes[index];
+    if (!box) continue;
+    let left = box.readingBox.right - box.origin.left - box.clientLeft + gap;
     for (const [itemIndex, item] of metadata.entries()) {
       item.style.setProperty('--small-metadata-left', `${left}px`);
-      item.style.setProperty('--small-metadata-top', `${readingBox.top + readingBox.height / 2 - origin.top - card.clientTop}px`);
+      item.style.setProperty('--small-metadata-top', `${box.readingBox.top + box.readingBox.height / 2 - box.origin.top - box.clientTop}px`);
       left += (widths[itemIndex] ?? 0) + gap;
     }
   }

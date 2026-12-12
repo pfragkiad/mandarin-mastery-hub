@@ -2,7 +2,6 @@
 // 1. recording attached to the entry/example (manual or complete word/sentence match, as returned by the API)
 // 2. character-reading recording for the exact glyph + reading (never a different tone)
 // 3. browser TTS with a validated Mandarin voice (last resort, always labelled)
-import { setSpokenWord } from './spoken-word';
 
 export type AudioAttachment = { url: string; source: string; license: string; recordingKind?: string | null; /** Names the record a borrowed recording was made for (the stroke ㇒ playing the radical 丿's syllable clip), so the credit survives into the candidate label. */ via?: string };
 export type CharacterReadingAudio = AudioAttachment & { glyph: string; reading: string };
@@ -82,16 +81,11 @@ export function ttsAvailable(): boolean {
 
 /** The utterance being spoken, held so the browser cannot garbage-collect it mid-speech. */
 let speaking: SpeechSynthesisUtterance | null = null;
-/** The utterance whose word-boundary events currently drive the spoken-word highlight. */
-let spokenBy: SpeechSynthesisUtterance | null = null;
 
 // onEnd fires once when the utterance finishes, errors or is cancelled, so callers
 // (stroke Play) can wait for the spoken name. A timeout guards browsers whose
 // speech engine never reports the end; if speech can't start, onEnd is not called.
-// `spokenOwner` names the speaker that started this utterance for the spoken-word highlight
-// (spoken-word.ts): the engine's own word-boundary events report the stretch being read, and
-// it clears when the utterance ends, errors, is cancelled or is replaced.
-export function speakTts(text: string, rate = NORMAL_RATE, onEnd?: () => void, spokenOwner: string | null = null): PlayResult {
+export function speakTts(text: string, rate = NORMAL_RATE, onEnd?: () => void): PlayResult {
   const candidate: AudioCandidate = { kind: 'tts', label: 'Browser TTS' };
   if (typeof window === 'undefined' || !('speechSynthesis' in window)) return { ok: false, candidate, reason: 'unsupported', canUseTts: false };
   if (!voices.length) voices = window.speechSynthesis.getVoices();
@@ -109,13 +103,7 @@ export function speakTts(text: string, rate = NORMAL_RATE, onEnd?: () => void, s
   const u = new SpeechSynthesisUtterance(text);
   u.lang = voice.lang; u.voice = voice; u.rate = clampRate(rate);
   speaking = u;
-  setSpokenWord(null);
-  spokenBy = u;
-  u.onboundary = event => {
-    if (spokenBy !== u || (event.name && event.name !== 'word')) return;
-    setSpokenWord({ text, owner: spokenOwner, start: event.charIndex, end: event.charIndex + Math.max(1, event.charLength || 1) });
-  };
-  const clear = () => { if (speaking === u) speaking = null; if (spokenBy === u) { spokenBy = null; setSpokenWord(null); } };
+  const clear = () => { if (speaking === u) speaking = null; };
   if (onEnd) {
     let done = false;
     const finish = () => { if (done) return; done = true; window.clearTimeout(guard); clear(); onEnd(); };
@@ -206,16 +194,14 @@ export function stopRecording() {
 export function stopAllAudio() {
   stopRecording();
   speaking = null;
-  spokenBy = null;
-  setSpokenWord(null);
   if (typeof window !== 'undefined' && 'speechSynthesis' in window) window.speechSynthesis.cancel();
 }
 
-export async function playPronunciation(req: AudioRequest, slow: PronunciationSpeed = false, preferTts = false, spokenOwner: string | null = null): Promise<PlayResult> {
+export async function playPronunciation(req: AudioRequest, slow: PronunciationSpeed = false, preferTts = false): Promise<PlayResult> {
   const rate = pronunciationRate(slow);
   const first = preferTts ? { kind: 'tts', label: 'Browser TTS' } as const : audioCandidates(req)[0];
   if (first && first.kind === 'recording') return playRecording(first, rate);
-  return speakTts(req.text, rate, undefined, spokenOwner);
+  return speakTts(req.text, rate);
 }
 
 export function audioMessage(r: PlayResult) {

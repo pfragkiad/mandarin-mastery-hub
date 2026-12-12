@@ -6,6 +6,9 @@ import { useWaitCursor } from './use-wait-cursor';
 import { useIncrementalBatch } from './incremental-list';
 import { detailResizeActive, onDetailResizeEnd } from './detail-resize';
 
+/** Cards mounted together when a list expands; longer lists add the same amount on scroll. */
+const EXPANDED_CHUNK = 150;
+
 /** Complete the collapsed preview's last visual row when more records exist.
  * The caller supplies only a base count; the actual column count comes from the
  * resolved grid, so two columns reveal a sixth card instead of leaving a hole. */
@@ -129,10 +132,12 @@ export function ExpandableCharacterGrid({ cards, initialCount, totalCount = card
   // to the pointer, using the shared wait-cursor policy the filter forms already use.
   useWaitCursor(loadingMore);
   const shown = expanded ? cards.filter((_, index) => !searching || exampleSearchMatches(searchTexts?.[index] ?? '', query)) : cards.slice(0, collapsedCount);
-  // Shared progressive batching on scroll: keep all cards mounted only when FLIP animation
-  // or deep-linked selection needs every card in the DOM immediately.
+  // The whole list mounts and is sized while the placeholder is still showing, so scrolling
+  // afterwards never stops to lay out more cards (owner 2026-12-12). Only very long lists
+  // still grow in EXPANDED_CHUNK steps, to keep the wait before first display bounded.
   const batch = useIncrementalBatch({
     total: shown.length,
+    chunk: EXPANDED_CHUNK,
     enabled: expanded && !animateSelection && !selectedKey,
     resetKey: `${expanded}:${query}`,
   });

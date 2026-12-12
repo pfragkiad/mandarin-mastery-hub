@@ -995,3 +995,5 @@
 - [x] Kind switch: content outside the tabs (heading, form selector, facts row, notes) must be the chosen view's own, verified.
 - [x] VIEW (kind) dropdown: check mark styled exactly like the other dropdowns (Select)
 - [x] Lone example card must fit its content also on a widened detail window (user screenshot still full width)
+- [x] Example lists (In a phrase etc.): smooth scrolling after load — no recalculation while scrolling; do the sizing before showing.
+- [x] Remove the synced TTS word-by-word highlight (keep grey hover and word grouping).

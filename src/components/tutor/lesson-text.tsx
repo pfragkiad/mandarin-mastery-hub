@@ -9,7 +9,6 @@ import { ExamplePronunciation } from './example-pronunciation';
 import { HintChar, HintGlyphs, useLessonHints } from './lesson-hints';
 import { usePhraseAlignment, usePhrasePairing } from './phrase-pairing';
 import { pinyinWordGuard } from '@/lib/phrase-pinyin-align';
-import { wrapSpoken } from './spoken-word';
 import type { AudioRequest } from '@/lib/audio';
 import type { Word } from '@/lib/mandarin';
 import { segmentLessonExpression, type LessonSegment } from '@/lib/lesson-segments';
@@ -68,16 +67,14 @@ export function useLessonPairing(hanzi: string, pinyin: string | null | undefine
     let id = 0; let prev: unknown = null;
     return allWords.map(w => { if (!w) { prev = null; return null; } if (w !== prev) { id++; prev = w; } return id; });
   }, [allWords]);
-  const pairing = usePhrasePairing(hanzi, pinyin, Boolean(pinyin), true, groups, true, alignment);
+  const pairing = usePhrasePairing(hanzi, pinyin, Boolean(pinyin), true, groups, alignment);
   const words = hints?.enabled ? allWords : null;
   const glyphNodes = Array.from(hanzi).map((ch, i) => {
     if (!HAN_CHAR.test(ch)) return <Fragment key={i}>{ch}</Fragment>;
     if (hints?.enabled) return <HintChar key={i} glyph={ch} word={words?.[i] ?? null} focusable={focusable} {...pairing.glyphProps(i)}/>;
     return pairing.paired ? <Fragment key={i}>{pairing.glyph(ch, i)}</Fragment> : <Fragment key={i}>{ch}</Fragment>;
   });
-  // While browser speech reads this line, the word being said sits in one border.
-  const hanziBody = pairing.spokenRange ? wrapSpoken(glyphNodes, pairing.spokenRange[0], pairing.spokenRange[1]) : glyphNodes;
-  return { hanziBody, pinyinBody: pairing.pinyinText };
+  return { hanziBody: glyphNodes, pinyinBody: pairing.pinyinText };
 }
 
 /** A recorded hanzi field shown beside its recorded pinyin, hover-paired both ways. */

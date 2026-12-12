@@ -66,9 +66,20 @@ export function fitDetailExample(el: HTMLElement): boolean {
   if (!needsStack()) return false;
   const sizes = text.map(node => ({ node, size: parseFloat(getComputedStyle(node).fontSize) || 0 }));
   const max = Math.max(0, ...sizes.map(({ size }) => sideTextMaxStep(size)));
-  for (let step = 0.5; step <= max; step += 0.5) {
-    for (const { node, size } of sizes) if (size) node.style.fontSize = `${Math.max(MEANING_FONT_FLOOR, size - step)}px`;
-    if (!needsStack()) return false;
+  const apply = (step: number) => { for (const { node, size } of sizes) if (size) node.style.fontSize = `${Math.max(MEANING_FONT_FLOOR, size - step)}px`; };
+  // Try the smallest allowed size first: text that still does not fit there (a long
+  // sentence) cannot fit at any larger step, so the in-between steps are skipped. Each
+  // step forces a layout of the whole list, which is what made long lists slow to open.
+  if (max >= 0.5) {
+    apply(max);
+    if (!needsStack()) {
+      for (let step = 0.5; step < max; step += 0.5) {
+        apply(step);
+        if (!needsStack()) return false;
+      }
+      apply(max);
+      return false;
+    }
   }
   reset();
   // Quick-card tier: keep the reading (pinyin + speaker) on the Hanzi's own line and move
@@ -98,11 +109,13 @@ export function fitDetailExample(el: HTMLElement): boolean {
 }
 
 /** Shared tile/facts body: existing content, hints and speakers remain unchanged.
- * Rechecks fonts, display settings and width; useSideFit synchronizes visual rows. */
-export function DetailExampleReference({ children, className = '' }: { children: ReactNode; className?: string }) {
+ * Rechecks fonts, display settings and width; useSideFit synchronizes visual rows.
+ * `fitKey` (optional): a string naming everything that can change the body's size. Callers
+ * that rerender for hover state pass it so a rerender alone never re-measures the list. */
+export function DetailExampleReference({ children, className = '', fitKey }: { children: ReactNode; className?: string; fitKey?: string }) {
   const ref = useRef<HTMLDivElement>(null);
   const { preferences } = useWorkspace();
-  useSideFit(ref, true, [children, preferences.pinyin, preferences.meaning, preferences.font], {
+  useSideFit(ref, true, [fitKey ?? children, preferences.pinyin, preferences.meaning, preferences.font], {
     rowSync: true, fit: fitDetailExample,
   });
   return <div ref={ref} className={`glyph-usage-reference detail-example-reference ${className}`}>{children}</div>;
