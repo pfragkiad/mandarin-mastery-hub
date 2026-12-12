@@ -198,7 +198,7 @@ export function PracticeSheet({ text, pinyin, meaning, onClose, outlines }: { te
                 {showPinyin && pinyin && <span className="pinyin">{pinyin}</span>}
               </div>
               {showMeaning && meaning && <p className="practice-translation"><MeaningText text={meaning}/></p>}
-              <p className="practice-instruction">{singleCharacter ? 'Read the model. Trace the light characters, copy them, then write the last rows from memory.' : 'Read the model. Trace the light characters. Write in the empty squares.'}</p>
+              {!singleCharacter && <p className="practice-instruction">Read the model. Trace the light characters. Write in the empty squares.</p>}
             </header>
             <div className="practice-blocks">
               {page.blocks.map((block, j) => <PracticeRows key={j} block={block} diagonal={diagonal} pinyin={showPinyin} assets={models.assets} singleCharacter={singleCharacter} />)}
