@@ -1064,6 +1064,9 @@
 - [x] In a word: URL-backed pagination, page sizes 10/20 (default 10)
 - [x] In a character / In a component detail lists: same 10/20 pagination
 
+## Draw progress-card sizing
+- [x] Let stroke chunks fill the enlarged card, retaining compact one/two-stroke bars; right-align status when room permits and match its font to pinyin. Verified Trace/Recall at normal, stretched and narrow widths; five practice tests pass.
+
 ## Lesson review cards
 - [x] Correct the shared lesson count label from “entrys” to “entries”; confirm this is presentation only, not a lesson-content error.
 - [x] Sort associated entries in lesson card grids only by the displayed preferred word frequency source; keep unranked associated entries last in that group and unmatched entries after the divider. Verified Vocabulary and Key expressions at 1456px/390px.

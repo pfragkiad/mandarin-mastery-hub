@@ -6727,7 +6727,7 @@ html .practice-progress-row .stroke-progress-head .tile-speaker svg {
 .practice-title-glyph .practice-title-glyph.is-blurred { display: inline-block; }
 /* Rank, stroke counter, character position and next-stroke text share the grid header role.
    Explicit scope defeats the older canvas/readout sizes, including narrow-screen overrides. */
-html .practice-progress-row :is(.stroke-progress-meta, .stroke-progress-head) :is(.component-reuse-label, .stroke-index, .stroke-progress-position), html:root .practice-progress-row .stroke-progress-tile .stroke-pinyin {
+html .practice-progress-row :is(.stroke-progress-meta, .stroke-progress-head) :is(.component-reuse-label, .stroke-index, .stroke-progress-position) {
   font-size: var(--small-card-pill-size);
   font-weight: var(--small-card-pill-weight);
   line-height: var(--small-card-pill-line);
@@ -6740,6 +6740,13 @@ html .practice-progress-row .stroke-progress-meta .stroke-index:not(:empty)::bef
 html .practice-progress-row .stroke-progress-meta .stroke-index:first-child::before { content: none; }
 html:root .practice-progress-row .stroke-progress-head { font-size: var(--small-card-pinyin-size); line-height: var(--small-card-pinyin-line); font-weight: 400; }
 html:root .practice-progress-row .stroke-progress-head .pinyin { font-size: var(--small-card-pinyin-size); line-height: var(--small-card-pinyin-line); }
+html:root .practice-progress-row .stroke-progress-tile .stroke-pinyin { font-size: var(--small-card-pinyin-size); line-height: var(--small-card-pinyin-line); font-weight: 400; white-space: normal; overflow: visible; text-overflow: clip; }
+/* Align the status above the bar's right edge only when the card has room; narrow cards
+   and selector-menu entries keep their left-aligned reading order. */
+.practice-progress-row:not(.word-strip-picker-menu) { container-type: inline-size; container-name: practice-progress; }
+@container practice-progress (min-width: 480px) {
+  html:root .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-tile .stroke-pinyin { text-align: right; }
+}
 
 /* Translation: the small card's own type, wrapping across the card. In a word every other
    character's translation is stacked hidden in the same cell (.is-sizer), so the card keeps
@@ -7001,7 +7008,10 @@ html:root .catalog-pagination button.catalog-page-counter { padding-inline: 4px;
 /* Stroke progress in chunks: one per recorded stroke, evenly spaced; drawn ones filled, the
    stroke you are on outlined (hidden once every stroke is drawn). */
 .word-strip-progress.is-chunked { display: flex; gap: 4px; height: 8px; overflow: visible; background: none; border-radius: 0; }
-.word-strip-progress.is-chunked > i { flex: 1 1 0; min-width: 0; max-width: 56px; border: 1px solid color-mix(in oklab, var(--foreground) 22%, transparent); border-radius: 999px; background: color-mix(in oklab, var(--foreground) 6%, transparent); transition: background-color .2s, border-color .2s; }
+.word-strip-progress.is-chunked > i { flex: 1 1 0; min-width: 0; border: 1px solid color-mix(in oklab, var(--foreground) 22%, transparent); border-radius: 999px; background: color-mix(in oklab, var(--foreground) 6%, transparent); transition: background-color .2s, border-color .2s; }
+/* One/two-stroke characters keep compact chunks; longer sequences fill the available row. */
+.word-strip-progress.is-chunked:has(> i:only-child) { max-width: 120px; justify-self: end; }
+.word-strip-progress.is-chunked:has(> i:nth-child(2):last-child) { max-width: 244px; justify-self: end; }
 .word-strip-progress.is-chunked > i.is-done { background: var(--primary); border-color: var(--primary); }
 .word-strip-progress.is-chunked > i.is-current { border-color: var(--primary); box-shadow: 0 0 0 1px var(--primary); background: color-mix(in oklab, var(--primary) 14%, transparent); }
 /* A tab with nothing recorded: dimmed AND struck through, so it never reads as a plain inactive tab. */
