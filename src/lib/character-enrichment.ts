@@ -4,6 +4,7 @@ import { parseIdsTree, hasKnownDecomposition } from './ids-tree';
 import { childOwner, sameContextualForm } from './radical-context';
 import { breakdownDisplayGlyph } from './radical-identities';
 import supplementaryOutlines from '@/data/supplementary-outlines.json';
+import { fetchHanziWriterData } from './hanzi-writer-data';
 
 const checksum = z.string().regex(/^[a-f0-9]{64}$/);
 const indices = z.array(z.number().int().nonnegative());
@@ -152,7 +153,7 @@ export function loadStrokeGeometry(character: string): Promise<BoundGeometry> {
     geometries.set(character, promise);
     return promise;
   }
-  const promise = fetch(`https://cdn.jsdelivr.net/npm/hanzi-writer-data@2.0.1/${encodeURIComponent(character)}.json`)
+  const promise = fetchHanziWriterData(character)
     .then(async response => {
       if (response.status === 404) throw new StrokeDataUnavailable(character);
       if (!response.ok) throw new Error('Stroke data unavailable');

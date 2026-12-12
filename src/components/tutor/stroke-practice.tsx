@@ -1,3 +1,4 @@
+import { fetchHanziWriterData } from '@/lib/hanzi-writer-data';
 import { useEffect, useRef, useState } from 'react';
 import { Check, MoveUpRight, Pause, Play, RotateCcw, Volume2 } from 'lucide-react';
 import { PracticeHeader } from './practice-header';
@@ -77,7 +78,7 @@ export function StrokePractice({ glyph, mode: selectedMode, onModeChange, embedd
         width: 300, height: 300, padding: 22, showOutline: practiceModeOptions(practiceMode).showOutline, strokeAnimationSpeed: speedRef.current, drawingWidth: 6,
         ...(ink ? { strokeColor: ink } : {}), ...(outline ? { outlineColor: outline } : {}), ...(accent ? { drawingColor: accent, highlightColor: accent } : {}),
         charDataLoader: (char, onLoad, onError) => {
-          fetch(`https://cdn.jsdelivr.net/npm/hanzi-writer-data@2.0.1/${encodeURIComponent(char)}.json`)
+          fetchHanziWriterData(char)
             .then(res => (res.ok ? res.json() : Promise.reject(new Error('no data'))))
             .then((data: { strokes: string[]; medians: [number, number][][] }) => {
               const path = data.strokes[example.strokeIndex]; const median = data.medians[example.strokeIndex];
