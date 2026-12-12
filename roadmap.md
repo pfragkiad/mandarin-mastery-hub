@@ -1,4 +1,7 @@
 # Shared grid-card clearance and small copy icons
+## Small-card audio consistency
+- [x] Add matching audio borders to small cards and quick hints, including the same small gap before each border; verified wide/narrow cards and independent hint audio, 15 focused tests pass.
+
 - [x] Reserve visible copy-stamp overhang in shared vertical gaps across grid cards and both display sizes; glyph and vocabulary grids pass at 390/950/1280px.
 - [x] Increase small reference-card copy icons to 22px without losing lower clearance; verified copying and narrow layouts in both display sizes.
 
