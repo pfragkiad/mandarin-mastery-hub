@@ -36,4 +36,22 @@ describe('segmented Sort', () => {
     expect(screen.getByRole('button', { name: 'HSK index' })).toHaveAttribute('aria-pressed', 'true');
     expect(screen.queryByRole('button', { name: 'Frequency' })).toBeNull();
   });
+  // The Frequency order names the list it follows; the sheet offers the same choice as its own row.
+  it('names the frequency source beside Frequency and keeps it out of Phrases', () => {
+    const sources = [{ id: 'subtlex', label: 'Subtitles', register: 'Film and TV' }, { id: 'chipola', label: 'Podcasts', register: 'Podcasts' }];
+    const pick = vi.fn();
+    const { unmount } = render(<LibrarySort wordFrequency words value="hsk" frequencySource={{ value: 'chipola', sources, onChange: pick }} onChange={vi.fn()} onReshuffle={vi.fn()}/>);
+    expect(screen.getByRole('button', { name: 'Frequency source: Podcasts' })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Frequency' })).toHaveAttribute('aria-pressed', 'false');
+    unmount();
+    render(<LibrarySort layout="sheet" wordFrequency words value="hsk" frequencySource={{ value: 'chipola', sources, onChange: pick }} onChange={vi.fn()} onReshuffle={vi.fn()}/>);
+    fireEvent.click(screen.getByRole('button', { name: 'Subtitles' }));
+    // The sheet row changes the source only; it never switches the order away from HSK index.
+    expect(pick).toHaveBeenCalledExactlyOnceWith('subtlex', false);
+  });
+
+  it('offers no frequency source where the default order is HSK index', () => {
+    render(<LibrarySort words value="rank" frequencySource={{ value: 'chipola', sources: [{ id: 'chipola', label: 'Podcasts', register: '' }], onChange: vi.fn() }} onChange={vi.fn()} onReshuffle={vi.fn()}/>);
+    expect(screen.queryByRole('button', { name: /Frequency source/ })).toBeNull();
+  });
 });

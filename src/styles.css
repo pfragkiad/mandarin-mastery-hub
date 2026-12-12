@@ -3118,6 +3118,24 @@ html:root {
 html:root .library-control-sheet .library-study-section .face-toggles.is-toolbar > .face-toggle { flex: 1 1 0; min-width: 0; min-height: 40px; padding-inline: 8px; font-size: 14px; }
 .library-sort-toolbar { display: flex; align-items: center; flex-shrink: 0; gap: 8px; }
 .library-sort-segmented { display: grid; gap: 8px; }
+/* Frequency order with its source attached (library-sort.tsx): two buttons that read as one
+   segment — the name sorts, the source name opens the list of frequency sources. */
+.library-sort-frequency { display: inline-flex; align-items: stretch; height: 100%; }
+.library-sort-frequency + .face-toggle { border-left: 1px solid var(--input); }
+.library-sort-frequency[data-pressed] { background: color-mix(in oklab, var(--primary) 14%, transparent); }
+.library-sort-frequency > .face-toggle[aria-pressed='true'] { background: transparent; }
+html:root .face-toggles.is-toolbar .library-sort-frequency > .face-toggle { flex: none; height: 100%; min-height: 0; padding: 0 14px; gap: 6px; font-size: var(--ui-control-size); line-height: 1; }
+html:root .face-toggles.is-toolbar .library-sort-frequency > .face-toggle:first-child { padding-right: 6px; }
+html:root .face-toggles.is-toolbar .library-sort-frequency > .library-sort-source { padding: 0 10px 0 0; gap: 4px; border-left: 0; color: var(--muted-foreground); }
+html:root .face-toggles.is-toolbar .library-sort-frequency > .library-sort-source::before { content: '·'; margin-right: 6px; opacity: .7; }
+.library-sort-frequency > .library-sort-source[aria-pressed='true'] { color: var(--primary); }
+.library-sort-frequency > .library-sort-source:is(:hover, :focus-visible, [data-state='open']) { color: var(--primary); }
+.library-sort-source > svg { flex: none; width: 14px; height: 14px; }
+.library-sort-source-menu .record-kind-option-note { white-space: nowrap; }
+/* View sheet: the same source as its own labelled row under the order choices. */
+.library-sort-source-row { display: grid; gap: 6px; }
+.library-sort-source-label { color: var(--muted-foreground); font-size: 13px; }
+
 .library-study-section .library-sort-segmented > .library-sheet-reshuffle { justify-content: center; width: 100%; }
 .view-state-dot { width: 6px; height: 6px; flex: none; border-radius: 50%; background: var(--primary); }
 .library-study-section > button, .library-study-section > div:not(.face-toggles) > button { justify-content: flex-start; width: 100%; min-height: 40px; white-space: normal; text-align: left; }
@@ -6935,6 +6953,13 @@ html:root .record-kind-menu .record-kind-option-check > svg { flex: none; width:
   flex: none;
   width: 100%;
   min-width: 0;
+}
+/* A stacked card is a column: the note footer must take its own text height. Its usual
+   "whole wrapped row" basis (100%) would read as the card's full height here and push the
+   note over the hanzi. */
+html:root .detail-sheet .sentence-section .glyph-usage-example > .sentence.sentence-layout-stacked > .sentence-note-footer {
+  flex: none;
+  width: 100%;
 }
 .detail-sheet .sentence-section .glyph-usage-example > .sentence.sentence-layout-side > .sentence-reading {
   flex: 1 1 200px;

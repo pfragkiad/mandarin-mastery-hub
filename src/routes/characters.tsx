@@ -25,6 +25,7 @@ export const Route = createFileRoute('/characters')({
     const usage = rawUsage && (parseRankRange(rawUsage) || (['Characters', 'Radicals', 'Components'] as const).flatMap(k => usageGroups(k)).some(group => group.value === rawUsage)) ? rawUsage : undefined;
     if (usage) out.usage = usage;
     if (search['rank'] === 'written' || search['rank'] === 'subtlex' || search['rank'] === 'chipola') out.rank = search['rank'];
+    if (search['freq'] === 'written' || search['freq'] === 'subtlex' || search['freq'] === 'chipola') out.freq = search['freq'];
     if (search['status'] === 'saved') out.status = 'saved';
     if (search['py'] === 'pinyin' || search['py'] === 'exact') out.py = search['py'];
     if (search['usageUpTo'] === '1' || search['usageUpTo'] === true) out.usageUpTo = '1';

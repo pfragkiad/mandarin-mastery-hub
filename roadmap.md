@@ -1009,3 +1009,6 @@
 - [x] Search the full list while rendering only the current page; verified URL/history and reset inner scrolling on page changes.
 - [x] Test 406-phrase paging, last page, search and 390/893/1280px layouts; both sections pass, no page errors, 67 tests pass.
 - [x] Offer 5/10/20 examples per page, default 5, in both sections; changing size resets to page one.
+
+- [x] Fix broken "In a phrase" section layout on word detail cards (reported 12 Dec)
+- [x] Frequency source dropdown on the Frequency sort (drives order + card headers, Preferences default); Rank filter keeps its own independent source

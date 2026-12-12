@@ -39,13 +39,13 @@ import { vocabularySort } from '@/lib/learning-preferences';
 // Motivational small-caps line shared by Words and Phrases; the per-kind
 // provenance note stays in the (i) beside the title.
 const vocabularyMotto = 'WORDS BUILT FROM THE CHARACTERS YOU KNOW';
-type Filters = { sort?: Sort | undefined; seed?: number | undefined; q?: string; collection?: string; subtopic?: string; level?: string; status?: string; py?: 'pinyin' | 'exact' | undefined; pos?: string; style?: string; band?: string; /** '1' widens the rank band to rank 1..band end ("include lower ranks"). */ bandUpTo?: '1' | undefined; /** Words tab: spoken frequency source for ranks, frequency sorting and the rank filter. */ rank?: WordRankSource | undefined };
+type Filters = { sort?: Sort | undefined; seed?: number | undefined; q?: string; collection?: string; subtopic?: string; level?: string; status?: string; py?: 'pinyin' | 'exact' | undefined; pos?: string; style?: string; band?: string; /** '1' widens the rank band to rank 1..band end ("include lower ranks"). */ bandUpTo?: '1' | undefined; /** Words tab: the Rank filter's own source (absent = follows `freq`). */ rank?: WordRankSource | undefined; /** Words tab: source of the Frequency order and the cards' rank label (absent = Preferences default). */ freq?: WordRankSource | undefined };
 /** Route callbacks own applied filters and selection; local state only owns the add-entry dialog. */
 // Adding words is hidden: without storage or accounts, additions would vanish on reload.
 // The dialog and session-only addWord stay in place so it can return when storage exists.
 const ADD_WORD_ENABLED = false;
 
-export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId = '', tab, page, sort, seed = 1, collection = 'All collections', subtopic = ALL_SUBTOPICS, level = 'All levels', status = 'All words', py = undefined, pos = 'All types', style = 'All styles', band = ALL_IDIOM_BANDS, bandUpTo = undefined, rank = undefined, onWordOpen, onPageChange, onFiltersChange }: { revealId?: string; initialQuery?: string; initialWordId?: string; sort?: Sort | undefined; seed?: number | undefined; tab?: 'word' | 'idiom' | 'phrase'; page?: number; collection?: string; subtopic?: string; level?: string; status?: string; py?: 'pinyin' | 'exact' | undefined; pos?: string; style?: string; band?: string; bandUpTo?: '1' | undefined; rank?: WordRankSource | undefined; onWordOpen?: (id: string | null, page?: number) => void; onPageChange?: (page: number) => void; onFiltersChange?: (filters: Filters, replace?: boolean) => void } = {}) {
+export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId = '', tab, page, sort, seed = 1, collection = 'All collections', subtopic = ALL_SUBTOPICS, level = 'All levels', status = 'All words', py = undefined, pos = 'All types', style = 'All styles', band = ALL_IDIOM_BANDS, bandUpTo = undefined, rank = undefined, freq = undefined, onWordOpen, onPageChange, onFiltersChange }: { revealId?: string; initialQuery?: string; initialWordId?: string; sort?: Sort | undefined; seed?: number | undefined; tab?: 'word' | 'idiom' | 'phrase'; page?: number; collection?: string; subtopic?: string; level?: string; status?: string; py?: 'pinyin' | 'exact' | undefined; pos?: string; style?: string; band?: string; bandUpTo?: '1' | undefined; rank?: WordRankSource | undefined; freq?: WordRankSource | undefined; onWordOpen?: (id: string | null, page?: number) => void; onPageChange?: (page: number) => void; onFiltersChange?: (filters: Filters, replace?: boolean) => void } = {}) {
   const wantedLevels = !initialWordId && tab !== 'phrase' && level !== 'All levels' ? parseSelectedLevels(level) : undefined;
   const wantedKey = wantedLevels?.join(',') ?? '';
   const { items, saved, addWord, preferences, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency, wordFrequencyVersion, vocabularySummary } = useWorkspace();
@@ -80,8 +80,12 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
   const [idiomsError, setIdiomsError] = useState<string | null>(null);
   const isIdiomId = initialWordId.startsWith('idiom-');
   const defaultWordSource = defaultWordRankSource(preferences.wordRankSource);
-  const wordRankSource: WordRankSource = rank ?? defaultWordSource;
-  const appliedFilters = { q: query, collection, subtopic, level, pos, py, style, band, bandUpTo, rank };
+  // Two independent sources: `wordRankSource` (URL `freq`) orders the Frequency sort and names
+  // the rank on every card; `filterWordSource` (URL `rank`) only decides which words pass the
+  // Rank filter. Until the filter picks its own source it follows the shown one.
+  const wordRankSource: WordRankSource = freq ?? defaultWordSource;
+  const filterWordSource: WordRankSource = rank ?? wordRankSource;
+  const appliedFilters = { q: query, collection, subtopic, level, pos, py, style, band, bandUpTo, rank: rank !== wordRankSource ? rank : undefined };
   const activeFilters = Boolean(query || collection !== 'All collections' || subtopic !== ALL_SUBTOPICS || level !== 'All levels' || pos !== 'All types' || style !== 'All styles' || band !== ALL_IDIOM_BANDS || py || status !== 'All words');
   const setStatus = (status: string) => onFiltersChange?.({ status });
   const [adding, setAdding] = useState(false);
@@ -130,7 +134,7 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
   const appliedWordRank = kind === 'word' ? parseWordUsageFilter(band === ALL_IDIOM_BANDS ? '' : band) : undefined;
   const unordered = kind === 'idiom'
     ? includeSelectedRecord(kindItems, filterIdioms(kindItems, idiomRankClasses, query, band, status, saved, Boolean(py), py === 'exact', bandUpTo === '1', collection, subtopic), initialWordId)
-    : includeSelectedRecord(categoryItems, filterWordsByRank(filterWords(categoryItems, query, collection, level, status, saved, Boolean(py), pos, py === 'exact').filter(w => inSubtopic(w, subtopic)), wordRankSource, appliedWordRank, bandUpTo === '1'), initialWordId);
+    : includeSelectedRecord(categoryItems, filterWordsByRank(filterWords(categoryItems, query, collection, level, status, saved, Boolean(py), pos, py === 'exact').filter(w => inSubtopic(w, subtopic)), filterWordSource, appliedWordRank, bandUpTo === '1'), initialWordId);
   // Words: empirical word frequency is the default ('rank'), with HSK index ('hsk') beside it.
   // Phrases keep HSK index as 'rank' (no empirical phrase frequency); Idioms keep THUOCL rank.
   const wordSort = vocabularySort(sort, preferences.wordSort, kind);
@@ -167,6 +171,14 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
     wordFrequency: kind === 'word',
     onChange: next => { if (next === wordSort && next !== 'random') return; void sortLoading.run('', () => onFiltersChange?.({ sort: kind === 'word' ? next : next === 'rank' ? undefined : next, seed: next === 'random' ? newShuffleSeed(seed) : undefined })); },
     onReshuffle: reshuffle,
+    // Words only: the source that names each card's rank and orders the Frequency sort (absent
+    // = Preferences default). An applied rank filter still following the shown source is pinned
+    // to it first, so changing what the cards show never changes which words the filter kept.
+    ...(kind === 'word' ? { frequencySource: { value: wordRankSource, sources: WORD_RANK_SOURCES, onChange: (next: string, alsoSort: boolean) => {
+      const source = defaultWordRankSource(next);
+      if (source === wordRankSource && (!alsoSort || wordSort === 'rank')) return;
+      void sortLoading.run('', () => onFiltersChange?.({ freq: source === defaultWordSource ? undefined : source, ...(appliedWordRank && !rank ? { rank: wordRankSource } : {}), ...(alsoSort ? { sort: 'rank' as const, seed: undefined } : {}) }));
+    } } } : {}),
   };
   // Hide modes: a click toggles the card's peek (reveal, then click again to hide); reset on tab/page/filter change.
   const peek = useCardPeek(preferences.cardReveal, `${kind}|${paged.current}|${filtered.length}|${status}|${JSON.stringify(appliedFilters)}|${wordSort}|${seed}|${wordRankSource}`, preferences.rememberCardReveals);
@@ -225,16 +237,16 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
       // Rank narrows every other dropdown using the same exact-source pool as results.
       // Each dropdown still excludes its own pick, preserving the shared facet convention.
       const draftRank = kind === 'word' ? parseWordUsageFilter(draft.band === ALL_IDIOM_BANDS ? '' : draft.band) : undefined;
-      const rankedFacetBase = filterWordsByRank(facetBase, draft.rank ?? defaultWordSource, draftRank, draft.bandUpTo === '1');
+      const rankedFacetBase = filterWordsByRank(facetBase, draft.rank ?? wordRankSource, draftRank, draft.bandUpTo === '1');
       const facets = vocabularyFacetOptions(rankedFacetBase.filter(w => inSubtopic(w, draftSubtopic)), { collection: draftTopic, level: draft.level || 'All levels', pos: draft.pos || 'All types', style: kind === 'phrase' ? draft.style || facetStyle : 'All styles' });
       const topicFacets = vocabularyFacetOptions(rankedFacetBase.filter(w => inSubtopic(w, draftSubtopic)), { collection: draftTopic, level: draft.level || 'All levels', pos: draft.pos || 'All types', style: kind === 'phrase' ? draft.style || facetStyle : 'All styles' });
       const subtopics = subtopicOptions(filterWords(rankedFacetBase, '', draftTopic, draft.level || 'All levels', 'All words', [], false, draft.pos || 'All types').filter(w => matchesPhraseStyle(w.entry, kind === 'phrase' ? draft.style || facetStyle : 'All styles')), draftTopic, draftSubtopic);
       return <>
       {kind === 'word' && (() => {
-        const draftWordSource: WordRankSource = draft.rank ?? defaultWordSource;
+        const draftWordSource: WordRankSource = draft.rank ?? wordRankSource;
         const wordUnrankedCount = wordFrequencyStore.loaded ? categoryItems.filter(w => wordRank(w, draftWordSource) === null).length : 0;
         return <span className="filter-field-row"><FrequencyRangeControl labelled={false}
-          source={{ value: draftWordSource, defaultValue: defaultWordSource, sources: WORD_RANK_SOURCES, onChange: next => patch({ rank: next === defaultWordSource ? undefined : next }) }}
+          source={{ value: draftWordSource, defaultValue: wordRankSource, sources: WORD_RANK_SOURCES, onChange: next => patch({ rank: next === wordRankSource ? undefined : next }) }}
           value={parseWordUsageFilter(draft.band === ALL_IDIOM_BANDS ? '' : draft.band) ?? ''}
           upTo={draft.bandUpTo === '1'}
           groups={WORD_USAGE_GROUPS.map(group => ({ ...group, label: group.value === 'unranked' && wordFrequencyStore.loaded ? `Unranked · ${wordUnrankedCount.toLocaleString('en-US')}` : wordUsageGroupLabel(group, draftWordSource) }))}
@@ -248,7 +260,7 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
     </>; }}>{({ draft, patch }) => <>
       <PinyinSearchInput value={draft.q} onChange={q => patch({ q })} py={draft.py} onPyChange={py => patch({ py })} ariaLabel="Search vocabulary" placeholder="Search Chinese, pinyin, or meaning…"/>
     </>}</DraftFilterForm>
-    <LibraryTools sort={sortControl} flashcards={kind === 'idiom' ? { category: 'Idioms', ...(status === 'Saved words' ? { saved: true } : {}), ...(collection !== 'All collections' ? { collection } : {}), ...(subtopic !== ALL_SUBTOPICS ? { subtopic } : {}), ...(band !== ALL_IDIOM_BANDS ? { usage: band } : {}), ...(band !== ALL_IDIOM_BANDS && bandUpTo === '1' ? { usageUpTo: '1' as const } : {}) } : { category: kind === 'phrase' ? 'Phrases' : 'Words', ...(status === 'Saved words' ? { saved: true } : {}), ...(collection !== 'All collections' ? { collection } : {}), ...(subtopic !== ALL_SUBTOPICS ? { subtopic } : {}), ...(level !== 'All levels' ? { level } : {}), ...(pos !== 'All types' ? { pos } : {}), ...(kind === 'word' && appliedWordRank ? { usage: appliedWordRank, ...(bandUpTo === '1' ? { usageUpTo: '1' as const } : {}) } : {}), ...(kind === 'word' && rank ? { rank } : {}), ...(kind === 'phrase' && style && style !== 'All styles' ? { style } : {}) }} drawing={kind === 'word' ? { kind: 'Words', ...(status === 'Saved words' ? { saved: true } : {}), ...(collection !== 'All collections' ? { collection } : {}), ...(level !== 'All levels' ? { level } : {}), ...(pos !== 'All types' ? { pos } : {}), ...(appliedWordRank ? { usage: appliedWordRank, ...(bandUpTo === '1' ? { usageUpTo: '1' as const } : {}) } : {}), ...(rank ? { rank } : {}) } : undefined}/>
+    <LibraryTools sort={sortControl} flashcards={kind === 'idiom' ? { category: 'Idioms', ...(status === 'Saved words' ? { saved: true } : {}), ...(collection !== 'All collections' ? { collection } : {}), ...(subtopic !== ALL_SUBTOPICS ? { subtopic } : {}), ...(band !== ALL_IDIOM_BANDS ? { usage: band } : {}), ...(band !== ALL_IDIOM_BANDS && bandUpTo === '1' ? { usageUpTo: '1' as const } : {}) } : { category: kind === 'phrase' ? 'Phrases' : 'Words', ...(status === 'Saved words' ? { saved: true } : {}), ...(collection !== 'All collections' ? { collection } : {}), ...(subtopic !== ALL_SUBTOPICS ? { subtopic } : {}), ...(level !== 'All levels' ? { level } : {}), ...(pos !== 'All types' ? { pos } : {}), ...(kind === 'word' && appliedWordRank ? { usage: appliedWordRank, ...(bandUpTo === '1' ? { usageUpTo: '1' as const } : {}) } : {}), ...(kind === 'word' && appliedWordRank ? { rank: filterWordSource } : {}), ...(kind === 'phrase' && style && style !== 'All styles' ? { style } : {}) }} drawing={kind === 'word' ? { kind: 'Words', ...(status === 'Saved words' ? { saved: true } : {}), ...(collection !== 'All collections' ? { collection } : {}), ...(level !== 'All levels' ? { level } : {}), ...(pos !== 'All types' ? { pos } : {}), ...(appliedWordRank ? { usage: appliedWordRank, ...(bandUpTo === '1' ? { usageUpTo: '1' as const, rank: filterWordSource } : { rank: filterWordSource }) } : {}) } : undefined}/>
     <div className={`vocabulary-workspace ${cardRevealClass(preferences.cardReveal)}`}>{/* Grid character hints (own `gridHints` switch, apart from lessons and detail cards, which sit outside this provider). */}<LessonHintsProvider enabled={preferences.gridHints === true} backLabel={label}><section className="catalog-results" aria-label={`${label} results`} aria-busy={!resultsReady}>
       {!resultsReady ? <div ref={gridFit} className={`word-grid vocab-grid ${gridKindClass} list-view library-list-view is-loading`}><GridCardPlaceholder/></div>
       : kind !== 'idiom' && gridError ? <div className="empty-state"><BookOpen size={32}/><h3>Could not load {label}.</h3><p>Please try opening Vocabulary again.</p></div>
