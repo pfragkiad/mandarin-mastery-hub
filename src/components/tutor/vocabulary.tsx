@@ -35,6 +35,7 @@ import { useCardPeek } from './card-peek';
 import { usePublishSections } from '@/lib/section-switch';
 import { useOneLineTitle } from './one-line-title';
 import { usePracticeGrid } from './use-practice-grid';
+import { vocabularySort } from '@/lib/learning-preferences';
 // Motivational small-caps line shared by Words and Phrases; the per-kind
 // provenance note stays in the (i) beside the title.
 const vocabularyMotto = 'WORDS BUILT FROM THE CHARACTERS YOU KNOW';
@@ -44,7 +45,7 @@ type Filters = { sort?: Sort | undefined; seed?: number | undefined; q?: string;
 // The dialog and session-only addWord stay in place so it can return when storage exists.
 const ADD_WORD_ENABLED = false;
 
-export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId = '', tab, page, sort = 'rank', seed = 1, collection = 'All collections', subtopic = ALL_SUBTOPICS, level = 'All levels', status = 'All words', py = undefined, pos = 'All types', style = 'All styles', band = ALL_IDIOM_BANDS, bandUpTo = undefined, rank = undefined, onWordOpen, onPageChange, onFiltersChange }: { revealId?: string; initialQuery?: string; initialWordId?: string; sort?: Sort | undefined; seed?: number | undefined; tab?: 'word' | 'idiom' | 'phrase'; page?: number; collection?: string; subtopic?: string; level?: string; status?: string; py?: 'pinyin' | 'exact' | undefined; pos?: string; style?: string; band?: string; bandUpTo?: '1' | undefined; rank?: WordRankSource | undefined; onWordOpen?: (id: string | null, page?: number) => void; onPageChange?: (page: number) => void; onFiltersChange?: (filters: Filters, replace?: boolean) => void } = {}) {
+export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId = '', tab, page, sort, seed = 1, collection = 'All collections', subtopic = ALL_SUBTOPICS, level = 'All levels', status = 'All words', py = undefined, pos = 'All types', style = 'All styles', band = ALL_IDIOM_BANDS, bandUpTo = undefined, rank = undefined, onWordOpen, onPageChange, onFiltersChange }: { revealId?: string; initialQuery?: string; initialWordId?: string; sort?: Sort | undefined; seed?: number | undefined; tab?: 'word' | 'idiom' | 'phrase'; page?: number; collection?: string; subtopic?: string; level?: string; status?: string; py?: 'pinyin' | 'exact' | undefined; pos?: string; style?: string; band?: string; bandUpTo?: '1' | undefined; rank?: WordRankSource | undefined; onWordOpen?: (id: string | null, page?: number) => void; onPageChange?: (page: number) => void; onFiltersChange?: (filters: Filters, replace?: boolean) => void } = {}) {
   const wantedLevels = !initialWordId && tab !== 'phrase' && level !== 'All levels' ? parseSelectedLevels(level) : undefined;
   const wantedKey = wantedLevels?.join(',') ?? '';
   const { items, saved, addWord, preferences, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency, wordFrequencyVersion, vocabularySummary } = useWorkspace();
@@ -132,9 +133,7 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
     : includeSelectedRecord(categoryItems, filterWordsByRank(filterWords(categoryItems, query, collection, level, status, saved, Boolean(py), pos, py === 'exact').filter(w => inSubtopic(w, subtopic)), wordRankSource, appliedWordRank, bandUpTo === '1'), initialWordId);
   // Words: empirical word frequency is the default ('rank'), with HSK index ('hsk') beside it.
   // Phrases keep HSK index as 'rank' (no empirical phrase frequency); Idioms keep THUOCL rank.
-  const wordSort: Sort = kind === 'word'
-    ? (sort === 'hsk' || sort === 'pinyin' || sort === 'random' ? sort : 'rank')
-    : (sort === 'pinyin' || sort === 'random' ? sort : 'rank');
+  const wordSort = vocabularySort(sort, preferences.wordSort, kind);
   const filtered = useMemo(() => {
     if (kind === 'idiom') return orderLibrary(unordered, wordSort, seed);
     if (kind === 'word' && wordSort === 'rank') return sortWordsByFrequency(orderVocabulary(unordered, 'rank', seed), wordRankSource);
@@ -166,7 +165,7 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
     value: wordSort,
     words: kind !== 'idiom',
     wordFrequency: kind === 'word',
-    onChange: next => { if (next === wordSort && next !== 'random') return; void sortLoading.run('', () => onFiltersChange?.({ sort: next === 'rank' ? undefined : next, seed: next === 'random' ? newShuffleSeed(seed) : undefined })); },
+    onChange: next => { if (next === wordSort && next !== 'random') return; void sortLoading.run('', () => onFiltersChange?.({ sort: kind === 'word' ? next : next === 'rank' ? undefined : next, seed: next === 'random' ? newShuffleSeed(seed) : undefined })); },
     onReshuffle: reshuffle,
   };
   // Hide modes: a click toggles the card's peek (reveal, then click again to hide); reset on tab/page/filter change.
