@@ -7079,7 +7079,8 @@ html:root .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-p
    square, where pinning has no meaning and the pin button is hidden. */
 .stroke-side .stroke-side-title { color: var(--foreground); cursor: default; }
 .stroke-side-actions { display: inline-flex; align-items: center; gap: 4px; margin-left: auto; flex-shrink: 0; }
-.stroke-side-actions > .stroke-tabs-collapse { align-self: center; }
+:is(.stroke-side-actions, .stroke-side-head .stroke-tab-item) > .stroke-tabs-collapse { align-self: center; }
+.stroke-side-head .stroke-side-pin { width: 26px; height: 26px; }
 .stroke-side-pin { display: none; }
 .stroke-side-pin[aria-pressed='true'] { color: var(--primary); }
 .stroke-side-close { border: 1px solid color-mix(in srgb, var(--primary) 35%, var(--border)); background: color-mix(in srgb, var(--primary) 12%, transparent); color: var(--primary); }
