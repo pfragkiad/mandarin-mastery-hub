@@ -1045,3 +1045,6 @@
 - [x] Category tag + bookmark always keep their reserved top-right place on the hero's first line.
 - [x] Idiom source hint removed from the hero; sources stay in License information.
 - [x] Strokes section hint simplified; dataset names/versions kept only in License information.
+
+## Side menu
+- [x] Fold non-selected menu groups when the side menu would need a scrollbar.

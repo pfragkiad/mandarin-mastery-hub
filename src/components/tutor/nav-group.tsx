@@ -10,7 +10,8 @@ export type NavSub = { key: string; label: string; to: string; search?: Record<s
  * One main menu item plus its sub-items.
  *
  * Full menu / phone drawer: the sub-items sit indented under the main item, always
- * visible (no pop-up there). Slim icon strip (`rail`): only the main icon shows;
+ * visible (no pop-up there) unless `folded`: when the whole list would need a scrollbar
+ * the shell folds every item but the current one, and opening an item unfolds it. Slim icon strip (`rail`): only the main icon shows;
  * its sub-items open in a labelled flyout beside the strip, so they never appear as
  * bare icons. The flyout opens on mouse hover, on keyboard focus (focus-visible, so
  * a click's focus doesn't leave it open over the page) and, for touch, on the first
@@ -28,7 +29,7 @@ export type NavSub = { key: string; label: string; to: string; search?: Record<s
  * and would clip an absolutely positioned panel; top is read from the main item and
  * clamped so the panel never runs past the bottom of the window.
  */
-export function NavGroup({ id: itemId, name, to, search, icon: MainIcon, selected, subs, rail, onNavigate, open: openProp, onOpenChange }: { id: string; name: string; to: string; search?: Record<string, string> | undefined; icon: GameIcon; selected: boolean; subs: NavSub[] | null; rail: boolean; onNavigate: () => void; open: boolean; onOpenChange: (open: boolean) => void }) {
+export function NavGroup({ id: itemId, name, to, search, icon: MainIcon, selected, subs, folded = false, rail, onNavigate, open: openProp, onOpenChange }: { /** Full menu only: hide this item's sub-items (the shell folds non-current items when the list would need a scrollbar). */ folded?: boolean; id: string; name: string; to: string; search?: Record<string, string> | undefined; icon: GameIcon; selected: boolean; subs: NavSub[] | null; rail: boolean; onNavigate: () => void; open: boolean; onOpenChange: (open: boolean) => void }) {
   const flyoutEnabled = rail && Boolean(subs?.length);
   const open = flyoutEnabled && openProp;
   const setOpen = onOpenChange;
@@ -94,7 +95,7 @@ export function NavGroup({ id: itemId, name, to, search, icon: MainIcon, selecte
     </Button>
     {/* Full menu / drawer: sub-items always visible inside .nav-subs, whose left
         border is the thin guide line aligned with the parent icon. */}
-    {!rail && subs?.length ? <div className="nav-subs">{subs.map(s => <Fragment key={s.key}>{s.divided && <span className="nav-sub-divider" role="separator"/>}<Button asChild variant="ghost" className={`nav-sub-item ${s.cls} ${selected && s.active ? 'is-active' : ''}`}><Link to={s.to} search={s.search ?? {}} onClick={onNavigate} title={`Open ${s.label.toLowerCase()}`}>{s.icon && <s.icon/>}<span>{s.label}</span></Link></Button></Fragment>)}</div> : null}
+    {!rail && !folded && subs?.length ? <div className="nav-subs">{subs.map(s => <Fragment key={s.key}>{s.divided && <span className="nav-sub-divider" role="separator"/>}<Button asChild variant="ghost" className={`nav-sub-item ${s.cls} ${selected && s.active ? 'is-active' : ''}`}><Link to={s.to} search={s.search ?? {}} onClick={onNavigate} title={`Open ${s.label.toLowerCase()}`}>{s.icon && <s.icon/>}<span>{s.label}</span></Link></Button></Fragment>)}</div> : null}
     {flyoutEnabled && open && <div ref={flyoutRef} id={id} className="nav-flyout" role="group" aria-label={name} style={{ top: pos.top, left: pos.left }}>
       <span className="nav-flyout-title" aria-hidden="true">{name}</span>
       {subs!.map(s => <Fragment key={s.key}>{s.divided && <span className="nav-sub-divider" role="separator"/>}<Button asChild variant="ghost" className={`nav-flyout-item ${selected && s.active ? 'is-active' : ''}`}><Link to={s.to} search={s.search ?? {}} onClick={() => { setOpen(false); onNavigate(); }}>{s.icon && <s.icon/>}<span>{s.label}</span></Link></Button></Fragment>)}

@@ -1,7 +1,7 @@
 import { rememberOrigin } from '@/lib/practice-return';
 import { copySelectedHanzi } from '@/lib/hanzi-whitespace';
 import { Link, useRouterState } from '@tanstack/react-router';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { useWorkspace } from './workspace';
 import { HanziIcon, HANZI_GAMES, PINYIN_GAMES, PinyinGamesIcon, type GameEntry, type GameIcon } from './game-catalog';
 import { NavGroup, type NavSub } from './nav-group';
@@ -150,6 +150,28 @@ export function TutorShell({ children }: { children: React.ReactNode }) {
     return () => window.removeEventListener('keydown', closeOnEscape);
   }, [mobileOpen]);
   const activePhoneTab = phoneTabFor(path);
+  // Full menu / drawer: sub-items stay visible while the whole list fits. Once the list would
+  // need a scrollbar, only the current main item keeps its sub-items; the others fold until
+  // there is room again. The unfolded height is remembered while unfolded, so the decision
+  // never depends on the already-folded list (which would flip back and forth).
+  const navRef = useRef<HTMLElement>(null);
+  const fullNavHeight = useRef(0);
+  const [foldNav, setFoldNav] = useState(false);
+  useLayoutEffect(() => {
+    const nav = navRef.current;
+    if (!nav || navMode === 'rail') { if (foldNav) setFoldNav(false); return; }
+    const measure = () => {
+      if (!nav.clientHeight) return;
+      if (!foldNav) fullNavHeight.current = nav.scrollHeight;
+      const overflow = fullNavHeight.current > nav.clientHeight + 1;
+      if (overflow !== foldNav) setFoldNav(overflow);
+    };
+    measure();
+    if (typeof ResizeObserver === 'undefined') return;
+    const observer = new ResizeObserver(measure);
+    observer.observe(nav);
+    return () => observer.disconnect();
+  }, [foldNav, navMode, mobileOpen]);
   const [help, setHelp] = useState(false);
   const [searching, setSearching] = useState(false);
   const [shortcut, setShortcut] = useState('Ctrl K');
@@ -166,9 +188,9 @@ export function TutorShell({ children }: { children: React.ReactNode }) {
       {/* Logo row; on phones the drawer's close button sits at its right end. */}
       <div className="sidebar-head"><Link to="/" className="brand" aria-label="Mandarin Tutor home" title="Start" onClick={() => setMobileOpen(false)}><span className="brand-mark">语</span><span className="brand-copy"><strong>Mandarin<span className="brand-dot">.</span></strong><small>TUTOR / 一步一步</small></span></Link>
         <Button ref={drawerCloseRef} variant="ghost" size="icon" className="drawer-close close-x" aria-label="Close menu" title="Close menu" onClick={() => setMobileOpen(false)}><X/></Button></div>
-      {/* Full menu and drawer: sub-items always visible, indented. Icon strip: main
+      {/* Full menu and drawer: sub-items visible, indented (folded for non-current items only when the list would scroll). Icon strip: main
           icons only, sub-items in a labelled flyout (nav-group.tsx). */}
-      <nav aria-label="Main navigation">{navSections.map(section => <div key={section.label ?? 'start'} className="nav-section" role="group" aria-label={section.label ?? undefined}>
+      <nav aria-label="Main navigation" ref={navRef}>{navSections.map(section => <div key={section.label ?? 'start'} className="nav-section" role="group" aria-label={section.label ?? undefined}>
         {section.label && <span className="nav-section-label">{section.label}</span>}
         {section.items.map(n => {
         const subs: NavSub[] | null = n.to === '/characters' ? [...characterSections.map(k => ({ key: k, label: k, to: n.to, search: k === 'Characters' ? {} : { tab: k }, active: path !== '/finder' && k === (charactersTab ?? 'Characters'), icon: sectionIcons[k], cls: 'nav-sub-tab' })), { key: finderSection.key, label: finderSection.label, to: finderSection.to, active: path === '/finder', icon: sectionIcons[finderSection.label], cls: 'nav-sub-tab', divided: true }]
@@ -178,7 +200,7 @@ export function TutorShell({ children }: { children: React.ReactNode }) {
           : null;
         // A game family owns its own game pages; Pinyin sounds owns its three pages; Lessons owns every lesson page.
         const selected = n.games ? Boolean(currentGame && n.games.includes(currentGame)) : n.key === 'pinyin' ? Boolean(currentSoundPage) : n.to === '/lessons' ? path === '/lessons' || path.startsWith('/lessons/') : path === n.to || (n.to === '/characters' && path === '/finder');
-        return <NavGroup key={n.key} id={n.key} name={n.name} to={n.to} icon={n.icon} selected={selected} subs={subs} rail={navMode === 'rail'} onNavigate={() => setMobileOpen(false)} open={flyout === n.key} onOpenChange={open => setFlyout(current => open ? n.key : current === n.key ? null : current)}/>;
+        return <NavGroup key={n.key} id={n.key} name={n.name} to={n.to} icon={n.icon} selected={selected} subs={subs} folded={foldNav && !selected} rail={navMode === 'rail'} onNavigate={() => setMobileOpen(false)} open={flyout === n.key} onOpenChange={open => setFlyout(current => open ? n.key : current === n.key ? null : current)}/>;
         })}</div>)}</nav>
       <div className="sidebar-bottom"><Button variant="ghost" onClick={() => setHelp(true)} className="help-link" title="About this workspace"><CircleHelp /><span>A little guidance</span><ArrowUpRight size={14}/></Button><div className="sidebar-bottom-row"><NavGroup id="settings" name={settingsItem.name} to={settingsItem.to} icon={settingsItem.icon} selected={path === settingsItem.to} subs={null} rail={navMode === 'rail'} onNavigate={() => setMobileOpen(false)} open={false} onOpenChange={() => setFlyout(null)}/>{navSize === 'wide' && (expanded
         // Full menu: shrink it to the slim icon strip (still beside the page).
