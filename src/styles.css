@@ -4641,7 +4641,7 @@ html .game-setup :is(.filter-select, .saved-filter-toggle) { height: var(--game-
    (never the 10px card label size, which is under the 12px information floor). */
 .catalog-facts dd .component-reuse-label { font-size: inherit; line-height: inherit; }
 /* Detail cards: the main hanzi sits in a thin-bordered box (like card form tiles), slightly larger. */
-.catalog-detail-glyph-row > strong { font-size: min(76px, calc((100cqi - 64px) / var(--detail-chars, 1))); line-height: 1 !important; padding: 8px 12px; border: 1px solid var(--border); border-radius: var(--form-radius); }
+.catalog-detail-glyph-row > strong { font-size: min(var(--detail-hero-max, 76px), calc((100cqi - 64px - var(--detail-state-reserve, 0px)) / var(--detail-chars, 1))); line-height: 1 !important; padding: 8px 12px; border: 1px solid var(--border); border-radius: var(--form-radius); }
 /* A single glyph always sits in a square box: the side is the glyph size plus the same
    breathing room on every edge, so a narrow form (an Ext-D part, a stroke, a private-use
    component) is never drawn as a rectangle. Multi-character headwords keep the wide box
@@ -6994,3 +6994,19 @@ html:root .idiom-forms { --form-switch-tile-max: 420px; }
 html .catalog-detail-forms .idiom-forms .radical-form-list { flex-wrap: wrap; }
 html .catalog-detail-forms .idiom-forms .radical-form-choice { min-width: min(100%, 230px); flex: 1 1 230px; }
 html .catalog-detail-forms .idiom-forms .radical-form-choice strong { font-size: 28px; white-space: nowrap; }
+
+/* Phrase and idiom detail heroes use a smaller hanzi so the reading and translation keep room. */
+.catalog-detail-title.is-compact-hero { --detail-hero-max: 44px; }
+.catalog-detail-title.is-idiom-hero { --detail-hero-max: 38px; }
+/* Reserved top-right corner (record-detail-title.tsx): once the reading block has wrapped under
+   the hanzi, the category tag + bookmark stay on the hero's first line, right-aligned and
+   centred on the hanzi box; the reading block then takes the whole next line. */
+.catalog-detail-glyph-row.has-state-corner > .catalog-detail-state { align-self: flex-start; min-height: var(--detail-hero-height, 0px); }
+.catalog-detail-glyph-row.has-state-corner > .catalog-detail-info { flex-basis: 100%; }
+/* Long phrases never shrink to unreadable hanzi to stay on one line: below 26px the hero wraps
+   onto further lines instead, still leaving the reserved corner free. */
+.catalog-detail-title.is-compact-hero .catalog-detail-glyph-row > strong { font-size: clamp(26px, calc((100cqi - 64px - var(--detail-state-reserve, 0px)) / var(--detail-chars, 1)), var(--detail-hero-max)); max-width: calc(100% - var(--detail-state-reserve, 0px)); line-height: 1.25 !important; overflow-wrap: anywhere; }
+/* The corner stays on the reading's first line when the pinyin wraps; equal heights keep a
+   one-line reading and the corner on one centre. */
+.catalog-detail-top-row > .catalog-detail-state { align-self: flex-start; }
+html:root .catalog-detail-top-row > .catalog-detail-pinyin-row { min-height: 36px; }

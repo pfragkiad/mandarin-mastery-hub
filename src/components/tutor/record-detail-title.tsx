@@ -13,7 +13,10 @@ import { CopyHanzi } from './copy-hanzi';
  *  When the identity pills no longer fit on the reading line (they would wrap under the
  *  pinyin, above the translation), they move as one group below the translation instead.
  *  Usage notes follow the entire hero row, below both the hanzi and any wrapped pills. */
-export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyin, meaning, meaningNote, script, audio, chartLink, pinyinContent, meaningContent, readingsInMeaning = false, pinyinFallback = 'Pinyin not recorded', meaningFallback = 'No English meaning recorded yet', forms, formSwitch, glyphClassName = '', pill, source, glyphAside, stateControl, category, layout = 'record' }: {
+export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyin, meaning, meaningNote, script, audio, chartLink, pinyinContent, meaningContent, readingsInMeaning = false, pinyinFallback = 'Pinyin not recorded', meaningFallback = 'No English meaning recorded yet', forms, formSwitch, glyphClassName = '', pill, source, glyphAside, stateControl, category, compactHero = false, layout = 'record' }: {
+  /** Phrases and idioms: a smaller hanzi hero, so the reading and translation keep room beside
+   *  it; idioms (always four characters) go slightly smaller still. */
+  compactHero?: false | 'phrase' | 'idiom';
   /** Fixed category control immediately before the bookmark; never part of wrapping identity pills. */
   category?: ReactNode;
   /** Recall masks the answer; never expose it through clipboard controls. */
@@ -98,6 +101,37 @@ export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyi
     for (const el of [rowRef.current, pillsRef.current, ...(rowRef.current ? Array.from(rowRef.current.children) : [])]) if (el) observer.observe(el);
     return () => observer.disconnect();
   });
+  // Reserved top-right corner: the category tag + bookmark always sit on the hero's first line.
+  // While the reading block fits beside the hanzi they end its top line; once that block has
+  // wrapped underneath (long phrase, narrow card) they are rendered in the hero row itself,
+  // right-aligned, so they never drop below the hanzi. Each arrangement is stricter than the
+  // other about what "fits", so the measured answer cannot flip back and forth. The corner's
+  // width is also published as --detail-state-reserve so the hanzi shrinks to leave it room.
+  const headRef = useRef<HTMLDivElement>(null);
+  const heroRowRef = useRef<HTMLDivElement>(null);
+  const infoRef = useRef<HTMLDivElement>(null);
+  const stateRef = useRef<HTMLSpanElement>(null);
+  const [infoBelow, setInfoBelow] = useState(false);
+  const hasState = Boolean(category || stateControl);
+  useLayoutEffect(() => {
+    if (layout !== 'record' || !hasState) return;
+    const measure = () => {
+      const head = headRef.current; const row = heroRowRef.current; const info = infoRef.current; const state = stateRef.current;
+      if (!head || !row || !info || !state) return;
+      const hero = row.firstElementChild instanceof HTMLElement ? row.firstElementChild : null;
+      if (!hero || hero === info) return;
+      const gap = parseFloat(getComputedStyle(row).columnGap) || 0;
+      head.style.setProperty('--detail-state-reserve', `${Math.min(160, state.offsetWidth + gap)}px`);
+      head.style.setProperty('--detail-hero-height', `${hero.offsetHeight}px`);
+      setInfoBelow(hero.offsetHeight > 0 && info.offsetTop >= hero.offsetTop + hero.offsetHeight - 1);
+    };
+    measure();
+    if (typeof ResizeObserver === 'undefined') return;
+    const observer = new ResizeObserver(measure);
+    for (const el of [heroRowRef.current, infoRef.current, stateRef.current, heroRowRef.current?.firstElementChild]) if (el) observer.observe(el);
+    return () => observer.disconnect();
+  });
+  const stateCorner = hasState && <span ref={stateRef} className="catalog-detail-state">{category}{stateControl}</span>;
   // Identity pills sit immediately after the pinyin + audio controls; the bookmark stays alone
   // at the far right of the top row.
   const identityPills = (traditional || pill) && <span ref={pillsRef} className={`catalog-detail-pills${pillsBelow && canMovePills ? ' is-below' : ''}`}>
@@ -134,15 +168,16 @@ export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyi
     </div>
     {formSwitch && <div className="catalog-detail-forms">{formSwitch}</div>}
   </div>;
-   return <div className="catalog-detail-title">
-    <div className="catalog-detail-head" style={headStyle}>
+   return <div className={`catalog-detail-title${compactHero ? ` is-compact-hero is-${compactHero}-hero` : ''}`}>
+    <div className="catalog-detail-head" style={headStyle} ref={headRef}>
       {/* Hero row: the main hanzi (with optional aside) on the left; beside it, pinyin + audio +
           identity pills (+ optional record-specific source ⓘ) consecutively on the top line, the
           bookmark alone at the far right, and the translation directly underneath. */}
-      <div className="catalog-detail-glyph-row">
+      <div className={`catalog-detail-glyph-row${infoBelow && hasState ? ' has-state-corner' : ''}`} ref={heroRowRef}>
         {forms ?? <strong lang="zh-CN" data-single-glyph={singleGlyph ? '' : undefined} className={[traditional ? 'traditional-character' : '', glyphClassName].filter(Boolean).join(' ') || undefined}>{glyphContent ?? hanzi}{copyStamp}</strong>}
         {glyphAside}
-        <div className="catalog-detail-info">
+        {infoBelow && stateCorner}
+        <div className="catalog-detail-info" ref={infoRef}>
           {(!readingsInMeaning || identityPills || source || stateControl || category) && <div className="catalog-detail-top-row">
             {(!readingsInMeaning || identityPills || source) && <div className="catalog-detail-pinyin-row" ref={rowRef}>
               {/* Pinyin and its audio controls stay together, followed directly by identity pills and any record-specific source ⓘ. */}
@@ -150,7 +185,7 @@ export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyi
               {!(pillsBelow && canMovePills) && identityPills}
               {source && <SourceInfo inline className="detail-footnote">{source}</SourceInfo>}
             </div>}
-            {(category || stateControl) && <span className="catalog-detail-state">{category}{stateControl}</span>}
+            {!infoBelow && stateCorner}
           </div>}
           {meaningContent ?? <h2><MeaningText text={meaning || meaningFallback}/></h2>}
           {pillsBelow && canMovePills && identityPills}

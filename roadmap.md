@@ -1039,3 +1039,8 @@
 - [x] Idiom detail: Simplified heading + Simplified/Traditional switch driving Draw, Decomposition, Etymology.
 - [x] Draw card: position on the pinyin line, no rank, chunked stroke progress.
 - [x] Disabled card tabs dim + strikethrough.
+
+## Phrase and idiom detail hero
+- [x] Smaller hanzi hero for phrase and idiom detail cards (idioms slightly smaller); pinyin/audio and translation may wrap.
+- [x] Category tag + bookmark always keep their reserved top-right place on the hero's first line.
+- [x] Idiom source hint removed from the hero; sources stay in License information.
