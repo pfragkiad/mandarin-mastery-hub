@@ -1,4 +1,8 @@
 # Shared grid-card clearance and small copy icons
+## Section arrivals and phrase hints
+- [x] Align right-side card section arrivals like Trace/Recall, preserving manual scrolling and library position.
+- [x] Put phrase hints below both Hanzi and translation as a grey italic footer, even when the main row fits; verified the supplied example at wide/narrow widths.
+
 ## Small-card audio consistency
 - [x] Add matching audio borders to small cards and quick hints, including the same small gap before each border; verified wide/narrow cards and independent hint audio, 15 focused tests pass.
 

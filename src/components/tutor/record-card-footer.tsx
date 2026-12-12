@@ -2,6 +2,7 @@ import { List, ArrowUpRight, Bookmark, PenLine } from 'lucide-react';
 import { useRef } from 'react';
 import { ExpertPracticeIcon, PracticeIcon } from './practice-icons';
 import { useRailHanziTop } from './use-rail-hanzi-top';
+import { requestDetailSectionScroll } from '@/lib/detail-section-scroll';
 import { Link } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
 import type { LibraryKind } from '@/lib/character-library';
@@ -81,7 +82,11 @@ export type CardSourceDestination = ({ to: '/vocabulary'; word: string; tab: 'wo
 export function CardSourceAction({ destination, label, children }: { destination: CardSourceDestination; label: string; children: ReactNode }) {
   const { examples, card } = destination;
   const section = { ...(examples ? { examples } : {}), ...(card ? { card } : {}) };
-  return <Button asChild variant="ghost" size="icon" className="card-source-action" title={label} aria-label={label}>
+  return <Button asChild variant="ghost" size="icon" className="card-source-action" title={label} aria-label={label} onClick={event => {
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+    const href = event.currentTarget.getAttribute('href');
+    if (href) requestDetailSectionScroll(href, card ? '.card-face' : '.example-tabs');
+  }}>
     {destination.to === '/vocabulary'
       ? <Link from="/vocabulary" to="/vocabulary" resetScroll={false} search={previous => { const { word: _word, show: _show, card: _card, mode: _mode, focus: _focus, examples: _examples, ...rest } = previous; return { ...rest, word: destination.word, tab: destination.tab, ...section }; }}>{children}</Link>
       : <Link from="/characters" to="/characters" resetScroll={false} search={previous => { const { id: _id, character: _character, variant: _variant, card: _card, mode: _mode, examples: _examples, ...rest } = previous; return { ...rest, id: destination.id, tab: destination.tab, ...(destination.variant ? { variant: destination.variant } : {}), ...section }; }}>{children}</Link>}

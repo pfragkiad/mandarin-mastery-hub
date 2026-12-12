@@ -119,11 +119,8 @@ describe('Recorded sentence notes collapse behind the card (i)', () => {
     expect(container.querySelectorAll('.detail-sentence-card a, .sentence-example-glyphs a, .detail-arrow-link')).toHaveLength(0);
   });
 
-  it('keeps a recorded note available without adding a separate tall small-card header', () => {
-    const container = render(<SentenceExample smallCard heading="" sentence="他爱她。" pinyin="Tā ài tā." translation="He loves her." note={NOTE}/>).container;
-    expect(container.querySelector('.sentence-card-header')).toBeNull();
-    expect(container.querySelector('.source-info-trigger')?.closest('.sentence-pinyin')).not.toBeNull();
-    fireEvent.click(container.querySelector('.source-info-trigger') as HTMLElement);
+  it('keeps the recorded small-card note available without an extra action', () => {
+    render(<SentenceExample smallCard heading="" sentence="他爱她。" pinyin="Tā ài tā." translation="He loves her." note={NOTE}/>);
     expect(screen.getByText(NOTE)).toBeVisible();
   });
 });

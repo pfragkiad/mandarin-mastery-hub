@@ -21,8 +21,8 @@ import { CopyHanzi } from './copy-hanzi';
 /**
  * One recorded example sentence: pinyin line with its speaker, the hanzi line
  * (each known character linked to its record), the translation and, when the source
- * records one, its editorial note (`note`) collapsed behind the card's shared (i)
- * trigger instead of a fourth text line.
+ * records one, its learner note (`note`): a footer on small cards, or the shared (i)
+ * trigger on other sentence presentations.
  *
  * Cross-highlight: hovering (or keyboard-focusing) a hanzi character or a pinyin
  * syllable draws a small border around its counterpart, using alignSentence: one
@@ -85,10 +85,10 @@ export function SentenceExample({ sentence, pinyin, translation, note, heading =
   // The pinyin line exists only when the reader shows pinyin and the record has one.
   const showPinyinLine = Boolean(preferences.pinyin && pinyin);
 
-  // Show only learner-facing usage notes behind the shared (i) trigger; developer and
-  // editorial process notes are suppressed so they never clutter the card.
+  // Show only learner-facing notes. Small cards put them below both content columns;
+  // other sentence presentations retain the shared (i). Process notes stay suppressed.
   const visibleNote = learnerNote(note);
-  const noteInfo = visibleNote
+  const noteInfo = visibleNote && !smallCard
     ? <SourceInfo inline className="detail-footnote" label="About this sentence" align="end">{visibleNote}</SourceInfo>
     : null;
   // The recorded style label has one home per card form. In the static small grid card it
@@ -142,6 +142,7 @@ export function SentenceExample({ sentence, pinyin, translation, note, heading =
       {!showPinyinLine && accessories && <span className="sentence-card-tail">{accessories}</span>}
       {translated && <span className="glyph-usage-meaning sentence-meaning"><MeaningText text={translated} sentence/></span>}
     </span>
+    {visibleNote && <p className="sentence-note-footer">{visibleNote}</p>}
   </DetailExampleReference>;
 
   {/* Line order follows the shared sentence pattern: hanzi first, then a row holding

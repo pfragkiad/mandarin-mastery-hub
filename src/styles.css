@@ -6842,6 +6842,9 @@ html:root .catalog-detail-audio-group > .tile-speaker { width: 26px; min-width: 
 html:root :is(.glyph-parent-card, .lesson-hint-card, .decomposition-part, .vocabulary-part-facts) :is(.example-listen, .decomposition-listen) { border: 1px solid var(--border); border-radius: 999px; }
 html:root :is(.glyph-parent-card, .lesson-hint-card, .decomposition-part, .vocabulary-part-facts) :is(.example-pinyin-row, .sentence-pinyin, .lesson-hint-pinyin, .lesson-hint-word-pronunciation, .multi-reading-part, .decomposition-pronunciation, .component-pronunciation, .graphical-structural-reading):has(> :is(.example-listen, .decomposition-listen)) { column-gap: var(--pronunciation-group-gap); }
 
+/* Phrase notes always occupy their own full-width row below Hanzi and translation. */
+html:root .detail-sentence-example > .sentence-note-footer { flex: 0 0 100%; min-width: 0; margin: 0; font-size: var(--small-card-meaning-size); line-height: var(--small-card-meaning-line); font-style: italic; color: var(--muted-foreground); overflow-wrap: anywhere; }
+
 /* Preferences · License information: grouped credit rows reusing the settings-row grid
    (source and use on the left, licence on the right; the licence drops below when the
    row is too narrow to hold both). */

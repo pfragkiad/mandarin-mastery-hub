@@ -1,4 +1,5 @@
 import { practiceOrigin } from '@/lib/practice-return';
+import { alignDetailSection } from '@/lib/detail-section-scroll';
 import { MeaningText } from './meaning-text';
 import { ComponentFormReference } from './component-form-reference';
 import { strokeSpeed } from '@/lib/practice-speed';
@@ -156,19 +157,6 @@ function useRememberedChoice<T extends string>(key: string, initial: T, allowed:
  *  writing card (including the Trace/Recall tabs) with the detail window's content top,
  *  scrolling only that window; the library page behind it must not move. Hidden writers
  *  kept mounted for a word's other characters have no layout box and are ignored. */
-function alignPracticeEntry(node: HTMLElement | null): void {
-  if (!node || node.getClientRects().length === 0) return;
-  const body = node.closest('.detail-sheet-body');
-  if (body instanceof HTMLElement) {
-    const padding = parseFloat(getComputedStyle(body).paddingTop) || 0;
-    const top = Math.max(0, node.getBoundingClientRect().top - body.getBoundingClientRect().top + body.scrollTop - padding);
-    // Let native scrolling clamp to the real content height. Artificial trailing room
-    // would remain visible when Recall collapses a previously expanded answer drawer.
-    body.scrollTo({ top, behavior: 'auto' });
-    return;
-  }
-  node.scrollIntoView?.({ block: 'start', behavior: 'auto' });
-}
 function useRememberedFlag(key: string, initial: boolean): [boolean, (next: boolean | ((v: boolean) => boolean)) => void] {
   const [value, setValue] = useState(initial);
   useEffect(() => { try { const saved = localStorage.getItem(key); if (saved !== null) setValue(saved === '1'); } catch { /* storage unavailable */ } }, [key]);
@@ -641,7 +629,7 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
       cancelAnimationFrame(frame);
       frame = requestAnimationFrame(() => {
         if (!practiceEntry.current) return;
-        alignPracticeEntry(practiceRoot.current);
+        alignDetailSection(practiceRoot.current);
       });
     };
     align();
