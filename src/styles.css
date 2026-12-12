@@ -6900,12 +6900,14 @@ html:root button.practice-kind.record-kind-switch { gap: 3px; background: transp
 html:root button.practice-kind.record-kind-switch > svg { width: 12px; height: 12px; flex: none; }
 html:root button.practice-kind.record-kind-switch:is(:hover, [data-state="open"]) { background: color-mix(in oklab, currentColor 12%, transparent); }
 html:root button.practice-kind.record-kind-switch:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
-.record-kind-menu { min-width: 220px; max-width: min(340px, calc(100vw - 24px)); }
-.record-kind-menu .record-kind-option { display: grid; grid-template-columns: 16px auto minmax(0, 1fr); align-items: baseline; column-gap: 8px; }
+.record-kind-menu { display: grid; grid-template-columns: 16px auto minmax(0, 1fr); column-gap: 10px; min-width: 0; max-width: min(360px, calc(100vw - 24px)); padding: 6px; }
+/* Rows share the menu's columns, so every kind name and every reading starts on the same
+   vertical line; each row's content is centred in the row. */
+.record-kind-menu .record-kind-option { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; align-items: center; min-height: 36px; padding: 6px 10px; line-height: 1.25; }
 .record-kind-menu .record-kind-option[data-disabled] { opacity: 1; }
-.record-kind-option-check { align-self: center; display: inline-flex; }
+.record-kind-option-check { display: inline-flex; align-items: center; justify-content: center; }
 .record-kind-option-check > svg { width: 14px; height: 14px; }
-.record-kind-option-label { font-weight: 600; }
-.record-kind-option-note { display: flex; gap: 6px; min-width: 0; color: var(--muted-foreground); font-size: 0.85em; }
-.record-kind-option-note > .pinyin { flex: none; }
+.record-kind-option-label { font-weight: 600; line-height: 1.25; }
+.record-kind-option-note { display: flex; align-items: center; gap: 6px; min-width: 0; color: var(--muted-foreground); font-size: 0.85em; line-height: 1.25; }
+.record-kind-option-note > .pinyin { flex: none; line-height: inherit; }
 .record-kind-option-meaning { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

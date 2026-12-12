@@ -1,4 +1,4 @@
-import { useMemo } from 'react';
+import { useEffect, useMemo } from 'react';
 import { useLocation, useNavigate } from '@tanstack/react-router';
 import { Check, ChevronDown } from 'lucide-react';
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from '@/components/ui/dropdown-menu';
@@ -28,11 +28,33 @@ import { useWorkspace } from './workspace';
  * window records no Back step for it. Each section keeps its own grid filters: the search
  * left behind is remembered per history entry (`left`) and restored when the reader switches
  * back, so Close returns to the same filtered grid.
+ *
+ * Waiting: a switch rebuilds the card (and, between Vocabulary and Glyphs, the page behind
+ * it), which takes a moment. `kindSwitchPending` is raised on selection and lowered once the
+ * destination card's own switch has mounted and painted; DetailLoading shows the shared
+ * detail-card placeholder for as long as it is up, so a half-built card is never visible.
  */
 type Current = { word: string } | { id: string; kind: LibraryKind };
 type Option = { key: string; label: string; note: string; reading: string; current: boolean; to: '/vocabulary' | '/characters'; search: Record<string, unknown> };
 
 const KIND_LABEL: Record<string, string> = { Characters: 'Character', Components: 'Component', Radicals: 'Radical', word: 'Word', idiom: 'Idiom', phrase: 'Phrase' };
+/** Pending-switch flag shared with DetailLoading (record variant). `owner` names the card that
+ *  started the switch, so only a different card arriving (or the safety timeout) ends it. */
+let pending: string | null = null;
+let pendingTimer: ReturnType<typeof setTimeout> | undefined;
+const pendingListeners = new Set<() => void>();
+const setPending = (owner: string | null) => {
+  pending = owner; clearTimeout(pendingTimer);
+  // Never leave the card covered if the destination cannot be shown.
+  if (owner !== null) pendingTimer = setTimeout(() => setPending(null), 6000);
+  pendingListeners.forEach(listener => listener());
+};
+export const kindSwitchPending = {
+  subscribe: (listener: () => void) => { pendingListeners.add(listener); return () => { pendingListeners.delete(listener); }; },
+  snapshot: () => pending !== null,
+};
+const painted = () => new Promise<void>(resolve => requestAnimationFrame(() => requestAnimationFrame(() => resolve())));
+
 /** Search of the section left by a switch, by history index and path. */
 const left = new Map<string, Record<string, unknown>>();
 /** Keys naming the open card itself; everything else is that section's grid state. */
@@ -44,6 +66,14 @@ export function RecordKindSwitch({ glyph, label, current, hideWhenAlone = false 
   const navigate = useNavigate();
   const pathname = useLocation({ select: location => location.pathname });
   const single = Array.from(glyph).length === 1;
+  const currentKey = 'word' in current ? `word:${current.word}` : `${current.kind}:${current.id}`;
+  // The destination card has arrived: uncover it after it has painted.
+  useEffect(() => {
+    if (pending === null || pending === currentKey) return;
+    let active = true;
+    void painted().then(() => { if (active && pending !== currentKey) setPending(null); });
+    return () => { active = false; };
+  }, [currentKey]);
   const switchable = single && (pathname === '/vocabulary' || pathname === '/characters');
   // catalogVersion: the catalogue loads lazily; recompute once it arrives.
   const options = useMemo<Option[]>(() => {
@@ -64,7 +94,9 @@ export function RecordKindSwitch({ glyph, label, current, hideWhenAlone = false 
 
   const open = (option: Option) => {
     const index = historyPosition().index ?? 0;
-    void navigate({
+    setPending(currentKey);
+    // Let the placeholder paint before the (blocking) card rebuild starts.
+    void painted().then(() => navigate({
       to: option.to, replace: true, resetScroll: false,
       search: ((previous: Record<string, unknown>) => {
         const { card, mode } = previous;
@@ -75,18 +107,22 @@ export function RecordKindSwitch({ glyph, label, current, hideWhenAlone = false 
         left.set(`${index}:${pathname}`, grid);
         return { ...(left.get(`${index}:${option.to}`) ?? {}), ...option.search, ...face };
       }) as never,
-    });
+    }));
   };
+
+  const repeated = new Set(options.map(option => option.label).filter((name, index, all) => all.indexOf(name) !== index));
 
   return <DropdownMenu>
     <DropdownMenuTrigger asChild>
       <button type="button" className="practice-kind record-kind-switch" title="Show this form's other entries" aria-label={`${label}: show this form's other entries`}>{label}<ChevronDown aria-hidden="true"/></button>
     </DropdownMenuTrigger>
-    <DropdownMenuContent align="end" className="record-kind-menu">
+    <DropdownMenuContent align="start" className="record-kind-menu">
       {options.map(option => <DropdownMenuItem key={option.key} disabled={option.current} className="record-kind-option" onSelect={() => open(option)}>
         <span className="record-kind-option-check" aria-hidden="true">{option.current && <Check/>}</span>
         <span className="record-kind-option-label">{option.label}</span>
-        <span className="record-kind-option-note">{option.reading && <span className="pinyin">{option.reading}</span>}<span className="record-kind-option-meaning"><MeaningText text={option.note}/></span></span>
+        {/* Kind names only (owner). Reading and meaning appear solely to tell apart entries
+            that share a kind name, such as a form recorded as several words (会). */}
+        {repeated.has(option.label) && <span className="record-kind-option-note">{option.reading && <span className="pinyin">{option.reading}</span>}<span className="record-kind-option-meaning"><MeaningText text={option.note}/></span></span>}
       </DropdownMenuItem>)}
     </DropdownMenuContent>
   </DropdownMenu>;

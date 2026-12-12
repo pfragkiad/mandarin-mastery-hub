@@ -986,3 +986,6 @@
 - [x] Practice sheet: smaller squares, ten single-character lines instead of eight, and no left character gutter; verified wide/narrow previews, one-page A4 printing and seven focused tests.
 - [x] Remove practice-sheet licensing footer, retain credits in License information and fit an eleventh row; verified wide/narrow previews, single-page A4 printing and seven tests.
 - [x] Move Name and Date into the paper heading and add a twelfth row; verified wide/narrow previews, one-page A4 printing and two pagination tests.
+- [ ] Kind switch (WORD/CHARACTER/…): Practice, Decomposition and Etymology must not reload on a switch — only Usage (and the card facts) change.
+- [x] Kind dropdown: aligned, vertically centred rows; kind names only (no pinyin/translation); waiting placeholder until the new card is shown.
+- [x] Component cards: no "Occurrence share" fact.
