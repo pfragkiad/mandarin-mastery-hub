@@ -6672,7 +6672,9 @@ html:root .daily-hero-copy > p {
 /* Trace | Recall reuses the ruled section-tab row of "In a…" and Strokes/Decomposition,
    not the large In Context | Learn & Practice segments, including the collapse arrow. Folding hides the
    writing area only; the writer stays mounted and the shared drawer below stays available. */
-.writing-tool-tabbed:has(> .practice-mode-section.is-collapsed) > :not(.stroke-guide) { display: none; }
+.writing-tool-tabbed:has(> .practice-mode-section.is-collapsed) > :not(.practice-body),
+.writing-tool-tabbed:has(> .practice-mode-section.is-collapsed) > .practice-body > :not(.stroke-guide) { display: none; }
+.writing-tool-tabbed:has(> .practice-mode-section.is-collapsed) > .practice-body { display: block; }
 .detail-sheet .practice-mode-section.is-collapsed { margin-bottom: 0; }
 .practice-mode-section,
 .detail-sheet .practice-mode-section { margin-top: 0; padding-top: 0; }
@@ -7058,4 +7060,32 @@ html:root .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-p
 html:root .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-picture .stroke-shape {
   width: calc(var(--practice-progress-picture) * .82);
   height: calc(var(--practice-progress-picture) * .82);
+}
+
+/* Draw layout. The canvas switches (Arrows, Next stroke, Names) are a toolbar under the
+   Trace | Recall row; Play/Reset stay under the square. On a record card the body becomes two
+   columns as soon as the card is wide enough: medium cards keep the progress card as a banner
+   over square | stroke tiles, wide cards put the progress card (also the word's character
+   selector) over the square and give the whole right half to the stroke tiles. Small screens
+   keep the single stacked column. Widths are the card's own (container query), never a device. */
+.writing-tool-tabbed .writer-toolbar,
+.detail-sheet .writing-tool .writer-toolbar { display: flex; flex-wrap: wrap; justify-content: flex-start; margin: 14px 0 0; }
+.writer-toolbar > .writer-toggles { max-width: 100%; min-width: 0; }
+@container practice-card (max-width: 360px) {
+  .writer-toolbar > .writer-toggles { gap: 4px; }
+  .writer-toolbar > .writer-toggles > .stroke-pill { padding-left: 8px; padding-right: 9px; gap: 5px; }
+}
+@container practice-card (min-width: 600px) {
+  .practice-embedded .practice-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: auto auto auto auto 1fr; column-gap: 24px; grid-template-areas: "card card" "stage guide" "status guide" "controls guide" ". guide"; }
+  .practice-embedded .practice-body > .practice-progress-row { grid-area: card; min-width: 0; }
+  .practice-embedded .practice-body > .writer-stage { grid-area: stage; justify-content: flex-start; }
+  .practice-embedded .practice-body > .writer-status { grid-area: status; justify-content: flex-start; text-align: left; }
+  .practice-embedded .practice-body > .writer-controls { grid-area: controls; margin-bottom: 0; }
+  /* The tiles take the height of the left column and scroll inside it, never stretching it. */
+  .practice-embedded .practice-body > .stroke-guide { grid-area: guide; min-width: 0; margin-top: 14px; padding-top: 0; display: flex; flex-direction: column; height: 0; min-height: 100%; }
+  .practice-embedded .practice-body > .stroke-guide > .stroke-drawer { flex: 1 1 0; min-height: 0; display: flex; flex-direction: column; }
+  .practice-embedded .practice-body > .stroke-guide > .stroke-drawer > .stroke-component-groups { flex: 1 1 0; min-height: 0; max-height: none !important; /* beats the measured one-group height used when stacked */ }
+}
+@container practice-card (min-width: 820px) {
+  .practice-embedded .practice-body { grid-template-areas: "card guide" "stage guide" "status guide" "controls guide" ". guide"; }
 }

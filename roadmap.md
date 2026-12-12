@@ -1077,3 +1077,4 @@
 - [x] Share the exact small word-card component with reference lists, including the chevron, audio, tile and exact record links.
 - [x] Match Key expressions to word or phrase small cards based on exact records.
 - [x] Match lesson Vocabulary entries to shared small word cards.
+- [x] Draw side-by-side layout: wide cards put card + square left and stroke tiles right, medium cards keep the card as a banner, small screens stack; switches toolbar under Trace | Recall; verified at 1270/820/390px, Recall and a two-character word.
