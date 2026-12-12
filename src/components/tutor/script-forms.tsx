@@ -236,3 +236,29 @@ export function RelatedWrittenForms({ glyph, kind = 'Characters' }: { glyph: str
     <AssociationNotes forms={[head, ...forms.map(entry => entry.hanzi).filter(form => form !== head)]}/>
   </div>;
 }
+
+/**
+ * Simplified | Traditional switch of one idiom, below its heading (the heading itself always
+ * shows the Simplified entry). Inputs: the two recorded written forms and which one is being
+ * studied; `hideGlyph` blurs the tiles in Recall. Choosing a tile only sets `form` in the URL
+ * search with a replaced history entry (same card, like every other form switch); the card then
+ * draws, breaks down and annotates that form's own characters.
+ */
+export function IdiomForms({ simplified, traditional, selected, hideGlyph = false }: { simplified: string; traditional: string; selected: 'simplified' | 'traditional'; hideGlyph?: boolean }) {
+  const tiles = [{ id: 'simplified' as const, text: simplified, label: 'Simplified' }, { id: 'traditional' as const, text: traditional, label: 'Traditional' }];
+  return <div className="radical-family-section script-forms form-switch idiom-forms">
+    <div className="radical-form-list" role="group" aria-label={`Script forms of ${simplified}`} style={{ '--form-switch-cols': 2 } as CSSProperties}>
+      <FormSwitchThumb/>
+      {tiles.map(tile => {
+        const current = tile.id === selected;
+        const hint = current ? `Drawing the ${tile.label.toLowerCase()} form` : `Draw the ${tile.label.toLowerCase()} form`;
+        return <Button key={tile.id} asChild variant="ghost" className={`radical-form-choice ${tile.id === 'traditional' ? 'is-traditional' : ''} ${current ? 'is-selected' : ''}`}>
+          {/* The character position belongs to the other form's character list, so it restarts. */}
+          <Link to="." search={((prev: Record<string, unknown>) => { const { form: _form, focus: _focus, ...rest } = prev; return tile.id === 'traditional' ? { ...rest, form: 'traditional' } : rest; }) as never} replace resetScroll={false} data-replace="true" aria-current={current ? 'true' : undefined} title={hint} aria-label={`${tile.label} form · ${hint}`}>
+            <FormSwitchGlyph glyph={tile.text} hidden={hideGlyph}/><span className="form-switch-text"><b>{tile.label}</b></span>
+          </Link>
+        </Button>;
+      })}
+    </div>
+  </div>;
+}

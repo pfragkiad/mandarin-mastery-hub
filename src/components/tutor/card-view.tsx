@@ -78,8 +78,8 @@ export function useEmptyUsage(key: string) {
 /** Usage | Draw | Decomposition | Etymology switch under the card's heading, form selector
  *  and facts row. Those are the learner-facing labels; the Usage URL/state value stays `details`.
  *  `usageEmpty` disables Usage (the card then opens Practice). `decomposition` / `etymology` say
- *  whether the record has a breakdown / notes; a tab with nothing recorded is greyed out the same
- *  way, so the row keeps four fixed positions on every card. */
+ *  whether the record has a breakdown / notes; a tab with nothing recorded is dimmed and struck
+ *  through the same way (styles.css .card-view-tabs [role='tab']:disabled), so the row keeps four fixed positions on every card. */
 export function CardViewTabs({ view, onChange, usageEmpty = false, decomposition = false, etymology = false }: { view: CardView; onChange: (view: CardView) => void; usageEmpty?: boolean; decomposition?: boolean; etymology?: boolean }) {
   return <Tabs value={view} onValueChange={value => onChange(parseCardView(value))} className="practice-mode-tabs card-view-tabs">
     <TabsList aria-label="Card view" className="grid w-full grid-cols-4">

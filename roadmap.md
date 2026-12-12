@@ -1034,3 +1034,8 @@
 
 ## Word-view idiom removal
 - [x] Remove In an idiom from Word detail views; retain exact-entry phrase examples and lessons. Thirteen focused tests pass; browser-verified 爱's two Word phrases and retained Character idiom tab after switching.
+
+## Idiom forms and draw card polish
+- [x] Idiom detail: Simplified heading + Simplified/Traditional switch driving Draw, Decomposition, Etymology.
+- [x] Draw card: position on the pinyin line, no rank, chunked stroke progress.
+- [x] Disabled card tabs dim + strikethrough.

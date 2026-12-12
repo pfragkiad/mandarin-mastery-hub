@@ -6977,3 +6977,20 @@ html:root .detail-sheet .sentence-section .glyph-usage-example > .sentence.sente
 
 /* Page counters share the existing navigation buttons without an extra target action. */
 html:root .catalog-pagination button.catalog-page-counter { padding-inline: 4px; font-size: inherit; font-weight: inherit; }
+
+/* Draw card: "Character 1 of 4" shares the reading line, far right; the tick follows it. */
+.stroke-progress-head > .stroke-progress-position { margin-left: auto; padding-left: 10px; }
+.stroke-progress-head > .stroke-progress-position + .word-strip-done { margin-left: 8px; }
+/* Stroke progress in chunks: one per recorded stroke, evenly spaced; drawn ones filled, the
+   stroke you are on outlined (hidden once every stroke is drawn). */
+.word-strip-progress.is-chunked { display: flex; gap: 4px; height: 8px; overflow: visible; background: none; border-radius: 0; }
+.word-strip-progress.is-chunked > i { flex: 1 1 0; min-width: 0; max-width: 56px; border: 1px solid color-mix(in oklab, var(--foreground) 22%, transparent); border-radius: 999px; background: color-mix(in oklab, var(--foreground) 6%, transparent); transition: background-color .2s, border-color .2s; }
+.word-strip-progress.is-chunked > i.is-done { background: var(--primary); border-color: var(--primary); }
+.word-strip-progress.is-chunked > i.is-current { border-color: var(--primary); box-shadow: 0 0 0 1px var(--primary); background: color-mix(in oklab, var(--primary) 14%, transparent); }
+/* A tab with nothing recorded: dimmed AND struck through, so it never reads as a plain inactive tab. */
+.card-view-tabs [role='tab']:disabled { opacity: .45; text-decoration: line-through; text-decoration-thickness: 1.5px; }
+/* Idiom Simplified | Traditional switch: whole idioms on the tiles, wrapping to two rows when narrow. */
+html:root .idiom-forms { --form-switch-tile-max: 420px; }
+html .catalog-detail-forms .idiom-forms .radical-form-list { flex-wrap: wrap; }
+html .catalog-detail-forms .idiom-forms .radical-form-choice { min-width: min(100%, 230px); flex: 1 1 230px; }
+html .catalog-detail-forms .idiom-forms .radical-form-choice strong { font-size: 28px; white-space: nowrap; }

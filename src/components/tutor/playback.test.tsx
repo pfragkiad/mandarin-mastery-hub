@@ -722,7 +722,8 @@ it('the progress tile shows the next stroke glowing and fills its bar as strokes
   expect(tile()?.querySelector('.stroke-shape-current')).not.toBeNull();
   act(() => fake.quiz.mock.calls.at(-1)?.[0].onCorrectStroke({ strokeNum: 0, mistakesOnStroke: 0 }));
   expect(tile()?.getAttribute('aria-label')).toMatch(/^Next: stroke 2 of 3/);
-  expect((tile()?.querySelector('.word-strip-progress > span') as HTMLElement).style.width).toBe('33%');
+  expect(tile()?.querySelectorAll('.word-strip-progress.is-chunked > i').length).toBe(3);
+  expect(tile()?.querySelectorAll('.word-strip-progress > i.is-done').length).toBe(1);
   // Next stroke off hides only the picture: the title keeps the stroke you are on and the
   // sub-line switches from the next stroke to the one just completed, never "Preview hidden".
   const named = tile()?.querySelector('.stroke-pinyin')?.textContent;
@@ -791,7 +792,8 @@ it('Recall keeps the progress tile to its bar, even with Next stroke switched on
   expect(tile()?.textContent).not.toContain('Preview hidden');
   // The empty box reads as a question, and the title keeps the stroke you are on.
   expect(tile()?.querySelector('.stroke-progress-unknown')?.textContent).toBe('?');
-  expect((tile()?.querySelector('.word-strip-progress > span') as HTMLElement).style.width).toBe('33%');
+  expect(tile()?.querySelectorAll('.word-strip-progress.is-chunked > i').length).toBe(3);
+  expect(tile()?.querySelectorAll('.word-strip-progress > i.is-done').length).toBe(1);
 });
 
 it('a single character\'s progress tile leads with its reading and speaker', async () => {
