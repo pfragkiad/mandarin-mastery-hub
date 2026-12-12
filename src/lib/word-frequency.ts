@@ -10,8 +10,8 @@ import { UNRANKED, formatUsagePercentage, type UsageGroup } from './usage-freque
 
 export type WordRankSource = 'subtlex' | 'chipola';
 export const WORD_RANK_SOURCES: readonly { id: WordRankSource; label: string; register: string }[] = [
-  { id: 'subtlex', label: 'SUBTLEX', register: 'Spoken: film and TV subtitles' },
-  { id: 'chipola', label: 'Chipola', register: 'Spoken: podcast transcripts' },
+  { id: 'subtlex', label: 'Subtitles', register: 'Spoken: film and TV subtitles (SUBTLEX-CH)' },
+  { id: 'chipola', label: 'Podcasts', register: 'Spoken: podcast transcripts (Chipola)' },
 ];
 
 export type WordFrequencyMeasurement = {

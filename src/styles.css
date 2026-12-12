@@ -2084,8 +2084,8 @@ html:root .source-info-popover > p { font-size: 13px; }
 .catalog-detail .catalog-facts { grid-template-columns: repeat(auto-fit, minmax(90px, max-content)); column-gap: 40px; }
 .catalog-facts .catalog-rank-label .source-info-trigger { width: 14px; height: 14px; }
 .word-character .pinyin { margin-bottom: 6px; }
-/* Fact labels stay on one shared top row; each value centers vertically in the
-   space below its label, against the tallest cell (the radical glyph box). */
+/* Fact labels stay on one shared top row; each value starts directly below its label, so
+   plain text facts line up with the first line of taller cells (frequency rows, radical box). */
 .catalog-detail .catalog-facts { display: flex; flex-wrap: wrap; gap: 16px 28px; }
 .catalog-detail .catalog-facts > div { flex: none; display: flex; flex-direction: column; }
 /* Hairline separators sit inside the existing column gap without changing fact widths. */
@@ -2094,7 +2094,7 @@ html:root .source-info-popover > p { font-size: 13px; }
   content: ''; position: absolute; inset-block: 0; inset-inline-end: -14px;
   border-inline-end: 1px solid var(--border); pointer-events: none;
 }
-.catalog-detail .catalog-facts dd { flex: 1; display: flex; align-items: center; }
+.catalog-detail .catalog-facts dd { flex: 1; display: flex; align-items: flex-start; }
 .catalog-facts .catalog-rank-label .source-info-trigger { margin-top: 0; width: 16px; height: 16px; }
 .catalog-facts .catalog-rank-label .source-info-trigger svg { width: 13px; height: 13px; }
 /* The Rank label keeps the same line box as its sibling labels (no fixed
@@ -6793,7 +6793,9 @@ html:root .practice-progress-row .stroke-progress-picture .word-strip-glyph { fo
    ranks and frequency words line up. The grid's chosen source is marked by a soft tint and accent
    name; an unlisted source keeps its row with an empty bar and a muted note. */
 .frequency-sources { display: grid; grid-template-columns: max-content minmax(48px, 140px) max-content max-content; column-gap: 12px; row-gap: 2px; align-items: center; max-width: 100%; }
-.frequency-source-axis { grid-column: 2; display: flex; justify-content: space-between; color: var(--muted-foreground); font-size: 10px; }
+/* The rare/common axis sits under the bars so the first source row starts at the top of the
+   value, level with neighbouring plain-text facts. */
+.frequency-source-axis { grid-column: 2; order: 1; display: flex; justify-content: space-between; color: var(--muted-foreground); font-size: 10px; }
 .frequency-source-list { display: grid; grid-template-columns: subgrid; grid-column: 1 / -1; row-gap: 2px; }
 .frequency-source { display: grid; grid-template-columns: subgrid; grid-column: 1 / -1; align-items: center; padding: 1px 8px; margin-inline: -8px; border-radius: 8px; }
 .frequency-source.is-active { background: color-mix(in oklab, var(--primary) 10%, transparent); }

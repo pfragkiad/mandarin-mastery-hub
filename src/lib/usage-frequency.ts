@@ -20,8 +20,8 @@ export type UsageOrderFile = { schemaVersion: number; source: { provider: string
 export type RankSource = 'written' | 'subtlex' | 'chipola';
 export const RANK_SOURCES: readonly { id: RankSource; label: string; register: string }[] = [
   { id: 'written', label: 'Written', register: 'Written texts: books, news and web pages' },
-  { id: 'subtlex', label: 'SUBTLEX', register: 'Spoken: film and TV subtitles' },
-  { id: 'chipola', label: 'Chipola', register: 'Spoken: podcast transcripts' },
+  { id: 'subtlex', label: 'Subtitles', register: 'Spoken: film and TV subtitles (SUBTLEX-CH)' },
+  { id: 'chipola', label: 'Podcasts', register: 'Spoken: podcast transcripts (Chipola)' },
 ];
 /** URL value → source; anything else (including the default) is Written. */
 export function parseRankSource(value: unknown): RankSource { return value === 'subtlex' || value === 'chipola' ? value : 'written'; }

@@ -1,6 +1,6 @@
 // Character frequency across the three recorded sources, plus the grid's source switch.
 // - FrequencySources: the detail card's single "Frequency rank" fact. One row per source
-//   (Written, SUBTLEX, Chipola) with that source's own rank and the character's individual
+//   (Written, Subtitles = SUBTLEX-CH, Podcasts = Chipola) with that source's own rank and the character's individual
 //   share of its text. Inputs: the exact glyph, the Traditional preference (written scope
 //   only) and the grid's chosen source, whose row is marked. A source that does not list the
 //   glyph reads "Not in source" with a dash for the rank and a dashed empty track: never a
