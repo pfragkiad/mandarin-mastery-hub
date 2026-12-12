@@ -5703,8 +5703,6 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-substitu
 .etymology-section .etymology-advanced-toggle:focus-visible { outline: 2px solid var(--reveal-ring); outline-offset: 2px; border-radius: var(--control-radius); }
 .etymology-section .etymology-advanced-chevron { width: 14px; height: 14px; color: var(--muted-foreground); transform: rotate(-90deg); transition: transform .2s ease; flex: none; }
 .etymology-section .etymology-advanced.is-open .etymology-advanced-chevron { transform: none; }
-.etymology-section .etymology-advanced-action { margin-left: auto; font-size: 11px; color: var(--primary); }
-.etymology-section .etymology-advanced-toggle:hover .etymology-advanced-action { color: var(--terracotta); }
 .etymology-section .etymology-advanced-body { display: grid; gap: 8px; }
 .etymology-section .etymology-advanced-note { margin: 0; font-size: 12px; line-height: 1.55; color: var(--muted-foreground); }
 /* Match the last text baseline, not the bottom of its line-height box: the latter
@@ -5725,8 +5723,7 @@ html[data-display-size='comfortable'] .etymology-section .etymology-source-kind 
 html[data-display-size='comfortable'] .etymology-section .etymology-text { font-size: 15px; }
 html[data-display-size='comfortable'] .etymology-section .etymology-classical { font-size: 21px; }
 html[data-display-size='comfortable'] .etymology-section .etymology-level-pill { font-size: 11px; letter-spacing: .5px; }
-html[data-display-size='comfortable'] .etymology-section .etymology-advanced-note,
-html[data-display-size='comfortable'] .etymology-section .etymology-advanced-action { font-size: 13px; }
+html[data-display-size='comfortable'] .etymology-section .etymology-advanced-note { font-size: 13px; }
 
 /* Howell (howell-entry.tsx, HOWELL_PRESENTATION.md roles): context preface, "Elements in
    Howell's account" cards joined by +, the arrowed meaning path with indented (← …)

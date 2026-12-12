@@ -129,7 +129,6 @@ export function ShuowenSection({ entries }: { entries: EtymologyEntry[] }) {
       <ChevronDown className="etymology-advanced-chevron" aria-hidden="true"/>
       <span className="etymology-level-pill">Advanced</span>
       <span className="etymology-source-kind">Original Classical Chinese</span>
-      <span className="etymology-advanced-action">{open ? 'Hide' : 'Show'}</span>
     </button>
     {open && <div id={panelId} className="etymology-advanced-body more-examples-panel">
       <p className="etymology-advanced-note">The original is written in Classical Chinese (文言).{translated && (hasReading ? ' Some English follows a separate editorial reading shown below.' : '')}</p>
