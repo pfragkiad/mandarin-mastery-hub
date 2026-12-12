@@ -4,6 +4,15 @@ import { RECALL_HINT_AFTER_MISSES, type PracticeMode } from './practice-mode';
 // In Recall, once a stroke reaches RECALL_HINT_AFTER_MISSES (3) failed attempts and the hint is shown,
 // that stroke scores 0%.
 export const MISTAKE_PENALTY = 25;
+// Individual stroke badges and progress segments share these bands. Unscored strokes
+// (played or still pending) remain neutral, never an invented successful score.
+export type StrokeAccuracyGrade = 'high' | 'medium' | 'low';
+export function strokeAccuracyGrade(score: number | null | undefined): StrokeAccuracyGrade | null {
+  if (score == null) return null;
+  if (score >= 90) return 'high';
+  if (score >= 50) return 'medium';
+  return 'low';
+}
 export function strokeScore(mistakes: number, mode?: PracticeMode): number {
   if (mode === 'recall' && mistakes >= RECALL_HINT_AFTER_MISSES) return 0;
   return Math.max(0, 100 - MISTAKE_PENALTY * Math.max(0, mistakes));

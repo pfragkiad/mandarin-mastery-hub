@@ -1,7 +1,24 @@
 import { describe, expect, it } from 'vitest';
-import { characterScore, completionWord, finishedResult, mistakeNote, strokeColor, strokeScore } from './stroke-score';
+import { characterScore, completionWord, finishedResult, mistakeNote, strokeColor, strokeScore, strokeAccuracyGrade } from './stroke-score';
 
 describe('stroke accuracy', () => {
+  it('grades individual strokes green from 90% upward', () => {
+    expect(strokeAccuracyGrade(90)).toBe('high');
+    expect(strokeAccuracyGrade(100)).toBe('high');
+    expect(strokeAccuracyGrade(89)).not.toBe('high');
+  });
+  it('grades individual strokes amber from 50% to 89%', () => {
+    for (const score of [50, 75, 89]) expect(strokeAccuracyGrade(score)).toBe('medium');
+    expect(strokeAccuracyGrade(49)).not.toBe('medium');
+  });
+  it('grades individual strokes red below 50%, including 0%', () => {
+    for (const score of [0, 25, 49]) expect(strokeAccuracyGrade(score)).toBe('low');
+    expect(strokeAccuracyGrade(50)).not.toBe('low');
+  });
+  it('keeps unscored strokes neutral instead of inventing accuracy', () => {
+    expect(strokeAccuracyGrade(null)).toBeNull();
+    expect(strokeAccuracyGrade(undefined)).toBeNull();
+  });
   it('a stroke with no mistakes scores 100%', () => expect(strokeScore(0)).toBe(100));
   it('each mistake costs 25% and never goes below 0%', () => { expect(strokeScore(1)).toBe(75); expect(strokeScore(5)).toBe(0); });
   it('Recall scores 0% once 3 failed attempts trigger the stroke hint, while Trace keeps 25% at 3 mistakes', () => {

@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen, waitFor, act, within } from '@testing-library/react';
-import { StrokesPage } from './writing-practice';
+import { StrokesPage, WritingPractice } from './writing-practice';
 import { hydrateCatalog, type CatalogData } from '@/lib/catalog-store';
 import type { RadicalStrokeFile } from '@/lib/radical-strokes';
 import type { Word } from '@/lib/mandarin';
@@ -64,6 +64,43 @@ const catalogData: CatalogData = {
 };
 
 hydrateCatalog(catalogData);
+
+describe('individual stroke score review', () => {
+  afterEach(() => { cleanup(); localStorage.clear(); writer.create.mockReturnValue(writer); });
+
+  it('opens the exact failed stroke from its progress segment without changing scores, quiz position or the eye', async () => {
+    const scroll = vi.fn();
+    Object.defineProperty(HTMLElement.prototype, 'scrollTo', { configurable: true, value: scroll });
+    writer.create.mockImplementation((_el: unknown, _glyph: string, options: { onLoadCharDataSuccess?: () => void }) => {
+      queueMicrotask(() => options.onLoadCharDataSuccess?.());
+      return writer;
+    });
+    localStorage.setItem('tutor-stroke-panel-open', 'false');
+    render(<WritingPractice character="学" view="practice" mode="recall" savedProgress={{
+      character: '学', mode: 'recall', start: 2, total: 2, scores: [75, 0], mistakes: [1, 3], prefix: 0,
+      message: 'Complete. Draw again to start over.',
+    }}/>);
+    const segment = await screen.findByRole('button', { name: 'Stroke 2: 0% accuracy' });
+    const eye = screen.getByRole('button', { name: 'Next stroke' });
+    const eyeState = eye.getAttribute('aria-pressed');
+    const quizzes = writer.quiz.mock.calls.length;
+    expect(screen.queryByRole('region', { name: 'Strokes' })).toBeNull();
+    expect(screen.getByRole('button', { name: 'Stroke 1: 75% accuracy' })).toHaveClass('stroke-grade-medium');
+    expect(segment).toHaveClass('stroke-grade-low');
+    fireEvent.click(segment);
+    expect(await screen.findByRole('region', { name: 'Strokes' })).toBeInTheDocument();
+    await waitFor(() => expect(scroll).toHaveBeenCalled());
+    const inspected = document.querySelector('[data-stroke-index="1"][data-inspected="true"]');
+    expect(inspected).not.toBeNull();
+    expect(inspected?.querySelector('.stroke-score')?.textContent).toBe('0%');
+    expect(document.querySelector('[data-stroke-index="0"] .stroke-score')?.textContent).toBe('75%');
+    expect(eye).toHaveAttribute('aria-pressed', eyeState);
+    expect(writer.quiz.mock.calls.length).toBe(quizzes);
+    const previousScrolls = scroll.mock.calls.length;
+    fireEvent.click(segment);
+    await waitFor(() => expect(scroll.mock.calls.length).toBeGreaterThan(previousScrolls));
+  });
+});
 
 // 冂 has two forms so Practice's form switch renders; 乙 stays a one-form family (no switch).
 const familyFile: RadicalStrokeFile = {

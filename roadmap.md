@@ -1082,3 +1082,8 @@
 - [x] Draw: Strokes edge tab opens the hidden stroke panel as a glimpse of the coming strokes without changing the Next stroke (eye) switch; the eye still shows/hides both.
 - [x] Strokes panel: back from the padlock to a pushpin, drawn slanted like a classic thumbtack (filled when fixed, outline when floating).
 - [x] Draw: folding the Trace | Recall row (arrow, or clicking the open tab) no longer hides the row itself, so the area can always be reopened.
+
+## Clear individual stroke scores
+- [x] Enlarge score pills, apply green 90%+/amber 50–89%/red below 50%, and mark failed tiles.
+- [x] Match progress-segment colours to stroke scores and reveal/scroll exact tiles on tap without changing drawing progress.
+- [x] All 55 focused tests pass; real Recall of 很 with 75% and two 0% strokes verified at 1270px/390px, exact-tile taps, 12px pills, no overflow or runtime errors.
