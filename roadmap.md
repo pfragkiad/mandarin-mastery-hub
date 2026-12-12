@@ -995,3 +995,80 @@
 - [x] Kind switch: content outside the tabs (heading, form selector, facts row, notes) must be the chosen view's own, verified.
 - [x] VIEW (kind) dropdown: check mark styled exactly like the other dropdowns (Select)
 - [x] Lone example card must fit its content also on a widened detail window (user screenshot still full width)
+- [x] Example lists (In a phrase etc.): smooth scrolling after load — no recalculation while scrolling; do the sizing before showing.
+- [x] Remove the synced TTS word-by-word highlight (keep grey hover and word grouping).
+
+## Natural phrase and idiom layout
+- [x] Stack In a phrase Hanzi above reading/translation; keep idioms naturally side-by-side without measured fitting.
+- [x] Verify variable translation heights and stable scrolling at 1280/390/893px; 406-phrase 对 list tested in 50-record batches.
+- [x] Add optional Show next 50 beside Show all for phrase/idiom lists, preserving source order and full-list search; 40 focused tests pass.
+- [x] Preloading/next-50 superseded by owner-requested pagination; apply to In an idiom too.
+
+## Paged phrase and idiom examples
+- [x] Replace Show all/next-50 with shared page navigation (5/10/20, default 5).
+- [x] Search the full list while rendering only the current page; verified URL/history and reset inner scrolling on page changes.
+- [x] Test 406-phrase paging, last page, search and 390/893/1280px layouts; both sections pass, no page errors, 67 tests pass.
+- [x] Offer 5/10/20 examples per page, default 5, in both sections; changing size resets to page one.
+
+- [x] Fix broken "In a phrase" section layout on word detail cards (reported 12 Dec)
+- [x] Frequency source dropdown on the Frequency sort (drives order + card headers, Preferences default); Rank filter keeps its own independent source
+
+## Detail metadata and category position
+- [x] Move HSK into plain detail metadata before Part of speech, keeping only the value red.
+- [x] Keep the category label at the top immediately left of the bookmark, independently of wrapping pills; verified wide/narrow cards and view switching.
+
+## Narrow detail heading and missing classifications
+- [x] Match narrow detail-heading pinyin and translation to the Level/Topic value size; verified 情 at narrow/wide widths.
+- [x] Render Unclassified, Unspecified and Uncategorized labels consistently in grey italics across details, card metadata and shared filter choices.
+
+## Page counter jump control
+- [x] Remove the standalone Go to/target icon from shared library and small-grid pagination; open the existing jump form from the visible page counter with a plain-language hint. Shared tests pass and the library jump was verified in the browser.
+
+## Draw tab and phrase pagination verification
+- [x] Rename the shared detail-card Practice tab to Draw without changing its behavior; tests and browser verified.
+- [x] Verify both In a phrase pagination rows have no standalone Go to control: 请 shows 363 phrases, both counters open the form and both update to Page 2 of 73.
+
+## Switched-view actions
+- [x] Keep Similar glyphs available for single-glyph detail cards and selected views without remounting Draw; shared host footer stays mounted.
+- [x] Make both grid shortcuts reveal the exact selected-view record in its own library; Word → Character and Character → Word browser checks confirm correct cards, focus and unchanged switch history.
+
+## Word-view idiom removal
+- [x] Remove In an idiom from Word detail views; retain exact-entry phrase examples and lessons. Thirteen focused tests pass; browser-verified 爱's two Word phrases and retained Character idiom tab after switching.
+
+## Idiom forms and draw card polish
+- [x] Idiom detail: Simplified heading + Simplified/Traditional switch driving Draw, Decomposition, Etymology.
+- [x] Draw card: position on the pinyin line, no rank, chunked stroke progress.
+- [x] Disabled card tabs dim + strikethrough.
+
+## Phrase and idiom detail hero
+- [x] Smaller hanzi hero for phrase and idiom detail cards (idioms between phrase and word size); pinyin/audio and translation may wrap.
+- [x] Category tag + bookmark always keep their reserved top-right place on the hero's first line.
+- [x] Idiom source hint removed from the hero; sources stay in License information.
+- [x] Strokes section hint simplified; dataset names/versions kept only in License information.
+
+## Side menu
+- [x] Fold non-selected menu groups when the side menu would need a scrollbar.
+- [x] Recheck overflow when menu content grows without resizing its outer scroll box; restore expanded sections when enough space returns.
+
+## Page title marks
+- [x] Decorative Hanzi title mark (faint background on small screens) on Vocabulary (词语/成语/句子), Lessons (课), Sound chart (拼音), Tone pairs (声调), Tone changes (变调); games already had 记/写/听.
+- [x] Sound page title hints simplified; recording sources only in License information.
+
+## Keyboard hints
+- [x] Keyboard icon buttons removed from paging rows and detail cards; the shortcut hint (with a keyboard icon in its heading) shows on hovering the navigation arrows.
+- [x] Print sheet and Find similar (renamed from Similar glyphs, new scan-search icon also used for the Hanzi finder) moved to the end of the Trace | Recall row before the collapse arrow.
+- [x] Small screens: no Print sheet button in the Trace | Recall row.
+- [x] Detail heading: reading + translation drop below the hanzi when the audio icons would wrap; tag and bookmark stay top right.
+- [x] Usage 'In a…' tab row: same row height/gaps as the Trace | Recall row (owner, 2026-12-12)
+- [x] In a word small cards: 'Same as character' always in the bottom footer (header now carries the rank)
+- [x] In a word: URL-backed pagination, page sizes 10/20 (default 10)
+- [x] In a character / In a component detail lists: same 10/20 pagination
+
+## Lesson review cards
+- [x] Correct the shared lesson count label from “entrys” to “entries”; confirm this is presentation only, not a lesson-content error.
+- [x] Sort associated entries in lesson card grids only by the displayed preferred word frequency source; keep unranked associated entries last in that group and unmatched entries after the divider. Verified Vocabulary and Key expressions at 1456px/390px.
+- [x] In each lesson section containing grid cards only, place unmatched entries last with a simple divider between matched and unmatched groups; stable-order test passes.
+- [x] Keep pills/ranks in occupied small-card headers and use minimal side-by-side cards for unmatched Key expressions; verified at 1456px/390px with no page errors.
+- [x] Share the exact small word-card component with reference lists, including the chevron, audio, tile and exact record links.
+- [x] Match Key expressions to word or phrase small cards based on exact records.
+- [x] Match lesson Vocabulary entries to shared small word cards.

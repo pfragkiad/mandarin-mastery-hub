@@ -310,14 +310,14 @@ describe('character practice sections by mode', () => {
     rerender(<StrokesPage initialCharacter="学乙" focus={0} mode="trace"/>);
     const secondTile = () => (within(characterMenu()).getByRole('button', { name: /^Practice character 2/ }).closest('.word-strip-tile') as HTMLElement);
     // The dropdown retains the saved half-complete round when focus moves away.
-    await waitFor(() => expect(secondTile().querySelector<HTMLElement>('.word-strip-progress > span')?.style.width).toBe('50%'));
+    await waitFor(() => expect(secondTile().querySelector<HTMLElement>('.word-strip-progress')?.dataset['done']).toBe('1'));
     // Both reset controls live in the same playback row under the square.
     const resetAll = screen.getByRole('button', { name: 'Reset all characters' });
     expect(resetAll.closest('.writer-playback')).not.toBeNull();
     expect(screen.getByRole('button', { name: 'Reset character' }).closest('.writer-playback')).toBe(resetAll.closest('.writer-playback'));
     fireEvent.click(resetAll);
     // The other character's drawn stroke is gone and the live writer re-armed at its first stroke.
-    expect(secondTile().querySelector<HTMLElement>('.word-strip-progress > span')?.style.width).toBe('0%');
+    expect(secondTile().querySelector<HTMLElement>('.word-strip-progress')?.dataset['done']).toBe('0');
     expect(writer.quiz.mock.calls.at(-1)?.[0].quizStartStrokeNum).toBe(0);
     writer.create.mockReturnValue(writer);
   });
@@ -370,12 +370,12 @@ describe('Practice heading actions', () => {
     expect(document.querySelector('.practice-header .card-open-arrow')).toBeNull();
   });
 
-  it('keeps the print action in the footer row', () => {
+  it('puts Print sheet at the end of the Trace | Recall row, before the collapse arrow', () => {
     render(<StrokesPage initialCharacter="学" mode="trace"/>);
-    const footer = document.querySelector('.practice-layout > .detail-reference-row > .practice-footer-actions')!;
-    expect(footer).toHaveClass('word-detail-actions');
-    expect(footer.querySelector('button')?.textContent).toBe('Print sheet');
-    expect(document.querySelector('.practice-header .practice-print-action')).toBeNull();
+    const end = document.querySelector('.practice-mode-tabs .practice-row-end')!;
+    expect(end.querySelector('.practice-row-actions .practice-print-action')?.textContent).toBe('Print sheet');
+    expect(end.lastElementChild).toHaveClass('stroke-tabs-collapse');
+    expect(document.querySelector('.practice-footer-actions .practice-print-action')).toBeNull();
   });
 
   it('uses the shared record heading: hanzi with the identity pills on its line, then the reading and translation', () => {

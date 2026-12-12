@@ -9,20 +9,21 @@ import { UsageLabel } from './usage-label';
  * One source for the identity pills a Words/Phrases record wears, shared by the grid card's top
  * row and the word detail card's top-right corner so the two never drift.
  *
- * Inputs: `word` — the record; `traditional` — whether this group should render the Traditional
+ * Inputs: `word` — the record; `hsk` — false when detail facts show HSK instead;
+ * `traditional` — whether this group should render the Traditional
  * pill itself (the detail title already renders it from `script`, so the detail passes false).
  *
  * Order matches the grid card: merged HSK level/ID pill (China red), gold Radical #N pill for
  * one-character words that are sourced Kangxi radicals, Traditional, then a phrase's recorded
  * sentence style. Nothing renders for a part that is not recorded.
  */
-export function WordIdentityPills({ word, traditional = true }: { word: Word; traditional?: boolean }) {
-  const hsk = wordHskPill(word);
+export function WordIdentityPills({ word, traditional = true, hsk = true }: { word: Word; traditional?: boolean; hsk?: boolean }) {
+  const hskIdentity = hsk ? wordHskPill(word) : null;
   const radicalNumber = wordRadicalNumber(word.hanzi);
   const isPhrase = vocabularyKind(word) === 'phrase';
   const idiomRank = word.idiomMeta?.rank;
   return <>
-    {hsk && <span className="word-hsk-id hsk-level-pill" title={hsk.title}>{hsk.label}</span>}
+    {hskIdentity && <span className="word-hsk-id hsk-level-pill" title={hskIdentity.title}>{hskIdentity.label}</span>}
     {idiomRank != null && <UsageLabel rank={idiomRank} scale="idiom" compact title={`How often ${word.hanzi} appears in the THUOCL chengyu corpus.`}/>}
     {radicalNumber !== undefined && <RadicalPill number={radicalNumber} title="Sourced Kangxi radical identity of this character"/>}
     {traditional && word.script === 'Traditional' && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}

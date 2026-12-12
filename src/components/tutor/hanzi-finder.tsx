@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState, type PointerEvent as ReactPointer
 import { HintChar, useLessonHints } from './lesson-hints';
 import { SentenceHints } from './sentence-section';
 import { useNavigate } from '@tanstack/react-router';
-import { PenLine, Check, Eraser, Radio, Search, Undo2 } from 'lucide-react';
+import { ScanSearch, Check, Eraser, Radio, Search, Undo2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { findMatches, findSubStrokeMatches, FINDER_CAP_OPTIONS, FINDER_MIN_SCORE, loadFinderIndex, referenceDrawing, type FinderIndex, type FinderStroke } from '@/lib/hanzi-finder';
 import { finderDestination, finderRecord, FINDER_SCOPES, type FinderScope } from '@/lib/hanzi-finder-records';
@@ -259,7 +259,7 @@ export function FinderHitTile({ hit, onOpen, onSimilar }: { hit: FinderHit; onOp
     <span className={`accuracy-grade accuracy-grade-${accuracyGrade(hit.score)} finder-hit-score`}>{hit.score}%</span>
     {/* The pen is a sibling of both open buttons (a button cannot hold another) and is
         pinned to the header's right edge, so it never shares the card's clickable target. */}
-    <button type="button" className="finder-hit-similar" title={`Find similar to ${hit.glyph}`} aria-label={`Find similar to ${hit.glyph}`} onClick={onSimilar}><PenLine size={16} aria-hidden="true"/></button>
+    <button type="button" className="finder-hit-similar" title={`Find similar to ${hit.glyph}`} aria-label={`Find similar to ${hit.glyph}`} onClick={onSimilar}><ScanSearch size={16} aria-hidden="true"/></button>
     {/* With "Glyph quick cards" on, the character box is a hint target (the same quick card as
         the library grids) instead of an open button; the reading/meaning block below still
         opens the glyph's card, so the record stays one click away. */}

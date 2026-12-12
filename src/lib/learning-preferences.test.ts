@@ -3,7 +3,7 @@
 // must show the sound-wave link beside every glyph card's speaker. Only an
 // explicit stored `false` hides it, so the default can never drift to hidden.
 import { describe, expect, it } from 'vitest';
-import { defaultPreferences, practiceProgressPicture, PRACTICE_PROGRESS_PICTURE_MIN, PRACTICE_PROGRESS_PICTURE_MAX } from './learning-preferences';
+import { defaultPreferences, vocabularySort, practiceProgressPicture, PRACTICE_PROGRESS_PICTURE_MIN, PRACTICE_PROGRESS_PICTURE_MAX } from './learning-preferences';
 
 describe('universal study defaults', () => {
   it('enables Glyph quick cards for first visits', () => {
@@ -16,6 +16,25 @@ describe('universal study defaults', () => {
   });
   it('keeps an explicitly saved quick-card choice', () => {
     expect({ ...defaultPreferences, gridHints: false }.gridHints).toBe(false);
+  });
+});
+
+describe('default Vocabulary sort order', () => {
+  it('opens Words by HSK index when selected in Preferences', () => {
+    expect(vocabularySort(undefined, 'hsk', 'word')).toBe('hsk');
+  });
+  it('preserves frequency order for older saved preferences and reset defaults', () => {
+    expect(vocabularySort(undefined, defaultPreferences.wordSort, 'word')).toBe('rank');
+  });
+  it('lets an explicit frequency selection override the HSK default', () => {
+    expect(vocabularySort('rank', 'hsk', 'word')).toBe('rank');
+  });
+  it('lets an explicit HSK selection override the frequency default', () => {
+    expect(vocabularySort('hsk', 'rank', 'word')).toBe('hsk');
+  });
+  it('does not change phrase and idiom defaults', () => {
+    expect(vocabularySort(undefined, 'hsk', 'phrase')).toBe('rank');
+    expect(vocabularySort(undefined, 'hsk', 'idiom')).toBe('rank');
   });
 });
 

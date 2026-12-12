@@ -1,9 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { glyphRadicalLinks } from '@/lib/glyph-presentation';
-import { openDetailsHint } from '@/lib/tile-hints';
 import { Link } from '@tanstack/react-router';
-import { ChevronRight, Puzzle, ScrollText } from 'lucide-react';
-import { Button } from '@/components/ui/button';
+import { Puzzle, ScrollText } from 'lucide-react';
 import { libraryEntries, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
 import { characterWords, glyphUsage, glyphParentCharactersGSource, radicalParentCharacters } from '@/lib/glyph-usage';
 import { idiomsForCharacter, loadIdioms } from '@/lib/idioms';
@@ -11,7 +9,7 @@ import type { Word } from '@/lib/mandarin';
 import { useWorkspace } from './workspace';
 import { MeaningText } from './meaning-text';
 import { SentenceExample } from './sentence-example';
-import { MoreExamples, SentenceHints, SentenceSection, ExampleCardMeta, useSentenceSectionLayout } from './sentence-section';
+import { MoreExamples, SentenceHints, SentenceSection, ExampleCardMeta } from './sentence-section';
 import { wordHskPill } from './word-identity-pills';
 import { ExamplePronunciation } from './example-pronunciation';
 import { MultiReadingSpeakers, isMultiReading } from './reading-speakers';
@@ -22,18 +20,13 @@ import { SectionPlaceholder } from './section-placeholder';
 import { loadCharacterHskExample, type CharacterHskExample } from '@/lib/character-hsk-examples';
 import { isLearningExample, loadCharacterTatoebaExample, ownSentencePinyin, type CharacterTatoebaExample } from '@/lib/character-tatoeba-examples';
 import { TatoebaSentenceSource, tatoebaSentenceHasNote } from './tatoeba-sentence-source';
-import { ExpandableCharacterGrid } from './expandable-character-grid';
-import { SmallGridMeaning } from './small-grid-meaning';
-import { SoundExampleGlyph } from './sound-example-glyph';
-import { CopyHanzi } from './copy-hanzi';
+import { PagedExamples } from './paged-examples';
 import { sectionIcons } from '@/lib/section-icons';
-import { wordTileFit } from './word-card';
+import { WordSmallCard } from './word-small-card';
 import { ExampleSection } from './example-tabs';
 import { CharacterSmallCard } from './character-small-card';
 import { pairScriptForms } from '@/lib/syllable-characters';
-import { DetailExampleReference } from './detail-example-reference';
 import { componentCharacterExamples, exactGlyphFirst, isExactGlyphExample, radicalComponentExamples } from './exact-glyph-examples';
-import { toSentenceWord } from './use-sentence-words';
 
 /** Characters-only word bank from the live workspace. Shared small cards keep
  * exact vocabulary links and whole-word audio independent of character hints;
@@ -41,7 +34,10 @@ import { toSentenceWord } from './use-sentence-words';
 export function CharacterWordsSection({ entry }: { entry: LibraryEntry }) {
   // Standalone section fixtures omit readiness and represent an already-loaded bank;
   // the real WorkspaceProvider always supplies the exact source flags.
-  const { items, preferences, ensureVocabulary, vocabularyReady = true } = useWorkspace();
+  const { items, preferences, ensureVocabulary, vocabularyReady = true, ensureWordFrequency } = useWorkspace();
+  // Card headers show each word's recorded rank in the learner's preferred word source; the
+  // table loads lazily and missing forms read as unranked, never a substituted rank.
+  useEffect(() => { ensureWordFrequency?.(); }, [ensureWordFrequency]);
   // Character detail pages can be opened directly (or hard-refreshed) before
   // any Vocabulary screen has loaded the full word bank.
   useEffect(() => { ensureVocabulary?.(); }, [ensureVocabulary]);
@@ -49,24 +45,10 @@ export function CharacterWordsSection({ entry }: { entry: LibraryEntry }) {
   const WordsIcon = sectionIcons.Words;
   return <ExampleSection id="word" label="In a word" icon={WordsIcon} count={vocabularyReady ? matches.length : undefined}>
     {!matches.length ? <p className="library-note">No recorded words yet.</p> : <SentenceHints backLabel={entry.hanzi}>
-      <ExpandableCharacterGrid key={entry.id} initialCount={6} cards={matches.map(word => {
-        const hsk = wordHskPill(word);
-        const hint = openDetailsHint(word.hanzi, 'word');
-        const own = toSentenceWord(word);
+      <PagedExamples key={entry.id} kind="word" label="Word examples" searchTexts={matches.map(word => `${word.hanzi} ${word.pinyin ?? ''} ${word.meaning ?? ''}`)} cards={matches.map(word => {
         const same = isExactGlyphExample(entry.hanzi, word.hanzi);
         const ownerKind = entry.id.startsWith('Components:') ? 'component' : entry.id.startsWith('Radicals:') ? 'radical' : 'character';
-        return <div className={`glyph-usage-example glyph-parent-card${same ? ' is-exact-glyph' : ''}`} key={word.id}>
-          <ExampleCardMeta identity={<>{hsk ? <span className="word-hsk-id hsk-level-pill" title={hsk.title}>{hsk.label}</span> : <UsageLabel rank={null} compact/>}{same && <span className="example-card-topic exact-glyph-label">Same as {ownerKind}</span>}</>} link={<Link to="/vocabulary" search={{ tab: 'word', word: word.id }} resetScroll={false} className="detail-arrow-link small-card-target" title={hint} aria-label={hint}><ChevronRight aria-hidden="true"/></Link>}/>
-          <DetailExampleReference>
-            <span className="pinyin-character-glyphs word-example-glyphs" style={wordTileFit(word.hanzi).style}>{Array.from(word.hanzi).map((glyph, index) => <SoundExampleGlyph key={index} glyph={glyph} word={own} className={word.script === 'Traditional' ? 'traditional-character' : ''} fallback={<Button asChild variant="ghost" className={`decomposition-glyph${word.script === 'Traditional' ? ' traditional-character' : ''}`}><Link to="/vocabulary" search={{ tab: 'word', word: word.id }} resetScroll={false} title={hint}><strong lang="zh-CN">{glyph}</strong></Link></Button>}/>)}<CopyHanzi text={word.hanzi}/></span>
-            <span className="glyph-usage-facts">
-              {preferences.pinyin && word.pinyin && <span className="glyph-usage-facts-row"><span className="example-pinyin-row"><span className="pinyin">{word.pinyin}</span><ExamplePronunciation request={{ text: word.hanzi, reading: word.pinyin, audio: word.audio ?? null }} label={word.hanzi}/></span></span>}
-              <SmallGridMeaning text={word.meaning}/>
-            </span>
-          </DetailExampleReference>
-          {/* Shown instead of the header note when this row has no header line (see CharacterSmallCard). */}
-          {same && <p className="small-card-same-footer exact-glyph-label">Same as {ownerKind}</p>}
-        </div>;
+        return <WordSmallCard key={word.id} word={word} {...(same ? { sameLabel: `Same as ${ownerKind}` } : {})}/>;
       })}/>
     </SentenceHints>}
   </ExampleSection>;
@@ -184,12 +166,12 @@ export function GlyphUsageExamples({ entry, kind, familyGlyph }: { entry: Librar
   // While the BabelStone sidecars load (up to ~20s on a first component card), show a pulsing
   // placeholder in the section's own shape; once loaded with no sourced parent characters, hide
   // the whole "In a character" section (owner choice).
-  const parentGrid = (rows: LibraryEntry[], targetKind: 'Characters' | 'Components') => <SentenceHints backLabel={entry.hanzi}><ExpandableCharacterGrid key={`${targetKind}:${entry.id}:${familyGlyph ?? ''}:${preferences.includeTraditional}`} initialCount={6} cards={pairScriptForms(rows).map(({ key, forms }) => {
+  const parentGrid = (rows: LibraryEntry[], targetKind: 'Characters' | 'Components') => { const pairs = pairScriptForms(rows); return <SentenceHints backLabel={entry.hanzi}><PagedExamples key={`${targetKind}:${entry.id}:${familyGlyph ?? ''}:${preferences.includeTraditional}`} kind={targetKind === 'Characters' ? 'character' : 'component'} label={targetKind === 'Characters' ? 'Character examples' : 'Component examples'} searchTexts={pairs.map(({ forms }) => forms.map(form => `${form.hanzi} ${form.pinyin} ${form.meaning}`).join(' '))} cards={pairs.map(({ key, forms }) => {
       // A simplified ↔ traditional pair with the same translation and reading shares one card.
       const parent = forms[0]!;
       const same = forms.some(form => isExactGlyphExample(entry.hanzi, form.hanzi));
       return <CharacterSmallCard key={key} entry={parent} partners={forms.slice(1)} kind={targetKind} sameLabel={same ? `Same as ${kind === 'Components' ? 'component' : kind === 'Radicals' ? 'radical' : 'character'}` : undefined}/>;
-    })}/></SentenceHints>;
+    })}/></SentenceHints>; };
   if (kind === 'Components' || kind === 'Radicals') return <>
     <ExampleSection id="character" label="In a character" icon={Puzzle} count={loadedParents === null ? undefined : parents.length}>
       {loadedParents === null ? <SectionPlaceholder heading={null} label="In a character" shape="tiles"/> : parentGrid(parents, 'Characters')}
@@ -221,7 +203,7 @@ export function GlyphUsageExamples({ entry, kind, familyGlyph }: { entry: Librar
       <SentenceExample smallCard heading="" sentence={tatoeba.sentence} pinyin={tatoebaReadingFor ? ownSentencePinyin(tatoeba.sentence, tatoebaReadingFor) : undefined} translation={tatoeba.translation} sourceDetails={tatoebaSentenceHasNote(tatoeba) ? <TatoebaSentenceSource example={tatoeba}/> : undefined}/>
     </div>);
   return <SentenceSection hanzi={entry.hanzi} count={fallbackLoading ? undefined : sentenceExamples.length}>
-    {sentenceExamples.length > 0 ? <MoreExamples key={entry.id} examples={sentenceExamples} initialCount={2}/> : fallbackLoading ? <SectionPlaceholder heading={null} label="In a phrase" shape="cards" rows={2}/> : null}
+    {sentenceExamples.length > 0 ? <MoreExamples key={entry.id} examples={sentenceExamples}/> : fallbackLoading ? <SectionPlaceholder heading={null} label="In a phrase" shape="cards" rows={2}/> : null}
   </SentenceSection>;
 }
 
@@ -242,16 +224,16 @@ export function WrittenFormIdiomsSection({ entry }: { entry: { id: string; hanzi
     return () => { cancelled = true; };
   }, []);
   const matches = useMemo(() => (idioms ? idiomsForCharacter(idioms, entry.hanzi, entry.script, Infinity) : []), [idioms, entry.hanzi, entry.script]);
-  const sectionRef = useSentenceSectionLayout(entry.id, matches);
-  return <ExampleSection id="idiom" label="In an idiom" icon={ScrollText} count={idioms === null ? undefined : matches.length} sectionRef={sectionRef} className="glyph-usage-section sentence-section idiom-examples-section">
+  return <ExampleSection id="idiom" label="In an idiom" icon={ScrollText} count={idioms === null ? undefined : matches.length} className="glyph-usage-section sentence-section idiom-examples-section">
     {idioms === null ? <SectionPlaceholder heading={null} label="In an idiom" shape="cards" rows={2}/> : <SentenceHints backLabel={entry.hanzi}>
-      <ExpandableCharacterGrid key={entry.id} initialCount={2} layout="list" label="All idiom examples" searchTexts={matches.map(idiom => `${idiom.hanzi} ${idiom.idiomMeta?.traditional ?? ''} ${idiom.pinyin} ${idiom.meaning}`)} cards={matches.map(idiom => {
+      <PagedExamples key={entry.id} kind="idiom" label="Idiom examples" searchTexts={matches.map(idiom => `${idiom.hanzi} ${idiom.idiomMeta?.traditional ?? ''} ${idiom.pinyin} ${idiom.meaning}`)} cards={matches.map(idiom => {
         const showTrad = entry.script === 'Traditional' && Boolean(idiom.idiomMeta?.traditional?.includes(entry.hanzi));
         const display = showTrad ? (idiom.idiomMeta?.traditional ?? idiom.hanzi) : idiom.hanzi;
         return <div className="glyph-usage-example glyph-parent-card detail-sentence-card" key={idiom.id}>
           <ExampleCardMeta identity={<UsageLabel rank={idiom.idiomMeta?.rank ?? null} scale="idiom" compact title={`How often ${idiom.hanzi} appears in the THUOCL chengyu corpus.`}/>}/>
           <SentenceExample
             smallCard
+            smallCardLayout="side"
             heading=""
             sentence={display}
             pinyin={idiom.pinyin}

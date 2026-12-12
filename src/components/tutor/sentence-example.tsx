@@ -1,4 +1,4 @@
-import { useId, useMemo, useState, type ReactNode } from 'react';
+import { useMemo, useState, type ReactNode } from 'react';
 import { Link } from '@tanstack/react-router';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { MeaningText } from './meaning-text';
@@ -13,11 +13,9 @@ import { alignSentence, pinyinWordGuard } from '@/lib/phrase-pinyin-align';
 import { useSyllableInventory } from './use-syllable-inventory';
 import { useSentenceWords } from './use-sentence-words';
 import { SourceInfo } from './source-info';
-import { DetailExampleReference } from './detail-example-reference';
 import { SentenceStylePill } from './word-identity-pills';
 import { learnerNote } from '@/lib/learner-note';
 import { CopyHanzi } from './copy-hanzi';
-import { spokenPinyin, useSpokenRange, wrapSpoken } from './spoken-word';
 
 /**
  * One recorded example sentence: pinyin line with its speaker, the hanzi line
@@ -32,20 +30,15 @@ import { spokenPinyin, useSpokenRange, wrapSpoken } from './spoken-word';
  * for such sentences. The pairing is presentation only and fails closed — on any
  * count mismatch or ambiguous split the sentence renders plain, with no pairing.
  *
- * Spoken word: while browser speech (never a recording) reads this sentence, the word being
- * said gets one border around its characters and one around its pinyin (spoken-word.tsx),
- * following the speech engine's own word positions widened to the identified words. Hover
- * stays per character in grey, so the two are never confused.
- *
  * On a lesson page (LessonHintsProvider) characters become lesson hint targets instead of
  * links while hints are on, and plain text while they are off; pairing works either way.
  *
  * `smallCard` is the static In a phrase / In an idiom presentation: it reuses the
- * DetailExampleReference tile/facts body and central small-card typography, puts the
+ * shared tile/facts body and central small-card typography, puts the
  * complete Hanzi example in one bordered box, and renders no direct record links;
  * the existing universal character quick-card hints still work on its Hanzi.
  */
-export function SentenceExample({ sentence, pinyin, translation, note, heading = 'IN A PHRASE', onNavigate, audioRequest, sourceDetails, identity, smallCard = false }: { sentence: string; pinyin?: string | undefined; translation?: string; note?: string | null | undefined; heading?: string; onNavigate?: () => void; audioRequest?: AudioRequest; sourceDetails?: ReactNode; identity?: ReactNode; smallCard?: boolean }) {
+export function SentenceExample({ sentence, pinyin, translation, note, heading = 'IN A PHRASE', onNavigate, audioRequest, sourceDetails, identity, smallCard = false, smallCardLayout = 'stacked' }: { sentence: string; pinyin?: string | undefined; translation?: string; note?: string | null | undefined; heading?: string; onNavigate?: () => void; audioRequest?: AudioRequest; sourceDetails?: ReactNode; identity?: ReactNode; smallCard?: boolean; smallCardLayout?: 'stacked' | 'side' }) {
   const { preferences } = useWorkspace();
   const hints = useLessonHints();
   // Pairing state: the index of the hovered/focused pair, or null. Both sides
@@ -78,15 +71,6 @@ export function SentenceExample({ sentence, pinyin, translation, note, heading =
     }
     return (pair: number) => keys.get(pair) ?? pair;
   }, [pairing, words, sentence]);
-  // Spoken-word highlight: only this card's own speaker lights it, and only when the
-  // spoken text is exactly the sentence shown.
-  const spokenOwner = useId();
-  const wordGroups = useMemo(() => {
-    let id = 0; let prev: unknown = null;
-    return Array.from(sentence).map((_, i) => { const w = words[i] ?? null; if (!w) { prev = null; return null; } if (w !== prev) { id++; prev = w; } return id; });
-  }, [words, sentence]);
-  const spokenRange = useSpokenRange(sentence, spokenOwner, wordGroups);
-  const spokenPairs = useMemo(() => new Set((spokenRange && pairing ? pairing.glyphPairs.slice(spokenRange[0], spokenRange[1]) : []).filter((p): p is number => p != null)), [spokenRange, pairing]);
   const pairHandlers = (pair: number) => {
     const key = pairKey(pair);
     return {
@@ -118,14 +102,13 @@ export function SentenceExample({ sentence, pinyin, translation, note, heading =
     ? <>{sourceDetails}{noteInfo}{identity}{headingLabel}</>
     : null;
   const pinyinLine = showPinyinLine ? <span className="pinyin sentence-pinyin">
-    {pairing && spokenPairs.size ? <span>{spokenPinyin(pairing.tokens, spokenPairs, (piece, key) => <span key={key} className={`sentence-syllable${pairClass(piece.pair)}`} {...pairHandlers(piece.pair!)}>{piece.text}</span>)}</span>
-    : pairing ? <span>{pairing.tokens.map((t, i) => <span key={i}>
+    {pairing ? <span>{pairing.tokens.map((t, i) => <span key={i}>
       {i > 0 && ' '}
       {t.leading}
       {t.pieces.map((piece, p) => piece.pair == null ? <span key={p}>{piece.text}</span> : <span key={p} className={`sentence-syllable${pairClass(piece.pair)}`} {...pairHandlers(piece.pair)}>{piece.text}</span>)}
       {t.trailing}
     </span>)}</span> : <span>{pinyin}</span>}
-    <ExamplePronunciation request={audioRequest ?? { text: sentence, reading: pinyin ?? null, audio: null }} label={`sentence ${sentence}`} spokenOwner={spokenOwner}/>
+    <ExamplePronunciation request={audioRequest ?? { text: sentence, reading: pinyin ?? null, audio: null }} label={`sentence ${sentence}`}/>
     {/* Source details, the note's (i), HSK identity and recorded style stay together
         at the reading's right edge, including on small phrase cards. */}
     {accessories && <span className="sentence-card-tail">{accessories}</span>}
@@ -146,12 +129,14 @@ export function SentenceExample({ sentence, pinyin, translation, note, heading =
       ? <Link key={i} to="/characters" search={dest} className={`sentence-char${pairClass(pair)}`} title={openDetailsHint(ch, dest.tab)} onClick={onNavigate} {...(pair !== undefined ? pairHandlers(pair) : {})}>{ch}</Link>
       : <span key={i} className={pair !== undefined ? `sentence-char-plain${pairClass(pair)}` : undefined} {...(pair !== undefined ? pairHandlers(pair) : {})}>{ch}</span>;
   });
-  const glyphs = spokenRange ? wrapSpoken(glyphNodes, spokenRange[0], spokenRange[1]) : glyphNodes;
+  const glyphs = glyphNodes;
   // The translation ends with the pinyin's terminal mark (. ! ?) — display rule
   // from alignSentenceEnding; the recorded text is never rewritten.
   const translated = translation ? (pinyin ? alignSentenceEnding(pinyin, translation) : translation) : undefined;
 
-  if (smallCard) return <DetailExampleReference className="sentence detail-sentence-example">
+  // Phrase cards always stack; idioms use natural side-by-side wrapping. Neither
+  // layout probes text sizes on hover, resize or scroll; CSS owns variable heights.
+  if (smallCard) return <div className={`glyph-usage-reference detail-example-reference sentence detail-sentence-example sentence-layout-${smallCardLayout}`}>
     {/* One copy stamp for the whole example: it copies the exact Hanzi shown in the box. */}
     <div className="sentence-hanzi-row sentence-example-glyphs"><p className="sentence-hanzi" lang="zh-CN">{glyphs}</p><CopyHanzi text={sentence}/></div>
     <span className="sentence-reading glyph-usage-facts">
@@ -162,7 +147,7 @@ export function SentenceExample({ sentence, pinyin, translation, note, heading =
       {translated && <span className="glyph-usage-meaning sentence-meaning"><MeaningText text={translated} sentence/></span>}
     </span>
     {visibleNote && <p className="sentence-note-footer">{visibleNote}</p>}
-  </DetailExampleReference>;
+  </div>;
 
   {/* Line order follows the shared sentence pattern: hanzi first, then a row holding
       the pinyin with its speaker and the translation. The row wraps, so the translation

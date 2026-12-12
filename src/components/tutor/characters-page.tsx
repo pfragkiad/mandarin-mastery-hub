@@ -30,11 +30,11 @@ import { Link } from '@tanstack/react-router';
 import { Search, Volume2, GitBranch, Quote, Puzzle } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { babelStoneId, parseBabelStoneId, parseUnicodeGraphicalId, unicodeCodePointLabel, unicodeGraphicalId } from '@/lib/babelstone-components';
-import { useRecordGridAction } from './record-grid-action';
+import { guestGridTarget, useRecordGridAction } from './record-grid-action';
 import { BabelStoneCard, BabelStoneDetail, filterBabelStoneItems, sortGraphicalItems, UnicodeGraphicalDetail, useBabelStoneItems, type GraphicalItem } from './babelstone-library';
 import { Tabs, TabsContent } from '@/components/ui/tabs';
 import { Tooltip, TooltipTrigger, TooltipContent } from '@/components/ui/tooltip';
-import { usageGroups, usageGroupLabel, usagePercentage, formatUsagePercentage, usageRank, parseGameUsageFilter, usageRankMaximum, usageOrder, parseRankSource, kindRankSource, exposureTopPercent, exposureFrequencyBand, exposureFrequencyHint, usageGroupFor, type RankSource } from '@/lib/usage-frequency';
+import { RANK_SOURCES, sortByUsage, usageGroups, usageGroupLabel, usagePercentage, formatUsagePercentage, usageRank, parseGameUsageFilter, usageRankMaximum, usageOrder, parseRankSource, kindRankSource, exposureTopPercent, exposureFrequencyBand, exposureFrequencyHint, usageGroupFor, type RankSource } from '@/lib/usage-frequency';
 import { FrequencySources, FrequencySourcesLabel, WrittenRankBar } from './frequency-sources';
 import { parseRankRange, rankRangeLabel } from '@/lib/rank-range';
 import { formatStrokeRangeLabel } from '@/lib/stroke-range';
@@ -49,8 +49,7 @@ import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { useWorkspace } from './workspace';
 import { DetailCardPlaceholder } from './section-placeholder';
 import { GuestTop, RadicalKindSwitch, RecordKindSwitch, useGuestView, type GuestFaces } from './record-kind-switch';
-import { CardSideRail, CardSourceAction, CardTopMeta, DetailBookmark, DetailExtraActions, RecordCardFooter } from './record-card-footer';
-import { finderCoversGlyph } from '@/lib/hanzi-finder-records';
+import { CardSideRail, CardSourceAction, CardTopMeta, DetailBookmark, DetailWebAction, FindSimilarAction, RecordCardFooter } from './record-card-footer';
 import { TileSpeaker } from './tile-speaker';
 import { CharacterWordsSection, CharacterIdiomsSection, GlyphUsageExamples, useGSourceParents } from './glyph-usage';
 import { ExampleTabs } from './example-tabs';
@@ -359,7 +358,7 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource, gues
         viewed as another entry of the same character, that entry's (GuestTop). One fixed slot,
         so the tabs rendered after it are never remounted by a switch. */}
     {hosted ? <GuestTop view={hosted} fallback={<DetailCardPlaceholder/>} faces={{ cardKey: heading.id, decomposition: cardDecomposition !== null, etymology: cardEtymology.available, recallRevealed, onUsageEmpty: setHostedUsageEmpty }}/> : <>
-    <RecordDetailTitle hideCopy={recall} stateControl={<DetailBookmark hanzi={entry.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(bookmarkId)}/>} glyphContent={recall && !recallComplete ? <span className="practice-title-glyph is-blurred" aria-hidden="true">{kind === 'Radicals' ? shownGlyph(entry.hanzi) : entry.hanzi}</span> : kind !== 'Strokes' ? <SentenceHints backLabel={entry.hanzi}><DetailGlyphHint glyph={entry.hanzi} display={kind === 'Radicals' ? shownGlyph(entry.hanzi) : entry.hanzi}/></SentenceHints> : undefined} glyphAside={mnemonic && !recall ? <MnemonicPreview mnemonic={mnemonic} labelled={mnemonic.glyph !== entry.hanzi} facts={detailMnemonicFacts} family={kind === 'Radicals' && !substituteSelected ? radicalMnemonicFamily(heading, preferences.slow, setAudioError, { glyph: entry.hanzi, facts: detailMnemonicFacts }) : undefined}/> : undefined} hanzi={kind === 'Radicals' ? shownGlyph(entry.hanzi) : entry.hanzi} source={sourceNote} pill={kind === 'Radicals' && kangxiNumber ? <><span className="word-hsk-id" title="Official Kangxi radical index">Radical #{kangxiNumber}</span>{/* The kind label joins the number only when this form has other entries to switch to. */}<RadicalKindSwitch glyph={entry.hanzi} id={entry.id}/></> : kind === 'Characters' || kind === 'Components' ? <>{/* Characters and Components detail cards always name their own kind; a sourced radical identity (and Traditional, added by RecordDetailTitle) is only an additional pill beside it. */}{kangxiNumber ? <span className="word-hsk-id" title="Official Kangxi radical index">Radical #{kangxiNumber}</span> : null}<RecordKindSwitch glyph={entry.hanzi} label={kind === 'Components' ? 'Component' : info.label} current={{ id: entry.id, kind }}/></> : kind === 'Strokes' ? /* Like every other card, a stroke names its kind in the top-right pill, not in a facts column. */ <span className="practice-kind">{info.label}</span> : undefined}  glyphClassName={recall && !recallComplete ? '' : radicalTitleInk || glyphTitleInk(entry, kind)} formSwitch={radicalSwitch ?? scriptSwitch} pinyin={fallback ? fallback.pinyin : info.componentName ? `Component name · ${info.reading}` : info.reading} pinyinFallback={fallback ? '' : info.readingFallback} meaning={kind === 'Radicals' && form && fallback ? `${fallback.meaning}; component form of ${fallback.headingGlyph}` : kind === 'Radicals' && form ? radicalVariantMeaning(entry.hanzi, info.meaning, heading.kangxiIndex) ?? info.meaning : kind === 'Components' && fallback?.meaning ? (/component form of/i.test(info.meaning) ? info.meaning : `${fallback.meaning}; ${info.meaning}`) : kind === 'Components' ? stripKangxiLabel(info.meaning) : shownMeaning} script={entry.script} readingsInMeaning={readingsInMeaning} meaningContent={perReading ? <ReadingMeanings items={perReading.map(item => ({ ...item, parts: kind === 'Radicals' ? null : meaningPointers(entry.hanzi, entry.meaning, item.meaning, item.reading) }))} speaker={readingsInMeaning && spoken ? reading => <><GlyphReadingSpeaker spoken={spoken} reading={reading} variant="header" onError={setAudioError}/><SoundChartLink reading={reading} from={entry.hanzi} variant="header"/></> : undefined}/> : pointedMeaning ? <PointedMeaning parts={pointedMeaning}/> : undefined} pinyinContent={spoken && reading && isMultiReading(reading) ? <MultiReadingSpeakers spoken={spoken} reading={reading} variant="header" prefix={!fallback && info.componentName ? 'Component name · ' : undefined} onError={setAudioError} chartFrom={kind !== 'Strokes' ? entry.hanzi : undefined}/> : undefined} audio={<Button variant="ghost" size="icon" className={recording ? '' : 'audio-tts-only'} disabled={!audioAvailable} aria-label={audioAvailable ? `Listen to ${spoken ?? entry.hanzi}` : `No audio available for ${spoken ?? entry.hanzi}`} title={audioAvailable ? recording ? 'Listen to pronunciation' : 'Browser speech · no recording for this character' : undefined} onClick={listen}><Volume2/></Button>}
+    <RecordDetailTitle hideCopy={recall} stateControl={<DetailBookmark hanzi={entry.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(bookmarkId)}/>} glyphContent={recall && !recallComplete ? <span className="practice-title-glyph is-blurred" aria-hidden="true">{kind === 'Radicals' ? shownGlyph(entry.hanzi) : entry.hanzi}</span> : kind !== 'Strokes' ? <SentenceHints backLabel={entry.hanzi}><DetailGlyphHint glyph={entry.hanzi} display={kind === 'Radicals' ? shownGlyph(entry.hanzi) : entry.hanzi}/></SentenceHints> : undefined} glyphAside={mnemonic && !recall ? <MnemonicPreview mnemonic={mnemonic} labelled={mnemonic.glyph !== entry.hanzi} facts={detailMnemonicFacts} family={kind === 'Radicals' && !substituteSelected ? radicalMnemonicFamily(heading, preferences.slow, setAudioError, { glyph: entry.hanzi, facts: detailMnemonicFacts }) : undefined}/> : undefined} hanzi={kind === 'Radicals' ? shownGlyph(entry.hanzi) : entry.hanzi} source={sourceNote} pill={kangxiNumber ? <span className="word-hsk-id" title="Official Kangxi radical index">Radical #{kangxiNumber}</span> : undefined} category={kind === 'Radicals' ? <RadicalKindSwitch glyph={entry.hanzi} id={entry.id}/> : kind === 'Characters' || kind === 'Components' ? <RecordKindSwitch glyph={entry.hanzi} label={kind === 'Components' ? 'Component' : info.label} current={{ id: entry.id, kind }}/> : kind === 'Strokes' ? <span className="practice-kind">{info.label}</span> : undefined}  glyphClassName={recall && !recallComplete ? '' : radicalTitleInk || glyphTitleInk(entry, kind)} formSwitch={radicalSwitch ?? scriptSwitch} pinyin={fallback ? fallback.pinyin : info.componentName ? `Component name · ${info.reading}` : info.reading} pinyinFallback={fallback ? '' : info.readingFallback} meaning={kind === 'Radicals' && form && fallback ? `${fallback.meaning}; component form of ${fallback.headingGlyph}` : kind === 'Radicals' && form ? radicalVariantMeaning(entry.hanzi, info.meaning, heading.kangxiIndex) ?? info.meaning : kind === 'Components' && fallback?.meaning ? (/component form of/i.test(info.meaning) ? info.meaning : `${fallback.meaning}; ${info.meaning}`) : kind === 'Components' ? stripKangxiLabel(info.meaning) : shownMeaning} script={entry.script} readingsInMeaning={readingsInMeaning} meaningContent={perReading ? <ReadingMeanings items={perReading.map(item => ({ ...item, parts: kind === 'Radicals' ? null : meaningPointers(entry.hanzi, entry.meaning, item.meaning, item.reading) }))} speaker={readingsInMeaning && spoken ? reading => <><GlyphReadingSpeaker spoken={spoken} reading={reading} variant="header" onError={setAudioError}/><SoundChartLink reading={reading} from={entry.hanzi} variant="header"/></> : undefined}/> : pointedMeaning ? <PointedMeaning parts={pointedMeaning}/> : undefined} pinyinContent={spoken && reading && isMultiReading(reading) ? <MultiReadingSpeakers spoken={spoken} reading={reading} variant="header" prefix={!fallback && info.componentName ? 'Component name · ' : undefined} onError={setAudioError} chartFrom={kind !== 'Strokes' ? entry.hanzi : undefined}/> : undefined} audio={<Button variant="ghost" size="icon" className={recording ? '' : 'audio-tts-only'} disabled={!audioAvailable} aria-label={audioAvailable ? `Listen to ${spoken ?? entry.hanzi}` : `No audio available for ${spoken ?? entry.hanzi}`} title={audioAvailable ? recording ? 'Listen to pronunciation' : 'Browser speech · no recording for this character' : undefined} onClick={listen}><Volume2/></Button>}
       // Beside the speaker: this exact reading's Sound chart card (Glyphs only, never Strokes).
       chartLink={kind !== 'Strokes' && reading ? <SoundChartLink reading={reading} from={entry.hanzi} variant="header"/> : undefined}/>
     {audioError && <p role="status" className="library-note">{audioError}</p>}
@@ -394,10 +393,11 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource, gues
     {unified && !guest && <CardFaces view={view} etymology={cardEtymology}
       decomposition={cardDecomposition ? { info: null, body: <div className="decomposition-section"><CharacterDecomposition character={entry.hanzi} tree={cardDecomposition.root} source={cardDecomposition.source} status={cardDecomposition.status}/></div> } : null}/>}
     {/* Practice face + footer (StrokesPage `embedded`): the writing card and its Strokes drawer
-        show on Practice only; the footer leads with Print sheet, then Similar glyphs and Web search. */}
+        show on Practice only; Print sheet and Find similar end the Trace | Recall row; the footer holds Web search. */}
     {unified && !guest && <StrokesPage initialCharacter={entry.hanzi} family={form ? heading.kangxiIndex : undefined} variant={form?.key} mode={card.mode} onModeChange={card.setMode}
       embedded={{ view, cardKey: heading.id, component: kind === 'Components', onRecallRevealed: setRecallRevealed, decomposition: null, etymology: null,
-        footer: <DetailExtraActions hanzi={entry.hanzi} similar={finderCoversGlyph(entry.hanzi) ? entry.hanzi : undefined} internetSearch={kind === 'Characters' && preferences.cardExamplesLinks === true ? externalExampleSources(entry.hanzi)[0] : undefined}/> }}/>}
+        rowActions: <FindSimilarAction similar={entry.hanzi}/>,
+        footer: ((hosted?.kind === 'word' || (hosted?.kind === 'glyph' ? hosted.library === 'Characters' : kind === 'Characters')) && preferences.cardExamplesLinks === true ? externalExampleSources(entry.hanzi)[0] : undefined) ? <DetailWebAction hanzi={entry.hanzi} internetSearch={(hosted?.kind === 'word' || (hosted?.kind === 'glyph' ? hosted.library === 'Characters' : kind === 'Characters')) && preferences.cardExamplesLinks === true ? externalExampleSources(entry.hanzi)[0] : undefined}/> : undefined }}/>}
     {/* Stroke records: the single-stroke writer is this card's Learn & Practice face, with the
         shared Print sheet footer. Without a recorded outline nothing can be written, so the card
         says so and offers no writing or print action. */}
@@ -638,7 +638,7 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
 
 const MemoCatalogTile = memo(CatalogTile, (a, b) => a.entry === b.entry && a.kind === b.kind && a.selected === b.selected && a.onSelect === b.onSelect && a.revealed === b.revealed && a.onDetails === b.onDetails && a.rankSource === b.rankSource);
 
-export type CharactersSearch = { /** Kind switch: the open card viewed as another entry of the same character (record-kind-switch.tsx). */ as?: string | undefined; /** Unified record card: 'practice' shows the writing face; `mode` is its Trace/Recall tab. */ card?: 'practice' | 'decomposition' | 'etymology' | undefined; mode?: 'recall' | undefined; examples?: ExampleTabSearch | undefined; sort?: Sort | undefined; seed?: number | undefined; character?: string; tab?: LibraryKind; view?: 'graphical' | undefined; unicode?: '1' | undefined; q?: string; strokes?: string; usage?: string | undefined; page?: number; id?: string; status?: 'saved' | undefined; py?: 'pinyin' | 'exact' | undefined; variant?: string | undefined; /** '1' widens the rank group to rank 1..group end ("include lower ranks"). */ usageUpTo?: '1' | undefined; /** '1' widens the stroke count to 1..count ("include fewer strokes"). */ strokesUpTo?: '1' | undefined; /** '1' hides cards whose glyph is a Kangxi radical (Characters and Components tabs). */ hideRadicals?: '1' | undefined; /** Characters tab: spoken frequency source for ranks, rank sorting and the rank filter (absent = Written). */ rank?: 'written' | 'subtlex' | 'chipola' | undefined };
+export type CharactersSearch = { exampleList?: string | undefined; /** Kind switch: the open card viewed as another entry of the same character (record-kind-switch.tsx). */ as?: string | undefined; /** Unified record card: 'practice' shows the writing face; `mode` is its Trace/Recall tab. */ card?: 'practice' | 'decomposition' | 'etymology' | undefined; mode?: 'recall' | undefined; examples?: ExampleTabSearch | undefined; sort?: Sort | undefined; seed?: number | undefined; character?: string; tab?: LibraryKind; view?: 'graphical' | undefined; unicode?: '1' | undefined; q?: string; strokes?: string; usage?: string | undefined; page?: number; /** Exact grid record to reveal without opening a detail card. */ show?: string; id?: string; status?: 'saved' | undefined; py?: 'pinyin' | 'exact' | undefined; variant?: string | undefined; /** '1' widens the rank group to rank 1..group end ("include lower ranks"). */ usageUpTo?: '1' | undefined; /** '1' widens the stroke count to 1..count ("include fewer strokes"). */ strokesUpTo?: '1' | undefined; /** '1' hides cards whose glyph is a Kangxi radical (Characters and Components tabs). */ hideRadicals?: '1' | undefined; /** Characters tab: the Rank filter's own frequency source (absent = follows `freq`). It only decides which cards pass the filter. */ rank?: 'written' | 'subtlex' | 'chipola' | undefined; /** Characters tab: frequency source of the Frequency order and the cards' rank label (absent = Preferences default). */ freq?: 'written' | 'subtlex' | 'chipola' | undefined };
 
 /** All library state lives in the URL so browser back/forward restores tab, filters, page and selection. */
 export function CharactersPage({ search, onSearch }: { search: CharactersSearch; onSearch: (next: CharactersSearch, replace?: boolean) => void }) {
@@ -675,11 +675,16 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   // No first-row fallback: ordinary visits and tab changes must not open a modal.
   // Explicit record IDs take precedence over glyph-only links to preserve kind.
   const clean = (s: CharactersSearch): CharactersSearch => Object.fromEntries(Object.entries(s).filter(([, v]) => v !== undefined && v !== '' && !(v === 1))) as CharactersSearch;
-  const base: CharactersSearch = { sort: search.sort, seed: search.seed, variant: search.variant, tab: kind, view: isGraphical ? 'graphical' : undefined, unicode: showUnicode ? '1' : undefined, q: query, strokes: strokeCount, usage, page, id: selectedId, status: search.status, py: search.py, usageUpTo: search.usageUpTo, strokesUpTo: search.strokesUpTo, hideRadicals: hideRadicalsField, card: search.card, mode: search.mode, rank: search.rank };
+  const base: CharactersSearch = { sort: search.sort, seed: search.seed, variant: search.variant, tab: kind, view: isGraphical ? 'graphical' : undefined, unicode: showUnicode ? '1' : undefined, q: query, strokes: strokeCount, usage, page, id: selectedId, status: search.status, py: search.py, usageUpTo: search.usageUpTo, strokesUpTo: search.strokesUpTo, hideRadicals: hideRadicalsField, card: search.card, mode: search.mode, rank: search.rank, freq: search.freq };
   // Only Characters have source choices; every other tab keeps its written exposure ranks.
   // No URL value means the learner's Preferences default; an explicit choice (Written included) wins.
   const defaultRankSource = parseRankSource(preferences.rankSource);
-  const rankSource: RankSource = kind === 'Characters' ? search.rank ?? defaultRankSource : 'written';
+  // Two independent sources: `rankSource` (URL `freq`) orders the Frequency sort and names the
+  // rank on every card; `filterRankSource` (URL `rank`) only decides which cards pass the Rank
+  // filter, so a learner can show Written ranks while keeping, say, the Podcasts top 500.
+  // Until the filter picks its own source it follows the shown one.
+  const rankSource: RankSource = kind === 'Characters' ? search.freq ?? defaultRankSource : 'written';
+  const filterRankSource: RankSource = kind === 'Characters' ? search.rank ?? rankSource : 'written';
   const set = (patch: CharactersSearch, replace = false) => onSearch(clean({ ...base, ...patch }), replace);
   const babelStone = useBabelStoneItems(catalogVersion, preferences.includeTraditional);
   const graphicalPool = useMemo<GraphicalItem[]>(() => (
@@ -692,9 +697,9 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   }, [graphicalPool, query, selectedGraphicalId]);
   const charByHanzi = useMemo(() => new Map(libraryEntries('Characters').map(e => [e.hanzi, e])), [catalogVersion]);
   const graphicalSheetIndex = selectedGraphicalId !== null && isGraphical ? graphicalItems.findIndex(item => item.detailId === selectedGraphicalId) : -1;
-  // `rank` is the drafted rank source (Characters only; absent = the Preferences default). It rides
+  // `rank` is the drafted filter source (Characters only; absent = the shown source). It rides
   // with the Rank filter's Apply but is not itself a filter, so it never lights X/Clear.
-  const appliedFilters = { q: query, strokes: strokeCount, usage, py: search.py, usageUpTo: search.usageUpTo, strokesUpTo: search.strokesUpTo, hideRadicals: hideRadicalsField, rank: kind === 'Characters' && search.rank !== defaultRankSource ? search.rank : undefined };
+  const appliedFilters = { q: query, strokes: strokeCount, usage, py: search.py, usageUpTo: search.usageUpTo, strokesUpTo: search.strokesUpTo, hideRadicals: hideRadicalsField, rank: kind === 'Characters' && search.rank !== rankSource ? search.rank : undefined };
   const activeFilters = Boolean(query || strokeCount || usage || search.py || savedOnly || hideRadicals);
   const clearFilters = () => { set({ q: '', strokes: '', usage: undefined, py: undefined, status: undefined, page: 1, id: '', variant: undefined, usageUpTo: undefined, strokesUpTo: undefined, hideRadicals: undefined }); };
   const setPage = (p: number) => set({ page: p, id: '' });
@@ -709,14 +714,14 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   const compatibleFilters = kind !== 'Strokes';
   // Only applied opposite filters drive availability. Draft edits stay inside
   // the form, keeping the scan independent of typing and detail selection.
-  const availableOptions = useMemo(() => libraryFilterOptions(entries, kind, preferences.includeTraditional, usage, strokeCount, usageUpTo, strokesUpTo, hideRadicals, rankSource), [entries, kind, preferences.includeTraditional, usage, strokeCount, usageUpTo, strokesUpTo, hideRadicals, rankSource, catalogVersion]);
+  const availableOptions = useMemo(() => libraryFilterOptions(entries, kind, preferences.includeTraditional, usage, strokeCount, usageUpTo, strokesUpTo, hideRadicals, filterRankSource), [entries, kind, preferences.includeTraditional, usage, strokeCount, usageUpTo, strokesUpTo, hideRadicals, filterRankSource, catalogVersion]);
   const rankGroups = compatibleFilters ? availableOptions.ranks : usageGroups(kind);
-  const maxRank = hasUsage ? usageRankMaximum(kind, preferences.includeTraditional, rankSource) : 0;
+  const maxRank = hasUsage ? usageRankMaximum(kind, preferences.includeTraditional, filterRankSource) : 0;
   // Recalculate stroke slider bounds from the pool matching all other applied filters
   // (rank, search, saved, hide-radicals, script preference) so min/max always reflect real records.
   const strokeBounds = useMemo(() => {
     if (kind === 'Strokes') return { min: undefined as number | undefined, max: undefined as number | undefined };
-    const withoutStrokes = filterLibrary(savedOnly ? entries : browsable, query, '', false, preferences.includeTraditional, usage, savedOnly ? saved : undefined, pinyinOnly, search.py === 'exact', usageUpTo, false, rankSource);
+    const withoutStrokes = filterLibrary(savedOnly ? entries : browsable, query, '', false, preferences.includeTraditional, usage, savedOnly ? saved : undefined, pinyinOnly, search.py === 'exact', usageUpTo, false, filterRankSource);
     const kept = hideRadicals ? withoutStrokes.filter(entry => !radicalCardRecord(entry, kind, entries, preferences.includeTraditional)) : withoutStrokes;
     let min = Infinity;
     let max = -Infinity;
@@ -726,11 +731,14 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
       if (entry.strokes > max) max = entry.strokes;
     }
     return min <= max ? { min, max } : { min: undefined, max: undefined };
-  }, [kind, savedOnly, entries, browsable, query, preferences.includeTraditional, usage, saved, pinyinOnly, search.py, usageUpTo, hideRadicals, rankSource]);
-  const requestedHeading = entries.find(entry => entry.id === selectedId);
+  }, [kind, savedOnly, entries, browsable, query, preferences.includeTraditional, usage, saved, pinyinOnly, search.py, usageUpTo, hideRadicals, filterRankSource]);
+  const targetId = selectedId || search.show || '';
+  const requestedHeading = entries.find(entry => entry.id === targetId);
   const requestedForm = requestedHeading?.kangxiIndex ? radicalForm(requestedHeading.kangxiIndex, search.variant) : undefined;
-  const requestedId = requestedHeading && requestedForm ? radicalVariantEntry(requestedHeading, requestedForm).id : selectedId;
-  const browsedRecords = filterLibrary(savedOnly ? entries : browsable, query, strokeCount, false, preferences.includeTraditional, usage, savedOnly ? saved : undefined, pinyinOnly, search.py === 'exact', usageUpTo, strokesUpTo, rankSource);
+  const requestedId = requestedHeading && requestedForm ? radicalVariantEntry(requestedHeading, requestedForm).id : targetId;
+  const filteredRecords = filterLibrary(savedOnly ? entries : browsable, query, strokeCount, false, preferences.includeTraditional, usage, savedOnly ? saved : undefined, pinyinOnly, search.py === 'exact', usageUpTo, strokesUpTo, filterRankSource);
+  // The filter picked the cards by its own source; their order is always the shown source's.
+  const browsedRecords = filterRankSource === rankSource ? filteredRecords : sortByUsage(filteredRecords, kind, preferences.includeTraditional, rankSource);
   // Grouped traditional records share their simplified card (a search hitting only 爺 shows 爷's card).
   // Saved browsing keeps exact bookmarked records, so a saved 爺 stays its own card there.
   // Applies to Characters and Components alike (each groups only within its own library).
@@ -746,7 +754,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   // A selected traditional form is shown in the sheet, but its card, paging and arrows are the head's
   // (when the head exists in this library; otherwise the form keeps its own card).
   // A selected substitute is its own card, so paging, highlight and arrows follow that card.
-  const cardSelectedId = requestedHeading && requestedForm && isRadicalSubstitute(requestedHeading.kangxiIndex, requestedForm.key) ? requestedId : groupScripts && selectedId.startsWith(`${kind}:`) && entries.some(entry => entry.id === `${kind}:${cardHead(selectedId.slice(kind.length + 1))}`) ? `${kind}:${cardHead(selectedId.slice(kind.length + 1))}` : selectedId;
+  const cardSelectedId = requestedHeading && requestedForm && isRadicalSubstitute(requestedHeading.kangxiIndex, requestedForm.key) ? requestedId : groupScripts && targetId.startsWith(`${kind}:`) && entries.some(entry => entry.id === `${kind}:${cardHead(targetId.slice(kind.length + 1))}`) ? `${kind}:${cardHead(targetId.slice(kind.length + 1))}` : targetId;
   const unordered = includeSelectedRecord(requestedHeading && requestedForm ? [...entries, radicalVariantEntry(requestedHeading, requestedForm)] : entries, browsed, savedOnly ? requestedId : cardSelectedId);
   const filtered = orderLibrary(unordered, sort, seed);
   // Preserve explicitly selected records even when browsing filters exclude them;
@@ -836,7 +844,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   const familyTotalExtra = kind === 'Components' && sharedFamily > 0 && unfilteredAll ? <TraditionalTotalHint tone="family" count={sharedFamily} hint={familyCountHint(sharedFamily)}/> : null;
   const traditionalTotalExtra = traditionalTotalHint || familyTotalExtra ? <>{traditionalTotalHint ? <TraditionalTotalHint count={sharedHere} hint={traditionalTotalHint}/> : null}{familyTotalExtra}</> : undefined;
   const paginationProps = {
-    filterKey: JSON.stringify([kind, appliedFilters, savedOnly, preferences.includeTraditional, sort, seed, rankSource]),
+    filterKey: JSON.stringify([kind, appliedFilters, savedOnly, preferences.includeTraditional, sort, seed, rankSource, filterRankSource]),
     total: filtered.length, current: paged.current, pages: paged.pages,
     range: filtered.length ? `${(paged.current - 1) * density.size + 1}–${Math.min(paged.current * density.size, filtered.length)}` : '0',
     perPage: density.size, onPerPageChange: density.onPerPageChange, onPageChange: setPage,
@@ -874,7 +882,8 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   };
   // Every glyph record gets the shared grid shortcut beside Close: Characters, Components,
   // Radicals (family-qualified forms included) and Strokes each reveal their own card.
-  const gridShortcut = useRecordGridAction(selected ? { title: selectedForm?.character ?? selected.hanzi, library: kind, recordId: selectedBookmarkId ?? selected.id, reveal: showSelectedInGrid } : undefined);
+  const gridView = useGuestView(selected?.hanzi ?? '', { id: selected?.id ?? '', kind }, Boolean(selected));
+  const gridShortcut = useRecordGridAction(guestGridTarget(gridView) ?? (selected ? { title: selectedForm?.character ?? selected.hanzi, library: kind, recordId: selectedBookmarkId ?? selected.id, reveal: showSelectedInGrid } : undefined));
   // Numbered BabelStone components live in the Components tab's graphical view; their card
   // id is the private-use code, so the shortcut reveals that exact tile.
   const selectedUnicodeItem = selectedUnicodeGlyph ? babelStone.unicodeByGlyph.get(selectedUnicodeGlyph) : undefined;
@@ -887,6 +896,9 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   );
   const graphicalItemLabel = (item: GraphicalItem | undefined) => !item ? undefined : item.kind === 'babelstone' ? `#${item.id}` : item.glyph;
   useRecordScroll(isGraphical && selectedBabelStoneId !== null ? babelStoneId(selectedBabelStoneId) : selected ? cardSelectedId : '', isGraphical ? babelStone.loaded : catalogReady);
+  useEffect(() => {
+    if (search.show && !selectedId && catalogReady && cardSelectedId) focusRecordCard(savedOnly ? requestedId : cardSelectedId);
+  }, [search.show, selectedId, catalogReady, cardSelectedId, requestedId, savedOnly, paged.current]);
   const topPaginationRef = useRef<HTMLDivElement>(null);
   const lastPageRef = useRef<number | null>(null);
   useEffect(() => {
@@ -908,9 +920,16 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
     value: sort,
     onChange: next => { if (next === sort && next !== 'random') return; void sortLoading.run('', () => set({ sort: next, seed: next === 'random' ? newShuffleSeed(seed) : undefined, page: 1, id: '', variant: undefined })); },
     onReshuffle: reshuffle,
+    // Characters only: the source that names each card's rank and orders the Frequency sort,
+    // a URL value like Sort (absent = Preferences default). An applied rank filter that was
+    // still following the shown source is pinned to it first, so changing what the cards show
+    // never changes which cards the filter kept.
+    ...(kind === 'Characters' ? { frequencySource: { value: rankSource, sources: RANK_SOURCES, onChange: (next: string, alsoSort: boolean) => {
+      const source = parseRankSource(next);
+      if (source === rankSource && (!alsoSort || sort === 'rank')) return;
+      void sortLoading.run('', () => set({ freq: source === defaultRankSource ? undefined : source, ...(usage && !search.rank ? { rank: rankSource } : {}), ...(alsoSort ? { sort: 'rank' as const, seed: undefined } : {}), page: 1, id: '', variant: undefined }));
+    } } } : {}),
   } : undefined;
-  // Characters only: the source that ranks cards, orders the Frequency sort and feeds the rank
-  // filter. A URL value like Sort; an applied rank filter stays and now reads the new source.
   // Saved-only browsing toggles the URL at once (page 1, no selection); the count is this tab's bookmarks.
   const savedFilter = { on: savedOnly, count: filterLibrary(libraryEntries(kind), '', '', false, preferences.includeTraditional, undefined, saved).length, onToggle: () => set({ status: savedOnly ? undefined : 'saved', page: 1, id: '' }), noun: kind.toLowerCase() };
   const sheetIndex = selectedId ? filtered.findIndex(entry => entry.id === (savedOnly ? requestedId : cardSelectedId)) : -1;
@@ -940,8 +959,8 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
             <CatalogPagination {...graphicalPaginationProps}/>
           </section></div>
         </> : <>
-        <DraftFilterForm showCount={false} searchKey="q" searchModeKey="py" saved={savedFilter} applied={appliedFilters} active={activeFilters} count={filtered.length} resetLabel="Reset" onApply={draft => set({ ...draft, page: 1, id: '', variant: undefined })} onClear={() => { clearFilters(); return { q: '', strokes: '', usage: undefined, py: undefined, usageUpTo: undefined, strokesUpTo: undefined, hideRadicals: undefined, rank: appliedFilters.rank }; }} chips={[...(appliedFilters.usage ? [{ label: (() => { const custom = parseRankRange(appliedFilters.usage); if (custom) return `Rank ${rankRangeLabel(custom)}`; return usageUpTo ? `Rank 1–${(usageGroups(kind).find(group => group.value === appliedFilters.usage)?.max ?? 0).toLocaleString('en-US')}` : usageGroups(kind).find(group => group.value === appliedFilters.usage)?.label ?? appliedFilters.usage; })(), clear: { usage: undefined, usageUpTo: undefined } }] : []), ...(appliedFilters.strokes ? [{ label: formatStrokeRangeLabel(appliedFilters.strokes, strokesUpTo), clear: { strokes: '', strokesUpTo: undefined } }] : []), ...(hideRadicals ? [{ label: 'Radicals hidden', clear: { hideRadicals: undefined } }] : [])]} filterFields={({ draft, patch }) => { const draftRankSource: RankSource = k === 'Characters' ? draft.rank ?? defaultRankSource : 'written'; return <>
-          {hasUsage && <span className="filter-field-row"><FrequencyRangeControl labelled={false} source={k === 'Characters' ? { value: draftRankSource, defaultValue: defaultRankSource, onChange: next => patch({ rank: next === defaultRankSource ? undefined : next }) } : undefined} value={parseGameUsageFilter(kind, draft.usage) ?? ''} upTo={draft.usageUpTo === '1'} groups={(draftRankSource === rankSource ? rankGroups : usageGroups(kind)).map(group => ({ ...group, label: group.value === 'unranked' && compatibleFilters && draftRankSource === rankSource ? `Unranked · ${availableOptions.unrankedCount.toLocaleString('en-US')}` : usageGroupLabel(group, kind, preferences.includeTraditional, draftRankSource) }))} maxRank={draftRankSource === rankSource ? maxRank : usageRankMaximum(kind, preferences.includeTraditional, draftRankSource)} onChange={(nextUsage, upTo) => patch({ usage: nextUsage || undefined, usageUpTo: upTo ? '1' : undefined })}/></span>}
+        <DraftFilterForm showCount={false} searchKey="q" searchModeKey="py" saved={savedFilter} applied={appliedFilters} active={activeFilters} count={filtered.length} resetLabel="Reset" onApply={draft => set({ ...draft, page: 1, id: '', variant: undefined })} onClear={() => { clearFilters(); return { q: '', strokes: '', usage: undefined, py: undefined, usageUpTo: undefined, strokesUpTo: undefined, hideRadicals: undefined, rank: appliedFilters.rank }; }} chips={[...(appliedFilters.usage ? [{ label: (() => { const custom = parseRankRange(appliedFilters.usage); if (custom) return `Rank ${rankRangeLabel(custom)}`; return usageUpTo ? `Rank 1–${(usageGroups(kind).find(group => group.value === appliedFilters.usage)?.max ?? 0).toLocaleString('en-US')}` : usageGroups(kind).find(group => group.value === appliedFilters.usage)?.label ?? appliedFilters.usage; })(), clear: { usage: undefined, usageUpTo: undefined } }] : []), ...(appliedFilters.strokes ? [{ label: formatStrokeRangeLabel(appliedFilters.strokes, strokesUpTo), clear: { strokes: '', strokesUpTo: undefined } }] : []), ...(hideRadicals ? [{ label: 'Radicals hidden', clear: { hideRadicals: undefined } }] : [])]} filterFields={({ draft, patch }) => { const draftRankSource: RankSource = k === 'Characters' ? draft.rank ?? rankSource : 'written'; return <>
+          {hasUsage && <span className="filter-field-row"><FrequencyRangeControl labelled={false} source={k === 'Characters' ? { value: draftRankSource, defaultValue: rankSource, onChange: next => patch({ rank: next === rankSource ? undefined : next }) } : undefined} value={parseGameUsageFilter(kind, draft.usage) ?? ''} upTo={draft.usageUpTo === '1'} groups={(draftRankSource === filterRankSource ? rankGroups : usageGroups(kind)).map(group => ({ ...group, label: group.value === 'unranked' && compatibleFilters && draftRankSource === filterRankSource ? `Unranked · ${availableOptions.unrankedCount.toLocaleString('en-US')}` : usageGroupLabel(group, kind, preferences.includeTraditional, draftRankSource) }))} maxRank={draftRankSource === filterRankSource ? maxRank : usageRankMaximum(kind, preferences.includeTraditional, draftRankSource)} onChange={(nextUsage, upTo) => patch({ usage: nextUsage || undefined, usageUpTo: upTo ? '1' : undefined })}/></span>}
           {k !== 'Strokes' && <span className="filter-field-row"><StrokeRangeControl labelled={false} value={draft.strokes ?? ''} strokesUpTo={draft.strokesUpTo === '1'} minStrokes={strokeBounds.min} maxStrokes={strokeBounds.max} onChange={strokes => patch({ strokes, strokesUpTo: undefined })}/></span>}
           {/* Radicals are records of their own here, so the tab can hide them; the switch is a
               drafted filter like the others, applied with Apply/Enter and cleared by the X. */}

@@ -1,5 +1,42 @@
-import { useLayoutEffect, useRef, type ReactNode } from 'react';
+import { Fragment, useEffect, useLayoutEffect, useRef, type ReactNode } from 'react';
+import { Separator } from '@/components/ui/separator';
+import type { Word } from '@/lib/mandarin';
+import { defaultWordRankSource, wordFrequencyStore, wordRank } from '@/lib/word-frequency';
+import { useWorkspace } from './workspace';
+import { GridCardPlaceholder } from './section-placeholder';
 import { cardWidth, gridColumnsFor } from './use-footer-fit-columns';
+
+/** Associated cards follow the displayed source rank, with missing ranks last and
+ * stable ties. Unmatched entries retain recorded order and never acquire identities. */
+export function partitionLessonCards<T extends { associated: boolean; rank?: number | null }>(cards: readonly T[]) {
+  const matched = cards.filter(card => card.associated).sort((a, b) => {
+    const left = a.rank ?? Infinity, right = b.rank ?? Infinity;
+    return left === right ? 0 : left < right ? -1 : 1;
+  });
+  return { matched, unmatched: cards.filter(card => !card.associated) };
+}
+
+/** Shared section-local word grid. A full-width divider separates only mixed lists;
+ * all cards retain the same fit policy and exact supplied content. */
+export function LessonEntryGrid({ cards, className = 'lesson-grid lesson-vocab-grid pinyin-characters' }: {
+  cards: readonly { key: string; associated: boolean; word?: Word | null; content: ReactNode }[]; className?: string;
+}) {
+  const { preferences, ensureWordFrequency } = useWorkspace();
+  useEffect(() => { ensureWordFrequency?.(); }, [ensureWordFrequency]);
+  const source = defaultWordRankSource(preferences.wordRankSource);
+  // Wait for the lazy frequency handoff rather than flashing the original order.
+  if (!wordFrequencyStore.loaded && cards.some(card => card.associated)) {
+    return <LessonFitGrid className={className}><GridCardPlaceholder/></LessonFitGrid>;
+  }
+  const { matched, unmatched } = partitionLessonCards(cards.map(card => ({
+    ...card, rank: card.word ? wordRank(card.word, source) : null,
+  })));
+  return <LessonFitGrid className={className}>
+    {matched.map(card => <Fragment key={card.key}>{card.content}</Fragment>)}
+    {matched.length > 0 && unmatched.length > 0 && <Separator className="col-span-full"/>}
+    {unmatched.map(card => <Fragment key={card.key}>{card.content}</Fragment>)}
+  </LessonFitGrid>;
+}
 
 /**
  * Lesson word/expression card grid: fewer cards per row rather than pinyin running out of a card.
@@ -29,14 +66,14 @@ export function LessonFitGrid({ className, children }: { className: string; chil
       const gap = parseFloat(getComputedStyle(grid).columnGap) || 0;
       // Card width each reading needs: its one-line width plus the card's padding and border.
       let needed = 0;
-      for (const reading of grid.querySelectorAll<HTMLElement>('.lesson-term-reading')) {
-        const card = reading.closest<HTMLElement>('.lesson-card');
+      for (const reading of grid.querySelectorAll<HTMLElement>('.lesson-term-reading, .example-pinyin-row')) {
+        const card = reading.closest<HTMLElement>('.lesson-card, .glyph-parent-card');
         if (!card) continue;
         const cs = getComputedStyle(card);
         const chrome = parseFloat(cs.paddingLeft) + parseFloat(cs.paddingRight) + parseFloat(cs.borderLeftWidth) + parseFloat(cs.borderRightWidth);
         // Tile-layout cards put the reading beside the hanzi box, so the box and gap count too.
-        const term = reading.closest<HTMLElement>('.lesson-term.is-tile');
-        const box = term?.querySelector<HTMLElement>('.lesson-word-tile');
+        const term = reading.closest<HTMLElement>('.lesson-term.is-tile, .detail-example-reference');
+        const box = term?.querySelector<HTMLElement>('.lesson-word-tile, .word-example-glyphs');
         const beside = term && box ? box.offsetWidth + (parseFloat(getComputedStyle(term).columnGap) || 0) : 0;
         needed = Math.max(needed, reading.scrollWidth + chrome + beside);
       }

@@ -1,5 +1,7 @@
 import { useNavigate } from '@tanstack/react-router';
 import { focusRecordCard } from '@/lib/selection-scroll';
+import { vocabularyKind } from '@/lib/mandarin';
+import type { GuestView } from './record-kind-switch';
 
 /** The shared detail-header action object: what the grid button says and what it does. */
 export type GridAction = { label: string; onSelect: () => void };
@@ -20,6 +22,19 @@ export type RecordGridTarget = {
    *  card): the shortcut navigates there instead of revealing in place. */
   href?: string;
 };
+
+/** A switched view reveals its own exact record, never the host's grid or filters. */
+export function guestGridTarget(view: GuestView | null): RecordGridTarget | undefined {
+  if (!view) return undefined;
+  if (view.kind === 'word') {
+    const tab = vocabularyKind(view.word);
+    return { title: view.word.hanzi, library: tab === 'phrase' ? 'Phrases' : tab === 'idiom' ? 'Idioms' : 'Words', recordId: view.word.id,
+      href: `/vocabulary?tab=${tab}&show=${encodeURIComponent(view.word.id)}` };
+  }
+  const search = new URLSearchParams({ tab: view.library, show: view.entry.id });
+  if (view.variant) search.set('variant', view.variant);
+  return { title: view.entry.hanzi, library: view.library, recordId: view.entry.id, href: `/characters?${search}` };
+}
 
 /**
  * The one grid shortcut every detail card offers beside Close: reveal this record's own

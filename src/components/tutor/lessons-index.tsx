@@ -81,7 +81,7 @@ export function LessonsIndex({ view, category, tag, q = '', scope, onSearch }: {
   const searching = q.trim() !== '';
   const progress = useLessonProgress();
   return <div className="lessons-index library-page">
-    <div className="page-heading library-heading"><div><div className="eyebrow">READ · LISTEN · CHECK YOURSELF</div><h1>Lessons</h1><p>Short guided lessons on how characters, words and patterns are really used, with examples to listen to and questions to check yourself.</p></div><ExperimentalTag/></div>
+    <div className="page-heading library-heading has-heading-mark"><div><div className="eyebrow">READ · LISTEN · CHECK YOURSELF</div><h1>Lessons</h1><p>Short guided lessons on how characters, words and patterns are really used, with examples to listen to and questions to check yourself.</p></div><ExperimentalTag/>{/* Decorative title mark, as on Glyphs (汉字). */}<span className="heading-hanzi" lang="zh-CN" aria-hidden="true">课<span>kè</span></span></div>
     <LessonSearchForm q={q} scope={scope} onApply={(next) => onSearch({ ...browsing, ...(next.q.trim() ? { q: next.q } : {}), ...(next.q.trim() && next.scope ? { scope: next.scope } : {}) })}/>
     <div className="lesson-view-switch writer-speed-options" role="group" aria-label="Browse lessons">
       <Button variant="ghost" size="sm" type="button" className={view === 'course' ? 'active' : ''} aria-pressed={view === 'course'} onClick={() => browse({})}><Library aria-hidden="true"/>By course</Button>

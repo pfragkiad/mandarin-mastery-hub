@@ -12,6 +12,7 @@ const str = (v: unknown) => (typeof v === 'string' && v ? v : undefined);
 export const Route = createFileRoute('/characters')({
   validateSearch: (search: Record<string, unknown>): CharactersSearch => {
     const out: CharactersSearch = {};
+    const exampleList = str(search['exampleList']); if (exampleList && str(search['id'])) out.exampleList = exampleList;
     const examples = exampleTabSearch(search['examples']); if (examples) out.examples = examples;
     if (search['sort'] === 'pinyin' || search['sort'] === 'random') out.sort = search['sort'];
     const seed = shuffleSeed(search['seed']); if (seed) out.seed = seed;
@@ -24,6 +25,7 @@ export const Route = createFileRoute('/characters')({
     const usage = rawUsage && (parseRankRange(rawUsage) || (['Characters', 'Radicals', 'Components'] as const).flatMap(k => usageGroups(k)).some(group => group.value === rawUsage)) ? rawUsage : undefined;
     if (usage) out.usage = usage;
     if (search['rank'] === 'written' || search['rank'] === 'subtlex' || search['rank'] === 'chipola') out.rank = search['rank'];
+    if (search['freq'] === 'written' || search['freq'] === 'subtlex' || search['freq'] === 'chipola') out.freq = search['freq'];
     if (search['status'] === 'saved') out.status = 'saved';
     if (search['py'] === 'pinyin' || search['py'] === 'exact') out.py = search['py'];
     if (search['usageUpTo'] === '1' || search['usageUpTo'] === true) out.usageUpTo = '1';
@@ -35,6 +37,7 @@ export const Route = createFileRoute('/characters')({
     const page = Number(search['page']); if (Number.isInteger(page) && page > 1) out.page = page;
     const variant = str(search['variant']); if (variant) out.variant = variant;
     const id = str(search['id']); if (id) out.id = id;
+    const show = str(search['show']); if (show) out.show = show;
     // Unified record card: Practice face and its Recall tab (Trace is the default).
     if (search['card'] === 'practice' || search['card'] === 'decomposition' || search['card'] === 'etymology') out.card = search['card'];
     if (search['mode'] === 'recall') out.mode = 'recall';

@@ -82,17 +82,17 @@ describe('LessonPage', () => {
     const lesson = (await loadLesson('convm-with-someone'))!;
     const items = lesson.sections.blocks!.flatMap(b => b.kind === 'review_set' ? b.items : []);
     const { container } = render(<LessonPage lesson={lesson} priority={undefined} onPriority={() => {}}/>);
-    const cards = Array.from(container.querySelectorAll('.lesson-vocab'));
+    const cards = Array.from(container.querySelectorAll('.lesson-vocab-grid > .glyph-parent-card'));
     expect(cards).toHaveLength(items.length);
     items.forEach((item, i) => {
-      const note = cards[i]!.querySelector('.lesson-usage-note');
+      const note = cards[i]?.querySelector('.small-card-same-footer');
       if (!item.usage_note) { expect(note).toBeNull(); return; }
       expect(note?.querySelector('.lesson-usage-label')?.textContent).toBe(item.usage_label);
       // Pronunciation stays on the original phrase: no speaker names the note's alternative forms.
       expect(note?.querySelector('button')).toBeNull();
-      const speakers = Array.from(cards[i]!.querySelectorAll('button[aria-label]')).map(b => b.getAttribute('aria-label'));
+      const speakers = Array.from(cards[i]?.querySelectorAll('button[aria-label^="Listen to"]') ?? []).map(b => b.getAttribute('aria-label'));
       expect(speakers.length).toBeGreaterThan(0);
-      expect(speakers.every(label => label === `Listen to ${item.hanzi}`)).toBe(true);
+      expect(speakers.every(label => label === `Listen to ${item.hanzi}` || label === `Listen to sentence ${item.hanzi}`)).toBe(true);
     });
     expect(items.filter(i => i.usage_note)).toHaveLength(1);
   });
@@ -112,8 +112,8 @@ describe('LessonPage', () => {
     expect(section.textContent).toContain(item.hanzi);
     expect(section.textContent).toContain(item.pinyin);
     expect(section.textContent).toContain(item.meaning_en);
-    expect(section.querySelectorAll('.lesson-vocab')).toHaveLength(bank.items.length);
-    expect(Array.from(section.querySelectorAll('.lesson-expression-pill'), pill => pill.textContent)).toEqual(bank.items.map(() => 'Vocabulary'));
+    expect(section.querySelectorAll('.glyph-parent-card')).toHaveLength(bank.items.length);
+    expect(section.querySelector('.small-card-target')).toBeNull();
   });
 
   it('a pattern whose example repeats the formula and function shows each once', async () => {
@@ -191,9 +191,9 @@ describe('LessonPage', () => {
       { id: 'exact', hanzi: item.hanzi, pinyin: item.pinyin, audio: null, hskId: ref.entry_id, entry: entry(ref.entry_id, item.hanzi) },
     ];
     const { container } = render(<LessonPage lesson={lesson} priority={undefined} onPriority={() => {}}/>);
-    const card = container.querySelector('.lesson-details .lesson-bank-word')!;
-    expect(card.querySelector('a.lesson-word-link')?.getAttribute('data-to')).toBe('/vocabulary');
-    expect(card.textContent).toContain(`HSK L1/#${ref.entry_id}`);
+    const card = container.querySelector('.lesson-details .glyph-parent-card');
+    expect(card?.querySelector('a.small-card-target')?.getAttribute('data-to')).toBe('/vocabulary');
+    expect(card?.textContent).toContain(`HSK L1/#${ref.entry_id}`);
   });
 
   it('a topic lesson word with no exact record stays plain text', async () => {
@@ -201,7 +201,7 @@ describe('LessonPage', () => {
     const item = lesson.topic!.items[0]!;
     prefs.items = [{ id: 'same-form-other-number', hanzi: item.hanzi, pinyin: item.pinyin, audio: null, entry: { simplified: item.hanzi, entryKind: 'word', hskVersion: '3.0', hskLevel: 1, hsk_index: 9999 } }];
     const { container } = render(<LessonPage lesson={lesson} priority={undefined} onPriority={() => {}}/>);
-    expect(container.querySelector('.lesson-bank-word a.lesson-word-link')).toBeNull();
+    expect(container.querySelector('.lesson-details .small-card-target')).toBeNull();
   });
 
   it('renders the recorded corpus comparison without source IDs in v2.5', async () => {
@@ -292,7 +292,7 @@ describe('LessonPage', () => {
     const lesson = (await loadLesson('char-6B21'))!;
     const a = lesson.sections.vocabulary!.items.filter(v => v.priority === 'A').length;
     const { container } = render(<LessonPage lesson={lesson} priority="A" onPriority={() => {}}/>);
-    expect(container.querySelectorAll('.lesson-vocab')).toHaveLength(a);
+    expect(container.querySelectorAll('#lesson-vocabulary .glyph-parent-card')).toHaveLength(a);
   });
 
   it('character hints: every hanzi is a hint target by default, plain text with no links when switched off', async () => {

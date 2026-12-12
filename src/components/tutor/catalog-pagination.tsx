@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode, type Ref, type RefObject } from 'react';
-import { ChevronLeft, ChevronRight, ChevronsLeft, ChevronsRight, Crosshair, Shuffle } from 'lucide-react';
+import { ChevronLeft, ChevronRight, ChevronsLeft, ChevronsRight, Shuffle } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/components/ui/dialog';
@@ -22,7 +22,7 @@ export function randomPage(current: number, pages: number, pick: () => number = 
  * Shared top/bottom row. Only the modal owns jump mode/value drafts; owners
  * supply applied result totals and exact recorded rank bounds, never inferred ranks.
  */
-export function CatalogPagination({ range, total, totalExtra, current, pages, onPageChange, top = false, innerRef, perPage, onPerPageChange, onRankChange, ranks, currentRank, onUnrankedChange, filterKey, mobileAction }: {
+export function CatalogPagination({ range, total, totalExtra, current, pages, onPageChange, top = false, innerRef, perPage, onPerPageChange, onRankChange, ranks, currentRank, onUnrankedChange, filterKey, mobileAction, showShortcuts = true, examplePerPage, onExamplePerPageChange, examplePerPageSizes = [5, 10, 20] }: {
   range: string;
   total: number;
   /** Optional note rendered right after the total (e.g. the small-screen purple Traditional count). */
@@ -45,6 +45,14 @@ export function CatalogPagination({ range, total, totalExtra, current, pages, on
   filterKey?: string;
   /** Small-screen-only trailing action (currently Reshuffle while Shuffle is active). */
   mobileAction?: ReactNode;
+  /** Library paging keys apply: the arrows show the keyboard hint on hover. Embedded lists
+   *  have their own focus/keyboard context, so they pass false and keep plain arrows. */
+  showShortcuts?: boolean;
+  /** Embedded phrase/idiom page sizes remain independent of library preferences. */
+  examplePerPage?: number;
+  onExamplePerPageChange?: (value: number) => void;
+  /** Size choices for that embedded list; phrases/idioms use 5/10/20, words 10/20. */
+  examplePerPageSizes?: readonly number[];
 }) {
   const [open, setOpen] = useState(false);
   const [mode, setMode] = useState<'page' | 'rank'>('page');
@@ -79,16 +87,23 @@ export function CatalogPagination({ range, total, totalExtra, current, pages, on
     setJump(next === 'page' ? String(current) : currentRank === undefined ? '' : String(currentRank));
     if (remember) { try { localStorage.setItem('mandarin-jump-mode', next); } catch { /* Preference storage may be unavailable. */ } }
   };
+  // Both library and embedded grids open the same jump form from the page counter.
+  const openJump = () => {
+    setNearestRank(undefined);
+    setJumpNotice('');
+    let saved: string | null = null;
+    try { saved = localStorage.getItem('mandarin-jump-mode'); } catch { /* Use the default when storage is unavailable. */ }
+    chooseMode(rankAvailable && saved !== 'page' ? 'rank' : 'page', false);
+    setOpen(true);
+  };
   return <div ref={innerRef} className={`catalog-pagination${top ? ' catalog-pagination-top' : ''}`}>
     <div className="catalog-pagination-left">
     {pages > 1 && <div className="catalog-pagination-navigation">
-      {pages >= 7 && <Button variant="ghost" size="icon" aria-label="First page" title="First page" disabled={current <= 1} onClick={() => onPageChange(1)}><ChevronsLeft/></Button>}
-      <Button variant="ghost" size="icon" aria-label="Previous page" disabled={current <= 1} onClick={() => onPageChange(current - 1)}><ChevronLeft/></Button>
-      {pages >= 7 ? <span aria-label={`Current page ${current} of ${pages}`} aria-current="page" className="min-w-20 whitespace-nowrap text-center tabular-nums"><span className="catalog-page-word">Page </span>{current.toLocaleString('en-US')} of {pages.toLocaleString('en-US')}</span> : Array.from({ length: pages }, (_, index) => index + 1).map(page => <Button key={page} variant={current === page ? 'secondary' : 'ghost'} size="sm" aria-label={`Go to page ${page}`} aria-pressed={current === page} onClick={() => onPageChange(page)}>{page}</Button>)}
-      <Button variant="ghost" size="icon" aria-label="Next page" disabled={current >= pages} onClick={() => onPageChange(current + 1)}><ChevronRight/></Button>
-      {pages >= 7 && <><Button variant="ghost" size="icon" aria-label="Last page" title="Last page" disabled={current >= pages} onClick={() => onPageChange(pages)}><ChevronsRight/></Button>
-      <Button variant="ghost" size="sm" className="catalog-jump-trigger" aria-label="Go to" title="Go to page or rank" disabled={!total} onClick={() => { setNearestRank(undefined); setJumpNotice(''); let saved: string | null = null; try { saved = localStorage.getItem('mandarin-jump-mode'); } catch { /* Use the default when storage is unavailable. */ } chooseMode(rankAvailable && saved !== 'page' ? 'rank' : 'page', false); setOpen(true); }}><Crosshair aria-hidden="true"/><span className="catalog-jump-label">Go to</span></Button>
-      </>}
+      {pages >= 7 && <NavigationShortcuts context="pages" enabled={showShortcuts}><Button variant="ghost" size="icon" aria-label="First page" {...(showShortcuts ? {} : { title: 'First page' })} disabled={current <= 1} onClick={() => onPageChange(1)}><ChevronsLeft/></Button></NavigationShortcuts>}
+      <NavigationShortcuts context="pages" enabled={showShortcuts}><Button variant="ghost" size="icon" aria-label="Previous page" disabled={current <= 1} onClick={() => onPageChange(current - 1)}><ChevronLeft/></Button></NavigationShortcuts>
+      {pages >= 7 ? <Button variant="ghost" size="sm" aria-label={`Current page ${current} of ${pages}`} aria-current="page" aria-haspopup="dialog" title={rankAvailable ? 'Open a form to choose a page number or frequency rank.' : 'Open a form to choose a page number.'} className="catalog-page-counter min-w-20 whitespace-nowrap text-center tabular-nums" disabled={!total} onClick={openJump}><span><span className="catalog-page-word">Page </span>{current.toLocaleString('en-US')} of {pages.toLocaleString('en-US')}</span></Button> : Array.from({ length: pages }, (_, index) => index + 1).map(page => <Button key={page} variant={current === page ? 'secondary' : 'ghost'} size="sm" aria-label={`Go to page ${page}`} aria-pressed={current === page} onClick={() => onPageChange(page)}>{page}</Button>)}
+      <NavigationShortcuts context="pages" enabled={showShortcuts}><Button variant="ghost" size="icon" aria-label="Next page" disabled={current >= pages} onClick={() => onPageChange(current + 1)}><ChevronRight/></Button></NavigationShortcuts>
+      {pages >= 7 && <NavigationShortcuts context="pages" enabled={showShortcuts}><Button variant="ghost" size="icon" aria-label="Last page" {...(showShortcuts ? {} : { title: 'Last page' })} disabled={current >= pages} onClick={() => onPageChange(pages)}><ChevronsRight/></Button></NavigationShortcuts>}
     </div>}
       <span className="catalog-page-range">{range} of {total.toLocaleString('en-US')}{totalExtra}</span>
       {nearestRank !== undefined && <span role="status" className="text-primary whitespace-nowrap">Nearest: #{nearestRank.toLocaleString('en-US')}</span>}
@@ -96,7 +111,7 @@ export function CatalogPagination({ range, total, totalExtra, current, pages, on
     </div>
     <div className="catalog-pagination-summary">
       {perPage && onPerPageChange && <div className="library-per-page" role="group" aria-label="Records per page"><span className="library-per-page-label">Per page</span>{([10, 20, 50] as const).map(value => <Button key={value} variant="ghost" size="sm" aria-label={`${value} per page`} aria-pressed={perPage === value} onClick={() => onPerPageChange(value)}>{value}</Button>)}</div>}
-      <NavigationShortcuts context="pages"/>
+      {examplePerPage && onExamplePerPageChange && <div className="library-per-page" role="group" aria-label="Examples per page"><span className="library-per-page-label">Per page</span>{examplePerPageSizes.map(value => <Button key={value} variant="ghost" size="sm" aria-label={`${value} per page`} aria-pressed={examplePerPage === value} onClick={() => onExamplePerPageChange(value)}>{value}</Button>)}</div>}
       {mobileAction && <span className="catalog-pagination-mobile-action">{mobileAction}</span>}
     </div>
     <Dialog open={open} onOpenChange={setOpen}><DialogContent className="catalog-jump-dialog"><DialogTitle>Go to</DialogTitle>

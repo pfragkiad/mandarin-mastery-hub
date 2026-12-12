@@ -1,4 +1,4 @@
-import { AlignLeft, PenLine, PenTool, Puzzle, Quote, ScrollText, Sprout, Type } from 'lucide-react';
+import { AlignLeft, PenTool, Puzzle, Quote, ScanSearch, ScrollText, Sprout, Type } from 'lucide-react';
 import type { GameIcon } from '@/components/tutor/game-catalog';
 
 /**
@@ -13,4 +13,4 @@ export type SectionName = 'Characters' | 'Components' | 'Radicals' | 'Strokes' |
 
 // `satisfies` keeps every entry's own lucide type (so a caller can pass size/aria-hidden)
 // while still requiring one icon per library section.
-export const sectionIcons = { Characters: Type, Radicals: Sprout, Components: Puzzle, Strokes: PenTool, 'Hanzi finder': PenLine, Words: AlignLeft, Idioms: ScrollText, Phrases: Quote } satisfies Record<SectionName, GameIcon>;
+export const sectionIcons = { Characters: Type, Radicals: Sprout, Components: Puzzle, Strokes: PenTool, 'Hanzi finder': ScanSearch, Words: AlignLeft, Idioms: ScrollText, Phrases: Quote } satisfies Record<SectionName, GameIcon>;

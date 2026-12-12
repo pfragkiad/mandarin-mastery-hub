@@ -812,7 +812,7 @@ html:root .find-examples-link .find-examples-icon { width: 17px; height: 17px; }
 .catalog-detail-head strong, .catalog-detail-title .overview-record-link > strong { font-size: min(64px, calc((100cqi - 32px) / var(--detail-chars, 1))); line-height: 1.3; font-weight: 400; }
 .catalog-detail-head .pinyin { font-size: 15px; }
 .catalog-detail-head h2 { font-family: var(--font-sans); font-size: var(--detail-head-meaning-size); font-weight: var(--detail-head-meaning-weight); margin-top: 8px; max-width: 52ch; overflow-wrap: anywhere; }
-.catalog-detail-head .catalog-detail-meaning-note { font-family: var(--font-sans); font-size: var(--detail-head-meaning-size); font-weight: var(--detail-head-meaning-weight); font-style: italic; margin: 4px 0 0; max-width: 52ch; overflow-wrap: anywhere; }
+.catalog-detail-head .catalog-detail-meaning-note { font-family: var(--font-sans); font-size: var(--small-card-meaning-size); font-weight: var(--small-card-meaning-weight); font-style: italic; color: var(--muted-foreground); margin: 4px 0 0; width: 100%; overflow-wrap: anywhere; }
 /* One meaning per reading (了 le / liǎo): each reading labels its own line in the pinyin colour. */
 /* One line per reading: pinyin + its own speaker in the first column, meaning in the second, so
    meanings line up even when the readings (and their controls) differ in width. */
@@ -826,6 +826,7 @@ html:root .find-examples-link .find-examples-icon { width: 17px; height: 17px; }
 .catalog-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(90px, 1fr)); gap: 16px; padding: 16px 0; border-block: 1px solid var(--border); }
 .catalog-facts dt { color: var(--muted-foreground); font-size: 11px; }
 .catalog-facts dd { margin: 6px 0 0; font-size: 14px; }
+.catalog-facts .catalog-hsk-value { color: var(--hsk-level); }
 .catalog-record-note { font-size: 12px; color: var(--muted-foreground); margin: 18px 0; }
 .component-reuse-label { display: inline-block; font-size: 10px; line-height: 16px; font-weight: 500; color: var(--muted-foreground); white-space: normal; }
 /* Rank bands: ≤300 primary green, 301–500 golden yellow, 501–1000 terracotta, >1000 grey.
@@ -1081,7 +1082,7 @@ this keeps the number right beside the stroke tile. */
    bookmark (.catalog-detail-state) pins to the far right. */
 .catalog-detail-pills { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px; flex-shrink: 0; }
 .catalog-detail-pills.has-state-control { flex-wrap: wrap; justify-content: flex-end; max-width: 100%; }
-.catalog-detail-state { margin-left: auto; flex: none; display: inline-flex; align-items: flex-start; }
+.catalog-detail-state { margin-left: auto; flex: none; display: inline-flex; align-items: center; gap: 8px; }
 /* Prominent top-right bookmark on detail forms, top-aligned with the pinyin + pills row. */
 html .catalog-detail-state > .detail-bookmark-action { flex: none; width: 30px; height: 28px; padding: 0; }
 html .catalog-detail-state > .detail-bookmark-action > svg { width: 22px; height: 22px; }
@@ -1678,7 +1679,7 @@ button.filter-select { padding-right: var(--select-arrow-inset); }
 [role='option'].filter-option-nested { padding-left: calc(8px + var(--select-option-indent)); }
 .filter-option-nested { color: var(--select-subtopic); }
 .filter-option-parent { font-weight: 600; color: var(--select-topic); }
-.filter-option-unclassified { font-style: italic; }
+.filter-option-unclassified, .unclassified-option { color: var(--muted-foreground); font-style: italic; }
 /* Syllable menus keep the shared hierarchy and type size with tighter rows;
    target the portalled options, never the matching-height closed triggers. */
 html:root [role='option'].pinyin-filter-option { min-height: 30px; padding-block: 4px; line-height: 1.4; }
@@ -2504,14 +2505,14 @@ html :is(.game-setup, .game-range-popover) .game-range-done[data-ui-button]:hove
 
 /* The reference row closes the detail window: label left, actions right, on the
    same section rhythm as every other section (16px above the divider, 14px below it). */
-.detail-reference-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: var(--detail-section-gap, 16px); padding-top: var(--detail-section-pad, 14px); border-top: 1px solid var(--border); }
+.detail-reference-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: var(--detail-section-gap, 16px); }
 .detail-reference-row .word-detail-actions { margin: 0; width: 100%; }
 /* Title hero row: main hanzi (with optional source ⓘ / aside) on the left and the reading +
    pills + translation column beside it; wraps cleanly below for long phrases or narrow cards. */
 .catalog-detail-glyph-row { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 10px 14px; width: 100%; max-width: 100%; }
 .catalog-detail-info { flex: 1 1 200px; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
-.catalog-detail-top-row { display: flex; align-items: flex-start; gap: 8px; width: 100%; min-width: 0; }
-.catalog-detail-info > :is(h2, .catalog-detail-meaning-note) { margin-top: 0; max-width: none; }
+.catalog-detail-top-row { display: flex; align-items: center; gap: 8px; width: 100%; min-width: 0; }
+.catalog-detail-info > h2 { margin-top: 0; max-width: none; }
 /* Source ⓘ stays snug against the glyph box rather than taking the full info-column gap. */
 .catalog-detail-glyph-row > .source-info-trigger { flex: none; width: 28px; height: 28px; margin-top: 2px; margin-left: -8px; }
 .catalog-detail-glyph-row > .source-info-trigger svg { width: 18px; height: 18px; }
@@ -2554,7 +2555,7 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
 .detail-sheet .pinyin-player:is(.in-sheet, .tone-sounds-card) { gap: var(--detail-section-gap); }
 .detail-examples .example-tabs, .detail-sheet .detail-examples .example-tabs { margin-top: 0; padding-top: 0; }
 .detail-sheet .catalog-detail .catalog-facts + :not(.detail-reference-row) { margin-top: var(--detail-section-pad); }
-.detail-sheet .catalog-detail .detail-reference-row { margin-top: var(--detail-section-pad); padding-top: var(--detail-section-pad); }
+.detail-sheet .catalog-detail .detail-reference-row { margin-top: var(--detail-section-pad); }
 /* A trailing "Show N more examples" toggle keeps its padded click area, but that padding must not
    widen the gap to the next section (block-level, so no inline line box adds its own leading). */
 .detail-sheet .glyph-usage-section > .more-examples-toggle { display: flex; width: fit-content; }
@@ -2620,10 +2621,10 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
 }
 /* Every small In a… card shares header clearance and tile-to-text spacing;
    HSK pills and rank labels cannot give otherwise identical cards different gaps. */
-.detail-sheet .glyph-parent-card > .example-card-meta { min-height: calc(var(--card-pill-line) + 2 * var(--card-pill-pad-y) + 2px); }
-.detail-sheet .glyph-parent-card > .example-card-meta :is(.component-reuse-label, .word-hsk-id) { font-size: var(--card-head-size); line-height: var(--card-head-line); letter-spacing: 0; }
-.detail-sheet .glyph-parent-card > .example-card-meta :is(.word-hsk-id, .sentence-style-pill) { padding: var(--card-pill-pad-y) var(--card-pill-pad-x); }
-.detail-sheet .glyph-parent-card > .glyph-usage-reference { gap: var(--grid-card-inner-gap); }
+:is(.detail-sheet, .pinyin-characters) .glyph-parent-card > .example-card-meta { min-height: calc(var(--card-pill-line) + 2 * var(--card-pill-pad-y) + 2px); }
+:is(.detail-sheet, .pinyin-characters) .glyph-parent-card > .example-card-meta :is(.component-reuse-label, .word-hsk-id) { font-size: var(--card-head-size); line-height: var(--card-head-line); letter-spacing: 0; }
+:is(.detail-sheet, .pinyin-characters) .glyph-parent-card > .example-card-meta :is(.word-hsk-id, .sentence-style-pill) { padding: var(--card-pill-pad-y) var(--card-pill-pad-x); }
+:is(.detail-sheet, .pinyin-characters) .glyph-parent-card > .glyph-usage-reference { gap: var(--grid-card-inner-gap); }
 @media (max-width: 600px) {
   :is(.detail-sheet, .pinyin-characters) :is(.glyph-usage-parents, .kangxi-identity-rows) { grid-template-columns: 1fr; }
 }
@@ -2632,7 +2633,7 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
   padding-top: 10px;
   border-top: 1px solid var(--border);
 }
-.detail-sheet .sentence-section .glyph-usage-example > .sentence {
+.glyph-parent-card > .detail-sentence-example {
   display: flex;
   flex-wrap: wrap;
   align-items: flex-start;
@@ -2642,7 +2643,7 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
   padding-top: 0;
   margin-top: 0;
 }
-.detail-sheet .sentence-section .glyph-usage-example > .sentence > .sentence-hanzi-row {
+.glyph-parent-card > .detail-sentence-example > .sentence-hanzi-row {
   flex: 0 1 auto;
   align-items: center;
 }
@@ -2672,8 +2673,8 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
 .detail-sentence-example .sentence-pinyin .sentence-card-tail:not(:has(.sentence-style-pill)) { margin-left: 0; }
 /* Measure the actual reading + speaker + accessories, not a stretched empty line,
    so the shared row-wide fit can use the remaining space for rank/category/pills. */
-.detail-sheet .sentence-section .glyph-usage-example > .sentence > .sentence-reading > .sentence-pinyin { align-self: flex-start; width: fit-content; max-width: 100%; }
-.detail-sheet .sentence-section .glyph-usage-example > .sentence > .sentence-reading {
+.glyph-parent-card > .detail-sentence-example > .sentence-reading > .sentence-pinyin { align-self: flex-start; width: fit-content; max-width: 100%; }
+.glyph-parent-card > .detail-sentence-example > .sentence-reading {
   flex: 1 1 200px;
   min-width: 0;
   display: flex;
@@ -2682,13 +2683,13 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
   gap: 2px;
 }
 /* Sentence/idiom examples use the shared measured policy, synchronized per row. */
-.detail-sheet .sentence-section .glyph-usage-example > .sentence[data-stacked] > .sentence-reading {
+.glyph-parent-card > .detail-sentence-example[data-stacked] > .sentence-reading {
   flex-basis: 100%;
   width: 100%;
 }
 /* The reading takes the next full line, but the Hanzi frame keeps its natural width.
    Long phrases still wrap within the available card width rather than overflowing. */
-.detail-sheet .sentence-section .glyph-usage-example > .sentence[data-stacked] > .sentence-hanzi-row {
+.glyph-parent-card > .detail-sentence-example[data-stacked] > .sentence-hanzi-row {
   flex: 0 1 auto;
   width: fit-content;
   max-width: 100%;
@@ -2738,13 +2739,12 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
    title/aria-label), clusters stop wrapping and hit areas tighten so pager,
    range and Per page share a single line without vertical slack. */
 @media (max-width: 760px) {
-  .catalog-jump-label { display: none; }
   .catalog-pagination, html:root .catalog-pagination { display: flex; flex-wrap: nowrap; align-items: center; justify-content: space-between; gap: 4px; }
   .catalog-pagination > div, .catalog-pagination-left > .catalog-pagination-navigation { flex-wrap: nowrap; gap: 0; }
   .catalog-pagination-left { gap: 6px; }
   .catalog-pagination-left > *, .catalog-pagination > .catalog-pagination-summary { flex-shrink: 0; min-width: auto; }
-  .catalog-pagination-navigation > span[aria-current='page'] { min-width: auto; flex-shrink: 0; padding-inline: 4px; }
-  html .catalog-pagination .catalog-pagination-navigation button:is([aria-label='First page'], [aria-label='Previous page'], [aria-label='Next page'], [aria-label='Last page'], .catalog-jump-trigger) { width: 32px; min-width: 32px; padding-inline: 0; }
+  .catalog-pagination-navigation > .catalog-page-counter { min-width: auto; flex-shrink: 0; padding-inline: 4px; }
+  html .catalog-pagination .catalog-pagination-navigation button:is([aria-label='First page'], [aria-label='Previous page'], [aria-label='Next page'], [aria-label='Last page']) { width: 32px; min-width: 32px; padding-inline: 0; }
   /* Phones offer 10/20 only; 50 stays visible solely while it is the saved choice. */
   .library-per-page { gap: 2px; }
   .library-per-page > .library-per-page-label { margin-right: 4px; }
@@ -2783,9 +2783,9 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
 .catalog-jump-ends button:hover { background: transparent; }
 /* Library toggles participate in layout instead of overlapping the input when
    Comfortable text grows. One border encloses the field and its spaced controls. */
-/* Start from the controls' intrinsic width, not a wide preferred basis, so
-   dropdowns stay on this row until the search and its toggles cannot fit. */
-html:root .library-page .filter-bar .search-field { flex: 1 1 0%; max-width: none; min-width: min-content; display: flex; align-items: center; gap: 8px; padding: 6px 8px 6px 0; border: 1px solid var(--border); border-radius: var(--control-radius); background: var(--card); }
+/* Reserve usable typing space beside the mode controls. Other filters wrap
+   before the search input can collapse to the controls' intrinsic width. */
+html:root .library-page .filter-bar .search-field { flex: 1 1 420px; max-width: none; min-width: min(360px, 100%); display: flex; align-items: center; gap: 8px; padding: 6px 8px 6px 0; border: 1px solid var(--border); border-radius: var(--control-radius); background: var(--card); }
 html:root .library-page .filter-bar.shared-filter-form .search-field input { flex: 1; min-width: 0; width: 0; height: 44px; border: 0; background: transparent; padding-right: 8px; }
 html:root .library-page .search-field .search-toggle { position: static; transform: none; flex: none; height: 40px; min-height: 40px; padding: 0 14px; }
 html:root .library-page .filter-bar .search-field .search-modes { position: static; transform: none; flex: none; gap: 8px; }
@@ -3008,9 +3008,6 @@ html:root .filter-bar .reuse-filter { flex-shrink: 1; min-width: 0; }
   .library-list-view .word-card .word-meaning { font-size: 18px; }
   .library-list-view .word-card { min-height: 320px; }
 }
-@media (max-width: 760px), (pointer: coarse) {
-  .navigation-shortcuts-trigger { display: none; }
-}
 @media (max-width: 580px) {
   .library-list-view .word-card .word-card-top { padding: 16px 18px 0; }
   .library-list-view .word-card .word-open { padding: 16px 18px 20px; }
@@ -3081,15 +3078,8 @@ html:root {
   border-radius: var(--control-radius);
 }
 /* Hover is a quiet grey inspection frame in sentences and lesson lines (characters and
-   syllables alike); the bright single border is reserved for the word browser speech is
-   reading (spoken-word.tsx), one frame per word that follows it across wrapped lines. */
+   syllables alike). */
 :is(.sentence-hanzi, .lesson-hanzi, .lesson-inline-hanzi) { --glyph-hint-ink: color-mix(in oklab, var(--muted-foreground) 85%, transparent); --glyph-hint-glow: none; }
-.sentence-word-speaking {
-  box-shadow: 0 0 0 1.5px var(--foreground);
-  border-radius: var(--control-radius);
-  -webkit-box-decoration-break: clone;
-  box-decoration-break: clone;
-}
 /* Phrase headword pairing (cards' hanzi box, detail heading): ring only, no padding, so the
    fitted box, word-grouped pinyin spelling and side-fit measurements never move. */
 .phrase-pair-glyph, .phrase-pair-syllable { border-radius: var(--control-radius); cursor: default; }
@@ -3125,6 +3115,24 @@ html:root {
 html:root .library-control-sheet .library-study-section .face-toggles.is-toolbar > .face-toggle { flex: 1 1 0; min-width: 0; min-height: 40px; padding-inline: 8px; font-size: 14px; }
 .library-sort-toolbar { display: flex; align-items: center; flex-shrink: 0; gap: 8px; }
 .library-sort-segmented { display: grid; gap: 8px; }
+/* Frequency order with its source attached (library-sort.tsx): two buttons that read as one
+   segment — the name sorts, the source name opens the list of frequency sources. */
+.library-sort-frequency { display: inline-flex; align-items: stretch; height: 100%; }
+.library-sort-frequency + .face-toggle { border-left: 1px solid var(--input); }
+.library-sort-frequency[data-pressed] { background: color-mix(in oklab, var(--primary) 14%, transparent); }
+.library-sort-frequency > .face-toggle[aria-pressed='true'] { background: transparent; }
+html:root .face-toggles.is-toolbar .library-sort-frequency > .face-toggle { flex: none; height: 100%; min-height: 0; padding: 0 14px; gap: 6px; font-size: var(--ui-control-size); line-height: 1; }
+html:root .face-toggles.is-toolbar .library-sort-frequency > .face-toggle:first-child { padding-right: 6px; }
+html:root .face-toggles.is-toolbar .library-sort-frequency > .library-sort-source { padding: 0 10px 0 0; gap: 4px; border-left: 0; color: var(--muted-foreground); }
+html:root .face-toggles.is-toolbar .library-sort-frequency > .library-sort-source::before { content: '·'; margin-right: 6px; opacity: .7; }
+.library-sort-frequency > .library-sort-source[aria-pressed='true'] { color: var(--primary); }
+.library-sort-frequency > .library-sort-source:is(:hover, :focus-visible, [data-state='open']) { color: var(--primary); }
+.library-sort-source > svg { flex: none; width: 14px; height: 14px; }
+.library-sort-source-menu .record-kind-option-note { white-space: nowrap; }
+/* View sheet: the same source as its own labelled row under the order choices. */
+.library-sort-source-row { display: grid; gap: 6px; }
+.library-sort-source-label { color: var(--muted-foreground); font-size: 13px; }
+
 .library-study-section .library-sort-segmented > .library-sheet-reshuffle { justify-content: center; width: 100%; }
 .view-state-dot { width: 6px; height: 6px; flex: none; border-radius: 50%; background: var(--primary); }
 .library-study-section > button, .library-study-section > div:not(.face-toggles) > button { justify-content: flex-start; width: 100%; min-height: 40px; white-space: normal; text-align: left; }
@@ -3436,17 +3444,17 @@ html:root .practice-intro .practice-meaning:has(> .practice-hanzi) > .practice-h
 /* Small word examples use the same reference scale as character/component examples,
    not the larger library-card scale. Whole-word boxes may widen; exact character
    hint targets remain separate inside. Long-word fitting can only reduce this scale. */
-.detail-sheet .pinyin-character-glyphs.word-example-glyphs { display: inline-flex; align-items: center; justify-content: center; gap: 0; flex-shrink: 0; min-width: var(--reference-glyph-box-size); height: var(--reference-glyph-box-size); padding: 0 calc((var(--reference-glyph-box-size) - var(--reference-glyph-size)) / 2 - 1px); border: 1px solid var(--border); border-radius: var(--form-radius); box-sizing: border-box; white-space: nowrap; line-height: 1; font-family: var(--font-hanzi); font-size: min(var(--tile-size, var(--reference-glyph-size)), var(--reference-glyph-size)); }
-.detail-sheet .word-example-glyphs .decomposition-glyph.decomposition-glyph { width: 1em; min-width: 0; height: 1em; padding: 0; border: 0; border-radius: 0; font-size: inherit; }
-.detail-sheet .word-example-glyphs .decomposition-glyph.decomposition-glyph strong { font-size: inherit; }
+:is(.detail-sheet, .pinyin-characters) .pinyin-character-glyphs.word-example-glyphs { display: inline-flex; align-items: center; justify-content: center; gap: 0; flex-shrink: 0; min-width: var(--reference-glyph-box-size); height: var(--reference-glyph-box-size); padding: 0 calc((var(--reference-glyph-box-size) - var(--reference-glyph-size)) / 2 - 1px); border: 1px solid var(--border); border-radius: var(--form-radius); box-sizing: border-box; white-space: nowrap; line-height: 1; font-family: var(--font-hanzi); font-size: min(var(--tile-size, var(--reference-glyph-size)), var(--reference-glyph-size)); }
+:is(.detail-sheet, .pinyin-characters) .word-example-glyphs .decomposition-glyph.decomposition-glyph { width: 1em; min-width: 0; height: 1em; padding: 0; border: 0; border-radius: 0; font-size: inherit; }
+:is(.detail-sheet, .pinyin-characters) .word-example-glyphs .decomposition-glyph.decomposition-glyph strong { font-size: inherit; }
 /* Exact character hints remain clickable, but these glyphs present a Vocabulary word,
    not a decomposition: never inherit the shared character-link green. */
-.detail-sheet .word-example-glyphs .decomposition-glyph:not(.traditional-character) strong { color: var(--foreground); }
+:is(.detail-sheet, .pinyin-characters) .word-example-glyphs .decomposition-glyph:not(.traditional-character) strong { color: var(--foreground); }
 /* Static phrase/idiom examples share the word-card tile/facts layout. The whole recorded
    Hanzi example sits in one box (never one navigable box per character); long sentences
    may wrap inside that box, while the shared measured policy moves the reading and full
    translation below it only when the side-by-side arrangement cannot fit. */
-.detail-sheet .sentence-hanzi-row.sentence-example-glyphs {
+:is(.detail-sheet, .pinyin-characters) .sentence-hanzi-row.sentence-example-glyphs {
   display: flex;
   align-items: center;
   flex: 0 1 auto;
@@ -3462,7 +3470,7 @@ html:root .practice-intro .practice-meaning:has(> .practice-hanzi) > .practice-h
   font-size: var(--reference-glyph-size);
   line-height: 1.15;
 }
-.detail-sheet .sentence-example-glyphs p.sentence-hanzi { font-size: inherit; line-height: inherit; }
+:is(.detail-sheet, .pinyin-characters) .sentence-example-glyphs p.sentence-hanzi { font-size: inherit; line-height: inherit; }
 /* Override the boxed-tile inset without clearing the shared frame's centre anchor. */
 .word-example-glyphs .decomposition-glyph.lesson-hint-char::before { inset: 50% auto auto 50%; width: var(--glyph-hint-frame-size); height: var(--glyph-hint-frame-size); transform: translate(-50%, -50%); }
 .word-example-glyphs .decomposition-glyph:is(:hover, :focus-visible) { border-color: transparent; }
@@ -4050,6 +4058,27 @@ html:root .word-strip-pinyin { font-size: 16px; }
   .stroke-lock-note { display: none; }
 }
 .stroke-tab:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; border-radius: var(--control-radius); }
+/* Trace | Recall row end: Print sheet and Find similar sit just before the collapse arrow.
+   When the row is too narrow for their labels (small screens), only the icons remain. */
+.practice-row-end { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+.practice-row-actions { display: flex; align-items: center; gap: 8px; }
+.practice-row-end .stroke-tabs-collapse { align-self: center; }
+.practice-mode-section { container-type: inline-size; }
+/* A tab row that opens a bordered card (Trace | Recall on Draw, "In a…" on Usage) is symmetric
+   around one centre line: the card's own top padding moves into the tabs' block padding, so the
+   tab names, the row buttons (Print sheet, Find similar) and the collapse arrow all sit midway
+   between the card's top edge and the rule under the tabs. Both rows share this one rule. */
+.writing-tool-tabbed > .practice-mode-section:first-child,
+.card-view-panel > .example-tabs:first-child,
+.detail-sheet .catalog-detail .card-view-panel > .example-tabs:first-child { margin-top: calc(-1 * var(--tab-row-inset, 14px)); }
+:is(.writing-tool-tabbed > .practice-mode-section, .card-view-panel > .example-tabs):first-child > .stroke-tabs .stroke-tab { padding-block: calc(11px + var(--tab-row-inset, 14px) / 2); }
+:is(.writing-tool-tabbed > .practice-mode-section, .card-view-panel > .example-tabs):first-child > .stroke-tabs .stroke-tabs-collapse { align-self: center; }
+@container (max-width: 520px) {
+  .practice-row-actions .practice-row-action-label { display: none; }
+  /* Printing is a desktop task: small screens drop Print sheet entirely (owner, 2026-12-12). */
+  .practice-row-actions .practice-print-action { display: none; }
+  .practice-row-actions [data-ui-button] { padding-inline: 8px; }
+}
 .stroke-tabs-collapse { flex-shrink: 0; align-self: flex-start; color: var(--muted-foreground); }
 .stroke-tabs-collapse:hover { color: var(--primary); background: color-mix(in srgb, var(--primary) 12%, transparent); }
 /* "In a…" tab row: the three labels belong on one line. The row measures its own width
@@ -4630,7 +4659,7 @@ html .game-setup :is(.filter-select, .saved-filter-toggle) { height: var(--game-
    (never the 10px card label size, which is under the 12px information floor). */
 .catalog-facts dd .component-reuse-label { font-size: inherit; line-height: inherit; }
 /* Detail cards: the main hanzi sits in a thin-bordered box (like card form tiles), slightly larger. */
-.catalog-detail-glyph-row > strong { font-size: min(76px, calc((100cqi - 64px) / var(--detail-chars, 1))); line-height: 1 !important; padding: 8px 12px; border: 1px solid var(--border); border-radius: var(--form-radius); }
+.catalog-detail-glyph-row > strong { font-size: min(var(--detail-hero-max, 76px), calc((100cqi - 64px - var(--detail-state-reserve, 0px)) / var(--detail-chars, 1))); line-height: 1 !important; padding: 8px 12px; border: 1px solid var(--border); border-radius: var(--form-radius); }
 /* A single glyph always sits in a square box: the side is the glyph size plus the same
    breathing room on every edge, so a narrow form (an Ext-D part, a stroke, a private-use
    component) is never drawn as a rectangle. Multi-character headwords keep the wide box
@@ -6179,6 +6208,12 @@ html:root {
   --detail-head-meaning-line: 1.5;
 }
 html:root .detail-sheet { --detail-head-meaning-size: 21px; }
+/* Narrow hero content follows the same readable size as Level/Topic values. */
+@container (max-width: 560px) {
+  html:root .detail-sheet .catalog-detail-head :is(.pinyin, h2) {
+    font-size: var(--small-card-meaning-size);
+  }
+}
 
 /* Central detail-reference typography scale shared by small detail-grid cards ("In a …"),
    the detail facts row (stroke count, radical, rank, frequency), and decomposition trees
@@ -6915,12 +6950,11 @@ html:root .record-kind-menu .record-kind-option-check > svg { flex: none; width:
 .record-kind-option-note > .pinyin { flex: none; line-height: inherit; }
 .record-kind-option-meaning { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
-/* "Same as …" on small cards: a header note only when the row's cards all keep a header line;
-   when the rank sits beside the reading (no header) it is a footer instead, so the hanzi tile
-   stays level with its neighbours (character-small-card.tsx, use-side-fit.ts). */
-.glyph-parent-card > .small-card-same-footer { display: none; margin: 0; color: var(--primary); font-size: var(--small-card-meta-size, 0.75rem); line-height: 1.3; }
-.glyph-parent-card > .example-card-meta[data-metadata-inline] > .exact-glyph-label { display: none; }
-.glyph-parent-card:has(> .example-card-meta[data-metadata-inline]) > .small-card-same-footer { display: block; }
+/* "Same as …" on small cards is always a footer line under the tile and translation, never a
+   header note, so the header keeps its pills/rank on one line and the hanzi tile stays level
+   with its neighbours (character-small-card.tsx, glyph-usage.tsx). */
+.glyph-parent-card > .small-card-same-footer { display: block; margin: 0; color: var(--primary); font-size: var(--small-card-meta-size, 0.75rem); line-height: 1.3; }
+.glyph-parent-card > .example-card-meta > .exact-glyph-label { display: none; }
 
 /* A list holding one single small card does not stretch it across the row: the card fits its
    content (still capped at the row). The grid's last child is the hidden resize placeholder,
@@ -6931,3 +6965,88 @@ html:root .record-kind-menu .record-kind-option-check > svg { flex: none; width:
    content-sized card it takes exactly the width of its own text instead, so the card ends where
    its content ends; a long translation still wraps once the card reaches the row's width. */
 :is(.detail-sheet, .detail-examples) :is(.expandable-character-grid.is-single > :is(.glyph-usage-example, .glyph-parent-card), .sentence-section > :is(.glyph-usage-example, .glyph-parent-card):only-of-type) .detail-example-reference:not([data-stacked]) > :is(.glyph-usage-facts, .sentence-reading) { flex: 0 1 auto; }
+
+/* Phrase/idiom example bodies use natural CSS flow, never measured text fitting.
+   Translation lines determine each card's real height, not a row-count estimate. */
+.glyph-parent-card > .detail-sentence-example.sentence-layout-stacked {
+  flex-direction: column;
+  align-items: flex-start;
+}
+.glyph-parent-card > .detail-sentence-example.sentence-layout-stacked > .sentence-reading {
+  flex: none;
+  width: 100%;
+  min-width: 0;
+}
+/* A stacked card is a column: the note footer must take its own text height. Its usual
+   "whole wrapped row" basis (100%) would read as the card's full height here and push the
+   note over the hanzi. */
+html:root .glyph-parent-card > .detail-sentence-example.sentence-layout-stacked > .sentence-note-footer {
+  flex: none;
+  width: 100%;
+}
+.glyph-parent-card > .detail-sentence-example.sentence-layout-side > .sentence-reading {
+  flex: 1 1 200px;
+  min-width: 0;
+}
+.glyph-parent-card > .detail-sentence-example:is(.sentence-layout-stacked, .sentence-layout-side) > .sentence-hanzi-row {
+  max-width: 100%;
+}
+
+/* Page counters share the existing navigation buttons without an extra target action. */
+html:root .catalog-pagination button.catalog-page-counter { padding-inline: 4px; font-size: inherit; font-weight: inherit; }
+
+/* Draw card: "Character 1 of 4" shares the reading line, far right; the tick follows it. */
+.stroke-progress-head > .stroke-progress-position { margin-left: auto; padding-left: 10px; }
+.stroke-progress-head > .stroke-progress-position + .word-strip-done { margin-left: 8px; }
+/* Stroke progress in chunks: one per recorded stroke, evenly spaced; drawn ones filled, the
+   stroke you are on outlined (hidden once every stroke is drawn). */
+.word-strip-progress.is-chunked { display: flex; gap: 4px; height: 8px; overflow: visible; background: none; border-radius: 0; }
+.word-strip-progress.is-chunked > i { flex: 1 1 0; min-width: 0; max-width: 56px; border: 1px solid color-mix(in oklab, var(--foreground) 22%, transparent); border-radius: 999px; background: color-mix(in oklab, var(--foreground) 6%, transparent); transition: background-color .2s, border-color .2s; }
+.word-strip-progress.is-chunked > i.is-done { background: var(--primary); border-color: var(--primary); }
+.word-strip-progress.is-chunked > i.is-current { border-color: var(--primary); box-shadow: 0 0 0 1px var(--primary); background: color-mix(in oklab, var(--primary) 14%, transparent); }
+/* A tab with nothing recorded: dimmed AND struck through, so it never reads as a plain inactive tab. */
+.card-view-tabs [role='tab']:disabled { opacity: .45; text-decoration: line-through; text-decoration-thickness: 1.5px; }
+/* Idiom Simplified | Traditional switch: whole idioms on the tiles, wrapping to two rows when narrow. */
+html:root .idiom-forms { --form-switch-tile-max: 420px; }
+html .catalog-detail-forms .idiom-forms .radical-form-list { flex-wrap: wrap; }
+html .catalog-detail-forms .idiom-forms .radical-form-choice { min-width: min(100%, 230px); flex: 1 1 230px; }
+html .catalog-detail-forms .idiom-forms .radical-form-choice strong { font-size: 28px; white-space: nowrap; }
+
+/* Phrase and idiom detail heroes use a smaller hanzi so the reading and translation keep room. */
+.catalog-detail-title.is-compact-hero { --detail-hero-max: 44px; }
+.catalog-detail-title.is-idiom-hero { --detail-hero-max: 56px; }
+/* Reserved top-right corner (record-detail-title.tsx): once the reading block has wrapped under
+   the hanzi, the category tag + bookmark stay on the hero's first line, right-aligned at the
+   top of the row (never centred on the hanzi box); the reading block then takes the whole next line. */
+.catalog-detail-glyph-row.has-state-corner > .catalog-detail-state { align-self: flex-start; }
+/* Long phrases never shrink to unreadable hanzi to stay on one line: below 26px the hero wraps
+   onto further lines instead, still leaving the reserved corner free. */
+.catalog-detail-title.is-compact-hero .catalog-detail-glyph-row > strong { font-size: clamp(26px, calc((100cqi - 64px - var(--detail-state-reserve, 0px)) / var(--detail-chars, 1)), var(--detail-hero-max)); max-width: calc(100% - var(--detail-state-reserve, 0px)); line-height: 1.25 !important; overflow-wrap: anywhere; }
+/* The corner stays on the reading's first line when the pinyin wraps; equal heights keep a
+   one-line reading and the corner on one centre. */
+.catalog-detail-top-row > .catalog-detail-state { align-self: flex-start; }
+/* Reserved corner column: while the view tag + bookmark end the reading line, everything under
+   that line (translation, wrapped pills) stops before their column and wraps instead. */
+.catalog-detail-info:has(> .catalog-detail-top-row > .catalog-detail-state) > :not(.catalog-detail-top-row) { margin-right: var(--detail-state-column, 0px); max-width: calc(100% - var(--detail-state-column, 0px)); }
+html:root .catalog-detail-top-row > .catalog-detail-pinyin-row { min-height: 36px; }
+
+/* A heading with both a tag and the decorative hanzi mark keeps them side by side on wide screens. */
+@media (min-width: 851px) { .page-heading.has-heading-mark { grid-template-columns: minmax(0, 1fr) auto auto; } }
+
+/* The full-width Draw read-out has room for a larger next-stroke model. Its picture
+   spans the reading/meaning/status/bar rows, ending at the progress bar's lower edge.
+   Selector-menu cards keep their existing small reference-picture scale. */
+.practice-progress-row:not(.word-strip-picker-menu) { --practice-progress-picture: 104px; }
+html:root .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-picture {
+  width: var(--practice-progress-picture);
+  height: auto;
+  min-height: var(--practice-progress-picture);
+  align-self: stretch;
+}
+html:root .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-picture .word-strip-glyph {
+  font-size: calc(var(--practice-progress-picture) * .77);
+}
+html:root .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-picture .stroke-shape {
+  width: calc(var(--practice-progress-picture) * .82);
+  height: calc(var(--practice-progress-picture) * .82);
+}

@@ -90,17 +90,20 @@ function PracticeRows({ block, diagonal, pinyin, assets, singleCharacter }: { bl
   );
 }
 
-/** Footer action row of a Practice window: the printable handwriting sheet is an action on the
- *  record, so it sits at the bottom of the practice card in the shared detail action row
- *  (.detail-reference-row > .word-detail-actions) with the same horizontal divider above it as
- *  every other detail card. `disabled` is reserved for a record with nothing to print (a stroke
+/** "Print sheet": the printable handwriting sheet is an action on the record. It sits at the
+ *  end of the Trace | Recall row (via PracticeRowActions), with its label hidden by CSS when
+ *  that row gets narrow. `disabled` is reserved for a record with nothing to print (a stroke
  *  with no recorded brush outline), never a guess. */
-export function PracticePrintAction({ onPrint, disabled = false, children }: { onPrint: () => void; disabled?: boolean; children?: ReactNode }) {
+export function PracticePrintButton({ onPrint, disabled = false }: { onPrint: () => void; disabled?: boolean }) {
+  return <Button variant="outline" size="sm" className="practice-print-action" disabled={disabled} onClick={onPrint} aria-label="Print sheet" title={disabled ? 'Nothing to print yet — no brush outline is recorded for this stroke' : 'Print a handwriting sheet to practise on paper'}><Printer aria-hidden="true"/><span className="practice-row-action-label">Print sheet</span></Button>;
+}
+
+/** Footer action row of a Practice window (Details link, Web search), in the shared detail
+ *  action row with its divider. Renders nothing when there is no action to show. */
+export function PracticeFooterRow({ children }: { children?: ReactNode }) {
+  if (!children) return null;
   return <div className="detail-reference-row">
-    <div className="word-detail-actions practice-footer-actions">
-      <Button variant="outline" size="sm" className="practice-print-action" disabled={disabled} onClick={onPrint} title={disabled ? 'Nothing to print yet — no brush outline is recorded for this stroke' : 'Print a handwriting sheet to practise on paper'}><Printer aria-hidden="true"/>Print sheet</Button>
-      {children}
-    </div>
+    <div className="word-detail-actions practice-footer-actions">{children}</div>
   </div>;
 }
 

@@ -1,4 +1,4 @@
-import { List, ArrowUpRight, Bookmark, PenLine } from 'lucide-react';
+import { List, ArrowUpRight, Bookmark, ScanSearch } from 'lucide-react';
 import { useRef } from 'react';
 import { ExpertPracticeIcon, PracticeIcon } from './practice-icons';
 import { useRailHanziTop } from './use-rail-hanzi-top';
@@ -175,7 +175,7 @@ export function RecordCardFooter({ metadata, hanzi, bookmarked, onBookmark, prac
  * Inputs: the Practice target, the record's hanzi, and an
  * optional `onNavigate` (the panel closes itself before Practice opens).
  * `similar` (glyph details only, when the finder has this exact glyph's recorded
- * strokes) adds "Similar glyphs", opening the Hanzi finder with those strokes on the board.
+ * strokes) adds "Find similar", opening the Hanzi finder with those strokes on the board.
  * `internetSearch` (cards whose detail shows the "In a phrase" section) adds the external
  * example search here, where every other card action sits: a plain new-window link
  * (target=_blank, noopener) styled like the neighbouring buttons, marked with the same
@@ -188,12 +188,22 @@ export function DetailRecordActions({ practice, hanzi, onNavigate, similar, inte
   </div>;
 }
 
-/** The non-writing detail actions (Similar glyphs, Web search), shared by the classic action
- *  row above and the unified record card's footer, where Print sheet leads the row and the
- *  card's own Practice tab replaces Trace/Recall. */
+/** "Find similar" (single glyphs with recorded strokes): opens the Hanzi finder with this exact
+ *  glyph's strokes on the board. Sits at the end of the Trace | Recall row beside Print sheet;
+ *  CSS hides its label when that row gets narrow. */
+export function FindSimilarAction({ similar, onNavigate }: { similar: string; onNavigate?: (() => void) | undefined }) {
+  return <Button asChild variant="outline" size="sm" className="detail-similar-action"><Link to="/finder" search={{ similar }} aria-label="Find similar" title={`Find glyphs whose strokes look like ${similar}`} onClick={onNavigate}><ScanSearch aria-hidden="true"/><span className="practice-row-action-label">Find similar</span></Link></Button>;
+}
+
+/** The detail card footer's external example search; null when the card offers none. */
+export function DetailWebAction({ hanzi, internetSearch }: { hanzi: string; internetSearch?: { name: string; url: string } | undefined }) {
+  return internetSearch ? <WebSearchAction source={internetSearch} hanzi={hanzi} detail/> : null;
+}
+
+/** The non-writing detail actions (Find similar, Web search) for the classic action row above. */
 export function DetailExtraActions({ hanzi, onNavigate, similar, internetSearch }: { hanzi: string; onNavigate?: (() => void) | undefined; similar?: string | undefined; internetSearch?: { name: string; url: string } | undefined }) {
   return <>
-    {similar && <Button asChild variant="outline" size="sm" className="detail-similar-action"><Link to="/finder" search={{ similar }} title={`Hanzi finder · glyphs whose recorded strokes look like ${similar}`} onClick={onNavigate}><PenLine aria-hidden="true"/>Similar glyphs</Link></Button>}
-    {internetSearch && <WebSearchAction source={internetSearch} hanzi={hanzi} detail/>}
+    {similar && <FindSimilarAction similar={similar} onNavigate={onNavigate}/>}
+    <DetailWebAction hanzi={hanzi} internetSearch={internetSearch}/>
   </>;
 }

@@ -1,4 +1,4 @@
-import { useSyncExternalStore } from 'react';
+import { createContext, useContext, useSyncExternalStore, type ReactNode } from 'react';
 import { ChevronDown, ChevronUp } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import type { PracticeMode } from '@/lib/practice-mode';
@@ -12,6 +12,12 @@ const listeners = new Set<() => void>();
 const subscribe = (listener: () => void) => { listeners.add(listener); return () => { listeners.delete(listener); }; };
 const setCollapsed = (next: boolean) => { if (next === collapsedState) return; collapsedState = next; listeners.forEach(listener => listener()); };
 
+/** Record actions shown at the end of the Trace | Recall row, just before its collapse arrow
+ * (Print sheet, Find similar). The practice owner provides them once; every tab row under it
+ * (a word mounts one per character) reads the same actions, so nothing is threaded through
+ * the writers. Absent provider = a plain tab row. */
+export const PracticeRowActions = createContext<ReactNode>(null);
+
 /** Trace | Recall is a section drawer inside Practice, not a sibling of the card's
  * Usage | Practice segments. It reuses the "In a…" section-tab row exactly: small underlined
  * labels on one ruled line with the collapse arrow at the right. Clicking the open tab or the
@@ -19,6 +25,7 @@ const setCollapsed = (next: boolean) => { if (next === collapsedState) return; c
  * and keeps its progress); clicking a tab while folded opens it in that mode.
  * Mode changes remain owned by the caller. */
 export function PracticeModeTabs({ mode, onChange }: { mode: PracticeMode; onChange?: (mode: PracticeMode) => void }) {
+  const actions = useContext(PracticeRowActions);
   const collapsed = useSyncExternalStore(subscribe, () => collapsedState, () => false);
   return <div className={`stroke-guide practice-mode-tabs practice-mode-section${collapsed ? ' is-collapsed' : ''}`}>
     <div className="stroke-tabs">
@@ -31,7 +38,9 @@ export function PracticeModeTabs({ mode, onChange }: { mode: PracticeMode; onCha
           </span>;
         })}
       </div>
-      <Button type="button" variant="ghost" size="icon" className="stroke-tabs-collapse" aria-label={collapsed ? 'Expand writing practice' : 'Collapse writing practice'} title={collapsed ? 'Expand' : 'Collapse'} aria-expanded={!collapsed} onClick={() => setCollapsed(!collapsed)}>{collapsed ? <ChevronDown size={18} aria-hidden="true"/> : <ChevronUp size={18} aria-hidden="true"/>}</Button>
+      {/* The arrow stays last; actions and arrow share one right-hand cluster. */}
+      <div className="practice-row-end">{actions && <div className="practice-row-actions">{actions}</div>}
+      <Button type="button" variant="ghost" size="icon" className="stroke-tabs-collapse" aria-label={collapsed ? 'Expand writing practice' : 'Collapse writing practice'} title={collapsed ? 'Expand' : 'Collapse'} aria-expanded={!collapsed} onClick={() => setCollapsed(!collapsed)}>{collapsed ? <ChevronDown size={18} aria-hidden="true"/> : <ChevronUp size={18} aria-hidden="true"/>}</Button></div>
     </div>
   </div>;
 }

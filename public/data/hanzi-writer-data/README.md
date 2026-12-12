@@ -2,7 +2,8 @@
 
 All 9,574 character geometry files from **hanzi-writer-data 2.0.1** are served
 from the app's own origin. Trace, Recall, animations, printing and other geometry
-consumers use `src/lib/character-enrichment.ts` → `loadStrokeGeometry()`.
+consumers use `src/lib/character-enrichment.ts` → `loadStrokeGeometry()` →
+`src/lib/hanzi-writer-data.ts` → `fetchHanziWriterData()`.
 Each character loads lazily; these files are never imported into page bundles.
 
 | File | Purpose |
