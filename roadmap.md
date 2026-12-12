@@ -1023,3 +1023,7 @@
 
 ## Page counter jump control
 - [x] Remove the standalone Go to/target icon from shared library and small-grid pagination; open the existing jump form from the visible page counter with a plain-language hint. Shared tests pass and the library jump was verified in the browser.
+
+## Draw tab and phrase pagination verification
+- [x] Rename the shared detail-card Practice tab to Draw without changing its behavior; tests and browser verified.
+- [x] Verify both In a phrase pagination rows have no standalone Go to control: 请 shows 363 phrases, both counters open the form and both update to Page 2 of 73.

@@ -75,7 +75,7 @@ export function useEmptyUsage(key: string) {
   return { ref: setNode, empty };
 }
 
-/** Usage | Practice | Decomposition | Etymology switch under the card's heading, form selector
+/** Usage | Draw | Decomposition | Etymology switch under the card's heading, form selector
  *  and facts row. Those are the learner-facing labels; the Usage URL/state value stays `details`.
  *  `usageEmpty` disables Usage (the card then opens Practice). `decomposition` / `etymology` say
  *  whether the record has a breakdown / notes; a tab with nothing recorded is greyed out the same
@@ -84,7 +84,7 @@ export function CardViewTabs({ view, onChange, usageEmpty = false, decomposition
   return <Tabs value={view} onValueChange={value => onChange(parseCardView(value))} className="practice-mode-tabs card-view-tabs">
     <TabsList aria-label="Card view" className="grid w-full grid-cols-4">
       <TabsTrigger value="details" disabled={usageEmpty} title={usageEmpty ? 'No usage examples recorded' : undefined}>Usage</TabsTrigger>
-      <TabsTrigger value="practice">Practice</TabsTrigger>
+      <TabsTrigger value="practice">Draw</TabsTrigger>
       <TabsTrigger value="decomposition" disabled={!decomposition} title={decomposition ? undefined : 'No breakdown recorded'}>Decomposition</TabsTrigger>
       <TabsTrigger value="etymology" disabled={!etymology} title={etymology ? undefined : 'No etymology notes recorded'}>Etymology</TabsTrigger>
     </TabsList>
