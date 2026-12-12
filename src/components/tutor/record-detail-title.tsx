@@ -15,7 +15,7 @@ import { CopyHanzi } from './copy-hanzi';
  *  Usage notes follow the entire hero row, below both the hanzi and any wrapped pills. */
 export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyin, meaning, meaningNote, script, audio, chartLink, pinyinContent, meaningContent, readingsInMeaning = false, pinyinFallback = 'Pinyin not recorded', meaningFallback = 'No English meaning recorded yet', forms, formSwitch, glyphClassName = '', pill, source, glyphAside, stateControl, category, compactHero = false, layout = 'record' }: {
   /** Phrases and idioms: a smaller hanzi hero, so the reading and translation keep room beside
-   *  it; idioms (always four characters) go slightly smaller still. */
+   *  it; idioms (always four characters) sit between the phrase size and the full word size. */
   compactHero?: false | 'phrase' | 'idiom';
   /** Fixed category control immediately before the bookmark; never part of wrapping identity pills. */
   category?: ReactNode;

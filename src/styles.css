@@ -6997,7 +6997,7 @@ html .catalog-detail-forms .idiom-forms .radical-form-choice strong { font-size:
 
 /* Phrase and idiom detail heroes use a smaller hanzi so the reading and translation keep room. */
 .catalog-detail-title.is-compact-hero { --detail-hero-max: 44px; }
-.catalog-detail-title.is-idiom-hero { --detail-hero-max: 38px; }
+.catalog-detail-title.is-idiom-hero { --detail-hero-max: 56px; }
 /* Reserved top-right corner (record-detail-title.tsx): once the reading block has wrapped under
    the hanzi, the category tag + bookmark stay on the hero's first line, right-aligned and
    centred on the hanzi box; the reading block then takes the whole next line. */

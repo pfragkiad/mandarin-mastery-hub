@@ -1041,6 +1041,6 @@
 - [x] Disabled card tabs dim + strikethrough.
 
 ## Phrase and idiom detail hero
-- [x] Smaller hanzi hero for phrase and idiom detail cards (idioms slightly smaller); pinyin/audio and translation may wrap.
+- [x] Smaller hanzi hero for phrase and idiom detail cards (idioms between phrase and word size); pinyin/audio and translation may wrap.
 - [x] Category tag + bookmark always keep their reserved top-right place on the hero's first line.
 - [x] Idiom source hint removed from the hero; sources stay in License information.
