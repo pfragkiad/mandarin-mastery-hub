@@ -1191,6 +1191,11 @@ html .catalog-detail-glyph-row > strong > .tile-copy { --tile-copy-size: calc(va
 /* The stamp hangs below the hero tile's corner: reserve its overhang plus breathing room, so it
    never crowds the divider or section underneath. */
 html .catalog-detail-glyph-row > strong:has(> .tile-copy) { margin-bottom: calc((var(--reference-audio-size) - 6px) * .46 + 6px); }
+/* Detail heroes mirror the 14px upper inset below the visible stamp. The facts
+   divider already contributes 16px; include the tile's 1px border in its overhang. */
+html .detail-sheet .catalog-detail-title:not(.is-practice) .catalog-detail-glyph-row > strong:has(> .tile-copy) {
+  margin-bottom: calc((var(--reference-audio-size) - 6px) * .46 + var(--detail-section-pad, 14px) - 17px);
+}
 /* In dark mode the card is already near-black, so a light purple tint of it is almost
    invisible: the stamp takes a stronger purple fill and border there so it reads as its own
    chip rather than a faint outline on the tile. */
