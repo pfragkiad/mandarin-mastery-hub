@@ -144,6 +144,9 @@ function loadSupplementaryGeometry(character: string, file: string): Promise<Bou
 }
 const geometries = new Map<string, Promise<BoundGeometry>>();
 export function loadStrokeGeometry(character: string): Promise<BoundGeometry> {
+  // Only an exact Unicode character can name a recorded geometry file.
+  const point = character.codePointAt(0);
+  if (point === undefined || Array.from(character).length !== 1) return Promise.reject(new StrokeDataUnavailable(character));
   const cached = geometries.get(character);
   if (cached) return cached;
   const supplementary = (supplementaryOutlines as Record<string, { file: string } | undefined>)[character];
@@ -152,7 +155,8 @@ export function loadStrokeGeometry(character: string): Promise<BoundGeometry> {
     geometries.set(character, promise);
     return promise;
   }
-  const promise = fetch(`https://cdn.jsdelivr.net/npm/hanzi-writer-data@2.0.1/${encodeURIComponent(character)}.json`)
+  // Self-hosted original source bytes: one lazy file per glyph, no CDN dependency.
+  const promise = fetch(`/data/hanzi-writer-data/${point.toString(16)}.json`)
     .then(async response => {
       if (response.status === 404) throw new StrokeDataUnavailable(character);
       if (!response.ok) throw new Error('Stroke data unavailable');

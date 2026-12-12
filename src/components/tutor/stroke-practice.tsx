@@ -7,6 +7,7 @@ import { PracticeModeTabs } from './practice-mode-tabs';
 import { practiceModeOptions, type PracticeMode } from '@/lib/practice-mode';
 import { libraryEntries } from '@/lib/character-library';
 import { strokeExamples } from '@/lib/stroke-examples';
+import { loadStrokeGeometry } from '@/lib/character-enrichment';
 import { strokeSpeech } from '@/lib/stroke-names';
 import { characterRecording, playCharacter } from '@/lib/catalog-store';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
@@ -77,9 +78,8 @@ export function StrokePractice({ glyph, mode: selectedMode, onModeChange, embedd
         width: 300, height: 300, padding: 22, showOutline: practiceModeOptions(practiceMode).showOutline, strokeAnimationSpeed: speedRef.current, drawingWidth: 6,
         ...(ink ? { strokeColor: ink } : {}), ...(outline ? { outlineColor: outline } : {}), ...(accent ? { drawingColor: accent, highlightColor: accent } : {}),
         charDataLoader: (char, onLoad, onError) => {
-          fetch(`https://cdn.jsdelivr.net/npm/hanzi-writer-data@2.0.1/${encodeURIComponent(char)}.json`)
-            .then(res => (res.ok ? res.json() : Promise.reject(new Error('no data'))))
-            .then((data: { strokes: string[]; medians: [number, number][][] }) => {
+          loadStrokeGeometry(char)
+            .then(({ data }) => {
               const path = data.strokes[example.strokeIndex]; const median = data.medians[example.strokeIndex];
               // Extract the recorded occurrence from the representative character;
               // missing geometry is an error, not permission to draw a substitute.

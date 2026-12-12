@@ -8,6 +8,7 @@ import { Button } from '@/components/ui/button';
 import { useWorkspace } from './workspace';
 import { MeaningText } from './meaning-text';
 import { dailyCharacter, greeting, overviewWordDestination } from '@/lib/overview';
+import { loadStrokeGeometry } from '@/lib/character-enrichment';
 import { libraryEntries, libraryDestination, savedGlyphEntry, savedGlyphDestination, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
 import { characterAudioRequest, characterRecording, playCharacter, readingMeanings } from '@/lib/catalog-store';
 import { ExamplePronunciation } from './example-pronunciation';
@@ -55,6 +56,9 @@ function StrokeReveal({ hanzi }: { hanzi: string }) {
       writer = Writer.create(host, hanzi, {
         width: size, height: size, padding: 10, showOutline: false, showCharacter: false,
         strokeAnimationSpeed: 1.4, delayBetweenStrokes: 120, ...(ink ? { strokeColor: ink } : {}),
+        charDataLoader: (glyph, onLoad, onError) => {
+          void loadStrokeGeometry(glyph).then(({ data }) => { if (active) onLoad(data); }).catch(onError);
+        },
         onLoadCharDataError: () => active && setDone(true),
       });
       // Rotating a tablet or switching display size moves --daily-glyph-size; keep the ink in step.

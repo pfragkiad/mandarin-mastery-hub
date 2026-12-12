@@ -36,15 +36,9 @@ globalThis.fetch = async input => {
   const url = String(input);
   requested.add(url);
   let bytes;
-  if (url.startsWith('/data/')) {
-    const file = path.resolve(root, `public${url}`);
-    if (!file.startsWith(path.join(root, 'public', 'data') + path.sep)) throw new Error('Outside public data');
-    try { bytes = readFileSync(file); }
-    catch { fetchFailures.push({ url, status: 404 }); return new Response(null, { status: 404 }); }
-  } else {
-    const match = /^https:\/\/cdn\.jsdelivr\.net\/npm\/hanzi-writer-data@2\.0\.1\/(.+)\.json$/.exec(url);
-    if (!match) throw new Error(`Unexpected external request: ${url}`);
-    const glyph = decodeURIComponent(match[1]);
+  const geometryMatch = /^\/data\/hanzi-writer-data\/([a-f0-9]+)\.json$/.exec(url);
+  if (geometryMatch) {
+    const glyph = String.fromCodePoint(parseInt(geometryMatch[1], 16));
     const entry = geometryManifest.files[glyph];
     if (!entry) {
       if (!geometryManifest.missingFromPackage.includes(glyph)) throw new Error(`Geometry cache did not audit ${glyph}`);
@@ -52,6 +46,13 @@ globalThis.fetch = async input => {
     }
     bytes = readFileSync(path.join(geometryDir, entry.file));
     if (sha(bytes) !== entry.sha256) throw new Error(`Stale cached geometry for ${glyph}`);
+  } else if (url.startsWith('/data/')) {
+    const file = path.resolve(root, `public${url}`);
+    if (!file.startsWith(path.join(root, 'public', 'data') + path.sep)) throw new Error('Outside public data');
+    try { bytes = readFileSync(file); }
+    catch { fetchFailures.push({ url, status: 404 }); return new Response(null, { status: 404 }); }
+  } else {
+    throw new Error(`Unexpected external request: ${url}`);
   }
   return new Response(bytes);
 };
