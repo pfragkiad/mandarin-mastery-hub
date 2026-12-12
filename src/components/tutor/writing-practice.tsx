@@ -457,7 +457,8 @@ function StrokeGuide({ etymology = null, cardKey, embedded = false, decompositio
   const showEtymology = !locked && hasEtymology && panel === 'etymology' && !closed;
   const open = showStrokes || showDecomposition || showEtymology;
   const reopenPanel: PracticePanel = (lastPanel.current === 'decomposition' && decomposition) || (lastPanel.current === 'etymology' && hasEtymology) ? lastPanel.current : hasStrokes ? 'strokes' : decomposition ? 'decomposition' : 'etymology';
-  const strokesInfo = <SourceInfo inline className="detail-footnote">Stroke order powered by Hanzi Writer · character data loads online{outlineSource && <><br/>Outline: {outlineSource.name} · {outlineSource.style} {outlineSource.recordedAs}, {outlineSource.exact ? 'this exact form' : 'linked to this form by review'}</>}{mapped && <><br/>Make Me a Hanzi · Hanzi Writer Data 2.0.1<br/>Unreviewed mapping · actual character strokes, not substituted component outlines</>}</SourceInfo>;
+  // Learner-facing note only: dataset names and versions live in Preferences → License information.
+  const strokesInfo = <SourceInfo inline className="detail-footnote">Stroke order loads online.{outlineSource && <><br/>{outlineSource.exact ? `These strokes are drawn in ${outlineSource.style} style.` : `These strokes are drawn in ${outlineSource.style} style, taken from the closely related form ${outlineSource.recordedAs}.`}</>}{mapped && <><br/>Colours group the strokes by component. The grouping is automatic and not yet checked.</>}</SourceInfo>;
   const tabId = (name: string) => `${drawerId}-${name}`;
   return (
     <div ref={rootRef} className={`stroke-guide${embedded ? ' detail-tabs' : ''}${interactive ? '' : ' stroke-guide-readonly'}${open ? ' is-open' : ''}${locked ? ' is-locked' : ''}`}>

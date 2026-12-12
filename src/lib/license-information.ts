@@ -36,7 +36,7 @@ export const LICENSE_GROUPS: LicenseGroup[] = [
   ] },
   { id: 'structure', title: 'Character structure and strokes', entries: [
     { name: 'Make Me a Hanzi', url: 'https://github.com/skishore/makemeahanzi', use: 'The Components list, character breakdowns (IDS bddc96d) and stroke outlines, including printed handwriting practice sheets.', license: 'LGPL (dictionary) · Arphic Public License (outlines)' },
-    { name: 'Hanzi Writer and Hanzi Writer Data 2.0.1', url: 'https://hanziwriter.org', use: 'Stroke animation, tracing, printed handwriting practice sheets and the stroke data the Hanzi finder compares drawings with.', license: 'MIT (software) · Arphic Public License (outlines)' },
+    { name: 'Hanzi Writer and Hanzi Writer Data 2.0.1', url: 'https://hanziwriter.org', use: 'Stroke order, animation, tracing, the stroke-to-component grouping (with Make Me a Hanzi breakdowns), printed handwriting practice sheets and the stroke data the Hanzi finder compares drawings with.', license: 'MIT (software) · Arphic Public License (outlines)' },
     { name: 'AnimCJK', url: 'https://github.com/parsimonhi/animCJK', use: 'Stroke outlines for radical forms missing from Hanzi Writer Data, in practice and the Hanzi finder.', license: 'Arphic Public License' },
     { name: 'BabelStone IDS', url: 'https://www.babelstone.co.uk/CJK/IDS.HTML', use: 'Graphical breakdowns and graphical components (IDS 2025-06-27 · Unicode 16.0).', license: 'Personal and commercial use permitted by the maintainer' },
     { name: 'cjklib', url: 'https://github.com/cburgmer/cjklib', use: 'Radical family forms on the Radicals list and stroke names.', license: 'LGPL-3.0-or-later' },

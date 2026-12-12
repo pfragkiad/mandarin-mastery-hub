@@ -1044,3 +1044,4 @@
 - [x] Smaller hanzi hero for phrase and idiom detail cards (idioms between phrase and word size); pinyin/audio and translation may wrap.
 - [x] Category tag + bookmark always keep their reserved top-right place on the hero's first line.
 - [x] Idiom source hint removed from the hero; sources stay in License information.
+- [x] Strokes section hint simplified; dataset names/versions kept only in License information.
