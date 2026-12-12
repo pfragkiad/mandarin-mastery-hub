@@ -104,8 +104,7 @@ export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyi
   // Reserved top-right corner: the category tag + bookmark always sit on the hero's first line.
   // While the reading block fits beside the hanzi they end its top line; once that block has
   // wrapped underneath (long phrase, narrow card) they are rendered in the hero row itself,
-  // right-aligned, so they never drop below the hanzi. Each arrangement is stricter than the
-  // other about what "fits", so the measured answer cannot flip back and forth. The corner's
+  // right-aligned, so they never drop below the hanzi. The corner's
   // width is also published as --detail-state-reserve so the hanzi shrinks to leave it room.
   const headRef = useRef<HTMLDivElement>(null);
   const heroRowRef = useRef<HTMLDivElement>(null);
@@ -123,7 +122,14 @@ export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyi
       const gap = parseFloat(getComputedStyle(row).columnGap) || 0;
       head.style.setProperty('--detail-state-reserve', `${Math.min(160, state.offsetWidth + gap)}px`);
       head.style.setProperty('--detail-hero-height', `${hero.offsetHeight}px`);
-      setInfoBelow(hero.offsetHeight > 0 && info.offsetTop >= hero.offsetTop + hero.offsetHeight - 1);
+      // One rule for both arrangements: the reading block sits beside the hanzi exactly when
+      // the hanzi (and any aside) leave it its 200px starting width, as the row's own wrapping
+      // decides while the corner is inside that block. Never read back from where the block
+      // currently sits, or the heading could stay stacked after the card has grown wider.
+      const lead = Array.from(row.children).filter((c): c is HTMLElement => c instanceof HTMLElement && c !== info && c !== state);
+      const infoBasis = parseFloat(getComputedStyle(info).flexBasis) || 200;
+      const needed = lead.reduce((sum, c) => sum + c.offsetWidth + gap, 0) + infoBasis;
+      setInfoBelow(hero.offsetHeight > 0 && needed > row.clientWidth + 0.5);
     };
     measure();
     if (typeof ResizeObserver === 'undefined') return;

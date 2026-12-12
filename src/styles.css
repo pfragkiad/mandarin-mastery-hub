@@ -7002,7 +7002,6 @@ html .catalog-detail-forms .idiom-forms .radical-form-choice strong { font-size:
    the hanzi, the category tag + bookmark stay on the hero's first line, right-aligned at the
    top of the row (never centred on the hanzi box); the reading block then takes the whole next line. */
 .catalog-detail-glyph-row.has-state-corner > .catalog-detail-state { align-self: flex-start; }
-.catalog-detail-glyph-row.has-state-corner > .catalog-detail-info { flex-basis: 100%; }
 /* Long phrases never shrink to unreadable hanzi to stay on one line: below 26px the hero wraps
    onto further lines instead, still leaving the reserved corner free. */
 .catalog-detail-title.is-compact-hero .catalog-detail-glyph-row > strong { font-size: clamp(26px, calc((100cqi - 64px - var(--detail-state-reserve, 0px)) / var(--detail-chars, 1)), var(--detail-hero-max)); max-width: calc(100% - var(--detail-state-reserve, 0px)); line-height: 1.25 !important; overflow-wrap: anywhere; }
