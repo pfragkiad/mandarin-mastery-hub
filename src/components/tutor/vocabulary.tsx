@@ -14,9 +14,9 @@ import { FrequencyRangeControl } from './game-controls';
 import { parseRankRange, rankRangeLabel } from '@/lib/rank-range';
 import { useWorkspace } from './workspace';
 import { WordCard, WordDetailContent } from './word-card';
-import { ALL_VOCABULARY_LEVELS, collections, filterWords, isSentencePhrasesLoaded, isVocabularyLoaded, parseSelectedLevels, vocabularyFacetOptions, vocabularyKind } from '@/lib/mandarin';
+import { ALL_VOCABULARY_LEVELS, collections, filterWords, isSentencePhrasesLoaded, isVocabularyLoaded, loadVocabulary, parseSelectedLevels, vocabularyFacetOptions, vocabularyKind } from '@/lib/mandarin';
 import { ALL_IDIOM_BANDS, filterIdioms, loadIdioms, type IdiomDataset } from '@/lib/idioms';
-import { WORD_RANK_SOURCES, WORD_USAGE_GROUPS, defaultWordRankSource, filterWordsByRank, parseWordUsageFilter, sortWordsByFrequency, wordFrequencyStore, wordRank, wordRankMaximum, wordUsageGroupLabel, type WordRankSource } from '@/lib/word-frequency';
+import { WORD_RANK_SOURCES, WORD_USAGE_GROUPS, defaultWordRankSource, filterWordsByRank, loadWordFrequency, parseWordUsageFilter, sortWordsByFrequency, wordFrequencyStore, wordRank, wordRankMaximum, wordUsageGroupLabel, type WordRankSource } from '@/lib/word-frequency';
 import { ALL_SUBTOPICS, inSubtopic, subtopicById, subtopicOptions } from '@/lib/vocabulary-subtopics';
 import { matchesPhraseStyle } from '@/lib/data-contract';
 import { Tabs, TabsContent } from '@/components/ui/tabs';
@@ -48,12 +48,28 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
   const wantedLevels = !initialWordId && tab !== 'phrase' && level !== 'All levels' ? parseSelectedLevels(level) : undefined;
   const wantedKey = wantedLevels?.join(',') ?? '';
   const { items, saved, addWord, preferences, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency, wordFrequencyVersion, vocabularySummary } = useWorkspace();
+  // Wait for the requested level pool and frequency sidecar before mounting cards:
+  // seed/partial records otherwise briefly display HSK order before frequency arrives.
+  const [loadedPool, setLoadedPool] = useState<string | null>(null);
+  const [gridError, setGridError] = useState(false);
+  const [frequencyError, setFrequencyError] = useState(false);
+  useEffect(() => {
+    let cancelled = false;
+    setGridError(false);
+    loadVocabulary(wantedLevels).then(() => { if (!cancelled) setLoadedPool(wantedKey); })
+      .catch(() => { if (!cancelled) setGridError(true); });
+    return () => { cancelled = true; };
+  }, [wantedKey]);
   useEffect(() => { ensureVocabulary?.(wantedLevels); }, [ensureVocabulary, wantedKey]);
   useEffect(() => {
     if (tab === 'phrase' || initialWordId.startsWith('sentence-')) ensureSentencePhrases?.();
   }, [tab, initialWordId, ensureSentencePhrases]);
   useEffect(() => {
-    if (tab !== 'phrase' && tab !== 'idiom') ensureWordFrequency?.();
+    if (tab === 'phrase' || tab === 'idiom') return;
+    let cancelled = false;
+    ensureWordFrequency?.();
+    loadWordFrequency().catch(() => { if (!cancelled) setFrequencyError(true); });
+    return () => { cancelled = true; };
   }, [tab, ensureWordFrequency]);
   const detailLoading = useDetailLoading();
   // Keep sort feedback independent of the full vocabulary render until navigation settles.
@@ -68,9 +84,7 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
   const activeFilters = Boolean(query || collection !== 'All collections' || subtopic !== ALL_SUBTOPICS || level !== 'All levels' || pos !== 'All types' || style !== 'All styles' || band !== ALL_IDIOM_BANDS || py || status !== 'All words');
   const setStatus = (status: string) => onFiltersChange?.({ status });
   const [adding, setAdding] = useState(false);
-  // The word records are bundled with the app, so the grid's only loading window is the beat
-  // between the first (server-rendered) paint and mount. Show the same single top-left card
-  // skeleton the Glyphs grid uses for that beat, so the results area never reads as empty.
+  // Keep the shared single-card skeleton through hydration and lazy data loading.
   const [gridReady, setGridReady] = useState(false);
   useEffect(() => {
     const timer = setTimeout(() => setGridReady(true), 0);
@@ -168,7 +182,10 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
   const topPaginationRef = useRef<HTMLDivElement>(null);
   // Fewer cards per row rather than wrapped Details/Trace/Recall buttons (use-footer-fit-columns.ts).
   const gridRef = useRef<HTMLDivElement>(null);
-  const resultsReady = gridReady && (kind !== 'idiom' || Boolean(idiomsState) || Boolean(idiomsError));
+  const resultsReady = gridReady && (kind === 'idiom'
+    ? Boolean(idiomsState) || Boolean(idiomsError)
+    : gridError || (loadedPool === wantedKey && (kind !== 'phrase' || isSentencePhrasesLoaded())
+      && (kind !== 'word' || wordFrequencyStore.loaded || frequencyError)));
   // The returned callback goes on the grid's ref, so the column rule follows the mounted grid.
   const gridFit = useFooterFitColumns(gridRef, [preferences.font, preferences.cardReveal, kind, resultsReady, filtered.length > 0]);
   const lastPageRef = useRef<number | null>(null);
@@ -234,7 +251,8 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
     </>}</DraftFilterForm>
     <LibraryTools sort={sortControl} flashcards={kind === 'idiom' ? { category: 'Idioms', ...(status === 'Saved words' ? { saved: true } : {}), ...(collection !== 'All collections' ? { collection } : {}), ...(subtopic !== ALL_SUBTOPICS ? { subtopic } : {}), ...(band !== ALL_IDIOM_BANDS ? { usage: band } : {}), ...(band !== ALL_IDIOM_BANDS && bandUpTo === '1' ? { usageUpTo: '1' as const } : {}) } : { category: kind === 'phrase' ? 'Phrases' : 'Words', ...(status === 'Saved words' ? { saved: true } : {}), ...(collection !== 'All collections' ? { collection } : {}), ...(subtopic !== ALL_SUBTOPICS ? { subtopic } : {}), ...(level !== 'All levels' ? { level } : {}), ...(pos !== 'All types' ? { pos } : {}), ...(kind === 'word' && appliedWordRank ? { usage: appliedWordRank, ...(bandUpTo === '1' ? { usageUpTo: '1' as const } : {}) } : {}), ...(kind === 'word' && rank ? { rank } : {}), ...(kind === 'phrase' && style && style !== 'All styles' ? { style } : {}) }} drawing={kind === 'word' ? { kind: 'Words', ...(status === 'Saved words' ? { saved: true } : {}), ...(collection !== 'All collections' ? { collection } : {}), ...(level !== 'All levels' ? { level } : {}), ...(pos !== 'All types' ? { pos } : {}), ...(appliedWordRank ? { usage: appliedWordRank, ...(bandUpTo === '1' ? { usageUpTo: '1' as const } : {}) } : {}), ...(rank ? { rank } : {}) } : undefined}/>
     <div className={`vocabulary-workspace ${cardRevealClass(preferences.cardReveal)}`}>{/* Grid character hints (own `gridHints` switch, apart from lessons and detail cards, which sit outside this provider). */}<LessonHintsProvider enabled={preferences.gridHints === true} backLabel={label}><section className="catalog-results" aria-label={`${label} results`} aria-busy={!resultsReady}>
-      {!resultsReady ? <div ref={gridFit} className={`word-grid vocab-grid ${gridKindClass} list-view library-list-view`}><GridCardPlaceholder/></div>
+      {!resultsReady ? <div ref={gridFit} className={`word-grid vocab-grid ${gridKindClass} list-view library-list-view is-loading`}><GridCardPlaceholder/></div>
+      : kind !== 'idiom' && gridError ? <div className="empty-state"><BookOpen size={32}/><h3>Could not load {label}.</h3><p>Please try opening Vocabulary again.</p></div>
       : kind === 'idiom' && idiomsError ? <div className="empty-state"><BookOpen size={32}/><h3>Could not load idioms.</h3><p>{idiomsError}</p></div>
       : filtered.length ? <>
       <StickyPagination key={`sticky-${kind}`} label={`Page ${paged.current} / ${paged.pages}`} current={paged.current} pages={paged.pages} onPageChange={onPageChange ?? (() => undefined)} watchRef={topPaginationRef}/>

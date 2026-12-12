@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { cleanup, render, screen, waitFor } from '@testing-library/react';
+import { act, cleanup, render, screen, waitFor } from '@testing-library/react';
 import { CharactersPage } from './characters-page';
 import { VocabularyPage } from './vocabulary';
 import { TooltipProvider } from '@/components/ui/tooltip';
@@ -22,7 +22,16 @@ vi.mock('@tanstack/react-router', () => ({
 }));
 vi.mock('hanzi-writer', () => ({ default: { create: vi.fn() } }));
 
-const workspace = vi.hoisted(() => ({ version: 0, items: [] as Word[] }));
+const workspace = vi.hoisted(() => ({ version: 0, items: [] as Word[], frequencyLoaded: true, loadFrequency: () => Promise.resolve(), loadVocabulary: () => Promise.resolve([]) }));
+vi.mock('@/lib/mandarin', async importOriginal => ({
+  ...await importOriginal<typeof import('@/lib/mandarin')>(),
+  loadVocabulary: () => workspace.loadVocabulary(),
+}));
+vi.mock('@/lib/word-frequency', async importOriginal => ({
+  ...await importOriginal<typeof import('@/lib/word-frequency')>(),
+  wordFrequencyStore: { get loaded() { return workspace.frequencyLoaded; }, version: 0, data: null },
+  loadWordFrequency: () => workspace.loadFrequency(),
+}));
 vi.mock('./workspace', () => ({
   useWorkspace: () => ({
     items: workspace.items, saved: [], toggleSaved: () => {}, addWord: () => {},
@@ -34,7 +43,7 @@ vi.mock('./workspace', () => ({
 }));
 vi.mock('./use-pronunciation-availability', () => ({ usePronunciationAvailability: () => true }));
 
-afterEach(() => { cleanup(); workspace.version = 0; workspace.items = []; });
+afterEach(() => { cleanup(); workspace.version = 0; workspace.items = []; workspace.frequencyLoaded = true; workspace.loadFrequency = () => Promise.resolve(); workspace.loadVocabulary = () => Promise.resolve([]); });
 
 // The root shell supplies the tooltip provider the page's hints rely on.
 const page = () => <TooltipProvider><CharactersPage search={{}} onSearch={() => {}} /></TooltipProvider>;
@@ -65,8 +74,7 @@ describe('library grid loading skeleton', () => {
 });
 
 describe('vocabulary grid loading skeleton', () => {
-  // The word records are bundled, so the skeleton covers only the beat between first paint and
-  // mount (a zero-delay timer flips it); waitFor lets that timer fire before the second assert.
+  // Lazy records and frequency must both settle before the first real card is mounted.
   const word: Word = { id: 'w1', hanzi: '学习', pinyin: 'xué xí', meaning: 'to learn', type: 'verb', collection: 'Basics', level: 'HSK 1', sentence: '', translation: '' };
 
   it('shows one card skeleton on first paint, then the records', async () => {
@@ -79,6 +87,42 @@ describe('vocabulary grid loading skeleton', () => {
     expect(screen.queryByText('No words found.')).toBeNull();
     await waitFor(() => expect(container.querySelectorAll('.grid-card-placeholder')).toHaveLength(0));
     expect(container.querySelectorAll('.word-card:not(.grid-card-placeholder)').length).toBeGreaterThan(0);
+    expect(container.querySelector('.catalog-results')?.getAttribute('aria-busy')).toBe('false');
+  });
+
+  it('keeps real cards hidden until the selected frequency source is available', async () => {
+    workspace.items = [word];
+    workspace.frequencyLoaded = false;
+    let finish = () => {};
+    workspace.loadFrequency = () => new Promise<void>(resolve => { finish = resolve; });
+    const { container, rerender } = render(<TooltipProvider><VocabularyPage rank="subtlex"/></TooltipProvider>);
+    await act(async () => { await new Promise(resolve => setTimeout(resolve, 20)); });
+    expect(container.querySelectorAll('.word-card:not(.grid-card-placeholder)')).toHaveLength(0);
+    expect(container.querySelectorAll('.grid-card-placeholder')).toHaveLength(1);
+    workspace.frequencyLoaded = true;
+    await act(async () => { finish(); });
+    rerender(<TooltipProvider><VocabularyPage rank="subtlex"/></TooltipProvider>);
+    await waitFor(() => expect(container.querySelectorAll('.word-card:not(.grid-card-placeholder)')).toHaveLength(1));
+  });
+
+  it('waits for the complete requested vocabulary pool instead of displaying seed records', async () => {
+    workspace.items = [word];
+    let finish = () => {};
+    workspace.loadVocabulary = () => new Promise<[]>(resolve => { finish = () => resolve([]); });
+    const { container } = render(<TooltipProvider><VocabularyPage/></TooltipProvider>);
+    await act(async () => { await new Promise(resolve => setTimeout(resolve, 20)); });
+    expect(container.querySelectorAll('.word-card:not(.grid-card-placeholder)')).toHaveLength(0);
+    expect(container.querySelector('.catalog-results')?.getAttribute('aria-busy')).toBe('true');
+    await act(async () => { finish(); });
+    await waitFor(() => expect(container.querySelectorAll('.word-card:not(.grid-card-placeholder)')).toHaveLength(1));
+  });
+
+  it('does not leave an endless placeholder when frequency cannot be fetched', async () => {
+    workspace.items = [word];
+    workspace.frequencyLoaded = false;
+    workspace.loadFrequency = () => Promise.reject(new Error('Unavailable'));
+    const { container } = render(<TooltipProvider><VocabularyPage/></TooltipProvider>);
+    await waitFor(() => expect(container.querySelectorAll('.word-card:not(.grid-card-placeholder)')).toHaveLength(1));
     expect(container.querySelector('.catalog-results')?.getAttribute('aria-busy')).toBe('false');
   });
 });
