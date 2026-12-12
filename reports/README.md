@@ -192,6 +192,8 @@ written examples of 17-20 characters remain unchanged.
 ## Example-sentence pinyin spacing
 
 [Pinyin spacing review](pinyin-spacing-review.md) lists the 91 example sentences where
+
+[pinyin-spacing-corrections.md](pinyin-spacing-corrections.md) holds the proposed corrected pinyin for the mis-spaced sentences, awaiting owner approval; nothing is applied until approved.
 grouping words by the recorded pinyin spaces leaves more loose characters than the
 vocabulary alone would; about half look like mis-spaced recorded pinyin to correct at the
 source. Word grouping reads these spaces through `src/lib/phrase-pinyin-align.ts`.
