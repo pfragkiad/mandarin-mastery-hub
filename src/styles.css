@@ -6734,7 +6734,7 @@ html:root .practice-progress-row .stroke-progress-picture .word-strip-glyph { fo
 .word-character-picker-layout > .word-character-picker { width: 100%; }
 .word-character-picker-measure-list { position: absolute; inset: 0 auto auto 0; width: 0; height: 0; overflow: hidden; visibility: hidden; pointer-events: none; }
 .word-character-picker.word-character-picker-measure { flex: none; width: max-content; min-width: 260px; max-width: none; }
-.word-character-picker { position: relative; display: inline-flex; align-items: center; gap: 12px; min-width: min(100%, 260px); max-width: 100%; padding: 8px 12px 8px 8px; border: 1px solid var(--border); border-radius: var(--form-radius); background: var(--card); transition: border-color .15s ease; }
+.word-character-picker { position: relative; display: inline-flex; align-items: center; gap: var(--decomposition-part-gap); min-width: min(100%, 260px); max-width: 100%; padding: var(--small-card-edge-gap); border: 1px solid var(--border); border-radius: var(--form-radius); background: var(--card); transition: border-color .15s ease; }
 .word-character-picker:not(.is-single):is(:hover, .is-open) { border-color: var(--primary); }
 .word-character-picker-trigger { position: absolute; inset: 0; border: 0; background: transparent; border-radius: inherit; cursor: pointer; }
 .word-character-picker-trigger:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
@@ -6745,7 +6745,7 @@ html:root .practice-progress-row .stroke-progress-picture .word-strip-glyph { fo
 .word-character-picker.is-open .word-character-picker-arrow { transform: rotate(180deg); }
 .word-character-picker-menu { width: max-content; min-width: var(--radix-popover-trigger-width); max-width: min(92vw, 420px); max-height: min(60vh, 420px); overflow-y: auto; padding: 6px; }
 .word-character-picker-menu [role='listbox'] { display: grid; gap: 6px; }
-.word-character-picker-option { display: flex; align-items: center; gap: 12px; width: 100%; padding: 8px 12px 8px 8px; border: 1px solid var(--border); border-radius: var(--form-radius); background: transparent; color: inherit; cursor: pointer; transition: border-color .15s ease, background .15s ease; }
+.word-character-picker-option { display: flex; align-items: center; gap: var(--decomposition-part-gap); width: 100%; padding: var(--small-card-edge-gap); border: 1px solid var(--border); border-radius: var(--form-radius); background: transparent; color: inherit; cursor: pointer; transition: border-color .15s ease, background .15s ease; }
 .word-character-picker-option:is(:hover, :focus-visible) { border-color: var(--primary); background: color-mix(in srgb, var(--primary) 8%, transparent); outline: none; }
 .word-character-picker-option.is-selected { border-color: var(--primary); }
 :is(.word-character-picker, .word-character-picker-option) .decomposition-glyph:not(.is-radical) strong { color: var(--primary); }
@@ -6832,10 +6832,13 @@ html:root :is(.word-character .pinyin, .multi-reading-part):has(> .catalog-detai
 /* Embedded speakers share the capsule's interior geometry, not the standalone target. */
 html:root .catalog-detail-audio-group > .tile-speaker { width: 26px; min-width: 26px; height: 26px; margin: 0; }
 
-/* A lone small-card, decomposition or radical-meta speaker shares the detail audio border.
+/* A lone small-card, Practice, decomposition or radical-meta speaker shares the detail audio border.
    Keep existing tap targets and recording/TTS colours; never frame the pinyin itself. */
 html:root :is(.glyph-parent-card, .lesson-hint-card, .decomposition-part, .vocabulary-part-facts) :is(.example-listen, .decomposition-listen) { border: 1px solid var(--border); border-radius: 999px; }
+html:root .practice-progress-row .word-strip-reading > .tile-speaker { border: 1px solid var(--border); border-radius: 999px; }
 html:root :is(.glyph-parent-card, .lesson-hint-card, .decomposition-part, .vocabulary-part-facts) :is(.example-pinyin-row, .sentence-pinyin, .lesson-hint-pinyin, .lesson-hint-word-pronunciation, .multi-reading-part, .decomposition-pronunciation, .component-pronunciation, .graphical-structural-reading):has(> :is(.example-listen, .decomposition-listen)) { column-gap: var(--pronunciation-group-gap); }
+html:root .practice-progress-row :is(.word-strip-reading, .multi-reading-part):has(> .tile-speaker),
+html:root .word-character-picker .example-pinyin-row:has(> .word-character-picker-audio) { column-gap: var(--pronunciation-group-gap); }
 
 /* Phrase notes always occupy their own full-width row below Hanzi and translation. */
 html:root .detail-sentence-example > .sentence-note-footer { flex: 0 0 100%; min-width: 0; margin: 0; font-size: var(--small-card-meaning-size); line-height: var(--small-card-meaning-line); font-style: italic; color: var(--muted-foreground); overflow-wrap: anywhere; }
