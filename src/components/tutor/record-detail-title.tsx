@@ -129,12 +129,22 @@ export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyi
       const lead = Array.from(row.children).filter((c): c is HTMLElement => c instanceof HTMLElement && c !== info && c !== state);
       const infoBasis = parseFloat(getComputedStyle(info).flexBasis) || 200;
       const needed = lead.reduce((sum, c) => sum + c.offsetWidth + gap, 0) + infoBasis;
-      setInfoBelow(hero.offsetHeight > 0 && needed > row.clientWidth + 0.5);
+      // The reading and its audio controls must also stay on one line beside the hanzi, next to
+      // the reserved corner: if the audio group would wrap under the pinyin, the whole block
+      // (reading, translation, pills) goes below the hanzi instead. Summed from the parts' own
+      // widths, so the answer is the same wherever the block currently sits.
+      const reading = info.querySelector<HTMLElement>('.catalog-detail-reading');
+      const parts = reading ? Array.from(reading.children).filter((c): c is HTMLElement => c instanceof HTMLElement) : [];
+      const readingGap = reading ? parseFloat(getComputedStyle(reading).columnGap) || 0 : 0;
+      const readingWidth = parts.reduce((sum, c) => sum + c.offsetWidth, 0) + readingGap * Math.max(0, parts.length - 1);
+      const leadWidth = lead.reduce((sum, c) => sum + c.offsetWidth + gap, 0);
+      const readingNeeded = parts.length > 1 ? leadWidth + readingWidth + gap + state.offsetWidth : 0;
+      setInfoBelow(hero.offsetHeight > 0 && Math.max(needed, readingNeeded) > row.clientWidth + 0.5);
     };
     measure();
     if (typeof ResizeObserver === 'undefined') return;
     const observer = new ResizeObserver(measure);
-    for (const el of [heroRowRef.current, infoRef.current, stateRef.current, heroRowRef.current?.firstElementChild]) if (el) observer.observe(el);
+    for (const el of [heroRowRef.current, infoRef.current, stateRef.current, heroRowRef.current?.firstElementChild, ...Array.from(infoRef.current?.querySelector('.catalog-detail-reading')?.children ?? [])]) if (el) observer.observe(el);
     return () => observer.disconnect();
   });
   const stateCorner = hasState && <span ref={stateRef} className="catalog-detail-state">{category}{stateControl}</span>;
