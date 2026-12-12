@@ -18,10 +18,10 @@ export type UsageOrderFile = { schemaVersion: number; source: { provider: string
 // spoken sources are corpus-wide tables that no script filter renumbers. Only Characters have
 // source choices: component and radical exposure exist for the written list alone.
 export type RankSource = 'written' | 'subtlex' | 'chipola';
-export const RANK_SOURCES: readonly { id: RankSource; label: string; register: string; provider: string }[] = [
-  { id: 'written', label: 'Written', register: 'Written texts: books, news and web pages', provider: 'Jun Da Modern Chinese character frequency list' },
-  { id: 'subtlex', label: 'SUBTLEX', register: 'Spoken: film and TV subtitles', provider: 'SUBTLEX-CH (Cai & Brysbaert 2010)' },
-  { id: 'chipola', label: 'Chipola', register: 'Spoken: podcast transcripts', provider: 'Chipola (Zhao & Lei 2025)' },
+export const RANK_SOURCES: readonly { id: RankSource; label: string; register: string }[] = [
+  { id: 'written', label: 'Written', register: 'Written texts: books, news and web pages' },
+  { id: 'subtlex', label: 'SUBTLEX', register: 'Spoken: film and TV subtitles' },
+  { id: 'chipola', label: 'Chipola', register: 'Spoken: podcast transcripts' },
 ];
 /** URL value → source; anything else (including the default) is Written. */
 export function parseRankSource(value: unknown): RankSource { return value === 'subtlex' || value === 'chipola' ? value : 'written'; }
