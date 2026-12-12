@@ -6837,10 +6837,10 @@ html:root :is(.word-character .pinyin, .multi-reading-part):has(> .catalog-detai
 /* Embedded speakers share the capsule's interior geometry, not the standalone target. */
 html:root .catalog-detail-audio-group > .tile-speaker { width: 26px; min-width: 26px; height: 26px; margin: 0; }
 
-/* A lone small-card speaker uses the same rounded border as grouped detail audio.
+/* A lone small-card, decomposition or radical-meta speaker shares the detail audio border.
    Keep existing tap targets and recording/TTS colours; never frame the pinyin itself. */
-html:root :is(.glyph-parent-card, .lesson-hint-card) .example-listen { border: 1px solid var(--border); border-radius: 999px; }
-html:root :is(.glyph-parent-card, .lesson-hint-card) :is(.example-pinyin-row, .lesson-hint-pinyin, .lesson-hint-word-pronunciation, .multi-reading-part):has(> .example-listen) { column-gap: var(--pronunciation-group-gap); }
+html:root :is(.glyph-parent-card, .lesson-hint-card, .decomposition-part, .vocabulary-part-facts) :is(.example-listen, .decomposition-listen) { border: 1px solid var(--border); border-radius: 999px; }
+html:root :is(.glyph-parent-card, .lesson-hint-card, .decomposition-part, .vocabulary-part-facts) :is(.example-pinyin-row, .lesson-hint-pinyin, .lesson-hint-word-pronunciation, .multi-reading-part, .decomposition-pronunciation, .component-pronunciation, .graphical-structural-reading):has(> :is(.example-listen, .decomposition-listen)) { column-gap: var(--pronunciation-group-gap); }
 
 /* Preferences · License information: grouped credit rows reusing the settings-row grid
    (source and use on the left, licence on the right; the licence drops below when the
