@@ -11,7 +11,7 @@ import type { Word } from '@/lib/mandarin';
 import { useWorkspace } from './workspace';
 import { MeaningText } from './meaning-text';
 import { SentenceExample } from './sentence-example';
-import { MoreExamples, SentenceHints, SentenceSection, ExampleCardMeta, useSentenceSectionLayout } from './sentence-section';
+import { MoreExamples, SentenceHints, SentenceSection, ExampleCardMeta } from './sentence-section';
 import { wordHskPill } from './word-identity-pills';
 import { ExamplePronunciation } from './example-pronunciation';
 import { MultiReadingSpeakers, isMultiReading } from './reading-speakers';
@@ -242,16 +242,16 @@ export function WrittenFormIdiomsSection({ entry }: { entry: { id: string; hanzi
     return () => { cancelled = true; };
   }, []);
   const matches = useMemo(() => (idioms ? idiomsForCharacter(idioms, entry.hanzi, entry.script, Infinity) : []), [idioms, entry.hanzi, entry.script]);
-  const sectionRef = useSentenceSectionLayout(entry.id, matches);
-  return <ExampleSection id="idiom" label="In an idiom" icon={ScrollText} count={idioms === null ? undefined : matches.length} sectionRef={sectionRef} className="glyph-usage-section sentence-section idiom-examples-section">
+  return <ExampleSection id="idiom" label="In an idiom" icon={ScrollText} count={idioms === null ? undefined : matches.length} className="glyph-usage-section sentence-section idiom-examples-section">
     {idioms === null ? <SectionPlaceholder heading={null} label="In an idiom" shape="cards" rows={2}/> : <SentenceHints backLabel={entry.hanzi}>
-      <ExpandableCharacterGrid key={entry.id} initialCount={2} layout="list" label="All idiom examples" searchTexts={matches.map(idiom => `${idiom.hanzi} ${idiom.idiomMeta?.traditional ?? ''} ${idiom.pinyin} ${idiom.meaning}`)} cards={matches.map(idiom => {
+      <ExpandableCharacterGrid key={entry.id} initialCount={2} revealStep={50} layout="list" label="All idiom examples" searchTexts={matches.map(idiom => `${idiom.hanzi} ${idiom.idiomMeta?.traditional ?? ''} ${idiom.pinyin} ${idiom.meaning}`)} cards={matches.map(idiom => {
         const showTrad = entry.script === 'Traditional' && Boolean(idiom.idiomMeta?.traditional?.includes(entry.hanzi));
         const display = showTrad ? (idiom.idiomMeta?.traditional ?? idiom.hanzi) : idiom.hanzi;
         return <div className="glyph-usage-example glyph-parent-card detail-sentence-card" key={idiom.id}>
           <ExampleCardMeta identity={<UsageLabel rank={idiom.idiomMeta?.rank ?? null} scale="idiom" compact title={`How often ${idiom.hanzi} appears in the THUOCL chengyu corpus.`}/>}/>
           <SentenceExample
             smallCard
+            smallCardLayout="side"
             heading=""
             sentence={display}
             pinyin={idiom.pinyin}

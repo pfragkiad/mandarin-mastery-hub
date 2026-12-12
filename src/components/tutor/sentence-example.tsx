@@ -13,7 +13,6 @@ import { alignSentence, pinyinWordGuard } from '@/lib/phrase-pinyin-align';
 import { useSyllableInventory } from './use-syllable-inventory';
 import { useSentenceWords } from './use-sentence-words';
 import { SourceInfo } from './source-info';
-import { DetailExampleReference } from './detail-example-reference';
 import { SentenceStylePill } from './word-identity-pills';
 import { learnerNote } from '@/lib/learner-note';
 import { CopyHanzi } from './copy-hanzi';
@@ -35,11 +34,11 @@ import { CopyHanzi } from './copy-hanzi';
  * links while hints are on, and plain text while they are off; pairing works either way.
  *
  * `smallCard` is the static In a phrase / In an idiom presentation: it reuses the
- * DetailExampleReference tile/facts body and central small-card typography, puts the
+ * shared tile/facts body and central small-card typography, puts the
  * complete Hanzi example in one bordered box, and renders no direct record links;
  * the existing universal character quick-card hints still work on its Hanzi.
  */
-export function SentenceExample({ sentence, pinyin, translation, note, heading = 'IN A PHRASE', onNavigate, audioRequest, sourceDetails, identity, smallCard = false }: { sentence: string; pinyin?: string | undefined; translation?: string; note?: string | null | undefined; heading?: string; onNavigate?: () => void; audioRequest?: AudioRequest; sourceDetails?: ReactNode; identity?: ReactNode; smallCard?: boolean }) {
+export function SentenceExample({ sentence, pinyin, translation, note, heading = 'IN A PHRASE', onNavigate, audioRequest, sourceDetails, identity, smallCard = false, smallCardLayout = 'stacked' }: { sentence: string; pinyin?: string | undefined; translation?: string; note?: string | null | undefined; heading?: string; onNavigate?: () => void; audioRequest?: AudioRequest; sourceDetails?: ReactNode; identity?: ReactNode; smallCard?: boolean; smallCardLayout?: 'stacked' | 'side' }) {
   const { preferences } = useWorkspace();
   const hints = useLessonHints();
   // Pairing state: the index of the hovered/focused pair, or null. Both sides
@@ -135,10 +134,9 @@ export function SentenceExample({ sentence, pinyin, translation, note, heading =
   // from alignSentenceEnding; the recorded text is never rewritten.
   const translated = translation ? (pinyin ? alignSentenceEnding(pinyin, translation) : translation) : undefined;
 
-  // Hover pairing rerenders this card without changing any size, so the layout fit is keyed
-  // by the text that can change it; otherwise every hover re-measured the whole list.
-  const fitKey = `${sentence}\u0001${showPinyinLine ? pinyin : ''}\u0001${translated ?? ''}\u0001${visibleNote ?? ''}\u0001${pairing ? 1 : 0}${accessories ? 1 : 0}`;
-  if (smallCard) return <DetailExampleReference className="sentence detail-sentence-example" fitKey={fitKey}>
+  // Phrase cards always stack; idioms use natural side-by-side wrapping. Neither
+  // layout probes text sizes on hover, resize or scroll; CSS owns variable heights.
+  if (smallCard) return <div className={`glyph-usage-reference detail-example-reference sentence detail-sentence-example sentence-layout-${smallCardLayout}`}>
     {/* One copy stamp for the whole example: it copies the exact Hanzi shown in the box. */}
     <div className="sentence-hanzi-row sentence-example-glyphs"><p className="sentence-hanzi" lang="zh-CN">{glyphs}</p><CopyHanzi text={sentence}/></div>
     <span className="sentence-reading glyph-usage-facts">
@@ -149,7 +147,7 @@ export function SentenceExample({ sentence, pinyin, translation, note, heading =
       {translated && <span className="glyph-usage-meaning sentence-meaning"><MeaningText text={translated} sentence/></span>}
     </span>
     {visibleNote && <p className="sentence-note-footer">{visibleNote}</p>}
-  </DetailExampleReference>;
+  </div>;
 
   {/* Line order follows the shared sentence pattern: hanzi first, then a row holding
       the pinyin with its speaker and the translation. The row wraps, so the translation

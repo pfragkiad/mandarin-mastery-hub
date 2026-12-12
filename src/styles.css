@@ -6924,3 +6924,22 @@ html:root .record-kind-menu .record-kind-option-check > svg { flex: none; width:
    content-sized card it takes exactly the width of its own text instead, so the card ends where
    its content ends; a long translation still wraps once the card reaches the row's width. */
 :is(.detail-sheet, .detail-examples) :is(.expandable-character-grid.is-single > :is(.glyph-usage-example, .glyph-parent-card), .sentence-section > :is(.glyph-usage-example, .glyph-parent-card):only-of-type) .detail-example-reference:not([data-stacked]) > :is(.glyph-usage-facts, .sentence-reading) { flex: 0 1 auto; }
+
+/* Phrase/idiom example bodies use natural CSS flow, never measured text fitting.
+   Translation lines determine each card's real height, not a row-count estimate. */
+.detail-sheet .sentence-section .glyph-usage-example > .sentence.sentence-layout-stacked {
+  flex-direction: column;
+  align-items: flex-start;
+}
+.detail-sheet .sentence-section .glyph-usage-example > .sentence.sentence-layout-stacked > .sentence-reading {
+  flex: none;
+  width: 100%;
+  min-width: 0;
+}
+.detail-sheet .sentence-section .glyph-usage-example > .sentence.sentence-layout-side > .sentence-reading {
+  flex: 1 1 200px;
+  min-width: 0;
+}
+.detail-sheet .sentence-section .glyph-usage-example > .sentence:is(.sentence-layout-stacked, .sentence-layout-side) > .sentence-hanzi-row {
+  max-width: 100%;
+}

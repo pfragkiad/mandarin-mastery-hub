@@ -997,3 +997,9 @@
 - [x] Lone example card must fit its content also on a widened detail window (user screenshot still full width)
 - [x] Example lists (In a phrase etc.): smooth scrolling after load — no recalculation while scrolling; do the sizing before showing.
 - [x] Remove the synced TTS word-by-word highlight (keep grey hover and word grouping).
+
+## Natural phrase and idiom layout
+- [x] Stack In a phrase Hanzi above reading/translation; keep idioms naturally side-by-side without measured fitting.
+- [x] Verify variable translation heights and stable scrolling at 1280/390/893px; 406-phrase 对 list tested in 50-record batches.
+- [x] Add optional Show next 50 beside Show all for phrase/idiom lists, preserving source order and full-list search; 40 focused tests pass.
+- [ ] Ten-phrase preloading: awaiting whether ten should be visible or two remain visible with eight prepared quietly.
