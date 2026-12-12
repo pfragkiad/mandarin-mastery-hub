@@ -6611,8 +6611,12 @@ html:root .daily-hero-copy > p {
 .card-face .decomposition-section, .card-face .etymology-section { margin-top: 0; }
 /* Four tabs must stay on one line on phones: trim the side padding and let the type step down. */
 .card-view-tabs [role='tab'] { min-width: 0; padding-inline: 6px; }
-/* The longest label (Decomposition) gets a wider share so no label is cut on small screens. */
+/* All four tabs share the row equally wherever the longest label (Decomposition) fits an equal
+   share; a narrower row gives that label a wider share instead, so no label is ever cut. The row
+   measures itself (container query), so a narrowed detail card behaves like a small screen. */
+.card-view-tabs { container-type: inline-size; }
 .card-view-tabs [role='tablist'] { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.45fr) minmax(0, 1fr); }
+@container (min-width: 560px) { .card-view-tabs [role='tablist'] { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media (max-width: 460px) { .card-view-tabs [role='tab'], html:root .card-view-tabs [role='tab'] { font-size: 12px; padding-inline: 2px; letter-spacing: 0; } }
 .practice-embedded { min-width: 0; }
 .practice-embedded .writing-tool[hidden] { display: none; }
