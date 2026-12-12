@@ -477,7 +477,7 @@ function StrokeGuide({ side, etymology = null, cardKey, embedded = false, decomp
       <StrokeGlowFilter id={glowId}/>
       {/* Side stroke panel (record card): a title row instead of tabs. Pin switches between the
           panel's own column and floating over the square (hidden where the panel stacks below);
-          the arrow hides the panel, which is the same as switching Next stroke off. */}
+          the arrow hides the panel without changing the Next stroke switch. */}
       {side && <div className="stroke-tabs stroke-side-head">
         <span className="stroke-tab-item"><span role="heading" aria-level={3} id={tabId('strokes')} className="stroke-tab stroke-side-title"><PenTool size={13} aria-hidden="true"/>Strokes</span>{/* The pin sits where the tab's (i) note would be; this title carries no hint. */}<Button variant="ghost" size="icon" className="stroke-tabs-collapse stroke-side-pin" aria-pressed={!side.floating} aria-label="Pin strokes beside the square" title={side.floating ? 'Pin beside the square' : 'Float over the square'} onClick={() => side.onFloatingChange(!side.floating)}><Pin size={16} aria-hidden="true"/></Button>{derivedSource && <span className="stroke-derived-pill" title={`Stroke names assembled from this form's parts by ${derivedSource}; not checked against the official standard`}>Derived · unverified</span>}</span>
         <span className="stroke-side-actions">
@@ -643,6 +643,11 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
   // Record card: the stroke tiles are a side panel shown with Next stroke. Remembered: floating
   // over the square, or (default) pinned in its own column beside it.
   const [panelFloating, setPanelFloating] = useRememberedFlag('tutor-stroke-panel-floating', false);
+  // The panel's own open state. The Next stroke switch moves it along (on shows the panel, off
+  // hides it), but the panel's edge tab and its arrow open and close it alone, as a glimpse of
+  // the coming strokes that leaves the switch and the progress tile's picture untouched.
+  const [sidePanelOpen, setSidePanelOpen] = useRememberedFlag('tutor-stroke-panel-open', false);
+  const toggleNext = () => { const next = !nextPref; setNextPref(next); setSidePanelOpen(next); };
   // One remembered open drawer choice across Watch/Trace/Recall. Recall temporarily collapses
   // until the round is finished or revealed, without erasing that choice.
   const [panelPref, setPanelPref] = useRememberedChoice<PracticePanel>('tutor-practice-panel', '', ['', 'strokes', 'decomposition', 'etymology']);
@@ -657,7 +662,7 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
   useEffect(() => {
     if (openStrokesOnEntry.current && panelOverride === undefined) setPanelPref('strokes');
     // On a record card the stroke tiles follow Next stroke, so a direct Trace entry switches it on.
-    if (openStrokesOnEntry.current) setNextPref(true);
+    if (openStrokesOnEntry.current) { setNextPref(true); setSidePanelOpen(true); }
     if (!practiceEntry.current) return;
     let frame = 0;
     const align = () => {
@@ -1142,12 +1147,13 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
   const nextStroke = mode === 'watch' ? Math.min(stepIndex, strokes.length) : Math.min(tracePos.current, strokes.length);
   const recallUnlocked = recallMode && strokes.length > 0 && (nextStroke >= strokes.length || recallReveal === character);
   const recallLock = recallMode && !recallUnlocked;
-  // Record card: one switch (Next stroke) shows both the progress tile's picture and the side
-  // stroke panel; Recall keeps both away until the round is finished or revealed. The standalone
+  // Record card: the Next stroke switch shows or hides both the progress tile's picture and the
+  // side stroke panel; the panel can also be opened alone from its edge tab. Recall keeps both
+  // away until the round is finished or revealed. The standalone
   // practice page keeps its own remembered drawer tabs.
   const sidePanel = view !== undefined;
-  const sideOpen = sidePanel && nextPref && !recallLock;
-  const nextSwitchOn = sidePanel ? sideOpen : nextPreview;
+  const sideOpen = sidePanel && sidePanelOpen && !recallLock;
+  const nextSwitchOn = sidePanel ? nextPref && !recallLock : nextPreview;
   const panel = sidePanel ? 'strokes' : panelOverride ?? panelPref;
   const setPanel = sidePanel ? () => {} : onPanelChange ?? setPanelPref;
   // Reveal is an explicit answer action: finish the visual round without inventing scores, unlock
@@ -1185,10 +1191,16 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
     <Button variant="ghost" size="sm" className={`stroke-pill canvas-switch${on ? ' is-on' : ''}`} aria-label={label} aria-pressed={on} title={title} disabled={disabled} onClick={onClick}>{icon}</Button>;
   const canvasSwitches = <div className="writer-toggles writer-toggles-overlay">
     {canvasSwitch('Arrows', arrows, <MoveUpRight size={16} aria-hidden="true"/>, mode === 'recall' ? 'Direction arrows stay hidden in Recall' : arrows ? 'Hide direction arrows' : 'Show direction arrows', () => setArrows(!arrows), mode === 'recall' || !ready || !medians.some(median => median.length > 1))}
-    {canvasSwitch('Next stroke', nextSwitchOn, <Eye size={16} aria-hidden="true"/>, (sidePanel ? recallLock : mode === 'recall') ? 'The next stroke stays hidden in Recall' : sidePanel ? (nextSwitchOn ? 'Hide the next stroke and the stroke tiles' : 'Show the next stroke and the stroke tiles') : nextPreview ? 'Hide the next-stroke preview' : 'Preview the next stroke in the progress tile', () => setNextPref(!nextPref), sidePanel ? recallLock : mode === 'recall')}
+    {canvasSwitch('Next stroke', nextSwitchOn, <Eye size={16} aria-hidden="true"/>, (sidePanel ? recallLock : mode === 'recall') ? 'The next stroke stays hidden in Recall' : sidePanel ? (nextSwitchOn ? 'Hide the next stroke and the stroke tiles' : 'Show the next stroke and the stroke tiles') : nextPreview ? 'Hide the next-stroke preview' : 'Preview the next stroke in the progress tile', toggleNext, sidePanel ? recallLock : mode === 'recall')}
     {canvasSwitch('Names', !muted, <Volume2 size={16} aria-hidden="true"/>, muted ? 'Speak stroke names aloud' : 'Stop speaking stroke names', () => setMuted(m => !m))}
   </div>;
-  const guide = sidePanel && !sideOpen ? null : <StrokeGuide side={sidePanel ? { floating: panelFloating, onFloatingChange: setPanelFloating, onClose: () => setNextPref(false) } : undefined} etymology={view === undefined ? etymology : null} cardKey={view === undefined ? cardKey : undefined} embedded={view !== undefined} decomposition={view === undefined ? decomposition : null} panel={panel} onPanelChange={setPanel} locked={recallLock} outlineSource={outlineSource} derivedSource={derivedSource} selectedGroup={selectedGroup} onGroupSelect={selectGroup} mapped={groups.some(group => group.id !== 'whole')} key={mode} strokes={strokes} onPlay={playStroke} activeStroke={activeStroke} componentIndices={mode === 'trace' ? strokes.flatMap((_, i) => i < tracePrefix || scores[i] != null ? [i] : []) : highlighted} scores={scores} groups={groups} playing={playing} interactive={mode !== 'recall' && (view === undefined || view === 'practice')} mode={mode}/>;
+  // Hidden side panel: a labelled edge tab (a full-width bar where the panel stacks below) says
+  // the stroke tiles exist and opens them without changing the Next stroke switch. It floats on the
+  // body's right edge, so it reserves no column. Recall shows it only once the round is unlocked.
+  const sideReveal = sidePanel && !sideOpen && !recallLock && ready && strokes.length > 0
+    ? <button type="button" className="stroke-side-reveal" aria-label={`Show strokes, ${Math.min(nextStroke, strokes.length)} of ${strokes.length} drawn`} title="Show the stroke tiles" onClick={() => setSidePanelOpen(true)}><ChevronLeft size={18} className="stroke-side-reveal-aside" aria-hidden="true"/><ChevronDown size={18} className="stroke-side-reveal-stacked" aria-hidden="true"/><span className="stroke-side-reveal-label">Strokes</span><span className="stroke-side-reveal-count">{Math.min(nextStroke, strokes.length)}/{strokes.length}</span></button>
+    : null;
+  const guide = sidePanel && !sideOpen ? sideReveal : <StrokeGuide side={sidePanel ? { floating: panelFloating, onFloatingChange: setPanelFloating, onClose: () => setSidePanelOpen(false) } : undefined} etymology={view === undefined ? etymology : null} cardKey={view === undefined ? cardKey : undefined} embedded={view !== undefined} decomposition={view === undefined ? decomposition : null} panel={panel} onPanelChange={setPanel} locked={recallLock} outlineSource={outlineSource} derivedSource={derivedSource} selectedGroup={selectedGroup} onGroupSelect={selectGroup} mapped={groups.some(group => group.id !== 'whole')} key={mode} strokes={strokes} onPlay={playStroke} activeStroke={activeStroke} componentIndices={mode === 'trace' ? strokes.flatMap((_, i) => i < tracePrefix || scores[i] != null ? [i] : []) : highlighted} scores={scores} groups={groups} playing={playing} interactive={mode !== 'recall' && (view === undefined || view === 'practice')} mode={mode}/>;
   // Layout: the canvas switches float in the square's top-right corner; Play/Reset stay
   // under the square. `.practice-body` is the grid that styles.css turns into two columns on a
   // record card: card + square on the left with the stroke tiles beside them on wide cards,

@@ -432,7 +432,8 @@ describe('unified vocabulary word character drawers', () => {
     // Hiding the panel on this character hides it for the word's other characters too.
     fireEvent.click(screen.getByRole('button', { name: 'Hide strokes' }));
     expect(document.querySelector('.stroke-guide-strip')).toBeNull();
-    expect(screen.getByRole('button', { name: 'Next stroke' })).toHaveAttribute('aria-pressed', 'false');
+    // The panel's arrow leaves the Next stroke switch as it was.
+    expect(screen.getByRole('button', { name: 'Next stroke' })).toHaveAttribute('aria-pressed', 'true');
   });
 
   it('shows only the selected character drawer in Practice', async () => {

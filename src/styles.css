@@ -7082,11 +7082,23 @@ html:root .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-p
 :is(.stroke-side-actions, .stroke-side-head .stroke-tab-item) > .stroke-tabs-collapse { align-self: center; }
 .stroke-side-head .stroke-side-pin { width: 26px; height: 26px; }
 .stroke-side-pin { display: none; }
+/* Reveal tab for the hidden panel: a full-width bar under the buttons where the panel stacks,
+   a vertical tab on the body's right edge (outside the grid flow, no column) on wider cards. */
+.stroke-side-reveal { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; margin-top: 16px; padding: 9px 12px; border: 1px solid color-mix(in srgb, var(--primary) 35%, var(--border)); border-radius: var(--control-radius); background: color-mix(in srgb, var(--primary) 12%, transparent); color: var(--primary); font: inherit; cursor: pointer; transition: background .15s; }
+.stroke-side-reveal:hover { background: color-mix(in srgb, var(--primary) 20%, transparent); }
+.stroke-side-reveal:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+.stroke-side-reveal-label { font-size: 11px; font-weight: 600; letter-spacing: 1.65px; text-transform: uppercase; }
+.stroke-side-reveal-count { color: var(--foreground); font-size: 13px; font-variant-numeric: tabular-nums; }
+.stroke-side-reveal > .stroke-side-reveal-aside { display: none; }
 .stroke-side-pin[aria-pressed='true'] { color: var(--primary); }
 .stroke-side-close { border: 1px solid color-mix(in srgb, var(--primary) 35%, var(--border)); background: color-mix(in srgb, var(--primary) 12%, transparent); color: var(--primary); }
 .stroke-side-close > .stroke-side-close-aside { display: none; }
 @container practice-card (min-width: 600px) {
   .stroke-side-pin { display: inline-flex; }
+  .practice-embedded .practice-body > .stroke-side-reveal { position: absolute; top: 72px; right: 0; z-index: 3; width: auto; margin: 0; flex-direction: column; gap: 12px; padding: 14px 8px; border-right: 0; border-radius: var(--form-radius) 0 0 var(--form-radius); }
+  .stroke-side-reveal > .stroke-side-reveal-aside { display: block; }
+  .stroke-side-reveal > .stroke-side-reveal-stacked { display: none; }
+  .practice-body > .stroke-side-reveal > .stroke-side-reveal-label { writing-mode: vertical-rl; }
   .stroke-side-close > .stroke-side-close-aside { display: block; }
   .stroke-side-close > .stroke-side-close-stacked { display: none; }
   .practice-embedded .practice-body { position: relative; display: grid; grid-template-columns: minmax(0, var(--practice-left-max, 520px)); justify-content: center; }

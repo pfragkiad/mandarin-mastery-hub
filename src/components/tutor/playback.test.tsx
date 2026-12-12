@@ -667,6 +667,14 @@ it('on a record card the stroke panel follows Next stroke and can float or be pi
   // Next stroke off: no stroke panel and no tiles anywhere.
   expect(screen.queryByRole('region', { name: 'Strokes' })).toBeNull();
   expect(document.querySelector('.stroke-chip')).toBeNull();
+  // The hidden panel leaves a labelled tab with the progress; it opens the panel as a glimpse
+  // and never changes the Next stroke switch or the progress tile's picture.
+  fireEvent.click(screen.getByRole('button', { name: 'Show strokes, 0 of 3 drawn', hidden: true }));
+  expect(document.querySelectorAll('.stroke-chip')).toHaveLength(3);
+  expect(screen.getByRole('button', { name: 'Next stroke', hidden: true })).toHaveAttribute('aria-pressed', 'false');
+  expect(document.querySelector('.stroke-progress-tile .stroke-shape')).toBeNull();
+  fireEvent.click(screen.getByRole('button', { name: 'Hide strokes', hidden: true }));
+  expect(document.querySelector('.stroke-chip')).toBeNull();
   fireEvent.click(screen.getByRole('button', { name: 'Next stroke', hidden: true }));
   const panel = screen.getByRole('region', { name: 'Strokes', hidden: true });
   expect(document.querySelectorAll('.stroke-chip')).toHaveLength(3);
@@ -677,8 +685,8 @@ it('on a record card the stroke panel follows Next stroke and can float or be pi
   fireEvent.click(pin);
   expect(panel).toHaveClass('is-floating');
   expect(localStorage.getItem('tutor-stroke-panel-floating')).toBe('1');
-  // The panel's arrow hides it by switching Next stroke off.
-  fireEvent.click(screen.getByRole('button', { name: 'Hide strokes', hidden: true }));
+  // Switching Next stroke off hides the panel with it.
+  fireEvent.click(screen.getByRole('button', { name: 'Next stroke', hidden: true }));
   expect(screen.queryByRole('region', { name: 'Strokes', hidden: true })).toBeNull();
   expect(screen.getByRole('button', { name: 'Next stroke', hidden: true })).toHaveAttribute('aria-pressed', 'false');
 });
