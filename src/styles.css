@@ -5707,11 +5707,11 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-substitu
 .etymology-section .etymology-advanced-toggle:hover .etymology-advanced-action { color: var(--terracotta); }
 .etymology-section .etymology-advanced-body { display: grid; gap: 8px; }
 .etymology-section .etymology-advanced-note { margin: 0; font-size: 12px; line-height: 1.55; color: var(--muted-foreground); }
-/* Give the warning its own column: bottom alignment follows the whole wrapped passage,
-   not the first inline text line. The text remains to its right at every width. */
-.etymology-section .etymology-text:has(> .etymology-uncertain-trigger) { display: flex; align-items: flex-end; gap: 6px; }
+/* Match the last text baseline, not the bottom of its line-height box: the latter
+   includes leading and visibly drops the triangle below the letters. */
+.etymology-section .etymology-text:has(> .etymology-uncertain-trigger) { display: flex; align-items: last baseline; gap: 6px; }
 .etymology-section .etymology-translation-text { min-width: 0; }
-.etymology-section .etymology-uncertain-trigger { display: inline-flex; flex: 0 0 20px; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: 999px; color: var(--experimental); }
+.etymology-section .etymology-uncertain-trigger { display: inline-flex; flex: 0 0 20px; align-items: flex-end; justify-content: center; width: 20px; height: 20px; border-radius: 999px; color: var(--experimental); }
 .etymology-section .etymology-uncertain-trigger svg { width: 14px; height: 14px; }
 .etymology-section .etymology-uncertain-trigger:hover, .etymology-section .etymology-uncertain-trigger:focus-visible { background: color-mix(in oklch, var(--experimental) 16%, transparent); outline: none; }
 .etymology-section .etymology-classical-entry { display: grid; gap: 6px; }
