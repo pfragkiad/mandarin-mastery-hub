@@ -405,12 +405,14 @@ describe('unified vocabulary word character drawers', () => {
       view: face, cardKey: 'word-test', word, etymology: null, decomposition: null,
     }}/>;
     const { rerender } = render(view('practice'));
-    const tab = await screen.findByRole('tab', { name: 'Strokes' });
-    // Arriving directly on Practice (the grid's Trace action) opens Strokes by default.
-    expect(tab).toHaveAttribute('aria-selected', 'true');
-    expect(tab.closest('.writing-tool')).not.toBeNull();
-    rerender(view('details'));
+    const panel = await screen.findByRole('region', { name: 'Strokes' });
+    // Arriving directly on Practice (the grid's Trace action) opens the stroke panel by
+    // switching Next stroke on; the record card's panel has a title, not drawer tabs.
     expect(screen.queryByRole('tab', { name: 'Strokes' })).toBeNull();
+    expect(screen.getByRole('button', { name: 'Next stroke' })).toHaveAttribute('aria-pressed', 'true');
+    expect(panel.closest('.writing-tool')).not.toBeNull();
+    rerender(view('details'));
+    expect(screen.queryByRole('region', { name: 'Strokes' })).toBeNull();
     for (const guide of document.querySelectorAll('.stroke-guide')) expect(guide.closest('.writing-tool')).toHaveAttribute('hidden');
     expect(document.querySelector('.word-character-picker')).toBeNull();
   });
@@ -420,13 +422,17 @@ describe('unified vocabulary word character drawers', () => {
       view: 'practice', cardKey: 'word-test', word, etymology: null, decomposition: null,
     }}/>);
     // Direct Practice entry already opened Strokes; switching characters must preserve it.
-    await screen.findByRole('tab', { name: 'Strokes' });
+    await screen.findByRole('region', { name: 'Strokes' });
     expect(document.querySelector('.word-character-guide[data-character="学"] .stroke-guide-strip')).not.toBeNull();
     rerender(<StrokesPage initialCharacter="学乙" focus={1} mode="trace" embedded={{
       view: 'practice', cardKey: 'word-test', word, etymology: null, decomposition: null,
     }}/>);
-    expect(screen.getByRole('tab', { name: 'Strokes' })).toHaveAttribute('aria-selected', 'true');
+    expect(screen.getByRole('region', { name: 'Strokes' })).toBeInTheDocument();
     expect(document.querySelector('.word-character-guide[data-character="乙"] .stroke-guide-strip')).not.toBeNull();
+    // Hiding the panel on this character hides it for the word's other characters too.
+    fireEvent.click(screen.getByRole('button', { name: 'Hide strokes' }));
+    expect(document.querySelector('.stroke-guide-strip')).toBeNull();
+    expect(screen.getByRole('button', { name: 'Next stroke' })).toHaveAttribute('aria-pressed', 'false');
   });
 
   it('shows only the selected character drawer in Practice', async () => {
@@ -436,7 +442,7 @@ describe('unified vocabulary word character drawers', () => {
     }}/>);
     expect(document.querySelector('.word-character-guide[data-character="学"]')).toHaveAttribute('hidden');
     expect(document.querySelector('.word-character-guide[data-character="乙"]')).not.toHaveAttribute('hidden');
-    expect(await screen.findByRole('tab', { name: 'Strokes' })).toBeInTheDocument();
+    expect(await screen.findByRole('region', { name: 'Strokes' })).toBeInTheDocument();
     expect(screen.queryByText('Whole-word breakdown must not be reused')).toBeNull();
     expect(screen.getByRole('group', { name: 'Characters in this word' }).closest('.word-character-guide')).toHaveAttribute('data-character', '乙');
   });

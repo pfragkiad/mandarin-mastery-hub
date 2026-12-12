@@ -656,8 +656,31 @@ it('opens Strokes when a record card arrives directly on Trace practice', async 
   localStorage.setItem('tutor-practice-panel', '');
   render(<WritingPractice character="我" mode="trace" view="practice"/>);
   await waitFor(() => expect(fake.quiz).toHaveBeenCalled());
-  expect(screen.getByRole('tab', { name: 'Strokes' })).toHaveAttribute('aria-selected', 'true');
+  expect(screen.getByRole('region', { name: 'Strokes' })).toBeInTheDocument();
   expect(document.querySelectorAll('.stroke-chip')).toHaveLength(3);
+});
+
+it('on a record card the stroke panel follows Next stroke and can float or be pinned', async () => {
+  localStorage.setItem('tutor-stroke-next-preview', '0');
+  render(<WritingPractice character="我" mode="trace" view="details"/>);
+  await waitFor(() => expect(fake.quiz).toHaveBeenCalled());
+  // Next stroke off: no stroke panel and no tiles anywhere.
+  expect(screen.queryByRole('region', { name: 'Strokes' })).toBeNull();
+  expect(document.querySelector('.stroke-chip')).toBeNull();
+  fireEvent.click(screen.getByRole('button', { name: 'Next stroke', hidden: true }));
+  const panel = screen.getByRole('region', { name: 'Strokes', hidden: true });
+  expect(document.querySelectorAll('.stroke-chip')).toHaveLength(3);
+  // Pinned beside the square until the learner floats it; the choice is remembered.
+  expect(panel).not.toHaveClass('is-floating');
+  const pin = screen.getByRole('button', { name: 'Pin strokes beside the square', hidden: true });
+  expect(pin).toHaveAttribute('aria-pressed', 'true');
+  fireEvent.click(pin);
+  expect(panel).toHaveClass('is-floating');
+  expect(localStorage.getItem('tutor-stroke-panel-floating')).toBe('1');
+  // The panel's arrow hides it by switching Next stroke off.
+  fireEvent.click(screen.getByRole('button', { name: 'Hide strokes', hidden: true }));
+  expect(screen.queryByRole('region', { name: 'Strokes', hidden: true })).toBeNull();
+  expect(screen.getByRole('button', { name: 'Next stroke', hidden: true })).toHaveAttribute('aria-pressed', 'false');
 });
 
 it('yields two animation frames before rendering a newly selected decomposition', async () => {
