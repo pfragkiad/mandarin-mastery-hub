@@ -630,7 +630,11 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
   const resetSize = () => { const { practiceCanvasSize: _drop, ...rest } = preferences; setPreferences(rest); };
   useLayoutEffect(() => {
     const node = board.current; if (!node) return;
+    // Share the rendered square width with the collapsed progress card without React updates
+    // or feeding the card's width back into canvas sizing (which would oscillate at maximum).
+    const syncCardWidth = () => node.closest<HTMLElement>('.practice-body')?.style.setProperty('--practice-canvas-width', `${node.getBoundingClientRect().width}px`);
     const commit = () => { if (resizing.current) return; const w = Math.round(node.clientWidth); if (w > 0) setBoardSize(prev => Math.abs(prev - w) > 2 ? w : prev); };
+    syncCardWidth();
     commit();
     if (typeof ResizeObserver === 'undefined') return;
     // A square that fills its column changes width on every frame while the card itself is
@@ -640,6 +644,7 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
     // exactly as the square's own resize grip does.
     let settle: ReturnType<typeof setTimeout> | undefined;
     const measure = () => {
+      syncCardWidth();
       if (resizing.current) return;
       const drawing = target.current?.querySelector('svg');
       if (drawing && !drawing.hasAttribute('viewBox')) {

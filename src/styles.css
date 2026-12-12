@@ -6756,6 +6756,11 @@ html:root .practice-progress-row .stroke-progress-tile .stroke-pinyin { font-siz
 /* Align the status above the bar's right edge only when the card has room; narrow cards
    and selector-menu entries keep their left-aligned reading order. */
 .practice-progress-row:not(.word-strip-picker-menu) { container-type: inline-size; container-name: practice-progress; }
+/* Below 300px the thumbnail would squeeze both status and nine segments. Keep the
+   reading/meaning beside it, then give status and progress their own full-width rows. */
+@container practice-progress (max-width: 299px) {
+  .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-tile { grid-template-areas: "meta meta" "pic head" "pic mean" "sub sub" "bar bar"; }
+}
 @container practice-progress (min-width: 480px) {
   html:root .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-tile .stroke-pinyin { text-align: right; }
 }
@@ -7106,6 +7111,16 @@ html:root .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-p
 .stroke-side-pin[aria-pressed='true'] { color: var(--primary); }
 .stroke-side-close { border: 1px solid color-mix(in srgb, var(--primary) 35%, var(--border)); background: color-mix(in srgb, var(--primary) 12%, transparent); color: var(--primary); }
 .stroke-side-close > .stroke-side-close-aside { display: none; }
+/* Collapsed/floating layout: follow the actual canvas, not its containing column.
+   Estimated readable floor: 340px with the 104px thumbnail and nine stroke segments.
+   The minimum is tentative, not a mockup constraint; review with longer readings/statuses.
+   The container cap always wins on narrow screens. Docked cards remain independent. */
+.practice-embedded .practice-body:not(:has(> .stroke-side:not(.is-floating))) > .practice-progress-row {
+  width: min(100%, max(var(--practice-canvas-width, 380px), 340px));
+  max-width: 100%;
+  margin-inline: auto;
+  justify-self: center;
+}
 @container practice-card (min-width: 600px) {
   .stroke-side-pin { display: inline-flex; }
   .practice-embedded .practice-body > .stroke-side-reveal { position: absolute; top: 72px; right: 0; z-index: 3; width: auto; margin: 0; flex-direction: column; gap: 12px; padding: 14px 8px; border-right: 0; border-radius: var(--form-radius) 0 0 var(--form-radius); }

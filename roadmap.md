@@ -1096,3 +1096,8 @@
 - [x] Match overall result colour to the stroke scale, including yellow at 78%.
 - [x] Show the overall completion tick only at 90%+; leave existing hints and per-stroke badges unchanged (owner narrowed scope).
 - [x] All 57 focused tests pass; real nine-stroke Recall gives yellow 78% with seven mistakes and no tick; a perfect retry gives green 100% with a tick.
+
+## Collapsed Draw card width
+- [x] Tie the collapsed/floating progress card to the actual canvas width, with a content-tested readable floor and container cap; leave docked cards independent.
+- [x] Below 300px, give status its own row beneath the meaning and preserve readable progress segments.
+- [x] Keep a source comment that the floor is an estimate, verify it against real content rather than fixing the mockup's guess, and check resize stability. Verified 很 at 495/380/240px canvas widths, actual grip resizing to 210px with a 340px card, max-width 520px, floating/docked and Recall; 320px screen has no overflow. All 40 focused tests pass.
