@@ -23,7 +23,6 @@ import { SectionPlaceholder } from './section-placeholder';
 import { loadCharacterHskExample, type CharacterHskExample } from '@/lib/character-hsk-examples';
 import { isLearningExample, loadCharacterTatoebaExample, ownSentencePinyin, type CharacterTatoebaExample } from '@/lib/character-tatoeba-examples';
 import { TatoebaSentenceSource, tatoebaSentenceHasNote } from './tatoeba-sentence-source';
-import { ExpandableCharacterGrid } from './expandable-character-grid';
 import { PagedExamples } from './paged-examples';
 import { SmallGridMeaning } from './small-grid-meaning';
 import { SoundExampleGlyph } from './sound-example-glyph';
@@ -191,12 +190,12 @@ export function GlyphUsageExamples({ entry, kind, familyGlyph }: { entry: Librar
   // While the BabelStone sidecars load (up to ~20s on a first component card), show a pulsing
   // placeholder in the section's own shape; once loaded with no sourced parent characters, hide
   // the whole "In a character" section (owner choice).
-  const parentGrid = (rows: LibraryEntry[], targetKind: 'Characters' | 'Components') => <SentenceHints backLabel={entry.hanzi}><ExpandableCharacterGrid key={`${targetKind}:${entry.id}:${familyGlyph ?? ''}:${preferences.includeTraditional}`} initialCount={6} cards={pairScriptForms(rows).map(({ key, forms }) => {
+  const parentGrid = (rows: LibraryEntry[], targetKind: 'Characters' | 'Components') => { const pairs = pairScriptForms(rows); return <SentenceHints backLabel={entry.hanzi}><PagedExamples key={`${targetKind}:${entry.id}:${familyGlyph ?? ''}:${preferences.includeTraditional}`} kind={targetKind === 'Characters' ? 'character' : 'component'} label={targetKind === 'Characters' ? 'Character examples' : 'Component examples'} searchTexts={pairs.map(({ forms }) => forms.map(form => `${form.hanzi} ${form.pinyin} ${form.meaning}`).join(' '))} cards={pairs.map(({ key, forms }) => {
       // A simplified ↔ traditional pair with the same translation and reading shares one card.
       const parent = forms[0]!;
       const same = forms.some(form => isExactGlyphExample(entry.hanzi, form.hanzi));
       return <CharacterSmallCard key={key} entry={parent} partners={forms.slice(1)} kind={targetKind} sameLabel={same ? `Same as ${kind === 'Components' ? 'component' : kind === 'Radicals' ? 'radical' : 'character'}` : undefined}/>;
-    })}/></SentenceHints>;
+    })}/></SentenceHints>; };
   if (kind === 'Components' || kind === 'Radicals') return <>
     <ExampleSection id="character" label="In a character" icon={Puzzle} count={loadedParents === null ? undefined : parents.length}>
       {loadedParents === null ? <SectionPlaceholder heading={null} label="In a character" shape="tiles"/> : parentGrid(parents, 'Characters')}

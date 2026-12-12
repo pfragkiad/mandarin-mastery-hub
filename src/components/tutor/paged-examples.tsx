@@ -9,11 +9,13 @@ import { ExpandableCharacterGrid } from './expandable-character-grid';
  * 10/20 in the small-card grid), full-list search and existing grid
  * scrolling. A page replacement mounts only that page, never hundreds; its grid
  * starts at the top without resetting the surrounding record or writing session. */
-export function PagedExamples({ cards, searchTexts, kind, label }: { cards: ReactNode[]; searchTexts: string[]; kind: 'phrase' | 'idiom' | 'word'; label: string }) {
+export function PagedExamples({ cards, searchTexts, kind, label }: { cards: ReactNode[]; searchTexts: string[]; kind: 'phrase' | 'idiom' | 'word' | 'character' | 'component'; label: string }) {
   const search = useSearch({ strict: false });
   const navigate = useNavigate();
   const key = JSON.stringify([search.id ?? search.word ?? '', search.as ?? '', kind]);
-  const sizes: readonly number[] = kind === 'word' ? WORD_PAGE_SIZES : EXAMPLE_PAGE_SIZES;
+  // Small-card grids (words, parent characters, parent components) page by 10/20.
+  const grid = kind === 'word' || kind === 'character' || kind === 'component';
+  const sizes: readonly number[] = grid ? WORD_PAGE_SIZES : EXAMPLE_PAGE_SIZES;
   const smallest = sizes[0] ?? EXAMPLES_PER_PAGE;
   const state = exampleListState(search.exampleList, key, sizes);
   const listRef = useRef<HTMLDivElement>(null);
@@ -46,7 +48,7 @@ export function PagedExamples({ cards, searchTexts, kind, label }: { cards: Reac
   return <div ref={listRef}>
     {paging && <div className="example-results-toolbar"><div className="search-field"><Search aria-hidden="true"/><input type="search" aria-label={`Search ${label.toLowerCase()}`} placeholder="Hanzi, pinyin, English…" value={state.query} onChange={event => update(1, event.target.value, true)}/></div></div>}
     {paging && <CatalogPagination top {...pagination}/>}
-    <ExpandableCharacterGrid key={`${key}:${paged.current}:${state.query}:${perPage}`} cards={paged.entries} initialCount={perPage} defaultExpanded layout={kind === 'word' ? 'grid' : 'list'} label={label}/>
+    <ExpandableCharacterGrid key={`${key}:${paged.current}:${state.query}:${perPage}`} cards={paged.entries} initialCount={perPage} defaultExpanded layout={grid ? 'grid' : 'list'} label={label}/>
     {paged.pages > 1 && <CatalogPagination {...pagination}/>}
   </div>;
 }
