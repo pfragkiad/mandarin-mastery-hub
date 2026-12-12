@@ -2,8 +2,10 @@ import { exampleSearchMatches } from './example-search';
 
 /** Only the visible page is mounted; filtering always covers the full recorded list. */
 export const EXAMPLE_PAGE_SIZES = [5, 10, 20] as const;
-export type ExamplePageSize = (typeof EXAMPLE_PAGE_SIZES)[number];
+export type ExamplePageSize = number;
 export const EXAMPLES_PER_PAGE = 5;
+/** "In a word" grid pages (owner 2026-12-12): 10 or 20 cards, 10 by default. */
+export const WORD_PAGE_SIZES = [10, 20] as const;
 export function examplePage<T>(records: T[], searchTexts: string[], query: string, requestedPage: number, perPage: ExamplePageSize = EXAMPLES_PER_PAGE) {
   const matches = records.filter((_, index) => exampleSearchMatches(searchTexts[index] ?? '', query));
   const pages = Math.max(1, Math.ceil(matches.length / perPage));
@@ -13,8 +15,8 @@ export function examplePage<T>(records: T[], searchTexts: string[], query: strin
 }
 
 /** Bind URL paging to the exact open card and example kind, not another card's list. */
-export function exampleListState(value: unknown, key: string): { page: number; query: string; perPage: ExamplePageSize } {
-  const fallback = { page: 1, query: '', perPage: EXAMPLES_PER_PAGE } as const;
+export function exampleListState(value: unknown, key: string, sizes: readonly number[] = EXAMPLE_PAGE_SIZES): { page: number; query: string; perPage: ExamplePageSize } {
+  const fallback = { page: 1, query: '', perPage: sizes[0] ?? EXAMPLES_PER_PAGE };
   if (typeof value !== 'string') return fallback;
   try {
     const state: unknown = JSON.parse(value);
@@ -22,7 +24,7 @@ export function exampleListState(value: unknown, key: string): { page: number; q
     return {
       page: 'page' in state && typeof state.page === 'number' && Number.isSafeInteger(state.page) && state.page > 0 ? state.page : 1,
       query: 'query' in state && typeof state.query === 'string' ? state.query : '',
-      perPage: 'perPage' in state && (state.perPage === 10 || state.perPage === 20) ? state.perPage : EXAMPLES_PER_PAGE,
+      perPage: 'perPage' in state && typeof state.perPage === 'number' && sizes.includes(state.perPage) ? state.perPage : fallback.perPage,
     };
   } catch { return fallback; }
 }

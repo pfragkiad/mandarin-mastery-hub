@@ -56,7 +56,7 @@ export function CharacterWordsSection({ entry }: { entry: LibraryEntry }) {
   const WordsIcon = sectionIcons.Words;
   return <ExampleSection id="word" label="In a word" icon={WordsIcon} count={vocabularyReady ? matches.length : undefined}>
     {!matches.length ? <p className="library-note">No recorded words yet.</p> : <SentenceHints backLabel={entry.hanzi}>
-      <ExpandableCharacterGrid key={entry.id} initialCount={6} cards={matches.map(word => {
+      <PagedExamples key={entry.id} kind="word" label="Word examples" searchTexts={matches.map(word => `${word.hanzi} ${word.pinyin ?? ''} ${word.meaning ?? ''}`)} cards={matches.map(word => {
         const hsk = wordHskPill(word);
         const hint = openDetailsHint(word.hanzi, 'word');
         const own = toSentenceWord(word);

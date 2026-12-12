@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { exampleListState, examplePage } from './example-pagination';
+import { exampleListState, WORD_PAGE_SIZES, examplePage } from './example-pagination';
 
 describe('Example pages', () => {
   const rows = Array.from({ length: 406 }, (_, index) => `record ${index + 1}`);
@@ -23,5 +23,12 @@ describe('Example pages', () => {
     expect(exampleListState(value, 'Characters:对:phrase')).toEqual({ page: 12, query: 'home', perPage: 5 });
     expect(exampleListState(value, 'Characters:对:idiom')).toEqual({ page: 1, query: '', perPage: 5 });
     expect(exampleListState(value, 'Characters:爱:phrase')).toEqual({ page: 1, query: '', perPage: 5 });
+  });
+  it('pages In a word by 10 or 20, 10 by default', () => {
+    expect(WORD_PAGE_SIZES).toEqual([10, 20]);
+    const state = (perPage: number) => exampleListState(JSON.stringify({ key: 'k', page: 2, query: '', perPage }), 'k', WORD_PAGE_SIZES).perPage;
+    expect(exampleListState(undefined, 'k', WORD_PAGE_SIZES).perPage).toBe(10);
+    expect(state(20)).toBe(20);
+    expect(state(5)).toBe(10);
   });
 });

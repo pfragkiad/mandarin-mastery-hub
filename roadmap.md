@@ -1060,3 +1060,4 @@
 - [x] Detail heading: reading + translation drop below the hanzi when the audio icons would wrap; tag and bookmark stay top right.
 - [x] Usage 'In a…' tab row: same row height/gaps as the Trace | Recall row (owner, 2026-12-12)
 - [x] In a word small cards: 'Same as character' always in the bottom footer (header now carries the rank)
+- [x] In a word: URL-backed pagination, page sizes 10/20 (default 10)
