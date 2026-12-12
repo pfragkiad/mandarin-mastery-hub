@@ -1645,15 +1645,13 @@ html:root .kangxi-identity-rows { margin-top: 8px; }
   --paper-trace: oklch(.83 .01 155); --paper-pinyin: oklch(.49 .082 43);
   --shadow-paper: 0 2px 5px oklch(.1 0 0 / .07), 0 18px 50px oklch(.1 0 0 / .16);
 }
-.practice-sheet-root { position: fixed; inset: 0; z-index: 60; overflow-y: auto; background: var(--muted); padding: 32px 24px 64px; }
-.practice-preview-controls { max-width: 900px; margin: 0 auto 28px; display: flex; flex-direction: column; gap: 20px; }
-.practice-controls-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
-.practice-preview-eyebrow { display: flex; align-items: center; gap: 8px; color: var(--primary); font-size: 10px; font-weight: 600; letter-spacing: 0; margin-bottom: 10px; }
-.practice-controls-top h1 { font-family: var(--font-display); font-weight: 400; font-size: 28px; line-height: 1.35; }
-.practice-controls-top > button { flex-shrink: 0; color: var(--muted-foreground); }
+/* A popup form over the calling card, sized like the License popup: title, print note and
+   options stay put; only the page preview scrolls. */
+.practice-sheet-root { display: flex; flex-direction: column; gap: 10px; width: min(900px, calc(100vw - 24px)); max-width: none; max-height: min(92dvh, 1100px); }
+.practice-preview-controls { flex: none; display: flex; flex-direction: column; gap: 12px; }
 .practice-preview-controls .muted { color: var(--muted-foreground); }
 .practice-preview-controls .text-sm { font-size: 12px; }
-.practice-options { display: flex; flex-wrap: wrap; gap: 18px 24px; align-items: flex-end; border-block: 1px solid var(--border); padding: 20px 0; }
+.practice-options { display: flex; flex-wrap: wrap; gap: 18px 24px; align-items: flex-end; border-block: 1px solid var(--border); padding: 14px 0; }
 .practice-options > label { display: flex; flex-direction: column; gap: 8px; min-width: 0; font-size: 11px; font-weight: 500; color: var(--muted-foreground); }
 .practice-options select { height: 40px; max-width: 100%; padding: 0 32px 0 10px; background: var(--card); border: 1px solid var(--border); border-radius: var(--control-radius); color: var(--foreground); font-size: 12px; }
 .practice-options .toggle { display: flex; align-items: center; gap: 10px; height: 40px; }
@@ -1685,20 +1683,15 @@ button.filter-select { padding-right: var(--select-arrow-inset); }
    target the portalled options, never the matching-height closed triggers. */
 html:root [role='option'].pinyin-filter-option { min-height: 30px; padding-block: 4px; line-height: 1.4; }
 html:root [role='option'].pinyin-filter-option { min-height: 32px; }
-.practice-preview-meta { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 20px; font-size: 11px; color: var(--muted-foreground); }
-.practice-preview-meta > span { display: flex; align-items: center; gap: 7px; font-weight: 500; color: var(--foreground); }
-.practice-preview-meta p { line-height: 1.6; }
 @media (max-width: 600px) {
-  .practice-sheet-root { padding: 22px 16px 40px; }
-  .practice-controls-top h1 { font-size: 23px; }
   .practice-options { gap: 16px; }
   .practice-options > label { flex: 1 1 100%; }
   .practice-options select { width: 100%; }
   .practice-options .toggle { flex: 1 1 140px; }
   .practice-options .practice-preview-print { width: 100%; margin-left: 0; }
-  .practice-preview-meta { gap: 6px; }
 }
-.practice-pages { display: flex; flex-direction: column; align-items: center; gap: 28px; }
+.practice-pages { flex: 1 1 auto; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; align-items: center; gap: 20px; padding: 16px; background: var(--muted); border-radius: var(--control-radius); }
+.practice-page { flex: none; }
 .practice-page { width: min(100%, 794px); aspect-ratio: 210 / 287; background: var(--paper); color: var(--paper-ink); border: 1px solid var(--border); border-radius: var(--control-radius); box-shadow: var(--shadow-paper); padding: 34px 38px; display: flex; flex-direction: column; }
 .practice-paper-heading { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid var(--paper-ink); padding-bottom: 8px; }
 .practice-paper-heading h2 { font-size: 15px; margin: 0; }
@@ -1736,8 +1729,11 @@ html:root [role='option'].pinyin-filter-option { min-height: 32px; }
   @page { size: A4; margin: 0; }
   body.practice-printing > *:not(.practice-sheet-root) { display: none !important; }
   body.practice-printing .no-print { display: none !important; }
-  body.practice-printing .practice-sheet-root { position: static; inset: auto; overflow: visible; padding: 0; background: var(--paper); }
-  body.practice-printing .practice-pages { gap: 0; }
+  /* The window becomes the plain document: no centring, frame, scroll areas or page-scroll lock. */
+  html:has(body.practice-printing), body.practice-printing { overflow: visible !important; height: auto !important; margin: 0 !important; padding: 0 !important; }
+  body.practice-printing .practice-sheet-root { position: static; display: block; transform: none; translate: none; scale: none; animation: none; width: auto; max-width: none; max-height: none; overflow: visible; padding: 0; border: 0; box-shadow: none; background: var(--paper); }
+  body.practice-printing .practice-sheet-root > button { display: none; }
+  body.practice-printing .practice-pages { display: block; overflow: visible; padding: 0; background: none; border-radius: 0; }
   body.practice-printing .practice-page { width: 210mm; height: 296mm; aspect-ratio: auto; border: none; border-radius: 0; box-shadow: none; page-break-after: always; padding: 12mm 14mm; }
   body.practice-printing .practice-page:last-child { page-break-after: auto; }
 }

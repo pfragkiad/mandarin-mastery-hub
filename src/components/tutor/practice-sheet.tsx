@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import { MeaningText } from './meaning-text';
-import { createPortal } from 'react-dom';
-import { FileText, Printer, X } from 'lucide-react';
+import { Printer } from 'lucide-react';
+import { Dialog, DialogContent, DialogDescription, DialogTitle } from '@/components/ui/dialog';
 import { Button } from '@/components/ui/button';
 import { Switch } from '@/components/ui/switch';
 import { buildPracticePages, type PracticeBlock, type PracticeToken } from '@/lib/practice-layout';
@@ -104,7 +104,14 @@ export function PracticePrintAction({ onPrint, disabled = false, children }: { o
   </div>;
 }
 
-/** Printable A4 handwriting sheet for a character, word or phrase. Rendered as an overlay; printing hides the app. */
+/** Printable A4 handwriting sheet for a character, word or phrase.
+ *  Inputs: the text with its optional reading/meaning, optional ready stroke outlines, and
+ *  `onClose`, which returns to the card that opened it. State: sheet options (rows, guides,
+ *  pinyin, meaning) and the printing flag, all local and never saved.
+ *  It is a popup form in the License-information style (title, one description line, built-in
+ *  X) stacked on the calling card. It must be a real nested Dialog: the detail card is a modal
+ *  Dialog, so a plain portal beside it receives no clicks. Printing hides everything except
+ *  this window (body.practice-printing rules in styles.css). */
 export function PracticeSheet({ text, pinyin, meaning, onClose, outlines }: { text: string; pinyin?: string | undefined; meaning?: string | undefined; onClose: () => void; outlines?: Record<string, StrokeModel> | undefined }) {
   const readings = pinyin?.trim().split(/\s+/) ?? [];
   const tokens = useMemo<PracticeToken[]>(() => {
@@ -123,14 +130,11 @@ export function PracticeSheet({ text, pinyin, meaning, onClose, outlines }: { te
     document.body.classList.add('practice-printing');
     const previous = document.title;
     document.title = 'Mandarin handwriting practice';
-    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') onClose(); };
-    window.addEventListener('keydown', onKey);
     return () => {
       document.body.classList.remove('practice-printing');
       document.title = previous;
-      window.removeEventListener('keydown', onKey);
     };
-  }, [onClose]);
+  }, []);
   const print = async () => {
     setPrinting(true);
     try {
@@ -140,16 +144,12 @@ export function PracticeSheet({ text, pinyin, meaning, onClose, outlines }: { te
     } finally { setPrinting(false); }
   };
   const fallback = Object.values(models.assets).some(asset => asset === null);
-  return createPortal(
-    <div className="practice-sheet-root" role="dialog" aria-modal="true" aria-label="Printable handwriting practice sheet">
+  return <Dialog open onOpenChange={open => { if (!open) onClose(); }}>
+    {/* Explicit dismissal only (X or Escape), like the detail cards underneath. */}
+    <DialogContent className="practice-sheet-root" onInteractOutside={event => event.preventDefault()}>
+      <DialogTitle className="no-print">Handwriting practice sheet</DialogTitle>
+      <DialogDescription className="no-print">{pages.length} A4 {pages.length === 1 ? 'page' : 'pages'} · Print at 100%, without headers or footers. You can also save it as a PDF.</DialogDescription>
       <div className="practice-preview-controls no-print">
-        <div className="practice-controls-top">
-          <div>
-            <span className="practice-preview-eyebrow"><FileText size={14} />WRITING PRACTICE</span>
-            <h1>Handwriting practice sheet</h1>
-          </div>
-          <Button variant="ghost" size="icon" className="close-x" onClick={onClose} aria-label="Close practice sheet" title="Close practice sheet"><X /></Button>
-        </div>
         <div className="practice-options">
           {!singleCharacter && (
             <label>
@@ -179,7 +179,6 @@ export function PracticeSheet({ text, pinyin, meaning, onClose, outlines }: { te
             <Printer />{models.loading ? 'Preparing models…' : printing ? 'Opening print dialog…' : 'Print practice sheet'}
           </Button>
         </div>
-        <div className="practice-preview-meta"><span><FileText size={14} />{pages.length} A4 {pages.length === 1 ? 'page' : 'pages'}</span><p>Print at 100% · No headers or footers · PDF available</p></div>
         {fallback && <p className="muted text-sm">Some stroke outlines are unavailable; those models use your reading font instead.</p>}
       </div>
       <div className="practice-pages" aria-label="Practice sheet preview" aria-busy={models.loading}>
@@ -210,7 +209,6 @@ export function PracticeSheet({ text, pinyin, meaning, onClose, outlines }: { te
           </article>
         ))}
       </div>
-    </div>,
-    document.body,
-  );
+    </DialogContent>
+  </Dialog>;
 }

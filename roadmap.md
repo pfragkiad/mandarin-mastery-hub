@@ -981,3 +981,5 @@
 - [x] Make the right-side source icons open their corresponding record sections, preserving exact identities and library filters.
 - [x] Change those icons from green indicators to neutral buttons with shared hover/focus feedback.
 - [x] Verify Vocabulary lessons/phrases and Glyphs decomposition/etymology at wide and narrow widths; 26 focused tests pass and preview is clean.
+
+- [x] Practice sheet: popup form over the calling card (working X/Escape), title + print note below it.
