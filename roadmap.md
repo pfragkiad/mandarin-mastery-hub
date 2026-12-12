@@ -1058,3 +1058,4 @@
 - [x] Print sheet and Find similar (renamed from Similar glyphs, new scan-search icon also used for the Hanzi finder) moved to the end of the Trace | Recall row before the collapse arrow.
 - [x] Small screens: no Print sheet button in the Trace | Recall row.
 - [x] Detail heading: reading + translation drop below the hanzi when the audio icons would wrap; tag and bookmark stay top right.
+- [x] Usage 'In a…' tab row: same row height/gaps as the Trace | Recall row (owner, 2026-12-12)

@@ -4064,6 +4064,15 @@ html:root .word-strip-pinyin { font-size: 16px; }
 .practice-row-actions { display: flex; align-items: center; gap: 8px; }
 .practice-row-end .stroke-tabs-collapse { align-self: center; }
 .practice-mode-section { container-type: inline-size; }
+/* A tab row that opens a bordered card (Trace | Recall on Draw, "In a…" on Usage) is symmetric
+   around one centre line: the card's own top padding moves into the tabs' block padding, so the
+   tab names, the row buttons (Print sheet, Find similar) and the collapse arrow all sit midway
+   between the card's top edge and the rule under the tabs. Both rows share this one rule. */
+.writing-tool-tabbed > .practice-mode-section:first-child,
+.card-view-panel > .example-tabs:first-child,
+.detail-sheet .catalog-detail .card-view-panel > .example-tabs:first-child { margin-top: calc(-1 * var(--tab-row-inset, 14px)); }
+:is(.writing-tool-tabbed > .practice-mode-section, .card-view-panel > .example-tabs):first-child > .stroke-tabs .stroke-tab { padding-block: calc(11px + var(--tab-row-inset, 14px) / 2); }
+:is(.writing-tool-tabbed > .practice-mode-section, .card-view-panel > .example-tabs):first-child > .stroke-tabs .stroke-tabs-collapse { align-self: center; }
 @container (max-width: 520px) {
   .practice-row-actions .practice-row-action-label { display: none; }
   /* Printing is a desktop task: small screens drop Print sheet entirely (owner, 2026-12-12). */
