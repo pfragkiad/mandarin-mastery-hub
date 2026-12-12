@@ -6875,3 +6875,14 @@ html:root .detail-sentence-example > .sentence-note-footer { flex: 0 0 100%; min
 @media (max-width: 580px) { .license-row { grid-template-columns: minmax(0, 1fr); gap: 6px; } .license-terms { text-align: left; } }
 html:root :is(.license-intro, .license-group-note, .license-terms) { font-size: 14px; }
 html:root .license-name { font-size: 16px; }
+
+/* Record-kind label (WORD, CHARACTER, COMPONENT, RADICAL, …): a squared tag with a slight
+   neon edge in its own ink, so it reads as a category stamp rather than another rounded pill
+   (HSK, Traditional and style pills keep their capsules). Declared last and doubled so it
+   wins over the per-surface pill sizing rules, which only set type and padding. */
+html:root .practice-kind.practice-kind {
+  border-radius: 4px;
+  border-color: color-mix(in oklab, currentColor 60%, transparent);
+  box-shadow: 0 0 5px color-mix(in oklab, currentColor 38%, transparent), inset 0 0 4px color-mix(in oklab, currentColor 18%, transparent);
+  text-shadow: 0 0 6px color-mix(in oklab, currentColor 45%, transparent);
+}
