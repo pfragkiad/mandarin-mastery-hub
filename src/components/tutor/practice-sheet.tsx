@@ -4,7 +4,7 @@ import { Printer } from 'lucide-react';
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from '@/components/ui/dialog';
 import { Button } from '@/components/ui/button';
 import { Switch } from '@/components/ui/switch';
-import { buildPracticePages, type PracticeBlock, type PracticeToken } from '@/lib/practice-layout';
+import { buildPracticePages, PRACTICE_CELLS_PER_ROW, type PracticeBlock, type PracticeToken } from '@/lib/practice-layout';
 import { loadStrokeGeometry } from '@/lib/character-enrichment';
 
 type StrokeModel = { strokes: string[] } | null;
@@ -49,21 +49,21 @@ function WritingCell({ token, kind, diagonal, assets }: { token?: PracticeToken 
   );
 }
 
-function PracticeRows({ block, diagonal, pinyin, assets }: { block: PracticeBlock; diagonal: boolean; pinyin: boolean; assets: Record<string, StrokeModel> }) {
+function PracticeRows({ block, diagonal, pinyin, assets, singleCharacter }: { block: PracticeBlock; diagonal: boolean; pinyin: boolean; assets: Record<string, StrokeModel>; singleCharacter: boolean }) {
   if (block.kind === 'character')
     return (
       <div className="character-practice-block">
-        <div className="practice-row-label">
+        {!singleCharacter && <div className="practice-row-label">
           <span lang="zh-CN" className="practice-row-glyph">{block.token.text}</span>
           {pinyin && block.token.pinyin && <span className="pinyin">{block.token.pinyin}</span>}
-        </div>
+        </div>}
         <div>
           {Array.from({ length: block.rows }, (_, r) => {
             // Graduated difficulty: model first, then tracing, then copying, last rows from memory.
             const traceCells = r === 0 ? 2 : r < Math.ceil(block.rows / 2) ? 2 : 0;
             return (
               <div className="writing-row" key={r}>
-                {Array.from({ length: 8 }, (_, i) => (
+                {Array.from({ length: PRACTICE_CELLS_PER_ROW }, (_, i) => (
                   <WritingCell key={i} token={block.token} kind={r === 0 && i === 0 ? 'model' : i < (r === 0 ? 3 : traceCells) ? 'trace' : 'blank'} diagonal={diagonal} assets={assets} />
                 ))}
               </div>
@@ -81,7 +81,7 @@ function PracticeRows({ block, diagonal, pinyin, assets }: { block: PracticeBloc
       <p className="practice-instruction">Trace once, then copy into the blank rows. Try the last row from memory.</p>
       {Array.from({ length: 3 }, (_, r) => (
         <div className="writing-row whole-text-row" key={r}>
-          {Array.from({ length: 8 }, (_, i) => (
+          {Array.from({ length: PRACTICE_CELLS_PER_ROW }, (_, i) => (
             <WritingCell key={i} token={block.tokens[i]} kind={r === 0 && block.tokens[i] ? 'trace' : 'blank'} diagonal={diagonal} assets={assets} />
           ))}
         </div>
@@ -201,7 +201,7 @@ export function PracticeSheet({ text, pinyin, meaning, onClose, outlines }: { te
               <p className="practice-instruction">{singleCharacter ? 'Read the model. Trace the light characters, copy them, then write the last rows from memory.' : 'Read the model. Trace the light characters. Write in the empty squares.'}</p>
             </header>
             <div className="practice-blocks">
-              {page.blocks.map((block, j) => <PracticeRows key={j} block={block} diagonal={diagonal} pinyin={showPinyin} assets={models.assets} />)}
+              {page.blocks.map((block, j) => <PracticeRows key={j} block={block} diagonal={diagonal} pinyin={showPinyin} assets={models.assets} singleCharacter={singleCharacter} />)}
             </div>
             <footer className="practice-paper-footer">
               <p>Stroke outlines: Hanzi Writer Data / Make Me a Hanzi — Arphic Public License.</p>

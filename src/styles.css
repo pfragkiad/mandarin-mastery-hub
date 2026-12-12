@@ -1704,11 +1704,11 @@ html:root [role='option'].pinyin-filter-option { min-height: 32px; }
 .practice-page .practice-translation { font-size: 12px; color: var(--paper-muted); margin: 4px 0 0; }
 .practice-instruction { font-size: 10.5px; color: var(--paper-note); margin: 6px 0 0; }
 .practice-blocks { flex: 1; display: flex; flex-direction: column; gap: 10px; margin-top: 12px; }
-.character-practice-block { display: flex; gap: 12px; align-items: flex-start; }
-.practice-row-label { display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 34px; padding-top: 4px; }
+.character-practice-block { display: flex; flex-direction: column; gap: 4px; align-items: stretch; }
+.practice-row-label { display: flex; align-items: center; gap: 8px; }
 .practice-row-glyph { font-size: 24px; }
 .practice-row-label .pinyin { font-size: 10px; }
-.writing-row { display: grid; grid-template-columns: repeat(8, 1fr); gap: 4px; flex: 1; }
+.writing-row { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 4px; flex: 1; }
 .character-practice-block > div:last-child { flex: 1; display: flex; flex-direction: column; gap: 4px; }
 .writing-cell { width: 100%; height: auto; color: var(--paper-grid); }
 .writing-cell .cell-cross { color: var(--paper-cross); }

@@ -983,3 +983,4 @@
 - [x] Verify Vocabulary lessons/phrases and Glyphs decomposition/etymology at wide and narrow widths; 26 focused tests pass and preview is clean.
 
 - [x] Practice sheet: popup form over the calling card (working X/Escape), title + print note below it.
+- [x] Practice sheet: smaller squares, ten single-character lines instead of eight, and no left character gutter; verified wide/narrow previews, one-page A4 printing and seven focused tests.
