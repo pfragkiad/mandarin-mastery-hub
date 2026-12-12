@@ -30,7 +30,7 @@ import { Link } from '@tanstack/react-router';
 import { Search, Volume2, GitBranch, Quote, Puzzle } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { babelStoneId, parseBabelStoneId, parseUnicodeGraphicalId, unicodeCodePointLabel, unicodeGraphicalId } from '@/lib/babelstone-components';
-import { useRecordGridAction } from './record-grid-action';
+import { guestGridTarget, useRecordGridAction } from './record-grid-action';
 import { BabelStoneCard, BabelStoneDetail, filterBabelStoneItems, sortGraphicalItems, UnicodeGraphicalDetail, useBabelStoneItems, type GraphicalItem } from './babelstone-library';
 import { Tabs, TabsContent } from '@/components/ui/tabs';
 import { Tooltip, TooltipTrigger, TooltipContent } from '@/components/ui/tooltip';
@@ -50,7 +50,6 @@ import { useWorkspace } from './workspace';
 import { DetailCardPlaceholder } from './section-placeholder';
 import { GuestTop, RadicalKindSwitch, RecordKindSwitch, useGuestView, type GuestFaces } from './record-kind-switch';
 import { CardSideRail, CardSourceAction, CardTopMeta, DetailBookmark, DetailExtraActions, RecordCardFooter } from './record-card-footer';
-import { finderCoversGlyph } from '@/lib/hanzi-finder-records';
 import { TileSpeaker } from './tile-speaker';
 import { CharacterWordsSection, CharacterIdiomsSection, GlyphUsageExamples, useGSourceParents } from './glyph-usage';
 import { ExampleTabs } from './example-tabs';
@@ -397,7 +396,7 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource, gues
         show on Practice only; the footer leads with Print sheet, then Similar glyphs and Web search. */}
     {unified && !guest && <StrokesPage initialCharacter={entry.hanzi} family={form ? heading.kangxiIndex : undefined} variant={form?.key} mode={card.mode} onModeChange={card.setMode}
       embedded={{ view, cardKey: heading.id, component: kind === 'Components', onRecallRevealed: setRecallRevealed, decomposition: null, etymology: null,
-        footer: <DetailExtraActions hanzi={entry.hanzi} similar={finderCoversGlyph(entry.hanzi) ? entry.hanzi : undefined} internetSearch={kind === 'Characters' && preferences.cardExamplesLinks === true ? externalExampleSources(entry.hanzi)[0] : undefined}/> }}/>}
+        footer: <DetailExtraActions hanzi={entry.hanzi} similar={entry.hanzi} internetSearch={(hosted?.kind === 'word' || (hosted?.kind === 'glyph' ? hosted.library === 'Characters' : kind === 'Characters')) && preferences.cardExamplesLinks === true ? externalExampleSources(entry.hanzi)[0] : undefined}/> }}/>}
     {/* Stroke records: the single-stroke writer is this card's Learn & Practice face, with the
         shared Print sheet footer. Without a recorded outline nothing can be written, so the card
         says so and offers no writing or print action. */}
@@ -638,7 +637,7 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
 
 const MemoCatalogTile = memo(CatalogTile, (a, b) => a.entry === b.entry && a.kind === b.kind && a.selected === b.selected && a.onSelect === b.onSelect && a.revealed === b.revealed && a.onDetails === b.onDetails && a.rankSource === b.rankSource);
 
-export type CharactersSearch = { exampleList?: string | undefined; /** Kind switch: the open card viewed as another entry of the same character (record-kind-switch.tsx). */ as?: string | undefined; /** Unified record card: 'practice' shows the writing face; `mode` is its Trace/Recall tab. */ card?: 'practice' | 'decomposition' | 'etymology' | undefined; mode?: 'recall' | undefined; examples?: ExampleTabSearch | undefined; sort?: Sort | undefined; seed?: number | undefined; character?: string; tab?: LibraryKind; view?: 'graphical' | undefined; unicode?: '1' | undefined; q?: string; strokes?: string; usage?: string | undefined; page?: number; id?: string; status?: 'saved' | undefined; py?: 'pinyin' | 'exact' | undefined; variant?: string | undefined; /** '1' widens the rank group to rank 1..group end ("include lower ranks"). */ usageUpTo?: '1' | undefined; /** '1' widens the stroke count to 1..count ("include fewer strokes"). */ strokesUpTo?: '1' | undefined; /** '1' hides cards whose glyph is a Kangxi radical (Characters and Components tabs). */ hideRadicals?: '1' | undefined; /** Characters tab: the Rank filter's own frequency source (absent = follows `freq`). It only decides which cards pass the filter. */ rank?: 'written' | 'subtlex' | 'chipola' | undefined; /** Characters tab: frequency source of the Frequency order and the cards' rank label (absent = Preferences default). */ freq?: 'written' | 'subtlex' | 'chipola' | undefined };
+export type CharactersSearch = { exampleList?: string | undefined; /** Kind switch: the open card viewed as another entry of the same character (record-kind-switch.tsx). */ as?: string | undefined; /** Unified record card: 'practice' shows the writing face; `mode` is its Trace/Recall tab. */ card?: 'practice' | 'decomposition' | 'etymology' | undefined; mode?: 'recall' | undefined; examples?: ExampleTabSearch | undefined; sort?: Sort | undefined; seed?: number | undefined; character?: string; tab?: LibraryKind; view?: 'graphical' | undefined; unicode?: '1' | undefined; q?: string; strokes?: string; usage?: string | undefined; page?: number; /** Exact grid record to reveal without opening a detail card. */ show?: string; id?: string; status?: 'saved' | undefined; py?: 'pinyin' | 'exact' | undefined; variant?: string | undefined; /** '1' widens the rank group to rank 1..group end ("include lower ranks"). */ usageUpTo?: '1' | undefined; /** '1' widens the stroke count to 1..count ("include fewer strokes"). */ strokesUpTo?: '1' | undefined; /** '1' hides cards whose glyph is a Kangxi radical (Characters and Components tabs). */ hideRadicals?: '1' | undefined; /** Characters tab: the Rank filter's own frequency source (absent = follows `freq`). It only decides which cards pass the filter. */ rank?: 'written' | 'subtlex' | 'chipola' | undefined; /** Characters tab: frequency source of the Frequency order and the cards' rank label (absent = Preferences default). */ freq?: 'written' | 'subtlex' | 'chipola' | undefined };
 
 /** All library state lives in the URL so browser back/forward restores tab, filters, page and selection. */
 export function CharactersPage({ search, onSearch }: { search: CharactersSearch; onSearch: (next: CharactersSearch, replace?: boolean) => void }) {
@@ -732,9 +731,10 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
     }
     return min <= max ? { min, max } : { min: undefined, max: undefined };
   }, [kind, savedOnly, entries, browsable, query, preferences.includeTraditional, usage, saved, pinyinOnly, search.py, usageUpTo, hideRadicals, filterRankSource]);
-  const requestedHeading = entries.find(entry => entry.id === selectedId);
+  const targetId = selectedId || search.show || '';
+  const requestedHeading = entries.find(entry => entry.id === targetId);
   const requestedForm = requestedHeading?.kangxiIndex ? radicalForm(requestedHeading.kangxiIndex, search.variant) : undefined;
-  const requestedId = requestedHeading && requestedForm ? radicalVariantEntry(requestedHeading, requestedForm).id : selectedId;
+  const requestedId = requestedHeading && requestedForm ? radicalVariantEntry(requestedHeading, requestedForm).id : targetId;
   const filteredRecords = filterLibrary(savedOnly ? entries : browsable, query, strokeCount, false, preferences.includeTraditional, usage, savedOnly ? saved : undefined, pinyinOnly, search.py === 'exact', usageUpTo, strokesUpTo, filterRankSource);
   // The filter picked the cards by its own source; their order is always the shown source's.
   const browsedRecords = filterRankSource === rankSource ? filteredRecords : sortByUsage(filteredRecords, kind, preferences.includeTraditional, rankSource);
@@ -753,7 +753,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   // A selected traditional form is shown in the sheet, but its card, paging and arrows are the head's
   // (when the head exists in this library; otherwise the form keeps its own card).
   // A selected substitute is its own card, so paging, highlight and arrows follow that card.
-  const cardSelectedId = requestedHeading && requestedForm && isRadicalSubstitute(requestedHeading.kangxiIndex, requestedForm.key) ? requestedId : groupScripts && selectedId.startsWith(`${kind}:`) && entries.some(entry => entry.id === `${kind}:${cardHead(selectedId.slice(kind.length + 1))}`) ? `${kind}:${cardHead(selectedId.slice(kind.length + 1))}` : selectedId;
+  const cardSelectedId = requestedHeading && requestedForm && isRadicalSubstitute(requestedHeading.kangxiIndex, requestedForm.key) ? requestedId : groupScripts && targetId.startsWith(`${kind}:`) && entries.some(entry => entry.id === `${kind}:${cardHead(targetId.slice(kind.length + 1))}`) ? `${kind}:${cardHead(targetId.slice(kind.length + 1))}` : targetId;
   const unordered = includeSelectedRecord(requestedHeading && requestedForm ? [...entries, radicalVariantEntry(requestedHeading, requestedForm)] : entries, browsed, savedOnly ? requestedId : cardSelectedId);
   const filtered = orderLibrary(unordered, sort, seed);
   // Preserve explicitly selected records even when browsing filters exclude them;
@@ -881,7 +881,8 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   };
   // Every glyph record gets the shared grid shortcut beside Close: Characters, Components,
   // Radicals (family-qualified forms included) and Strokes each reveal their own card.
-  const gridShortcut = useRecordGridAction(selected ? { title: selectedForm?.character ?? selected.hanzi, library: kind, recordId: selectedBookmarkId ?? selected.id, reveal: showSelectedInGrid } : undefined);
+  const gridView = useGuestView(selected?.hanzi ?? '', { id: selected?.id ?? '', kind }, Boolean(selected));
+  const gridShortcut = useRecordGridAction(guestGridTarget(gridView) ?? (selected ? { title: selectedForm?.character ?? selected.hanzi, library: kind, recordId: selectedBookmarkId ?? selected.id, reveal: showSelectedInGrid } : undefined));
   // Numbered BabelStone components live in the Components tab's graphical view; their card
   // id is the private-use code, so the shortcut reveals that exact tile.
   const selectedUnicodeItem = selectedUnicodeGlyph ? babelStone.unicodeByGlyph.get(selectedUnicodeGlyph) : undefined;
@@ -894,6 +895,9 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   );
   const graphicalItemLabel = (item: GraphicalItem | undefined) => !item ? undefined : item.kind === 'babelstone' ? `#${item.id}` : item.glyph;
   useRecordScroll(isGraphical && selectedBabelStoneId !== null ? babelStoneId(selectedBabelStoneId) : selected ? cardSelectedId : '', isGraphical ? babelStone.loaded : catalogReady);
+  useEffect(() => {
+    if (search.show && !selectedId && catalogReady && cardSelectedId) focusRecordCard(savedOnly ? requestedId : cardSelectedId);
+  }, [search.show, selectedId, catalogReady, cardSelectedId, requestedId, savedOnly, paged.current]);
   const topPaginationRef = useRef<HTMLDivElement>(null);
   const lastPageRef = useRef<number | null>(null);
   useEffect(() => {

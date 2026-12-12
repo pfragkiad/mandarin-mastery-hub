@@ -21,7 +21,8 @@ import { ALL_SUBTOPICS, inSubtopic, subtopicById, subtopicOptions } from '@/lib/
 import { matchesPhraseStyle } from '@/lib/data-contract';
 import { Tabs, TabsContent } from '@/components/ui/tabs';
 import { vocabularyPage } from '@/lib/vocabulary-page';
-import { useRecordGridAction } from './record-grid-action';
+import { guestGridTarget, useRecordGridAction } from './record-grid-action';
+import { useGuestView } from './record-kind-switch';
 import { useKeyboardPaging } from '@/lib/keyboard-paging';
 import { useRecordScroll, focusRecordCard } from '@/lib/selection-scroll';
 import { includeSelectedRecord } from '@/lib/record-selection';
@@ -189,7 +190,8 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
   const selectedWord = linkedWord;
   useRecordScroll(selectedWord?.id ?? '', items.length > 0);
   // The shared grid shortcut reveals this exact word, phrase or idiom card in its own grid.
-  const gridShortcut = useRecordGridAction(onWordOpen && linkedWord ? { title: linkedWord.hanzi, library: kind === 'phrase' ? 'Phrases' : kind === 'idiom' ? 'Idioms' : 'Words', recordId: linkedWord.id, reveal: () => onWordOpen(null, paged.current) } : undefined);
+  const gridView = useGuestView(linkedWord?.hanzi ?? '', { word: linkedWord?.id ?? '' }, Boolean(onWordOpen && linkedWord));
+  const gridShortcut = useRecordGridAction(guestGridTarget(gridView) ?? (onWordOpen && linkedWord ? { title: linkedWord.hanzi, library: kind === 'phrase' ? 'Phrases' : kind === 'idiom' ? 'Idioms' : 'Words', recordId: linkedWord.id, reveal: () => onWordOpen(null, paged.current) } : undefined));
   const topPaginationRef = useRef<HTMLDivElement>(null);
   // Fewer cards per row rather than wrapped Details/Trace/Recall buttons (use-footer-fit-columns.ts).
   const gridRef = useRef<HTMLDivElement>(null);

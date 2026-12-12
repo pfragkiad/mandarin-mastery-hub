@@ -1027,3 +1027,7 @@
 ## Draw tab and phrase pagination verification
 - [x] Rename the shared detail-card Practice tab to Draw without changing its behavior; tests and browser verified.
 - [x] Verify both In a phrase pagination rows have no standalone Go to control: 请 shows 363 phrases, both counters open the form and both update to Page 2 of 73.
+
+## Switched-view actions
+- [x] Keep Similar glyphs available for single-glyph detail cards and selected views without remounting Draw; shared host footer stays mounted.
+- [x] Make both grid shortcuts reveal the exact selected-view record in its own library; Word → Character and Character → Word browser checks confirm correct cards, focus and unchanged switch history.

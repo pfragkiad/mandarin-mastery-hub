@@ -236,7 +236,7 @@ export function WordDetailContent({ word, onNavigate, rankSource, guest }: { wor
         Print sheet footer shown under every tab. */}
     {!guest && <StrokesPage initialCharacter={word.hanzi} focus={card.focus} mode={card.mode} onModeChange={card.setMode}
       embedded={{ view, cardKey: `word-${word.id}`, word, onFocus: card.setFocus, onRecallRevealed: setRecallRevealed, etymology: null, decomposition: null,
-        footer: <DetailExtraActions hanzi={word.hanzi} onNavigate={close} internetSearch={preferences.cardExamplesLinks === true && (word.sentence || vocabularyKind(word) === 'word') ? externalExampleSources(word.hanzi)[0] : undefined}/> }}/>}
+        footer: <DetailExtraActions hanzi={word.hanzi} similar={faceCharacters.length === 1 ? word.hanzi : undefined} onNavigate={close} internetSearch={preferences.cardExamplesLinks === true && (hosted?.kind === 'glyph' ? hosted.library === 'Characters' : Boolean(word.sentence || vocabularyKind(word) === 'word')) ? externalExampleSources(word.hanzi)[0] : undefined}/> }}/>}
   </SentenceHints>;
 }
 
