@@ -2511,7 +2511,7 @@ html :is(.game-setup, .game-range-popover) .game-range-done[data-ui-button]:hove
    pills + translation column beside it; wraps cleanly below for long phrases or narrow cards. */
 .catalog-detail-glyph-row { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 10px 14px; width: 100%; max-width: 100%; }
 .catalog-detail-info { flex: 1 1 200px; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
-.catalog-detail-top-row { display: flex; align-items: flex-start; gap: 8px; width: 100%; min-width: 0; }
+.catalog-detail-top-row { display: flex; align-items: center; gap: 8px; width: 100%; min-width: 0; }
 .catalog-detail-info > h2 { margin-top: 0; max-width: none; }
 /* Source ⓘ stays snug against the glyph box rather than taking the full info-column gap. */
 .catalog-detail-glyph-row > .source-info-trigger { flex: none; width: 28px; height: 28px; margin-top: 2px; margin-left: -8px; }
