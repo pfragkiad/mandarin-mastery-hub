@@ -18,6 +18,7 @@ import { MultiReadingSpeakers, isMultiReading } from './reading-speakers';
 import { catalog, characterAudioRequest } from '@/lib/catalog-store';
 import { parseRankSource, sortByUsage, usageOrder, usageRank } from '@/lib/usage-frequency';
 import { UsageLabel } from './usage-label';
+import { defaultWordRankSource, WORD_RANK_SOURCES, wordFrequencyStore, wordRank } from '@/lib/word-frequency';
 import { SectionPlaceholder } from './section-placeholder';
 import { loadCharacterHskExample, type CharacterHskExample } from '@/lib/character-hsk-examples';
 import { isLearningExample, loadCharacterTatoebaExample, ownSentencePinyin, type CharacterTatoebaExample } from '@/lib/character-tatoeba-examples';
@@ -42,7 +43,12 @@ import { toSentenceWord } from './use-sentence-words';
 export function CharacterWordsSection({ entry }: { entry: LibraryEntry }) {
   // Standalone section fixtures omit readiness and represent an already-loaded bank;
   // the real WorkspaceProvider always supplies the exact source flags.
-  const { items, preferences, ensureVocabulary, vocabularyReady = true } = useWorkspace();
+  const { items, preferences, ensureVocabulary, vocabularyReady = true, ensureWordFrequency, wordFrequencyVersion = 0 } = useWorkspace();
+  // Card headers show each word's recorded rank in the learner's preferred word source; the
+  // table loads lazily and missing forms read as unranked, never a substituted rank.
+  useEffect(() => { ensureWordFrequency?.(); }, [ensureWordFrequency]);
+  const wordSource = defaultWordRankSource(preferences.wordRankSource);
+  const ranksReady = wordFrequencyStore.loaded && wordFrequencyVersion >= 0;
   // Character detail pages can be opened directly (or hard-refreshed) before
   // any Vocabulary screen has loaded the full word bank.
   useEffect(() => { ensureVocabulary?.(); }, [ensureVocabulary]);
@@ -57,7 +63,7 @@ export function CharacterWordsSection({ entry }: { entry: LibraryEntry }) {
         const same = isExactGlyphExample(entry.hanzi, word.hanzi);
         const ownerKind = entry.id.startsWith('Components:') ? 'component' : entry.id.startsWith('Radicals:') ? 'radical' : 'character';
         return <div className={`glyph-usage-example glyph-parent-card${same ? ' is-exact-glyph' : ''}`} key={word.id}>
-          <ExampleCardMeta identity={<>{hsk ? <span className="word-hsk-id hsk-level-pill" title={hsk.title}>{hsk.label}</span> : <UsageLabel rank={null} compact/>}{same && <span className="example-card-topic exact-glyph-label">Same as {ownerKind}</span>}</>} link={<Link to="/vocabulary" search={{ tab: 'word', word: word.id }} resetScroll={false} className="detail-arrow-link small-card-target" title={hint} aria-label={hint}><ChevronRight aria-hidden="true"/></Link>}/>
+          <ExampleCardMeta identity={<>{hsk && <span className="word-hsk-id hsk-level-pill" title={hsk.title}>{hsk.label}</span>}{ranksReady ? <UsageLabel rank={wordRank(word, wordSource)} source={wordSource} subject={word.hanzi} rankings={WORD_RANK_SOURCES.map(source => ({ label: source.label, rank: wordRank(word, source.id) }))} note="All meanings and readings of this written word are counted together." compact/> : !hsk && <UsageLabel rank={null} compact/>}{same && <span className="example-card-topic exact-glyph-label">Same as {ownerKind}</span>}</>} link={<Link to="/vocabulary" search={{ tab: 'word', word: word.id }} resetScroll={false} className="detail-arrow-link small-card-target" title={hint} aria-label={hint}><ChevronRight aria-hidden="true"/></Link>}/>
           <DetailExampleReference>
             <span className="pinyin-character-glyphs word-example-glyphs" style={wordTileFit(word.hanzi).style}>{Array.from(word.hanzi).map((glyph, index) => <SoundExampleGlyph key={index} glyph={glyph} word={own} className={word.script === 'Traditional' ? 'traditional-character' : ''} fallback={<Button asChild variant="ghost" className={`decomposition-glyph${word.script === 'Traditional' ? ' traditional-character' : ''}`}><Link to="/vocabulary" search={{ tab: 'word', word: word.id }} resetScroll={false} title={hint}><strong lang="zh-CN">{glyph}</strong></Link></Button>}/>)}<CopyHanzi text={word.hanzi}/></span>
             <span className="glyph-usage-facts">
