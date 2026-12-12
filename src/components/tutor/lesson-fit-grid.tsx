@@ -29,14 +29,14 @@ export function LessonFitGrid({ className, children }: { className: string; chil
       const gap = parseFloat(getComputedStyle(grid).columnGap) || 0;
       // Card width each reading needs: its one-line width plus the card's padding and border.
       let needed = 0;
-      for (const reading of grid.querySelectorAll<HTMLElement>('.lesson-term-reading')) {
-        const card = reading.closest<HTMLElement>('.lesson-card');
+      for (const reading of grid.querySelectorAll<HTMLElement>('.lesson-term-reading, .example-pinyin-row')) {
+        const card = reading.closest<HTMLElement>('.lesson-card, .glyph-parent-card');
         if (!card) continue;
         const cs = getComputedStyle(card);
         const chrome = parseFloat(cs.paddingLeft) + parseFloat(cs.paddingRight) + parseFloat(cs.borderLeftWidth) + parseFloat(cs.borderRightWidth);
         // Tile-layout cards put the reading beside the hanzi box, so the box and gap count too.
-        const term = reading.closest<HTMLElement>('.lesson-term.is-tile');
-        const box = term?.querySelector<HTMLElement>('.lesson-word-tile');
+        const term = reading.closest<HTMLElement>('.lesson-term.is-tile, .detail-example-reference');
+        const box = term?.querySelector<HTMLElement>('.lesson-word-tile, .word-example-glyphs');
         const beside = term && box ? box.offsetWidth + (parseFloat(getComputedStyle(term).columnGap) || 0) : 0;
         needed = Math.max(needed, reading.scrollWidth + chrome + beside);
       }

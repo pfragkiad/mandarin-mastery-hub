@@ -1,0 +1,63 @@
+import { useEffect, type ReactNode } from 'react';
+import { Link } from '@tanstack/react-router';
+import { ChevronRight } from 'lucide-react';
+import type { Word } from '@/lib/mandarin';
+import { openDetailsHint } from '@/lib/tile-hints';
+import { defaultWordRankSource, WORD_RANK_SOURCES, wordFrequencyStore, wordRank } from '@/lib/word-frequency';
+import { Button } from '@/components/ui/button';
+import { useWorkspace } from './workspace';
+import { ExampleCardMeta } from './sentence-section';
+import { wordHskPill } from './word-identity-pills';
+import { UsageLabel } from './usage-label';
+import { DetailExampleReference } from './detail-example-reference';
+import { wordTileFit } from './word-card';
+import { SoundExampleGlyph } from './sound-example-glyph';
+import { CopyHanzi } from './copy-hanzi';
+import { ExamplePronunciation } from './example-pronunciation';
+import { SmallGridMeaning } from './small-grid-meaning';
+import { toSentenceWord } from './use-sentence-words';
+import { sameReading } from './lesson-text';
+
+/** Shared small word card for reference lists and lesson review/word banks.
+ * Lesson text stays recorded as supplied; only an exact matched record provides
+ * navigation, HSK, frequency and matching-reading audio. Missing matches stay unlinked.
+ * Lesson-only marker classes preserve the existing reveal controls, not styling.
+ */
+export function WordSmallCard({ word, lessonText, sameLabel, footer }: {
+  word: Word | null;
+  lessonText?: { hanzi: string; pinyin: string; meaning: string; type: string };
+  sameLabel?: string;
+  footer?: ReactNode;
+}) {
+  const { preferences, ensureWordFrequency, wordFrequencyVersion = 0 } = useWorkspace();
+  useEffect(() => { ensureWordFrequency?.(); }, [ensureWordFrequency]);
+  const hanzi = lessonText?.hanzi ?? word?.hanzi ?? '';
+  const pinyin = lessonText?.pinyin ?? word?.pinyin ?? '';
+  const meaning = lessonText?.meaning ?? word?.meaning ?? '';
+  const hsk = word ? wordHskPill(word) : null;
+  const source = defaultWordRankSource(preferences.wordRankSource);
+  const ranked = wordFrequencyStore.loaded && wordFrequencyVersion >= 0;
+  const hint = openDetailsHint(hanzi, 'word');
+  const own = word ? toSentenceWord(word) : undefined;
+  const traditional = word?.script === 'Traditional' ? 'traditional-character' : '';
+  return <div className={`glyph-usage-example glyph-parent-card${sameLabel ? ' is-exact-glyph' : ''}`}>
+    <ExampleCardMeta identity={<>
+      {lessonText?.type && <span className="example-card-topic">{lessonText.type}</span>}
+      {hsk && <span className="word-hsk-id hsk-level-pill" title={hsk.title}>{hsk.label}</span>}
+      {word && (ranked ? <UsageLabel rank={wordRank(word, source)} source={source} subject={hanzi} rankings={WORD_RANK_SOURCES.map(s => ({ label: s.label, rank: wordRank(word, s.id) }))} note="All meanings and readings of this written word are counted together." compact/> : !hsk && <UsageLabel rank={null} compact/>)}
+      {sameLabel && <span className="example-card-topic exact-glyph-label">{sameLabel}</span>}
+    </>} link={word && <Link to="/vocabulary" search={{ tab: 'word', word: word.id }} resetScroll={false} className="detail-arrow-link small-card-target" title={hint} aria-label={hint}><ChevronRight aria-hidden="true"/></Link>}/>
+    <DetailExampleReference>
+      <span className={`pinyin-character-glyphs word-example-glyphs${lessonText ? ' lesson-hanzi' : ''}`} style={wordTileFit(hanzi).style}>
+        {Array.from(hanzi).map((glyph, index) => own && word ? <SoundExampleGlyph key={index} glyph={glyph} word={own} className={traditional} fallback={<Button asChild variant="ghost" className={`decomposition-glyph ${traditional}`}><Link to="/vocabulary" search={{ tab: 'word', word: word.id }} resetScroll={false} title={hint}><strong lang="zh-CN">{glyph}</strong></Link></Button>}/> : <span key={index} className="decomposition-glyph"><strong lang="zh-CN">{glyph}</strong></span>)}
+        <CopyHanzi text={hanzi}/>
+      </span>
+      <span className="glyph-usage-facts">
+        {preferences.pinyin && pinyin && <span className="glyph-usage-facts-row"><span className="example-pinyin-row"><span className="pinyin">{pinyin}</span><ExamplePronunciation request={{ text: hanzi, reading: pinyin, audio: word && sameReading(word.pinyin, pinyin) ? word.audio ?? null : null }} label={hanzi}/></span></span>}
+        <span className={lessonText ? 'lesson-translation' : undefined}><SmallGridMeaning text={meaning}/></span>
+      </span>
+    </DetailExampleReference>
+    {sameLabel && <p className="small-card-same-footer exact-glyph-label">{sameLabel}</p>}
+    {footer}
+  </div>;
+}

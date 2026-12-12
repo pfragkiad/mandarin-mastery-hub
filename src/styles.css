@@ -2621,10 +2621,10 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
 }
 /* Every small In a… card shares header clearance and tile-to-text spacing;
    HSK pills and rank labels cannot give otherwise identical cards different gaps. */
-.detail-sheet .glyph-parent-card > .example-card-meta { min-height: calc(var(--card-pill-line) + 2 * var(--card-pill-pad-y) + 2px); }
-.detail-sheet .glyph-parent-card > .example-card-meta :is(.component-reuse-label, .word-hsk-id) { font-size: var(--card-head-size); line-height: var(--card-head-line); letter-spacing: 0; }
-.detail-sheet .glyph-parent-card > .example-card-meta :is(.word-hsk-id, .sentence-style-pill) { padding: var(--card-pill-pad-y) var(--card-pill-pad-x); }
-.detail-sheet .glyph-parent-card > .glyph-usage-reference { gap: var(--grid-card-inner-gap); }
+:is(.detail-sheet, .pinyin-characters) .glyph-parent-card > .example-card-meta { min-height: calc(var(--card-pill-line) + 2 * var(--card-pill-pad-y) + 2px); }
+:is(.detail-sheet, .pinyin-characters) .glyph-parent-card > .example-card-meta :is(.component-reuse-label, .word-hsk-id) { font-size: var(--card-head-size); line-height: var(--card-head-line); letter-spacing: 0; }
+:is(.detail-sheet, .pinyin-characters) .glyph-parent-card > .example-card-meta :is(.word-hsk-id, .sentence-style-pill) { padding: var(--card-pill-pad-y) var(--card-pill-pad-x); }
+:is(.detail-sheet, .pinyin-characters) .glyph-parent-card > .glyph-usage-reference { gap: var(--grid-card-inner-gap); }
 @media (max-width: 600px) {
   :is(.detail-sheet, .pinyin-characters) :is(.glyph-usage-parents, .kangxi-identity-rows) { grid-template-columns: 1fr; }
 }
@@ -2633,7 +2633,7 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
   padding-top: 10px;
   border-top: 1px solid var(--border);
 }
-.detail-sheet .sentence-section .glyph-usage-example > .sentence {
+.glyph-parent-card > .detail-sentence-example {
   display: flex;
   flex-wrap: wrap;
   align-items: flex-start;
@@ -2643,7 +2643,7 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
   padding-top: 0;
   margin-top: 0;
 }
-.detail-sheet .sentence-section .glyph-usage-example > .sentence > .sentence-hanzi-row {
+.glyph-parent-card > .detail-sentence-example > .sentence-hanzi-row {
   flex: 0 1 auto;
   align-items: center;
 }
@@ -2673,8 +2673,8 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
 .detail-sentence-example .sentence-pinyin .sentence-card-tail:not(:has(.sentence-style-pill)) { margin-left: 0; }
 /* Measure the actual reading + speaker + accessories, not a stretched empty line,
    so the shared row-wide fit can use the remaining space for rank/category/pills. */
-.detail-sheet .sentence-section .glyph-usage-example > .sentence > .sentence-reading > .sentence-pinyin { align-self: flex-start; width: fit-content; max-width: 100%; }
-.detail-sheet .sentence-section .glyph-usage-example > .sentence > .sentence-reading {
+.glyph-parent-card > .detail-sentence-example > .sentence-reading > .sentence-pinyin { align-self: flex-start; width: fit-content; max-width: 100%; }
+.glyph-parent-card > .detail-sentence-example > .sentence-reading {
   flex: 1 1 200px;
   min-width: 0;
   display: flex;
@@ -2683,13 +2683,13 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
   gap: 2px;
 }
 /* Sentence/idiom examples use the shared measured policy, synchronized per row. */
-.detail-sheet .sentence-section .glyph-usage-example > .sentence[data-stacked] > .sentence-reading {
+.glyph-parent-card > .detail-sentence-example[data-stacked] > .sentence-reading {
   flex-basis: 100%;
   width: 100%;
 }
 /* The reading takes the next full line, but the Hanzi frame keeps its natural width.
    Long phrases still wrap within the available card width rather than overflowing. */
-.detail-sheet .sentence-section .glyph-usage-example > .sentence[data-stacked] > .sentence-hanzi-row {
+.glyph-parent-card > .detail-sentence-example[data-stacked] > .sentence-hanzi-row {
   flex: 0 1 auto;
   width: fit-content;
   max-width: 100%;
@@ -3444,17 +3444,17 @@ html:root .practice-intro .practice-meaning:has(> .practice-hanzi) > .practice-h
 /* Small word examples use the same reference scale as character/component examples,
    not the larger library-card scale. Whole-word boxes may widen; exact character
    hint targets remain separate inside. Long-word fitting can only reduce this scale. */
-.detail-sheet .pinyin-character-glyphs.word-example-glyphs { display: inline-flex; align-items: center; justify-content: center; gap: 0; flex-shrink: 0; min-width: var(--reference-glyph-box-size); height: var(--reference-glyph-box-size); padding: 0 calc((var(--reference-glyph-box-size) - var(--reference-glyph-size)) / 2 - 1px); border: 1px solid var(--border); border-radius: var(--form-radius); box-sizing: border-box; white-space: nowrap; line-height: 1; font-family: var(--font-hanzi); font-size: min(var(--tile-size, var(--reference-glyph-size)), var(--reference-glyph-size)); }
-.detail-sheet .word-example-glyphs .decomposition-glyph.decomposition-glyph { width: 1em; min-width: 0; height: 1em; padding: 0; border: 0; border-radius: 0; font-size: inherit; }
-.detail-sheet .word-example-glyphs .decomposition-glyph.decomposition-glyph strong { font-size: inherit; }
+:is(.detail-sheet, .pinyin-characters) .pinyin-character-glyphs.word-example-glyphs { display: inline-flex; align-items: center; justify-content: center; gap: 0; flex-shrink: 0; min-width: var(--reference-glyph-box-size); height: var(--reference-glyph-box-size); padding: 0 calc((var(--reference-glyph-box-size) - var(--reference-glyph-size)) / 2 - 1px); border: 1px solid var(--border); border-radius: var(--form-radius); box-sizing: border-box; white-space: nowrap; line-height: 1; font-family: var(--font-hanzi); font-size: min(var(--tile-size, var(--reference-glyph-size)), var(--reference-glyph-size)); }
+:is(.detail-sheet, .pinyin-characters) .word-example-glyphs .decomposition-glyph.decomposition-glyph { width: 1em; min-width: 0; height: 1em; padding: 0; border: 0; border-radius: 0; font-size: inherit; }
+:is(.detail-sheet, .pinyin-characters) .word-example-glyphs .decomposition-glyph.decomposition-glyph strong { font-size: inherit; }
 /* Exact character hints remain clickable, but these glyphs present a Vocabulary word,
    not a decomposition: never inherit the shared character-link green. */
-.detail-sheet .word-example-glyphs .decomposition-glyph:not(.traditional-character) strong { color: var(--foreground); }
+:is(.detail-sheet, .pinyin-characters) .word-example-glyphs .decomposition-glyph:not(.traditional-character) strong { color: var(--foreground); }
 /* Static phrase/idiom examples share the word-card tile/facts layout. The whole recorded
    Hanzi example sits in one box (never one navigable box per character); long sentences
    may wrap inside that box, while the shared measured policy moves the reading and full
    translation below it only when the side-by-side arrangement cannot fit. */
-.detail-sheet .sentence-hanzi-row.sentence-example-glyphs {
+:is(.detail-sheet, .pinyin-characters) .sentence-hanzi-row.sentence-example-glyphs {
   display: flex;
   align-items: center;
   flex: 0 1 auto;
@@ -3470,7 +3470,7 @@ html:root .practice-intro .practice-meaning:has(> .practice-hanzi) > .practice-h
   font-size: var(--reference-glyph-size);
   line-height: 1.15;
 }
-.detail-sheet .sentence-example-glyphs p.sentence-hanzi { font-size: inherit; line-height: inherit; }
+:is(.detail-sheet, .pinyin-characters) .sentence-example-glyphs p.sentence-hanzi { font-size: inherit; line-height: inherit; }
 /* Override the boxed-tile inset without clearing the shared frame's centre anchor. */
 .word-example-glyphs .decomposition-glyph.lesson-hint-char::before { inset: 50% auto auto 50%; width: var(--glyph-hint-frame-size); height: var(--glyph-hint-frame-size); transform: translate(-50%, -50%); }
 .word-example-glyphs .decomposition-glyph:is(:hover, :focus-visible) { border-color: transparent; }
@@ -6968,11 +6968,11 @@ html:root .record-kind-menu .record-kind-option-check > svg { flex: none; width:
 
 /* Phrase/idiom example bodies use natural CSS flow, never measured text fitting.
    Translation lines determine each card's real height, not a row-count estimate. */
-.detail-sheet .sentence-section .glyph-usage-example > .sentence.sentence-layout-stacked {
+.glyph-parent-card > .detail-sentence-example.sentence-layout-stacked {
   flex-direction: column;
   align-items: flex-start;
 }
-.detail-sheet .sentence-section .glyph-usage-example > .sentence.sentence-layout-stacked > .sentence-reading {
+.glyph-parent-card > .detail-sentence-example.sentence-layout-stacked > .sentence-reading {
   flex: none;
   width: 100%;
   min-width: 0;
@@ -6980,15 +6980,15 @@ html:root .record-kind-menu .record-kind-option-check > svg { flex: none; width:
 /* A stacked card is a column: the note footer must take its own text height. Its usual
    "whole wrapped row" basis (100%) would read as the card's full height here and push the
    note over the hanzi. */
-html:root .detail-sheet .sentence-section .glyph-usage-example > .sentence.sentence-layout-stacked > .sentence-note-footer {
+html:root .glyph-parent-card > .detail-sentence-example.sentence-layout-stacked > .sentence-note-footer {
   flex: none;
   width: 100%;
 }
-.detail-sheet .sentence-section .glyph-usage-example > .sentence.sentence-layout-side > .sentence-reading {
+.glyph-parent-card > .detail-sentence-example.sentence-layout-side > .sentence-reading {
   flex: 1 1 200px;
   min-width: 0;
 }
-.detail-sheet .sentence-section .glyph-usage-example > .sentence:is(.sentence-layout-stacked, .sentence-layout-side) > .sentence-hanzi-row {
+.glyph-parent-card > .detail-sentence-example:is(.sentence-layout-stacked, .sentence-layout-side) > .sentence-hanzi-row {
   max-width: 100%;
 }
 

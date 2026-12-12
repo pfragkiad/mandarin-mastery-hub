@@ -1063,3 +1063,8 @@
 - [x] In a word small cards: 'Same as character' always in the bottom footer (header now carries the rank)
 - [x] In a word: URL-backed pagination, page sizes 10/20 (default 10)
 - [x] In a character / In a component detail lists: same 10/20 pagination
+
+## Lesson review cards
+- [x] Share the exact small word-card component with reference lists, including the chevron, audio, tile and exact record links.
+- [x] Match Key expressions to word or phrase small cards based on exact records.
+- [x] Match lesson Vocabulary entries to shared small word cards.
