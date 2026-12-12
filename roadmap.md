@@ -1087,3 +1087,7 @@
 - [x] Enlarge score pills, apply green 90%+/amber 50–89%/red below 50%, and mark failed tiles.
 - [x] Match progress-segment colours to stroke scores and reveal/scroll exact tiles on tap without changing drawing progress.
 - [x] All 55 focused tests pass; real Recall of 很 with 75% and two 0% strokes verified at 1270px/390px, exact-tile taps, 12px pills, no overflow or runtime errors.
+
+## Unobstructed stroke-score captions
+- [x] Shift individual accuracy amber toward yellow without changing component ink or overall character grades.
+- [x] Centre number and score above each square; verified real scored 很 at 1270px/390px, yellow captions in both themes, no preview overlap, 55 tests pass.

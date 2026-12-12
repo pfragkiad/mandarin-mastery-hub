@@ -1893,15 +1893,15 @@ html .search-field .search-modes .search-toggle { position: static; transform: n
 @media (max-width: 1150px) { .workspace { --workspace-gutter: 27px; } }
 @media (max-width: 580px) { .workspace { --workspace-gutter: 20px; } }
 .stroke-grade-high { --stroke-grade: var(--grade-high); }
-.stroke-grade-medium { --stroke-grade: var(--grade-good); }
+.stroke-grade-medium { --stroke-grade: var(--stroke-accuracy-amber); }
 .stroke-grade-low { --stroke-grade: var(--grade-low); }
-.stroke-chip .stroke-score { position: absolute; top: 5px; right: 5px; display: inline-flex; align-items: center; min-height: 21px; padding: 1px 5px; border: 1px solid color-mix(in oklab, var(--stroke-grade) 65%, var(--border)); border-radius: var(--control-radius); background: var(--card); font-size: 12px; line-height: 17px; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--stroke-grade); }
+.stroke-caption { display: inline-flex; align-items: center; justify-content: center; gap: 5px; min-height: 21px; width: 100%; }
+.stroke-caption-separator { color: var(--muted-foreground); font-size: 12px; }
+.stroke-chip .stroke-score { display: inline-flex; align-items: center; min-height: 21px; padding: 1px 5px; border: 1px solid color-mix(in oklab, var(--stroke-grade) 65%, var(--border)); border-radius: var(--control-radius); background: var(--card); font-size: 12px; line-height: 17px; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--stroke-grade); }
 .stroke-guide-strip > .stroke-grade-low .stroke-frame { border-color: var(--grade-low); background: color-mix(in oklab, var(--grade-low) 12%, var(--card)); }
 .stroke-guide-strip > li[data-inspected] .stroke-frame { outline: 2px solid var(--stroke-grade, var(--primary)); outline-offset: 2px; }
-/* Reddish marker for strokes whose source records two alternative names; the
-   accuracy score shifts down so both stay readable on the same tile. */
+/* Source ambiguity stays on the picture; accuracy lives in the caption outside it. */
 .stroke-chip .stroke-ambiguous { position: absolute; top: 4px; right: 6px; display: inline-flex; color: var(--destructive); }
-.stroke-chip.has-ambiguous .stroke-score { top: 17px; }
 
 /* Contrasting ink and surface halos stay legible over coloured strokes in either theme. */
 .stroke-direction-overlay { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
@@ -3304,6 +3304,10 @@ html:root .practice-intro .practice-meaning:has(> .practice-hanzi) > .practice-h
 :root { --tone-mark: oklch(1 0 0); --tone-1: oklch(.58 .13 230); --tone-2: oklch(.62 .15 62); --tone-3: oklch(.52 .13 150); --tone-4: oklch(.5 .19 345); }
 :root.dark { --tone-1: oklch(.76 .12 225); --tone-2: oklch(.79 .14 70); --tone-3: oklch(.76 .14 150); --tone-4: oklch(.75 .17 345); }
 :root.dark { --grade-high: oklch(.8 .14 150); --grade-good: oklch(.79 .13 62); --grade-fair: oklch(.63 .07 48); --grade-low: oklch(.7 .17 25); }
+/* Stroke accuracy yellow stays distinct from orange component ink. The light-theme
+   counterpart is darker for readable pill text; overall character grades stay unchanged. */
+:root { --stroke-accuracy-amber: oklch(.49 .1 92); }
+:root.dark { --stroke-accuracy-amber: oklch(.82 .14 92); }
 .accuracy-grade { font-weight: 600; }
 .accuracy-grade-high { color: var(--grade-high); }
 .accuracy-grade-good { color: var(--grade-good); }

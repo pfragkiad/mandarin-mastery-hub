@@ -540,15 +540,15 @@ function StrokeGuide({ inspection, side, etymology = null, cardKey, embedded = f
                   aria-pressed={mode === 'trace' ? componentIndices.includes(i) : undefined}
                   onClick={() => onPlay(i)}
                 >
-                  {/* The number sits above the framed picture and the name below it, so the
-                      tile itself holds only the stroke and stays a square. */}
-                  <span className="stroke-index">{i + 1}</span>
+                  {/* Number and accuracy share a centred caption outside the square, keeping
+                      the judged stroke completely unobstructed. Reserve the same row height
+                      for unscored tiles so pictures in a row remain aligned. */}
+                  <span className="stroke-caption"><span className="stroke-index">{i + 1}</span>{scores[i] != null && <><span className="stroke-caption-separator" aria-hidden="true">·</span><span className="stroke-score">{scores[i]}%</span></>}</span>
                   <span className="stroke-frame">
                     {/* Earlier strokes fuller in their component colour, later ones faint, this one glowing. */}
                     <StrokePicture strokes={strokes} groups={groups} index={i} glowId={glowId}/>
                     {stroke.estimated && <span className="stroke-estimated" title="No recorded stroke order for this character — name estimated from the stroke's shape">est.</span>}
                     {stroke.ambiguous && <span className="stroke-ambiguous" title="The source records two names for this stroke"><TriangleAlert size={10} aria-hidden="true"/></span>}
-                    {scores[i] != null && <span className="stroke-score">{scores[i]}%</span>}
                   </span>
                   <span className="stroke-pinyin">{stroke.pinyin}</span>
                 </Button>
