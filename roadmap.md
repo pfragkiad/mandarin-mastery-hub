@@ -968,3 +968,4 @@
 - [x] License information: Jun Da row says the restriction once (no repeated commercial-permission sentence)
 - [x] License information: links go to a source's main or license page, never a data file/download
 - [x] Retire Compact: one display size, no size switch in header or Preferences, Compact-only styles and code removed
+- [x] Approve 龵 as a structural variant of 手 in 看

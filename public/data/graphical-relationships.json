@@ -6,7 +6,7 @@
   "notice": "Not verified modern etymology",
   "sourcePriority": "howell-over-shuowen-on-conflict",
   "lexicalInheritanceAllowed": false,
-  "approvedRuntimeRelationships": 121,
+  "approvedRuntimeRelationships": 122,
   "relationships": [
     {
       "id": "Unicode:248E9@斑/GHTJKP/0>玉",
@@ -4605,6 +4605,44 @@
         "approvedBy": "owner-starter-batch",
         "approvedOn": "2026-12-08",
         "note": "Top portion of 叀 in 專/惠"
+      }
+    },
+    {
+      "id": "Unicode:9FB5@看/GHTJKPV/0>手",
+      "partId": "Unicode:9FB5",
+      "token": "龵",
+      "parent": {
+        "glyph": "看",
+        "recordId": "Characters:看"
+      },
+      "expression": "⿸龵目",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "3a0cc57c7320677e5bd6824e1bec341faab8f0054b15f053212e2997f28214d2",
+      "target": {
+        "glyph": "手",
+        "recordId": "Characters:手",
+        "row": [
+          "手",
+          "shǒu",
+          "hand",
+          "4 strokes · 手 radical",
+          "Common"
+        ]
+      },
+      "source": {
+        "entryId": "howell:770b",
+        "sourceId": "howell",
+        "headword": "看",
+        "sourceTextSha256": "3274c838be839f312b8f8ccbba7a2e73137165ee8269f95e27c4f2088790d894",
+        "sourceUrl": "https://github.com/conscientiousCode/Etymological-Dictionary-of-Han-Chinese-Characters-Database/blob/377b75896d5fbe454c6dd3d643311c16f0395469/data/howell_etymology_text_database.txt#L4996-L5003"
+      },
+      "approval": {
+        "approvedBy": "owner",
+        "approvedOn": "2026-12-12",
+        "note": "Structural variant of 手 (hand) above 目 in 看"
       }
     }
   ]
