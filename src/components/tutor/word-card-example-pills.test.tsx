@@ -26,7 +26,8 @@ vi.mock('./workspace', () => ({
 // The detail body's own chrome is not under test here: only the example cards' header row is.
 vi.mock('./detail-sheet', () => ({ DetailSheet: () => null }));
 vi.mock('./record-detail-title', () => ({ RecordDetailTitle: () => null }));
-vi.mock('./glyph-usage', () => ({ WrittenFormIdiomsSection: () => null }));
+const idiomSection = vi.hoisted(() => vi.fn(() => null));
+vi.mock('./glyph-usage', () => ({ WrittenFormIdiomsSection: idiomSection }));
 vi.mock('./lesson-links', () => ({
   WordLessonIndicator: () => null, WordLessonsSection: () => null, wordLessonCount: () => 0,
 }));
@@ -53,6 +54,12 @@ function exampleCards() {
 }
 
 describe('Recorded sentence style sits in the small card header row', () => {
+  it('does not request character-containment idioms for the Word view of 爱', () => {
+    idiomSection.mockClear();
+    exampleCards();
+    expect(idiomSection).not.toHaveBeenCalled();
+  });
+
   it('puts every recorded style pill in the header row above the Hanzi box', () => {
     const cards = exampleCards();
     expect(cards.length).toBeGreaterThan(0);

@@ -25,7 +25,6 @@ import { VocabularyDecomposition, VocabularyDecompositionInfo } from './vocabula
 import { ExampleTabs } from './example-tabs';
 import { WordLessonIndicator, WordLessonsSection, wordLessonCount } from './lesson-links';
 import { SentenceExample } from './sentence-example';
-import { WrittenFormIdiomsSection } from './glyph-usage';
 import { externalExampleSources } from '@/lib/external-examples';
 import { ExampleCardMeta, MoreExamples, SentenceHints, SentenceSection } from './sentence-section';
 import { HintChar, useLessonHints } from './lesson-hints';
@@ -221,7 +220,6 @@ export function WordDetailContent({ word, onNavigate, rankSource, guest }: { wor
         </div>;
       })}/> : word.sentence && <div className="glyph-usage-example glyph-parent-card detail-sentence-card"><SentenceExample smallCard heading="" sentence={word.sentence} pinyin={word.sentencePinyin} translation={word.translation} audioRequest={{ text: word.sentence, reading: word.sentencePinyin ?? null, audio: null }} /></div>}
     </SentenceSection>}
-    {vocabularyKind(word) === 'word' && <WrittenFormIdiomsSection entry={word}/>}
     {/* Course lessons that teach this exact HSK word (recorded entry number, never spelling):
         one more "In a…" tab beside the examples. */}
     <WordLessonsSection word={word}/>

@@ -1031,3 +1031,6 @@
 ## Switched-view actions
 - [x] Keep Similar glyphs available for single-glyph detail cards and selected views without remounting Draw; shared host footer stays mounted.
 - [x] Make both grid shortcuts reveal the exact selected-view record in its own library; Word → Character and Character → Word browser checks confirm correct cards, focus and unchanged switch history.
+
+## Word-view idiom removal
+- [x] Remove In an idiom from Word detail views; retain exact-entry phrase examples and lessons. Thirteen focused tests pass; browser-verified 爱's two Word phrases and retained Character idiom tab after switching.
