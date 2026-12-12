@@ -28,6 +28,8 @@ vi.mock('@tanstack/react-router', () => ({
   // check the destination's filters (e.g. the phrase section's "Search in phrases").
   Link: ({ children, to, params, search, ...props }: { children?: ReactNode; to?: string; params?: { lessonId?: string }; search?: Record<string, unknown> } & Record<string, unknown>) => <a href={`${to?.replace('$lessonId', params?.lessonId ?? '')}${search ? `?${new URLSearchParams(Object.entries(search).map(([k, v]) => [k, String(v)]))}` : ''}`} {...props}>{children}</a>,
   useNavigate: () => () => {},
+  // The card's kind switch reads the current page to decide whether it may switch.
+  useLocation: ({ select }: { select: (location: { pathname: string }) => unknown }) => select({ pathname: '/characters' }),
   useSearch: () => routerSearch.value,
 }));
 const workspaceState = vi.hoisted(() => ({ includeTraditional: false, cardExamplesLinks: false, items: [] as Word[] }));
