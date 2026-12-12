@@ -6,7 +6,7 @@ import { strokeSpeed } from '@/lib/practice-speed';
 import { SourceInfo } from '@/components/tutor/source-info';
 import { characterScore, completionWord, finishedResult, mistakeNote, strokeScore, type CharacterResult } from '@/lib/stroke-score';
 import { Fragment, useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type PointerEvent as ReactPointerEvent, type ReactNode } from 'react';
-import { practiceCanvasSize, PRACTICE_CANVAS_MIN } from '@/lib/learning-preferences';
+import { practiceCanvasSize, practiceCanvasMinimum } from '@/lib/learning-preferences';
 import { accuracyGrade, type AccuracyGrade } from '@/lib/accuracy-grade';
 import { componentInk, practiceStrokeGroups, strokeGroupAt, strokeGroupRuns, DEFAULT_GROUPING_SOURCE, type PracticeStrokeGroup } from '@/lib/practice-stroke-groups';
 import { decompositionHasContent, type CharacterEnrichment } from '@/lib/character-enrichment';
@@ -574,9 +574,10 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
     node.classList.add('is-resizing');
     const startX = event.clientX, startY = event.clientY, start = node.clientWidth;
     const max = node.parentElement?.clientWidth ?? start;
+    const min = practiceCanvasMinimum(max);
     let size = start;
     const move = (e: PointerEvent) => {
-      size = Math.min(max, Math.max(PRACTICE_CANVAS_MIN, start + Math.max(e.clientX - startX, e.clientY - startY)));
+      size = Math.min(max, Math.max(min, start + Math.max(e.clientX - startX, e.clientY - startY)));
       node.style.setProperty('--writer-size', `${size}px`);
     };
     const up = () => {

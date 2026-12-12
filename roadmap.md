@@ -1066,6 +1066,8 @@
 
 ## Draw progress-card sizing
 - [x] Let stroke chunks fill the enlarged card, retaining compact one/two-stroke bars; right-align status when room permits and match its font to pinyin. Verified Trace/Recall at normal, stretched and narrow widths; five practice tests pass.
+- [x] Keep the preview square and translations limited to two lines; verified 104px squares in Trace/Recall at 390px and 1362px.
+- [x] Allow the canvas to shrink to one third of its container, capped at a 160px wide-screen minimum; verified dragging and saved sizes on reload. All 23 focused tests pass.
 
 ## Lesson review cards
 - [x] Correct the shared lesson count label from “entrys” to “entries”; confirm this is presentation only, not a lesson-content error.

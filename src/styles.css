@@ -6750,10 +6750,10 @@ html:root .practice-progress-row .stroke-progress-tile .stroke-pinyin { font-siz
 
 /* Translation: the small card's own type, wrapping across the card. In a word every other
    character's translation is stacked hidden in the same cell (.is-sizer), so the card keeps
-   one height whichever character is picked; three lines at most, like the shared trim. */
+   one height whichever character is picked; two lines at most. */
 .stroke-progress-meaning { grid-area: mean; display: grid; grid-template-columns: minmax(0, 1fr); min-width: 0; margin: 1px 0 3px; text-align: left; }
-html .stroke-progress-meaning > .glyph-usage-meaning { grid-area: 1 / 1; min-width: 0; overflow-wrap: anywhere; font-size: var(--small-card-meaning-size); font-weight: var(--small-card-meaning-weight); line-height: var(--small-card-meaning-line); color: var(--foreground); }
-.stroke-progress-meaning > .is-sizer { visibility: hidden; max-height: 3lh; overflow: hidden; pointer-events: none; }
+html .stroke-progress-meaning > .glyph-usage-meaning { grid-area: 1 / 1; min-width: 0; overflow-wrap: anywhere; font-size: var(--small-card-meaning-size); font-weight: var(--small-card-meaning-weight); line-height: var(--small-card-meaning-line); color: var(--foreground); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; max-height: 2lh; overflow: hidden; }
+.stroke-progress-meaning > .is-sizer { visibility: hidden; pointer-events: none; }
 /* Menu cards: one short line of translation. */
 html .stroke-progress-meaning.is-brief > .glyph-usage-meaning { font-size: var(--small-card-meaning-size); font-weight: var(--small-card-meaning-weight); line-height: var(--small-card-meaning-line); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .stroke-progress-meaning.is-brief { margin: 0; }
@@ -7043,15 +7043,14 @@ html:root .catalog-detail-top-row > .catalog-detail-pinyin-row { min-height: 36p
 /* A heading with both a tag and the decorative hanzi mark keeps them side by side on wide screens. */
 @media (min-width: 851px) { .page-heading.has-heading-mark { grid-template-columns: minmax(0, 1fr) auto auto; } }
 
-/* The full-width Draw read-out has room for a larger next-stroke model. Its picture
-   spans the reading/meaning/status/bar rows, ending at the progress bar's lower edge.
+/* The full-width Draw model stays square even when its adjacent text needs more height.
    Selector-menu cards keep their existing small reference-picture scale. */
 .practice-progress-row:not(.word-strip-picker-menu) { --practice-progress-picture: 104px; }
 html:root .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-picture {
   width: var(--practice-progress-picture);
-  height: auto;
-  min-height: var(--practice-progress-picture);
-  align-self: stretch;
+  height: var(--practice-progress-picture);
+  aspect-ratio: 1;
+  align-self: start;
 }
 html:root .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-picture .word-strip-glyph {
   font-size: calc(var(--practice-progress-picture) * .77);
