@@ -2739,13 +2739,12 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
    title/aria-label), clusters stop wrapping and hit areas tighten so pager,
    range and Per page share a single line without vertical slack. */
 @media (max-width: 760px) {
-  .catalog-jump-label { display: none; }
   .catalog-pagination, html:root .catalog-pagination { display: flex; flex-wrap: nowrap; align-items: center; justify-content: space-between; gap: 4px; }
   .catalog-pagination > div, .catalog-pagination-left > .catalog-pagination-navigation { flex-wrap: nowrap; gap: 0; }
   .catalog-pagination-left { gap: 6px; }
   .catalog-pagination-left > *, .catalog-pagination > .catalog-pagination-summary { flex-shrink: 0; min-width: auto; }
-  .catalog-pagination-navigation > span[aria-current='page'] { min-width: auto; flex-shrink: 0; padding-inline: 4px; }
-  html .catalog-pagination .catalog-pagination-navigation button:is([aria-label='First page'], [aria-label='Previous page'], [aria-label='Next page'], [aria-label='Last page'], .catalog-jump-trigger) { width: 32px; min-width: 32px; padding-inline: 0; }
+  .catalog-pagination-navigation > .catalog-page-counter { min-width: auto; flex-shrink: 0; padding-inline: 4px; }
+  html .catalog-pagination .catalog-pagination-navigation button:is([aria-label='First page'], [aria-label='Previous page'], [aria-label='Next page'], [aria-label='Last page']) { width: 32px; min-width: 32px; padding-inline: 0; }
   /* Phones offer 10/20 only; 50 stays visible solely while it is the saved choice. */
   .library-per-page { gap: 2px; }
   .library-per-page > .library-per-page-label { margin-right: 4px; }
@@ -6975,3 +6974,6 @@ html:root .detail-sheet .sentence-section .glyph-usage-example > .sentence.sente
 .detail-sheet .sentence-section .glyph-usage-example > .sentence:is(.sentence-layout-stacked, .sentence-layout-side) > .sentence-hanzi-row {
   max-width: 100%;
 }
+
+/* Page counters share the existing navigation buttons without an extra target action. */
+html:root .catalog-pagination button.catalog-page-counter { padding-inline: 4px; font-size: inherit; font-weight: inherit; }

@@ -1020,3 +1020,6 @@
 ## Narrow detail heading and missing classifications
 - [x] Match narrow detail-heading pinyin and translation to the Level/Topic value size; verified 情 at narrow/wide widths.
 - [x] Render Unclassified, Unspecified and Uncategorized labels consistently in grey italics across details, card metadata and shared filter choices.
+
+## Page counter jump control
+- [x] Remove the standalone Go to/target icon from shared library and small-grid pagination; open the existing jump form from the visible page counter with a plain-language hint. Shared tests pass and the library jump was verified in the browser.

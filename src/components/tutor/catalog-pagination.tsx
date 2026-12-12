@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode, type Ref, type RefObject } from 'react';
-import { ChevronLeft, ChevronRight, ChevronsLeft, ChevronsRight, Crosshair, Shuffle } from 'lucide-react';
+import { ChevronLeft, ChevronRight, ChevronsLeft, ChevronsRight, Shuffle } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/components/ui/dialog';
@@ -84,16 +84,23 @@ export function CatalogPagination({ range, total, totalExtra, current, pages, on
     setJump(next === 'page' ? String(current) : currentRank === undefined ? '' : String(currentRank));
     if (remember) { try { localStorage.setItem('mandarin-jump-mode', next); } catch { /* Preference storage may be unavailable. */ } }
   };
+  // Both library and embedded grids open the same jump form from the page counter.
+  const openJump = () => {
+    setNearestRank(undefined);
+    setJumpNotice('');
+    let saved: string | null = null;
+    try { saved = localStorage.getItem('mandarin-jump-mode'); } catch { /* Use the default when storage is unavailable. */ }
+    chooseMode(rankAvailable && saved !== 'page' ? 'rank' : 'page', false);
+    setOpen(true);
+  };
   return <div ref={innerRef} className={`catalog-pagination${top ? ' catalog-pagination-top' : ''}`}>
     <div className="catalog-pagination-left">
     {pages > 1 && <div className="catalog-pagination-navigation">
       {pages >= 7 && <Button variant="ghost" size="icon" aria-label="First page" title="First page" disabled={current <= 1} onClick={() => onPageChange(1)}><ChevronsLeft/></Button>}
       <Button variant="ghost" size="icon" aria-label="Previous page" disabled={current <= 1} onClick={() => onPageChange(current - 1)}><ChevronLeft/></Button>
-      {pages >= 7 ? <span aria-label={`Current page ${current} of ${pages}`} aria-current="page" className="min-w-20 whitespace-nowrap text-center tabular-nums"><span className="catalog-page-word">Page </span>{current.toLocaleString('en-US')} of {pages.toLocaleString('en-US')}</span> : Array.from({ length: pages }, (_, index) => index + 1).map(page => <Button key={page} variant={current === page ? 'secondary' : 'ghost'} size="sm" aria-label={`Go to page ${page}`} aria-pressed={current === page} onClick={() => onPageChange(page)}>{page}</Button>)}
+      {pages >= 7 ? <Button variant="ghost" size="sm" aria-label={`Current page ${current} of ${pages}`} aria-current="page" aria-haspopup="dialog" title={rankAvailable ? 'Open a form to choose a page number or frequency rank.' : 'Open a form to choose a page number.'} className="catalog-page-counter min-w-20 whitespace-nowrap text-center tabular-nums" disabled={!total} onClick={openJump}><span><span className="catalog-page-word">Page </span>{current.toLocaleString('en-US')} of {pages.toLocaleString('en-US')}</span></Button> : Array.from({ length: pages }, (_, index) => index + 1).map(page => <Button key={page} variant={current === page ? 'secondary' : 'ghost'} size="sm" aria-label={`Go to page ${page}`} aria-pressed={current === page} onClick={() => onPageChange(page)}>{page}</Button>)}
       <Button variant="ghost" size="icon" aria-label="Next page" disabled={current >= pages} onClick={() => onPageChange(current + 1)}><ChevronRight/></Button>
-      {pages >= 7 && <><Button variant="ghost" size="icon" aria-label="Last page" title="Last page" disabled={current >= pages} onClick={() => onPageChange(pages)}><ChevronsRight/></Button>
-      <Button variant="ghost" size="sm" className="catalog-jump-trigger" aria-label="Go to" title="Go to page or rank" disabled={!total} onClick={() => { setNearestRank(undefined); setJumpNotice(''); let saved: string | null = null; try { saved = localStorage.getItem('mandarin-jump-mode'); } catch { /* Use the default when storage is unavailable. */ } chooseMode(rankAvailable && saved !== 'page' ? 'rank' : 'page', false); setOpen(true); }}><Crosshair aria-hidden="true"/><span className="catalog-jump-label">Go to</span></Button>
-      </>}
+      {pages >= 7 && <Button variant="ghost" size="icon" aria-label="Last page" title="Last page" disabled={current >= pages} onClick={() => onPageChange(pages)}><ChevronsRight/></Button>}
     </div>}
       <span className="catalog-page-range">{range} of {total.toLocaleString('en-US')}{totalExtra}</span>
       {nearestRank !== undefined && <span role="status" className="text-primary whitespace-nowrap">Nearest: #{nearestRank.toLocaleString('en-US')}</span>}
