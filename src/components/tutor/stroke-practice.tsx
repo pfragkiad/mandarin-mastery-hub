@@ -3,7 +3,7 @@ import { Check, MoveUpRight, Pause, Play, RotateCcw, Volume2 } from 'lucide-reac
 import { PracticeHeader } from './practice-header';
 import type HanziWriter from 'hanzi-writer';
 import { Button } from '@/components/ui/button';
-import { PracticeModeTabs } from './practice-mode-tabs';
+import { PracticeModeTabs, PracticeRowActions } from './practice-mode-tabs';
 import { practiceModeOptions, type PracticeMode } from '@/lib/practice-mode';
 import { libraryEntries } from '@/lib/character-library';
 import { strokeExamples } from '@/lib/stroke-examples';
@@ -11,7 +11,7 @@ import { strokeSpeech } from '@/lib/stroke-names';
 import { characterRecording, playCharacter } from '@/lib/catalog-store';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { useWorkspace } from './workspace';
-import { PracticePrintAction, PracticeSheet } from './practice-sheet';
+import { PracticeFooterRow, PracticePrintButton, PracticeSheet } from './practice-sheet';
 import { AnimationSpeedControl } from './animation-speed-control';
 import { strokeSpeed } from '@/lib/practice-speed';
 import { StrokeDirectionHints } from './stroke-direction-hints';
@@ -29,7 +29,7 @@ const toHex = (value: string) => {
 /** Watch and trace the real Hanzi Writer outline of one stroke, taken from an explicit representative character.
  * `embedded`: the Learn & Practice face of the stroke's own record card (characters-page.tsx), like
  * StrokesPage `embedded` for characters — no heading of its own (the card's title is shared) and
- * the card's footer row leads with Print sheet, with no Usage/Trace/Recall buttons. */
+ * Print sheet ends the Trace | Recall row, with no Usage/Trace/Recall buttons. */
 export function StrokePractice({ glyph, mode: selectedMode, onModeChange, embedded = false }: { glyph: string; mode?: PracticeMode | undefined; onModeChange?: (mode: PracticeMode) => void; embedded?: boolean }) {
   const [localMode, setLocalMode] = useState<PracticeMode>('trace');
   const practiceMode = selectedMode ?? localMode;
@@ -157,21 +157,21 @@ export function StrokePractice({ glyph, mode: selectedMode, onModeChange, embedd
   </>;
   const printSheet = sheet && outline && <PracticeSheet text={glyph} pinyin={entry.pinyin || undefined} meaning={entry.meaning || undefined} outlines={{ [glyph]: { strokes: [outline] } }} onClose={() => setSheet(false)}/>;
   // Record card: same wrappers as StrokesPage `embedded`, so the frame, tabs and footer match every other card.
-  if (embedded) return <>
+  // Print sheet ends the Trace | Recall row; a stroke with no recorded outline keeps it disabled.
+  const rowActions = <PracticePrintButton onPrint={() => setSheet(true)} disabled={!outline}/>;
+  if (embedded) return <PracticeRowActions.Provider value={rowActions}>
     <div className="practice-page-content practice-embedded">
       {audioError && <p role="status" className="meaning-missing">Audio isn’t available in this browser.</p>}
       <div className="practice-layout practice-layout-single">{writing}</div>
     </div>
-    <PracticePrintAction onPrint={() => setSheet(true)} disabled={!outline}/>
     {printSheet}
-  </>;
-  return <div className="page-enter practice-page-content"><PracticeHeader glyph={glyph} hideGlyph={practiceMode === 'recall'} reading={readingLine} meaning={entry.meaning || <span className="meaning-missing">No English meaning recorded yet</span>} pills={<span className="practice-pills"><span className="practice-kind">Stroke</span></span>} after={audioError ? <p role="status" className="meaning-missing">Audio isn’t available in this browser.</p> : undefined}/><div className="practice-layout practice-layout-single">
+  </PracticeRowActions.Provider>;
+  return <PracticeRowActions.Provider value={rowActions}><div className="page-enter practice-page-content"><PracticeHeader glyph={glyph} hideGlyph={practiceMode === 'recall'} reading={readingLine} meaning={entry.meaning || <span className="meaning-missing">No English meaning recorded yet</span>} pills={<span className="practice-pills"><span className="practice-kind">Stroke</span></span>} after={audioError ? <p role="status" className="meaning-missing">Audio isn’t available in this browser.</p> : undefined}/><div className="practice-layout practice-layout-single">
     {writing}
-    {/* Footer action row: printing is an action on the record, so it sits below the writing
-        card in the shared detail action row. A stroke with no recorded outline stays disabled. */}
-    <PracticePrintAction onPrint={() => setSheet(true)} disabled={!outline}>
+    {/* Footer action row: the link back to the stroke's details. */}
+    <PracticeFooterRow>
       <CardDetailsAction hanzi={glyph} renderLink={content => <Link to="/characters" search={{ tab: 'Strokes', id: entry.id }}>{content}</Link>}/>
-    </PracticePrintAction>
+    </PracticeFooterRow>
     {printSheet}
-  </div></div>;
+  </div></div></PracticeRowActions.Provider>;
 }

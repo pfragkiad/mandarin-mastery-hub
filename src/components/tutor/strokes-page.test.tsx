@@ -370,12 +370,12 @@ describe('Practice heading actions', () => {
     expect(document.querySelector('.practice-header .card-open-arrow')).toBeNull();
   });
 
-  it('keeps the print action in the footer row', () => {
+  it('puts Print sheet at the end of the Trace | Recall row, before the collapse arrow', () => {
     render(<StrokesPage initialCharacter="学" mode="trace"/>);
-    const footer = document.querySelector('.practice-layout > .detail-reference-row > .practice-footer-actions')!;
-    expect(footer).toHaveClass('word-detail-actions');
-    expect(footer.querySelector('button')?.textContent).toBe('Print sheet');
-    expect(document.querySelector('.practice-header .practice-print-action')).toBeNull();
+    const end = document.querySelector('.practice-mode-tabs .practice-row-end')!;
+    expect(end.querySelector('.practice-row-actions .practice-print-action')?.textContent).toBe('Print sheet');
+    expect(end.lastElementChild).toHaveClass('stroke-tabs-collapse');
+    expect(document.querySelector('.practice-footer-actions .practice-print-action')).toBeNull();
   });
 
   it('uses the shared record heading: hanzi with the identity pills on its line, then the reading and translation', () => {

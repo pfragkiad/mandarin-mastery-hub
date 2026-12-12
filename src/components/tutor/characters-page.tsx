@@ -49,7 +49,7 @@ import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { useWorkspace } from './workspace';
 import { DetailCardPlaceholder } from './section-placeholder';
 import { GuestTop, RadicalKindSwitch, RecordKindSwitch, useGuestView, type GuestFaces } from './record-kind-switch';
-import { CardSideRail, CardSourceAction, CardTopMeta, DetailBookmark, DetailExtraActions, RecordCardFooter } from './record-card-footer';
+import { CardSideRail, CardSourceAction, CardTopMeta, DetailBookmark, DetailWebAction, FindSimilarAction, RecordCardFooter } from './record-card-footer';
 import { TileSpeaker } from './tile-speaker';
 import { CharacterWordsSection, CharacterIdiomsSection, GlyphUsageExamples, useGSourceParents } from './glyph-usage';
 import { ExampleTabs } from './example-tabs';
@@ -393,10 +393,11 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource, gues
     {unified && !guest && <CardFaces view={view} etymology={cardEtymology}
       decomposition={cardDecomposition ? { info: null, body: <div className="decomposition-section"><CharacterDecomposition character={entry.hanzi} tree={cardDecomposition.root} source={cardDecomposition.source} status={cardDecomposition.status}/></div> } : null}/>}
     {/* Practice face + footer (StrokesPage `embedded`): the writing card and its Strokes drawer
-        show on Practice only; the footer leads with Print sheet, then Similar glyphs and Web search. */}
+        show on Practice only; Print sheet and Find similar end the Trace | Recall row; the footer holds Web search. */}
     {unified && !guest && <StrokesPage initialCharacter={entry.hanzi} family={form ? heading.kangxiIndex : undefined} variant={form?.key} mode={card.mode} onModeChange={card.setMode}
       embedded={{ view, cardKey: heading.id, component: kind === 'Components', onRecallRevealed: setRecallRevealed, decomposition: null, etymology: null,
-        footer: <DetailExtraActions hanzi={entry.hanzi} similar={entry.hanzi} internetSearch={(hosted?.kind === 'word' || (hosted?.kind === 'glyph' ? hosted.library === 'Characters' : kind === 'Characters')) && preferences.cardExamplesLinks === true ? externalExampleSources(entry.hanzi)[0] : undefined}/> }}/>}
+        rowActions: <FindSimilarAction similar={entry.hanzi}/>,
+        footer: ((hosted?.kind === 'word' || (hosted?.kind === 'glyph' ? hosted.library === 'Characters' : kind === 'Characters')) && preferences.cardExamplesLinks === true ? externalExampleSources(entry.hanzi)[0] : undefined) ? <DetailWebAction hanzi={entry.hanzi} internetSearch={(hosted?.kind === 'word' || (hosted?.kind === 'glyph' ? hosted.library === 'Characters' : kind === 'Characters')) && preferences.cardExamplesLinks === true ? externalExampleSources(entry.hanzi)[0] : undefined}/> : undefined }}/>}
     {/* Stroke records: the single-stroke writer is this card's Learn & Practice face, with the
         shared Print sheet footer. Without a recorded outline nothing can be written, so the card
         says so and offers no writing or print action. */}

@@ -17,7 +17,7 @@ import { DetailCardPlaceholder } from './section-placeholder';
 import { GuestTop, RecordKindSwitch, useGuestView, type GuestFaces } from './record-kind-switch';
 import { characterAudioRequest } from '@/lib/catalog-store';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
-import { CardSideRail, CardSourceAction, CardTopMeta, DetailBookmark, DetailExtraActions, RecordCardFooter } from './record-card-footer';
+import { CardSideRail, CardSourceAction, CardTopMeta, DetailBookmark, DetailWebAction, FindSimilarAction, RecordCardFooter } from './record-card-footer';
 import { TileSpeaker } from './tile-speaker';
 import { CopyHanzi } from './copy-hanzi';
 import { SoundChartLink } from './sound-chart-link';
@@ -242,7 +242,8 @@ export function WordDetailContent({ word, onNavigate, rankSource, guest }: { wor
         Print sheet footer shown under every tab. */}
     {!guest && <StrokesPage key={studyTraditional ? 'traditional' : 'recorded'} initialCharacter={studied.hanzi} focus={card.focus} mode={card.mode} onModeChange={card.setMode}
       embedded={{ view, cardKey: `word-${word.id}`, word: studied, onFocus: card.setFocus, onRecallRevealed: setRecallRevealed, etymology: null, decomposition: null,
-        footer: <DetailExtraActions hanzi={word.hanzi} similar={faceCharacters.length === 1 ? word.hanzi : undefined} onNavigate={close} internetSearch={preferences.cardExamplesLinks === true && (hosted?.kind === 'glyph' ? hosted.library === 'Characters' : Boolean(word.sentence || vocabularyKind(word) === 'word')) ? externalExampleSources(word.hanzi)[0] : undefined}/> }}/>}
+        rowActions: (faceCharacters.length === 1 ? word.hanzi : undefined) ? <FindSimilarAction similar={word.hanzi} onNavigate={close}/> : undefined,
+        footer: (preferences.cardExamplesLinks === true && (hosted?.kind === 'glyph' ? hosted.library === 'Characters' : Boolean(word.sentence || vocabularyKind(word) === 'word')) ? externalExampleSources(word.hanzi)[0] : undefined) ? <DetailWebAction hanzi={word.hanzi} internetSearch={preferences.cardExamplesLinks === true && (hosted?.kind === 'glyph' ? hosted.library === 'Characters' : Boolean(word.sentence || vocabularyKind(word) === 'word')) ? externalExampleSources(word.hanzi)[0] : undefined}/> : undefined }}/>}
   </SentenceHints>;
 }
 

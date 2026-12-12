@@ -4058,6 +4058,18 @@ html:root .word-strip-pinyin { font-size: 16px; }
   .stroke-lock-note { display: none; }
 }
 .stroke-tab:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; border-radius: var(--control-radius); }
+/* Trace | Recall row end: Print sheet and Find similar sit just before the collapse arrow.
+   When the row is too narrow for their labels (small screens), only the icons remain. */
+.practice-row-end { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+.practice-row-actions { display: flex; align-items: center; gap: 8px; }
+.practice-row-end .stroke-tabs-collapse { align-self: center; }
+.practice-mode-section { container-type: inline-size; }
+@container (max-width: 520px) {
+  .practice-row-actions .practice-row-action-label { display: none; }
+  /* Printing is a desktop task: small screens drop Print sheet entirely (owner, 2026-12-12). */
+  .practice-row-actions .practice-print-action { display: none; }
+  .practice-row-actions [data-ui-button] { padding-inline: 8px; }
+}
 .stroke-tabs-collapse { flex-shrink: 0; align-self: flex-start; color: var(--muted-foreground); }
 .stroke-tabs-collapse:hover { color: var(--primary); background: color-mix(in srgb, var(--primary) 12%, transparent); }
 /* "In a…" tab row: the three labels belong on one line. The row measures its own width

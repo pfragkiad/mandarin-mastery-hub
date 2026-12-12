@@ -1055,3 +1055,5 @@
 
 ## Keyboard hints
 - [x] Keyboard icon buttons removed from paging rows and detail cards; the shortcut hint (with a keyboard icon in its heading) shows on hovering the navigation arrows.
+- [x] Print sheet and Find similar (renamed from Similar glyphs, new scan-search icon also used for the Hanzi finder) moved to the end of the Trace | Recall row before the collapse arrow.
+- [x] Small screens: no Print sheet button in the Trace | Recall row.

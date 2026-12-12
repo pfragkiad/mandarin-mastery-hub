@@ -14,7 +14,7 @@ import { Link, useNavigate } from '@tanstack/react-router';
 import { Check, ChevronLeft, ChevronRight, ChevronUp, ChevronDown, GitBranch, History, Lock, PenTool, Play, Pause, RotateCcw, Eye, MoveUpRight, Volume2, StepForward, TriangleAlert } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
-import { PracticeModeTabs } from './practice-mode-tabs';
+import { PracticeModeTabs, PracticeRowActions } from './practice-mode-tabs';
 import { practiceModeOptions, type PracticeMode } from '@/lib/practice-mode';
 import { leniency } from '@/lib/handwriting-strictness';
 import { vocabularyKind, words } from '@/lib/mandarin';
@@ -25,7 +25,7 @@ import { catalog, playCharacter, characterRecording, characterAudioRequest } fro
 import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { useWorkspace } from './workspace';
 import { referenceCatalog, radicalVariantFallback, radicalVariantMeaning, type ReferenceKind } from '@/lib/character-library';
-import { PracticePrintAction, PracticeSheet } from './practice-sheet';
+import { PracticeFooterRow, PracticePrintButton, PracticeSheet } from './practice-sheet';
 import type HanziWriter from 'hanzi-writer';
 import { loadStrokeGeometry, StrokeDataUnavailable, type ComponentOccurrence, type OutlineSource } from '@/lib/character-enrichment';
 import { formatStrokeIndices, strokeNames } from '@/lib/stroke-names';
@@ -1206,7 +1206,7 @@ export function characterDecompositionPanel(character: string, enrichment: Chara
 /** How a record card (Glyphs / Vocabulary details) hosts this practice as its Practice face.
  *  The card owns the heading, form selector and Details content; this component then renders
  *  only the writing card (hidden on Details), the shared Strokes | Decomposition | Etymology
- *  drawer and the footer row (Print sheet + the card's own `footer` actions). */
+ *  drawer and the card's own `footer` actions (Print sheet and `rowActions` end the Trace | Recall row). */
 export type EmbeddedPractice = {
   view: CardView;
   /** The card's identity for the drawer (heading ID, so form switches keep one card). */
@@ -1214,7 +1214,9 @@ export type EmbeddedPractice = {
   /** The card's own breakdown and etymology request(s), shown in both faces. */
   decomposition: PanelDrawer | null;
   etymology: EtymologyRequest | EtymologyRequest[] | null;
-  /** Extra footer actions after Print sheet (Similar glyphs, Web search). */
+  /** Actions after Print sheet at the end of the Trace | Recall row (Find similar). */
+  rowActions?: ReactNode;
+  /** Footer actions (Web search); no footer row without them. */
   footer?: ReactNode;
   /** The exact vocabulary record practised (never re-resolved from its spelling). */
   word?: (typeof words)[number] | undefined;
@@ -1450,15 +1452,17 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus: request
   const printSheet = sheet && <PracticeSheet text={initialCharacter} pinyin={wordFact?.pinyin ?? info.reading} meaning={wordFact?.meaning ?? info.meaning} onClose={() => setSheet(false)}/>;
   // Record card: no heading of its own (the card's hero is shared by Details and Practice).
   // The practice scope class keeps every writing style; the footer row is the card's own.
-  if (embedded) return <>
+  // Print sheet (then the card's Find similar) ends every Trace | Recall row under this practice.
+  const rowActions = <><PracticePrintButton onPrint={() => setSheet(true)}/>{embedded?.rowActions}</>;
+  if (embedded) return <PracticeRowActions.Provider value={rowActions}>
     <div className="practice-page-content practice-embedded">
       {embedded.view === 'practice' && audioError && <p role="status" className="meaning-missing">Audio isn’t available in this browser.</p>}
       <div className="practice-layout practice-layout-single">{writing}</div>
     </div>
-    <PracticePrintAction onPrint={() => setSheet(true)}>{embedded.footer}</PracticePrintAction>
+    <PracticeFooterRow>{embedded.footer}</PracticeFooterRow>
     {printSheet}
-  </>;
-  return <div className="page-enter practice-page-content">
+  </PracticeRowActions.Provider>;
+  return <PracticeRowActions.Provider value={rowActions}><div className="page-enter practice-page-content">
     <SentenceHints backLabel={recall ? 'Practice' : `Practice (${isWord ? initialCharacter : character})`}>
       <PracticeHeader glyph={titleText} glyphNode={recall && !recallComplete ? undefined : <PracticeTitleGlyphs text={titleText} word={wordFact} pairing={pairing} isWord={isWord}/>} glyphClassName={isWord ? 'card-ink-character' : `${practiceInk}${script === 'Traditional' ? ' traditional-character' : ''}`} hideGlyph={recall && !recallComplete} revealed={recallRevealed}
         reading={isWord ? <WordReading word={wordFact} pinyin={pairing.pinyinText} onError={setAudioError}/> : characterReading}
@@ -1470,13 +1474,12 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus: request
     {/* One centred column: the breakdown no longer has its own column but opens in the Strokes
         panel's drawer via the Decomposition pill (never for radical practice, which has none). */}
     <div className="practice-layout practice-layout-single">{writing}
-      {/* Footer action row: the printable sheet is an action on the record, so it sits at the
-          bottom of the practice card in the shared detail action row. */}
-      <PracticePrintAction onPrint={() => setSheet(true)}>
+      {/* Footer action row: the link back to the record's details. */}
+      <PracticeFooterRow>
         {isWord ? wordFact && <CardDetailsAction hanzi={initialCharacter} renderLink={content => <Link to="/vocabulary" search={{ tab: vocabularyKind(wordFact), word: wordFact.id }}>{content}</Link>}/>
           : detailGlyph && <CardDetailsAction hanzi={character} renderLink={content => <Link to="/characters" search={detailGlyph}>{content}</Link>}/>}
-      </PracticePrintAction>
-      {printSheet}</div></div>;
+      </PracticeFooterRow>
+      {printSheet}</div></div></PracticeRowActions.Provider>;
 }
 
 // Word practice's character strip, inside the writing card under the mode tabs.
