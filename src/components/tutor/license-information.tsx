@@ -1,7 +1,20 @@
 import { Scale } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent, DialogDescription, DialogTitle, DialogTrigger } from '@/components/ui/dialog';
+import { useEffect, useState } from 'react';
 import { LICENSE_GROUPS } from '@/lib/license-information';
+import { loadTatoebaContributors } from '@/lib/character-tatoeba-examples';
+
+/** Credit line naming every Tatoeba contributor whose sentence or translation the app shows.
+ *  Loaded only while the popup is open (it mounts with the dialog); shows a short waiting
+ *  line meanwhile and a plain fallback if the list cannot be read. */
+function TatoebaContributors() {
+  const [names, setNames] = useState<string[] | null | undefined>(undefined);
+  useEffect(() => { let live = true; void loadTatoebaContributors().then(list => { if (live) setNames(list); }); return () => { live = false; }; }, []);
+  if (names === undefined) return <p className="license-credit">Loading contributors…</p>;
+  if (!names?.length) return <p className="license-credit">Sentences and translations by Tatoeba contributors.</p>;
+  return <p className="license-credit">Sentences and translations by Tatoeba contributors: {names.join(', ')}.</p>;
+}
 
 /** Preferences' closing section: one row with a "View licenses" button. The licences and
  *  credits themselves open in a popup form whose list scrolls inside the window (title and
@@ -28,6 +41,7 @@ export function LicenseInformation() {
                   <span className="license-name">{entry.url ? <a href={entry.url} target="_blank" rel="noopener noreferrer">{entry.name}</a> : entry.name}</span>
                   <p>{entry.use}</p>
                   {entry.credits?.map(credit => <p className="license-credit" key={credit}>{credit}</p>)}
+                  {entry.contributors === 'tatoeba' && <TatoebaContributors/>}
                 </div>
                 <span className="license-terms">{entry.licenseUrl ? <a href={entry.licenseUrl} target="_blank" rel="noopener noreferrer">{entry.license}</a> : entry.license}</span>
               </li>)}</ul>

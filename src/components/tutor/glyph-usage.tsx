@@ -21,7 +21,7 @@ import { UsageLabel } from './usage-label';
 import { SectionPlaceholder } from './section-placeholder';
 import { loadCharacterHskExample, type CharacterHskExample } from '@/lib/character-hsk-examples';
 import { isLearningExample, loadCharacterTatoebaExample, ownSentencePinyin, type CharacterTatoebaExample } from '@/lib/character-tatoeba-examples';
-import { TatoebaSentenceSource } from './tatoeba-sentence-source';
+import { TatoebaSentenceSource, tatoebaSentenceHasNote } from './tatoeba-sentence-source';
 import { ExpandableCharacterGrid } from './expandable-character-grid';
 import { SmallGridMeaning } from './small-grid-meaning';
 import { SoundExampleGlyph } from './sound-example-glyph';
@@ -218,7 +218,7 @@ export function GlyphUsageExamples({ entry, kind, familyGlyph }: { entry: Librar
   if (tatoeba) sentenceExamples.push(<div className="glyph-usage-example glyph-parent-card detail-sentence-card" key={tatoeba.id}>
       {/* Pinyin is our own, built per character from recorded catalogue readings
           (ownSentencePinyin), never the Tatoeba transcription. */}
-      <SentenceExample smallCard heading="" sentence={tatoeba.sentence} pinyin={tatoebaReadingFor ? ownSentencePinyin(tatoeba.sentence, tatoebaReadingFor) : undefined} translation={tatoeba.translation} sourceDetails={<TatoebaSentenceSource example={tatoeba}/>}/>
+      <SentenceExample smallCard heading="" sentence={tatoeba.sentence} pinyin={tatoebaReadingFor ? ownSentencePinyin(tatoeba.sentence, tatoebaReadingFor) : undefined} translation={tatoeba.translation} sourceDetails={tatoebaSentenceHasNote(tatoeba) ? <TatoebaSentenceSource example={tatoeba}/> : undefined}/>
     </div>);
   return <SentenceSection hanzi={entry.hanzi} count={fallbackLoading ? undefined : sentenceExamples.length}>
     {sentenceExamples.length > 0 ? <MoreExamples key={entry.id} examples={sentenceExamples} initialCount={2}/> : fallbackLoading ? <SectionPlaceholder heading={null} label="In a phrase" shape="cards" rows={2}/> : null}

@@ -994,3 +994,4 @@
 - [x] Merge word/glyph cards for single glyphs: a kind switch changes only heading, facts row and Usage; Practice/Decomposition/Etymology stay mounted.
 - [x] Kind switch: content outside the tabs (heading, form selector, facts row, notes) must be the chosen view's own, verified.
 - [x] VIEW (kind) dropdown: check mark styled exactly like the other dropdowns (Select)
+- [x] Lone example card must fit its content also on a widened detail window (user screenshot still full width)

@@ -1,5 +1,5 @@
 import { TooltipProvider } from '@/components/ui/tooltip';
-import { act, fireEvent, render, screen } from '@testing-library/react';
+import { act, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { readFileSync } from 'node:fs';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import type { ReactNode } from 'react';
@@ -88,15 +88,16 @@ describe('Absent-record notes', () => {
     vi.mocked(loadCharacterTatoebaExample).mockResolvedValueOnce(example);
     const entry: LibraryEntry = { id: `Characters:${example.character}`, hanzi: example.character, pinyin: '', meaning: '', note: '' };
     const { container } = render(<GlyphUsageExamples entry={entry} kind="Characters"/>);
-    const hint = await screen.findByRole('button', { name: 'Sentence source' });
+    const hint = await screen.findByRole('button', { name: 'About this sentence' });
     expect(hint).toHaveAttribute('data-variant', 'info');
     expect(container.querySelector('.sentence-hanzi')?.textContent).toBe(example.sentence);
     expect(example.sentence.length).toBeLessThanOrEqual(40);
     expect(screen.queryByText(example.source.chinese.text)).toBeNull();
     fireEvent.click(hint);
-    expect(await screen.findByRole('link', { name: `Tatoeba · Chinese #${example.source.chinese.id}` })).toHaveAttribute('href', example.source.chinese.url);
+    expect(await screen.findByText(/Shortened from a longer sentence/)).toBeInTheDocument();
     expect(screen.getByText(example.source.chinese.text)).toBeInTheDocument();
-    expect(screen.getByText(/Excerpt from the linked longer sentence/)).toBeInTheDocument();
+    // Credits live in License information: no sentence numbers or contributor names here.
+    expect(screen.queryByText(new RegExp(`#${example.source.chinese.id}`))).toBeNull();
     expect(screen.queryByText(/Review round/)).toBeNull();
   });
 
@@ -110,23 +111,21 @@ describe('Absent-record notes', () => {
     await act(async () => { await Promise.resolve(); });
     await screen.findByText('No recorded example phrase yet.');
     expect(container.querySelector('.sentence-hanzi')).toBeNull();
-    expect(screen.queryByRole('button', { name: /Sentence source/ })).toBeNull();
+    expect(screen.queryByRole('button', { name: /About this sentence|Usage note/ })).toBeNull();
   });
 
-  it('hides the process note on Pass cases and uses the plain info marker', async () => {
-    const example = Object.values(tatoebaData.examples).find(row => row.review.status === 'Pass' && row.review.notes)!;
+  it('shows no hint at all on an unedited Pass sentence', async () => {
+    const example = Object.values(tatoebaData.examples).find(row => row.review.status === 'Pass' && row.review.notes && !row.editorial.excerpt && !row.editorial.chineseChanged && !row.editorial.englishChanged)!;
     vi.mocked(loadCharacterTatoebaExample).mockResolvedValueOnce(example);
     const entry: LibraryEntry = { id: `Characters:${example.character}`, hanzi: example.character, pinyin: '', meaning: '', note: '' };
-    render(<GlyphUsageExamples entry={entry} kind="Characters"/>);
-    const hint = await screen.findByRole('button', { name: 'Sentence source' });
-    expect(hint).toHaveAttribute('data-variant', 'info');
-    fireEvent.click(hint);
-    expect(await screen.findByRole('link', { name: `Tatoeba · Chinese #${example.source.chinese.id}` })).toBeInTheDocument();
+    const { container } = render(<GlyphUsageExamples entry={entry} kind="Characters"/>);
+    await waitFor(() => expect(container.querySelector('.sentence-hanzi')?.textContent).toBe(example.sentence));
+    expect(container.querySelector('.sentence-source-marker')).toBeNull();
     expect(screen.queryByText(`Note: ${example.review.notes}`)).toBeNull();
   });
 
-  it('keeps an existing sentence first and gives an additional Tatoeba sentence a separate hint', async () => {
-    const example = Object.values(tatoebaData.examples)[0]!;
+  it('keeps an existing sentence first and gives an additional edited Tatoeba sentence a separate hint', async () => {
+    const example = Object.values(tatoebaData.examples).find(row => row.editorial.excerpt)!;
     const sentence = `${example.character} is the existing recorded example`;
     workspaceState.items = [{ id: 'existing', hanzi: example.character, sentence, translation: 'Existing translation', pinyin: '', meaning: '', type: '', collection: '', level: '' }];
     vi.mocked(loadCharacterTatoebaExample).mockResolvedValueOnce(example);

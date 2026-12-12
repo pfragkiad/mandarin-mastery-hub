@@ -15,6 +15,8 @@ export type LicenseEntry = {
   /** Short licence name shown on the right; `licenseUrl` links its full text. */
   license: string;
   licenseUrl?: string;
+  /** A credit list too long to write here, read from the data when the popup opens. */
+  contributors?: 'tatoeba';
 };
 export type LicenseGroup = { id: string; title: string; note?: string; entries: LicenseEntry[] };
 
@@ -53,7 +55,7 @@ export const LICENSE_GROUPS: LicenseGroup[] = [
     { name: 'Wikimedia Commons · Lingua Libre (public domain)', url: 'https://lingualibre.org', use: 'Word recordings.', credits: ['CanonNi, Levi Highway and other contributors'], license: 'CC0', licenseUrl: CC('publicdomain/zero/1.0/') },
   ] },
   { id: 'sentences', title: 'Example sentences', entries: [
-    { name: 'Tatoeba', url: 'https://tatoeba.org', use: 'Character example sentences. Each sentence keeps links to its own contributors in its source note; some are shortened or edited.', license: 'CC BY 2.0 FR', licenseUrl: CC('licenses/by/2.0/fr/') },
+    { name: 'Tatoeba', url: 'https://tatoeba.org', use: 'Character example sentences and their English translations; some are shortened or edited.', contributors: 'tatoeba', license: 'CC BY 2.0 FR', licenseUrl: CC('licenses/by/2.0/fr/') },
   ] },
   { id: 'frequency', title: 'Frequency lists', entries: [
     { name: 'Jun Da · Modern Chinese character frequency list (2004)', url: 'https://lingua.mtsu.edu/chinese-computing/', use: 'Written ranks for characters, and the character-frequency basis for estimated component exposure and radical assignment ranks.', license: 'Research, teaching and learning only' },

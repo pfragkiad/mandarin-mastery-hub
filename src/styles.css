@@ -6924,14 +6924,10 @@ html:root .record-kind-menu .record-kind-option-check > svg { flex: none; width:
 
 /* A list holding one single small card does not stretch it across the row: the card fits its
    content (still capped at the row). The grid's last child is the hidden resize placeholder,
-   so "the only card" is a first child directly followed by that placeholder. */
-:is(.detail-sheet, .detail-examples) .expandable-character-grid > :is(.glyph-usage-example, .glyph-parent-card):first-child:has(+ .resize-grid-placeholder:last-child),
+   so the grid itself carries is-single when it holds one card. */
+:is(.detail-sheet, .detail-examples) .expandable-character-grid.is-single > :is(.glyph-usage-example, .glyph-parent-card),
 .detail-sheet .sentence-section > :is(.glyph-usage-example, .glyph-parent-card):only-of-type { justify-self: start; width: fit-content; max-width: 100%; }
-/* Never narrower than the column such a card would get in a full row, so its reading still
-   sits beside the hanzi exactly as it does among other cards. */
-:is(.detail-sheet, .detail-examples) .expandable-character-grid > :is(.glyph-usage-example, .glyph-parent-card):first-child:has(+ .resize-grid-placeholder:last-child) { min-width: min(100%, var(--detail-example-min-width, 300px)); }
-:is(.detail-sheet, .detail-examples) .expandable-character-grid.example-list > :is(.glyph-usage-example, .glyph-parent-card):first-child:has(+ .resize-grid-placeholder:last-child),
-.detail-sheet .sentence-section > :is(.glyph-usage-example, .glyph-parent-card):only-of-type { min-width: min(100%, var(--detail-sentence-min-width, 440px)); }
-/* The reading block asks for 200px beside the hanzi; a content-sized card must count that
-   in its own width, or the block would always drop below however much room the row has. */
-:is(.detail-sheet, .detail-examples) :is(.expandable-character-grid > :is(.glyph-usage-example, .glyph-parent-card):first-child:has(+ .resize-grid-placeholder:last-child), .sentence-section > :is(.glyph-usage-example, .glyph-parent-card):only-of-type) .detail-example-reference:not([data-stacked]) > :is(.glyph-usage-facts, .sentence-reading) { min-width: 200px; }
+/* Beside the hanzi the reading block normally asks for a 200px share of a stretched card. In a
+   content-sized card it takes exactly the width of its own text instead, so the card ends where
+   its content ends; a long translation still wraps once the card reaches the row's width. */
+:is(.detail-sheet, .detail-examples) :is(.expandable-character-grid.is-single > :is(.glyph-usage-example, .glyph-parent-card), .sentence-section > :is(.glyph-usage-example, .glyph-parent-card):only-of-type) .detail-example-reference:not([data-stacked]) > :is(.glyph-usage-facts, .sentence-reading) { flex: 0 1 auto; }
