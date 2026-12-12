@@ -11,7 +11,7 @@ import { accuracyGrade, type AccuracyGrade } from '@/lib/accuracy-grade';
 import { componentInk, practiceStrokeGroups, strokeGroupAt, strokeGroupRuns, DEFAULT_GROUPING_SOURCE, type PracticeStrokeGroup } from '@/lib/practice-stroke-groups';
 import { decompositionHasContent, type CharacterEnrichment } from '@/lib/character-enrichment';
 import { Link, useNavigate } from '@tanstack/react-router';
-import { Check, ChevronLeft, ChevronRight, ChevronUp, ChevronDown, GitBranch, History, Lock, PenTool, Pin, Play, Pause, RotateCcw, Eye, MoveUpRight, Volume2, StepForward, TriangleAlert } from 'lucide-react';
+import { Check, ChevronLeft, ChevronRight, ChevronUp, ChevronDown, GitBranch, History, Lock, LockOpen, PenTool, Play, Pause, RotateCcw, Eye, MoveUpRight, Volume2, StepForward, TriangleAlert } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { PracticeModeTabs, PracticeRowActions } from './practice-mode-tabs';
@@ -479,7 +479,7 @@ function StrokeGuide({ side, etymology = null, cardKey, embedded = false, decomp
           panel's own column and floating over the square (hidden where the panel stacks below);
           the arrow hides the panel without changing the Next stroke switch. */}
       {side && <div className="stroke-tabs stroke-side-head">
-        <span className="stroke-tab-item"><span role="heading" aria-level={3} id={tabId('strokes')} className="stroke-tab stroke-side-title"><PenTool size={13} aria-hidden="true"/>Strokes</span>{/* The pin sits where the tab's (i) note would be; this title carries no hint. */}<Button variant="ghost" size="icon" className="stroke-tabs-collapse stroke-side-pin" aria-pressed={!side.floating} aria-label="Pin strokes beside the square" title={side.floating ? 'Pin beside the square' : 'Float over the square'} onClick={() => side.onFloatingChange(!side.floating)}><Pin size={16} aria-hidden="true"/></Button>{derivedSource && <span className="stroke-derived-pill" title={`Stroke names assembled from this form's parts by ${derivedSource}; not checked against the official standard`}>Derived · unverified</span>}</span>
+        <span className="stroke-tab-item"><span role="heading" aria-level={3} id={tabId('strokes')} className="stroke-tab stroke-side-title"><PenTool size={13} aria-hidden="true"/>Strokes</span>{/* The pin sits where the tab's (i) note would be; this title carries no hint. */}<Button variant="ghost" size="icon" className="stroke-tabs-collapse stroke-side-pin" aria-pressed={!side.floating} aria-label="Pin strokes beside the square" title={side.floating ? 'Pin beside the square' : 'Float over the square'} onClick={() => side.onFloatingChange(!side.floating)}>{side.floating ? <LockOpen size={16} aria-hidden="true"/> : <Lock size={16} aria-hidden="true"/>}</Button>{derivedSource && <span className="stroke-derived-pill" title={`Stroke names assembled from this form's parts by ${derivedSource}; not checked against the official standard`}>Derived · unverified</span>}</span>
         <span className="stroke-side-actions">
           <Button variant="ghost" size="icon" className="stroke-tabs-collapse stroke-side-close" aria-label="Hide strokes" title="Hide strokes" onClick={side.onClose}><ChevronRight size={18} className="stroke-side-close-aside" aria-hidden="true"/><ChevronUp size={18} className="stroke-side-close-stacked" aria-hidden="true"/></Button>
         </span>
