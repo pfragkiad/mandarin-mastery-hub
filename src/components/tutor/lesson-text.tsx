@@ -7,7 +7,8 @@ import { openDetailsHint } from '@/lib/tile-hints';
 import { useWorkspace } from './workspace';
 import { ExamplePronunciation } from './example-pronunciation';
 import { HintChar, HintGlyphs, useLessonHints } from './lesson-hints';
-import { usePhrasePairing } from './phrase-pairing';
+import { usePhraseAlignment, usePhrasePairing } from './phrase-pairing';
+import { pinyinWordGuard } from '@/lib/phrase-pinyin-align';
 import { wrapSpoken } from './spoken-word';
 import type { AudioRequest } from '@/lib/audio';
 import type { Word } from '@/lib/mandarin';
@@ -58,13 +59,16 @@ export function useLessonPairing(hanzi: string, pinyin: string | null | undefine
   const hints = useLessonHints();
   // Identified words (words-first, lesson-segments.ts) group the hover: hovering any
   // character rings the whole word and its syllables, with hints on or off.
-  const allWords = useMemo(() => hints ? hints.wordsFor(hanzi) : null, [hints, hanzi]);
+  // The recorded pinyin's word spaces settle overlapping words (看中文 read "kàn Zhōngwén").
+  const alignment = usePhraseAlignment(hanzi, pinyin, Boolean(pinyin), true);
+  const wordGuard = useMemo(() => (alignment ? pinyinWordGuard(alignment) : undefined), [alignment]);
+  const allWords = useMemo(() => hints ? hints.wordsFor(hanzi, true, undefined, wordGuard) : null, [hints, hanzi, wordGuard]);
   const groups = useMemo(() => {
     if (!allWords) return undefined;
     let id = 0; let prev: unknown = null;
     return allWords.map(w => { if (!w) { prev = null; return null; } if (w !== prev) { id++; prev = w; } return id; });
   }, [allWords]);
-  const pairing = usePhrasePairing(hanzi, pinyin, Boolean(pinyin), true, groups, true);
+  const pairing = usePhrasePairing(hanzi, pinyin, Boolean(pinyin), true, groups, true, alignment);
   const words = hints?.enabled ? allWords : null;
   const glyphNodes = Array.from(hanzi).map((ch, i) => {
     if (!HAN_CHAR.test(ch)) return <Fragment key={i}>{ch}</Fragment>;

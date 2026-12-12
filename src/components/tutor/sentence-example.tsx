@@ -9,7 +9,7 @@ import { ExamplePronunciation } from './example-pronunciation';
 import { HintChar, useLessonHints } from './lesson-hints';
 import { alignSentencePinyin, isHanziChar } from '@/lib/sentence-align';
 import { alignSentenceEnding } from '@/lib/data-contract';
-import { alignSentence } from '@/lib/phrase-pinyin-align';
+import { alignSentence, pinyinWordGuard } from '@/lib/phrase-pinyin-align';
 import { useSyllableInventory } from './use-syllable-inventory';
 import { useSentenceWords } from './use-sentence-words';
 import { SourceInfo } from './source-info';
@@ -61,7 +61,9 @@ export function SentenceExample({ sentence, pinyin, translation, note, heading =
   // Everywhere (lessons and detail cards) the same shared words-first rule groups the hover
   // and, outside lesson hints, sends a word's characters to that word's Vocabulary card.
   const { wordsFor } = useSentenceWords();
-  const words = useMemo(() => wordsFor(sentence, false), [wordsFor, sentence]);
+  // The recorded pinyin's own word spaces decide overlapping cases (看中文 read "kàn Zhōngwén").
+  const wordGuard = useMemo(() => (pairing ? pinyinWordGuard(pairing) : undefined), [pairing]);
+  const words = useMemo(() => wordsFor(sentence, false, undefined, wordGuard), [wordsFor, sentence, wordGuard]);
   const pairKey = useMemo(() => {
     const keys = new Map<number, number>();
     if (pairing && words) {

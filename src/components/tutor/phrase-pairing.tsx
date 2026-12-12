@@ -1,5 +1,5 @@
 import { useMemo, useState, type HTMLAttributes, type ReactNode } from 'react';
-import { alignPhrasePinyin } from '@/lib/phrase-pinyin-align';
+import { alignPhrasePinyin, pinyinWordGuard, type PhrasePairing } from '@/lib/phrase-pinyin-align';
 import { useSyllableInventory } from './use-syllable-inventory';
 import { spokenPinyin, useSpokenRange } from './spoken-word';
 
@@ -19,14 +19,24 @@ import { spokenPinyin, useSpokenRange } from './spoken-word';
  * `spoken` (lessons): while browser speech reads exactly this hanzi, `spokenRange` is the glyph
  * range of the word being said (for the caller to wrap in one border, wrapSpoken) and
  * `pinyinText` carries the matching single border around its syllables.
+ * `wordGuard` (returned): the recorded pinyin's word-boundary guard for words-first
+ * segmentation of the same hanzi (use-sentence-words.ts wordsFor), undefined while unpaired.
+ * `given`: an alignment the caller already computed with usePhraseAlignment, for callers
+ * whose `groups` depend on that guard (lesson lines).
  */
-export function usePhrasePairing(hanzi: string, pinyin: string | null | undefined, enabled: boolean, allowSpaces = false, groups?: readonly (number | null)[], spoken = false) {
+export function usePhraseAlignment(hanzi: string, pinyin: string | null | undefined, enabled: boolean, allowSpaces = false): PhrasePairing | null {
   const syllables = useSyllableInventory();
   const inventory = useMemo(() => (syllables ? new Set(syllables.map(s => s.base)) : null), [syllables]);
-  const pairing = useMemo(
+  return useMemo(
     () => (enabled && inventory && pinyin && (allowSpaces || !/\s/.test(hanzi)) ? alignPhrasePinyin(hanzi, pinyin, inventory) : null),
     [enabled, inventory, hanzi, pinyin, allowSpaces],
   );
+}
+
+export function usePhrasePairing(hanzi: string, pinyin: string | null | undefined, enabled: boolean, allowSpaces = false, groups?: readonly (number | null)[], spoken = false, given?: PhrasePairing | null) {
+  const own = usePhraseAlignment(hanzi, pinyin, enabled && given === undefined, allowSpaces);
+  const pairing = given === undefined ? own : given;
+  const wordGuard = useMemo(() => (pairing ? pinyinWordGuard(pairing) : undefined), [pairing]);
   const [hovered, setHovered] = useState<string | null>(null);
   // Pair → hover key: its glyph's word group when one is given, else the pair itself.
   const keyOf = useMemo(() => {
@@ -74,5 +84,5 @@ export function usePhrasePairing(hanzi: string, pinyin: string | null | undefine
       </span>)
     : pinyin;
 
-  return { paired: pairing != null, glyph, glyphProps, pinyinText, spokenRange };
+  return { paired: pairing != null, glyph, glyphProps, pinyinText, spokenRange, wordGuard };
 }

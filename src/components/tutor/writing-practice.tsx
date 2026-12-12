@@ -1581,7 +1581,7 @@ function PracticeTitleGlyphs({ text, word, pairing, isWord }: { text: string; wo
   const hints = useLessonHints();
   const phrase = word ? vocabularyKind(word) === 'phrase' || vocabularyKind(word) === 'idiom' : isWord;
   const own = word ? toSentenceWord(word) : null;
-  const contexts = useMemo(() => (hints?.enabled && phrase ? hints.wordsFor(text, false, text) : null), [hints, phrase, text]);
+  const contexts = useMemo(() => (hints?.enabled && phrase ? hints.wordsFor(text, false, text, pairing.wordGuard) : null), [hints, phrase, text, pairing.wordGuard]);
   const chars = Array.from(text);
   if (!isWord) return hints?.enabled && isHanziChar(text) ? <HintChar glyph={text} word={own}/> : <>{text}</>;
   if (!hints?.enabled) return <>{chars.map(pairing.glyph)}</>;
