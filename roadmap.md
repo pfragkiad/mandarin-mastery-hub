@@ -984,3 +984,4 @@
 
 - [x] Practice sheet: popup form over the calling card (working X/Escape), title + print note below it.
 - [x] Practice sheet: smaller squares, ten single-character lines instead of eight, and no left character gutter; verified wide/narrow previews, one-page A4 printing and seven focused tests.
+- [x] Remove practice-sheet licensing footer, retain credits in License information and fit an eleventh row; verified wide/narrow previews, single-page A4 printing and seven tests.

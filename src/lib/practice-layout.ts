@@ -7,7 +7,7 @@ export type PracticeBlock =
 export type PracticePage = { blocks: PracticeBlock[] };
 
 // Rows that fill one A4 page for a single-character sheet (model → trace → copy → memory).
-export const SINGLE_CHARACTER_ROWS = 10;
+export const SINGLE_CHARACTER_ROWS = 11;
 export const PRACTICE_CELLS_PER_ROW = 10;
 
 export function buildPracticePages(tokens: PracticeToken[], rows: 1 | 2): PracticePage[] {

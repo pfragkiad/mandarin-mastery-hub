@@ -1723,8 +1723,6 @@ html:root [role='option'].pinyin-filter-option { min-height: 32px; }
 .whole-text-token [lang="zh-CN"] { font-size: 18px; }
 .whole-text-token .pinyin { font-size: 9px; }
 .whole-text-row { margin-top: 4px; }
-.practice-paper-footer { border-top: 1px solid var(--paper-border); margin-top: 10px; padding-top: 6px; }
-.practice-paper-footer p { font-size: 9px; color: var(--paper-note); margin: 0; }
 @media print {
   @page { size: A4; margin: 0; }
   body.practice-printing > *:not(.practice-sheet-root) { display: none !important; }

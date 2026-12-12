@@ -2,9 +2,9 @@ import { describe, expect, it } from 'vitest';
 import { buildPracticePages } from './practice-layout';
 
 describe('practice sheet pagination', () => {
-  it('fits ten lines instead of eight on a single-character page', () => {
+  it('fits an additional eleventh line after removing the footer', () => {
     expect(buildPracticePages([{ text: '一' }], 1)).toEqual([
-      { blocks: [{ kind: 'character', token: { text: '一' }, rows: 10 }] },
+      { blocks: [{ kind: 'character', token: { text: '一' }, rows: 11 }] },
     ]);
   });
 

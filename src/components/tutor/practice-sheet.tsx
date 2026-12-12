@@ -203,9 +203,6 @@ export function PracticeSheet({ text, pinyin, meaning, onClose, outlines }: { te
             <div className="practice-blocks">
               {page.blocks.map((block, j) => <PracticeRows key={j} block={block} diagonal={diagonal} pinyin={showPinyin} assets={models.assets} singleCharacter={singleCharacter} />)}
             </div>
-            <footer className="practice-paper-footer">
-              <p>Stroke outlines: Hanzi Writer Data / Make Me a Hanzi — Arphic Public License.</p>
-            </footer>
           </article>
         ))}
       </div>
