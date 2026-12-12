@@ -1895,6 +1895,7 @@ html .search-field .search-modes .search-toggle { position: static; transform: n
 .stroke-grade-high { --stroke-grade: var(--grade-high); }
 .stroke-grade-medium { --stroke-grade: var(--stroke-accuracy-amber); }
 .stroke-grade-low { --stroke-grade: var(--grade-low); }
+.accuracy-grade:is(.stroke-grade-high, .stroke-grade-medium, .stroke-grade-low) { color: var(--stroke-grade); }
 .stroke-caption { display: inline-flex; align-items: center; justify-content: center; gap: 5px; min-height: 21px; width: 100%; }
 .stroke-caption-separator { color: var(--muted-foreground); font-size: 12px; }
 .stroke-chip .stroke-score { display: inline-flex; align-items: center; min-height: 21px; padding: 1px 5px; border: 1px solid color-mix(in oklab, var(--stroke-grade) 65%, var(--border)); border-radius: var(--control-radius); background: var(--card); font-size: 12px; line-height: 17px; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--stroke-grade); }

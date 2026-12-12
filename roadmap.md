@@ -1091,3 +1091,8 @@
 ## Unobstructed stroke-score captions
 - [x] Shift individual accuracy amber toward yellow without changing component ink or overall character grades.
 - [x] Centre number and score above each square; verified real scored 很 at 1270px/390px, yellow captions in both themes, no preview overlap, 55 tests pass.
+
+## Recall result polish
+- [x] Match overall result colour to the stroke scale, including yellow at 78%.
+- [x] Show the overall completion tick only at 90%+; leave existing hints and per-stroke badges unchanged (owner narrowed scope).
+- [x] All 57 focused tests pass; real nine-stroke Recall gives yellow 78% with seven mistakes and no tick; a perfect retry gives green 100% with a tick.

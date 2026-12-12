@@ -1,7 +1,17 @@
 import { describe, expect, it } from 'vitest';
-import { characterScore, completionWord, finishedResult, mistakeNote, strokeColor, strokeScore, strokeAccuracyGrade } from './stroke-score';
+import { characterScore, completionWord, finishedResult, mistakeNote, strokeColor, strokeScore, strokeAccuracyGrade, resultHasSuccessTick } from './stroke-score';
 
 describe('stroke accuracy', () => {
+  it('uses the yellow middle band for an overall 78% result', () => {
+    expect(strokeAccuracyGrade(78)).toBe('medium');
+  });
+  it('shows an overall success tick from 90% but not at 78% or below the threshold', () => {
+    expect(resultHasSuccessTick({ kind: 'score', percent: 90, mistakes: 1 })).toBe(true);
+    expect(resultHasSuccessTick({ kind: 'score', percent: 100, mistakes: 0 })).toBe(true);
+    for (const percent of [0, 78, 89]) expect(resultHasSuccessTick({ kind: 'score', percent, mistakes: 7 })).toBe(false);
+    expect(resultHasSuccessTick({ kind: 'shown' })).toBe(false);
+    expect(resultHasSuccessTick(null)).toBe(false);
+  });
   it('grades individual strokes green from 90% upward', () => {
     expect(strokeAccuracyGrade(90)).toBe('high');
     expect(strokeAccuracyGrade(100)).toBe('high');

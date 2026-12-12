@@ -27,6 +27,10 @@ export function characterScore(scores: (number | null)[]): number | null {
 // strokes when at least one was drawn, otherwise "shown" (every stroke was played or clicked).
 // `mistakes` runs beside `scores`, one entry per stroke (null for strokes that were not drawn).
 export type CharacterResult = { kind: 'score'; percent: number; mistakes: number } | { kind: 'shown' };
+// Completion is not a success grade: only scored results in the highest band get a tick.
+export function resultHasSuccessTick(result: CharacterResult | null): boolean {
+  return result?.kind === 'score' && strokeAccuracyGrade(result.percent) === 'high';
+}
 export function finishedResult(scores: (number | null)[], mistakes: (number | null)[] = []): CharacterResult {
   const percent = characterScore(scores);
   if (percent === null) return { kind: 'shown' };

@@ -4,7 +4,7 @@ import { MeaningText } from './meaning-text';
 import { ComponentFormReference } from './component-form-reference';
 import { strokeSpeed } from '@/lib/practice-speed';
 import { SourceInfo } from '@/components/tutor/source-info';
-import { characterScore, completionWord, finishedResult, mistakeNote, strokeScore, strokeAccuracyGrade, type CharacterResult } from '@/lib/stroke-score';
+import { characterScore, completionWord, finishedResult, mistakeNote, strokeScore, strokeAccuracyGrade, resultHasSuccessTick, type CharacterResult } from '@/lib/stroke-score';
 import { Fragment, useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type PointerEvent as ReactPointerEvent, type ReactNode } from 'react';
 import { practiceCanvasSize, practiceCanvasMinimum } from '@/lib/learning-preferences';
 import { accuracyGrade, type AccuracyGrade } from '@/lib/accuracy-grade';
@@ -131,7 +131,7 @@ function WriterStatus({ message, grade = null }: { message: string; grade?: Accu
 // A scored result reads "92% accuracy (1 mistake)"; only the percentage wears the grade colour,
 // and a mistake-free round reads just "100% accuracy".
 function ResultText({ result }: { result: CharacterResult }) {
-  return result.kind === 'score' ? <><span className={`accuracy-grade accuracy-grade-${accuracyGrade(result.percent)}`}>{result.percent}%</span>{` accuracy${mistakeNote(result.mistakes)}`}</> : <>shown</>;
+  return result.kind === 'score' ? <><span className={`accuracy-grade stroke-grade-${strokeAccuracyGrade(result.percent)}`}>{result.percent}%</span>{` accuracy${mistakeNote(result.mistakes)}`}</> : <>shown</>;
 }
 const resultLabel = (result: CharacterResult) => result.kind === 'score' ? `${result.percent}% accuracy${mistakeNote(result.mistakes)}` : 'shown';
 
@@ -349,14 +349,14 @@ function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyp
           {word.glyph && <GlyphReadingSpeaker spoken={word.glyph} reading={word.reading} variant="tile" onError={word.onError}/>}
         </span>}
         {identity}<TilePosition fact={fact}/>
-        {done && <Check className="word-strip-done" aria-hidden="true"/>}
+        {resultHasSuccessTick(result) && <Check className="word-strip-done" aria-hidden="true"/>}
       </span> : reading ? <span className="stroke-progress-head">
         <span className="word-strip-reading">{isMultiReading(reading.reading)
           ? <MultiReadingSpeakers spoken={reading.spoken} reading={reading.reading} variant="tile" textClassName="pinyin word-strip-pinyin" onError={reading.onError}/>
           : <><span className="pinyin word-strip-pinyin" aria-hidden="true">{reading.reading}</span><GlyphReadingSpeaker spoken={reading.spoken} reading={reading.reading} variant="tile" onError={reading.onError}/></>}</span>
         {identity}
-        {done && <Check className="word-strip-done" aria-hidden="true"/>}
-      </span> : <span className="stroke-progress-head">{identity}{done && <Check className="word-strip-done" aria-hidden="true"/>}</span>}
+        {resultHasSuccessTick(result) && <Check className="word-strip-done" aria-hidden="true"/>}
+      </span> : <span className="stroke-progress-head">{identity}{resultHasSuccessTick(result) && <Check className="word-strip-done" aria-hidden="true"/>}</span>}
       {fact && <TileMeaning fact={fact}/>}
       <span className="stroke-pinyin" aria-hidden="true">{subLine}</span>
       <StrokeChunks done={next} total={total} scores={scores} onInspect={onInspect}/>
@@ -1648,7 +1648,7 @@ function WordCharacterStrip({ characters, repeats, focus, hideGlyphs, mode, prog
             <GlyphReadingSpeaker spoken={c} reading={single} variant="tile" onError={onError}/>
           </span>}
           {revealed && identity}{!menu && <TilePosition fact={cardFact}/>}
-          {done && <Check className="word-strip-done" aria-hidden="true"/>}
+          {resultHasSuccessTick(result) && <Check className="word-strip-done" aria-hidden="true"/>}
         </span>
         {/* The menu lists a short one-line translation; the closed card keeps the whole one. */}
         {menu ? cardFact.meaning && <span className="stroke-progress-meaning is-brief" title={cardFact.meaning}><span className="glyph-usage-meaning"><MeaningText text={cardFact.meaning}/></span></span> : <TileMeaning fact={cardFact}/>}
