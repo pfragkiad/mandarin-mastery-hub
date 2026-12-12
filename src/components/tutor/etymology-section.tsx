@@ -122,7 +122,7 @@ export function ShuowenSection({ entries }: { entries: EtymologyEntry[] }) {
     {entries.map(entry => {
       const t = entry.translation;
       return t && <div key={entry.id} className="etymology-translation" data-source-entry={entry.id}>
-        <p className="etymology-text" lang="en">{t.uncertain && <UncertainMark checked={Boolean(t.editorialReview?.caseEvidence)}/>}<HintGlyphs text={t.text}/></p>
+        <p className="etymology-text" lang="en">{t.uncertain && <UncertainMark checked={Boolean(t.editorialReview?.caseEvidence)}/>}<span className="etymology-translation-text" lang="en"><HintGlyphs text={t.text}/></span></p>
       </div>;
     })}
     <button type="button" className="etymology-advanced-toggle" aria-expanded={open} aria-controls={open ? panelId : undefined} onClick={toggle}>
