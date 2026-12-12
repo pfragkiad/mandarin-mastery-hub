@@ -1059,3 +1059,4 @@
 - [x] Small screens: no Print sheet button in the Trace | Recall row.
 - [x] Detail heading: reading + translation drop below the hanzi when the audio icons would wrap; tag and bookmark stay top right.
 - [x] Usage 'In a…' tab row: same row height/gaps as the Trace | Recall row (owner, 2026-12-12)
+- [x] In a word small cards: 'Same as character' always in the bottom footer (header now carries the rank)
