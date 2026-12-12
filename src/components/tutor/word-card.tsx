@@ -12,7 +12,8 @@ import { wordEtymologyRequests } from './word-etymology';
 import { matchedWordSpans, phraseTileLines } from '@/lib/phrase-tile-fit';
 import { playPronunciation, audioCandidates, audioMessage } from '@/lib/audio';
 import { useWorkspace } from './workspace';
-import { RecordKindSwitch } from './record-kind-switch';
+import { DetailCardPlaceholder } from './section-placeholder';
+import { GuestTop, RecordKindSwitch, useGuestView, type GuestFaces } from './record-kind-switch';
 import { characterAudioRequest } from '@/lib/catalog-store';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { CardSideRail, CardSourceAction, CardTopMeta, DetailBookmark, DetailExtraActions, RecordCardFooter } from './record-card-footer';
@@ -97,11 +98,20 @@ function useCardHintGlyph(word: Word, pairing: ReturnType<typeof usePhrasePairin
 /** Always the unified record card (its URL carries the card's face): the Usage | Learn &
  *  Practice switch, the shared Strokes | Decomposition | Etymology drawer and the Print sheet
  *  footer (card-view.tsx, StrokesPage `embedded`). There is no other word detail layout. */
-export function WordDetailContent({ word, onNavigate, rankSource }: { word: Word; onNavigate?: () => void; /** The grid's chosen word frequency source; its row is marked in the Frequency block. */ rankSource?: WordRankSource | undefined }) {
+/** `guest` (record-kind-switch.tsx): this card is shown as another card's "view as" — it renders
+ *  only its heading, facts row, tab row and Usage tab; the host card keeps Practice,
+ *  Decomposition and Etymology mounted below it. Without `guest` it is a full card, and may
+ *  itself host another entry of the same single character (`hosted`). */
+export function WordDetailContent({ word, onNavigate, rankSource, guest }: { word: Word; onNavigate?: () => void; /** The grid's chosen word frequency source; its row is marked in the Frequency block. */ rankSource?: WordRankSource | undefined; guest?: GuestFaces | undefined }) {
   const card = useCardView();
+  const hosted = useGuestView(word.hanzi, { word: word.id }, !guest);
+  const [hostedUsageEmpty, setHostedUsageEmpty] = useState(false);
   // An empty Usage face (nothing recorded to show) opens Learn & Practice directly.
   const usage = useEmptyUsage(word.id);
-  const usageEmpty = usage.empty;
+  // While hosting, the Usage tab shown is the guest's, so its emptiness decides the open tab.
+  const usageEmpty = hosted ? hostedUsageEmpty : usage.empty;
+  const reportUsageEmpty = guest?.onUsageEmpty;
+  useEffect(() => { reportUsageEmpty?.(usage.empty); }, [reportUsageEmpty, usage.empty]);
   // Multi-character records pick one character per Decomposition / Etymology tab (card-faces.tsx):
   // each distinct Han character once, in order of first appearance.
   const faceCharacters = useMemo(() => [...new Set(Array.from(word.hanzi).filter(isChineseGlyph))], [word.hanzi]);
@@ -109,7 +119,8 @@ export function WordDetailContent({ word, onNavigate, rankSource }: { word: Word
   // Recall hides the answer in the shared heading too.
   const [audioError, setAudioError] = useState<string | null>(null);
   // Characters finished in Recall (reported by the embedded practice): revealed in the hidden headword.
-  const [recallRevealed, setRecallRevealed] = useState('');
+  const [ownRecallRevealed, setRecallRevealed] = useState('');
+  const recallRevealed = guest ? guest.recallRevealed : ownRecallRevealed;
   // Only a fully completed record restores its ordinary per-character quick-card targets.
   // Reset/Reset all reports an incomplete set immediately, removing every hero hint again.
   const [canTts, setCanTts] = useState(false);
@@ -158,11 +169,11 @@ export function WordDetailContent({ word, onNavigate, rankSource }: { word: Word
   // Every multi-character kind shows the chosen character's own notes; a one-character word
   // keeps the word's inherited notes. Resolved here so the tab row can grey out an empty tab.
   const cardEtymology = useCardEtymology(multiCharacter ? characterEtymology : etymology);
-  const view = resolveCardView(card.view, { usageEmpty, decomposition: true, etymology: cardEtymology.available });
+  const view = resolveCardView(card.view, { usageEmpty, decomposition: guest ? guest.decomposition : true, etymology: guest ? guest.etymology : cardEtymology.available });
   const practising = view === 'practice';
   const recall = practising && card.mode === 'recall';
   const recallComplete = recall && recallHeadwordComplete(word.hanzi, recallRevealed);
-  useRequestedCardTab(`word-${word.id}`, card.setView);
+  useRequestedCardTab(guest?.cardKey ?? `word-${word.id}`, card.setView);
   const pairing = usePhrasePairing(word.hanzi, word.pinyin, vocabularyKind(word) === 'phrase' || vocabularyKind(word) === 'idiom' || Array.from(word.hanzi.replace(/\s/g, '')).length > 1);
   const speaker = <Button variant="ghost" size="icon" className={hasRecording ? '' : 'audio-tts-only'} disabled={!audioAvailable} aria-label={audioAvailable ? `Listen to ${word.hanzi}` : `No audio available for ${word.hanzi}`} title={audioAvailable ? `Listen · ${source}` : undefined} onClick={() => listen()}><Volume2/></Button>;
   // Every heading is a hint target: multi-character headings per character, one-character
@@ -172,6 +183,10 @@ export function WordDetailContent({ word, onNavigate, rankSource }: { word: Word
   // One hints provider for the whole card: the heading and "In a phrase" share one popup.
   return <SentenceHints backLabel={word.hanzi}>
     {/* Owner-created file metadata stays internal; only genuine public sources and audio credits belong in this hint. */}
+    {/* Top of the card: this record's own heading, facts, tab row and Usage tab — or, when
+        viewed as another entry of the same character, that entry's (GuestTop). One fixed slot,
+        so the tabs rendered after it are never remounted by a switch. */}
+    {hosted ? <GuestTop view={hosted} fallback={<DetailCardPlaceholder/>} faces={{ cardKey: `word-${word.id}`, decomposition: true, etymology: cardEtymology.available, recallRevealed, onUsageEmpty: setHostedUsageEmpty }}/> : <>
     <RecordDetailTitle hideCopy={recall} stateControl={<DetailBookmark hanzi={word.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(word.id)}/>} hanzi={word.hanzi} {...(recall ? { glyphContent: recallComplete ? <HeadwordGlyphs word={word} pairing={pairing}/> : <RecallHeadword text={word.hanzi} revealed={recallRevealed}/> } : headwordHints ? { glyphContent: <HeadwordGlyphs word={word} pairing={pairing}/> } : {})} {...(idiomTraditional && !recall ? { glyphAside: <strong lang="zh-Hant" className="traditional-character tile-stamp-traditional idiom-traditional-glyph" title="Traditional form"><HeadwordGlyphs word={word} text={idiomTraditional} pairing={pairing}/><CopyHanzi text={idiomTraditional}/></strong> } : {})} {...(pairing.paired ? { pinyinContent: <><span className="pinyin">{pairing.pinyinText}</span><span className="catalog-detail-audio-group">{speaker}{vocabularyKind(word) === 'word' && <TonePairLink word={word} variant="header"/>}</span></> } : {})} {...(idiom?.source || !word.entry || word.variantNote ? { source: <>{idiom?.source ? <>{idiom.source}<br/></> : !word.entry ? <>Added this session<br/></> : null}{word.variantNote && <>Recorded meaning: {word.variantNote.note}<br/>{word.variantNote.source}</>}</> } : {})} pill={<>{!idiom && hasPills && <WordIdentityPills word={word} traditional={false}/>}<RecordKindSwitch glyph={word.hanzi} label={kindLabel} current={{ word: word.id }}/></>} glyphClassName="vocabulary-hanzi" pinyin={word.pinyin} meaning={word.meaning} {...(usageNote ? { meaningNote: usageNote } : {})} script={word.script} audio={speaker} chartLink={vocabularyKind(word) === 'word' ? (Array.from(word.hanzi).length === 1 ? <SoundChartLink reading={word.pinyin} from={word.hanzi} variant="header"/> : <TonePairLink word={word} variant="header"/>) : undefined}/>
     {audioError && <p role="status" className="library-note">{audioError}{canTts && <> <Button variant="link" size="sm" className="h-auto p-0" onClick={() => listen(true)}>Use Browser TTS</Button></>}</p>}
     {/* Facts use the grid's and filters' names: the HSK level lives in the top-right pill, so the
@@ -211,15 +226,16 @@ export function WordDetailContent({ word, onNavigate, rankSource }: { word: Word
     <WordLessonsSection word={word}/>
     </ExampleTabs>
     </div>}
+    </>}
     {/* Decomposition and Etymology tabs: a one-character word shows its own breakdown and
         inherited notes; longer records choose one character with the tab's own selector. */}
-    <CardFaces key={word.id} view={view} etymology={cardEtymology} characters={faceCharacters}
-      decomposition={{ info: <VocabularyDecompositionInfo word={word}/>, body: <VocabularyDecomposition word={word} bare/> }}/>
+    {!guest && <CardFaces key={word.id} view={view} etymology={cardEtymology} characters={faceCharacters}
+      decomposition={{ info: <VocabularyDecompositionInfo word={word}/>, body: <VocabularyDecomposition word={word} bare/> }}/>}
     {/* Practice face (the word's character strip, writing square and Strokes drawer) + the
         Print sheet footer shown under every tab. */}
-    <StrokesPage initialCharacter={word.hanzi} focus={card.focus} mode={card.mode} onModeChange={card.setMode}
+    {!guest && <StrokesPage initialCharacter={word.hanzi} focus={card.focus} mode={card.mode} onModeChange={card.setMode}
       embedded={{ view, cardKey: `word-${word.id}`, word, onFocus: card.setFocus, onRecallRevealed: setRecallRevealed, etymology: null, decomposition: null,
-        footer: <DetailExtraActions hanzi={word.hanzi} onNavigate={close} internetSearch={preferences.cardExamplesLinks === true && (word.sentence || vocabularyKind(word) === 'word') ? externalExampleSources(word.hanzi)[0] : undefined}/> }}/>
+        footer: <DetailExtraActions hanzi={word.hanzi} onNavigate={close} internetSearch={preferences.cardExamplesLinks === true && (word.sentence || vocabularyKind(word) === 'word') ? externalExampleSources(word.hanzi)[0] : undefined}/> }}/>}
   </SentenceHints>;
 }
 

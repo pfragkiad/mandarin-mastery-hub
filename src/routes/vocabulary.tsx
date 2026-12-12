@@ -3,7 +3,7 @@ import { createFileRoute } from '@tanstack/react-router';
 import { VocabularyPage } from '@/components/tutor/vocabulary';
 import { pageHead } from '@/lib/mandarin';
 import { exampleTabSearch, type ExampleTabSearch } from '@/lib/detail-example-tabs';
-export type VocabularySearch = { /** Unified record card: Practice face, its Recall tab and the practised character's position in the word. */ card?: 'practice' | 'decomposition' | 'etymology'; mode?: 'recall'; focus?: number; examples?: ExampleTabSearch | undefined; sort?: LibrarySort | undefined; seed?: number | undefined; q?: string; word?: string; tab?: 'word' | 'idiom' | 'phrase'; page?: number; /** Exact word whose grid card to show (paging to it) without opening its details. */ show?: string; collection?: string; subtopic?: string; level?: string; status?: string; py?: 'pinyin' | 'exact' | undefined; pos?: string; style?: string; band?: string; /** '1' widens the rank band to rank 1..band end ("include lower ranks"). */ bandUpTo?: '1' | undefined; /** Words tab: spoken frequency source for ranks, frequency sorting and the rank filter (absent = Preferences default). */ rank?: 'subtlex' | 'chipola' | undefined };
+export type VocabularySearch = { /** Kind switch: the open card viewed as another entry of the same character (record-kind-switch.tsx). */ as?: string | undefined; /** Unified record card: Practice face, its Recall tab and the practised character's position in the word. */ card?: 'practice' | 'decomposition' | 'etymology'; mode?: 'recall'; focus?: number; examples?: ExampleTabSearch | undefined; sort?: LibrarySort | undefined; seed?: number | undefined; q?: string; word?: string; tab?: 'word' | 'idiom' | 'phrase'; page?: number; /** Exact word whose grid card to show (paging to it) without opening its details. */ show?: string; collection?: string; subtopic?: string; level?: string; status?: string; py?: 'pinyin' | 'exact' | undefined; pos?: string; style?: string; band?: string; /** '1' widens the rank band to rank 1..band end ("include lower ranks"). */ bandUpTo?: '1' | undefined; /** Words tab: spoken frequency source for ranks, frequency sorting and the rank filter (absent = Preferences default). */ rank?: 'subtlex' | 'chipola' | undefined };
 export const Route = createFileRoute('/vocabulary')({ validateSearch: (search: Record<string, unknown>): VocabularySearch => ({
   ...(exampleTabSearch(search['examples']) ? { examples: exampleTabSearch(search['examples']) } : {}),
   ...(search['sort'] === 'rank' || search['sort'] === 'pinyin' || search['sort'] === 'hsk' || search['sort'] === 'random' ? { sort: search['sort'] } : {}),
@@ -12,6 +12,8 @@ export const Route = createFileRoute('/vocabulary')({ validateSearch: (search: R
   ...(search['py'] === 'pinyin' || search['py'] === 'exact' ? { py: search['py'] } : {}),
   ...(typeof search['q'] === 'string' && search['q'] ? { q: search['q'] } : {}),
   ...(typeof search['word'] === 'string' && search['word'] ? { word: search['word'] } : {}),
+  // A card view only exists while a card is open; closing the card drops it.
+  ...(typeof search['as'] === 'string' && search['as'] && typeof search['word'] === 'string' && search['word'] ? { as: search['as'] } : {}),
   ...(typeof search['page'] === 'number' ? { page: search['page'] } : {}),
   ...(typeof search['show'] === 'string' && search['show'] ? { show: search['show'] } : {}),
   ...(search['card'] === 'practice' || search['card'] === 'decomposition' || search['card'] === 'etymology' ? { card: search['card'] } : {}),
@@ -30,11 +32,13 @@ export const Route = createFileRoute('/vocabulary')({ validateSearch: (search: R
   ...(search['bandUpTo'] === 1 || search['bandUpTo'] === '1' || search['bandUpTo'] === '"1"' || search['bandUpTo'] === true ? { bandUpTo: '1' as const } : {}),
   ...(search['rank'] === 'subtlex' || search['rank'] === 'chipola' ? { rank: search['rank'] } : {}),
 }), head: () => pageHead('Vocabulary', 'Discover Mandarin words and phrases, listen to pronunciation, and collect vocabulary for everyday life.'), component: VocabularyRoute });
+// Every handler that opens, closes or leaves a word also drops `as` (the open card's "view as"
+// another entry): that view belongs to one open card only.
 function VocabularyRoute() {
   const search = Route.useSearch();
   const navigate = Route.useNavigate();
   return <VocabularyPage {...search} initialQuery={search.q ?? ''} initialWordId={search.word ?? ''} revealId={search.show ?? ''}
-    onFiltersChange={(patch, replace = false) => navigate({ search: prev => { const { word: _word, ...rest } = prev; return { ...rest, ...patch, page: 1 }; }, resetScroll: false, replace })}
-    onPageChange={page => navigate({ search: prev => { const { word: _word, show: _show, card: _card, mode: _mode, focus: _focus, ...rest } = prev; return { ...rest, page }; }, resetScroll: false })}
-    onWordOpen={(id, page) => navigate({ search: prev => { /* Another word keeps the chosen face and mode but not the position inside the previous word; closing drops all three. */ const { word: _word, focus: _focus, card, mode, ...rest } = prev; return { ...rest, ...(id ? { word: id, ...(card ? { card } : {}), ...(mode ? { mode } : {}) } : {}), ...(page ? { page } : {}) }; }, resetScroll: false, replace: !id })} />;
+    onFiltersChange={(patch, replace = false) => navigate({ search: prev => { const { word: _word, as: _as, ...rest } = prev; return { ...rest, ...patch, page: 1 }; }, resetScroll: false, replace })}
+    onPageChange={page => navigate({ search: prev => { const { word: _word, as: _as, show: _show, card: _card, mode: _mode, focus: _focus, ...rest } = prev; return { ...rest, page }; }, resetScroll: false })}
+    onWordOpen={(id, page) => navigate({ search: prev => { /* Another word keeps the chosen face and mode but not the position inside the previous word; closing drops all three. */ const { word: _word, as: _as, focus: _focus, card, mode, ...rest } = prev; return { ...rest, ...(id ? { word: id, ...(card ? { card } : {}), ...(mode ? { mode } : {}) } : {}), ...(page ? { page } : {}) }; }, resetScroll: false, replace: !id })} />;
 }

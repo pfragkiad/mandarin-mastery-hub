@@ -1,6 +1,5 @@
 import { useMemo, useRef, useSyncExternalStore, type ReactNode } from 'react';
 import { useNavigate } from '@tanstack/react-router';
-import { kindSwitchPending } from './record-kind-switch';
 import { DetailCardPlaceholder, GridCardPlaceholder, SectionPlaceholder } from './section-placeholder';
 
 const painted = () => new Promise<void>(resolve => requestAnimationFrame(() => requestAnimationFrame(() => resolve())));
@@ -51,11 +50,7 @@ export function useDetailLoading() {
  */
 export function DetailLoading({ loading, children, variant = 'record', gridClassName = 'catalog-entry-grid library-list-view' }: { loading: ReturnType<typeof useDetailLoading>; children: ReactNode; variant?: 'record' | 'examples' | 'grid'; gridClassName?: string }) {
   const navigate = useNavigate();
-  const loadingBusy = useSyncExternalStore(loading.subscribe, loading.snapshot, () => false);
-  // A kind switch (WORD → CHARACTER…) rebuilds the record card, possibly on the other library
-  // page; the record boundary there stays covered until the destination card has painted.
-  const switching = useSyncExternalStore(kindSwitchPending.subscribe, kindSwitchPending.snapshot, () => false);
-  const busy = loadingBusy || (variant === 'record' && switching);
+  const busy = useSyncExternalStore(loading.subscribe, loading.snapshot, () => false);
   const contentRef = useRef<HTMLDivElement>(null);
   // Mirror any column override set by useFooterFitColumns on the underlying grid so
   // the single top-left placeholder card keeps the exact same column width while sorting.

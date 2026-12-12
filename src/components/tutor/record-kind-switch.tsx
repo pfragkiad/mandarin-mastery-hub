@@ -1,82 +1,63 @@
-import { useEffect, useMemo } from 'react';
-import { useLocation, useNavigate } from '@tanstack/react-router';
+import { createContext, lazy, Suspense, useContext, useMemo, type ReactNode } from 'react';
+import { useLocation, useNavigate, useSearch } from '@tanstack/react-router';
 import { Check, ChevronDown } from 'lucide-react';
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from '@/components/ui/dropdown-menu';
 import { lessonGlyphHints } from '@/lib/lesson-hints';
-import { historyPosition } from '@/lib/detail-trail';
-import type { LibraryKind } from '@/lib/character-library';
+import { savedGlyphEntry, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
+import type { Word } from '@/lib/mandarin';
 import { MeaningText } from './meaning-text';
 import { useSentenceWords } from './use-sentence-words';
 import { useWorkspace } from './workspace';
 
 /**
- * The detail card's kind label (WORD / CHARACTER / COMPONENT / RADICAL). When the same single
- * written form is also recorded in other sections, the label becomes a small menu that shows
- * this card's other entries for that exact form and switches the open card to one of them.
+ * The detail card's kind label (WORD / CHARACTER / COMPONENT / RADICAL) and the "view as"
+ * switch behind it. When the same single written form is also recorded in other sections, the
+ * label becomes a small menu of this form's other entries.
  *
- * Inputs: `glyph` (the card's written form; only a single character can switch), `label`
- * (the text this card already shows), and `current`, the open record: a Vocabulary word ID
- * or a Glyphs record ID with its library kind.
+ * One card, several views: choosing an entry does NOT open another card. The open card (the
+ * "host": the record named by the URL's `word` / `id`) stays mounted with its Practice,
+ * Decomposition and Etymology tabs, drawn strokes included, and only what belongs to the chosen
+ * entry is replaced: the heading, form selector, facts row, notes and the Usage tab. Those come
+ * from the chosen entry's own card component rendered as a "guest" (GuestTop below, see the
+ * `guest` prop of WordDetailContent and CharacterDetails), so they are that entry's real
+ * content, never a copy.
+ *
+ * URL: the view is `as=<host key>~<chosen key>` on the current page, written with REPLACE, so
+ * Back, Forward, Close, the list position and the grid filters are all untouched. The host key
+ * inside the value makes a leftover `as` harmless: on any other record it matches nothing and is
+ * ignored. Choosing the host's own kind removes `as`.
+ *
+ * Inputs of RecordKindSwitch: `glyph` (the card's written form; only a single character can
+ * switch), `label` (the text this card already shows) and `current`, the record whose card is
+ * rendering the label: a Vocabulary word ID or a Glyphs record ID with its library kind.
  * Options come only from recorded entries — exact Vocabulary headwords equal to the glyph
  * (every one of them, 会 has several) and the exact Glyphs records and sourced radical-family
  * forms the quick card lists (lessonGlyphHints) — so nothing is offered that does not exist,
  * and a form with a single entry keeps the plain label.
- *
- * History: switching REPLACES the current history entry and keeps the open tab (Usage,
- * Practice with its Trace/Recall mode, Decomposition, Etymology), so Back, Forward and Close
- * still lead where they led before the switch. It is a button, not a link, so the detail
- * window records no Back step for it. Each section keeps its own grid filters: the search
- * left behind is remembered per history entry (`left`) and restored when the reader switches
- * back, so Close returns to the same filtered grid.
- *
- * Waiting: a switch rebuilds the card (and, between Vocabulary and Glyphs, the page behind
- * it), which takes a moment. `kindSwitchPending` is raised on selection and lowered once the
- * destination card's own switch has mounted and painted; DetailLoading shows the shared
- * detail-card placeholder for as long as it is up, so a half-built card is never visible.
  */
 type Current = { word: string } | { id: string; kind: LibraryKind };
 type Option = { key: string; label: string; note: string; reading: string; current: boolean; to: '/vocabulary' | '/characters'; search: Record<string, unknown> };
 
 const KIND_LABEL: Record<string, string> = { Characters: 'Character', Components: 'Component', Radicals: 'Radical', word: 'Word', idiom: 'Idiom', phrase: 'Phrase' };
-/** Pending-switch flag shared with DetailLoading (record variant). `owner` names the card that
- *  started the switch, so only a different card arriving (or the safety timeout) ends it. */
-let pending: string | null = null;
-let pendingTimer: ReturnType<typeof setTimeout> | undefined;
-const pendingListeners = new Set<() => void>();
-const setPending = (owner: string | null) => {
-  pending = owner; clearTimeout(pendingTimer);
-  // Never leave the card covered if the destination cannot be shown.
-  if (owner !== null) pendingTimer = setTimeout(() => setPending(null), 6000);
-  pendingListeners.forEach(listener => listener());
-};
-export const kindSwitchPending = {
-  subscribe: (listener: () => void) => { pendingListeners.add(listener); return () => { pendingListeners.delete(listener); }; },
-  snapshot: () => pending !== null,
-};
-const painted = () => new Promise<void>(resolve => requestAnimationFrame(() => requestAnimationFrame(() => resolve())));
+const AS_SEPARATOR = '~';
 
-/** Search of the section left by a switch, by history index and path. */
-const left = new Map<string, Record<string, unknown>>();
-/** Keys naming the open card itself; everything else is that section's grid state. */
-const CARD_KEYS = ['word', 'id', 'character', 'variant', 'show', 'focus', 'examples', 'tab'];
+/** What the host card hands its guest: which of the host's tabs exist, the Recall progress the
+ *  heading must respect, the host's card key, and where to report an empty Usage tab. */
+export type GuestFaces = { cardKey: string; decomposition: boolean; etymology: boolean; recallRevealed: string; onUsageEmpty: (empty: boolean) => void };
+/** The entry chosen in the kind menu, resolved to its exact record. */
+export type GuestView = { hostKey: string } & ({ kind: 'word'; word: Word } | { kind: 'glyph'; entry: LibraryEntry; library: LibraryKind; variant: string | undefined });
 
-export function RecordKindSwitch({ glyph, label, current, hideWhenAlone = false }: { glyph: string; label: string; current: Current; /** Render nothing rather than a plain label when there is nothing to switch to. */ hideWhenAlone?: boolean }) {
+/** Key of the host record, for kind labels rendered inside a guest. */
+const KindHostContext = createContext<string | null>(null);
+
+/** Every recorded entry of one exact single-character form, marking `current`. */
+function useKindOptions(glyph: string, current: Current): Option[] {
   const { preferences, catalogVersion } = useWorkspace();
   const { wordsMatching } = useSentenceWords();
-  const navigate = useNavigate();
   const pathname = useLocation({ select: location => location.pathname });
-  const single = Array.from(glyph).length === 1;
-  const currentKey = 'word' in current ? `word:${current.word}` : `${current.kind}:${current.id}`;
-  // The destination card has arrived: uncover it after it has painted.
-  useEffect(() => {
-    if (pending === null || pending === currentKey) return;
-    let active = true;
-    void painted().then(() => { if (active && pending !== currentKey) setPending(null); });
-    return () => { active = false; };
-  }, [currentKey]);
-  const switchable = single && (pathname === '/vocabulary' || pathname === '/characters');
+  const switchable = Array.from(glyph).length === 1 && (pathname === '/vocabulary' || pathname === '/characters');
   // catalogVersion: the catalogue loads lazily; recompute once it arrives.
-  const options = useMemo<Option[]>(() => {
+  return useMemo<Option[]>(() => {
     if (!switchable) return [];
     const words = wordsMatching(glyph).map((word): Option => ({
       key: `word:${word.search.word}`, label: KIND_LABEL[word.search.tab] ?? 'Word', reading: word.pinyin, note: word.meaning,
@@ -89,27 +70,67 @@ export function RecordKindSwitch({ glyph, label, current, hideWhenAlone = false 
     return [...words, ...glyphs];
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [switchable, glyph, wordsMatching, preferences.includeTraditional, catalogVersion, 'word' in current ? current.word : `${current.kind}:${current.id}`]);
+}
+
+/** Host side: the entry this card is currently viewed as, or null for its own view. Fails
+ *  closed to null when `as` names another host, an unknown entry or a record that is not loaded. */
+export function useGuestView(glyph: string, current: Current, enabled = true): GuestView | null {
+  const options = useKindOptions(glyph, current);
+  const { items } = useWorkspace();
+  const viewAs: unknown = useSearch({ strict: false, select: search => (search as Record<string, unknown>)['as'] });
+  return useMemo(() => {
+    if (!enabled || typeof viewAs !== 'string') return null;
+    const hostKey = options.find(option => option.current)?.key;
+    const split = viewAs.indexOf(AS_SEPARATOR);
+    if (!hostKey || split < 0 || viewAs.slice(0, split) !== hostKey) return null;
+    const option = options.find(item => item.key === viewAs.slice(split + 1) && !item.current);
+    if (!option) return null;
+    if (option.to === '/vocabulary') {
+      const word = items.find(item => item.id === option.search['word']);
+      return word ? { hostKey, kind: 'word', word } : null;
+    }
+    const entry = savedGlyphEntry(String(option.search['id']));
+    const library = option.search['tab'] as LibraryKind;
+    const variant = typeof option.search['variant'] === 'string' ? option.search['variant'] : undefined;
+    return entry ? { hostKey, kind: 'glyph', entry, library, variant } : null;
+  }, [enabled, viewAs, options, items]);
+}
+
+// The two cards import this file, so each other's card is loaded on demand (no import cycle).
+const GuestWord = lazy(() => import('./word-card').then(module => ({ default: module.WordDetailContent })));
+const GuestGlyph = lazy(() => import('./characters-page').then(module => ({ default: module.CharacterDetails })));
+
+/** The chosen entry's heading, facts row, notes, tab row and Usage tab, rendered by its own card
+ *  in guest mode in place of the host's. The host keeps rendering its other tabs after it. */
+export function GuestTop({ view, faces, fallback }: { view: GuestView; faces: GuestFaces; fallback: ReactNode }) {
+  return <KindHostContext.Provider value={view.hostKey}>
+    <Suspense fallback={fallback}>
+      {view.kind === 'word'
+        ? <GuestWord key={view.word.id} word={view.word} guest={faces}/>
+        : <GuestGlyph key={`${view.entry.id}:${view.variant ?? ''}`} entry={view.entry} kind={view.library} variant={view.variant} guest={faces}/>}
+    </Suspense>
+  </KindHostContext.Provider>;
+}
+
+export function RecordKindSwitch({ glyph, label, current, hideWhenAlone = false }: { glyph: string; label: string; current: Current; /** Render nothing rather than a plain label when there is nothing to switch to. */ hideWhenAlone?: boolean }) {
+  const navigate = useNavigate();
+  const options = useKindOptions(glyph, current);
+  const guestOf = useContext(KindHostContext);
 
   if (options.filter(option => !option.current).length === 0) return hideWhenAlone ? null : <span className="practice-kind">{label}</span>;
 
+  // The host is the record in the URL: this card itself, unless it is rendered as a guest.
+  const hostKey = guestOf ?? options.find(option => option.current)?.key;
   const open = (option: Option) => {
-    const index = historyPosition().index ?? 0;
-    setPending(currentKey);
-    // Let the placeholder paint before the (blocking) card rebuild starts.
-    void painted().then(() => navigate({
-      to: option.to, replace: true, resetScroll: false,
+    if (!hostKey) return;
+    void navigate({
+      to: '.', replace: true, resetScroll: false,
       search: ((previous: Record<string, unknown>) => {
-        const { card, mode } = previous;
-        const face = { ...(card !== undefined ? { card } : {}), ...(mode !== undefined ? { mode } : {}) };
-        const grid = Object.fromEntries(Object.entries(previous).filter(([key]) => !CARD_KEYS.includes(key) && key !== 'card' && key !== 'mode'));
-        if (option.to === pathname) return { ...grid, ...option.search, ...face };
-        // Another section: keep this one's grid state for the way back, restore the other's.
-        left.set(`${index}:${pathname}`, grid);
-        return { ...(left.get(`${index}:${option.to}`) ?? {}), ...option.search, ...face };
+        const { as: _previousView, ...rest } = previous;
+        return option.key === hostKey ? rest : { ...rest, as: `${hostKey}${AS_SEPARATOR}${option.key}` };
       }) as never,
-    }));
+    });
   };
-
   const repeated = new Set(options.map(option => option.label).filter((name, index, all) => all.indexOf(name) !== index));
 
   return <DropdownMenu>

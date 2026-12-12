@@ -6905,8 +6905,9 @@ html:root button.practice-kind.record-kind-switch:focus-visible { outline: 2px s
    vertical line; each row's content is centred in the row. */
 .record-kind-menu .record-kind-option { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; align-items: center; min-height: 36px; padding: 6px 10px; line-height: 1.25; }
 .record-kind-menu .record-kind-option[data-disabled] { opacity: 1; }
-.record-kind-option-check { display: inline-flex; align-items: center; justify-content: center; }
-.record-kind-option-check > svg { width: 14px; height: 14px; }
+.record-kind-option-check { display: inline-flex; align-items: center; justify-content: center; width: 16px; }
+/* Same check mark as the other dropdowns (ui/select.tsx): 16px, full ink. */
+html:root .record-kind-menu .record-kind-option-check > svg { flex: none; width: 16px; height: 16px; color: var(--foreground); opacity: 1; stroke-width: 2; }
 .record-kind-option-label { font-weight: 600; line-height: 1.25; }
 .record-kind-option-note { display: flex; align-items: center; gap: 6px; min-width: 0; color: var(--muted-foreground); font-size: 0.85em; line-height: 1.25; }
 .record-kind-option-note > .pinyin { flex: none; line-height: inherit; }

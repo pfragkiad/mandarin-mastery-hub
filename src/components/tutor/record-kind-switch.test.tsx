@@ -1,13 +1,15 @@
 import { describe, expect, it, vi } from 'vitest';
-import { render, screen } from '@testing-library/react';
+import { fireEvent, render, renderHook, screen } from '@testing-library/react';
 
 const state = vi.hoisted(() => ({ words: [] as { hanzi: string; pinyin: string; meaning: string; search: { tab: 'word'; word: string } }[], glyphs: [] as { kind: string; id: string; pinyin: string; meaning: string; search: { tab: string; id: string } }[], pathname: '/vocabulary' }));
-vi.mock('@tanstack/react-router', () => ({ useNavigate: () => vi.fn(), useLocation: () => state.pathname }));
-vi.mock('./workspace', () => ({ useWorkspace: () => ({ preferences: { includeTraditional: false }, catalogVersion: 1 }) }));
+const router = vi.hoisted(() => ({ navigate: vi.fn(), search: {} as Record<string, unknown> }));
+vi.mock('@tanstack/react-router', () => ({ useNavigate: () => router.navigate, useLocation: () => state.pathname, useSearch: ({ select }: { select: (search: Record<string, unknown>) => unknown }) => select(router.search) }));
+vi.mock('./workspace', () => ({ useWorkspace: () => ({ preferences: { includeTraditional: false }, catalogVersion: 1, items: [{ id: 'w1', hanzi: '爱' }] }) }));
+vi.mock('@/lib/character-library', () => ({ savedGlyphEntry: (id: string) => id === 'Characters:爱' ? { id, hanzi: '爱' } : undefined }));
 vi.mock('./use-sentence-words', () => ({ useSentenceWords: () => ({ wordsMatching: () => state.words }) }));
 vi.mock('@/lib/lesson-hints', () => ({ lessonGlyphHints: () => state.glyphs }));
 
-import { RadicalKindSwitch, RecordKindSwitch } from './record-kind-switch';
+import { RadicalKindSwitch, RecordKindSwitch, useGuestView } from './record-kind-switch';
 
 const word = { hanzi: '爱', pinyin: 'ài', meaning: 'love', search: { tab: 'word' as const, word: 'w1' } };
 const character = { kind: 'Characters', id: 'Characters:爱', pinyin: 'ài', meaning: 'love', search: { tab: 'Characters', id: 'Characters:爱' } };
@@ -33,5 +35,28 @@ describe('RecordKindSwitch', () => {
     state.words = []; state.glyphs = [{ ...character, kind: 'Radicals', id: 'Radicals:爱', search: { tab: 'Radicals', id: 'Radicals:爱' } }];
     const { container } = render(<RadicalKindSwitch glyph="爱" id="Radicals:爱"/>);
     expect(container).toBeEmptyDOMElement();
+  });
+  // Owner rule: a switch changes the view of the SAME open card — no other page, no history step.
+  it('switches the view in place: same page, replaced history entry, host kept in the address', () => {
+    state.words = [word]; state.glyphs = [character]; router.navigate.mockClear();
+    render(<RecordKindSwitch glyph="爱" label="Word" current={{ word: 'w1' }}/>);
+    const trigger = screen.getByRole('button', { name: /Word: show this form's other entries/ });
+    fireEvent.keyDown(trigger, { key: 'Enter' });
+    fireEvent.click(screen.getByRole('menuitem', { name: 'Character' }));
+    const call = router.navigate.mock.calls[0]?.[0] as { to: string; replace: boolean; search: (previous: Record<string, unknown>) => Record<string, unknown> };
+    expect(call.to).toBe('.');
+    expect(call.replace).toBe(true);
+    expect(call.search({ word: 'w1', page: 3 })).toEqual({ word: 'w1', page: 3, as: 'word:w1~Characters:Characters:爱' });
+  });
+  it('shows the chosen entry only on the card that chose it', () => {
+    state.words = [word]; state.glyphs = [character];
+    router.search = { as: 'word:w1~Characters:Characters:爱' };
+    expect(renderHook(() => useGuestView('爱', { word: 'w1' })).result.current).toMatchObject({ kind: 'glyph', library: 'Characters', entry: { id: 'Characters:爱' } });
+    // The same address value left on another record, or naming an unknown entry, shows nothing.
+    router.search = { as: 'word:other~Characters:Characters:爱' };
+    expect(renderHook(() => useGuestView('爱', { word: 'w1' })).result.current).toBeNull();
+    router.search = { as: 'word:w1~Components:Components:爱' };
+    expect(renderHook(() => useGuestView('爱', { word: 'w1' })).result.current).toBeNull();
+    router.search = {};
   });
 });

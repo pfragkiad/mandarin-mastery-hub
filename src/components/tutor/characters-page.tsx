@@ -47,7 +47,8 @@ import { includeSelectedRecord } from '@/lib/record-selection';
 import { glyphUsage } from '@/lib/glyph-usage';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { useWorkspace } from './workspace';
-import { RadicalKindSwitch, RecordKindSwitch } from './record-kind-switch';
+import { DetailCardPlaceholder } from './section-placeholder';
+import { GuestTop, RadicalKindSwitch, RecordKindSwitch, useGuestView, type GuestFaces } from './record-kind-switch';
 import { CardSideRail, CardSourceAction, CardTopMeta, DetailBookmark, DetailExtraActions, RecordCardFooter } from './record-card-footer';
 import { finderCoversGlyph } from '@/lib/hanzi-finder-records';
 import { TileSpeaker } from './tile-speaker';
@@ -208,7 +209,11 @@ function DetailGlyphHint({ glyph, display }: { glyph: string; display: string })
     : <>{display}</>;
 }
 
-export function CharacterDetails({ entry: input, kind, variant, rankSource }: { entry: LibraryEntry; kind: LibraryKind; variant?: string | undefined; /** The grid's chosen frequency source; its row is marked in the Frequency block. */ rankSource?: RankSource | undefined }) {
+/** `guest` (record-kind-switch.tsx): this card is shown as another card's "view as" — it renders
+ *  only its heading, form selector, facts row, notes, tab row and Usage tab (no section frame);
+ *  the host card keeps Practice, Decomposition and Etymology mounted below it. Without `guest`
+ *  it is a full card, and may itself host another entry of the same single character (`hosted`). */
+export function CharacterDetails({ entry: input, kind, variant, rankSource, guest }: { entry: LibraryEntry; kind: LibraryKind; variant?: string | undefined; /** The grid's chosen frequency source; its row is marked in the Frequency block. */ rankSource?: RankSource | undefined; guest?: GuestFaces | undefined }) {
   const heading = input.radicalHeadingId ? savedGlyphEntry(input.radicalHeadingId) ?? input : input;
   const selectedVariant = variant ?? input.radicalVariant;
   const form = kind === 'Radicals' && heading.kangxiIndex ? radicalForm(heading.kangxiIndex, selectedVariant) : undefined;
@@ -226,9 +231,15 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource }: { 
   const unified = kind !== 'Strokes';
   // An empty Usage face (nothing recorded to show) opens Learn & Practice directly.
   const usage = useEmptyUsage(`${heading.id}:${form?.key ?? ''}`);
-  const usageEmpty = unified && usage.empty;
+  const hosted = useGuestView(entry.hanzi, { id: entry.id, kind }, !guest && unified);
+  const [hostedUsageEmpty, setHostedUsageEmpty] = useState(false);
+  // While hosting, the Usage tab shown is the guest's, so its emptiness decides the open tab.
+  const usageEmpty = hosted ? hostedUsageEmpty : unified && usage.empty;
+  const reportUsageEmpty = guest?.onUsageEmpty;
+  useEffect(() => { reportUsageEmpty?.(usage.empty); }, [reportUsageEmpty, usage.empty]);
   const strokePractice = kind === 'Strokes' && strokeWritable(entry.hanzi);
-  const [recallRevealed, setRecallRevealed] = useState('');
+  const [ownRecallRevealed, setRecallRevealed] = useState('');
+  const recallRevealed = guest ? guest.recallRevealed : ownRecallRevealed;
   // Resolve alternatives only for an otherwise unknown tree; raw trees stay checksum-bound.
   const unknownTreeRecord = useCharacterEnrichment(entry.hanzi, entry.decomposition && !hasKnownDecomposition(entry.decomposition.root) ? entry.decomposition.root : undefined);
   const hasBreakdown = decompositionHasContent(entry.decomposition?.root, unknownTreeRecord);
@@ -240,12 +251,12 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource }: { 
   const etymologyRequest = useMemo(() => unified ? { recordId: etymologyKey, glyph: entry.hanzi, familyId: etymologyFamily?.id, formKey: etymologyFormKey } : null, [unified, etymologyKey, entry.hanzi, etymologyFamily?.id, etymologyFormKey]);
   const cardEtymology = useCardEtymology(etymologyRequest);
   const cardDecomposition = unified && entry.decomposition && hasBreakdown ? entry.decomposition : null;
-  const view = resolveCardView(card.view, { usageEmpty, decomposition: cardDecomposition !== null, etymology: cardEtymology.available });
+  const view = resolveCardView(card.view, { usageEmpty, decomposition: guest ? guest.decomposition : cardDecomposition !== null, etymology: guest ? guest.etymology : cardEtymology.available });
   const practising = unified ? view === 'practice' : strokePractice;
   // Recall hides the answer wherever the card would show it: hero, form tiles, memory picture.
   const recall = practising && card.mode === 'recall';
   const recallComplete = recall && recallHeadwordComplete(entry.hanzi, recallRevealed);
-  useRequestedCardTab(heading.id, card.setView);
+  useRequestedCardTab(guest?.cardKey ?? heading.id, card.setView);
   const info = glyphPresentation(entry.hanzi, kind, entry.pinyin, entry.meaning);
   // Every radical character/form shows its own family pill, like the canonical Traditional
   // form. Dictionary indexing and decomposition cannot replace that top-level identity.
@@ -343,7 +354,11 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource }: { 
       {readingSource.combined && <><br/>Original Unihan definition: {readingSource.combined}</>}
     </>}
   </> : undefined;
-  return <section className={`catalog-detail ${kind === 'Radicals' && historicalRadicalHeading(entry.hanzi, heading.kangxiIndex) ? 'historical-radical-detail' : ''}`} aria-label={`Details for ${entry.hanzi}`}>
+  const body = <>
+    {/* Top of the card: this record's own heading, facts, tab row and Usage tab — or, when
+        viewed as another entry of the same character, that entry's (GuestTop). One fixed slot,
+        so the tabs rendered after it are never remounted by a switch. */}
+    {hosted ? <GuestTop view={hosted} fallback={<DetailCardPlaceholder/>} faces={{ cardKey: heading.id, decomposition: cardDecomposition !== null, etymology: cardEtymology.available, recallRevealed, onUsageEmpty: setHostedUsageEmpty }}/> : <>
     <RecordDetailTitle hideCopy={recall} stateControl={<DetailBookmark hanzi={entry.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(bookmarkId)}/>} glyphContent={recall && !recallComplete ? <span className="practice-title-glyph is-blurred" aria-hidden="true">{kind === 'Radicals' ? shownGlyph(entry.hanzi) : entry.hanzi}</span> : kind !== 'Strokes' ? <SentenceHints backLabel={entry.hanzi}><DetailGlyphHint glyph={entry.hanzi} display={kind === 'Radicals' ? shownGlyph(entry.hanzi) : entry.hanzi}/></SentenceHints> : undefined} glyphAside={mnemonic && !recall ? <MnemonicPreview mnemonic={mnemonic} labelled={mnemonic.glyph !== entry.hanzi} facts={detailMnemonicFacts} family={kind === 'Radicals' && !substituteSelected ? radicalMnemonicFamily(heading, preferences.slow, setAudioError, { glyph: entry.hanzi, facts: detailMnemonicFacts }) : undefined}/> : undefined} hanzi={kind === 'Radicals' ? shownGlyph(entry.hanzi) : entry.hanzi} source={sourceNote} pill={kind === 'Radicals' && kangxiNumber ? <><span className="word-hsk-id" title="Official Kangxi radical index">Radical #{kangxiNumber}</span>{/* The kind label joins the number only when this form has other entries to switch to. */}<RadicalKindSwitch glyph={entry.hanzi} id={entry.id}/></> : kind === 'Characters' || kind === 'Components' ? <>{/* Characters and Components detail cards always name their own kind; a sourced radical identity (and Traditional, added by RecordDetailTitle) is only an additional pill beside it. */}{kangxiNumber ? <span className="word-hsk-id" title="Official Kangxi radical index">Radical #{kangxiNumber}</span> : null}<RecordKindSwitch glyph={entry.hanzi} label={kind === 'Components' ? 'Component' : info.label} current={{ id: entry.id, kind }}/></> : kind === 'Strokes' ? /* Like every other card, a stroke names its kind in the top-right pill, not in a facts column. */ <span className="practice-kind">{info.label}</span> : undefined}  glyphClassName={recall && !recallComplete ? '' : radicalTitleInk || glyphTitleInk(entry, kind)} formSwitch={radicalSwitch ?? scriptSwitch} pinyin={fallback ? fallback.pinyin : info.componentName ? `Component name · ${info.reading}` : info.reading} pinyinFallback={fallback ? '' : info.readingFallback} meaning={kind === 'Radicals' && form && fallback ? `${fallback.meaning}; component form of ${fallback.headingGlyph}` : kind === 'Radicals' && form ? radicalVariantMeaning(entry.hanzi, info.meaning, heading.kangxiIndex) ?? info.meaning : kind === 'Components' && fallback?.meaning ? (/component form of/i.test(info.meaning) ? info.meaning : `${fallback.meaning}; ${info.meaning}`) : kind === 'Components' ? stripKangxiLabel(info.meaning) : shownMeaning} script={entry.script} readingsInMeaning={readingsInMeaning} meaningContent={perReading ? <ReadingMeanings items={perReading.map(item => ({ ...item, parts: kind === 'Radicals' ? null : meaningPointers(entry.hanzi, entry.meaning, item.meaning, item.reading) }))} speaker={readingsInMeaning && spoken ? reading => <><GlyphReadingSpeaker spoken={spoken} reading={reading} variant="header" onError={setAudioError}/><SoundChartLink reading={reading} from={entry.hanzi} variant="header"/></> : undefined}/> : pointedMeaning ? <PointedMeaning parts={pointedMeaning}/> : undefined} pinyinContent={spoken && reading && isMultiReading(reading) ? <MultiReadingSpeakers spoken={spoken} reading={reading} variant="header" prefix={!fallback && info.componentName ? 'Component name · ' : undefined} onError={setAudioError} chartFrom={kind !== 'Strokes' ? entry.hanzi : undefined}/> : undefined} audio={<Button variant="ghost" size="icon" className={recording ? '' : 'audio-tts-only'} disabled={!audioAvailable} aria-label={audioAvailable ? `Listen to ${spoken ?? entry.hanzi}` : `No audio available for ${spoken ?? entry.hanzi}`} title={audioAvailable ? recording ? 'Listen to pronunciation' : 'Browser speech · no recording for this character' : undefined} onClick={listen}><Volume2/></Button>}
       // Beside the speaker: this exact reading's Sound chart card (Glyphs only, never Strokes).
       chartLink={kind !== 'Strokes' && reading ? <SoundChartLink reading={reading} from={entry.hanzi} variant="header"/> : undefined}/>
@@ -372,14 +387,15 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource }: { 
       {kind === 'Characters' && <CharacterLessonsSection recordId={entry.id} hanzi={entry.hanzi}/>}
     </ExampleTabs>}
     </div>}
+    </>}
     {/* Decomposition and Etymology tabs (card-faces.tsx). Every glyph card with a recorded tree —
         Characters, Components and Radicals (each form its own exact tree) — offers the same
         BabelStone + Hanzi graphical structure breakdown; strokes never do. */}
-    {unified && <CardFaces view={view} etymology={cardEtymology}
+    {unified && !guest && <CardFaces view={view} etymology={cardEtymology}
       decomposition={cardDecomposition ? { info: null, body: <div className="decomposition-section"><CharacterDecomposition character={entry.hanzi} tree={cardDecomposition.root} source={cardDecomposition.source} status={cardDecomposition.status}/></div> } : null}/>}
     {/* Practice face + footer (StrokesPage `embedded`): the writing card and its Strokes drawer
         show on Practice only; the footer leads with Print sheet, then Similar glyphs and Web search. */}
-    {unified && <StrokesPage initialCharacter={entry.hanzi} family={form ? heading.kangxiIndex : undefined} variant={form?.key} mode={card.mode} onModeChange={card.setMode}
+    {unified && !guest && <StrokesPage initialCharacter={entry.hanzi} family={form ? heading.kangxiIndex : undefined} variant={form?.key} mode={card.mode} onModeChange={card.setMode}
       embedded={{ view, cardKey: heading.id, component: kind === 'Components', onRecallRevealed: setRecallRevealed, decomposition: null, etymology: null,
         footer: <DetailExtraActions hanzi={entry.hanzi} similar={finderCoversGlyph(entry.hanzi) ? entry.hanzi : undefined} internetSearch={kind === 'Characters' && preferences.cardExamplesLinks === true ? externalExampleSources(entry.hanzi)[0] : undefined}/> }}/>}
     {/* Stroke records: the single-stroke writer is this card's Learn & Practice face, with the
@@ -387,7 +403,9 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource }: { 
         says so and offers no writing or print action. */}
     {strokePractice && <StrokePractice key={entry.hanzi} glyph={entry.hanzi} mode={card.mode} onModeChange={card.setMode} embedded/>}
     {kind === 'Strokes' && !strokePractice && <div className="record-gap"><p>No representative brush outline is recorded for this stroke yet, so it can’t be traced or recalled. None is inferred.</p></div>}
-  </section>;
+  </>;
+  // A guest's parts join the host's own section; a full card owns its frame.
+  return guest ? body : <section className={`catalog-detail ${kind === 'Radicals' && historicalRadicalHeading(entry.hanzi, heading.kangxiIndex) ? 'historical-radical-detail' : ''}`} aria-label={`Details for ${entry.hanzi}`}>{body}</section>;
 }
 /** Tiles already show the Kangxi ID badge, so drop the redundant "Kangxi radical N" gloss fragment. */
 export const stripKangxiLabel = (meaning: string) => meaning.split(/;\s*/).filter(part => !/^(?:Kangxi )?radical\s*#?\s*\d+$/i.test(part.trim())).join('; ') || meaning;
@@ -620,7 +638,7 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
 
 const MemoCatalogTile = memo(CatalogTile, (a, b) => a.entry === b.entry && a.kind === b.kind && a.selected === b.selected && a.onSelect === b.onSelect && a.revealed === b.revealed && a.onDetails === b.onDetails && a.rankSource === b.rankSource);
 
-export type CharactersSearch = { /** Unified record card: 'practice' shows the writing face; `mode` is its Trace/Recall tab. */ card?: 'practice' | 'decomposition' | 'etymology' | undefined; mode?: 'recall' | undefined; examples?: ExampleTabSearch | undefined; sort?: Sort | undefined; seed?: number | undefined; character?: string; tab?: LibraryKind; view?: 'graphical' | undefined; unicode?: '1' | undefined; q?: string; strokes?: string; usage?: string | undefined; page?: number; id?: string; status?: 'saved' | undefined; py?: 'pinyin' | 'exact' | undefined; variant?: string | undefined; /** '1' widens the rank group to rank 1..group end ("include lower ranks"). */ usageUpTo?: '1' | undefined; /** '1' widens the stroke count to 1..count ("include fewer strokes"). */ strokesUpTo?: '1' | undefined; /** '1' hides cards whose glyph is a Kangxi radical (Characters and Components tabs). */ hideRadicals?: '1' | undefined; /** Characters tab: spoken frequency source for ranks, rank sorting and the rank filter (absent = Written). */ rank?: 'written' | 'subtlex' | 'chipola' | undefined };
+export type CharactersSearch = { /** Kind switch: the open card viewed as another entry of the same character (record-kind-switch.tsx). */ as?: string | undefined; /** Unified record card: 'practice' shows the writing face; `mode` is its Trace/Recall tab. */ card?: 'practice' | 'decomposition' | 'etymology' | undefined; mode?: 'recall' | undefined; examples?: ExampleTabSearch | undefined; sort?: Sort | undefined; seed?: number | undefined; character?: string; tab?: LibraryKind; view?: 'graphical' | undefined; unicode?: '1' | undefined; q?: string; strokes?: string; usage?: string | undefined; page?: number; id?: string; status?: 'saved' | undefined; py?: 'pinyin' | 'exact' | undefined; variant?: string | undefined; /** '1' widens the rank group to rank 1..group end ("include lower ranks"). */ usageUpTo?: '1' | undefined; /** '1' widens the stroke count to 1..count ("include fewer strokes"). */ strokesUpTo?: '1' | undefined; /** '1' hides cards whose glyph is a Kangxi radical (Characters and Components tabs). */ hideRadicals?: '1' | undefined; /** Characters tab: spoken frequency source for ranks, rank sorting and the rank filter (absent = Written). */ rank?: 'written' | 'subtlex' | 'chipola' | undefined };
 
 /** All library state lives in the URL so browser back/forward restores tab, filters, page and selection. */
 export function CharactersPage({ search, onSearch }: { search: CharactersSearch; onSearch: (next: CharactersSearch, replace?: boolean) => void }) {

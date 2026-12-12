@@ -12,6 +12,8 @@ import { WordDetailContent } from './word-card';
 vi.mock('@tanstack/react-router', () => ({
   Link: ({ children }: { children?: ReactNode }) => <a>{children}</a>,
   useNavigate: () => () => {},
+  // The card's kind switch reads the current page to decide whether it may switch.
+  useLocation: () => '/vocabulary',
   useSearch: () => ({}),
 }));
 vi.mock('./workspace', () => ({
