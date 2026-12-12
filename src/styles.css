@@ -2505,7 +2505,7 @@ html :is(.game-setup, .game-range-popover) .game-range-done[data-ui-button]:hove
 
 /* The reference row closes the detail window: label left, actions right, on the
    same section rhythm as every other section (16px above the divider, 14px below it). */
-.detail-reference-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: var(--detail-section-gap, 16px); padding-top: var(--detail-section-pad, 14px); border-top: 1px solid var(--border); }
+.detail-reference-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: var(--detail-section-gap, 16px); }
 .detail-reference-row .word-detail-actions { margin: 0; width: 100%; }
 /* Title hero row: main hanzi (with optional source ⓘ / aside) on the left and the reading +
    pills + translation column beside it; wraps cleanly below for long phrases or narrow cards. */
@@ -2555,7 +2555,7 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
 .detail-sheet .pinyin-player:is(.in-sheet, .tone-sounds-card) { gap: var(--detail-section-gap); }
 .detail-examples .example-tabs, .detail-sheet .detail-examples .example-tabs { margin-top: 0; padding-top: 0; }
 .detail-sheet .catalog-detail .catalog-facts + :not(.detail-reference-row) { margin-top: var(--detail-section-pad); }
-.detail-sheet .catalog-detail .detail-reference-row { margin-top: var(--detail-section-pad); padding-top: var(--detail-section-pad); }
+.detail-sheet .catalog-detail .detail-reference-row { margin-top: var(--detail-section-pad); }
 /* A trailing "Show N more examples" toggle keeps its padded click area, but that padding must not
    widen the gap to the next section (block-level, so no inline line box adds its own leading). */
 .detail-sheet .glyph-usage-section > .more-examples-toggle { display: flex; width: fit-content; }
