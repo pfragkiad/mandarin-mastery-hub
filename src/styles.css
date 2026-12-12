@@ -1082,7 +1082,7 @@ this keeps the number right beside the stroke tile. */
    bookmark (.catalog-detail-state) pins to the far right. */
 .catalog-detail-pills { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px; flex-shrink: 0; }
 .catalog-detail-pills.has-state-control { flex-wrap: wrap; justify-content: flex-end; max-width: 100%; }
-.catalog-detail-state { margin-left: auto; flex: none; display: inline-flex; align-items: flex-start; }
+.catalog-detail-state { margin-left: auto; flex: none; display: inline-flex; align-items: center; gap: 8px; }
 /* Prominent top-right bookmark on detail forms, top-aligned with the pinyin + pills row. */
 html .catalog-detail-state > .detail-bookmark-action { flex: none; width: 30px; height: 28px; padding: 0; }
 html .catalog-detail-state > .detail-bookmark-action > svg { width: 22px; height: 22px; }

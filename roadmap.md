@@ -1012,3 +1012,7 @@
 
 - [x] Fix broken "In a phrase" section layout on word detail cards (reported 12 Dec)
 - [x] Frequency source dropdown on the Frequency sort (drives order + card headers, Preferences default); Rank filter keeps its own independent source
+
+## Detail metadata and category position
+- [x] Move HSK into plain detail metadata before Part of speech, keeping only the value red.
+- [x] Keep the category label at the top immediately left of the bookmark, independently of wrapping pills; verified wide/narrow cards and view switching.

@@ -13,7 +13,9 @@ import { CopyHanzi } from './copy-hanzi';
  *  When the identity pills no longer fit on the reading line (they would wrap under the
  *  pinyin, above the translation), they move as one group below the translation instead.
  *  Usage notes follow the entire hero row, below both the hanzi and any wrapped pills. */
-export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyin, meaning, meaningNote, script, audio, chartLink, pinyinContent, meaningContent, readingsInMeaning = false, pinyinFallback = 'Pinyin not recorded', meaningFallback = 'No English meaning recorded yet', forms, formSwitch, glyphClassName = '', pill, source, glyphAside, stateControl, layout = 'record' }: {
+export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyin, meaning, meaningNote, script, audio, chartLink, pinyinContent, meaningContent, readingsInMeaning = false, pinyinFallback = 'Pinyin not recorded', meaningFallback = 'No English meaning recorded yet', forms, formSwitch, glyphClassName = '', pill, source, glyphAside, stateControl, category, layout = 'record' }: {
+  /** Fixed category control immediately before the bookmark; never part of wrapping identity pills. */
+  category?: ReactNode;
   /** Recall masks the answer; never expose it through clipboard controls. */
   hideCopy?: boolean;
   /** Entry state, e.g. its bookmark; always last in the right-aligned identity group. */
@@ -141,14 +143,14 @@ export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyi
         {forms ?? <strong lang="zh-CN" data-single-glyph={singleGlyph ? '' : undefined} className={[traditional ? 'traditional-character' : '', glyphClassName].filter(Boolean).join(' ') || undefined}>{glyphContent ?? hanzi}{copyStamp}</strong>}
         {glyphAside}
         <div className="catalog-detail-info">
-          {(!readingsInMeaning || identityPills || source || stateControl) && <div className="catalog-detail-top-row">
+          {(!readingsInMeaning || identityPills || source || stateControl || category) && <div className="catalog-detail-top-row">
             {(!readingsInMeaning || identityPills || source) && <div className="catalog-detail-pinyin-row" ref={rowRef}>
               {/* Pinyin and its audio controls stay together, followed directly by identity pills and any record-specific source ⓘ. */}
               {!readingsInMeaning && <span className="catalog-detail-reading">{pinyinContent ?? <><span className="pinyin">{pinyin || pinyinFallback}</span>{audioControls}</>}</span>}
               {!(pillsBelow && canMovePills) && identityPills}
               {source && <SourceInfo inline className="detail-footnote">{source}</SourceInfo>}
             </div>}
-            {stateControl && <span className="catalog-detail-state">{stateControl}</span>}
+            {(category || stateControl) && <span className="catalog-detail-state">{category}{stateControl}</span>}
           </div>}
           {meaningContent ?? <h2><MeaningText text={meaning || meaningFallback}/></h2>}
           {pillsBelow && canMovePills && identityPills}
