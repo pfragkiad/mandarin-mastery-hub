@@ -104,7 +104,7 @@ const SECTION_KEYS: Record<string, string> = {
 /** Matches the `@container lesson-page (max-width: 680px)` rules in styles.css. Chosen so the
  *  side panel stays while the reading column beside it keeps roughly 440px or more. */
 const NARROW_MAX = 680;
-const count = (n: number, one: string, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
+const count = (n: number, one: string, many = one === 'entry' ? 'entries' : `${one}s`) => `${n} ${n === 1 ? one : many}`;
 
 /** True while the element's own content width is at most NARROW_MAX (ResizeObserver; false where unavailable). */
 function useNarrowLesson(ref: RefObject<HTMLElement | null>) {
