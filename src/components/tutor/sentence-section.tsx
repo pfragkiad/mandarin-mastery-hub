@@ -3,7 +3,7 @@ import { Quote } from 'lucide-react';
 import { LessonHintsProvider, useLessonHints } from './lesson-hints';
 import { useWorkspace } from './workspace';
 import { ExampleSection } from './example-tabs';
-import { ExpandableCharacterGrid } from './expandable-character-grid';
+import { PagedExamples } from './paged-examples';
 import { exampleSearchText } from '@/lib/example-search';
 /**
  * The shared "In a phrase" section of word and character detail cards.
@@ -11,7 +11,7 @@ import { exampleSearchText } from '@/lib/example-search';
  * Inputs: `hanzi` — the exact written form searched; `children` — the
  * recorded examples, or nothing. With no recorded example the section still shows
  * (tab/label + absent note). The shared examples drawer owns the tab heading;
- * all recorded examples remain in the bounded Show all scroller. The external
+ * recorded examples are paged inside the bounded scroller. The external
  * search ("Web search") sits in the card's action row (DetailRecordActions),
  * beside Trace/Recall/Bookmark, as a plain new-window link.
  */
@@ -43,11 +43,11 @@ export function ExampleCardMeta({ identity, topic, link }: { identity?: ReactNod
 }
 
 /**
- * Source-ordered phrase examples, using the same expansion, border and bounded
+ * Source-ordered phrase examples, using the same border and bounded
  * scrollbar as character/word grids. A single column preserves sentence layout.
  */
-export function MoreExamples({ examples, initialCount = 2 }: { examples: ReactNode[]; initialCount?: number }) {
-  return <ExpandableCharacterGrid cards={examples} searchTexts={examples.map(exampleSearchText)} initialCount={initialCount} revealStep={50} layout="list" label="All phrase examples"/>;
+export function MoreExamples({ examples }: { examples: ReactNode[] }) {
+  return <PagedExamples cards={examples} searchTexts={examples.map(exampleSearchText)} kind="phrase" label="Phrase examples"/>;
 }
 
 /**

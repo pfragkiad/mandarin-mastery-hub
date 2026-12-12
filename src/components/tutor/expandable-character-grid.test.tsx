@@ -18,31 +18,6 @@ describe('Collapsed preview row completion', () => {
 });
 
 describe('Expandable character examples', () => {
-  it('adds exactly the next 50 records in source order and caps the final batch', () => {
-    const cards = Array.from({ length: 117 }, (_, i) => <a key={i} href={`#${i}`}>record {i}</a>);
-    render(<ExpandableCharacterGrid cards={cards} initialCount={2} revealStep={50} layout="list"/>);
-    fireEvent.click(screen.getByRole('button', { name: 'Show next 50' }));
-    expect(screen.getAllByRole('link').map(link => link.textContent)).toEqual(Array.from({ length: 52 }, (_, i) => `record ${i}`));
-    fireEvent.click(screen.getByRole('button', { name: 'Show next 50' }));
-    expect(screen.getAllByRole('link')).toHaveLength(102);
-    fireEvent.click(screen.getByRole('button', { name: 'Show next 15' }));
-    expect(screen.getAllByRole('link')).toHaveLength(117);
-    fireEvent.click(screen.getByRole('button', { name: 'Show fewer' }));
-    expect(screen.getAllByRole('link')).toHaveLength(2);
-  });
-
-  it('searches beyond the displayed batch and retains the Show all option', () => {
-    const names = Array.from({ length: 70 }, (_, i) => `record ${i}`);
-    render(<ExpandableCharacterGrid cards={names.map(name => <a key={name} href={`#${name}`}>{name}</a>)} searchTexts={names} initialCount={2} revealStep={50} layout="list"/>);
-    fireEvent.click(screen.getByRole('button', { name: 'Show next 50' }));
-    fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'record 69' } });
-    expect(screen.getByRole('link', { name: 'record 69' })).toHaveAttribute('href', '#record 69');
-    fireEvent.change(screen.getByRole('searchbox'), { target: { value: '' } });
-    expect(screen.getAllByRole('link')).toHaveLength(52);
-    fireEvent.click(screen.getByRole('button', { name: 'Show all 70' }));
-    expect(screen.getAllByRole('link')).toHaveLength(70);
-  });
-
   it('filters only expanded results and restores the original preview on collapse', () => {
     const cards = ['destination', 'school', 'home'].map(id => <a key={id} href={`/vocabulary?word=${id}`}>{id}</a>);
     render(<ExpandableCharacterGrid cards={cards} initialCount={2} label="All phrase examples" searchTexts={['目的地 mùdìdi destination', '学校 xuéxiào school', '家 jiā home']}/>);

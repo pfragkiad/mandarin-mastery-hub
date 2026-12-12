@@ -65,10 +65,8 @@ function measureRowFloor(element: HTMLElement, maxRows = 3): number {
  * `initialCount`) and scrolls any `.is-selected` card into view inside the grid.
  * `animateSelection` opts exact `data-layout-key` cards into measured layout motion;
  * other example grids keep their existing behaviour. */
-export function ExpandableCharacterGrid({ cards, initialCount, totalCount = cards.length, defaultExpanded = false, selectedKey, animateSelection = false, layout = 'grid', label = 'All character examples', searchTexts, revealStep }: { cards: ReactNode[]; initialCount: number; totalCount?: number; defaultExpanded?: boolean; selectedKey?: string; animateSelection?: boolean; layout?: 'grid' | 'list'; label?: string; searchTexts?: string[]; revealStep?: number }) {
+export function ExpandableCharacterGrid({ cards, initialCount, totalCount = cards.length, defaultExpanded = false, selectedKey, animateSelection = false, layout = 'grid', label = 'All character examples', searchTexts }: { cards: ReactNode[]; initialCount: number; totalCount?: number; defaultExpanded?: boolean; selectedKey?: string; animateSelection?: boolean; layout?: 'grid' | 'list'; label?: string; searchTexts?: string[] }) {
   const [expanded, setExpanded] = useState(defaultExpanded);
-  // Optional explicit batches bound initial rendering; search still scans every record.
-  const [revealLimit, setRevealLimit] = useState(Infinity);
   const [isPending, startTransition] = useTransition();
   // Opt-in phrase/idiom search is local to this expanded list, never a library filter.
   const [query, setQuery] = useState('');
@@ -133,15 +131,14 @@ export function ExpandableCharacterGrid({ cards, initialCount, totalCount = card
   // The skeleton cards say "examples are coming"; the hourglass says the same thing
   // to the pointer, using the shared wait-cursor policy the filter forms already use.
   useWaitCursor(loadingMore);
-  const matches = expanded ? cards.filter((_, index) => !searching || exampleSearchMatches(searchTexts?.[index] ?? '', query)) : cards.slice(0, collapsedCount);
-  const shown = expanded && !query ? matches.slice(0, revealLimit) : matches;
+  const shown = expanded ? cards.filter((_, index) => !searching || exampleSearchMatches(searchTexts?.[index] ?? '', query)) : cards.slice(0, collapsedCount);
   // The whole list mounts and is sized while the placeholder is still showing, so scrolling
   // afterwards never stops to lay out more cards (owner 2026-12-12). Only very long lists
   // still grow in EXPANDED_CHUNK steps, to keep the wait before first display bounded.
   const batch = useIncrementalBatch({
     total: shown.length,
     chunk: EXPANDED_CHUNK,
-    enabled: expanded && revealStep === undefined && !animateSelection && !selectedKey,
+    enabled: expanded && !animateSelection && !selectedKey,
     resetKey: `${expanded}:${query}`,
   });
   const visible = batch.hasMore ? shown.slice(0, batch.count) : shown;
@@ -233,7 +230,7 @@ export function ExpandableCharacterGrid({ cards, initialCount, totalCount = card
   // A list holding one card marks itself is-single: styles.css then sizes that card to its
   // content instead of stretching it across the row (owner 2026-12-12).
   return <>
-    {searching && <div className="example-results-toolbar"><span className="catalog-results-count" aria-live="polite">{shown.length < matches.length ? `${shown.length} of ${matches.length} shown` : `${matches.length.toLocaleString('en-US')} matches`}</span><div className="search-field"><Search aria-hidden="true"/><input type="search" aria-label={`Search ${label.toLowerCase()}`} placeholder="Hanzi, pinyin, English…" value={query} onChange={event => { setQuery(event.target.value); if (grid.current) grid.current.scrollTop = 0; }}/></div></div>}
+    {searching && <div className="example-results-toolbar"><span className="catalog-results-count" aria-live="polite">{shown.length.toLocaleString('en-US')} matches</span><div className="search-field"><Search aria-hidden="true"/><input type="search" aria-label={`Search ${label.toLowerCase()}`} placeholder="Hanzi, pinyin, English…" value={query} onChange={event => { setQuery(event.target.value); if (grid.current) grid.current.scrollTop = 0; }}/></div></div>}
     <div ref={grid} id={id} style={expanded && availableHeight !== undefined ? { '--character-grid-available-height': `${availableHeight}px` } as CSSProperties : undefined} className={`glyph-usage-parents expandable-character-grid${layout === 'list' ? ' example-list' : ''}${expanded ? ' is-expanded' : ''}${expanded && scrollable ? ' is-scrollable' : ''}${visible.length === 1 && !loadingMore ? ' is-single' : ''}`} tabIndex={expanded ? 0 : undefined} role={expanded ? 'region' : undefined} aria-label={expanded ? label : undefined} aria-busy={loadingMore || undefined} onScroll={batch.hasMore ? event => batch.checkScroll(event.currentTarget) : undefined}>
       {visible.length ? visible : <p className="library-note">No matching examples.</p>}
       {/* Only shown by the shared resize CSS: one reused skeleton paints while
@@ -265,26 +262,16 @@ export function ExpandableCharacterGrid({ cards, initialCount, totalCount = card
     {loadingMore && <span className="sr-only" role="status">Loading all {totalCount} examples…</span>}
     {/* While a search filter is typed the collapse control is noise: emptying the box
         brings it back, so the filter row owns the screen on its own. */}
-    {canExpand && !query && revealStep !== undefined && cards.length > (expanded ? shown.length : collapsedCount) && <Button type="button" variant="ghost" size="sm" className="more-examples-toggle" aria-controls={id} disabled={loadingMore} onClick={() => {
-      grid.current?.dispatchEvent(new Event('character-grid-expand', { bubbles: true }));
-      startTransition(() => {
-        setRevealLimit(Math.min(cards.length, (expanded ? shown.length : collapsedCount) + revealStep));
-        setExpanded(true);
-      });
-    }}><ChevronDown className="more-examples-icon" aria-hidden="true"/>Show next {Math.min(revealStep, cards.length - (expanded ? shown.length : collapsedCount))}</Button>}
-    {canExpand && expanded && !query && shown.length < cards.length && <Button type="button" variant="ghost" size="sm" className="more-examples-toggle" aria-controls={id} disabled={loadingMore} onClick={() => startTransition(() => setRevealLimit(Infinity))}><ChevronDown className="more-examples-icon" aria-hidden="true"/>Show all {totalCount}</Button>}
     {canExpand && !query && <Button type="button" variant="ghost" size="sm" className={`more-examples-toggle${expanded ? ' is-open' : ''}`} aria-expanded={expanded} aria-controls={id} aria-busy={loadingMore || undefined} disabled={loadingMore} onClick={() => {
       if (expanded) {
         if (grid.current) grid.current.scrollTop = 0;
         setExpanded(false);
-        setRevealLimit(Infinity);
         setQuery('');
         return;
       }
       // Ask a Decomposition/Etymology drawer in this card to collapse for the expansion.
       grid.current?.dispatchEvent(new Event('character-grid-expand', { bubbles: true }));
       startTransition(() => {
-        setRevealLimit(Infinity);
         setExpanded(true);
         setQuery('');
       });

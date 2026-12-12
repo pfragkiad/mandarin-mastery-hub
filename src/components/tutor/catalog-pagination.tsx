@@ -22,7 +22,7 @@ export function randomPage(current: number, pages: number, pick: () => number = 
  * Shared top/bottom row. Only the modal owns jump mode/value drafts; owners
  * supply applied result totals and exact recorded rank bounds, never inferred ranks.
  */
-export function CatalogPagination({ range, total, totalExtra, current, pages, onPageChange, top = false, innerRef, perPage, onPerPageChange, onRankChange, ranks, currentRank, onUnrankedChange, filterKey, mobileAction }: {
+export function CatalogPagination({ range, total, totalExtra, current, pages, onPageChange, top = false, innerRef, perPage, onPerPageChange, onRankChange, ranks, currentRank, onUnrankedChange, filterKey, mobileAction, showShortcuts = true, examplePerPage, onExamplePerPageChange }: {
   range: string;
   total: number;
   /** Optional note rendered right after the total (e.g. the small-screen purple Traditional count). */
@@ -45,6 +45,11 @@ export function CatalogPagination({ range, total, totalExtra, current, pages, on
   filterKey?: string;
   /** Small-screen-only trailing action (currently Reshuffle while Shuffle is active). */
   mobileAction?: ReactNode;
+  /** Embedded lists have their own focus/keyboard context, not library paging keys. */
+  showShortcuts?: boolean;
+  /** Embedded phrase/idiom page sizes remain independent of library preferences. */
+  examplePerPage?: 5 | 10 | 20;
+  onExamplePerPageChange?: (value: 5 | 10 | 20) => void;
 }) {
   const [open, setOpen] = useState(false);
   const [mode, setMode] = useState<'page' | 'rank'>('page');
@@ -96,7 +101,8 @@ export function CatalogPagination({ range, total, totalExtra, current, pages, on
     </div>
     <div className="catalog-pagination-summary">
       {perPage && onPerPageChange && <div className="library-per-page" role="group" aria-label="Records per page"><span className="library-per-page-label">Per page</span>{([10, 20, 50] as const).map(value => <Button key={value} variant="ghost" size="sm" aria-label={`${value} per page`} aria-pressed={perPage === value} onClick={() => onPerPageChange(value)}>{value}</Button>)}</div>}
-      <NavigationShortcuts context="pages"/>
+      {examplePerPage && onExamplePerPageChange && <div className="library-per-page" role="group" aria-label="Examples per page"><span className="library-per-page-label">Per page</span>{([5, 10, 20] as const).map(value => <Button key={value} variant="ghost" size="sm" aria-label={`${value} per page`} aria-pressed={examplePerPage === value} onClick={() => onExamplePerPageChange(value)}>{value}</Button>)}</div>}
+      {showShortcuts && <NavigationShortcuts context="pages"/>}
       {mobileAction && <span className="catalog-pagination-mobile-action">{mobileAction}</span>}
     </div>
     <Dialog open={open} onOpenChange={setOpen}><DialogContent className="catalog-jump-dialog"><DialogTitle>Go to</DialogTitle>
