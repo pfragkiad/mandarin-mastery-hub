@@ -1,19 +1,36 @@
-import { Fragment, useLayoutEffect, useRef, type ReactNode } from 'react';
+import { Fragment, useEffect, useLayoutEffect, useRef, type ReactNode } from 'react';
 import { Separator } from '@/components/ui/separator';
+import type { Word } from '@/lib/mandarin';
+import { defaultWordRankSource, wordFrequencyStore, wordRank } from '@/lib/word-frequency';
+import { useWorkspace } from './workspace';
+import { GridCardPlaceholder } from './section-placeholder';
 import { cardWidth, gridColumnsFor } from './use-footer-fit-columns';
 
-/** Stable presentation groups: association never changes the recorded entry order
- * within either group, nor creates vocabulary identities for unmatched entries. */
-export function partitionLessonCards<T extends { associated: boolean }>(cards: readonly T[]) {
-  return { matched: cards.filter(card => card.associated), unmatched: cards.filter(card => !card.associated) };
+/** Associated cards follow the displayed source rank, with missing ranks last and
+ * stable ties. Unmatched entries retain recorded order and never acquire identities. */
+export function partitionLessonCards<T extends { associated: boolean; rank?: number | null }>(cards: readonly T[]) {
+  const matched = cards.filter(card => card.associated).sort((a, b) => {
+    const left = a.rank ?? Infinity, right = b.rank ?? Infinity;
+    return left === right ? 0 : left < right ? -1 : 1;
+  });
+  return { matched, unmatched: cards.filter(card => !card.associated) };
 }
 
 /** Shared section-local word grid. A full-width divider separates only mixed lists;
  * all cards retain the same fit policy and exact supplied content. */
 export function LessonEntryGrid({ cards, className = 'lesson-grid lesson-vocab-grid pinyin-characters' }: {
-  cards: readonly { key: string; associated: boolean; content: ReactNode }[]; className?: string;
+  cards: readonly { key: string; associated: boolean; word?: Word | null; content: ReactNode }[]; className?: string;
 }) {
-  const { matched, unmatched } = partitionLessonCards(cards);
+  const { preferences, ensureWordFrequency } = useWorkspace();
+  useEffect(() => { ensureWordFrequency?.(); }, [ensureWordFrequency]);
+  const source = defaultWordRankSource(preferences.wordRankSource);
+  // Wait for the lazy frequency handoff rather than flashing the original order.
+  if (!wordFrequencyStore.loaded && cards.some(card => card.associated)) {
+    return <LessonFitGrid className={className}><GridCardPlaceholder/></LessonFitGrid>;
+  }
+  const { matched, unmatched } = partitionLessonCards(cards.map(card => ({
+    ...card, rank: card.word ? wordRank(card.word, source) : null,
+  })));
   return <LessonFitGrid className={className}>
     {matched.map(card => <Fragment key={card.key}>{card.content}</Fragment>)}
     {matched.length > 0 && unmatched.length > 0 && <Separator className="col-span-full"/>}

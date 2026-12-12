@@ -304,10 +304,10 @@ export function LessonPage({ lesson, priority, onPriority }: { lesson: LessonDoc
     if (applied.length) sections.push({ id: 'practice', title: 'Check what you can do', hint: count(applied.length, 'question'), body: <div className="lesson-stack">{applied.map((q, i) => <QuestionCard key={q.id} question={q} index={i + 1}/>)}</div> });
     if (p.review.can_do.length || topic.items.length) sections.push({ id: 'review', title: 'Review', hint: 'What you can do now', body: <>
       {p.review.can_do.length > 0 && <ul className="lesson-objectives">{p.review.can_do.map(x => <li key={x}><LessonText text={x}/></li>)}</ul>}
-      {reviewWords.length > 0 && <><h3 className="lesson-subheading">Words to review</h3><LessonEntryGrid cards={reviewWords.map(item => ({ key: item.id, associated: Boolean(recordFor(item)), content: <WordBankCard item={item} record={recordFor(item)}/> }))}/></>}
+      {reviewWords.length > 0 && <><h3 className="lesson-subheading">Words to review</h3><LessonEntryGrid cards={reviewWords.map(item => ({ key: item.id, associated: Boolean(recordFor(item)), word: recordFor(item), content: <WordBankCard item={item} record={recordFor(item)}/> }))}/></>}
       {topic.items.length > 0 && <RememberedDetails panel="word-bank" className="lesson-details">
         <summary>Word bank ({topic.items.length}) — examples are on each Vocabulary card</summary>
-        <LessonEntryGrid cards={topic.items.map(item => ({ key: item.id, associated: Boolean(recordFor(item)), content: <WordBankCard item={item} record={recordFor(item)}/> }))}/>
+        <LessonEntryGrid cards={topic.items.map(item => ({ key: item.id, associated: Boolean(recordFor(item)), word: recordFor(item), content: <WordBankCard item={item} record={recordFor(item)}/> }))}/>
       </RememberedDetails>}
       {recall.length > 0 && <RememberedDetails panel="recall-quiz" className="lesson-details">
         <summary>Optional word recall quiz ({recall.length}){contract && (() => { const n = recall.filter(q => { const c = targetCheckpoint.get(q.id); return c && progressEntry?.bonus?.includes(c.id); }).length; return n > 0 ? ` · ${n} bonus done` : ''; })()}</summary>
@@ -333,7 +333,7 @@ export function LessonPage({ lesson, priority, onPriority }: { lesson: LessonDoc
     </div> });
     if (topic.related.length) sections.push({ id: 'related', title: 'Related words', hint: count(topic.related.length, 'word'), body: <LessonEntryGrid className="lesson-grid lesson-vocab-grid" cards={topic.related.map(item => {
       const record = recordFor(item);
-      return { key: item.id, associated: Boolean(record), content: <div className="lesson-card lesson-vocab lesson-bank-word"><div className="lesson-bank-top"><HeaderStrut/>{record && <WordIdentityPills word={record}/>}</div><LessonWord hanzi={item.hanzi} pinyin={item.pinyin} meaning={item.meaning_en} record={record} tile inkClass={wordInk(record ?? { hanzi: item.hanzi })}/></div> };
+      return { key: item.id, associated: Boolean(record), word: record, content: <div className="lesson-card lesson-vocab lesson-bank-word"><div className="lesson-bank-top"><HeaderStrut/>{record && <WordIdentityPills word={record}/>}</div><LessonWord hanzi={item.hanzi} pinyin={item.pinyin} meaning={item.meaning_en} record={record} tile inkClass={wordInk(record ?? { hanzi: item.hanzi })}/></div> };
     })}/> });
   }
 
@@ -365,7 +365,7 @@ export function LessonPage({ lesson, priority, onPriority }: { lesson: LessonDoc
     // The final-study importer keeps the source's vocabulary bank independent
     // of library matches, including words with no Vocabulary record.
     if (b.kind === 'review_set' && b.items.length) sections.push({ id: `block-${b.id}`, title: b.id === 'study-vocabulary' ? 'Vocabulary' : 'Key expressions', hint: count(b.items.length, b.id === 'study-vocabulary' ? 'entry' : 'expression'), body: <LessonEntryGrid cards={b.items.map((item, i) => ({
-      key: item.expression_id ?? `${item.hanzi}-${i}`, associated: Boolean(exactLessonWord(items, item.hanzi, item.pinyin)),
+      key: item.expression_id ?? `${item.hanzi}-${i}`, associated: Boolean(exactLessonWord(items, item.hanzi, item.pinyin)), word: exactLessonWord(items, item.hanzi, item.pinyin),
       content: <KeyExpressionCard hanzi={item.hanzi} pinyin={item.pinyin} meaning={item.meaning_en} usageLabel={item.usage_label} usageNote={item.usage_note}/>,
     }))}/> });
   }
@@ -384,7 +384,7 @@ export function LessonPage({ lesson, priority, onPriority }: { lesson: LessonDoc
         <Button size="sm" variant={priority ? 'outline' : 'default'} aria-pressed={!priority} onClick={() => onPriority(undefined)}>All {vocab.length}</Button>
         {levels.map(p => <Button key={p} size="sm" variant={priority === p ? 'default' : 'outline'} aria-pressed={priority === p} onClick={() => onPriority(p)}>Priority {p} · {vocab.filter(v => v.priority === p).length}</Button>)}
       </div>}
-      <LessonEntryGrid cards={shown.map(v => ({ key: v.id, associated: Boolean(exactLessonWord(items, v.hanzi, v.pinyin)), content: <VocabCard item={v}/> }))}/>
+      <LessonEntryGrid cards={shown.map(v => ({ key: v.id, associated: Boolean(exactLessonWord(items, v.hanzi, v.pinyin)), word: exactLessonWord(items, v.hanzi, v.pinyin), content: <VocabCard item={v}/> }))}/>
       {S.vocabulary?.notes && <p className="lesson-note"><LessonText text={S.vocabulary.notes}/></p>}
     </> });
   }
