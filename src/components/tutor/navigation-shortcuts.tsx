@@ -1,4 +1,4 @@
-import { Fragment, type ReactElement } from 'react';
+import { Fragment, type ReactElement, type ReactNode } from 'react';
 import { Keyboard } from 'lucide-react';
 import { HoverCard, HoverCardContent, HoverCardTrigger } from '@/components/ui/hover-card';
 
@@ -8,7 +8,12 @@ import { HoverCard, HoverCardContent, HoverCardTrigger } from '@/components/ui/h
  * Context chooses page or record keys. `enabled={false}` (embedded lists with their own
  * keyboard context) renders the child untouched. Touch never opens it, so phones simply
  * keep the arrows; the key handlers themselves live with each owner and are unaffected. */
-export function NavigationShortcuts({ context, enabled = true, children }: { context: 'pages' | 'records'; enabled?: boolean; children: ReactElement }) {
+export function NavigationShortcuts({ context, enabled = true, lead, children }: {
+  context: 'pages' | 'records'; enabled?: boolean;
+  /** What this particular arrow does (e.g. "Next character: 一"), shown first, above a divider. */
+  lead?: ReactNode;
+  children: ReactElement;
+}) {
   if (!enabled) return children;
   const shortcuts = context === 'pages'
     ? [['← / →', 'Previous / next page'], ['Home / End', 'First / last page']]
@@ -17,6 +22,7 @@ export function NavigationShortcuts({ context, enabled = true, children }: { con
     <HoverCardTrigger asChild>{children}</HoverCardTrigger>
     {/* Wide enough for every description to fit on one line beside its keys. */}
     <HoverCardContent align="center" className="navigation-shortcuts-hint w-80" aria-label="Keyboard shortcuts">
+      {lead && <p className="mb-3 border-b border-border pb-3 text-sm">{lead}</p>}
       <p className="mb-3 flex items-center gap-2 text-sm font-semibold"><Keyboard className="size-4 text-muted-foreground" aria-hidden="true"/>{context === 'pages' ? 'Page navigation' : 'Record navigation'}</p>
       {/* Two-column grid keeps every key label and description in fixed columns,
           so wrapped rows stay vertically aligned instead of drifting apart. */}
