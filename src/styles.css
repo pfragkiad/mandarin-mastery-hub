@@ -7075,9 +7075,11 @@ html:root .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-p
 @container practice-card (min-width: 600px) {
   .practice-embedded .practice-body { display: grid; grid-template-columns: min(calc(50% - 12px), var(--practice-left-max, 520px)) minmax(0, 1fr); grid-template-rows: auto auto auto auto 1fr; column-gap: 24px; grid-template-areas: "card card" "stage guide" "status guide" "controls guide" ". guide"; }
   .practice-embedded .practice-body > .practice-progress-row { grid-area: card; min-width: 0; }
-  .practice-embedded .practice-body > .writer-stage { grid-area: stage; justify-content: flex-start; }
-  .practice-embedded .practice-body > .writer-status { grid-area: status; justify-content: flex-start; text-align: left; }
-  .practice-embedded .practice-body > .writer-controls { grid-area: controls; margin-bottom: 0; }
+  /* Square, status line and Play/Reset share the column's centre line. */
+  .practice-embedded .practice-body > .writer-stage { grid-area: stage; justify-content: center; }
+  .practice-embedded .practice-body > .writer-status { grid-area: status; justify-content: center; text-align: center; }
+  .practice-embedded .practice-body > .writer-controls { grid-area: controls; margin-bottom: 0; justify-content: center; }
+  .practice-embedded .practice-body > .writer-controls .writer-playback { justify-content: center; }
   /* The tiles take the height of the left column and scroll inside it, never stretching it. */
   .practice-embedded .practice-body > .stroke-guide { grid-area: guide; min-width: 0; margin-top: 14px; padding-top: 0; display: flex; flex-direction: column; height: 0; min-height: 100%; }
   .practice-embedded .practice-body > .stroke-guide > .stroke-drawer { flex: 1 1 0; min-height: 0; display: flex; flex-direction: column; }
