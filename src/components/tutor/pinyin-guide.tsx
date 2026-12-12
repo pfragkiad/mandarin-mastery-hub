@@ -64,8 +64,8 @@ function PinyinShell({ mode, children, grouping = 'initials' }: { mode: PinyinMo
         Neutral tones are heard in whole-word recordings · <span lang="zh-CN">{neutralCredits(data).flatMap(line => line.words).join(' ')}</span><br/>
         Syllables and tones · <a href={data.inventorySource.url} target="_blank" rel="noreferrer">CC-CEDICT</a>
       </SourceInfo>}</h1></div>
-      {/* Games only (like the Hanzi games' 记/写); the Sound chart keeps its plain title. */}
-      {mode !== 'chart' && <span className="heading-hanzi">听<span>tīng</span></span>}
+      {/* Decorative title mark: 拼音 on the Sound chart, 听 on the listening games (like 记/写). */}
+      <span className="heading-hanzi" lang="zh-CN" aria-hidden="true">{mode === 'chart' ? <>拼音<span>pīn yīn</span></> : <>听<span>tīng</span></>}</span>
     </div>
     {/* Chart only: the same label/count style the tone pages use, with numbers read
         from the loaded inventory so the line can never drift from the grid below. */}

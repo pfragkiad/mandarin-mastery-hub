@@ -7009,3 +7009,6 @@ html .catalog-detail-forms .idiom-forms .radical-form-choice strong { font-size:
    one-line reading and the corner on one centre. */
 .catalog-detail-top-row > .catalog-detail-state { align-self: flex-start; }
 html:root .catalog-detail-top-row > .catalog-detail-pinyin-row { min-height: 36px; }
+
+/* A heading with both a tag and the decorative hanzi mark keeps them side by side on wide screens. */
+@media (min-width: 851px) { .page-heading.has-heading-mark { grid-template-columns: minmax(0, 1fr) auto auto; } }

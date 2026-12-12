@@ -192,7 +192,7 @@ export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMod
         <a href={`${data.source.repository}/tree/${data.source.commit}`} target="_blank" rel="noreferrer">audio-cmn</a> · each the word card’s own recording, unchanged<br/>
         Syllable chips play the Sound chart’s own recordings; Slower pronunciation (Preferences) slows the same files
       </SourceInfo>}</h1>
-    </div></div>
+    </div>{/* Decorative title mark, as on Glyphs (汉字). */}<span className="heading-hanzi" lang="zh-CN" aria-hidden="true">{mode === 'pairs' ? <>声调<span>shēng diào</span></> : <>变调<span>biàn diào</span></>}</span></div>
     {failed ? <div className="record-gap pinyin-absent"><p>The tone pairs couldn’t load. <Button variant="link" size="sm" onClick={() => setAttempt(a => a + 1)}>Try again</Button></p></div>
       : !data || !row ? <p className="library-note">Loading words…</p>
       : <div className="tone-sounds-layout">
