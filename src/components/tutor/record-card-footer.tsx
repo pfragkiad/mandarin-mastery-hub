@@ -129,21 +129,20 @@ export function CardPracticeActions({ hanzi, practice, onNavigate }: {
 /** Full record cards share Usage, Trace, Recall and optional Web in that order.
  * onDetails opens the exact existing record; small reference/hint cards keep their own arrows.
  * The caller owns bookmark state, and hides the footer bookmark when a top rail/header owns it. */
-export function RecordCardFooter({ metadata, hanzi, bookmarked, onBookmark, practice, comfortable = false, footerRef, internetSearch, hideBookmark = false, hidePractice = false, onDetails }: {
+export function RecordCardFooter({ metadata, hanzi, bookmarked, onBookmark, practice, footerRef, internetSearch, hideBookmark = false, hidePractice = false, onDetails }: {
   internetSearch?: WebSearchSource | undefined;
   metadata: ReactNode;
   hanzi: string;
   bookmarked: boolean;
   onBookmark: () => void;
   practice?: PracticeSearch;
-  comfortable?: boolean;
   footerRef?: RefObject<HTMLDivElement | null>;
   hideBookmark?: boolean;
   /** Listening-only cards retain this footer without offering writing navigation. */
   hidePractice?: boolean;
   onDetails?: () => void;
 }) {
-  return <div className="word-card-bottom" ref={footerRef}><span>{metadata}</span><div className={comfortable ? 'daily-hero-actions card-labelled-actions' : 'word-actions card-footer-actions'}>
+  return <div className="word-card-bottom" ref={footerRef}><span>{metadata}</span><div className="daily-hero-actions card-labelled-actions">
     {onDetails && <CardDetailsAction hanzi={hanzi} onDetails={onDetails}/>}
     {!hidePractice && <CardPracticeActions hanzi={hanzi} practice={practice}/>}
     {internetSearch && <WebSearchAction source={internetSearch} hanzi={hanzi}/>}
@@ -152,7 +151,7 @@ export function RecordCardFooter({ metadata, hanzi, bookmarked, onBookmark, prac
 
 /**
  * Action row of a Glyphs/Vocabulary detail panel: Trace and Recall (the same labelled
- * buttons as Comfortable cards). Saved state belongs to the entry's heading instead.
+ * buttons as grid cards). Saved state belongs to the entry's heading instead.
  * Inputs: the Practice target, the record's hanzi, and an
  * optional `onNavigate` (the panel closes itself before Practice opens).
  * `similar` (glyph details only, when the finder has this exact glyph's recorded

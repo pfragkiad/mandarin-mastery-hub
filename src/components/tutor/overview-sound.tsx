@@ -48,7 +48,7 @@ export function SoundDiscoveryTile({ open = false, onToggle = () => {} }: { open
   // The wide-screen card body joins its Start row's side-fit sync (use-side-fit.ts): when any
   // neighbouring card in the row stacks its text under the boxes, this one stacks too.
   const openRef = useRef<HTMLDivElement>(null);
-  useSideFit(openRef, Boolean(syllable), [syllable?.base, tones.join(''), preferences.libraryView, preferences.font], { rowSync: true });
+  useSideFit(openRef, Boolean(syllable), [syllable?.base, tones.join(''), preferences.font], { rowSync: true });
   const countText = tones.length === 1 ? '1 recorded tone' : `${tones.length} recorded tones`;
   const toneButtons = (className: string) => syllable ? tones.map(t => {
     const id = sound(syllable.base, t).id;
@@ -59,7 +59,6 @@ export function SoundDiscoveryTile({ open = false, onToggle = () => {} }: { open
   // and footer classes as CatalogTile) so it lines up with the five library cards beside it:
   // the syllable sits in a bordered box on the left, "N recorded tones" + speaker over the tone
   // chips on the right, and the Details button in the footer. Phones flatten it to the header row.
-  const comfortable = preferences.libraryView === 'list';
   const header = (
   <div className="discovery-tile-top discovery-card-top">
     <Link to="/pinyin" className="discovery-tile-heading" title="Open the Pinyin sound chart" aria-label="Open the Pinyin sound chart">
@@ -80,7 +79,7 @@ export function SoundDiscoveryTile({ open = false, onToggle = () => {} }: { open
   return (
     <section className={`discovery-tile discovery-sound${open ? ' is-open' : ''}`} aria-label={`Sounds: ${count ?? '…'} recordings`}>
       <div className="library-page discovery-card-host">
-        <div className={`catalog-entry-grid${comfortable ? ' library-list-view' : ''}`}>
+        <div className={`catalog-entry-grid library-list-view`}>
           <article className="word-card catalog-card discovery-sound-card">
             {header}
             {syllable ? <div ref={openRef} className="word-open catalog-entry discovery-sound-open">
@@ -92,9 +91,7 @@ export function SoundDiscoveryTile({ open = false, onToggle = () => {} }: { open
               </span>
               <span className="discovery-sound-tones" role="group" aria-label={`Tones of ${syllable.base}`}>{toneButtons('discovery-sound-tone')}</span>
             </div> : <p className="library-note">{failed ? 'Sounds could not load. Reload the page to try again.' : 'Loading sounds…'}</p>}
-            {syllable && (comfortable
-              ? <div className="word-card-bottom"><span/><div className="daily-hero-actions card-labelled-actions">{details}</div></div>
-              : <div className="word-card-bottom"><span/><div className="word-actions card-footer-actions">{details}</div></div>)}
+            {syllable && <div className="word-card-bottom"><span/><div className="daily-hero-actions card-labelled-actions">{details}</div></div>}
           </article>
         </div>
       </div>

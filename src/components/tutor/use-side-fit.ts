@@ -2,7 +2,7 @@ import { useLayoutEffect, type DependencyList, type RefObject } from 'react';
 import { detailResizeActive, onDetailResizeEnd } from './detail-resize';
 
 /**
- * Side-by-side library card bodies: every Glyphs and Vocabulary card, Compact and Comfortable.
+ * Side-by-side library card bodies: every Glyphs and Vocabulary card.
  *
  * Purpose: CSS lays the card body out with the hanzi box (or the row of form boxes, one row of
  * up to six) on the left and the pinyin+audio line over the translation on its right, which
@@ -287,7 +287,7 @@ function rowKey(card: FitCard): number {
 /** At most this share of the view's own size is taken off pinyin + translation to keep the side layout. */
 export const SIDE_TEXT_MAX_SHRINK = 0.25;
 
-/** Largest whole-pixel step for the pinyin (18px Comfortable → 4, 11px Compact → 1), never below the floor. */
+/** Largest whole-pixel step for the pinyin (18px → 4), never below the floor. */
 export function sideTextMaxStep(basePx: number): number {
   return Math.max(0, Math.min(Math.floor(basePx * SIDE_TEXT_MAX_SHRINK), Math.floor(basePx) - MEANING_FONT_FLOOR));
 }
@@ -338,9 +338,8 @@ function sideLayoutFits(open: HTMLElement): boolean {
     const speaker = open.querySelector<HTMLElement>('.pinyin .tile-speaker');
     if (speaker && speaker.getBoundingClientRect().top >= text.getBoundingClientRect().bottom - 1) return false;
   }
-  // Comfortable keeps each graphical reference value beside its label, stacking the body
-  // when the side column cannot. Compact deliberately wraps at that label/value boundary:
-  // the complete tile + pinyin + speaker moves below the label without stacking the hanzi box.
+  // Library grid cards keep each graphical reference value beside its label, stacking the body
+  // when the side column cannot.
   if (open.closest('.library-list-view')) {
     for (const line of open.querySelectorAll<HTMLElement>('.babelstone-variant-lines .graphical-structural-variant')) {
       const label = line.querySelector<HTMLElement>('.graphical-structural-words');

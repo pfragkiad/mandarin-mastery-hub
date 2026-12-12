@@ -60,7 +60,7 @@ export function useCardTopRowFit(ref: RefObject<HTMLElement | null>, allowRadica
   }, [allowRadicalAbbreviation, ...deps]);
 }
 
-/** One header size below the view's own, then two: the floors are 9px (Compact) / 13px (Comfortable). */
+/** One header size below the view's own, then two: the floor is 13px. */
 export const HEAD_FONT_STEPS = [1, 2] as const;
 
 /** A top-row presentation: abbreviated Radical label or not, plus how many header font steps down. */

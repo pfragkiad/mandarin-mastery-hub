@@ -432,7 +432,7 @@ function componentCardRank(entry: LibraryEntry, forms: string[], includeTraditio
 
 // `revealed` marks a card peeked in a Hide mode; `onDetails` is the only way to open the panel.
 /**
- * One Glyphs grid card (Compact and Comfortable). Inputs: the exact record and its library kind,
+ * One Glyphs grid card. Inputs: the exact record and its library kind,
  * selection state, `onSelect` (card face) and `onDetails` (Details button). `header` (Start's random
  * cards only) replaces the top label row — rank, pills and availability icons — with the caller's
  * own row (section link + shuffle), so Start shows the exact grid card body and footer; the
@@ -499,8 +499,6 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
   // associated glyph, not a radical form: olive identity ink and a "Substitute" pill, no gold stamp.
   const substitute = kind === 'Radicals' && isRadicalSubstitute(entry.kangxiIndex, entry.radicalVariant);
   const radicalTile = !substitute && isRadicalGlyph(entry, kind);
-  // Comfortable (List) cards: labelled Details/Trace/Recall row with the bookmark icon at its right end.
-  const comfortable = preferences.libraryView === 'list';
   // Characters cards also show their recorded traditional forms (Unihan script groups) beside the simplified head;
   // Components cards do the same but only with forms that exist as Components records.
   // Components cards also show their radical-family forms (刀 刂 ⺈, component-families.ts).
@@ -533,7 +531,7 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
   const readingSplit = formMeanings.length <= 1 && !info.component && !fallback && kind !== 'Strokes' ? cardReadingSplit(entry.hanzi, entry.pinyin, entry.meaning) : null;
   const pointerLines = formMeanings.length <= 1 && !info.component && !fallback && kind !== 'Strokes' && kind !== 'Radicals' ? cardMeaningPointers(entry.hanzi, entry.pinyin, entry.meaning) : null;
   const meaningText = readingSplit ? <InlineReadingMeanings items={readingSplit} pointerLines={pointerLines}/> : pointerLines ? <>{pointerLines.map((line, index) => <Fragment key={index}>{index > 0 && ' / '}<PointedParts parts={line} plain/></Fragment>)}</> : formMeanings.length > 1 ? <>{formMeanings.map((item, index) => <Fragment key={item.text}>{index > 0 && ' / '}<span className={item.traditional ? 'traditional-character' : undefined}><MeaningText text={item.text}/></span></Fragment>)}</> : <MeaningText text={tileMeaning}/>;
-  // Every card body (Compact and Comfortable) first tries the side layout: the form boxes in one row
+  // Every card body first tries the side layout: the form boxes in one row
   // on the left, pinyin+audio over the translation on the right. useSideFit marks it data-stacked
   // when the boxes, the one-line pinyin or the two-line translation would be cut there, and CSS then
   // stacks boxes / pinyin+audio / translation (styles.css "Library card body"). Same rules as the
@@ -545,16 +543,16 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
   const plainMeaning = !readingSplit && !pointerLines && formMeanings.length <= 1;
   const trimmedMeaning = useSenseTrim(tileRef, plainMeaning ? tileMeaning : '');
   const cardMeaningText = plainMeaning ? <MeaningText text={trimmedMeaning}/> : meaningText;
-  useSideFit(tileRef, true, [tileMeaning, displayedForms.length, preferences.libraryView, preferences.font, preferences.pinyin, preferences.meaning, preferences.includeTraditional], { shrinkText: true, rowSync: true });
+  useSideFit(tileRef, true, [tileMeaning, displayedForms.length, preferences.font, preferences.pinyin, preferences.meaning, preferences.includeTraditional], { shrinkText: true, rowSync: true });
   // A row too narrow for its labels gets two attempts before it drops one onto a second line:
   // first the gold Radical pill's abbreviated "Rad. #N", then a smaller header font
   // (use-card-top-row-fit.ts).
   const rowRef = useRef<HTMLSpanElement>(null);
   const footerRef = useRef<HTMLDivElement>(null);
-  useCardTopRowFit(rowRef, entry.kangxiIndex !== undefined || (componentRadical.length === 1 && Boolean(componentRadical[0])), [entry.id, entry.kangxiIndex, componentRadical.length, displayedForms.length, preferences.libraryView, preferences.font, preferences.pinyin, preferences.meaning, preferences.includeTraditional, preferences.cardReveal, revealed]);
+  useCardTopRowFit(rowRef, entry.kangxiIndex !== undefined || (componentRadical.length === 1 && Boolean(componentRadical[0])), [entry.id, entry.kangxiIndex, componentRadical.length, displayedForms.length, preferences.font, preferences.pinyin, preferences.meaning, preferences.includeTraditional, preferences.cardReveal, revealed]);
   // The button row gets its own, independent attempt: a smaller button font before Recall and
   // the bookmark drop to a second line.
-  useCardFooterFit(footerRef, [entry.id, entry.hanzi, Boolean(onDetails), comfortable, preferences.libraryView, preferences.font, preferences.pinyin, preferences.meaning]);
+  useCardFooterFit(footerRef, [entry.id, entry.hanzi, Boolean(onDetails), preferences.font, preferences.pinyin, preferences.meaning]);
   const hanziHidden = !revealed && !revealToFaceView(preferences.cardReveal).hanzi;
   // Grid Glyph quick cards (gridHints, provider around the results): a form drawn as itself is a
   // quick-card target (not a tab stop inside the card button); a stand-in drawing (⺴ shown as 冗)
@@ -606,7 +604,7 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
     <Tooltip open={clipped && engaged}><TooltipTrigger asChild>{tile}</TooltipTrigger>
     {clipped && !hideMeaning && <TooltipContent side={side} className="tile-tooltip"><span className="tile-tooltip-head">{!hideHanzi && <strong lang="zh-CN">{entry.hanzi}</strong>}{hidePinyin ? null : hasPinyin ? <span className="pinyin">{fallback ? fallback.pinyin : info.componentName ? `Name · ${info.reading}` : info.reading}</span> : <span className="tile-absent">{info.component ? 'name not recorded' : 'no pinyin'}</span>}</span><p className="tile-tooltip-meaning">{tileMeaning ? meaningText : <MeaningText text="No English meaning recorded in this source."/>}</p>{entry.script === 'Traditional' && <small className="traditional-label">Traditional</small>}</TooltipContent>}
   </Tooltip>
-    <RecordCardFooter internetSearch={kind === 'Characters' && preferences.cardExamplesLinks === true ? externalExampleSources(entry.hanzi)[0] : undefined} footerRef={footerRef} practice={kind === 'Strokes' ? { stroke: entry.hanzi } : { character: entry.hanzi, ...(entry.radicalVariant ? { family: entry.kangxiIndex, variant: entry.radicalVariant } : {}) }} metadata={metadata} hanzi={entry.hanzi} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)} comfortable={comfortable} hideBookmark hidePractice={kind === 'Strokes' && !strokeWritable(entry.hanzi)} onDetails={onDetails ? () => onDetails(entry.id) : () => onSelect(entry.id)}/>
+    <RecordCardFooter internetSearch={kind === 'Characters' && preferences.cardExamplesLinks === true ? externalExampleSources(entry.hanzi)[0] : undefined} footerRef={footerRef} practice={kind === 'Strokes' ? { stroke: entry.hanzi } : { character: entry.hanzi, ...(entry.radicalVariant ? { family: entry.kangxiIndex, variant: entry.radicalVariant } : {}) }} metadata={metadata} hanzi={entry.hanzi} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)} hideBookmark hidePractice={kind === 'Strokes' && !strokeWritable(entry.hanzi)} onDetails={onDetails ? () => onDetails(entry.id) : () => onSelect(entry.id)}/>
     {hasSideRail && <CardSideRail hanzi={entry.hanzi} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)} indicators={railIndicators}/>}
     {audioError && <p className="catalog-card-audio-error" role="status">{audioError}</p>}
   </article>;
@@ -743,7 +741,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   // Fewer cards per row rather than wrapped Details/Trace/Recall buttons (use-footer-fit-columns.ts).
   const gridRef = useRef<HTMLDivElement>(null);
   // The returned callback goes on the grid's ref, so the column rule follows the mounted grid.
-  const gridFit = useFooterFitColumns(gridRef, [preferences.libraryView, preferences.font, preferences.cardReveal, kind, catalogReady]);
+  const gridFit = useFooterFitColumns(gridRef, [preferences.font, preferences.cardReveal, kind, catalogReady]);
   // Hide modes: a click toggles the card's peek (reveal, then click again to hide);
   // reset on tab/page/filter change.
   const peek = useCardPeek(preferences.cardReveal, `${kind}|${paged.current}|${filtered.length}|${savedOnly}|${JSON.stringify(appliedFilters)}|${sort}|${seed}|${rankSource}`, preferences.rememberCardReveals);
@@ -908,7 +906,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
           </>}</DraftFilterForm>
           <div className="catalog-workspace"><section className="catalog-results" aria-label="Graphical components results" aria-busy={!babelStone.loaded}>
             {graphicalItems.length > 0 && <CatalogPagination top innerRef={topPaginationRef} {...graphicalPaginationProps}/>}
-            <div className={`catalog-entry-grid graphical-entry-grid ${preferences.libraryView === 'list' ? 'library-list-view' : ''}${babelStone.loaded ? '' : ' is-loading'}`}>
+            <div className={`catalog-entry-grid graphical-entry-grid library-list-view${babelStone.loaded ? '' : ' is-loading'}`}>
               {!babelStone.loaded && <GridCardPlaceholder/>}
               {graphicalPaged.entries.map(item => <BabelStoneCard key={item.detailId} item={item} selected={selectedGraphicalId === item.detailId} charMap={charByHanzi} onDetails={id => set({ id, page: graphicalPaged.current })} />)}
             </div>
@@ -926,7 +924,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
           <PinyinSearchInput value={draft.q} onChange={q => patch({ q })} py={draft.py} onPyChange={py => patch({ py })} ariaLabel="Search character library" placeholder="Search Chinese, pinyin or English…"/>
         </>}</DraftFilterForm>
         <LibraryTools sort={sortControl} flashcards={k !== 'Strokes' ? { category: `Ref:${k.slice(0, -1)}`, ...(savedOnly ? { saved: true } : {}) } : undefined} drawing={k !== 'Strokes' ? { kind: k, ...(savedOnly ? { saved: true } : {}) } : undefined}/>
-        <div className={`catalog-workspace ${cardRevealClass(preferences.cardReveal)}`}>{/* Grid character hints (own `gridHints` switch, apart from lessons and detail cards, which sit outside this provider; disabled on Strokes). */}<LessonHintsProvider enabled={k !== 'Strokes' && preferences.gridHints === true} backLabel={k}><section className="catalog-results" aria-label={`${k} results`} aria-busy={!catalogReady}>{filtered.length > 0 && <StickyPagination key={`sticky-${k}`} label={stickyLabel} current={paged.current} pages={paged.pages} onPageChange={setPage} watchRef={topPaginationRef}/>}{filtered.length > 0 && <CatalogPagination top innerRef={topPaginationRef} {...paginationProps} totalExtra={traditionalTotalExtra} mobileAction={sort === 'random' ? <ReshuffleButton onReshuffle={reshuffle}/> : undefined} />}<DetailLoading loading={sortLoading} variant="grid" gridClassName={`catalog-entry-grid ${preferences.libraryView === 'list' ? 'library-list-view' : ''}`}><div ref={gridFit} onClickCapture={capturePractice} className={`catalog-entry-grid ${preferences.libraryView === 'list' ? 'library-list-view' : ''}${catalogReady ? '' : ' is-loading'}`}>{!catalogReady && <GridCardPlaceholder/>}{paged.entries.map(entry => <MemoCatalogTile key={entry.id} entry={entry} kind={k} selected={selectedBookmarkId === entry.id} onSelect={selectTile} revealed={peek.revealed.has(entry.id)} onDetails={setSelectedId} rankSource={rankSource}/>)}</div></DetailLoading>{!filtered.length && catalogReady && <div className="empty-state"><Search/><h3>No matching records.</h3><Button variant="outline" onClick={clearFilters}>Clear filters</Button></div>}
+        <div className={`catalog-workspace ${cardRevealClass(preferences.cardReveal)}`}>{/* Grid character hints (own `gridHints` switch, apart from lessons and detail cards, which sit outside this provider; disabled on Strokes). */}<LessonHintsProvider enabled={k !== 'Strokes' && preferences.gridHints === true} backLabel={k}><section className="catalog-results" aria-label={`${k} results`} aria-busy={!catalogReady}>{filtered.length > 0 && <StickyPagination key={`sticky-${k}`} label={stickyLabel} current={paged.current} pages={paged.pages} onPageChange={setPage} watchRef={topPaginationRef}/>}{filtered.length > 0 && <CatalogPagination top innerRef={topPaginationRef} {...paginationProps} totalExtra={traditionalTotalExtra} mobileAction={sort === 'random' ? <ReshuffleButton onReshuffle={reshuffle}/> : undefined} />}<DetailLoading loading={sortLoading} variant="grid" gridClassName={`catalog-entry-grid library-list-view`}><div ref={gridFit} onClickCapture={capturePractice} className={`catalog-entry-grid library-list-view${catalogReady ? '' : ' is-loading'}`}>{!catalogReady && <GridCardPlaceholder/>}{paged.entries.map(entry => <MemoCatalogTile key={entry.id} entry={entry} kind={k} selected={selectedBookmarkId === entry.id} onSelect={selectTile} revealed={peek.revealed.has(entry.id)} onDetails={setSelectedId} rankSource={rankSource}/>)}</div></DetailLoading>{!filtered.length && catalogReady && <div className="empty-state"><Search/><h3>No matching records.</h3><Button variant="outline" onClick={clearFilters}>Clear filters</Button></div>}
           <CatalogPagination {...paginationProps} />
         </section></LessonHintsProvider></div>
         </>}

@@ -63,7 +63,6 @@ export function TonePairDiscoveryTile({ open = false, onToggle = () => {} }: { o
   const openRecord = () => { if (search) { rememberStart(); void navigate({ to: '/pinyin/tone-pairs', search }); } };
   const shuffle = () => { if (bank) setSelected(randomDiscoveryPair(bank, row?.pair)); };
   const label = row ? pairLabel(row.pair) : '';
-  const comfortable = preferences.libraryView === 'list';
   const note = failed ? 'Tone pairs could not load. Reload the page to try again.' : bank && !count ? 'No recorded tone pairs are available.' : 'Loading tone pairs…';
   const bookmark = word && <Button variant="ghost" size="icon" className="card-bookmark-action card-rail-bookmark discovery-record-bookmark" title={bookmarkHint(saved.includes(word.id))} aria-label={bookmarkLabel(saved.includes(word.id), word.hanzi)} aria-pressed={saved.includes(word.id)} onClick={() => toggleSaved(word.id)}><Bookmark aria-hidden="true" className={saved.includes(word.id) ? 'bookmark-saved' : ''}/></Button>;
   const header = <div className="discovery-tile-top discovery-card-top">
@@ -78,7 +77,7 @@ export function TonePairDiscoveryTile({ open = false, onToggle = () => {} }: { o
   </div>;
 
   return <section className={`discovery-tile discovery-tone-pair${open ? ' is-open' : ''}`} aria-label="Random tone pair">
-    <LessonHintsProvider enabled backLabel="Start"><div className="library-page discovery-card-host"><div className={`word-grid vocab-grid vocab-word-grid${comfortable ? ' list-view library-list-view' : ''}`}>
+    <LessonHintsProvider enabled backLabel="Start"><div className="library-page discovery-card-host"><div className={`word-grid vocab-grid vocab-word-grid list-view library-list-view`}>
       {word ? <WordCard word={word} hidePractice hideInternetSearch open={false} onOpenChange={next => { if (next) openRecord(); }} onDetails={openRecord} header={header}/>
         : <article className="word-card discovery-card-loading">{header}<p className="library-note">{note}</p></article>}
     </div></div></LessonHintsProvider>

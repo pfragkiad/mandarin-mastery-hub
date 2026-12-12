@@ -1,5 +1,5 @@
 /**
- * Line layout for a phrase headword inside its bordered hanzi box (Compact and Comfortable).
+ * Line layout for a phrase headword inside its bordered hanzi box.
  *
  * Rules (agreed with the user):
  * - At most 12 glyph slots per line; punctuation counts as a slot (it is full-width).

@@ -57,7 +57,7 @@ export function useCardFooterFit(ref: RefObject<HTMLElement | null>, deps: Depen
   }, deps);
 }
 
-/** One footer size below the view's own, then two: the floors are 9px (Compact) / 13px (Comfortable). */
+/** One footer size below the view's own, then two: the floor is 13px. */
 export const FOOT_FONT_STEPS = [1, 2] as const;
 
 /**

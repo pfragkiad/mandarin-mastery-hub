@@ -211,7 +211,6 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
   // reroll/Save controls on the right instead of the rank/pill row. Phones (≤700px)
   // flatten the card to just this row and show .discovery-tile-body as the open row's detail
   // (styles.css "Start random rows").
-  const comfortable = preferences.libraryView === 'list';
   const openRecord = () => {
     if (!record) return;
     rememberStartDetails();
@@ -241,11 +240,11 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
           library/lesson switches; their existing hint targets keep clicks in place. */}
       <LessonHintsProvider enabled backLabel="Start">
       <div className="library-page discovery-card-host">
-        {word ? <div className={`word-grid vocab-grid vocab-${category}-grid${comfortable ? ' list-view library-list-view' : ''}`}>
+        {word ? <div className={`word-grid vocab-grid vocab-${category}-grid list-view library-list-view`}>
           <WordCard word={word} open={false} onOpenChange={next => { if (next) openRecord(); }} onDetails={openRecord} header={header}/>
-        </div> : entry ? <div className={`catalog-entry-grid${comfortable ? ' library-list-view' : ''}`}>
+        </div> : entry ? <div className={`catalog-entry-grid library-list-view`}>
           <CatalogTile entry={entry} kind={category as LibraryKind} selected={false} onSelect={openRecord} onDetails={openRecord} header={header}/>
-        </div> : <div className={`catalog-entry-grid${comfortable ? ' library-list-view' : ''}`}>
+        </div> : <div className={`catalog-entry-grid library-list-view`}>
           <article className="word-card discovery-card-loading">{header}<p className="library-note">Loading {meta.label.toLowerCase()}…</p></article>
         </div>}
       </div>

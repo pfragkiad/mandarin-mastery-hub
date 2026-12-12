@@ -30,7 +30,7 @@ export type SectionLink = { id: string; title: string; done: number; total: numb
 export type ProgressNumbers = { done: number; total: number; fraction: number; state: 'not-started' | 'in-progress' | 'done' };
 
 /** Hanzi / Pinyin / EN as one row of on/off toggles ("on" = shown) — the shared FaceToggles in
- *  the grids' toolbar look (owner: same style as the grid in Compact and Comfortable). */
+ *  the grids' toolbar look (owner: same style as the grid). */
 export function StudyToggles({ view, onChange }: { view: StudyView; onChange: (next: StudyView) => void }) {
   return <FaceToggles view={view} onChange={onChange} label="Show in the lesson" size="toolbar"/>;
 }

@@ -26,7 +26,7 @@ function value(needle: string, property: string): string | null {
 const STRIP = '.glyph-usage-example .example-card-meta > .detail-arrow-link.small-card-target {';
 const CARD = ".glyph-usage-example:has(> .example-card-meta > .small-card-target) {";
 const GLYPH = '.glyph-parent-card .example-card-meta > .small-card-target svg {';
-const GLYPH_COMFORTABLE = "[data-display-size='comfortable'] :is(.detail-sheet, .pinyin-characters) .glyph-parent-card .example-card-meta > .small-card-target svg {";
+const GLYPH_COMFORTABLE = ":root :is(.detail-sheet, .pinyin-characters) .glyph-parent-card .example-card-meta > .small-card-target svg {";
 
 describe('small grid card chevron hit strip', () => {
   it('covers the whole card height, pinned to the right edge', () => {

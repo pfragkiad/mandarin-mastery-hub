@@ -34,7 +34,7 @@ it('shared writing actions retain an exact stroke target rather than substitutin
 });
 it('full cards open their exact detail through the primary action and keep practice destinations', () => {
   const open = vi.fn();
-  render(<RecordCardFooter metadata="" hanzi="好" bookmarked={false} onBookmark={vi.fn()} comfortable hideBookmark onDetails={open}/>);
+  render(<RecordCardFooter metadata="" hanzi="好" bookmarked={false} onBookmark={vi.fn()} hideBookmark onDetails={open}/>);
   expect(screen.getByRole('link', { name: 'Trace 好' }).getAttribute('href')).toBe('/strokes?character=%E5%A5%BD&mode=trace');
   expect(screen.getByRole('link', { name: 'Recall 好' }).getAttribute('href')).toBe('/strokes?character=%E5%A5%BD&mode=recall');
   screen.getByRole('button', { name: 'Open usage for 好' }).click();

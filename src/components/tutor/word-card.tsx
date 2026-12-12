@@ -264,14 +264,12 @@ export function WordCard({ word, list = false, initiallyOpen = false, open: cont
   const activeWordSource = rankSource ?? defaultWordRankSource(preferences.wordRankSource);
   const bookmarked = saved.includes(word.id);
   const listen = async () => { await playPronunciation(request, preferences.slow); };
-  // Word and phrase cards use the same top-row labels in Compact and Comfortable;
+  // Word and phrase cards use the same top-row labels;
   // only the Comfortable class changes the layout around them.
   const headword = vocabularyKind(word) === 'word';
   const singleGlyph = Array.from(word.hanzi.replace(/\s/g, '')).length === 1;
   const isPhrase = vocabularyKind(word) === 'phrase' || vocabularyKind(word) === 'idiom';
-  const comfortableWord = preferences.libraryView === 'list' && (headword || isPhrase);
-  // Every Comfortable card (words, phrases, session additions) uses the labelled action row, bookmark icon at its right end.
-  const comfortableView = preferences.libraryView === 'list';
+  const comfortableWord = headword || isPhrase;
   // Compact phrases share the exact Words/Comfortable top row (type, merged HSK pill, sentence
   // icon) and hide the footer type, so the labels sit in the same place in every view.
   const wordStyleTop = headword || isPhrase;
@@ -303,7 +301,7 @@ export function WordCard({ word, list = false, initiallyOpen = false, open: cont
   // (inherited from the parent word) when there is one, otherwise the parent topic. A phrase
   // with neither keeps its type text, so the row is never left without a label.
   const phraseTopicLabel = vocabularyKind(word) === 'phrase' ? primarySubtopicLabel(word) ?? word.collection : '';
-  // Every Words/Phrases card (Compact and Comfortable) puts pinyin+audio and the translation beside
+  // Every Words/Phrases card puts pinyin+audio and the translation beside
   // the hanzi box when both fit uncut; otherwise useSideFit marks the body data-stacked and CSS
   // stacks box / pinyin+audio / translation, as on glyph cards.
   const bodyRef = useRef<HTMLButtonElement>(null);
@@ -312,7 +310,7 @@ export function WordCard({ word, list = false, initiallyOpen = false, open: cont
   // A translation that overflows the card's line limit (two lines clamped in the Compact grid,
   // three in Comfortable) drops its last semicolon senses on the card only; the first always stays.
   const cardMeaning = useSenseTrim(bodyRef, word.meaning);
-  useSideFit(bodyRef, true, [word.hanzi, idiomTraditional, word.pinyin, word.meaning, preferences.pinyin, preferences.meaning, preferences.font, preferences.libraryView], { shrinkText: true, rowSync: true });
+  useSideFit(bodyRef, true, [word.hanzi, idiomTraditional, word.pinyin, word.meaning, preferences.pinyin, preferences.meaning, preferences.font], { shrinkText: true, rowSync: true });
   // The HSK, Radical, Traditional and phrase-style pills come from WordIdentityPills, shared with the detail card.
   // One-character words that are sourced radicals (八, 门) share their Characters card's gold
   // ink and Radical #N pill (card-ink.ts wordInk/wordRadicalNumber, the one central rule).
@@ -323,16 +321,16 @@ export function WordCard({ word, list = false, initiallyOpen = false, open: cont
   // step; the rest use the font steps alone.
   const rowRef = useRef<HTMLSpanElement>(null);
   const footerRef = useRef<HTMLDivElement>(null);
-  useCardTopRowFit(rowRef, radicalNumber !== undefined, [word.id, word.type, idiomTopicLabel, phraseTopicLabel, word.hskId, hskLevel, word.script, wordStyleTop, preferences.libraryView, preferences.font, preferences.pinyin, preferences.meaning, wordFrequencyVersion, activeWordSource]);
+  useCardTopRowFit(rowRef, radicalNumber !== undefined, [word.id, word.type, idiomTopicLabel, phraseTopicLabel, word.hskId, hskLevel, word.script, wordStyleTop, preferences.font, preferences.pinyin, preferences.meaning, wordFrequencyVersion, activeWordSource]);
   // The button row gets its own, independent attempt: a smaller button font before Recall and
   // the bookmark drop to a second line.
-  useCardFooterFit(footerRef, [word.id, word.type, word.hskId, hskLevel, word.script, wordStyleTop, comfortableView, preferences.libraryView, preferences.font, preferences.pinyin, preferences.meaning]);
+  useCardFooterFit(footerRef, [word.id, word.type, word.hskId, hskLevel, word.script, wordStyleTop, preferences.font, preferences.pinyin, preferences.meaning]);
   const hasSideRail = header === undefined;
   const railIndicators = wordStyleTop && (word.sentence || hasLessons)
     ? <>{hasLessons && <WordLessonIndicator word={word}/>}{word.sentence && <span title="In a phrase available"><Quote className="catalog-source-icon" aria-label="In a phrase available"/></span>}</>
     : null;
   return <><article data-entry-id={word.id} className={`word-card ${hasSideRail ? 'has-side-rail' : ''} ${wordStyleTop ? 'headword-card' : ''} ${comfortableWord ? 'comfortable-word-card' : ''} ${list ? 'word-list-item' : ''} ${ink ? `${ink} card-ink` : ''} ${open ? 'is-selected' : ''} ${revealed ? 'is-revealed' : ''}`} onDoubleClick={event => { if (onDetails && isPlainCardDoubleClick(preferences.cardReveal, event.target)) onDetails(); }}>
-    {/* Word cards (Compact and Comfortable): the top row shows the HSK/identity pills on the left;
+    {/* Word cards: the top row shows the HSK/identity pills on the left;
         lesson/sentence indicators sit in the right side rail above the bookmark. */}
     {header !== undefined ? header : <div className="word-card-top"><span className="word-level-wrap" ref={rowRef}>{levelLabel && <span className="word-level">{levelLabel}</span>}{phraseTopicLabel && <CardTopMeta lead={!levelLabel}><span className="card-top-pos">{phraseTopicLabel}</span></CardTopMeta>}<WordIdentityPills word={word}/>{headword && wordFrequencyStore.loaded && <UsageLabel rank={wordRank(word, activeWordSource)} source={activeWordSource} subject={word.hanzi} rankings={WORD_RANK_SOURCES.map(source => ({ label: source.label, rank: wordRank(word, source.id) }))} note="All meanings and readings of this written word are counted together." compact/>}{vocabularyKind(word) === 'idiom' && idiomTopicLabel && <CardTopMeta><span className="card-top-pos">{idiomTopicLabel}</span></CardTopMeta>}</span></div>}
     <Button ref={bodyRef} variant="ghost" className="word-open" onClick={() => setOpen(true)} aria-label={`Study ${word.hanzi}`}><span className="word-character">{preferences.pinyin && <span className="pinyin"><span className="pinyin-text">{pairing.pinyinText ?? word.pinyin}</span><TileSpeaker available={audioAvailable} hasRecording={hasRecording} label={`Listen to ${word.hanzi}`} unavailableLabel={`No audio available for ${word.hanzi}`} title={`Listen · ${source}`} onActivate={() => { void listen(); }}/>{/* Single-character words read exactly like their glyph, so they get the same
@@ -341,7 +339,7 @@ export function WordCard({ word, list = false, initiallyOpen = false, open: cont
     {singleGlyph && preferences.soundChartLinks !== false && <SoundChartLink reading={word.pinyin} from={word.hanzi} variant="tile"/>}{!singleGlyph && headword && preferences.soundChartLinks !== false && <TonePairLink word={word} variant="tile"/>}</span>}{isPhrase ? <span lang="zh-CN" className="word-hanzi-tile phrase-hanzi-tile" style={{ '--tile-per-line': phraseLongest } as CSSProperties}>{phraseLines.map((line, index) => <span key={index} className="word-hanzi-line">{pairing.paired || hintsOn ? Array.from(line).map((ch, i) => cardGlyph(ch, lineStarts[index]! + i)) : line}</span>)}<CopyHanzi text={word.hanzi}/></span> : idiomTraditional ? <span className="tile-hanzi-row word-hanzi-forms"><span lang="zh-CN" className={`word-hanzi-tile${tileFit.lines === 2 ? ' is-two-line' : ''}`} style={tileFit.style}>{(() => { const g = (text: string, start: number) => pairing.paired || hintsOn ? Array.from(text).map((ch, i) => cardGlyph(ch, start + i)) : text; return tileFit.lines === 2 ? <><span className="word-hanzi-line">{g(tileFit.parts[0]!, 0)}</span><span className="word-hanzi-line">{g(tileFit.parts[1]!, Array.from(tileFit.parts[0]!).length)}</span></> : g(word.hanzi, 0); })()}<CopyHanzi text={word.hanzi}/></span><span lang="zh-Hant" className={`word-hanzi-tile traditional-character tile-stamp-traditional${tileFit.lines === 2 ? ' is-two-line' : ''}`} style={tileFit.style} title="Traditional form">{(() => { const tradFit = wordTileFit(idiomTraditional); const g = (text: string, start: number) => pairing.paired || hintsOn ? Array.from(text).map((ch, i) => cardGlyph(ch, start + i)) : text; return tradFit.lines === 2 ? <><span className="word-hanzi-line">{g(tradFit.parts[0]!, 0)}</span><span className="word-hanzi-line">{g(tradFit.parts[1]!, Array.from(tradFit.parts[0]!).length)}</span></> : g(idiomTraditional, 0); })()}<CopyHanzi text={idiomTraditional}/></span></span> : <span lang="zh-CN" className={`word-hanzi-tile${tileFit.lines === 2 ? ' is-two-line' : ''}`} style={tileFit.style}>{(() => { const g = (text: string, start: number) => pairing.paired || hintsOn ? Array.from(text).map((ch, i) => cardGlyph(ch, start + i)) : text; return tileFit.lines === 2 ? <><span className="word-hanzi-line">{g(tileFit.parts[0]!, 0)}</span><span className="word-hanzi-line">{g(tileFit.parts[1]!, Array.from(tileFit.parts[0]!).length)}</span></> : g(word.hanzi, 0); })()}<CopyHanzi text={word.hanzi}/></span>}</span>{preferences.meaning && <span className="word-meaning" title={word.meaning}><MeaningText text={cardMeaning}/></span>}</Button>
     {/* Phrases and idioms carry no type in the footer: their "Example Phrase" label adds nothing
         and the row's width belongs to the actions; ordinary words keep their part of speech. */}
-    <RecordCardFooter internetSearch={!hideInternetSearch && !isPhrase && preferences.cardExamplesLinks === true ? externalExampleSources(word.hanzi)[0] : undefined} footerRef={footerRef} metadata={isPhrase ? '' : word.type} hanzi={word.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(word.id)} comfortable={comfortableView} hideBookmark hidePractice={hidePractice} onDetails={onDetails ?? (() => setOpen(true))}/>
+    <RecordCardFooter internetSearch={!hideInternetSearch && !isPhrase && preferences.cardExamplesLinks === true ? externalExampleSources(word.hanzi)[0] : undefined} footerRef={footerRef} metadata={isPhrase ? '' : word.type} hanzi={word.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(word.id)} hideBookmark hidePractice={hidePractice} onDetails={onDetails ?? (() => setOpen(true))}/>
     {hasSideRail && <CardSideRail hanzi={word.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(word.id)} indicators={railIndicators}/>}
   </article></>;
 }

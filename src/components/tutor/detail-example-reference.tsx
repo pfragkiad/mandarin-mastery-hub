@@ -102,7 +102,7 @@ export function fitDetailExample(el: HTMLElement): boolean {
 export function DetailExampleReference({ children, className = '' }: { children: ReactNode; className?: string }) {
   const ref = useRef<HTMLDivElement>(null);
   const { preferences } = useWorkspace();
-  useSideFit(ref, true, [children, preferences.pinyin, preferences.meaning, preferences.font, preferences.libraryView], {
+  useSideFit(ref, true, [children, preferences.pinyin, preferences.meaning, preferences.font], {
     rowSync: true, fit: fitDetailExample,
   });
   return <div ref={ref} className={`glyph-usage-reference detail-example-reference ${className}`}>{children}</div>;

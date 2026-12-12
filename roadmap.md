@@ -967,3 +967,4 @@
 - [x] Preferences: License information behind a button that opens a scrollable popup form
 - [x] License information: Jun Da row says the restriction once (no repeated commercial-permission sentence)
 - [x] License information: links go to a source's main or license page, never a data file/download
+- [x] Retire Compact: one display size, no size switch in header or Preferences, Compact-only styles and code removed

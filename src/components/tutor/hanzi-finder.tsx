@@ -161,10 +161,7 @@ function useFinderLayout(canvasSize: number) {
     const ro = new ResizeObserver(() => measure.current());
     if (layoutRef.current) ro.observe(layoutRef.current);
     if (boardRef.current) ro.observe(boardRef.current);
-    // A density change alters the required tile width without changing the container.
-    const density = new MutationObserver(() => measure.current());
-    density.observe(document.documentElement, { attributes: true, attributeFilter: ['data-display-size'] });
-    return () => { ro.disconnect(); density.disconnect(); };
+    return () => ro.disconnect();
   }, []);
   useEffect(() => { measure.current(); });
   return { layoutRef, boardRef, sideRef, resizing, ...state };

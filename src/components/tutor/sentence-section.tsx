@@ -70,9 +70,9 @@ export function useSentenceSectionLayout(recordKey: string, content: unknown) {
     const stopResizeEnd = onDetailResizeEnd(section, remeasureAll);
     const mutations = new MutationObserver(() => measure(false));
     mutations.observe(section, { childList: true, subtree: true, characterData: true });
-    // Display size and character style change without necessarily resizing the section.
+    // Character style changes without necessarily resizing the section.
     const preferences = new MutationObserver(remeasureAll);
-    preferences.observe(document.documentElement, { attributes: true, attributeFilter: ['data-display-size', 'data-character-style'] });
+    preferences.observe(document.documentElement, { attributes: true, attributeFilter: ['data-character-style'] });
     void document.fonts?.ready.then(remeasureAll);
     document.fonts?.addEventListener('loadingdone', remeasureAll);
     return () => {
