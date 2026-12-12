@@ -4,6 +4,8 @@ import { ExpertPracticeIcon, PracticeIcon } from './practice-icons';
 import { useRailHanziTop } from './use-rail-hanzi-top';
 import { Link } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
+import type { LibraryKind } from '@/lib/character-library';
+import type { ExampleTab } from '@/lib/detail-example-tabs';
 import type { PracticeMode } from '@/lib/practice-mode';
 import type { ReactElement, ReactNode, RefObject, SyntheticEvent } from 'react';
 
@@ -72,8 +74,21 @@ export function DetailBookmark({ hanzi, bookmarked, onBookmark }: { hanzi: strin
   return <Button variant="ghost" size="icon" className="card-bookmark-action detail-bookmark-action" title={bookmarkHint(bookmarked)} aria-label={bookmarkLabel(bookmarked, hanzi)} aria-pressed={bookmarked} onClick={onBookmark}><Bookmark aria-hidden="true" className={bookmarked ? 'bookmark-saved' : ''}/></Button>;
 }
 
-/** State-only right rail: bookmark at the top and exact-source indicators aligned
- * with the Hanzi. Navigation belongs to the full-width footer, not this rail. */
+export type CardSourceDestination = ({ to: '/vocabulary'; word: string; tab: 'word' | 'phrase' | 'idiom' } | { to: '/characters'; id: string; tab: LibraryKind; variant?: string }) & { examples?: ExampleTab; card?: 'decomposition' | 'etymology' };
+
+/** Source buttons open the exact card on its corresponding section. Keep the current
+ * library filters/page, but discard the previous card's writing mode and selection. */
+export function CardSourceAction({ destination, label, children }: { destination: CardSourceDestination; label: string; children: ReactNode }) {
+  const { examples, card } = destination;
+  const section = { ...(examples ? { examples } : {}), ...(card ? { card } : {}) };
+  return <Button asChild variant="ghost" size="icon" className="card-source-action" title={label} aria-label={label}>
+    {destination.to === '/vocabulary'
+      ? <Link from="/vocabulary" to="/vocabulary" resetScroll={false} search={previous => { const { word: _word, show: _show, card: _card, mode: _mode, focus: _focus, examples: _examples, ...rest } = previous; return { ...rest, word: destination.word, tab: destination.tab, ...section }; }}>{children}</Link>
+      : <Link from="/characters" to="/characters" resetScroll={false} search={previous => { const { id: _id, character: _character, variant: _variant, card: _card, mode: _mode, examples: _examples, ...rest } = previous; return { ...rest, id: destination.id, tab: destination.tab, ...(destination.variant ? { variant: destination.variant } : {}), ...section }; }}>{children}</Link>}
+  </Button>;
+}
+
+/** Right rail: independent bookmark and exact-source section buttons aligned with Hanzi. */
 export function CardSideRail({ hanzi, bookmarked, onBookmark, indicators }: {
   hanzi: string;
   bookmarked: boolean;

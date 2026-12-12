@@ -14,7 +14,7 @@ import { playPronunciation, audioCandidates, audioMessage } from '@/lib/audio';
 import { useWorkspace } from './workspace';
 import { characterAudioRequest } from '@/lib/catalog-store';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
-import { CardSideRail, CardTopMeta, DetailBookmark, DetailExtraActions, RecordCardFooter } from './record-card-footer';
+import { CardSideRail, CardSourceAction, CardTopMeta, DetailBookmark, DetailExtraActions, RecordCardFooter } from './record-card-footer';
 import { TileSpeaker } from './tile-speaker';
 import { CopyHanzi } from './copy-hanzi';
 import { SoundChartLink } from './sound-chart-link';
@@ -327,7 +327,7 @@ export function WordCard({ word, list = false, initiallyOpen = false, open: cont
   useCardFooterFit(footerRef, [word.id, word.type, word.hskId, hskLevel, word.script, wordStyleTop, preferences.font, preferences.pinyin, preferences.meaning]);
   const hasSideRail = header === undefined;
   const railIndicators = wordStyleTop && (word.sentence || hasLessons)
-    ? <>{hasLessons && <WordLessonIndicator word={word}/>}{word.sentence && <span title="In a phrase available"><Quote className="catalog-source-icon" aria-label="In a phrase available"/></span>}</>
+    ? <>{hasLessons && <WordLessonIndicator word={word} destination={{ to: '/vocabulary', word: word.id, tab: vocabularyKind(word), examples: 'lesson' }}/>}{word.sentence && <CardSourceAction destination={{ to: '/vocabulary', word: word.id, tab: vocabularyKind(word), examples: 'phrase' }} label={`Open phrases for ${word.hanzi}`}><Quote className="catalog-source-icon" aria-hidden="true"/></CardSourceAction>}</>
     : null;
   return <><article data-entry-id={word.id} className={`word-card ${hasSideRail ? 'has-side-rail' : ''} ${wordStyleTop ? 'headword-card' : ''} ${comfortableWord ? 'comfortable-word-card' : ''} ${list ? 'word-list-item' : ''} ${ink ? `${ink} card-ink` : ''} ${open ? 'is-selected' : ''} ${revealed ? 'is-revealed' : ''}`} onDoubleClick={event => { if (onDetails && isPlainCardDoubleClick(preferences.cardReveal, event.target)) onDetails(); }}>
     {/* Word cards: the top row shows the HSK/identity pills on the left;

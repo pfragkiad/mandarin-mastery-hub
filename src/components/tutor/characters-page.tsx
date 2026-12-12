@@ -47,7 +47,7 @@ import { includeSelectedRecord } from '@/lib/record-selection';
 import { glyphUsage } from '@/lib/glyph-usage';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { useWorkspace } from './workspace';
-import { CardSideRail, CardTopMeta, DetailBookmark, DetailExtraActions, RecordCardFooter } from './record-card-footer';
+import { CardSideRail, CardSourceAction, CardTopMeta, DetailBookmark, DetailExtraActions, RecordCardFooter } from './record-card-footer';
 import { finderCoversGlyph } from '@/lib/hanzi-finder-records';
 import { TileSpeaker } from './tile-speaker';
 import { CharacterWordsSection, CharacterIdiomsSection, GlyphUsageExamples, useGSourceParents } from './glyph-usage';
@@ -595,7 +595,14 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
     const record = libraryRecords('Characters').get(glyph);
     return record ? [{ recordId: record.id, glyph: record.hanzi }] : [];
   }) : [];
-  const railIndicators = kind !== 'Strokes' ? <>{kind === 'Characters' && <CharacterLessonIndicator recordId={entry.id} hanzi={entry.hanzi}/>}{kind === 'Characters' && <EtymologyIndicator recordId={entry.id} hanzi={entry.hanzi} relatedRecords={relatedEtymologyRecords}/>}{!hasExample && kind === 'Characters' && <CharacterSentenceIndicator recordId={entry.id}/>}{hasExample && (kind === 'Components' ? <span title="In a character available"><Puzzle className="catalog-source-icon" aria-label="In a character available"/></span> : <span title="In a phrase available"><Quote className="catalog-source-icon" aria-label="In a phrase available"/></span>)}{hasBreakdown && <span title="Decomposition available"><GitBranch className="catalog-source-icon" aria-label="Decomposition available"/></span>}</> : null;
+  const sourceDestination = { to: '/characters' as const, id: entry.id, tab: kind, ...(entry.radicalVariant ? { variant: entry.radicalVariant } : {}) };
+  const railIndicators = kind !== 'Strokes' ? <>
+    {kind === 'Characters' && <CharacterLessonIndicator recordId={entry.id} hanzi={entry.hanzi} destination={{ ...sourceDestination, examples: 'lesson' }}/>}
+    {kind === 'Characters' && <EtymologyIndicator recordId={entry.id} hanzi={entry.hanzi} relatedRecords={relatedEtymologyRecords} destination={{ ...sourceDestination, card: 'etymology' }}/>}
+    {!hasExample && kind === 'Characters' && <CharacterSentenceIndicator recordId={entry.id} hanzi={entry.hanzi} destination={{ ...sourceDestination, examples: 'phrase' }}/>}
+    {hasExample && <CardSourceAction destination={{ ...sourceDestination, examples: kind === 'Components' ? 'character' : 'phrase' }} label={`Open ${kind === 'Components' ? 'parent characters' : 'phrases'} for ${entry.hanzi}`}>{kind === 'Components' ? <Puzzle className="catalog-source-icon" aria-hidden="true"/> : <Quote className="catalog-source-icon" aria-hidden="true"/>}</CardSourceAction>}
+    {hasBreakdown && <CardSourceAction destination={{ ...sourceDestination, card: 'decomposition' }} label={`Open decomposition for ${entry.hanzi}`}><GitBranch className="catalog-source-icon" aria-hidden="true"/></CardSourceAction>}
+  </> : null;
   return <article data-entry-id={entry.id} className={`word-card catalog-card ${hasSideRail ? 'has-side-rail' : ''} ${kind === 'Radicals' ? 'radical-family-card' : ''} ${kind === 'Strokes' ? 'stroke-card' : ''} ${displayedForms.length <= 2 ? 'few-forms' : ''} ${entry.script === 'Traditional' ? 'is-traditional' : ''} ${cardInk} ${selected ? 'is-selected' : ''} ${revealed ? 'is-revealed' : ''}`} onDoubleClick={event => { if (onDetails && isPlainCardDoubleClick(preferences.cardReveal, event.target)) onDetails(entry.id); }}>
     {/* The library tab already names the kind, so the top row carries no category word: it opens with
         rank · strokes, then pills (a gold "Variant" pill replaces the old COMPONENT VARIANT label).

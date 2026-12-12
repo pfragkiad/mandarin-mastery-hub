@@ -969,3 +969,8 @@
 - [x] License information: links go to a source's main or license page, never a data file/download
 - [x] Retire Compact: one display size, no size switch in header or Preferences, Compact-only styles and code removed
 - [x] Approve 龵 as a structural variant of 手 in 看
+
+## Right-side card navigation icons
+- [x] Make the right-side source icons open their corresponding record sections, preserving exact identities and library filters.
+- [x] Change those icons from green indicators to neutral buttons with shared hover/focus feedback.
+- [x] Verify Vocabulary lessons/phrases and Glyphs decomposition/etymology at wide and narrow widths; 26 focused tests pass and preview is clean.

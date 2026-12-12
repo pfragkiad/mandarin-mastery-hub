@@ -5,6 +5,7 @@ import { Link } from '@tanstack/react-router';
 import { ArrowRight, ChevronDown, History, TriangleAlert } from 'lucide-react';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { Button } from '@/components/ui/button';
+import { CardSourceAction, type CardSourceDestination } from './record-card-footer';
 import { HintBody, SourceInfo } from './source-info';
 import { HowellEntry, HowellKeyInfo } from './howell-entry';
 import { useWorkspace } from './workspace';
@@ -288,7 +289,7 @@ let loadedIndex: EtymologyIndex | null = null;
  * text (owner's choice: the book stays the Lessons marker). Loads the shared index lazily
  * after mount; nothing shows while loading or if it fails. Inputs are exact record IDs and
  * glyphs: the card head plus its other displayed forms, never inferred canonical identities. */
-export function EtymologyIndicator({ recordId, hanzi, relatedRecords = [] }: { recordId: string; hanzi: string; relatedRecords?: readonly { recordId: string; glyph: string }[] }) {
+export function EtymologyIndicator({ recordId, hanzi, relatedRecords = [], destination }: { recordId: string; hanzi: string; relatedRecords?: readonly { recordId: string; glyph: string }[]; destination?: CardSourceDestination }) {
   const [index, setIndex] = useState<EtymologyIndex | null>(null);
   const current = index ?? loadedIndex;
   useEffect(() => {
@@ -298,5 +299,6 @@ export function EtymologyIndicator({ recordId, hanzi, relatedRecords = [] }: { r
     return () => { live = false; };
   }, [current]);
   if (!current || !hasAnyOwnEtymologyText(current, [{ recordId, glyph: hanzi }, ...relatedRecords])) return null;
+  if (destination) return <CardSourceAction destination={destination} label={`Open etymology for ${hanzi}`}><History className="catalog-source-icon" aria-hidden="true"/></CardSourceAction>;
   return <span title="Etymology notes available"><History className="catalog-source-icon" aria-label="Etymology notes available"/></span>;
 }

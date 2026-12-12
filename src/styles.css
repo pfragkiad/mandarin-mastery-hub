@@ -5313,6 +5313,10 @@ html:root .word-card[data-card-foot-step] .word-card-bottom [data-ui-button] { f
 html:root .card-side-rail { padding-right: 14px; gap: 10px; }
 html:root .card-side-rail .catalog-card-indicators { gap: 8px; }
 html:root .card-side-rail .catalog-card-indicators > span { width: 28px; height: 20px; }
+html:root .card-side-rail .card-source-action { width: 32px; height: 28px; padding: 0; color: var(--muted-foreground); flex-shrink: 0; }
+html:root .card-side-rail .card-source-action .catalog-source-icon { position: static; width: 17px; height: 17px; color: inherit; }
+html:root .card-side-rail .card-source-action:hover,
+html:root .card-side-rail .card-source-action:focus-visible { color: var(--foreground); background: var(--accent); }
 html:root .card-open-arrow { width: 32px; height: 32px; }
 html:root .card-open-arrow svg { width: 20px; height: 20px; }
 html:root .card-rail-bookmark { width: 32px; height: 32px; }

@@ -39,7 +39,7 @@ describe('Radical grid card badges', () => {
     await shown(radical(85), 'Radicals');
     expect(screen.queryByLabelText('In a character available')).toBeNull();
     expect(screen.queryByLabelText('In a phrase available')).toBeNull();
-    expect(screen.getByLabelText('Decomposition available')).toBeTruthy();
+    expect(screen.getByRole('link', { name: 'Open decomposition for 水' })).toBeTruthy();
   });
 
   it('shows no "In a character" badge on a separately saved radical variant card', async () => {
@@ -55,6 +55,6 @@ describe('Radical grid card badges', () => {
     const entry = libraryEntries('Characters').find(item => item.hanzi === '一');
     if (!entry) throw new Error('Missing character 一');
     await shown(entry, 'Characters');
-    expect(screen.getByLabelText('In a phrase available')).toBeTruthy();
+    expect(screen.getByRole('link', { name: 'Open phrases for 一' })).toBeTruthy();
   });
 });
