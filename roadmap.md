@@ -1065,6 +1065,8 @@
 - [x] In a character / In a component detail lists: same 10/20 pagination
 
 ## Lesson review cards
+- [x] In each lesson section containing grid cards only, place unmatched entries last with a simple divider between matched and unmatched groups; stable-order test passes.
+- [x] Keep pills/ranks in occupied small-card headers and use minimal side-by-side cards for unmatched Key expressions; verified at 1456px/390px with no page errors.
 - [x] Share the exact small word-card component with reference lists, including the chevron, audio, tile and exact record links.
 - [x] Match Key expressions to word or phrase small cards based on exact records.
 - [x] Match lesson Vocabulary entries to shared small word cards.

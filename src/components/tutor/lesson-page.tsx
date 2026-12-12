@@ -1,6 +1,6 @@
 import { wordHskPill } from './word-identity-pills';
 import { formatHskLevel } from '@/lib/data-contract';
-import { LessonFitGrid } from './lesson-fit-grid';
+import { LessonEntryGrid } from './lesson-fit-grid';
 import { WordSmallCard } from './word-small-card';
 import { createContext, useContext, useEffect, useLayoutEffect, useRef, useState, type MouseEvent, type ReactNode, type RefObject } from 'react';
 import { lessonState, type LessonProgressEntry, markLessonCompleted, markLessonOpened, markQuestionAnswered, resetLesson, resetLessonTasks, restoreLesson, snapshotLesson, unmarkCheckpoint, useLessonProgress } from '@/lib/lesson-progress';
@@ -304,10 +304,10 @@ export function LessonPage({ lesson, priority, onPriority }: { lesson: LessonDoc
     if (applied.length) sections.push({ id: 'practice', title: 'Check what you can do', hint: count(applied.length, 'question'), body: <div className="lesson-stack">{applied.map((q, i) => <QuestionCard key={q.id} question={q} index={i + 1}/>)}</div> });
     if (p.review.can_do.length || topic.items.length) sections.push({ id: 'review', title: 'Review', hint: 'What you can do now', body: <>
       {p.review.can_do.length > 0 && <ul className="lesson-objectives">{p.review.can_do.map(x => <li key={x}><LessonText text={x}/></li>)}</ul>}
-      {reviewWords.length > 0 && <><h3 className="lesson-subheading">Words to review</h3><LessonFitGrid className="lesson-grid lesson-vocab-grid pinyin-characters">{reviewWords.map(item => <WordBankCard key={item.id} item={item} record={recordFor(item)}/>)}</LessonFitGrid></>}
+      {reviewWords.length > 0 && <><h3 className="lesson-subheading">Words to review</h3><LessonEntryGrid cards={reviewWords.map(item => ({ key: item.id, associated: Boolean(recordFor(item)), content: <WordBankCard item={item} record={recordFor(item)}/> }))}/></>}
       {topic.items.length > 0 && <RememberedDetails panel="word-bank" className="lesson-details">
         <summary>Word bank ({topic.items.length}) — examples are on each Vocabulary card</summary>
-        <LessonFitGrid className="lesson-grid lesson-vocab-grid pinyin-characters">{topic.items.map(item => <WordBankCard key={item.id} item={item} record={recordFor(item)}/>)}</LessonFitGrid>
+        <LessonEntryGrid cards={topic.items.map(item => ({ key: item.id, associated: Boolean(recordFor(item)), content: <WordBankCard item={item} record={recordFor(item)}/> }))}/>
       </RememberedDetails>}
       {recall.length > 0 && <RememberedDetails panel="recall-quiz" className="lesson-details">
         <summary>Optional word recall quiz ({recall.length}){contract && (() => { const n = recall.filter(q => { const c = targetCheckpoint.get(q.id); return c && progressEntry?.bonus?.includes(c.id); }).length; return n > 0 ? ` · ${n} bonus done` : ''; })()}</summary>
@@ -331,9 +331,10 @@ export function LessonPage({ lesson, priority, onPriority }: { lesson: LessonDoc
         {g.example && <SentenceExample sentence={g.example.hanzi} pinyin={g.example.pinyin} translation={g.example.english} heading=""/>}
       </div>)}
     </div> });
-    if (topic.related.length) sections.push({ id: 'related', title: 'Related words', hint: count(topic.related.length, 'word'), body: <LessonFitGrid className="lesson-grid lesson-vocab-grid">
-      {topic.related.map(item => { const record = recordFor(item); return <div key={item.id} className="lesson-card lesson-vocab lesson-bank-word"><div className="lesson-bank-top"><HeaderStrut/>{record && <WordIdentityPills word={record}/>}</div><LessonWord hanzi={item.hanzi} pinyin={item.pinyin} meaning={item.meaning_en} record={record} tile inkClass={wordInk(record ?? { hanzi: item.hanzi })}/></div>; })}
-    </LessonFitGrid> });
+    if (topic.related.length) sections.push({ id: 'related', title: 'Related words', hint: count(topic.related.length, 'word'), body: <LessonEntryGrid className="lesson-grid lesson-vocab-grid" cards={topic.related.map(item => {
+      const record = recordFor(item);
+      return { key: item.id, associated: Boolean(record), content: <div className="lesson-card lesson-vocab lesson-bank-word"><div className="lesson-bank-top"><HeaderStrut/>{record && <WordIdentityPills word={record}/>}</div><LessonWord hanzi={item.hanzi} pinyin={item.pinyin} meaning={item.meaning_en} record={record} tile inkClass={wordInk(record ?? { hanzi: item.hanzi })}/></div> };
+    })}/> });
   }
 
   // General lessons (e.g. Conversational Mandarin dialogue lessons): blocks in recorded order.
@@ -363,9 +364,10 @@ export function LessonPage({ lesson, priority, onPriority }: { lesson: LessonDoc
   for (const b of blocks) {
     // The final-study importer keeps the source's vocabulary bank independent
     // of library matches, including words with no Vocabulary record.
-    if (b.kind === 'review_set' && b.items.length) sections.push({ id: `block-${b.id}`, title: b.id === 'study-vocabulary' ? 'Vocabulary' : 'Key expressions', hint: count(b.items.length, b.id === 'study-vocabulary' ? 'entry' : 'expression'), body: <LessonFitGrid className="lesson-grid lesson-vocab-grid pinyin-characters">
-      {b.items.map((item, i) => <KeyExpressionCard key={item.expression_id ?? `${item.hanzi}-${i}`} hanzi={item.hanzi} pinyin={item.pinyin} meaning={item.meaning_en} vocabulary={b.id === 'study-vocabulary'} usageLabel={item.usage_label} usageNote={item.usage_note}/>)}
-    </LessonFitGrid> });
+    if (b.kind === 'review_set' && b.items.length) sections.push({ id: `block-${b.id}`, title: b.id === 'study-vocabulary' ? 'Vocabulary' : 'Key expressions', hint: count(b.items.length, b.id === 'study-vocabulary' ? 'entry' : 'expression'), body: <LessonEntryGrid cards={b.items.map((item, i) => ({
+      key: item.expression_id ?? `${item.hanzi}-${i}`, associated: Boolean(exactLessonWord(items, item.hanzi, item.pinyin)),
+      content: <KeyExpressionCard hanzi={item.hanzi} pinyin={item.pinyin} meaning={item.meaning_en} usageLabel={item.usage_label} usageNote={item.usage_note}/>,
+    }))}/> });
   }
   for (const b of laterNotes) {
     const title = contract?.find(sec => sec.checkpoints.some(c => c.targetId === b.id))?.title || 'Notes';
@@ -382,7 +384,7 @@ export function LessonPage({ lesson, priority, onPriority }: { lesson: LessonDoc
         <Button size="sm" variant={priority ? 'outline' : 'default'} aria-pressed={!priority} onClick={() => onPriority(undefined)}>All {vocab.length}</Button>
         {levels.map(p => <Button key={p} size="sm" variant={priority === p ? 'default' : 'outline'} aria-pressed={priority === p} onClick={() => onPriority(p)}>Priority {p} · {vocab.filter(v => v.priority === p).length}</Button>)}
       </div>}
-      <LessonFitGrid className="lesson-grid lesson-vocab-grid pinyin-characters">{shown.map(v => <VocabCard key={v.id} item={v}/>)}</LessonFitGrid>
+      <LessonEntryGrid cards={shown.map(v => ({ key: v.id, associated: Boolean(exactLessonWord(items, v.hanzi, v.pinyin)), content: <VocabCard item={v}/> }))}/>
       {S.vocabulary?.notes && <p className="lesson-note"><LessonText text={S.vocabulary.notes}/></p>}
     </> });
   }
@@ -803,22 +805,24 @@ function TopicWordCard({ item, record }: { item: TopicVocabItem; record: Word | 
   </div>;
 }
 
-/** Exact vocabulary matches use the shared word card. Composite expressions use
- * the same stacked sentence card as In a phrase; length never determines identity.
- * Notes remain recorded footer text and never supply pronunciation or record links. */
-function KeyExpressionCard({ hanzi, pinyin, meaning, vocabulary = false, usageLabel, usageNote }: { hanzi: string; pinyin: string; meaning?: string | undefined; vocabulary?: boolean; usageLabel?: string | undefined; usageNote?: string | undefined }) {
-  const { items } = useWorkspace();
+/** All key expressions use the shared small-card tile/facts layout. Exact vocabulary
+ * matches alone supply metadata and links; unmatched expressions stay minimal and
+ * keep their recorded text and independent audio, without implying a word identity. */
+function exactLessonWord(items: readonly Word[], hanzi: string, pinyin: string): Word | null {
   const matches = items.filter(w => w.hanzi === hanzi && sameReading(w.pinyin, pinyin));
-  const record = matches.length === 1 ? matches[0] ?? null : null;
+  return matches.length === 1 ? matches[0] ?? null : null;
+}
+
+function KeyExpressionCard({ hanzi, pinyin, meaning, usageLabel, usageNote }: { hanzi: string; pinyin: string; meaning?: string | undefined; usageLabel?: string | undefined; usageNote?: string | undefined }) {
+  const { items } = useWorkspace();
+  const record = exactLessonWord(items, hanzi, pinyin);
   const footer = usageNote && <p className="small-card-same-footer">{usageLabel && <span className="lesson-usage-label">{usageLabel}</span>}<LessonText text={usageNote}/></p>;
-  if (vocabulary || record) return <WordSmallCard word={record} lessonText={{ hanzi, pinyin, meaning: meaning ?? '', type: record?.type ?? '' }} footer={footer}/>;
-  return <div className="glyph-usage-example glyph-parent-card detail-sentence-card"><SentenceExample smallCard heading="" sentence={hanzi} pinyin={pinyin} translation={meaning ?? ''} audioRequest={{ text: hanzi, reading: pinyin, audio: null }}/>{footer}</div>;
+  return <WordSmallCard word={record} lessonText={{ hanzi, pinyin, meaning: meaning ?? '', type: record?.type ?? '' }} footer={footer}/>;
 }
 
 function VocabCard({ item }: { item: LessonVocabItem }) {
   const { items } = useWorkspace();
-  const matches = items.filter(w => w.hanzi === item.hanzi && sameReading(w.pinyin, item.pinyin));
-  const record = matches.length === 1 ? matches[0] ?? null : null;
+  const record = exactLessonWord(items, item.hanzi, item.pinyin);
   return <WordSmallCard word={record} lessonText={{ hanzi: item.hanzi, pinyin: item.pinyin, meaning: item.meaning_en, type: item.part_of_speech }} footer={<>
     {item.usage_note && <p className="small-card-same-footer"><LessonText text={item.usage_note}/></p>}
     <p className="lesson-footnote">{[item.priority, item.register, plain(item.lexical_status), item.hsk_level ? `HSK ${item.hsk_level}` : ''].filter(Boolean).join(' · ')}</p>

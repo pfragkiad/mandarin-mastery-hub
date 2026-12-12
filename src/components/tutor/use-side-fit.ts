@@ -275,7 +275,12 @@ export function layoutSmallCardMetadata(bodies: readonly HTMLElement[]) {
     // Phrase/idiom readings can take a full-width line below Hanzi and still have
     // room for metadata. Judge that line's actual space, not the Hanzi's stacking.
     const stackedHeader = body.hasAttribute('data-stacked') && !body.closest('.detail-sentence-card');
-    const blocked = stackedHeader || (metadata.length > 0 && (
+    // A contextual label already reserves this header row: keep its pills and
+    // ranks there rather than crowding the reading and leaving a half-empty header.
+    const occupiedHeader = header && Array.from(header.children).some(child =>
+      !metadata.includes(child as HTMLElement) && !child.classList.contains('detail-arrow-link') &&
+      !child.classList.contains('exact-glyph-label') && Boolean(child.textContent?.trim()));
+    const blocked = occupiedHeader || stackedHeader || (metadata.length > 0 && (
       !reading || !readingBox || !available || readingBox.width <= 0 ||
       lineCount(reading) > 1 || readingBox.right + needed > available.right + 1
     ));

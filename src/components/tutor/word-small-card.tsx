@@ -41,12 +41,12 @@ export function WordSmallCard({ word, lessonText, sameLabel, footer }: {
   const own = word ? toSentenceWord(word) : undefined;
   const traditional = word?.script === 'Traditional' ? 'traditional-character' : '';
   return <div className={`glyph-usage-example glyph-parent-card${sameLabel ? ' is-exact-glyph' : ''}`}>
-    <ExampleCardMeta identity={<>
+    {(word || lessonText?.type || sameLabel) && <ExampleCardMeta identity={<>
       {lessonText?.type && <span className="example-card-topic">{lessonText.type}</span>}
       {hsk && <span className="word-hsk-id hsk-level-pill" title={hsk.title}>{hsk.label}</span>}
       {word && (ranked ? <UsageLabel rank={wordRank(word, source)} source={source} subject={hanzi} rankings={WORD_RANK_SOURCES.map(s => ({ label: s.label, rank: wordRank(word, s.id) }))} note="All meanings and readings of this written word are counted together." compact/> : !hsk && <UsageLabel rank={null} compact/>)}
       {sameLabel && <span className="example-card-topic exact-glyph-label">{sameLabel}</span>}
-    </>} link={word && <Link to="/vocabulary" search={{ tab: 'word', word: word.id }} resetScroll={false} className="detail-arrow-link small-card-target" title={hint} aria-label={hint}><ChevronRight aria-hidden="true"/></Link>}/>
+    </>} link={word && <Link to="/vocabulary" search={{ tab: 'word', word: word.id }} resetScroll={false} className="detail-arrow-link small-card-target" title={hint} aria-label={hint}><ChevronRight aria-hidden="true"/></Link>}/>}
     <DetailExampleReference>
       <span className={`pinyin-character-glyphs word-example-glyphs${lessonText ? ' lesson-hanzi' : ''}`} style={wordTileFit(hanzi).style}>
         {Array.from(hanzi).map((glyph, index) => own && word ? <SoundExampleGlyph key={index} glyph={glyph} word={own} className={traditional} fallback={<Button asChild variant="ghost" className={`decomposition-glyph ${traditional}`}><Link to="/vocabulary" search={{ tab: 'word', word: word.id }} resetScroll={false} title={hint}><strong lang="zh-CN">{glyph}</strong></Link></Button>}/> : <span key={index} className="decomposition-glyph"><strong lang="zh-CN">{glyph}</strong></span>)}

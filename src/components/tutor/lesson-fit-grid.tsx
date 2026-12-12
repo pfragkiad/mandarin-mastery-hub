@@ -1,5 +1,25 @@
-import { useLayoutEffect, useRef, type ReactNode } from 'react';
+import { Fragment, useLayoutEffect, useRef, type ReactNode } from 'react';
+import { Separator } from '@/components/ui/separator';
 import { cardWidth, gridColumnsFor } from './use-footer-fit-columns';
+
+/** Stable presentation groups: association never changes the recorded entry order
+ * within either group, nor creates vocabulary identities for unmatched entries. */
+export function partitionLessonCards<T extends { associated: boolean }>(cards: readonly T[]) {
+  return { matched: cards.filter(card => card.associated), unmatched: cards.filter(card => !card.associated) };
+}
+
+/** Shared section-local word grid. A full-width divider separates only mixed lists;
+ * all cards retain the same fit policy and exact supplied content. */
+export function LessonEntryGrid({ cards, className = 'lesson-grid lesson-vocab-grid pinyin-characters' }: {
+  cards: readonly { key: string; associated: boolean; content: ReactNode }[]; className?: string;
+}) {
+  const { matched, unmatched } = partitionLessonCards(cards);
+  return <LessonFitGrid className={className}>
+    {matched.map(card => <Fragment key={card.key}>{card.content}</Fragment>)}
+    {matched.length > 0 && unmatched.length > 0 && <Separator className="col-span-full"/>}
+    {unmatched.map(card => <Fragment key={card.key}>{card.content}</Fragment>)}
+  </LessonFitGrid>;
+}
 
 /**
  * Lesson word/expression card grid: fewer cards per row rather than pinyin running out of a card.
