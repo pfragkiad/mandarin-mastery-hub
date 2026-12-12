@@ -64,6 +64,8 @@ export function CharacterWordsSection({ entry }: { entry: LibraryEntry }) {
               <SmallGridMeaning text={word.meaning}/>
             </span>
           </DetailExampleReference>
+          {/* Shown instead of the header note when this row has no header line (see CharacterSmallCard). */}
+          {same && <p className="small-card-same-footer exact-glyph-label">Same as {ownerKind}</p>}
         </div>;
       })}/>
     </SentenceHints>}

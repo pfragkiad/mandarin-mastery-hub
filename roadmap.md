@@ -989,3 +989,4 @@
 - [ ] Kind switch (WORD/CHARACTER/…): Practice, Decomposition and Etymology must not reload on a switch — only Usage (and the card facts) change.
 - [x] Kind dropdown: aligned, vertically centred rows; kind names only (no pinyin/translation); waiting placeholder until the new card is shown.
 - [x] Component cards: no "Occurrence share" fact.
+- [x] Small cards: "Same as …" label is a footer, unless every card in its row already has a header line (then it stays in the header).

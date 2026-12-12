@@ -6911,3 +6911,10 @@ html:root button.practice-kind.record-kind-switch:focus-visible { outline: 2px s
 .record-kind-option-note { display: flex; align-items: center; gap: 6px; min-width: 0; color: var(--muted-foreground); font-size: 0.85em; line-height: 1.25; }
 .record-kind-option-note > .pinyin { flex: none; line-height: inherit; }
 .record-kind-option-meaning { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* "Same as …" on small cards: a header note only when the row's cards all keep a header line;
+   when the rank sits beside the reading (no header) it is a footer instead, so the hanzi tile
+   stays level with its neighbours (character-small-card.tsx, use-side-fit.ts). */
+.glyph-parent-card > .small-card-same-footer { display: none; margin: 0; color: var(--primary); font-size: var(--small-card-meta-size, 0.75rem); line-height: 1.3; }
+.glyph-parent-card > .example-card-meta[data-metadata-inline] > .exact-glyph-label { display: none; }
+.glyph-parent-card:has(> .example-card-meta[data-metadata-inline]) > .small-card-same-footer { display: block; }

@@ -24,7 +24,7 @@ import { DetailExampleReference } from './detail-example-reference';
  *
  *  Inputs: `entry` is the exact library record and `kind` its library; `headerNote` adds a plain
  *  note after the rank (a selector card's character count); `sameLabel` adds the
- *  "Same as …" note and frame used by the usage lists.
+ *  "Same as …" footer note and frame used by the usage lists.
  *  `masked` is for Recall: the hanzi is blurred past reading and is not a link or quick-card
  *  target, the arrow is gone, and the script pill and radical stamp are dropped because they
  *  would hint at the hidden character. Reading, speaker and meaning stay (as in the heading).
@@ -70,5 +70,9 @@ export function CharacterSmallCard({ entry, kind, sameLabel, headerNote, masked 
         <SmallGridMeaning text={entry.meaning}/>
       </span>
     </DetailExampleReference>
+    {/* The "Same as …" note exists twice and CSS shows one: in the header when this row's cards
+        all have a header line, otherwise (rank beside the reading, no header) as this footer, so
+        the hanzi tile stays level with the other cards in the row. */}
+    {sameLabel && <p className="small-card-same-footer exact-glyph-label">{sameLabel}</p>}
   </div>;
 }

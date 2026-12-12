@@ -206,7 +206,8 @@ function smallCardHeader(body: HTMLElement): HTMLElement | null {
 
 /** The movable metadata is deliberately direct header content: paired ranks move as
  * one unit. Phrase/idiom categories travel with their ranks; other cards' contextual
- * topics, Same-as notes and the details arrow keep their own places. */
+ * topics and the details arrow keep their own places; a Same-as note becomes the
+ * card's footer (CSS) whenever the header would otherwise be empty. */
 export function smallCardMetadataItems(header: HTMLElement): HTMLElement[] {
   const selector = header.closest('.detail-sentence-card')
     ? `${SMALL_CARD_METADATA}, :scope > .example-card-topic`
@@ -252,7 +253,9 @@ export function layoutSmallCardMetadata(bodies: readonly HTMLElement[]) {
     const { body, header, metadata, reading, widths, gap } = candidate;
     if (headersOnly[index] || !header || !metadata.length || !reading) continue;
     header.dataset['metadataInline'] = '';
-    const onlyMetadataAndArrow = Array.from(header.children).every(child => metadata.some(item => item === child) || child.classList.contains('detail-arrow-link'))
+    const onlyMetadataAndArrow = Array.from(header.children).every(child => metadata.some(item => item === child) || child.classList.contains('detail-arrow-link')
+      // The Same-as note leaves the header for the card footer once the rank sits beside the reading.
+      || child.classList.contains('exact-glyph-label'))
       && Array.from(header.childNodes).every(node => node.nodeType !== Node.TEXT_NODE || !node.textContent?.trim());
     if (onlyMetadataAndArrow) header.dataset['headerEmpty'] = '';
     // Removing an empty header may move the reading up; measure its final position.
