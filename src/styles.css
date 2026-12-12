@@ -7128,3 +7128,11 @@ html:root .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-p
 }
 @keyframes stroke-side-in { from { opacity: 0; transform: translateX(14px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .stroke-side.is-floating { animation: none !important; } }
+/* Side stroke panel: the tiles share each row's whole width instead of leaving an empty strip
+   on the right. As many columns as fit at the base tile size; every tile then grows a little,
+   still square, so all groups keep the same columns. The group's own padding stays the margin. */
+html:root .stroke-side .stroke-component-group { flex-basis: 100%; }
+html:root .stroke-side .stroke-guide-strip { --stroke-tile-min: 104px; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(var(--stroke-tile-min), 100%), 1fr)); }
+html:root .stroke-side .stroke-guide-strip > li { min-width: 0; }
+html:root .stroke-side .stroke-guide-strip .stroke-chip { width: 100%; }
+html:root .stroke-side .stroke-guide-strip .stroke-chip .stroke-shape { width: 66%; height: auto; aspect-ratio: 1; }
