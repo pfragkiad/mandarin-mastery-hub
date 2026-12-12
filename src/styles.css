@@ -6919,3 +6919,9 @@ html:root .record-kind-menu .record-kind-option-check > svg { flex: none; width:
 .glyph-parent-card > .small-card-same-footer { display: none; margin: 0; color: var(--primary); font-size: var(--small-card-meta-size, 0.75rem); line-height: 1.3; }
 .glyph-parent-card > .example-card-meta[data-metadata-inline] > .exact-glyph-label { display: none; }
 .glyph-parent-card:has(> .example-card-meta[data-metadata-inline]) > .small-card-same-footer { display: block; }
+
+/* A list holding one single small card does not stretch it across the row: the card fits its
+   content (still capped at the row). The grid's last child is the hidden resize placeholder,
+   so "the only card" is a first child directly followed by that placeholder. */
+:is(.detail-sheet, .detail-examples) .expandable-character-grid > :is(.glyph-usage-example, .glyph-parent-card):first-child:has(+ .resize-grid-placeholder:last-child),
+.detail-sheet .sentence-section > :is(.glyph-usage-example, .glyph-parent-card):only-of-type { justify-self: start; width: fit-content; max-width: 100%; }
