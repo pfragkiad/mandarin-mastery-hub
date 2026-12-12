@@ -1081,3 +1081,4 @@
 - [x] Draw stroke tiles as a side panel on record cards: shown with Next stroke, hidden with it; pin beside the square or float over it (remembered; default pinned pending the owner's answer); stacked below on small screens. Verified on 很 at 1270px and 390px; 98 practice tests pass.
 - [x] Draw: Strokes edge tab opens the hidden stroke panel as a glimpse of the coming strokes without changing the Next stroke (eye) switch; the eye still shows/hides both.
 - [x] Strokes panel: back from the padlock to a pushpin, drawn slanted like a classic thumbtack (filled when fixed, outline when floating).
+- [x] Draw: folding the Trace | Recall row (arrow, or clicking the open tab) no longer hides the row itself, so the area can always be reopened.

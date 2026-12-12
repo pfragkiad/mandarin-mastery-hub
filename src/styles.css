@@ -6672,7 +6672,8 @@ html:root .daily-hero-copy > p {
 /* Trace | Recall reuses the ruled section-tab row of "In a…" and Strokes/Decomposition,
    not the large In Context | Learn & Practice segments, including the collapse arrow. Folding hides the
    writing area only; the writer stays mounted and the shared drawer below stays available. */
-.writing-tool-tabbed:has(> .practice-mode-section.is-collapsed) > :not(.practice-body),
+/* The Trace | Recall row itself is never folded away: it holds the arrow that reopens the area. */
+.writing-tool-tabbed:has(> .practice-mode-section.is-collapsed) > :not(.practice-body):not(.practice-mode-section),
 .writing-tool-tabbed:has(> .practice-mode-section.is-collapsed) > .practice-body > :not(.stroke-guide) { display: none; }
 .writing-tool-tabbed:has(> .practice-mode-section.is-collapsed) > .practice-body { display: block; }
 .detail-sheet .practice-mode-section.is-collapsed { margin-bottom: 0; }
