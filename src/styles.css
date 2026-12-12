@@ -4638,14 +4638,14 @@ html:root .catalog-detail-pinyin-row { min-height: 32px; }
 /* Reading unit: pinyin + speaker + chart link stay together on short readings, wrapping cleanly on long sentences. */
 .catalog-detail-reading { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px; max-width: 100%; vertical-align: baseline; }
 .catalog-detail-reading > :is(button, a) { flex-shrink: 0; }
-/* Thin rounded capsule grouping the detail form's audio icon(s) beside the pinyin. */
+/* Shared capsule: grid and detail audio controls keep the same border and spacing. */
 /* Speaker and sound-chart link inside the detail pill sit slightly apart (owner request); the
    pinyin-to-speaker gap outside the pill keeps the shared --pronunciation-gap. */
 .catalog-detail-audio-group { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--border); border-radius: 999px; flex-shrink: 0; }
 html:root .catalog-detail-audio-group { height: 32px; padding: 0 6px; }
-.catalog-detail-audio-group > :is(button, a) { padding: 0; margin: 0; flex-shrink: 0; }
-html:root .catalog-detail-audio-group > :is(button, a) { width: 26px; min-width: 26px; height: 26px; }
-html:root .catalog-detail-audio-group > button > svg.lucide-volume-2 { width: 17px; height: 17px; }
+.catalog-detail-audio-group > :is(button, a, .tile-speaker) { padding: 0; margin: 0; flex-shrink: 0; }
+html:root .catalog-detail-audio-group > :is(button, a, .tile-speaker) { width: 26px; min-width: 26px; height: 26px; }
+html:root .catalog-detail-audio-group > :is(button, .tile-speaker) > svg.lucide-volume-2 { width: 17px; height: 17px; }
 .catalog-detail-info > h2 { text-wrap: pretty; }
 
 .game-setup .shared-filter-form { flex-wrap: wrap; }
@@ -5313,13 +5313,13 @@ html:root .word-card[data-card-foot-step] .word-card-bottom [data-ui-button] { f
 html:root .card-side-rail { padding-right: 14px; gap: 10px; }
 html:root .card-side-rail .catalog-card-indicators { gap: 8px; }
 html:root .card-side-rail .catalog-card-indicators > span { width: 28px; height: 20px; }
-html:root .card-side-rail .card-source-action { width: 32px; height: 28px; padding: 0; color: var(--muted-foreground); flex-shrink: 0; }
+html:root .card-side-rail .card-source-action { width: 32px; height: 28px; padding: 0; border: 1px solid var(--border); color: var(--muted-foreground); flex-shrink: 0; }
 html:root .card-side-rail .card-source-action .catalog-source-icon { position: static; width: 17px; height: 17px; color: inherit; }
 html:root .card-side-rail .card-source-action:hover,
 html:root .card-side-rail .card-source-action:focus-visible { color: var(--foreground); background: var(--accent); }
 html:root .card-open-arrow { width: 32px; height: 32px; }
 html:root .card-open-arrow svg { width: 20px; height: 20px; }
-html:root .card-rail-bookmark { width: 32px; height: 32px; }
+html:root .card-rail-bookmark { width: 32px; height: 32px; border: 1px solid var(--border); }
 html:root .card-rail-bookmark svg { width: 18px; height: 18px; }
 .word-card .word-level-wrap[data-radical-short] .radical-pill-short { display: inline; }
 
@@ -6831,6 +6831,9 @@ html:root .rank-source-segments .face-toggles.is-toolbar > .face-toggle { flex: 
 html:root :is(.word-character .pinyin, .example-pinyin-row, .sentence-pinyin, .reading-meaning-reading, .multi-reading-part, .component-pronunciation, .decomposition-pronunciation, .discovery-record-pinyin, .daily-hero-pinyin, .flash-pinyin-row, .practice-reading, .practice-reading-line, .word-strip-reading, .lesson-hint-pinyin, .lesson-hint-word-pronunciation, .lesson-term-reading, .lesson-headword-reading, .finder-hit-pinyin, .finder-heading-pinyin, .howell-glyph-reading) { column-gap: var(--pronunciation-gap); }
 html:root :is(.tile-speaker, .example-listen, .decomposition-listen, .practice-listen, .catalog-detail-reading > button:has(> .lucide-volume-2), .reading-meaning-reading > button:has(> .lucide-volume-2), .catalog-detail-pinyin-row > button:has(> .lucide-volume-2), .daily-hero-pinyin > button:has(> .lucide-volume-2), .flash-pinyin-row > button:has(> .lucide-volume-2)) { width: var(--pronunciation-control-size); min-width: var(--pronunciation-control-size); height: var(--pronunciation-control-size); margin-inline: 0; padding-inline: 0; }
 html:root :is(.tile-speaker, .example-listen, .decomposition-listen, .practice-listen, .catalog-detail-reading > button, .reading-meaning-reading > button, .catalog-detail-pinyin-row > button, .daily-hero-pinyin > button, .flash-pinyin-row > button) > svg.lucide-volume-2 { width: var(--pronunciation-icon-size); height: var(--pronunciation-icon-size); }
+
+/* Embedded speakers share the capsule's interior geometry, not the standalone target. */
+html:root .catalog-detail-audio-group > .tile-speaker { width: 26px; min-width: 26px; height: 26px; margin: 0; }
 
 /* Preferences · License information: grouped credit rows reusing the settings-row grid
    (source and use on the left, licence on the right; the licence drops below when the
