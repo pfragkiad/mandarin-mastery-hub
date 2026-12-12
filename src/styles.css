@@ -5709,9 +5709,12 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-substitu
 .etymology-section .etymology-advanced-note { margin: 0; font-size: 12px; line-height: 1.55; color: var(--muted-foreground); }
 /* Match the last text baseline, not the bottom of its line-height box: the latter
    includes leading and visibly drops the triangle below the letters. */
-.etymology-section .etymology-text:has(> .etymology-uncertain-trigger) { display: flex; align-items: last baseline; gap: 6px; }
+.etymology-section .etymology-text:has(> .etymology-uncertain-trigger) { display: flex; align-items: last baseline; gap: 5px; }
 .etymology-section .etymology-translation-text { min-width: 0; }
-.etymology-section .etymology-uncertain-trigger { display: inline-flex; flex: 0 0 20px; align-items: flex-end; justify-content: center; width: 20px; height: 20px; border-radius: 999px; color: var(--experimental); }
+.etymology-section .etymology-uncertain-trigger { display: inline-flex; flex: 0 0 20px; align-items: flex-end; justify-content: center; width: 20px; height: 20px; margin-left: -3px; border-radius: 999px; color: var(--experimental); }
+/* The 14px triangle is centred in a 20px hover circle; the -3px margin lets the circle overhang so
+   the triangle's own left edge lines up with the Advanced arrow below, and the 5px gap starts the
+   translation where that row's label starts. */
 /* The icon's drawn triangle ends 2 of its 24 grid units above the icon box, so the box is
    nudged down by that inset: the visible stroke, not the empty box edge, rests on the baseline. */
 .etymology-section .etymology-uncertain-trigger svg { width: 14px; height: 14px; transform: translateY(calc(14px * 2 / 24)); }
