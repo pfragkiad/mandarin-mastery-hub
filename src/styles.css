@@ -7136,3 +7136,6 @@ html:root .stroke-side .stroke-guide-strip { --stroke-tile-min: 104px; display: 
 html:root .stroke-side .stroke-guide-strip > li { min-width: 0; }
 html:root .stroke-side .stroke-guide-strip .stroke-chip { width: 100%; }
 html:root .stroke-side .stroke-guide-strip .stroke-chip .stroke-shape { width: 66%; height: auto; aspect-ratio: 1; }
+/* Strokes panel pin: the pushpin is drawn slanted like a classic thumbtack (filled while the
+   panel is fixed in its column, outline while it floats). */
+.stroke-pin-icon { transform: rotate(45deg); }
