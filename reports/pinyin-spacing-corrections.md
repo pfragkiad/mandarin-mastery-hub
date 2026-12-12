@@ -1,7 +1,8 @@
-# Proposed pinyin spacing corrections (awaiting owner approval)
+# Pinyin spacing corrections (applied)
 
-Drafted 2026-12-12 from the [pinyin spacing review](pinyin-spacing-review.md). **Nothing here has been applied**:
-the vocabulary data is unchanged until the owner approves rows.
+Drafted 2026-12-12 from the [pinyin spacing review](pinyin-spacing-review.md) and **applied by the owner the same
+day** (commit `c6201190`): all 46 rows below are now the recorded pinyin in the vocabulary level files, their public
+copies and the lessons that quote them. The search index and word-frequency checksums were regenerated afterwards.
 
 - 46 sentences; 40 move spaces only (same letters and tone marks), 6 also correct a
   syllable's reading or tone and are marked, because that is a change of recorded pronunciation, not just spacing.

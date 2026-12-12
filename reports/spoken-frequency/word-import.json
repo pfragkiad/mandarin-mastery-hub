@@ -35,32 +35,32 @@
       "bytes": 2044420
     },
     "src/data/vocabulary/level-4.json": {
-      "sha256": "313d426e3691e96201fb7924ab7e85e7be52232bcd99524a77b1d265e43ce033",
+      "sha256": "d992c6194e23fa209587716da51bb25bec9f404d9ac96cce9579622a24d42304",
       "bytes": 3972692
     },
     "src/data/vocabulary/level-5.json": {
-      "sha256": "7ccb766d259e9fe63e27067c11497824528e434dff664bdf620e0ba7f0158e56",
+      "sha256": "7cbdd31b496f00e747eb8595b47254da972f03c3ba6277895a500bab26e646aa",
       "bytes": 7300351
     },
     "src/data/vocabulary/level-6-part-1.json": {
-      "sha256": "919ab033e69a35d9b44196dec6bcab46b872baf266b91928b4f5336cd15f6608",
+      "sha256": "f67f5af644343061470258991e605dddd41d7602bdacca8b926c74b5c1d45037",
       "bytes": 4783552
     },
     "src/data/vocabulary/level-6-part-2.json": {
-      "sha256": "776b5be4c4da719cabef3c2cda4e83cf8a0e49bedef1fda5f494def60deda1a9",
-      "bytes": 4917670
+      "sha256": "9e7743267e65c2efc2eb144a664ea158db2e4c9507e65e6ba0fe68aeb188045d",
+      "bytes": 4917669
     },
     "src/data/vocabulary/level-7-part-1.json": {
-      "sha256": "20dfc9eec72b5542062aff5ba9cbe2ad6e4728cf394b22173fe6e6a8fee25165",
-      "bytes": 7533951
+      "sha256": "bba3f976444f4b99e9a0aa025b88241c0cb092e50da34b89b52808c6a97a79cb",
+      "bytes": 7533952
     },
     "src/data/vocabulary/level-7-part-2.json": {
-      "sha256": "cabd9ab71ec610fbccc6256f565c65813456b474c0f60b6b87c4d3b9ad636df0",
+      "sha256": "be2b1a641dac72a04a2f43ccb7f6744d5e2799c5b6304a0aaf45f1850b53d7e4",
       "bytes": 7314358
     },
     "src/data/vocabulary/level-7-part-3.json": {
-      "sha256": "435105620d702b738f036f1676d1e2fc669646c0a81a28dad51c52388337505d",
-      "bytes": 7782590
+      "sha256": "e2711ab19b0ae8badf0d99a09e2b55b0643beadfe73ac1b037038259922af80e",
+      "bytes": 7782593
     }
   },
   "sourceManifestSha256": "fb6bf2d86a1e4d75eda2e0b08c32a290a53a03d8a11e73ea18112b027af18679",
@@ -2465,7 +2465,7 @@
   ],
   "runtime": {
     "path": "public/data/word-frequency.json",
-    "sha256": "46fb5f2e5b675d14e1065a20cc4e0a35e8722b47b8416877f83e7ab7b227b042",
+    "sha256": "7bff0fd746b89637a336ea5a8e7fce5d628edcd38440234f3c64540cc1350105",
     "bytes": 5276289
   }
 }
