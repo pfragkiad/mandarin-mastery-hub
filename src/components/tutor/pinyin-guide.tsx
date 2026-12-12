@@ -29,16 +29,6 @@ type PinyinContext = { data: PinyinData; player: PinyinPlayer; slow: import('@/l
 // Older versions remembered answers in this browser; drop that leftover once.
 const RETIRED_PROGRESS_KEY = 'mandarin-pinyin-progress-v2';
 
-/** Neutral-tone attribution lines: one per recording source, listing the words heard (吧 吗 …). */
-function neutralCredits(data: PinyinData) {
-  const bySource = new Map<string, { source: string; license: string; words: string[] }>();
-  for (const r of Object.values(data.neutral ?? {})) {
-    const line = bySource.get(r.source) ?? { source: r.source, license: r.license, words: [] };
-    line.words.push(r.word); bySource.set(r.source, line);
-  }
-  return [...bySource.values()];
-}
-
 function PinyinShell({ mode, children, grouping = 'initials' }: { mode: PinyinMode; children: (ctx: PinyinContext) => ReactNode; grouping?: SoundGrouping }) {
   const { preferences, setPreferences } = useWorkspace();
   const [data, setData] = useState<PinyinData | null>(null);
@@ -60,9 +50,9 @@ function PinyinShell({ mode, children, grouping = 'initials' }: { mode: PinyinMo
 
   return <div className={`page-enter library-page pinyin-page${mode === 'chart' ? '' : ' game-page'}`}>
     <div className="page-heading library-heading"><div><div className="eyebrow library-eyebrow">LISTEN · COMPARE · REPEAT</div><h1 ref={titleRef}>{headings[mode]}{data && <SourceInfo inline className="detail-footnote pinyin-source">
-        Recordings · <a href={data.audioSource.url} target="_blank" rel="noreferrer">audio-cmn</a> · {data.audioSource.accent}<br/>
-        Neutral tones are heard in whole-word recordings · <span lang="zh-CN">{neutralCredits(data).flatMap(line => line.words).join(' ')}</span><br/>
-        Syllables and tones · <a href={data.inventorySource.url} target="_blank" rel="noreferrer">CC-CEDICT</a>
+        {/* Learner note only: source names and credits live in Preferences → License information. */}
+        Every sound is a real recording{data.audioSource.accent ? ` by a ${data.audioSource.accent.toLowerCase()}` : ''}.<br/>
+        Neutral tones are played from whole-word recordings.
       </SourceInfo>}</h1></div>
       {/* Decorative title mark: 拼音 on the Sound chart, 听 on the listening games (like 记/写). */}
       <span className="heading-hanzi" lang="zh-CN" aria-hidden="true">{mode === 'chart' ? <>拼音<span>pīn yīn</span></> : <>听<span>tīng</span></>}</span>
