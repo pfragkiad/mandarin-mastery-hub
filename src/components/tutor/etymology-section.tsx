@@ -5,6 +5,7 @@ import { Link } from '@tanstack/react-router';
 import { ArrowRight, ChevronDown, History, TriangleAlert } from 'lucide-react';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { Button } from '@/components/ui/button';
+import { CardSourceAction, type CardSourceDestination } from './record-card-footer';
 import { HintBody, SourceInfo } from './source-info';
 import { HowellEntry, HowellKeyInfo } from './howell-entry';
 import { useWorkspace } from './workspace';
@@ -22,7 +23,7 @@ import { hasAnyOwnEtymologyText, inheritableCounterpart, loadEtymologyIndex, res
  *   resolved yet; `null` = no entry, or any identity/integrity check failed (fail closed).
  * - etymologyHasContent(view): the owner's rule — only source text or a record to link counts;
  *   the tab hides when the resolved view has neither.
- * - EtymologyInfo / EtymologyPanel: the source ⓘ shown beside the tab and the tab's body.
+ * - EtymologyPanel: the tab body. Sources are credited in License information, not in a tab (i).
  * Display rules follow public/data/etymology/README.md: source text is never altered or spoken
  * (Howell's note is only laid out from its own notation, see howell-entry.tsx, with its hanzi as
  * exact-form tiles), each entry keeps its own attribution, and components and radicals only
@@ -62,14 +63,14 @@ const corrected = (entry: EtymologyEntry) => entry.translation?.editorialReview?
 const DECISION_LABEL = { clear: 'uncertainty flag cleared', revised_retained: 'English revised, uncertainty retained', checked_retained: 'checked, English unchanged, uncertainty retained' } as const;
 
 /** Warning triangle before an uncertain English passage (owner-requested, replacing the
- *  visible uncertainty sentence). Its popup says whether the latest review checked the
- *  passage, so checked and unchecked uncertainties stay distinguishable. */
+ *  visible uncertainty sentence). Keep the learner-facing caution and comparison;
+ *  unchecked review bookkeeping stays in the source data, not the hint. */
 function UncertainMark({ checked }: { checked: boolean }) {
   return <Popover>
     <PopoverTrigger className="etymology-uncertain-trigger" aria-label="Uncertain translation"><TriangleAlert aria-hidden="true"/></PopoverTrigger>
     <PopoverContent className="source-info-popover" align="start"><HintBody>
       Uncertain translation<br/>
-      {checked ? 'The latest review checked this passage and kept the flag.' : 'Not checked in the latest review.'}<br/>
+      {checked && <>The latest review checked this passage and kept the flag.<br/></>}
       Compare with the original Chinese under Advanced.
     </HintBody></PopoverContent>
   </Popover>;
@@ -85,13 +86,13 @@ function ShuowenReviewNotes({ entries }: { entries: EtymologyEntry[] }) {
   const many = translated.length > 1;
   return <SourceInfo inline className="detail-footnote">
     Not verified modern etymology.<br/>
-    {editorial ? 'English · AI-generated draft, partly reviewed' : 'English · AI-generated draft, not reviewed'}
+    {editorial ? 'English · AI-generated draft, partly reviewed' : 'English · AI-generated draft'}
     {translated.map((entry, index) => {
-      const review = entry.translation!.editorialReview;
+      const review = entry.translation?.editorialReview;
       const reading = review?.sourceReading;
       const prefix = many ? `Passage ${index + 1}: ` : '';
       return <Fragment key={entry.id}>
-        {editorial && <><br/>{prefix}{corrected(entry) ? 'English partly corrected in a supplied editorial review.' : review ? 'English unchanged by the supplied editorial review.' : 'Not reviewed.'}</>}
+        {editorial && review && <><br/>{prefix}{corrected(entry) ? 'English partly corrected in a supplied editorial review.' : 'English unchanged by the supplied editorial review.'}</>}
         {reading && reading.headword !== entry.headword && <><br/>{prefix}Translated for the review headword <span lang="lzh">{reading.headword}</span>, not <span lang="lzh">{entry.headword}</span>.</>}
         {reading && <><br/>{prefix}Editorial reading (shown under Advanced): {reading.note}</>}
         {review?.caseEvidence && <><br/>{prefix}Supplied reviewer assessment · {DECISION_LABEL[review.caseEvidence.decision]}. {review.caseEvidence.reviewerNote}</>}
@@ -122,14 +123,13 @@ export function ShuowenSection({ entries }: { entries: EtymologyEntry[] }) {
     {entries.map(entry => {
       const t = entry.translation;
       return t && <div key={entry.id} className="etymology-translation" data-source-entry={entry.id}>
-        <p className="etymology-text" lang="en">{t.uncertain && <UncertainMark checked={Boolean(t.editorialReview?.caseEvidence)}/>}<HintGlyphs text={t.text}/></p>
+        <p className="etymology-text" lang="en">{t.uncertain && <UncertainMark checked={Boolean(t.editorialReview?.caseEvidence)}/>}<span className="etymology-translation-text" lang="en"><HintGlyphs text={t.text}/></span></p>
       </div>;
     })}
     <button type="button" className="etymology-advanced-toggle" aria-expanded={open} aria-controls={open ? panelId : undefined} onClick={toggle}>
       <ChevronDown className="etymology-advanced-chevron" aria-hidden="true"/>
       <span className="etymology-level-pill">Advanced</span>
       <span className="etymology-source-kind">Original Classical Chinese</span>
-      <span className="etymology-advanced-action">{open ? 'Hide' : 'Show'}</span>
     </button>
     {open && <div id={panelId} className="etymology-advanced-body more-examples-panel">
       <p className="etymology-advanced-note">The original is written in Classical Chinese (文言).{translated && (hasReading ? ' Some English follows a separate editorial reading shown below.' : '')}</p>
@@ -187,22 +187,6 @@ export function etymologyHasContent(view: EtymologyView | null): view is Etymolo
 }
 
 /** The tab's source note: each entry's attribution and source link (licences are listed in Preferences). */
-export function EtymologyInfo({ view }: { view: EtymologyView }) {
-  return <EtymologySourcesInfo views={[view]}/>;
-}
-
-/** Source note for one or several resolved views. `perCharacter` (word cards) prefixes each
- * source link with its own character; source interpretations receive no review commentary. */
-export function EtymologySourcesInfo({ views, perCharacter = false }: { views: EtymologyView[]; perCharacter?: boolean }) {
-  const meta = views[0]?.metadata;
-  if (!meta) return null;
-  const entries = views.flatMap(view => view.entries);
-  const prefix = (glyph: string) => perCharacter ? <><span lang="zh-CN">{glyph}</span> · </> : null;
-  return <SourceInfo inline className="detail-footnote">
-    {entries.map(entry => <span key={entry.id}>{prefix(entry.headword)}{SOURCE_LABEL[entry.sourceId].name} · <a href={entry.sourceUrl} target="_blank" rel="noopener noreferrer">Source entry</a><br/></span>)}
-  </SourceInfo>;
-}
-
 /** Exact record link tile: the recorded ID wins; the glyph index only supplies its page.
  *  Opening it asks the next card to show its Etymology tab. Inputs: record ID and its glyph. */
 export function EtymologyRecordLink({ id, glyph }: { id: string; glyph: string }) {
@@ -305,7 +289,7 @@ let loadedIndex: EtymologyIndex | null = null;
  * text (owner's choice: the book stays the Lessons marker). Loads the shared index lazily
  * after mount; nothing shows while loading or if it fails. Inputs are exact record IDs and
  * glyphs: the card head plus its other displayed forms, never inferred canonical identities. */
-export function EtymologyIndicator({ recordId, hanzi, relatedRecords = [] }: { recordId: string; hanzi: string; relatedRecords?: readonly { recordId: string; glyph: string }[] }) {
+export function EtymologyIndicator({ recordId, hanzi, relatedRecords = [], destination }: { recordId: string; hanzi: string; relatedRecords?: readonly { recordId: string; glyph: string }[]; destination?: CardSourceDestination }) {
   const [index, setIndex] = useState<EtymologyIndex | null>(null);
   const current = index ?? loadedIndex;
   useEffect(() => {
@@ -315,5 +299,6 @@ export function EtymologyIndicator({ recordId, hanzi, relatedRecords = [] }: { r
     return () => { live = false; };
   }, [current]);
   if (!current || !hasAnyOwnEtymologyText(current, [{ recordId, glyph: hanzi }, ...relatedRecords])) return null;
+  if (destination) return <CardSourceAction destination={destination} label={`Open etymology for ${hanzi}`}><History className="catalog-source-icon" aria-hidden="true"/></CardSourceAction>;
   return <span title="Etymology notes available"><History className="catalog-source-icon" aria-label="Etymology notes available"/></span>;
 }

@@ -8,7 +8,7 @@ import { Button } from '@/components/ui/button';
 import { useWorkspace } from './workspace';
 import { ExamplePronunciation } from './example-pronunciation';
 import { MultiReadingSpeakers, isMultiReading } from './reading-speakers';
-import { EtymologyPanel, EtymologyRecordLink, EtymologySourcesInfo, ScriptPairArrow, etymologyHasContent, useInheritedEtymology } from './etymology-section';
+import { EtymologyPanel, EtymologyRecordLink, ScriptPairArrow, etymologyHasContent, useInheritedEtymology } from './etymology-section';
 import type { RelatedForm } from '@/lib/etymology';
 
 /**
@@ -76,7 +76,3 @@ function WordEtymologyPart({ request, view }: { request: EtymologyRequest; view:
   </li>;
 }
 
-/** Source ⓘ for the word tab: only characters with notes, each line prefixed by its character. */
-export function WordEtymologyInfo({ views }: { views: (EtymologyView | null)[] }) {
-  return <EtymologySourcesInfo views={views.filter(etymologyHasContent)} perCharacter/>;
-}

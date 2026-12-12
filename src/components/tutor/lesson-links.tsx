@@ -4,6 +4,7 @@ import { BookText, ChevronRight } from 'lucide-react';
 import { characterLessons } from '@/lib/lessons';
 import { lessonsForWord } from '@/lib/lesson-curricula';
 import type { Word } from '@/lib/mandarin';
+import { CardSourceAction, type CardSourceDestination } from './record-card-footer';
 
 /**
  * Lesson links on record cards: CharacterLessonsSection/Indicator for Characters records
@@ -28,10 +29,11 @@ export function CharacterLessonsSection({ recordId, hanzi }: { recordId: string;
 }
 
 /** Card indicator (top row, beside "In a phrase available"): a book when a lesson covers this exact character. */
-export function CharacterLessonIndicator({ recordId, hanzi }: { recordId: string; hanzi: string }) {
+export function CharacterLessonIndicator({ recordId, hanzi, destination }: { recordId: string; hanzi: string; destination?: CardSourceDestination }) {
   const count = characterLessons(recordId, hanzi).length;
   if (!count) return null;
   const label = count === 1 ? 'Lesson available' : `${count} lessons available`;
+  if (destination) return <CardSourceAction destination={destination} label={`Open lessons for ${hanzi}`}><BookText className="catalog-source-icon" aria-hidden="true"/></CardSourceAction>;
   return <span title={label}><BookText className="catalog-source-icon" aria-label={label}/></span>;
 }
 
@@ -59,9 +61,10 @@ export function WordLessonsSection({ word }: { word: Word }) {
 }
 
 /** Word card indicator (top row): a book when a course lesson teaches this exact HSK word. */
-export function WordLessonIndicator({ word }: { word: Word }) {
+export function WordLessonIndicator({ word, destination }: { word: Word; destination?: CardSourceDestination }) {
   const count = wordLessons(word).length;
   if (!count) return null;
   const label = count === 1 ? 'Lesson available' : `${count} lessons available`;
+  if (destination) return <CardSourceAction destination={destination} label={`Open lessons for ${word.hanzi}`}><BookText className="catalog-source-icon" aria-hidden="true"/></CardSourceAction>;
   return <span title={label}><BookText className="catalog-source-icon" aria-label={label}/></span>;
 }

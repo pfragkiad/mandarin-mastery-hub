@@ -1,6 +1,6 @@
 import { useCallback, useMemo } from 'react';
 import { vocabularyKind, type Word } from '@/lib/mandarin';
-import { segmentLessonExpression } from '@/lib/lesson-segments';
+import { segmentLessonExpression, type SegmentGuard } from '@/lib/lesson-segments';
 import { wordHskPill } from './word-identity-pills';
 import { useWorkspace } from './workspace';
 
@@ -10,7 +10,9 @@ import { useWorkspace } from './workspace';
  *
  * Returns `wordFor` (an exact, unique Vocabulary headword — one-character words too (owner-requested: 我's word entry carries HSK/lesson content, so it outranks the plain character), else null) and
  * `wordsFor` (per Array.from(text) index: the identified word the character sits in —
- * whole text first, else greedy longest unique headword via lesson-segments.ts — or null).
+ * whole text first, else the words-first split of lesson-segments.ts — or null). `allowed`
+ * is the recorded pinyin's word-boundary guard (pinyinWordGuard): callers that have the
+ * line's pinyin pass it, so 看中文 read "kàn Zhōngwén" groups as 看 + 中文, never 看中 + 文.
  * Full sentences pass wholeFirst=false: a sentence recorded as its own phrase entry
  * (我有八本书。) still groups by the words inside it, not as one block.
  * Ambiguous headwords never match, so no identity is guessed; presentation only.
@@ -49,15 +51,18 @@ export function useSentenceWords() {
   }, [allByHanzi]);
   // `exclude` (optional): one headword never matched — a phrase's own heading is split into
   // the words it contains instead of matching itself as one block.
-  const wordsFor = useCallback((text: string, wholeFirst = true, exclude?: string): (SentenceWord | null)[] => {
+  // Recorded HSK level of a unique headword (unlevelled words count as least common): the
+  // last tie-break between two equally sized readings of an ambiguous run.
+  const levelFor = useCallback((hanzi: string) => Number(words.get(hanzi)?.level) || 99, [words]);
+  const wordsFor = useCallback((text: string, wholeFirst = true, exclude?: string, allowed?: SegmentGuard): (SentenceWord | null)[] => {
     const whole = wholeFirst ? wordFor(text) : null;
     if (whole) return Array.from(text).map(() => whole);
     const out: (SentenceWord | null)[] = [];
-    for (const seg of segmentLessonExpression(text, h => (h === exclude ? null : words.get(h)?.id ?? null))) {
+    for (const seg of segmentLessonExpression(text, h => (h === exclude ? null : words.get(h)?.id ?? null), allowed, levelFor)) {
       const w = seg.kind === 'word' ? wordFor(seg.text) : null;
       for (const _ of Array.from(seg.text)) out.push(w);
     }
     return out;
-  }, [wordFor, words]);
+  }, [wordFor, words, levelFor]);
   return { wordFor, wordsFor, wordsMatching };
 }

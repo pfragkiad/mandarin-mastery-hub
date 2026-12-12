@@ -14,7 +14,7 @@ vi.mock('@tanstack/react-router', () => ({
 }));
 vi.mock('./workspace', () => ({ useWorkspace: () => ({
   items: words.filter(word => word.hanzi === '你好'), saved: [], toggleSaved: vi.fn(),
-  preferences: { libraryView: 'grid', pinyin: true, meaning: true, gridHints: false, lessonHints: false },
+  preferences: { pinyin: true, meaning: true, gridHints: false, lessonHints: false },
   catalogVersion: 0,
   // Complete collection totals stay independent of the small Start sample/cached pool.
   vocabularySummary: { wordCount: 10996, phraseCount: 16245, seedWords: [] },

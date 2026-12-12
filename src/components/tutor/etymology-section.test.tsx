@@ -40,9 +40,9 @@ describe("Shuowen source and English disclosure", () => {
     // The heading carries no inline draft tag (owner 2026-11-25: it duplicated the (i));
     // the disclosure appears only inside the source details popover.
     expect(screen.queryByText(/AI draft/)).toBeNull();
-    expect(screen.queryByText(/AI-generated draft, not reviewed/)).toBeNull();
+    expect(screen.queryByText(/AI-generated draft/)).toBeNull();
     fireEvent.click(screen.getByRole("button", { name: "Source details" }));
-    expect(screen.getByText(/AI-generated draft, not reviewed/)).toBeVisible();
+    expect(screen.getByText(/AI-generated draft/)).toBeVisible();
     fireEvent.keyDown(document.activeElement ?? document.body, { key: "Escape" });
     expect(screen.queryByText(entry.text)).toBeNull();
     fireEvent.click(screen.getByRole("button", { name: /Original Classical Chinese/ }));
@@ -70,12 +70,11 @@ describe("Shuowen source and English disclosure", () => {
     expect(container.querySelector('[data-source-entry="shuowen:1437"]')).toHaveTextContent(
       second.translation!.text,
     );
-    // Only the uncertain passage carries the warning triangle; its popup says it was not checked.
+    // Only the uncertain passage carries the warning triangle.
     const marks = screen.getAllByRole("button", { name: "Uncertain translation" });
     expect(marks).toHaveLength(1);
     expect(container.querySelector('[data-source-entry="shuowen:1437"]')).toContainElement(marks[0]!);
     fireEvent.click(marks[0]!);
-    expect(screen.getByText("Not checked in the latest review.")).toBeVisible();
     fireEvent.click(screen.getByRole("button", { name: /Original Classical Chinese/ }));
     expect(screen.getByText(entry.text)).toBeVisible();
     expect(screen.getByText(second.text)).toBeVisible();

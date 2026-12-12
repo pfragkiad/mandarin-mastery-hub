@@ -48,7 +48,7 @@ export function useDetailLoading() {
  * Internal record links also yield a paint before navigation; modified clicks and
  * external/other-page links keep their native behavior.
  */
-export function DetailLoading({ loading, children, variant = 'record', gridClassName = 'catalog-entry-grid' }: { loading: ReturnType<typeof useDetailLoading>; children: ReactNode; variant?: 'record' | 'examples' | 'grid'; gridClassName?: string }) {
+export function DetailLoading({ loading, children, variant = 'record', gridClassName = 'catalog-entry-grid library-list-view' }: { loading: ReturnType<typeof useDetailLoading>; children: ReactNode; variant?: 'record' | 'examples' | 'grid'; gridClassName?: string }) {
   const navigate = useNavigate();
   const busy = useSyncExternalStore(loading.subscribe, loading.snapshot, () => false);
   const contentRef = useRef<HTMLDivElement>(null);

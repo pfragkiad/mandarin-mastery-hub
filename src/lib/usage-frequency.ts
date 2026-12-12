@@ -18,10 +18,10 @@ export type UsageOrderFile = { schemaVersion: number; source: { provider: string
 // spoken sources are corpus-wide tables that no script filter renumbers. Only Characters have
 // source choices: component and radical exposure exist for the written list alone.
 export type RankSource = 'written' | 'subtlex' | 'chipola';
-export const RANK_SOURCES: readonly { id: RankSource; label: string; register: string; provider: string }[] = [
-  { id: 'written', label: 'Written', register: 'Written texts: books, news and web pages', provider: 'Jun Da Modern Chinese character frequency list' },
-  { id: 'subtlex', label: 'SUBTLEX', register: 'Spoken: film and TV subtitles', provider: 'SUBTLEX-CH (Cai & Brysbaert 2010)' },
-  { id: 'chipola', label: 'Chipola', register: 'Spoken: podcast transcripts', provider: 'Chipola (Zhao & Lei 2025)' },
+export const RANK_SOURCES: readonly { id: RankSource; label: string; register: string }[] = [
+  { id: 'written', label: 'Written', register: 'Written texts: books, news and web pages' },
+  { id: 'subtlex', label: 'Subtitles', register: 'Spoken: film and TV subtitles (SUBTLEX-CH)' },
+  { id: 'chipola', label: 'Podcasts', register: 'Spoken: podcast transcripts (Chipola)' },
 ];
 /** URL value → source; anything else (including the default) is Written. */
 export function parseRankSource(value: unknown): RankSource { return value === 'subtlex' || value === 'chipola' ? value : 'written'; }
@@ -72,6 +72,14 @@ export function exposureFrequencyBand(kind: 'Components' | 'Radicals', rank: num
   if (rank === null || !Number.isFinite(rank) || rank < 1) return null;
   const [top, common, uncommon] = kind === 'Components' ? [100, 300, 1000] : [25, 100, 200];
   return rank <= top ? 'Very common' : rank <= common ? 'Common' : rank <= uncommon ? 'Uncommon' : 'Rare';
+}
+/** Concise detail-card explanation of an estimated exposure rank. Source attribution lives in
+ * Preferences → License information, and rank-band thresholds stay out of this learner hint. */
+export function exposureFrequencyHint(kind: 'Components' | 'Radicals'): string {
+  const estimate = `Estimated ${kind === 'Radicals' ? 'radical assignment' : 'component exposure'} rank, derived from character frequencies`;
+  return kind === 'Radicals'
+    ? `${estimate} · Share of matched corpus tokens assigned to this Kangxi family, not graphical radical occurrences.`
+    : `${estimate} · Percentage is this component’s share of weighted known-leaf occurrences; not character corpus coverage.`;
 }
 /** Largest recorded written share among components or radical families: the bar anchor for
  * their single Written row. Null when no shares are recorded (the bar then stays empty). */

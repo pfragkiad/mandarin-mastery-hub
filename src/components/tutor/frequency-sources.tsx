@@ -1,6 +1,6 @@
 // Character frequency across the three recorded sources, plus the grid's source switch.
 // - FrequencySources: the detail card's single "Frequency rank" fact. One row per source
-//   (Written, SUBTLEX, Chipola) with that source's own rank and the character's individual
+//   (Written, Subtitles = SUBTLEX-CH, Podcasts = Chipola) with that source's own rank and the character's individual
 //   share of its text. Inputs: the exact glyph, the Traditional preference (written scope
 //   only) and the grid's chosen source, whose row is marked. A source that does not list the
 //   glyph reads "Not in source" with a dash for the rank and a dashed empty track: never a
@@ -15,12 +15,12 @@ import type { Word } from '@/lib/mandarin';
 import { SourceInfo } from './source-info';
 import { rankTierClass } from './usage-label';
 
+/** Label and hint for a character's Frequency rank block: what each source measures and what a
+ * full bar means. Source credits and licences live in Preferences → License information. */
 export function FrequencySourcesLabel() {
   return <dt className="catalog-rank-label">Frequency rank<SourceInfo inline className="detail-footnote">
-    {RANK_SOURCES.map(source => <span key={source.id} className="frequency-source-note"><strong>{source.label}</strong> · {source.register} · {source.provider}</span>)}
-    <span className="frequency-source-note">Full bar = the most common character in that source. Log scale; hover for exact frequency.</span>
-    <span className="frequency-source-note">Very common: ranks 1–300; Common: 301–1,000; Uncommon: 1,001–3,500; Rare: above 3,500. Each label uses that source’s rank.</span>
-    <span className="frequency-source-note">A dashed empty bar means the source has no record of this exact character.</span>
+    {RANK_SOURCES.map(source => <span key={source.id} className="frequency-source-note"><strong>{source.label}</strong> · {source.register}</span>)}
+    <span className="frequency-source-note">A full bar is the most common character in that source.</span>
   </SourceInfo></dt>;
 }
 
@@ -56,13 +56,12 @@ export function WrittenRankBar({ rank, percent, topPercent, band, group }: { ran
   </span></span>;
 }
 
-/** Label and provenance popup for a Vocabulary word's Frequency rank block (SUBTLEX & Chipola). */
+/** Label and hint for a Vocabulary word's Frequency rank block (SUBTLEX & Chipola): what each
+ * source measures; credits and licences live in Preferences → License information. */
 export function WordFrequencySourcesLabel() {
   return <dt className="catalog-rank-label">Frequency rank<SourceInfo inline className="detail-footnote">
-    {WORD_RANK_SOURCES.map(source => <span key={source.id} className="frequency-source-note"><strong>{source.label}</strong> · {source.register} · {source.provider}</span>)}
-    <span className="frequency-source-note">Full bar = the most common word in that source. Log scale; hover for exact frequency.</span>
-    <span className="frequency-source-note">Very common: ranks 1–300; Common: 301–1,000; Uncommon: 1,001–3,500; Rare: above 3,500. Ranks cover all uses of the written word form.</span>
-    <span className="frequency-source-note">A dashed empty bar means the source has no record of this exact word.</span>
+    {WORD_RANK_SOURCES.map(source => <span key={source.id} className="frequency-source-note"><strong>{source.label}</strong> · {source.register}</span>)}
+    <span className="frequency-source-note">A full bar is the most common word in that source.</span>
   </SourceInfo></dt>;
 }
 

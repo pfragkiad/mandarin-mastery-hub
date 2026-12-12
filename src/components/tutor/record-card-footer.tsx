@@ -2,8 +2,11 @@ import { List, ArrowUpRight, Bookmark, PenLine } from 'lucide-react';
 import { useRef } from 'react';
 import { ExpertPracticeIcon, PracticeIcon } from './practice-icons';
 import { useRailHanziTop } from './use-rail-hanzi-top';
+import { requestDetailSectionScroll } from '@/lib/detail-section-scroll';
 import { Link } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
+import type { LibraryKind } from '@/lib/character-library';
+import type { ExampleTab } from '@/lib/detail-example-tabs';
 import type { PracticeMode } from '@/lib/practice-mode';
 import type { ReactElement, ReactNode, RefObject, SyntheticEvent } from 'react';
 
@@ -72,8 +75,25 @@ export function DetailBookmark({ hanzi, bookmarked, onBookmark }: { hanzi: strin
   return <Button variant="ghost" size="icon" className="card-bookmark-action detail-bookmark-action" title={bookmarkHint(bookmarked)} aria-label={bookmarkLabel(bookmarked, hanzi)} aria-pressed={bookmarked} onClick={onBookmark}><Bookmark aria-hidden="true" className={bookmarked ? 'bookmark-saved' : ''}/></Button>;
 }
 
-/** State-only right rail: bookmark at the top and exact-source indicators aligned
- * with the Hanzi. Navigation belongs to the full-width footer, not this rail. */
+export type CardSourceDestination = ({ to: '/vocabulary'; word: string; tab: 'word' | 'phrase' | 'idiom' } | { to: '/characters'; id: string; tab: LibraryKind; variant?: string }) & { examples?: ExampleTab; card?: 'decomposition' | 'etymology' };
+
+/** Source buttons open the exact card on its corresponding section. Keep the current
+ * library filters/page, but discard the previous card's writing mode and selection. */
+export function CardSourceAction({ destination, label, children }: { destination: CardSourceDestination; label: string; children: ReactNode }) {
+  const { examples, card } = destination;
+  const section = { ...(examples ? { examples } : {}), ...(card ? { card } : {}) };
+  return <Button asChild variant="ghost" size="icon" className="card-source-action" title={label} aria-label={label} onClick={event => {
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+    const href = event.currentTarget.getAttribute('href');
+    if (href) requestDetailSectionScroll(href, card ? '.card-face' : '.example-tabs');
+  }}>
+    {destination.to === '/vocabulary'
+      ? <Link from="/vocabulary" to="/vocabulary" resetScroll={false} search={previous => { const { word: _word, show: _show, card: _card, mode: _mode, focus: _focus, examples: _examples, ...rest } = previous; return { ...rest, word: destination.word, tab: destination.tab, ...section }; }}>{children}</Link>
+      : <Link from="/characters" to="/characters" resetScroll={false} search={previous => { const { id: _id, character: _character, variant: _variant, card: _card, mode: _mode, examples: _examples, ...rest } = previous; return { ...rest, id: destination.id, tab: destination.tab, ...(destination.variant ? { variant: destination.variant } : {}), ...section }; }}>{children}</Link>}
+  </Button>;
+}
+
+/** Right rail: independent bookmark and exact-source section buttons aligned with Hanzi. */
 export function CardSideRail({ hanzi, bookmarked, onBookmark, indicators }: {
   hanzi: string;
   bookmarked: boolean;
@@ -129,21 +149,20 @@ export function CardPracticeActions({ hanzi, practice, onNavigate }: {
 /** Full record cards share Usage, Trace, Recall and optional Web in that order.
  * onDetails opens the exact existing record; small reference/hint cards keep their own arrows.
  * The caller owns bookmark state, and hides the footer bookmark when a top rail/header owns it. */
-export function RecordCardFooter({ metadata, hanzi, bookmarked, onBookmark, practice, comfortable = false, footerRef, internetSearch, hideBookmark = false, hidePractice = false, onDetails }: {
+export function RecordCardFooter({ metadata, hanzi, bookmarked, onBookmark, practice, footerRef, internetSearch, hideBookmark = false, hidePractice = false, onDetails }: {
   internetSearch?: WebSearchSource | undefined;
   metadata: ReactNode;
   hanzi: string;
   bookmarked: boolean;
   onBookmark: () => void;
   practice?: PracticeSearch;
-  comfortable?: boolean;
   footerRef?: RefObject<HTMLDivElement | null>;
   hideBookmark?: boolean;
   /** Listening-only cards retain this footer without offering writing navigation. */
   hidePractice?: boolean;
   onDetails?: () => void;
 }) {
-  return <div className="word-card-bottom" ref={footerRef}><span>{metadata}</span><div className={comfortable ? 'daily-hero-actions card-labelled-actions' : 'word-actions card-footer-actions'}>
+  return <div className="word-card-bottom" ref={footerRef}><span>{metadata}</span><div className="daily-hero-actions card-labelled-actions">
     {onDetails && <CardDetailsAction hanzi={hanzi} onDetails={onDetails}/>}
     {!hidePractice && <CardPracticeActions hanzi={hanzi} practice={practice}/>}
     {internetSearch && <WebSearchAction source={internetSearch} hanzi={hanzi}/>}
@@ -152,7 +171,7 @@ export function RecordCardFooter({ metadata, hanzi, bookmarked, onBookmark, prac
 
 /**
  * Action row of a Glyphs/Vocabulary detail panel: Trace and Recall (the same labelled
- * buttons as Comfortable cards). Saved state belongs to the entry's heading instead.
+ * buttons as grid cards). Saved state belongs to the entry's heading instead.
  * Inputs: the Practice target, the record's hanzi, and an
  * optional `onNavigate` (the panel closes itself before Practice opens).
  * `similar` (glyph details only, when the finder has this exact glyph's recorded

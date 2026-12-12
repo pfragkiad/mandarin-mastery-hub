@@ -8,7 +8,6 @@ import { libraryEntries, type LibraryEntry, type LibraryKind } from '@/lib/chara
 import { characterWords, glyphUsage, glyphParentCharactersGSource, radicalParentCharacters } from '@/lib/glyph-usage';
 import { idiomsForCharacter, loadIdioms } from '@/lib/idioms';
 import type { Word } from '@/lib/mandarin';
-import { primarySubtopicLabel } from '@/lib/vocabulary-subtopics';
 import { useWorkspace } from './workspace';
 import { MeaningText } from './meaning-text';
 import { SentenceExample } from './sentence-example';
@@ -22,7 +21,7 @@ import { UsageLabel } from './usage-label';
 import { SectionPlaceholder } from './section-placeholder';
 import { loadCharacterHskExample, type CharacterHskExample } from '@/lib/character-hsk-examples';
 import { isLearningExample, loadCharacterTatoebaExample, ownSentencePinyin, type CharacterTatoebaExample } from '@/lib/character-tatoeba-examples';
-import { TatoebaSentenceSource } from './tatoeba-sentence-source';
+import { TatoebaSentenceSource, tatoebaSentenceHasNote } from './tatoeba-sentence-source';
 import { ExpandableCharacterGrid } from './expandable-character-grid';
 import { SmallGridMeaning } from './small-grid-meaning';
 import { SoundExampleGlyph } from './sound-example-glyph';
@@ -65,6 +64,8 @@ export function CharacterWordsSection({ entry }: { entry: LibraryEntry }) {
               <SmallGridMeaning text={word.meaning}/>
             </span>
           </DetailExampleReference>
+          {/* Shown instead of the header note when this row has no header line (see CharacterSmallCard). */}
+          {same && <p className="small-card-same-footer exact-glyph-label">Same as {ownerKind}</p>}
         </div>;
       })}/>
     </SentenceHints>}
@@ -206,7 +207,7 @@ export function GlyphUsageExamples({ entry, kind, familyGlyph }: { entry: Librar
     // links; its own speaker/source controls and existing Hanzi quick cards still work.
     const hsk = wordHskPill(word);
     return <div className="glyph-usage-example glyph-parent-card detail-sentence-card" key={word.id}>
-      <ExampleCardMeta identity={hsk && <span className="word-hsk-id hsk-level-pill" title={hsk.title}>{hsk.label}</span>} topic={primarySubtopicLabel(word)}/>
+      <ExampleCardMeta identity={hsk && <span className="word-hsk-id hsk-level-pill" title={hsk.title}>{hsk.label}</span>}/>
       <SentenceExample smallCard heading="" sentence={sentence ? word.sentence : word.hanzi} pinyin={sentence ? word.sentencePinyin : word.pinyin} translation={sentence ? word.translation : word.meaning} audioRequest={sentence ? { text: word.sentence, reading: word.sentencePinyin ?? null, audio: word.entry?.examples[0]?.audio ?? null } : { ...characterAudioRequest(word.hanzi, word.pinyin), audio: word.audio ?? null }}/>
     </div>;
   });
@@ -217,7 +218,7 @@ export function GlyphUsageExamples({ entry, kind, familyGlyph }: { entry: Librar
   if (tatoeba) sentenceExamples.push(<div className="glyph-usage-example glyph-parent-card detail-sentence-card" key={tatoeba.id}>
       {/* Pinyin is our own, built per character from recorded catalogue readings
           (ownSentencePinyin), never the Tatoeba transcription. */}
-      <SentenceExample smallCard heading="" sentence={tatoeba.sentence} pinyin={tatoebaReadingFor ? ownSentencePinyin(tatoeba.sentence, tatoebaReadingFor) : undefined} translation={tatoeba.translation} sourceDetails={<TatoebaSentenceSource example={tatoeba}/>}/>
+      <SentenceExample smallCard heading="" sentence={tatoeba.sentence} pinyin={tatoebaReadingFor ? ownSentencePinyin(tatoeba.sentence, tatoebaReadingFor) : undefined} translation={tatoeba.translation} sourceDetails={tatoebaSentenceHasNote(tatoeba) ? <TatoebaSentenceSource example={tatoeba}/> : undefined}/>
     </div>);
   return <SentenceSection hanzi={entry.hanzi} count={fallbackLoading ? undefined : sentenceExamples.length}>
     {sentenceExamples.length > 0 ? <MoreExamples key={entry.id} examples={sentenceExamples} initialCount={2}/> : fallbackLoading ? <SectionPlaceholder heading={null} label="In a phrase" shape="cards" rows={2}/> : null}
@@ -247,9 +248,8 @@ export function WrittenFormIdiomsSection({ entry }: { entry: { id: string; hanzi
       <ExpandableCharacterGrid key={entry.id} initialCount={2} layout="list" label="All idiom examples" searchTexts={matches.map(idiom => `${idiom.hanzi} ${idiom.idiomMeta?.traditional ?? ''} ${idiom.pinyin} ${idiom.meaning}`)} cards={matches.map(idiom => {
         const showTrad = entry.script === 'Traditional' && Boolean(idiom.idiomMeta?.traditional?.includes(entry.hanzi));
         const display = showTrad ? (idiom.idiomMeta?.traditional ?? idiom.hanzi) : idiom.hanzi;
-        const topicLabel = primarySubtopicLabel(idiom) ?? idiom.collection;
         return <div className="glyph-usage-example glyph-parent-card detail-sentence-card" key={idiom.id}>
-          <ExampleCardMeta identity={<UsageLabel rank={idiom.idiomMeta?.rank ?? null} scale="idiom" compact title={`How often ${idiom.hanzi} appears in the THUOCL chengyu corpus.`}/>} topic={topicLabel}/>
+          <ExampleCardMeta identity={<UsageLabel rank={idiom.idiomMeta?.rank ?? null} scale="idiom" compact title={`How often ${idiom.hanzi} appears in the THUOCL chengyu corpus.`}/>}/>
           <SentenceExample
             smallCard
             heading=""

@@ -1,3 +1,29 @@
+# Shared grid-card clearance and small copy icons
+## Section arrivals and phrase hints
+- [x] Align right-side card section arrivals like Trace/Recall, preserving manual scrolling and library position.
+- [x] Put phrase hints below both Hanzi and translation as a grey italic footer, even when the main row fits; verified the supplied example at wide/narrow widths.
+
+## Small-card audio consistency
+- [x] Add matching audio borders to small cards and quick hints, including the same small gap before each border; verified wide/narrow cards and independent hint audio, 15 focused tests pass.
+
+- [x] Reserve visible copy-stamp overhang in shared vertical gaps across grid cards and both display sizes; glyph and vocabulary grids pass at 390/950/1280px.
+- [x] Increase small reference-card copy icons to 22px without losing lower clearance; verified copying and narrow layouts in both display sizes.
+
+# Title hints, finder spacing, etymology/decomposition hints
+- [x] Remove the (i) from library titles (characters/components/radicals/strokes/words/phrases/idioms) and Hanzi finder; record their sources in License information.
+- [x] Hanzi finder: fold the two remaining hint sentences into the line below the title; same sentence format on the graphical components note; larger consistent gaps.
+- [x] Etymology: drop the far-right source hint (Howell + Shuowen sources into License information); keep the Howell legend (i).
+- [x] Decomposition: merge the two (i) hints into one.
+
+# Stable character selector and decomposition hints
+- [x] Keep the Decomposition/Etymology character selector fixed at its largest card's size; verified across characters and both tabs on desktop and narrow layouts with no overflow.
+- [x] Move decomposition source/version details into License information while retaining structural cautions in hints; verified both popovers and the licence entries.
+
+# Reviewed sentence examples
+- [x] Validate the 445 new application-checked Pass rows, the 1,079 total Tatoeba attachments and exact word-frequency bindings.
+- [x] Refresh generated vocabulary/search outputs and verify new examples in live word details, phrase search and glyph usage.
+- [x] Keep compact sentence results until live phrases are ready, and load live phrases when Search opens after Words or the compact index is unavailable; three loading-state tests and live word → character → search → phrase navigation pass.
+
 # Small sound/reference card metadata
 - [x] Move the complete rank and pill metadata beside pinyin only when every card in the visual row fits; otherwise keep all metadata in every header.
 - [x] Keep common library grid-card metadata layout unchanged; verified ordinary, Traditional and paired-form Sound cards, narrow fallback, common grid ranks and shared pinyin/audio spacing.
@@ -931,6 +957,7 @@
 - [x] Match orange lowercase final-family labels, tighten space above search, increase space below the grouping switch, and make main sections collapsible; checked both grouping modes at 2128px/390px and 15 tests pass.
 
 ## Small-card pills and shared pronunciation spacing
+- [x] Extend the existing row-wide rank/pill placement to phrase and idiom categories; verified inline fit, header fallback and resize recovery in Compact/Comfortable at 950px/390px; 37 focused tests pass.
 - [x] Place small-grid pills beside pinyin only when every card in the visual row fits; otherwise retain all pills in that row's headers.
 - [x] Use the same pinyin-to-audio spacing across all card cases, including full cards, details and hints.
 - [x] Verified wide/narrow rows, header fallback and resize recovery, matching visible audio spacing in Vocabulary/Glyphs grids, details, Practice and hints, and independent grid audio; 58 focused tests pass and preview build is clean.
@@ -943,3 +970,28 @@
 ## License information in Preferences
 - [x] Remove licence/credit text from learner hints (recording titles, source notes, etymology, Tatoeba, tone pairs, pinyin guide, strokes, radical forms)
 - [x] Add a "License information" section at the bottom of Preferences, grouped by content type
+- [x] Record card: four tabs (Usage, Practice, Decomposition, Etymology); Decomposition/Etymology get their own character card selector on multi-character records
+- [x] Preferences: License information behind a button that opens a scrollable popup form
+- [x] License information: Jun Da row says the restriction once (no repeated commercial-permission sentence)
+- [x] License information: links go to a source's main or license page, never a data file/download
+- [x] Retire Compact: one display size, no size switch in header or Preferences, Compact-only styles and code removed
+- [x] Approve 龵 as a structural variant of 手 in 看
+
+## Right-side card navigation icons
+- [x] Make the right-side source icons open their corresponding record sections, preserving exact identities and library filters.
+- [x] Change those icons from green indicators to neutral buttons with shared hover/focus feedback.
+- [x] Verify Vocabulary lessons/phrases and Glyphs decomposition/etymology at wide and narrow widths; 26 focused tests pass and preview is clean.
+
+- [x] Practice sheet: popup form over the calling card (working X/Escape), title + print note below it.
+- [x] Practice sheet: smaller squares, ten single-character lines instead of eight, and no left character gutter; verified wide/narrow previews, one-page A4 printing and seven focused tests.
+- [x] Remove practice-sheet licensing footer, retain credits in License information and fit an eleventh row; verified wide/narrow previews, single-page A4 printing and seven tests.
+- [x] Move Name and Date into the paper heading and add a twelfth row; verified wide/narrow previews, one-page A4 printing and two pagination tests.
+- [x] Kind switch (WORD/CHARACTER/…): Practice, Decomposition and Etymology must not reload on a switch — only Usage (and the card facts) change.
+- [x] Kind dropdown: aligned, vertically centred rows; kind names only (no pinyin/translation); waiting placeholder until the new card is shown.
+- [x] Component cards: no "Occurrence share" fact.
+- [x] Small cards: "Same as …" label is a footer, unless every card in its row already has a header line (then it stays in the header).
+- [x] Kind dropdown: check mark styled like the other dropdowns (clearly visible).
+- [x] Merge word/glyph cards for single glyphs: a kind switch changes only heading, facts row and Usage; Practice/Decomposition/Etymology stay mounted.
+- [x] Kind switch: content outside the tabs (heading, form selector, facts row, notes) must be the chosen view's own, verified.
+- [x] VIEW (kind) dropdown: check mark styled exactly like the other dropdowns (Select)
+- [x] Lone example card must fit its content also on a widened detail window (user screenshot still full width)

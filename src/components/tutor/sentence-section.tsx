@@ -70,9 +70,9 @@ export function useSentenceSectionLayout(recordKey: string, content: unknown) {
     const stopResizeEnd = onDetailResizeEnd(section, remeasureAll);
     const mutations = new MutationObserver(() => measure(false));
     mutations.observe(section, { childList: true, subtree: true, characterData: true });
-    // Display size and character style change without necessarily resizing the section.
+    // Character style changes without necessarily resizing the section.
     const preferences = new MutationObserver(remeasureAll);
-    preferences.observe(document.documentElement, { attributes: true, attributeFilter: ['data-display-size', 'data-character-style'] });
+    preferences.observe(document.documentElement, { attributes: true, attributeFilter: ['data-character-style'] });
     void document.fonts?.ready.then(remeasureAll);
     document.fonts?.addEventListener('loadingdone', remeasureAll);
     return () => {
@@ -119,7 +119,7 @@ export function ExampleCardMeta({ identity, topic, link }: { identity?: ReactNod
  * Source-ordered phrase examples, using the same expansion, border and bounded
  * scrollbar as character/word grids. A single column preserves sentence layout.
  */
-export function MoreExamples({ examples, initialCount = 1 }: { examples: ReactNode[]; initialCount?: number }) {
+export function MoreExamples({ examples, initialCount = 2 }: { examples: ReactNode[]; initialCount?: number }) {
   return <ExpandableCharacterGrid cards={examples} searchTexts={examples.map(exampleSearchText)} initialCount={initialCount} layout="list" label="All phrase examples"/>;
 }
 

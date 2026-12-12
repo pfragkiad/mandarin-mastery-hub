@@ -211,9 +211,9 @@ export function BabelStoneCard({ item, selected, charMap, onDetails }: {
   const tileRef = useRef<HTMLDivElement>(null);
   const rowRef = useRef<HTMLSpanElement>(null);
   const footerRef = useRef<HTMLDivElement>(null);
-  useSideFit(tileRef, true, [detailId, references, meaningText, preferences.libraryView, preferences.font, preferences.includeTraditional], { shrinkText: true, rowSync: true });
-  useCardTopRowFit(rowRef, false, [detailId, countLabel, preferences.libraryView, preferences.font]);
-  useCardFooterFit(footerRef, [detailId, preferences.libraryView, preferences.font]);
+  useSideFit(tileRef, true, [detailId, references, meaningText, preferences.font, preferences.includeTraditional], { shrinkText: true, rowSync: true });
+  useCardTopRowFit(rowRef, false, [detailId, countLabel, preferences.font]);
+  useCardFooterFit(footerRef, [detailId, preferences.font]);
   return <article data-entry-id={detailId} className={`word-card catalog-card babelstone-tile few-forms card-ink${selected ? ' is-selected' : ''}`}>
     <div className="word-card-top"><span className="word-level-wrap" ref={rowRef}>
       <CardTopMeta lead>{countLabel}</CardTopMeta>
@@ -253,7 +253,7 @@ export function BabelStoneCard({ item, selected, charMap, onDetails }: {
         <span className="word-meaning catalog-entry-meaning babelstone-variant-lines"><GraphicalRelationshipNotes query={{ partId: detailId }} limit={2} compact showReading={preferences.pinyin}/></span>
       </SentenceHints>
     </div>
-    <RecordCardFooter metadata={countLabel} hanzi={ariaGlyphLabel} bookmarked={false} onBookmark={() => undefined} comfortable={preferences.libraryView === 'list'} footerRef={footerRef} hideBookmark hidePractice onDetails={() => onDetails(detailId)}/>
+    <RecordCardFooter metadata={countLabel} hanzi={ariaGlyphLabel} bookmarked={false} onBookmark={() => undefined} footerRef={footerRef} hideBookmark hidePractice onDetails={() => onDetails(detailId)}/>
   </article>;
 }
 

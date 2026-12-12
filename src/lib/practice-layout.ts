@@ -7,7 +7,8 @@ export type PracticeBlock =
 export type PracticePage = { blocks: PracticeBlock[] };
 
 // Rows that fill one A4 page for a single-character sheet (model → trace → copy → memory).
-export const SINGLE_CHARACTER_ROWS = 8;
+export const SINGLE_CHARACTER_ROWS = 12;
+export const PRACTICE_CELLS_PER_ROW = 10;
 
 export function buildPracticePages(tokens: PracticeToken[], rows: 1 | 2): PracticePage[] {
   const unique = new Map<string, PracticeToken>();
@@ -17,18 +18,19 @@ export function buildPracticePages(tokens: PracticeToken[], rows: 1 | 2): Practi
   // A single character gets a dedicated full page of graduated rows; a "write the
   // whole text" block would just repeat the same glyph, so it is omitted.
   if (unique.size === 1) {
-    const token = [...unique.values()][0]!;
+    const token = [...unique.values()][0];
+    if (!token) return [];
     return [{ blocks: [{ kind: 'character', token, rows: SINGLE_CHARACTER_ROWS }] }];
   }
   const blocks: PracticeBlock[] = [...unique.values()].map((token) => ({ kind: 'character', token, rows }));
-  const segments = Math.ceil(tokens.length / 8);
-  for (let i = 0; i < tokens.length; i += 8)
-    blocks.push({ kind: 'text', tokens: tokens.slice(i, i + 8), segment: i / 8 + 1, segments });
+  const segments = Math.ceil(tokens.length / PRACTICE_CELLS_PER_ROW);
+  for (let i = 0; i < tokens.length; i += PRACTICE_CELLS_PER_ROW)
+    blocks.push({ kind: 'text', tokens: tokens.slice(i, i + PRACTICE_CELLS_PER_ROW), segment: i / PRACTICE_CELLS_PER_ROW + 1, segments });
   const pages: PracticePage[] = [];
   let page: PracticePage = { blocks: [] };
   let height = 0;
   for (const block of blocks) {
-    const size = block.kind === 'character' ? block.rows * 19 + 6 : 71;
+    const size = block.kind === 'character' ? block.rows * 18 + 6 : 65;
     if (page.blocks.length && height + size > 185) {
       pages.push(page);
       page = { blocks: [] };

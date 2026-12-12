@@ -2,7 +2,7 @@ import { useLayoutEffect, type DependencyList, type RefObject } from 'react';
 import { detailResizeActive, onDetailResizeEnd } from './detail-resize';
 
 /**
- * Side-by-side library card bodies: every Glyphs and Vocabulary card, Compact and Comfortable.
+ * Side-by-side library card bodies: every Glyphs and Vocabulary card.
  *
  * Purpose: CSS lays the card body out with the hanzi box (or the row of form boxes, one row of
  * up to six) on the left and the pinyin+audio line over the translation on its right, which
@@ -205,9 +205,14 @@ function smallCardHeader(body: HTMLElement): HTMLElement | null {
 }
 
 /** The movable metadata is deliberately direct header content: paired ranks move as
- * one unit, while topics, Same-as notes and the details arrow keep their own places. */
+ * one unit. Phrase/idiom categories travel with their ranks; other cards' contextual
+ * topics and the details arrow keep their own places; a Same-as note becomes the
+ * card's footer (CSS) whenever the header would otherwise be empty. */
 export function smallCardMetadataItems(header: HTMLElement): HTMLElement[] {
-  return Array.from(header.querySelectorAll<HTMLElement>(SMALL_CARD_METADATA));
+  const selector = header.closest('.detail-sentence-card')
+    ? `${SMALL_CARD_METADATA}, :scope > .example-card-topic`
+    : SMALL_CARD_METADATA;
+  return Array.from(header.querySelectorAll<HTMLElement>(selector));
 }
 
 export function resetSmallCardMetadata(bodies: readonly HTMLElement[]) {
@@ -234,7 +239,10 @@ export function layoutSmallCardMetadata(bodies: readonly HTMLElement[]) {
     const widths = metadata.map(item => item.getBoundingClientRect().width);
     const gap = header ? parseFloat(getComputedStyle(header).columnGap) || 6 : 6;
     const needed = widths.reduce((sum, width) => sum + width + gap, 0);
-    const blocked = body.hasAttribute('data-stacked') || (metadata.length > 0 && (
+    // Phrase/idiom readings can take a full-width line below Hanzi and still have
+    // room for metadata. Judge that line's actual space, not the Hanzi's stacking.
+    const stackedHeader = body.hasAttribute('data-stacked') && !body.closest('.detail-sentence-card');
+    const blocked = stackedHeader || (metadata.length > 0 && (
       !reading || !readingBox || !available || readingBox.width <= 0 ||
       lineCount(reading) > 1 || readingBox.right + needed > available.right + 1
     ));
@@ -245,7 +253,9 @@ export function layoutSmallCardMetadata(bodies: readonly HTMLElement[]) {
     const { body, header, metadata, reading, widths, gap } = candidate;
     if (headersOnly[index] || !header || !metadata.length || !reading) continue;
     header.dataset['metadataInline'] = '';
-    const onlyMetadataAndArrow = Array.from(header.children).every(child => metadata.some(item => item === child) || child.classList.contains('detail-arrow-link'))
+    const onlyMetadataAndArrow = Array.from(header.children).every(child => metadata.some(item => item === child) || child.classList.contains('detail-arrow-link')
+      // The Same-as note leaves the header for the card footer once the rank sits beside the reading.
+      || child.classList.contains('exact-glyph-label'))
       && Array.from(header.childNodes).every(node => node.nodeType !== Node.TEXT_NODE || !node.textContent?.trim());
     if (onlyMetadataAndArrow) header.dataset['headerEmpty'] = '';
     // Removing an empty header may move the reading up; measure its final position.
@@ -280,7 +290,7 @@ function rowKey(card: FitCard): number {
 /** At most this share of the view's own size is taken off pinyin + translation to keep the side layout. */
 export const SIDE_TEXT_MAX_SHRINK = 0.25;
 
-/** Largest whole-pixel step for the pinyin (18px Comfortable → 4, 11px Compact → 1), never below the floor. */
+/** Largest whole-pixel step for the pinyin (18px → 4), never below the floor. */
 export function sideTextMaxStep(basePx: number): number {
   return Math.max(0, Math.min(Math.floor(basePx * SIDE_TEXT_MAX_SHRINK), Math.floor(basePx) - MEANING_FONT_FLOOR));
 }
@@ -331,9 +341,8 @@ function sideLayoutFits(open: HTMLElement): boolean {
     const speaker = open.querySelector<HTMLElement>('.pinyin .tile-speaker');
     if (speaker && speaker.getBoundingClientRect().top >= text.getBoundingClientRect().bottom - 1) return false;
   }
-  // Comfortable keeps each graphical reference value beside its label, stacking the body
-  // when the side column cannot. Compact deliberately wraps at that label/value boundary:
-  // the complete tile + pinyin + speaker moves below the label without stacking the hanzi box.
+  // Library grid cards keep each graphical reference value beside its label, stacking the body
+  // when the side column cannot.
   if (open.closest('.library-list-view')) {
     for (const line of open.querySelectorAll<HTMLElement>('.babelstone-variant-lines .graphical-structural-variant')) {
       const label = line.querySelector<HTMLElement>('.graphical-structural-words');

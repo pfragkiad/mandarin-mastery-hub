@@ -56,9 +56,9 @@ export function MultiReadingSpeakers({ spoken, reading, variant, textClassName =
       {index > 0 && <span className={`multi-reading-separator ${textClassName}`} aria-hidden="true">/</span>}
       <span className="multi-reading-part">
         <span className={textClassName}>{index === 0 && prefix ? prefix : ''}{part}</span>
-        {variant === 'header'
+        {variant === 'header' || variant === 'tile'
           ? <span className="catalog-detail-audio-group"><GlyphReadingSpeaker spoken={spoken} reading={part} variant={variant} onError={onError}/>{chartFrom && <SoundChartLink reading={part} from={chartFrom} variant={variant}/>}</span>
-          : <><GlyphReadingSpeaker spoken={spoken} reading={part} variant={variant} onError={onError}/>{chartFrom && variant === 'tile' && <SoundChartLink reading={part} from={chartFrom} variant={variant}/>}</>}
+          : <GlyphReadingSpeaker spoken={spoken} reading={part} variant={variant} onError={onError}/>}
       </span>
     </Fragment>)}
   </span>;

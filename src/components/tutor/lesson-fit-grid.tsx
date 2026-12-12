@@ -55,16 +55,11 @@ export function LessonFitGrid({ className, children }: { className: string; chil
     resize?.observe(grid);
     const mutations = typeof MutationObserver === 'undefined' ? null : new MutationObserver(schedule);
     mutations?.observe(grid, { childList: true, subtree: true, characterData: true });
-    // Density changes update shared text tokens without necessarily resizing the grid;
-    // re-fit its readings so switching to Comfortable cannot leave stale column widths.
-    const density = typeof MutationObserver === 'undefined' ? null : new MutationObserver(schedule);
-    density?.observe(document.documentElement, { attributes: true, attributeFilter: ['data-display-size'] });
     return () => {
       cancelAnimationFrame(frame);
       document.fonts?.removeEventListener('loadingdone', schedule);
       resize?.disconnect();
       mutations?.disconnect();
-      density?.disconnect();
       grid.style.gridTemplateColumns = '';
     };
   }, []);

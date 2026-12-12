@@ -133,3 +133,33 @@ export function alignSentence(sentence: string, pinyin: string, inventory: Reado
   }
   return inventory ? alignPhrasePinyin(sentence, pinyin, inventory) : null;
 }
+
+/**
+ * Word boundaries the recorded pinyin already states, as a guard for words-first
+ * segmentation (lesson-segments.ts). Pinyin written word by word puts a space between
+ * words and never inside one, so a word candidate may not start or end in the middle of a
+ * recorded token while reaching into a neighbouring one: with "kàn Zhōngwén", 看中 is
+ * ruled out and 看 + 中文 remain. A candidate inside one token, or one covering whole
+ * tokens exactly ("yí cì" → 一次, and pinyin recorded one token per character), stays
+ * allowed, so this only ever removes readings the recording contradicts and never invents
+ * a word. Ranges are Array.from(hanzi) indices [start, end).
+ */
+export function pinyinWordGuard(pairing: PhrasePairing): (start: number, end: number) => boolean {
+  const glyphOfPair = new Map<number, number>();
+  pairing.glyphPairs.forEach((pair, glyph) => { if (pair != null) glyphOfPair.set(pair, glyph); });
+  // Glyph indices where a recorded pinyin token begins.
+  const starts = new Set<number>();
+  // Glyph index → the token it is read in.
+  const tokenOf = new Map<number, number>();
+  pairing.tokens.forEach((token, t) => {
+    const glyphs = token.pieces.flatMap(piece => piece.pair == null ? [] : [glyphOfPair.get(piece.pair)]).filter((g): g is number => g != null);
+    if (glyphs.length) starts.add(glyphs[0]!);
+    glyphs.forEach(g => tokenOf.set(g, t));
+  });
+  return (start, end) => {
+    const first = tokenOf.get(start); const last = tokenOf.get(end - 1);
+    if (first == null || last == null || first === last) return true;
+    // Spanning tokens: both edges must sit on token edges.
+    return starts.has(start) && tokenOf.get(end) !== last;
+  };
+}

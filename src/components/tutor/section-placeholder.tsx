@@ -11,7 +11,7 @@ import type { CSSProperties, ReactNode } from 'react';
  *
  * Inputs: none — it carries no record, so it can never be read as a real entry. It mirrors the
  * real card's own structure (`.word-card` > `.word-card-top` / `.word-open.catalog-entry` /
- * `.word-card-bottom`) so Compact and Comfortable (list) lay it out with the same rules, and the
+ * `.word-card-bottom`) so every grid lays it out with the same rules, and the
  * glyph box reuses `.tile-form`, which both views already size.
  *
  * Tricky logic: the footer deliberately keeps the `.word-card-bottom` class the column-fit hook

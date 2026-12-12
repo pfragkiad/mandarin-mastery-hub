@@ -31,8 +31,8 @@ describe('character rank context', () => {
   it('keeps 啥’s three exact source ranks together without cross-source substitution', () => {
     expect(characterRankContext('啥', true)).toEqual([
       { label: 'Written', rank: 2082 },
-      { label: 'SUBTLEX', rank: 1060 },
-      { label: 'Chipola', rank: 568 },
+      { label: 'Subtitles', rank: 1060 },
+      { label: 'Podcasts', rank: 568 },
     ]);
   });
 });
@@ -58,6 +58,6 @@ describe('formatUsageLabelText', () => {
     expect(formatUsageLabelText(2430, { sourceName: 'Written', compact: true })).toBe('Written #2,430');
     expect(formatUsageLabelText(7657, { sourceName: 'Written', compact: true, omitSource: true })).toBe('#7,657');
     expect(formatUsageLabelText(null, { sourceName: 'Written', compact: true, omitSource: true })).toBe('unranked');
-    expect(formatUsageLabelText(568, { sourceName: 'Chipola', compact: true, omitSource: true })).toBe('#568');
+    expect(formatUsageLabelText(568, { sourceName: 'Podcasts', compact: true, omitSource: true })).toBe('#568');
   });
 });

@@ -81,3 +81,20 @@ describe('alignPhrasePinyin on lesson patterns', () => {
     expect(alignPhrasePinyin('再 + 动词 + 一次', 'zài + dòngcí + cì', syllables)).toBeNull();
   });
 });
+
+describe('pinyinWordGuard', () => {
+  it('rules out a word that reaches across a recorded pinyin space', async () => {
+    const { pinyinWordGuard } = await import('./phrase-pinyin-align');
+    // 爸爸爱看中文电影。 — "kàn" is its own token and "Zhōngwén" the next.
+    const guard = pinyinWordGuard(alignSentence('爸爸爱看中文电影。', 'bàba ài kàn Zhōngwén diànyǐng.', syllables)!);
+    expect(guard(3, 5)).toBe(false); // 看中
+    expect(guard(4, 6)).toBe(true); // 中文
+    expect(guard(0, 2)).toBe(true); // 爸爸
+  });
+  it('still allows a word written as whole spaced tokens, and per-character pinyin', async () => {
+    const { pinyinWordGuard } = await import('./phrase-pinyin-align');
+    const guard = pinyinWordGuard(alignSentence('我去过北京一次。', 'Wǒ qù guo Běijīng yí cì.', syllables)!);
+    expect(guard(5, 7)).toBe(true); // 一次 = "yí cì"
+    expect(guard(4, 6)).toBe(false); // 京一 crosses out of Běijīng
+  });
+});

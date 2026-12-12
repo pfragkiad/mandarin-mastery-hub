@@ -1,4 +1,5 @@
 import { practiceOrigin } from '@/lib/practice-return';
+import { alignDetailSection } from '@/lib/detail-section-scroll';
 import { MeaningText } from './meaning-text';
 import { ComponentFormReference } from './component-form-reference';
 import { strokeSpeed } from '@/lib/practice-speed';
@@ -57,8 +58,8 @@ import { usePerfectCelebration } from './perfect-celebration';
 import { shownGlyph } from '@/lib/radical-display-glyph';
 import { toSentenceWord } from './use-sentence-words';
 import type { EtymologyRequest } from '@/lib/etymology';
-import { EtymologyInfo, EtymologyPanel, etymologyHasContent, useEtymologyViews } from './etymology-section';
-import { WordEtymologyInfo, WordEtymologyPanel } from './word-etymology';
+import { EtymologyPanel, etymologyHasContent, useEtymologyViews } from './etymology-section';
+import { WordEtymologyPanel } from './word-etymology';
 import { historyPosition } from '@/lib/detail-trail';
 import { noteDetailEntry, takeRequestedTab } from '@/lib/detail-tab-memory';
 import type { CardView } from './card-view';
@@ -156,19 +157,6 @@ function useRememberedChoice<T extends string>(key: string, initial: T, allowed:
  *  writing card (including the Trace/Recall tabs) with the detail window's content top,
  *  scrolling only that window; the library page behind it must not move. Hidden writers
  *  kept mounted for a word's other characters have no layout box and are ignored. */
-function alignPracticeEntry(node: HTMLElement | null): void {
-  if (!node || node.getClientRects().length === 0) return;
-  const body = node.closest('.detail-sheet-body');
-  if (body instanceof HTMLElement) {
-    const padding = parseFloat(getComputedStyle(body).paddingTop) || 0;
-    const top = Math.max(0, node.getBoundingClientRect().top - body.getBoundingClientRect().top + body.scrollTop - padding);
-    // Let native scrolling clamp to the real content height. Artificial trailing room
-    // would remain visible when Recall collapses a previously expanded answer drawer.
-    body.scrollTo({ top, behavior: 'auto' });
-    return;
-  }
-  node.scrollIntoView?.({ block: 'start', behavior: 'auto' });
-}
 function useRememberedFlag(key: string, initial: boolean): [boolean, (next: boolean | ((v: boolean) => boolean)) => void] {
   const [value, setValue] = useState(initial);
   useEffect(() => { try { const saved = localStorage.getItem(key); if (saved !== null) setValue(saved === '1'); } catch { /* storage unavailable */ } }, [key]);
@@ -364,7 +352,7 @@ function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyp
 // canvas rather than open something.
 /** The breakdown the Decomposition tab opens: `info` is its source note (shown beside the tab
  *  while it is open, like the Strokes tab's own note) and `body` fills the drawer. */
-type PanelDrawer = { info: ReactNode; body: ReactNode };
+export type PanelDrawer = { info: ReactNode; body: ReactNode };
 export type PracticePanel = '' | 'strokes' | 'decomposition' | 'etymology';
 function StrokeGuide({ etymology = null, cardKey, embedded = false, decomposition = null, panel, onPanelChange, locked = false, derivedSource = null, strokes, onPlay, activeStroke, componentIndices = [], scores = [], groups, selectedGroup, onGroupSelect, mapped = false, playing = false, interactive = true, mode = 'watch', outlineSource }: { decomposition?: PanelDrawer | null; panel: PracticePanel; onPanelChange: (panel: PracticePanel) => void; locked?: boolean; derivedSource?: string | null; outlineSource?: OutlineSource | undefined; selectedGroup: string; onGroupSelect: (id: string) => void; mapped?: boolean; strokes: StrokeInfo[]; onPlay: (index: number) => void; activeStroke: number | null; componentIndices?: number[]; scores?: (number | null)[]; groups: PracticeStrokeGroup[]; playing?: boolean; interactive?: boolean; mode?: PracticeMode; /** Unified record card: the exact etymology request(s) for the Etymology tab (a list = one block per character of a word). */ etymology?: EtymologyRequest | EtymologyRequest[] | null; /** The card's identity, so an Etymology tile link can ask the next card to open on Etymology. */ cardKey?: string | undefined; /** Rendered as the record card's shared drawer (below Details or Practice) rather than inside the writing card. */ embedded?: boolean }) {
   const drawerId = `stroke-drawer-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
@@ -479,7 +467,6 @@ function StrokeGuide({ etymology = null, cardKey, embedded = false, decompositio
           </span>}
           {hasEtymology && <span className="stroke-tab-item">
             <button type="button" role="tab" id={tabId('etymology')} className="stroke-tab" aria-selected={showEtymology} aria-controls={showEtymology ? drawerId : undefined} disabled={locked} title={locked ? 'Locked until you finish or reveal' : 'Show the etymology notes'} onClick={() => choose(showEtymology ? '' : 'etymology')}>{locked ? <Lock size={13} aria-hidden="true"/> : <History size={13} aria-hidden="true"/>}Etymology</button>
-            {showEtymology && views && (wordList ? <WordEtymologyInfo views={views}/> : view && <EtymologyInfo view={view}/>)}
           </span>}
         </div>
         {locked && !open && <span className="stroke-lock-note">Locked until you finish or reveal</span>}
@@ -642,7 +629,7 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
       cancelAnimationFrame(frame);
       frame = requestAnimationFrame(() => {
         if (!practiceEntry.current) return;
-        alignPracticeEntry(practiceRoot.current);
+        alignDetailSection(practiceRoot.current);
       });
     };
     align();
@@ -665,7 +652,7 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
     };
   }, []); // Entry-only behavior: mode/tab changes must not scroll or reopen the drawer.
   useEffect(() => {
-    if (view !== 'details') return;
+    if (view === undefined || view === 'practice') return;
     practiceEntry.current = false;
   }, [view]);
   const arrows = arrowsPref && mode !== 'recall';
@@ -1113,7 +1100,7 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
   };
   const highlighted = ready && mode !== 'recall' ? selected?.strokeIndices ?? component?.strokeIndices ?? [] : [];
   // Recall hides the answer only while practising; the Details face of the same card shows it.
-  const recallMode = mode === 'recall' && view !== 'details';
+  const recallMode = mode === 'recall' && (view === undefined || view === 'practice');
   const nextPreview = nextPref && mode !== 'recall';
   // Next undrawn stroke, the same position reported through onProgress (Watch: the Step position).
   const nextStroke = mode === 'watch' ? Math.min(stepIndex, strokes.length) : Math.min(tracePos.current, strokes.length);
@@ -1157,11 +1144,12 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
     {canvasSwitch('Next stroke', nextPreview, <Eye size={16} aria-hidden="true"/>, mode === 'recall' ? 'The next stroke stays hidden in Recall' : nextPreview ? 'Hide the next-stroke preview' : 'Preview the next stroke in the progress tile', () => setNextPref(!nextPref), mode === 'recall')}
     {canvasSwitch('Names', !muted, <Volume2 size={16} aria-hidden="true"/>, muted ? 'Speak stroke names aloud' : 'Stop speaking stroke names', () => setMuted(m => !m))}
   </div>;
-  const guide = <StrokeGuide etymology={etymology} cardKey={cardKey} embedded={view !== undefined} decomposition={decomposition} panel={panel} onPanelChange={setPanel} locked={recallLock} outlineSource={outlineSource} derivedSource={derivedSource} selectedGroup={selectedGroup} onGroupSelect={selectGroup} mapped={groups.some(group => group.id !== 'whole')} key={mode} strokes={strokes} onPlay={playStroke} activeStroke={activeStroke} componentIndices={mode === 'trace' ? strokes.flatMap((_, i) => i < tracePrefix || scores[i] != null ? [i] : []) : highlighted} scores={scores} groups={groups} playing={playing} interactive={mode !== 'recall' && view !== 'details'} mode={mode}/>;
-  // The Strokes | Decomposition | Etymology drawer belongs to the writing card, so in the
-  // unified record card it shows on the Learn & Practice face only (hidden with the card on
-  // In Context) and stays reachable while the Trace | Recall drawer is folded.
-  return <><section ref={practiceRoot} className="writing-tool writing-tool-tabbed" hidden={view === 'details'}><PracticeModeTabs mode={mode} onChange={changeMode}/>{progressRow}<div className={`writer-stage${characterNav ? ' has-char-nav' : ''}`}>{characterNav && <Button variant="ghost" size="icon" className="writer-char-nav is-prev" disabled={!characterNav.hasPrev} aria-label="Previous character" title="Previous character" onClick={characterNav.onPrev}><ChevronLeft size={20} aria-hidden="true"/></Button>}<div ref={board} className="writer-board writer-board-fill" style={typeof preferences.practiceCanvasSize === 'number' ? { ['--writer-size' as string]: `${canvasSize}px` } : undefined}><div className="writing-grid">{celebration}<div ref={target} className="hanzi-target"/><button type="button" className="writer-resize-handle" title="Drag to resize · double-click to reset" aria-label="Resize writing square" onPointerDown={startResize} onDoubleClick={resetSize}><svg width="14" height="14" viewBox="0 0 12 12" aria-hidden="true"><path d="M10.5 2.5 2.5 10.5M10.5 6.5 6.5 10.5M10.5 10.5h0" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round"/></svg></button>{highlighted.length > 0 && <svg className="component-stroke-overlay" viewBox="0 0 300 300" aria-label={`Highlighted strokes for ${selected?.glyph ?? component?.glyph}`}><g transform="translate(22, 247) scale(0.25, -0.25)">{highlighted.map(index => <path key={index} data-stroke-index={index} d={strokes[index]?.path}/>)}</g></svg>}{ready && arrows && <StrokeDirectionHints medians={medians} activeStroke={activeStroke}/>} {!ready && <div className="writer-message">{message.includes('couldn’t') ? <Button variant="outline" onClick={() => setRetry(n => n + 1)}>Try again</Button> : message.startsWith('No handwriting outline') ? null : 'Loading…'}</div>}</div></div>{characterNav && <Button variant="ghost" size="icon" className="writer-char-nav is-next" disabled={!characterNav.hasNext} aria-label="Next character" title="Next character" onClick={characterNav.onNext}><ChevronRight size={20} aria-hidden="true"/></Button>}</div><WriterStatus message={message} grade={messageGrade}/><div className="writer-controls writer-controls-arranged"><div className="writer-playback">{mode === 'recall' && <Button disabled={!ready || !strokes.length || recallUnlocked} aria-label="Reveal answer and unlock details" onClick={revealRecall}><Eye/><span className="writer-play-label">Reveal</span></Button>}{mode !== 'recall' && <Button disabled={!ready || pausing || (playing && stepMode)} onClick={playing ? pause : play}>{playing ? <Pause/> : <Play/>}<span className="writer-play-label">{playing ? 'Pause' : paused ? 'Resume' : 'Play'}</span></Button>}{mode === 'watch' && <><Button disabled={!ready || playing} variant="outline" title="Draw one stroke at a time" onClick={step}><StepForward/>Step</Button></>}<Button disabled={!ready} variant="outline" title="Reset character" aria-label="Reset character" onClick={reset}><RotateCcw/>Reset</Button>{onResetAll && <Button disabled={!ready} variant="outline" title="Reset every character in this word" aria-label="Reset all characters" onClick={() => { onResetAll(); reset(); }}><RotateCcw/>Reset all</Button>}</div>{canvasSwitches}</div>{guide}</section></>;
+  const guide = <StrokeGuide etymology={view === undefined ? etymology : null} cardKey={view === undefined ? cardKey : undefined} embedded={view !== undefined} decomposition={view === undefined ? decomposition : null} panel={panel} onPanelChange={setPanel} locked={recallLock} outlineSource={outlineSource} derivedSource={derivedSource} selectedGroup={selectedGroup} onGroupSelect={selectGroup} mapped={groups.some(group => group.id !== 'whole')} key={mode} strokes={strokes} onPlay={playStroke} activeStroke={activeStroke} componentIndices={mode === 'trace' ? strokes.flatMap((_, i) => i < tracePrefix || scores[i] != null ? [i] : []) : highlighted} scores={scores} groups={groups} playing={playing} interactive={mode !== 'recall' && (view === undefined || view === 'practice')} mode={mode}/>;
+  // Record card (`view` set): Decomposition and Etymology are the card's own tabs beside
+  // Practice (card-faces.tsx), so this drawer keeps Strokes only and shows on the Practice face
+  // alone; it stays reachable while the Trace | Recall drawer is folded. The standalone
+  // practice page keeps all three drawer tabs.
+  return <><section ref={practiceRoot} className="writing-tool writing-tool-tabbed" hidden={view !== undefined && view !== 'practice'}><PracticeModeTabs mode={mode} onChange={changeMode}/>{progressRow}<div className={`writer-stage${characterNav ? ' has-char-nav' : ''}`}>{characterNav && <Button variant="ghost" size="icon" className="writer-char-nav is-prev" disabled={!characterNav.hasPrev} aria-label="Previous character" title="Previous character" onClick={characterNav.onPrev}><ChevronLeft size={20} aria-hidden="true"/></Button>}<div ref={board} className="writer-board writer-board-fill" style={typeof preferences.practiceCanvasSize === 'number' ? { ['--writer-size' as string]: `${canvasSize}px` } : undefined}><div className="writing-grid">{celebration}<div ref={target} className="hanzi-target"/><button type="button" className="writer-resize-handle" title="Drag to resize · double-click to reset" aria-label="Resize writing square" onPointerDown={startResize} onDoubleClick={resetSize}><svg width="14" height="14" viewBox="0 0 12 12" aria-hidden="true"><path d="M10.5 2.5 2.5 10.5M10.5 6.5 6.5 10.5M10.5 10.5h0" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round"/></svg></button>{highlighted.length > 0 && <svg className="component-stroke-overlay" viewBox="0 0 300 300" aria-label={`Highlighted strokes for ${selected?.glyph ?? component?.glyph}`}><g transform="translate(22, 247) scale(0.25, -0.25)">{highlighted.map(index => <path key={index} data-stroke-index={index} d={strokes[index]?.path}/>)}</g></svg>}{ready && arrows && <StrokeDirectionHints medians={medians} activeStroke={activeStroke}/>} {!ready && <div className="writer-message">{message.includes('couldn’t') ? <Button variant="outline" onClick={() => setRetry(n => n + 1)}>Try again</Button> : message.startsWith('No handwriting outline') ? null : 'Loading…'}</div>}</div></div>{characterNav && <Button variant="ghost" size="icon" className="writer-char-nav is-next" disabled={!characterNav.hasNext} aria-label="Next character" title="Next character" onClick={characterNav.onNext}><ChevronRight size={20} aria-hidden="true"/></Button>}</div><WriterStatus message={message} grade={messageGrade}/><div className="writer-controls writer-controls-arranged"><div className="writer-playback">{mode === 'recall' && <Button disabled={!ready || !strokes.length || recallUnlocked} aria-label="Reveal answer and unlock details" onClick={revealRecall}><Eye/><span className="writer-play-label">Reveal</span></Button>}{mode !== 'recall' && <Button disabled={!ready || pausing || (playing && stepMode)} onClick={playing ? pause : play}>{playing ? <Pause/> : <Play/>}<span className="writer-play-label">{playing ? 'Pause' : paused ? 'Resume' : 'Play'}</span></Button>}{mode === 'watch' && <><Button disabled={!ready || playing} variant="outline" title="Draw one stroke at a time" onClick={step}><StepForward/>Step</Button></>}<Button disabled={!ready} variant="outline" title="Reset character" aria-label="Reset character" onClick={reset}><RotateCcw/>Reset</Button>{onResetAll && <Button disabled={!ready} variant="outline" title="Reset every character in this word" aria-label="Reset all characters" onClick={() => { onResetAll(); reset(); }}><RotateCcw/>Reset all</Button>}</div>{canvasSwitches}</div>{guide}</section></>;
 }
 type CharFact = { pinyin: string; meaning: string; kind: ReferenceKind; note: string; word?: { pinyin: string; meaning: string } };
 
@@ -1198,10 +1186,10 @@ function decompositionFor(glyph: string): LibraryEntry['decomposition'] {
 
 /** One exact character's recorded breakdown drawer. Used by a glyph card and by every
  * character of a vocabulary word, so neither view borrows a word-level or sibling tree. */
-function characterDecompositionPanel(character: string, enrichment: CharacterEnrichment | null): PanelDrawer | null {
+export function characterDecompositionPanel(character: string, enrichment: CharacterEnrichment | null): PanelDrawer | null {
   const decomposition = decompositionFor(character);
   return decomposition && decompositionHasContent(decomposition.root, enrichment)
-    ? { info: <SourceInfo inline className="detail-footnote decomposition-footnote">Breakdowns follow source priority · BabelStone G-source first, then the recorded Hanzi graphical structure when it differs.<br/>IDS describes graphical structure only · not verified etymology or stroke geometry.<br/>Components link to their library cards.</SourceInfo>, body: <div className="decomposition-section"><RecordedDecomposition character={character} tree={decomposition.root} source={decomposition.source} status={decomposition.status} record={enrichment}/></div> }
+    ? { info: null, body: <div className="decomposition-section"><RecordedDecomposition character={character} tree={decomposition.root} source={decomposition.source} status={decomposition.status} record={enrichment}/></div> }
     : null;
 }
 
@@ -1593,7 +1581,7 @@ function PracticeTitleGlyphs({ text, word, pairing, isWord }: { text: string; wo
   const hints = useLessonHints();
   const phrase = word ? vocabularyKind(word) === 'phrase' || vocabularyKind(word) === 'idiom' : isWord;
   const own = word ? toSentenceWord(word) : null;
-  const contexts = useMemo(() => (hints?.enabled && phrase ? hints.wordsFor(text, false, text) : null), [hints, phrase, text]);
+  const contexts = useMemo(() => (hints?.enabled && phrase ? hints.wordsFor(text, false, text, pairing.wordGuard) : null), [hints, phrase, text, pairing.wordGuard]);
   const chars = Array.from(text);
   if (!isWord) return hints?.enabled && isHanziChar(text) ? <HintChar glyph={text} word={own}/> : <>{text}</>;
   if (!hints?.enabled) return <>{chars.map(pairing.glyph)}</>;

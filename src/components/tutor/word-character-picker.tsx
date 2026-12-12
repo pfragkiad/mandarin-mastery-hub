@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useLayoutEffect, useRef, useState, type CSSProperties } from 'react';
 import { Check, ChevronDown } from 'lucide-react';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { glyphIndex } from '@/lib/character-library';
@@ -30,7 +30,7 @@ function CharacterCardBody({ option, speaker }: { option: WordCharacterOption; s
 }
 
 /**
- * Character picker for a word's shared Strokes | Decomposition | Etymology drawer.
+ * Character picker of a multi-character record's Decomposition and Etymology tabs (card-faces.tsx).
  * The closed control IS the chosen character's card (glyph, reading with its speaker,
  * meaning) with a drop-down arrow, so the character is never shown twice; opening it lists
  * every character of the word as the same small card.
@@ -43,16 +43,59 @@ function CharacterCardBody({ option, speaker }: { option: WordCharacterOption; s
  */
 export function WordCharacterPicker({ options, value, onChange }: { options: WordCharacterOption[]; value: number; onChange: (position: number) => void }) {
   const [open, setOpen] = useState(false);
+  const [fixedSize, setFixedSize] = useState<{ width: number; height: number } | null>(null);
+  const layoutRef = useRef<HTMLDivElement | null>(null);
+  const measureRef = useRef<HTMLDivElement | null>(null);
   const current = options[value];
+
+  // The closed card must not resize the whole Decomposition / Etymology panel when another
+  // character is chosen. Hidden copies provide every option's real rendered size (including
+  // fonts, audio controls and wrapping); the largest width and height then remain fixed.
+  useLayoutEffect(() => {
+    const layout = layoutRef.current;
+    const measurement = measureRef.current;
+    const available = layout?.parentElement;
+    if (!layout || !measurement || !available || options.length < 2) return;
+    const measure = () => {
+      const cards = Array.from(measurement.querySelectorAll<HTMLElement>('.word-character-picker-measure'));
+      if (!cards.length) return;
+      // First find the widest natural card, then measure every height at the width actually
+      // available. This also keeps the height fixed when a narrow panel wraps translations.
+      cards.forEach(card => { card.style.width = ''; });
+      const naturalWidth = Math.max(...cards.map(card => card.getBoundingClientRect().width));
+      const width = Math.ceil(Math.min(naturalWidth, available.clientWidth || naturalWidth));
+      cards.forEach(card => { card.style.width = `${width}px`; });
+      const height = Math.ceil(Math.max(...cards.map(card => card.getBoundingClientRect().height)));
+      setFixedSize(previous => previous?.width === width && previous.height === height ? previous : { width, height });
+    };
+    measure();
+    const observer = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(measure);
+    observer?.observe(available);
+    document.fonts?.addEventListener('loadingdone', measure);
+    return () => {
+      observer?.disconnect();
+      document.fonts?.removeEventListener('loadingdone', measure);
+    };
+  }, [options]);
+
   if (!current) return null;
   if (options.length < 2) return <div className="word-character-picker is-single"><CharacterCardBody option={current} speaker/></div>;
+  const layoutStyle: CSSProperties | undefined = fixedSize ? { width: `min(${fixedSize.width}px, 100%)` } : undefined;
   return <Popover open={open} onOpenChange={setOpen}>
-    <div className={`word-character-picker${open ? ' is-open' : ''}`}>
-      <PopoverTrigger asChild>
-        <button type="button" className="word-character-picker-trigger" aria-haspopup="listbox" aria-label={`Character shown in Strokes, Decomposition and Etymology: ${current.glyph}. Choose another character`}/>
-      </PopoverTrigger>
-      <CharacterCardBody option={current} speaker/>
-      <ChevronDown className="word-character-picker-arrow" size={16} aria-hidden="true"/>
+    <div ref={layoutRef} className="word-character-picker-layout" style={layoutStyle}>
+      <div ref={measureRef} className="word-character-picker-measure-list" aria-hidden="true">
+        {options.map((option, position) => <div key={`${option.glyph}-${position}`} className="word-character-picker word-character-picker-measure">
+          <CharacterCardBody option={option} speaker/>
+          <ChevronDown className="word-character-picker-arrow" size={16}/>
+        </div>)}
+      </div>
+      <div className={`word-character-picker${open ? ' is-open' : ''}`} style={fixedSize ? { height: fixedSize.height } : undefined}>
+        <PopoverTrigger asChild>
+          <button type="button" className="word-character-picker-trigger" aria-haspopup="listbox" aria-label={`Character shown: ${current.glyph}. Choose another character`}/>
+        </PopoverTrigger>
+        <CharacterCardBody option={current} speaker/>
+        <ChevronDown className="word-character-picker-arrow" size={16} aria-hidden="true"/>
+      </div>
     </div>
     <PopoverContent align="start" sideOffset={6} className="word-character-picker-menu">
       <div role="listbox" aria-label="Characters in this word">

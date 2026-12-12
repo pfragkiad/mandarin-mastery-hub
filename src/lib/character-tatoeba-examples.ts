@@ -61,6 +61,18 @@ export async function loadCharacterSentenceAvailability(recordId: string): Promi
   return marker === 'source_info';
 }
 
+/** Names of everyone who wrote a Chinese sentence or English translation used here, for the
+ *  License information popup. Read from the same lazily fetched file as the examples, so the
+ *  credit list can never drift from what is shown; null when the file is unavailable. */
+export async function loadTatoebaContributors(): Promise<string[] | null> {
+  await loadCharacterTatoebaExample('Characters:');
+  const examples = (await pending)?.examples;
+  if (!examples) return null;
+  const names = new Set<string>();
+  for (const example of Object.values(examples)) for (const side of [example.source?.chinese, example.source?.english]) if (typeof side?.contributor === 'string' && side.contributor) names.add(side.contributor);
+  return Array.from(names).sort((a, b) => a.localeCompare(b, 'en', { sensitivity: 'base' }));
+}
+
 /** Lazy, shared fetch; malformed assignments fail closed and failed requests can retry. */
 export async function loadCharacterTatoebaExample(recordId: string): Promise<CharacterTatoebaExample | null> {
   if (!recordId.startsWith('Characters:')) return null;

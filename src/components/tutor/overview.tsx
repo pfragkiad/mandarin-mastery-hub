@@ -31,7 +31,7 @@ export function OverviewPage() {
   // Eight discovery cards share the existing available-width/button-fit policy.
   const discoveryRef = useRef<HTMLElement>(null);
   // The returned callback goes on the grid's ref, so the column rule follows the mounted grid.
-  const discoveryFit = useFooterFitColumns(discoveryRef, [preferences.libraryView, preferences.font], START_CARD_COLUMNS);
+  const discoveryFit = useFooterFitColumns(discoveryRef, [preferences.font], START_CARD_COLUMNS);
   return <div className="page-enter overview-page">
     {/* No search here: the header Search already covers the library. */}<DailyCharacterHero/>
     <section ref={discoveryFit} className="overview-discovery-row" aria-label="Learning library — totals and a random record per category">

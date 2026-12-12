@@ -2075,6 +2075,23 @@
       "approvedBy": "owner-starter-batch",
       "approvedOn": "2026-12-08",
       "note": "Top portion of 叀 in 專/惠"
+    },
+    {
+      "partId": "Unicode:9FB5",
+      "parentGlyph": "看",
+      "token": "龵",
+      "expression": "⿸龵目",
+      "qualifiers": "GHTJKPV",
+      "path": [
+        0
+      ],
+      "treeChecksum": "3a0cc57c7320677e5bd6824e1bec341faab8f0054b15f053212e2997f28214d2",
+      "targetGlyph": "手",
+      "sourceEntryId": "howell:770b",
+      "sourceTextSha256": "3274c838be839f312b8f8ccbba7a2e73137165ee8269f95e27c4f2088790d894",
+      "approvedBy": "owner",
+      "approvedOn": "2026-12-12",
+      "note": "Structural variant of 手 (hand) above 目 in 看"
     }
   ]
 }

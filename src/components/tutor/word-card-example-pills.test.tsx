@@ -12,6 +12,8 @@ import { WordDetailContent } from './word-card';
 vi.mock('@tanstack/react-router', () => ({
   Link: ({ children }: { children?: ReactNode }) => <a>{children}</a>,
   useNavigate: () => () => {},
+  // The card's kind switch reads the current page to decide whether it may switch.
+  useLocation: () => '/vocabulary',
   useSearch: () => ({}),
 }));
 vi.mock('./workspace', () => ({
@@ -75,8 +77,9 @@ describe('Recorded sentence style sits in the small card header row', () => {
     const word = words.find(w => w.id === RECORD);
     if (!word) throw new Error(`vocabulary record ${RECORD} is missing`);
     const { container } = render(<WordDetailContent word={word}/>);
-    // Only the first example is visible until the shared show-all control opens the list.
-    fireEvent.click(screen.getByRole('button', { name: /^Show all/ }));
+    // Two examples show by default; the shared show-all control exists only beyond that.
+    const showAll = screen.queryByRole('button', { name: /^Show all/ });
+    if (showAll) fireEvent.click(showAll);
     const labels = Array.from(container.querySelectorAll('.detail-sentence-card'))
       .map(card => card.querySelector('.example-card-meta .phrase-style-pill')?.textContent);
     expect(labels).toEqual(['Conversational', 'Written']);

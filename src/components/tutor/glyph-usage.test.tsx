@@ -1,5 +1,5 @@
 import { TooltipProvider } from '@/components/ui/tooltip';
-import { act, fireEvent, render, screen } from '@testing-library/react';
+import { act, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { readFileSync } from 'node:fs';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import type { ReactNode } from 'react';
@@ -20,16 +20,21 @@ vi.mock('@/lib/character-tatoeba-examples', async () => ({
 
 vi.mock('@/lib/character-hsk-examples', () => ({ loadCharacterHskExample: vi.fn(async () => null) }));
 
+/** URL search the card reads (its open tab); reset before every test. */
+const routerSearch = vi.hoisted(() => ({ value: {} as Record<string, unknown> }));
 vi.mock('@tanstack/react-router', () => ({
   // Forward props so Button asChild classes (e.g. traditional-character) reach the anchor,
   // and fold `search` into the href the way the real router does, so link assertions can
   // check the destination's filters (e.g. the phrase section's "Search in phrases").
   Link: ({ children, to, params, search, ...props }: { children?: ReactNode; to?: string; params?: { lessonId?: string }; search?: Record<string, unknown> } & Record<string, unknown>) => <a href={`${to?.replace('$lessonId', params?.lessonId ?? '')}${search ? `?${new URLSearchParams(Object.entries(search).map(([k, v]) => [k, String(v)]))}` : ''}`} {...props}>{children}</a>,
   useNavigate: () => () => {},
-  useSearch: () => ({}),
+  // The card's kind switch reads the current page to decide whether it may switch.
+  useLocation: ({ select }: { select: (location: { pathname: string }) => unknown }) => select({ pathname: '/characters' }),
+  useSearch: () => routerSearch.value,
 }));
 const workspaceState = vi.hoisted(() => ({ includeTraditional: false, cardExamplesLinks: false, items: [] as Word[] }));
 beforeEach(() => {
+  routerSearch.value = {};
   vi.mocked(loadCharacterHskExample).mockReset().mockResolvedValue(null);
   vi.mocked(loadCharacterTatoebaExample).mockReset().mockResolvedValue(null);
   workspaceState.items = [];
@@ -83,15 +88,16 @@ describe('Absent-record notes', () => {
     vi.mocked(loadCharacterTatoebaExample).mockResolvedValueOnce(example);
     const entry: LibraryEntry = { id: `Characters:${example.character}`, hanzi: example.character, pinyin: '', meaning: '', note: '' };
     const { container } = render(<GlyphUsageExamples entry={entry} kind="Characters"/>);
-    const hint = await screen.findByRole('button', { name: 'Sentence source' });
+    const hint = await screen.findByRole('button', { name: 'About this sentence' });
     expect(hint).toHaveAttribute('data-variant', 'info');
     expect(container.querySelector('.sentence-hanzi')?.textContent).toBe(example.sentence);
     expect(example.sentence.length).toBeLessThanOrEqual(40);
     expect(screen.queryByText(example.source.chinese.text)).toBeNull();
     fireEvent.click(hint);
-    expect(await screen.findByRole('link', { name: `Tatoeba · Chinese #${example.source.chinese.id}` })).toHaveAttribute('href', example.source.chinese.url);
+    expect(await screen.findByText(/Shortened from a longer sentence/)).toBeInTheDocument();
     expect(screen.getByText(example.source.chinese.text)).toBeInTheDocument();
-    expect(screen.getByText(/Excerpt from the linked longer sentence/)).toBeInTheDocument();
+    // Credits live in License information: no sentence numbers or contributor names here.
+    expect(screen.queryByText(new RegExp(`#${example.source.chinese.id}`))).toBeNull();
     expect(screen.queryByText(/Review round/)).toBeNull();
   });
 
@@ -105,23 +111,21 @@ describe('Absent-record notes', () => {
     await act(async () => { await Promise.resolve(); });
     await screen.findByText('No recorded example phrase yet.');
     expect(container.querySelector('.sentence-hanzi')).toBeNull();
-    expect(screen.queryByRole('button', { name: /Sentence source/ })).toBeNull();
+    expect(screen.queryByRole('button', { name: /About this sentence|Usage note/ })).toBeNull();
   });
 
-  it('hides the process note on Pass cases and uses the plain info marker', async () => {
-    const example = Object.values(tatoebaData.examples).find(row => row.review.status === 'Pass' && row.review.notes)!;
+  it('shows no hint at all on an unedited Pass sentence', async () => {
+    const example = Object.values(tatoebaData.examples).find(row => row.review.status === 'Pass' && row.review.notes && !row.editorial.excerpt && !row.editorial.chineseChanged && !row.editorial.englishChanged)!;
     vi.mocked(loadCharacterTatoebaExample).mockResolvedValueOnce(example);
     const entry: LibraryEntry = { id: `Characters:${example.character}`, hanzi: example.character, pinyin: '', meaning: '', note: '' };
-    render(<GlyphUsageExamples entry={entry} kind="Characters"/>);
-    const hint = await screen.findByRole('button', { name: 'Sentence source' });
-    expect(hint).toHaveAttribute('data-variant', 'info');
-    fireEvent.click(hint);
-    expect(await screen.findByRole('link', { name: `Tatoeba · Chinese #${example.source.chinese.id}` })).toBeInTheDocument();
+    const { container } = render(<GlyphUsageExamples entry={entry} kind="Characters"/>);
+    await waitFor(() => expect(container.querySelector('.sentence-hanzi')?.textContent).toBe(example.sentence));
+    expect(container.querySelector('.sentence-source-marker')).toBeNull();
     expect(screen.queryByText(`Note: ${example.review.notes}`)).toBeNull();
   });
 
-  it('keeps an existing sentence first and gives an additional Tatoeba sentence a separate hint', async () => {
-    const example = Object.values(tatoebaData.examples)[0]!;
+  it('keeps an existing sentence first and gives an additional edited Tatoeba sentence a separate hint', async () => {
+    const example = Object.values(tatoebaData.examples).find(row => row.editorial.excerpt)!;
     const sentence = `${example.character} is the existing recorded example`;
     workspaceState.items = [{ id: 'existing', hanzi: example.character, sentence, translation: 'Existing translation', pinyin: '', meaning: '', type: '', collection: '', level: '' }];
     vi.mocked(loadCharacterTatoebaExample).mockResolvedValueOnce(example);
@@ -143,9 +147,8 @@ describe('Absent-record notes', () => {
     expect(loadCharacterHskExample).not.toHaveBeenCalled();
   });
 
-  it('puts the record\'s HSK index in the shared small-card header and keeps its primary subtopic beside it', () => {
-    // Only recorded values: hskLevel/hskId come from the entry, the subtopic from its
-    // studyMetadata — the card must echo exactly those, never an inferred label.
+  it('puts the record\'s HSK index in the shared small-card header', () => {
+    // The HSK identity remains sourced from the entry even when topic metadata exists.
     workspaceState.items = [{
       id: 'recorded-word', hanzi: '中文', pinyin: 'Zhōngwén', meaning: 'Chinese', type: '', collection: '', level: '',
       sentence: '我在大学学习中文。', sentencePinyin: 'wǒ zài dàxué xuéxí Zhōngwén.', translation: 'I study Chinese at university.',
@@ -160,8 +163,7 @@ describe('Absent-record notes', () => {
     expect(pill?.textContent).toBe('HSK L1/#18');
     expect(pill?.closest('.example-card-meta')).toBe(meta);
     expect(pill?.closest('.sentence-pinyin')).toBeNull();
-    expect(meta?.querySelector('.example-card-topic')?.textContent).toBe('· Arts & Entertainment');
-    // The topic and identity sit above the same static tile/facts body used by In a word.
+    // The identity shares the static tile/facts body used by In a word.
     expect(meta?.parentElement?.className).toContain('detail-sentence-card');
     expect(meta?.nextElementSibling?.classList.contains('detail-example-reference')).toBe(true);
     expect(meta?.nextElementSibling?.querySelector('.sentence-hanzi')?.textContent).toBe('我在大学学习中文。');
@@ -218,16 +220,17 @@ describe('Absent-record notes', () => {
   it('shows the recorded breakdown on a radical card, like characters and components', () => {
     const mai: LibraryEntry = { id: 'Radicals:麥', hanzi: '麥', pinyin: 'mài', meaning: 'wheat', note: '11 strokes · Radical #199', kangxiIndex: 199, strokes: 11,
       decomposition: { root: { glyph: '⿱', position: 'root', children: [{ glyph: '來', position: 'top' }, { glyph: '夂', position: 'bottom' }] }, source: 'test', status: 'test' } };
+    // Decomposition is one of the card's four tabs; the URL names the open one.
+    routerSearch.value = { card: 'decomposition' };
     render(<CharacterDetails entry={mai} kind="Radicals" />);
-    // The drawer starts collapsed on a first visit, so the learner opens the breakdown tab.
-    fireEvent.click(screen.getByRole('tab', { name: 'Decomposition' }));
-    expect(screen.getByRole('tab', { name: 'Decomposition', selected: true })).toBeInTheDocument();
+    expect(screen.getByRole('tab', { name: 'Decomposition', selected: true })).toBeEnabled();
     expect(screen.getByRole('list', { name: 'Hanzi graphical structure' }).textContent).toContain('來');
   });
 
   it('omits the decomposition section for individual strokes', () => {
     render(<CharacterDetails entry={strokeForm} kind="Strokes" />);
-    expect(screen.queryByRole('tab', { name: 'Decomposition' })).toBeNull();
+    // The tab row keeps its four positions; a stroke's Decomposition tab is greyed out.
+    expect(screen.getByRole('tab', { name: 'Decomposition' })).toBeDisabled();
     expect(screen.queryByText('Decomposition does not apply to an individual stroke.')).toBeNull();
   });
 });

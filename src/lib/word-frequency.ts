@@ -9,9 +9,9 @@ import { parseRankRange, rankRangeMatches } from './rank-range';
 import { UNRANKED, formatUsagePercentage, type UsageGroup } from './usage-frequency';
 
 export type WordRankSource = 'subtlex' | 'chipola';
-export const WORD_RANK_SOURCES: readonly { id: WordRankSource; label: string; register: string; provider: string }[] = [
-  { id: 'subtlex', label: 'SUBTLEX', register: 'Spoken: film and TV subtitles', provider: 'SUBTLEX-CH (Cai & Brysbaert 2010)' },
-  { id: 'chipola', label: 'Chipola', register: 'Spoken: podcast transcripts', provider: 'Chipola (Zhao & Lei 2025)' },
+export const WORD_RANK_SOURCES: readonly { id: WordRankSource; label: string; register: string }[] = [
+  { id: 'subtlex', label: 'Subtitles', register: 'Spoken: film and TV subtitles (SUBTLEX-CH)' },
+  { id: 'chipola', label: 'Podcasts', register: 'Spoken: podcast transcripts (Chipola)' },
 ];
 
 export type WordFrequencyMeasurement = {

@@ -50,7 +50,7 @@ type HintCardRenderer = (onClose: () => void) => ReactNode;
 /** `radicals`: Kangxi numbers the caller already resolved for this exact occurrence (a breakdown
  *  part narrowed by its owner's declared radical); they replace the standalone glyph's pill. */
 type OpenState = { el: HTMLElement; glyph: string; word: HintWord | null; renderCard?: HintCardRenderer; radicals?: number[] };
-type HintsContext = { enabled: boolean; backLabel: string; open: (el: HTMLElement, glyph: string, word: HintWord | null, renderCard?: HintCardRenderer, radicals?: number[]) => void; wordFor: (hanzi: string) => HintWord | null; wordsFor: (text: string, wholeFirst?: boolean, exclude?: string) => (HintWord | null)[]; wordsMatching: (hanzi: string) => HintWord[]; refFor: (glyph: string) => string | null };
+type HintsContext = { enabled: boolean; backLabel: string; open: (el: HTMLElement, glyph: string, word: HintWord | null, renderCard?: HintCardRenderer, radicals?: number[]) => void; wordFor: (hanzi: string) => HintWord | null; wordsFor: (text: string, wholeFirst?: boolean, exclude?: string, allowed?: (start: number, end: number) => boolean) => (HintWord | null)[]; wordsMatching: (hanzi: string) => HintWord[]; refFor: (glyph: string) => string | null };
 
 const Ctx = stableContext<HintsContext | null>('lessonHints', null);
 export const useLessonHints = () => useContext(Ctx);

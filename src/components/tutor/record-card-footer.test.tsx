@@ -1,9 +1,31 @@
 import { afterEach, expect, it, vi } from 'vitest';
 import { cleanup, render, screen } from '@testing-library/react';
-import { CardPracticeActions, CardSideRail, DetailBookmark, DetailRecordActions, RecordCardFooter } from './record-card-footer';
+import { CardPracticeActions, CardSideRail, CardSourceAction, DetailBookmark, DetailRecordActions, RecordCardFooter } from './record-card-footer';
 
-vi.mock('@tanstack/react-router', () => ({ Link: ({ to, search, children, ...rest }: { to: string; search: Record<string, unknown>; children: React.ReactNode }) => <a {...rest} href={`${to}?${new URLSearchParams(Object.entries(search).map(([k, v]) => [k, String(v)]))}`}>{children}</a> }));
+const previousSearch = vi.hoisted(() => ({ value: {} as Record<string, unknown> }));
+vi.mock('@tanstack/react-router', () => ({ Link: ({ to, search, children, ...rest }: { to: string; search: Record<string, unknown> | ((previous: Record<string, unknown>) => Record<string, unknown>); children: React.ReactNode }) => {
+  const next = typeof search === 'function' ? search(previousSearch.value) : search;
+  return <a {...rest} href={`${to}?${new URLSearchParams(Object.entries(next).map(([k, v]) => [k, String(v)]))}`}>{children}</a>;
+} }));
 afterEach(cleanup);
+
+it('the phrase source action opens the exact word section and retains applied filters', () => {
+  previousSearch.value = { word: 'old', card: 'practice', mode: 'recall', focus: 2, examples: 'off', q: '爱', level: 'HSK 1', page: 3, rank: 'chipola' };
+  render(<CardSourceAction destination={{ to: '/vocabulary', word: 'word-exact', tab: 'word', examples: 'phrase' }} label="Open phrases for 爱">phrases</CardSourceAction>);
+  expect(screen.getByRole('link', { name: 'Open phrases for 爱' }).getAttribute('href')).toBe('/vocabulary?q=%E7%88%B1&level=HSK+1&page=3&rank=chipola&word=word-exact&tab=word&examples=phrase');
+});
+
+it('the lesson source action opens the lesson section rather than the previous writing tab', () => {
+  previousSearch.value = { card: 'practice', mode: 'recall', examples: 'phrase' };
+  render(<CardSourceAction destination={{ to: '/vocabulary', word: 'word-exact', tab: 'word', examples: 'lesson' }} label="Open lessons for 爱">lessons</CardSourceAction>);
+  expect(screen.getByRole('link', { name: 'Open lessons for 爱' }).getAttribute('href')).toBe('/vocabulary?word=word-exact&tab=word&examples=lesson');
+});
+
+it('the decomposition action retains exact family form identity and library filters', () => {
+  previousSearch.value = { id: 'old', variant: 'old-form', card: 'practice', mode: 'recall', examples: 'phrase', usage: '1-300', page: 2 };
+  render(<CardSourceAction destination={{ to: '/characters', id: 'radical-exact', tab: 'Radicals', variant: 'v1', card: 'decomposition' }} label="Open decomposition for ⺮">decomposition</CardSourceAction>);
+  expect(screen.getByRole('link', { name: 'Open decomposition for ⺮' }).getAttribute('href')).toBe('/characters?usage=1-300&page=2&id=radical-exact&tab=Radicals&variant=v1&card=decomposition');
+});
 
 it('shared writing actions retain the exact family-qualified variant and caller return callback', () => {
   const leave = vi.fn();
@@ -34,7 +56,7 @@ it('shared writing actions retain an exact stroke target rather than substitutin
 });
 it('full cards open their exact detail through the primary action and keep practice destinations', () => {
   const open = vi.fn();
-  render(<RecordCardFooter metadata="" hanzi="好" bookmarked={false} onBookmark={vi.fn()} comfortable hideBookmark onDetails={open}/>);
+  render(<RecordCardFooter metadata="" hanzi="好" bookmarked={false} onBookmark={vi.fn()} hideBookmark onDetails={open}/>);
   expect(screen.getByRole('link', { name: 'Trace 好' }).getAttribute('href')).toBe('/strokes?character=%E5%A5%BD&mode=trace');
   expect(screen.getByRole('link', { name: 'Recall 好' }).getAttribute('href')).toBe('/strokes?character=%E5%A5%BD&mode=recall');
   screen.getByRole('button', { name: 'Open usage for 好' }).click();

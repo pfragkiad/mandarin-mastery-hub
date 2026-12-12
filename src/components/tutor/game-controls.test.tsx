@@ -43,11 +43,11 @@ describe('expandable game ranges', () => {
     fireEvent.click(screen.getByRole('button', { name: /^Rank: Any/ }));
     expect(pick).not.toHaveBeenCalled();
     const group = screen.getByRole('group', { name: 'Rank source' });
-    expect(Array.from(group.querySelectorAll('button')).map(button => button.textContent)).toEqual(['Written', 'SUBTLEX', 'Chipola']);
-    fireEvent.click(screen.getByRole('button', { name: 'SUBTLEX' }));
+    expect(Array.from(group.querySelectorAll('button')).map(button => button.textContent)).toEqual(['Written', 'Subtitles', 'Podcasts']);
+    fireEvent.click(screen.getByRole('button', { name: 'Subtitles' }));
     expect(pick).toHaveBeenCalledExactlyOnceWith('subtlex');
     rerender(<FrequencyRangeControl value="" groups={[]} maxRank={9933} source={{ value: 'subtlex', defaultValue: 'written', onChange: pick }} onChange={() => undefined}/>);
-    expect(screen.getByRole('button', { name: 'Rank: Any (SUBTLEX)' })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Rank: Any (Subtitles)' })).toBeInTheDocument();
   });
   it('has no rank source choice where only Written ranks exist', () => {
     render(<FrequencyRangeControl value="" groups={[]} maxRank={300} onChange={() => undefined}/>);

@@ -16,6 +16,8 @@ export const Route = createFileRoute('/characters')({
     if (search['sort'] === 'pinyin' || search['sort'] === 'random') out.sort = search['sort'];
     const seed = shuffleSeed(search['seed']); if (seed) out.seed = seed;
     const character = str(search['character']); if (character) out.character = character;
+    // A card view only exists while a card is open; closing the card drops it.
+    const viewAs = str(search['as']); if (viewAs && str(search['id'])) out.as = viewAs;
     const tab = kindValues.find(k => k === search['tab']); if (tab) out.tab = tab;
     if (search['view'] === 'graphical') out.view = 'graphical';
     const rawUsage = str(search['usage']);
@@ -34,7 +36,7 @@ export const Route = createFileRoute('/characters')({
     const variant = str(search['variant']); if (variant) out.variant = variant;
     const id = str(search['id']); if (id) out.id = id;
     // Unified record card: Practice face and its Recall tab (Trace is the default).
-    if (search['card'] === 'practice') out.card = 'practice';
+    if (search['card'] === 'practice' || search['card'] === 'decomposition' || search['card'] === 'etymology') out.card = search['card'];
     if (search['mode'] === 'recall') out.mode = 'recall';
     return out;
   },
@@ -45,5 +47,9 @@ export const Route = createFileRoute('/characters')({
 function CharactersRoute() {
   const search = Route.useSearch();
   const navigate = useNavigate({ from: '/characters' });
-  return <CharactersPage search={search} onSearch={(next, replace) => navigate({ search: next, replace: Boolean(replace), resetScroll: false })} />;
+  return <CharactersPage search={search} onSearch={(next, replace) => {
+    // `as` (the open card viewed as another entry) belongs to one open card: any other record, or none, drops it.
+    const { as: viewAs, ...rest } = next;
+    void navigate({ search: viewAs && next.id && next.id === search.id && next.variant === search.variant ? next : rest, replace: Boolean(replace), resetScroll: false });
+  }} />;
 }

@@ -26,7 +26,7 @@ const workspace = vi.hoisted(() => ({ version: 0, items: [] as Word[] }));
 vi.mock('./workspace', () => ({
   useWorkspace: () => ({
     items: workspace.items, saved: [], toggleSaved: () => {}, addWord: () => {},
-    preferences: { includeTraditional: false, pinyin: true, slow: false, libraryView: 'compact', cardReveal: 'none', font: 'Kai' },
+    preferences: { includeTraditional: false, pinyin: true, slow: false, cardReveal: 'none', font: 'Kai' },
     catalogVersion: workspace.version, theme: 'light',
   }),
   // The page's peek hook reads session reveals; with no provider in the test it gets none.

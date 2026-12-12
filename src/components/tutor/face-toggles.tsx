@@ -6,7 +6,7 @@ import { isLastShownFace, nextFaceView, type Face, type FaceView } from '@/lib/f
  * faces: the lesson sidebar and phone Settings sheet, and the Glyphs/Vocabulary tools row and
  * phone Study sheet. Inputs: the current `view`, `onChange` with the next view, an accessible
  * group `label`, and `size`: 'toolbar' (the grid tools row, the lesson sidebar and the phone
- * bottom sheets — one look, sized per Compact/Comfortable like the row's outline buttons) or
+ * bottom sheets — one look sized like the row's outline buttons) or
  * 'sheet' (legacy full width with 42px touch targets, kept for any sheet that wants it).
  * All surfaces read and write the same root preferences; navigation cannot restore local copies.
  * The last shown face cannot be switched off (nextFaceView), so a page never goes blank; its
