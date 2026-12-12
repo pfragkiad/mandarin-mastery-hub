@@ -187,11 +187,11 @@ export function PracticeSheet({ text, pinyin, meaning, onClose, outlines }: { te
             <header className="practice-paper-header">
               <div className="practice-paper-heading">
                 <h2>Mandarin handwriting practice</h2>
+                <div className="practice-name-date">
+                  <span>Name: ____________________</span>
+                  <span>Date: ______________</span>
+                </div>
                 <span>Page {i + 1} / {pages.length}</span>
-              </div>
-              <div className="practice-name-date">
-                <span>Name: ____________________</span>
-                <span>Date: ______________</span>
               </div>
               <div className="practice-reference">
                 <span lang="zh-CN">{text}</span>

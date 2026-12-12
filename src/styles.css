@@ -1693,10 +1693,11 @@ html:root [role='option'].pinyin-filter-option { min-height: 32px; }
 .practice-pages { flex: 1 1 auto; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; align-items: center; gap: 20px; padding: 16px; background: var(--muted); border-radius: var(--control-radius); }
 .practice-page { flex: none; }
 .practice-page { width: min(100%, 794px); aspect-ratio: 210 / 287; background: var(--paper); color: var(--paper-ink); border: 1px solid var(--border); border-radius: var(--control-radius); box-shadow: var(--shadow-paper); padding: 34px 38px; display: flex; flex-direction: column; }
-.practice-paper-heading { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid var(--paper-ink); padding-bottom: 8px; }
+.practice-paper-heading { display: flex; flex-wrap: wrap; gap: 6px 12px; justify-content: space-between; align-items: baseline; border-bottom: 2px solid var(--paper-ink); padding-bottom: 8px; }
 .practice-paper-heading h2 { font-size: 15px; margin: 0; }
 .practice-paper-heading span { font-size: 11px; color: var(--paper-muted); }
-.practice-name-date { display: flex; justify-content: space-between; font-size: 11px; color: var(--paper-muted); margin-top: 8px; }
+.practice-name-date { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 11px; color: var(--paper-muted); }
+.practice-name-date span { white-space: nowrap; }
 .practice-reference { display: flex; align-items: baseline; gap: 12px; margin-top: 10px; }
 .practice-reference [lang="zh-CN"] { font-size: 26px; }
 .practice-page .pinyin { color: var(--paper-pinyin); }
