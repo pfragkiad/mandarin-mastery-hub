@@ -893,7 +893,7 @@
               "style": "conversational",
               "register": "neutral_spoken",
               "hanzi": "你会演奏这首乐曲吗？",
-              "pinyin": "Nǐ huìyǎn zòu zhè shǒu yuèqǔ ma?",
+              "pinyin": "Nǐ huì yǎnzòu zhè shǒu yuèqǔ ma?",
               "english": "Can you play this piece of music?",
               "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
             },
@@ -1175,7 +1175,7 @@
               "style": "written",
               "register": "plain_written",
               "hanzi": "影片配有中英文字幕。",
-              "pinyin": "Yǐngpiàn pèiyǒu zhōngyīng wén zìmù.",
+              "pinyin": "Yǐngpiàn pèiyǒu zhōngyīngwén zìmù.",
               "english": "The film has Chinese and English subtitles.",
               "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
             }

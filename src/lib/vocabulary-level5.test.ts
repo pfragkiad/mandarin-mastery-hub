@@ -7,6 +7,7 @@ import { vocabularyFacetOptions, vocabularyKind, words } from './mandarin';
 const raw = readFileSync('importer/hsk/hsk3_level5_1.0.7.json');
 const source = JSON.parse(raw.toString());
 const level5 = vocabularyData.entries.filter(e => e.hskLevel === 5);
+const OWNER_APPROVED_PINYIN = new Map([['本周你有时间吗？', 'Běn zhōu nǐ yǒu shíjiān ma?']]);
 
 describe('Level 5 draft terms', () => {
   it('keeps the stored part compact and below the 10 MB file limit', () => {
@@ -26,7 +27,7 @@ describe('Level 5 draft terms', () => {
       expect(entry.studyMetadata?.verificationStatus).toBe(source.verification.status);
       expect(entry.examples.map(ex => [ex.simplified, ex.pinyinDisplay, ex.english, ex.notes, ex.register])).toEqual(
         recorded.examples.map((ex: { hanzi: string; pinyin: string; english: string; note: string; register: string }) =>
-          [ex.hanzi, ex.pinyin, ex.english, ex.note, ex.register]));
+          [ex.hanzi, OWNER_APPROVED_PINYIN.get(ex.hanzi) ?? ex.pinyin, ex.english, ex.note, ex.register]));
     }
   });
   it('attaches word audio only to exact source matches and reviewed supplemental clips', () => {

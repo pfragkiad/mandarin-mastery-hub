@@ -1023,7 +1023,7 @@
               "style": "conversational",
               "register": "neutral_spoken",
               "hanzi": "往年这时候也这么热吗？",
-              "pinyin": "Wǎngnián zhèshí hòu yě zhème rè ma?",
+              "pinyin": "Wǎngnián zhè shíhòu yě zhème rè ma?",
               "english": "Was it this hot at this time in previous years?",
               "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
             },
@@ -1161,7 +1161,7 @@
               "style": "written",
               "register": "plain_written",
               "hanzi": "未经许可，外来人员不得进入。",
-              "pinyin": "Wèi jīng xǔkě, wàiláirén yuán bùdé jìnrù.",
+              "pinyin": "Wèi jīng xǔkě, wàilái rényuán bùdé jìnrù.",
               "english": "Visitors may not enter without permission.",
               "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
             }

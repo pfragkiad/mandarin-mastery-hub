@@ -47,11 +47,12 @@ describe('Exact Tatoeba sentence assignments', () => {
       ['语', 'yǔ'], ['怎', 'zěn'], ['么', 'me'], ['说', 'shuō / shuì'], ['地', 'de / dì'],
     ]);
     const readingFor = (glyph: string) => readings.get(glyph) ?? null;
-    expect(ownSentencePinyin('我爱你。', readingFor)).toBe('Wǒ ài nǐ。');
-    // Latin text and punctuation pass through as recorded; syllables space per character.
+    expect(ownSentencePinyin('我爱你。', readingFor)).toBe('Wǒ ài nǐ.');
+    // Latin text and punctuation pass through as recorded (with Western period/comma); syllables space per character.
     expect(ownSentencePinyin('XXX用荷兰语怎么说？', readingFor)).toBe('XXX yòng hé lán yǔ zěn me shuō？');
     // Multi-reading characters take the dictionary-primary first reading; name readings are never guessed.
-    expect(ownSentencePinyin('地说。我说。', readingFor)).toBe('De shuō。 Wǒ shuō。');
+    expect(ownSentencePinyin('地说。我说。', readingFor)).toBe('De shuō. Wǒ shuō.');
+    expect(ownSentencePinyin('我，你、他。'.replace('他', '爱'), readingFor)).toBe('Wǒ, nǐ, ài.');
     // Any hanzi without a recorded reading fails closed to no pinyin line at all.
     expect(ownSentencePinyin('我説你。', readingFor)).toBeUndefined();
   });

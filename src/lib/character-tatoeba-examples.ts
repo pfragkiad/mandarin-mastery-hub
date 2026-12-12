@@ -103,6 +103,7 @@ export async function loadCharacterTatoebaExample(recordId: string): Promise<Cha
  *   syllable after sentence-ending punctuation is capitalized.
  */
 export function ownSentencePinyin(sentence: string, readingFor: (glyph: string) => string | null): string | undefined {
+  const PINYIN_PUNCTUATION: Record<string, string> = { '。': '.', '，': ',', '、': ',' };
   const NO_SPACE_BEFORE = new Set([...',.!?;:)%\\]』」’”…、，。！？；：']);
   const NO_SPACE_AFTER = new Set([...'([『「‘“']);
   const tokens: { text: string; syllable: boolean }[] = [];
@@ -115,7 +116,7 @@ export function ownSentencePinyin(sentence: string, readingFor: (glyph: string) 
       if (!reading) return undefined;
       tokens.push({ text: reading, syllable: true });
     } else if (/\s/.test(ch)) flush();
-    else latin += ch;
+    else latin += PINYIN_PUNCTUATION[ch] ?? ch;
   }
   flush();
   let out = '';
