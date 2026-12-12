@@ -613,11 +613,26 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
   const resetSize = () => { const { practiceCanvasSize: _drop, ...rest } = preferences; setPreferences(rest); };
   useLayoutEffect(() => {
     const node = board.current; if (!node) return;
-    const measure = () => { if (resizing.current) return; const w = Math.round(node.clientWidth); if (w > 0) setBoardSize(prev => Math.abs(prev - w) > 2 ? w : prev); };
-    measure();
+    const commit = () => { if (resizing.current) return; const w = Math.round(node.clientWidth); if (w > 0) setBoardSize(prev => Math.abs(prev - w) > 2 ? w : prev); };
+    commit();
     if (typeof ResizeObserver === 'undefined') return;
+    // A square that fills its column changes width on every frame while the card itself is
+    // being resized. Rebuilding the writer for each of those widths made the square flash
+    // between the drawing and its loading state, so the rebuild waits until the width has
+    // settled. Meanwhile the existing drawing is stretched with a viewBox of its build size,
+    // exactly as the square's own resize grip does.
+    let settle: ReturnType<typeof setTimeout> | undefined;
+    const measure = () => {
+      if (resizing.current) return;
+      const drawing = target.current?.querySelector('svg');
+      if (drawing && !drawing.hasAttribute('viewBox')) {
+        const w = Number(drawing.getAttribute('width')), h = Number(drawing.getAttribute('height'));
+        if (w > 0 && h > 0) drawing.setAttribute('viewBox', `0 0 ${w} ${h}`);
+      }
+      clearTimeout(settle); settle = setTimeout(commit, 220);
+    };
     const observer = new ResizeObserver(measure); observer.observe(node);
-    return () => observer.disconnect();
+    return () => { clearTimeout(settle); observer.disconnect(); };
   }, []);
   const writer = useRef<HanziWriter | null>(null);
   const animationRun = useRef(0);
