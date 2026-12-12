@@ -1,10 +1,11 @@
 import { rememberOrigin } from '@/lib/practice-return';
 import { copySelectedHanzi } from '@/lib/hanzi-whitespace';
 import { Link, useRouterState } from '@tanstack/react-router';
-import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useWorkspace } from './workspace';
 import { HanziIcon, HANZI_GAMES, PINYIN_GAMES, PinyinGamesIcon, type GameEntry, type GameIcon } from './game-catalog';
 import { NavGroup, type NavSub } from './nav-group';
+import { useNavOverflow } from './use-nav-overflow';
 import { SectionPicker, type SectionOption } from './section-picker';
 import { useSectionStats } from '@/lib/section-switch';
 // Seções indentadas na navegação: as da biblioteca de caracteres (rota simples
@@ -150,28 +151,7 @@ export function TutorShell({ children }: { children: React.ReactNode }) {
     return () => window.removeEventListener('keydown', closeOnEscape);
   }, [mobileOpen]);
   const activePhoneTab = phoneTabFor(path);
-  // Full menu / drawer: sub-items stay visible while the whole list fits. Once the list would
-  // need a scrollbar, only the current main item keeps its sub-items; the others fold until
-  // there is room again. The unfolded height is remembered while unfolded, so the decision
-  // never depends on the already-folded list (which would flip back and forth).
-  const navRef = useRef<HTMLElement>(null);
-  const fullNavHeight = useRef(0);
-  const [foldNav, setFoldNav] = useState(false);
-  useLayoutEffect(() => {
-    const nav = navRef.current;
-    if (!nav || navMode === 'rail') { if (foldNav) setFoldNav(false); return; }
-    const measure = () => {
-      if (!nav.clientHeight) return;
-      if (!foldNav) fullNavHeight.current = nav.scrollHeight;
-      const overflow = fullNavHeight.current > nav.clientHeight + 1;
-      if (overflow !== foldNav) setFoldNav(overflow);
-    };
-    measure();
-    if (typeof ResizeObserver === 'undefined') return;
-    const observer = new ResizeObserver(measure);
-    observer.observe(nav);
-    return () => observer.disconnect();
-  }, [foldNav, navMode, mobileOpen]);
+  const { navRef, folded: foldNav } = useNavOverflow(navMode, mobileOpen);
   const [help, setHelp] = useState(false);
   const [searching, setSearching] = useState(false);
   const [shortcut, setShortcut] = useState('Ctrl K');

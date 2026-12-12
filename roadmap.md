@@ -1048,6 +1048,7 @@
 
 ## Side menu
 - [x] Fold non-selected menu groups when the side menu would need a scrollbar.
+- [x] Recheck overflow when menu content grows without resizing its outer scroll box; restore expanded sections when enough space returns.
 
 ## Page title marks
 - [x] Decorative Hanzi title mark (faint background on small screens) on Vocabulary (词语/成语/句子), Lessons (课), Sound chart (拼音), Tone pairs (声调), Tone changes (变调); games already had 记/写/听.
