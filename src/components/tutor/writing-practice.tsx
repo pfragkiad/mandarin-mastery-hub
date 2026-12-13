@@ -1,6 +1,7 @@
 import { practiceOrigin } from '@/lib/practice-return';
 import { alignDetailSection } from '@/lib/detail-section-scroll';
 import { MeaningText } from './meaning-text';
+import { progressPictureSize, strokeStatusMayWrap } from '@/lib/stroke-progress-layout';
 import { ComponentFormReference } from './component-form-reference';
 import { strokeSpeed } from '@/lib/practice-speed';
 import { SourceInfo } from '@/components/tutor/source-info';
@@ -293,10 +294,49 @@ type ProgressTileWord = { repeat?: TileRepeat | undefined; fact?: TileFact | und
 // the character is finished the sub-line shows "92% accuracy (1 mistake)" (the percentage
 // coloured by the same grade bands as the status line), or "shown" when nothing was hand-drawn.
 // `playing`: while Play animates, the sub-line names the stroke being drawn.
+// Fit only this small preview, never the writer: intrinsic status width is independent of
+// the fitted thumbnail, so ResizeObserver cannot oscillate between two wrapping layouts.
+function useProgressPictureFit(key: string, mayWrap: boolean) {
+  const ref = useRef<HTMLDivElement>(null);
+  useLayoutEffect(() => {
+    const tile = ref.current;
+    if (!tile || typeof ResizeObserver === 'undefined') return;
+    const fit = () => {
+      const text = tile.querySelector<HTMLElement>('.stroke-status-text');
+      if (mayWrap || !text) {
+        tile.style.removeProperty('--practice-fitted-picture');
+        tile.classList.remove('has-wide-status');
+        return;
+      }
+      const css = getComputedStyle(tile);
+      const maximum = parseFloat(css.getPropertyValue('--practice-progress-picture')) || 104;
+      const minimum = parseFloat(css.getPropertyValue('--reference-glyph-box-size')) || 64;
+      const available = tile.clientWidth - parseFloat(css.paddingLeft) - parseFloat(css.paddingRight) - parseFloat(css.columnGap);
+      const width = text.getBoundingClientRect().width;
+      const size = progressPictureSize(available, width, maximum, minimum);
+      const value = `${size}px`;
+      if (tile.style.getPropertyValue('--practice-fitted-picture') !== value) tile.style.setProperty('--practice-fitted-picture', value);
+      // At genuinely tiny widths the shared decomposition tile is the hard floor; give
+      // status the full row rather than shrinking the hanzi further or splitting its text.
+      tile.classList.toggle('has-wide-status', available - width < minimum);
+    };
+    fit();
+    const observer = new ResizeObserver(fit);
+    observer.observe(tile);
+    let active = true;
+    void document.fonts?.ready.then(() => { if (active) fit(); });
+    return () => { active = false; observer.disconnect(); };
+  }, [key, mayWrap]);
+  return ref;
+}
+
 function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyph, recall, reading, fact: ownFact, scores = [], mistakes = [], playing = false, onInspect }: { fact?: TileFact | undefined; reading?: SingleReading | undefined; strokes: StrokeInfo[]; groups: PracticeStrokeGroup[]; next: number; showStroke: boolean; word?: ProgressTileWord | undefined; ink?: string | undefined; glyph?: string | undefined; recall?: boolean | undefined; scores?: (number | null)[]; mistakes?: (number | null)[]; playing?: boolean; onInspect?: ((index: number) => void) | undefined }) {
   const glowId = `stroke-glow-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
   const hints = useLessonHints();
   const total = strokes.length;
+  const namedStroke = playing || showStroke ? strokes[next] : strokes[next - 1];
+  const mayWrap = strokeStatusMayWrap(namedStroke?.pinyin ?? '');
+  const tileRef = useProgressPictureFit(`${next}/${total}/${showStroke}/${playing}/${namedStroke?.pinyin ?? ''}`, mayWrap);
   if (!total) return null;
   const fact = word?.fact ?? ownFact;
   const done = next >= total;
@@ -334,7 +374,7 @@ function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyp
     // A tile with a speaker (word character, or a single character's reading) is a group; its read-out is a labelled group (an <img> role
     // would hide that control from screen readers); a single-character tile has no control and
     // stays a plain image read-out.
-    <div className={`stroke-progress-tile${tileInk ? ` ${tileInk}` : ''}${done ? ' is-done' : ''}${showStroke || wordGlyph || singleGlyph ? '' : ' is-blank'}${word ? ' is-word is-selected' : ''}`} role={word || reading || onInspect ? 'group' : 'img'} aria-label={label} aria-current={word ? 'true' : undefined} title={label}>
+    <div ref={tileRef} className={`stroke-progress-tile${tileInk ? ` ${tileInk}` : ''}${done ? ' is-done' : ''}${showStroke || wordGlyph || singleGlyph ? '' : ' is-blank'}${word ? ' is-word is-selected' : ''}`} role={word || reading || onInspect ? 'group' : 'img'} aria-label={label} aria-current={word ? 'true' : undefined} title={label}>
       {showStroke && <StrokeGlowFilter id={glowId}/>}
       {/* The picture box is the character's quick-card target whenever the hanzi may be seen
           (Trace, or a finished Recall character); it never navigates away by itself. */}
@@ -360,7 +400,7 @@ function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyp
       {fact && <TileMeaning fact={fact}/>}
       {/* Narrow cards give the selector count its own row instead of squeezing the reading. */}
       {word && <span className="stroke-progress-position-row"><TilePosition fact={fact}/></span>}
-      <span className="stroke-pinyin" aria-hidden="true">{subLine}</span>
+      <span className={`stroke-pinyin${!result && !mayWrap ? ' is-short-status' : ''}`} aria-hidden="true">{result ? subLine : <span className={mayWrap ? undefined : 'stroke-status-text'}>{subLine}</span>}</span>
       <StrokeChunks done={next} total={total} scores={scores} onInspect={onInspect}/>
     </div>
   );

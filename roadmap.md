@@ -1106,3 +1106,8 @@
 - [x] Move the character count below meaning and give status/progress full-width rows when the reading is cramped.
 - [x] Reduce narrow-card Hanzi thumbnails to 80px squares; preserve 104px desktop sizing.
 - [x] Verified 请问 at 390px and 1280px, full-width status/chunks, and switching to character 2; all 38 focused writing tests pass and preview build is clean.
+
+## Adaptive Trace preview and readable tabs
+- [x] Shrink the progress-card Hanzi dynamically to keep next-stroke status together; allow names longer than three words to wrap.
+- [x] Use the shared decomposition tile size (64px) as the lower preview limit.
+- [x] Wrap cramped card tabs without overlapping labels; verified 1270/700/390/360/320px, Trace → Recall, and 马’s four-word stroke name. All 41 focused tests pass.

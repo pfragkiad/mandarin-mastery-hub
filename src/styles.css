@@ -6664,7 +6664,7 @@ html:root .daily-hero-copy > p {
 .card-face-info { float: right; margin-left: 10px; }
 .card-face-selector { display: flex; width: calc(100% - 34px); min-width: 0; margin-bottom: var(--detail-section-gap, 16px); }
 .card-face .decomposition-section, .card-face .etymology-section { margin-top: 0; }
-/* Four tabs must stay on one line on phones: trim the side padding and let the type step down. */
+/* Wrap whole tabs when their labels no longer fit; never squeeze neighbouring names together. */
 .card-view-tabs [role='tab'] { min-width: 0; padding-inline: 6px; }
 /* All four tabs share the row equally wherever the longest label (Decomposition) fits an equal
    share; a narrower row gives that label a wider share instead, so no label is ever cut. The row
@@ -6672,6 +6672,9 @@ html:root .daily-hero-copy > p {
 .card-view-tabs { container-type: inline-size; }
 .card-view-tabs [role='tablist'] { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.45fr) minmax(0, 1fr); }
 @container (min-width: 560px) { .card-view-tabs [role='tablist'] { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@container (max-width: 559px) {
+  .card-view-tabs [role='tablist'] { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; }
+}
 @media (max-width: 460px) { .card-view-tabs [role='tab'], html:root .card-view-tabs [role='tab'] { font-size: 12px; padding-inline: 2px; letter-spacing: 0; } }
 .practice-embedded { min-width: 0; }
 .practice-embedded .writing-tool[hidden] { display: none; }
@@ -6761,11 +6764,15 @@ html:root .practice-progress-row .stroke-progress-tile .stroke-pinyin { font-siz
    reading, audio and position together. Count/status/chunks get unobstructed rows. */
 @container practice-progress (max-width: 419px) {
   .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-tile { --practice-progress-picture: 80px; }
-  .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-tile { grid-template-areas: "meta meta" "pic head" "pic mean" "position position" "sub sub" "bar bar"; grid-template-rows: auto auto auto auto auto auto; }
+  .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-tile { grid-template-areas: "meta meta" "pic head" "pic mean" "pic sub" "position position" "bar bar"; grid-template-rows: auto auto auto auto auto auto; }
   .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-head > .stroke-progress-position { display: none; }
   .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-position-row { display: block; margin-top: 6px; }
   .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-position-row .stroke-progress-position { font-size: var(--small-card-pill-size); line-height: var(--small-card-pill-line); }
 }
+/* The measured preview fit decides when even the decomposition-tile floor cannot fit. */
+html:root .practice-progress-row .stroke-progress-tile .stroke-pinyin.is-short-status { white-space: nowrap; }
+.stroke-status-text { display: inline-block; width: max-content; }
+.practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-tile.has-wide-status { grid-template-areas: "meta meta" "pic head" "pic mean" "position position" "sub sub" "bar bar"; }
 @container practice-progress (min-width: 480px) {
   html:root .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-tile .stroke-pinyin { text-align: right; }
 }
@@ -7072,17 +7079,17 @@ html:root .catalog-detail-top-row > .catalog-detail-pinyin-row { min-height: 36p
    Selector-menu cards keep their existing small reference-picture scale. */
 .practice-progress-row:not(.word-strip-picker-menu) { --practice-progress-picture: 104px; }
 html:root .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-picture {
-  width: var(--practice-progress-picture);
-  height: var(--practice-progress-picture);
+  width: var(--practice-fitted-picture, var(--practice-progress-picture));
+  height: var(--practice-fitted-picture, var(--practice-progress-picture));
   aspect-ratio: 1;
   align-self: start;
 }
 html:root .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-picture .word-strip-glyph {
-  font-size: calc(var(--practice-progress-picture) * .77);
+  font-size: calc(var(--practice-fitted-picture, var(--practice-progress-picture)) * .77);
 }
 html:root .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-picture .stroke-shape {
-  width: calc(var(--practice-progress-picture) * .82);
-  height: calc(var(--practice-progress-picture) * .82);
+  width: calc(var(--practice-fitted-picture, var(--practice-progress-picture)) * .82);
+  height: calc(var(--practice-fitted-picture, var(--practice-progress-picture)) * .82);
 }
 
 /* Draw layout. The canvas switches (Arrows, Next stroke, Names) are small icon buttons stacked
