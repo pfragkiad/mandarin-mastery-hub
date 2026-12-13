@@ -8,6 +8,15 @@ describe('stroke names from cnchar-order', () => {
     expect(names?.[2]?.pinyin).toBe('héng zhé gōu');
   });
 
+  it('keeps 很’s recorded 横折 as the complete compound name', async () => {
+    const names = await strokeNames('很');
+    expect(names?.[3]).toEqual({ name: '横折', pinyin: 'héng zhé' });
+  });
+
+  it('does not invent recorded names for 鱻 when the exact source has none', async () => {
+    expect(await strokeNames('鱻')).toBeNull();
+  });
+
   it('reports 九’s second stroke as 横折弯钩, correcting cnchar-order’s conflation', async () => {
     const names = await strokeNames('九');
     expect(names?.map(stroke => stroke.name)).toEqual(['撇', '横折弯钩']);
