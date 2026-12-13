@@ -1712,6 +1712,9 @@ html:root [role='option'].pinyin-filter-option { min-height: 32px; }
 .practice-row-glyph { font-size: 24px; }
 .practice-row-label .pinyin { font-size: 10px; }
 .writing-row { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 4px; flex: 1; }
+/* Twice as many columns and half the normal gutter keep stroke-step boxes at
+   half the writing-box scale; long recorded sequences wrap without shrinking. */
+.cumulative-stroke-row { display: grid; grid-template-columns: repeat(20, minmax(0, 1fr)); gap: 2px; margin-top: 10px; }
 .character-practice-block > div:last-child { flex: 1; display: flex; flex-direction: column; gap: 4px; }
 .writing-cell { width: 100%; height: auto; color: var(--paper-grid); }
 .writing-cell .cell-cross { color: var(--paper-cross); }

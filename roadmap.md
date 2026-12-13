@@ -1149,3 +1149,7 @@
 ## Detail summary below view controls
 - [x] Reserve the view selector/bookmark column for reading and translation only; summary fit measurement now uses the full info width beneath them.
 - [x] Verified 很 at 1270/700/390px: full-width summary below controls, translation remains clear, narrow stacking and collapsed/expanded Details work without overflow or browser errors. Fifteen shared-heading tests pass; the additional radical suite stalled on existing relative asset fetch errors. Preview build is clean.
+
+## Optional cumulative stroke steps on practice sheets
+- [x] Add half-size boxes below translation, each adding one recorded stroke, with an Include stroke steps toggle using the existing sheet controls and WritingCell renderer.
+- [x] Verified 很 prefixes 1–9, 0.498 box-size ratio, toggle removal/restoration, 请问's separate 10/6-stroke sequences and A4 print fit; twelve normal single-character rows remain unchanged. Optional steps reserve space in multi-character pagination. Five focused tests pass and preview build is clean.

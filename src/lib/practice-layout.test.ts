@@ -14,4 +14,12 @@ describe('practice sheet pagination', () => {
     expect(blocks.map(block => block.tokens.length)).toEqual([10, 1]);
     expect(blocks.flatMap(block => block.tokens)).toEqual(tokens);
   });
+
+  it('reserves the optional half-size steps when paginating multi-character sheets', () => {
+    const tokens = Array.from('一二三四五').map(text => ({ text }));
+    expect(buildPracticePages(tokens, 1)).toHaveLength(1);
+    const withSteps = buildPracticePages(tokens, 1, { 一: 1, 二: 2, 三: 3, 四: 5, 五: 4 });
+    expect(withSteps).toHaveLength(2);
+    expect(withSteps.flatMap(page => page.blocks).filter(block => block.kind === 'character')).toHaveLength(5);
+  });
 });
