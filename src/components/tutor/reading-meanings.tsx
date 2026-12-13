@@ -1,4 +1,4 @@
-import { Fragment, type ReactNode } from 'react';
+import { Fragment, useLayoutEffect, useRef, type ReactNode } from 'react';
 import { MeaningText } from './meaning-text';
 import { PointedParts } from './pointed-meaning';
 import type { MeaningPart } from '@/lib/meaning-pointers';
@@ -18,7 +18,27 @@ import { groupReadingMeanings } from '@/lib/catalog-store';
 export function ReadingMeanings({ items, speaker, className, originalMeaning, compact = false }: { originalMeaning?: string | undefined; compact?: boolean; items: { reading: string; meaning: string; parts?: MeaningPart[] | null }[]; speaker?: ((reading: string) => ReactNode) | undefined; className?: string | undefined }) {
   // The same exact-reading rows serve headings and library cards; compact changes only the container.
   const Tag = compact ? 'span' : 'h2';
-  return <Tag className={`reading-meanings pointed-meaning${items.length > 1 ? ' is-multiple-readings' : ''}${compact ? ' is-card-readings' : ''}${className ? ` ${className}` : ''}`}>
+  const ref = useRef<HTMLHeadingElement & HTMLSpanElement>(null);
+  // Layout wrappers are flattened beside Hanzi, so later rows publish one intrinsic
+  // reading-column width. Measure children, not stretched labels, to allow shrinking.
+  useLayoutEffect(() => {
+    const element = ref.current;
+    if (!element) return;
+    const labels = Array.from(element.querySelectorAll<HTMLElement>('.reading-meaning:not(:first-child) > .reading-meaning-label'));
+    const measure = () => {
+      const width = Math.max(0, ...labels.map(label => {
+        const gap = parseFloat(getComputedStyle(label).columnGap) || 0;
+        return Array.from(label.children).reduce((sum, child) => sum + child.getBoundingClientRect().width, 0) + gap * Math.max(0, label.children.length - 1);
+      }));
+      element.style.setProperty('--remaining-reading-width', `${Math.ceil(width)}px`);
+    };
+    measure();
+    const observer = typeof ResizeObserver === 'undefined' ? undefined : new ResizeObserver(measure);
+    labels.forEach(label => Array.from(label.children).forEach(child => observer?.observe(child)));
+    void document.fonts?.ready.then(measure);
+    return () => observer?.disconnect();
+  });
+  return <Tag ref={ref} className={`reading-meanings pointed-meaning${items.length > 1 ? ' is-multiple-readings' : ''}${compact ? ' is-card-readings' : ''}${className ? ` ${className}` : ''}`}>
     {groupReadingMeanings(items).map(({ readings, first: item }, groupIndex) => <span key={readings.join('/')} className="reading-meaning">
       <span className="reading-meaning-label">{readings.map((reading, index) => <span key={reading} className="reading-meaning-reading">{index > 0 && <span className="pinyin reading-meaning-separator" aria-hidden="true">,</span>}<span className="pinyin" lang="zh-Latn-pinyin">{reading}</span>{speaker?.(reading)}</span>)}</span>
       <span>{item.parts ? <PointedParts parts={item.parts}/> : <MeaningText text={item.meaning}/>}{/* Preserve the combined source text inside the first entry without claiming a per-reading source split. */}{originalMeaning && items.length > 1 && groupIndex === 0 && <> <span className="reading-original-meaning">(Unihan: <MeaningText text={originalMeaning}/>)</span></>}</span>

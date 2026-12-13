@@ -1205,3 +1205,6 @@
 
 ## Original first-entry arrangement
 - [x] Restore pinyin/audio above the first translation beside Hanzi on all multi-entry cards, preserving later rows and column spans. Verified Characters/Components details and small cards at 1551/390px; 35 shared heading/grid tests pass and preview build OK.
+
+## Remaining reading alignment
+- [x] Right-align audio groups and left-align translations for all entries after the first, preserving shared pinyin/audio gaps and the first-entry layout. Verified matching edges in Characters/Components details and small cards at 1551/390px; 38 existing heading/reading tests pass and preview build OK.

@@ -7301,3 +7301,8 @@ html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-
   align-items: flex-start;
 }
 html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-reference, .lesson-hint-word-row):has(.is-multiple-readings) .reading-meaning:first-child > span:last-child { width: 100%; }
+/* Later rows share the widest intrinsic reading/audio column, with audio ending
+   at one edge and every translation beginning at the next. The first row is exempt. */
+html:root .reading-meanings.is-multiple-readings > .reading-meaning:not(:first-child) { grid-template-columns: var(--remaining-reading-width, max-content) minmax(0, 1fr); }
+html:root .reading-meanings.is-multiple-readings > .reading-meaning:not(:first-child) > .reading-meaning-label { justify-content: flex-end; }
+html:root .reading-meanings.is-multiple-readings > .reading-meaning:not(:first-child) > span:last-child { text-align: left; }
