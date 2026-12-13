@@ -1153,3 +1153,9 @@
 ## Optional cumulative stroke steps on practice sheets
 - [x] Add half-size boxes below translation, each adding one recorded stroke, with an Include stroke steps toggle using the existing sheet controls and WritingCell renderer.
 - [x] Verified 很 prefixes 1–9, 0.498 box-size ratio, toggle removal/restoration, 请问's separate 10/6-stroke sequences and A4 print fit; twelve normal single-character rows remain unchanged. Optional steps reserve space in multi-character pagination. Five focused tests pass and preview build is clean.
+
+## Original definitions and paired reading rows
+- [x] Keep exact original Unihan definitions visible in parentheses alongside reviewed splits.
+- [x] Reuse per-reading pinyin/audio/translation rows in glyph library cards and verify 差 on wide/narrow screens.
+- [x] Format the original as (Unihan: …) and put it before all reading-specific entries.
+- [x] Show the Unihan label only with multiple entries; lone definitions remain unlabelled.

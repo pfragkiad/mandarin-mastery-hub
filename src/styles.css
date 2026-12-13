@@ -7217,3 +7217,10 @@ html:root button.record-metadata-trigger > svg { width: 14px; height: 14px; tran
 html:root .catalog-detail-head > .record-metadata-summary { margin-right: 0; }
 html:root .record-metadata-drawer .catalog-facts { margin-top: 10px; }
 @media (prefers-reduced-motion: reduce) { .record-metadata-trigger > svg { transition: none; } }
+
+/* Shared reading/sense rows: the source definition stays independent of all reading-specific senses. */
+.reading-original-meaning { grid-column: 1 / -1; color: var(--muted-foreground); font-size: var(--small-card-meaning-size); font-weight: var(--small-card-meaning-weight); }
+.reading-meanings.is-card-readings { display: grid; grid-template-columns: max-content minmax(0, 1fr); column-gap: var(--pronunciation-group-gap); row-gap: 6px; align-items: baseline; }
+.reading-meanings.is-card-readings .reading-meaning-label { font-size: inherit; }
+html:root .word-card .word-open .catalog-entry-meaning.has-reading-rows { display: block; -webkit-line-clamp: unset; line-clamp: unset; overflow: visible; }
+html:root .word-card:has(.has-reading-rows) .word-open { height: auto; }

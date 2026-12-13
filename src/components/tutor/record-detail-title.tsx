@@ -179,7 +179,11 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
       const readingWidth = parts.reduce((sum, c) => sum + c.offsetWidth, 0) + readingGap * Math.max(0, parts.length - 1);
       const leadWidth = lead.reduce((sum, c) => sum + c.offsetWidth + gap, 0);
       const readingNeeded = parts.length > 1 ? leadWidth + readingWidth + gap + state.offsetWidth : 0;
-      setInfoBelow(hero.offsetHeight > 0 && Math.max(needed, readingNeeded) > row.clientWidth + 0.5);
+      // Split senses need room for their audio label AND readable translation, not just the 200px basis.
+      const labels = Array.from(info.querySelectorAll<HTMLElement>('.reading-meaning-label'));
+      const labelWidth = labels.reduce((width, label) => Math.max(width, label.scrollWidth), 0);
+      const splitNeeded = labels.length ? leadWidth + labelWidth + 14 + 160 + gap + state.offsetWidth : 0;
+      setInfoBelow(hero.offsetHeight > 0 && Math.max(needed, readingNeeded, splitNeeded) > row.clientWidth + 0.5);
     };
     measure();
     if (typeof ResizeObserver === 'undefined') return;
