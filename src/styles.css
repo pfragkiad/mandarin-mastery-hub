@@ -6920,12 +6920,25 @@ html:root :is(.word-character .pinyin, .multi-reading-part):has(> .catalog-detai
 /* Embedded speakers share the capsule's interior geometry, not the standalone target. */
 html:root .catalog-detail-audio-group > .tile-speaker { width: 26px; min-width: 26px; height: 26px; margin: 0; }
 
-/* A lone small-card, Practice, decomposition or radical-meta speaker shares the detail audio border.
-   Keep existing tap targets and recording/TTS colours; never frame the pinyin itself. */
-html:root :is(.glyph-parent-card, .lesson-hint-card, .decomposition-part, .vocabulary-part-facts) :is(.example-listen, .decomposition-listen) { border: 1px solid var(--border); border-radius: 999px; }
-html:root .practice-progress-row .word-strip-reading > .tile-speaker { border: 1px solid var(--border); border-radius: 999px; }
-html:root :is(.glyph-parent-card, .lesson-hint-card, .decomposition-part, .vocabulary-part-facts) :is(.example-pinyin-row, .sentence-pinyin, .lesson-hint-pinyin, .lesson-hint-word-pronunciation, .multi-reading-part, .decomposition-pronunciation, .component-pronunciation, .graphical-structural-reading):has(> :is(.example-listen, .decomposition-listen)) { column-gap: var(--pronunciation-group-gap); }
-html:root .practice-progress-row :is(.word-strip-reading, .multi-reading-part):has(> .tile-speaker),
+/* Standalone pronunciation controls share one border everywhere: Start greetings,
+   examples, Practice and game reviews. Capsules own the border for grouped controls,
+   so a speaker + chart link never acquires a second nested frame. */
+html:root :is(.example-listen, .decomposition-listen, .practice-listen, .tile-speaker,
+  .flash-pinyin-row > button:has(> .lucide-volume-2)) {
+  border: 1px solid var(--border); border-radius: 999px;
+}
+html:root .catalog-detail-audio-group.catalog-detail-audio-group > :is(button, .tile-speaker, .example-listen, .decomposition-listen, .practice-listen) {
+  border: 0; width: 26px; min-width: 26px; height: 26px;
+}
+html:root :is(.example-pinyin-row, .sentence-pinyin, .lesson-hint-pinyin,
+  .lesson-hint-word-pronunciation, .multi-reading-part, .decomposition-pronunciation,
+  .component-pronunciation, .graphical-structural-reading, .word-strip-reading,
+  .daily-hero-pinyin, .discovery-record-pinyin, .flash-pinyin-row,
+  .practice-reading, .practice-reading-line, .lesson-term-reading):has(>
+  :is(.example-listen, .decomposition-listen, .practice-listen, .tile-speaker,
+    .catalog-detail-audio-group, button:has(> .lucide-volume-2))) {
+  column-gap: var(--pronunciation-group-gap);
+}
 html:root .word-character-picker .example-pinyin-row:has(> .word-character-picker-audio) { column-gap: var(--pronunciation-group-gap); }
 
 /* Phrase notes always occupy their own full-width row below Hanzi and translation. */

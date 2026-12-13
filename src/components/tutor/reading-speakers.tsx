@@ -1,3 +1,4 @@
+import { AudioControlGroup } from './audio-control-group';
 import { Fragment, useState } from 'react';
 import { Volume2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -57,7 +58,7 @@ export function MultiReadingSpeakers({ spoken, reading, variant, textClassName =
       <span className="multi-reading-part">
         <span className={textClassName}>{index === 0 && prefix ? prefix : ''}{part}</span>
         {variant === 'header' || variant === 'tile'
-          ? <span className="catalog-detail-audio-group"><GlyphReadingSpeaker spoken={spoken} reading={part} variant={variant} onError={onError}/>{chartFrom && <SoundChartLink reading={part} from={chartFrom} variant={variant}/>}</span>
+          ? <AudioControlGroup><GlyphReadingSpeaker spoken={spoken} reading={part} variant={variant} onError={onError}/>{chartFrom && <SoundChartLink reading={part} from={chartFrom} variant={variant}/>}</AudioControlGroup>
           : <GlyphReadingSpeaker spoken={spoken} reading={part} variant={variant} onError={onError}/>}
       </span>
     </Fragment>)}

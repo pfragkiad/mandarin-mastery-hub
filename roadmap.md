@@ -1135,3 +1135,8 @@
 ## Shared graphical detail metadata
 - [x] Reuse shared hero/control styling and inline Details for numbered and Unicode graphical cards; verified both at 1270px and 390px.
 - [x] Start Details collapsed on glyph and vocabulary cards; live expansion and graphical Next/Previous pass, 27 focused tests pass and preview build is clean.
+
+## Shared Start audio borders
+- [x] Reuse one audio capsule across Start, library cards and detail headings.
+- [x] Unify standalone pronunciation borders; browser comparison at 390/1280px confirms identical daily, expanded Start and detail capsule geometry, independent playback and no page errors.
+- [x] Replace Start’s duplicate playback controls with the existing shared pronunciation controls, not copied markup. Twenty-six focused tests pass; the existing unrelated HSK hint assertion still fails.

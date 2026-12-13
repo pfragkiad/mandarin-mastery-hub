@@ -1,8 +1,9 @@
+import { AudioControlGroup } from './audio-control-group';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from '@tanstack/react-router';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { vocabularyKind } from '@/lib/mandarin';
-import { Volume2, Bookmark } from 'lucide-react';
+import { Bookmark } from 'lucide-react';
 import type HanziWriter from 'hanzi-writer';
 import { Button } from '@/components/ui/button';
 import { useWorkspace } from './workspace';
@@ -10,11 +11,10 @@ import { MeaningText } from './meaning-text';
 import { dailyCharacter, greeting, overviewWordDestination } from '@/lib/overview';
 import { loadStrokeGeometry } from '@/lib/character-enrichment';
 import { libraryEntries, libraryDestination, savedGlyphEntry, savedGlyphDestination, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
-import { characterAudioRequest, characterRecording, playCharacter, readingMeanings } from '@/lib/catalog-store';
+import { characterAudioRequest, readingMeanings } from '@/lib/catalog-store';
 import { ExamplePronunciation } from './example-pronunciation';
-import { MultiReadingSpeakers, isMultiReading } from './reading-speakers';
+import { GlyphReadingSpeaker, MultiReadingSpeakers, isMultiReading } from './reading-speakers';
 import { ReadingMeanings } from './reading-meanings';
-import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { SoundChartLink } from './sound-chart-link';
 import { bookmarkHint, bookmarkLabel, CardDetailsAction, CardPracticeActions } from './record-card-footer';
 import { rememberStartDetails } from '@/lib/detail-trail';
@@ -115,7 +115,7 @@ export function DailyCharacterHero({ children }: { children?: React.ReactNode })
         {entry && <Button variant="ghost" size="icon" className="card-bookmark-action card-rail-bookmark" title={bookmarkHint(saved.includes(entry.id))} aria-label={bookmarkLabel(saved.includes(entry.id), entry.hanzi)} aria-pressed={saved.includes(entry.id)} onClick={() => toggleSaved(entry.id)}><Bookmark aria-hidden="true" className={saved.includes(entry.id) ? 'bookmark-saved' : ''}/></Button>}
       </div>
       {entry ? <>
-        <DailyPinyin entry={entry} slow={preferences.slow} showPinyin={preferences.pinyin} chartLinks={preferences.soundChartLinks !== false}/>
+        <DailyPinyin entry={entry} showPinyin={preferences.pinyin} chartLinks={preferences.soundChartLinks !== false}/>
         <StrokeReveal hanzi={entry.hanzi}/>
         {perReading ? <ReadingMeanings className="daily-hero-meaning" items={perReading}/> : <h2 className="daily-hero-meaning" title={entry.meaning}><MeaningText text={entry.meaning}/></h2>}
         <div className="daily-hero-actions">
@@ -129,9 +129,8 @@ export function DailyCharacterHero({ children }: { children?: React.ReactNode })
 
 /** The reading and its audio control on one line, above the character. `chartLinks` (the
  *  "Sound chart links on cards" setting) adds each reading's Sound chart link after its speaker. */
-function DailyPinyin({ entry, slow, showPinyin, chartLinks }: { entry: LibraryEntry; slow: import('@/lib/audio').PronunciationSpeed; showPinyin: boolean; chartLinks: boolean }) {
+function DailyPinyin({ entry, showPinyin, chartLinks }: { entry: LibraryEntry; showPinyin: boolean; chartLinks: boolean }) {
   const [error, setError] = useState<string | null>(null);
-  const available = usePronunciationAvailability(Boolean(characterRecording(entry.hanzi, entry.pinyin)), entry.pinyin);
   // Several readings: each beside its own speaker (hidden pinyin keeps one per reading too).
   if (isMultiReading(entry.pinyin)) return <div className="daily-hero-pinyin">
     <MultiReadingSpeakers spoken={entry.hanzi} reading={entry.pinyin} variant="header" textClassName={showPinyin ? 'pinyin' : 'sr-only'} onError={setError} chartFrom={chartLinks ? entry.hanzi : undefined}/>
@@ -139,8 +138,8 @@ function DailyPinyin({ entry, slow, showPinyin, chartLinks }: { entry: LibraryEn
   </div>;
   return <div className="daily-hero-pinyin">
     {showPinyin && <span className="pinyin">{entry.pinyin}</span>}
-    <Button variant="ghost" size="icon" disabled={!available} aria-label={available ? `Listen to ${entry.hanzi}` : `No audio available for ${entry.hanzi}`} onClick={async () => setError(await playCharacter(entry.hanzi, slow, entry.pinyin))}><Volume2/></Button>
-    {chartLinks && entry.pinyin && <SoundChartLink reading={entry.pinyin} from={entry.hanzi} variant="header"/>}
+    <AudioControlGroup><GlyphReadingSpeaker spoken={entry.hanzi} reading={entry.pinyin} variant="header" onError={setError}/>
+    {chartLinks && entry.pinyin && <SoundChartLink reading={entry.pinyin} from={entry.hanzi} variant="header"/>}</AudioControlGroup>
     {error && <p className="library-note" role="status">{error}</p>}
   </div>;
 }

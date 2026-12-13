@@ -1,3 +1,4 @@
+import { AudioControlGroup } from './audio-control-group';
 import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { ChevronDown } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -192,7 +193,7 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
     {traditional && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}
     {pill && <span className="catalog-detail-pill">{pill}</span>}
   </span>;
-  const audioControls = (audio || chartLink) && <span className="catalog-detail-audio-group">{audio}{chartLink}</span>;
+  const audioControls = (audio || chartLink) && <AudioControlGroup>{audio}{chartLink}</AudioControlGroup>;
   const summary = metadataDetails && <div ref={summaryRef} className="record-metadata-summary">
     {metadataSummary}
     <CollapsibleTrigger asChild><Button variant="ghost" size="sm" className="record-metadata-trigger">Details<ChevronDown className={metadataOpen ? 'is-open' : ''}/></Button></CollapsibleTrigger>

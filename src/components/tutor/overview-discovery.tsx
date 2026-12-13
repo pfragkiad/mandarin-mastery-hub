@@ -1,3 +1,4 @@
+import { AudioControlGroup } from './audio-control-group';
 import { bookmarkHint, bookmarkLabel, CardDetailsAction, CardPracticeActions } from './record-card-footer';
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate } from '@tanstack/react-router';
@@ -5,17 +6,16 @@ import { CatalogTile } from './characters-page';
 import { WordCard } from './word-card';
 import { LessonHintsProvider } from './lesson-hints';
 import { openDetailsHint } from '@/lib/tile-hints';
-import { Bookmark, ChevronDown, ChevronRight, Dice5, Volume2 } from 'lucide-react';
+import { Bookmark, ChevronDown, ChevronRight, Dice5 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useWorkspace } from './workspace';
 import { isSentencePhrasesLoaded, isVocabularyLoaded, vocabularyKind, type Word } from '@/lib/mandarin';
 import { randomOverviewWord, randomOverviewIdiom, overviewWordDestination, randomOverviewCharacter, overviewCharacterDestination } from '@/lib/overview';
 import { loadIdioms, type IdiomRankClass } from '@/lib/idioms';
-import { catalog, characterAudioRequest, characterRecording, playCharacter } from '@/lib/catalog-store';
+import { catalog, characterAudioRequest } from '@/lib/catalog-store';
 import { MultiReadingSpeakers, isMultiReading } from './reading-speakers';
 import { libraryEntries, filterLibrary, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
-import { audioCandidates, playPronunciation, audioMessage } from '@/lib/audio';
-import { usePronunciationAvailability } from './use-pronunciation-availability';
+import { ExamplePronunciation } from './example-pronunciation';
 import { SoundChartLink } from './sound-chart-link';
 import { ReadingMeanings } from './reading-meanings';
 import { cardMeaning, cardReadingSplit } from '@/lib/glyph-presentation';
@@ -258,8 +258,8 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
                 following the same "Sound chart links on cards" setting as the Glyphs grid cards. */}
             {!word && entry && isMultiReading(entry.pinyin) ? <MultiReadingSpeakers spoken={entry.hanzi} reading={entry.pinyin} variant="header" textClassName={preferences.pinyin ? 'pinyin' : 'sr-only'} onError={setAudioError} chartFrom={chartLinks ? entry.hanzi : undefined}/> : <>
             {preferences.pinyin && <span className="pinyin">{pinyin}</span>}
-            <DiscoveryAudio word={word} entry={entry} slow={preferences.slow} onError={setAudioError} />
-            {!word && entry?.pinyin && chartLinks && <SoundChartLink reading={entry.pinyin} from={entry.hanzi} variant="header"/>}</>}
+            <AudioControlGroup><ExamplePronunciation request={word ? { ...characterAudioRequest(word.hanzi, word.pinyin), audio: word.audio ?? null } : characterAudioRequest(entry?.hanzi ?? '', entry?.pinyin ?? '')} label={hanzi ?? 'this record'} onError={setAudioError}/>
+            {!word && entry?.pinyin && chartLinks && <SoundChartLink reading={entry.pinyin} from={entry.hanzi} variant="header"/>}</AudioControlGroup></>}
             {bookmarkButton}
           </div>
           <Link to={recordLink.to} search={recordLink.search} onClick={() => rememberStartDetails()} className={`overview-record-link${ink ? ` ${ink}` : ''}`} title={openDetailsHint(hanzi ?? '', word ? vocabularyKind(word) : category)} aria-label={openDetailsHint(hanzi ?? '', word ? vocabularyKind(word) : category)}>
@@ -278,28 +278,5 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
       {audioError && <p className="library-note" role="status">{audioError}</p>}
       </div>
     </section>
-  );
-}
-
-function DiscoveryAudio({ word, entry, slow, onError }: { word?: Word | undefined; entry?: LibraryEntry | undefined; slow: import('@/lib/audio').PronunciationSpeed; onError: (message: string | null) => void }) {
-  const request = word ? { ...characterAudioRequest(word.hanzi, word.pinyin), audio: word.audio ?? null } : null;
-  const recording = entry ? characterRecording(entry.hanzi, entry.pinyin) : null;
-  const hasRecording = word ? audioCandidates(request!).some(candidate => candidate.kind === 'recording') : Boolean(recording);
-  const reading = word ? word.pinyin : entry?.pinyin;
-  const available = usePronunciationAvailability(hasRecording, reading);
-  const hanzi = word ? word.hanzi : entry?.hanzi;
-  const label = word
-    ? audioCandidates(request!).find(candidate => candidate.kind === 'recording')?.label ?? 'Browser speech'
-    : recording
-      ? 'Recording'
-      : 'Browser speech';
-  const listen = async () => {
-    if (word) onError(audioMessage(await playPronunciation(request!, slow)));
-    else if (entry) onError(await playCharacter(entry.hanzi, slow, entry.pinyin));
-  };
-  return (
-    <Button variant="ghost" size="icon" disabled={!available} className={hasRecording ? '' : 'audio-tts-only'} aria-label={available ? `Listen to ${hanzi}` : `No audio available for ${hanzi}`} title={available ? `Listen · ${label}` : undefined} onClick={listen}>
-      <Volume2 />
-    </Button>
   );
 }
