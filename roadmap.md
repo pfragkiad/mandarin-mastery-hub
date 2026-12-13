@@ -1177,3 +1177,12 @@
 
 ## Original Unihan row placement
 - [x] Put Unihan within the first pronunciation/translation entry rather than above the entries, preserving its unchanged combined definition and the reviewed per-reading gloss.
+
+## Restore pinyin-to-audio spacing
+- [x] Restore the existing shared gap before the audio border in multi-entry cards; verified the existing 8px gap at 1360/390px and 15 heading tests.
+
+## Multi-entry card column span assessment
+- [x] Assess two-column spans: record-count pagination stays unchanged; wider cards may leave gaps, so preserve source order and fall back to one column when needed. Discussed only; no span change implemented.
+
+## Separate pronunciation-card assessment
+- [x] Compare separate cards with one wider multi-reading card: recommend keeping one exact glyph record with paired reading rows to avoid duplicating shared facts, ranks and bookmark identity. No split implemented.

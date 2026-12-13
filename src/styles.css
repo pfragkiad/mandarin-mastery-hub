@@ -6929,7 +6929,7 @@ html:root .catalog-detail-audio-group.catalog-detail-audio-group > :is(button, .
   border: 0; width: 26px; min-width: 26px; height: 26px;
 }
 html:root :is(.example-pinyin-row, .sentence-pinyin, .lesson-hint-pinyin,
-  .lesson-hint-word-pronunciation, .multi-reading-part, .decomposition-pronunciation,
+  .lesson-hint-word-pronunciation, .multi-reading-part, .reading-meaning-reading, .decomposition-pronunciation,
   .component-pronunciation, .graphical-structural-reading, .word-strip-reading,
   .daily-hero-pinyin, .discovery-record-pinyin, .flash-pinyin-row,
   .practice-reading, .practice-reading-line, .lesson-term-reading):has(>
