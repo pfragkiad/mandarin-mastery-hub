@@ -23,13 +23,13 @@ export function useRecallRevealRequest(cardKey: string, active: boolean, onRevea
 
 /** Transparent hit target over a blurred heading or hidden picture. The existing alert
  * dialog keeps Cancel focused and never exposes the answer before confirmation. */
-export function RecallRevealTarget({ children, onReveal }: { children: ReactNode; onReveal: () => void }) {
+export function RecallRevealTarget({ children, onReveal, multiCharacter = false }: { children: ReactNode; onReveal: () => void; multiCharacter?: boolean }) {
   return <span className="recall-reveal-target">
     {children}
     <AlertDialog>
       <AlertDialogTrigger asChild><Button variant="ghost" className="recall-reveal-hit" aria-label="Reveal selected character" title="Reveal selected character" onPointerDown={event => event.stopPropagation()} onClick={event => event.stopPropagation()}/></AlertDialogTrigger>
       <AlertDialogContent>
-        <AlertDialogHeader><AlertDialogTitle>Reveal this character?</AlertDialogTitle><AlertDialogDescription>This shows the selected character and unlocks its details. Other characters stay hidden.</AlertDialogDescription></AlertDialogHeader>
+        <AlertDialogHeader><AlertDialogTitle>Reveal this character?</AlertDialogTitle><AlertDialogDescription>This shows the selected character and unlocks its details.{multiCharacter && ' Other characters stay hidden.'}</AlertDialogDescription></AlertDialogHeader>
         <AlertDialogFooter><AlertDialogCancel>Cancel</AlertDialogCancel><AlertDialogAction onClick={onReveal}>Reveal</AlertDialogAction></AlertDialogFooter>
       </AlertDialogContent>
     </AlertDialog>

@@ -381,7 +381,7 @@ function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyp
           (Trace, or a finished Recall character); it never navigates away by itself. */}
       {hintGlyph
         ? <HintChar glyph={hintGlyph} className="stroke-progress-picture">{picture}<RepeatBadge repeat={word?.repeat}/></HintChar>
-        : <span className="stroke-progress-picture" aria-hidden={onReveal ? undefined : true}>{onReveal ? <RecallRevealTarget onReveal={onReveal}>{picture}<RepeatBadge repeat={word?.repeat}/></RecallRevealTarget> : <>{picture}<RepeatBadge repeat={word?.repeat}/></>}</span>}
+        : <span className="stroke-progress-picture" aria-hidden={onReveal ? undefined : true}>{onReveal ? <RecallRevealTarget multiCharacter={Boolean(word)} onReveal={onReveal}>{picture}<RepeatBadge repeat={word?.repeat}/></RecallRevealTarget> : <>{picture}<RepeatBadge repeat={word?.repeat}/></>}</span>}
       {/* Word position and completion share the reading row; no rank on the draw card. */}
       {/* Reading and speaker stay separate from the completed-stroke status below. */}
       {word ? <span className="stroke-progress-head">
