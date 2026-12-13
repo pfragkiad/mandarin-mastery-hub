@@ -4,6 +4,135 @@
   "suppliedAuditSha256": "ef5b3f2bf5db60f61941b09e2e5b8bcb3aa7ce599a00e7921bb248b8f2c5ac72",
   "suppliedCandidates": 52,
   "normalizedPairs": 74,
+  "perReadingAugmentedPairs": [
+    {
+      "simplified": "车",
+      "traditional": "車",
+      "augmentedGlyphs": [
+        "车",
+        "車"
+      ]
+    },
+    {
+      "simplified": "属",
+      "traditional": "屬",
+      "augmentedGlyphs": [
+        "属",
+        "屬"
+      ]
+    },
+    {
+      "simplified": "济",
+      "traditional": "濟",
+      "augmentedGlyphs": [
+        "济",
+        "濟"
+      ]
+    },
+    {
+      "simplified": "没",
+      "traditional": "沒",
+      "augmentedGlyphs": [
+        "没",
+        "沒"
+      ]
+    },
+    {
+      "simplified": "储",
+      "traditional": "儲",
+      "augmentedGlyphs": [
+        "储",
+        "儲"
+      ]
+    },
+    {
+      "simplified": "数",
+      "traditional": "數",
+      "augmentedGlyphs": [
+        "数",
+        "數"
+      ]
+    },
+    {
+      "simplified": "荥",
+      "traditional": "滎",
+      "augmentedGlyphs": [
+        "荥",
+        "滎"
+      ]
+    },
+    {
+      "simplified": "闽",
+      "traditional": "閩",
+      "augmentedGlyphs": [
+        "闽",
+        "閩"
+      ]
+    },
+    {
+      "simplified": "馕",
+      "traditional": "饢",
+      "augmentedGlyphs": [
+        "馕",
+        "饢"
+      ]
+    },
+    {
+      "simplified": "广",
+      "traditional": "廣",
+      "augmentedGlyphs": [
+        "广"
+      ]
+    },
+    {
+      "simplified": "厕",
+      "traditional": "廁",
+      "augmentedGlyphs": [
+        "厕",
+        "廁"
+      ]
+    },
+    {
+      "simplified": "节",
+      "traditional": "節",
+      "augmentedGlyphs": [
+        "节",
+        "節"
+      ]
+    },
+    {
+      "simplified": "观",
+      "traditional": "觀",
+      "augmentedGlyphs": [
+        "观",
+        "觀"
+      ]
+    },
+    {
+      "simplified": "渐",
+      "traditional": "漸",
+      "augmentedGlyphs": [
+        "渐",
+        "漸"
+      ]
+    },
+    {
+      "simplified": "钯",
+      "traditional": "鈀",
+      "augmentedGlyphs": [
+        "钯",
+        "鈀"
+      ]
+    },
+    {
+      "simplified": "铀",
+      "traditional": "鈾",
+      "augmentedGlyphs": [
+        "铀",
+        "鈾"
+      ]
+    }
+  ],
   "deferred": [
     {
       "simplified": "哒",
@@ -781,7 +910,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "surname-reading-review-required"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "云",
@@ -828,7 +957,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "产",
@@ -875,7 +1004,7 @@
           []
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "亵",
@@ -962,7 +1091,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "伥",
@@ -1031,7 +1160,7 @@
           []
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "佣",
@@ -1057,7 +1186,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "俩",
@@ -1078,7 +1207,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "储",
@@ -1096,7 +1225,7 @@
           []
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "normalized"
+        "disposition": "per-reading-augmentation"
       },
       {
         "simplified": "儿",
@@ -1118,7 +1247,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "克",
@@ -1397,7 +1526,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "删",
@@ -1490,7 +1619,7 @@
           []
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "剥",
@@ -1513,7 +1642,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "劲",
@@ -1535,7 +1664,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "匀",
@@ -1577,7 +1706,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "surname-reading-review-required"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "医",
@@ -1726,7 +1855,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "历",
@@ -1790,7 +1919,7 @@
           []
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "normalized"
+        "disposition": "per-reading-augmentation"
       },
       {
         "simplified": "厮",
@@ -1837,7 +1966,7 @@
           []
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "发",
@@ -2044,7 +2173,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "后",
@@ -2149,7 +2278,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "听",
@@ -2171,7 +2300,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "启",
@@ -2374,7 +2503,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "喾",
@@ -2519,7 +2648,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "圣",
@@ -2539,7 +2668,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "坂",
@@ -2668,7 +2797,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "复",
@@ -2864,7 +2993,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "实",
@@ -3002,7 +3131,7 @@
           []
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "normalized"
+        "disposition": "per-reading-augmentation"
       },
       {
         "simplified": "屿",
@@ -3188,7 +3317,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "并",
@@ -3211,7 +3340,7 @@
           []
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "广",
@@ -3229,7 +3358,7 @@
           []
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "normalized"
+        "disposition": "per-reading-augmentation"
       },
       {
         "simplified": "庄",
@@ -3518,7 +3647,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "恒",
@@ -3745,7 +3874,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "挡",
@@ -3772,7 +3901,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "挣",
@@ -3795,7 +3924,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "挽",
@@ -3878,7 +4007,7 @@
           []
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "掷",
@@ -3898,7 +4027,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "揿",
@@ -4023,7 +4152,7 @@
           []
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "normalized"
+        "disposition": "per-reading-augmentation"
       },
       {
         "simplified": "斋",
@@ -4102,7 +4231,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "晋",
@@ -4372,7 +4501,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "标",
@@ -4481,7 +4610,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "棂",
@@ -4550,7 +4679,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "橹",
@@ -4840,7 +4969,7 @@
           []
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "normalized"
+        "disposition": "per-reading-augmentation"
       },
       {
         "simplified": "注",
@@ -4954,7 +5083,7 @@
           []
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "normalized"
+        "disposition": "per-reading-augmentation"
       },
       {
         "simplified": "涂",
@@ -5101,7 +5230,7 @@
           ]
         ],
         "hexagramAnnotationOnly": true,
-        "disposition": "normalized"
+        "disposition": "per-reading-augmentation"
       },
       {
         "simplified": "温",
@@ -5610,7 +5739,7 @@
           []
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "禅",
@@ -5635,7 +5764,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "离",
@@ -5666,7 +5795,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "秃",
@@ -5753,7 +5882,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "税",
@@ -6153,7 +6282,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "绪",
@@ -6641,7 +6770,7 @@
           ]
         ],
         "hexagramAnnotationOnly": true,
-        "disposition": "normalized"
+        "disposition": "per-reading-augmentation"
       },
       {
         "simplified": "芸",
@@ -6744,7 +6873,7 @@
           []
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "范",
@@ -6886,7 +7015,7 @@
           []
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "normalized"
+        "disposition": "per-reading-augmentation"
       },
       {
         "simplified": "荬",
@@ -7435,7 +7564,7 @@
           []
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "蜡",
@@ -7602,7 +7731,7 @@
           ]
         ],
         "hexagramAnnotationOnly": true,
-        "disposition": "normalized"
+        "disposition": "per-reading-augmentation"
       },
       {
         "simplified": "触",
@@ -8237,7 +8366,7 @@
           []
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "normalized"
+        "disposition": "per-reading-augmentation"
       },
       {
         "simplified": "轩",
@@ -8429,7 +8558,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "达",
@@ -8648,7 +8777,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "里",
@@ -8852,7 +8981,7 @@
           []
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "normalized"
+        "disposition": "per-reading-augmentation"
       },
       {
         "simplified": "钳",
@@ -8895,7 +9024,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "钾",
@@ -8935,7 +9064,7 @@
           []
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "normalized"
+        "disposition": "per-reading-augmentation"
       },
       {
         "simplified": "铁",
@@ -9102,7 +9231,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "销",
@@ -9186,7 +9315,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "镏",
@@ -9208,7 +9337,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "镑",
@@ -9316,7 +9445,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "间",
@@ -9340,7 +9469,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "闽",
@@ -9358,7 +9487,7 @@
           []
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "normalized"
+        "disposition": "per-reading-augmentation"
       },
       {
         "simplified": "阊",
@@ -9655,7 +9784,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "靓",
@@ -9676,7 +9805,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "面",
@@ -9816,7 +9945,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "颐",
@@ -10002,7 +10131,7 @@
           []
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "normalized"
+        "disposition": "per-reading-augmentation"
       },
       {
         "simplified": "驳",
@@ -10170,7 +10299,7 @@
           ]
         ],
         "hexagramAnnotationOnly": false,
-        "disposition": "unreviewed-distinct-or-added-senses"
+        "disposition": "per-reading-review-required"
       },
       {
         "simplified": "鲥",

@@ -64,7 +64,10 @@ export function cardMeaning(glyph: string, pinyin: string, meaning: string): str
 export function cardReadingSplit(glyph: string, pinyin: string, meaning: string): { reading: string; meaning: string }[] | null {
   const split = readingMeanings(glyph);
   const readings = pinyin.split('/').map(part => part.trim().normalize('NFC')).filter(Boolean);
-  return split && meaning === catalog.readingMeanings[glyph]?.combined && readings.length === split.length && split.every((item, index) => item.reading === readings[index]) ? split : null;
+  const combined = catalog.readingMeanings[glyph]?.combined;
+  // Library entries omit the redundant Kangxi index before reaching this adapter.
+  // Accept that exact display transformation, keeping all lexical text bound to review.
+  return split && combined !== undefined && (meaning === combined || meaning === displayMeaning(combined)) && readings.length === split.length && split.every((item, index) => item.reading === readings[index]) ? split : null;
 }
 
 /** Variant translations lead with the original's own translation, then the component-form

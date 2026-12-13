@@ -46,6 +46,15 @@ display. A changed tuple, new reading-specific split or contextual association d
 the affected pair at runtime and makes the compiler fail for review. Review the changed
 evidence before updating the recorded tuples; never refresh them blindly.
 
+The owner-requested pronunciation expansion can explicitly supersede a combined
+gloss with separately sourced reading-specific meanings. Its authored decision
+must preserve this complete pair in `supersedesMeaningNormalization`, keep both
+original section tuples unchanged, and bind its own reading revision and source
+evidence. The compiler checks that separate review and its checksum; the original
+74 decisions and runtime sidecar remain intact. The browser gives valid
+per-reading meanings precedence and does not apply the combined normalization to
+those records. The association audit labels these `per-reading-augmentation`.
+
 The browser retains original tuples and audio, and source details disclose the original
 definition. Only explicitly reviewed equivalent pairs share their simplified form's
 existing vocabulary lead, checked against their exact reading. Vocabulary records,

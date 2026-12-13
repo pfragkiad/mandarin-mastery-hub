@@ -4,6 +4,7 @@ import fs from 'fs';
 import { catalog, groupReadingMeanings, hydrateCatalog, readingMeaning, readingMeanings, type CatalogData } from './catalog-store';
 import { cardReadingSplit } from './glyph-presentation';
 import { characterMeaning } from './vocabulary-meaning';
+import { libraryEntries } from './character-library';
 
 const read = (f: string) => JSON.parse(fs.readFileSync(`public/data/${f}`, 'utf8'));
 let data: CatalogData;
@@ -13,6 +14,19 @@ beforeAll(() => {
 });
 
 describe('meaning for each reading', () => {
+  it('pairs 艮 senses with the right tone in actual character, radical and component library entries', () => {
+    for (const kind of ['Characters', 'Radicals', 'Components'] as const) {
+      const entry = libraryEntries(kind).find(item => item.hanzi === '艮')!;
+      expect(entry.pinyin).toBe('gěn / gèn');
+      const split = cardReadingSplit(entry.hanzi, entry.pinyin, entry.meaning);
+      expect(split?.map(item => item.reading)).toEqual(['gěn', 'gèn']);
+      expect(split?.[0]?.meaning).toContain('blunt; straightforward');
+      expect(split?.[1]?.meaning).toContain('mountain trigram');
+      expect(cardReadingSplit(entry.hanzi, entry.pinyin, `${entry.meaning}; changed sense`)).toBeNull();
+      expect(cardReadingSplit(entry.hanzi, 'gěn', entry.meaning)).toBeNull();
+    }
+  });
+
   it('地 pairs the adverbial particle with de and land senses with dì across detail and card displays', () => {
     const row = catalog.characters.find(item => item[0] === '地')!;
     const split = [
@@ -33,8 +47,9 @@ describe('meaning for each reading', () => {
     expect(readingMeaning('了', 'le')).toBe('particle of completed action');
   });
 
-  it('details list the readings in their recorded order', () => {
-    expect(readingMeanings('了')?.map(item => item.reading)).toEqual(['le', 'liǎo']);
+  it('keeps the original order before the separately attested additional reading', () => {
+    expect(readingMeanings('了')?.map(item => item.reading)).toEqual(['le', 'liǎo', 'liào']);
+    expect(readingMeaning('了', 'liào')).toBe('unofficial variant of 瞭 (liào)');
   });
 
   it('a character without a reviewed reading mapping keeps its combined meaning (no split)', () => {
@@ -66,7 +81,9 @@ describe('meaning for each reading', () => {
   });
 
   it('does not borrow dialectal or unrecorded-reading senses from a combined definition', () => {
-    expect(readingMeanings('砉')?.every(item => !item.meaning.includes('flaying'))).toBe(true);
+    expect(readingMeaning('砉', 'huā')).not.toContain('flaying');
+    expect(readingMeaning('砉', 'huò')).not.toContain('flaying');
+    expect(readingMeaning('砉', 'xū')).toContain('flaying');
     expect(readingMeanings('差')?.every(item => !item.meaning.includes('officer'))).toBe(true);
     expect(readingMeaning('著', 'zhe')).toContain('aspect particle');
     expect(readingMeaning('著', 'zhe')).not.toContain('wear');

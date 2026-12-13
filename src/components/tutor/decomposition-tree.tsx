@@ -63,7 +63,7 @@ function LayoutIcon({ operator }: { operator: string }) {
 function NodeAudio({ glyph, spoken, reading, recording, available }: { glyph: string; spoken: string | null; reading: string | null; recording: boolean; available: boolean }) {
   const { preferences } = useWorkspace();
   const label = spoken ?? glyph;
-  return <Button variant="ghost" size="icon" className={`decomposition-listen${recording ? '' : ' audio-tts-only'}`} disabled={!available} aria-label={available ? `Listen to ${label}` : `No audio available for ${label}`} title={available ? recording ? 'Listen to pronunciation' : 'Browser speech · no recording for this form' : undefined} onClick={() => { if (spoken) playCharacter(spoken, preferences.slow, reading); }}><Volume2 size={13}/></Button>;
+  return <Button variant="ghost" size="icon" className={`decomposition-listen${recording ? '' : ' audio-tts-only'}`} disabled={!available} aria-label={available ? `Listen to ${label}` : `No audio available for ${label}`} title={available ? recording ? 'Listen to pronunciation' : 'Mandarin speech · no recording for this form' : undefined} onClick={() => { if (spoken) playCharacter(spoken, preferences.slow, reading); }}><Volume2 size={13}/></Button>;
 }
 
 /** The "unknown or missing part" placeholder. The ? is a UI mark, not a Chinese glyph,

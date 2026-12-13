@@ -289,10 +289,10 @@ function DiscoveryAudio({ word, entry, slow, onError }: { word?: Word | undefine
   const available = usePronunciationAvailability(hasRecording, reading);
   const hanzi = word ? word.hanzi : entry?.hanzi;
   const label = word
-    ? audioCandidates(request!).find(candidate => candidate.kind === 'recording')?.label ?? 'Browser speech'
+    ? audioCandidates(request!).find(candidate => candidate.kind === 'recording')?.label ?? 'Mandarin speech'
     : recording
       ? 'Recording'
-      : 'Browser speech';
+      : 'Mandarin speech';
   const listen = async () => {
     if (word) onError(audioMessage(await playPronunciation(request!, slow)));
     else if (entry) onError(await playCharacter(entry.hanzi, slow, entry.pinyin));

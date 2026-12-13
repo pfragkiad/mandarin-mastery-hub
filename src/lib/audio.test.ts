@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
-import { audioCandidates, pickMandarinVoice, clampRate, SLOW_RATE, pronunciationRate, pronunciationAvailable } from './audio';
+import { audioCandidates, pickMandarinVoice, clampRate, SLOW_RATE, pronunciationRate, pronunciationAvailable, playPronunciation } from './audio';
 import { characterAudioRequest, characterRecording, hydrateCatalog, isNeutralReading } from './catalog-store';
 const rec = { url: '/api/media/a.mp3', source: 'Shtooka', license: 'CC BY-SA 3.0 US', recordingKind: 'word' };
 const char = { url: '/api/media/zhong1.mp3', source: 'audio-cmn', license: 'CC BY-SA 3.0', recordingKind: 'syllable', glyph: '中', reading: 'zhōng' };
@@ -29,6 +29,16 @@ describe('Pronunciation availability', () => {
   });
   it('keeps attached recordings playable without browser speech or pinyin', () => {
     expect(pronunciationAvailable(true, null, false)).toBe(true);
+  });
+  it('does not offer standalone browser speech for the non-syllabic erhua suffix', async () => {
+    for (const reading of ['r', 'r5']) {
+      expect(pronunciationAvailable(false, reading, true)).toBe(false);
+      expect(audioCandidates({ text: '儿', reading })).toEqual([]);
+      expect(await playPronunciation({ text: '儿', reading }, false, true)).toMatchObject({ ok: false, canUseTts: false });
+    }
+    expect(pronunciationAvailable(false, 'ér', true)).toBe(true);
+    expect(audioCandidates({ text: '玩儿', reading: 'wánr' })[0]?.kind).toBe('tts');
+    expect(pronunciationAvailable(true, 'r', false)).toBe(true);
   });
 });
 describe('Rates', () => {

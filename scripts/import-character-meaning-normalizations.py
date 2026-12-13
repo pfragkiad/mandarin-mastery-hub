@@ -47,7 +47,8 @@ def audit_associations(rows, variants, metadata, accepted, deferred):
             hexagram_only = meanings[0] != meanings[1] and strip_hexagram(meanings[0]) == strip_hexagram(meanings[1])
             key = (simplified, traditional)
             extra = [sorted(tokens[0] - tokens[1]), sorted(tokens[1] - tokens[0])]
-            disposition = 'normalized' if key in approved else 'deferred-supplied' if key in held else 'context-dependent' if contextual else 'per-reading-review-required' if simplified in metadata.get('readingMeanings', {}) or traditional in metadata.get('readingMeanings', {}) else 'surname-reading-review-required' if 'surname' in extra[0] + extra[1] else 'unreviewed-distinct-or-added-senses'
+            per_reading = any(glyph in metadata.get('readingMeanings', {}) for glyph in key)
+            disposition = 'per-reading-augmentation' if key in approved and per_reading else 'normalized' if key in approved else 'deferred-supplied' if key in held else 'context-dependent' if contextual else 'per-reading-review-required' if per_reading else 'surname-reading-review-required' if 'surname' in extra[0] + extra[1] else 'unreviewed-distinct-or-added-senses'
             differences.append({'simplified': simplified, 'traditional': traditional, 'sharedReadings': readings, 'meanings': meanings, 'tokenOverlap': round(overlap, 4), 'extraWords': extra, 'hexagramAnnotationOnly': hexagram_only, 'disposition': disposition, **({'reason': held[key]} if key in held else {})})
     return {
         'method': 'All current recorded associations with an exact shared reading and differing display glosses. English token Jaccard overlap ignores a/an/the/to and is only a review aid; never a runtime equivalence rule. The supplied 108-pair count cannot be reconstructed exactly without its pair list and scoring method.',
@@ -69,6 +70,8 @@ def compile_review(root=ROOT, input_dir=INPUT):
     metadata = json.loads((root / 'public/data/catalog.json').read_text(encoding='utf8'))
     seen = set()
     accepted = []
+    reading_review = None
+    per_reading_pairs = []
     for pair in review['pairs']:
         simplified, traditional = pair['simplified'], pair['traditional']
         assert simplified != traditional and len(simplified) == len(traditional) == 1
@@ -80,12 +83,30 @@ def compile_review(root=ROOT, input_dir=INPUT):
         recorded = pair['recordedRows']
         assert [row[0] for row in recorded['Characters']] == [simplified, traditional]
         assert len({row[1] for row in recorded['Characters']}) == 1 and recorded['Characters'][0][1]
-        assert all(glyph not in metadata.get('readingMeanings', {}) for glyph in (simplified, traditional)), 'Per-reading meanings need a separate review'
         for kind in SECTIONS:
             expected = recorded.get(kind, [])
             actual = [row for row in rows[kind] if row[0] in (simplified, traditional)]
             assert sorted(actual) == sorted(expected), f'Changed {kind} tuple: {simplified}/{traditional}; review before regenerating'
             assert all(row[1] == recorded['Characters'][0][1] for row in expected)
+        # Preserve the reviewed pair itself. An explicit, exact-tuple pronunciation
+        # expansion may supersede its combined display with sourced per-reading
+        # senses; the browser already gives those separate meanings precedence.
+        augmented = [glyph for glyph in (simplified, traditional) if glyph in metadata.get('readingMeanings', {})]
+        if augmented:
+            if reading_review is None:
+                directory = root / 'importer/data/character-readings'
+                review_raw = (directory / 'review.json').read_bytes()
+                manifest = json.loads((directory / 'manifest.json').read_bytes())
+                assert hashlib.sha256(review_raw).hexdigest() == manifest['reviewSha256'], 'Separate per-reading review checksum changed'
+                reading_review = json.loads(review_raw)
+            for glyph in augmented:
+                item = reading_review['entries'].get(glyph, {})
+                assert item.get('additionalInformation', {}).get('supersedesMeaningNormalization') == pair, 'Per-reading meanings need a separate exact-pair review'
+                assert item.get('recorded') in recorded['Characters'], 'Separate per-reading source tuple differs'
+                actual = metadata['readingMeanings'][glyph]
+                assert actual['combined'] == item['recorded'][2] and actual['readings'] == item['readings'], 'Separate per-reading meanings differ'
+                assert item['readingRevision'] in metadata.get('readingRevisions', []), 'Separate per-reading revision differs'
+            per_reading_pairs.append({'simplified': simplified, 'traditional': traditional, 'augmentedGlyphs': augmented})
         accepted.append(pair)
     deferred = review['deferred']
     assert sum(pair['category'] == 'supplied-cosmetic-or-order' for pair in accepted) + len(deferred) == 52, 'Every supplied candidate needs a disposition'
@@ -95,6 +116,7 @@ def compile_review(root=ROOT, input_dir=INPUT):
         'suppliedAuditSha256': review['suppliedAuditSha256'],
         'suppliedCandidates': 52,
         'normalizedPairs': len(accepted),
+        'perReadingAugmentedPairs': per_reading_pairs,
         'deferred': deferred,
         'pairs': [{'simplified': pair['simplified'], 'traditional': pair['traditional'], 'meaning': pair['meaning'], 'reason': pair['reason'], 'category': pair['category']} for pair in accepted],
         'associationAudit': audit_associations(rows, variants, metadata, accepted, deferred),

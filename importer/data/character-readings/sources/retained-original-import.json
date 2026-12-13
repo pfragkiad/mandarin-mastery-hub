@@ -1,0 +1,1827 @@
+{
+  "schemaVersion": 1,
+  "source": "Mandarin Tutor backup 2026-10-15 (Unihan 17.0.0); exact original source tuples",
+  "verification": "Retained original import only, not independent linguistic verification. Added readings require separate dictionary evidence.",
+  "recorded": {
+    "躂": [
+      "躂",
+      "dá",
+      "stumble, slip",
+      "19 strokes · 足 radical",
+      "Traditional"
+    ],
+    "鶻": [
+      "鶻",
+      "gú",
+      "a kind of pigeon; falcon",
+      "20 strokes · 鳥 radical",
+      "Traditional"
+    ],
+    "亚": [
+      "亚",
+      "yà",
+      "Asia; second",
+      "6 strokes · 二 radical",
+      "Simplified"
+    ],
+    "亞": [
+      "亞",
+      "yà",
+      "Asia; second; used as a prefix to names",
+      "8 strokes · 二 radical",
+      "Traditional"
+    ],
+    "企": [
+      "企",
+      "qǐ",
+      "plan a project; stand on tiptoe",
+      "6 strokes · 人 radical",
+      "Common"
+    ],
+    "伐": [
+      "伐",
+      "fá",
+      "cut down, subjugate, attack",
+      "6 strokes · 人 radical",
+      "Common"
+    ],
+    "伪": [
+      "伪",
+      "wěi",
+      "false, counterfeit, bogus",
+      "6 strokes · 人 radical",
+      "Simplified"
+    ],
+    "俄": [
+      "俄",
+      "é",
+      "sudden(ly), soon; Russian",
+      "9 strokes · 人 radical",
+      "Common"
+    ],
+    "倏": [
+      "倏",
+      "shū",
+      "hastily, suddenly, abruptly",
+      "10 strokes · 人 radical",
+      "Common"
+    ],
+    "倬": [
+      "倬",
+      "zhuō",
+      "noticeable, large; clear, distinct",
+      "10 strokes · 人 radical",
+      "Common"
+    ],
+    "偽": [
+      "偽",
+      "wěi",
+      "false, counterfeit, bogus",
+      "11 strokes · 人 radical",
+      "Traditional"
+    ],
+    "傍": [
+      "傍",
+      "bàng",
+      "by side of, beside, near, close",
+      "12 strokes · 人 radical",
+      "Common"
+    ],
+    "储": [
+      "储",
+      "chǔ",
+      "save money, store, reserve; heir",
+      "12 strokes · 人 radical",
+      "Simplified"
+    ],
+    "儲": [
+      "儲",
+      "chǔ",
+      "to save money, store, reserve; an heir",
+      "17 strokes · 人 radical",
+      "Traditional"
+    ],
+    "凸": [
+      "凸",
+      "tū",
+      "protrude, bulge out, convex",
+      "5 strokes · 凵 radical",
+      "Common"
+    ],
+    "击": [
+      "击",
+      "jī",
+      "strike, hit, beat; attack, fight",
+      "5 strokes · 凵 radical",
+      "Simplified"
+    ],
+    "凿": [
+      "凿",
+      "záo",
+      "chisel; bore, pierce",
+      "12 strokes · 凵 radical",
+      "Simplified"
+    ],
+    "刽": [
+      "刽",
+      "guì",
+      "amputate, cut off",
+      "8 strokes · 刀 radical",
+      "Simplified"
+    ],
+    "劊": [
+      "劊",
+      "guì",
+      "amputate, cut off",
+      "15 strokes · 刀 radical",
+      "Traditional"
+    ],
+    "危": [
+      "危",
+      "wēi",
+      "dangerous, precarious; high; 12th lunar mansion, determinative star α Aquarii (Sadalmelik)",
+      "6 strokes · 卩 radical",
+      "Common"
+    ],
+    "叔": [
+      "叔",
+      "shū",
+      "father's younger brother",
+      "8 strokes · 又 radical",
+      "Common"
+    ],
+    "吨": [
+      "吨",
+      "dūn",
+      "metric ton; (Cant.) to babble, gibberish",
+      "7 strokes · 口 radical",
+      "Simplified"
+    ],
+    "咄": [
+      "咄",
+      "duō",
+      "noise of rage, cry out in anger",
+      "8 strokes · 口 radical",
+      "Common"
+    ],
+    "哮": [
+      "哮",
+      "xiào",
+      "cough; pant; roar",
+      "10 strokes · 口 radical",
+      "Common"
+    ],
+    "哳": [
+      "哳",
+      "zhā",
+      "to twitter",
+      "10 strokes · 口 radical",
+      "Common"
+    ],
+    "唛": [
+      "唛",
+      "mài",
+      "mark",
+      "10 strokes · 口 radical",
+      "Simplified"
+    ],
+    "啥": [
+      "啥",
+      "shá",
+      "what?",
+      "11 strokes · 口 radical",
+      "Common"
+    ],
+    "喱": [
+      "喱",
+      "lí",
+      "gramme; syllable",
+      "12 strokes · 口 radical",
+      "Common"
+    ],
+    "嗍": [
+      "嗍",
+      "suō",
+      "to suck",
+      "13 strokes · 口 radical",
+      "Common"
+    ],
+    "嗟": [
+      "嗟",
+      "jiē",
+      "sigh, alas",
+      "12 strokes · 口 radical",
+      "Common"
+    ],
+    "嘌": [
+      "嘌",
+      "piào",
+      "fast, speedy",
+      "14 strokes · 口 radical",
+      "Common"
+    ],
+    "噢": [
+      "噢",
+      "ō",
+      "moan; interjection for pain, sad",
+      "15 strokes · 口 radical",
+      "Common"
+    ],
+    "噸": [
+      "噸",
+      "dūn",
+      "ton (metric or English)",
+      "16 strokes · 口 radical",
+      "Traditional"
+    ],
+    "囷": [
+      "囷",
+      "qūn",
+      "round-shaped storage bin for grain",
+      "8 strokes · 囗 radical",
+      "Common"
+    ],
+    "圾": [
+      "圾",
+      "jī",
+      "garbage, rubbish; shaking; danger",
+      "6 strokes · 土 radical",
+      "Common"
+    ],
+    "坯": [
+      "坯",
+      "pī",
+      "dam, embankment; weir",
+      "8 strokes · 土 radical",
+      "Common"
+    ],
+    "坳": [
+      "坳",
+      "ào",
+      "a hollow in the ground, a cavity, depression; undulating, depressed",
+      "8 strokes · 土 radical",
+      "Common"
+    ],
+    "垃": [
+      "垃",
+      "lā",
+      "garbage, refuse, waste",
+      "8 strokes · 土 radical",
+      "Common"
+    ],
+    "垭": [
+      "垭",
+      "yā",
+      "character used in place names",
+      "9 strokes · 土 radical",
+      "Simplified"
+    ],
+    "埒": [
+      "埒",
+      "liè",
+      "enclosure, dike, embankment",
+      "10 strokes · 土 radical",
+      "Common"
+    ],
+    "埡": [
+      "埡",
+      "yā",
+      "character used in place names",
+      "11 strokes · 土 radical",
+      "Traditional"
+    ],
+    "墼": [
+      "墼",
+      "jī",
+      "unfired brick",
+      "16 strokes · 土 radical",
+      "Common"
+    ],
+    "壑": [
+      "壑",
+      "hè",
+      "bed of torrent, narrow ravine",
+      "17 strokes · 土 radical",
+      "Common"
+    ],
+    "夕": [
+      "夕",
+      "xī",
+      "evening, night, dusk; slanted",
+      "3 strokes · 夕 radical",
+      "Common"
+    ],
+    "妮": [
+      "妮",
+      "nī",
+      "maid, servant girl; cute girl",
+      "8 strokes · 女 radical",
+      "Common"
+    ],
+    "姊": [
+      "姊",
+      "zǐ",
+      "elder sister",
+      "7 strokes · 女 radical",
+      "Common"
+    ],
+    "嬷": [
+      "嬷",
+      "mó",
+      "mother",
+      "17 strokes · 女 radical",
+      "Simplified"
+    ],
+    "寂": [
+      "寂",
+      "jì",
+      "still, silent, quiet; desolate",
+      "11 strokes · 宀 radical",
+      "Common"
+    ],
+    "崖": [
+      "崖",
+      "yá",
+      "cliff, precipice; precipitous",
+      "11 strokes · 山 radical",
+      "Common"
+    ],
+    "崤": [
+      "崤",
+      "xiáo",
+      "mountain in Henan",
+      "11 strokes · 山 radical",
+      "Common"
+    ],
+    "巍": [
+      "巍",
+      "wēi",
+      "high, lofty, majestic, eminent",
+      "20 strokes · 山 radical",
+      "Common"
+    ],
+    "巫": [
+      "巫",
+      "wū",
+      "wizard, sorcerer, witch, shaman",
+      "7 strokes · 工 radical",
+      "Common"
+    ],
+    "帧": [
+      "帧",
+      "zhēn",
+      "picture, scroll; one of pair of",
+      "9 strokes · 巾 radical",
+      "Simplified"
+    ],
+    "幞": [
+      "幞",
+      "fú",
+      "turban",
+      "15 strokes · 巾 radical",
+      "Common"
+    ],
+    "徇": [
+      "徇",
+      "xùn",
+      "comply with, follow; display",
+      "9 strokes · 彳 radical",
+      "Common"
+    ],
+    "微": [
+      "微",
+      "wēi",
+      "small, prefix micro-, trifling",
+      "13 strokes · 彳 radical",
+      "Common"
+    ],
+    "怯": [
+      "怯",
+      "qiè",
+      "lacking in courage, afraid",
+      "8 strokes · 心 radical",
+      "Common"
+    ],
+    "息": [
+      "息",
+      "xī",
+      "rest, put stop to, end, cease",
+      "10 strokes · 心 radical",
+      "Common"
+    ],
+    "惋": [
+      "惋",
+      "wǎn",
+      "regret, be sorry; alarmed",
+      "11 strokes · 心 radical",
+      "Common"
+    ],
+    "惜": [
+      "惜",
+      "xī",
+      "pity, regret, rue, begrudge",
+      "11 strokes · 心 radical",
+      "Common"
+    ],
+    "惝": [
+      "惝",
+      "chǎng",
+      "alarmed, agitated",
+      "11 strokes · 心 radical",
+      "Common"
+    ],
+    "慑": [
+      "慑",
+      "shè",
+      "afraid, scared, fearful",
+      "13 strokes · 心 radical",
+      "Simplified"
+    ],
+    "慴": [
+      "慴",
+      "shè",
+      "fear; terrified, fearful; fear",
+      "14 strokes · 心 radical",
+      "Common"
+    ],
+    "懾": [
+      "懾",
+      "shè",
+      "afraid, scared, fearful",
+      "21 strokes · 心 radical",
+      "Traditional"
+    ],
+    "戕": [
+      "戕",
+      "qiāng",
+      "kill, slay; wound, injure, hurt",
+      "8 strokes · 戈 radical",
+      "Common"
+    ],
+    "拈": [
+      "拈",
+      "niān",
+      "pick up with fingers; draw lots",
+      "8 strokes · 手 radical",
+      "Common"
+    ],
+    "拎": [
+      "拎",
+      "līn",
+      "to haul; to lift; to take",
+      "8 strokes · 手 radical",
+      "Common"
+    ],
+    "拙": [
+      "拙",
+      "zhuō",
+      "stupid, clumsy, crude; convention",
+      "8 strokes · 手 radical",
+      "Common"
+    ],
+    "拥": [
+      "拥",
+      "yōng",
+      "embrace, hug, squeeze; crowd",
+      "8 strokes · 手 radical",
+      "Simplified"
+    ],
+    "择": [
+      "择",
+      "zé",
+      "select, choose, pick out",
+      "8 strokes · 手 radical",
+      "Simplified"
+    ],
+    "括": [
+      "括",
+      "kuò",
+      "include, embrace, enclose",
+      "9 strokes · 手 radical",
+      "Common"
+    ],
+    "掬": [
+      "掬",
+      "jū",
+      "to grasp or hold with both hands",
+      "11 strokes · 手 radical",
+      "Common"
+    ],
+    "掴": [
+      "掴",
+      "guāi",
+      "box one's ears, slap",
+      "11 strokes · 手 radical",
+      "Simplified"
+    ],
+    "掷": [
+      "掷",
+      "zhì",
+      "throw, hurl, cast, fling",
+      "11 strokes · 手 radical",
+      "Simplified"
+    ],
+    "携": [
+      "携",
+      "xié",
+      "lead by hand, take with; carry",
+      "13 strokes · 手 radical",
+      "Simplified"
+    ],
+    "摑": [
+      "摑",
+      "guāi",
+      "box one's ears, slap",
+      "14 strokes · 手 radical",
+      "Traditional"
+    ],
+    "撖": [
+      "撖",
+      "hàn",
+      "surname",
+      "14 strokes · 手 radical",
+      "Common"
+    ],
+    "播": [
+      "播",
+      "bō",
+      "sow, spread; broadcast; cast away, reject",
+      "15 strokes · 手 radical",
+      "Common"
+    ],
+    "撷": [
+      "撷",
+      "xié",
+      "pick up, gather up; hold in lap",
+      "15 strokes · 手 radical",
+      "Simplified"
+    ],
+    "擁": [
+      "擁",
+      "yōng",
+      "embrace, hug, squeeze; crowd",
+      "16 strokes · 手 radical",
+      "Traditional"
+    ],
+    "擇": [
+      "擇",
+      "zé",
+      "select, choose, pick out",
+      "16 strokes · 手 radical",
+      "Traditional"
+    ],
+    "擊": [
+      "擊",
+      "jī",
+      "strike, hit, beat; attack, fight",
+      "17 strokes · 手 radical",
+      "Traditional"
+    ],
+    "擲": [
+      "擲",
+      "zhì",
+      "throw (down), hurl, cast, fling",
+      "17 strokes · 手 radical",
+      "Traditional"
+    ],
+    "擷": [
+      "擷",
+      "xié",
+      "pick up, gather up; hold in lap",
+      "18 strokes · 手 radical",
+      "Traditional"
+    ],
+    "攘": [
+      "攘",
+      "rǎng",
+      "seize, take by force; repel",
+      "20 strokes · 手 radical",
+      "Common"
+    ],
+    "攜": [
+      "攜",
+      "xié",
+      "lead by hand, take with; carry",
+      "21 strokes · 手 radical",
+      "Traditional"
+    ],
+    "敫": [
+      "敫",
+      "jiǎo",
+      "ancient musical instrument",
+      "13 strokes · 攴 radical",
+      "Common"
+    ],
+    "昔": [
+      "昔",
+      "xī",
+      "formerly; ancient; in beginning",
+      "8 strokes · 日 radical",
+      "Common"
+    ],
+    "暂": [
+      "暂",
+      "zàn",
+      "temporary",
+      "12 strokes · 日 radical",
+      "Simplified"
+    ],
+    "暫": [
+      "暫",
+      "zàn",
+      "temporary",
+      "15 strokes · 日 radical",
+      "Traditional"
+    ],
+    "曙": [
+      "曙",
+      "shǔ",
+      "bright, light of rising sun",
+      "17 strokes · 日 radical",
+      "Common"
+    ],
+    "曳": [
+      "曳",
+      "yè",
+      "trail, tow, drag, pull",
+      "6 strokes · 曰 radical",
+      "Common"
+    ],
+    "期": [
+      "期",
+      "qī",
+      "period of time; date; time limit",
+      "12 strokes · 月 radical",
+      "Common"
+    ],
+    "杉": [
+      "杉",
+      "shān",
+      "various species of pine and fir",
+      "7 strokes · 木 radical",
+      "Common"
+    ],
+    "栅": [
+      "栅",
+      "zhà",
+      "fence; palisade; grid",
+      "9 strokes · 木 radical",
+      "Simplified"
+    ],
+    "栉": [
+      "栉",
+      "zhì",
+      "comb; comb out; weed out, eliminate",
+      "9 strokes · 木 radical",
+      "Simplified"
+    ],
+    "桉": [
+      "桉",
+      "ān",
+      "eucalyptus",
+      "10 strokes · 木 radical",
+      "Common"
+    ],
+    "械": [
+      "械",
+      "xiè",
+      "weapons; implements, instruments",
+      "11 strokes · 木 radical",
+      "Common"
+    ],
+    "椰": [
+      "椰",
+      "yē",
+      "palm tree, coconut palm",
+      "12 strokes · 木 radical",
+      "Common"
+    ],
+    "樸": [
+      "樸",
+      "pǔ",
+      "simple, honest; plain; rough",
+      "16 strokes · 木 radical",
+      "Traditional"
+    ],
+    "櫛": [
+      "櫛",
+      "zhì",
+      "comb out; weed out, eliminate",
+      "17 strokes · 木 radical",
+      "Traditional"
+    ],
+    "氰": [
+      "氰",
+      "qíng",
+      "cyanogen; ethane dinitrile",
+      "12 strokes · 气 radical",
+      "Common"
+    ],
+    "汐": [
+      "汐",
+      "xī",
+      "night tides, evening ebb tide",
+      "6 strokes · 水 radical",
+      "Common"
+    ],
+    "法": [
+      "法",
+      "fǎ",
+      "law, rule, regulation, statute; France, French",
+      "8 strokes · 水 radical",
+      "Common"
+    ],
+    "浃": [
+      "浃",
+      "jiā",
+      "saturate, drench; damp, wet",
+      "9 strokes · 水 radical",
+      "Simplified"
+    ],
+    "浣": [
+      "浣",
+      "huàn",
+      "to wash, to rinse",
+      "10 strokes · 水 radical",
+      "Common"
+    ],
+    "浹": [
+      "浹",
+      "jiā",
+      "saturate, drench; damp, wet",
+      "10 strokes · 水 radical",
+      "Traditional"
+    ],
+    "涛": [
+      "涛",
+      "tāo",
+      "large waves",
+      "10 strokes · 水 radical",
+      "Simplified"
+    ],
+    "液": [
+      "液",
+      "yè",
+      "sap, juice, liquid, fluid",
+      "11 strokes · 水 radical",
+      "Common"
+    ],
+    "淆": [
+      "淆",
+      "xiáo",
+      "confused, in disarray, mixed up",
+      "11 strokes · 水 radical",
+      "Common"
+    ],
+    "淑": [
+      "淑",
+      "shū",
+      "good, pure, virtuous, charming",
+      "11 strokes · 水 radical",
+      "Common"
+    ],
+    "漩": [
+      "漩",
+      "xuán",
+      "eddy, whirlpool",
+      "14 strokes · 水 radical",
+      "Common"
+    ],
+    "澎": [
+      "澎",
+      "péng",
+      "splatter",
+      "15 strokes · 水 radical",
+      "Common"
+    ],
+    "濤": [
+      "濤",
+      "tāo",
+      "large waves",
+      "17 strokes · 水 radical",
+      "Traditional"
+    ],
+    "煦": [
+      "煦",
+      "xù",
+      "kind, gentle, gracious, genial",
+      "13 strokes · 火 radical",
+      "Common"
+    ],
+    "熄": [
+      "熄",
+      "xī",
+      "put out, extinguish, quash",
+      "14 strokes · 火 radical",
+      "Common"
+    ],
+    "熟": [
+      "熟",
+      "shú",
+      "well-cooked; ripe; familiar with",
+      "15 strokes · 火 radical",
+      "Common"
+    ],
+    "犸": [
+      "犸",
+      "mǎ",
+      "mammoth",
+      "6 strokes · 犬 radical",
+      "Simplified"
+    ],
+    "猞": [
+      "猞",
+      "shē",
+      "a wild cat; 猞猁, a lynx",
+      "11 strokes · 犬 radical",
+      "Common"
+    ],
+    "獭": [
+      "獭",
+      "tǎ",
+      "otter",
+      "16 strokes · 犬 radical",
+      "Simplified"
+    ],
+    "玩": [
+      "玩",
+      "wán",
+      "play with, joke, enjoy",
+      "8 strokes · 玉 radical",
+      "Common"
+    ],
+    "琊": [
+      "琊",
+      "yá",
+      "a place in eastern Shandong",
+      "10 strokes · 玉 radical",
+      "Common"
+    ],
+    "琏": [
+      "琏",
+      "liǎn",
+      "vessel used to hold grain offerings",
+      "11 strokes · 玉 radical",
+      "Simplified"
+    ],
+    "璃": [
+      "璃",
+      "lí",
+      "glass",
+      "14 strokes · 玉 radical",
+      "Common"
+    ],
+    "畦": [
+      "畦",
+      "qí",
+      "sections in vegetable farm",
+      "11 strokes · 田 radical",
+      "Common"
+    ],
+    "疒": [
+      "疒",
+      "nè",
+      "sick; Kangxi radical 104",
+      "5 strokes · 疒 radical",
+      "Common"
+    ],
+    "疖": [
+      "疖",
+      "jiē",
+      "pimple, sore, boil",
+      "7 strokes · 疒 radical",
+      "Simplified"
+    ],
+    "疴": [
+      "疴",
+      "kē",
+      "illness, sickness, disease; pain",
+      "10 strokes · 疒 radical",
+      "Simplified"
+    ],
+    "瘙": [
+      "瘙",
+      "sào",
+      "itch",
+      "14 strokes · 疒 radical",
+      "Common"
+    ],
+    "瘛": [
+      "瘛",
+      "chì",
+      "childhood disease",
+      "15 strokes · 疒 radical",
+      "Common"
+    ],
+    "癣": [
+      "癣",
+      "xuǎn",
+      "ringworms",
+      "19 strokes · 疒 radical",
+      "Simplified"
+    ],
+    "癬": [
+      "癬",
+      "xuǎn",
+      "ringworms",
+      "22 strokes · 疒 radical",
+      "Traditional"
+    ],
+    "眶": [
+      "眶",
+      "kuàng",
+      "eye socket; rim of eye",
+      "11 strokes · 目 radical",
+      "Common"
+    ],
+    "睃": [
+      "睃",
+      "suō",
+      "to see",
+      "12 strokes · 目 radical",
+      "Common"
+    ],
+    "睥": [
+      "睥",
+      "pì",
+      "look askance at, glare at",
+      "13 strokes · 目 radical",
+      "Common"
+    ],
+    "瞿": [
+      "瞿",
+      "qú",
+      "surname",
+      "18 strokes · 目 radical",
+      "Common"
+    ],
+    "矻": [
+      "矻",
+      "kū",
+      "toil, slave away; busy",
+      "8 strokes · 石 radical",
+      "Common"
+    ],
+    "穴": [
+      "穴",
+      "xué",
+      "cave, den, hole; Kangxi radical 116",
+      "5 strokes · 穴 radical",
+      "Common"
+    ],
+    "究": [
+      "究",
+      "jiū",
+      "examine, investigate",
+      "7 strokes · 穴 radical",
+      "Common"
+    ],
+    "突": [
+      "突",
+      "tū",
+      "suddenly, abruptly, unexpectedly",
+      "9 strokes · 穴 radical",
+      "Common"
+    ],
+    "窣": [
+      "窣",
+      "sū",
+      "to rush out of a den; rustling, whispering",
+      "13 strokes · 穴 radical",
+      "Common"
+    ],
+    "筑": [
+      "筑",
+      "zhù",
+      "ancient lute; build",
+      "12 strokes · 竹 radical",
+      "Simplified"
+    ],
+    "箢": [
+      "箢",
+      "yuān",
+      "",
+      "14 strokes · 竹 radical",
+      "Common"
+    ],
+    "粳": [
+      "粳",
+      "jīng",
+      "non-glutinous rice",
+      "13 strokes · 米 radical",
+      "Common"
+    ],
+    "紊": [
+      "紊",
+      "wěn",
+      "confused, disorder",
+      "10 strokes · 糸 radical",
+      "Common"
+    ],
+    "縛": [
+      "縛",
+      "fù",
+      "to tie",
+      "16 strokes · 糸 radical",
+      "Traditional"
+    ],
+    "縮": [
+      "縮",
+      "suō",
+      "contract, draw in, reduce",
+      "17 strokes · 糸 radical",
+      "Traditional"
+    ],
+    "绥": [
+      "绥",
+      "suí",
+      "soothe, appease, pacify",
+      "10 strokes · 糸 radical",
+      "Simplified"
+    ],
+    "绩": [
+      "绩",
+      "jì",
+      "spin; achievements",
+      "11 strokes · 糸 radical",
+      "Simplified"
+    ],
+    "缚": [
+      "缚",
+      "fù",
+      "to tie",
+      "13 strokes · 糸 radical",
+      "Simplified"
+    ],
+    "缩": [
+      "缩",
+      "suō",
+      "contract, draw in, reduce",
+      "14 strokes · 糸 radical",
+      "Simplified"
+    ],
+    "翕": [
+      "翕",
+      "xī",
+      "agree",
+      "12 strokes · 羽 radical",
+      "Common"
+    ],
+    "耠": [
+      "耠",
+      "huō",
+      "till, dig",
+      "12 strokes · 耒 radical",
+      "Common"
+    ],
+    "耵": [
+      "耵",
+      "dīng",
+      "earwax",
+      "8 strokes · 耳 radical",
+      "Common"
+    ],
+    "聘": [
+      "聘",
+      "pìn",
+      "engage, employ; betroth",
+      "13 strokes · 耳 radical",
+      "Common"
+    ],
+    "胺": [
+      "胺",
+      "àn",
+      "amine",
+      "10 strokes · 肉 radical",
+      "Common"
+    ],
+    "臜": [
+      "臜",
+      "zā",
+      "dirty; filthy",
+      "20 strokes · 肉 radical",
+      "Simplified"
+    ],
+    "臢": [
+      "臢",
+      "zā",
+      "dirty; filthy",
+      "23 strokes · 肉 radical",
+      "Traditional"
+    ],
+    "艘": [
+      "艘",
+      "sōu",
+      "counter for ships, vessels",
+      "15 strokes · 舟 radical",
+      "Common"
+    ],
+    "艟": [
+      "艟",
+      "chōng",
+      "ancient warship",
+      "18 strokes · 舟 radical",
+      "Common"
+    ],
+    "芏": [
+      "芏",
+      "dù",
+      "(茳芏) Cyperus malaccensis",
+      "6 strokes · 艸 radical",
+      "Common"
+    ],
+    "花": [
+      "花",
+      "huā",
+      "flower; blossoms",
+      "7 strokes · 艸 radical",
+      "Common"
+    ],
+    "蕹": [
+      "蕹",
+      "wèng",
+      "Ipomoea aquatica used as a vegetable",
+      "16 strokes · 艸 radical",
+      "Common"
+    ],
+    "薇": [
+      "薇",
+      "wēi",
+      "Osmunda regalis, a species of fern",
+      "16 strokes · 艸 radical",
+      "Common"
+    ],
+    "藩": [
+      "藩",
+      "fān",
+      "fence; boundary; outlying border",
+      "18 strokes · 艸 radical",
+      "Common"
+    ],
+    "蜗": [
+      "蜗",
+      "wō",
+      "a snail, Eulota callizoma",
+      "13 strokes · 虫 radical",
+      "Simplified"
+    ],
+    "蝸": [
+      "蝸",
+      "wō",
+      "snail",
+      "14 strokes · 虫 radical",
+      "Traditional"
+    ],
+    "蠕": [
+      "蠕",
+      "rú",
+      "to squirm, wriggle",
+      "20 strokes · 虫 radical",
+      "Common"
+    ],
+    "血": [
+      "血",
+      "xuè",
+      "blood; Kangxi radical 143",
+      "6 strokes · 血 radical",
+      "Common"
+    ],
+    "褐": [
+      "褐",
+      "hè",
+      "coarse woolen cloth; dull, dark",
+      "14 strokes · 衣 radical",
+      "Common"
+    ],
+    "覘": [
+      "覘",
+      "chān",
+      "peek; spy on, watch; investigate",
+      "12 strokes · 見 radical",
+      "Traditional"
+    ],
+    "觇": [
+      "觇",
+      "chān",
+      "peek; spy on, watch; investigate",
+      "9 strokes · 見 radical",
+      "Simplified"
+    ],
+    "訌": [
+      "訌",
+      "hòng",
+      "confusion; internal strife",
+      "10 strokes · 言 radical",
+      "Traditional"
+    ],
+    "誼": [
+      "誼",
+      "yì",
+      "friendship; appropriate, suitable",
+      "15 strokes · 言 radical",
+      "Traditional"
+    ],
+    "謅": [
+      "謅",
+      "zhōu",
+      "play with words, quip; talk nonsense",
+      "17 strokes · 言 radical",
+      "Traditional"
+    ],
+    "謔": [
+      "謔",
+      "xuè",
+      "jeer",
+      "16 strokes · 言 radical",
+      "Traditional"
+    ],
+    "讧": [
+      "讧",
+      "hòng",
+      "confusion; internal strife",
+      "5 strokes · 言 radical",
+      "Simplified"
+    ],
+    "诌": [
+      "诌",
+      "zhōu",
+      "play with words, quip; talk nonsense",
+      "7 strokes · 言 radical",
+      "Simplified"
+    ],
+    "诤": [
+      "诤",
+      "zhèng",
+      "to expostulate; to remonstrate",
+      "8 strokes · 言 radical",
+      "Simplified"
+    ],
+    "谁": [
+      "谁",
+      "shéi",
+      "who? whom? whose? anyone?",
+      "10 strokes · 言 radical",
+      "Simplified"
+    ],
+    "谊": [
+      "谊",
+      "yì",
+      "friendship; appropriate, suitable",
+      "10 strokes · 言 radical",
+      "Simplified"
+    ],
+    "谑": [
+      "谑",
+      "xuè",
+      "jeer",
+      "11 strokes · 言 radical",
+      "Simplified"
+    ],
+    "谝": [
+      "谝",
+      "piǎn",
+      "brag, boast; quibble",
+      "11 strokes · 言 radical",
+      "Simplified"
+    ],
+    "貯": [
+      "貯",
+      "zhù",
+      "store, stockpile, hoard",
+      "12 strokes · 貝 radical",
+      "Traditional"
+    ],
+    "賜": [
+      "賜",
+      "cì",
+      "give, bestow favors; appoint",
+      "15 strokes · 貝 radical",
+      "Traditional"
+    ],
+    "質": [
+      "質",
+      "zhì",
+      "matter, material, substance",
+      "15 strokes · 貝 radical",
+      "Traditional"
+    ],
+    "质": [
+      "质",
+      "zhì",
+      "matter, material, substance",
+      "8 strokes · 貝 radical",
+      "Simplified"
+    ],
+    "贮": [
+      "贮",
+      "zhù",
+      "store, stockpile, hoard",
+      "8 strokes · 貝 radical",
+      "Simplified"
+    ],
+    "赐": [
+      "赐",
+      "cì",
+      "give, bestow favors; appoint",
+      "12 strokes · 貝 radical",
+      "Simplified"
+    ],
+    "赕": [
+      "赕",
+      "dǎn",
+      "fine",
+      "12 strokes · 貝 radical",
+      "Simplified"
+    ],
+    "踔": [
+      "踔",
+      "chuō",
+      "to get ahead; to stride; to excel",
+      "15 strokes · 足 radical",
+      "Common"
+    ],
+    "踘": [
+      "踘",
+      "jū",
+      "ball",
+      "15 strokes · 足 radical",
+      "Common"
+    ],
+    "踮": [
+      "踮",
+      "diǎn",
+      "tiptoe",
+      "15 strokes · 足 radical",
+      "Common"
+    ],
+    "踱": [
+      "踱",
+      "duó",
+      "stroll, pace, walk slowly",
+      "16 strokes · 足 radical",
+      "Common"
+    ],
+    "蹈": [
+      "蹈",
+      "dǎo",
+      "stamp feet; dance",
+      "17 strokes · 足 radical",
+      "Common"
+    ],
+    "蹒": [
+      "蹒",
+      "pán",
+      "to jump over; to limp",
+      "17 strokes · 足 radical",
+      "Simplified"
+    ],
+    "較": [
+      "較",
+      "jiào",
+      "compare; comparatively, more",
+      "13 strokes · 車 radical",
+      "Traditional"
+    ],
+    "较": [
+      "较",
+      "jiào",
+      "compare; comparatively, more",
+      "10 strokes · 車 radical",
+      "Simplified"
+    ],
+    "辱": [
+      "辱",
+      "rǔ",
+      "humiliate, insult, abuse",
+      "10 strokes · 辰 radical",
+      "Common"
+    ],
+    "迹": [
+      "迹",
+      "jì",
+      "traces, impressions, footprints",
+      "9 strokes · 辵 radical",
+      "Simplified"
+    ],
+    "邳": [
+      "邳",
+      "pī",
+      "a department in the state of Lu, modern Shandong",
+      "7 strokes · 邑 radical",
+      "Common"
+    ],
+    "酪": [
+      "酪",
+      "lào",
+      "cream, cheese; koumiss",
+      "13 strokes · 酉 radical",
+      "Common"
+    ],
+    "酵": [
+      "酵",
+      "jiào",
+      "yeast, leaven",
+      "14 strokes · 酉 radical",
+      "Common"
+    ],
+    "酾": [
+      "酾",
+      "shī",
+      "strain",
+      "14 strokes · 酉 radical",
+      "Simplified"
+    ],
+    "鈾": [
+      "鈾",
+      "yóu",
+      "uranium (U)",
+      "13 strokes · 金 radical",
+      "Traditional"
+    ],
+    "錫": [
+      "錫",
+      "xī",
+      "tin (element 50, Sn); bestow, confer",
+      "16 strokes · 金 radical",
+      "Traditional"
+    ],
+    "鐾": [
+      "鐾",
+      "bèi",
+      "to strop, to sharpen by rubbing against leather, stone, etc.",
+      "21 strokes · 金 radical",
+      "Common"
+    ],
+    "鑿": [
+      "鑿",
+      "záo",
+      "chisel; bore, pierce",
+      "28 strokes · 金 radical",
+      "Traditional"
+    ],
+    "钋": [
+      "钋",
+      "pō",
+      "polonium (element 84, Po)",
+      "7 strokes · 金 radical",
+      "Simplified"
+    ],
+    "铀": [
+      "铀",
+      "yóu",
+      "uranium (element 92, U)",
+      "10 strokes · 金 radical",
+      "Simplified"
+    ],
+    "锡": [
+      "锡",
+      "xī",
+      "tin, stannum; bestow, confer",
+      "13 strokes · 金 radical",
+      "Simplified"
+    ],
+    "锪": [
+      "锪",
+      "huō",
+      "a kind of tool",
+      "13 strokes · 金 radical",
+      "Simplified"
+    ],
+    "閩": [
+      "閩",
+      "mǐn",
+      "Fujian province; a river; a tribe",
+      "14 strokes · 門 radical",
+      "Traditional"
+    ],
+    "闽": [
+      "闽",
+      "mǐn",
+      "fujian province; a river; a tribe",
+      "9 strokes · 門 radical",
+      "Simplified"
+    ],
+    "阽": [
+      "阽",
+      "diàn",
+      "wall ready to fall; danger",
+      "7 strokes · 阜 radical",
+      "Common"
+    ],
+    "隼": [
+      "隼",
+      "sǔn",
+      "aquiline (nose); a falcon",
+      "10 strokes · 隹 radical",
+      "Common"
+    ],
+    "雌": [
+      "雌",
+      "cí",
+      "female; feminine; gentle, soft",
+      "14 strokes · 隹 radical",
+      "Common"
+    ],
+    "霢": [
+      "霢",
+      "mài",
+      "dust",
+      "18 strokes · 雨 radical",
+      "Traditional"
+    ],
+    "鞠": [
+      "鞠",
+      "jū",
+      "bow, bend; rear, raise, nourish",
+      "17 strokes · 革 radical",
+      "Common"
+    ],
+    "鞫": [
+      "鞫",
+      "jū",
+      "interrogate, question",
+      "18 strokes · 革 radical",
+      "Common"
+    ],
+    "頊": [
+      "頊",
+      "xū",
+      "grieved; anxious",
+      "13 strokes · 頁 radical",
+      "Traditional"
+    ],
+    "顫": [
+      "顫",
+      "chàn",
+      "shiver, tremble; trembling",
+      "22 strokes · 頁 radical",
+      "Traditional"
+    ],
+    "顼": [
+      "顼",
+      "xū",
+      "grieved",
+      "10 strokes · 頁 radical",
+      "Simplified"
+    ],
+    "颇": [
+      "颇",
+      "pō",
+      "lean one side; very, rather",
+      "11 strokes · 頁 radical",
+      "Simplified"
+    ],
+    "颤": [
+      "颤",
+      "chàn",
+      "shiver, tremble; trembling",
+      "19 strokes · 頁 radical",
+      "Simplified"
+    ],
+    "飩": [
+      "飩",
+      "tún",
+      "stuffed dumplings",
+      "12 strokes · 食 radical",
+      "Traditional"
+    ],
+    "饨": [
+      "饨",
+      "tún",
+      "stuffed dumplings",
+      "7 strokes · 食 radical",
+      "Simplified"
+    ],
+    "驟": [
+      "驟",
+      "zhòu",
+      "procedure; gallop; sudden(ly)",
+      "24 strokes · 馬 radical",
+      "Traditional"
+    ],
+    "驯": [
+      "驯",
+      "xùn",
+      "tame, docile, obedient",
+      "6 strokes · 馬 radical",
+      "Simplified"
+    ],
+    "骜": [
+      "骜",
+      "ào",
+      "wild horse, mustang; wild",
+      "13 strokes · 馬 radical",
+      "Simplified"
+    ],
+    "骤": [
+      "骤",
+      "zhòu",
+      "procedure; gallop; sudden(ly)",
+      "17 strokes · 馬 radical",
+      "Simplified"
+    ],
+    "髂": [
+      "髂",
+      "qià",
+      "the pelvis",
+      "18 strokes · 骨 radical",
+      "Common"
+    ],
+    "魆": [
+      "魆",
+      "xū",
+      "black",
+      "14 strokes · 鬼 radical",
+      "Common"
+    ],
+    "鱒": [
+      "鱒",
+      "zūn",
+      "barbel",
+      "23 strokes · 魚 radical",
+      "Traditional"
+    ],
+    "鳟": [
+      "鳟",
+      "zūn",
+      "barbel",
+      "20 strokes · 魚 radical",
+      "Simplified"
+    ],
+    "麴": [
+      "麴",
+      "qū",
+      "yeast, leaven; surname",
+      "19 strokes · 麥 radical",
+      "Traditional"
+    ],
+    "一": [
+      "一",
+      "yī",
+      "one; a, an; alone",
+      "1 stroke · 一 radical",
+      "Common"
+    ],
+    "从": [
+      "从",
+      "cóng",
+      "from, by, since, whence, through",
+      "4 strokes · 人 radical",
+      "Simplified"
+    ],
+    "劳": [
+      "劳",
+      "láo",
+      "labor, toil, do manual work",
+      "7 strokes · 力 radical",
+      "Simplified"
+    ],
+    "勝": [
+      "勝",
+      "shèng",
+      "victory; excel, be better than",
+      "12 strokes · 力 radical",
+      "Traditional"
+    ],
+    "勞": [
+      "勞",
+      "láo",
+      "labor, toil, do manual work",
+      "12 strokes · 力 radical",
+      "Traditional"
+    ],
+    "匹": [
+      "匹",
+      "pǐ",
+      "bolt of cloth; counter for horses",
+      "4 strokes · 匸 radical",
+      "Common"
+    ],
+    "圳": [
+      "圳",
+      "zhèn",
+      "furrow in field, small drainage ditch",
+      "6 strokes · 土 radical",
+      "Common"
+    ],
+    "多": [
+      "多",
+      "duō",
+      "much, many; more than, over",
+      "6 strokes · 夕 radical",
+      "Common"
+    ],
+    "夭": [
+      "夭",
+      "yāo",
+      "young, fresh-looking; die young",
+      "4 strokes · 大 radical",
+      "Common"
+    ],
+    "從": [
+      "從",
+      "cóng",
+      "from, by, since, whence, through",
+      "11 strokes · 彳 radical",
+      "Traditional"
+    ],
+    "抵": [
+      "抵",
+      "dǐ",
+      "resist, oppose; deny; off-set",
+      "8 strokes · 手 radical",
+      "Common"
+    ],
+    "挞": [
+      "挞",
+      "tà",
+      "flog, whip; chastise",
+      "9 strokes · 手 radical",
+      "Simplified"
+    ],
+    "撻": [
+      "撻",
+      "tà",
+      "flog, whip; chastise; (Cant.) classifier for places; a tart (from the English 'tart')",
+      "15 strokes · 手 radical",
+      "Traditional"
+    ],
+    "枕": [
+      "枕",
+      "zhěn",
+      "pillow",
+      "8 strokes · 木 radical",
+      "Common"
+    ],
+    "燥": [
+      "燥",
+      "zào",
+      "dry, parched, arid; quick-tempered",
+      "17 strokes · 火 radical",
+      "Common"
+    ],
+    "縱": [
+      "縱",
+      "zòng",
+      "indulge in, give free reign to",
+      "17 strokes · 糸 radical",
+      "Traditional"
+    ],
+    "纵": [
+      "纵",
+      "zòng",
+      "indulge in, give free reign to",
+      "7 strokes · 糸 radical",
+      "Simplified"
+    ],
+    "署": [
+      "署",
+      "shǔ",
+      "public office",
+      "13 strokes · 网 radical",
+      "Common"
+    ],
+    "聽": [
+      "聽",
+      "tīng",
+      "hear, listen; understand; obey",
+      "22 strokes · 耳 radical",
+      "Traditional"
+    ],
+    "胜": [
+      "胜",
+      "shèng",
+      "victory; excel, be better than",
+      "9 strokes · 肉 radical",
+      "Simplified"
+    ],
+    "轍": [
+      "轍",
+      "zhé",
+      "wagon ruts, wheel tracks",
+      "19 strokes · 車 radical",
+      "Traditional"
+    ],
+    "辙": [
+      "辙",
+      "zhé",
+      "wagon ruts, wheel tracks",
+      "16 strokes · 車 radical",
+      "Simplified"
+    ],
+    "鈷": [
+      "鈷",
+      "gǔ",
+      "cobalt (Co)",
+      "13 strokes · 金 radical",
+      "Traditional"
+    ],
+    "钴": [
+      "钴",
+      "gǔ",
+      "cobalt; household iron",
+      "10 strokes · 金 radical",
+      "Simplified"
+    ]
+  }
+}

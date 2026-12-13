@@ -25,3 +25,39 @@ Capture methods distinguish direct-download fingerprints from browser-verified
 quotations. Each excerpt's exact stored bytes are pinned by the manifest, and
 `.gitattributes` prevents checkout line-ending conversion. No full articles are
 redistributed; URLs retain the complete source context.
+
+`826e-reading-evidence.json` records browser-verified MOE and Han Dian evidence
+for 艮 `gěn / gèn`, using attributed English summaries and exact source URLs.
+It supplements the two exact entries already in the unchanged CC-CEDICT archive;
+it is not a full-page snapshot or a historical interpretation. The manifest pins
+its bytes for the owner-requested missing-reading correction.
+
+`historical-scope-review.json` records source-scoped additions for 18 character
+records with pre-existing hexagram or lunar-mansion annotations. Direct dictionary
+links and short attributed English summaries retain regional and historical
+pronunciation disagreements (including 比 and 解). Precise old astronomical text
+comes from the preserved imported row, not a new astronomical verification.
+Existing exact script-pair annotation decisions are retained explicitly where
+they are superseded by separate per-reading senses. The manifest pins this source;
+the normal reading importer validates every summary and original tuple before use.
+
+`retained-multi-reading-review.json` freezes the full prior authored and runtime
+reviews for 16 entries before their additional dictionary readings were appended.
+It preserves their old meanings, source links and original tuples verbatim. Each
+retained reading is explicitly attributed to that earlier review; it is not
+presented as newly attested by CC-CEDICT.
+
+`regional-and-historical-reading-review.json` holds short, attributed summaries
+from exact dictionary headwords and their basic, detailed or Guoyu sections.
+References distinguish Han Dian, Taiwan MOE, and attributed Hanyu Da Cidian
+extracts on Shidian Guji or Chinese Text Project. Source disagreements remain
+qualified; page titles alone and reconstructed historical sounds are insufficient.
+The manifest pins both files, and the reading importer validates each exact tuple,
+reading, summary and reference list. They are offline evidence, not runtime data.
+
+`retained-original-import.json` captures unchanged original catalogue tuples for
+the few unresolved old bindings and for original single-reading meanings kept
+when dictionary pronunciation notices add readings. Its attribution is to the
+original import; it is not an independent dictionary or new verification. The
+importer restricts its evidence kind to unchanged original pinyin and English.
+Added tones and meanings require their separate exact dictionary sources.

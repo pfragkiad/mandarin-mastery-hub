@@ -1,0 +1,1152 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-13",
+  "purpose": "Preserve the previously sourced multi-reading decisions verbatim while adding separately attested CC-CEDICT headword readings. This snapshot records prior editorial work, not a new independent dictionary certification.",
+  "examples": [
+    {
+      "glyph": "了",
+      "recorded": {
+        "Characters:了": [
+          "了",
+          "le / liǎo",
+          "to finish; particle of completed action",
+          "2 strokes · 亅 radical",
+          "Simplified"
+        ]
+      },
+      "readingsReviewed": {
+        "le": {
+          "summary": "particle of completed action",
+          "references": [
+            {
+              "label": "Taiwan MOE 《重編國語辭典修訂本》 — 了 (le particle; liǎo finish/understand)",
+              "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=3550"
+            }
+          ]
+        },
+        "liǎo": {
+          "summary": "to finish; to understand (as in 了解)",
+          "references": [
+            {
+              "label": "Taiwan MOE 《重編國語辭典修訂本》 — 了 (le particle; liǎo finish/understand)",
+              "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=3550"
+            }
+          ]
+        }
+      },
+      "previousReviewEntry": {
+        "status": "existing",
+        "recorded": [
+          "了",
+          "le / liǎo",
+          "to finish; particle of completed action",
+          "2 strokes · 亅 radical",
+          "Simplified"
+        ],
+        "record": {
+          "readings": {
+            "le": "particle of completed action",
+            "liǎo": "to finish; to understand (as in 了解)"
+          },
+          "combined": "to finish; particle of completed action",
+          "source": "Taiwan MOE 《重編國語辭典修訂本》 — 了 (le particle; liǎo finish/understand)",
+          "sourceUrl": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=3550",
+          "date": "2026-11-10",
+          "approvedBy": "project owner"
+        }
+      },
+      "previousRuntimeRecord": {
+        "readings": {
+          "le": "particle of completed action",
+          "liǎo": "to finish; to understand (as in 了解)"
+        },
+        "combined": "to finish; particle of completed action",
+        "source": "Taiwan MOE 《重編國語辭典修訂本》 — 了 (le particle; liǎo finish/understand)",
+        "sourceUrl": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=3550",
+        "date": "2026-11-10",
+        "approvedBy": "project owner"
+      }
+    },
+    {
+      "glyph": "卜",
+      "recorded": {
+        "Characters:卜": [
+          "卜",
+          "bo / bǔ",
+          "fortune telling; prophesy",
+          "2 strokes · 卜 radical",
+          "Simplified"
+        ]
+      },
+      "readingsReviewed": {
+        "bo": {
+          "summary": "used in 萝卜 / 蘿蔔 (radish)",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%8D%9C"
+            },
+            {
+              "label": "Han Dian dictionary",
+              "url": "https://www.zdic.net/hans/%E5%8D%9C"
+            }
+          ]
+        },
+        "bǔ": {
+          "summary": "fortune telling; to divine; to prophesy",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%8D%9C"
+            },
+            {
+              "label": "Han Dian dictionary",
+              "url": "https://www.zdic.net/hans/%E5%8D%9C"
+            }
+          ]
+        }
+      },
+      "previousReviewEntry": {
+        "readings": {
+          "bo": "used in 萝卜 / 蘿蔔 (radish)",
+          "bǔ": "fortune telling; to divine; to prophesy"
+        },
+        "zdic": "Basic and detailed definitions explicitly distinguish neutral bo in radish from bǔ divination.",
+        "recorded": [
+          "卜",
+          "bo / bǔ",
+          "fortune telling; prophesy",
+          "2 strokes · 卜 radical",
+          "Simplified"
+        ],
+        "status": "distinct"
+      },
+      "previousRuntimeRecord": {
+        "readings": {
+          "bo": "used in 萝卜 / 蘿蔔 (radish)",
+          "bǔ": "fortune telling; to divine; to prophesy"
+        },
+        "combined": "fortune telling; prophesy",
+        "source": "CC-CEDICT (MDBG), 24 November 2026 release; adapted English glosses under CC BY-SA 4.0. Han Dian basic, detailed and Guoyu dictionary entries also consulted.",
+        "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%8D%9C",
+        "sourceLinks": [
+          {
+            "label": "CC-CEDICT entry",
+            "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%8D%9C"
+          },
+          {
+            "label": "Han Dian dictionary",
+            "url": "https://www.zdic.net/hans/%E5%8D%9C"
+          },
+          {
+            "label": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        ],
+        "date": "2026-11-25",
+        "approvedBy": "project-owner-requested editorial audit",
+        "note": "Basic and detailed definitions explicitly distinguish neutral bo in radish from bǔ divination."
+      }
+    },
+    {
+      "glyph": "呷",
+      "recorded": {
+        "Characters:呷": [
+          "呷",
+          "xiā / xiá",
+          "suck, swallow, drink",
+          "8 strokes · 口 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "xiā": {
+          "summary": "to sip; to drink",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%91%B7"
+            }
+          ]
+        },
+        "xiá": {
+          "summary": "to sip; to drink",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%91%B7"
+            }
+          ]
+        }
+      },
+      "previousReviewEntry": {
+        "readings": {
+          "xiā": "to sip; to drink",
+          "xiá": "to sip; to drink"
+        },
+        "note": "CC-CEDICT explicitly identifies xiá as the Taiwan pronunciation.",
+        "recorded": [
+          "呷",
+          "xiā / xiá",
+          "suck, swallow, drink",
+          "8 strokes · 口 radical",
+          "Common"
+        ],
+        "status": "shared"
+      },
+      "previousRuntimeRecord": {
+        "readings": {
+          "xiā": "to sip; to drink",
+          "xiá": "to sip; to drink"
+        },
+        "combined": "suck, swallow, drink",
+        "source": "CC-CEDICT (MDBG), 24 November 2026 release; adapted English glosses under CC BY-SA 4.0.",
+        "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%91%B7",
+        "sourceLinks": [
+          {
+            "label": "CC-CEDICT entry",
+            "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%91%B7"
+          },
+          {
+            "label": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        ],
+        "date": "2026-11-25",
+        "approvedBy": "project-owner-requested editorial audit",
+        "note": "CC-CEDICT explicitly identifies xiá as the Taiwan pronunciation."
+      }
+    },
+    {
+      "glyph": "嗯",
+      "recorded": {
+        "Characters:嗯": [
+          "嗯",
+          "ǹg / en",
+          "final particle",
+          "13 strokes · 口 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "ǹg": {
+          "summary": "interjection expressing agreement or assent",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%97%AF"
+            },
+            {
+              "label": "Han Dian dictionary",
+              "url": "https://www.zdic.net/hans/%E5%97%AF"
+            }
+          ]
+        },
+        "en": {
+          "summary": "interjection expressing agreement, a question, surprise or disapproval",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%97%AF"
+            },
+            {
+              "label": "Han Dian dictionary",
+              "url": "https://www.zdic.net/hans/%E5%97%AF"
+            }
+          ]
+        }
+      },
+      "previousReviewEntry": {
+        "readings": {
+          "ǹg": "interjection expressing agreement or assent",
+          "en": "interjection expressing agreement, a question, surprise or disapproval"
+        },
+        "zdic": "Basic definitions bind ǹg to agreement/assent. The Guoyu entry explicitly records neutral en and its agreement, question and surprise/disapproval uses.",
+        "recorded": [
+          "嗯",
+          "ǹg / en",
+          "final particle",
+          "13 strokes · 口 radical",
+          "Common"
+        ],
+        "status": "distinct"
+      },
+      "previousRuntimeRecord": {
+        "readings": {
+          "ǹg": "interjection expressing agreement or assent",
+          "en": "interjection expressing agreement, a question, surprise or disapproval"
+        },
+        "combined": "final particle",
+        "source": "CC-CEDICT (MDBG), 24 November 2026 release; adapted English glosses under CC BY-SA 4.0. Han Dian basic, detailed and Guoyu dictionary entries also consulted.",
+        "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%97%AF",
+        "sourceLinks": [
+          {
+            "label": "CC-CEDICT entry",
+            "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%97%AF"
+          },
+          {
+            "label": "Han Dian dictionary",
+            "url": "https://www.zdic.net/hans/%E5%97%AF"
+          },
+          {
+            "label": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        ],
+        "date": "2026-11-25",
+        "approvedBy": "project-owner-requested editorial audit",
+        "note": "Basic definitions bind ǹg to agreement/assent. The Guoyu entry explicitly records neutral en and its agreement, question and surprise/disapproval uses."
+      }
+    },
+    {
+      "glyph": "嘸",
+      "recorded": {
+        "Characters:嘸": [
+          "嘸",
+          "fǔ / wǔ",
+          "unclear; an expletive; not",
+          "15 strokes · 口 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "fǔ": {
+          "summary": "perplexed; astonished",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%98%B8"
+            },
+            {
+              "label": "Han Dian dictionary",
+              "url": "https://www.zdic.net/hans/%E5%98%B8"
+            }
+          ]
+        },
+        "wǔ": {
+          "summary": "perplexed; astonished",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%98%B8"
+            },
+            {
+              "label": "Han Dian dictionary",
+              "url": "https://www.zdic.net/hans/%E5%98%B8"
+            }
+          ]
+        }
+      },
+      "previousReviewEntry": {
+        "readings": {
+          "fǔ": "perplexed; astonished",
+          "wǔ": "perplexed; astonished"
+        },
+        "zdic": "Basic fǔ and Guoyu wǔ entries describe astonishment; the Kangxi entry explicitly says the wǔ sense is the same. Dialectal not is not reassigned from the unrecorded m reading.",
+        "recorded": [
+          "嘸",
+          "fǔ / wǔ",
+          "unclear; an expletive; not",
+          "15 strokes · 口 radical",
+          "Traditional"
+        ],
+        "status": "shared"
+      },
+      "previousRuntimeRecord": {
+        "readings": {
+          "fǔ": "perplexed; astonished",
+          "wǔ": "perplexed; astonished"
+        },
+        "combined": "unclear; an expletive; not",
+        "source": "CC-CEDICT (MDBG), 24 November 2026 release; adapted English glosses under CC BY-SA 4.0. Han Dian basic, detailed and Guoyu dictionary entries also consulted.",
+        "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%98%B8",
+        "sourceLinks": [
+          {
+            "label": "CC-CEDICT entry",
+            "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%98%B8"
+          },
+          {
+            "label": "Han Dian dictionary",
+            "url": "https://www.zdic.net/hans/%E5%98%B8"
+          },
+          {
+            "label": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        ],
+        "date": "2026-11-25",
+        "approvedBy": "project-owner-requested editorial audit",
+        "note": "Basic fǔ and Guoyu wǔ entries describe astonishment; the Kangxi entry explicitly says the wǔ sense is the same. Dialectal not is not reassigned from the unrecorded m reading."
+      }
+    },
+    {
+      "glyph": "差",
+      "recorded": {
+        "Characters:差": [
+          "差",
+          "chà / chā",
+          "to differ; different, wrong; nearly, almost; an officer",
+          "9 strokes · 工 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "chà": {
+          "summary": "different; wrong; lacking; inferior; nearly",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%B7%AE"
+            }
+          ]
+        },
+        "chā": {
+          "summary": "difference; discrepancy; to differ; slightly",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%B7%AE"
+            }
+          ]
+        }
+      },
+      "previousReviewEntry": {
+        "readings": {
+          "chà": "different; wrong; lacking; inferior; nearly",
+          "chā": "difference; discrepancy; to differ; slightly"
+        },
+        "note": "This record lists only chà/chā. CC-CEDICT assigns the official/errand sense to chāi, which is not among its recorded readings; that sense is not borrowed. Taiwan also uses chā for some chà senses.",
+        "recorded": [
+          "差",
+          "chà / chā",
+          "to differ; different, wrong; nearly, almost; an officer",
+          "9 strokes · 工 radical",
+          "Common"
+        ],
+        "status": "distinct"
+      },
+      "previousRuntimeRecord": {
+        "readings": {
+          "chà": "different; wrong; lacking; inferior; nearly",
+          "chā": "difference; discrepancy; to differ; slightly"
+        },
+        "combined": "to differ; different, wrong; nearly, almost; an officer",
+        "source": "CC-CEDICT (MDBG), 24 November 2026 release; adapted English glosses under CC BY-SA 4.0.",
+        "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%B7%AE",
+        "sourceLinks": [
+          {
+            "label": "CC-CEDICT entry",
+            "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%B7%AE"
+          },
+          {
+            "label": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        ],
+        "date": "2026-11-25",
+        "approvedBy": "project-owner-requested editorial audit",
+        "note": "This record lists only chà/chā. CC-CEDICT assigns the official/errand sense to chāi, which is not among its recorded readings; that sense is not borrowed. Taiwan also uses chā for some chà senses."
+      }
+    },
+    {
+      "glyph": "柏",
+      "recorded": {
+        "Characters:柏": [
+          "柏",
+          "bǎi / bó",
+          "cypress, cedar",
+          "9 strokes · 木 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "bǎi": {
+          "summary": "cypress; cedar",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E6%9F%8F"
+            }
+          ]
+        },
+        "bó": {
+          "summary": "cypress; cedar (Taiwan); used in transliterated names",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E6%9F%8F"
+            }
+          ]
+        }
+      },
+      "previousReviewEntry": {
+        "readings": {
+          "bǎi": "cypress; cedar",
+          "bó": "cypress; cedar (Taiwan); used in transliterated names"
+        },
+        "note": "CC-CEDICT explicitly gives Taiwan bó for cypress/cedar and a separate bó entry for name transcription. This is overlapping regional use, not two disjoint senses.",
+        "recorded": [
+          "柏",
+          "bǎi / bó",
+          "cypress, cedar",
+          "9 strokes · 木 radical",
+          "Common"
+        ],
+        "status": "distinct"
+      },
+      "previousRuntimeRecord": {
+        "readings": {
+          "bǎi": "cypress; cedar",
+          "bó": "cypress; cedar (Taiwan); used in transliterated names"
+        },
+        "combined": "cypress, cedar",
+        "source": "CC-CEDICT (MDBG), 24 November 2026 release; adapted English glosses under CC BY-SA 4.0.",
+        "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E6%9F%8F",
+        "sourceLinks": [
+          {
+            "label": "CC-CEDICT entry",
+            "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E6%9F%8F"
+          },
+          {
+            "label": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        ],
+        "date": "2026-11-25",
+        "approvedBy": "project-owner-requested editorial audit",
+        "note": "CC-CEDICT explicitly gives Taiwan bó for cypress/cedar and a separate bó entry for name transcription. This is overlapping regional use, not two disjoint senses."
+      }
+    },
+    {
+      "glyph": "欻",
+      "recorded": {
+        "Characters:欻": [
+          "欻",
+          "xū / hū",
+          "sudden, abrupt, quick",
+          "12 strokes · 欠 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "xū": {
+          "summary": "sudden; abrupt; quick",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E6%AC%BB"
+            }
+          ]
+        },
+        "hū": {
+          "summary": "sudden; abrupt; quick",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E6%AC%BB"
+            }
+          ]
+        }
+      },
+      "previousReviewEntry": {
+        "readings": {
+          "xū": "sudden; abrupt; quick",
+          "hū": "sudden; abrupt; quick"
+        },
+        "note": "CC-CEDICT explicitly lists hū as an alternative pronunciation of the same sudden entry.",
+        "recorded": [
+          "欻",
+          "xū / hū",
+          "sudden, abrupt, quick",
+          "12 strokes · 欠 radical",
+          "Common"
+        ],
+        "status": "shared"
+      },
+      "previousRuntimeRecord": {
+        "readings": {
+          "xū": "sudden; abrupt; quick",
+          "hū": "sudden; abrupt; quick"
+        },
+        "combined": "sudden, abrupt, quick",
+        "source": "CC-CEDICT (MDBG), 24 November 2026 release; adapted English glosses under CC BY-SA 4.0.",
+        "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E6%AC%BB",
+        "sourceLinks": [
+          {
+            "label": "CC-CEDICT entry",
+            "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E6%AC%BB"
+          },
+          {
+            "label": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        ],
+        "date": "2026-11-25",
+        "approvedBy": "project-owner-requested editorial audit",
+        "note": "CC-CEDICT explicitly lists hū as an alternative pronunciation of the same sudden entry."
+      }
+    },
+    {
+      "glyph": "砉",
+      "recorded": {
+        "Characters:砉": [
+          "砉",
+          "huā / huò",
+          "the sound of flaying, separating skin and bone; the sound of flying quickly, whooshing",
+          "9 strokes · 石 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "huā": {
+          "summary": "whoosh; cracking sound; sound of something flying quickly",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%A0%89"
+            }
+          ]
+        },
+        "huò": {
+          "summary": "whoosh; cracking sound; sound of something flying quickly",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%A0%89"
+            }
+          ]
+        }
+      },
+      "previousReviewEntry": {
+        "readings": {
+          "huā": "whoosh; cracking sound; sound of something flying quickly",
+          "huò": "whoosh; cracking sound; sound of something flying quickly"
+        },
+        "note": "CC-CEDICT explicitly gives Taiwan huò for the huā sound entry. It assigns flaying to xū, which is not among this record's readings; the original combined flaying sense is not borrowed.",
+        "recorded": [
+          "砉",
+          "huā / huò",
+          "the sound of flaying, separating skin and bone; the sound of flying quickly, whooshing",
+          "9 strokes · 石 radical",
+          "Common"
+        ],
+        "status": "shared"
+      },
+      "previousRuntimeRecord": {
+        "readings": {
+          "huā": "whoosh; cracking sound; sound of something flying quickly",
+          "huò": "whoosh; cracking sound; sound of something flying quickly"
+        },
+        "combined": "the sound of flaying, separating skin and bone; the sound of flying quickly, whooshing",
+        "source": "CC-CEDICT (MDBG), 24 November 2026 release; adapted English glosses under CC BY-SA 4.0.",
+        "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%A0%89",
+        "sourceLinks": [
+          {
+            "label": "CC-CEDICT entry",
+            "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%A0%89"
+          },
+          {
+            "label": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        ],
+        "date": "2026-11-25",
+        "approvedBy": "project-owner-requested editorial audit",
+        "note": "CC-CEDICT explicitly gives Taiwan huò for the huā sound entry. It assigns flaying to xū, which is not among this record's readings; the original combined flaying sense is not borrowed."
+      }
+    },
+    {
+      "glyph": "耙",
+      "recorded": {
+        "Characters:耙": [
+          "耙",
+          "bà / pá",
+          "rake",
+          "10 strokes · 耒 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "bà": {
+          "summary": "harrow; to harrow",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%80%99"
+            }
+          ]
+        },
+        "pá": {
+          "summary": "rake; to rake",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%80%99"
+            }
+          ]
+        }
+      },
+      "previousReviewEntry": {
+        "readings": {
+          "bà": "harrow; to harrow",
+          "pá": "rake; to rake"
+        },
+        "note": "Both are agricultural tools, but the dictionary distinguishes bà harrowing from pá raking.",
+        "recorded": [
+          "耙",
+          "bà / pá",
+          "rake",
+          "10 strokes · 耒 radical",
+          "Common"
+        ],
+        "status": "distinct"
+      },
+      "previousRuntimeRecord": {
+        "readings": {
+          "bà": "harrow; to harrow",
+          "pá": "rake; to rake"
+        },
+        "combined": "rake",
+        "source": "CC-CEDICT (MDBG), 24 November 2026 release; adapted English glosses under CC BY-SA 4.0.",
+        "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%80%99",
+        "sourceLinks": [
+          {
+            "label": "CC-CEDICT entry",
+            "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%80%99"
+          },
+          {
+            "label": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        ],
+        "date": "2026-11-25",
+        "approvedBy": "project-owner-requested editorial audit",
+        "note": "Both are agricultural tools, but the dictionary distinguishes bà harrowing from pá raking."
+      }
+    },
+    {
+      "glyph": "著",
+      "recorded": {
+        "Characters:著": [
+          "著",
+          "zhù / zhe",
+          "manifest; (Cant.) to wear",
+          "11 strokes · 艸 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "zhù": {
+          "summary": "manifest; outstanding; to make known; to write; book",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%91%97"
+            }
+          ]
+        },
+        "zhe": {
+          "summary": "aspect particle indicating an action in progress or an ongoing state",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%91%97"
+            }
+          ]
+        }
+      },
+      "previousReviewEntry": {
+        "readings": {
+          "zhù": "manifest; outstanding; to make known; to write; book",
+          "zhe": "aspect particle indicating an action in progress or an ongoing state"
+        },
+        "note": "The recorded 著 / 着 dictionary entry explicitly binds zhe to the aspect particle. Wear is zhuó in Mandarin; the original Cantonese wear sense is not assigned to zhe. Other source readings are not added.",
+        "recorded": [
+          "著",
+          "zhù / zhe",
+          "manifest; (Cant.) to wear",
+          "11 strokes · 艸 radical",
+          "Traditional"
+        ],
+        "status": "distinct"
+      },
+      "previousRuntimeRecord": {
+        "readings": {
+          "zhù": "manifest; outstanding; to make known; to write; book",
+          "zhe": "aspect particle indicating an action in progress or an ongoing state"
+        },
+        "combined": "manifest; (Cant.) to wear",
+        "source": "CC-CEDICT (MDBG), 24 November 2026 release; adapted English glosses under CC BY-SA 4.0.",
+        "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%91%97",
+        "sourceLinks": [
+          {
+            "label": "CC-CEDICT entry",
+            "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%91%97"
+          },
+          {
+            "label": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        ],
+        "date": "2026-11-25",
+        "approvedBy": "project-owner-requested editorial audit",
+        "note": "The recorded 著 / 着 dictionary entry explicitly binds zhe to the aspect particle. Wear is zhuó in Mandarin; the original Cantonese wear sense is not assigned to zhe. Other source readings are not added."
+      }
+    },
+    {
+      "glyph": "蕃",
+      "recorded": {
+        "Characters:蕃": [
+          "蕃",
+          "bō / fān",
+          "foreign things",
+          "15 strokes · 艸 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "bō": {
+          "summary": "used in 吐蕃, the historical Tibetan kingdom",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%95%83"
+            }
+          ]
+        },
+        "fān": {
+          "summary": "foreign; non-Chinese (variant of 番)",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%95%83"
+            }
+          ]
+        }
+      },
+      "previousReviewEntry": {
+        "readings": {
+          "bō": "used in 吐蕃, the historical Tibetan kingdom",
+          "fān": "foreign; non-Chinese (variant of 番)"
+        },
+        "recorded": [
+          "蕃",
+          "bō / fān",
+          "foreign things",
+          "15 strokes · 艸 radical",
+          "Common"
+        ],
+        "status": "distinct"
+      },
+      "previousRuntimeRecord": {
+        "readings": {
+          "bō": "used in 吐蕃, the historical Tibetan kingdom",
+          "fān": "foreign; non-Chinese (variant of 番)"
+        },
+        "combined": "foreign things",
+        "source": "CC-CEDICT (MDBG), 24 November 2026 release; adapted English glosses under CC BY-SA 4.0.",
+        "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%95%83",
+        "sourceLinks": [
+          {
+            "label": "CC-CEDICT entry",
+            "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%95%83"
+          },
+          {
+            "label": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        ],
+        "date": "2026-11-25",
+        "approvedBy": "project-owner-requested editorial audit"
+      }
+    },
+    {
+      "glyph": "薄",
+      "recorded": {
+        "Characters:薄": [
+          "薄",
+          "báo / bó",
+          "thin, slight, weak; poor, stingy",
+          "16 strokes · 艸 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "báo": {
+          "summary": "thin; weak; light; infertile; cold in manner",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%96%84"
+            }
+          ]
+        },
+        "bó": {
+          "summary": "slight; meager; weak; ungenerous; to despise; to approach",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%96%84"
+            }
+          ]
+        }
+      },
+      "previousReviewEntry": {
+        "readings": {
+          "báo": "thin; weak; light; infertile; cold in manner",
+          "bó": "slight; meager; weak; ungenerous; to despise; to approach"
+        },
+        "note": "The meanings overlap; CC-CEDICT nonetheless records separate báo and bó entries. The herb reading bò is not added.",
+        "recorded": [
+          "薄",
+          "báo / bó",
+          "thin, slight, weak; poor, stingy",
+          "16 strokes · 艸 radical",
+          "Common"
+        ],
+        "status": "distinct"
+      },
+      "previousRuntimeRecord": {
+        "readings": {
+          "báo": "thin; weak; light; infertile; cold in manner",
+          "bó": "slight; meager; weak; ungenerous; to despise; to approach"
+        },
+        "combined": "thin, slight, weak; poor, stingy",
+        "source": "CC-CEDICT (MDBG), 24 November 2026 release; adapted English glosses under CC BY-SA 4.0.",
+        "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%96%84",
+        "sourceLinks": [
+          {
+            "label": "CC-CEDICT entry",
+            "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%96%84"
+          },
+          {
+            "label": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        ],
+        "date": "2026-11-25",
+        "approvedBy": "project-owner-requested editorial audit",
+        "note": "The meanings overlap; CC-CEDICT nonetheless records separate báo and bó entries. The herb reading bò is not added."
+      }
+    },
+    {
+      "glyph": "識",
+      "recorded": {
+        "Characters:識": [
+          "識",
+          "shí / shì",
+          "recognize, understand, know",
+          "19 strokes · 言 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "shí": {
+          "summary": "to recognize; to understand; to know; knowledge",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%AD%98"
+            }
+          ]
+        },
+        "shì": {
+          "summary": "to recognize; to understand; to know; knowledge",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%AD%98"
+            }
+          ]
+        }
+      },
+      "previousReviewEntry": {
+        "readings": {
+          "shí": "to recognize; to understand; to know; knowledge",
+          "shì": "to recognize; to understand; to know; knowledge"
+        },
+        "note": "CC-CEDICT explicitly identifies shì as the Taiwan pronunciation of shí. The separate record/write sense is zhì, which is not recorded here.",
+        "recorded": [
+          "識",
+          "shí / shì",
+          "recognize, understand, know",
+          "19 strokes · 言 radical",
+          "Traditional"
+        ],
+        "status": "shared"
+      },
+      "previousRuntimeRecord": {
+        "readings": {
+          "shí": "to recognize; to understand; to know; knowledge",
+          "shì": "to recognize; to understand; to know; knowledge"
+        },
+        "combined": "recognize, understand, know",
+        "source": "CC-CEDICT (MDBG), 24 November 2026 release; adapted English glosses under CC BY-SA 4.0.",
+        "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%AD%98",
+        "sourceLinks": [
+          {
+            "label": "CC-CEDICT entry",
+            "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%AD%98"
+          },
+          {
+            "label": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        ],
+        "date": "2026-11-25",
+        "approvedBy": "project-owner-requested editorial audit",
+        "note": "CC-CEDICT explicitly identifies shì as the Taiwan pronunciation of shí. The separate record/write sense is zhì, which is not recorded here."
+      }
+    },
+    {
+      "glyph": "识",
+      "recorded": {
+        "Characters:识": [
+          "识",
+          "shí / shì",
+          "recognize, understand, know",
+          "7 strokes · 言 radical",
+          "Simplified"
+        ]
+      },
+      "readingsReviewed": {
+        "shí": {
+          "summary": "to recognize; to understand; to know; knowledge",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%AF%86"
+            }
+          ]
+        },
+        "shì": {
+          "summary": "to recognize; to understand; to know; knowledge",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%AF%86"
+            }
+          ]
+        }
+      },
+      "previousReviewEntry": {
+        "readings": {
+          "shí": "to recognize; to understand; to know; knowledge",
+          "shì": "to recognize; to understand; to know; knowledge"
+        },
+        "note": "CC-CEDICT explicitly identifies shì as the Taiwan pronunciation of shí. The separate record/write sense is zhì, which is not recorded here.",
+        "recorded": [
+          "识",
+          "shí / shì",
+          "recognize, understand, know",
+          "7 strokes · 言 radical",
+          "Simplified"
+        ],
+        "status": "shared"
+      },
+      "previousRuntimeRecord": {
+        "readings": {
+          "shí": "to recognize; to understand; to know; knowledge",
+          "shì": "to recognize; to understand; to know; knowledge"
+        },
+        "combined": "recognize, understand, know",
+        "source": "CC-CEDICT (MDBG), 24 November 2026 release; adapted English glosses under CC BY-SA 4.0.",
+        "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%AF%86",
+        "sourceLinks": [
+          {
+            "label": "CC-CEDICT entry",
+            "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%AF%86"
+          },
+          {
+            "label": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        ],
+        "date": "2026-11-25",
+        "approvedBy": "project-owner-requested editorial audit",
+        "note": "CC-CEDICT explicitly identifies shì as the Taiwan pronunciation of shí. The separate record/write sense is zhì, which is not recorded here."
+      }
+    },
+    {
+      "glyph": "醱",
+      "recorded": {
+        "Characters:醱": [
+          "醱",
+          "fā / pò",
+          "to brew for the second time",
+          "19 strokes · 酉 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "fā": {
+          "summary": "to ferment (as in 醱酵)",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E9%86%B1"
+            },
+            {
+              "label": "Han Dian dictionary",
+              "url": "https://www.zdic.net/hans/%E9%86%B1"
+            }
+          ]
+        },
+        "pò": {
+          "summary": "to brew again; to ferment (Taiwan)",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E9%86%B1"
+            },
+            {
+              "label": "Han Dian dictionary",
+              "url": "https://www.zdic.net/hans/%E9%86%B1"
+            }
+          ]
+        }
+      },
+      "previousReviewEntry": {
+        "readings": {
+          "fā": "to ferment (as in 醱酵)",
+          "pò": "to brew again; to ferment (Taiwan)"
+        },
+        "zdic": "Basic fā refers to fermentation; Guoyu pò explicitly includes second brewing and fermentation. The original historical second-brewing context is retained under pò.",
+        "recorded": [
+          "醱",
+          "fā / pò",
+          "to brew for the second time",
+          "19 strokes · 酉 radical",
+          "Traditional"
+        ],
+        "status": "distinct"
+      },
+      "previousRuntimeRecord": {
+        "readings": {
+          "fā": "to ferment (as in 醱酵)",
+          "pò": "to brew again; to ferment (Taiwan)"
+        },
+        "combined": "to brew for the second time",
+        "source": "CC-CEDICT (MDBG), 24 November 2026 release; adapted English glosses under CC BY-SA 4.0. Han Dian basic, detailed and Guoyu dictionary entries also consulted.",
+        "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E9%86%B1",
+        "sourceLinks": [
+          {
+            "label": "CC-CEDICT entry",
+            "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E9%86%B1"
+          },
+          {
+            "label": "Han Dian dictionary",
+            "url": "https://www.zdic.net/hans/%E9%86%B1"
+          },
+          {
+            "label": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        ],
+        "date": "2026-11-25",
+        "approvedBy": "project-owner-requested editorial audit",
+        "note": "Basic fā refers to fermentation; Guoyu pò explicitly includes second brewing and fermentation. The original historical second-brewing context is retained under pò."
+      }
+    }
+  ]
+}

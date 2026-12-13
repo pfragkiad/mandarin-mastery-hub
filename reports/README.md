@@ -1,5 +1,30 @@
 # Audit and review reports
 
+[Unified catalogue pronunciation additions](catalogue-pronunciation-additions.json)
+contains only entries whose source-reviewed additional readings and corresponding
+meanings have been applied during the active catalogue expansion. Each record
+retains original section tuples, tone-marked pinyin, qualified historical/regional
+senses, exact dictionary lines or captured supplemental evidence, direct links,
+source hashes and exact-reading audio bindings. The existing historical material
+remains independent. The report grows as review proceeds; it is generated and
+checked by `scripts/import-reading-meanings.py` and does not include unchanged or
+merely unreviewed candidate records.
+
+[Character/radical reading coverage](character-reading-coverage.md) checks all
+9,575 raw Characters rows (9,536 selectable) and 214 Kangxi headings against the
+pinned CC-CEDICT source, plus the actual shared multi-reading display. The
+[full JSON](character-reading-coverage.json) retains exact tuples, source entries,
+same-reading senses, contextual candidate flags, audio-binding availability and
+existing historical-section coverage. The [focused CSV review list](character-reading-review-list.csv)
+contains the remaining Characters and Radicals candidate records, with current
+meanings, additional source readings/senses, scope flags and exact evidence;
+Characters and Radicals retain separate record identities. Eight source-reviewed examples disclose
+regional and compound restrictions. Candidate differences are not automatic
+approvals or imported edits. Generate/check with
+`node scripts/audit-reading-coverage.mjs --write` / `--check`; lexical augmentations
+continue to use the established `readingMeanings` / `readingRevisions` convention,
+while the existing Howell/Shuowen historical dataset remains independent.
+
 [Tatoeba vocabulary-example review](tatoeba-word-review/README.md) contains all
 851 existing examples with exact app/source IDs, word context, original text and
 attribution, preliminary AI assessments and blank independent-review columns.

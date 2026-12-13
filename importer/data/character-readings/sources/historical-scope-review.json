@@ -1,0 +1,1172 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-13",
+  "sourceName": "Exact dictionary and retained-annotation scope review",
+  "captureMethod": "Browser-verified dictionary / pronunciation entries, short attributed English summaries, and explicitly labeled retained original imported annotations. Not full-page snapshots or independent historical certification.",
+  "examples": [
+    {
+      "glyph": "剝",
+      "recorded": {
+        "Characters:剝": [
+          "剝",
+          "bō",
+          "peel, peel off, to shell, strip; hexagram ䷖",
+          "10 strokes · 刀 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "bō": {
+          "summary": "to peel; to strip; to shell; hexagram ䷖",
+          "references": [
+            {
+              "label": "Han Dian exact character entry",
+              "url": "https://zdic.net/hans/%E5%89%9D"
+            },
+            {
+              "label": "Hexagram-name pronunciation comparison",
+              "url": "https://uaya.org/zh/iching/hexagrams/"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=525D"
+            }
+          ]
+        },
+        "bāo": {
+          "summary": "to peel; to skin; to shell (colloquial)",
+          "references": [
+            {
+              "label": "Han Dian exact character entry",
+              "url": "https://zdic.net/hans/%E5%89%9D"
+            },
+            {
+              "label": "Hexagram-name pronunciation comparison",
+              "url": "https://uaya.org/zh/iching/hexagrams/"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=525D"
+            }
+          ]
+        }
+      },
+      "note": "The existing hexagram annotation stays with bō. bāo is the separately recorded colloquial peeling reading. Both source rows and the historical section remain unchanged.",
+      "annotationProvenance": "Precise pre-existing astronomical wording and glyph symbols are retained from the exact original imported tuple or the already reviewed exact script-pair gloss. Web dictionary review verifies reading/sense scope; it does not independently re-establish those astronomical measurements."
+    },
+    {
+      "glyph": "参",
+      "recorded": {
+        "Characters:参": [
+          "参",
+          "cān",
+          "take part in, intervene; ginseng; 21st lunar mansion, determinative star ζ Orionis (Alnitak)",
+          "8 strokes · 厶 radical",
+          "Simplified"
+        ],
+        "Components:参": [
+          "参",
+          "cān",
+          "take part in, intervene; ginseng; 21st lunar mansion, determinative star ζ Orionis (Alnitak)",
+          "8 strokes · Component",
+          "Simplified"
+        ]
+      },
+      "readingsReviewed": {
+        "cān": {
+          "summary": "to take part in; to participate; to attend; to consult",
+          "references": [
+            {
+              "label": "Han Dian exact simplified entry",
+              "url": "https://zdic.net/hans/%E5%8F%82"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=53C2"
+            }
+          ]
+        },
+        "cēn": {
+          "summary": "used in 参差 / 參差 (uneven or irregular)",
+          "references": [
+            {
+              "label": "Han Dian exact simplified entry",
+              "url": "https://zdic.net/hans/%E5%8F%82"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=53C2"
+            }
+          ]
+        },
+        "shēn": {
+          "summary": "ginseng; 21st lunar mansion, determinative star ζ Orionis (Alnitak)",
+          "references": [
+            {
+              "label": "Han Dian exact simplified entry",
+              "url": "https://zdic.net/hans/%E5%8F%82"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=53C2"
+            }
+          ]
+        },
+        "sān": {
+          "summary": "formal numeral three; historical use equivalent to 叁 / 參",
+          "references": [
+            {
+              "label": "Han Dian exact simplified entry",
+              "url": "https://zdic.net/hans/%E5%8F%82"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=53C2"
+            }
+          ]
+        }
+      },
+      "note": "The original mixed definition is split by source-attested readings: participation cān, compound cēn, ginseng/astronomical shēn and historical numeral sān. The precise pre-existing astronomical annotation is retained from the imported Unihan row; it is not newly established by this pronunciation review.",
+      "annotationProvenance": "Precise pre-existing astronomical wording and glyph symbols are retained from the exact original imported tuple or the already reviewed exact script-pair gloss. Web dictionary review verifies reading/sense scope; it does not independently re-establish those astronomical measurements."
+    },
+    {
+      "glyph": "否",
+      "recorded": {
+        "Characters:否": [
+          "否",
+          "fǒu",
+          "not, no, negative; final particle; hexagram ䷋",
+          "7 strokes · 口 radical",
+          "Common"
+        ],
+        "Components:否": [
+          "否",
+          "fǒu",
+          "not, no, negative; final particle; hexagram ䷋",
+          "7 strokes · Component",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "fǒu": {
+          "summary": "not; no; to deny; used in yes-or-no questions",
+          "references": [
+            {
+              "label": "Han Dian exact character entry",
+              "url": "https://zdic.net/hans/%E5%90%A6"
+            },
+            {
+              "label": "Hexagram-name pronunciation comparison",
+              "url": "https://uaya.org/zh/iching/hexagrams/"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5426"
+            }
+          ]
+        },
+        "pǐ": {
+          "summary": "blocked; obstructed; bad; evil; hexagram ䷋",
+          "references": [
+            {
+              "label": "Han Dian exact character entry",
+              "url": "https://zdic.net/hans/%E5%90%A6"
+            },
+            {
+              "label": "Hexagram-name pronunciation comparison",
+              "url": "https://uaya.org/zh/iching/hexagrams/"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5426"
+            }
+          ]
+        }
+      },
+      "note": "The source attaches the hexagram name to pǐ, not the negative/question reading fǒu. The original annotation remains visible under that source-attested reading.",
+      "annotationProvenance": "Precise pre-existing astronomical wording and glyph symbols are retained from the exact original imported tuple or the already reviewed exact script-pair gloss. Web dictionary review verifies reading/sense scope; it does not independently re-establish those astronomical measurements."
+    },
+    {
+      "glyph": "女",
+      "recorded": {
+        "Characters:女": [
+          "女",
+          "nǚ",
+          "woman, girl; feminine; Kangxi radical 38; 10th lunar mansion, determinative star ε Aquarii (Albali)",
+          "3 strokes · 女 radical",
+          "Common"
+        ],
+        "Radicals:女": [
+          "女",
+          "nǚ",
+          "woman, girl; feminine; Kangxi radical 38; 10th lunar mansion, determinative star ε Aquarii (Albali)",
+          "3 strokes · Radical #38",
+          "Common"
+        ],
+        "Components:女": [
+          "女",
+          "nǚ",
+          "woman, girl; feminine; Kangxi radical 38; 10th lunar mansion, determinative star ε Aquarii (Albali)",
+          "3 strokes · Component",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "nǚ": {
+          "summary": "woman; female; daughter; 10th lunar mansion, determinative star ε Aquarii (Albali)",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu entries",
+              "url": "https://zdic.net/hans/%E5%A5%B3"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5973"
+            }
+          ]
+        },
+        "rǔ": {
+          "summary": "you (historical use equivalent to 汝)",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu entries",
+              "url": "https://zdic.net/hans/%E5%A5%B3"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5973"
+            }
+          ]
+        },
+        "nǜ": {
+          "summary": "to marry off a daughter (classical; also recorded as nǚ)",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu entries",
+              "url": "https://zdic.net/hans/%E5%A5%B3"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5973"
+            }
+          ]
+        }
+      },
+      "note": "The astronomical name remains under nǚ. rǔ is the historical pronoun, and nǜ is explicitly an alternate reading of the classical marrying-off sense in Han Dian's detailed entry. The precise astronomical annotation is retained from the imported row, without a new astronomical claim.",
+      "annotationProvenance": "Precise pre-existing astronomical wording and glyph symbols are retained from the exact original imported tuple or the already reviewed exact script-pair gloss. Web dictionary review verifies reading/sense scope; it does not independently re-establish those astronomical measurements."
+    },
+    {
+      "glyph": "尾",
+      "recorded": {
+        "Characters:尾": [
+          "尾",
+          "wěi",
+          "tail, extremity; end, stern; 6th lunar mansion, determinative star μ¹ Scorpii (Xamidimura)",
+          "7 strokes · 尸 radical",
+          "Common"
+        ],
+        "Components:尾": [
+          "尾",
+          "wěi",
+          "tail, extremity; end, stern; 6th lunar mansion, determinative star μ¹ Scorpii (Xamidimura)",
+          "7 strokes · Component",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "wěi": {
+          "summary": "tail; extremity; end; remainder; classifier for fish; 6th lunar mansion, determinative star μ¹ Scorpii (Xamidimura)",
+          "references": [
+            {
+              "label": "Han Dian exact character entry",
+              "url": "https://zdic.net/hans/%E5%B0%BE"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5C3E"
+            }
+          ]
+        },
+        "yǐ": {
+          "summary": "tail hair of a horse; pointed rear appendage of certain insects (specialized uses)",
+          "references": [
+            {
+              "label": "Han Dian exact character entry",
+              "url": "https://zdic.net/hans/%E5%B0%BE"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5C3E"
+            }
+          ]
+        }
+      },
+      "note": "The additional yǐ reading is specialized and does not replace wěi for the ordinary tail or astronomical senses. The precise existing astronomical text remains source-recorded.",
+      "annotationProvenance": "Precise pre-existing astronomical wording and glyph symbols are retained from the exact original imported tuple or the already reviewed exact script-pair gloss. Web dictionary review verifies reading/sense scope; it does not independently re-establish those astronomical measurements."
+    },
+    {
+      "glyph": "屯",
+      "recorded": {
+        "Characters:屯": [
+          "屯",
+          "tún",
+          "village, hamlet; camp; station; hexagram ䷂",
+          "4 strokes · 屮 radical",
+          "Common"
+        ],
+        "Components:屯": [
+          "屯",
+          "tún",
+          "village, hamlet; camp; station; hexagram ䷂",
+          "4 strokes · Component",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "tún": {
+          "summary": "to station troops; to gather; to store up; village; camp",
+          "references": [
+            {
+              "label": "Han Dian exact character entry",
+              "url": "https://zdic.net/hans/%E5%B1%AF"
+            },
+            {
+              "label": "Hexagram-name pronunciation comparison",
+              "url": "https://uaya.org/zh/iching/hexagrams/"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5C6F"
+            }
+          ]
+        },
+        "zhūn": {
+          "summary": "difficulty; used in 屯邅 (hardship); hexagram ䷂",
+          "references": [
+            {
+              "label": "Han Dian exact character entry",
+              "url": "https://zdic.net/hans/%E5%B1%AF"
+            },
+            {
+              "label": "Hexagram-name pronunciation comparison",
+              "url": "https://uaya.org/zh/iching/hexagrams/"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=5C6F"
+            }
+          ]
+        }
+      },
+      "note": "The source distinguishes tún station/store/village from zhūn difficulty and the hexagram name. The old combined imported definition remains preserved for comparison.",
+      "annotationProvenance": "Precise pre-existing astronomical wording and glyph symbols are retained from the exact original imported tuple or the already reviewed exact script-pair gloss. Web dictionary review verifies reading/sense scope; it does not independently re-establish those astronomical measurements."
+    },
+    {
+      "glyph": "比",
+      "recorded": {
+        "Characters:比": [
+          "比",
+          "bǐ",
+          "to compare, liken; comparison; than; hexagram ䷇",
+          "4 strokes · 比 radical",
+          "Common"
+        ],
+        "Radicals:比": [
+          "比",
+          "bǐ",
+          "to compare, liken; comparison; than; hexagram ䷇",
+          "4 strokes · Radical #81",
+          "Common"
+        ],
+        "Components:比": [
+          "比",
+          "bǐ",
+          "to compare, liken; comparison; than; hexagram ䷇",
+          "4 strokes · Component",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "bǐ": {
+          "summary": "to compare; than; ratio; to gesture; hexagram ䷇ (bǐ in the linked hexagram pronunciation list)",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu entries",
+              "url": "https://zdic.net/hans/%E6%AF%94"
+            },
+            {
+              "label": "Hexagram-name pronunciation comparison",
+              "url": "https://uaya.org/zh/iching/hexagrams/"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6BD4"
+            }
+          ]
+        },
+        "bī": {
+          "summary": "euphemistic spelling of 屄 (vulgar)",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu entries",
+              "url": "https://zdic.net/hans/%E6%AF%94"
+            },
+            {
+              "label": "Hexagram-name pronunciation comparison",
+              "url": "https://uaya.org/zh/iching/hexagrams/"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6BD4"
+            }
+          ]
+        },
+        "bì": {
+          "summary": "to be near; to be close to; to associate with (classical or Guoyu uses); hexagram ䷇ (Guoyu reading)",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu entries",
+              "url": "https://zdic.net/hans/%E6%AF%94"
+            },
+            {
+              "label": "Hexagram-name pronunciation comparison",
+              "url": "https://uaya.org/zh/iching/hexagrams/"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6BD4"
+            }
+          ]
+        },
+        "pí": {
+          "summary": "used in 皋比 (historical compound)",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu entries",
+              "url": "https://zdic.net/hans/%E6%AF%94"
+            },
+            {
+              "label": "Hexagram-name pronunciation comparison",
+              "url": "https://uaya.org/zh/iching/hexagrams/"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6BD4"
+            }
+          ]
+        }
+      },
+      "note": "The ordinary bǐ comparison senses remain separate from the vulgar bī spelling, classical/Guoyu bì, and compound-bound pí. The linked pronunciation list gives bǐ for the hexagram, while Han Dian's Guoyu section gives bì. Both source-qualified readings retain the original hexagram annotation; no source disagreement is silently resolved.",
+      "annotationProvenance": "Precise pre-existing astronomical wording and glyph symbols are retained from the exact original imported tuple or the already reviewed exact script-pair gloss. Web dictionary review verifies reading/sense scope; it does not independently re-establish those astronomical measurements."
+    },
+    {
+      "glyph": "氐",
+      "recorded": {
+        "Characters:氐": [
+          "氐",
+          "dī",
+          "name of an ancient tribe; root; 3rd lunar mansion, determinative star α Librae (Zubenelgenubi)",
+          "5 strokes · 氏 radical",
+          "Common"
+        ],
+        "Components:氐": [
+          "氐",
+          "dī",
+          "name of an ancient tribe; root; 3rd lunar mansion, determinative star α Librae (Zubenelgenubi)",
+          "5 strokes · Component",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "dī": {
+          "summary": "name of the ancient Di people; 3rd lunar mansion, determinative star α Librae (Zubenelgenubi)",
+          "references": [
+            {
+              "label": "Han Dian exact character entry",
+              "url": "https://zdic.net/hans/%E6%B0%90"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6C10"
+            }
+          ]
+        },
+        "dǐ": {
+          "summary": "root; foundation; on the whole",
+          "references": [
+            {
+              "label": "Han Dian exact character entry",
+              "url": "https://zdic.net/hans/%E6%B0%90"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6C10"
+            }
+          ]
+        }
+      },
+      "note": "The astronomical/ethnonym reading is dī, while the root/foundation sense is dǐ. The pre-existing precise star annotation remains from the imported record. A title-only zhī listing without a corresponding verified sense is not used as evidence for another addition.",
+      "annotationProvenance": "Precise pre-existing astronomical wording and glyph symbols are retained from the exact original imported tuple or the already reviewed exact script-pair gloss. Web dictionary review verifies reading/sense scope; it does not independently re-establish those astronomical measurements."
+    },
+    {
+      "glyph": "蒙",
+      "recorded": {
+        "Characters:蒙": [
+          "蒙",
+          "méng",
+          "cover; ignorant; suffer; Mongolia; hexagram ䷃",
+          "13 strokes · 艸 radical",
+          "Common"
+        ],
+        "Components:蒙": [
+          "蒙",
+          "méng",
+          "cover; ignorant; suffer; Mongolia; hexagram ䷃",
+          "13 strokes · Component",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "méng": {
+          "summary": "to cover; ignorant; to suffer; to receive a favor; surname Meng; Mongol or Mongolia (Taiwan reading); hexagram ䷃",
+          "references": [
+            {
+              "label": "Han Dian exact character entry",
+              "url": "https://zdic.net/hans/%E8%92%99"
+            },
+            {
+              "label": "Hexagram-name pronunciation comparison",
+              "url": "https://uaya.org/zh/iching/hexagrams/"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8499"
+            }
+          ]
+        },
+        "mēng": {
+          "summary": "to deceive; to cheat; to guess blindly; dazed; unconscious",
+          "references": [
+            {
+              "label": "Han Dian exact character entry",
+              "url": "https://zdic.net/hans/%E8%92%99"
+            },
+            {
+              "label": "Hexagram-name pronunciation comparison",
+              "url": "https://uaya.org/zh/iching/hexagrams/"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8499"
+            }
+          ]
+        },
+        "měng": {
+          "summary": "Mongol; Mongolia (mainland reading)",
+          "references": [
+            {
+              "label": "Han Dian exact character entry",
+              "url": "https://zdic.net/hans/%E8%92%99"
+            },
+            {
+              "label": "Hexagram-name pronunciation comparison",
+              "url": "https://uaya.org/zh/iching/hexagrams/"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8499"
+            }
+          ]
+        }
+      },
+      "note": "The original méng hexagram remains intact. CC-CEDICT explicitly records Taiwan méng for Mongol/Mongolia alongside mainland měng. The colloquial mēng senses stay on their own line.",
+      "annotationProvenance": "Precise pre-existing astronomical wording and glyph symbols are retained from the exact original imported tuple or the already reviewed exact script-pair gloss. Web dictionary review verifies reading/sense scope; it does not independently re-establish those astronomical measurements."
+    },
+    {
+      "glyph": "觜",
+      "recorded": {
+        "Characters:觜": [
+          "觜",
+          "zī",
+          "turtle beak; 20th lunar mansion, determinative star λ Orionis (Meissa)",
+          "13 strokes · 角 radical",
+          "Common"
+        ],
+        "Components:觜": [
+          "觜",
+          "zī",
+          "turtle beak; 20th lunar mansion, determinative star λ Orionis (Meissa)",
+          "13 strokes · Component",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "zī": {
+          "summary": "Turtle Beak lunar mansion; 20th lunar mansion, determinative star λ Orionis (Meissa)",
+          "references": [
+            {
+              "label": "Han Dian exact character entry",
+              "url": "https://zdic.net/hans/%E8%A7%9C"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=89DC"
+            }
+          ]
+        },
+        "zuǐ": {
+          "summary": "beak; mouth; historical spelling equivalent to 嘴",
+          "references": [
+            {
+              "label": "Han Dian exact character entry",
+              "url": "https://zdic.net/hans/%E8%A7%9C"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=89DC"
+            }
+          ]
+        }
+      },
+      "note": "zī is the astronomical name and zuǐ the beak/mouth reading. The original ordinal 20 and determinative star are retained from the imported record; Han Dian's detailed English parenthesis has a different ordinal and is not used to rewrite that recorded astronomy.",
+      "annotationProvenance": "Precise pre-existing astronomical wording and glyph symbols are retained from the exact original imported tuple or the already reviewed exact script-pair gloss. Web dictionary review verifies reading/sense scope; it does not independently re-establish those astronomical measurements."
+    },
+    {
+      "glyph": "解",
+      "recorded": {
+        "Characters:解": [
+          "解",
+          "jiě",
+          "loosen, unfasten, untie; explain; hexagram ䷧",
+          "13 strokes · 角 radical",
+          "Common"
+        ],
+        "Components:解": [
+          "解",
+          "jiě",
+          "loosen, unfasten, untie; explain; hexagram ䷧",
+          "13 strokes · Component",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "jiě": {
+          "summary": "to loosen; to untie; to divide; to solve; to explain; to understand; hexagram ䷧ (modern MOE reading)",
+          "references": [
+            {
+              "label": "Han Dian exact character entry",
+              "url": "https://zdic.net/hans/%E8%A7%A3"
+            },
+            {
+              "label": "Taiwan MOE stroke-order dictionary",
+              "url": "https://stroke-order.learningweb.moe.edu.tw/dictMean.jsp?ID=35299&la=0"
+            },
+            {
+              "label": "Lu Deming Zhouyi pronunciation tradition, editorial transcription",
+              "url": "https://www.mingyisidao.cn/classics/yijing/%E5%91%A8%E6%98%93%E9%9F%B3%E4%B9%89/"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=89E3"
+            }
+          ]
+        },
+        "jiè": {
+          "summary": "to escort or transport under guard",
+          "references": [
+            {
+              "label": "Han Dian exact character entry",
+              "url": "https://zdic.net/hans/%E8%A7%A3"
+            },
+            {
+              "label": "Taiwan MOE stroke-order dictionary",
+              "url": "https://stroke-order.learningweb.moe.edu.tw/dictMean.jsp?ID=35299&la=0"
+            },
+            {
+              "label": "Lu Deming Zhouyi pronunciation tradition, editorial transcription",
+              "url": "https://www.mingyisidao.cn/classics/yijing/%E5%91%A8%E6%98%93%E9%9F%B3%E4%B9%89/"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=89E3"
+            }
+          ]
+        },
+        "xiè": {
+          "summary": "surname Xie; old acrobatic performance; historical uses equivalent to 懈 and 邂; hexagram ䷧ (historical pronunciation tradition)",
+          "references": [
+            {
+              "label": "Han Dian exact character entry",
+              "url": "https://zdic.net/hans/%E8%A7%A3"
+            },
+            {
+              "label": "Taiwan MOE stroke-order dictionary",
+              "url": "https://stroke-order.learningweb.moe.edu.tw/dictMean.jsp?ID=35299&la=0"
+            },
+            {
+              "label": "Lu Deming Zhouyi pronunciation tradition, editorial transcription",
+              "url": "https://www.mingyisidao.cn/classics/yijing/%E5%91%A8%E6%98%93%E9%9F%B3%E4%B9%89/"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=89E3"
+            }
+          ]
+        }
+      },
+      "note": "MOE explicitly lists the hexagram under jiě, while the linked historical pronunciation commentary records xiè. Both are qualified by source/tradition. The transport reading jiè remains separate; no etymology or historical-role approval is inferred.",
+      "annotationProvenance": "Precise pre-existing astronomical wording and glyph symbols are retained from the exact original imported tuple or the already reviewed exact script-pair gloss. Web dictionary review verifies reading/sense scope; it does not independently re-establish those astronomical measurements."
+    },
+    {
+      "glyph": "賁",
+      "recorded": {
+        "Characters:賁": [
+          "賁",
+          "bì",
+          "forge ahead; energetic; surname; hexagram ䷕",
+          "12 strokes · 貝 radical",
+          "Traditional"
+        ],
+        "Components:賁": [
+          "賁",
+          "bì",
+          "forge ahead; energetic; surname; hexagram ䷕",
+          "12 strokes · Component",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "bì": {
+          "summary": "ornament; bright; splendid; hexagram ䷕",
+          "references": [
+            {
+              "label": "Han Dian exact traditional entry, basic and Guoyu sections",
+              "url": "https://zdic.net/hant/%E8%B3%81"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8CC1"
+            }
+          ]
+        },
+        "bēn": {
+          "summary": "energetic; brave; to run or rush; diaphragm in historical medical terminology; surname Ben",
+          "references": [
+            {
+              "label": "Han Dian exact traditional entry, basic and Guoyu sections",
+              "url": "https://zdic.net/hant/%E8%B3%81"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8CC1"
+            }
+          ]
+        },
+        "fén": {
+          "summary": "large; a three-legged tortoise; classical use for written records (historical basic-entry reading)",
+          "references": [
+            {
+              "label": "Han Dian exact traditional entry, basic and Guoyu sections",
+              "url": "https://zdic.net/hant/%E8%B3%81"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8CC1"
+            }
+          ]
+        },
+        "fèn": {
+          "summary": "raised or mounded; angry; defeated; to express (classical uses); large (Guoyu reading)",
+          "references": [
+            {
+              "label": "Han Dian exact traditional entry, basic and Guoyu sections",
+              "url": "https://zdic.net/hant/%E8%B3%81"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8CC1"
+            }
+          ]
+        },
+        "féi": {
+          "summary": "surname Fei (historical personal name)",
+          "references": [
+            {
+              "label": "Han Dian exact traditional entry, basic and Guoyu sections",
+              "url": "https://zdic.net/hant/%E8%B3%81"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8CC1"
+            }
+          ]
+        },
+        "bān": {
+          "summary": "mottled markings or spots (classical use equivalent to 斑)",
+          "references": [
+            {
+              "label": "Han Dian exact traditional entry, basic and Guoyu sections",
+              "url": "https://zdic.net/hant/%E8%B3%81"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8CC1"
+            }
+          ]
+        },
+        "lù": {
+          "summary": "used in 賁渾, an ancient place name",
+          "references": [
+            {
+              "label": "Han Dian exact traditional entry, basic and Guoyu sections",
+              "url": "https://zdic.net/hant/%E8%B3%81"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8CC1"
+            }
+          ]
+        },
+        "pān": {
+          "summary": "used in 賁禺, a historical form of the place name 番禺",
+          "references": [
+            {
+              "label": "Han Dian exact traditional entry, basic and Guoyu sections",
+              "url": "https://zdic.net/hant/%E8%B3%81"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8CC1"
+            }
+          ]
+        }
+      },
+      "note": "The full historical entry explicitly records these additional readings with their separate uses. The energetic/surname senses belong to bēn, while the original hexagram annotation belongs to bì. Basic and Guoyu sections differ over fén/fèn for large, so both source-qualified readings are retained. The extra historical readings are not copied onto the simplified character without separate exact-headword evidence.",
+      "annotationProvenance": "Precise pre-existing astronomical wording and glyph symbols are retained from the exact original imported tuple or the already reviewed exact script-pair gloss. Web dictionary review verifies reading/sense scope; it does not independently re-establish those astronomical measurements."
+    },
+    {
+      "glyph": "漸",
+      "recorded": {
+        "Characters:漸": [
+          "漸",
+          "jiàn",
+          "gradually; hexagram ䷴",
+          "14 strokes · 水 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "jiàn": {
+          "summary": "gradual; gradually; hexagram ䷴",
+          "references": [
+            {
+              "label": "Han Dian exact traditional entry",
+              "url": "https://zdic.net/hans/%E6%BC%B8"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6F38"
+            }
+          ]
+        },
+        "jiān": {
+          "summary": "to soak; to wet; to imbue; to flow into (literary)",
+          "references": [
+            {
+              "label": "Han Dian exact traditional entry",
+              "url": "https://zdic.net/hans/%E6%BC%B8"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6F38"
+            }
+          ]
+        },
+        "qián": {
+          "summary": "to hide; to lie concealed (classical use equivalent to 潛)",
+          "references": [
+            {
+              "label": "Han Dian exact traditional entry",
+              "url": "https://zdic.net/hans/%E6%BC%B8"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6F38"
+            }
+          ]
+        },
+        "chán": {
+          "summary": "steep or towering rocks (classical use equivalent to 巉)",
+          "references": [
+            {
+              "label": "Han Dian exact traditional entry",
+              "url": "https://zdic.net/hans/%E6%BC%B8"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6F38"
+            }
+          ]
+        }
+      },
+      "note": "The reviewed hexagram annotation stays under jiàn. Additional jiān, qián and chán keep their specific historical senses. The latter two are not inferred for the simplified character from the script relationship.",
+      "annotationProvenance": "Precise pre-existing astronomical wording and glyph symbols are retained from the exact original imported tuple or the already reviewed exact script-pair gloss. Web dictionary review verifies reading/sense scope; it does not independently re-establish those astronomical measurements."
+    },
+    {
+      "glyph": "渐",
+      "recorded": {
+        "Characters:渐": [
+          "渐",
+          "jiàn",
+          "gradually",
+          "11 strokes · 水 radical",
+          "Simplified"
+        ]
+      },
+      "readingsReviewed": {
+        "jiàn": {
+          "summary": "gradual; gradually; hexagram ䷴",
+          "references": [
+            {
+              "label": "CC-CEDICT exact 漸 / 渐 headwords",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E6%B8%90"
+            },
+            {
+              "label": "Han Dian exact traditional entry, retained hexagram reading",
+              "url": "https://zdic.net/hans/%E6%BC%B8"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6E10"
+            }
+          ]
+        },
+        "jiān": {
+          "summary": "to imbue; to soak (literary)",
+          "references": [
+            {
+              "label": "CC-CEDICT exact 漸 / 渐 headwords",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E6%B8%90"
+            },
+            {
+              "label": "Han Dian exact traditional entry, retained hexagram reading",
+              "url": "https://zdic.net/hans/%E6%BC%B8"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6E10"
+            }
+          ]
+        }
+      },
+      "note": "CC-CEDICT explicitly records the simplified headword for jiān as well as jiàn. The existing owner's exact script-pair review already retains the same hexagram annotation on both records; it stays under jiàn. No other historical reading is transferred by script inference.",
+      "annotationProvenance": "Precise pre-existing astronomical wording and glyph symbols are retained from the exact original imported tuple or the already reviewed exact script-pair gloss. Web dictionary review verifies reading/sense scope; it does not independently re-establish those astronomical measurements."
+    },
+    {
+      "glyph": "節",
+      "recorded": {
+        "Characters:節": [
+          "節",
+          "jié",
+          "knot, node, joint; section; hexagram ䷻",
+          "13 strokes · 竹 radical",
+          "Traditional"
+        ],
+        "Components:節": [
+          "節",
+          "jié",
+          "knot, node, joint; section; hexagram ䷻",
+          "13 strokes · Component",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "jié": {
+          "summary": "joint; node; segment; festival; solar term; moral integrity; to economize; hexagram ䷻",
+          "references": [
+            {
+              "label": "Han Dian exact traditional entry",
+              "url": "https://zdic.net/hans/%E7%AF%80"
+            },
+            {
+              "label": "Hexagram-name pronunciation comparison",
+              "url": "https://uaya.org/zh/iching/hexagrams/"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7BC0"
+            }
+          ]
+        },
+        "jiē": {
+          "summary": "used in 節骨眼 / 节骨眼 (colloquial compound)",
+          "references": [
+            {
+              "label": "Han Dian exact traditional entry",
+              "url": "https://zdic.net/hans/%E7%AF%80"
+            },
+            {
+              "label": "Hexagram-name pronunciation comparison",
+              "url": "https://uaya.org/zh/iching/hexagrams/"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7BC0"
+            }
+          ]
+        }
+      },
+      "note": "The exact CC-CEDICT headword supplies compound-bound jiē. The existing reviewed hexagram annotation stays under jié rather than being repeated under the compound reading.",
+      "annotationProvenance": "Precise pre-existing astronomical wording and glyph symbols are retained from the exact original imported tuple or the already reviewed exact script-pair gloss. Web dictionary review verifies reading/sense scope; it does not independently re-establish those astronomical measurements."
+    },
+    {
+      "glyph": "节",
+      "recorded": {
+        "Characters:节": [
+          "节",
+          "jié",
+          "knot, node, joint; section",
+          "5 strokes · 艸 radical",
+          "Simplified"
+        ],
+        "Components:节": [
+          "节",
+          "jié",
+          "knot, node, joint; section",
+          "5 strokes · Component",
+          "Simplified"
+        ]
+      },
+      "readingsReviewed": {
+        "jié": {
+          "summary": "joint; node; segment; festival; solar term; moral integrity; to economize; hexagram ䷻",
+          "references": [
+            {
+              "label": "CC-CEDICT exact 節 / 节 headwords",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%8A%82"
+            },
+            {
+              "label": "Hexagram-name pronunciation comparison",
+              "url": "https://uaya.org/zh/iching/hexagrams/"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8282"
+            }
+          ]
+        },
+        "jiē": {
+          "summary": "used in 节骨眼 / 節骨眼 (colloquial compound)",
+          "references": [
+            {
+              "label": "CC-CEDICT exact 節 / 节 headwords",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%8A%82"
+            },
+            {
+              "label": "Hexagram-name pronunciation comparison",
+              "url": "https://uaya.org/zh/iching/hexagrams/"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8282"
+            }
+          ]
+        }
+      },
+      "note": "The simplified jiē is explicitly present in the dictionary's own headword pair. The owner's prior exact script-pair review retains hexagram ䷻ on both forms; its jié placement remains unchanged.",
+      "annotationProvenance": "Precise pre-existing astronomical wording and glyph symbols are retained from the exact original imported tuple or the already reviewed exact script-pair gloss. Web dictionary review verifies reading/sense scope; it does not independently re-establish those astronomical measurements."
+    },
+    {
+      "glyph": "觀",
+      "recorded": {
+        "Characters:觀": [
+          "觀",
+          "guān",
+          "see, observe, view; appearance; hexagram ䷓",
+          "24 strokes · 見 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "guān": {
+          "summary": "to see; to watch; to observe; view; appearance; point of view; hexagram ䷓",
+          "references": [
+            {
+              "label": "Han Dian exact traditional entry",
+              "url": "https://zdic.net/hans/%E8%A7%80"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=89C0"
+            }
+          ]
+        },
+        "guàn": {
+          "summary": "Taoist monastery; palace-gate watchtower; platform; surname Guan",
+          "references": [
+            {
+              "label": "Han Dian exact traditional entry",
+              "url": "https://zdic.net/hans/%E8%A7%80"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=89C0"
+            }
+          ]
+        }
+      },
+      "note": "The source explicitly places the hexagram under guān. The monastery/watchtower and surname senses belong to guàn. The owner's existing script-pair gloss decision remains preserved behind this separately sourced per-reading augmentation.",
+      "annotationProvenance": "Precise pre-existing astronomical wording and glyph symbols are retained from the exact original imported tuple or the already reviewed exact script-pair gloss. Web dictionary review verifies reading/sense scope; it does not independently re-establish those astronomical measurements."
+    },
+    {
+      "glyph": "观",
+      "recorded": {
+        "Characters:观": [
+          "观",
+          "guān",
+          "see, observe, view; appearance",
+          "6 strokes · 見 radical",
+          "Simplified"
+        ]
+      },
+      "readingsReviewed": {
+        "guān": {
+          "summary": "to see; to watch; to observe; view; appearance; point of view; hexagram ䷓",
+          "references": [
+            {
+              "label": "CC-CEDICT exact 觀 / 观 headwords",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%A7%82"
+            },
+            {
+              "label": "Han Dian traditional entry, retained hexagram reading",
+              "url": "https://zdic.net/hans/%E8%A7%80"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=89C2"
+            }
+          ]
+        },
+        "guàn": {
+          "summary": "Taoist monastery; palace-gate watchtower; platform; surname Guan",
+          "references": [
+            {
+              "label": "CC-CEDICT exact 觀 / 观 headwords",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%A7%82"
+            },
+            {
+              "label": "Han Dian traditional entry, retained hexagram reading",
+              "url": "https://zdic.net/hans/%E8%A7%80"
+            },
+            {
+              "label": "Unicode Unihan, original imported definition",
+              "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=89C2"
+            }
+          ]
+        }
+      },
+      "note": "Both headword forms explicitly carry guān and guàn in CC-CEDICT. The owner's prior exact script-pair review supplies the retained same hexagram annotation on this simplified record, under guān.",
+      "annotationProvenance": "Precise pre-existing astronomical wording and glyph symbols are retained from the exact original imported tuple or the already reviewed exact script-pair gloss. Web dictionary review verifies reading/sense scope; it does not independently re-establish those astronomical measurements."
+    }
+  ]
+}

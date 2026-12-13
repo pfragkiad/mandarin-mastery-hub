@@ -39,3 +39,11 @@ cd <repository-name>
 npm i
 npm run dev
 ```
+
+### Optional Fish Audio
+
+For local use, put `FISH_AUDIO_API_KEY=your-key` in the Git-ignored `.env.local` file and restart the development server. Local Fish does not require the admin code; optionally put `ADMIN_ACCESS_CODE` in the same file to enable local admin access. The published site needs its own backend secrets: set `FISH_AUDIO_API_KEY` and a separate `ADMIN_ACCESS_CODE` in Lovable **More → Secrets**. Use a randomly generated 32–128 character code containing only letters, numbers, `_` or `-` and at least 12 distinct characters. Never reuse the API key as the code. Republish after configuring production secrets.
+
+On the published site, enter the admin access code under Preferences → Pronunciation & audio to unlock protected features in the current tab; currently this enables Fish Audio. The code is kept in session storage until the tab closes or you lock it. Without a configured key and valid code, the site uses its existing audio behavior. The app uses recordings first, then Fish Audio for Mandarin text, and then a device Mandarin voice if Fish is unavailable. Fish receives only the requested text. Choose **Device only** to disable Fish. Both server paths use `s3-pro-free` and the selected Fish voice; the API key never reaches the browser. The free model is subject to Fish's fair-use limits. Speech synthesis can choose an incorrect reading for an ambiguous character.
+
+Never commit the key, share it in chat, or use a `VITE_` variable for it. If it is exposed, revoke it and replace it in `.env.local`.

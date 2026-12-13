@@ -1,4 +1,4 @@
-import { catalog, type CatalogRow } from './catalog-store';
+import { catalog, recordedCatalogRow, type CatalogRow } from './catalog-store';
 import { includeScript, type CharacterScript } from './learning-preferences';
 import { kindFromId, sortByUsage, usageOrder, usageRank, usageRankMatches, type RankSource } from './usage-frequency';
 import { radicalIdentity, radicalSearchGlyphs } from './radical-identities';
@@ -258,7 +258,12 @@ export function radicalVariantFallback(glyph: string, ownPinyin = '', familyId?:
   if (own.reading && !own.componentName) return null;
   const heading = libraryEntries('Radicals').find(entry => entry.kangxiIndex === target.id && (!hit || entry.hanzi === target.glyph));
   if (!heading || heading.hanzi === glyph) return null;
-  const main = glyphPresentation(heading.hanzi, 'Radicals', heading.pinyin, heading.meaning);
+  // A variant's contextual family name stays on the reviewed source reading;
+  // the heading's additional lexical pronunciations belong to its own card.
+  const sourceHeading = catalog.radicals.find(row => row[0] === heading.hanzi);
+  const recordedHeading = sourceHeading && recordedCatalogRow(sourceHeading);
+  if (sourceHeading && !recordedHeading) return null;
+  const main = glyphPresentation(heading.hanzi, 'Radicals', recordedHeading?.[1] ?? heading.pinyin, heading.meaning);
   if (!main.reading) return null;
   return { headingGlyph: heading.hanzi, pinyin: main.reading, spoken: main.speech ?? heading.hanzi, reading: main.reading || null, meaning: main.meaning.split(/;\s*/).filter(part => !/^(?:Kangxi )?radical\s*#?\s*\d+$/i.test(part.trim())).join('; ') };
 }

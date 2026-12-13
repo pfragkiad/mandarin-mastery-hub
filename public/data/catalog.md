@@ -45,7 +45,7 @@ The shared `catalog.json` fields are:
 - `readingAudio`: exact glyph → exact reading → recording ID or null.
 - `audio`: recording ID → attachment, including CDN URL and source/license metadata. Media binaries remain outside the repository.
 - `componentRadicals`: exact component glyph → dictionary radical, sourced from Unihan kRSUnicode.
-- `readingRevisions`: owner-reviewed reading changes with their sources and approval metadata. An entry with a complete `recordedRow` additionally applies its preferred `reading` at hydration only while the exact original tuple still matches; legacy entries without that binding remain documentary. Optional `readingAudio` may add only an attachment already bound to the same exact reading elsewhere. The original on-disk row and audio remain untouched.
+- `readingRevisions`: owner-reviewed reading changes with their sources and approval metadata. An entry with a complete `recordedRow` additionally applies its preferred `reading` to Characters at hydration only while the exact original tuple still matches; legacy entries without that binding remain documentary. Optional `recordedSections` binds additional exact `radicals`/`components` tuples reviewed explicitly for the same correction; other sections never inherit it automatically. Optional `readingAudio` may add only an attachment already bound to the same exact reading elsewhere. The original on-disk row and audio remain untouched.
 - `readingMeanings`: per-reading meanings from owner-requested source review, guarded against the current recorded combined meaning and reading list. Records retain attribution, source URL, optional `sourceLinks` (label/URL pairs), and optional regional/historical `note`. Shared-meaning alternate pronunciations keep identical glosses so the existing renderer groups them with independent speakers. The source popup retains the original Unihan definition alongside the additional sources.
 - `meaningPointers`: owner-reviewed links from a recorded sense to the related character that owns it.
 
@@ -153,11 +153,39 @@ bindings. The 2026-11-25 audit covers all 75 multi-reading Characters tuples:
 75 have sourced mappings, including regional/shared meanings. Specialist
 geographical-name and lexicographic sources resolve 崾 without changing its
 recorded readings; its landform/name meanings remain qualified by source and region.
+The 2026-12-13 supplement adds the owner-requested missing `gèn` for 艮,
+bringing coverage to 76 records. Its exact Characters, Radicals and Components
+tuples show separate `gěn` lexical and `gèn` trigram/hexagram senses, each with
+its own existing syllable recording. Original imported rows remain intact.
 The explicit 伲 reconciliation uses dictionary `nì / nǐ` at runtime,
 retaining original Unihan `ní / nǐ` on disk and disclosing the source disagreement.
 剖 similarly restores dictionary `pǒu` while preserving imported `pǒ`, groups
 its shared meanings with `pōu`, and uses the existing exact `pǒu` recording.
 Existing historical/etymology cards, source text, glyph IDs, recordings and geometry stay intact.
+
+The separate [broader reading-coverage audit](../../reports/character-reading-coverage.md)
+compares every existing character and radical heading with the pinned dictionary,
+including readings absent from the source tuples. It documents the current
+`readingMeanings` / `readingRevisions` augmentation fields, checks shared display
+formatting, and records the existing historical-section coverage independently.
+Its candidate list is offline review material; generating it does not add runtime
+meanings/readings or replace the existing historical sections.
+
+Applied entries from the active catalogue-wide pronunciation expansion use these
+same runtime fields. The [unified additions audit](../../reports/catalogue-pronunciation-additions.json)
+contains only applied additional-information records, with separate evidence and
+direct dictionary references for every tone-marked reading. Supplementary regional
+and historical readings remain qualified in their own glosses/notes. The authored
+review binds any metadata replacement to the complete `supersedesReadingRevision`;
+its previous source attribution remains in the review history. This does not
+regenerate or replace the independent historical sections.
+
+Contextual annotations can read `recordedCatalogRow()` to obtain the exact source
+tuple behind a validated pronunciation overlay. Both the original and display
+snapshots must remain unchanged; either edit fails closed. This keeps reviewed
+component links and unrecorded variants' family readings independent of added
+lexical pronunciations. The normalized script-pair sidecar remains preserved when
+an explicitly bound per-reading review supersedes its combined display.
 
 | Importer | Catalogue files it reads or updates |
 | --- | --- |

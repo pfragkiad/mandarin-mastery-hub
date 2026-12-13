@@ -17,7 +17,7 @@ export function MeaningReading({ reading, glyph }: { reading: string; glyph: str
   const available = usePronunciationAvailability(hasRecording, reading);
   return <span className="meaning-reading pinyin"> ({reading}<TileSpeaker
     available={available} hasRecording={hasRecording} label={`Listen to ${glyph ? `${glyph} ${reading}` : reading}`}
-    unavailableLabel={`No audio available for ${reading}`} title={hasRecording ? 'Listen · Recording' : 'Browser speech · no recording'}
+    unavailableLabel={`No audio available for ${reading}`} title={hasRecording ? 'Listen · Recording' : 'Mandarin speech · no recording'}
     onActivate={() => { void playPronunciation(request, preferences.slow).then(result => setError(audioMessage(result))); }}/>)
     {error && <span role="status" className="example-audio-error">{error}</span>}
   </span>;

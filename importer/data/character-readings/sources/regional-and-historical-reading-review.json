@@ -1,0 +1,3105 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-13",
+  "purpose": "Reading-specific attributed English summaries checked against the linked dictionary sections. Exact original tuples remain intact. Regional and historical readings are not declarations of present-day Standard Mandarin usage.",
+  "examples": [
+    {
+      "glyph": "凵",
+      "recorded": {
+        "Characters:凵": [
+          "凵",
+          "qiǎn",
+          "receptacle; Kangxi radical 17",
+          "2 strokes · 凵 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "qiǎn": {
+          "summary": "(historical dictionary sense) to open the mouth",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E5%87%B5"
+            }
+          ]
+        },
+        "kǎn": {
+          "summary": "same as 坎 (kǎn); a pit or depression; Kangxi radical 17",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E5%87%B5"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian distinguishes qiǎn, opening the mouth, from kǎn, same as 坎. The original receptacle description remains in the raw catalogue and historical sources; it is not assigned indiscriminately to both readings."
+    },
+    {
+      "glyph": "黽",
+      "recorded": {
+        "Characters:黽": [
+          "黽",
+          "miǎn",
+          "to strive; to endeavor; Kangxi radical 205",
+          "13 strokes · 黽 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "miǎn": {
+          "summary": "used in the ancient place name 黽池 (Miǎnchí), in present-day Henan",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E9%BB%BD"
+            }
+          ]
+        },
+        "měng": {
+          "summary": "a kind of frog",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E9%BB%BD"
+            }
+          ]
+        },
+        "mǐn": {
+          "summary": "to strive; to exert oneself; surname Min",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E9%BB%BD"
+            }
+          ]
+        },
+        "méng": {
+          "summary": "used in 黽塞, 黽阨 and 黽隘, names of a historical pass in present-day Henan",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E9%BB%BD"
+            }
+          ]
+        }
+      },
+      "note": "The exact traditional headword has four explicitly separated senses in Han Dian. The frog meaning belongs to měng; miǎn is retained with the ancient place name. These extra traditional-form senses are not inferred for other glyphs."
+    },
+    {
+      "glyph": "哩",
+      "recorded": {
+        "Characters:哩": [
+          "哩",
+          "lī",
+          "mile",
+          "10 strokes · 口 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "lī": {
+          "summary": "used in 哩哩啦啦 (līlīlālā), scattered or intermittent",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E5%93%A9"
+            }
+          ]
+        },
+        "lǐ": {
+          "summary": "mile; an older written unit name, now normally 英里 (yīnglǐ)",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E5%93%A9"
+            }
+          ]
+        },
+        "li": {
+          "summary": "(dialectal sentence particle) similar to 呢; marks emphasis or an enumeration",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E5%93%A9"
+            }
+          ]
+        }
+      },
+      "note": "The imported mile gloss is reassigned to the dictionary's lǐ reading. lī has its own compound scope. Han Dian additionally records a disyllabic unit reading yīnglǐ; that contraction is treated separately from single-syllable pinyin."
+    },
+    {
+      "glyph": "噁",
+      "recorded": {
+        "Characters:噁": [
+          "噁",
+          "ě",
+          "nastiness; nauseate: sickening",
+          "15 strokes · 口 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "ě": {
+          "summary": "used in 噁心 (ěxīn), nauseated or disgusting; also a character used in chemical terminology",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E5%99%81"
+            }
+          ]
+        },
+        "wù": {
+          "summary": "used in 喑噁 (yīnwù), an angry appearance (historical)",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E5%99%81"
+            }
+          ]
+        },
+        "wò": {
+          "summary": "used in 噁噁, an imitation of birds' cries (historical)",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E5%99%81"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian's current basic entry separates ě, wù and wò. CC-CEDICT separately supplies è as a variant-of entry; its variant description is retained as recorded, without borrowing every sense or reading of 惡."
+    },
+    {
+      "glyph": "噯",
+      "recorded": {
+        "Characters:噯": [
+          "噯",
+          "āi",
+          "interjection; exclamation",
+          "16 strokes · 口 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "āi": {
+          "summary": "interjection for calling or answering someone; surprise or dissatisfaction; same as 哎",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E5%99%AF"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian explicitly gives āi in the body, while the other tones retain their own CC-CEDICT senses (belching or disagreement versus regret)."
+    },
+    {
+      "glyph": "嚄",
+      "recorded": {
+        "Characters:嚄": [
+          "嚄",
+          "huō",
+          "roar",
+          "16 strokes · 口 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "huō": {
+          "summary": "interjection expressing surprise (Han Dian detailed entry)",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E5%9A%84"
+            }
+          ]
+        }
+      },
+      "note": "The imported huō is explicitly attested in Han Dian's detailed section. CC-CEDICT separately attests huò and ǒ; their own interjection senses are retained."
+    },
+    {
+      "glyph": "佴",
+      "recorded": {
+        "Characters:佴": [
+          "佴",
+          "nài",
+          "a second, an assistant",
+          "8 strokes · 人 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "nài": {
+          "summary": "surname Nai",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E4%BD%B4"
+            }
+          ]
+        },
+        "èr": {
+          "summary": "second; subordinate or assistant; to come next or follow; to place or remain",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E4%BD%B4"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian's detailed entry explicitly records nài as a surname. The imported second/assistant sense belongs to èr, not to the surname reading. The page title alone is not used to add ěr."
+    },
+    {
+      "glyph": "啜",
+      "recorded": {
+        "Characters:啜": [
+          "啜",
+          "chuài",
+          "sip, suck up; sob, weep",
+          "11 strokes · 口 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "chuài": {
+          "summary": "surname Chuai",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E5%95%9C"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian explicitly separates surname chuài from sipping, drinking and sobbing at chuò. The original mixed tuple remains preserved."
+    },
+    {
+      "glyph": "嗑",
+      "recorded": {
+        "Characters:嗑": [
+          "嗑",
+          "kē",
+          "eat seeds; reproach; loquacious",
+          "13 strokes · 口 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "kē": {
+          "summary": "(dialect) talk; words, as in 嘮嗑 / 唠嗑 (láokē)",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E5%97%91"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian distinguishes kē for dialectal talk from kè for cracking seeds between the teeth and chatting; the imported combined definition remains preserved."
+    },
+    {
+      "glyph": "嚼",
+      "recorded": {
+        "Characters:嚼": [
+          "嚼",
+          "jué",
+          "prattle, be glib",
+          "20 strokes · 口 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "jué": {
+          "summary": "to chew, used in compounds such as 咀嚼 (jǔjué)",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E5%9A%BC"
+            }
+          ]
+        }
+      },
+      "note": "The compound reading jué is explicitly attested by Han Dian. CC-CEDICT supplies jiáo and jiào with their own senses; no pronunciation is inferred from the compound alone."
+    },
+    {
+      "glyph": "嚕",
+      "recorded": {
+        "Characters:嚕": [
+          "嚕",
+          "lǔ",
+          "verbose, talkative; mumbling",
+          "18 strokes · 口 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "lǔ": {
+          "summary": "(older dictionary reading retained in the catalogue) speech; to flatter",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E5%9A%95"
+            }
+          ]
+        }
+      },
+      "note": "The imported lǔ agrees with the older speech/flattery entries printed under 康熙字典 (音魯). Modern Han Dian basic and Guoyu entries use lū. This retains a historical catalogue reading, not a reconstruction of its historical phonetic value."
+    },
+    {
+      "glyph": "馴",
+      "recorded": {
+        "Characters:馴": [
+          "馴",
+          "xún",
+          "tame, docile, obedient",
+          "13 strokes · 馬 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "xún": {
+          "summary": "(Guoyu/Taiwan reading) to tame; obedient; mild; gradually",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E9%A6%B4"
+            }
+          ]
+        },
+        "xùn": {
+          "summary": "to tame (modern basic dictionary and CC-CEDICT); (historical Guoyu sense) to teach, equivalent to 訓",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E9%A6%B4"
+            }
+          ]
+        }
+      },
+      "note": "The Guoyu section records xún for taming and xùn for teaching. The modern basic dictionary and CC-CEDICT use xùn for taming; both conventions retain their scope."
+    },
+    {
+      "glyph": "鑭",
+      "recorded": {
+        "Characters:鑭": [
+          "鑭",
+          "làn",
+          "lanthanum (element 57, La)",
+          "25 strokes · 金 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "làn": {
+          "summary": "(older catalogue reading) the gleam or lustre of metal",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E9%91%AD"
+            }
+          ]
+        }
+      },
+      "note": "The imported làn is retained with the older metal-lustre sense documented under 康熙字典 (音爛); lanthanum belongs to modern lán. No historical phonetic reconstruction is claimed."
+    },
+    {
+      "glyph": "績",
+      "recorded": {
+        "Characters:績": [
+          "績",
+          "jī",
+          "spin; achievements",
+          "17 strokes · 糸 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "jī": {
+          "summary": "(Guoyu/Taiwan reading) to twist fibres into thread; spinning; achievement or merit",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E7%B8%BE"
+            }
+          ]
+        }
+      },
+      "note": "The Guoyu section explicitly uses jī; the modern basic and CC-CEDICT entries use jì. Both regional conventions remain visible."
+    },
+    {
+      "glyph": "跡",
+      "recorded": {
+        "Characters:跡": [
+          "跡",
+          "jī",
+          "search, track, trace",
+          "13 strokes · 足 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "jī": {
+          "summary": "(Guoyu/Taiwan reading) footprint; trace; remains; to investigate or follow",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E8%B7%A1"
+            }
+          ]
+        }
+      },
+      "note": "The jī reading is explicit in the Guoyu section; CC-CEDICT separately supplies jì."
+    },
+    {
+      "glyph": "蹟",
+      "recorded": {
+        "Characters:蹟": [
+          "蹟",
+          "jī",
+          "trace, tracks; footprints",
+          "18 strokes · 足 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "jī": {
+          "summary": "(Guoyu/Taiwan reading) traces or remains left by earlier people, especially buildings and cultural objects",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E8%B9%9F"
+            }
+          ]
+        }
+      },
+      "note": "The exact 蹟 Guoyu entry independently records jī, so its regional reading is not copied from the related 跡 character."
+    },
+    {
+      "glyph": "綏",
+      "recorded": {
+        "Characters:綏": [
+          "綏",
+          "suī",
+          "soothe, appease, pacify; carriage harness",
+          "13 strokes · 糸 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "suī": {
+          "summary": "(Guoyu reading) a cord used when mounting a carriage; to pacify; to retreat; to restrain",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E7%B6%8F"
+            }
+          ]
+        }
+      },
+      "note": "Guoyu explicitly lists suī and suí as alternative readings. CC-CEDICT's separate suí headword retains its own glosses."
+    },
+    {
+      "glyph": "築",
+      "recorded": {
+        "Characters:築": [
+          "築",
+          "zhú",
+          "build, erect; building",
+          "16 strokes · 竹 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "zhú": {
+          "summary": "(Guoyu/Taiwan reading) to ram earth; to build; to stab; a residence; an earth-ramming pestle; surname Zhu",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E7%AF%89"
+            }
+          ]
+        }
+      },
+      "note": "The exact 築 Guoyu entry explicitly gives zhú; modern basic and CC-CEDICT use zhù. No musical-instrument sense is borrowed from 筑."
+    },
+    {
+      "glyph": "鐐",
+      "recorded": {
+        "Characters:鐐": [
+          "鐐",
+          "liáo",
+          "fetters",
+          "20 strokes · 金 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "liáo": {
+          "summary": "(Guoyu reading) fine silver; a perforated stove; fetters",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E9%90%90"
+            }
+          ]
+        }
+      },
+      "note": "Guoyu explicitly records liáo with liào as an alternate. These historical and regional senses remain separate from any guessed synonym."
+    },
+    {
+      "glyph": "鑰",
+      "recorded": {
+        "Characters:鑰": [
+          "鑰",
+          "yào",
+          "key; lock",
+          "25 strokes · 金 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "yào": {
+          "summary": "a key; a lock; figuratively, a crucial point or strategic border location",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E9%91%B0"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian's exact traditional entry gives yào in the body and yuè as a reading of the same headword. CC-CEDICT's yuè is added independently."
+    },
+    {
+      "glyph": "钥",
+      "recorded": {
+        "Characters:钥": [
+          "钥",
+          "yào",
+          "key; lock",
+          "9 strokes · 金 radical",
+          "Simplified"
+        ]
+      },
+      "readingsReviewed": {
+        "yào": {
+          "summary": "a key, especially in 钥匙 (yàoshi); a lock; a crucial or strategic point",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E9%92%A5"
+            }
+          ]
+        }
+      },
+      "note": "The exact simplified entry separately gives yào and yuè; no traditional-only pronunciation is inferred."
+    },
+    {
+      "glyph": "頦",
+      "recorded": {
+        "Characters:頦": [
+          "頦",
+          "hái",
+          "chin",
+          "15 strokes · 頁 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "hái": {
+          "summary": "(Guoyu reading) chin",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E9%A0%A6"
+            }
+          ]
+        }
+      },
+      "note": "The exact Guoyu headword has hái, ké (especially 頦兒) and kē. CC-CEDICT separately attests kē and ké."
+    },
+    {
+      "glyph": "餄",
+      "recorded": {
+        "Characters:餄": [
+          "餄",
+          "jiá",
+          "(餄餎) buckwheat noodles",
+          "14 strokes · 食 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "jiá": {
+          "summary": "(older catalogue reading) a cake or prepared grain food",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E9%A4%84"
+            }
+          ]
+        }
+      },
+      "note": "The older cake sense is retained with the imported jiá and the 康熙字典 entry (音夾). Modern hé is separately attested as a noodle-compound reading; no historical phonetic value is reconstructed."
+    },
+    {
+      "glyph": "矽",
+      "recorded": {
+        "Characters:矽": [
+          "矽",
+          "xì",
+          "(obsolete form of 硅)",
+          "8 strokes · 石 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "xì": {
+          "summary": "(Guoyu/Taiwan reading) silicon, chemical element Si, atomic number 14",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E7%9F%BD"
+            }
+          ]
+        }
+      },
+      "note": "The Guoyu entry explicitly reads xì; modern mainland and CC-CEDICT use xī. Both refer to silicon, with regional qualification."
+    },
+    {
+      "glyph": "幀",
+      "recorded": {
+        "Characters:幀": [
+          "幀",
+          "zhèng",
+          "picture, scroll; one of pair of",
+          "12 strokes · 巾 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "zhèng": {
+          "summary": "(Guoyu/Taiwan reading) measure word for photographs, paintings and calligraphy",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E5%B9%80"
+            }
+          ]
+        }
+      },
+      "note": "The Guoyu section explicitly gives zhèng for this measure word; CC-CEDICT separately gives zhēn."
+    },
+    {
+      "glyph": "郗",
+      "recorded": {
+        "Characters:郗": [
+          "郗",
+          "xī",
+          "surname",
+          "9 strokes · 邑 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "xī": {
+          "summary": "an ancient Zhou place in present-day Qinyang, Henan; surname Xi",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E9%83%97"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian's body separately lists xī for the place and surname and chī for a surname; CC-CEDICT's chī is added with its own scope."
+    },
+    {
+      "glyph": "貉",
+      "recorded": {
+        "Characters:貉": [
+          "貉",
+          "háo",
+          "badger; raccoon dog",
+          "13 strokes · 豸 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "háo": {
+          "summary": "raccoon dog, in the compounds 貉子 (háozi) and 貉絨 / 貉绒 (háoróng)",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E8%B2%89"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian explicitly scopes háo to these compounds. CC-CEDICT separately supplies hé and historical mò, without treating them as interchangeable in every use."
+    },
+    {
+      "glyph": "釩",
+      "recorded": {
+        "Characters:釩": [
+          "釩",
+          "fǎn",
+          "vanadium (element 23, V)",
+          "11 strokes · 金 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "fǎn": {
+          "summary": "(historical) to brush or sweep; an implement or vessel",
+          "references": [
+            {
+              "label": "Taiwan MOE Dictionary of Character Variants, B05279",
+              "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=73650"
+            }
+          ]
+        }
+      },
+      "note": "Taiwan MOE's Dictionary of Character Variants explicitly distinguishes historical fǎn from fán, vanadium. The imported chemical gloss is assigned to modern fán."
+    },
+    {
+      "glyph": "鈄",
+      "recorded": {
+        "Characters:鈄": [
+          "鈄",
+          "dǒu",
+          "a wine flagon",
+          "12 strokes · 金 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "dǒu": {
+          "summary": "a wine flagon",
+          "references": [
+            {
+              "label": "Shidian Guji, attributed Hanyu Da Cidian entry",
+              "url": "https://www.shidianguji.com/character/%E9%88%84"
+            },
+            {
+              "label": "Taiwan MOE Dictionary of Character Variants, C14859",
+              "url": "https://dict.variants.moe.edu.tw/dictView.jsp?educode=C14859"
+            }
+          ]
+        },
+        "tǒu": {
+          "summary": "surname Tou",
+          "references": [
+            {
+              "label": "Shidian Guji, attributed Hanyu Da Cidian entry",
+              "url": "https://www.shidianguji.com/character/%E9%88%84"
+            },
+            {
+              "label": "Taiwan MOE Dictionary of Character Variants, C14859",
+              "url": "https://dict.variants.moe.edu.tw/dictView.jsp?educode=C14859"
+            }
+          ]
+        },
+        "dòu": {
+          "summary": "(Taiwan MOE variant entry) a variant form of 𨪐",
+          "references": [
+            {
+              "label": "Shidian Guji, attributed Hanyu Da Cidian entry",
+              "url": "https://www.shidianguji.com/character/%E9%88%84"
+            },
+            {
+              "label": "Taiwan MOE Dictionary of Character Variants, C14859",
+              "url": "https://dict.variants.moe.edu.tw/dictView.jsp?educode=C14859"
+            }
+          ]
+        }
+      },
+      "note": "The imported dǒu flagon reading is retained with its exact dictionary entry. MOE explicitly lists tǒu as a surname and dòu as a variant-of entry; neither is inferred from a related form."
+    },
+    {
+      "glyph": "葚",
+      "recorded": {
+        "Characters:葚": [
+          "葚",
+          "rèn",
+          "mulberry fruit",
+          "12 strokes · 艸 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "rèn": {
+          "summary": "mulberry fruit; especially in 桑葚兒 / 桑葚儿 (sāngrènr)",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E8%91%9A"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian's detailed and Guoyu sections explicitly attest rèn; CC-CEDICT separately supplies shèn."
+    },
+    {
+      "glyph": "骀",
+      "recorded": {
+        "Characters:骀": [
+          "骀",
+          "dài",
+          "an old, tired horse, a jade; tired, exhausted",
+          "8 strokes · 馬 radical",
+          "Simplified"
+        ]
+      },
+      "readingsReviewed": {
+        "dài": {
+          "summary": "tired or sluggish; relaxed or unrestrained, especially in 骀荡",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E9%AA%80"
+            }
+          ]
+        }
+      },
+      "note": "The exact simplified detailed entry distinguishes dài from tái, a worn-out horse or mediocre person."
+    },
+    {
+      "glyph": "骠",
+      "recorded": {
+        "Characters:骠": [
+          "骠",
+          "biāo",
+          "charger, steed; swift, valiant",
+          "14 strokes · 馬 radical",
+          "Simplified"
+        ]
+      },
+      "readingsReviewed": {
+        "biāo": {
+          "summary": "used in 黄骠马 (huángbiāomǎ), a yellow horse with white markings",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E9%AA%A0"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian distinguishes the horse-colour reading biāo from swift or valiant piào. The original mixed gloss stays preserved."
+    },
+    {
+      "glyph": "郇",
+      "recorded": {
+        "Characters:郇": [
+          "郇",
+          "huán",
+          "an ancient feudal State in Shaanxi",
+          "8 strokes · 邑 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "huán": {
+          "summary": "surname Huan",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E9%83%87"
+            }
+          ]
+        }
+      },
+      "note": "The exact simplified entry assigns the Zhou state and another surname to xún. It independently attests huán as a surname; the state is in present-day Shanxi in the consulted source."
+    },
+    {
+      "glyph": "溱",
+      "recorded": {
+        "Characters:溱": [
+          "溱",
+          "qín",
+          "river in Henan",
+          "13 strokes · 水 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "qín": {
+          "summary": "used in 溱潼 (Qíntóng), a place name in Jiangsu",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E6%BA%B1"
+            }
+          ]
+        }
+      },
+      "note": "The 河南 river belongs to zhēn, not the Qíntóng reading qín. Both are explicitly distinguished in the exact source."
+    },
+    {
+      "glyph": "浍",
+      "recorded": {
+        "Characters:浍": [
+          "浍",
+          "huì",
+          "irrigation ditch, trench; river",
+          "9 strokes · 水 radical",
+          "Simplified"
+        ]
+      },
+      "readingsReviewed": {
+        "huì": {
+          "summary": "name of rivers in Shanxi and in Henan/Anhui; an ancient town in Shanxi",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E6%B5%8D"
+            }
+          ]
+        },
+        "huá": {
+          "summary": "(historical) rainwater gathering together",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E6%B5%8D"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian's exact simplified entry explicitly separates huì and historical huá; CC-CEDICT adds kuài for a field drainage channel."
+    },
+    {
+      "glyph": "柵",
+      "recorded": {
+        "Characters:柵": [
+          "柵",
+          "shān",
+          "fence; palisade; grid",
+          "9 strokes · 木 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "shān": {
+          "summary": "a grid in a thermionic valve (柵極); an optical diffraction grating (光柵)",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E6%9F%B5"
+            }
+          ]
+        }
+      },
+      "note": "The exact traditional entry distinguishes technical shān from zhà, a fence or palisade."
+    },
+    {
+      "glyph": "欹",
+      "recorded": {
+        "Characters:欹": [
+          "欹",
+          "qī",
+          "fierce dog; interjection of pleas; (Cant.) strange",
+          "12 strokes · 欠 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "qī": {
+          "summary": "tilted or leaning; same as 攲",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E6%AC%B9"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian's basic qī sense differs from the imported mixed fierce-dog/interjection/Cantonese text. The Guoyu yī headword separately supports its own admiration and leaning senses; no Cantonese usage is relabeled Mandarin."
+    },
+    {
+      "glyph": "摻",
+      "recorded": {
+        "Characters:摻": [
+          "摻",
+          "càn",
+          "a delicate hand; mix, blend, adulterate",
+          "14 strokes · 手 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "càn": {
+          "summary": "used in 漁陽摻撾, the name of a historical drum performance",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E6%91%BB"
+            }
+          ]
+        },
+        "shān": {
+          "summary": "used in 摻摻 (shānshān), slender or delicate hands (Guoyu reading)",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E6%91%BB"
+            }
+          ]
+        }
+      },
+      "note": "The exact Guoyu headword explicitly gives càn for the named drum performance, shān for the slender-hands compound, shǎn for holding, and chān for mixing. xiān in the page title alone is not used as a reviewed sense."
+    },
+    {
+      "glyph": "揲",
+      "recorded": {
+        "Characters:揲": [
+          "揲",
+          "dié",
+          "to sort out the stalks used in divination; to fold",
+          "12 strokes · 手 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "dié": {
+          "summary": "to fold; also used as 蹀, to tread or trot",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E6%8F%B2"
+            }
+          ]
+        },
+        "yè": {
+          "summary": "the extended front board of a winnowing basket; to hammer something thin",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E6%8F%B2"
+            }
+          ]
+        }
+      },
+      "note": "The exact basic entry explicitly separates folding at dié, yarrow-stalk counting at shé and the historical yè senses. The raw combined divination/folding description remains intact."
+    },
+    {
+      "glyph": "朮",
+      "recorded": {
+        "Characters:朮": [
+          "朮",
+          "shù",
+          "skill, art; method; trick, device",
+          "5 strokes · 木 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "shù": {
+          "summary": "a variant form of 術 (skill; art; method)",
+          "references": [
+            {
+              "label": "Chinese Text Project, exact 朮 dictionary entry",
+              "url": "https://ctext.org/dictionary.pl?char=%E6%9C%AE&if=gb&remap=gb"
+            },
+            {
+              "label": "Han Dian, exact 朮 basic entry",
+              "url": "https://zdic.net/hans/%E6%9C%AE"
+            }
+          ]
+        },
+        "shú": {
+          "summary": "same as 秫, glutinous grain",
+          "references": [
+            {
+              "label": "Chinese Text Project, exact 朮 dictionary entry",
+              "url": "https://ctext.org/dictionary.pl?char=%E6%9C%AE&if=gb&remap=gb"
+            },
+            {
+              "label": "Han Dian, exact 朮 basic entry",
+              "url": "https://zdic.net/hans/%E6%9C%AE"
+            }
+          ]
+        }
+      },
+      "note": "Chinese Text Project explicitly retains shù as a variant-of 術 entry; Han Dian separately gives shú for glutinous grain and zhú for the Atractylodes plant. The readings are exact source statements, not script-normalization inferences."
+    },
+    {
+      "glyph": "盡",
+      "recorded": {
+        "Characters:盡": [
+          "盡",
+          "jǐn",
+          "exhaust, use up; deplete",
+          "14 strokes · 皿 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "jǐn": {
+          "summary": "as much as possible; to allow or let; even if; always (historical or less common written use)",
+          "references": [
+            {
+              "label": "Shidian Guji, attributed Hanyu Da Cidian exact 盡 entry",
+              "url": "https://www.shidianguji.com/character/%E7%9B%A1"
+            }
+          ]
+        }
+      },
+      "note": "The exact traditional headword in the attributed Hanyu Da Cidian extract explicitly lists jǐn with these senses. Modern common traditional writing distinguishes 儘; the raw mixed all/exhaust definition remains preserved and jìn has its separately sourced senses."
+    },
+    {
+      "glyph": "唼",
+      "recorded": {
+        "Characters:唼": [
+          "唼",
+          "shà",
+          "speaking evil; gobbling sound made by ducks",
+          "11 strokes · 口 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "shà": {
+          "summary": "(of fish or waterbirds) to feed; to peck or bite; to sieve out unwanted matter; a small opening leaking air",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E5%94%BC"
+            }
+          ]
+        },
+        "zā": {
+          "summary": "(Guoyu reading) to eat",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E5%94%BC"
+            }
+          ]
+        },
+        "qiè": {
+          "summary": "used in 唼佞, malicious or slanderous talk",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E5%94%BC"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian's body explicitly lists shà, zā and qiè; CC-CEDICT separately attests shǎ. The added shǎ is a dictionary transcription, not a reconstruction from the classical quotations."
+    },
+    {
+      "glyph": "喼",
+      "recorded": {
+        "Characters:喼": [
+          "喼",
+          "jiē",
+          "(Cant.) used phonetically in English loan-words (e.g., cap, keep)",
+          "12 strokes · 口 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "jiē": {
+          "summary": "(dialect) a box or suitcase",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E5%96%BC"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian's exact basic entry explicitly gives jiē, box or suitcase. CC-CEDICT's separate jié is Cantonese-scoped; that label is retained rather than presented as unqualified Standard Mandarin."
+    },
+    {
+      "glyph": "喿",
+      "recorded": {
+        "Characters:喿": [
+          "喿",
+          "zào",
+          "chirping of birds",
+          "13 strokes · 口 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "zào": {
+          "summary": "same as 噪; noise or birds calling together",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E5%96%BF"
+            }
+          ]
+        },
+        "qiāo": {
+          "summary": "same as 鍫 / 鍬, a digging implement",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E5%96%BF"
+            }
+          ]
+        }
+      },
+      "note": "The exact basic entry separately gives zào and qiāo; CC-CEDICT separately attests sào. No family pronunciation is inferred from graphic shape."
+    },
+    {
+      "glyph": "嘜",
+      "recorded": {
+        "Characters:嘜": [
+          "嘜",
+          "mà",
+          "mark",
+          "14 strokes · 口 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "mà": {
+          "summary": "used in 嘜頭, a shipping or package mark; a transcription of English 'mark'",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E5%98%9C"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian explicitly gives mà for the shipping mark; CC-CEDICT's mài is retained as its own headword convention."
+    },
+    {
+      "glyph": "噱",
+      "recorded": {
+        "Characters:噱": [
+          "噱",
+          "xué",
+          "laugh heartily, laugh aloud",
+          "16 strokes · 口 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "xué": {
+          "summary": "laughter, especially dialectal uses such as 發噱 / 发噱 and 噱頭 / 噱头",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E5%99%B1"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian explicitly distinguishes xué from jué, loud laughter. The scope of the dialectal reading is retained."
+    },
+    {
+      "glyph": "奓",
+      "recorded": {
+        "Characters:奓": [
+          "奓",
+          "zhā",
+          "extravagant",
+          "9 strokes · 大 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "zhā": {
+          "summary": "(Guoyu reading) to open; also used in Hubei place names 奓山, 奓河 and 奓湖",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E5%A5%93"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian's body independently attests zhā with both the opening sense (Guoyu) and place names. CC-CEDICT separately supplies shē, chǐ and zhà; they are not inferred from the page title."
+    },
+    {
+      "glyph": "媠",
+      "recorded": {
+        "Characters:媠": [
+          "媠",
+          "tuǒ",
+          "beautiful",
+          "12 strokes · 女 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "tuǒ": {
+          "summary": "(Guoyu reading) beautiful; fine",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E5%AA%A0"
+            }
+          ]
+        }
+      },
+      "note": "The Guoyu section explicitly attests tuǒ for beauty. The basic and CC-CEDICT entries give tuó for beauty and duò for laziness, preserving this source disagreement."
+    },
+    {
+      "glyph": "敪",
+      "recorded": {
+        "Characters:敪": [
+          "敪",
+          "duō",
+          "to weigh; cut; come without being invited",
+          "12 strokes · 攴 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "duō": {
+          "summary": "(historical) the same character use as 敠",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E6%95%AA"
+            }
+          ]
+        },
+        "què": {
+          "summary": "(historical) the same character use as 敠",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E6%95%AA"
+            }
+          ]
+        }
+      },
+      "note": "The exact basic entry explicitly gives duō and què as historical equivalents of 敠. Guoyu and CC-CEDICT separately attest duó; no additional target readings are inherited."
+    },
+    {
+      "glyph": "枒",
+      "recorded": {
+        "Characters:枒": [
+          "枒",
+          "yā",
+          "the coconut tree; rim",
+          "8 strokes · 木 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "yā": {
+          "summary": "used in 杈枒, branches extending irregularly in different directions",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E6%9E%92"
+            }
+          ]
+        },
+        "yē": {
+          "summary": "same as 椰, coconut palm",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E6%9E%92"
+            }
+          ]
+        },
+        "yà": {
+          "summary": "used in the historical compound 𨔣枒",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E6%9E%92"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian's exact basic entry supplies yā, yē, yá and yà. yà is retained only with its explicitly named compound; no unseen compound definition is invented. CC-CEDICT separately attests yá."
+    },
+    {
+      "glyph": "儅",
+      "recorded": {
+        "Characters:儅": [
+          "儅",
+          "dàng",
+          "stop",
+          "15 strokes · 人 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "dàng": {
+          "summary": "used in 家儅 / 家当, household property or possessions",
+          "references": [
+            {
+              "label": "Shidian Guji, attributed Hanyu Da Cidian exact 儅 entry",
+              "url": "https://www.shidianguji.com/character/%E5%84%85"
+            }
+          ]
+        }
+      },
+      "note": "The attributed Hanyu Da Cidian exact entry records dàng in 家當. CC-CEDICT separately adds dāng; the source's stop or attendant senses are not assigned to dàng."
+    },
+    {
+      "glyph": "巆",
+      "recorded": {
+        "Characters:巆": [
+          "巆",
+          "róng",
+          "deep; lofty",
+          "19 strokes · 山 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "róng": {
+          "summary": "(Taiwan MOE variant entry) a variant form of 嶸",
+          "references": [
+            {
+              "label": "Taiwan MOE Dictionary of Character Variants, B00906",
+              "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=57422"
+            }
+          ]
+        },
+        "hóng": {
+          "summary": "(Taiwan MOE historical reading) same as 謍, a loud sound",
+          "references": [
+            {
+              "label": "Taiwan MOE Dictionary of Character Variants, B00906",
+              "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=57422"
+            }
+          ]
+        }
+      },
+      "note": "The exact MOE entry independently attests róng and hóng, and distinguishes yíng. CC-CEDICT separately records hōng and yíng. The hóng/hōng difference is retained with source scope; no historical sound is reconstructed."
+    },
+    {
+      "glyph": "荨",
+      "recorded": {
+        "Characters:荨": [
+          "荨",
+          "xún",
+          "nettle",
+          "9 strokes · 艸 radical",
+          "Simplified"
+        ]
+      },
+      "readingsReviewed": {
+        "xún": {
+          "summary": "used in 荨麻疹 (xúnmázhěn), hives or urticaria; also an alternate reading for nettle in CC-CEDICT",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E8%8D%A8"
+            }
+          ]
+        },
+        "qián": {
+          "summary": "nettle; the plant in 荨麻 (qiánmá), and its stem fibre",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E8%8D%A8"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian distinguishes hives at xún from nettles at qián. CC-CEDICT explicitly also allows xún for the nettle entry. The additional regional/dictionary scope is named rather than implying universal interchangeability."
+    },
+    {
+      "glyph": "蓿",
+      "recorded": {
+        "Characters:蓿": [
+          "蓿",
+          "xu",
+          "clover, lucerne",
+          "14 strokes · 艸 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "xu": {
+          "summary": "used in 苜蓿 (mùxu), alfalfa or lucerne; neutral compound reading",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E8%93%BF"
+            }
+          ]
+        },
+        "sù": {
+          "summary": "(Guoyu reading) used in 苜蓿, alfalfa or lucerne",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E8%93%BF"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian explicitly records the neutral xu in its basic/detailed entries and sù in Guoyu. CC-CEDICT separately supplies xù; these are source-specific transcriptions of a bound plant-name element."
+    },
+    {
+      "glyph": "闶",
+      "recorded": {
+        "Characters:闶": [
+          "闶",
+          "kàng",
+          "door",
+          "7 strokes · 門 radical",
+          "Simplified"
+        ]
+      },
+      "readingsReviewed": {
+        "kàng": {
+          "summary": "high or lofty, especially of a doorway",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E9%97%B6"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian distinguishes lofty kàng from kāng in the dialectal compound 闶阆. CC-CEDICT's separate headword supplies the additional kāng."
+    },
+    {
+      "glyph": "芨",
+      "recorded": {
+        "Characters:芨": [
+          "芨",
+          "jī",
+          "Chinese ground orchid",
+          "6 strokes · 艸 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "jī": {
+          "summary": "used in 白芨 (báijī), Chinese ground orchid, and 芨芨草, a grass name",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E8%8A%A8"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian's basic entry explicitly gives jī; Guoyu and CC-CEDICT use jí. Plant-name scopes are retained; this does not certify conflicting botanical descriptions in the dictionaries."
+    },
+    {
+      "glyph": "钭",
+      "recorded": {
+        "Characters:钭": [
+          "钭",
+          "dǒu",
+          "a wine flagon",
+          "9 strokes · 金 radical",
+          "Simplified"
+        ]
+      },
+      "readingsReviewed": {
+        "dǒu": {
+          "summary": "a wine flagon or ladle; surname Dou",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E9%92%AD"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian independently attests dǒu on the exact simplified glyph. CC-CEDICT adds tǒu as a surname; no dòu reading is copied from the traditional MOE variant entry."
+    },
+    {
+      "glyph": "锓",
+      "recorded": {
+        "Characters:锓": [
+          "锓",
+          "qǐn",
+          "carve",
+          "12 strokes · 金 radical",
+          "Simplified"
+        ]
+      },
+      "readingsReviewed": {
+        "qǐn": {
+          "summary": "to carve or engrave, especially printing blocks",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E9%94%93"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian attests qǐn for the exact simplified headword; CC-CEDICT's qín is retained as a separate dictionary convention."
+    },
+    {
+      "glyph": "蚵",
+      "recorded": {
+        "Characters:蚵": [
+          "蚵",
+          "hé",
+          "oyster",
+          "11 strokes · 虫 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "hé": {
+          "summary": "(older catalogue reading) used in 蚵蠪, a lizard name",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E8%9A%B5"
+            }
+          ]
+        },
+        "kē": {
+          "summary": "used in 屎蚵蜋, dung beetle",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E8%9A%B5"
+            }
+          ]
+        }
+      },
+      "note": "The imported hé is retained with the older 蚵蠪 lizard sense documented under 康熙字典 (音何). The exact Guoyu entry explicitly gives kē for dung beetles and é for oysters in Taiwan/Minnan usage. The oyster sense is assigned to é, not to the old lizard reading; no historical sound value is reconstructed."
+    },
+    {
+      "glyph": "嵴",
+      "recorded": {
+        "Characters:嵴": [
+          "嵴",
+          "jǐ",
+          "mountain ridge",
+          "13 strokes · 山 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "jǐ": {
+          "summary": "(Taiwan MOE dictionary reading) a mountain ridge",
+          "references": [
+            {
+              "label": "Taiwan MOE Dictionary of Character Variants, C02888",
+              "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=83684&la=0"
+            }
+          ]
+        }
+      },
+      "note": "The exact MOE headword retains jǐ, while CC-CEDICT supplies jí. Unicode proposals about changing kMandarin do not erase the separately attested regional reading."
+    },
+    {
+      "glyph": "锩",
+      "recorded": {
+        "Characters:锩": [
+          "锩",
+          "juǎn",
+          "to bend iron",
+          "13 strokes · 金 radical",
+          "Simplified"
+        ]
+      },
+      "readingsReviewed": {
+        "juǎn": {
+          "summary": "to bend or curl the edge of a blade",
+          "references": [
+            {
+              "label": "Shidian Guji, attributed Hanyu Da Cidian exact 锩 entry",
+              "url": "https://www.shidianguji.com/character/%E9%94%A9"
+            }
+          ]
+        }
+      },
+      "note": "The attributed Hanyu Da Cidian exact simplified entry gives juǎn; CC-CEDICT gives juàn. Both conventions retain their source attribution."
+    },
+    {
+      "glyph": "骱",
+      "recorded": {
+        "Characters:骱": [
+          "骱",
+          "jiè",
+          "skeletal joint",
+          "13 strokes · 骨 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "jiè": {
+          "summary": "(dialect) the joint where bones meet",
+          "references": [
+            {
+              "label": "Han Dian exact 骱 basic and detailed entry",
+              "url": "https://zdic.net/hant/%E9%AA%B1"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian explicitly gives jiè for the joint sense. CC-CEDICT separately supplies xiè; its sense remains attached to that headword convention."
+    },
+    {
+      "glyph": "銎",
+      "recorded": {
+        "Characters:銎": [
+          "銎",
+          "qióng",
+          "eyehole to hang an axe by",
+          "14 strokes · 金 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "qióng": {
+          "summary": "(Han Dian basic-entry reading) the socket in an axe head that receives its handle",
+          "references": [
+            {
+              "label": "Han Dian exact 銎 basic, detailed and Guoyu entries",
+              "url": "https://zdic.net/hant/%E9%8A%8E"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian's exact basic entry gives qióng, while its detailed and Guoyu entries and CC-CEDICT use qiōng. The handle-socket sense corrects the ambiguous imported description 'to hang an axe by'."
+    },
+    {
+      "glyph": "遢",
+      "recorded": {
+        "Characters:遢": [
+          "遢",
+          "ta",
+          "careless, negligent, slipshod",
+          "13 strokes · 辵 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "ta": {
+          "summary": "neutral reading in 邋遢 (lāta), sloppy or slovenly",
+          "references": [
+            {
+              "label": "Han Dian exact 遢 detailed and Guoyu entries",
+              "url": "https://zdic.net/hant/%E9%81%A2"
+            }
+          ]
+        },
+        "tà": {
+          "summary": "(Guoyu/basic-entry reading) used in 邋遢, sloppy or slovenly",
+          "references": [
+            {
+              "label": "Han Dian exact 遢 detailed and Guoyu entries",
+              "url": "https://zdic.net/hant/%E9%81%A2"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian explicitly supplies neutral ta in the detailed entry and tà in its basic/Guoyu entries. CC-CEDICT separately records tā. These are bound compound readings, not an independently usable adjective at every tone."
+    },
+    {
+      "glyph": "氇",
+      "recorded": {
+        "Characters:氇": [
+          "氇",
+          "lu",
+          "thick rough serge from Tibet",
+          "16 strokes · 毛 radical",
+          "Simplified"
+        ]
+      },
+      "readingsReviewed": {
+        "lu": {
+          "summary": "neutral reading in 氆氇 (pǔlu), a Tibetan woollen cloth",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E6%B0%87"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian's detailed exact simplified entry explicitly records neutral lu; its basic entry and CC-CEDICT give lǔ. No recording for a different tone is relabeled."
+    },
+    {
+      "glyph": "镡",
+      "recorded": {
+        "Characters:镡": [
+          "镡",
+          "chán",
+          "dagger; small sword",
+          "17 strokes · 金 radical",
+          "Simplified"
+        ]
+      },
+      "readingsReviewed": {
+        "chán": {
+          "summary": "surname Chan",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E9%95%A1"
+            }
+          ]
+        }
+      },
+      "note": "The exact simplified basic entry gives chán and tán as surnames and xín for the sword guard or small weapon. The imported weapon gloss is assigned to xín rather than chán."
+    },
+    {
+      "glyph": "綮",
+      "recorded": {
+        "Characters:綮": [
+          "綮",
+          "qìng",
+          "embroidered banner",
+          "14 strokes · 糸 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "qìng": {
+          "summary": "used in 肯綮 (kěnqìng), a junction of flesh and sinews; figuratively, the crux of a matter",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E7%B6%AE"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian distinguishes qìng, the anatomical or figurative crux, from qǐ, fine silk or the ceremonial halberd-cover/banner. The raw combined text remains preserved."
+    },
+    {
+      "glyph": "靦",
+      "recorded": {
+        "Characters:靦": [
+          "靦",
+          "tiǎn",
+          "timid, shy, bashful",
+          "16 strokes · 面 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "tiǎn": {
+          "summary": "the appearance of a face; ashamed; also brazen or shameless in historical uses",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E9%9D%A6"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian's basic and Guoyu entries distinguish tiǎn from miǎn in the shy/bashful compound 靦腆. The imported shy gloss belongs to the latter."
+    },
+    {
+      "glyph": "霅",
+      "recorded": {
+        "Characters:霅": [
+          "霅",
+          "zhà",
+          "thunder",
+          "15 strokes · 雨 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "zhà": {
+          "summary": "(Han Dian detailed-entry reading) lightning with thunder; thunderous cheering; glittering; also the Zha waterway or Huzhou name",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E9%9C%85"
+            }
+          ]
+        },
+        "shà": {
+          "summary": "(historical) scattered; a brief instant, also written 霎",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E9%9C%85"
+            }
+          ]
+        },
+        "sà": {
+          "summary": "(historical) rain or hail falling; the sound of rain",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E9%9C%85"
+            }
+          ]
+        },
+        "yì": {
+          "summary": "used in 霅霵, the sound of rain",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E9%9C%85"
+            }
+          ]
+        }
+      },
+      "note": "The basic and Guoyu entries give zhá, whereas the detailed entry explicitly uses zhà. Both source conventions remain scoped. The other three historical readings are explicit headword senses, not inferred from fanqie."
+    },
+    {
+      "glyph": "舡",
+      "recorded": {
+        "Characters:舡": [
+          "舡",
+          "chuán",
+          "boat, ship",
+          "9 strokes · 舟 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "chuán": {
+          "summary": "a boat or ship; also a surname",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E8%88%A1"
+            }
+          ]
+        },
+        "xiāng": {
+          "summary": "(Guoyu reading) a boat or ship",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E8%88%A1"
+            }
+          ]
+        }
+      },
+      "note": "The exact basic and detailed entry uses chuán and Guoyu explicitly gives xiāng. CC-CEDICT adds gāng as its own headword convention; no historical sound value is reconstructed."
+    },
+    {
+      "glyph": "轘",
+      "recorded": {
+        "Characters:轘": [
+          "轘",
+          "huán",
+          "tear asunder between chariots",
+          "20 strokes · 車 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "huán": {
+          "summary": "used in the place name 轘轅 / 轘辕 (Huányuán)",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E8%BD%98"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian explicitly gives huán under the compound heading 轘轅; the execution-by-chariots sense belongs to huàn. The place-name meaning is not expanded beyond the consulted evidence."
+    },
+    {
+      "glyph": "鉄",
+      "recorded": {
+        "Characters:鉄": [
+          "鉄",
+          "zhí",
+          "iron; strong, solid, firm",
+          "13 strokes · 金 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "zhí": {
+          "summary": "(historical) same as 紩: a cord; to stitch or sew",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E9%89%84"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian's exact basic entry explicitly separates zhí (cord or sewing) from tiě (iron, same as 鐵). CC-CEDICT independently also gives zhì with its own variant description. No ordinary lexical identity is inferred from the Japanese shinjitai usage."
+    },
+    {
+      "glyph": "謦",
+      "recorded": {
+        "Characters:謦": [
+          "謦",
+          "qìng",
+          "to speak softly",
+          "18 strokes · 言 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "qìng": {
+          "summary": "(Guoyu reading) used in 謦欬",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E8%AC%A6"
+            }
+          ]
+        },
+        "qǐng": {
+          "summary": "used in 謦欬 (qǐngkài), to cough lightly; also conversation or laughter",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E8%AC%A6"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian explicitly records qìng in Guoyu and qǐng in basic/detailed entries; CC-CEDICT separately supplies qì. Their sense and source scopes are retained."
+    },
+    {
+      "glyph": "鯡",
+      "recorded": {
+        "Characters:鯡": [
+          "鯡",
+          "fèi",
+          "herring",
+          "19 strokes · 魚 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "fèi": {
+          "summary": "(Guoyu/Taiwan reading) herring",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E9%AF%A1"
+            }
+          ]
+        }
+      },
+      "note": "The exact traditional Guoyu entry independently gives fèi, while the modern basic and CC-CEDICT entries give fēi."
+    },
+    {
+      "glyph": "筊",
+      "recorded": {
+        "Characters:筊": [
+          "筊",
+          "xiáo",
+          "bamboo rope or cable",
+          "12 strokes · 竹 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "xiáo": {
+          "summary": "(older catalogue reading) a rope made from bamboo strips",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E7%AD%8A"
+            }
+          ]
+        }
+      },
+      "note": "The original xiáo is retained with the bamboo-rope sense in the older dictionary entry (音爻); modern Han Dian explicitly gives jiǎo for the rope or small flute and jiào for divination blocks. These additional readings are exact source statements; no historical phonetic reconstruction is claimed."
+    },
+    {
+      "glyph": "沩",
+      "recorded": {
+        "Characters:沩": [
+          "沩",
+          "wéi",
+          "name of a river in Hunan",
+          "7 strokes · 水 radical",
+          "Simplified"
+        ]
+      },
+      "readingsReviewed": {
+        "wéi": {
+          "summary": "used in 沩水, a river in Hunan",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E6%B2%A9"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian independently verifies wéi on the exact simplified glyph. CC-CEDICT separately supplies guī with its own variant entry; it does not authorize applying all readings of the related traditional glyph."
+    },
+    {
+      "glyph": "鮨",
+      "recorded": {
+        "Characters:鮨": [
+          "鮨",
+          "yì",
+          "seasoned rice mixed with fish or vegetables",
+          "17 strokes · 魚 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "yì": {
+          "summary": "a fish name, especially a sea bass or grouper-like fish; in ancient texts, a giant-salamander-like animal",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E9%AE%A8"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian's yì headword is a fish or ancient animal name, not the Japanese sushi gloss imported in the combined row. The separately attested qí retains its own fish-preserve sense; Japanese usage is qualified where recorded."
+    },
+    {
+      "glyph": "鰟",
+      "recorded": {
+        "Characters:鰟": [
+          "鰟",
+          "fáng",
+          "several species of small carp",
+          "21 strokes · 魚 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "fáng": {
+          "summary": "(older catalogue reading) a variant form of 魴, a fish name",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E9%B0%9F"
+            }
+          ]
+        }
+      },
+      "note": "The older 魴-equivalent sense is documented under 康熙字典 (音房) and retained with the original fáng. Modern páng is independently attested by CC-CEDICT; no historical sound reconstruction or modern species equivalence is inferred."
+    },
+    {
+      "glyph": "鯽",
+      "recorded": {
+        "Characters:鯽": [
+          "鯽",
+          "zéi",
+          "Carassius auratus, crucian carp",
+          "18 strokes · 魚 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "zéi": {
+          "summary": "(historical) the same use as 鰂: cuttlefish",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E9%AF%BD"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian explicitly distinguishes historical zéi, cuttlefish, from jì, crucian carp. The original carp gloss is correctly attached to jì."
+    },
+    {
+      "glyph": "齜",
+      "recorded": {
+        "Characters:齜": [
+          "齜",
+          "chái",
+          "to show the teeth; crooked teeth",
+          "21 strokes · 齒 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "chái": {
+          "summary": "(historical/basic-entry reading) to grind the teeth together; uneven teeth",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E9%BD%9C"
+            }
+          ]
+        }
+      },
+      "note": "The exact traditional basic entry explicitly gives chái for tooth grinding, while zī covers baring the teeth (and also grinding in Guoyu). The meanings retain their source scopes."
+    },
+    {
+      "glyph": "㐌",
+      "recorded": {
+        "Characters:㐌": [
+          "㐌",
+          "yí",
+          "a tribe of savages in South China",
+          "5 strokes · 乙 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "yí": {
+          "summary": "name of an ancient southern or southwestern ethnic group, described as a branch of the Baiyue",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E3%90%8C"
+            }
+          ]
+        }
+      },
+      "note": "The exact Han Dian entry verifies yí and its historical ethnic-name scope. The pejorative wording in the original import is preserved raw, not repeated as a modern description. CC-CEDICT's tā is separately sourced and scoped."
+    },
+    {
+      "glyph": "㔾",
+      "recorded": {
+        "Characters:㔾": [
+          "㔾",
+          "xiān",
+          "(same as 筄) last name; Kangxi radical 26; a joint, a seal, (ancient form of 節)",
+          "3 strokes · 卩 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "xiān": {
+          "summary": "surname Xian",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E3%94%BE"
+            }
+          ]
+        },
+        "fàn": {
+          "summary": "(Han Dian historical entry) same as 节",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E3%94%BE"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian's exact basic entry explicitly distinguishes surname xiān and historical fàn. CC-CEDICT separately supplies jié. These lexical records do not change the independently recorded component or radical-family identity."
+    },
+    {
+      "glyph": "䍃",
+      "recorded": {
+        "Characters:䍃": [
+          "䍃",
+          "yóu",
+          "a vase, a pitcher, earthenware",
+          "10 strokes · 缶 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "yóu": {
+          "summary": "an earthenware jar, vase or bottle",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E4%8D%83"
+            }
+          ]
+        }
+      },
+      "note": "The exact Han Dian entry independently verifies yóu. It describes yáo as a phonetic-component reading; the separately added yáo headword and its lexical gloss come from CC-CEDICT, not from inference about components."
+    },
+    {
+      "glyph": "乑",
+      "recorded": {
+        "Characters:乑": [
+          "乑",
+          "yín",
+          "stand side by side",
+          "6 strokes · 丿 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "yín": {
+          "summary": "people standing together or side by side",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E4%B9%91"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian explicitly gives yín for people standing together. CC-CEDICT's zhòng is a separately attributed old-variant entry; the disagreement about conflating 乑 and 㐺 in historical dictionaries is not resolved by this augmentation."
+    },
+    {
+      "glyph": "稙",
+      "recorded": {
+        "Characters:稙": [
+          "稙",
+          "zhī",
+          "grain ready for grinding",
+          "13 strokes · 禾 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "zhī": {
+          "summary": "(Han Dian basic/detailed reading) a crop planted or ripening early",
+          "references": [
+            {
+              "label": "Han Dian exact 稙 basic, detailed and Guoyu entries",
+              "url": "https://zdic.net/hant/%E7%A8%99"
+            }
+          ]
+        }
+      },
+      "note": "The exact basic/detailed entry gives zhī while Guoyu and CC-CEDICT use zhí. The imported 'ready for grinding' gloss remains raw; the displayed early-planting sense follows the checked dictionary."
+    },
+    {
+      "glyph": "肙",
+      "recorded": {
+        "Characters:肙": [
+          "肙",
+          "yuàn",
+          "a small worm; to twist; to surround; empty",
+          "7 strokes · 肉 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "yuàn": {
+          "summary": "(older catalogue reading) to bend or curve",
+          "references": [
+            {
+              "label": "Han Dian exact 肙 basic and older dictionary sections",
+              "url": "https://zdic.net/hant/%E8%82%99"
+            }
+          ]
+        }
+      },
+      "note": "The original yuàn is retained with the bending sense documented under the older dictionary entry (音睊). Modern Han Dian and CC-CEDICT explicitly attest yuān for a small worm or emptiness. This preserves a historical catalogue reading, not a reconstruction of its historical sound."
+    },
+    {
+      "glyph": "彟",
+      "recorded": {
+        "Characters:彟": [
+          "彟",
+          "yuē",
+          "scale, standard",
+          "19 strokes · 彐 radical",
+          "Simplified"
+        ]
+      },
+      "readingsReviewed": {
+        "yuē": {
+          "summary": "a standard or measure; to weigh with a balance",
+          "references": [
+            {
+              "label": "Hanyu Guoxue exact 彟 entry",
+              "url": "https://www.hanyuguoxue.com/zidian/zi-24415"
+            }
+          ]
+        }
+      },
+      "note": "Hanyu Guoxue's exact simplified headword explicitly gives yuē with these senses and huò as the simplified form of 彠. CC-CEDICT independently supplies huò. The source's colloquial yāo is explicitly said to be written 约, so it is not added as a new 彟 reading."
+    },
+    {
+      "glyph": "戠",
+      "recorded": {
+        "Characters:戠": [
+          "戠",
+          "zhī",
+          "a sword; potter's clay; to gather",
+          "12 strokes · 戈 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "zhī": {
+          "summary": "(retained Unihan dictionary reading) a sword; potter's clay; to gather",
+          "references": [
+            {
+              "label": "Kemdict, explicitly attributed Unihan exact 戠 entry",
+              "url": "https://kemdict.com/word/%E6%88%A0"
+            }
+          ]
+        }
+      },
+      "note": "Kemdict's explicitly attributed Unihan entry preserves zhī and the imported definition. CC-CEDICT independently supplies zhí as an old variant entry. The retained Unihan wording is identified as such, not independently certified or inferred from the character's shape."
+    },
+    {
+      "glyph": "擼",
+      "recorded": {
+        "Characters:擼": [
+          "擼",
+          "lǔ",
+          "to reprimand; to fire an employee",
+          "18 strokes · 手 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "lǔ": {
+          "summary": "(older dictionary reading) to move",
+          "references": [
+            {
+              "label": "Chinese Text Project exact 擼 entry and older dictionary text",
+              "url": "https://ctext.org/dictionary.pl?char=%E6%93%BC&if=gb"
+            }
+          ]
+        }
+      },
+      "note": "Chinese Text Project explicitly retains lǔ with the older dictionary's motion sense; modern lū in CC-CEDICT has the sliding-hand, firing and reprimanding senses. The original reprimand/fire gloss stays raw and is attached to the modern lū reading."
+    },
+    {
+      "glyph": "歺",
+      "recorded": {
+        "Characters:歺": [
+          "歺",
+          "è",
+          "vicious, depraved, bad",
+          "5 strokes · 歹 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "è": {
+          "summary": "(historical) the same character use as 歹",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E6%AD%BA"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian independently attests è on this exact glyph. CC-CEDICT separately supplies dǎi and cān with their own variant descriptions. No additional target readings, family identity or all-purpose meanings are inherited."
+    },
+    {
+      "glyph": "湞",
+      "recorded": {
+        "Characters:湞": [
+          "湞",
+          "chēng",
+          "river in Guangdong province",
+          "12 strokes · 水 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "chēng": {
+          "summary": "(older catalogue reading) an appearance of water",
+          "references": [
+            {
+              "label": "Shidian Guji, exact 湞 readings and older dictionary sections",
+              "url": "https://www.shidianguji.com/character/%E6%B9%9E"
+            }
+          ]
+        }
+      },
+      "note": "The retained chēng is documented alongside zhēn in the attributed dictionary metadata; the older dictionary describes the chēng-associated water appearance separately (音瞠). Modern zhēn names the Guangdong river. No historical sound reconstruction is claimed."
+    },
+    {
+      "glyph": "炏",
+      "recorded": {
+        "Characters:炏": [
+          "炏",
+          "kài",
+          "grass",
+          "8 strokes · 火 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "kài": {
+          "summary": "(historical) the same use as 烗; blazing fire",
+          "references": [
+            {
+              "label": "Shidian Guji, attributed Hanyu Da Cidian exact 炏 entry",
+              "url": "https://www.shidianguji.com/zh/character/%E7%82%8F"
+            }
+          ]
+        }
+      },
+      "note": "The attributed Hanyu Da Cidian exact headword explicitly gives kài as the same as 烗, and yán as the same as 炎. The imported grass gloss is retained raw, not assigned to a fire sense."
+    },
+    {
+      "glyph": "痾",
+      "recorded": {
+        "Characters:痾": [
+          "痾",
+          "ē",
+          "chronic illness; dysentery",
+          "12 strokes · 疒 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "ē": {
+          "summary": "(Guoyu reading) illness; an old grievance or feud; also, in the basic entry, to defecate (same as 屙)",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E7%97%BE"
+            }
+          ]
+        }
+      },
+      "note": "The exact basic and Guoyu entries independently verify ē with their separately described senses. CC-CEDICT adds kē; this preserves the regional/dictionary overlap rather than forcing a false single-sense distinction."
+    },
+    {
+      "glyph": "繰",
+      "recorded": {
+        "Characters:繰": [
+          "繰",
+          "zǎo",
+          "to reel silk from cocoons",
+          "19 strokes · 糸 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "zǎo": {
+          "summary": "a patterned or richly coloured silk fabric",
+          "references": [
+            {
+              "label": "Han Dian exact 繰 Guoyu entry",
+              "url": "https://zdic.net/hant/%E7%B9%B0"
+            }
+          ]
+        }
+      },
+      "note": "The exact Guoyu headword gives zǎo for silk fabric and sāo for reeling silk. CC-CEDICT separately supplies qiāo and sāo; the imported silk-reeling gloss is not left under zǎo."
+    },
+    {
+      "glyph": "罓",
+      "recorded": {
+        "Characters:罓": [
+          "罓",
+          "gāng",
+          "net, network",
+          "4 strokes · 网 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "gāng": {
+          "summary": "(recorded component-name reading) net",
+          "references": [
+            {
+              "label": "Taiwan CNS11643, exact U+7F53 readings",
+              "url": "https://www.cns11643.gov.tw/wordView.jsp?ID=937013"
+            },
+            {
+              "label": "Han Dian exact 罓 component-form description",
+              "url": "https://zdic.net/hans/%E7%BD%93"
+            }
+          ]
+        }
+      },
+      "note": "CNS11643 independently records gāng for this exact form. Its component name remains distinct from CC-CEDICT's lexical wǎng variant entry. CNS also lists gǎng but supplies no corresponding meaning; that reading is retained as a source lead, not assigned an invented sense."
+    },
+    {
+      "glyph": "蘵",
+      "recorded": {
+        "Characters:蘵": [
+          "蘵",
+          "zhī",
+          "Physalis angulata",
+          "21 strokes · 艸 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "zhī": {
+          "summary": "an herb described in old books as having small white flowers with yellow centres",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E8%98%B5"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian's exact basic entry explicitly gives zhī with this plant description. CC-CEDICT independently supplies zhí. The augmentation does not independently certify a modern botanical identification."
+    },
+    {
+      "glyph": "蛵",
+      "recorded": {
+        "Characters:蛵": [
+          "蛵",
+          "xīng",
+          "dragonfly",
+          "13 strokes · 虫 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "xīng": {
+          "summary": "(Chinese Text Project reading) a dragonfly, in the historical compound 虰蛵",
+          "references": [
+            {
+              "label": "Chinese Text Project exact 蛵 entry",
+              "url": "https://ctext.org/dictionary.pl?char=%E8%9B%B5&if=en&remap=gb"
+            }
+          ]
+        }
+      },
+      "note": "Chinese Text Project explicitly records xīng and the older dragonfly gloss, while CC-CEDICT independently supplies xíng for the compound. The historical commentary's disagreement about identifying the insect remains unreviewed."
+    },
+    {
+      "glyph": "袮",
+      "recorded": {
+        "Characters:袮": [
+          "袮",
+          "mí",
+          "(same as 你) deity",
+          "10 strokes · 衣 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "mí": {
+          "summary": "Chinese dictionary transcription of a Japanese character used in place names",
+          "references": [
+            {
+              "label": "Shidian Guji, attributed Hanyu Da Cidian exact 袮 entry",
+              "url": "https://www.shidianguji.com/character/%E8%A2%AE"
+            }
+          ]
+        }
+      },
+      "note": "The attributed Hanyu Da Cidian exact headword records mí for Japanese place-name usage. CC-CEDICT separately records nǐ and neutral mi as variant entries; these do not turn a Mandarin transcription into a claim about Japanese pronunciation. The imported deity/你 mixture stays preserved raw."
+    },
+    {
+      "glyph": "裇",
+      "recorded": {
+        "Characters:裇": [
+          "裇",
+          "xū",
+          "(Cant.) a shirt (Engl. loanword)",
+          "12 strokes · 衣 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "xū": {
+          "summary": "used in T裇, T-shirt; a Chinese dictionary transcription of a Cantonese English loanword",
+          "references": [
+            {
+              "label": "Chinese Text Project exact 裇 entry",
+              "url": "https://ctext.org/dictionary.pl?char=%E8%A3%87&if=gb&remap=gb"
+            }
+          ]
+        }
+      },
+      "note": "Chinese Text Project explicitly records xū with the shirt loanword. CC-CEDICT separately supplies xù; both retain their Cantonese/loanword scope instead of being presented as ordinary standalone Standard Mandarin words."
+    },
+    {
+      "glyph": "豦",
+      "recorded": {
+        "Characters:豦": [
+          "豦",
+          "jù",
+          "a wild boar; to fight",
+          "13 strokes · 豕 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "jù": {
+          "summary": "animals grappling without letting go; a large pig; a tiger rising on two legs; an ancient monkey-like animal name",
+          "references": [
+            {
+              "label": "Han Dian exact 豦 basic entry",
+              "url": "https://zdic.net/hant/%E8%B1%A6"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian's exact basic entry explicitly assigns these historical senses to jù. CC-CEDICT separately supplies qú with its own headword gloss; no reconstructed historical sound or modern zoological identification is asserted."
+    },
+    {
+      "glyph": "賏",
+      "recorded": {
+        "Characters:賏": [
+          "賏",
+          "yīng",
+          "pearls or shells strung together",
+          "14 strokes · 貝 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "yīng": {
+          "summary": "an ornament worn around the neck, such as a string of shells",
+          "references": [
+            {
+              "label": "Han Dian exact 賏 basic entry",
+              "url": "https://zdic.net/hant/%E8%B3%8F"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian's exact headword independently verifies yīng for a neck ornament. CC-CEDICT separately records yìng; the source difference remains visible."
+    },
+    {
+      "glyph": "酏",
+      "recorded": {
+        "Characters:酏": [
+          "酏",
+          "yǐ",
+          "millet wine",
+          "10 strokes · 酉 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "yǐ": {
+          "summary": "millet or sweet rice wine; thin gruel; an elixir preparation",
+          "references": [
+            {
+              "label": "Han Dian exact 酏 basic, detailed and Guoyu entries",
+              "url": "https://zdic.net/hant/%E9%85%8F"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian explicitly gives yǐ in its basic/detailed entries and yí for thin gruel in Guoyu. CC-CEDICT's yí is separately sourced and scoped."
+    },
+    {
+      "glyph": "閡",
+      "recorded": {
+        "Characters:閡": [
+          "閡",
+          "ài",
+          "blocked or separated; to prevent",
+          "14 strokes · 門 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "ài": {
+          "summary": "to close a door from outside",
+          "references": [
+            {
+              "label": "Taiwan MOE Dictionary of Character Variants, A04381",
+              "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=48034&la=0"
+            }
+          ]
+        },
+        "gāi": {
+          "summary": "(historical) a layer or tier, equivalent to 陔",
+          "references": [
+            {
+              "label": "Taiwan MOE Dictionary of Character Variants, A04381",
+              "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=48034&la=0"
+            }
+          ]
+        }
+      },
+      "note": "Taiwan MOE's exact headword separates ài, external closing, hé, obstruction or limits, and historical gāi, a layer. No reading is inferred from the variant target."
+    },
+    {
+      "glyph": "陏",
+      "recorded": {
+        "Characters:陏": [
+          "陏",
+          "duò",
+          "to accompany, to follow; to listen to; to submit to",
+          "8 strokes · 阜 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "duò": {
+          "summary": "the fruit of a gourd or melon plant",
+          "references": [
+            {
+              "label": "Han Dian exact 陏 basic entry",
+              "url": "https://zdic.net/hant/%E9%99%8F"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian's exact basic entry explicitly gives duò for the fruit. The imported accompany/follow meanings are not retained under that reading; CC-CEDICT independently supplies suí as a variant entry."
+    },
+    {
+      "glyph": "齵",
+      "recorded": {
+        "Characters:齵": [
+          "齵",
+          "óu",
+          "uneven (teeth)",
+          "24 strokes · 齒 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "óu": {
+          "summary": "(Guoyu alternative reading) uneven teeth; uneven or irregular more generally",
+          "references": [
+            {
+              "label": "Han Dian exact 齵 Guoyu entry",
+              "url": "https://zdic.net/hant/%E9%BD%B5"
+            }
+          ]
+        }
+      },
+      "note": "The exact Guoyu headword independently identifies óu as an alternative to yú. CC-CEDICT separately attests yú; no modern sense is inferred from the character shape."
+    },
+    {
+      "glyph": "儿",
+      "recorded": {
+        "Characters:儿": [
+          "儿",
+          "ér",
+          "son, child; Kangxi radical 10",
+          "2 strokes · 儿 radical",
+          "Simplified"
+        ]
+      },
+      "readingsReviewed": {
+        "ér": {
+          "summary": "son; child; a child's self-reference to a parent",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E5%84%BF"
+            }
+          ]
+        },
+        "rén": {
+          "summary": "(historical/component use) a person; same as 人; Kangxi radical 10",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E5%84%BF"
+            }
+          ]
+        },
+        "r": {
+          "summary": "non-syllabic retroflex suffix (erhua), joined to the preceding syllable; often marks a diminutive or changes a word's form or meaning; no independent tone",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E5%84%BF"
+            }
+          ]
+        }
+      },
+      "note": "The exact simplified form has historical/component rén in Han Dian and lexical ér in modern use. CC-CEDICT's r5 is an annotation for the non-syllabic suffix, displayed as r without inventing a fifth-tone syllable. No standalone recording or browser-TTS pronunciation is promised for the suffix."
+    },
+    {
+      "glyph": "兒",
+      "recorded": {
+        "Characters:兒": [
+          "兒",
+          "ér",
+          "son, child, oneself; final part",
+          "8 strokes · 儿 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "ér": {
+          "summary": "son; child; a child's self-reference to a parent",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E5%85%92"
+            }
+          ]
+        },
+        "ní": {
+          "summary": "(historical) new small teeth in old age; weak or small; the ancient Ni state; surname Ni",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E5%85%92"
+            }
+          ]
+        },
+        "r": {
+          "summary": "non-syllabic retroflex suffix (erhua), joined to the preceding syllable; often marks a diminutive or changes a word's form or meaning; no independent tone",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu dictionary sections",
+              "url": "https://zdic.net/hans/%E5%85%92"
+            }
+          ]
+        }
+      },
+      "note": "Han Dian's exact traditional entry explicitly gives ní for these historical meanings; it is not copied onto simplified 儿. CC-CEDICT's r5 is the non-syllabic suffix, displayed as r without inventing a standalone neutral-tone syllable. Exact ér and ní recordings remain independent."
+    },
+    {
+      "glyph": "俉",
+      "recorded": {
+        "Characters:俉": [
+          "俉",
+          "wǔ",
+          "scary; to frighten",
+          "9 strokes · 人 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "wǔ": {
+          "summary": "(Wiktionary reading) you",
+          "references": [
+            {
+              "label": "Taiwan MOE Dictionary of Character Variants, B00075",
+              "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=54194"
+            },
+            {
+              "label": "Wiktionary exact 俉 entry, revision 96186454",
+              "url": "https://en.wiktionary.org/w/index.php?title=%E4%BF%89&oldid=96186454"
+            },
+            {
+              "label": "CC-CEDICT exact 俉 headword",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E4%BF%89"
+            }
+          ]
+        },
+        "wù": {
+          "summary": "(Taiwan MOE historical reading) to meet or encounter",
+          "references": [
+            {
+              "label": "Taiwan MOE Dictionary of Character Variants, B00075",
+              "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=54194"
+            },
+            {
+              "label": "Wiktionary exact 俉 entry, revision 96186454",
+              "url": "https://en.wiktionary.org/w/index.php?title=%E4%BF%89&oldid=96186454"
+            },
+            {
+              "label": "CC-CEDICT exact 俉 headword",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E4%BF%89"
+            }
+          ]
+        },
+        "wú": {
+          "summary": "(Taiwan MOE dialectal use) you; also used in 逢俉 (féngwú), an encounter or fright",
+          "references": [
+            {
+              "label": "Taiwan MOE Dictionary of Character Variants, B00075",
+              "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=54194"
+            },
+            {
+              "label": "Wiktionary exact 俉 entry, revision 96186454",
+              "url": "https://en.wiktionary.org/w/index.php?title=%E4%BF%89&oldid=96186454"
+            },
+            {
+              "label": "CC-CEDICT exact 俉 headword",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E4%BF%89"
+            }
+          ]
+        }
+      },
+      "note": "The exact MOE headword distinguishes dialectal wú (you) from historical wù (to meet). Wiktionary independently labels the pronoun wǔ. CC-CEDICT records wú in 逢俉. These source disagreements are retained; the original fright gloss is not treated as universal for all three tones."
+    },
+    {
+      "glyph": "跶",
+      "recorded": {
+        "Characters:跶": [
+          "跶",
+          "da",
+          "stumble, slip",
+          "13 strokes · 足 radical",
+          "Simplified"
+        ]
+      },
+      "readingsReviewed": {
+        "da": {
+          "summary": "neutral bound reading in 遛跶 and 跳跶",
+          "references": [
+            {
+              "label": "Unicode L2/22-008, exact U+8DF6 proposal (dá to da)",
+              "url": "https://www.unicode.org/L2/L2022/22008-unihan-chg.pdf"
+            },
+            {
+              "label": "Han Dian exact 跶 basic entry",
+              "url": "https://zdic.net/hant/%E8%B7%B6"
+            }
+          ]
+        },
+        "dá": {
+          "summary": "(Han Dian basic-entry reading) used in 遛跶 and 跳跶",
+          "references": [
+            {
+              "label": "Unicode L2/22-008, exact U+8DF6 proposal (dá to da)",
+              "url": "https://www.unicode.org/L2/L2022/22008-unihan-chg.pdf"
+            },
+            {
+              "label": "Han Dian exact 跶 basic entry",
+              "url": "https://zdic.net/hant/%E8%B7%B6"
+            }
+          ]
+        }
+      },
+      "note": "The original neutral da is explicitly retained in Unicode's kMandarin-change proposal, following kTGHZ2013. Han Dian independently records dá for these compounds; CC-CEDICT separately supplies dā. New readings are exact source statements, not inferred by splitting a word pronunciation."
+    },
+    {
+      "glyph": "躂",
+      "recorded": {
+        "Characters:躂": [
+          "躂",
+          "dá",
+          "stumble, slip",
+          "19 strokes · 足 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "dá": {
+          "summary": "stumble, slip",
+          "references": [
+            {
+              "label": "Taiwan MOE Revised Dictionary, exact 躂 entry",
+              "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=1904&la=1&powerMode=0"
+            }
+          ]
+        },
+        "tà": {
+          "summary": "(Taiwan MOE reading) to lose one's footing and fall; to tread",
+          "references": [
+            {
+              "label": "Taiwan MOE Revised Dictionary, exact 躂 entry",
+              "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=1904&la=1&powerMode=0"
+            }
+          ]
+        }
+      },
+      "note": "The original dá and its imported stumble/slip wording are retained unchanged, not independently reverified as a reading-specific dictionary sense. Taiwan MOE explicitly verifies tà; CC-CEDICT independently adds dā. Retaining the source row is not a new linguistic approval of its old binding."
+    },
+    {
+      "glyph": "鶻",
+      "recorded": {
+        "Characters:鶻": [
+          "鶻",
+          "gú",
+          "a kind of pigeon; falcon",
+          "20 strokes · 鳥 radical",
+          "Traditional"
+        ]
+      },
+      "readingsReviewed": {
+        "gú": {
+          "summary": "a kind of pigeon; falcon",
+          "references": [
+            {
+              "label": "Han Dian exact 鶻 basic and Guoyu entries",
+              "url": "https://zdic.net/hant/%E9%B6%BB"
+            }
+          ]
+        }
+      },
+      "note": "The original gú and imported combined bird gloss are retained unchanged, not independently reverified as a sense-specific modern reading. CC-CEDICT independently adds gǔ in 鶻鵃 and hú for falcon/migratory bird. Han Dian confirms those latter scopes. Retention does not certify the old gú-to-both-senses binding."
+    }
+  ]
+}

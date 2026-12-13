@@ -28,15 +28,16 @@ const offered = (name: string, reading: string): (Extract<AudioCandidate, { kind
   audioCandidates(store.characterAudioRequest(name, reading)).map(c => (c.kind === 'tts' ? 'tts' : c.tier));
 
 describe('Stroke readings that share a radical recording', () => {
-  it('speaks 撇 with the clip recorded for the radical 丿, credited to that radical', () => {
+  it('retains the 丿 piě fallback credit while preferring 撇’s newly sourced exact-reading binding', () => {
     const { data } = hydrateShipped();
     const id = data.readingAudio['丿']?.['piě'];
     const expected = id ? data.audio[id] : undefined;
     if (!expected) throw new Error('the shipped data no longer records a clip for the radical 丿 (piě)');
     const recording = store.characterRecording('撇', 'piě');
     expect(recording?.url).toBe(expected.url);
-    expect(recording?.via).toBe('radical 丿');
-    expect(offered('撇', 'piě')[0]).toBe('radical-reading');
+    expect(store.strokeReadingAudio('撇', 'piě')[0]?.via).toBe('radical 丿');
+    expect(offered('撇', 'piě')[0]).toBe('character-reading');
+    expect(offered('撇', 'piě')).toContain('radical-reading');
   });
 
   it('never borrows a different tone or a reading no radical records', () => {

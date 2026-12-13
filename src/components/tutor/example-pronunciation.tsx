@@ -12,7 +12,7 @@ export function ExamplePronunciation({ request, label }: { request: AudioRequest
   const hasRecording = recordingCandidates(request).length > 0;
   const available = usePronunciationAvailability(hasRecording, request.reading);
   return <>
-    <Button variant="ghost" size="icon" className={`example-listen${hasRecording ? '' : ' audio-tts-only'}`} disabled={!available} aria-label={`Listen to ${label}`} title={available ? hasRecording ? 'Listen · Recording' : 'Browser speech · no recording' : 'No audio available on this device'} onClick={async () => setError(audioMessage(await playPronunciation(request, preferences.slow)))}><Volume2/></Button>
+    <Button variant="ghost" size="icon" className={`example-listen${hasRecording ? '' : ' audio-tts-only'}`} disabled={!available} aria-label={`Listen to ${label}`} title={available ? hasRecording ? 'Listen · Recording' : 'Mandarin speech · no recording' : 'No audio available on this device'} onClick={async () => setError(audioMessage(await playPronunciation(request, preferences.slow)))}><Volume2/></Button>
     {error && <span role="status" className="example-audio-error">{error}</span>}
   </>;
 }

@@ -23,9 +23,10 @@ describe('split catalogue loading', () => {
     const data = readCatalog();
     for (const key of ['characters', 'radicals', 'components'] as const) {
       expect(store.catalog[key]).toBe(rows[key]);
-      const corrected: Record<string, string> = { '伲': 'nì / nǐ', '剖': 'pōu / pǒu' };
-      const expected = key === 'characters' ? data.characters.map(row => corrected[row[0]] ? [row[0], corrected[row[0]], ...row.slice(2)] : row) : data[key];
-      expect(store.catalog[key]).toEqual(expected);
+      const revised = new Set(data.readingRevisions?.filter(revision => key === 'characters' ? revision.recordedRow : revision.recordedSections?.[key]).map(revision => revision.glyph));
+      expect(store.catalog[key]).toHaveLength(data[key].length);
+      expect(store.catalog[key].filter(row => !revised.has(row[0]))).toEqual(data[key].filter(row => !revised.has(row[0])));
+      expect(store.catalog[key].map(row => [row[0], ...row.slice(2)])).toEqual(data[key].map(row => [row[0], ...row.slice(2)]));
       expect(fetchFile.mock.calls.filter(([url]) => url === `/data/${key}.json`)).toHaveLength(1);
     }
     expect(store.catalog.strokes).toBe(rows.strokes);
@@ -33,7 +34,8 @@ describe('split catalogue loading', () => {
     expect(store.catalog.strokes).toEqual(strokeData.strokes);
     expect(fetchFile.mock.calls.filter(([url]) => url === '/data/strokes.json')).toHaveLength(1);
     expect(store.catalog.trees).toEqual(data.trees);
-    expect(store.catalog.readingAudio).toEqual({ ...data.readingAudio, '伲': { ...data.readingAudio['伲'], 'nì': 'cmn-syl-ni4' }, '剖': { ...data.readingAudio['剖'], 'pǒu': 'cmn-syl-pou3' } });
+    const retainedBindings = Object.fromEntries(Object.entries(data.readingAudio).map(([glyph, bindings]) => [glyph, Object.fromEntries(Object.keys(bindings).map(reading => [reading, store.catalog.readingAudio[glyph]?.[reading]]))]));
+    expect(retainedBindings).toEqual(data.readingAudio);
     expect(store.readingMeaning('了', 'liǎo')).toBe('to finish; to understand (as in 了解)');
     expect(store.catalog.loaded).toBe(true);
     expect(store.catalog.version).toBe(1); // Runtime invalidation counter, independent of file schema version.
@@ -71,6 +73,48 @@ describe('split catalogue loading', () => {
     expect(store.characterRecording('剖', 'pǒu')?.url).toBe(data.audio['cmn-syl-pou3']?.url);
     expect(store.characterRecording('剖', 'pǒu')?.url).not.toBe(data.audio['cmn-syl-po3']?.url);
     expect(JSON.stringify(data)).toBe(original);
+  });
+
+  it('restores both 艮 readings across only the reviewed section tuples, with independent recordings', () => {
+    const data = readCatalog();
+    const original = JSON.stringify(data);
+    store.hydrateCatalog(data);
+    for (const section of ['characters', 'radicals', 'components'] as const) {
+      expect(store.catalog[section].find(row => row[0] === '艮')?.[1]).toBe('gěn / gèn');
+    }
+    expect(store.readingMeaning('艮', 'gěn')).toContain('tough; chewy');
+    expect(store.readingMeaning('艮', 'gěn')).not.toContain('trigram');
+    expect(store.readingMeaning('艮', 'gèn')).toContain('mountain trigram ☶; hexagram ䷳');
+    expect(store.characterRecording('艮', 'gěn')).toMatchObject({ ...data.audio['cmn-syl-gen3'], glyph: '艮', reading: 'gěn' });
+    expect(store.characterRecording('艮', 'gèn')).toMatchObject({ ...data.audio['cmn-syl-gen4'], glyph: '艮', reading: 'gèn' });
+    expect(JSON.stringify(data)).toBe(original);
+  });
+
+  it.each(['characters', 'radicals', 'components'] as const)('drops the 艮 revision when its exact %s tuple changes', section => {
+    const data = readCatalog();
+    data[section].find(row => row[0] === '艮')![3] += ' changed';
+    store.hydrateCatalog(data);
+    expect(store.catalog[section].find(row => row[0] === '艮')?.[1]).toBe('gěn');
+    if (section === 'characters') {
+      expect(store.readingMeanings('艮')).toBeNull();
+      expect(store.catalog.readingAudio['艮']?.['gèn']).toBeUndefined();
+    }
+  });
+
+  it('retains the original source tuple behind a valid overlay and rejects edits on either side', () => {
+    const data = readCatalog();
+    const source = data.characters.find(row => row[0] === '卷')!;
+    store.hydrateCatalog(data);
+    const displayed = store.catalog.characters.find(row => row[0] === '卷')!;
+    expect(displayed[1]).toBe('juǎn / juàn');
+    expect(store.recordedCatalogRow(displayed)).toBe(source);
+    const originalMeaning = source[2];
+    source[2] = 'changed source';
+    expect(store.recordedCatalogRow(displayed)).toBeUndefined();
+    source[2] = originalMeaning;
+    expect(store.recordedCatalogRow(displayed)).toBe(source);
+    displayed[1] = 'edited display reading';
+    expect(store.recordedCatalogRow(displayed)).toBeUndefined();
   });
 
   it.each(['characters', 'radicals', 'components', 'strokes', 'character-meaning-normalizations'] as const)('keeps an incomplete load unpublished and retries failed %s', async section => {

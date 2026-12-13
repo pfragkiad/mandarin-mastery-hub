@@ -6,6 +6,7 @@ import { FlashcardSessionProvider } from './flashcard-session';
 import { loadCatalog, catalog } from '@/lib/catalog-store';
 import { loadWordFrequency, wordFrequencyStore } from '@/lib/word-frequency';
 import { defaultPreferences, defaultTheme, restoredTheme, includeScript, type Preferences } from '@/lib/learning-preferences';
+import { setTtsEngine } from '@/lib/audio';
 type Workspace = { items: Word[]; addWord: (word: Word) => void; saved: string[]; toggleSaved: (id: string) => void; preferences: Preferences; setPreferences: (value: Preferences) => void; theme: 'light' | 'dark'; setTheme: (value: 'light' | 'dark') => void; catalogVersion: number; vocabularyVersion: number; wordFrequencyVersion: number; vocabularyReady: boolean; sentencePhrasesReady: boolean; vocabularySummary: VocabularySummary | null; ensureVocabulary: (levels?: readonly string[]) => void; ensureSentencePhrases: () => void; ensureWordFrequency: () => void; vocabularySearchWords: Word[] | null; ensureVocabularySearch: () => void };
 /** Independently subscribed, session-only reveals survive route unmounts without
  * rerendering the entire workspace or persisting record IDs in browser storage. */
@@ -70,6 +71,7 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
     setLoaded(true);
   }, []);
   useEffect(() => { if (loaded) localStorage.setItem('tutor-preferences', JSON.stringify(preferences)); }, [preferences, loaded]);
+  useEffect(() => { setTtsEngine(preferences.ttsEngine !== 'browser' ? 'fish' : 'browser'); }, [preferences.ttsEngine]);
   useEffect(() => { document.documentElement.dataset['hanziFont'] = preferences.font.toLowerCase(); }, [preferences.font]);
   // Changing the hidden-face mode or switching off "Remember revealed cards"
   // hides every card again: remembered reveals belong only to the mode and

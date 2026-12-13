@@ -1,5 +1,5 @@
 import data from '@/data/component-form-references.json';
-import { catalog, type CatalogRow } from './catalog-store';
+import { catalog, recordedCatalogRow, type CatalogRow } from './catalog-store';
 
 type FormReference = {
   glyph: string; relation: 'old-variant' | 'phonetic-component';
@@ -20,9 +20,10 @@ export function componentFormReference(glyph: string) {
   if (!record) return null;
   for (const [kind, row] of Object.entries(record.recordedRows)) {
     const current = (kind === 'Characters' ? catalog.characters : catalog.components).find(item => item[0] === glyph);
-    if (!sameRow(current, row)) return null;
+    if (!sameRow(current && recordedCatalogRow(current), row)) return null;
   }
-  const target = catalog.characters.find(row => row[0] === record.targetRow[0]);
+  const displayedTarget = catalog.characters.find(row => row[0] === record.targetRow[0]);
+  const target = displayedTarget && recordedCatalogRow(displayedTarget);
   if (!target || !sameRow(target, record.targetRow)) return null;
   if (record.meaningMode === 'shared' && Object.values(record.recordedRows).some(row => row[1] !== target[1])) return null;
   const [targetGlyph, reading, meaning] = target;

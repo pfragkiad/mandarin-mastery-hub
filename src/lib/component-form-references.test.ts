@@ -56,6 +56,12 @@ describe('reviewed component and variant references', () => {
         expect(componentFormMeaning('歨', 'bù', 'Old variant of\u00a0步')).toBeNull();
       } finally { row[2] = original; }
     }
+    const expandedTarget = catalog.characters.find(item => item[0] === '卷')!;
+    const original = expandedTarget[2];
+    try {
+      expandedTarget[2] = 'changed expanded target';
+      expect(componentFormReference('龹')).toBeNull();
+    } finally { expandedTarget[2] = original; }
   });
 
   it('does not resolve arbitrary variant notes or overwrite unrelated caller text', () => {

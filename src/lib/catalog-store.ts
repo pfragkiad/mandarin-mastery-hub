@@ -45,12 +45,17 @@ export type ReadingMeaningRecord = { readings: Record<string, string>; combined:
 export type ReadingRevisionRecord = {
   glyph: string; previous: string; reading: string; source: string; sourceUrl?: string;
   recordedRow?: CatalogRow; readingAudio?: Record<string, string>; [key: string]: unknown;
+  /** Additional exact section tuples explicitly covered by the same source review. */
+  recordedSections?: Partial<Record<'radicals' | 'components', CatalogRow>>;
 };
 
 /** Exact tuple binding, including meaning/script/note; never retone a changed source row. */
-export function matchingReadingRevision(row: CatalogRow, revisions: ReadingRevisionRecord[] = []): ReadingRevisionRecord | undefined {
-  return revisions.find(revision => revision.glyph === row[0] && revision.previous === row[1] && revision.recordedRow &&
-    JSON.stringify(revision.recordedRow) === JSON.stringify(row) && revision.reading.split('/').every(reading => reading.trim()));
+export function matchingReadingRevision(row: CatalogRow, revisions: ReadingRevisionRecord[] = [], section: 'characters' | 'radicals' | 'components' = 'characters'): ReadingRevisionRecord | undefined {
+  return revisions.find(revision => {
+    const recorded = section === 'characters' ? revision.recordedRow : revision.recordedSections?.[section];
+    return revision.glyph === row[0] && revision.previous === row[1] && recorded &&
+      JSON.stringify(recorded) === JSON.stringify(row) && revision.reading.split('/').every(reading => reading.trim());
+  });
 }
 
 export const catalog = {
@@ -64,28 +69,62 @@ export const catalog = {
   radicalStrokes: { schemaVersion: 1, source: '', records: {} } as RadicalStrokeFile,
 };
 
+// Only exact validated pronunciation overlays have a source-row binding. Keep
+// both snapshots so later edits to either source or display fail closed.
+let recordedRows = new WeakMap<CatalogRow, { source: CatalogRow; sourceSnapshot: string; displaySnapshot: string }>();
+
+/** Original tuple behind an unchanged, validated reading overlay. Contextual
+ * annotations and family names use their reviewed source reading rather than
+ * inheriting every newly added lexical reading. Any row edit invalidates it. */
+export function recordedCatalogRow(row: CatalogRow): CatalogRow | undefined {
+  const binding = recordedRows.get(row);
+  if (!binding) return row;
+  return JSON.stringify(row) === binding.displaySnapshot && JSON.stringify(binding.source) === binding.sourceSnapshot ? binding.source : undefined;
+}
+
 export function hydrateCatalog(data: CatalogData, identities?: RadicalIdentityFile, strokes?: RadicalStrokeFile, strokeCatalog?: StrokeFile) {
+  recordedRows = new WeakMap();
+  const revisionsByGlyph = new Map<string, ReadingRevisionRecord[]>();
+  for (const revision of data.readingRevisions ?? []) {
+    const revisions = revisionsByGlyph.get(revision.glyph) ?? [];
+    revisions.push(revision);
+    revisionsByGlyph.set(revision.glyph, revisions);
+  }
   // Preserve array identities held by synchronous readers; the version increment
   // tells workspace consumers to recompute after all sidecars are installed.
   for (const key of ['characters', 'radicals', 'components'] as const) {
-    const rows = key === 'characters' ? data.characters.map(row => {
-      const revision = matchingReadingRevision(row, data.readingRevisions);
-      return revision ? [row[0], revision.reading, ...row.slice(2)] as CatalogRow : row;
-    }) : data[key];
+    const rows = data[key].map(row => {
+      const revision = matchingReadingRevision(row, revisionsByGlyph.get(row[0]), key);
+      if (!revision) return row;
+      const displayed = [row[0], revision.reading, ...row.slice(2)] as CatalogRow;
+      recordedRows.set(displayed, { source: row, sourceSnapshot: JSON.stringify(row), displaySnapshot: JSON.stringify(displayed) });
+      return displayed;
+    });
     catalog[key].splice(0, catalog[key].length, ...rows);
   }
   if (strokeCatalog) catalog.strokes.splice(0, catalog.strokes.length, ...strokeCatalog.strokes);
   catalog.trees = data.trees; catalog.readingAudio = data.readingAudio; catalog.audio = data.audio; catalog.source = data.source; catalog.componentRadicals = data.componentRadicals ?? {};
   // A revised reading may use only an existing attachment already bound to that exact
   // Mandarin reading elsewhere. Preserve original bindings and never relabel their tone.
+  // Index once: checking every attachment against the entire catalogue for every
+  // polyphone made a source-complete catalogue spend seconds in hydration.
+  const recordedAudio = new Map<string, Set<string>>();
+  for (const bindings of Object.values(data.readingAudio)) for (const [reading, id] of Object.entries(bindings)) {
+    if (!id) continue;
+    const ids = recordedAudio.get(reading) ?? new Set<string>();
+    ids.add(id);
+    recordedAudio.set(reading, ids);
+  }
+  const readingAudio = { ...data.readingAudio };
   for (const row of data.characters) {
-    const revision = matchingReadingRevision(row, data.readingRevisions);
+    const revision = matchingReadingRevision(row, revisionsByGlyph.get(row[0]));
     if (!revision?.readingAudio) continue;
     const allowed = revision.reading.split('/').map(reading => reading.trim());
     const additions = Object.fromEntries(Object.entries(revision.readingAudio).filter(([reading, id]) =>
-      allowed.includes(reading) && data.audio[id] && Object.values(data.readingAudio).some(bindings => bindings[reading] === id)));
-    catalog.readingAudio = { ...catalog.readingAudio, [row[0]]: { ...catalog.readingAudio[row[0]], ...additions } };
+      allowed.includes(reading) && data.audio[id] && recordedAudio.get(reading)?.has(id)));
+    if (Object.keys(additions).length) readingAudio[row[0]] = { ...readingAudio[row[0]], ...additions };
   }
+  catalog.readingAudio = readingAudio;
   catalog.readingMeanings = data.readingMeanings ?? {};
   catalog.meaningPointers = data.meaningPointers ?? {};
   catalog.meaningNormalizations = data.meaningNormalizations ?? [];
@@ -188,7 +227,10 @@ function strokeAudioIndex(): Map<string, CharacterReadingAudio[]> {
   strokeNameAudio.clear();
   strokeNameAudioVersion = catalog.version;
   // Kangxi order keeps the choice deterministic when several radicals record one syllable.
+  // Use recorded family readings for this name alias; extra lexical/compound
+  // readings on a radical's own card do not establish another stroke name.
   const radicals = catalog.radicals
+    .map(recordedCatalogRow).filter((row): row is CatalogRow => Boolean(row))
     .map(row => ({ glyph: row[0] ?? '', readings: (row[1] ?? '').split('/').map(part => part.trim()).filter(Boolean), number: Number(row[3]?.match(/\bRadical #(\d+)\b/i)?.[1]) }))
     .sort((a, b) => (Number.isFinite(a.number) ? a.number : 999) - (Number.isFinite(b.number) ? b.number : 999));
   for (const [, pinyin, , note] of catalog.strokes) {

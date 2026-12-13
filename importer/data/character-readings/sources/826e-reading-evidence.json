@@ -1,0 +1,65 @@
+{
+  "glyph": "艮",
+  "captured": "2026-12-13",
+  "captureMethod": "Dictionary web entries verified through the browser; editorial English summaries, not full page snapshots. Exact CC-CEDICT entries are retained in the unchanged checksum-pinned archive.",
+  "references": [
+    {
+      "source": "Taiwan Ministry of Education, Revised Mandarin Chinese Dictionary (2021)",
+      "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=4094&la=1&powerMode=0",
+      "readings": {
+        "gěn": "Food that is tough rather than crisp; an upright or blunt person; plain clothing; blunt speech.",
+        "gèn": "Mountain trigram and doubled-mountain hexagram; northeast; surname; radical; stopping; firm or hard."
+      }
+    },
+    {
+      "source": "Han Dian basic, detailed and Guoyu dictionary sections",
+      "url": "https://www.zdic.net/hans/%E8%89%AE",
+      "readings": {
+        "gěn": "Tough or non-crisp food; regional blunt or straightforward personality and speech; plain clothing.",
+        "gèn": "Mountain trigram; northeast; surname; stopping; firm or hard. The Guoyu section also records the hexagram."
+      }
+    }
+  ],
+  "examples": [
+    {
+      "glyph": "艮",
+      "recorded": {
+        "Characters:艮": [
+          "艮",
+          "gěn",
+          "Kangxi radical 138; trigram ☶; hexagram ䷳",
+          "6 strokes · 艮 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "gěn": {
+          "summary": "blunt; straightforward (of a person or speech); tough; chewy; not crisp (of food); plain; unadorned (of clothing)",
+          "references": [
+            {
+              "label": "Taiwan MOE revised dictionary",
+              "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=4094&la=1&powerMode=0"
+            },
+            {
+              "label": "Han Dian dictionary",
+              "url": "https://www.zdic.net/hans/%E8%89%AE"
+            }
+          ]
+        },
+        "gèn": {
+          "summary": "mountain trigram ☶; hexagram ䷳ (Keeping Still); northeast (traditional compass point); to stop; to be still; firm; hard; surname Gen",
+          "references": [
+            {
+              "label": "Taiwan MOE revised dictionary",
+              "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=4094&la=1&powerMode=0"
+            },
+            {
+              "label": "Han Dian dictionary",
+              "url": "https://www.zdic.net/hans/%E8%89%AE"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

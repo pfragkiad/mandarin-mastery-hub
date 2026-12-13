@@ -54,7 +54,7 @@ it('王 outside the exact #96 variant selection keeps its own character identity
   // No form key (plain Practice of 王, breakdown parts, Components card) → no contextual identity.
   expect(radicalVariantFallback('王', 'wáng', 96)).toBeNull();
   expect(radicalVariantFallback('王', 'wáng')).toBeNull();
-  expect(libraryEntries('Characters').find(entry => entry.hanzi === '王')).toMatchObject({ pinyin: 'wáng', meaning: 'king, ruler; royal; surname' });
+  expect(libraryEntries('Characters').find(entry => entry.hanzi === '王')).toMatchObject({ pinyin: 'wáng / wàng', meaning: 'king, ruler; royal; surname' });
   expect(libraryEntries('Radicals').find(entry => entry.kangxiIndex === 96)).toMatchObject({ hanzi: '玉', pinyin: 'yù', meaning: 'jade, precious stone, gem' });
 });
 

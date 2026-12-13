@@ -202,7 +202,61 @@
       "format": "attributed-short-excerpt",
       "captureMethod": "published web text",
       "acquired": "2026-11-25"
+    },
+    "gen-dictionaries": {
+      "path": "importer/data/character-readings/sources/826e-reading-evidence.json",
+      "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=4094&la=1&powerMode=0",
+      "sha256": "14e13dc97a2de6918e14db8b9d2d72f75860ff353067a39d18549b85fe21805e",
+      "sourceBytes": 1142,
+      "acquired": "2026-12-13",
+      "captureMethod": "Browser-verified dictionary entries; attributed editorial English summaries with source URLs."
+    },
+    "coverage-web-review": {
+      "path": "importer/data/character-readings/coverage-review.json",
+      "url": "https://www.zdic.net/",
+      "sha256": "b118f12a29a9e5c5f91c25e5f0b0c89439c62ccf259adfbed943f278313f3a86",
+      "sourceBytes": 18225,
+      "acquired": "2026-12-13",
+      "captureMethod": "Browser-verified dictionary entries, attributed English findings and source URLs; not full-page snapshots."
+    },
+    "historical-scope-review": {
+      "path": "importer/data/character-readings/sources/historical-scope-review.json",
+      "url": "https://www.zdic.net/",
+      "sha256": "3126dbbf4d1d0df20d35be8549924b55d355d72f65efa5dd9fd09714de467c4d",
+      "sourceBytes": 48869,
+      "acquired": "2026-12-13",
+      "captureMethod": "Browser-verified dictionary / pronunciation entries, short attributed English summaries, and explicitly labeled retained original imported annotations. Not full-page snapshots or independent historical certification."
+    },
+    "retained-multi-reading-review": {
+      "path": "importer/data/character-readings/sources/retained-multi-reading-review.json",
+      "sha256": "b89ec4b6d6749764d3c740a7fff771327c9ee53a262b963ff6b0ff78d2c33b7c",
+      "format": "preserved-prior-source-review-and-exact-tuples",
+      "acquired": "2026-12-13",
+      "note": "Original attributed per-reading meanings and full prior review records retained; not a new primary dictionary."
+    },
+    "regional-historical-review": {
+      "path": "importer/data/character-readings/sources/regional-and-historical-reading-review.json",
+      "sha256": "b286b02f6df6ef578e9cc43c8538045126afce8d2d7300ccc6ce2fb30d085c4c",
+      "format": "attributed-reading-specific-summaries-and-exact-tuples",
+      "acquired": "2026-12-13",
+      "note": "Individual references identify the dictionary section consulted; no historical sound is reconstructed from fanqie."
+    },
+    "retained-original-import": {
+      "path": "importer/data/character-readings/sources/retained-original-import.json",
+      "sha256": "9f61e5f649b395d986fc58fbabb6208a963f54a11e69d034bc6b3dbb1663ba53",
+      "format": "unchanged-original-catalogue-tuples",
+      "acquired": "2026-12-13",
+      "note": "Retention is not independent linguistic verification and cannot authorize new readings or senses."
+    },
+    "pronunciation-note-selections": {
+      "path": "importer/data/character-readings/pronunciation-note-selections.json",
+      "sha256": "044a4cb929f71318692e82134464cba35a3cdeecedc61189a2dc1e7aee04a1d7",
+      "format": "exact-source-notices-sense-scope-selections-and-preserved-prior-reviews",
+      "acquired": "2026-12-13",
+      "note": "CC-CEDICT notice selection and original review snapshots; not an independent primary dictionary. Current headword meanings are not indiscriminately assigned to every alternate reading."
     }
   },
-  "reviewSha256": "87b7891dedfd08e13ddc4aa549764a522c6055804bb0c841485dfc95d25088d8"
+  "reviewSha256": "2cda10f28e01c52fcbde7bab512d1c8e4e0a9b61d75f8edceebd79c13075640a",
+  "coverageReviewSha256": "b118f12a29a9e5c5f91c25e5f0b0c89439c62ccf259adfbed943f278313f3a86",
+  "expansionBatchesSha256": "b3bf0c658cf4b89ca0695814e77a7aa22e5115f614c0f9d45e4ec5142989f556"
 }

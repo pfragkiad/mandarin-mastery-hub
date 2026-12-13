@@ -4,6 +4,8 @@ Run scripts from the repository root. Importer-only pinned inputs belong in [imp
 
 | Script | Usage and output |
 | --- | --- |
+| `prepare-catalogue-reading-expansion.py` | Compiles explicitly selected [pronunciation expansion batches](../importer/data/character-readings/README.md) with `--write`; `--check` verifies exact headword/source/tuple bindings. Preserves dictionary qualifiers, converts recorded tone numbers, and proposes only existing exact-tone audio. Does not overwrite curated decisions. Follow with `python scripts/import-reading-meanings.py --write` to update existing runtime metadata and the single additions audit. |
+| `audit-reading-coverage.mjs` | `--write` saves the full [character/radical coverage audit](../reports/character-reading-coverage.md) and JSON; `--check` verifies exact source/review checksums and current shared display. Compares every Characters row and all 214 radical headings, retains scoped candidates and existing historical-section coverage, and documents the current `readingMeanings` / `readingRevisions` augmentation convention. No application-data edits. Test with `node --test scripts/audit-reading-coverage.test.mjs`. |
 | `build-spoken-frequency.py` | `--download --write` acquires checksum-pinned SUBTLEX-CH and Chipola character/word counts; `--write` generates full rankings, exact-record comparison CSVs and corpus/application coverage under `reports/spoken-frequency/`; `--check` reproduces outputs offline. Shares verified source loading/parsers with the character-only runtime importer. Regenerate reports after changes to the runtime usage JSON. Tests: `python scripts/build-spoken-frequency.test.py`. |
 | `import-character-frequency-sources.py` | `--write` augments the existing `public/data/usage-order.json` with `characterFrequencySources.written/subtlex/chipola`, preserving legacy scopes and exposure fields. `--check` verifies all values and source checksums offline. The base written importer preserves the spoken sources and refreshes the written mirror. Tests: `python scripts/import-character-frequency-sources.test.py`. No frontend changes. |
 | `import-word-frequency.py` | `--write` exports `public/data/word-frequency.json` with exact Vocabulary ID/form bindings and independent SUBTLEX/Chipola word ranks, counts, percentages and full-source statistics. Includes verbs/all explicit word kinds; preserves vocabulary/HSK/audio and character data. `--check` verifies all outputs/checksums offline; `--vocabulary` accepts a split directory or combined JSON fixture. Audits: `reports/spoken-frequency/word-import.md/json`; tests: `python scripts/import-word-frequency.test.py`. Regenerate after vocabulary changes; no frontend changes. |
@@ -152,3 +154,12 @@ See the [migration report](../reports/hsk-level1-5-official-numbering-migration.
 Active versions: Level 1 1.7.2; Level 2 1.1.3; Level 3 1.1.4; Level 4 1.1.3;
 Level 5 1.0.7; Level 6 1.0.1. Word-number migration checks use the current
 sentence release registry without changing the frozen original numbering audit.
+## Source-scoped pronunciation notices
+
+`prepare-catalogue-reading-notes.py --write` / `--check` compiles the explicit,
+checksum-bound selections in
+[`pronunciation-note-selections.json`](../importer/data/character-readings/pronunciation-note-selections.json).
+It preserves previous reviews and exact tuples, keeps whole-entry notes separate
+from notes about particular senses, and attaches only existing exact-tone audio.
+Then run `import-reading-meanings.py` and the meaning-normalization check.
+`prepare-catalogue-reading-notes.test.py` verifies scope and prior-meaning retention.

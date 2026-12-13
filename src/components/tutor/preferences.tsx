@@ -4,8 +4,11 @@ import { STRICTNESS_LEVELS, leniency } from '@/lib/handwriting-strictness';
 import { Info, Moon, Sun, Volume2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Switch } from '@/components/ui/switch';
+import { useEffect, useState } from 'react';
 import { useWorkspace } from './workspace';
-import { speak } from '@/lib/mandarin';
+import { audioMessage, playPronunciation, setTtsEngine } from '@/lib/audio';
+import { adminAccessCode, lockAdmin, unlockAdmin } from '@/lib/admin-access';
+import { Input } from '@/components/ui/input';
 import { defaultPreferences, vocabularySort, type Preferences } from '@/lib/learning-preferences';
 import { HandwritingTryPad } from './handwriting-try-pad';
 import { CharacterStyleToggle } from './character-style-toggle';
@@ -19,6 +22,12 @@ import { LicenseInformation } from './license-information';
 // regrouping them does not change their defaults or practice behaviour.
 export function PreferencesPage() {
  const { preferences, setPreferences, theme, setTheme } = useWorkspace();
+ const [audioError, setAudioError] = useState<string | null>(null);
+ const [adminCode, setAdminCode] = useState('');
+ const [adminCodeMessage, setAdminCodeMessage] = useState<string | null>(null);
+ const [adminAccess, setAdminAccess] = useState(false);
+ const [checkingAdmin, setCheckingAdmin] = useState(false);
+ useEffect(() => { setAdminAccess(Boolean(adminAccessCode())); }, []);
  return <div className="page-enter settings-layout">
   <div className="page-heading"><div><div className="eyebrow">WORKSPACE & STUDY PREFERENCES</div><h1>Preferences</h1><p>Adjust character display, frequency sources, study cards, handwriting and audio.</p></div></div>
   <div className="settings-notice"><Info size={16} className="shrink-0"/>Your preferences are saved in this browser and stay set when you come back.</div>
@@ -51,7 +60,9 @@ export function PreferencesPage() {
   </section>
   <section className="settings-section"><h2>Pronunciation & audio</h2>
    <div className="settings-row"><div><label id="slow-setting-label">Pronunciation speed</label><p>Choose normal speed, slower playback or the slowest pace for recordings and Mandarin speech.</p></div><PronunciationSpeedControl id="slow-setting" value={preferences.slow} onChange={slow => setPreferences({...preferences,slow})}/></div>
-   <div className="settings-row"><div><label>Mandarin audio</label><p>Uses your device’s Chinese voices.</p></div><Button variant="outline" size="sm" onClick={() => speak('你好，欢迎学习中文。',preferences.slow)}><Volume2/>Try audio</Button></div>
+   <div className="settings-row"><div><label id="tts-engine-label">Mandarin speech</label><p>Recordings play first, then Fish Audio when available, then your device voice. Fish receives only the Mandarin text you play and uses its free model. Speech may choose the wrong reading.</p></div><span className="writer-speed-options" role="group" aria-labelledby="tts-engine-label">{([{ value: 'fish', label: 'Fish + device' }, { value: 'browser', label: 'Device only' }] as const).map(option => <Button key={option.value} variant="ghost" size="sm" type="button" className={(preferences.ttsEngine ?? 'fish') === option.value ? 'active' : ''} aria-pressed={(preferences.ttsEngine ?? 'fish') === option.value} onClick={() => setPreferences({...preferences,ttsEngine:option.value})}>{option.label}</Button>)}</span></div>
+   <div className="settings-row settings-row-stacked"><div><label htmlFor="admin-access-code">Admin access code</label><p>Unlock protected features in this tab. On the published site this enables Fish Audio; local Fish uses your local API key. This code is separate from your Fish API key.</p>{adminCodeMessage && <p role="status">{adminCodeMessage}</p>}</div><div><Input id="admin-access-code" type="password" autoComplete="off" value={adminCode} onChange={event => setAdminCode(event.target.value)} placeholder="Admin access code"/><Button variant="outline" size="sm" disabled={checkingAdmin || !adminCode} onClick={async () => { setCheckingAdmin(true); const message = await unlockAdmin(adminCode); setCheckingAdmin(false); setAdminCode(''); setAdminCodeMessage(message ?? 'Admin access is unlocked for this tab.'); if (!message) { setAdminAccess(true); setTtsEngine('fish'); setPreferences({...preferences,ttsEngine:'fish'}); } }}>Unlock</Button>{adminAccess && <Button variant="ghost" size="sm" onClick={() => { try { lockAdmin(); setTtsEngine('fish'); setAdminAccess(false); setAdminCodeMessage('Admin access is locked.'); } catch { setAdminCodeMessage('Could not clear the access code from browser storage.'); } }}>Lock</Button>}</div></div>
+   <div className="settings-row"><div><label>Mandarin audio</label><p>{preferences.ttsEngine !== 'browser' ? 'Tries Fish when available, then your device voice.' : 'Uses your device’s Mandarin voice.'}</p>{audioError && <p role="status">{audioError}</p>}</div><Button variant="outline" size="sm" onClick={async () => setAudioError(audioMessage(await playPronunciation({ text: '你好，欢迎学习中文。', reading: 'nǐ hǎo' }, preferences.slow)))}><Volume2/>Try audio</Button></div>
   </section>
   <section className="settings-section"><h2>Reset preferences</h2>
    <div className="settings-row"><div><label>Restore defaults</label><p>Restore the default preferences.</p></div><Button variant="outline" size="sm" onClick={() => setPreferences(defaultPreferences)}>Reset preferences</Button></div>

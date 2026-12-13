@@ -19,6 +19,10 @@ class MeaningNormalizationTests(unittest.TestCase):
         (self.root / 'public/data').mkdir(parents=True)
         for name in ['catalog', 'characters', 'components', 'radicals', 'character-variants-v1.4.0']:
             shutil.copyfile(module.ROOT / f'public/data/{name}.json', self.root / f'public/data/{name}.json')
+        source_review = self.root / 'importer/data/character-readings'
+        source_review.mkdir(parents=True)
+        for name in ['review', 'manifest']:
+            shutil.copyfile(module.ROOT / f'importer/data/character-readings/{name}.json', source_review / f'{name}.json')
 
     def change(self, name, edit):
         path = self.root / f'public/data/{name}.json'
@@ -51,6 +55,11 @@ class MeaningNormalizationTests(unittest.TestCase):
     def test_context_dependent_association_is_rejected(self):
         self.change('character-variants-v1.4.0', lambda data: data['associationNotes'].update({'争': {'爭': {'classification': 'context_dependent_not_error'}}}))
         with self.assertRaisesRegex(AssertionError, 'Contextual pair'):
+            module.outputs(self.root)
+
+    def test_per_reading_expansion_requires_its_exact_separate_review(self):
+        self.change('catalog', lambda data: data['readingMeanings']['车']['readings'].__setitem__('jū', 'unsupported changed sense'))
+        with self.assertRaisesRegex(AssertionError, 'Separate per-reading meanings differ'):
             module.outputs(self.root)
 
 

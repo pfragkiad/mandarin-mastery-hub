@@ -20,6 +20,7 @@ INPUT = Path('importer/data/character-readings')
 CATALOG = Path('public/data/catalog.json')
 AUDIT = Path('reports/character-reading-meanings-audit.json')
 REPORT = Path('reports/character-reading-meanings-audit.md')
+ADDITIONS_AUDIT = Path('reports/catalogue-pronunciation-additions.json')
 
 
 def require(condition, message):
@@ -46,6 +47,22 @@ def numbered(reading):
     return base + tone
 
 
+def attests_reading(line, reading):
+    """Exact headword or an explicit pronunciation notice, including lists.
+    Ordinary bracketed references to words/variants never attest a glyph reading.
+    This verifies the reading only; each notice retains its separately reviewed
+    regional, compound or sense scope in the authored augmentation.
+    """
+    target = numbered(reading)
+    head = re.match(r'^\S+ \S+ \[([A-Za-z:]+[1-5])\]', line)
+    if head and head[1].lower() == target:
+        return True
+    notes = re.finditer(r'(?:Taiwan pr\.|also pr\.|colloquial pr\.|commonly pr\.|old pr\.|ancient pr\.|(?:often|usually|sometimes|commonly) pronounced)\s*'
+                        r'((?:\[[A-Za-z:]+[1-5]\](?:(?:,\s*|\s+or\s+))?)+)', line, re.I)
+    return any(target in [part.lower() for part in re.findall(r'\[([A-Za-z:]+[1-5])\]', note[1])]
+               for note in notes)
+
+
 def build(root=ROOT):
     review_bytes = (root / INPUT / 'review.json').read_bytes()
     review = json.loads(review_bytes)
@@ -62,7 +79,15 @@ def build(root=ROOT):
     character_bytes = (root / 'public/data/characters.json').read_bytes()
     rows = json.loads(character_bytes)['characters']
     multi = {row[0]: row for row in rows if len([part for part in row[1].split('/') if part.strip()]) > 1}
-    require(set(multi) == set(review['entries']), 'multi-reading inventory changed; audit every added/removed record')
+    # Missing readings require an explicit exact-tuple revision; never discover or
+    # attach dictionary polyphones automatically to other single-reading rows.
+    additions = {glyph: item['recorded'] for glyph, item in review['entries'].items()
+                 if glyph not in multi and item.get('readingRevision')}
+    require(set(multi) | set(additions) == set(review['entries']), 'multi-reading inventory changed; audit every added/removed record')
+    for glyph, recorded in additions.items():
+        require(next((row for row in rows if row[0] == glyph), None) == recorded,
+                f'{glyph}: exact imported tuple changed; re-review required')
+    multi.update(additions)
     source = manifest['sources']['cc-cedict']
     cedict = gzip.decompress((root / source['path']).read_bytes()).decode('utf-8')
     evidence = {glyph: [] for glyph in multi}
@@ -87,12 +112,24 @@ def build(root=ROOT):
                     f'{glyph}: reading revision is not bound to the exact original row')
             require(item.get('references') and item.get('note'), f'{glyph}: reading revision requires sources and disclosure')
             readings = [part.strip() for part in revision['reading'].split('/')]
+            require(len(readings) > 1, f'{glyph}: revision must supply multiple readings')
+            for section, recorded in revision.get('recordedSections', {}).items():
+                require(section in ('radicals', 'components'), f'{glyph}: unknown reviewed section')
+                section_rows = json.loads((root / f'public/data/{section}.json').read_bytes())[section]
+                require(recorded[0] == glyph and recorded[1:3] == row[1:3] and
+                        next((value for value in section_rows if value[0] == glyph), None) == recorded,
+                        f'{glyph}: exact {section} tuple changed; re-review required')
             for reading, recording in revision.get('readingAudio', {}).items():
                 require(reading in readings and recording in catalog['audio'] and
                         any(bindings.get(reading) == recording for bindings in catalog['readingAudio'].values()),
                         f'{glyph}: revised audio lacks an existing exact-reading binding')
             prior = [r for r in revisions if r['glyph'] == glyph]
-            require(not prior or prior == [revision], f'{glyph}: existing revision differs from the reviewed choice')
+            if prior and prior != [revision]:
+                require(prior == [item.get('supersedesReadingRevision')],
+                        f'{glyph}: existing revision differs from the reviewed choice')
+                # An explicit review update binds the complete previous metadata;
+                # retain that superseded record in the authored review history.
+                revisions[revisions.index(prior[0])] = revision
             if not prior:
                 revisions.append(revision)
         status = item['status']
@@ -108,6 +145,38 @@ def build(root=ROOT):
             case['readingEvidence'] = item['readingEvidence']
         if revision:
             case['readingRevision'] = revision
+        addition = item.get('additionalInformation')
+        if addition:
+            require(set(addition['sourcesByReading']) == set(readings), f'{glyph}: every added/displayed reading needs individual sources')
+            for reading, sources in addition['sourcesByReading'].items():
+                require(sources and {value['sourceId'] for value in sources} == set(item['readingEvidence'][reading]),
+                        f'{glyph} {reading}: source evidence IDs differ')
+                for value in sources:
+                    require(value['sourceId'] in manifest['sources'], f'{glyph}: unpinned additional source')
+                    if value['kind'] == 'exact-headword-or-explicit-alternate':
+                        require(value['sourceId'] == 'cc-cedict' and value['entries'] and
+                                all(line in evidence[glyph] and attests_reading(line, reading) for line in value['entries']),
+                                f'{glyph} {reading}: source entry does not attest this exact reading')
+                    elif value['kind'] in ('browser-verified-summary', 'source-reviewed-summary'):
+                        source_path = manifest['sources'][value['sourceId']]['path']
+                        source_review = json.loads((root / source_path).read_bytes())
+                        example = next((entry for entry in source_review['examples'] if entry['glyph'] == value['exampleGlyph']), None)
+                        require(example and example['recorded'].get(f'Characters:{glyph}') == row and
+                                example['readingsReviewed'].get(reading) == {'summary': value['summary'], 'references': value['references']},
+                                f'{glyph} {reading}: supplementary summary/tuple is not bound to the preserved review')
+                    elif value['kind'] == 'retained-imported-reading':
+                        # Retention is not new linguistic verification. This route
+                        # can preserve only an unchanged original reading/gloss;
+                        # it cannot authorize an additional tone or sense.
+                        retained = json.loads((root / manifest['sources'][value['sourceId']]['path']).read_bytes())
+                        require(retained['recorded'].get(glyph) == row and
+                                reading in [part.strip() for part in row[1].split('/')] and
+                                value['summary'] == row[2] == item['readings'][reading] and
+                                value.get('verification') == 'original-import-retained-not-independently-reverified',
+                                f'{glyph} {reading}: retained import cannot authorize a new reading or meaning')
+                    else:
+                        raise ValueError(f'{glyph}: unknown additional evidence kind')
+            case['additionalInformation'] = addition
         if status == 'unresolved':
             require(item.get('note') and item.get('references') and 'readings' not in item,
                     f'{glyph}: unresolved cases need a reason/sources and cannot assign meanings')
@@ -125,24 +194,29 @@ def build(root=ROOT):
             # supplies evidence; exceptional historical senses have their reviewed references.
             if not item.get('zdic') and not item.get('references'):
                 for reading in readings:
-                    number = re.escape(numbered(reading))
-                    pattern = rf'^\S+ \S+ \[{number}\]|(?:Taiwan pr\.|also pr\.) \[{number}\]'
-                    require(any(re.search(pattern, line, re.I) for line in evidence[glyph]),
+                    require(any(attests_reading(line, reading) for line in evidence[glyph]),
                             f'{glyph} {reading}: no exact reading or explicit alternate-pronunciation evidence')
             if item.get('zdic'):
                 require(glyph in manifest['sources'], f'{glyph}: missing preserved dictionary page')
                 case['references'].append({'label': 'Han Dian dictionary', 'url': manifest['sources'][glyph]['url']})
-            links = [{'label': 'CC-CEDICT entry', 'url': 'https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=' + quote(glyph)}]
+            uses_cedict = not addition or any('cc-cedict' in values for values in item['readingEvidence'].values())
+            links = ([{'label': 'CC-CEDICT entry', 'url': 'https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=' + quote(glyph)}]
+                     if uses_cedict else [])
             links += case['references']
-            links.append({'label': 'CC BY-SA 4.0', 'url': source['licenseUrl']})
+            if uses_cedict:
+                links.append({'label': 'CC BY-SA 4.0', 'url': source['licenseUrl']})
+            unique_links = {}
+            for link in links:
+                unique_links.setdefault(link['url'], link)
+            links = list(unique_links.values())
             record = {
                 'readings': {reading: item['readings'][reading] for reading in readings},
                 'combined': row[2],
                 'source': 'CC-CEDICT (MDBG), 24 November 2026 release; adapted English glosses under CC BY-SA 4.0.'
                           + (' Han Dian basic, detailed and Guoyu dictionary entries also consulted.' if item.get('zdic') else '')
                           + (' Additional historical evidence is linked below.' if item.get('references') else ''),
-                'sourceUrl': links[0]['url'], 'sourceLinks': links, 'date': review['date'],
-                'approvedBy': 'project-owner-requested editorial audit',
+                'sourceUrl': links[0]['url'], 'sourceLinks': links, 'date': item.get('date', review['date']),
+                'approvedBy': item.get('approvedBy', 'project-owner-requested editorial audit'),
                 **({'note': item.get('note', item.get('zdic'))} if item.get('note') or item.get('zdic') else {}),
             }
             # Supplemental specialist sources can supply a reading absent from CC-CEDICT;
@@ -169,12 +243,12 @@ def build(root=ROOT):
     require(updated.count(old_revisions) == 1, 'cannot safely replace reading revision metadata')
     updated = updated.replace(old_revisions, compact(revisions), 1)
     counts = Counter(case['status'] for case in cases)
-    report = {'schemaVersion': 1, 'date': review['date'], 'scope': review['scope'], 'policy': review['policy'],
+    report = {'schemaVersion': 1, 'date': review.get('updated', review['date']), 'scope': review['scope'], 'policy': review['policy'],
               'charactersSha256': digest(character_bytes), 'reviewSha256': digest(review_bytes),
               'sources': manifest['sources'], 'counts': {'total': len(cases), 'covered': len(records),
               **{status: counts[status] for status in ('existing', 'distinct', 'shared', 'unresolved')}},
               'cases': cases}
-    lines = ['# Character reading and meaning audit', '', f"Audit date: {review['date']}.", '',
+    lines = ['# Character reading and meaning audit', '', f"Audit date: {review.get('updated', review['date'])}.", '',
              review['scope'], '', review['policy'], '',
              f"{len(cases)} records scanned; {len(records)} have source-backed reading meanings: "
              f"{counts['existing']} existing, {counts['distinct']} new distinct/overlapping senses, "
@@ -188,7 +262,7 @@ def build(root=ROOT):
              '- Original on-disk readings, meanings, row IDs/order, historical-source text, etymology notes, script associations, audio and stroke data remain unchanged.',
              '- Explicit pronunciation choices are stored in readingRevisions, applied only to an exact matching original tuple at hydration, and disclosed with the original reading in the source popup. Their audio can use only an existing exact-reading attachment.',
              '- Definitions do not establish etymology. Existing historical/decomposition cards retain their own sources and identities.',
-             '- This audit covers readings explicitly present in the catalogue, not every pronunciation found in external dictionaries.', '',
+             '- This audit covers readings explicitly present in the catalogue plus exact owner-requested missing-reading revisions, not every pronunciation found in external dictionaries.', '',
              '## Cases requiring exact-reading evidence', '']
     for case in cases:
         if case['status'] == 'unresolved':
@@ -208,8 +282,49 @@ def build(root=ROOT):
     lines += ['', 'Machine-readable evidence: [audit JSON](character-reading-meanings-audit.json).',
               'Preserved inputs, license and checks: [source guide](../importer/data/character-readings/README.md).',
               'Regenerate with `python scripts/import-reading-meanings.py --write`; verify with `--check`.', '']
+    # One final additions audit: no unchanged rows or merely unreviewed candidates.
+    # Every pinyin/meaning retains its own original dictionary entries or explicitly
+    # captured supplementary evidence, rather than a blanket source label.
+    additions = []
+    for case in cases:
+        if not case.get('additionalInformation') or case['status'] == 'unresolved':
+            continue
+        revision = case.get('readingRevision')
+        before = {f"Characters:{case['glyph']}": case['recorded']}
+        before.update({f"{section.title()}:{case['glyph']}": value for section, value in (revision or {}).get('recordedSections', {}).items()})
+        original_readings = {value.strip() for value in case['recorded'][1].split('/')}
+        additions.append({
+            'glyph': case['glyph'], 'recordIds': list(before), 'originalRows': before,
+            'reviewMethod': case['additionalInformation'].get('reviewMethod', 'browser-assisted dictionary source review'),
+            **({'supersededMeaningNormalization': case['additionalInformation']['supersedesMeaningNormalization']}
+               if case['additionalInformation'].get('supersedesMeaningNormalization') else {}),
+            'displayPinyin': (revision or {}).get('reading', case['recorded'][1]),
+            'additionalReadings': [reading for reading in case['readings'] if reading not in original_readings],
+            'meaningsByReading': case['readings'], 'qualification': case['note'],
+            'sourcesByReading': {
+                reading: [{**value, 'sourceFile': manifest['sources'][value['sourceId']]['path'],
+                           'sourceSha256': manifest['sources'][value['sourceId']]['sha256'],
+                           **({'dictionaryUrl': 'https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=' + quote(case['glyph'])}
+                              if value['sourceId'] == 'cc-cedict' else {})} for value in sources]
+                for reading, sources in case['additionalInformation']['sourcesByReading'].items()
+            },
+            'sourceLinksShownInApp': [link for link in case['references'] if 'creativecommons.org' not in link['url']],
+            'sourceLicenses': [link for link in case['references'] if 'creativecommons.org' in link['url']],
+            'exactReadingAudioBindings': (revision or {}).get('readingAudio', {}),
+            'historicalMaterial': 'Existing Howell/Shuowen text, source identities and historical sections are preserved. Historical dictionary senses are qualified in their own reading-specific glosses and notes.',
+            'runtimeFormat': 'catalog.readingMeanings plus exact-row catalog.readingRevisions',
+        })
+    used_sources = {value['sourceId'] for entry in additions for values in entry['sourcesByReading'].values() for value in values}
+    unified = {'schemaVersion': 1, 'date': review.get('updated', review['date']),
+               'scope': 'Only entries with source-reviewed additional pronunciations, pinyin and corresponding meanings applied in the owner-requested catalogue expansion. Unchanged entries and unreviewed candidates are excluded.',
+               'verification': 'AI-assisted source review; exact source entries and captured supplementary findings are individually identified. This does not claim independent external certification.',
+               'sourceNotices': {key: manifest['sources'][key] for key in sorted(used_sources)},
+               'entriesWithAdditionalInformation': len(additions),
+               'additionalPronunciations': sum(len(entry['additionalReadings']) for entry in additions),
+               'entries': additions}
     return {CATALOG: updated, AUDIT: (json.dumps(report, ensure_ascii=False, indent=2) + '\n').encode('utf-8'),
-            REPORT: '\n'.join(lines).encode('utf-8')}
+            REPORT: '\n'.join(lines).encode('utf-8'),
+            ADDITIONS_AUDIT: (json.dumps(unified, ensure_ascii=False, indent=2) + '\n').encode('utf-8')}
 
 
 def main():

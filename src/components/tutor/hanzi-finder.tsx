@@ -227,7 +227,7 @@ export function RecordReading({ glyph, kind, entry, textClassName }: { glyph: st
   return <span className={`pinyin ${textClassName}`}>
     {spoken && reading && isMultiReading(reading)
       ? <MultiReadingSpeakers spoken={spoken} reading={reading} variant="tile" textClassName="pinyin-text" prefix={!fallback && info.componentName ? 'Name · ' : undefined}/>
-      : <><span className="pinyin-text">{pinyin}</span><TileSpeaker available={audioAvailable} hasRecording={Boolean(recording)} label={`Listen to ${spoken ?? glyph}`} unavailableLabel={`No audio available for ${spoken ?? glyph}`} title={recording ? 'Listen · Recording' : 'Browser speech · no recording'} onActivate={async () => { if (spoken) await playCharacter(spoken, preferences.slow, reading); }}/></>}
+      : <><span className="pinyin-text">{pinyin}</span><TileSpeaker available={audioAvailable} hasRecording={Boolean(recording)} label={`Listen to ${spoken ?? glyph}`} unavailableLabel={`No audio available for ${spoken ?? glyph}`} title={recording ? 'Listen · Recording' : 'Mandarin speech · no recording'} onActivate={async () => { if (spoken) await playCharacter(spoken, preferences.slow, reading); }}/></>}
   </span>;
 }
 

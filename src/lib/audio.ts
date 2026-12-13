@@ -1,7 +1,9 @@
 // Pronunciation playback following the data plan's priority order:
 // 1. recording attached to the entry/example (manual or complete word/sentence match, as returned by the API)
 // 2. character-reading recording for the exact glyph + reading (never a different tone)
-// 3. browser TTS with a validated Mandarin voice (last resort, always labelled)
+// 3. Fish Audio when configured, then a validated browser Mandarin voice
+
+import { adminAccessCode } from './admin-access';
 
 export type AudioAttachment = { url: string; source: string; license: string; recordingKind?: string | null; /** Names the record a borrowed recording was made for (the stroke ㇒ playing the radical 丿's syllable clip), so the credit survives into the candidate label. */ via?: string };
 export type CharacterReadingAudio = AudioAttachment & { glyph: string; reading: string };
@@ -9,8 +11,47 @@ export type CharacterReadingAudio = AudioAttachment & { glyph: string; reading: 
  *  syllable and tone (a stroke's reading and its matching Kangxi radical). They are offered
  *  after the entry's own recordings and before the browser voice. */
 export type AudioRequest = { text: string; audio?: AudioAttachment | null; reading?: string | null; characterAudio?: CharacterReadingAudio[]; alternativeAudio?: CharacterReadingAudio[] };
-export type AudioCandidate = { kind: 'recording'; tier: 'attached' | 'character-reading' | 'radical-reading'; attachment: AudioAttachment; label: string } | { kind: 'tts'; label: 'Browser TTS' };
-export type PlayResult = { ok: true; candidate: AudioCandidate } | { ok: false; candidate: AudioCandidate | null; reason: 'recording-failed' | 'no-mandarin-voice' | 'unsupported'; canUseTts: boolean };
+export type AudioCandidate = { kind: 'recording'; tier: 'attached' | 'character-reading' | 'radical-reading'; attachment: AudioAttachment; label: string } | { kind: 'tts'; label: 'Browser TTS' | 'Fish Audio' };
+export type PlayResult = { ok: true; candidate: AudioCandidate; warning?: 'fish-failed' | 'fish-invalid-text' } | { ok: false; candidate: AudioCandidate | null; reason: 'recording-failed' | 'no-mandarin-voice' | 'unsupported' | 'fish-failed' | 'fish-invalid-text' | 'stopped'; canUseTts: boolean };
+
+let ttsEngine: 'browser' | 'fish' = 'browser';
+let fishConfigured = false;
+let engineGeneration = 0;
+const ttsChangeEvent = 'tutor-tts-change';
+const fishEndpoint = () => import.meta.env.DEV ? '/__local/fish-tts' : '/api/fish-tts';
+
+export function ttsLabel(): 'Browser TTS' | 'Fish Audio' {
+  return ttsEngine === 'fish' && fishConfigured ? 'Fish Audio' : 'Browser TTS';
+}
+
+export function subscribeTtsChanges(listener: () => void): () => void {
+  if (typeof window === 'undefined') return () => {};
+  window.addEventListener(ttsChangeEvent, listener);
+  return () => window.removeEventListener(ttsChangeEvent, listener);
+}
+
+export function setTtsEngine(engine: 'browser' | 'fish') {
+  if (ttsEngine !== engine) stopAllAudio();
+  ttsEngine = engine;
+  fishConfigured = false;
+  const generation = ++engineGeneration;
+  if (typeof window === 'undefined') return;
+  window.dispatchEvent(new Event(ttsChangeEvent));
+  if (engine === 'fish') {
+    const code = import.meta.env.DEV ? null : adminAccessCode();
+    if (!import.meta.env.DEV && !code) return;
+    void fetch(fishEndpoint(), { cache: 'no-store', headers: code ? { 'X-Admin-Access-Code': code } : {} }).then(async response => {
+      const configured = response.ok && (response.headers.get('content-type') ?? '').startsWith('text/plain') && await response.text() === 'configured';
+      if (generation !== engineGeneration) return;
+      fishConfigured = configured;
+      window.dispatchEvent(new Event(ttsChangeEvent));
+    }).catch(() => {
+      if (generation !== engineGeneration) return;
+      fishConfigured = false;
+      window.dispatchEvent(new Event(ttsChangeEvent));
+    });
+  }
+}
 
 export const RATE_MIN = 0.5;
 export const RATE_MAX = 1.2;
@@ -23,6 +64,10 @@ export const pronunciationRate = (speed: PronunciationSpeed = false) => speed ==
 export const clampRate = (rate: number) => Math.min(RATE_MAX, Math.max(RATE_MIN, Number.isFinite(rate) ? rate : NORMAL_RATE));
 
 const recordingLabel = (a: AudioAttachment) => `Recording${a.via ? ` · ${a.via}` : ''}`;
+
+/** Erhua's written -r is a non-syllabic ending. Speaking the glyph by itself
+ * would produce ér (or the letter name), so browser TTS cannot model this use. */
+const standaloneTtsReading = (reading: string | null | undefined) => !/^r5?$/i.test(reading?.trim() ?? '');
 
 export function audioCandidates(req: AudioRequest): AudioCandidate[] {
   const list: AudioCandidate[] = [];
@@ -41,7 +86,7 @@ export function audioCandidates(req: AudioRequest): AudioCandidate[] {
   if (req.reading) for (const alt of req.alternativeAudio ?? []) {
     if (alt.reading === req.reading) list.push({ kind: 'recording', tier: 'radical-reading', attachment: alt, label: recordingLabel(alt) });
   }
-  list.push({ kind: 'tts', label: 'Browser TTS' });
+  if (standaloneTtsReading(req.reading)) list.push({ kind: 'tts', label: ttsLabel() });
   return list;
 }
 
@@ -52,7 +97,7 @@ export function recordingCandidates(req: AudioRequest): Extract<AudioCandidate, 
 
 /** A missing reading must not make a component look pronounceable through TTS. */
 export function pronunciationAvailable(hasRecording: boolean, reading: string | null | undefined, hasMandarinVoice: boolean): boolean {
-  return hasRecording || (Boolean(reading?.trim()) && hasMandarinVoice);
+  return hasRecording || (Boolean(reading?.trim()) && standaloneTtsReading(reading) && hasMandarinVoice);
 }
 
 // Mandarin locales only: Cantonese (zh-HK, yue) and unknown zh variants are rejected; zh-CN preferred.
@@ -74,6 +119,7 @@ if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
 
 /** Whether this browser has a validated Mandarin voice (the recording-less last fallback). */
 export function ttsAvailable(): boolean {
+  if (ttsEngine === 'fish' && fishConfigured) return true;
   if (typeof window === 'undefined' || !('speechSynthesis' in window)) return false;
   if (!voices.length) voices = window.speechSynthesis.getVoices();
   return Boolean(pickMandarinVoice(voices));
@@ -118,11 +164,50 @@ export function speakTts(text: string, rate = NORMAL_RATE, onEnd?: () => void): 
 }
 
 let current: HTMLAudioElement | null = null;
+let pendingFish: AbortController | null = null;
+let fishAudioUrl: string | null = null;
+
+async function playFish(text: string, rate: number): Promise<PlayResult> {
+  const candidate: AudioCandidate = { kind: 'tts', label: 'Fish Audio' };
+  if (text.length > 300 || !/\p{Script=Han}/u.test(text) || !/^[\p{Script=Han}\p{P}\p{N}\p{Z}\s]+$/u.test(text)) {
+    return { ok: false, candidate, reason: 'fish-invalid-text', canUseTts: false };
+  }
+  stopRecording();
+  const controller = new AbortController();
+  pendingFish = controller;
+  try {
+    const code = import.meta.env.DEV ? null : adminAccessCode();
+    const response = await fetch(fishEndpoint(), {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', ...(code ? { 'X-Admin-Access-Code': code } : {}) },
+      body: JSON.stringify({ text }),
+      signal: controller.signal,
+    });
+    if (controller.signal.aborted) return { ok: false, candidate, reason: 'stopped', canUseTts: false };
+    if (!response.ok) return { ok: false, candidate, reason: 'fish-failed', canUseTts: false };
+    const audio = await response.blob();
+    if (controller.signal.aborted) return { ok: false, candidate, reason: 'stopped', canUseTts: false };
+    fishAudioUrl = URL.createObjectURL(audio);
+    const el = new Audio(fishAudioUrl);
+    el.playbackRate = clampRate(rate);
+    current = el;
+    el.addEventListener('ended', () => { if (current === el) stopRecording(); }, { once: true });
+    await el.play();
+    return { ok: true, candidate };
+  } catch {
+    const stopped = controller.signal.aborted;
+    if (pendingFish === controller && current) stopRecording();
+    return { ok: false, candidate, reason: stopped ? 'stopped' : 'fish-failed', canUseTts: false };
+  } finally {
+    if (pendingFish === controller) pendingFish = null;
+  }
+}
+
 // Recording playback is shared across pages so starting another speaker stops
 // the previous recording instead of layering multiple pronunciations.
 async function playRecording(c: Extract<AudioCandidate, { kind: 'recording' }>, rate: number): Promise<PlayResult> {
   try {
-    current?.pause();
+    stopRecording();
     const el = new Audio(c.attachment.url);
     el.playbackRate = clampRate(rate);
     current = el;
@@ -141,7 +226,7 @@ async function playRecording(c: Extract<AudioCandidate, { kind: 'recording' }>, 
  */
 export async function playRecordingUrl(url: string, slow: PronunciationSpeed = false, onEnded?: () => void): Promise<boolean> {
   try {
-    current?.pause();
+    stopRecording();
     const el = new Audio(url);
     el.playbackRate = pronunciationRate(slow);
     current = el;
@@ -163,7 +248,7 @@ export type RecordingSettle = 'ended' | 'stopped' | 'failed';
  * 'failed' when it cannot load/play. Never falls back to TTS or another recording.
  */
 export async function playRecordingAt(url: string, rate: number, onSettle: (how: RecordingSettle) => void): Promise<boolean> {
-  current?.pause();
+  stopRecording();
   const el = new Audio(url);
   el.playbackRate = clampRate(rate);
   el.preservesPitch = true;
@@ -185,8 +270,12 @@ export async function playRecordingAt(url: string, rate: number, onSettle: (how:
 
 /** Stop whichever recording is playing. */
 export function stopRecording() {
+  pendingFish?.abort();
+  pendingFish = null;
   current?.pause();
   current = null;
+  if (fishAudioUrl) URL.revokeObjectURL(fishAudioUrl);
+  fishAudioUrl = null;
 }
 
 /** Silence everything: the shared recording element and any browser TTS utterance.
@@ -199,13 +288,34 @@ export function stopAllAudio() {
 
 export async function playPronunciation(req: AudioRequest, slow: PronunciationSpeed = false, preferTts = false): Promise<PlayResult> {
   const rate = pronunciationRate(slow);
+  if (!standaloneTtsReading(req.reading)) {
+    const recording = recordingCandidates(req)[0];
+    if (!preferTts && recording) {
+      const result = await playRecording(recording, rate);
+      return result.ok ? result : { ...result, canUseTts: false };
+    }
+    return { ok: false, candidate: null, reason: 'unsupported', canUseTts: false };
+  }
   const first = preferTts ? { kind: 'tts', label: 'Browser TTS' } as const : audioCandidates(req)[0];
   if (first && first.kind === 'recording') return playRecording(first, rate);
+  if (!preferTts && ttsEngine === 'fish' && fishConfigured) {
+    const fish = await playFish(req.text, rate);
+    if (fish.ok || fish.reason === 'stopped') return fish;
+    const browser = speakTts(req.text, rate);
+    if (browser.ok && (fish.reason === 'fish-failed' || fish.reason === 'fish-invalid-text')) {
+      console.warn('Fish Audio was unavailable; using the browser Mandarin voice.');
+      return { ...browser, warning: fish.reason };
+    }
+    return fish;
+  }
   return speakTts(req.text, rate);
 }
 
 export function audioMessage(r: PlayResult) {
-  if (r.ok) return null;
+  if (r.ok) return r.warning ? 'Fish Audio could not be used; playing the device Mandarin voice instead.' : null;
+  if (r.reason === 'stopped') return null;
+  if (r.reason === 'fish-invalid-text') return 'Fish Audio only accepts Mandarin text of up to 300 characters.';
+  if (r.reason === 'fish-failed') return 'Fish Audio could not play. Check the local key, connection and free-tier access.';
   if (r.reason === 'recording-failed') return 'The recording could not play.';
   if (r.reason === 'no-mandarin-voice') return 'No Mandarin voice is available on this device.';
   return 'Audio isn’t available in this browser.';

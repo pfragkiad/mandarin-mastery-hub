@@ -22,6 +22,12 @@ describe('persistent exact-pair English gloss normalization', () => {
     for (const pair of catalog.meaningNormalizations) {
       const entries = [pair.simplified, pair.traditional].map(glyph => characters.find(entry => entry.hanzi === glyph)!);
       expect(entries.every(Boolean), pair.simplified).toBe(true);
+      if (entries.some(entry => catalog.readingMeanings[entry.hanzi])) {
+        // The preserved normalization stays source-bound; explicitly reviewed
+        // additional readings take precedence with their own exact senses.
+        for (const entry of entries) expect(characterMeaningNormalization(entry.hanzi, entry.pinyin, entry.meaning)).toBeNull();
+        continue;
+      }
       expect(entries.map(entry => entry.meaning), pair.simplified).toEqual([pair.meaning, pair.meaning]);
       const meanings = entries.map(entry => characterMeaning(entry.hanzi, entry.pinyin, entry.meaning));
       expect(meanings[0], pair.simplified).toBe(meanings[1]);
@@ -42,13 +48,15 @@ describe('persistent exact-pair English gloss normalization', () => {
     const before = JSON.stringify(imported);
     for (let count = 0; count < 2; count += 1) {
       hydrateCatalog(imported);
-      expect(characterMeaning('车', 'chē', imported.characters.find(row => row[0] === '车')![2]))
-        .toBe(characterMeaning('車', 'chē', imported.characters.find(row => row[0] === '車')![2]));
+      const current = ['车', '車'].map(glyph => catalog.characters.find(row => row[0] === glyph)!);
+      expect(characterMeaning(current[0]![0], current[0]![1], current[0]![2]))
+        .toBe(characterMeaning(current[1]![0], current[1]![1], current[1]![2]));
     }
     expect(JSON.stringify(imported)).toBe(before);
-    expect(catalog.characters).toEqual(imported.characters.map(row => row[0] === '伲' ? [row[0], 'nì / nǐ', ...row.slice(2)] : row[0] === '剖' ? [row[0], 'pōu / pǒu', ...row.slice(2)] : row));
+    expect(catalog.characters.map(row => [row[0], ...row.slice(2)])).toEqual(imported.characters.map(row => [row[0], ...row.slice(2)]));
     const original = imported.characters.find(row => row[0] === '車')!;
-    expect(glyphPresentation('車', 'Characters', original[1], original[2]).source).toContain(`Original recorded definition: ${original[2]}`);
+    expect(catalog.readingMeanings['車']?.combined).toBe(original[2]);
+    expect(catalog.readingMeanings['車']?.sourceLinks?.some(link => link.url.includes('mdbg.net'))).toBe(true);
   });
 
   it.each([0, 1, 2, 3, 4])('invalidates both forms when any source tuple field changes (%s)', field => {
@@ -84,7 +92,8 @@ describe('persistent exact-pair English gloss normalization', () => {
 
   it('retains exact recorded hexagram and element annotations in the common definition', () => {
     expect(cardMeaning('丰', 'fēng', 'abundant, lush, bountiful, plenty')).toBe('abundant, lush, bountiful, plenty; hexagram ䷶');
-    expect(cardMeaning('渐', 'jiàn', 'gradually')).toBe('gradually; hexagram ䷴');
+    expect(readingMeanings('渐')?.find(item => item.reading === 'jiàn')?.meaning).toContain('hexagram ䷴');
+    expect(readingMeanings('渐')?.find(item => item.reading === 'jiān')?.meaning).not.toContain('hexagram');
     expect(cardMeaning('钨', 'wū', 'tungsten (W)')).toBe('tungsten (element 74, W)');
   });
 
