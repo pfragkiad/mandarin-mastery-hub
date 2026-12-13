@@ -7016,6 +7016,14 @@ html:root .record-kind-menu .record-kind-option-check > svg { flex: none; width:
    so the grid itself carries is-single when it holds one card. */
 :is(.detail-sheet, .detail-examples) .expandable-character-grid.is-single > :is(.glyph-usage-example, .glyph-parent-card),
 .detail-sheet .sentence-section > :is(.glyph-usage-example, .glyph-parent-card):only-of-type { justify-self: start; width: fit-content; max-width: 100%; }
+/* Multi-entry small cards own a complete visual row, so their extra reading lines
+   never stretch neighbouring simple cards. This also overrides lone-card fitting. */
+html:root .glyph-usage-parents > :is(.glyph-usage-example, .glyph-parent-card):has(.is-multiple-readings) {
+  grid-column: 1 / -1;
+  justify-self: stretch;
+  width: 100%;
+  min-width: 0;
+}
 /* Beside the hanzi the reading block normally asks for a 200px share of a stretched card. In a
    content-sized card it takes exactly the width of its own text instead, so the card ends where
    its content ends; a long translation still wraps once the card reaches the row's width. */

@@ -1186,3 +1186,7 @@
 
 ## Separate pronunciation-card assessment
 - [x] Compare separate cards with one wider multi-reading card: recommend keeping one exact glyph record with paired reading rows to avoid duplicating shared facts, ranks and bookmark identity. No split implemented.
+
+## Full-row multi-entry small cards
+- [x] Make multi-entry small grid cards span the whole row while ordinary cards retain their existing columns and height.
+- [x] Verified 差 in the scrolling nine-card list at 1360/390px: full usable row width, short neighbouring cards, unchanged exact-record navigation and no page overflow; 36 existing small-card tests pass.
