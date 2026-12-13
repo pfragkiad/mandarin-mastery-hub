@@ -53,7 +53,7 @@ export function ReadingMeanings({ items, speaker, className, originalMeaning, co
       const alignedLabels = labels.filter(label => label.parentElement !== first || first?.hasAttribute('data-translation-below'));
       const width = Math.max(0, ...alignedLabels.map(label => {
         const gap = parseFloat(getComputedStyle(label).columnGap) || 0;
-        return Array.from(label.children).reduce((sum, child) => sum + child.getBoundingClientRect().width, 0) + gap * Math.max(0, label.children.length - 1);
+        return Array.from(label.children).reduce((sum, child) => sum + (child instanceof HTMLElement ? child.offsetWidth : child.getBoundingClientRect().width), 0) + gap * Math.max(0, label.children.length - 1);
       }));
       element.style.setProperty('--remaining-reading-width', `${Math.ceil(width)}px`);
     };
