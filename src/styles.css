@@ -6974,6 +6974,9 @@ html:root .catalog-detail-state > .detail-bookmark-action > svg { width: 20px; h
 /* Kind label as a menu (record-kind-switch.tsx): the same squared tag, now a button with a
    small chevron, shown only when this written form has other entries to switch to. */
 html:root button.practice-kind.record-kind-switch { gap: 3px; background: transparent; color: inherit; font-family: inherit; text-transform: uppercase; cursor: pointer; }
+/* Use the heading's available width, not the device: narrow cards keep the original stamp. */
+.record-kind-purpose { display: none; text-transform: none; }
+@container (min-width: 560px) { .record-kind-purpose { display: inline; } }
 html:root button.practice-kind.record-kind-switch > svg { width: 12px; height: 12px; flex: none; }
 html:root button.practice-kind.record-kind-switch:is(:hover, [data-state="open"]) { background: color-mix(in oklab, currentColor 12%, transparent); }
 html:root button.practice-kind.record-kind-switch:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
