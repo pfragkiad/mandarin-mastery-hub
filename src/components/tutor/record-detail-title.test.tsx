@@ -5,8 +5,8 @@ import { RecordDetailTitle } from './record-detail-title';
 const head = (container: HTMLElement) => container.querySelector('.catalog-detail-head') as HTMLElement;
 
 describe('Record detail heading', () => {
-  it('starts full facts folded in Draw and toggles them without changing the card face', () => {
-    const { getByRole, queryByText } = render(<RecordDetailTitle hanzi="很" metadataCollapsed metadataSummary={<span>Written #88</span>} metadataDetails={<dl><dt>Stroke count</dt><dd>9</dd></dl>}/>);
+  it('starts full facts folded by default and toggles them without changing the card face', () => {
+    const { getByRole, queryByText } = render(<RecordDetailTitle hanzi="很" metadataSummary={<span>Written #88</span>} metadataDetails={<dl><dt>Stroke count</dt><dd>9</dd></dl>}/>);
     expect(queryByText('Stroke count')).toBeNull();
     fireEvent.click(getByRole('button', { name: 'Details' }));
     expect(queryByText('Stroke count')).not.toBeNull();
@@ -15,14 +15,14 @@ describe('Record detail heading', () => {
     expect(queryByText('Stroke count')).toBeNull();
   });
 
-  it('folds expanded facts when entering Draw and restores them on Usage', () => {
+  it('resets expanded facts to collapsed when selecting another record', () => {
     const props = { hanzi: '很', metadataSummary: <span>Written #88</span>, metadataDetails: <dl><dt>Stroke count</dt><dd>9</dd></dl> };
-    const { rerender, queryByText } = render(<RecordDetailTitle {...props}/>);
-    expect(queryByText('Stroke count')).not.toBeNull();
-    rerender(<RecordDetailTitle {...props} metadataCollapsed/>);
+    const { rerender, queryByText, getByRole } = render(<RecordDetailTitle {...props}/>);
     expect(queryByText('Stroke count')).toBeNull();
-    rerender(<RecordDetailTitle {...props}/>);
+    fireEvent.click(getByRole('button', { name: 'Details' }));
     expect(queryByText('Stroke count')).not.toBeNull();
+    rerender(<RecordDetailTitle {...props} hanzi="好"/>);
+    expect(queryByText('Stroke count')).toBeNull();
   });
 
   it('copies the whole headword once without activating its glyph hint', async () => {

@@ -16,11 +16,11 @@ import { CopyHanzi } from './copy-hanzi';
  *  When the identity pills no longer fit on the reading line (they would wrap under the
  *  pinyin, above the translation), they move as one group below the translation instead.
  *  Usage notes follow the entire hero row, below both the hanzi and any wrapped pills. */
-export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, metadataCollapsed = false, hideCopy = false, glyphContent, pinyin, meaning, meaningNote, script, audio, chartLink, pinyinContent, meaningContent, readingsInMeaning = false, pinyinFallback = 'Pinyin not recorded', meaningFallback = 'No English meaning recorded yet', forms, formSwitch, glyphClassName = '', pill, source, glyphAside, stateControl, category, compactHero = false, layout = 'record' }: {
+export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, metadataCollapsed = true, hideCopy = false, glyphContent, pinyin, meaning, meaningNote, script, audio, chartLink, pinyinContent, meaningContent, readingsInMeaning = false, pinyinFallback = 'Pinyin not recorded', meaningFallback = 'No English meaning recorded yet', forms, formSwitch, glyphClassName = '', pill, source, glyphAside, stateControl, category, compactHero = false, layout = 'record' }: {
   /** Compact sourced facts without topics; the full existing facts remain in the disclosure. */
   metadataSummary?: ReactNode;
   metadataDetails?: ReactNode;
-  /** Draw starts folded; opening it never changes the selected face or writing session. */
+  /** Facts start folded on every face; opening never changes the face or writing session. */
   metadataCollapsed?: boolean;
   /** Phrases and idioms: a smaller hanzi hero, so the reading and translation keep room beside
    *  it; idioms (always four characters) sit between the phrase size and the full word size. */

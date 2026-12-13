@@ -1394,7 +1394,6 @@ html .library-page.graphical-components-page .mobile-library-filters > form { ma
 .library-page .word-card .word-open :is(.babelstone-part-ref, .graphical-structural-reading) .pinyin { align-self: center; grid-column: auto; grid-row: auto; }
 .babelstone-card-glyph { line-height: 1; color: var(--graphical-ink); }
 .babelstone-id-pill, .lesson-hint-pill.babelstone-id-pill { color: var(--graphical-ink); border-color: color-mix(in oklch, var(--graphical-ink) 40%, var(--border)); }
-.catalog-detail-glyph-row > .babelstone-detail-title-glyph { font-size: 56px; line-height: 1; color: var(--graphical-ink); }
 /* Remove the general heading's top margin so the location description and its
    smaller label share the flex row's vertical centre at either display size. */
 .catalog-detail-head .babelstone-location-line > h2 { margin: 0; }

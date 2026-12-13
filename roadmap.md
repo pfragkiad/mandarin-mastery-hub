@@ -1131,3 +1131,7 @@
 - [x] Include the recorded radical glyph and number in Character summaries, e.g. Radical 彳(#60).
 - [x] Verify summary disclosure on wide and narrow cards.
 - [x] Omit repeated radical summary labels on radicals and radical-identified components; include dictionary radicals for other components.
+
+## Shared graphical detail metadata
+- [x] Reuse shared hero/control styling and inline Details for numbered and Unicode graphical cards; verified both at 1270px and 390px.
+- [x] Start Details collapsed on glyph and vocabulary cards; live expansion and graphical Next/Previous pass, 27 focused tests pass and preview build is clean.
