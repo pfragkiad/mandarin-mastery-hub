@@ -7018,7 +7018,8 @@ html:root .record-kind-menu .record-kind-option-check > svg { flex: none; width:
 .detail-sheet .sentence-section > :is(.glyph-usage-example, .glyph-parent-card):only-of-type { justify-self: start; width: fit-content; max-width: 100%; }
 /* Three or more displayed entries use a 2×2 area when two tracks fit; two-entry cards
    keep one normal column. The shared grid publishes its resolved track limit. */
-html:root .glyph-usage-parents > :is(.glyph-usage-example, .glyph-parent-card):has(.is-multiple-readings > .reading-meaning:nth-child(3)) {
+html:root .glyph-usage-parents > :is(.glyph-usage-example, .glyph-parent-card):has(.is-multiple-readings > .reading-meaning:nth-child(3)),
+html:root .catalog-entry-grid > .word-card:has(.is-multiple-readings > .reading-meaning:nth-child(3)) {
   grid-column: span var(--multi-reading-span, 1);
   grid-row: span var(--multi-reading-span, 1);
   justify-self: stretch;
@@ -7307,3 +7308,24 @@ html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-
 html:root .reading-meanings.is-multiple-readings > .reading-meaning:not(:first-child) { grid-template-columns: var(--remaining-reading-width, max-content) minmax(0, 1fr); }
 html:root .reading-meanings.is-multiple-readings > .reading-meaning:not(:first-child) > .reading-meaning-label { justify-content: flex-end; }
 html:root .reading-meanings.is-multiple-readings > .reading-meaning:not(:first-child) > span:last-child { text-align: left; }
+
+/* Library side-fit rules target every pinyin descendant and can stack ordinary
+   cards. Multi-entry cards instead use the same flattened grid as details: no
+   clamped meaning wrapper, no inherited grid placement inside audio labels. */
+html:root .library-page .word-card .word-open:has(.is-multiple-readings) {
+  grid-template-columns: max-content minmax(0, 1fr);
+  grid-template-rows: none;
+  justify-items: stretch;
+}
+html:root .word-card .word-open .catalog-entry-meaning.has-reading-rows:has(.is-multiple-readings) { display: contents; }
+html:root .library-page .word-card .word-open:has(.is-multiple-readings) .tile-hanzi-row {
+  grid-column: 1;
+  grid-row: 1;
+  width: auto;
+}
+html:root .library-page .word-card .word-open .reading-meaning-reading .pinyin {
+  grid-column: auto;
+  grid-row: auto;
+  white-space: nowrap;
+  flex-shrink: 0;
+}

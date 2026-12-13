@@ -1214,3 +1214,7 @@
 
 ## Larger multi-entry cards 2×2
 - [x] Span cards with more than two entries across two columns and two rows, retaining normal two-entry cards and narrow one-column flow. Verified 差 in a four-column grid with two rows of neighbours beside it and 390px single-column fallback; 20 shared grid/layout tests pass, preview build OK.
+
+## Main grid reading wrap consistency
+- [x] Restore the shared first-entry side layout and aligned later rows in library grid cards, preventing clipped translations and letter-by-letter pinyin wrapping; verified 差 at 1551/390px with aligned audio/translation edges and exact Usage navigation.
+- [x] Apply the existing more-than-two-entry 2×2 span to main grid cards, with one-track fallback and unchanged two-entry cards; verified 差 spans 2×2 wide and 1×1 narrow, while 嗟 retains its normal cell. All 33 shared tests pass; preview build OK.
