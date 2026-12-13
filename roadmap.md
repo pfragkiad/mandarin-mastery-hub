@@ -1226,3 +1226,6 @@
 
 ## Inline translation continuation (multiple entries)
 - [x] For multiple-entry cards, entries below Hanzi run inline: translation starts after the audio group and continues at the start of the next line; verified 的/一/了 cards at 1551/390px (aligned audio and translation starts kept, no overflow). Single-entry cards unchanged.
+
+## Primary reading only on cards
+- [x] Cards, small cards, hints, Start cards, search results and detail headings show only the original reading(s) and translation; added readings are counted in a shared "+N readings" badge and listed in the detail card's Advanced drawer (closed by default). Multi-entry card spans and row layouts removed.

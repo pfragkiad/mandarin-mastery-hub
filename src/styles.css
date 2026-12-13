@@ -813,16 +813,6 @@ html:root .find-examples-link .find-examples-icon { width: 17px; height: 17px; }
 .catalog-detail-head .pinyin { font-size: 15px; }
 .catalog-detail-head h2 { font-family: var(--font-sans); font-size: var(--detail-head-meaning-size); font-weight: var(--detail-head-meaning-weight); margin-top: 8px; max-width: 52ch; overflow-wrap: anywhere; }
 .catalog-detail-head .catalog-detail-meaning-note { font-family: var(--font-sans); font-size: var(--small-card-meaning-size); font-weight: var(--small-card-meaning-weight); font-style: italic; color: var(--muted-foreground); margin: 4px 0 0; width: 100%; overflow-wrap: anywhere; }
-/* One meaning per reading (了 le / liǎo): each reading labels its own line in the pinyin colour. */
-/* One line per reading: pinyin + its own speaker in the first column, meaning in the second, so
-   meanings line up even when the readings (and their controls) differ in width. */
-.catalog-detail-head h2.reading-meanings { display: grid; grid-template-columns: max-content minmax(0, 1fr); column-gap: 14px; row-gap: 2px; align-items: baseline; }
-.reading-meaning { display: contents; }
-.reading-meaning-label { display: inline-flex; align-items: center; gap: 6px; min-width: 3.2em; font-size: 0.85em; font-weight: 500; }
-.reading-meaning-label > button { flex-shrink: 0; }
-.reading-meaning-reading { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
-.reading-meaning-reading > button { flex-shrink: 0; }
-.reading-meaning-separator { opacity: .7; }
 .catalog-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(90px, 1fr)); gap: 16px; padding: 16px 0; border-block: 1px solid var(--border); }
 .catalog-facts dt { color: var(--muted-foreground); font-size: 11px; }
 .catalog-facts dd { margin: 6px 0 0; font-size: 14px; }
@@ -1834,8 +1824,6 @@ p.source-note { color: var(--muted-foreground); font-size: 9px; line-height: 1.7
 .daily-hero-pinyin > button svg { width: 24px; height: 24px; }
 .daily-hero-pinyin .library-note { flex-basis: 100%; margin: 0; }
 .daily-hero-meaning { font-family: var(--font-display); font-size: 20px; font-weight: 400; margin: 0; max-width: 32ch; text-align: center; }
-:is(.daily-hero-card, .discovery-tile-body) h2.reading-meanings { display: grid; grid-template-columns: max-content minmax(0, 1fr); column-gap: 12px; row-gap: 4px; align-items: baseline; text-align: left; }
-:is(.daily-hero-card, .discovery-tile-body) h2.reading-meanings .reading-meaning-label { font-family: var(--font-sans); min-width: 0; }
 .daily-hero-actions { position: relative; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: auto; }
 .saved-strip { margin: -12px 0 32px; display: flex; flex-direction: column; gap: 10px; }
 .saved-strip .eyebrow { display: inline-flex; align-items: center; gap: 6px; }
@@ -7016,18 +7004,6 @@ html:root .record-kind-menu .record-kind-option-check > svg { flex: none; width:
    so the grid itself carries is-single when it holds one card. */
 :is(.detail-sheet, .detail-examples) .expandable-character-grid.is-single > :is(.glyph-usage-example, .glyph-parent-card),
 .detail-sheet .sentence-section > :is(.glyph-usage-example, .glyph-parent-card):only-of-type { justify-self: start; width: fit-content; max-width: 100%; }
-/* Three displayed entries use two columns and one row; four or more use 2×2.
-   Two-entry cards keep one cell. Grids publish their existing-track limit. */
-html:root .glyph-usage-parents > :is(.glyph-usage-example, .glyph-parent-card):has(.is-multiple-readings > .reading-meaning:nth-child(3)),
-html:root .catalog-entry-grid > .word-card:has(.is-multiple-readings > .reading-meaning:nth-child(3)) {
-  grid-column: span var(--multi-reading-span, 1);
-  grid-row: span 1;
-  justify-self: stretch;
-  width: 100%;
-  min-width: 0;
-}
-html:root .glyph-usage-parents > :is(.glyph-usage-example, .glyph-parent-card):has(.is-multiple-readings > .reading-meaning:nth-child(4)),
-html:root .catalog-entry-grid > .word-card:has(.is-multiple-readings > .reading-meaning:nth-child(4)) { grid-row: span var(--multi-reading-span, 1); }
 /* Beside the hanzi the reading block normally asks for a 200px share of a stretched card. In a
    content-sized card it takes exactly the width of its own text instead, so the card ends where
    its content ends; a long translation still wraps once the card reaches the row's width. */
@@ -7232,139 +7208,17 @@ html:root .catalog-detail-head > .record-metadata-summary { margin-right: 0; }
 html:root .record-metadata-drawer .catalog-facts { margin-top: 10px; }
 @media (prefers-reduced-motion: reduce) { .record-metadata-trigger > svg { transition: none; } }
 
-/* Shared reading/sense rows: the source definition stays independent of all reading-specific senses. */
-.reading-original-meaning { grid-column: 1 / -1; color: var(--muted-foreground); font-size: var(--small-card-meaning-size); font-weight: var(--small-card-meaning-weight); }
-.reading-meanings.is-card-readings { display: grid; grid-template-columns: max-content minmax(0, 1fr); column-gap: var(--pronunciation-group-gap); row-gap: 6px; align-items: baseline; }
-.reading-meanings.is-card-readings .reading-meaning-label { font-size: inherit; }
-/* Non-spanning multiple-entry cards retain their smaller text scale.
-   Labels stay beside their own translation; a long translation wraps only in its column. */
-html:root .reading-meanings.is-multiple-readings { font-size: calc(var(--small-card-meaning-size) * .9); line-height: var(--small-card-meaning-line); }
-html:root .reading-meanings.is-multiple-readings :is(.reading-meaning-label, .reading-meaning-reading, .pinyin, .reading-original-meaning),
-html:root .detail-sheet .catalog-detail-head .reading-meanings.is-multiple-readings :is(.pinyin, .reading-original-meaning) { font-size: inherit; line-height: inherit; }
-/* Full-row small cards and detail heroes have room for their original shared type roles. */
-html:root .glyph-usage-parents > :is(.glyph-usage-example, .glyph-parent-card) .reading-meanings.is-multiple-readings { font-size: var(--small-card-meaning-size); }
-html:root .glyph-usage-parents > :is(.glyph-usage-example, .glyph-parent-card) .reading-meanings.is-multiple-readings .reading-meaning-label { font-size: var(--small-card-pinyin-size); }
-html:root .catalog-detail-head h2.reading-meanings.is-multiple-readings { font-size: var(--detail-head-meaning-size); line-height: var(--detail-head-meaning-line); }
-html:root .catalog-detail-head h2.reading-meanings.is-multiple-readings .reading-meaning-label { font-size: inherit; justify-content: flex-end; }
-@container (max-width: 560px) {
-  html:root .detail-sheet .catalog-detail-head h2.reading-meanings.is-multiple-readings,
-  html:root .detail-sheet .catalog-detail-head h2.reading-meanings.is-multiple-readings .reading-meaning-label { font-size: var(--small-card-meaning-size); }
-}
-html:root .reading-meanings.is-multiple-readings .reading-meaning > span:last-child { min-width: 0; white-space: normal; overflow-wrap: anywhere; }
-html:root .word-card .word-open .catalog-entry-meaning.has-reading-rows { display: block; -webkit-line-clamp: unset; line-clamp: unset; overflow: visible; }
-html:root .word-card:has(.has-reading-rows) .word-open { height: auto; }
-/* One shared multi-entry grid: the first exact reading stays beside Hanzi;
-   later entries use the full width below. Flatten only layout wrappers, preserving
-   the shared reading/audio renderer and single-entry fit policy. */
-html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-reference:not(.lesson-hint-word), .lesson-hint-word-row):has(.is-multiple-readings) {
-  display: grid;
-  grid-template-columns: max-content minmax(0, 1fr);
-  align-items: start;
-  gap: var(--grid-card-inner-gap) var(--pronunciation-group-gap);
-}
-html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-reference, .lesson-hint-word-row):has(.is-multiple-readings) :is(.word-character, .catalog-entry-meaning, .catalog-detail-info, .glyph-usage-facts, .lesson-hint-word-facts, .reading-meanings) {
-  display: contents;
-}
-html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-reference, .lesson-hint-word-row):has(.is-multiple-readings) .reading-meaning {
-  display: grid;
-  grid-column: 1 / -1;
-  grid-template-columns: max-content minmax(0, 1fr);
-  align-items: baseline;
-  gap: 0 var(--pronunciation-group-gap);
-  min-width: 0;
-}
-html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-reference, .lesson-hint-word-row):has(.is-multiple-readings) .reading-meaning:first-child {
-  grid-column: 2;
-  grid-row: 1;
-}
-html:root .word-card .word-open:has(.is-multiple-readings) .tile-hanzi-row,
-html:root .detail-example-reference:not(.lesson-hint-word):has(.is-multiple-readings) > :first-child,
-html:root .lesson-hint-word-row:has(.is-multiple-readings) > .lesson-hint-word-hanzi {
-  grid-column: 1;
-  grid-row: 1;
-}
-/* Detail identity/bookmark controls keep their own top-right line; only the first
-   entry sits below that line beside the hero. Later entries reserve no corner. */
-html:root .catalog-detail-glyph-row:has(.is-multiple-readings) > strong {
-  grid-column: 1;
-  grid-row: 1 / span 2;
-}
-html:root .catalog-detail-glyph-row:has(.is-multiple-readings) :is(.catalog-detail-top-row, .catalog-detail-state) {
-  grid-column: 2;
-  grid-row: 1;
-}
-html:root .catalog-detail-glyph-row:has(.is-multiple-readings) > .catalog-detail-state { justify-self: end; }
-html:root .catalog-detail-glyph-row.catalog-detail-glyph-row:has(.is-multiple-readings) .reading-meaning:first-child { grid-row: 2; }
-html:root .catalog-detail-glyph-row:has(.is-multiple-readings) :is(.record-metadata-summary, .catalog-detail-pills.is-below) { grid-column: 1 / -1; }
-
-/* The first entry keeps the original side-column arrangement: pinyin/audio
-   above its translation, even when both would fit on one line. */
-html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-reference, .lesson-hint-word-row):has(.is-multiple-readings) .reading-meaning:first-child {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-}
-html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-reference, .lesson-hint-word-row):has(.is-multiple-readings) .reading-meaning:first-child > span:last-child { width: 100%; }
-/* Later rows share the widest intrinsic reading/audio column, with audio ending
-   at one edge and every translation beginning at the next. The first row is exempt. */
-html:root .reading-meanings.is-multiple-readings > .reading-meaning:not(:first-child) { grid-template-columns: var(--remaining-reading-width, max-content) minmax(0, 1fr); }
-html:root .reading-meanings.is-multiple-readings > .reading-meaning:not(:first-child) > .reading-meaning-label { justify-content: flex-end; }
-html:root .reading-meanings.is-multiple-readings > .reading-meaning:not(:first-child) > span:last-child { text-align: left; }
-
-/* Library side-fit rules target every pinyin descendant and can stack ordinary
-   cards. Multi-entry cards instead use the same flattened grid as details: no
-   clamped meaning wrapper, no inherited grid placement inside audio labels. */
-html:root .library-page .word-card .word-open:has(.is-multiple-readings) {
-  grid-template-columns: max-content minmax(0, 1fr);
-  grid-template-rows: none;
-  justify-items: stretch;
-}
-html:root .word-card .word-open .catalog-entry-meaning.has-reading-rows:has(.is-multiple-readings) { display: contents; }
-html:root .library-page .word-card .word-open:has(.is-multiple-readings) .tile-hanzi-row {
-  grid-column: 1;
-  grid-row: 1;
-  width: auto;
-}
-html:root .library-page .word-card .word-open .reading-meaning-reading .pinyin {
-  grid-column: auto;
-  grid-row: auto;
-  white-space: nowrap;
-  flex-shrink: 0;
-}
-
-/* A fourth translation line moves the whole first entry below Hanzi, joining
-   the same inline audio/translation columns as subsequent reading rows. */
-html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-reference, .lesson-hint-word-row):has(.is-multiple-readings) .reading-meaning:first-child[data-translation-below] {
-  display: grid;
-  grid-column: 1 / -1;
-  grid-row: 2;
-  grid-template-columns: var(--remaining-reading-width, max-content) minmax(0, 1fr);
-  align-items: baseline;
-  gap: 0 var(--pronunciation-group-gap);
-}
-html:root .reading-meanings .reading-meaning:first-child[data-translation-below] > .reading-meaning-label { justify-content: flex-end; }
-html:root .catalog-detail-glyph-row.catalog-detail-glyph-row:has(.is-multiple-readings) .reading-meaning:first-child[data-translation-below] { grid-row: 3; }
-
-/* Entries below Hanzi flow as running text to save space: the translation starts
-   on the pinyin/audio line and its further lines return to the row's left edge
-   instead of hanging in a narrow column. The label keeps the shared measured
-   width, so audio groups and translation starts still line up across rows. */
-html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-reference, .lesson-hint-word-row):has(.is-multiple-readings) .reading-meaning:is(:not(:first-child), :first-child[data-translation-below]) {
-  display: block;
-}
-html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-reference, .lesson-hint-word-row):has(.is-multiple-readings) .reading-meaning:is(:not(:first-child), :first-child[data-translation-below]) > .reading-meaning-label {
-  display: inline-flex;
-  min-width: var(--remaining-reading-width, 0px);
-  justify-content: flex-start;
-  vertical-align: baseline;
-  margin-inline-end: var(--pronunciation-group-gap);
-}
-html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-reference, .lesson-hint-word-row):has(.is-multiple-readings) .reading-meaning:is(:not(:first-child), :first-child[data-translation-below]) > span:last-child {
-  display: inline;
-  width: auto;
-}
-/* Pinyin always begins at the row's left edge. Only the audio group of the last
-   reading moves to the shared right edge, so shorter readings get their spare
-   width between pinyin and audio, never as an indent before the pinyin. */
-html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-reference, .lesson-hint-word-row):has(.is-multiple-readings) .reading-meaning:is(:not(:first-child), :first-child[data-translation-below]) > .reading-meaning-label > .reading-meaning-reading:last-child { flex: 1 1 auto; }
-html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-reference, .lesson-hint-word-row):has(.is-multiple-readings) .reading-meaning:is(:not(:first-child), :first-child[data-translation-below]) > .reading-meaning-label > .reading-meaning-reading:last-child > .pinyin ~ :last-child { margin-left: auto; }
+/* Advanced drawer (detail cards): every recorded reading on its own row — pinyin and its own
+   audio in one shared column (width measured by ReadingMeanings), its translation beside it.
+   Cards, hints and breakdown rows show only the primary reading with a "+N readings" badge. */
+.reading-meanings { display: grid; row-gap: 6px; margin: 10px 0 0; font-size: var(--small-card-meaning-size); line-height: var(--small-card-meaning-line); font-weight: var(--small-card-meaning-weight); }
+.reading-meaning { display: grid; grid-template-columns: var(--remaining-reading-width, max-content) minmax(0, 1fr); column-gap: var(--pronunciation-group-gap); align-items: center; min-width: 0; }
+.reading-meaning-label { display: flex; flex-wrap: wrap; align-items: center; gap: 2px var(--pronunciation-group-gap); min-width: 0; }
+.reading-meaning-reading { display: inline-flex; align-items: center; justify-content: space-between; flex: 1 1 auto; white-space: nowrap; }
+.reading-meaning > span:last-child { min-width: 0; overflow-wrap: anywhere; }
+html:root .reading-meanings :is(.reading-meaning-label, .reading-meaning-reading, .pinyin) { font-size: inherit; line-height: inherit; }
+/* Narrow drawers: the translation runs below its pinyin + audio instead of in a thin column. */
+@container (max-width: 480px) { .record-advanced-drawer .reading-meaning { grid-template-columns: minmax(0, 1fr); row-gap: 2px; } .record-advanced-drawer .reading-meaning-reading { flex: none; justify-content: flex-start; gap: var(--pronunciation-group-gap); } }
+.record-advanced-drawer { container-type: inline-size; }
+/* "+5 readings": quiet outlined count after the primary reading, same on every surface. */
+.more-readings-badge { flex: none; align-self: center; padding: 0 7px; border: 1px solid var(--border); border-radius: 999px; color: var(--muted-foreground); font-family: var(--font-sans, inherit); font-size: 11px; font-weight: 500; line-height: 18px; letter-spacing: 0; white-space: nowrap; cursor: default; }

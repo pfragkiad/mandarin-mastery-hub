@@ -116,8 +116,6 @@ export function ExpandableCharacterGrid({ cards, initialCount, totalCount = card
     const measure = () => {
       if (detailResizeActive(element)) return;
       const columns = layout === 'list' ? 1 : resolvedColumnCount(element);
-      // Multi-entry cards may use two existing tracks, never create an implicit track.
-      element.style.setProperty('--multi-reading-span', String(Math.min(2, columns)));
       setPreviewColumns(current => current === columns ? current : columns);
     };
     measure();

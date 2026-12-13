@@ -17,12 +17,15 @@ import { CopyHanzi } from './copy-hanzi';
  *  When the identity pills no longer fit on the reading line (they would wrap under the
  *  pinyin, above the translation), they move as one group below the translation instead.
  *  Usage notes follow the entire hero row, below both the hanzi and any wrapped pills. */
-export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, metadataCollapsed = true, hideCopy = false, glyphContent, pinyin, meaning, meaningNote, script, audio, chartLink, pinyinContent, meaningContent, readingsInMeaning = false, pinyinFallback = 'Pinyin not recorded', meaningFallback = 'No English meaning recorded yet', forms, formSwitch, glyphClassName = '', pill, source, glyphAside, stateControl, category, compactHero = false, layout = 'record' }: {
+export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, metadataCollapsed = true, advanced, hideCopy = false, glyphContent, pinyin, meaning, meaningNote, script, audio, chartLink, pinyinContent, meaningContent, readingsInMeaning = false, pinyinFallback = 'Pinyin not recorded', meaningFallback = 'No English meaning recorded yet', forms, formSwitch, glyphClassName = '', pill, source, glyphAside, stateControl, category, compactHero = false, layout = 'record' }: {
   /** Compact sourced facts without topics; the full existing facts remain in the disclosure. */
   metadataSummary?: ReactNode;
   metadataDetails?: ReactNode;
   /** Facts start folded on every face; opening never changes the face or writing session. */
   metadataCollapsed?: boolean;
+  /** Advanced drawer content (every recorded reading with its own audio and translation);
+   *  closed by default, opened by the Advanced control on the summary line. */
+  advanced?: ReactNode;
   /** Phrases and idioms: a smaller hanzi hero, so the reading and translation keep room beside
    *  it; idioms (always four characters) sit between the phrase size and the full word size. */
   compactHero?: false | 'phrase' | 'idiom';
@@ -123,6 +126,9 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
   const [summaryBelow, setSummaryBelow] = useState(false);
   const [metadataOpen, setMetadataOpen] = useState(!metadataCollapsed);
   useEffect(() => { setMetadataOpen(!metadataCollapsed); }, [metadataCollapsed, hanzi]);
+  // Advanced starts closed for every record, so the heading keeps only the primary reading.
+  const [advancedOpen, setAdvancedOpen] = useState(false);
+  useEffect(() => { setAdvancedOpen(false); }, [hanzi]);
   // Move only the lowest-priority summary first, not the reading/translation. Measure the
   // actual translation lines and intrinsic summary width independently of its current slot.
   useLayoutEffect(() => {
@@ -174,8 +180,12 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
       // (reading, translation, pills) goes below the hanzi instead. Summed from the parts' own
       // widths, so the answer is the same wherever the block currently sits.
       const reading = info.querySelector<HTMLElement>('.catalog-detail-reading');
-      const parts = reading ? Array.from(reading.children).filter((c): c is HTMLElement => c instanceof HTMLElement) : [];
-      const readingGap = reading ? parseFloat(getComputedStyle(reading).columnGap) || 0 : 0;
+      // Several readings arrive as one wrapping group (readings, separators, "+N readings"
+      // badge): measure its own parts, or the group's wrapped width would always seem to fit.
+      const group = reading?.children.length === 1 ? reading.querySelector<HTMLElement>(':scope > .multi-reading') : null;
+      const measured = group ?? reading;
+      const parts = measured ? Array.from(measured.children).filter((c): c is HTMLElement => c instanceof HTMLElement) : [];
+      const readingGap = measured ? parseFloat(getComputedStyle(measured).columnGap) || 0 : 0;
       const readingWidth = parts.reduce((sum, c) => sum + c.offsetWidth, 0) + readingGap * Math.max(0, parts.length - 1);
       const leadWidth = lead.reduce((sum, c) => sum + c.offsetWidth + gap, 0);
       const readingNeeded = parts.length > 1 ? leadWidth + readingWidth + gap + state.offsetWidth : 0;
@@ -188,7 +198,7 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
     measure();
     if (typeof ResizeObserver === 'undefined') return;
     const observer = new ResizeObserver(measure);
-    for (const el of [heroRowRef.current, infoRef.current, stateRef.current, heroRowRef.current?.firstElementChild, ...Array.from(infoRef.current?.querySelector('.catalog-detail-reading')?.children ?? [])]) if (el) observer.observe(el);
+    for (const el of [heroRowRef.current, infoRef.current, stateRef.current, heroRowRef.current?.firstElementChild, ...Array.from(infoRef.current?.querySelector('.catalog-detail-reading')?.children ?? []), ...Array.from(infoRef.current?.querySelector('.catalog-detail-reading > .multi-reading')?.children ?? [])]) if (el) observer.observe(el);
     return () => observer.disconnect();
   });
   const stateCorner = hasState && <span ref={stateRef} className="catalog-detail-state">{category}{stateControl}</span>;
@@ -199,9 +209,10 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
     {pill && <span className="catalog-detail-pill">{pill}</span>}
   </span>;
   const audioControls = (audio || chartLink) && <AudioControlGroup>{audio}{chartLink}</AudioControlGroup>;
-  const summary = metadataDetails && <div ref={summaryRef} className="record-metadata-summary">
+  const summary = (metadataDetails || advanced) && <div ref={summaryRef} className="record-metadata-summary">
     {metadataSummary}
-    <CollapsibleTrigger asChild><Button variant="ghost" size="sm" className="record-metadata-trigger">Details<ChevronDown className={metadataOpen ? 'is-open' : ''}/></Button></CollapsibleTrigger>
+    {metadataDetails && <CollapsibleTrigger asChild><Button variant="ghost" size="sm" className="record-metadata-trigger">Details<ChevronDown className={metadataOpen ? 'is-open' : ''}/></Button></CollapsibleTrigger>}
+    {advanced && <Button variant="ghost" size="sm" className="record-metadata-trigger" aria-expanded={advancedOpen} onClick={() => setAdvancedOpen(open => !open)}>Advanced<ChevronDown className={advancedOpen ? 'is-open' : ''}/></Button>}
   </div>;
   const pillsGroup = (traditional || pill || stateControl) && <span className={`catalog-detail-pills${stateControl ? ' has-state-control' : ''}`}>
     {traditional && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}
@@ -260,6 +271,7 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
       {meaningNote && <p className="catalog-detail-meaning-note">{meaningNote}</p>}
     </div>
     {metadataDetails && <CollapsibleContent className="record-metadata-drawer">{metadataDetails}</CollapsibleContent>}
+    {advanced && advancedOpen && <div className="record-metadata-drawer record-advanced-drawer">{advanced}</div>}
     {/* Kept outside the head so the head's large-glyph sizing never reaches the switch tiles. */}
     {formSwitch && <div className="catalog-detail-forms">{formSwitch}</div>}
    </Collapsible>;

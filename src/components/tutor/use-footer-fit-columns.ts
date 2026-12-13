@@ -59,16 +59,12 @@ export function useFooterFitColumns(ref: RefObject<HTMLElement | null>, deps: De
       grid.style.gridTemplateColumns = '';
       clearRowHeaderHeights(grid);
       const natural = resolvedColumnCount(grid);
-      // Share the existing-track limit with multi-entry cards before measuring
-      // their content; one-column grids must never gain an implicit second track.
-      grid.style.setProperty('--multi-reading-span', String(Math.min(2, natural)));
       if (natural <= 1) { syncRowHeaderHeights(grid); return; }
       const gap = parseFloat(getComputedStyle(grid).columnGap) || 0;
       // At most `natural` rounds: every wrap strictly lowers the column count.
       for (let round = 0; round < natural; round += 1) {
         const columns = gridColumnsFor({ natural, width, gap, needed, choices });
         grid.style.gridTemplateColumns = columns < natural ? `repeat(${columns}, minmax(0, 1fr))` : '';
-        grid.style.setProperty('--multi-reading-span', String(Math.min(2, columns)));
         if (columns <= 1) break;
         const wrapped = widestWrappedCard(grid);
         if (!wrapped) break;
@@ -96,7 +92,6 @@ export function useFooterFitColumns(ref: RefObject<HTMLElement | null>, deps: De
       mutations?.disconnect();
       resize?.disconnect();
       grid.style.gridTemplateColumns = '';
-      grid.style.removeProperty('--multi-reading-span');
       clearRowHeaderHeights(grid);
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps

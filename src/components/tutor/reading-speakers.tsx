@@ -2,7 +2,7 @@ import { AudioControlGroup } from './audio-control-group';
 import { Fragment, useState } from 'react';
 import { Volume2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { characterRecording, playCharacter } from '@/lib/catalog-store';
+import { characterRecording, playCharacter, primaryReadings } from '@/lib/catalog-store';
 import { useWorkspace } from './workspace';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { TileSpeaker } from './tile-speaker';
@@ -46,12 +46,22 @@ export function GlyphReadingSpeaker({ spoken, reading, variant, onError }: { spo
   return <>{control}{!onError && error && <span role="status" className="example-audio-error">{error}</span>}</>;
 }
 
-/** "reading 🔊 / reading 🔊": every reading beside its own speaker. `prefix` (e.g. "Name · ")
+/** "+5 readings": how many reviewed readings a card leaves out. One shared badge for every
+ *  card, hint and breakdown row; the readings themselves live in the detail card's Advanced drawer. */
+export function MoreReadingsBadge({ count }: { count: number }) {
+  if (count < 1) return null;
+  return <span className="more-readings-badge" title={`${count} more ${count === 1 ? 'reading' : 'readings'} in the Advanced section of the detail card`}>+{count} {count === 1 ? 'reading' : 'readings'}</span>;
+}
+
+/** "reading 🔊 / reading 🔊": every primary reading beside its own speaker. `prefix` (e.g. "Name · ")
  *  precedes the first reading; `textClassName` styles the reading text like the surface's pinyin.
  *  `chartFrom` (Glyphs cards and details only) adds each reading's own Sound chart link, whose
- *  Back returns to that glyph; tile and header variants only. */
+ *  Back returns to that glyph; tile and header variants only.
+ *  Readings added later by review are left out and counted in a "+N readings" badge
+ *  (primaryReadings), so every surface shows the same short line. */
 export function MultiReadingSpeakers({ spoken, reading, variant, textClassName = 'pinyin', prefix, onError, chartFrom }: { spoken: string; reading: string; variant: ReadingSpeakerVariant; textClassName?: string; prefix?: string | undefined; onError?: ((message: string | null) => void) | undefined; chartFrom?: string | undefined }) {
-  const parts = splitReadings(reading);
+  const primary = primaryReadings(spoken, reading);
+  const parts = splitReadings(primary.pinyin);
   return <span className="multi-reading" role="group" aria-label={`Readings of ${spoken}`}>
     {parts.map((part, index) => <Fragment key={`${part}-${index}`}>
       {index > 0 && <span className={`multi-reading-separator ${textClassName}`} aria-hidden="true">/</span>}
@@ -62,5 +72,6 @@ export function MultiReadingSpeakers({ spoken, reading, variant, textClassName =
           : <GlyphReadingSpeaker spoken={spoken} reading={part} variant={variant} onError={onError}/>}
       </span>
     </Fragment>)}
+    <MoreReadingsBadge count={primary.added}/>
   </span>;
 }

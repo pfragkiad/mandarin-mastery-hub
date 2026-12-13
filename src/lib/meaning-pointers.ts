@@ -1,6 +1,5 @@
-import { catalog, groupReadingMeanings } from './catalog-store';
+import { catalog } from './catalog-store';
 import { relatedGroup } from './character-variants';
-import { cardReadingSplit } from './glyph-presentation';
 
 /**
  * Owner-reviewed pointers from one sense of a character's meaning to the related character
@@ -40,9 +39,8 @@ export function meaningPointers(glyph: string, recorded: string, shown: string =
  * reading when the record shows a reviewed per-reading split (干 gān / gàn), otherwise the single
  * recorded meaning. Null when no pointer applies, so callers keep their plain text.
  */
-export function cardMeaningPointers(glyph: string, pinyin: string, meaning: string): MeaningPart[][] | null {
-  const split = cardReadingSplit(glyph, pinyin, meaning);
-  if (!split) { const parts = meaningPointers(glyph, meaning); return parts ? [parts] : null; }
-  const lines = groupReadingMeanings(split).map(group => meaningPointers(glyph, meaning, group.meaning, group.first.reading) ?? [{ text: group.meaning }]);
-  return lines.some(line => line.some(part => part.related)) ? lines : null;
+export function cardMeaningPointers(glyph: string, _pinyin: string, meaning: string): MeaningPart[][] | null {
+  // Cards show the original translation only; per-reading lines live in the Advanced drawer.
+  const parts = meaningPointers(glyph, meaning);
+  return parts ? [parts] : null;
 }

@@ -1,4 +1,4 @@
-import { catalog, groupReadingMeanings, readingMeanings } from './catalog-store';
+import { catalog, readingMeanings } from './catalog-store';
 import { radicalIdentity, type RadicalLink } from './radical-identities';
 import { radicalForms } from './radical-strokes';
 import { componentFormMeaning, componentFormReference } from './component-form-references';
@@ -50,17 +50,14 @@ export function displayMeaning(meaning: string): string {
   return parts.length ? parts.join('; ') : meaning;
 }
 
-/** One-line card translation for a record whose readings carry reviewed separate meanings
- * (干 gān / gàn): each grouped reading prefixed with "reading: " and joined with " / " in the
- * record's own reading order, so a card pairs each pronunciation with its own senses.
- * Fails closed to the recorded meaning unless this record still has the reviewed combined text
- * and exactly the reviewed readings (readingMeanings), so no sense is paired by inference. */
+/** Card translation: the record's own original translation. Reviewed per-reading senses
+ * (干 gān / gàn) are not merged into this line; they stay in the detail card's Advanced drawer
+ * (cardReadingSplit), so cards never grow with added readings. */
 export function cardMeaning(glyph: string, pinyin: string, meaning: string): string {
-  const split = cardReadingSplit(glyph, pinyin, meaning);
-  return displayMeaning(split ? groupReadingMeanings(split).map(group => `${group.readings.join(' / ')}: ${group.meaning}`).join(' / ') : componentFormMeaning(glyph, pinyin, meaning) ?? radicalNoteMeaning(glyph, meaning) ?? characterMeaningNormalization(glyph, pinyin, meaning)?.meaning ?? meaning);
+  return displayMeaning(componentFormMeaning(glyph, pinyin, meaning) ?? radicalNoteMeaning(glyph, meaning) ?? characterMeaningNormalization(glyph, pinyin, meaning)?.meaning ?? meaning);
 }
 
-/** The reviewed per-reading split a card may show for this exact record, or null (see cardMeaning). */
+/** The reviewed per-reading split the Advanced drawer may show for this exact record, or null. */
 export function cardReadingSplit(glyph: string, pinyin: string, meaning: string): { reading: string; meaning: string }[] | null {
   const split = readingMeanings(glyph);
   const readings = pinyin.split('/').map(part => part.trim().normalize('NFC')).filter(Boolean);

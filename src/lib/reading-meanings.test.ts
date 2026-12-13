@@ -1,7 +1,7 @@
 import { readCatalog } from '@/test/catalog-fixture';
 import { beforeAll, describe, expect, it } from 'vitest';
 import fs from 'fs';
-import { catalog, groupReadingMeanings, hydrateCatalog, readingMeaning, readingMeanings, type CatalogData } from './catalog-store';
+import { catalog, groupReadingMeanings, hydrateCatalog, primaryReadings, readingMeaning, readingMeanings, type CatalogData } from './catalog-store';
 import { cardReadingSplit } from './glyph-presentation';
 import { characterMeaning } from './vocabulary-meaning';
 import { libraryEntries } from './character-library';
@@ -27,7 +27,19 @@ describe('meaning for each reading', () => {
     }
   });
 
-  it('地 pairs the adverbial particle with de and land senses with dì across detail and card displays', () => {
+  it('cards show only the original readings and count the added ones', () => {
+    const shown = (glyph: string) => catalog.characters.find(item => item[0] === glyph)![1];
+    expect(shown('和')).toBe('hé / hè / hú / huó / huò / hàn');
+    expect(primaryReadings('和', shown('和'))).toEqual({ pinyin: 'hé', added: 5 });
+    expect(primaryReadings('差', shown('差'))).toEqual({ pinyin: 'chà / chā', added: 2 });
+    expect(primaryReadings('大', shown('大'))).toEqual({ pinyin: 'dà', added: 1 });
+    // Nothing added (地), a replaced reading (剖) or an unknown row keeps the full recorded line.
+    expect(primaryReadings('地', shown('地'))).toEqual({ pinyin: shown('地'), added: 0 });
+    expect(primaryReadings('剖', shown('剖'))).toEqual({ pinyin: shown('剖'), added: 0 });
+    expect(primaryReadings('和', 'hé / hè')).toEqual({ pinyin: 'hé / hè', added: 0 });
+  });
+
+  it('地 pairs the adverbial particle with de and land senses with dì in the Advanced drawer; cards keep the original', () => {
     const row = catalog.characters.find(item => item[0] === '地')!;
     const split = [
       { reading: 'de', meaning: 'structural particle marking an adverbial' },
@@ -35,7 +47,7 @@ describe('meaning for each reading', () => {
     ];
     expect(readingMeanings('地')).toEqual(split);
     expect(cardReadingSplit(row[0], row[1], row[2])).toEqual(split);
-    expect(characterMeaning(row[0], row[1], row[2])).toBe(split.map(item => `${item.reading}: ${item.meaning}`).join(' / '));
+    expect(characterMeaning(row[0], row[1], row[2])).toBe('earth; soil, ground; region');
     expect(row[2]).toBe('earth; soil, ground; region');
   });
 

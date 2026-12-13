@@ -17,8 +17,7 @@ import { MultiReadingSpeakers, isMultiReading } from './reading-speakers';
 import { libraryEntries, filterLibrary, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
 import { ExamplePronunciation } from './example-pronunciation';
 import { SoundChartLink } from './sound-chart-link';
-import { ReadingMeanings } from './reading-meanings';
-import { cardMeaning, cardReadingSplit } from '@/lib/glyph-presentation';
+import { cardMeaning } from '@/lib/glyph-presentation';
 import { historyEntry, rememberStartDetails } from '@/lib/detail-trail';
 import { glyphCardInk, isRadicalGlyph } from '@/lib/card-ink';
 import { sectionIcons } from '@/lib/section-icons';
@@ -200,7 +199,6 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
   const chartLinks = preferences.soundChartLinks !== false;
   const hanzi = word ? word.hanzi : entry?.hanzi;
   const pinyin = word ? word.pinyin : entry?.pinyin || '—';
-  const readingSplit = !word && entry ? cardReadingSplit(entry.hanzi, entry.pinyin, entry.meaning) : null;
   const meaning = word ? word.meaning : entry ? (cardMeaning(entry.hanzi, entry.pinyin, entry.meaning) || '—') : '—';
   // Glyph picks wear the same identity ink as their library cards (purple traditional,
   // gold radical, green character, text-colour component); Words/Phrases keep the accent.
@@ -264,7 +262,7 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
           </div>
           <Link to={recordLink.to} search={recordLink.search} onClick={() => rememberStartDetails()} className={`overview-record-link${ink ? ` ${ink}` : ''}`} title={openDetailsHint(hanzi ?? '', word ? vocabularyKind(word) : category)} aria-label={openDetailsHint(hanzi ?? '', word ? vocabularyKind(word) : category)}>
             <strong lang="zh-CN" className={hanzi && hanzi.length > 2 ? 'is-long' : undefined}>{hanzi}</strong>
-            {preferences.meaning && (readingSplit ? <ReadingMeanings items={readingSplit}/> : <h2 title={meaning}>{meaning}</h2>)}
+            {preferences.meaning && <h2 title={meaning}>{meaning}</h2>}
           </Link>
         </div>
       ) : (
