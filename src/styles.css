@@ -7102,6 +7102,13 @@ html:root .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-p
 .writing-grid > .writer-toggles-overlay { position: absolute; top: 8px; right: 8px; z-index: 2; flex-direction: column; gap: 4px; padding: 4px; border: 1px solid var(--border); border-radius: calc(var(--control-radius) + 4px); background: color-mix(in oklab, var(--card) 82%, transparent); }
 .writing-grid > .writer-toggles-overlay > .stroke-pill { width: 28px; height: 28px; min-width: 0; padding: 0; gap: 0; border-color: transparent; border-radius: var(--control-radius); justify-content: center; }
 .writing-grid > .writer-toggles-overlay > .stroke-pill svg { width: 15px; height: 15px; }
+/* Measure the resizable square itself, not the screen. Small squares put the same three
+   switches above the top-right edge, reserving space so neither ink nor the card is covered. */
+.writer-board.writer-board-fill { container: writing-square / inline-size; }
+@container writing-square (max-width: 339px) {
+  .writer-board.writer-board-fill > .writing-grid { margin-top: 60px; }
+  .writing-grid > .writer-toggles-overlay { top: auto; bottom: calc(100% + 8px); right: 0; flex-direction: row; }
+}
 /* Side stroke panel (record card). It is mounted only while Next stroke is on. Without it, or
    while it floats, the card + square sit in one centred column capped at --practice-left-max.
    Pinned, it takes the right column and scrolls inside the left column's height. Floating, it

@@ -1111,3 +1111,7 @@
 - [x] Shrink the progress-card Hanzi dynamically to keep next-stroke status together; allow names longer than three words to wrap.
 - [x] Use the shared decomposition tile size (64px) as the lower preview limit.
 - [x] Wrap cramped card tabs without overlapping labels; verified 1270/700/390/360/320px, Trace → Recall, and 马’s four-word stroke name. All 41 focused tests pass.
+
+## Small writing-square controls
+- [x] Move Arrows, Next stroke and Names outside the top-right of small resizable canvases; verified at 270px and 180px, with large canvases retaining their inset controls.
+- [x] Preserve the canvas's horizontal centering when controls move outside; canvas and column centres remain identical through small/large size changes.
