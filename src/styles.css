@@ -7293,11 +7293,11 @@ html:root .catalog-detail-glyph-row:has(.is-multiple-readings) > .catalog-detail
 html:root .catalog-detail-glyph-row.catalog-detail-glyph-row:has(.is-multiple-readings) .reading-meaning:first-child { grid-row: 2; }
 html:root .catalog-detail-glyph-row:has(.is-multiple-readings) :is(.record-metadata-summary, .catalog-detail-pills.is-below) { grid-column: 1 / -1; }
 
-/* Within the first entry's side column, keep audio beside pinyin and let the
-   translation take its own line when the column cannot hold both readably. */
+/* The first entry keeps the original side-column arrangement: pinyin/audio
+   above its translation, even when both would fit on one line. */
 html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-reference, .lesson-hint-word-row):has(.is-multiple-readings) .reading-meaning:first-child {
   display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
+  flex-direction: column;
+  align-items: flex-start;
 }
-html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-reference, .lesson-hint-word-row):has(.is-multiple-readings) .reading-meaning:first-child > span:last-child { flex: 1 1 140px; }
+html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-reference, .lesson-hint-word-row):has(.is-multiple-readings) .reading-meaning:first-child > span:last-child { width: 100%; }

@@ -1202,3 +1202,6 @@
 ## Multi-entry card layout refinement
 - [x] Keep two-entry small cards in one normal grid column; three or more displayed entries span at most two existing columns, not the whole row.
 - [x] Keep the first reading/audio/translation entry beside Hanzi across multi-entry cards and details; remaining entries follow below. Verified 差 details at 1718/390px and 嗟/差 small cards in a six-column grid; two-entry cards use one column, four-entry cards use two, and 嗟 opens its exact Characters record. All 48 shared grid/heading/reading tests pass.
+
+## Original first-entry arrangement
+- [x] Restore pinyin/audio above the first translation beside Hanzi on all multi-entry cards, preserving later rows and column spans. Verified Characters/Components details and small cards at 1551/390px; 35 shared heading/grid tests pass and preview build OK.
