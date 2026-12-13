@@ -7016,16 +7016,18 @@ html:root .record-kind-menu .record-kind-option-check > svg { flex: none; width:
    so the grid itself carries is-single when it holds one card. */
 :is(.detail-sheet, .detail-examples) .expandable-character-grid.is-single > :is(.glyph-usage-example, .glyph-parent-card),
 .detail-sheet .sentence-section > :is(.glyph-usage-example, .glyph-parent-card):only-of-type { justify-self: start; width: fit-content; max-width: 100%; }
-/* Three or more displayed entries use a 2×2 area when two tracks fit; two-entry cards
-   keep one normal column. The shared grid publishes its resolved track limit. */
+/* Three displayed entries use two columns and one row; four or more use 2×2.
+   Two-entry cards keep one cell. Grids publish their existing-track limit. */
 html:root .glyph-usage-parents > :is(.glyph-usage-example, .glyph-parent-card):has(.is-multiple-readings > .reading-meaning:nth-child(3)),
 html:root .catalog-entry-grid > .word-card:has(.is-multiple-readings > .reading-meaning:nth-child(3)) {
   grid-column: span var(--multi-reading-span, 1);
-  grid-row: span var(--multi-reading-span, 1);
+  grid-row: span 1;
   justify-self: stretch;
   width: 100%;
   min-width: 0;
 }
+html:root .glyph-usage-parents > :is(.glyph-usage-example, .glyph-parent-card):has(.is-multiple-readings > .reading-meaning:nth-child(4)),
+html:root .catalog-entry-grid > .word-card:has(.is-multiple-readings > .reading-meaning:nth-child(4)) { grid-row: span var(--multi-reading-span, 1); }
 /* Beside the hanzi the reading block normally asks for a 200px share of a stretched card. In a
    content-sized card it takes exactly the width of its own text instead, so the card ends where
    its content ends; a long translation still wraps once the card reaches the row's width. */
@@ -7329,3 +7331,8 @@ html:root .library-page .word-card .word-open .reading-meaning-reading .pinyin {
   white-space: nowrap;
   flex-shrink: 0;
 }
+
+/* A fourth translation line moves the whole first entry below Hanzi, keeping
+   pinyin/audio above its translation and the following reading rows aligned. */
+html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-reference, .lesson-hint-word-row):has(.is-multiple-readings) .reading-meaning:first-child[data-translation-below] { grid-column: 1 / -1; grid-row: 2; }
+html:root .catalog-detail-glyph-row.catalog-detail-glyph-row:has(.is-multiple-readings) .reading-meaning:first-child[data-translation-below] { grid-row: 3; }

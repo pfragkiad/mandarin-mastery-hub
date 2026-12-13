@@ -3,6 +3,12 @@ import { MeaningText } from './meaning-text';
 import { PointedParts } from './pointed-meaning';
 import type { MeaningPart } from '@/lib/meaning-pointers';
 import { groupReadingMeanings } from '@/lib/catalog-store';
+import { lineCount } from './use-side-fit';
+
+/** Three translation lines still fit beside Hanzi; a fourth needs the full width. */
+export function translationNeedsFullWidth(lines: number): boolean {
+  return lines > 3;
+}
 
 /** Only byte-for-byte matching definitions may omit the repeated source gloss. */
 export function sameUnihanMeaning(original: string, meaning: string): boolean {
@@ -19,7 +25,8 @@ export function sameUnihanMeaning(original: string, meaning: string): boolean {
 // `speaker(reading)` renders that exact reading's own audio (and Sound chart link) right after its
 // pinyin label, so the detail heading drops its separate pinyin line instead of listing readings twice.
 // Readings sharing one meaning (发 fà / fǎ "hair") share one line, each label keeping its own speaker.
-// No state. Lines sit in a two-column grid so meanings align even when labels differ in width.
+// No React state. DOM measurements keep audio columns aligned and move a long
+// first translation below Hanzi without changing its recorded text or reading.
 export function ReadingMeanings({ items, speaker, className, originalMeaning, compact = false }: { originalMeaning?: string | undefined; compact?: boolean; items: { reading: string; meaning: string; parts?: MeaningPart[] | null }[]; speaker?: ((reading: string) => ReactNode) | undefined; className?: string | undefined }) {
   // The same exact-reading rows serve headings and library cards; compact changes only the container.
   const Tag = compact ? 'span' : 'h2';
@@ -29,6 +36,9 @@ export function ReadingMeanings({ items, speaker, className, originalMeaning, co
   useLayoutEffect(() => {
     const element = ref.current;
     if (!element) return;
+    const first = element.querySelector<HTMLElement>('.reading-meaning:first-child');
+    const translation = first?.lastElementChild;
+    const layout = element.closest<HTMLElement>('.word-open, .catalog-detail-glyph-row, .detail-example-reference, .lesson-hint-word-row');
     const labels = Array.from(element.querySelectorAll<HTMLElement>('.reading-meaning:not(:first-child) > .reading-meaning-label'));
     const measure = () => {
       const width = Math.max(0, ...labels.map(label => {
@@ -36,10 +46,18 @@ export function ReadingMeanings({ items, speaker, className, originalMeaning, co
         return Array.from(label.children).reduce((sum, child) => sum + child.getBoundingClientRect().width, 0) + gap * Math.max(0, label.children.length - 1);
       }));
       element.style.setProperty('--remaining-reading-width', `${Math.ceil(width)}px`);
+      if (first && translation instanceof HTMLElement && layout && items.length > 1) {
+        // Always test the original side column, even after moving below. The
+        // temporary reset and final choice happen before paint, so resizing can
+        // restore the short layout without alternating between the two widths.
+        delete first.dataset['translationBelow'];
+        if (translationNeedsFullWidth(lineCount(translation))) first.dataset['translationBelow'] = '';
+      }
     };
     measure();
     const observer = typeof ResizeObserver === 'undefined' ? undefined : new ResizeObserver(measure);
     labels.forEach(label => Array.from(label.children).forEach(child => observer?.observe(child)));
+    if (layout) observer?.observe(layout);
     void document.fonts?.ready.then(measure);
     return () => observer?.disconnect();
   });

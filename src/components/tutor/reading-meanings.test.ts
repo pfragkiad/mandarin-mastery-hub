@@ -1,5 +1,14 @@
 import { describe, expect, it } from 'vitest';
-import { sameUnihanMeaning } from './reading-meanings';
+import { sameUnihanMeaning, translationNeedsFullWidth } from './reading-meanings';
+
+describe('First translation line limit', () => {
+  it('keeps up to three translation lines beside Hanzi', () => {
+    expect(translationNeedsFullWidth(3)).toBe(false);
+  });
+  it('moves more than three translation lines below Hanzi', () => {
+    expect(translationNeedsFullWidth(4)).toBe(true);
+  });
+});
 
 describe('Exact Unihan definition agreement', () => {
   it('recognizes an identical first-entry definition', () => {

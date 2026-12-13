@@ -1218,3 +1218,7 @@
 ## Main grid reading wrap consistency
 - [x] Restore the shared first-entry side layout and aligned later rows in library grid cards, preventing clipped translations and letter-by-letter pinyin wrapping; verified 差 at 1551/390px with aligned audio/translation edges and exact Usage navigation.
 - [x] Apply the existing more-than-two-entry 2×2 span to main grid cards, with one-track fallback and unchanged two-entry cards; verified 差 spans 2×2 wide and 1×1 narrow, while 嗟 retains its normal cell. All 33 shared tests pass; preview build OK.
+
+## Long first-entry translation wrap
+- [x] Move the whole first entry (pinyin/audio and translation) below Hanzi when its translation needs more than three side-column lines; verified 这 at 1551/390px and 差 resizing wide → narrow → wide, including exact Usage navigation and narrow detail layout. Three/four-line boundary tests pass.
+- [x] Give exactly three-entry cards a two-column, one-row span; verified 了 = 2×1, 差 = 2×2 and 嗟 = normal cell on wide screens; all fall back to one cell at 390px. Shared tests pass and preview build OK.
