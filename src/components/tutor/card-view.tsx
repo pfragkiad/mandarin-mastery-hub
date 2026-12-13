@@ -64,12 +64,15 @@ export function useEmptyUsage(key: string) {
     let timer: ReturnType<typeof setTimeout> | undefined;
     const check = () => {
       clearTimeout(timer);
-      if (node.childElementCount > 0) setEmpty(false);
+      // An all-empty examples tab row is navigation, not usage content. Loading
+      // placeholders still keep Usage available until the exact sources settle.
+      const content = Array.from(node.children).some(child => !child.classList.contains('example-tabs'));
+      if (content) setEmpty(false);
       else timer = setTimeout(() => setEmpty(true), 400);
     };
     check();
     const observer = new MutationObserver(check);
-    observer.observe(node, { childList: true });
+    observer.observe(node, { childList: true, subtree: true });
     return () => { clearTimeout(timer); observer.disconnect(); };
   }, [node, key]);
   return { ref: setNode, empty };
