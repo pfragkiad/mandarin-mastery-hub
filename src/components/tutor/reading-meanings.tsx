@@ -40,6 +40,15 @@ export function ReadingMeanings({ items, speaker, className, originalMeaning, co
     const translation = first?.lastElementChild;
     const layout = element.closest<HTMLElement>('.word-open, .catalog-detail-glyph-row, .detail-example-reference, .lesson-hint-word-row');
     const labels = Array.from(element.querySelectorAll<HTMLElement>('.reading-meaning > .reading-meaning-label'));
+    // A reading may be stretched to the shared column (its audio sits at the right
+    // edge), so its own width would never shrink again: sum its parts instead.
+    const intrinsicWidth = (child: Element): number => {
+      if (!(child instanceof HTMLElement)) return child.getBoundingClientRect().width;
+      const parts = Array.from(child.children).filter((part): part is HTMLElement => part instanceof HTMLElement);
+      if (!parts.length) return child.offsetWidth;
+      const gap = parseFloat(getComputedStyle(child).columnGap) || 0;
+      return parts.reduce((sum, part) => sum + part.offsetWidth, 0) + gap * Math.max(0, parts.length - 1);
+    };
     const measure = () => {
       if (first && translation instanceof HTMLElement && layout && items.length > 1) {
         // Always test the original side column, even after moving below. The
@@ -53,13 +62,13 @@ export function ReadingMeanings({ items, speaker, className, originalMeaning, co
       const alignedLabels = labels.filter(label => label.parentElement !== first || first?.hasAttribute('data-translation-below'));
       const width = Math.max(0, ...alignedLabels.map(label => {
         const gap = parseFloat(getComputedStyle(label).columnGap) || 0;
-        return Array.from(label.children).reduce((sum, child) => sum + (child instanceof HTMLElement ? child.offsetWidth : child.getBoundingClientRect().width), 0) + gap * Math.max(0, label.children.length - 1);
+        return Array.from(label.children).reduce((sum, child) => sum + intrinsicWidth(child), 0) + gap * Math.max(0, label.children.length - 1);
       }));
       element.style.setProperty('--remaining-reading-width', `${Math.ceil(width)}px`);
     };
     measure();
     const observer = typeof ResizeObserver === 'undefined' ? undefined : new ResizeObserver(measure);
-    labels.forEach(label => Array.from(label.children).forEach(child => observer?.observe(child)));
+    labels.forEach(label => Array.from(label.children).forEach(child => Array.from(child.children).forEach(part => observer?.observe(part))));
     if (layout) observer?.observe(layout);
     void document.fonts?.ready.then(measure);
     return () => observer?.disconnect();

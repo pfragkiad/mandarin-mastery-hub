@@ -7355,7 +7355,7 @@ html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-
 html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-reference, .lesson-hint-word-row):has(.is-multiple-readings) .reading-meaning:is(:not(:first-child), :first-child[data-translation-below]) > .reading-meaning-label {
   display: inline-flex;
   min-width: var(--remaining-reading-width, 0px);
-  justify-content: flex-end;
+  justify-content: flex-start;
   vertical-align: baseline;
   margin-inline-end: var(--pronunciation-group-gap);
 }
@@ -7363,3 +7363,8 @@ html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-
   display: inline;
   width: auto;
 }
+/* Pinyin always begins at the row's left edge. Only the audio group of the last
+   reading moves to the shared right edge, so shorter readings get their spare
+   width between pinyin and audio, never as an indent before the pinyin. */
+html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-reference, .lesson-hint-word-row):has(.is-multiple-readings) .reading-meaning:is(:not(:first-child), :first-child[data-translation-below]) > .reading-meaning-label > .reading-meaning-reading:last-child { flex: 1 1 auto; }
+html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-reference, .lesson-hint-word-row):has(.is-multiple-readings) .reading-meaning:is(:not(:first-child), :first-child[data-translation-below]) > .reading-meaning-label > .reading-meaning-reading:last-child > .pinyin ~ :last-child { margin-left: auto; }
