@@ -6690,12 +6690,7 @@ html:root .daily-hero-copy > p {
 .practice-embedded .practice-layout.practice-layout-single { margin-top: 0; }
 /* Footer: Print sheet (and Similar glyphs) on the left, Web search at the right edge. */
 .practice-footer-actions > .detail-internet-action { margin-left: auto; }
-/* Trace | Recall reuses the ruled section-tab row of "In a…" and Strokes/Decomposition,
-   not the large In Context | Learn & Practice segments, including the collapse arrow. Folding hides the
-   entire writing area, including Strokes and its reveal tab; the writer stays mounted to keep progress. */
-/* The Trace | Recall row itself is never folded away: it holds the arrow that reopens the area. */
-.writing-tool-tabbed:has(> .practice-mode-section.is-collapsed) > :not(.practice-mode-section) { display: none; }
-.detail-sheet .practice-mode-section.is-collapsed { margin-bottom: 0; }
+/* Trace | Recall and In a… share ordinary ruled tabs; their selected content stays visible. */
 .practice-mode-section,
 .detail-sheet .practice-mode-section { margin-top: 0; padding-top: 0; }
 .detail-sheet .practice-mode-section { margin-bottom: var(--detail-section-gap); }
