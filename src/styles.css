@@ -7344,3 +7344,22 @@ html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-
 }
 html:root .reading-meanings .reading-meaning:first-child[data-translation-below] > .reading-meaning-label { justify-content: flex-end; }
 html:root .catalog-detail-glyph-row.catalog-detail-glyph-row:has(.is-multiple-readings) .reading-meaning:first-child[data-translation-below] { grid-row: 3; }
+
+/* Entries below Hanzi flow as running text to save space: the translation starts
+   on the pinyin/audio line and its further lines return to the row's left edge
+   instead of hanging in a narrow column. The label keeps the shared measured
+   width, so audio groups and translation starts still line up across rows. */
+html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-reference, .lesson-hint-word-row):has(.is-multiple-readings) .reading-meaning:is(:not(:first-child), :first-child[data-translation-below]) {
+  display: block;
+}
+html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-reference, .lesson-hint-word-row):has(.is-multiple-readings) .reading-meaning:is(:not(:first-child), :first-child[data-translation-below]) > .reading-meaning-label {
+  display: inline-flex;
+  min-width: var(--remaining-reading-width, 0px);
+  justify-content: flex-end;
+  vertical-align: baseline;
+  margin-inline-end: var(--pronunciation-group-gap);
+}
+html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-reference, .lesson-hint-word-row):has(.is-multiple-readings) .reading-meaning:is(:not(:first-child), :first-child[data-translation-below]) > span:last-child {
+  display: inline;
+  width: auto;
+}
