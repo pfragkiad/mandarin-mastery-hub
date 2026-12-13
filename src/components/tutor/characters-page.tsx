@@ -344,17 +344,10 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource, gues
   // The popup repeats the title's own translation, including a radical form's component-form meaning.
   const detailMnemonicMeaning = kind === 'Radicals' && form ? fallback ? `${fallback.meaning}; component form of ${fallback.headingGlyph}` : radicalVariantMeaning(entry.hanzi, info.meaning, heading.kangxiIndex) ?? info.meaning : shownMeaning;
   const detailMnemonicFacts: MnemonicFacts = { pinyin: fallback ? fallback.pinyin : info.reading || undefined, meaning: detailMnemonicMeaning || undefined, ...(audioAvailable ? { onListen: () => { void listen(); } } : {}) };
-  // The source popup follows the validated split actually shown, so later corrections
-  // cannot leave an obsolete reading attribution attached to the combined definition.
-  // Default Unihan 17.0.0 readings/meanings attribution lives in Preferences → License information.
+  // Original definitions are visible beside the readings; dictionary credits belong in
+  // License Information, not a duplicate reading-source hint or technical release-date note.
   const readingSource = perReading ? catalog.readingMeanings[entry.hanzi] : undefined;
-  const sourceNote = info.source || readingSource ? <>{info.source}
-    {readingSource && <>{info.source && <br/>}Reading-specific meanings: {readingSource.source.replace(/; adapted English glosses under CC BY-SA [\d.]+/, '')}
-      {readingSource.sourceLinks?.length ? readingSource.sourceLinks.filter(link => !link.url.includes('creativecommons.org')).map(link => <Fragment key={link.url}> <a href={link.url} target="_blank" rel="noopener noreferrer">{link.label}</a></Fragment>) : readingSource.sourceUrl && <> <a href={readingSource.sourceUrl} target="_blank" rel="noopener noreferrer">Dictionary source</a></>}
-      {readingSource.note && <><br/>{readingSource.note}</>}
-      {readingSource.combined && <><br/>(Unihan: {readingSource.combined})</>}
-    </>}
-  </> : undefined;
+  const sourceNote = info.source || undefined;
   const metadataSource = kind === 'Characters' ? rankSource ?? parseRankSource(preferences.rankSource) : 'written';
   const metadataRank = usageRank(heading, kind, preferences.includeTraditional, metadataSource);
   // Reuse the full fact's exact identity/dictionary precedence, never a graphical guess.

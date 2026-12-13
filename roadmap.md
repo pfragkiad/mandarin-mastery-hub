@@ -1170,3 +1170,7 @@
 - [x] Always position multi-entry rows below the Hanzi in all card views.
 - Verification: 差 library/detail and Character/Component hint rows pass at 1280/390px; shared text measures 14.4px, 37 focused tests pass and preview build is clean. The separate existing lesson-hints test still expects 车 chē instead of its current chē / jū reading; no data was changed.
 - [x] Verify below-Hanzi detail content has full width without View/bookmark reservation: measured 910/910px wide and 332/332px narrow, with zero reserved margin; 23 final control/heading tests pass.
+
+## Reading-source hint cleanup
+- [x] Remove redundant reading-source hints while retaining visible Unihan definitions and necessary License Information.
+- [x] Omit the dictionary release date from displayed information; 差 has no source hint, keeps all four readings and its original definition. Existing dictionary credits remain; 21 focused tests pass and preview build is clean.
