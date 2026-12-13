@@ -7090,9 +7090,9 @@ html .catalog-detail-forms .idiom-forms .radical-form-choice strong { font-size:
 /* The corner stays on the reading's first line when the pinyin wraps; equal heights keep a
    one-line reading and the corner on one centre. */
 .catalog-detail-top-row > .catalog-detail-state { align-self: flex-start; }
-/* Reserved corner column: while the view tag + bookmark end the reading line, everything under
-   that line (translation, wrapped pills) stops before their column and wraps instead. */
-.catalog-detail-info:has(> .catalog-detail-top-row > .catalog-detail-state) > :not(.catalog-detail-top-row) { margin-right: var(--detail-state-column, 0px); max-width: calc(100% - var(--detail-state-column, 0px)); }
+/* Reserved corner column spans reading + translation/identity pills only. The lower
+   metadata summary may flow beneath the view selector and bookmark at full width. */
+.catalog-detail-info:has(> .catalog-detail-top-row > .catalog-detail-state) > :not(.catalog-detail-top-row, .record-metadata-summary) { margin-right: var(--detail-state-column, 0px); max-width: calc(100% - var(--detail-state-column, 0px)); }
 html:root .catalog-detail-top-row > .catalog-detail-pinyin-row { min-height: 36px; }
 
 /* A heading with both a tag and the decorative hanzi mark keeps them side by side on wide screens. */

@@ -133,11 +133,12 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
       const translation = info.querySelector<HTMLElement>('h2, .reading-meanings');
       const lineHeight = translation ? parseFloat(getComputedStyle(translation).lineHeight) : 0;
       const twoLines = Boolean(translation && lineHeight > 0 && translation.offsetHeight > lineHeight * 1.5);
-      const reserve = info.querySelector('.catalog-detail-state') ? parseFloat(headRef.current?.style.getPropertyValue('--detail-state-column') ?? '0') || 0 : 0;
       const items = Array.from(summary.children).filter((item): item is HTMLElement => item instanceof HTMLElement);
       const gap = parseFloat(getComputedStyle(summary).columnGap) || 0;
       const needed = items.reduce((width, item) => width + item.scrollWidth, 0) + gap * Math.max(0, items.length - 1);
-      setSummaryBelow(infoBelow || twoLines || needed > info.clientWidth - reserve);
+      // The summary is below the reading/translation rows, so it may use the
+      // full info width beneath the view selector and bookmark's reserved column.
+      setSummaryBelow(infoBelow || twoLines || needed > info.clientWidth);
     };
     measure();
     if (typeof ResizeObserver === 'undefined') return;
@@ -158,8 +159,8 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
       const gap = parseFloat(getComputedStyle(row).columnGap) || 0;
       head.style.setProperty('--detail-state-reserve', `${Math.min(160, state.offsetWidth + gap)}px`);
       head.style.setProperty('--detail-hero-height', `${hero.offsetHeight}px`);
-      // Uncapped corner width: the translation and anything else under the reading line stop
-      // short of it, so the column below the view tag and bookmark stays empty.
+      // Uncapped corner width: translation and identity pills stop short of it;
+      // the lower metadata summary is deliberately exempt from that reservation.
       head.style.setProperty('--detail-state-column', `${state.offsetWidth + gap}px`);
       // One rule for both arrangements: the reading block sits beside the hanzi exactly when
       // the hanzi (and any aside) leave it its 200px starting width, as the row's own wrapping

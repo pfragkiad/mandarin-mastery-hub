@@ -1145,3 +1145,7 @@
 - [x] Reserve copy-stamp right overhang in shared detail headings; verified 15px visible clearance at 1270px and clean stacking at 390px, without overflow or browser errors.
 - [x] Confirmed 鱻 has no exact cnchar-order names and uses 33 EST-marked geometry guesses; 很 retains recorded héng zhé. No names or source data changed; all 23 focused tests pass and preview build is clean.
 - [x] Checked Hanzi decomposition: 魚 has recorded compound names; 鱻 maps three separate 11-stroke 魚 occurrences, but all carry standaloneFit=fit-not-established and standaloneReuseAllowed=false. Component-group membership does not yet validate per-stroke name inheritance; no source bindings or names changed.
+
+## Detail summary below view controls
+- [x] Reserve the view selector/bookmark column for reading and translation only; summary fit measurement now uses the full info width beneath them.
+- [x] Verified 很 at 1270/700/390px: full-width summary below controls, translation remains clear, narrow stacking and collapsed/expanded Details work without overflow or browser errors. Fifteen shared-heading tests pass; the additional radical suite stalled on existing relative asset fetch errors. Preview build is clean.
