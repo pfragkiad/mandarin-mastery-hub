@@ -1174,3 +1174,6 @@
 ## Reading-source hint cleanup
 - [x] Remove redundant reading-source hints while retaining visible Unihan definitions and necessary License Information.
 - [x] Omit the dictionary release date from displayed information; 差 has no source hint, keeps all four readings and its original definition. Existing dictionary credits remain; 21 focused tests pass and preview build is clean.
+
+## Original Unihan row placement
+- [ ] Put Unihan within the original pronunciation/translation row rather than above the entries.
