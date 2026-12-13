@@ -1208,3 +1208,6 @@
 
 ## Remaining reading alignment
 - [x] Right-align audio groups and left-align translations for all entries after the first, preserving shared pinyin/audio gaps and the first-entry layout. Verified matching edges in Characters/Components details and small cards at 1551/390px; 38 existing heading/reading tests pass and preview build OK.
+
+## Identical Unihan definition
+- [x] Show only the grey Unihan label when the original exactly matches the first translation; retain distinct original definitions unchanged. Verified 嗟 and 差 at 1551/390px; 31 tests pass and preview build OK.

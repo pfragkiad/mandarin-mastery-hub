@@ -4,6 +4,11 @@ import { PointedParts } from './pointed-meaning';
 import type { MeaningPart } from '@/lib/meaning-pointers';
 import { groupReadingMeanings } from '@/lib/catalog-store';
 
+/** Only byte-for-byte matching definitions may omit the repeated source gloss. */
+export function sameUnihanMeaning(original: string, meaning: string): boolean {
+  return original === meaning;
+}
+
 // Meaning line of a detail heading for a character whose dictionary meaning has an
 // owner-reviewed split by reading (了: le "particle of completed action", liǎo "to finish;
 // to understand"). Purpose: never pair one reading with another reading's sense.
@@ -41,7 +46,7 @@ export function ReadingMeanings({ items, speaker, className, originalMeaning, co
   return <Tag ref={ref} className={`reading-meanings pointed-meaning${items.length > 1 ? ' is-multiple-readings' : ''}${compact ? ' is-card-readings' : ''}${className ? ` ${className}` : ''}`}>
     {groupReadingMeanings(items).map(({ readings, first: item }, groupIndex) => <span key={readings.join('/')} className="reading-meaning">
       <span className="reading-meaning-label">{readings.map((reading, index) => <span key={reading} className="reading-meaning-reading">{index > 0 && <span className="pinyin reading-meaning-separator" aria-hidden="true">,</span>}<span className="pinyin" lang="zh-Latn-pinyin">{reading}</span>{speaker?.(reading)}</span>)}</span>
-      <span>{item.parts ? <PointedParts parts={item.parts}/> : <MeaningText text={item.meaning}/>}{/* Preserve the combined source text inside the first entry without claiming a per-reading source split. */}{originalMeaning && items.length > 1 && groupIndex === 0 && <> <span className="reading-original-meaning">(Unihan: <MeaningText text={originalMeaning}/>)</span></>}</span>
+      <span>{item.parts ? <PointedParts parts={item.parts}/> : <MeaningText text={item.meaning}/>}{/* Exact duplicate definitions need only the source label; distinct originals remain intact. */}{originalMeaning && items.length > 1 && groupIndex === 0 && <> <span className="reading-original-meaning">{sameUnihanMeaning(originalMeaning, item.meaning) ? '(Unihan)' : <>(Unihan: <MeaningText text={originalMeaning}/>)</>}</span></>}</span>
     </span>)}
   </Tag>;
 }
