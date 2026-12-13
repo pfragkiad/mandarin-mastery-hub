@@ -36,6 +36,7 @@ import { isRadicalSubstitute } from '@/lib/radical-substitute';
 import { ScriptForms, scriptFormRecords, cardFormRecords } from './script-forms';
 import { audioCandidates, audioMessage, playPronunciation, speakTts, stopAllAudio } from '@/lib/audio';
 import { PracticeHeader, recallHeadwordComplete } from './practice-header';
+import { RecallRevealTarget, useRecallRevealRequest } from './recall-reveal';
 import { UsageLabel } from './usage-label';
 import { RadicalPill } from './radical-pill';
 import { WordIdentityPills } from './word-identity-pills';
@@ -330,7 +331,7 @@ function useProgressPictureFit(key: string, mayWrap: boolean) {
   return ref;
 }
 
-function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyph, recall, reading, fact: ownFact, scores = [], mistakes = [], playing = false, onInspect }: { fact?: TileFact | undefined; reading?: SingleReading | undefined; strokes: StrokeInfo[]; groups: PracticeStrokeGroup[]; next: number; showStroke: boolean; word?: ProgressTileWord | undefined; ink?: string | undefined; glyph?: string | undefined; recall?: boolean | undefined; scores?: (number | null)[]; mistakes?: (number | null)[]; playing?: boolean; onInspect?: ((index: number) => void) | undefined }) {
+function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyph, recall, reading, fact: ownFact, scores = [], mistakes = [], playing = false, onInspect, onReveal }: { onReveal?: (() => void) | undefined; fact?: TileFact | undefined; reading?: SingleReading | undefined; strokes: StrokeInfo[]; groups: PracticeStrokeGroup[]; next: number; showStroke: boolean; word?: ProgressTileWord | undefined; ink?: string | undefined; glyph?: string | undefined; recall?: boolean | undefined; scores?: (number | null)[]; mistakes?: (number | null)[]; playing?: boolean; onInspect?: ((index: number) => void) | undefined }) {
   const glowId = `stroke-glow-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
   const hints = useLessonHints();
   const total = strokes.length;
@@ -380,7 +381,7 @@ function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyp
           (Trace, or a finished Recall character); it never navigates away by itself. */}
       {hintGlyph
         ? <HintChar glyph={hintGlyph} className="stroke-progress-picture">{picture}<RepeatBadge repeat={word?.repeat}/></HintChar>
-        : <span className="stroke-progress-picture" aria-hidden="true">{picture}<RepeatBadge repeat={word?.repeat}/></span>}
+        : <span className="stroke-progress-picture" aria-hidden={onReveal ? undefined : true}>{onReveal ? <RecallRevealTarget onReveal={onReveal}>{picture}<RepeatBadge repeat={word?.repeat}/></RecallRevealTarget> : <>{picture}<RepeatBadge repeat={word?.repeat}/></>}</span>}
       {/* Word position and completion share the reading row; no rank on the draw card. */}
       {/* Reading and speaker stay separate from the completed-stroke status below. */}
       {word ? <span className="stroke-progress-head">
@@ -1258,10 +1259,16 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
     void instance.showCharacter({ duration: 0 });
     setMessage('Shown. Draw again to start over.');
   };
+  // Ignore hidden retained word writers and inactive faces: a hero tap always reveals
+  // the character currently selected in Draw, never the entire multi-character record.
+  useRecallRevealRequest(cardKey ?? 'standalone-practice', recallLock && ready && (view === undefined || view === 'practice'), () => {
+    if (practiceRoot.current?.closest('[hidden]')) return;
+    revealRecall();
+  });
   // The progress tile stands alone for a single character; in word practice the strip
   // receives it as a renderer and shows it in the focused character's place.
   const progressTile = ready && strokes.length > 0
-    ? (word?: ProgressTileWord) => <StrokeProgressTile strokes={strokes} groups={groups} next={nextStroke} scores={scores} mistakes={mistakes} playing={playing} onInspect={recallLock ? undefined : inspectStroke} showStroke={nextPreview} word={word} ink={mode === 'recall' && nextStroke < strokes.length ? undefined : progressInk} glyph={shownGlyph(character)} recall={mode === 'recall'} reading={word ? undefined : reading} fact={fact}/>
+    ? (word?: ProgressTileWord) => <StrokeProgressTile strokes={strokes} groups={groups} next={nextStroke} scores={scores} mistakes={mistakes} playing={playing} onInspect={recallLock ? undefined : inspectStroke} onReveal={recallLock ? revealRecall : undefined} showStroke={nextPreview} word={word} ink={mode === 'recall' && nextStroke < strokes.length ? undefined : progressInk} glyph={shownGlyph(character)} recall={mode === 'recall'} reading={word ? undefined : reading} fact={fact}/>
     : null;
   // Until the writer is ready a single character gets an invisible tile of the same frame, so the
   // row keeps its height and the writing square never jumps down when the real tile arrives.

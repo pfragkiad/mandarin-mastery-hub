@@ -1115,3 +1115,8 @@
 ## Small writing-square controls
 - [x] Move Arrows, Next stroke and Names outside the top-right of small resizable canvases; verified at 270px and 180px, with large canvases retaining their inset controls.
 - [x] Preserve the canvas's horizontal centering when controls move outside; canvas and column centres remain identical through small/large size changes.
+
+## Confirmed Recall reveal targets
+- [x] Confirm before revealing from the blurred heading or hidden question-mark picture.
+- [x] Reveal only the selected character of a multi-character record; preserve other characters and Reset behavior.
+- [x] All 14 focused tests pass; verified 很 and 请问 at 1270px/390px, Cancel, selected-character-only hero reveal, question-mark reveal, character switching and Reset/Reset all, without runtime errors.

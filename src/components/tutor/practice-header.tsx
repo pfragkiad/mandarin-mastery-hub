@@ -1,5 +1,6 @@
 import { type ReactNode } from 'react';
 import { RecordDetailTitle } from './record-detail-title';
+import { RecallRevealTarget, requestRecallReveal } from './recall-reveal';
 
 // Practice detail heading, shared by character, word and stroke practice.
 // The outer DetailSheet owns Back/Close; RecordDetailTitle owns hero, reading and selector.
@@ -17,7 +18,7 @@ export function PracticeHeader({ glyph, glyphNode, glyphClassName = '', hideGlyp
     {/* Reuse the record heading and selector, rather than maintaining another visible
         Write-heading layout. Recall retains an empty glyph box, never the answer. */}
     <RecordDetailTitle hanzi={glyph}
-      glyphContent={hideGlyph ? glyphNode ? <span className="practice-title-glyph is-blurred" aria-hidden="true">{glyphNode}</span> : <RecallHeadword text={glyph} revealed={revealed ?? ''}/> : <span className="practice-title-glyph">{glyphNode ?? glyph}</span>}
+      glyphContent={hideGlyph ? <RecallRevealTarget onReveal={() => requestRecallReveal('standalone-practice')}>{glyphNode ? <span className="practice-title-glyph is-blurred" aria-hidden="true">{glyphNode}</span> : <RecallHeadword text={glyph} revealed={revealed ?? ''}/>}</RecallRevealTarget> : <span className="practice-title-glyph">{glyphNode ?? glyph}</span>}
       glyphClassName={hideGlyph ? '' : glyphClassName}
       pinyinContent={reading}
       {...(typeof meaning === 'string' ? { meaning } : { meaningContent: <h2>{meaning}</h2> })}
