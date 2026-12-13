@@ -1202,3 +1202,27 @@
 ## Multi-entry card layout refinement
 - [x] Keep two-entry small cards in one normal grid column; three or more displayed entries span at most two existing columns, not the whole row.
 - [x] Keep the first reading/audio/translation entry beside Hanzi across multi-entry cards and details; remaining entries follow below. Verified 差 details at 1718/390px and 嗟/差 small cards in a six-column grid; two-entry cards use one column, four-entry cards use two, and 嗟 opens its exact Characters record. All 48 shared grid/heading/reading tests pass.
+
+## Original first-entry arrangement
+- [x] Restore pinyin/audio above the first translation beside Hanzi on all multi-entry cards, preserving later rows and column spans. Verified Characters/Components details and small cards at 1551/390px; 35 shared heading/grid tests pass and preview build OK.
+
+## Remaining reading alignment
+- [x] Right-align audio groups and left-align translations for all entries after the first, preserving shared pinyin/audio gaps and the first-entry layout. Verified matching edges in Characters/Components details and small cards at 1551/390px; 38 existing heading/reading tests pass and preview build OK.
+
+## Identical Unihan definition
+- [x] Show only the grey Unihan label when the original exactly matches the first translation; retain distinct original definitions unchanged. Verified 嗟 and 差 at 1551/390px; 31 tests pass and preview build OK.
+
+## Larger multi-entry cards 2×2
+- [x] Span cards with more than two entries across two columns and two rows, retaining normal two-entry cards and narrow one-column flow. Verified 差 in a four-column grid with two rows of neighbours beside it and 390px single-column fallback; 20 shared grid/layout tests pass, preview build OK.
+
+## Main grid reading wrap consistency
+- [x] Restore the shared first-entry side layout and aligned later rows in library grid cards, preventing clipped translations and letter-by-letter pinyin wrapping; verified 差 at 1551/390px with aligned audio/translation edges and exact Usage navigation.
+- [x] Apply the existing more-than-two-entry 2×2 span to main grid cards, with one-track fallback and unchanged two-entry cards; verified 差 spans 2×2 wide and 1×1 narrow, while 嗟 retains its normal cell. All 33 shared tests pass; preview build OK.
+
+## Long first-entry translation wrap
+- [x] Move the whole first entry (pinyin/audio and translation) below Hanzi when its translation needs more than three side-column lines; verified 这 at 1551/390px and 差 resizing wide → narrow → wide, including exact Usage navigation and narrow detail layout. Three/four-line boundary tests pass.
+- [x] Give exactly three-entry cards a two-column, one-row span; verified 了 = 2×1, 差 = 2×2 and 嗟 = normal cell on wide screens; all fall back to one cell at 390px. Shared tests pass and preview build OK.
+- [x] When the first entry wraps below Hanzi, place its translation after its audio and share the aligned columns of later entries; verified 这 grid at 1551/390px and narrow details with matching audio/translation edges, no overflow and exact Usage navigation. Wide details retain the original stacked side arrangement; 31 shared tests pass and preview build OK.
+
+## Inline translation continuation (multiple entries)
+- [x] For multiple-entry cards, entries below Hanzi run inline: translation starts after the audio group and continues at the start of the next line; verified 的/一/了 cards at 1551/390px (aligned audio and translation starts kept, no overflow). Single-entry cards unchanged.
