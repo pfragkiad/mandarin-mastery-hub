@@ -1222,3 +1222,4 @@
 ## Long first-entry translation wrap
 - [x] Move the whole first entry (pinyin/audio and translation) below Hanzi when its translation needs more than three side-column lines; verified 这 at 1551/390px and 差 resizing wide → narrow → wide, including exact Usage navigation and narrow detail layout. Three/four-line boundary tests pass.
 - [x] Give exactly three-entry cards a two-column, one-row span; verified 了 = 2×1, 差 = 2×2 and 嗟 = normal cell on wide screens; all fall back to one cell at 390px. Shared tests pass and preview build OK.
+- [x] When the first entry wraps below Hanzi, place its translation after its audio and share the aligned columns of later entries; verified 这 grid at 1551/390px and narrow details with matching audio/translation edges, no overflow and exact Usage navigation. Wide details retain the original stacked side arrangement; 31 shared tests pass and preview build OK.

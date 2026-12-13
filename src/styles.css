@@ -7332,7 +7332,15 @@ html:root .library-page .word-card .word-open .reading-meaning-reading .pinyin {
   flex-shrink: 0;
 }
 
-/* A fourth translation line moves the whole first entry below Hanzi, keeping
-   pinyin/audio above its translation and the following reading rows aligned. */
-html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-reference, .lesson-hint-word-row):has(.is-multiple-readings) .reading-meaning:first-child[data-translation-below] { grid-column: 1 / -1; grid-row: 2; }
+/* A fourth translation line moves the whole first entry below Hanzi, joining
+   the same inline audio/translation columns as subsequent reading rows. */
+html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-reference, .lesson-hint-word-row):has(.is-multiple-readings) .reading-meaning:first-child[data-translation-below] {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-row: 2;
+  grid-template-columns: var(--remaining-reading-width, max-content) minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0 var(--pronunciation-group-gap);
+}
+html:root .reading-meanings .reading-meaning:first-child[data-translation-below] > .reading-meaning-label { justify-content: flex-end; }
 html:root .catalog-detail-glyph-row.catalog-detail-glyph-row:has(.is-multiple-readings) .reading-meaning:first-child[data-translation-below] { grid-row: 3; }

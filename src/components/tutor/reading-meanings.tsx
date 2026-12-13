@@ -39,13 +39,8 @@ export function ReadingMeanings({ items, speaker, className, originalMeaning, co
     const first = element.querySelector<HTMLElement>('.reading-meaning:first-child');
     const translation = first?.lastElementChild;
     const layout = element.closest<HTMLElement>('.word-open, .catalog-detail-glyph-row, .detail-example-reference, .lesson-hint-word-row');
-    const labels = Array.from(element.querySelectorAll<HTMLElement>('.reading-meaning:not(:first-child) > .reading-meaning-label'));
+    const labels = Array.from(element.querySelectorAll<HTMLElement>('.reading-meaning > .reading-meaning-label'));
     const measure = () => {
-      const width = Math.max(0, ...labels.map(label => {
-        const gap = parseFloat(getComputedStyle(label).columnGap) || 0;
-        return Array.from(label.children).reduce((sum, child) => sum + child.getBoundingClientRect().width, 0) + gap * Math.max(0, label.children.length - 1);
-      }));
-      element.style.setProperty('--remaining-reading-width', `${Math.ceil(width)}px`);
       if (first && translation instanceof HTMLElement && layout && items.length > 1) {
         // Always test the original side column, even after moving below. The
         // temporary reset and final choice happen before paint, so resizing can
@@ -53,6 +48,14 @@ export function ReadingMeanings({ items, speaker, className, originalMeaning, co
         delete first.dataset['translationBelow'];
         if (translationNeedsFullWidth(lineCount(translation))) first.dataset['translationBelow'] = '';
       }
+      // A first entry moved below the tile joins the same audio/translation
+      // columns as later entries. The side-column first entry stays independent.
+      const alignedLabels = labels.filter(label => label.parentElement !== first || first?.hasAttribute('data-translation-below'));
+      const width = Math.max(0, ...alignedLabels.map(label => {
+        const gap = parseFloat(getComputedStyle(label).columnGap) || 0;
+        return Array.from(label.children).reduce((sum, child) => sum + child.getBoundingClientRect().width, 0) + gap * Math.max(0, label.children.length - 1);
+      }));
+      element.style.setProperty('--remaining-reading-width', `${Math.ceil(width)}px`);
     };
     measure();
     const observer = typeof ResizeObserver === 'undefined' ? undefined : new ResizeObserver(measure);
