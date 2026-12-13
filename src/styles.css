@@ -6692,11 +6692,9 @@ html:root .daily-hero-copy > p {
 .practice-footer-actions > .detail-internet-action { margin-left: auto; }
 /* Trace | Recall reuses the ruled section-tab row of "In a…" and Strokes/Decomposition,
    not the large In Context | Learn & Practice segments, including the collapse arrow. Folding hides the
-   writing area only; the writer stays mounted and the shared drawer below stays available. */
+   entire writing area, including Strokes and its reveal tab; the writer stays mounted to keep progress. */
 /* The Trace | Recall row itself is never folded away: it holds the arrow that reopens the area. */
-.writing-tool-tabbed:has(> .practice-mode-section.is-collapsed) > :not(.practice-body):not(.practice-mode-section),
-.writing-tool-tabbed:has(> .practice-mode-section.is-collapsed) > .practice-body > :not(.stroke-guide) { display: none; }
-.writing-tool-tabbed:has(> .practice-mode-section.is-collapsed) > .practice-body { display: block; }
+.writing-tool-tabbed:has(> .practice-mode-section.is-collapsed) > :not(.practice-mode-section) { display: none; }
 .detail-sheet .practice-mode-section.is-collapsed { margin-bottom: 0; }
 .practice-mode-section,
 .detail-sheet .practice-mode-section { margin-top: 0; padding-top: 0; }
@@ -7193,8 +7191,6 @@ html:root .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-p
   .practice-embedded .practice-body > .stroke-side.is-floating { position: absolute; top: 0; right: 0; bottom: 0; z-index: 5; width: min(440px, 72%); margin: 0; padding: 2px 14px 12px 16px; display: flex; flex-direction: column; border: 1px solid var(--border); border-radius: var(--form-radius); background: var(--card); box-shadow: var(--shadow-paper); animation: stroke-side-in .2s ease-out; }
   .practice-embedded .practice-body > .stroke-side > .stroke-drawer { flex: 1 1 0; min-height: 0; display: flex; flex-direction: column; }
   .practice-embedded .practice-body > .stroke-side > .stroke-drawer > .stroke-component-groups { flex: 1 1 0; min-height: 0; max-height: none !important; /* beats the measured one-group height used when stacked */ }
-  /* Folded Trace | Recall row: only the panel remains, as an ordinary block. */
-  .writing-tool-tabbed:has(> .practice-mode-section.is-collapsed) > .practice-body > .stroke-guide.stroke-side { position: static; width: auto; height: auto; min-height: 0; margin: 0; padding: 0; border: 0; background: none; box-shadow: none; animation: none; }
 }
 @container practice-card (min-width: 820px) {
   .practice-embedded .practice-body:has(> .stroke-side:not(.is-floating)) { grid-template-areas: "card guide" "stage guide" "status guide" "controls guide" ". guide"; }
