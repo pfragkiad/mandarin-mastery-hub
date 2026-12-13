@@ -1194,3 +1194,7 @@
 ## Restore normal multi-entry typography
 - [x] Restore original pinyin and translation sizes for spanning small cards and multi-entry detail headings without changing other card sizes.
 - [x] Verified wide detail translation/pinyin 21/15px, narrow detail 16/16px, and spanning small-card 16/15px at both widths; 25 shared heading/fit tests pass and preview build is clean.
+
+## Detail reading size and bordered audio alignment
+- [x] Match multi-entry detail pinyin to the translation size and restore the shared bordered audio capsules, right-aligned within the reading column.
+- [x] Verified Characters/Components: pinyin and translation 21px wide / 16px narrow, four bordered capsules with matching right edges and preserved 8px gaps; 31 tests pass and preview build is clean.

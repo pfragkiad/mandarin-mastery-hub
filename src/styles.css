@@ -7241,7 +7241,7 @@ html:root .detail-sheet .catalog-detail-head .reading-meanings.is-multiple-readi
 html:root .glyph-usage-parents > :is(.glyph-usage-example, .glyph-parent-card) .reading-meanings.is-multiple-readings { font-size: var(--small-card-meaning-size); }
 html:root .glyph-usage-parents > :is(.glyph-usage-example, .glyph-parent-card) .reading-meanings.is-multiple-readings .reading-meaning-label { font-size: var(--small-card-pinyin-size); }
 html:root .catalog-detail-head h2.reading-meanings.is-multiple-readings { font-size: var(--detail-head-meaning-size); line-height: var(--detail-head-meaning-line); }
-html:root .catalog-detail-head h2.reading-meanings.is-multiple-readings .reading-meaning-label { font-size: var(--small-card-pinyin-size); }
+html:root .catalog-detail-head h2.reading-meanings.is-multiple-readings .reading-meaning-label { font-size: inherit; justify-content: flex-end; }
 @container (max-width: 560px) {
   html:root .detail-sheet .catalog-detail-head h2.reading-meanings.is-multiple-readings,
   html:root .detail-sheet .catalog-detail-head h2.reading-meanings.is-multiple-readings .reading-meaning-label { font-size: var(--small-card-meaning-size); }
