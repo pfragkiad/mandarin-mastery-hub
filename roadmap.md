@@ -1176,4 +1176,4 @@
 - [x] Omit the dictionary release date from displayed information; 差 has no source hint, keeps all four readings and its original definition. Existing dictionary credits remain; 21 focused tests pass and preview build is clean.
 
 ## Original Unihan row placement
-- [ ] Put Unihan within the original pronunciation/translation row rather than above the entries.
+- [x] Put Unihan within the first pronunciation/translation entry rather than above the entries, preserving its unchanged combined definition and the reviewed per-reading gloss.

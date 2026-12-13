@@ -19,10 +19,9 @@ export function ReadingMeanings({ items, speaker, className, originalMeaning, co
   // The same exact-reading rows serve headings and library cards; compact changes only the container.
   const Tag = compact ? 'span' : 'h2';
   return <Tag className={`reading-meanings pointed-meaning${items.length > 1 ? ' is-multiple-readings' : ''}${compact ? ' is-card-readings' : ''}${className ? ` ${className}` : ''}`}>
-    {originalMeaning && items.length > 1 && <span className="reading-original-meaning">(Unihan: <MeaningText text={originalMeaning}/>)</span>}
-    {groupReadingMeanings(items).map(({ readings, first: item }) => <span key={readings.join('/')} className="reading-meaning">
+    {groupReadingMeanings(items).map(({ readings, first: item }, groupIndex) => <span key={readings.join('/')} className="reading-meaning">
       <span className="reading-meaning-label">{readings.map((reading, index) => <span key={reading} className="reading-meaning-reading">{index > 0 && <span className="pinyin reading-meaning-separator" aria-hidden="true">,</span>}<span className="pinyin" lang="zh-Latn-pinyin">{reading}</span>{speaker?.(reading)}</span>)}</span>
-      <span>{item.parts ? <PointedParts parts={item.parts}/> : <MeaningText text={item.meaning}/>}</span>
+      <span>{item.parts ? <PointedParts parts={item.parts}/> : <MeaningText text={item.meaning}/>}{/* Preserve the combined source text inside the first entry without claiming a per-reading source split. */}{originalMeaning && items.length > 1 && groupIndex === 0 && <> <span className="reading-original-meaning">(Unihan: <MeaningText text={originalMeaning}/>)</span></>}</span>
     </span>)}
   </Tag>;
 }
