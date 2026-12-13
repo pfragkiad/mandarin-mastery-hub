@@ -6756,10 +6756,15 @@ html:root .practice-progress-row .stroke-progress-tile .stroke-pinyin { font-siz
 /* Align the status above the bar's right edge only when the card has room; narrow cards
    and selector-menu entries keep their left-aligned reading order. */
 .practice-progress-row:not(.word-strip-picker-menu) { container-type: inline-size; container-name: practice-progress; }
-/* Below 300px the thumbnail would squeeze both status and nine segments. Keep the
-   reading/meaning beside it, then give status and progress their own full-width rows. */
-@container practice-progress (max-width: 299px) {
-  .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-tile { grid-template-areas: "meta meta" "pic head" "pic mean" "sub sub" "bar bar"; }
+.stroke-progress-position-row { display: none; grid-area: position; min-width: 0; }
+/* Account for the thumbnail AND the selector arrow: a 340px card still cannot fit
+   reading, audio and position together. Count/status/chunks get unobstructed rows. */
+@container practice-progress (max-width: 419px) {
+  .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-tile { --practice-progress-picture: 80px; }
+  .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-tile { grid-template-areas: "meta meta" "pic head" "pic mean" "position position" "sub sub" "bar bar"; grid-template-rows: auto auto auto auto auto auto; }
+  .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-head > .stroke-progress-position { display: none; }
+  .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-position-row { display: block; margin-top: 6px; }
+  .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-position-row .stroke-progress-position { font-size: var(--small-card-pill-size); line-height: var(--small-card-pill-line); }
 }
 @container practice-progress (min-width: 480px) {
   html:root .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-tile .stroke-pinyin { text-align: right; }

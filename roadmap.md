@@ -1101,3 +1101,8 @@
 - [x] Tie the collapsed/floating progress card to the actual canvas width, with a content-tested readable floor and container cap; leave docked cards independent.
 - [x] Below 300px, give status its own row beneath the meaning and preserve readable progress segments.
 - [x] Keep a source comment that the floor is an estimate, verify it against real content rather than fixing the mockup's guess, and check resize stability. Verified 很 at 495/380/240px canvas widths, actual grip resizing to 210px with a 340px card, max-width 520px, floating/docked and Recall; 320px screen has no overflow. All 40 focused tests pass.
+
+## Narrow Trace progress card
+- [x] Move the character count below meaning and give status/progress full-width rows when the reading is cramped.
+- [x] Reduce narrow-card Hanzi thumbnails to 80px squares; preserve 104px desktop sizing.
+- [x] Verified 请问 at 390px and 1280px, full-width status/chunks, and switching to character 2; all 38 focused writing tests pass and preview build is clean.

@@ -358,6 +358,8 @@ function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyp
         {resultHasSuccessTick(result) && <Check className="word-strip-done" aria-hidden="true"/>}
       </span> : <span className="stroke-progress-head">{identity}{resultHasSuccessTick(result) && <Check className="word-strip-done" aria-hidden="true"/>}</span>}
       {fact && <TileMeaning fact={fact}/>}
+      {/* Narrow cards give the selector count its own row instead of squeezing the reading. */}
+      {word && <span className="stroke-progress-position-row"><TilePosition fact={fact}/></span>}
       <span className="stroke-pinyin" aria-hidden="true">{subLine}</span>
       <StrokeChunks done={next} total={total} scores={scores} onInspect={onInspect}/>
     </div>
@@ -1657,6 +1659,7 @@ function WordCharacterStrip({ characters, repeats, focus, hideGlyphs, mode, prog
         </span>
         {/* The menu lists a short one-line translation; the closed card keeps the whole one. */}
         {menu ? cardFact.meaning && <span className="stroke-progress-meaning is-brief" title={cardFact.meaning}><span className="glyph-usage-meaning"><MeaningText text={cardFact.meaning}/></span></span> : <TileMeaning fact={cardFact}/>}
+        {!menu && <span className="stroke-progress-position-row"><TilePosition fact={cardFact}/></span>}
         <span className="stroke-pinyin" aria-hidden="true">{status}</span>
         <StrokeChunks done={drawn} total={total} scores={p?.scores ?? []}/>
         <button type="button" className="word-strip-select" aria-pressed={i === focus} aria-label={`Practice character ${i + 1}${revealed ? ` ${c}` : ''}${single ? ` (${single})` : ''}${result ? `, ${resultLabel(result)}` : ''}${drawnNote ? `, ${drawnNote}` : ''}${repeat ? `, ${repeat.note}` : ''}`} title={(!revealed ? `Practise character ${i + 1}${drawnNote ? ` · ${drawnNote}` : ''}` : `Practise ${c}`) + (repeat ? ` · ${repeat.note}` : '')} onClick={() => { setOpen(false); if (i !== focus) onSelect(i); }}/>
