@@ -1,6 +1,6 @@
 import { useContext, useEffect, useId, useMemo, useState, type ReactNode, type Ref } from 'react';
 import { useNavigate, useSearch } from '@tanstack/react-router';
-import { ChevronDown, ChevronUp, type LucideIcon } from 'lucide-react';
+import { type LucideIcon } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { stableContext } from '@/lib/stable-context';
 import { exampleTabSearch, type ExampleTab } from '@/lib/detail-example-tabs';
@@ -16,10 +16,10 @@ export const useExampleTab = () => useContext(Context)?.active;
 
 const formatTabLabel = (label: string, count?: number) => typeof count === 'number' ? `${label} (${count})` : label;
 
-/** One shared examples drawer for glyph, vocabulary and sound details. Sections
+/** Shared non-collapsible example tabs for glyph, vocabulary and sound details. Sections
  * register availability after exact source loading; only the selected body mounts.
- * URL selection/collapse preserves browser Back and exact record links independently
- * of the Decomposition/Etymology drawer and its remembered open preference. */
+ * URL selection preserves browser Back and exact record links. Legacy off selections
+ * fall back to the first available section instead of hiding all content. */
 export function ExampleTabs({ children }: { children: ReactNode }) {
   const search = useSearch({ strict: false });
   const navigate = useNavigate();
@@ -34,19 +34,18 @@ export function ExampleTabs({ children }: { children: ReactNode }) {
   // An absent count means that section's exact source is still loading. Do not treat it
   // as available: otherwise an idiom can open briefly, then jump to In a word when the
   // slower word bank arrives. Wait for every registered section before choosing any tab.
-  const waiting = selected !== 'off' && sections.length > 0 && sections.some(section => section.count === undefined);
+  const waiting = sections.length > 0 && sections.some(section => section.count === undefined);
   // Empty sections (count === 0) stay visible as disabled tabs so learners know the
-  // card is complete; if every tab in the row is empty, hide the drawer arrow too.
+  // card is complete.
   const enabledSections = sections.filter(section => typeof section.count === 'number' && section.count > 0);
   const chosen = enabledSections.find(section => section.id === selected)?.id ?? enabledSections[0]?.id;
-  const active = selected === 'off' || waiting ? undefined : chosen;
+  const active = waiting ? undefined : chosen;
   const value = useMemo(() => ({ active, panelId, register, loading }), [active, panelId, register, loading]);
   // Show feedback before the URL update mounts and measures a potentially large
-  // phrase/idiom list. Collapse needs no placeholder because no content is loading.
-  const select = (next: ExampleTab | 'off') => {
+  // phrase/idiom list. Re-selecting the active tab is a no-op.
+  const select = (next: ExampleTab) => {
     const action = () => navigate({ to: '.', search: prev => ({ ...prev, examples: next }), resetScroll: false });
-    if (next === 'off') void action();
-    else void loading.run('', action);
+    void loading.run('', action);
   };
   return <Context.Provider value={value}>
     {sections.length > 0 && <div className={`stroke-guide example-tabs${active ? ' is-open' : ''}`}>
@@ -55,11 +54,10 @@ export function ExampleTabs({ children }: { children: ReactNode }) {
           {sections.map(({ id, label, icon: Icon, count }) => {
             const disabled = waiting || count === 0;
             return <span className="stroke-tab-item" key={id}>
-              <Button variant="ghost" role="tab" id={`${panelId}-${id}`} className="stroke-tab" disabled={disabled} aria-disabled={disabled || undefined} aria-selected={active === id} aria-controls={active === id ? panelId : undefined} onClick={() => { if (!disabled) select(active === id ? 'off' : id); }}><Icon size={13} aria-hidden="true"/>{formatTabLabel(label, count)}</Button>
+              <Button variant="ghost" role="tab" id={`${panelId}-${id}`} className="stroke-tab" disabled={disabled} aria-disabled={disabled || undefined} aria-selected={active === id} aria-controls={active === id ? panelId : undefined} onClick={() => { if (!disabled && active !== id) select(id); }}><Icon size={13} aria-hidden="true"/>{formatTabLabel(label, count)}</Button>
             </span>;
           })}
         </div>
-        {!waiting && enabledSections.length > 0 && <Button variant="ghost" size="icon" className="stroke-tabs-collapse" aria-label={active ? 'Collapse examples' : 'Expand examples'} title={active ? 'Collapse' : 'Expand'} aria-expanded={Boolean(active)} onClick={() => { if (active) select('off'); else if (chosen) select(chosen); }}>{active ? <ChevronUp size={18} aria-hidden="true"/> : <ChevronDown size={18} aria-hidden="true"/>}</Button>}
       </div>
     </div>}
     {waiting && <SectionPlaceholder heading={null} label="Examples" shape={sections.some(section => section.id === 'phrase' || section.id === 'idiom') ? 'cards' : 'tiles'} rows={2}/>}

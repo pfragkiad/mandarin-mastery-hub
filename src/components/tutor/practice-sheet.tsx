@@ -30,17 +30,17 @@ function useStrokeModels(tokens: PracticeToken[], outlines?: Record<string, Stro
   return { assets: state.key === key ? state.assets : {}, loading: state.key !== key || state.loading };
 }
 
-function WritingCell({ token, kind, diagonal, assets }: { token?: PracticeToken | undefined; kind: 'model' | 'trace' | 'blank'; diagonal: boolean; assets: Record<string, StrokeModel> }) {
+function WritingCell({ token, kind, diagonal, assets, completedStrokes }: { token?: PracticeToken | undefined; kind: 'model' | 'trace' | 'blank'; diagonal: boolean; assets: Record<string, StrokeModel>; completedStrokes?: number }) {
   const model = token ? assets[token.text] : null;
   const glyph = kind === 'blank' ? '' : (token?.text ?? '');
   return (
-    <svg className={`writing-cell ${kind}`} viewBox="0 0 100 100" role="img" aria-label={kind === 'blank' ? 'Blank writing box' : `${kind === 'trace' ? 'Trace' : 'Model'} ${glyph}`}>
+    <svg className={`writing-cell ${kind}`} viewBox="0 0 100 100" role="img" aria-label={completedStrokes !== undefined ? `${glyph}: ${completedStrokes} of ${model?.strokes.length ?? 0} strokes` : kind === 'blank' ? 'Blank writing box' : `${kind === 'trace' ? 'Trace' : 'Model'} ${glyph}`}>
       <rect x=".6" y=".6" width="98.8" height="98.8" fill="none" stroke="currentColor" strokeWidth="1.2" className="cell-frame" />
       <path d="M50 1 V99 M1 50 H99" fill="none" stroke="currentColor" strokeWidth=".8" strokeDasharray="3 3" className="cell-cross" />
       {diagonal && <path d="M1 1 L99 99 M99 1 L1 99" fill="none" stroke="currentColor" strokeWidth=".65" strokeDasharray="3 3" className="cell-diagonal" />}
       {glyph && (model ? (
         <g className="writing-glyph" transform="translate(5,84.1015625) scale(.087890625,-.087890625)">
-          {model.strokes.map((path, i) => <path d={path} key={i} />)}
+          {model.strokes.slice(0, completedStrokes).map((path, i) => <path d={path} key={i} />)}
         </g>
       ) : (
         <text className="writing-glyph writing-font-fallback" x="50" y="52" dy=".33em" textAnchor="middle" fontSize="78" lang="zh-CN">{glyph}</text>
@@ -49,7 +49,17 @@ function WritingCell({ token, kind, diagonal, assets }: { token?: PracticeToken 
   );
 }
 
-function PracticeRows({ block, diagonal, pinyin, assets, singleCharacter }: { block: PracticeBlock; diagonal: boolean; pinyin: boolean; assets: Record<string, StrokeModel>; singleCharacter: boolean }) {
+/** Half-size models accumulate one recorded stroke per box, never a full glyph
+ * in the first box. Missing outlines produce no sequence rather than font guesses. */
+function CumulativeStrokeRow({ token, diagonal, assets }: { token: PracticeToken; diagonal: boolean; assets: Record<string, StrokeModel> }) {
+  const model = assets[token.text];
+  if (!model?.strokes.length) return null;
+  return <div className="cumulative-stroke-row" aria-label={`Cumulative strokes for ${token.text}`}>
+    {model.strokes.map((_, i) => <WritingCell key={i} token={token} kind="model" diagonal={diagonal} assets={assets} completedStrokes={i + 1}/>)}
+  </div>;
+}
+
+function PracticeRows({ block, diagonal, pinyin, assets, singleCharacter, cumulative }: { block: PracticeBlock; diagonal: boolean; pinyin: boolean; assets: Record<string, StrokeModel>; singleCharacter: boolean; cumulative: boolean }) {
   if (block.kind === 'character')
     return (
       <div className="character-practice-block">
@@ -57,6 +67,7 @@ function PracticeRows({ block, diagonal, pinyin, assets, singleCharacter }: { bl
           <span lang="zh-CN" className="practice-row-glyph">{block.token.text}</span>
           {pinyin && block.token.pinyin && <span className="pinyin">{block.token.pinyin}</span>}
         </div>}
+        {cumulative && !singleCharacter && <CumulativeStrokeRow token={block.token} diagonal={diagonal} assets={assets}/>}
         <div>
           {Array.from({ length: block.rows }, (_, r) => {
             // Graduated difficulty: model first, then tracing, then copying, last rows from memory.
@@ -125,9 +136,12 @@ export function PracticeSheet({ text, pinyin, meaning, onClose, outlines }: { te
   const [diagonal, setDiagonal] = useState(true);
   const [showPinyin, setShowPinyin] = useState(true);
   const [showMeaning, setShowMeaning] = useState(true);
+  const [showCumulative, setShowCumulative] = useState(true);
   const [printing, setPrinting] = useState(false);
   const models = useStrokeModels(tokens, outlines);
-  const pages = useMemo(() => buildPracticePages(tokens, rows), [tokens, rows]);
+  const pages = useMemo(() => buildPracticePages(tokens, rows, showCumulative
+    ? Object.fromEntries(Object.entries(models.assets).map(([glyph, model]) => [glyph, model?.strokes.length ?? 0]))
+    : {}), [tokens, rows, showCumulative, models.assets]);
   const singleCharacter = new Set(tokens.map(t => t.text)).size === 1;
   useEffect(() => {
     document.body.classList.add('practice-printing');
@@ -178,6 +192,10 @@ export function PracticeSheet({ text, pinyin, meaning, onClose, outlines }: { te
             <Switch id="sheet-meaning" checked={showMeaning} onCheckedChange={setShowMeaning} />
             <label htmlFor="sheet-meaning">Include meaning</label>
           </div>
+          <div className="toggle">
+            <Switch id="sheet-cumulative" checked={showCumulative} onCheckedChange={setShowCumulative} />
+            <label htmlFor="sheet-cumulative">Include stroke steps</label>
+          </div>
           <Button className="practice-preview-print" onClick={() => void print()} disabled={models.loading || printing}>
             <Printer />{models.loading ? 'Preparing models…' : printing ? 'Opening print dialog…' : 'Print practice sheet'}
           </Button>
@@ -201,10 +219,11 @@ export function PracticeSheet({ text, pinyin, meaning, onClose, outlines }: { te
                 {showPinyin && pinyin && <span className="pinyin">{pinyin}</span>}
               </div>
               {showMeaning && meaning && <p className="practice-translation"><MeaningText text={meaning}/></p>}
+              {showCumulative && singleCharacter && tokens[0] && <CumulativeStrokeRow token={tokens[0]} diagonal={diagonal} assets={models.assets}/>}
               {!singleCharacter && <p className="practice-instruction">Read the model. Trace the light characters. Write in the empty squares.</p>}
             </header>
             <div className="practice-blocks">
-              {page.blocks.map((block, j) => <PracticeRows key={j} block={block} diagonal={diagonal} pinyin={showPinyin} assets={models.assets} singleCharacter={singleCharacter} />)}
+              {page.blocks.map((block, j) => <PracticeRows key={j} block={block} diagonal={diagonal} pinyin={showPinyin} assets={models.assets} singleCharacter={singleCharacter} cumulative={showCumulative} />)}
             </div>
           </article>
         ))}

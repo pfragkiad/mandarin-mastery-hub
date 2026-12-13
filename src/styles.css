@@ -1188,7 +1188,9 @@ html :is(.glyph-parent-card, .glyph-usage-example) .tile-copy, html:root :is(.gl
 html .catalog-detail-glyph-row > strong > .tile-copy { --tile-copy-size: calc(var(--reference-audio-size) - 6px); }
 /* The stamp hangs below the hero tile's corner: reserve its overhang plus breathing room, so it
    never crowds the divider or section underneath. */
-html .catalog-detail-glyph-row > strong:has(> .tile-copy) { margin-bottom: calc((var(--reference-audio-size) - 6px) * .46 + 6px); }
+/* Reserve the right-hand overhang too: the shared row gap should start after the
+   visible copy stamp, not at the tile border, keeping adjacent metadata clear. */
+html .catalog-detail-glyph-row > strong:has(> .tile-copy) { margin-bottom: calc((var(--reference-audio-size) - 6px) * .46 + 6px); margin-inline-end: calc((var(--reference-audio-size) - 6px) * .46); }
 /* Detail heroes mirror the 14px upper inset below the visible stamp. The facts
    divider already contributes 16px; include the tile's 1px border in its overhang. */
 html .detail-sheet .catalog-detail-title:not(.is-practice) .catalog-detail-glyph-row > strong:has(> .tile-copy) {
@@ -1394,7 +1396,6 @@ html .library-page.graphical-components-page .mobile-library-filters > form { ma
 .library-page .word-card .word-open :is(.babelstone-part-ref, .graphical-structural-reading) .pinyin { align-self: center; grid-column: auto; grid-row: auto; }
 .babelstone-card-glyph { line-height: 1; color: var(--graphical-ink); }
 .babelstone-id-pill, .lesson-hint-pill.babelstone-id-pill { color: var(--graphical-ink); border-color: color-mix(in oklch, var(--graphical-ink) 40%, var(--border)); }
-.catalog-detail-glyph-row > .babelstone-detail-title-glyph { font-size: 56px; line-height: 1; color: var(--graphical-ink); }
 /* Remove the general heading's top margin so the location description and its
    smaller label share the flex row's vertical centre at either display size. */
 .catalog-detail-head .babelstone-location-line > h2 { margin: 0; }
@@ -1711,6 +1712,9 @@ html:root [role='option'].pinyin-filter-option { min-height: 32px; }
 .practice-row-glyph { font-size: 24px; }
 .practice-row-label .pinyin { font-size: 10px; }
 .writing-row { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 4px; flex: 1; }
+/* Twice as many columns and half the normal gutter keep stroke-step boxes at
+   half the writing-box scale; long recorded sequences wrap without shrinking. */
+.cumulative-stroke-row { display: grid; grid-template-columns: repeat(20, minmax(0, 1fr)); gap: 2px; margin-top: 10px; }
 .character-practice-block > div:last-child { flex: 1; display: flex; flex-direction: column; gap: 4px; }
 .writing-cell { width: 100%; height: auto; color: var(--paper-grid); }
 .writing-cell .cell-cross { color: var(--paper-cross); }
@@ -1892,12 +1896,17 @@ html .search-field .search-modes .search-toggle { position: static; transform: n
 .topbar { padding-inline: max(var(--workspace-gutter), calc((100% - var(--workspace-width)) / 2 + var(--workspace-gutter))); }
 @media (max-width: 1150px) { .workspace { --workspace-gutter: 27px; } }
 @media (max-width: 580px) { .workspace { --workspace-gutter: 20px; } }
-.stroke-chip .stroke-score { position: absolute; top: 4px; right: 6px; font-size: 8px; font-weight: 600; color: var(--primary); }
-.stroke-chip .stroke-score.imperfect { color: var(--terracotta); }
-/* Reddish marker for strokes whose source records two alternative names; the
-   accuracy score shifts down so both stay readable on the same tile. */
+.stroke-grade-high { --stroke-grade: var(--grade-high); }
+.stroke-grade-medium { --stroke-grade: var(--stroke-accuracy-amber); }
+.stroke-grade-low { --stroke-grade: var(--grade-low); }
+.accuracy-grade:is(.stroke-grade-high, .stroke-grade-medium, .stroke-grade-low) { color: var(--stroke-grade); }
+.stroke-caption { display: inline-flex; align-items: center; justify-content: center; gap: 5px; min-height: 21px; width: 100%; }
+.stroke-caption-separator { color: var(--muted-foreground); font-size: 12px; }
+.stroke-chip .stroke-score { display: inline-flex; align-items: center; min-height: 21px; padding: 1px 5px; border: 1px solid color-mix(in oklab, var(--stroke-grade) 65%, var(--border)); border-radius: var(--control-radius); background: var(--card); font-size: 12px; line-height: 17px; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--stroke-grade); }
+.stroke-guide-strip > .stroke-grade-low .stroke-frame { border-color: var(--grade-low); background: color-mix(in oklab, var(--grade-low) 12%, var(--card)); }
+.stroke-guide-strip > li[data-inspected] .stroke-frame { outline: 2px solid var(--stroke-grade, var(--primary)); outline-offset: 2px; }
+/* Source ambiguity stays on the picture; accuracy lives in the caption outside it. */
 .stroke-chip .stroke-ambiguous { position: absolute; top: 4px; right: 6px; display: inline-flex; color: var(--destructive); }
-.stroke-chip.has-ambiguous .stroke-score { top: 17px; }
 
 /* Contrasting ink and surface halos stay legible over coloured strokes in either theme. */
 .stroke-direction-overlay { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
@@ -3300,6 +3309,10 @@ html:root .practice-intro .practice-meaning:has(> .practice-hanzi) > .practice-h
 :root { --tone-mark: oklch(1 0 0); --tone-1: oklch(.58 .13 230); --tone-2: oklch(.62 .15 62); --tone-3: oklch(.52 .13 150); --tone-4: oklch(.5 .19 345); }
 :root.dark { --tone-1: oklch(.76 .12 225); --tone-2: oklch(.79 .14 70); --tone-3: oklch(.76 .14 150); --tone-4: oklch(.75 .17 345); }
 :root.dark { --grade-high: oklch(.8 .14 150); --grade-good: oklch(.79 .13 62); --grade-fair: oklch(.63 .07 48); --grade-low: oklch(.7 .17 25); }
+/* Stroke accuracy yellow stays distinct from orange component ink. The light-theme
+   counterpart is darker for readable pill text; overall character grades stay unchanged. */
+:root { --stroke-accuracy-amber: oklch(.49 .1 92); }
+:root.dark { --stroke-accuracy-amber: oklch(.82 .14 92); }
 .accuracy-grade { font-weight: 600; }
 .accuracy-grade-high { color: var(--grade-high); }
 .accuracy-grade-good { color: var(--grade-good); }
@@ -3829,6 +3842,11 @@ html .catalog-detail-title.is-practice .catalog-detail-identity-row :is(.word-hs
    smears proportionally — no outline can be implied from the blob. The blurred copy is
    decoration only: no selection, no pointer, and the sr-only heading still names it. */
 .practice-title-glyph.is-blurred { filter: blur(.37em) opacity(.75); pointer-events: none; user-select: none; }
+/* The hidden ink remains inert; an unblurred, transparent button confirms its reveal. */
+.recall-reveal-target { position: relative; display: inline-block; }
+.stroke-progress-picture > .recall-reveal-target { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; }
+button.recall-reveal-hit { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; padding: 0; border-radius: inherit; background: transparent; pointer-events: auto; }
+button.recall-reveal-hit:hover { background: transparent; }
 .practice-title-glyph.traditional-character { color: var(--traditional); }
 /* Radical + Traditional forms use the merged identity ink, like their form tiles. */
 html .practice-title-glyph.is-radical.is-traditional { color: var(--trad-radical); }
@@ -6655,7 +6673,7 @@ html:root .daily-hero-copy > p {
 .card-face-info { float: right; margin-left: 10px; }
 .card-face-selector { display: flex; width: calc(100% - 34px); min-width: 0; margin-bottom: var(--detail-section-gap, 16px); }
 .card-face .decomposition-section, .card-face .etymology-section { margin-top: 0; }
-/* Four tabs must stay on one line on phones: trim the side padding and let the type step down. */
+/* Wrap whole tabs when their labels no longer fit; never squeeze neighbouring names together. */
 .card-view-tabs [role='tab'] { min-width: 0; padding-inline: 6px; }
 /* All four tabs share the row equally wherever the longest label (Decomposition) fits an equal
    share; a narrower row gives that label a wider share instead, so no label is ever cut. The row
@@ -6663,17 +6681,16 @@ html:root .daily-hero-copy > p {
 .card-view-tabs { container-type: inline-size; }
 .card-view-tabs [role='tablist'] { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.45fr) minmax(0, 1fr); }
 @container (min-width: 560px) { .card-view-tabs [role='tablist'] { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@container (max-width: 559px) {
+  .card-view-tabs [role='tablist'] { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; }
+}
 @media (max-width: 460px) { .card-view-tabs [role='tab'], html:root .card-view-tabs [role='tab'] { font-size: 12px; padding-inline: 2px; letter-spacing: 0; } }
 .practice-embedded { min-width: 0; }
 .practice-embedded .writing-tool[hidden] { display: none; }
 .practice-embedded .practice-layout.practice-layout-single { margin-top: 0; }
 /* Footer: Print sheet (and Similar glyphs) on the left, Web search at the right edge. */
 .practice-footer-actions > .detail-internet-action { margin-left: auto; }
-/* Trace | Recall reuses the ruled section-tab row of "In a…" and Strokes/Decomposition,
-   not the large In Context | Learn & Practice segments, including the collapse arrow. Folding hides the
-   writing area only; the writer stays mounted and the shared drawer below stays available. */
-.writing-tool-tabbed:has(> .practice-mode-section.is-collapsed) > :not(.stroke-guide) { display: none; }
-.detail-sheet .practice-mode-section.is-collapsed { margin-bottom: 0; }
+/* Trace | Recall and In a… share ordinary ruled tabs; their selected content stays visible. */
 .practice-mode-section,
 .detail-sheet .practice-mode-section { margin-top: 0; padding-top: 0; }
 .detail-sheet .practice-mode-section { margin-bottom: var(--detail-section-gap); }
@@ -6699,6 +6716,7 @@ html:root .daily-hero-copy > p {
 }
 .word-strip-picker > :is(.stroke-progress-tile, .word-strip-tile) { pointer-events: none; padding-right: 46px; }
 .word-strip-picker > :is(.stroke-progress-tile, .word-strip-tile) :is(.tile-speaker, .lesson-hint-char) { pointer-events: auto; }
+.word-strip-picker > .stroke-progress-tile .recall-reveal-target { pointer-events: auto; }
 .word-strip-picker > :is(.stroke-progress-tile, .word-strip-tile) > .word-strip-select { display: none; }
 /* Completion belongs to the reading row, not the card corner. */
 .stroke-progress-head > .word-strip-done { position: static; flex: 0 0 15px; margin-left: auto; align-self: center; }
@@ -6727,7 +6745,7 @@ html .practice-progress-row .stroke-progress-head .tile-speaker svg {
 .practice-title-glyph .practice-title-glyph.is-blurred { display: inline-block; }
 /* Rank, stroke counter, character position and next-stroke text share the grid header role.
    Explicit scope defeats the older canvas/readout sizes, including narrow-screen overrides. */
-html .practice-progress-row :is(.stroke-progress-meta, .stroke-progress-head) :is(.component-reuse-label, .stroke-index, .stroke-progress-position), html:root .practice-progress-row .stroke-progress-tile .stroke-pinyin {
+html .practice-progress-row :is(.stroke-progress-meta, .stroke-progress-head) :is(.component-reuse-label, .stroke-index, .stroke-progress-position) {
   font-size: var(--small-card-pill-size);
   font-weight: var(--small-card-pill-weight);
   line-height: var(--small-card-pill-line);
@@ -6740,13 +6758,34 @@ html .practice-progress-row .stroke-progress-meta .stroke-index:not(:empty)::bef
 html .practice-progress-row .stroke-progress-meta .stroke-index:first-child::before { content: none; }
 html:root .practice-progress-row .stroke-progress-head { font-size: var(--small-card-pinyin-size); line-height: var(--small-card-pinyin-line); font-weight: 400; }
 html:root .practice-progress-row .stroke-progress-head .pinyin { font-size: var(--small-card-pinyin-size); line-height: var(--small-card-pinyin-line); }
+html:root .practice-progress-row .stroke-progress-tile .stroke-pinyin { font-size: var(--small-card-pinyin-size); line-height: var(--small-card-pinyin-line); font-weight: 400; white-space: normal; overflow: visible; text-overflow: clip; }
+/* Align the status above the bar's right edge only when the card has room; narrow cards
+   and selector-menu entries keep their left-aligned reading order. */
+.practice-progress-row:not(.word-strip-picker-menu) { container-type: inline-size; container-name: practice-progress; }
+.stroke-progress-position-row { display: none; grid-area: position; min-width: 0; }
+/* Account for the thumbnail AND the selector arrow: a 340px card still cannot fit
+   reading, audio and position together. Count/status/chunks get unobstructed rows. */
+@container practice-progress (max-width: 419px) {
+  .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-tile { --practice-progress-picture: 80px; }
+  .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-tile { grid-template-areas: "meta meta" "pic head" "pic mean" "pic sub" "position position" "bar bar"; grid-template-rows: auto auto auto auto auto auto; }
+  .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-head > .stroke-progress-position { display: none; }
+  .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-position-row { display: block; margin-top: 6px; }
+  .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-position-row .stroke-progress-position { font-size: var(--small-card-pill-size); line-height: var(--small-card-pill-line); }
+}
+/* The measured preview fit decides when even the decomposition-tile floor cannot fit. */
+html:root .practice-progress-row .stroke-progress-tile .stroke-pinyin.is-short-status { white-space: nowrap; }
+.stroke-status-text { display: inline-block; width: max-content; }
+.practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-tile.has-wide-status { grid-template-areas: "meta meta" "pic head" "pic mean" "position position" "sub sub" "bar bar"; }
+@container practice-progress (min-width: 480px) {
+  html:root .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-tile .stroke-pinyin { text-align: right; }
+}
 
 /* Translation: the small card's own type, wrapping across the card. In a word every other
    character's translation is stacked hidden in the same cell (.is-sizer), so the card keeps
-   one height whichever character is picked; three lines at most, like the shared trim. */
+   one height whichever character is picked; two lines at most. */
 .stroke-progress-meaning { grid-area: mean; display: grid; grid-template-columns: minmax(0, 1fr); min-width: 0; margin: 1px 0 3px; text-align: left; }
-html .stroke-progress-meaning > .glyph-usage-meaning { grid-area: 1 / 1; min-width: 0; overflow-wrap: anywhere; font-size: var(--small-card-meaning-size); font-weight: var(--small-card-meaning-weight); line-height: var(--small-card-meaning-line); color: var(--foreground); }
-.stroke-progress-meaning > .is-sizer { visibility: hidden; max-height: 3lh; overflow: hidden; pointer-events: none; }
+html .stroke-progress-meaning > .glyph-usage-meaning { grid-area: 1 / 1; min-width: 0; overflow-wrap: anywhere; font-size: var(--small-card-meaning-size); font-weight: var(--small-card-meaning-weight); line-height: var(--small-card-meaning-line); color: var(--foreground); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; max-height: 2lh; overflow: hidden; }
+.stroke-progress-meaning > .is-sizer { visibility: hidden; pointer-events: none; }
 /* Menu cards: one short line of translation. */
 html .stroke-progress-meaning.is-brief > .glyph-usage-meaning { font-size: var(--small-card-meaning-size); font-weight: var(--small-card-meaning-weight); line-height: var(--small-card-meaning-line); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .stroke-progress-meaning.is-brief { margin: 0; }
@@ -6879,12 +6918,25 @@ html:root :is(.word-character .pinyin, .multi-reading-part):has(> .catalog-detai
 /* Embedded speakers share the capsule's interior geometry, not the standalone target. */
 html:root .catalog-detail-audio-group > .tile-speaker { width: 26px; min-width: 26px; height: 26px; margin: 0; }
 
-/* A lone small-card, Practice, decomposition or radical-meta speaker shares the detail audio border.
-   Keep existing tap targets and recording/TTS colours; never frame the pinyin itself. */
-html:root :is(.glyph-parent-card, .lesson-hint-card, .decomposition-part, .vocabulary-part-facts) :is(.example-listen, .decomposition-listen) { border: 1px solid var(--border); border-radius: 999px; }
-html:root .practice-progress-row .word-strip-reading > .tile-speaker { border: 1px solid var(--border); border-radius: 999px; }
-html:root :is(.glyph-parent-card, .lesson-hint-card, .decomposition-part, .vocabulary-part-facts) :is(.example-pinyin-row, .sentence-pinyin, .lesson-hint-pinyin, .lesson-hint-word-pronunciation, .multi-reading-part, .decomposition-pronunciation, .component-pronunciation, .graphical-structural-reading):has(> :is(.example-listen, .decomposition-listen)) { column-gap: var(--pronunciation-group-gap); }
-html:root .practice-progress-row :is(.word-strip-reading, .multi-reading-part):has(> .tile-speaker),
+/* Standalone pronunciation controls share one border everywhere: Start greetings,
+   examples, Practice and game reviews. Capsules own the border for grouped controls,
+   so a speaker + chart link never acquires a second nested frame. */
+html:root :is(.example-listen, .decomposition-listen, .practice-listen, .tile-speaker,
+  .flash-pinyin-row > button:has(> .lucide-volume-2)) {
+  border: 1px solid var(--border); border-radius: 999px;
+}
+html:root .catalog-detail-audio-group.catalog-detail-audio-group > :is(button, .tile-speaker, .example-listen, .decomposition-listen, .practice-listen) {
+  border: 0; width: 26px; min-width: 26px; height: 26px;
+}
+html:root :is(.example-pinyin-row, .sentence-pinyin, .lesson-hint-pinyin,
+  .lesson-hint-word-pronunciation, .multi-reading-part, .decomposition-pronunciation,
+  .component-pronunciation, .graphical-structural-reading, .word-strip-reading,
+  .daily-hero-pinyin, .discovery-record-pinyin, .flash-pinyin-row,
+  .practice-reading, .practice-reading-line, .lesson-term-reading):has(>
+  :is(.example-listen, .decomposition-listen, .practice-listen, .tile-speaker,
+    .catalog-detail-audio-group, button:has(> .lucide-volume-2))) {
+  column-gap: var(--pronunciation-group-gap);
+}
 html:root .word-character-picker .example-pinyin-row:has(> .word-character-picker-audio) { column-gap: var(--pronunciation-group-gap); }
 
 /* Phrase notes always occupy their own full-width row below Hanzi and translation. */
@@ -6932,6 +6984,9 @@ html:root .catalog-detail-state > .detail-bookmark-action > svg { width: 20px; h
 /* Kind label as a menu (record-kind-switch.tsx): the same squared tag, now a button with a
    small chevron, shown only when this written form has other entries to switch to. */
 html:root button.practice-kind.record-kind-switch { gap: 3px; background: transparent; color: inherit; font-family: inherit; text-transform: uppercase; cursor: pointer; }
+/* Use the heading's available width, not the device: narrow cards keep the original stamp. */
+.record-kind-purpose { display: none; text-transform: none; }
+@container (min-width: 560px) { .record-kind-purpose { display: inline; } }
 html:root button.practice-kind.record-kind-switch > svg { width: 12px; height: 12px; flex: none; }
 html:root button.practice-kind.record-kind-switch:is(:hover, [data-state="open"]) { background: color-mix(in oklab, currentColor 12%, transparent); }
 html:root button.practice-kind.record-kind-switch:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
@@ -7001,9 +7056,15 @@ html:root .catalog-pagination button.catalog-page-counter { padding-inline: 4px;
 /* Stroke progress in chunks: one per recorded stroke, evenly spaced; drawn ones filled, the
    stroke you are on outlined (hidden once every stroke is drawn). */
 .word-strip-progress.is-chunked { display: flex; gap: 4px; height: 8px; overflow: visible; background: none; border-radius: 0; }
-.word-strip-progress.is-chunked > i { flex: 1 1 0; min-width: 0; max-width: 56px; border: 1px solid color-mix(in oklab, var(--foreground) 22%, transparent); border-radius: 999px; background: color-mix(in oklab, var(--foreground) 6%, transparent); transition: background-color .2s, border-color .2s; }
-.word-strip-progress.is-chunked > i.is-done { background: var(--primary); border-color: var(--primary); }
-.word-strip-progress.is-chunked > i.is-current { border-color: var(--primary); box-shadow: 0 0 0 1px var(--primary); background: color-mix(in oklab, var(--primary) 14%, transparent); }
+.word-strip-progress.is-chunked > :is(i, button) { flex: 1 1 0; min-width: 0; height: 8px; padding: 0; border: 1px solid color-mix(in oklab, var(--foreground) 22%, transparent); border-radius: 999px; background: color-mix(in oklab, var(--foreground) 6%, transparent); transition: background-color .2s, border-color .2s; }
+.word-strip-progress.is-interactive > button { position: relative; cursor: pointer; }
+.word-strip-progress.is-interactive > button::after { content: ''; position: absolute; inset: -8px -2px; }
+.word-strip-progress.is-interactive > button:focus-visible { outline: 2px solid var(--foreground); outline-offset: 3px; }
+/* One/two-stroke characters keep compact chunks; longer sequences fill the available row. */
+.word-strip-progress.is-chunked:has(> :only-child) { max-width: 120px; justify-self: end; }
+.word-strip-progress.is-chunked:has(> :nth-child(2):last-child) { max-width: 244px; justify-self: end; }
+.word-strip-progress.is-chunked > .is-done { background: var(--stroke-grade, var(--muted-foreground)); border-color: var(--stroke-grade, var(--muted-foreground)); }
+.word-strip-progress.is-chunked > .is-current { border-color: var(--primary); box-shadow: 0 0 0 1px var(--primary); background: color-mix(in oklab, var(--primary) 14%, transparent); }
 /* A tab with nothing recorded: dimmed AND struck through, so it never reads as a plain inactive tab. */
 .card-view-tabs [role='tab']:disabled { opacity: .45; text-decoration: line-through; text-decoration-thickness: 1.5px; }
 /* Idiom Simplified | Traditional switch: whole idioms on the tiles, wrapping to two rows when narrow. */
@@ -7025,28 +7086,134 @@ html .catalog-detail-forms .idiom-forms .radical-form-choice strong { font-size:
 /* The corner stays on the reading's first line when the pinyin wraps; equal heights keep a
    one-line reading and the corner on one centre. */
 .catalog-detail-top-row > .catalog-detail-state { align-self: flex-start; }
-/* Reserved corner column: while the view tag + bookmark end the reading line, everything under
-   that line (translation, wrapped pills) stops before their column and wraps instead. */
-.catalog-detail-info:has(> .catalog-detail-top-row > .catalog-detail-state) > :not(.catalog-detail-top-row) { margin-right: var(--detail-state-column, 0px); max-width: calc(100% - var(--detail-state-column, 0px)); }
+/* Reserved corner column spans reading + translation/identity pills only. The lower
+   metadata summary may flow beneath the view selector and bookmark at full width. */
+.catalog-detail-info:has(> .catalog-detail-top-row > .catalog-detail-state) > :not(.catalog-detail-top-row, .record-metadata-summary) { margin-right: var(--detail-state-column, 0px); max-width: calc(100% - var(--detail-state-column, 0px)); }
 html:root .catalog-detail-top-row > .catalog-detail-pinyin-row { min-height: 36px; }
 
 /* A heading with both a tag and the decorative hanzi mark keeps them side by side on wide screens. */
 @media (min-width: 851px) { .page-heading.has-heading-mark { grid-template-columns: minmax(0, 1fr) auto auto; } }
 
-/* The full-width Draw read-out has room for a larger next-stroke model. Its picture
-   spans the reading/meaning/status/bar rows, ending at the progress bar's lower edge.
+/* The full-width Draw model stays square even when its adjacent text needs more height.
    Selector-menu cards keep their existing small reference-picture scale. */
 .practice-progress-row:not(.word-strip-picker-menu) { --practice-progress-picture: 104px; }
 html:root .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-picture {
-  width: var(--practice-progress-picture);
-  height: auto;
-  min-height: var(--practice-progress-picture);
-  align-self: stretch;
+  width: var(--practice-fitted-picture, var(--practice-progress-picture));
+  height: var(--practice-fitted-picture, var(--practice-progress-picture));
+  aspect-ratio: 1;
+  align-self: start;
 }
 html:root .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-picture .word-strip-glyph {
-  font-size: calc(var(--practice-progress-picture) * .77);
+  font-size: calc(var(--practice-fitted-picture, var(--practice-progress-picture)) * .77);
 }
 html:root .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-picture .stroke-shape {
-  width: calc(var(--practice-progress-picture) * .82);
-  height: calc(var(--practice-progress-picture) * .82);
+  width: calc(var(--practice-fitted-picture, var(--practice-progress-picture)) * .82);
+  height: calc(var(--practice-fitted-picture, var(--practice-progress-picture)) * .82);
 }
+
+/* Draw layout. The canvas switches (Arrows, Next stroke, Names) are small icon buttons stacked
+   in the writing square's top-right corner, so no row is reserved for them; Play/Reset stay
+   under the square. On a record card the body becomes two columns as soon as the card is wide
+   enough: medium cards keep the progress card as a banner over square | stroke tiles, wide
+   cards put the progress card (also the word's character selector) over the square. The left
+   column stops growing at --practice-left-max; past that only the stroke tiles get wider.
+   Small screens keep the single stacked column. Widths are the card's own (container query). */
+.writing-grid > .writer-toggles-overlay { position: absolute; top: 8px; right: 8px; z-index: 2; flex-direction: column; gap: 4px; padding: 4px; border: 1px solid var(--border); border-radius: calc(var(--control-radius) + 4px); background: color-mix(in oklab, var(--card) 82%, transparent); }
+.writing-grid > .writer-toggles-overlay > .stroke-pill { width: 28px; height: 28px; min-width: 0; padding: 0; gap: 0; border-color: transparent; border-radius: var(--control-radius); justify-content: center; }
+.writing-grid > .writer-toggles-overlay > .stroke-pill svg { width: 15px; height: 15px; }
+/* Measure the resizable square itself, not the screen. Small squares put the same three
+   switches above the top-right edge, reserving space so neither ink nor the card is covered. */
+.writer-board.writer-board-fill { container: writing-square / inline-size; }
+@container writing-square (max-width: 339px) {
+  .writer-board.writer-board-fill > .writing-grid { margin-top: 60px; }
+  .writing-grid > .writer-toggles-overlay { top: auto; bottom: calc(100% + 8px); right: 0; flex-direction: row; }
+}
+/* Side stroke panel (record card). It is mounted only while Next stroke is on. Without it, or
+   while it floats, the card + square sit in one centred column capped at --practice-left-max.
+   Pinned, it takes the right column and scrolls inside the left column's height. Floating, it
+   lies over the right side of the body as a raised sheet. On small screens it stacks below the
+   square, where pinning has no meaning and the pin button is hidden. */
+.stroke-side .stroke-side-title { color: var(--foreground); cursor: default; }
+.stroke-side-actions { display: inline-flex; align-items: center; gap: 4px; margin-left: auto; flex-shrink: 0; }
+:is(.stroke-side-actions, .stroke-side-head .stroke-tab-item) > .stroke-tabs-collapse { align-self: center; }
+.stroke-side-head .stroke-side-pin { width: 26px; height: 26px; }
+.stroke-side-pin { display: none; }
+/* Reveal tab for the hidden panel: a full-width bar under the buttons where the panel stacks,
+   a vertical tab on the body's right edge (outside the grid flow, no column) on wider cards. */
+.stroke-side-reveal { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; margin-top: 16px; padding: 9px 12px; border: 1px solid color-mix(in srgb, var(--primary) 35%, var(--border)); border-radius: var(--control-radius); background: color-mix(in srgb, var(--primary) 12%, transparent); color: var(--primary); font: inherit; cursor: pointer; transition: background .15s; }
+.stroke-side-reveal:hover { background: color-mix(in srgb, var(--primary) 20%, transparent); }
+.stroke-side-reveal:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+.stroke-side-reveal-label { font-size: 11px; font-weight: 600; letter-spacing: 1.65px; text-transform: uppercase; }
+.stroke-side-reveal-count { color: var(--foreground); font-size: 13px; font-variant-numeric: tabular-nums; }
+.stroke-side-reveal > .stroke-side-reveal-aside { display: none; }
+.stroke-side-pin[aria-pressed='true'] { color: var(--primary); }
+.stroke-side-close { border: 1px solid color-mix(in srgb, var(--primary) 35%, var(--border)); background: color-mix(in srgb, var(--primary) 12%, transparent); color: var(--primary); }
+.stroke-side-close > .stroke-side-close-aside { display: none; }
+/* Collapsed/floating layout: follow the actual canvas, not its containing column.
+   Estimated readable floor: 340px with the 104px thumbnail and nine stroke segments.
+   The minimum is tentative, not a mockup constraint; review with longer readings/statuses.
+   The container cap always wins on narrow screens. Docked cards remain independent. */
+.practice-embedded .practice-body:not(:has(> .stroke-side:not(.is-floating))) > .practice-progress-row {
+  width: min(100%, max(var(--practice-canvas-width, 380px), 340px));
+  max-width: 100%;
+  margin-inline: auto;
+  justify-self: center;
+}
+@container practice-card (min-width: 600px) {
+  .stroke-side-pin { display: inline-flex; }
+  .practice-embedded .practice-body > .stroke-side-reveal { position: absolute; top: 72px; right: 0; z-index: 3; width: auto; margin: 0; flex-direction: column; gap: 12px; padding: 14px 8px; border-right: 0; border-radius: var(--form-radius) 0 0 var(--form-radius); }
+  .stroke-side-reveal > .stroke-side-reveal-aside { display: block; }
+  .stroke-side-reveal > .stroke-side-reveal-stacked { display: none; }
+  .practice-body > .stroke-side-reveal > .stroke-side-reveal-label { writing-mode: vertical-rl; }
+  .stroke-side-close > .stroke-side-close-aside { display: block; }
+  .stroke-side-close > .stroke-side-close-stacked { display: none; }
+  .practice-embedded .practice-body { position: relative; display: grid; grid-template-columns: minmax(0, var(--practice-left-max, 520px)); justify-content: center; }
+  .practice-embedded .practice-body > .practice-progress-row { min-width: 0; }
+  /* Square, status line and Play/Reset share the column's centre line. */
+  .practice-embedded .practice-body > .writer-stage { justify-content: center; }
+  .practice-embedded .practice-body > .writer-status { justify-content: center; text-align: center; }
+  .practice-embedded .practice-body > .writer-controls { margin-bottom: 0; justify-content: center; }
+  .practice-embedded .practice-body > .writer-controls .writer-playback { justify-content: center; }
+  /* Pinned: two columns; the left one stops growing at its cap and only the tiles widen. */
+  .practice-embedded .practice-body:has(> .stroke-side:not(.is-floating)) { grid-template-columns: min(calc(50% - 12px), var(--practice-left-max, 520px)) minmax(0, 1fr); grid-template-rows: auto auto auto auto 1fr; column-gap: 24px; justify-content: stretch; grid-template-areas: "card card" "stage guide" "status guide" "controls guide" ". guide"; }
+  .practice-embedded .practice-body:has(> .stroke-side:not(.is-floating)) > .practice-progress-row { grid-area: card; }
+  .practice-embedded .practice-body:has(> .stroke-side:not(.is-floating)) > .writer-stage { grid-area: stage; }
+  .practice-embedded .practice-body:has(> .stroke-side:not(.is-floating)) > .writer-status { grid-area: status; }
+  .practice-embedded .practice-body:has(> .stroke-side:not(.is-floating)) > .writer-controls { grid-area: controls; }
+  /* The tiles take the height of the left column and scroll inside it, never stretching it. */
+  .practice-embedded .practice-body > .stroke-side:not(.is-floating) { grid-area: guide; min-width: 0; margin-top: 14px; padding-top: 0; display: flex; flex-direction: column; height: 0; min-height: 100%; }
+  /* Floating: a raised sheet over the right side, as tall as the body, scrolling inside. */
+  .practice-embedded .practice-body > .stroke-side.is-floating { position: absolute; top: 0; right: 0; bottom: 0; z-index: 5; width: min(440px, 72%); margin: 0; padding: 2px 14px 12px 16px; display: flex; flex-direction: column; border: 1px solid var(--border); border-radius: var(--form-radius); background: var(--card); box-shadow: var(--shadow-paper); animation: stroke-side-in .2s ease-out; }
+  .practice-embedded .practice-body > .stroke-side > .stroke-drawer { flex: 1 1 0; min-height: 0; display: flex; flex-direction: column; }
+  .practice-embedded .practice-body > .stroke-side > .stroke-drawer > .stroke-component-groups { flex: 1 1 0; min-height: 0; max-height: none !important; /* beats the measured one-group height used when stacked */ }
+}
+@container practice-card (min-width: 820px) {
+  .practice-embedded .practice-body:has(> .stroke-side:not(.is-floating)) { grid-template-areas: "card guide" "stage guide" "status guide" "controls guide" ". guide"; }
+}
+@keyframes stroke-side-in { from { opacity: 0; transform: translateX(14px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .stroke-side.is-floating { animation: none !important; } }
+/* Side stroke panel: the tiles share each row's whole width instead of leaving an empty strip
+   on the right. As many columns as fit at the base tile size; every tile then grows a little,
+   still square, so all groups keep the same columns. The group's own padding stays the margin. */
+html:root .stroke-side .stroke-component-group { flex-basis: 100%; }
+html:root .stroke-side .stroke-guide-strip { --stroke-tile-min: 104px; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(var(--stroke-tile-min), 100%), 1fr)); }
+html:root .stroke-side .stroke-guide-strip > li { min-width: 0; }
+html:root .stroke-side .stroke-guide-strip .stroke-chip { width: 100%; }
+html:root .stroke-side .stroke-guide-strip .stroke-chip .stroke-shape { width: 66%; height: auto; aspect-ratio: 1; }
+/* Strokes panel pin: the pushpin is drawn slanted like a classic thumbtack (filled while the
+   panel is fixed in its column, outline while it floats). */
+.stroke-pin-icon { transform: rotate(45deg); }
+
+/* Inline hero facts: summary yields before the reading/meaning; its trigger stays in the
+   same wrapping text flow, never a separate right-hand control or another framed card. */
+html:root .record-metadata-summary { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 10px; min-width: 0; max-width: 100%; margin-top: 8px; color: var(--muted-foreground); font-size: var(--small-card-meta-size, 13px); line-height: 1.6; }
+.record-metadata-summary > span { flex: none; max-width: 100%; overflow-wrap: anywhere; }
+.record-metadata-summary > span + span::before { content: '·'; margin-right: 10px; color: var(--muted-foreground); }
+.record-metadata-summary .catalog-hsk-value { color: var(--hsk-level); }
+/* This inline disclosure shares the summary's text metrics, not the global control size. */
+html:root .record-metadata-summary button.record-metadata-trigger[data-ui-button] { flex: none; height: auto; min-height: 24px; padding: 0 2px; gap: 4px; font-size: inherit !important; line-height: inherit; font-weight: 400; color: var(--foreground); white-space: nowrap; }
+html:root button.record-metadata-trigger > svg { width: 14px; height: 14px; transition: transform .15s; }
+.record-metadata-trigger > .is-open { transform: rotate(180deg); }
+html:root .catalog-detail-head > .record-metadata-summary { margin-right: 0; }
+html:root .record-metadata-drawer .catalog-facts { margin-top: 10px; }
+@media (prefers-reduced-motion: reduce) { .record-metadata-trigger > svg { transition: none; } }

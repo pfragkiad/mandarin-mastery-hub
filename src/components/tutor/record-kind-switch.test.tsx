@@ -24,7 +24,7 @@ describe('RecordKindSwitch', () => {
   it('becomes a menu button only when another recorded entry exists', () => {
     state.words = [word]; state.glyphs = [character];
     render(<RecordKindSwitch glyph="爱" label="Word" current={{ word: 'w1' }}/>);
-    expect(screen.getByRole('button', { name: /Word: show this form's other entries/ })).toBeVisible();
+    expect(screen.getByRole('button', { name: 'View as: Word' })).toBeVisible();
   });
   it('never switches a multi-character headword', () => {
     state.words = [word]; state.glyphs = [character];
@@ -40,7 +40,7 @@ describe('RecordKindSwitch', () => {
   it('switches the view in place: same page, replaced history entry, host kept in the address', () => {
     state.words = [word]; state.glyphs = [character]; router.navigate.mockClear();
     render(<RecordKindSwitch glyph="爱" label="Word" current={{ word: 'w1' }}/>);
-    const trigger = screen.getByRole('button', { name: /Word: show this form's other entries/ });
+    const trigger = screen.getByRole('button', { name: 'View as: Word' });
     fireEvent.keyDown(trigger, { key: 'Enter' });
     fireEvent.click(screen.getByRole('menuitem', { name: 'Character' }));
     const call = router.navigate.mock.calls[0]?.[0] as { to: string; replace: boolean; search: (previous: Record<string, unknown>) => Record<string, unknown> };

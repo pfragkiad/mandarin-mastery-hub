@@ -135,7 +135,7 @@ export function RecordKindSwitch({ glyph, label, current, hideWhenAlone = false 
 
   return <DropdownMenu>
     <DropdownMenuTrigger asChild>
-      <button type="button" className="practice-kind record-kind-switch" title="Show this form's other entries" aria-label={`${label}: show this form's other entries`}>{label}<ChevronDown aria-hidden="true"/></button>
+      <button type="button" className="practice-kind record-kind-switch" title="Show this form's other entries" aria-label={`View as: ${label}`}><span className="record-kind-purpose">View as:</span>{label}<ChevronDown aria-hidden="true"/></button>
     </DropdownMenuTrigger>
     <DropdownMenuContent align="start" className="record-kind-menu">
       {options.map(option => <DropdownMenuItem key={option.key} disabled={option.current} data-current={option.current || undefined} className="record-kind-option" onSelect={() => open(option)}>

@@ -3,7 +3,7 @@
 // must show the sound-wave link beside every glyph card's speaker. Only an
 // explicit stored `false` hides it, so the default can never drift to hidden.
 import { describe, expect, it } from 'vitest';
-import { defaultPreferences, vocabularySort, practiceProgressPicture, PRACTICE_PROGRESS_PICTURE_MIN, PRACTICE_PROGRESS_PICTURE_MAX } from './learning-preferences';
+import { defaultPreferences, vocabularySort, practiceProgressPicture, practiceCanvasMinimum, practiceCanvasSize, PRACTICE_PROGRESS_PICTURE_MIN, PRACTICE_PROGRESS_PICTURE_MAX } from './learning-preferences';
 
 describe('universal study defaults', () => {
   it('enables Glyph quick cards for first visits', () => {
@@ -68,5 +68,20 @@ describe('practice progress preview size', () => {
     expect(practiceProgressPicture(900)).toBe(PRACTICE_PROGRESS_PICTURE_MAX);
     expect(practiceProgressPicture(84)).toBe(84);
     expect(practiceProgressPicture(84.6)).toBe(85);
+  });
+});
+
+describe('practice canvas resize minimum', () => {
+  it('allows shrinking to one third of a narrow container', () => {
+    expect(practiceCanvasMinimum(300)).toBe(100);
+    expect(practiceCanvasMinimum(390)).toBe(130);
+  });
+  it('allows proportionally smaller canvases in wide containers', () => {
+    expect(practiceCanvasMinimum(960)).toBe(160);
+    expect(practiceCanvasMinimum(1200)).toBe(160);
+  });
+  it('restores a resized canvas below the old 240px minimum', () => {
+    expect(practiceCanvasSize(100)).toBe(100);
+    expect(practiceCanvasSize(160)).toBe(160);
   });
 });

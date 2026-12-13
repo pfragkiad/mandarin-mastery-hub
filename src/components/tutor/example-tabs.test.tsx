@@ -46,10 +46,16 @@ describe('Detail example selection', () => {
     expect(screen.getByRole('link', { name: 'word destination' })).toBeInTheDocument();
     expect(screen.queryByRole('link', { name: 'idiom destination' })).toBeNull();
   });
-  it('restores a collapsed URL without mounting any example links', () => {
+  it('opens an available section for a legacy collapsed URL', () => {
     state.search.examples = 'off';
     render(fixture());
-    expect(screen.queryAllByRole('link')).toHaveLength(0);
+    expect(screen.getByRole('link', { name: 'word destination' })).toBeInTheDocument();
+  });
+  it('keeps selected example content visible when its tab is clicked again', () => {
+    render(fixture());
+    fireEvent.click(screen.getByRole('tab', { name: 'In a word (1)' }));
+    expect(state.navigate).not.toHaveBeenCalled();
+    expect(screen.getByRole('link', { name: 'word destination' })).toBeInTheDocument();
   });
   it('falls back to an available exact section if the requested source has no examples', () => {
     state.search.examples = 'idiom';
@@ -72,7 +78,7 @@ describe('Detail example selection', () => {
     expect(screen.queryByText('empty word')).toBeNull();
     expect(screen.queryByText('empty phrase')).toBeNull();
   });
-  it('activates the first non-empty tab and keeps the drawer arrow when some tabs are empty', () => {
+  it('activates the first non-empty tab without a drawer arrow when some tabs are empty', () => {
     state.search.examples = 'word';
     render(<ExampleTabs>
       <ExampleSection id="word" label="In a word" icon={Puzzle} count={0}>empty word</ExampleSection>
@@ -82,7 +88,7 @@ describe('Detail example selection', () => {
     expect(screen.getByRole('tab', { name: 'In a word (0)' })).toBeDisabled();
     expect(screen.getByRole('tab', { name: 'In a phrase (0)' })).toBeDisabled();
     expect(screen.getByRole('tab', { name: 'In an idiom (3)', selected: true })).not.toBeDisabled();
-    expect(screen.getByRole('button', { name: 'Collapse examples' })).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'Collapse examples' })).toBeNull();
     expect(screen.getByText('recorded idiom')).toBeTruthy();
   });
 });

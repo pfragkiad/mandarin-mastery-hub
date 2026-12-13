@@ -356,8 +356,14 @@ export function BabelStoneDetail({ componentId, definition, parents }: {
     <RecordDetailTitle
       hanzi={`{${componentId}}`}
       glyphContent={glyph ?? `{${componentId}}`}
-      glyphClassName={`babelstone-detail-title-glyph${glyph ? ' babelstone-pua-glyph' : ''}`}
-      pill={<span className="word-hsk-id babelstone-id-pill">BabelStone component</span>}
+      glyphClassName={`babelstone-card-glyph${glyph ? ' babelstone-pua-glyph' : ''}`}
+      category={<span className="practice-kind babelstone-id-pill">Component</span>}
+      pill={<span className="word-hsk-id babelstone-id-pill">BabelStone/#{componentId}</span>}
+      metadataSummary={<span>{parents.length} {parents.length === 1 ? 'character' : 'characters'}</span>}
+      metadataDetails={<dl className="catalog-facts">
+        <div><dt>Component number</dt><dd>#{componentId}</dd></div>
+        <div><dt>Frequency</dt><dd>{parents.length} {parents.length === 1 ? 'character' : 'characters'}</dd></div>
+      </dl>}
       pinyinContent={<SentenceHints backLabel={`BabelStone #${componentId}`}>
         <span className="babelstone-reference-line" aria-label={references.length ? `Reference characters ${references.join(' ')}` : 'No reference character recorded'}>
           <span className="detail-reference-label">{references.length === 1 ? 'Reference character:' : 'Reference characters:'}</span>
@@ -374,10 +380,6 @@ export function BabelStoneDetail({ componentId, definition, parents }: {
         <br/>Font-specific graphical component · no inferred pronunciation, lexical meaning or stroke order.
       </>}
     />
-    <dl className="catalog-facts">
-      <div><dt>Component number</dt><dd>#{componentId}</dd></div>
-      <div><dt>Frequency</dt><dd>{parents.length} {parents.length === 1 ? 'character' : 'characters'}</dd></div>
-    </dl>
     <GraphicalParentSection parents={parents} backLabel={`BabelStone #${componentId}`} partId={babelStoneId(componentId)} part={`{${componentId}}`} combined={combined}/>
   </div>;
 }
@@ -393,8 +395,14 @@ export function UnicodeGraphicalDetail({ item }: { item: UnicodeGraphicalItem })
     <RecordDetailTitle
       hanzi={item.glyph}
       glyphContent={item.glyph}
-      glyphClassName="babelstone-detail-title-glyph"
-      pill={<span className="word-hsk-id babelstone-id-pill">Unicode component</span>}
+      glyphClassName="babelstone-card-glyph"
+      category={<span className="practice-kind babelstone-id-pill">Component</span>}
+      pill={<span className="word-hsk-id babelstone-id-pill">{unicodeGraphicalPillLabel(item.glyph)}</span>}
+      metadataSummary={<span>{item.parents.length} {item.parents.length === 1 ? 'character' : 'characters'}</span>}
+      metadataDetails={<dl className="catalog-facts">
+        <div><dt>Code point</dt><dd>{item.codePointLabel}</dd></div>
+        <div><dt>Frequency</dt><dd>{item.parents.length} {item.parents.length === 1 ? 'character' : 'characters'}</dd></div>
+      </dl>}
       pinyinContent={<SentenceHints backLabel={`Unicode ${item.codePointLabel}`}>
         <span className="babelstone-reference-line" aria-label={item.refChar ? `Reference character ${item.refChar} from usage` : 'No reference character recorded'}>
           <span className="detail-reference-label">Reference character (from usage):</span>
@@ -408,10 +416,6 @@ export function UnicodeGraphicalDetail({ item }: { item: UnicodeGraphicalItem })
         <br/>Reference character and location are derived from the most frequent recorded host character · no inferred pronunciation, lexical meaning or stroke order.
       </>}
     />
-    <dl className="catalog-facts">
-      <div><dt>Code point</dt><dd>{item.codePointLabel}</dd></div>
-      <div><dt>Frequency</dt><dd>{item.parents.length} {item.parents.length === 1 ? 'character' : 'characters'}</dd></div>
-    </dl>
     <GraphicalParentSection parents={item.parents} backLabel={`Unicode ${item.codePointLabel}`} partId={item.detailId} part={item.glyph} combined={combined}/>
   </div>;
 }

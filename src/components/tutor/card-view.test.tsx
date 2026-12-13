@@ -59,6 +59,27 @@ describe('four card tabs', () => {
 
 /** Owner rule: a card whose Usage tab has nothing to show opens Practice directly. */
 describe('empty Usage face', () => {
+  it('ignores an all-empty example tab row and recovers when recorded usage arrives', async () => {
+    const { render, screen, act } = await import('@testing-library/react');
+    const { useEmptyUsage } = await import('./card-view');
+    vi.useFakeTimers();
+    function Probe({ loaded = false, content = false }: { loaded?: boolean; content?: boolean }) {
+      const usage = useEmptyUsage('record-艮');
+      return <div><div ref={usage.ref}><div className="example-tabs">In a word (0)</div>{!loaded && <div aria-busy="true">Loading</div>}{content && <section className="example-tab-panel">Recorded word</section>}</div><output>{String(usage.empty)}</output></div>;
+    }
+    try {
+      const { rerender } = render(<Probe/>);
+      act(() => { vi.advanceTimersByTime(1000); });
+      expect(screen.getByRole('status').textContent).toBe('false');
+      await act(async () => { rerender(<Probe loaded/>); });
+      act(() => { vi.advanceTimersByTime(1000); });
+      expect(screen.getByRole('status').textContent).toBe('true');
+      await act(async () => { rerender(<Probe loaded content/>); });
+      expect(screen.getByRole('status').textContent).toBe('false');
+    } finally {
+      vi.useRealTimers();
+    }
+  });
   it.each([
     ['nothing recorded', false, true],
     ['recorded content', true, false],

@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen, waitFor, act, within } from '@testing-library/react';
-import { StrokesPage } from './writing-practice';
+import { StrokesPage, WritingPractice } from './writing-practice';
 import { hydrateCatalog, type CatalogData } from '@/lib/catalog-store';
 import type { RadicalStrokeFile } from '@/lib/radical-strokes';
 import type { Word } from '@/lib/mandarin';
@@ -65,6 +65,43 @@ const catalogData: CatalogData = {
 
 hydrateCatalog(catalogData);
 
+describe('individual stroke score review', () => {
+  afterEach(() => { cleanup(); localStorage.clear(); writer.create.mockReturnValue(writer); });
+
+  it('opens the exact failed stroke from its progress segment without changing scores, quiz position or the eye', async () => {
+    const scroll = vi.fn();
+    Object.defineProperty(HTMLElement.prototype, 'scrollTo', { configurable: true, value: scroll });
+    writer.create.mockImplementation((_el: unknown, _glyph: string, options: { onLoadCharDataSuccess?: () => void }) => {
+      queueMicrotask(() => options.onLoadCharDataSuccess?.());
+      return writer;
+    });
+    localStorage.setItem('tutor-stroke-panel-open', 'false');
+    render(<WritingPractice character="学" view="practice" mode="recall" savedProgress={{
+      character: '学', mode: 'recall', start: 2, total: 2, scores: [75, 0], mistakes: [1, 3], prefix: 0,
+      message: 'Complete. Draw again to start over.',
+    }}/>);
+    const segment = await screen.findByRole('button', { name: 'Stroke 2: 0% accuracy' });
+    const eye = screen.getByRole('button', { name: 'Next stroke' });
+    const eyeState = eye.getAttribute('aria-pressed');
+    const quizzes = writer.quiz.mock.calls.length;
+    expect(screen.queryByRole('region', { name: 'Strokes' })).toBeNull();
+    expect(screen.getByRole('button', { name: 'Stroke 1: 75% accuracy' })).toHaveClass('stroke-grade-medium');
+    expect(segment).toHaveClass('stroke-grade-low');
+    fireEvent.click(segment);
+    expect(await screen.findByRole('region', { name: 'Strokes' })).toBeInTheDocument();
+    await waitFor(() => expect(scroll).toHaveBeenCalled());
+    const inspected = document.querySelector('[data-stroke-index="1"][data-inspected="true"]');
+    expect(inspected).not.toBeNull();
+    expect(inspected?.querySelector('.stroke-score')?.textContent).toBe('0%');
+    expect(document.querySelector('[data-stroke-index="0"] .stroke-score')?.textContent).toBe('75%');
+    expect(eye).toHaveAttribute('aria-pressed', eyeState);
+    expect(writer.quiz.mock.calls.length).toBe(quizzes);
+    const previousScrolls = scroll.mock.calls.length;
+    fireEvent.click(segment);
+    await waitFor(() => expect(scroll.mock.calls.length).toBeGreaterThan(previousScrolls));
+  });
+});
+
 // 冂 has two forms so Practice's form switch renders; 乙 stays a one-form family (no switch).
 const familyFile: RadicalStrokeFile = {
   schemaVersion: 1, source: 'test family', records: {},
@@ -120,9 +157,9 @@ describe('character practice sections by mode', () => {
   it('shows Strokes and Decomposition one at a time in the same drawer', async () => {
     render(<StrokesPage initialCharacter="学" mode="watch"/>);
     const strokesPill = await screen.findByRole('tab', { name: 'Strokes' });
-    // The drawer tabs are not canvas switches: Arrows, Next stroke and Names sit by Play/Reset.
+    // The drawer tabs are not canvas switches: Arrows, Next stroke and Names sit in the writing square.
     expect(screen.queryByRole('button', { name: 'Strokes' })).toBeNull();
-    expect(screen.getByRole('button', { name: 'Next stroke' }).closest('.writer-controls')).not.toBeNull();
+    expect(screen.getByRole('button', { name: 'Next stroke' }).closest('.writing-grid')).not.toBeNull();
     fireEvent.click(strokesPill);
     expect(strokesPill).toHaveAttribute('aria-selected', 'true');
     await waitFor(() => expect(document.querySelector('.stroke-drawer .stroke-guide-strip')).not.toBeNull());
@@ -405,12 +442,14 @@ describe('unified vocabulary word character drawers', () => {
       view: face, cardKey: 'word-test', word, etymology: null, decomposition: null,
     }}/>;
     const { rerender } = render(view('practice'));
-    const tab = await screen.findByRole('tab', { name: 'Strokes' });
-    // Arriving directly on Practice (the grid's Trace action) opens Strokes by default.
-    expect(tab).toHaveAttribute('aria-selected', 'true');
-    expect(tab.closest('.writing-tool')).not.toBeNull();
-    rerender(view('details'));
+    const panel = await screen.findByRole('region', { name: 'Strokes' });
+    // Arriving directly on Practice (the grid's Trace action) opens the stroke panel by
+    // switching Next stroke on; the record card's panel has a title, not drawer tabs.
     expect(screen.queryByRole('tab', { name: 'Strokes' })).toBeNull();
+    expect(screen.getByRole('button', { name: 'Next stroke' })).toHaveAttribute('aria-pressed', 'true');
+    expect(panel.closest('.writing-tool')).not.toBeNull();
+    rerender(view('details'));
+    expect(screen.queryByRole('region', { name: 'Strokes' })).toBeNull();
     for (const guide of document.querySelectorAll('.stroke-guide')) expect(guide.closest('.writing-tool')).toHaveAttribute('hidden');
     expect(document.querySelector('.word-character-picker')).toBeNull();
   });
@@ -420,13 +459,18 @@ describe('unified vocabulary word character drawers', () => {
       view: 'practice', cardKey: 'word-test', word, etymology: null, decomposition: null,
     }}/>);
     // Direct Practice entry already opened Strokes; switching characters must preserve it.
-    await screen.findByRole('tab', { name: 'Strokes' });
+    await screen.findByRole('region', { name: 'Strokes' });
     expect(document.querySelector('.word-character-guide[data-character="学"] .stroke-guide-strip')).not.toBeNull();
     rerender(<StrokesPage initialCharacter="学乙" focus={1} mode="trace" embedded={{
       view: 'practice', cardKey: 'word-test', word, etymology: null, decomposition: null,
     }}/>);
-    expect(screen.getByRole('tab', { name: 'Strokes' })).toHaveAttribute('aria-selected', 'true');
+    expect(screen.getByRole('region', { name: 'Strokes' })).toBeInTheDocument();
     expect(document.querySelector('.word-character-guide[data-character="乙"] .stroke-guide-strip')).not.toBeNull();
+    // Hiding the panel on this character hides it for the word's other characters too.
+    fireEvent.click(screen.getByRole('button', { name: 'Hide strokes' }));
+    expect(document.querySelector('.stroke-guide-strip')).toBeNull();
+    // The panel's arrow leaves the Next stroke switch as it was.
+    expect(screen.getByRole('button', { name: 'Next stroke' })).toHaveAttribute('aria-pressed', 'true');
   });
 
   it('shows only the selected character drawer in Practice', async () => {
@@ -436,7 +480,7 @@ describe('unified vocabulary word character drawers', () => {
     }}/>);
     expect(document.querySelector('.word-character-guide[data-character="学"]')).toHaveAttribute('hidden');
     expect(document.querySelector('.word-character-guide[data-character="乙"]')).not.toHaveAttribute('hidden');
-    expect(await screen.findByRole('tab', { name: 'Strokes' })).toBeInTheDocument();
+    expect(await screen.findByRole('region', { name: 'Strokes' })).toBeInTheDocument();
     expect(screen.queryByText('Whole-word breakdown must not be reused')).toBeNull();
     expect(screen.getByRole('group', { name: 'Characters in this word' }).closest('.word-character-guide')).toHaveAttribute('data-character', '乙');
   });

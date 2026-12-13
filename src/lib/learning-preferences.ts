@@ -10,11 +10,16 @@ export function vocabularySort(sort: LibrarySort | undefined, preferred: unknown
   const chosen = sort ?? (kind === 'word' && preferred === 'hsk' ? 'hsk' : 'rank');
   return kind !== 'word' && chosen === 'hsk' ? 'rank' : chosen;
 }
-/** Practice writing square: default and drag limits in CSS px (phones keep their own 250px cap). */
+/** Practice writing square: default in CSS px; drag minimum follows available space. */
 export const PRACTICE_CANVAS_DEFAULT = 380;
+/** Separate drawing-game board retains its existing fixed minimum. */
 export const PRACTICE_CANVAS_MIN = 240;
+/** A third of the container on narrow cards; a lower ceiling keeps wide cards shrinkable. */
+export function practiceCanvasMinimum(containerWidth: number): number {
+  return Math.min(160, Math.max(1, containerWidth / 3));
+}
 export function practiceCanvasSize(stored: unknown): number {
-  return typeof stored === 'number' && Number.isFinite(stored) ? Math.max(PRACTICE_CANVAS_MIN, Math.round(stored)) : PRACTICE_CANVAS_DEFAULT;
+  return typeof stored === 'number' && Number.isFinite(stored) ? Math.max(1, Math.round(stored)) : PRACTICE_CANVAS_DEFAULT;
 }
 /** Practice progress tiles: the small preview box dragged from the grip under the row.
  * Limits in CSS px. Unset stays unset (null) so wide screens and phones each keep

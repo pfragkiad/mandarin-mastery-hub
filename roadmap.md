@@ -1064,6 +1064,11 @@
 - [x] In a word: URL-backed pagination, page sizes 10/20 (default 10)
 - [x] In a character / In a component detail lists: same 10/20 pagination
 
+## Draw progress-card sizing
+- [x] Let stroke chunks fill the enlarged card, retaining compact one/two-stroke bars; right-align status when room permits and match its font to pinyin. Verified Trace/Recall at normal, stretched and narrow widths; five practice tests pass.
+- [x] Keep the preview square and translations limited to two lines; verified 104px squares in Trace/Recall at 390px and 1362px.
+- [x] Allow the canvas to shrink to one third of its container, capped at a 160px wide-screen minimum; verified dragging and saved sizes on reload. All 23 focused tests pass.
+
 ## Lesson review cards
 - [x] Correct the shared lesson count label from “entrys” to “entries”; confirm this is presentation only, not a lesson-content error.
 - [x] Sort associated entries in lesson card grids only by the displayed preferred word frequency source; keep unranked associated entries last in that group and unmatched entries after the divider. Verified Vocabulary and Key expressions at 1456px/390px.
@@ -1072,3 +1077,79 @@
 - [x] Share the exact small word-card component with reference lists, including the chevron, audio, tile and exact record links.
 - [x] Match Key expressions to word or phrase small cards based on exact records.
 - [x] Match lesson Vocabulary entries to shared small word cards.
+- [x] Draw side-by-side layout: wide cards put card + square left and stroke tiles right, medium cards keep the card as a banner, small screens stack; switches toolbar under Trace | Recall; verified at 1270/820/390px, Recall and a two-character word.
+- [x] Draw stroke tiles as a side panel on record cards: shown with Next stroke, hidden with it; pin beside the square or float over it (remembered; default pinned pending the owner's answer); stacked below on small screens. Verified on 很 at 1270px and 390px; 98 practice tests pass.
+- [x] Draw: Strokes edge tab opens the hidden stroke panel as a glimpse of the coming strokes without changing the Next stroke (eye) switch; the eye still shows/hides both.
+- [x] Strokes panel: back from the padlock to a pushpin, drawn slanted like a classic thumbtack (filled when fixed, outline when floating).
+- [x] Draw: folding the Trace | Recall row (arrow, or clicking the open tab) no longer hides the row itself, so the area can always be reopened.
+
+## Clear individual stroke scores
+- [x] Enlarge score pills, apply green 90%+/amber 50–89%/red below 50%, and mark failed tiles.
+- [x] Match progress-segment colours to stroke scores and reveal/scroll exact tiles on tap without changing drawing progress.
+- [x] All 55 focused tests pass; real Recall of 很 with 75% and two 0% strokes verified at 1270px/390px, exact-tile taps, 12px pills, no overflow or runtime errors.
+
+## Unobstructed stroke-score captions
+- [x] Shift individual accuracy amber toward yellow without changing component ink or overall character grades.
+- [x] Centre number and score above each square; verified real scored 很 at 1270px/390px, yellow captions in both themes, no preview overlap, 55 tests pass.
+
+## Recall result polish
+- [x] Match overall result colour to the stroke scale, including yellow at 78%.
+- [x] Show the overall completion tick only at 90%+; leave existing hints and per-stroke badges unchanged (owner narrowed scope).
+- [x] All 57 focused tests pass; real nine-stroke Recall gives yellow 78% with seven mistakes and no tick; a perfect retry gives green 100% with a tick.
+
+## Collapsed Draw card width
+- [x] Tie the collapsed/floating progress card to the actual canvas width, with a content-tested readable floor and container cap; leave docked cards independent.
+- [x] Below 300px, give status its own row beneath the meaning and preserve readable progress segments.
+- [x] Keep a source comment that the floor is an estimate, verify it against real content rather than fixing the mockup's guess, and check resize stability. Verified 很 at 495/380/240px canvas widths, actual grip resizing to 210px with a 340px card, max-width 520px, floating/docked and Recall; 320px screen has no overflow. All 40 focused tests pass.
+
+## Narrow Trace progress card
+- [x] Move the character count below meaning and give status/progress full-width rows when the reading is cramped.
+- [x] Reduce narrow-card Hanzi thumbnails to 80px squares; preserve 104px desktop sizing.
+- [x] Verified 请问 at 390px and 1280px, full-width status/chunks, and switching to character 2; all 38 focused writing tests pass and preview build is clean.
+
+## Adaptive Trace preview and readable tabs
+- [x] Shrink the progress-card Hanzi dynamically to keep next-stroke status together; allow names longer than three words to wrap.
+- [x] Use the shared decomposition tile size (64px) as the lower preview limit.
+- [x] Wrap cramped card tabs without overlapping labels; verified 1270/700/390/360/320px, Trace → Recall, and 马’s four-word stroke name. All 41 focused tests pass.
+
+## Small writing-square controls
+- [x] Move Arrows, Next stroke and Names outside the top-right of small resizable canvases; verified at 270px and 180px, with large canvases retaining their inset controls.
+- [x] Preserve the canvas's horizontal centering when controls move outside; canvas and column centres remain identical through small/large size changes.
+
+## Confirmed Recall reveal targets
+- [x] Confirm before revealing from the blurred heading or hidden question-mark picture.
+- [x] Reveal only the selected character of a multi-character record; preserve other characters and Reset behavior.
+- [x] All 14 focused tests pass; verified 很 and 请问 at 1270px/390px, Cancel, selected-character-only hero reveal, question-mark reveal, character switching and Reset/Reset all, without runtime errors.
+
+## Inline metadata drawer (Mockup C)
+- [x] Replace the always-visible facts with an inline summary and Details chevron; omit topics only from the summary.
+- [x] Fold on Draw, retain complete sourced facts, and move the summary below the Hanzi before the reading/meaning when cramped or the translation takes two lines.
+- [x] Verify words, glyphs, expanded facts and Draw on wide and narrow cards; 24 focused tests pass, no browser errors or narrow overflow, and two-line translations move only the summary below the Hanzi.
+
+## Metadata summary polish
+- [x] Align inline Details typography and chevron with summary text.
+- [x] Include the recorded radical glyph and number in Character summaries, e.g. Radical 彳(#60).
+- [x] Verify summary disclosure on wide and narrow cards.
+- [x] Omit repeated radical summary labels on radicals and radical-identified components; include dictionary radicals for other components.
+
+## Shared graphical detail metadata
+- [x] Reuse shared hero/control styling and inline Details for numbered and Unicode graphical cards; verified both at 1270px and 390px.
+- [x] Start Details collapsed on glyph and vocabulary cards; live expansion and graphical Next/Previous pass, 27 focused tests pass and preview build is clean.
+
+## Shared Start audio borders
+- [x] Reuse one audio capsule across Start, library cards and detail headings.
+- [x] Unify standalone pronunciation borders; browser comparison at 390/1280px confirms identical daily, expanded Start and detail capsule geometry, independent playback and no page errors.
+- [x] Replace Start’s duplicate playback controls with the existing shared pronunciation controls, not copied markup. Twenty-six focused tests pass; the existing unrelated HSK hint assertion still fails.
+
+## Hanzi copy clearance and compound stroke-name check
+- [x] Reserve copy-stamp right overhang in shared detail headings; verified 15px visible clearance at 1270px and clean stacking at 390px, without overflow or browser errors.
+- [x] Confirmed 鱻 has no exact cnchar-order names and uses 33 EST-marked geometry guesses; 很 retains recorded héng zhé. No names or source data changed; all 23 focused tests pass and preview build is clean.
+- [x] Checked Hanzi decomposition: 魚 has recorded compound names; 鱻 maps three separate 11-stroke 魚 occurrences, but all carry standaloneFit=fit-not-established and standaloneReuseAllowed=false. Component-group membership does not yet validate per-stroke name inheritance; no source bindings or names changed.
+
+## Detail summary below view controls
+- [x] Reserve the view selector/bookmark column for reading and translation only; summary fit measurement now uses the full info width beneath them.
+- [x] Verified 很 at 1270/700/390px: full-width summary below controls, translation remains clear, narrow stacking and collapsed/expanded Details work without overflow or browser errors. Fifteen shared-heading tests pass; the additional radical suite stalled on existing relative asset fetch errors. Preview build is clean.
+
+## Optional cumulative stroke steps on practice sheets
+- [x] Add half-size boxes below translation, each adding one recorded stroke, with an Include stroke steps toggle using the existing sheet controls and WritingCell renderer.
+- [x] Verified 很 prefixes 1–9, 0.498 box-size ratio, toggle removal/restoration, 请问's separate 10/6-stroke sequences and A4 print fit; twelve normal single-character rows remain unchanged. Optional steps reserve space in multi-character pagination. Five focused tests pass and preview build is clean.

@@ -10,7 +10,7 @@ export type PracticePage = { blocks: PracticeBlock[] };
 export const SINGLE_CHARACTER_ROWS = 12;
 export const PRACTICE_CELLS_PER_ROW = 10;
 
-export function buildPracticePages(tokens: PracticeToken[], rows: 1 | 2): PracticePage[] {
+export function buildPracticePages(tokens: PracticeToken[], rows: 1 | 2, strokeCounts: Record<string, number> = {}): PracticePage[] {
   const unique = new Map<string, PracticeToken>();
   // Dedupe by glyph only: a repeated character (爸爸) gets one practice block,
   // keeping the first reading, not one block per occurrence.
@@ -30,7 +30,11 @@ export function buildPracticePages(tokens: PracticeToken[], rows: 1 | 2): Practi
   let page: PracticePage = { blocks: [] };
   let height = 0;
   for (const block of blocks) {
-    const size = block.kind === 'character' ? block.rows * 18 + 6 : 65;
+    // Optional half-size stroke steps use twenty boxes per line; reserve their
+    // height before placing multi-character blocks so printing cannot clip them.
+    const stepHeight = block.kind === 'character' && (strokeCounts[block.token.text] ?? 0) > 0
+      ? Math.ceil((strokeCounts[block.token.text] ?? 0) / 20) * 9 + 3 : 0;
+    const size = block.kind === 'character' ? block.rows * 18 + 6 + stepHeight : 65;
     if (page.blocks.length && height + size > 185) {
       pages.push(page);
       page = { blocks: [] };

@@ -1,4 +1,8 @@
-import { useLayoutEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
+import { AudioControlGroup } from './audio-control-group';
+import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
+import { ChevronDown } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/components/ui/collapsible';
 import type { CharacterScript } from '@/lib/learning-preferences';
 import { DetailExampleReference } from './detail-example-reference';
 import { MeaningText } from './meaning-text';
@@ -13,7 +17,12 @@ import { CopyHanzi } from './copy-hanzi';
  *  When the identity pills no longer fit on the reading line (they would wrap under the
  *  pinyin, above the translation), they move as one group below the translation instead.
  *  Usage notes follow the entire hero row, below both the hanzi and any wrapped pills. */
-export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyin, meaning, meaningNote, script, audio, chartLink, pinyinContent, meaningContent, readingsInMeaning = false, pinyinFallback = 'Pinyin not recorded', meaningFallback = 'No English meaning recorded yet', forms, formSwitch, glyphClassName = '', pill, source, glyphAside, stateControl, category, compactHero = false, layout = 'record' }: {
+export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, metadataCollapsed = true, hideCopy = false, glyphContent, pinyin, meaning, meaningNote, script, audio, chartLink, pinyinContent, meaningContent, readingsInMeaning = false, pinyinFallback = 'Pinyin not recorded', meaningFallback = 'No English meaning recorded yet', forms, formSwitch, glyphClassName = '', pill, source, glyphAside, stateControl, category, compactHero = false, layout = 'record' }: {
+  /** Compact sourced facts without topics; the full existing facts remain in the disclosure. */
+  metadataSummary?: ReactNode;
+  metadataDetails?: ReactNode;
+  /** Facts start folded on every face; opening never changes the face or writing session. */
+  metadataCollapsed?: boolean;
   /** Phrases and idioms: a smaller hanzi hero, so the reading and translation keep room beside
    *  it; idioms (always four characters) sit between the phrase size and the full word size. */
   compactHero?: false | 'phrase' | 'idiom';
@@ -110,6 +119,34 @@ export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyi
   const heroRowRef = useRef<HTMLDivElement>(null);
   const infoRef = useRef<HTMLDivElement>(null);
   const stateRef = useRef<HTMLSpanElement>(null);
+  const summaryRef = useRef<HTMLDivElement>(null);
+  const [summaryBelow, setSummaryBelow] = useState(false);
+  const [metadataOpen, setMetadataOpen] = useState(!metadataCollapsed);
+  useEffect(() => { setMetadataOpen(!metadataCollapsed); }, [metadataCollapsed, hanzi]);
+  // Move only the lowest-priority summary first, not the reading/translation. Measure the
+  // actual translation lines and intrinsic summary width independently of its current slot.
+  useLayoutEffect(() => {
+    if (!metadataDetails) return;
+    const measure = () => {
+      const info = infoRef.current; const summary = summaryRef.current;
+      if (!info || !summary) return;
+      const translation = info.querySelector<HTMLElement>('h2, .reading-meanings');
+      const lineHeight = translation ? parseFloat(getComputedStyle(translation).lineHeight) : 0;
+      const twoLines = Boolean(translation && lineHeight > 0 && translation.offsetHeight > lineHeight * 1.5);
+      const items = Array.from(summary.children).filter((item): item is HTMLElement => item instanceof HTMLElement);
+      const gap = parseFloat(getComputedStyle(summary).columnGap) || 0;
+      const needed = items.reduce((width, item) => width + item.scrollWidth, 0) + gap * Math.max(0, items.length - 1);
+      // The summary is below the reading/translation rows, so it may use the
+      // full info width beneath the view selector and bookmark's reserved column.
+      setSummaryBelow(infoBelow || twoLines || needed > info.clientWidth);
+    };
+    measure();
+    if (typeof ResizeObserver === 'undefined') return;
+    const observer = new ResizeObserver(measure);
+    for (const element of [infoRef.current, summaryRef.current, infoRef.current?.querySelector('h2, .reading-meanings')]) if (element) observer.observe(element);
+    void document.fonts?.ready.then(measure);
+    return () => observer.disconnect();
+  });
   const [infoBelow, setInfoBelow] = useState(false);
   const hasState = Boolean(category || stateControl);
   useLayoutEffect(() => {
@@ -122,8 +159,8 @@ export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyi
       const gap = parseFloat(getComputedStyle(row).columnGap) || 0;
       head.style.setProperty('--detail-state-reserve', `${Math.min(160, state.offsetWidth + gap)}px`);
       head.style.setProperty('--detail-hero-height', `${hero.offsetHeight}px`);
-      // Uncapped corner width: the translation and anything else under the reading line stop
-      // short of it, so the column below the view tag and bookmark stays empty.
+      // Uncapped corner width: translation and identity pills stop short of it;
+      // the lower metadata summary is deliberately exempt from that reservation.
       head.style.setProperty('--detail-state-column', `${state.offsetWidth + gap}px`);
       // One rule for both arrangements: the reading block sits beside the hanzi exactly when
       // the hanzi (and any aside) leave it its 200px starting width, as the row's own wrapping
@@ -157,7 +194,11 @@ export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyi
     {traditional && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}
     {pill && <span className="catalog-detail-pill">{pill}</span>}
   </span>;
-  const audioControls = (audio || chartLink) && <span className="catalog-detail-audio-group">{audio}{chartLink}</span>;
+  const audioControls = (audio || chartLink) && <AudioControlGroup>{audio}{chartLink}</AudioControlGroup>;
+  const summary = metadataDetails && <div ref={summaryRef} className="record-metadata-summary">
+    {metadataSummary}
+    <CollapsibleTrigger asChild><Button variant="ghost" size="sm" className="record-metadata-trigger">Details<ChevronDown className={metadataOpen ? 'is-open' : ''}/></Button></CollapsibleTrigger>
+  </div>;
   const pillsGroup = (traditional || pill || stateControl) && <span className={`catalog-detail-pills${stateControl ? ' has-state-control' : ''}`}>
     {traditional && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}
     {pill && <span className="catalog-detail-pill">{pill}</span>}
@@ -187,7 +228,7 @@ export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyi
     </div>
     {formSwitch && <div className="catalog-detail-forms">{formSwitch}</div>}
   </div>;
-   return <div className={`catalog-detail-title${compactHero ? ` is-compact-hero is-${compactHero}-hero` : ''}`}>
+   return <Collapsible open={metadataOpen} onOpenChange={setMetadataOpen} className={`catalog-detail-title${compactHero ? ` is-compact-hero is-${compactHero}-hero` : ''}`}>
     <div className="catalog-detail-head" style={headStyle} ref={headRef}>
       {/* Hero row: the main hanzi (with optional aside) on the left; beside it, pinyin + audio +
           identity pills (+ optional record-specific source ⓘ) consecutively on the top line, the
@@ -208,11 +249,14 @@ export function RecordDetailTitle({ hanzi, hideCopy = false, glyphContent, pinyi
           </div>}
           {meaningContent ?? <h2><MeaningText text={meaning || meaningFallback}/></h2>}
           {pillsBelow && canMovePills && identityPills}
+          {!summaryBelow && summary}
         </div>
       </div>
+      {summaryBelow && summary}
       {meaningNote && <p className="catalog-detail-meaning-note">{meaningNote}</p>}
     </div>
+    {metadataDetails && <CollapsibleContent className="record-metadata-drawer">{metadataDetails}</CollapsibleContent>}
     {/* Kept outside the head so the head's large-glyph sizing never reaches the switch tiles. */}
     {formSwitch && <div className="catalog-detail-forms">{formSwitch}</div>}
-   </div>;
+   </Collapsible>;
 }
