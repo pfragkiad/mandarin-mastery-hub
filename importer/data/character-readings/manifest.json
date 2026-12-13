@@ -250,13 +250,13 @@
     },
     "pronunciation-note-selections": {
       "path": "importer/data/character-readings/pronunciation-note-selections.json",
-      "sha256": "044a4cb929f71318692e82134464cba35a3cdeecedc61189a2dc1e7aee04a1d7",
+      "sha256": "fdb6f7f6adc0757a4092a5c72b233d40064b8f924c4ff834a7f076eb30865e7a",
       "format": "exact-source-notices-sense-scope-selections-and-preserved-prior-reviews",
       "acquired": "2026-12-13",
       "note": "CC-CEDICT notice selection and original review snapshots; not an independent primary dictionary. Current headword meanings are not indiscriminately assigned to every alternate reading."
     }
   },
-  "reviewSha256": "2cda10f28e01c52fcbde7bab512d1c8e4e0a9b61d75f8edceebd79c13075640a",
+  "reviewSha256": "6ddddefd0ce612cdeaa3e4c89a1324a929ffb526276bd6f76c8f85d1e35102b3",
   "coverageReviewSha256": "b118f12a29a9e5c5f91c25e5f0b0c89439c62ccf259adfbed943f278313f3a86",
   "expansionBatchesSha256": "b3bf0c658cf4b89ca0695814e77a7aa22e5115f614c0f9d45e4ec5142989f556"
 }

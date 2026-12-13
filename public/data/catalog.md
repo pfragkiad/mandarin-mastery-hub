@@ -187,6 +187,13 @@ component links and unrecorded variants' family readings independent of added
 lexical pronunciations. The normalized script-pair sidecar remains preserved when
 an explicitly bound per-reading review supersedes its combined display.
 
+An explicitly bound sibling tuple may originally list fewer readings of the same
+glyph and identical lexical definition (Components:了 and Components:发). Its own
+complete original tuple is validated independently; its original readings must
+be a subset of the recorded Characters readings. This does not authorize applying
+lexical readings to contextual component names or other glyphs. The additions
+audit records missing readings per exact record ID as well as per glyph.
+
 | Importer | Catalogue files it reads or updates |
 | --- | --- |
 | `scripts/import-radical-strokes.ts` | Reads heading rows from `radicals.json` and stroke symbols from `strokes.json`, alongside the supplied versioned radical-family source; owner-reviewed Unicode EquivalentUnifiedIdeograph links (⺴ → 冗) take the linked ideograph's exact cnchar-order strokes instead of the source sequence, with that provenance. Writes `radical-strokes.json`. |

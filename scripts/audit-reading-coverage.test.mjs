@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { compareReadings, numberedReading, parseDictionary, reviewPronunciationNotes, scopeFlags } from './audit-reading-coverage.mjs';
+import { applyWordingReview, compareReadings, numberedReading, parseDictionary, reviewPronunciationNotes, scopeFlags } from './audit-reading-coverage.mjs';
 
 test('preserves tones, including neutral readings, while agreeing on ü/u: and Unicode composition', () => {
   assert.equal(numberedReading('nǚ'), 'nu:3');
@@ -54,6 +54,17 @@ test('retains unparsed pronunciation wording for review without inventing a read
   const [note] = reviewPronunciationNotes('jiǎ', source.byGlyph.get('甲'));
   assert.equal(note.status, 'pronunciation-wording-requires-manual-review');
   assert.deepEqual(note.alternatives, []);
+});
+
+test('closes wording flags only for the exact glyph, source line and reviewed sense', () => {
+  const [entry] = parseDictionary('音 音 [yin1] /sound/reading (phonetic value of a character)/').entries;
+  const [note] = reviewPronunciationNotes('yīn', [entry]);
+  const reviews = [{ glyph: '音', entry: entry.raw, senseIndex: 1, sense: note.sense,
+    disposition: 'semantic-definition-not-pronunciation-notice', reason: 'English sense, not a new reading.' }];
+  assert.equal(applyWordingReview('音', entry, note, reviews).status, 'source-wording-reviewed-no-additional-mandarin-reading');
+  assert.equal(applyWordingReview('韻', entry, note, reviews).status, 'pronunciation-wording-requires-manual-review');
+  assert.equal(applyWordingReview('音', { ...entry, raw: entry.raw + ' changed' }, note, reviews).status, 'pronunciation-wording-requires-manual-review');
+  assert.throws(() => applyWordingReview('音', entry, { ...note, sense: 'changed sense' }, reviews), /wording changed/);
 });
 
 test('keeps both readings in an explicit or-list with the original scope', () => {

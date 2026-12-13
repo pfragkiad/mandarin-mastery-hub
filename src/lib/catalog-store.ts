@@ -53,7 +53,14 @@ export type ReadingRevisionRecord = {
 export function matchingReadingRevision(row: CatalogRow, revisions: ReadingRevisionRecord[] = [], section: 'characters' | 'radicals' | 'components' = 'characters'): ReadingRevisionRecord | undefined {
   return revisions.find(revision => {
     const recorded = section === 'characters' ? revision.recordedRow : revision.recordedSections?.[section];
-    return revision.glyph === row[0] && revision.previous === row[1] && recorded &&
+    // An explicitly reviewed section may originally list fewer readings of the
+    // same lexical record (Components:了 lists only le). Bind its own full tuple;
+    // never infer an overlay from glyph equality or a family relationship.
+    const previous = section === 'characters' ? revision.previous : recorded?.[1];
+    const originalReadings = revision.recordedRow?.[1].split('/').map(value => value.trim());
+    const sectionAgrees = section === 'characters' || (recorded && revision.recordedRow &&
+      recorded[2] === revision.recordedRow[2] && recorded[1].split('/').every(value => originalReadings?.includes(value.trim())));
+    return revision.glyph === row[0] && previous === row[1] && recorded && sectionAgrees &&
       JSON.stringify(recorded) === JSON.stringify(row) && revision.reading.split('/').every(reading => reading.trim());
   });
 }

@@ -15,7 +15,7 @@ The existing shared renderer pairs each reviewed pinyin with its own translation
 
 The JSON records every reviewed display line and its exact-reading audio availability, plus all raw tuples and source matches. A missing dictionary match is unavailable evidence, never proof that the app is complete or incorrect.
 
-0 exact library records also have pronunciation notices requiring sense-specific review. These are inventoried separately under pronunciationNoteReview and each inventory record's pronunciationNotes; they are not added to the headword comparison or treated as approved readings. Unparsed pronunciation wording remains listed for review.
+0 exact library records have missing explicit pronunciation-note readings; 0 wording flags remain unreviewed. Exact notices and source-bound manual dispositions are retained under pronunciationNoteReview and each inventory record's pronunciationNotes.
 
 ## Existing augmentation and historical conventions
 
@@ -138,10 +138,16 @@ First 50 candidates in unchanged all-form written-source rank order. The JSON in
 
 ## Source exceptions and manual review dispositions
 
-- **Unparsed pronunciation wording (9 records)**: `Characters:俊`, `Characters:洨`, `Characters:潘`, `Characters:落`, `Characters:蚵`, `Characters:音`, `Radicals:音`, `Components:潘`, `Components:音`. Manual review confirms none hide a missing Mandarin reading: 3 cite Taiwanese Hokkien Tai-lo romanization (`洨`, `潘`, `蚵`), 2 are self-referential headword notes whose cited reading is already present (`俊`, `落`), and 2 use the English noun "reading" in `音` ("phonetic value of a character").
-- **Unsupported multi-syllable contracted glyphs (13 CC-CEDICT entries)**: contracted unit characters such as `兙 [shi2ke4]` and `瓩 [qian1wa3]` are inventoried in the JSON and intentionally excluded from single-syllable guessing.
-- **Characters without single-glyph CC-CEDICT headwords (129 visible records)**: 0 multi-reading records; rare, archaic or variant forms outside this pinned source's single-glyph headwords.
-- **Components & Strokes scope**: 21 component-only rows carry no lexical reading; 39 pure component forms carry no lexical `Characters` reading; 2 component rows (`了` `le`, `发` `fā`) intentionally retain single-reading component tuples distinct from their multi-reading `Characters` rows; 38 `Strokes` carry stroke-terminology labels with 0 CC-CEDICT headwords.
+- **Pronunciation wording reviewed (9 records)**: 0 unresolved. Exact source lines, sense indices and reasons are pinned in pronunciation-note-selections.json and attached to each inventory notice. Reviewed wording cites Taiwanese Tai-lo, already-recorded Mandarin readings, or the English noun reading; none authorizes another Mandarin pronunciation.
+- **Unsupported multi-syllable contracted glyphs (13 CC-CEDICT entries)**: 0 match current catalogue records. Exact source lines, exact record matches and dispositions remain in JSON; no syllable is inferred.
+- **Unavailable single-glyph headword evidence**: 129 Characters records and 100 lexical Components records have no exact headword in this pinned source. Their imported data is retained. This is a source-coverage limit, not a finding that other dictionaries contain no additional information.
+- **Components & Strokes scope**: 21 component-only rows carry no lexical reading; 39 pure component forms stay separate; 0 differing lexical tuples remain unreviewed. The exact narrower lexical tuples for 了 and 发 are explicitly bound to their reviewed reading splits. All 38 Strokes keep their recorded terminology.
+
+## Completion of this source comparison
+
+Status: complete-for-pinned-source-comparison. All four catalogue sections inventoried. Exact lexical headwords and explicit Mandarin pronunciation notices in the pinned CC-CEDICT release are reconciled; supplemental dictionary findings retain individual evidence in the additions audit.
+
+Completion describes this reproducible source comparison and captured supplementary findings. Source absence does not establish that a glyph has no additional historical/regional readings or senses in other dictionaries.
 
 ## Reproduction and evidence
 

@@ -117,6 +117,25 @@ describe('split catalogue loading', () => {
     expect(store.recordedCatalogRow(displayed)).toBeUndefined();
   });
 
+  it.each(['了', '发'])('completes the independently bound %s Components reading list without changing source tuples', glyph => {
+    const data = readCatalog();
+    const before = JSON.stringify(data);
+    const original = data.components.find(row => row[0] === glyph)!;
+    const sourcePinyin = original[1];
+    store.hydrateCatalog(data);
+    const component = store.catalog.components.find(row => row[0] === glyph)!;
+    const character = store.catalog.characters.find(row => row[0] === glyph)!;
+    expect(component[1]).toBe(character[1]);
+    expect(component[1].split(' / ').length).toBeGreaterThan(sourcePinyin.split(' / ').length);
+    expect(store.recordedCatalogRow(component)).toBe(original);
+    expect(store.readingMeanings(glyph)?.map(item => item.reading)).toEqual(component[1].split(' / '));
+    expect(JSON.stringify(data)).toBe(before);
+    original[3] += ' source changed';
+    store.hydrateCatalog(data);
+    expect(store.catalog.components.find(row => row[0] === glyph)?.[1]).toBe(sourcePinyin);
+    expect(store.catalog.characters.find(row => row[0] === glyph)?.[1]).toBe(character[1]);
+  });
+
   it.each(['characters', 'radicals', 'components', 'strokes', 'character-meaning-normalizations'] as const)('keeps an incomplete load unpublished and retries failed %s', async section => {
     let fail = true;
     vi.stubGlobal('fetch', vi.fn(async (url: string) => {

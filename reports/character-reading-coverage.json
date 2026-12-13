@@ -64,22 +64,23 @@
     }
   },
   "inputs": {
-    "importer/data/character-readings/manifest.json": "c57f74826a5dc04f43a9d373e28e89fc4eae96f05ea133ba279e7888755a01dc",
+    "importer/data/character-readings/manifest.json": "d0a15b55df79a3edc022695fb182480fb5554bb4e5ec424fda8e90fe5949cb79",
     "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
-    "importer/data/character-readings/review.json": "2cda10f28e01c52fcbde7bab512d1c8e4e0a9b61d75f8edceebd79c13075640a",
+    "importer/data/character-readings/review.json": "6ddddefd0ce612cdeaa3e4c89a1324a929ffb526276bd6f76c8f85d1e35102b3",
     "importer/data/character-readings/coverage-review.json": "b118f12a29a9e5c5f91c25e5f0b0c89439c62ccf259adfbed943f278313f3a86",
-    "public/data/catalog.json": "bbdfb558c2149d1391a31810ef1b7dde78e320180ca66b97aff9b02ddbc713b1",
+    "importer/data/character-readings/pronunciation-note-selections.json": "fdb6f7f6adc0757a4092a5c72b233d40064b8f924c4ff834a7f076eb30865e7a",
+    "public/data/catalog.json": "a67a004a775d9ca89a8a34bbae1b738191f3b95e4b92b0137621590a7afbc5e9",
     "public/data/characters.json": "f1db684baeb28187efec27a667d1a86ceb7ac827e45d94e0e517b17ddf681fb7",
     "public/data/radicals.json": "9c4dde1e3561d968b051c5500b95ccf824a6c1774ba6a19d555c38d5fc43987a",
     "public/data/components.json": "83b89c4ad36eefe6c0fb8013d835c5d6f549b647c29ba4e8f558fe8490fda0f6",
     "public/data/strokes.json": "8adff494f921822f232b6215b7f8404f6a9e0aa33f888da7ae80492036a7533f",
     "public/data/etymology/index.json": "f884ef6374995fc6fcae70aa519105fc3b0591ff5e1adcc7dc854427f82f4dce",
-    "scripts/audit-reading-coverage.mjs": "253c976386f09178ad5d597039bf5d1987a7cbb6b77a8d6370a505987bdcbb7e",
-    "src/lib/catalog-store.ts": "67431327309f1c742c0915c1f6027c4aaf3f5e94b74c3acb23cd685ac99dacfe",
+    "scripts/audit-reading-coverage.mjs": "8e0614fdadea4cc38fb255fbb23152ad3dfb77f3f6114156bb25b23ded209b06",
+    "src/lib/catalog-store.ts": "670bfd15775a36f797b8d813b3953344467b3b4572542c8f5b991ed0c5331a6e",
     "src/lib/glyph-presentation.ts": "6e16d38b6367f653df4e1dfd879bdd705a28933eca1ae4908a86bc06cf474ae7",
     "src/lib/character-library.ts": "054a9fdbbe36923ba7d8d2a74f84fd6c14784defca591be294bc19a4b2dbbdca",
     "src/lib/vocabulary-meaning.ts": "2d05a4e7929576e19f99633449217380637d80433b5f006f38f6215c28715c0a",
-    "src/components/tutor/reading-meanings.tsx": "282549af74a537a8ee68222159e85101381e1ac335d9546f08bc759de62776b1",
+    "src/components/tutor/reading-meanings.tsx": "61aa485fbb8e02337fb62d91d3350fa55b990b9689e88e23cbbd044cd34fe9bf",
     "public/data/character-meaning-normalizations.json": "f3a1b89c972abd6a4c12ecac8cfe98ad4bf08f147714dc6558ac6fd6c4172211",
     "public/data/radical-identities.json": "e72837f8f3e2cc4ed9aedd30aa430a3423b5ee8a989c7420d50e1bf0adb6f927",
     "public/data/radical-strokes.json": "de130ace9ea1e4b2a8490be6e01d022e38d1b514298dae92abfd20ca71b99cd0",
@@ -126,12 +127,11 @@
       "statuses": {
         "component-only-excluded-from-characters": 39,
         "component-only-no-lexical-reading": 21,
-        "component-tuple-differs-from-character": 2,
-        "dictionary-headword-readings-present": 1681,
+        "dictionary-headword-readings-present": 1683,
         "no-single-glyph-headword-in-source": 100
       },
       "reviewedDisplay": {
-        "reviewed-split-displays": 372
+        "reviewed-split-displays": 374
       }
     },
     "Strokes": {
@@ -59927,6 +59927,53 @@
       ]
     },
     {
+      "id": "Components:了",
+      "glyph": "了",
+      "pinyin": "le / liǎo / liào",
+      "rawMeaning": "to finish; particle of completed action",
+      "entryMeaning": "to finish; particle of completed action",
+      "gridMeaning": "le: particle of completed action / liǎo: to finish; to understand (as in 了解) / liào: unofficial variant of 瞭 (liào)",
+      "status": "reviewed-split-displays",
+      "lines": [
+        {
+          "readings": [
+            "le"
+          ],
+          "meaning": "particle of completed action",
+          "speakers": [
+            {
+              "reading": "le",
+              "existingExactRecording": true
+            }
+          ]
+        },
+        {
+          "readings": [
+            "liǎo"
+          ],
+          "meaning": "to finish; to understand (as in 了解)",
+          "speakers": [
+            {
+              "reading": "liǎo",
+              "existingExactRecording": true
+            }
+          ]
+        },
+        {
+          "readings": [
+            "liào"
+          ],
+          "meaning": "unofficial variant of 瞭 (liào)",
+          "speakers": [
+            {
+              "reading": "liào",
+              "existingExactRecording": true
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "Components:予",
       "glyph": "予",
       "pinyin": "yǔ / yú",
@@ -62048,6 +62095,46 @@
           "speakers": [
             {
               "reading": "chà",
+              "existingExactRecording": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Components:发",
+      "glyph": "发",
+      "pinyin": "fā / fà / fǎ",
+      "rawMeaning": "issue, dispatch, send out; hair",
+      "entryMeaning": "issue, dispatch, send out; hair",
+      "gridMeaning": "fā: issue, dispatch, send out / fà / fǎ: hair",
+      "status": "reviewed-split-displays",
+      "lines": [
+        {
+          "readings": [
+            "fā"
+          ],
+          "meaning": "issue, dispatch, send out",
+          "speakers": [
+            {
+              "reading": "fā",
+              "existingExactRecording": true
+            }
+          ]
+        },
+        {
+          "readings": [
+            "fà",
+            "fǎ"
+          ],
+          "meaning": "hair",
+          "speakers": [
+            {
+              "reading": "fà",
+              "existingExactRecording": true
+            },
+            {
+              "reading": "fǎ",
               "existingExactRecording": true
             }
           ]
@@ -73743,7 +73830,16 @@
       "Radicals:音",
       "Components:潘",
       "Components:音"
-    ]
+    ],
+    "recordsWithUnreviewedPronunciationWording": [],
+    "wordingReviewSource": {
+      "path": "importer/data/character-readings/pronunciation-note-selections.json",
+      "sha256": "fdb6f7f6adc0757a4092a5c72b233d40064b8f924c4ff834a7f076eb30865e7a",
+      "format": "exact-source-notices-sense-scope-selections-and-preserved-prior-reviews",
+      "acquired": "2026-12-13",
+      "note": "CC-CEDICT notice selection and original review snapshots; not an independent primary dictionary. Current headword meanings are not indiscriminately assigned to every alternate reading.",
+      "sourceId": "pronunciation-note-selections"
+    }
   },
   "characterCandidatesByWrittenRank": [],
   "inventory": [
@@ -83532,7 +83628,12 @@
           "sense": "(dialectal pronunciation of 俊[jun4])",
           "alternatives": [],
           "missing": [],
-          "status": "pronunciation-wording-requires-manual-review"
+          "status": "source-wording-reviewed-no-additional-mandarin-reading",
+          "review": {
+            "disposition": "already-recorded-mandarin-readings",
+            "reason": "The dialectal zun4 headword and its jun4 reference are both already recorded; the reference does not introduce another reading.",
+            "sourceId": "pronunciation-note-selections"
+          }
         }
       ],
       "missing": [],
@@ -187479,7 +187580,12 @@
           "sense": "(Tw) (vulgar) semen (from Taiwanese 潲, Tai-lo pr. [siâu])",
           "alternatives": [],
           "missing": [],
-          "status": "pronunciation-wording-requires-manual-review"
+          "status": "source-wording-reviewed-no-additional-mandarin-reading",
+          "review": {
+            "disposition": "taiwanese-hokkien-romanization",
+            "reason": "The source explicitly labels siau with a circumflex as Taiwanese Tai-lo, not Mandarin pinyin; retain the exact wording without adding a Mandarin tone.",
+            "sourceId": "pronunciation-note-selections"
+          }
         }
       ],
       "missing": [],
@@ -195249,7 +195355,12 @@
           "sense": "(Tw) kitchen waste; food scraps (from Taiwanese, Tai-lo pr. [phun])",
           "alternatives": [],
           "missing": [],
-          "status": "pronunciation-wording-requires-manual-review"
+          "status": "source-wording-reviewed-no-additional-mandarin-reading",
+          "review": {
+            "disposition": "taiwanese-hokkien-romanization",
+            "reason": "The source explicitly labels phun as Taiwanese Tai-lo, not Mandarin pinyin.",
+            "sourceId": "pronunciation-note-selections"
+          }
         }
       ],
       "missing": [],
@@ -263732,7 +263843,12 @@
           "sense": "colloquial reading for 落[luo4] in certain compounds",
           "alternatives": [],
           "missing": [],
-          "status": "pronunciation-wording-requires-manual-review"
+          "status": "source-wording-reviewed-no-additional-mandarin-reading",
+          "review": {
+            "disposition": "already-recorded-mandarin-readings",
+            "reason": "The la4 headword and luo4 reference are already recorded; this is a compound-scoped use, not another unrecorded tone.",
+            "sourceId": "pronunciation-note-selections"
+          }
         }
       ],
       "missing": [],
@@ -270769,7 +270885,12 @@
           "sense": "(Tw) oyster (from Taiwanese, Tai-lo pr. [ô])",
           "alternatives": [],
           "missing": [],
-          "status": "pronunciation-wording-requires-manual-review"
+          "status": "source-wording-reviewed-no-additional-mandarin-reading",
+          "review": {
+            "disposition": "taiwanese-hokkien-romanization",
+            "reason": "The source explicitly labels the circumflex-o form as Taiwanese Tai-lo, not Mandarin pinyin; independently reviewed Mandarin readings keep their separate evidence.",
+            "sourceId": "pronunciation-note-selections"
+          }
         }
       ],
       "missing": [],
@@ -330415,7 +330536,12 @@
           "sense": "reading (phonetic value of a character)",
           "alternatives": [],
           "missing": [],
-          "status": "pronunciation-wording-requires-manual-review"
+          "status": "source-wording-reviewed-no-additional-mandarin-reading",
+          "review": {
+            "disposition": "semantic-definition-not-pronunciation-notice",
+            "reason": "Reading (phonetic value of a character) is an English sense of yin1, not a notice supplying an additional pronunciation.",
+            "sourceId": "pronunciation-note-selections"
+          }
         }
       ],
       "missing": [],
@@ -359011,7 +359137,12 @@
           "sense": "reading (phonetic value of a character)",
           "alternatives": [],
           "missing": [],
-          "status": "pronunciation-wording-requires-manual-review"
+          "status": "source-wording-reviewed-no-additional-mandarin-reading",
+          "review": {
+            "disposition": "semantic-definition-not-pronunciation-notice",
+            "reason": "Reading (phonetic value of a character) is an English sense of yin1, not a notice supplying an additional pronunciation.",
+            "sourceId": "pronunciation-note-selections"
+          }
         }
       ],
       "missing": [],
@@ -363149,10 +363280,10 @@
         "2 strokes · Component",
         "Simplified"
       ],
-      "displayedPinyin": "le",
+      "displayedPinyin": "le / liǎo / liào",
       "displayedMeaning": "to finish; particle of completed action",
       "writtenSourceRank": 5,
-      "status": "component-tuple-differs-from-character",
+      "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
         "cc-cedict:4608",
         "cc-cedict:4609",
@@ -371427,10 +371558,10 @@
         "5 strokes · Component",
         "Simplified"
       ],
-      "displayedPinyin": "fā",
+      "displayedPinyin": "fā / fà / fǎ",
       "displayedMeaning": "issue, dispatch, send out; hair",
       "writtenSourceRank": 47,
-      "status": "component-tuple-differs-from-character",
+      "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
         "cc-cedict:76388",
         "cc-cedict:122356"
@@ -371440,9 +371571,26 @@
         "status": "no-exact-headword",
         "file": "glyphs/0053.json"
       },
-      "pronunciationNotes": [],
+      "pronunciationNotes": [
+        {
+          "entryId": "cc-cedict:122356",
+          "senseIndex": 1,
+          "sense": "Taiwan pr. [fa3]",
+          "alternatives": [
+            {
+              "numbered": "fa3",
+              "qualifier": "Taiwan pr.",
+              "recordedWording": "Taiwan pr. [fa3]"
+            }
+          ],
+          "missing": [],
+          "status": "explicit-note-requires-sense-scope-review"
+        }
+      ],
       "missing": [],
-      "appOnly": []
+      "appOnly": [
+        "fa3"
+      ]
     },
     {
       "id": "Components:叒",
@@ -392336,7 +392484,12 @@
           "sense": "(Tw) kitchen waste; food scraps (from Taiwanese, Tai-lo pr. [phun])",
           "alternatives": [],
           "missing": [],
-          "status": "pronunciation-wording-requires-manual-review"
+          "status": "source-wording-reviewed-no-additional-mandarin-reading",
+          "review": {
+            "disposition": "taiwanese-hokkien-romanization",
+            "reason": "The source explicitly labels phun as Taiwanese Tai-lo, not Mandarin pinyin.",
+            "sourceId": "pronunciation-note-selections"
+          }
         }
       ],
       "missing": [],
@@ -411205,7 +411358,12 @@
           "sense": "reading (phonetic value of a character)",
           "alternatives": [],
           "missing": [],
-          "status": "pronunciation-wording-requires-manual-review"
+          "status": "source-wording-reviewed-no-additional-mandarin-reading",
+          "review": {
+            "disposition": "semantic-definition-not-pronunciation-notice",
+            "reason": "Reading (phonetic value of a character) is an English sense of yin1, not a notice supplying an additional pronunciation.",
+            "sourceId": "pronunciation-note-selections"
+          }
         }
       ],
       "missing": [],
@@ -537907,55 +538065,109 @@
   "unsupportedSingleGlyphSourceReadings": [
     {
       "line": 10986,
-      "entry": "兙 兙 [shi2ke4] /(old) contracted variant of 十克[shi2 ke4]/"
+      "entry": "兙 兙 [shi2ke4] /(old) contracted variant of 十克[shi2 ke4]/",
+      "recordIds": [],
+      "disposition": "outside-current-catalogue",
+      "reason": "Neither exact source headword exists in any catalogue section; no current record to augment."
     },
     {
       "line": 10987,
-      "entry": "兛 兛 [qian1ke4] /(old) contracted variant of 千克[qian1 ke4]/"
+      "entry": "兛 兛 [qian1ke4] /(old) contracted variant of 千克[qian1 ke4]/",
+      "recordIds": [],
+      "disposition": "outside-current-catalogue",
+      "reason": "Neither exact source headword exists in any catalogue section; no current record to augment."
     },
     {
       "line": 11005,
-      "entry": "兝 兝 [fen1ke4] /(old) contracted variant of 分克[fen1 ke4]/"
+      "entry": "兝 兝 [fen1ke4] /(old) contracted variant of 分克[fen1 ke4]/",
+      "recordIds": [],
+      "disposition": "outside-current-catalogue",
+      "reason": "Neither exact source headword exists in any catalogue section; no current record to augment."
     },
     {
       "line": 11006,
-      "entry": "兞 兞 [hao2ke4] /(old) contracted variant of 毫克[hao2 ke4]/"
+      "entry": "兞 兞 [hao2ke4] /(old) contracted variant of 毫克[hao2 ke4]/",
+      "recordIds": [],
+      "disposition": "outside-current-catalogue",
+      "reason": "Neither exact source headword exists in any catalogue section; no current record to augment."
     },
     {
       "line": 11009,
-      "entry": "兡 兡 [bai3ke4] /(old) contracted variant of 百克[bai3 ke4]/"
+      "entry": "兡 兡 [bai3ke4] /(old) contracted variant of 百克[bai3 ke4]/",
+      "recordIds": [],
+      "disposition": "outside-current-catalogue",
+      "reason": "Neither exact source headword exists in any catalogue section; no current record to augment."
     },
     {
       "line": 11012,
-      "entry": "兣 兣 [li2ke4] /(old) contracted variant of 釐克|厘克[li2 ke4]/"
+      "entry": "兣 兣 [li2ke4] /(old) contracted variant of 釐克|厘克[li2 ke4]/",
+      "recordIds": [],
+      "disposition": "outside-current-catalogue",
+      "reason": "Neither exact source headword exists in any catalogue section; no current record to augment."
     },
     {
       "line": 74266,
-      "entry": "瓧 瓧 [shi2wa3] /(old) contracted variant of 十瓦[shi2 wa3]/"
+      "entry": "瓧 瓧 [shi2wa3] /(old) contracted variant of 十瓦[shi2 wa3]/",
+      "recordIds": [],
+      "disposition": "outside-current-catalogue",
+      "reason": "Neither exact source headword exists in any catalogue section; no current record to augment."
     },
     {
       "line": 74267,
-      "entry": "瓩 瓩 [qian1wa3] /(old) contracted variant of 千瓦[qian1 wa3]/"
+      "entry": "瓩 瓩 [qian1wa3] /(old) contracted variant of 千瓦[qian1 wa3]/",
+      "recordIds": [],
+      "disposition": "outside-current-catalogue",
+      "reason": "Neither exact source headword exists in any catalogue section; no current record to augment."
     },
     {
       "line": 74270,
-      "entry": "瓰 瓰 [fen1wa3] /(old) contracted variant of 分瓦[fen1 wa3]/"
+      "entry": "瓰 瓰 [fen1wa3] /(old) contracted variant of 分瓦[fen1 wa3]/",
+      "recordIds": [],
+      "disposition": "outside-current-catalogue",
+      "reason": "Neither exact source headword exists in any catalogue section; no current record to augment."
     },
     {
       "line": 74271,
-      "entry": "瓱 瓱 [hao2wa3] /(old) contracted variant of 毫瓦[hao2 wa3]/"
+      "entry": "瓱 瓱 [hao2wa3] /(old) contracted variant of 毫瓦[hao2 wa3]/",
+      "recordIds": [],
+      "disposition": "outside-current-catalogue",
+      "reason": "Neither exact source headword exists in any catalogue section; no current record to augment."
     },
     {
       "line": 74295,
-      "entry": "瓸 瓸 [bai3wa3] /(old) contracted variant of 百瓦[bai3 wa3]/"
+      "entry": "瓸 瓸 [bai3wa3] /(old) contracted variant of 百瓦[bai3 wa3]/",
+      "recordIds": [],
+      "disposition": "outside-current-catalogue",
+      "reason": "Neither exact source headword exists in any catalogue section; no current record to augment."
     },
     {
       "line": 74297,
-      "entry": "瓼 瓼 [li3wa3] /(old) contracted form of 釐瓦|厘瓦[li2 wa3]/"
+      "entry": "瓼 瓼 [li3wa3] /(old) contracted form of 釐瓦|厘瓦[li2 wa3]/",
+      "recordIds": [],
+      "disposition": "outside-current-catalogue",
+      "reason": "Neither exact source headword exists in any catalogue section; no current record to augment."
     },
     {
       "line": 84269,
-      "entry": "粨 粨 [bai3mi3] /(old) contracted variant of 百米[bai3 mi3]/"
+      "entry": "粨 粨 [bai3mi3] /(old) contracted variant of 百米[bai3 mi3]/",
+      "recordIds": [],
+      "disposition": "outside-current-catalogue",
+      "reason": "Neither exact source headword exists in any catalogue section; no current record to augment."
     }
-  ]
+  ],
+  "reviewCompletion": {
+    "status": "complete-for-pinned-source-comparison",
+    "scope": "All four catalogue sections inventoried. Exact lexical headwords and explicit Mandarin pronunciation notices in the pinned CC-CEDICT release are reconciled; supplemental dictionary findings retain individual evidence in the additions audit.",
+    "unresolvedHeadwordCandidates": 0,
+    "unresolvedExplicitPronunciationNotices": 0,
+    "unresolvedWordingFlags": 0,
+    "unresolvedDifferingLexicalComponentTuples": 0,
+    "unsupportedSourceEntriesMatchingCatalogue": 0,
+    "formatProblems": 0,
+    "unavailableExactHeadwordEvidence": {
+      "Characters": 129,
+      "Components": 100
+    },
+    "limitation": "Completion describes this reproducible source comparison and captured supplementary findings. Source absence does not establish that a glyph has no additional historical/regional readings or senses in other dictionaries."
+  }
 }

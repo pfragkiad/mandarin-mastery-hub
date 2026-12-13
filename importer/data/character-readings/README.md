@@ -142,6 +142,25 @@ only when its complete `supersedesHeadwordReview` matches the earlier decision;
 the normal importer validates the current evidence and exact tuples independently.
 Run `python scripts/prepare-catalogue-reading-notes.test.py` for scope checks.
 
+The same pinned selection file retains six exact-source manual dispositions for
+pronunciation-wording flags: Taiwanese Tai-lo references, readings already present,
+and the English noun "reading". The coverage generator checks the original source
+line and sense index before closing any flag. Its diagnostic JSON inventories all
+four catalogue sections, source exceptions and unavailable exact-headword evidence;
+`reviewCompletion` describes completion against the pinned source, not completeness
+across every dictionary. All 13 contracted-unit source headwords are absent from
+the current catalogue and have explicit exact-match dispositions.
+
+The unified additions audit lists only changed record IDs and original rows;
+`additionalReadingsByRecord` records each exact section's additions. Explicitly
+reviewed narrower lexical Components tuples (了 and 发) use their own original
+reading in the tuple guard. Contextual family names and stroke labels remain
+independent. An unchanged Characters row needed as source context is retained as
+`sourceCharacterRow`, outside the list of changed records.
+When a second update replaces an existing revision, the immediate predecessor
+remains in `supersedesReadingRevision`; earlier superseded revisions and their
+full supporting sources remain in `supersededReadingRevisionHistory`.
+
 Some original reading/gloss bindings are retained without fresh independent
 verification. Their evidence is explicitly `retained-imported-reading`, bound to
 the exact original tuple and unchanged meaning; that evidence kind cannot add

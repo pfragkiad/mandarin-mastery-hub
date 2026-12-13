@@ -1,5 +1,14 @@
 # Audit and review reports
 
+[Incremental pronunciation audit after eadda1b3](catalogue-pronunciation-incremental-eadda1b3.json)
+is the fixed snapshot of the latest continuation: two exact Components records
+(了 and 发) receive four additional reading bindings, using their already reviewed
+Character meanings and sources. It records before/after pinyin, per-reading
+evidence and existing audio IDs, source-report hashes, audit corrections,
+validation and remaining source-coverage limits. This snapshot was derived from
+the reports at commit eadda1b3 and the current generated reports; it is separate
+from the cumulative expansion audit below and is not runtime data.
+
 [Unified catalogue pronunciation additions](catalogue-pronunciation-additions.json)
 contains only entries whose source-reviewed additional readings and corresponding
 meanings have been applied during the active catalogue expansion. Each record

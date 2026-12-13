@@ -18454,5 +18454,55 @@
       },
       "note": "Previously sourced review retained, not new independent dictionary verification."
     }
+  ],
+  "unparsedPronunciationWordingReviews": [
+    {
+      "glyph": "俊",
+      "entry": "俊 俊 [zun4] /(dialectal pronunciation of 俊[jun4])/cool/neat/",
+      "senseIndex": 0,
+      "sense": "(dialectal pronunciation of 俊[jun4])",
+      "disposition": "already-recorded-mandarin-readings",
+      "reason": "The dialectal zun4 headword and its jun4 reference are both already recorded; the reference does not introduce another reading."
+    },
+    {
+      "glyph": "洨",
+      "entry": "洨 洨 [xiao2] /(Tw) (vulgar) semen (from Taiwanese 潲, Tai-lo pr. [siâu])/",
+      "senseIndex": 0,
+      "sense": "(Tw) (vulgar) semen (from Taiwanese 潲, Tai-lo pr. [siâu])",
+      "disposition": "taiwanese-hokkien-romanization",
+      "reason": "The source explicitly labels siau with a circumflex as Taiwanese Tai-lo, not Mandarin pinyin; retain the exact wording without adding a Mandarin tone."
+    },
+    {
+      "glyph": "潘",
+      "entry": "潘 潘 [pan1] /(archaic) water in which rice has been washed/(Tw) kitchen waste; food scraps (from Taiwanese, Tai-lo pr. [phun])/",
+      "senseIndex": 1,
+      "sense": "(Tw) kitchen waste; food scraps (from Taiwanese, Tai-lo pr. [phun])",
+      "disposition": "taiwanese-hokkien-romanization",
+      "reason": "The source explicitly labels phun as Taiwanese Tai-lo, not Mandarin pinyin."
+    },
+    {
+      "glyph": "落",
+      "entry": "落 落 [lao4] /colloquial reading for 落[luo4] in certain compounds/",
+      "senseIndex": 0,
+      "sense": "colloquial reading for 落[luo4] in certain compounds",
+      "disposition": "already-recorded-mandarin-readings",
+      "reason": "The la4 headword and luo4 reference are already recorded; this is a compound-scoped use, not another unrecorded tone."
+    },
+    {
+      "glyph": "蚵",
+      "entry": "蚵 蚵 [e2] /(Tw) oyster (from Taiwanese, Tai-lo pr. [ô])/",
+      "senseIndex": 0,
+      "sense": "(Tw) oyster (from Taiwanese, Tai-lo pr. [ô])",
+      "disposition": "taiwanese-hokkien-romanization",
+      "reason": "The source explicitly labels the circumflex-o form as Taiwanese Tai-lo, not Mandarin pinyin; independently reviewed Mandarin readings keep their separate evidence."
+    },
+    {
+      "glyph": "音",
+      "entry": "音 音 [yin1] /sound/noise/note (of musical scale)/tone/news/syllable/reading (phonetic value of a character)/",
+      "senseIndex": 6,
+      "sense": "reading (phonetic value of a character)",
+      "disposition": "semantic-definition-not-pronunciation-notice",
+      "reason": "Reading (phonetic value of a character) is an English sense of yin1, not a notice supplying an additional pronunciation."
+    }
   ]
 }

@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-13",
+  "scope": "Incremental work performed after pulling eadda1b3 in this continuation. Entries include only exact application records receiving additional readings; earlier expansion records and unchanged records are excluded.",
+  "baselineCommit": "eadda1b37fc1fa78d826923ab0b4b0a322f54905",
+  "comparisonEvidence": {
+    "coverage": {
+      "path": "reports/character-reading-coverage.json",
+      "baselineSha256": "1bb3ab221c9829c0643fff52a60a800c73686b00e33d18ba4958345fc24b509d",
+      "currentSha256": "89831ef78f356ae17bde023593d9de5521aad8be9d4268da7d05e2cdb4eb07f7"
+    },
+    "additions": {
+      "path": "reports/catalogue-pronunciation-additions.json",
+      "baselineSha256": "101538dc13b7670e6996fe275f1b898e62fcfaf94819a4dfaef050845c012ec1",
+      "currentSha256": "83bccc02648b0f5dd2b1fdecf7261b59bfe4f1afe69159be90a57591cea80b0a"
+    }
+  },
+  "summary": {
+    "changedRecords": 2,
+    "additionalReadingBindings": 4,
+    "newRecordingsCreated": 0,
+    "newDictionaryDiscoveries": 0,
+    "cumulativeAuditBefore": {
+      "glyphEntries": 1485,
+      "additionalReadings": 1754
+    },
+    "cumulativeAuditAfter": {
+      "glyphEntries": 1486,
+      "additionalReadings": 1757
+    },
+    "countingExplanation": "Four readings were newly applied to two Components records. The cumulative audit increases by three unique glyph/readings because liao4 for the Characters record of U+4E86 was already counted before this continuation. The glyph U+53D1 newly qualifies for the changes-only audit because its Components record now gains readings."
+  },
+  "entries": [
+    {
+      "recordId": "Components:了",
+      "glyph": "了",
+      "originalRow": [
+        "了",
+        "le",
+        "to finish; particle of completed action",
+        "2 strokes · Component",
+        "Simplified"
+      ],
+      "beforePinyin": "le",
+      "afterPinyin": "le / liǎo / liào",
+      "addedReadings": [
+        "liǎo",
+        "liào"
+      ],
+      "addedInformation": [
+        {
+          "pinyin": "liǎo",
+          "meaning": "to finish; to understand (as in 了解)",
+          "qualification": "Previously reviewed reading-specific meaning, now explicitly bound to this exact Components tuple.",
+          "sources": [
+            {
+              "sourceId": "retained-multi-reading-review",
+              "kind": "source-reviewed-summary",
+              "exampleGlyph": "了",
+              "summary": "to finish; to understand (as in 了解)",
+              "references": [
+                {
+                  "label": "Taiwan MOE 《重編國語辭典修訂本》 — 了 (le particle; liǎo finish/understand)",
+                  "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=3550"
+                }
+              ],
+              "sourceFile": "importer/data/character-readings/sources/retained-multi-reading-review.json",
+              "sourceSha256": "b89ec4b6d6749764d3c740a7fff771327c9ee53a262b963ff6b0ff78d2c33b7c"
+            }
+          ],
+          "existingExactRecordingId": "cmn-syl-liao3"
+        },
+        {
+          "pinyin": "liào",
+          "meaning": "unofficial variant of 瞭 (liào)",
+          "qualification": "Unofficial variant reading of 瞭 (liao4), as recorded by CC-CEDICT.",
+          "sources": [
+            {
+              "sourceId": "cc-cedict",
+              "kind": "exact-headword-or-explicit-alternate",
+              "entries": [
+                "瞭 了 [liao4] /unofficial variant of 瞭[liao4]/"
+              ],
+              "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+              "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+              "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E4%BA%86"
+            }
+          ],
+          "existingExactRecordingId": "cmn-syl-liao4"
+        }
+      ],
+      "implementation": "Explicit recordedSections.components tuple binding through the existing readingRevisions overlay and shared readingMeanings split; no automatic lexical inheritance.",
+      "contentOrigin": "These readings and meanings were already reviewed for the exact Characters record before this continuation. The incremental application change completes the separately recorded lexical Components entry."
+    },
+    {
+      "recordId": "Components:发",
+      "glyph": "发",
+      "originalRow": [
+        "发",
+        "fā",
+        "issue, dispatch, send out; hair",
+        "5 strokes · Component",
+        "Simplified"
+      ],
+      "beforePinyin": "fā",
+      "afterPinyin": "fā / fà / fǎ",
+      "addedReadings": [
+        "fà",
+        "fǎ"
+      ],
+      "addedInformation": [
+        {
+          "pinyin": "fà",
+          "meaning": "hair",
+          "qualification": "Previously reviewed reading-specific meaning, now explicitly bound to this exact Components tuple.",
+          "sources": [
+            {
+              "sourceId": "cc-cedict",
+              "kind": "exact-headword-or-explicit-alternate",
+              "entries": [
+                "髮 发 [fa4] /hair/Taiwan pr. [fa3]/"
+              ],
+              "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+              "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+              "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%8F%91"
+            }
+          ],
+          "existingExactRecordingId": "cmn-syl-fa4"
+        },
+        {
+          "pinyin": "fǎ",
+          "meaning": "hair",
+          "qualification": "Taiwan alternate pronunciation for hair.",
+          "sources": [
+            {
+              "sourceId": "cc-cedict",
+              "kind": "exact-headword-or-explicit-alternate",
+              "entries": [
+                "髮 发 [fa4] /hair/Taiwan pr. [fa3]/"
+              ],
+              "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+              "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+              "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%8F%91"
+            }
+          ],
+          "existingExactRecordingId": "cmn-syl-fa3"
+        }
+      ],
+      "implementation": "Explicit recordedSections.components tuple binding through the existing readingRevisions overlay and shared readingMeanings split; no automatic lexical inheritance.",
+      "contentOrigin": "These readings and meanings were already reviewed for the exact Characters record before this continuation. The incremental application change completes the separately recorded lexical Components entry."
+    }
+  ],
+  "additionalAuditWork": [
+    {
+      "change": "Bound six pronunciation-wording dispositions to exact source lines and sense indices, covering nine exact catalogue records.",
+      "result": "No missing Mandarin reading is hidden by these flags; Taiwanese Tai-lo, already-recorded Mandarin readings and a semantic English definition remain distinct.",
+      "evidence": "importer/data/character-readings/pronunciation-note-selections.json#unparsedPronunciationWordingReviews"
+    },
+    {
+      "change": "Checked all 13 unsupported contracted-unit source headwords against all four catalogue sections.",
+      "result": "None matches a current catalogue record; no single syllable was inferred.",
+      "evidence": "reports/character-reading-coverage.json#unsupportedSingleGlyphSourceReadings"
+    },
+    {
+      "change": "Made changes-only audit accounting specific to each exact record.",
+      "result": "Unchanged Characters records are no longer listed as changed when only their Components tuple gains readings.",
+      "evidence": "scripts/import-reading-meanings.py"
+    },
+    {
+      "change": "Preserved the earlier owner-reviewed revision and its full supporting sources alongside the immediately superseded revision.",
+      "evidence": "importer/data/character-readings/review.json"
+    },
+    {
+      "change": "Regenerated source manifests, runtime reading metadata and audit outputs; documented exact-tuple conventions.",
+      "result": "Raw catalogue section rows, historical data, source dictionary bytes, original audio metadata and unrelated runtime metadata remain unchanged."
+    }
+  ],
+  "validation": {
+    "focusedFrontendTests": {
+      "passed": 183,
+      "files": 12
+    },
+    "importerTests": {
+      "passed": 28,
+      "suites": 3
+    },
+    "coverageTests": {
+      "passed": 11
+    },
+    "typescript": "passed",
+    "productionBuild": "passed",
+    "generatorConsistencyChecks": "passed",
+    "gitDiffWhitespaceCheck": "passed",
+    "fullRepositoryTestSuite": "Not run in this continuation; validation used the focused suites listed here."
+  },
+  "remainingWork": {
+    "pinnedSourcePass": "No unresolved headword candidates, explicit pronunciation notices, wording flags, differing lexical component tuples or reading display-format failures.",
+    "coverageLimits": {
+      "Characters": 129,
+      "Components": 100
+    },
+    "broaderDictionaryCoverage": "Not established. These unmatched records may have additional readings or historical/regional senses in other dictionaries; this pass does not certify universal coverage.",
+    "previouslyDisclosedSupplementaryLimits": "The existing supplementary source review retains a gǎng lead for U+7F53 without a corresponding sourced meaning, and the original da2/U+8e82 and gu2/U+9dbb bindings without fresh independent verification. This continuation does not resolve or newly certify them.",
+    "supplementaryEvidence": "importer/data/character-readings/sources/regional-and-historical-reading-review.json"
+  }
+}

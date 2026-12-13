@@ -4,7 +4,7 @@
   "scope": "Every Characters row with more than one explicitly recorded reading, plus exact owner-requested missing-reading revisions.",
   "policy": "Editorial review requested by the project owner. Exact imported rows and existing reviewed meanings remain intact. Separate meanings only where cited dictionaries support the exact readings; identical meanings remain grouped. Explicit source-reviewed pronunciation choices are applied only to unchanged original tuples and disclose their original readings and source disagreement. Historical and regional context remains independent of etymology and geometry.",
   "charactersSha256": "f1db684baeb28187efec27a667d1a86ceb7ac827e45d94e0e517b17ddf681fb7",
-  "reviewSha256": "2cda10f28e01c52fcbde7bab512d1c8e4e0a9b61d75f8edceebd79c13075640a",
+  "reviewSha256": "6ddddefd0ce612cdeaa3e4c89a1324a929ffb526276bd6f76c8f85d1e35102b3",
   "sources": {
     "卜": {
       "path": "importer/data/character-readings/sources/535c.html.gz",
@@ -255,7 +255,7 @@
     },
     "pronunciation-note-selections": {
       "path": "importer/data/character-readings/pronunciation-note-selections.json",
-      "sha256": "044a4cb929f71318692e82134464cba35a3cdeecedc61189a2dc1e7aee04a1d7",
+      "sha256": "fdb6f7f6adc0757a4092a5c72b233d40064b8f924c4ff834a7f076eb30865e7a",
       "format": "exact-source-notices-sense-scope-selections-and-preserved-prior-reviews",
       "acquired": "2026-12-13",
       "note": "CC-CEDICT notice selection and original review snapshots; not an independent primary dictionary. Current headword meanings are not indiscriminately assigned to every alternate reading."
@@ -281,7 +281,7 @@
         "Simplified"
       ],
       "status": "distinct",
-      "note": "Previously reviewed meanings and their original references are retained exactly. Added readings come from the pinned CC-CEDICT exact headwords; regional, historical and compound labels apply only to their own senses.",
+      "note": "Previously reviewed meanings and their original references are retained exactly. Added readings come from the pinned CC-CEDICT exact headwords; regional, historical and compound labels apply only to their own senses. The exact Components tuple originally has a shorter reading list but the same recorded lexical definition; its complete tuple is now separately bound to the existing sourced readings and meanings. Contextual family names are not changed.",
       "ccCedictEntries": [
         "了 了 [le5] /(completed action marker)/(modal particle indicating change of state, situation now)/(modal particle intensifying preceding clause)/",
         "了 了 [liao3] /to finish/(used with 得[de2] or 不[bu4] after a verb to express (im)possibility, as in 忘不了[wang4 bu5 liao3] \"cannot forget\")/(literary) (usually followed by a negative such as 無|无[wu2] or 不[bu4]) completely (not); entirely (not); (not) in the least/variant of 瞭|了[liao3]/",
@@ -324,7 +324,15 @@
           "2 strokes · 亅 radical",
           "Simplified"
         ],
-        "recordedSections": {},
+        "recordedSections": {
+          "components": [
+            "了",
+            "le",
+            "to finish; particle of completed action",
+            "2 strokes · Component",
+            "Simplified"
+          ]
+        },
         "readingAudio": {
           "liǎo": "cmn-syl-liao3",
           "liào": "cmn-syl-liao4"
@@ -375,6 +383,18 @@
               ]
             }
           ]
+        },
+        "sectionReadingReview": {
+          "recordId": "Components:了",
+          "recordedRow": [
+            "了",
+            "le",
+            "to finish; particle of completed action",
+            "2 strokes · Component",
+            "Simplified"
+          ],
+          "reading": "le / liǎo / liào",
+          "basis": "Exact same glyph and combined lexical definition, existing source-reviewed reading/meaning split, and explicit original Components tuple; no family or shape inference."
         }
       },
       "readings": {
@@ -824,7 +844,7 @@
         "Simplified"
       ],
       "status": "existing",
-      "note": "",
+      "note": "The exact Components tuple originally has a shorter reading list but the same recorded lexical definition; its complete tuple is now separately bound to the existing sourced readings and meanings. Contextual family names are not changed.",
       "ccCedictEntries": [
         "發 发 [fa1] /to send out/to show (one's feeling)/to issue/to develop/to make a bundle of money/classifier for gunshots (rounds)/",
         "髮 发 [fa4] /hair/Taiwan pr. [fa3]/"
@@ -835,6 +855,92 @@
           "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=53D1"
         }
       ],
+      "readingEvidence": {
+        "fā": [
+          "cc-cedict"
+        ],
+        "fà": [
+          "cc-cedict"
+        ],
+        "fǎ": [
+          "cc-cedict"
+        ]
+      },
+      "readingRevision": {
+        "glyph": "发",
+        "previous": "fā / fà / fǎ",
+        "reading": "fā / fà / fǎ",
+        "recordedRow": [
+          "发",
+          "fā / fà / fǎ",
+          "issue, dispatch, send out; hair",
+          "5 strokes · 又 radical",
+          "Simplified"
+        ],
+        "recordedSections": {
+          "components": [
+            "发",
+            "fā",
+            "issue, dispatch, send out; hair",
+            "5 strokes · Component",
+            "Simplified"
+          ]
+        },
+        "readingAudio": {
+          "fā": "cmn-syl-fa1",
+          "fà": "cmn-syl-fa4",
+          "fǎ": "cmn-syl-fa3"
+        },
+        "source": "Exact Components record originally lists only fa1 while its combined meaning includes hair. Preserve the existing owner-reviewed fa1/fa4/fa3 split, also attested by CC-CEDICT, on the separately bound Components tuple.",
+        "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%8F%91",
+        "date": "2026-12-13",
+        "approvedBy": "project-owner-requested exact-record pronunciation coverage"
+      },
+      "additionalInformation": {
+        "batch": "exact-component-reading-review",
+        "reviewMethod": "exact-component-tuple-and-preserved-reading-meaning-review",
+        "sourcesByReading": {
+          "fā": [
+            {
+              "sourceId": "cc-cedict",
+              "kind": "exact-headword-or-explicit-alternate",
+              "entries": [
+                "發 发 [fa1] /to send out/to show (one's feeling)/to issue/to develop/to make a bundle of money/classifier for gunshots (rounds)/"
+              ]
+            }
+          ],
+          "fà": [
+            {
+              "sourceId": "cc-cedict",
+              "kind": "exact-headword-or-explicit-alternate",
+              "entries": [
+                "髮 发 [fa4] /hair/Taiwan pr. [fa3]/"
+              ]
+            }
+          ],
+          "fǎ": [
+            {
+              "sourceId": "cc-cedict",
+              "kind": "exact-headword-or-explicit-alternate",
+              "entries": [
+                "髮 发 [fa4] /hair/Taiwan pr. [fa3]/"
+              ]
+            }
+          ]
+        },
+        "sectionReadingReview": {
+          "recordId": "Components:发",
+          "recordedRow": [
+            "发",
+            "fā",
+            "issue, dispatch, send out; hair",
+            "5 strokes · Component",
+            "Simplified"
+          ],
+          "reading": "fā / fà / fǎ",
+          "basis": "Exact same glyph and combined lexical definition, existing source-reviewed reading/meaning split, and explicit original Components tuple; no family or shape inference."
+        }
+      },
       "readings": {
         "fā": "issue, dispatch, send out",
         "fà": "hair",

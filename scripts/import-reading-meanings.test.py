@@ -129,6 +129,18 @@ class ReadingAuditTests(unittest.TestCase):
         self.assertTrue(all('moe.edu.tw' in reference['url']
                             for source in bone['sourcesByReading']['gú'] for reference in source['references']))
 
+    def test_component_only_additions_are_counted_against_their_own_original_rows(self):
+        audit = json.loads(self.outputs[module.ADDITIONS_AUDIT])
+        fa = next(entry for entry in audit['entries'] if entry['glyph'] == '发')
+        self.assertEqual(fa['additionalReadingsByRecord'], {'Components:发': ['fà', 'fǎ']})
+        self.assertEqual(fa['recordIds'], ['Components:发'])
+        self.assertEqual(list(fa['originalRows']), ['Components:发'])
+        liao = next(entry for entry in audit['entries'] if entry['glyph'] == '了')
+        self.assertEqual(liao['additionalReadingsByRecord'], {'Characters:了': ['liào'], 'Components:了': ['liǎo', 'liào']})
+        self.assertEqual(audit['additionalPronunciations'], sum(len(entry['additionalReadings']) for entry in audit['entries']))
+        for entry in audit['entries']:
+            self.assertEqual(entry['recordIds'], list(entry['additionalReadingsByRecord']))
+
     def test_changed_reviewed_radical_section_requires_review(self):
         real_read = Path.read_bytes
         source_path = module.ROOT / 'public/data/radicals.json'

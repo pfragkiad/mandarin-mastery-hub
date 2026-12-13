@@ -116,7 +116,8 @@ def build(root=ROOT):
             for section, recorded in revision.get('recordedSections', {}).items():
                 require(section in ('radicals', 'components'), f'{glyph}: unknown reviewed section')
                 section_rows = json.loads((root / f'public/data/{section}.json').read_bytes())[section]
-                require(recorded[0] == glyph and recorded[1:3] == row[1:3] and
+                require(recorded[0] == glyph and recorded[2] == row[2] and
+                        set(part.strip() for part in recorded[1].split('/')) <= set(part.strip() for part in row[1].split('/')) and
                         next((value for value in section_rows if value[0] == glyph), None) == recorded,
                         f'{glyph}: exact {section} tuple changed; re-review required')
             for reading, recording in revision.get('readingAudio', {}).items():
@@ -292,14 +293,23 @@ def build(root=ROOT):
         revision = case.get('readingRevision')
         before = {f"Characters:{case['glyph']}": case['recorded']}
         before.update({f"{section.title()}:{case['glyph']}": value for section, value in (revision or {}).get('recordedSections', {}).items()})
-        original_readings = {value.strip() for value in case['recorded'][1].split('/')}
+        additions_by_record = {id: [reading for reading in case['readings']
+                                   if reading not in {value.strip() for value in row[1].split('/')}]
+                               for id, row in before.items()}
+        additional_readings = [reading for reading in case['readings']
+                               if any(reading in values for values in additions_by_record.values())]
+        require(additional_readings, f"{case['glyph']}: additions audit cannot include an unchanged entry")
+        changed_rows = {id: row for id, row in before.items() if additions_by_record[id]}
         additions.append({
-            'glyph': case['glyph'], 'recordIds': list(before), 'originalRows': before,
+            'glyph': case['glyph'], 'recordIds': list(changed_rows), 'originalRows': changed_rows,
+            **({'sourceCharacterRow': case['recorded']}
+               if f"Characters:{case['glyph']}" not in changed_rows else {}),
             'reviewMethod': case['additionalInformation'].get('reviewMethod', 'browser-assisted dictionary source review'),
             **({'supersededMeaningNormalization': case['additionalInformation']['supersedesMeaningNormalization']}
                if case['additionalInformation'].get('supersedesMeaningNormalization') else {}),
             'displayPinyin': (revision or {}).get('reading', case['recorded'][1]),
-            'additionalReadings': [reading for reading in case['readings'] if reading not in original_readings],
+            'additionalReadings': additional_readings,
+            'additionalReadingsByRecord': {id: values for id, values in additions_by_record.items() if values},
             'meaningsByReading': case['readings'], 'qualification': case['note'],
             'sourcesByReading': {
                 reading: [{**value, 'sourceFile': manifest['sources'][value['sourceId']]['path'],

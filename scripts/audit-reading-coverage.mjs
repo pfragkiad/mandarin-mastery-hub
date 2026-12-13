@@ -96,6 +96,19 @@ export function reviewPronunciationNotes(pinyin, entries) {
   }));
 }
 
+/** Close only exact, source-bound wording flags. A dictionary wording review can
+ * explain a false positive; it cannot authorize a new pronunciation or gloss. */
+export function applyWordingReview(glyph, entry, note, reviews) {
+  if (note.alternatives.length) return note;
+  const review = reviews.find(value => value.glyph === glyph && value.entry === entry.raw && value.senseIndex === note.senseIndex);
+  if (!review) return note;
+  assert.equal(review.sense, note.sense, `${glyph}: reviewed pronunciation wording changed`);
+  assert(['already-recorded-mandarin-readings', 'taiwanese-hokkien-romanization', 'semantic-definition-not-pronunciation-notice'].includes(review.disposition));
+  assert(review.reason?.trim(), `${glyph}: missing wording review rationale`);
+  return { ...note, status: 'source-wording-reviewed-no-additional-mandarin-reading',
+    review: { disposition: review.disposition, reason: review.reason, sourceId: 'pronunciation-note-selections' } };
+}
+
 async function build() {
   const inputs = {};
   const read = path => {
@@ -114,6 +127,17 @@ async function build() {
   assert.equal(sha(supplemental), manifest.coverageReviewSha256, 'Supplementary coverage review changed');
   const sourceReview = JSON.parse(supplemental.toString('utf8'));
   const dictionary = parseDictionary(gunzipSync(archive).toString('utf8'));
+  const noteSource = manifest.sources['pronunciation-note-selections'];
+  const noteBytes = read(noteSource.path);
+  assert.equal(sha(noteBytes), noteSource.sha256, 'Pinned pronunciation scope review changed');
+  const notePlan = JSON.parse(noteBytes.toString('utf8'));
+  assert.equal(notePlan.sourceSha256, source.sha256, 'Pronunciation scope review uses another dictionary release');
+  const wordingReviews = notePlan.unparsedPronunciationWordingReviews ?? [];
+  for (const review of wordingReviews) {
+    const entry = dictionary.byGlyph.get(review.glyph)?.find(value => value.raw === review.entry);
+    assert(entry && entry.senses[review.senseIndex] === review.sense, `${review.glyph}: stale wording disposition`);
+    assert(reviewPronunciationNotes('', [entry]).some(note => note.senseIndex === review.senseIndex && !note.alternatives.length), `${review.glyph}: wording disposition no longer applies`);
+  }
   const metadata = json('public/data/catalog.json');
   const rows = Object.fromEntries(['characters', 'radicals', 'components', 'strokes'].map(key => [key, json(`public/data/${key}.json`)[key]]));
   for (const example of sourceReview.examples) {
@@ -150,14 +174,17 @@ async function build() {
       const effectivePinyin = entry?.pinyin ?? hydrated[1];
       const isComponentOnlyBlank = kind === 'Components' && !row[1].trim() && !charByGlyph.has(row[0]);
       const isPureComponentForm = kind === 'Components' && !effectivePinyin.trim() && !isComponentOnlyBlank;
-      const isComponentDiffers = kind === 'Components' && charByGlyph.has(row[0]) && (row[1] !== charByGlyph.get(row[0])[1] || row[2] !== charByGlyph.get(row[0])[2]);
+      const isComponentDiffers = kind === 'Components' && charByGlyph.has(row[0]) &&
+        (row[1] !== charByGlyph.get(row[0])[1] || row[2] !== charByGlyph.get(row[0])[2]) &&
+        !store.matchingReadingRevision(row, metadata.readingRevisions, 'components');
       const isStroke = kind === 'Strokes';
       const comparison = (isComponentOnlyBlank || isPureComponentForm || isComponentDiffers || isStroke)
         ? { missing: [], appOnly: [] }
         : compareReadings(effectivePinyin, evidence);
       const pronunciationNotes = (isComponentOnlyBlank || isPureComponentForm || isComponentDiffers || isStroke)
         ? []
-        : reviewPronunciationNotes(effectivePinyin, evidence);
+        : reviewPronunciationNotes(effectivePinyin, evidence).map(note =>
+          applyWordingReview(row[0], evidence.find(value => value.id === note.entryId), note, wordingReviews));
       const split = entry ? cardReadingSplit(entry.hanzi, entry.pinyin, entry.meaning) : null;
       const groups = split ? store.groupReadingMeanings(split) : null;
       const recordedReadings = effectivePinyin.split('/').map(value => value.trim()).filter(Boolean);
@@ -221,10 +248,34 @@ async function build() {
       scope: 'Exact single-glyph headwords only. These source notices are candidates for sense-specific review, never automatic lexical additions.',
       recordsWithMissingExplicitNoteReadings: inventory.filter(item => item.visible && item.pronunciationNotes.some(note => note.missing.length)).map(item => item.id),
       recordsWithUnparsedPronunciationWording: inventory.filter(item => item.visible && item.pronunciationNotes.some(note => !note.alternatives.length)).map(item => item.id),
+      recordsWithUnreviewedPronunciationWording: inventory.filter(item => item.visible && item.pronunciationNotes.some(note => note.status === 'pronunciation-wording-requires-manual-review')).map(item => item.id),
+      wordingReviewSource: { ...noteSource, sourceId: 'pronunciation-note-selections' },
     },
     characterCandidatesByWrittenRank: priorityCharacters.map(item => item.id),
     inventory, dictionaryEntries: dictionary.entries.filter(item => matchedIds.has(item.id)),
-    unsupportedSingleGlyphSourceReadings: dictionary.unsupported,
+    unsupportedSingleGlyphSourceReadings: dictionary.unsupported.map(value => {
+      const glyphs = value.entry.split(' ').slice(0, 2);
+      const recordIds = inventory.filter(item => glyphs.includes(item.glyph)).map(item => item.id);
+      return { ...value, recordIds, disposition: recordIds.length ? 'catalogue-record-requires-manual-review' : 'outside-current-catalogue',
+        reason: recordIds.length ? 'Multi-syllable headword requires explicit review; never guess one syllable.' : 'Neither exact source headword exists in any catalogue section; no current record to augment.' };
+    }),
+  };
+  report.reviewCompletion = {
+    status: !candidates.length && !report.pronunciationNoteReview.recordsWithMissingExplicitNoteReadings.length &&
+      !report.pronunciationNoteReview.recordsWithUnreviewedPronunciationWording.length &&
+      !report.unsupportedSingleGlyphSourceReadings.some(value => value.recordIds.length) &&
+      !inventory.some(value => value.status === 'component-tuple-differs-from-character') &&
+      format.every(value => value.status === 'reviewed-split-displays') ? 'complete-for-pinned-source-comparison' : 'requires-review',
+    scope: 'All four catalogue sections inventoried. Exact lexical headwords and explicit Mandarin pronunciation notices in the pinned CC-CEDICT release are reconciled; supplemental dictionary findings retain individual evidence in the additions audit.',
+    unresolvedHeadwordCandidates: candidates.length,
+    unresolvedExplicitPronunciationNotices: report.pronunciationNoteReview.recordsWithMissingExplicitNoteReadings.length,
+    unresolvedWordingFlags: report.pronunciationNoteReview.recordsWithUnreviewedPronunciationWording.length,
+    unresolvedDifferingLexicalComponentTuples: inventory.filter(value => value.status === 'component-tuple-differs-from-character').length,
+    unsupportedSourceEntriesMatchingCatalogue: report.unsupportedSingleGlyphSourceReadings.filter(value => value.recordIds.length).length,
+    formatProblems: format.filter(value => value.status !== 'reviewed-split-displays').length,
+    unavailableExactHeadwordEvidence: Object.fromEntries(['Characters', 'Components'].map(kind => [kind,
+      inventory.filter(value => value.kind === kind && value.status === 'no-single-glyph-headword-in-source').length])),
+    limitation: 'Completion describes this reproducible source comparison and captured supplementary findings. Source absence does not establish that a glyph has no additional historical/regional readings or senses in other dictionaries.',
   };
   const dictionaryById = new Map(report.dictionaryEntries.map(entry => [entry.id, entry]));
   const meaning = item => item.missing.map(missing => `${missing.numbered}: ${missing.entryIds.flatMap(id => dictionaryById.get(id).senses).join('; ')}`).join(' / ').replaceAll('|', '\\|').replaceAll('\n', ' ');
@@ -236,7 +287,7 @@ async function build() {
     'The existing shared renderer pairs each reviewed pinyin with its own translation and independent speaker. Consecutive readings with the same reviewed meaning share one translation while keeping one speaker per reading. Grid/search text prefixes meanings with their matching pinyin. Source popups retain the imported definition and linked dictionary evidence. A plain single-reading record with several senses keeps its semicolon-separated translation.', '',
     ...Object.entries(summary).map(([kind, values]) => `- **${kind}**: ${values.rawRecords} raw records; ${values.visibleRecords} selectable records; ${values.exactHeadwordCoverage} have exact single-glyph headwords in the pinned source; ${values.readingDifferenceCandidates} have additional dictionary-headword reading candidates (${values.missingHeadwordReadingBindings} glyph/reading bindings).`), '',
     'The JSON records every reviewed display line and its exact-reading audio availability, plus all raw tuples and source matches. A missing dictionary match is unavailable evidence, never proof that the app is complete or incorrect.', '',
-    `${report.pronunciationNoteReview.recordsWithMissingExplicitNoteReadings.length} exact library records also have pronunciation notices requiring sense-specific review. These are inventoried separately under pronunciationNoteReview and each inventory record's pronunciationNotes; they are not added to the headword comparison or treated as approved readings. Unparsed pronunciation wording remains listed for review.`, '',
+    `${report.pronunciationNoteReview.recordsWithMissingExplicitNoteReadings.length} exact library records have missing explicit pronunciation-note readings; ${report.pronunciationNoteReview.recordsWithUnreviewedPronunciationWording.length} wording flags remain unreviewed. Exact notices and source-bound manual dispositions are retained under pronunciationNoteReview and each inventory record's pronunciationNotes.`, '',
     '## Existing augmentation and historical conventions', '',
     'Dictionary additions belong in the established `catalog.json` metadata: `readingMeanings` binds each pinyin to its gloss, original `combined` definition, attribution, source links and contextual `note`. A missing/corrected reading uses the existing exact-tuple `readingRevisions` overlay, including explicitly reviewed sibling-section tuples and exact-reading audio. The authored source decisions live in `importer/data/character-readings/review.json` and generate through `scripts/import-reading-meanings.py`.', '',
     'The existing historical section is already separate under `public/data/etymology/`: source-specific Howell/Shuowen entries, provenance, translations and exact record/family-form associations remain there. This audit records its current index coverage alongside each record. Historical-source text is not a substitute for a dictionary reading-to-meaning binding.', '',
@@ -254,10 +305,13 @@ async function build() {
     '| Character | Current app reading | Additional source readings and source glosses |', '| --- | --- | --- |',
     ...priorityCharacters.slice(0, 50).map(line), '',
     '## Source exceptions and manual review dispositions', '',
-    `- **Unparsed pronunciation wording (${report.pronunciationNoteReview.recordsWithUnparsedPronunciationWording.length} records)**: \`${report.pronunciationNoteReview.recordsWithUnparsedPronunciationWording.join('`, `')}\`. Manual review confirms none hide a missing Mandarin reading: 3 cite Taiwanese Hokkien Tai-lo romanization (\`洨\`, \`潘\`, \`蚵\`), 2 are self-referential headword notes whose cited reading is already present (\`俊\`, \`落\`), and 2 use the English noun "reading" in \`音\` ("phonetic value of a character").`,
-    `- **Unsupported multi-syllable contracted glyphs (${report.unsupportedSingleGlyphSourceReadings.length} CC-CEDICT entries)**: contracted unit characters such as \`兙 [shi2ke4]\` and \`瓩 [qian1wa3]\` are inventoried in the JSON and intentionally excluded from single-syllable guessing.`,
-    `- **Characters without single-glyph CC-CEDICT headwords (${summary.Characters.statuses['no-single-glyph-headword-in-source'] ?? 0} visible records)**: 0 multi-reading records; rare, archaic or variant forms outside this pinned source's single-glyph headwords.`,
-    `- **Components & Strokes scope**: 21 component-only rows carry no lexical reading; 39 pure component forms carry no lexical \`Characters\` reading; 2 component rows (\`了\` \`le\`, \`发\` \`fā\`) intentionally retain single-reading component tuples distinct from their multi-reading \`Characters\` rows; 38 \`Strokes\` carry stroke-terminology labels with 0 CC-CEDICT headwords.`, '',
+    `- **Pronunciation wording reviewed (${report.pronunciationNoteReview.recordsWithUnparsedPronunciationWording.length} records)**: ${report.pronunciationNoteReview.recordsWithUnreviewedPronunciationWording.length} unresolved. Exact source lines, sense indices and reasons are pinned in pronunciation-note-selections.json and attached to each inventory notice. Reviewed wording cites Taiwanese Tai-lo, already-recorded Mandarin readings, or the English noun reading; none authorizes another Mandarin pronunciation.`,
+    `- **Unsupported multi-syllable contracted glyphs (${report.unsupportedSingleGlyphSourceReadings.length} CC-CEDICT entries)**: ${report.reviewCompletion.unsupportedSourceEntriesMatchingCatalogue} match current catalogue records. Exact source lines, exact record matches and dispositions remain in JSON; no syllable is inferred.`,
+    `- **Unavailable single-glyph headword evidence**: ${report.reviewCompletion.unavailableExactHeadwordEvidence.Characters} Characters records and ${report.reviewCompletion.unavailableExactHeadwordEvidence.Components} lexical Components records have no exact headword in this pinned source. Their imported data is retained. This is a source-coverage limit, not a finding that other dictionaries contain no additional information.`,
+    `- **Components & Strokes scope**: ${summary.Components.statuses['component-only-no-lexical-reading'] ?? 0} component-only rows carry no lexical reading; ${summary.Components.statuses['component-only-excluded-from-characters'] ?? 0} pure component forms stay separate; ${summary.Components.statuses['component-tuple-differs-from-character'] ?? 0} differing lexical tuples remain unreviewed. The exact narrower lexical tuples for \u4e86 and \u53d1 are explicitly bound to their reviewed reading splits. All ${summary.Strokes.rawRecords} Strokes keep their recorded terminology.`, '',
+    '## Completion of this source comparison', '',
+    `Status: ${report.reviewCompletion.status}. ${report.reviewCompletion.scope}`, '',
+    report.reviewCompletion.limitation, '',
     '## Reproduction and evidence', '',
     '- Full inventory and exact source lines: [audit JSON](character-reading-coverage.json).',
     '- All candidate records in spreadsheet form: [review list CSV](character-reading-review-list.csv). Includes current meanings, additional source readings/senses, scope flags and exact evidence.',

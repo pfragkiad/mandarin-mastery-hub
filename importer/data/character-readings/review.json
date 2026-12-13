@@ -25,7 +25,7 @@
           "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=3550"
         }
       ],
-      "note": "Previously reviewed meanings and their original references are retained exactly. Added readings come from the pinned CC-CEDICT exact headwords; regional, historical and compound labels apply only to their own senses.",
+      "note": "Previously reviewed meanings and their original references are retained exactly. Added readings come from the pinned CC-CEDICT exact headwords; regional, historical and compound labels apply only to their own senses. The exact Components tuple originally has a shorter reading list but the same recorded lexical definition; its complete tuple is now separately bound to the existing sourced readings and meanings. Contextual family names are not changed.",
       "source": "CC-CEDICT (MDBG), preserved 24 November 2026 release, for added exact-headword readings; previously reviewed meanings retain their individual original dictionary references. CC-CEDICT adaptations under CC BY-SA 4.0.",
       "approvedBy": "project-owner-requested source augmentation; prior review retained",
       "readingEvidence": {
@@ -50,7 +50,15 @@
           "2 strokes · 亅 radical",
           "Simplified"
         ],
-        "recordedSections": {},
+        "recordedSections": {
+          "components": [
+            "了",
+            "le",
+            "to finish; particle of completed action",
+            "2 strokes · Component",
+            "Simplified"
+          ]
+        },
         "readingAudio": {
           "liǎo": "cmn-syl-liao3",
           "liào": "cmn-syl-liao4"
@@ -101,29 +109,64 @@
               ]
             }
           ]
+        },
+        "sectionReadingReview": {
+          "recordId": "Components:了",
+          "recordedRow": [
+            "了",
+            "le",
+            "to finish; particle of completed action",
+            "2 strokes · Component",
+            "Simplified"
+          ],
+          "reading": "le / liǎo / liào",
+          "basis": "Exact same glyph and combined lexical definition, existing source-reviewed reading/meaning split, and explicit original Components tuple; no family or shape inference."
         }
       },
       "supersedesReadingRevision": {
         "glyph": "了",
-        "previous": "le",
-        "reading": "le / liǎo",
-        "addedReading": "liǎo",
-        "source": "Unicode Unihan 17.0.0 kTGHZ2013 (《通用规范汉字字典》2013): 212.080 le; 223.010, 223.020 liǎo",
-        "sourceUrl": "https://www.unicode.org/charts/unihan.html",
-        "recording": "cmn-syl-liao3 (existing liǎo syllable recording, also bound to 瞭 liǎo)",
-        "date": "2026-11-09",
-        "approvedBy": "project owner",
-        "supportingSources": [
-          {
-            "name": "Taiwan MOE 《重編國語辭典修訂本》 — 了 (le particle; liǎo finish/understand)",
-            "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=3550"
-          },
-          {
-            "name": "Taiwan MOE 《重編國語辭典修訂本》 — 瞭 (liǎo understand/clear; liào observe from a distance)",
-            "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=3553"
-          }
-        ]
-      }
+        "previous": "le / liǎo",
+        "reading": "le / liǎo / liào",
+        "recordedRow": [
+          "了",
+          "le / liǎo",
+          "to finish; particle of completed action",
+          "2 strokes · 亅 radical",
+          "Simplified"
+        ],
+        "recordedSections": {},
+        "readingAudio": {
+          "liǎo": "cmn-syl-liao3",
+          "liào": "cmn-syl-liao4"
+        },
+        "source": "CC-CEDICT (MDBG), preserved 24 November 2026 release, for added exact-headword readings; previously reviewed meanings retain their individual original dictionary references. CC-CEDICT adaptations under CC BY-SA 4.0.",
+        "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E4%BA%86",
+        "date": "2026-12-13",
+        "approvedBy": "project-owner-requested dictionary-source augmentation"
+      },
+      "supersededReadingRevisionHistory": [
+        {
+          "glyph": "了",
+          "previous": "le",
+          "reading": "le / liǎo",
+          "addedReading": "liǎo",
+          "source": "Unicode Unihan 17.0.0 kTGHZ2013 (《通用规范汉字字典》2013): 212.080 le; 223.010, 223.020 liǎo",
+          "sourceUrl": "https://www.unicode.org/charts/unihan.html",
+          "recording": "cmn-syl-liao3 (existing liǎo syllable recording, also bound to 瞭 liǎo)",
+          "date": "2026-11-09",
+          "approvedBy": "project owner",
+          "supportingSources": [
+            {
+              "name": "Taiwan MOE 《重編國語辭典修訂本》 — 了 (le particle; liǎo finish/understand)",
+              "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=3550"
+            },
+            {
+              "name": "Taiwan MOE 《重編國語辭典修訂本》 — 瞭 (liǎo understand/clear; liào observe from a distance)",
+              "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=3553"
+            }
+          ]
+        }
+      ]
     },
     "万": {
       "readings": {
@@ -438,7 +481,125 @@
         "sourceUrl": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=53D1",
         "date": "2026-11-14",
         "approvedBy": "project owner"
-      }
+      },
+      "additionalInformation": {
+        "batch": "exact-component-reading-review",
+        "reviewMethod": "exact-component-tuple-and-preserved-reading-meaning-review",
+        "sourcesByReading": {
+          "fā": [
+            {
+              "sourceId": "cc-cedict",
+              "kind": "exact-headword-or-explicit-alternate",
+              "entries": [
+                "發 发 [fa1] /to send out/to show (one's feeling)/to issue/to develop/to make a bundle of money/classifier for gunshots (rounds)/"
+              ]
+            }
+          ],
+          "fà": [
+            {
+              "sourceId": "cc-cedict",
+              "kind": "exact-headword-or-explicit-alternate",
+              "entries": [
+                "髮 发 [fa4] /hair/Taiwan pr. [fa3]/"
+              ]
+            }
+          ],
+          "fǎ": [
+            {
+              "sourceId": "cc-cedict",
+              "kind": "exact-headword-or-explicit-alternate",
+              "entries": [
+                "髮 发 [fa4] /hair/Taiwan pr. [fa3]/"
+              ]
+            }
+          ]
+        },
+        "sectionReadingReview": {
+          "recordId": "Components:发",
+          "recordedRow": [
+            "发",
+            "fā",
+            "issue, dispatch, send out; hair",
+            "5 strokes · Component",
+            "Simplified"
+          ],
+          "reading": "fā / fà / fǎ",
+          "basis": "Exact same glyph and combined lexical definition, existing source-reviewed reading/meaning split, and explicit original Components tuple; no family or shape inference."
+        }
+      },
+      "readingEvidence": {
+        "fā": [
+          "cc-cedict"
+        ],
+        "fà": [
+          "cc-cedict"
+        ],
+        "fǎ": [
+          "cc-cedict"
+        ]
+      },
+      "readingRevision": {
+        "glyph": "发",
+        "previous": "fā / fà / fǎ",
+        "reading": "fā / fà / fǎ",
+        "recordedRow": [
+          "发",
+          "fā / fà / fǎ",
+          "issue, dispatch, send out; hair",
+          "5 strokes · 又 radical",
+          "Simplified"
+        ],
+        "recordedSections": {
+          "components": [
+            "发",
+            "fā",
+            "issue, dispatch, send out; hair",
+            "5 strokes · Component",
+            "Simplified"
+          ]
+        },
+        "readingAudio": {
+          "fā": "cmn-syl-fa1",
+          "fà": "cmn-syl-fa4",
+          "fǎ": "cmn-syl-fa3"
+        },
+        "source": "Exact Components record originally lists only fa1 while its combined meaning includes hair. Preserve the existing owner-reviewed fa1/fa4/fa3 split, also attested by CC-CEDICT, on the separately bound Components tuple.",
+        "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%8F%91",
+        "date": "2026-12-13",
+        "approvedBy": "project-owner-requested exact-record pronunciation coverage"
+      },
+      "references": [
+        {
+          "label": "CC-CEDICT exact headwords and Taiwan alternate reading",
+          "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%8F%91"
+        }
+      ],
+      "supersedesReadingRevision": {
+        "glyph": "发",
+        "previous": "fā",
+        "reading": "fā / fà / fǎ",
+        "addedReading": "fà / fǎ",
+        "source": "Unicode Unihan 17.0.0 kTGHZ2013 (《通用规范汉字字典》2013): 090.010 fā; 090.100 fà; fǎ: Unicode Unihan 17.0.0 kMandarin of 髮 (fà fǎ), the hair character 发 simplifies (kSimplifiedVariant U+53D1)",
+        "sourceUrl": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=53D1",
+        "recording": "cmn-syl-fa4 and cmn-syl-fa3 (existing fà and fǎ syllable recordings, also bound to 髮)",
+        "date": "2026-11-14",
+        "approvedBy": "project owner",
+        "supportingSources": [
+          {
+            "name": "Unicode Unihan 17.0.0 kXHC1983 (《现代汉语词典》): 0292.010 fā; 0297.040 fà",
+            "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=53D1"
+          },
+          {
+            "name": "Unicode Unihan 17.0.0 kHanyuPinlu: fā(4834) fà(80)",
+            "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=53D1"
+          },
+          {
+            "name": "Unicode Unihan 17.0.0 — 髮 kMandarin fà fǎ; kSimplifiedVariant U+53D1 发",
+            "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9AEE"
+          }
+        ]
+      },
+      "note": "The exact Components tuple originally has a shorter reading list but the same recorded lexical definition; its complete tuple is now separately bound to the existing sourced readings and meanings. Contextual family names are not changed."
     },
     "叚": {
       "readings": {
