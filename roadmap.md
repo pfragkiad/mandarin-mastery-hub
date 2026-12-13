@@ -1125,3 +1125,9 @@
 - [x] Replace the always-visible facts with an inline summary and Details chevron; omit topics only from the summary.
 - [x] Fold on Draw, retain complete sourced facts, and move the summary below the Hanzi before the reading/meaning when cramped or the translation takes two lines.
 - [x] Verify words, glyphs, expanded facts and Draw on wide and narrow cards; 24 focused tests pass, no browser errors or narrow overflow, and two-line translations move only the summary below the Hanzi.
+
+## Metadata summary polish
+- [x] Align inline Details typography and chevron with summary text.
+- [x] Include the recorded radical glyph and number in Character summaries, e.g. Radical 彳(#60).
+- [x] Verify summary disclosure on wide and narrow cards.
+- [x] Omit repeated radical summary labels on radicals and radical-identified components; include dictionary radicals for other components.

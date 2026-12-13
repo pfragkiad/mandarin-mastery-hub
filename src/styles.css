@@ -7202,7 +7202,8 @@ html:root .record-metadata-summary { display: flex; flex-wrap: wrap; align-items
 .record-metadata-summary > span { flex: none; max-width: 100%; overflow-wrap: anywhere; }
 .record-metadata-summary > span + span::before { content: '·'; margin-right: 10px; color: var(--muted-foreground); }
 .record-metadata-summary .catalog-hsk-value { color: var(--hsk-level); }
-html:root button.record-metadata-trigger { flex: none; height: auto; min-height: 24px; padding: 0 2px; gap: 4px; font-size: inherit; font-weight: 400; color: var(--foreground); white-space: nowrap; }
+/* This inline disclosure shares the summary's text metrics, not the global control size. */
+html:root .record-metadata-summary button.record-metadata-trigger[data-ui-button] { flex: none; height: auto; min-height: 24px; padding: 0 2px; gap: 4px; font-size: inherit !important; line-height: inherit; font-weight: 400; color: var(--foreground); white-space: nowrap; }
 html:root button.record-metadata-trigger > svg { width: 14px; height: 14px; transition: transform .15s; }
 .record-metadata-trigger > .is-open { transform: rotate(180deg); }
 html:root .catalog-detail-head > .record-metadata-summary { margin-right: 0; }

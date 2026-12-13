@@ -356,10 +356,13 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource, gues
   </> : undefined;
   const metadataSource = kind === 'Characters' ? rankSource ?? parseRankSource(preferences.rankSource) : 'written';
   const metadataRank = usageRank(heading, kind, preferences.includeTraditional, metadataSource);
+  // Reuse the full fact's exact identity/dictionary precedence, never a graphical guess.
+  // A form already identified as a radical has its heading pill; do not repeat it here.
+  const summaryRadicals = (kind === 'Characters' || kind === 'Components') && !ownRadicals.length && !kangxiNumber && noteRadical ? glyphRadicalLinks(noteRadical) : [];
   const metadataSummary = <>
     {kind !== 'Strokes' && usageOrder.loaded && <span>{RANK_SOURCES.find(source => source.id === metadataSource)?.label} {metadataRank === null ? '· Not in source' : `#${metadataRank.toLocaleString('en-US')}`}</span>}
     <span>{entry.strokes ?? (kind === 'Strokes' ? 1 : 'Not recorded')} {entry.strokes === 1 || kind === 'Strokes' ? 'stroke' : 'strokes'}</span>
-    {kangxiNumber && <span className="catalog-hsk-value">Radical #{kangxiNumber}</span>}
+    {summaryRadicals.map(radical => <span key={radical.id}>Radical {radical.glyph}(#{radical.number})</span>)}
   </>;
   const metadataDetails = <dl className="catalog-facts">{radicalFact && kind !== 'Radicals' && <div><dt className="catalog-rank-label">Radical{ownRadicals.length > 0 && <RadicalIdentityInfo glyph={entry.hanzi} fallbackRadical={ownRadicals[0]}/>}</dt><dd>{radicalFact}</dd></div>}<div><dt>Stroke count</dt><dd>{entry.strokes ?? (kind === 'Strokes' ? 1 : 'Not recorded')}</dd></div>{strokeNameFact}{/* Characters: one block lists all three recorded sources (rank + individual share each). */}{kind === 'Characters' && usageOrder.loaded && <div className="catalog-frequency-fact"><FrequencySourcesLabel/><dd><FrequencySources glyph={heading.hanzi} includeTraditional={preferences.includeTraditional} active={rankSource ?? parseRankSource(preferences.rankSource)}/></dd></div>}{(kind === 'Components' || kind === 'Radicals') && usageOrder.loaded && <div className="catalog-frequency-fact"><dt className="catalog-rank-label">Frequency rank<SourceInfo inline className="detail-footnote">{exposureFrequencyHint(kind)}</SourceInfo></dt><dd>{(() => { const rank = usageRank(heading, kind, preferences.includeTraditional); return <WrittenRankBar rank={rank} percent={percentage} topPercent={exposureTopPercent(kind, preferences.includeTraditional)} band={exposureFrequencyBand(kind, rank)} group={usageGroupFor(kind, rank)?.label}/>; })()}</dd></div>}{/* Components show no separate share percentage (owner); the rank bar's tooltip keeps it. */}{percentage !== null && kind === 'Radicals' && <div><dt>Radical assignment share</dt><dd>{formatUsagePercentage(percentage)}</dd></div>}</dl>;
   const body = <>
