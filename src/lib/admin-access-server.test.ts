@@ -1,4 +1,4 @@
-import { afterEach, describe, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { handleAdminAccess } from "./admin-access-server";
 import { handleFishTts } from "./fish-tts-server";
 
@@ -8,7 +8,16 @@ const origin = "https://app.example";
 const adminHeaders = { "X-Admin-Access-Code": code };
 
 describe("hosted protected Fish audio", () => {
-  afterEach(() => vi.restoreAllMocks());
+  // Blank the real secrets: handlers fall back to process.env, so a configured machine would
+  // otherwise pass the "unconfigured" case through to the real Fish service.
+  beforeEach(() => {
+    vi.stubEnv("ADMIN_ACCESS_CODE", "");
+    vi.stubEnv("FISH_AUDIO_API_KEY", "");
+  });
+  afterEach(() => {
+    vi.restoreAllMocks();
+    vi.unstubAllEnvs();
+  });
 
   it("authenticates admin access independently of Fish configuration", async () => {
     const request = new Request(`${origin}/api/admin-access`, { headers: adminHeaders });
