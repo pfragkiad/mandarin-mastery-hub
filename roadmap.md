@@ -1190,3 +1190,7 @@
 ## Full-row multi-entry small cards
 - [x] Make multi-entry small grid cards span the whole row while ordinary cards retain their existing columns and height.
 - [x] Verified 差 in the scrolling nine-card list at 1360/390px: full usable row width, short neighbouring cards, unchanged exact-record navigation and no page overflow; 36 existing small-card tests pass.
+
+## Restore normal multi-entry typography
+- [x] Restore original pinyin and translation sizes for spanning small cards and multi-entry detail headings without changing other card sizes.
+- [x] Verified wide detail translation/pinyin 21/15px, narrow detail 16/16px, and spanning small-card 16/15px at both widths; 25 shared heading/fit tests pass and preview build is clean.

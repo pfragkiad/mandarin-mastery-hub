@@ -7232,12 +7232,20 @@ html:root .record-metadata-drawer .catalog-facts { margin-top: 10px; }
 .reading-original-meaning { grid-column: 1 / -1; color: var(--muted-foreground); font-size: var(--small-card-meaning-size); font-weight: var(--small-card-meaning-weight); }
 .reading-meanings.is-card-readings { display: grid; grid-template-columns: max-content minmax(0, 1fr); column-gap: var(--pronunciation-group-gap); row-gap: 6px; align-items: baseline; }
 .reading-meanings.is-card-readings .reading-meaning-label { font-size: inherit; }
-/* Multiple entries use the shared smaller text scale on both library and detail cards.
+/* Non-spanning multiple-entry cards retain their smaller text scale.
    Labels stay beside their own translation; a long translation wraps only in its column. */
-html:root .reading-meanings.is-multiple-readings,
-html:root .detail-sheet .catalog-detail-head h2.reading-meanings.is-multiple-readings { font-size: calc(var(--small-card-meaning-size) * .9); line-height: var(--small-card-meaning-line); }
+html:root .reading-meanings.is-multiple-readings { font-size: calc(var(--small-card-meaning-size) * .9); line-height: var(--small-card-meaning-line); }
 html:root .reading-meanings.is-multiple-readings :is(.reading-meaning-label, .reading-meaning-reading, .pinyin, .reading-original-meaning),
 html:root .detail-sheet .catalog-detail-head .reading-meanings.is-multiple-readings :is(.pinyin, .reading-original-meaning) { font-size: inherit; line-height: inherit; }
+/* Full-row small cards and detail heroes have room for their original shared type roles. */
+html:root .glyph-usage-parents > :is(.glyph-usage-example, .glyph-parent-card) .reading-meanings.is-multiple-readings { font-size: var(--small-card-meaning-size); }
+html:root .glyph-usage-parents > :is(.glyph-usage-example, .glyph-parent-card) .reading-meanings.is-multiple-readings .reading-meaning-label { font-size: var(--small-card-pinyin-size); }
+html:root .catalog-detail-head h2.reading-meanings.is-multiple-readings { font-size: var(--detail-head-meaning-size); line-height: var(--detail-head-meaning-line); }
+html:root .catalog-detail-head h2.reading-meanings.is-multiple-readings .reading-meaning-label { font-size: var(--small-card-pinyin-size); }
+@container (max-width: 560px) {
+  html:root .detail-sheet .catalog-detail-head h2.reading-meanings.is-multiple-readings,
+  html:root .detail-sheet .catalog-detail-head h2.reading-meanings.is-multiple-readings .reading-meaning-label { font-size: var(--small-card-meaning-size); }
+}
 html:root .reading-meanings.is-multiple-readings .reading-meaning > span:last-child { min-width: 0; white-space: normal; overflow-wrap: anywhere; }
 html:root .word-card .word-open .catalog-entry-meaning.has-reading-rows { display: block; -webkit-line-clamp: unset; line-clamp: unset; overflow: visible; }
 html:root .word-card:has(.has-reading-rows) .word-open { height: auto; }
