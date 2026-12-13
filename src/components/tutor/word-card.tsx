@@ -189,17 +189,16 @@ export function WordDetailContent({ word, onNavigate, rankSource, guest }: { wor
   // words as a whole, so 八 reaches its Character/Component/Radical cards in one tap.
   const headwordHints = true;
   const usageNote = learnerNote(word.entry?.studyMetadata?.posNote);
-  // One hints provider for the whole card: the heading and "In a phrase" share one popup.
-  return <SentenceHints backLabel={word.hanzi}>
-    {/* Owner-created file metadata stays internal; only genuine public sources and audio credits belong in this hint. */}
-    {/* Top of the card: this record's own heading, facts, tab row and Usage tab — or, when
-        viewed as another entry of the same character, that entry's (GuestTop). One fixed slot,
-        so the tabs rendered after it are never remounted by a switch. */}
-    {hosted ? <GuestTop view={hosted} fallback={<DetailCardPlaceholder/>} faces={{ cardKey: `word-${word.id}`, decomposition: true, etymology: cardEtymology.available, recallRevealed, onUsageEmpty: setHostedUsageEmpty }}/> : <>
-    <RecordDetailTitle hideCopy={recall} stateControl={<DetailBookmark hanzi={word.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(word.id)}/>} hanzi={word.hanzi} {...(recall ? { glyphContent: recallComplete ? <HeadwordGlyphs word={word} pairing={pairing}/> : <RecallRevealTarget multiCharacter={multiCharacter} onReveal={() => requestRecallReveal(guest?.cardKey ?? `word-${word.id}`)}><RecallHeadword text={studied.hanzi} revealed={recallRevealed}/></RecallRevealTarget> } : headwordHints ? { glyphContent: <HeadwordGlyphs word={word} pairing={pairing}/> } : {})} {...(idiomTraditional ? { formSwitch: <IdiomForms simplified={word.hanzi} traditional={idiomTraditional} selected={studyTraditional ? 'traditional' : 'simplified'} hideGlyph={recall}/> } : {})} {...(pairing.paired ? { pinyinContent: <><span className="pinyin">{pairing.pinyinText}</span><span className="catalog-detail-audio-group">{speaker}{vocabularyKind(word) === 'word' && <TonePairLink word={word} variant="header"/>}</span></> } : {})} {...((!idiom && !word.entry) || word.variantNote ? { source: <>{!idiom && !word.entry ? <>Added this session<br/></> : null}{word.variantNote && <>Recorded meaning: {word.variantNote.note}<br/>{word.variantNote.source}</>}</> } : {})} pill={!idiom && hasPills ? <WordIdentityPills word={word} traditional={false} hsk={false}/> : undefined} category={<RecordKindSwitch glyph={word.hanzi} label={kindLabel} current={{ word: word.id }}/>} compactHero={idiom ? 'idiom' : vocabularyKind(word) === 'phrase' ? 'phrase' : false} glyphClassName="vocabulary-hanzi" pinyin={word.pinyin} meaning={word.meaning} {...(usageNote ? { meaningNote: usageNote } : {})} script={word.script} audio={speaker} chartLink={vocabularyKind(word) === 'word' ? (Array.from(word.hanzi).length === 1 ? <SoundChartLink reading={word.pinyin} from={word.hanzi} variant="header"/> : <TonePairLink word={word} variant="header"/>) : undefined}/>
-    {audioError && <p role="status" className="library-note">{audioError}{canTts && <> <Button variant="link" size="sm" className="h-auto p-0" onClick={() => listen(true)}>Use Browser TTS</Button></>}</p>}
-    {/* HSK level/index is plain metadata immediately before Part of speech; only its value is red. */}
-    {(showType || topics.length > 0 || hskPill || word.level || idiom || showWordFrequency) && <dl className="catalog-facts">
+  const metadataRank = showWordFrequency ? wordRank(word, activeWordSource) : null;
+  const metadataSource = WORD_RANK_SOURCES.find(source => source.id === activeWordSource)?.label;
+  const metadataSummary = <>
+    {showWordFrequency && <span>{metadataSource} {metadataRank === null ? '· Not in source' : `#${metadataRank.toLocaleString('en-US')}`}</span>}
+    {idiom && <span>Frequency #{idiom.rank.toLocaleString('en-US')}</span>}
+    {hskPill && <span className="catalog-hsk-value">HSK: {hskPill.label.replace(/^(?:HSK|ID)\s*/, '')}</span>}
+    {!hskPill && !idiom && word.level && <span className={missingMetadataClass(word.level)}>{word.level}</span>}
+    {showType && <span className={missingMetadataClass(word.type)}>{word.type}</span>}
+  </>;
+  const metadataDetails = (showType || topics.length > 0 || hskPill || word.level || idiom || showWordFrequency) && <dl className="catalog-facts">
       {idiom && <div><dt className="catalog-rank-label">Frequency rank<SourceInfo inline className="detail-footnote">Corpus frequency rank · THUOCL chengyu frequency list · Percentage is the cumulative share of idiom occurrences up to this rank.</SourceInfo></dt><dd><UsageLabel rank={idiom.rank} scale="idiom" groupLabel={idiomBand} title={`How often ${word.hanzi} appears in the THUOCL chengyu corpus.`}/></dd></div>}
       {idiom?.cumPct != null && <div><dt>Corpus frequency</dt><dd>{formatUsagePercentage(idiom.cumPct)}</dd></div>}
       {showWordFrequency && <div className="catalog-frequency-fact"><WordFrequencySourcesLabel/><dd><WordFrequencySources word={word} active={activeWordSource}/></dd></div>}
@@ -207,7 +206,17 @@ export function WordDetailContent({ word, onNavigate, rankSource, guest }: { wor
       {hskPill && <div><dt>HSK</dt><dd className="catalog-record-value catalog-hsk-value" title={hskPill.title}>{hskPill.label.replace(/^(?:HSK|ID)\s*/, '')}</dd></div>}
       {showType && <div><dt>Part of speech</dt><dd className={`catalog-record-value ${missingMetadataClass(word.type)}`}>{word.type}</dd></div>}
       {topics.length > 0 && <div><dt>{topics.length > 1 ? 'Topics' : 'Topic'}</dt><dd className="catalog-record-value">{topics.map((topic, index) => <span key={topic} className={missingMetadataClass(topic)}>{index > 0 ? ' · ' : ''}{topic}</span>)}</dd></div>}
-    </dl>}
+    </dl>;
+  // One hints provider for the whole card: the heading and "In a phrase" share one popup.
+  return <SentenceHints backLabel={word.hanzi}>
+    {/* Owner-created file metadata stays internal; only genuine public sources and audio credits belong in this hint. */}
+    {/* Top of the card: this record's own heading, facts, tab row and Usage tab — or, when
+        viewed as another entry of the same character, that entry's (GuestTop). One fixed slot,
+        so the tabs rendered after it are never remounted by a switch. */}
+    {hosted ? <GuestTop view={hosted} fallback={<DetailCardPlaceholder/>} faces={{ cardKey: `word-${word.id}`, decomposition: true, etymology: cardEtymology.available, recallRevealed, onUsageEmpty: setHostedUsageEmpty }}/> : <>
+    <RecordDetailTitle metadataSummary={metadataSummary} metadataDetails={metadataDetails} metadataCollapsed={practising} hideCopy={recall} stateControl={<DetailBookmark hanzi={word.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(word.id)}/>} hanzi={word.hanzi} {...(recall ? { glyphContent: recallComplete ? <HeadwordGlyphs word={word} pairing={pairing}/> : <RecallRevealTarget multiCharacter={multiCharacter} onReveal={() => requestRecallReveal(guest?.cardKey ?? `word-${word.id}`)}><RecallHeadword text={studied.hanzi} revealed={recallRevealed}/></RecallRevealTarget> } : headwordHints ? { glyphContent: <HeadwordGlyphs word={word} pairing={pairing}/> } : {})} {...(idiomTraditional ? { formSwitch: <IdiomForms simplified={word.hanzi} traditional={idiomTraditional} selected={studyTraditional ? 'traditional' : 'simplified'} hideGlyph={recall}/> } : {})} {...(pairing.paired ? { pinyinContent: <><span className="pinyin">{pairing.pinyinText}</span><span className="catalog-detail-audio-group">{speaker}{vocabularyKind(word) === 'word' && <TonePairLink word={word} variant="header"/>}</span></> } : {})} {...((!idiom && !word.entry) || word.variantNote ? { source: <>{!idiom && !word.entry ? <>Added this session<br/></> : null}{word.variantNote && <>Recorded meaning: {word.variantNote.note}<br/>{word.variantNote.source}</>}</> } : {})} pill={!idiom && hasPills ? <WordIdentityPills word={word} traditional={false} hsk={false}/> : undefined} category={<RecordKindSwitch glyph={word.hanzi} label={kindLabel} current={{ word: word.id }}/>} compactHero={idiom ? 'idiom' : vocabularyKind(word) === 'phrase' ? 'phrase' : false} glyphClassName="vocabulary-hanzi" pinyin={word.pinyin} meaning={word.meaning} {...(usageNote ? { meaningNote: usageNote } : {})} script={word.script} audio={speaker} chartLink={vocabularyKind(word) === 'word' ? (Array.from(word.hanzi).length === 1 ? <SoundChartLink reading={word.pinyin} from={word.hanzi} variant="header"/> : <TonePairLink word={word} variant="header"/>) : undefined}/>
+    {audioError && <p role="status" className="library-note">{audioError}{canTts && <> <Button variant="link" size="sm" className="h-auto p-0" onClick={() => listen(true)}>Use Browser TTS</Button></>}</p>}
+    {/* HSK level/index is plain metadata immediately before Part of speech; only its value is red. */}
     {/* Usage | Practice: the same card, heading and facts; switching replaces the history entry. */}
     <CardViewTabs view={view} onChange={card.setView} usageEmpty={usageEmpty} decomposition etymology={cardEtymology.available}/>
     {/* Usage face only (Practice shows the writing card instead), framed like the Practice

@@ -1120,3 +1120,8 @@
 - [x] Confirm before revealing from the blurred heading or hidden question-mark picture.
 - [x] Reveal only the selected character of a multi-character record; preserve other characters and Reset behavior.
 - [x] All 14 focused tests pass; verified 很 and 请问 at 1270px/390px, Cancel, selected-character-only hero reveal, question-mark reveal, character switching and Reset/Reset all, without runtime errors.
+
+## Inline metadata drawer (Mockup C)
+- [x] Replace the always-visible facts with an inline summary and Details chevron; omit topics only from the summary.
+- [x] Fold on Draw, retain complete sourced facts, and move the summary below the Hanzi before the reading/meaning when cramped or the translation takes two lines.
+- [x] Verify words, glyphs, expanded facts and Draw on wide and narrow cards; 24 focused tests pass, no browser errors or narrow overflow, and two-line translations move only the summary below the Hanzi.

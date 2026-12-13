@@ -7195,3 +7195,16 @@ html:root .stroke-side .stroke-guide-strip .stroke-chip .stroke-shape { width: 6
 /* Strokes panel pin: the pushpin is drawn slanted like a classic thumbtack (filled while the
    panel is fixed in its column, outline while it floats). */
 .stroke-pin-icon { transform: rotate(45deg); }
+
+/* Inline hero facts: summary yields before the reading/meaning; its trigger stays in the
+   same wrapping text flow, never a separate right-hand control or another framed card. */
+html:root .record-metadata-summary { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 10px; min-width: 0; max-width: 100%; margin-top: 8px; color: var(--muted-foreground); font-size: var(--small-card-meta-size, 13px); line-height: 1.6; }
+.record-metadata-summary > span { flex: none; max-width: 100%; overflow-wrap: anywhere; }
+.record-metadata-summary > span + span::before { content: '·'; margin-right: 10px; color: var(--muted-foreground); }
+.record-metadata-summary .catalog-hsk-value { color: var(--hsk-level); }
+html:root button.record-metadata-trigger { flex: none; height: auto; min-height: 24px; padding: 0 2px; gap: 4px; font-size: inherit; font-weight: 400; color: var(--foreground); white-space: nowrap; }
+html:root button.record-metadata-trigger > svg { width: 14px; height: 14px; transition: transform .15s; }
+.record-metadata-trigger > .is-open { transform: rotate(180deg); }
+html:root .catalog-detail-head > .record-metadata-summary { margin-right: 0; }
+html:root .record-metadata-drawer .catalog-facts { margin-top: 10px; }
+@media (prefers-reduced-motion: reduce) { .record-metadata-trigger > svg { transition: none; } }
