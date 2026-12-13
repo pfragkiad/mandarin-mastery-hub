@@ -1211,3 +1211,6 @@
 
 ## Identical Unihan definition
 - [x] Show only the grey Unihan label when the original exactly matches the first translation; retain distinct original definitions unchanged. Verified 嗟 and 差 at 1551/390px; 31 tests pass and preview build OK.
+
+## Larger multi-entry cards 2×2
+- [x] Span cards with more than two entries across two columns and two rows, retaining normal two-entry cards and narrow one-column flow. Verified 差 in a four-column grid with two rows of neighbours beside it and 390px single-column fallback; 20 shared grid/layout tests pass, preview build OK.

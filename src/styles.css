@@ -7016,10 +7016,11 @@ html:root .record-kind-menu .record-kind-option-check > svg { flex: none; width:
    so the grid itself carries is-single when it holds one card. */
 :is(.detail-sheet, .detail-examples) .expandable-character-grid.is-single > :is(.glyph-usage-example, .glyph-parent-card),
 .detail-sheet .sentence-section > :is(.glyph-usage-example, .glyph-parent-card):only-of-type { justify-self: start; width: fit-content; max-width: 100%; }
-/* Three or more displayed entries use at most two existing tracks; two-entry cards
+/* Three or more displayed entries use a 2×2 area when two tracks fit; two-entry cards
    keep one normal column. The shared grid publishes its resolved track limit. */
 html:root .glyph-usage-parents > :is(.glyph-usage-example, .glyph-parent-card):has(.is-multiple-readings > .reading-meaning:nth-child(3)) {
   grid-column: span var(--multi-reading-span, 1);
+  grid-row: span var(--multi-reading-span, 1);
   justify-self: stretch;
   width: 100%;
   min-width: 0;
