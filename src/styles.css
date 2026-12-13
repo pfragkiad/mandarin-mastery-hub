@@ -7016,10 +7016,10 @@ html:root .record-kind-menu .record-kind-option-check > svg { flex: none; width:
    so the grid itself carries is-single when it holds one card. */
 :is(.detail-sheet, .detail-examples) .expandable-character-grid.is-single > :is(.glyph-usage-example, .glyph-parent-card),
 .detail-sheet .sentence-section > :is(.glyph-usage-example, .glyph-parent-card):only-of-type { justify-self: start; width: fit-content; max-width: 100%; }
-/* Multi-entry small cards own a complete visual row, so their extra reading lines
-   never stretch neighbouring simple cards. This also overrides lone-card fitting. */
-html:root .glyph-usage-parents > :is(.glyph-usage-example, .glyph-parent-card):has(.is-multiple-readings) {
-  grid-column: 1 / -1;
+/* Three or more displayed entries use at most two existing tracks; two-entry cards
+   keep one normal column. The shared grid publishes its resolved track limit. */
+html:root .glyph-usage-parents > :is(.glyph-usage-example, .glyph-parent-card):has(.is-multiple-readings > .reading-meaning:nth-child(3)) {
+  grid-column: span var(--multi-reading-span, 1);
   justify-self: stretch;
   width: 100%;
   min-width: 0;
@@ -7249,11 +7249,55 @@ html:root .catalog-detail-head h2.reading-meanings.is-multiple-readings .reading
 html:root .reading-meanings.is-multiple-readings .reading-meaning > span:last-child { min-width: 0; white-space: normal; overflow-wrap: anywhere; }
 html:root .word-card .word-open .catalog-entry-meaning.has-reading-rows { display: block; -webkit-line-clamp: unset; line-clamp: unset; overflow: visible; }
 html:root .word-card:has(.has-reading-rows) .word-open { height: auto; }
-/* Multi-entry blocks always follow the Hanzi, regardless of spare width or view mode.
-   These rules are independent of measured single-entry side/stacked layouts. */
-html:root .word-card .word-open:has(.is-multiple-readings) .tile-hanzi-row { grid-column: 1 / -1; grid-row: 1; }
-html:root .word-card .word-open:has(.is-multiple-readings) .catalog-entry-meaning { grid-column: 1 / -1; grid-row: 2; margin-top: var(--grid-card-inner-gap); }
-html:root .catalog-detail-glyph-row:has(.is-multiple-readings) > .catalog-detail-info { flex-basis: 100%; width: 100%; }
-html:root .detail-example-reference:has(.is-multiple-readings) > .glyph-usage-facts { flex-basis: 100%; width: 100%; }
-html:root .lesson-hint-word:has(.is-multiple-readings) .lesson-hint-word-row { grid-template-columns: minmax(0, 1fr); }
-html:root .lesson-hint-word:has(.is-multiple-readings) .lesson-hint-word-facts { display: block; width: 100%; }
+/* One shared multi-entry grid: the first exact reading stays beside Hanzi;
+   later entries use the full width below. Flatten only layout wrappers, preserving
+   the shared reading/audio renderer and single-entry fit policy. */
+html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-reference:not(.lesson-hint-word), .lesson-hint-word-row):has(.is-multiple-readings) {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-items: start;
+  gap: var(--grid-card-inner-gap) var(--pronunciation-group-gap);
+}
+html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-reference, .lesson-hint-word-row):has(.is-multiple-readings) :is(.word-character, .catalog-entry-meaning, .catalog-detail-info, .glyph-usage-facts, .lesson-hint-word-facts, .reading-meanings) {
+  display: contents;
+}
+html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-reference, .lesson-hint-word-row):has(.is-multiple-readings) .reading-meaning {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0 var(--pronunciation-group-gap);
+  min-width: 0;
+}
+html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-reference, .lesson-hint-word-row):has(.is-multiple-readings) .reading-meaning:first-child {
+  grid-column: 2;
+  grid-row: 1;
+}
+html:root .word-card .word-open:has(.is-multiple-readings) .tile-hanzi-row,
+html:root .detail-example-reference:not(.lesson-hint-word):has(.is-multiple-readings) > :first-child,
+html:root .lesson-hint-word-row:has(.is-multiple-readings) > .lesson-hint-word-hanzi {
+  grid-column: 1;
+  grid-row: 1;
+}
+/* Detail identity/bookmark controls keep their own top-right line; only the first
+   entry sits below that line beside the hero. Later entries reserve no corner. */
+html:root .catalog-detail-glyph-row:has(.is-multiple-readings) > strong {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+}
+html:root .catalog-detail-glyph-row:has(.is-multiple-readings) :is(.catalog-detail-top-row, .catalog-detail-state) {
+  grid-column: 2;
+  grid-row: 1;
+}
+html:root .catalog-detail-glyph-row:has(.is-multiple-readings) > .catalog-detail-state { justify-self: end; }
+html:root .catalog-detail-glyph-row.catalog-detail-glyph-row:has(.is-multiple-readings) .reading-meaning:first-child { grid-row: 2; }
+html:root .catalog-detail-glyph-row:has(.is-multiple-readings) :is(.record-metadata-summary, .catalog-detail-pills.is-below) { grid-column: 1 / -1; }
+
+/* Within the first entry's side column, keep audio beside pinyin and let the
+   translation take its own line when the column cannot hold both readably. */
+html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-reference, .lesson-hint-word-row):has(.is-multiple-readings) .reading-meaning:first-child {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+}
+html:root :is(.word-card .word-open, .catalog-detail-glyph-row, .detail-example-reference, .lesson-hint-word-row):has(.is-multiple-readings) .reading-meaning:first-child > span:last-child { flex: 1 1 140px; }

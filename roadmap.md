@@ -1198,3 +1198,7 @@
 ## Detail reading size and bordered audio alignment
 - [x] Match multi-entry detail pinyin to the translation size and restore the shared bordered audio capsules, right-aligned within the reading column.
 - [x] Verified Characters/Components: pinyin and translation 21px wide / 16px narrow, four bordered capsules with matching right edges and preserved 8px gaps; 31 tests pass and preview build is clean.
+
+## Multi-entry card layout refinement
+- [x] Keep two-entry small cards in one normal grid column; three or more displayed entries span at most two existing columns, not the whole row.
+- [x] Keep the first reading/audio/translation entry beside Hanzi across multi-entry cards and details; remaining entries follow below. Verified 差 details at 1718/390px and 嗟/差 small cards in a six-column grid; two-entry cards use one column, four-entry cards use two, and 嗟 opens its exact Characters record. All 48 shared grid/heading/reading tests pass.
