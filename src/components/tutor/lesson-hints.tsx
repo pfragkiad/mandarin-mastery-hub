@@ -13,6 +13,10 @@ import { useWorkspace } from './workspace';
 import { GlyphReadingSpeaker, MultiReadingSpeakers, isMultiReading } from './reading-speakers';
 import { ExamplePronunciation } from './example-pronunciation';
 import { MeaningText } from './meaning-text';
+import { ReadingMeanings } from './reading-meanings';
+import { cardReadingSplit } from '@/lib/glyph-presentation';
+import { catalog } from '@/lib/catalog-store';
+import { libraryEntries } from '@/lib/character-library';
 import { UsageLabel } from './usage-label';
 import { kindRankSource, parseRankSource } from '@/lib/usage-frequency';
 import { DetailExampleReference } from './detail-example-reference';
@@ -356,6 +360,10 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
         </DetailExampleReference>;
       })}
       {allHints.map(row => {
+        // Hint meanings may already be display-joined. Validate the split against the exact
+        // library record instead, never against that derived string or a family substitute.
+        const record = libraryEntries(row.kind).find(entry => entry.id === row.id && entry.hanzi === row.glyph);
+        const readingSplit = !row.componentName && record ? cardReadingSplit(row.glyph, row.pinyin, record.meaning) : null;
         // Each kind row always carries its own recorded reading and translation, including
         // exact repetitions of the word row. A pure component's recorded name replaces pinyin.
         const inlineReading = row.pinyin
@@ -380,8 +388,8 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
           <span className="lesson-hint-word-row">
             {glyphEl}
             <span className="lesson-hint-word-facts">
-              <span className="lesson-hint-word-pronunciation">{inlineReading}</span>
-              {row.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={row.meaning}/></span>}
+              {readingSplit ? <ReadingMeanings compact originalMeaning={catalog.readingMeanings[row.glyph]?.combined} items={readingSplit} speaker={reading => <GlyphReadingSpeaker spoken={row.spoken} reading={reading} variant="example"/>}/> : <><span className="lesson-hint-word-pronunciation">{inlineReading}</span>
+              {row.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={row.meaning}/></span>}</>}
             </span>
           </span>
         </DetailExampleReference>;

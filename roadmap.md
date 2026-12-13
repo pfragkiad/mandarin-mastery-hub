@@ -1159,3 +1159,14 @@
 - [x] Reuse per-reading pinyin/audio/translation rows in glyph library cards and verify 差 on wide/narrow screens.
 - [x] Format the original as (Unihan: …) and put it before all reading-specific entries.
 - [x] Show the Unihan label only with multiple entries; lone definitions remain unlabelled.
+
+## View menu and multi-reading alignment
+- [x] Shorten View menu translations to their first sense; eight focused tests and wide/narrow browser checks pass.
+- [x] Correct multi-entry cards so each pinyin/audio shares its translation row.
+- [x] Remove slash separators between line-broken reading entries.
+- [x] Reduce text size only for multiple-entry reading rows.
+- [x] Apply the smaller multi-entry pinyin/translation size to detail headings too.
+- [x] Verify small hint cards use one pinyin/audio/translation row per entry.
+- [x] Always position multi-entry rows below the Hanzi in all card views.
+- Verification: 差 library/detail and Character/Component hint rows pass at 1280/390px; shared text measures 14.4px, 37 focused tests pass and preview build is clean. The separate existing lesson-hints test still expects 车 chē instead of its current chē / jū reading; no data was changed.
+- [x] Verify below-Hanzi detail content has full width without View/bookmark reservation: measured 910/910px wide and 332/332px narrow, with zero reserved margin; 23 final control/heading tests pass.

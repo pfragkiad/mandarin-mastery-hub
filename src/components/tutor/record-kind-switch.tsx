@@ -41,6 +41,13 @@ type Option = { key: string; label: string; note: string; reading: string; curre
 const KIND_LABEL: Record<string, string> = { Characters: 'Character', Components: 'Component', Radicals: 'Radical', word: 'Word', idiom: 'Idiom', phrase: 'Phrase' };
 const AS_SEPARATOR = '~';
 
+/** Menu-only abbreviation: retain the first recorded sense, not the full definition.
+ * The shared menu CSS adds another ellipsis if that sense exceeds the available width. */
+export function kindOptionMeaning(meaning: string): string {
+  const [first = '', ...remaining] = meaning.split(/;|\s·\s/);
+  return `${first.trim()}${remaining.some(sense => sense.trim()) ? '…' : ''}`;
+}
+
 /** What the host card hands its guest: which of the host's tabs exist, the Recall progress the
  *  heading must respect, the host's card key, and where to report an empty Usage tab. */
 export type GuestFaces = { cardKey: string; decomposition: boolean; etymology: boolean; recallRevealed: string; onUsageEmpty: (empty: boolean) => void };
@@ -142,7 +149,7 @@ export function RecordKindSwitch({ glyph, label, current, hideWhenAlone = false 
         <span className="record-kind-option-label">{option.label}</span>
         {/* Kind names only (owner). Reading and meaning appear solely to tell apart entries
             that share a kind name, such as a form recorded as several words (会). */}
-        {repeated.has(option.label) && <span className="record-kind-option-note">{option.reading && <span className="pinyin">{option.reading}</span>}<span className="record-kind-option-meaning"><MeaningText text={option.note}/></span></span>}
+        {repeated.has(option.label) && <span className="record-kind-option-note">{option.reading && <span className="pinyin">{option.reading}</span>}<span className="record-kind-option-meaning"><MeaningText text={kindOptionMeaning(option.note)}/></span></span>}
         {/* Same place and size as the shared Select's indicator: after the name, at the right edge. */}
         <span className="record-kind-option-check" aria-hidden="true">{option.current && <Check/>}</span>
       </DropdownMenuItem>)}

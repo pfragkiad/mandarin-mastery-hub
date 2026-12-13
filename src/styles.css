@@ -7089,6 +7089,8 @@ html .catalog-detail-forms .idiom-forms .radical-form-choice strong { font-size:
 /* Reserved corner column spans reading + translation/identity pills only. The lower
    metadata summary may flow beneath the view selector and bookmark at full width. */
 .catalog-detail-info:has(> .catalog-detail-top-row > .catalog-detail-state) > :not(.catalog-detail-top-row, .record-metadata-summary) { margin-right: var(--detail-state-column, 0px); max-width: calc(100% - var(--detail-state-column, 0px)); }
+/* Once the content is below the Hanzi, the corner is on the preceding row: reserve nothing. */
+.catalog-detail-glyph-row.has-state-corner > .catalog-detail-info > :not(.catalog-detail-top-row) { margin-right: 0; max-width: 100%; }
 html:root .catalog-detail-top-row > .catalog-detail-pinyin-row { min-height: 36px; }
 
 /* A heading with both a tag and the decorative hanzi mark keeps them side by side on wide screens. */
@@ -7222,5 +7224,20 @@ html:root .record-metadata-drawer .catalog-facts { margin-top: 10px; }
 .reading-original-meaning { grid-column: 1 / -1; color: var(--muted-foreground); font-size: var(--small-card-meaning-size); font-weight: var(--small-card-meaning-weight); }
 .reading-meanings.is-card-readings { display: grid; grid-template-columns: max-content minmax(0, 1fr); column-gap: var(--pronunciation-group-gap); row-gap: 6px; align-items: baseline; }
 .reading-meanings.is-card-readings .reading-meaning-label { font-size: inherit; }
+/* Multiple entries use the shared smaller text scale on both library and detail cards.
+   Labels stay beside their own translation; a long translation wraps only in its column. */
+html:root .reading-meanings.is-multiple-readings,
+html:root .detail-sheet .catalog-detail-head h2.reading-meanings.is-multiple-readings { font-size: calc(var(--small-card-meaning-size) * .9); line-height: var(--small-card-meaning-line); }
+html:root .reading-meanings.is-multiple-readings :is(.reading-meaning-label, .reading-meaning-reading, .pinyin, .reading-original-meaning),
+html:root .detail-sheet .catalog-detail-head .reading-meanings.is-multiple-readings :is(.pinyin, .reading-original-meaning) { font-size: inherit; line-height: inherit; }
+html:root .reading-meanings.is-multiple-readings .reading-meaning > span:last-child { min-width: 0; white-space: normal; overflow-wrap: anywhere; }
 html:root .word-card .word-open .catalog-entry-meaning.has-reading-rows { display: block; -webkit-line-clamp: unset; line-clamp: unset; overflow: visible; }
 html:root .word-card:has(.has-reading-rows) .word-open { height: auto; }
+/* Multi-entry blocks always follow the Hanzi, regardless of spare width or view mode.
+   These rules are independent of measured single-entry side/stacked layouts. */
+html:root .word-card .word-open:has(.is-multiple-readings) .tile-hanzi-row { grid-column: 1 / -1; grid-row: 1; }
+html:root .word-card .word-open:has(.is-multiple-readings) .catalog-entry-meaning { grid-column: 1 / -1; grid-row: 2; margin-top: var(--grid-card-inner-gap); }
+html:root .catalog-detail-glyph-row:has(.is-multiple-readings) > .catalog-detail-info { flex-basis: 100%; width: 100%; }
+html:root .detail-example-reference:has(.is-multiple-readings) > .glyph-usage-facts { flex-basis: 100%; width: 100%; }
+html:root .lesson-hint-word:has(.is-multiple-readings) .lesson-hint-word-row { grid-template-columns: minmax(0, 1fr); }
+html:root .lesson-hint-word:has(.is-multiple-readings) .lesson-hint-word-facts { display: block; width: 100%; }

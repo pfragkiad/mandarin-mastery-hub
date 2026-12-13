@@ -4,7 +4,9 @@ import { Button } from '@/components/ui/button';
 import type { LibraryEntry } from '@/lib/character-library';
 import { glyphRadicalLinks } from '@/lib/glyph-presentation';
 import { openDetailsHint } from '@/lib/tile-hints';
-import { characterAudioRequest } from '@/lib/catalog-store';
+import { catalog, characterAudioRequest } from '@/lib/catalog-store';
+import { cardReadingSplit } from '@/lib/glyph-presentation';
+import { ReadingMeanings } from './reading-meanings';
 import { kindRankSource, usageOrder, usageRank } from '@/lib/usage-frequency';
 import { useWorkspace } from './workspace';
 import { ExampleCardMeta } from './sentence-section';
@@ -39,6 +41,7 @@ const NO_PARTNERS: LibraryEntry[] = [];
 export function CharacterSmallCard({ entry, kind, sameLabel, headerNote, masked = false, navigable = true, className = '', partners = NO_PARTNERS }: { entry: LibraryEntry; kind: 'Characters' | 'Components'; sameLabel?: string | undefined; headerNote?: string | undefined; masked?: boolean; navigable?: boolean; className?: string; partners?: LibraryEntry[] }) {
   const { preferences } = useWorkspace();
   const forms = [entry, ...partners];
+  const readingSplit = cardReadingSplit(entry.hanzi, entry.pinyin, entry.meaning);
   // Characters follow the Preferences rank source; Components only have written exposure ranks.
   const rankSource = kindRankSource(kind, preferences.rankSource);
   // A simplified/traditional pair shows one rank: the simplified form's (first when none is).
@@ -64,10 +67,10 @@ export function CharacterSmallCard({ entry, kind, sameLabel, headerNote, masked 
         : partners.length ? <span className="pinyin-character-glyphs">{forms.map(tile)}</span> : tile(entry)}
       {/* Two lines beside the tile: reading + speaker on top, meaning below. */}
       <span className="glyph-usage-facts">
-        {preferences.pinyin && entry.pinyin && <span className="glyph-usage-facts-row">
+        {!readingSplit && preferences.pinyin && entry.pinyin && <span className="glyph-usage-facts-row">
           <span className="example-pinyin-row">{isMultiReading(entry.pinyin) ? <MultiReadingSpeakers spoken={entry.hanzi} reading={entry.pinyin} variant="example"/> : <><span className="pinyin">{entry.pinyin}</span><ExamplePronunciation request={characterAudioRequest(entry.hanzi, entry.pinyin)} label={masked ? 'this character' : `character ${entry.hanzi}`}/></>}</span>
         </span>}
-        <SmallGridMeaning text={entry.meaning}/>
+        {readingSplit ? <ReadingMeanings compact originalMeaning={catalog.readingMeanings[entry.hanzi]?.combined} items={readingSplit} speaker={reading => <ExamplePronunciation request={characterAudioRequest(entry.hanzi, reading)} label={masked ? 'this character' : `character ${entry.hanzi} ${reading}`}/>}/> : <SmallGridMeaning text={entry.meaning}/>}
       </span>
     </DetailExampleReference>
     {/* The "Same as …" note exists twice and CSS shows one: in the header when this row's cards

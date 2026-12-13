@@ -18,10 +18,10 @@ import { groupReadingMeanings } from '@/lib/catalog-store';
 export function ReadingMeanings({ items, speaker, className, originalMeaning, compact = false }: { originalMeaning?: string | undefined; compact?: boolean; items: { reading: string; meaning: string; parts?: MeaningPart[] | null }[]; speaker?: ((reading: string) => ReactNode) | undefined; className?: string | undefined }) {
   // The same exact-reading rows serve headings and library cards; compact changes only the container.
   const Tag = compact ? 'span' : 'h2';
-  return <Tag className={`reading-meanings pointed-meaning${compact ? ' is-card-readings' : ''}${className ? ` ${className}` : ''}`}>
+  return <Tag className={`reading-meanings pointed-meaning${items.length > 1 ? ' is-multiple-readings' : ''}${compact ? ' is-card-readings' : ''}${className ? ` ${className}` : ''}`}>
     {originalMeaning && items.length > 1 && <span className="reading-original-meaning">(Unihan: <MeaningText text={originalMeaning}/>)</span>}
     {groupReadingMeanings(items).map(({ readings, first: item }) => <span key={readings.join('/')} className="reading-meaning">
-      <span className="reading-meaning-label">{readings.map((reading, index) => <span key={reading} className="reading-meaning-reading">{index > 0 && <span className="pinyin reading-meaning-separator" aria-hidden="true">/</span>}<span className="pinyin" lang="zh-Latn-pinyin">{reading}</span>{speaker?.(reading)}</span>)}</span>
+      <span className="reading-meaning-label">{readings.map((reading, index) => <span key={reading} className="reading-meaning-reading">{index > 0 && <span className="pinyin reading-meaning-separator" aria-hidden="true">,</span>}<span className="pinyin" lang="zh-Latn-pinyin">{reading}</span>{speaker?.(reading)}</span>)}</span>
       <span>{item.parts ? <PointedParts parts={item.parts}/> : <MeaningText text={item.meaning}/>}</span>
     </span>)}
   </Tag>;

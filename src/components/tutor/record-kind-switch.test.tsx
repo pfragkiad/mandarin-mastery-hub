@@ -9,12 +9,20 @@ vi.mock('@/lib/character-library', () => ({ savedGlyphEntry: (id: string) => id 
 vi.mock('./use-sentence-words', () => ({ useSentenceWords: () => ({ wordsMatching: () => state.words }) }));
 vi.mock('@/lib/lesson-hints', () => ({ lessonGlyphHints: () => state.glyphs }));
 
-import { RadicalKindSwitch, RecordKindSwitch, useGuestView } from './record-kind-switch';
+import { kindOptionMeaning, RadicalKindSwitch, RecordKindSwitch, useGuestView } from './record-kind-switch';
 
 const word = { hanzi: '爱', pinyin: 'ài', meaning: 'love', search: { tab: 'word' as const, word: 'w1' } };
 const character = { kind: 'Characters', id: 'Characters:爱', pinyin: 'ài', meaning: 'love', search: { tab: 'Characters', id: 'Characters:爱' } };
 
 describe('RecordKindSwitch', () => {
+  it('keeps only the first translation sense when abbreviating menu entries', () => {
+    expect(kindOptionMeaning('(bound form) worker; (bound form) workshop; troublesome')).toBe('(bound form) worker…');
+    expect(kindOptionMeaning('to do · to engage in · to write')).toBe('to do…');
+  });
+  it('keeps a single translation intact without adding an omission mark', () => {
+    expect(kindOptionMeaning('  to do  ')).toBe('to do');
+    expect(kindOptionMeaning('worker; ')).toBe('worker');
+  });
   it('stays a plain label when the form has no other entry', () => {
     state.words = [word]; state.glyphs = [];
     render(<RecordKindSwitch glyph="爱" label="Word" current={{ word: 'w1' }}/>);
