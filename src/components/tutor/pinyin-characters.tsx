@@ -9,7 +9,7 @@
 // Three tabs, one per library, each ordered by that library's own supplied rank so the
 // ranks on a tab are comparable: In a character (character rank — a radical character
 // sits where its character rank puts it), In a component, In a radical (family rank).
-// "Primary readings only" is one remembered switch shared by all three tabs.
+// The "Secondary entries" pill in the tab bar is one remembered switch shared by all three tabs.
 // Simplified + traditional forms of an ordinary script pair that both read this sound
 // with the same recorded meaning share one row (groupScriptForms); each box still opens
 // its own record and different ranks are listed per box.
@@ -31,7 +31,6 @@ import { UsageLabel } from './usage-label';
 import { ExampleCardMeta, SentenceHints } from './sentence-section';
 import { ExamplePronunciation } from './example-pronunciation';
 import { MoreReadingsBadge, splitReadings } from './reading-speakers';
-import { FilterWideningToggle } from './filter-form';
 import { SoundExampleGlyph } from './sound-example-glyph';
 import { CopyHanzi } from './copy-hanzi';
 import { TileStampHint } from './tile-stamp-hint';
@@ -44,7 +43,7 @@ import { ExampleSection, ExampleTabs, useExampleTab } from './example-tabs';
 /** Characters shown before "Show all". */
 export const SYLLABLE_CHARACTERS_SHOWN = 5;
 
-/** Remembered "Primary readings only" choice for every sound's character list. */
+/** Remembered choice of the "Secondary entries" pill (stored as primary-only: '1' = pill off). */
 const PRIMARY_ONLY_KEY = 'tutor.sound.primaryReadingsOnly';
 
 /** A character listed under a sound that is not its designated primary reading (泡 under pāo).
@@ -87,10 +86,12 @@ export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: s
   const [secondaryCounts, setSecondaryCounts] = useState<Partial<Record<SoundKind, number>>>({});
   const report = useMemo(() => (kind: SoundKind, count: number) => setSecondaryCounts(current => (current[kind] === count ? current : { ...current, [kind]: count })), []);
   const anySecondary = tone !== null && Object.values(secondaryCounts).some(count => (count ?? 0) > 0);
+  // "Secondary entries" pill in the tab bar, on by default: on lists secondary readings, off
+  // keeps only glyphs whose main reading is this sound (stored as the primary-only choice).
+  const secondaryPill = anySecondary ? <Button variant="ghost" size="sm" className={`stroke-pill sound-secondary-toggle${primaryOnly ? '' : ' is-on'}`} aria-pressed={!primaryOnly} onClick={() => setPrimaryOnly(!primaryOnly)} title={primaryOnly ? 'Secondary readings are hidden. Click to also list characters, components and radicals that read this sound only as a secondary reading.' : 'Click to hide characters, components and radicals that read this sound only as a secondary reading.'}>Secondary entries</Button> : null;
   // Keep tab + panel in one block, as in record details: the player's flex gap must
   // not add another boundary gap. The shared example scope also styles docked cards.
-  return <SentenceHints backLabel={backLabel}><div className="pinyin-characters detail-examples"><ExampleTabs key={`${base}:${tone}`}>
-    {anySecondary && <div className="sound-reading-filter"><FilterWideningToggle active={primaryOnly} onToggle={() => setPrimaryOnly(!primaryOnly)} label="Primary readings only" title={primaryOnly ? 'Showing only characters, components and radicals whose main reading is this sound. Click to include secondary readings.' : 'Hide characters, components and radicals that read this sound only as a secondary reading.'}/></div>}
+  return <SentenceHints backLabel={backLabel}><div className="pinyin-characters detail-examples"><ExampleTabs key={`${base}:${tone}`} trailing={secondaryPill}>
     {SOUND_TABS.map(tab => <SoundKindSection key={tab.kind} {...tab} base={base} tone={tone} backLabel={backLabel} onLeave={onLeave} primaryOnly={primaryOnly} onSecondaryCount={report}/>)}
   </ExampleTabs></div></SentenceHints>;
 }

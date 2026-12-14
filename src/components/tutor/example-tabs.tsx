@@ -20,7 +20,7 @@ const formatTabLabel = (label: string, count?: number) => typeof count === 'numb
  * register availability after exact source loading; only the selected body mounts.
  * URL selection preserves browser Back and exact record links. Legacy off selections
  * fall back to the first available section instead of hiding all content. */
-export function ExampleTabs({ children }: { children: ReactNode }) {
+export function ExampleTabs({ children, trailing }: { children: ReactNode; /** Optional control at the right end of the tab bar (the sound card's Secondary entries pill). */ trailing?: ReactNode }) {
   const search = useSearch({ strict: false });
   const navigate = useNavigate();
   const loading = useDetailLoading();
@@ -58,6 +58,7 @@ export function ExampleTabs({ children }: { children: ReactNode }) {
             </span>;
           })}
         </div>
+        {trailing}
       </div>
     </div>}
     {waiting && <SectionPlaceholder heading={null} label="Examples" shape={sections.some(section => section.id === 'phrase' || section.id === 'idiom') ? 'cards' : 'tiles'} rows={2}/>}

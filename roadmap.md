@@ -1286,3 +1286,7 @@
 
 ## Classifier attachment correction
 - [x] Keep the Classifier pill/list attached to its existing reading, not a separate row or extra-reading count; 觉 has +1 reading and two rows, with the classifier inside jiào’s sleep row, verified at 1430/390px. All 29 focused tests pass, including unchanged Cantonese separation.
+- [x] Narrow the View-as dropdown (two translation lines)
+- [x] Move 'Primary readings only' into the sound card tab bar
+- [x] Make 'Primary readings only' a pill
+- [x] Rename the switch to a 'Secondary entries' pill, on by default

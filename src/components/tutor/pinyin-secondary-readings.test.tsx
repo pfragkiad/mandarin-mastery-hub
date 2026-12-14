@@ -1,7 +1,7 @@
 // Sound chart "In a character": a character listed under a sound that is not its primary
 // reading (觉 under jiào) keeps that exact reading, audio and meaning, is marked as a
 // secondary reading with the shared readings form, and can be hidden by the remembered
-// "Primary readings only" switch. Uses the real hydrated catalogue (test setup), so the
+// "Secondary entries" pill (on by default). Uses the real hydrated catalogue (test setup), so the
 // classification comes from catalog-store isPrimaryReading, never from this file. The
 // search assertions confirm a secondary match keeps the character's default record.
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
@@ -67,14 +67,14 @@ describe('Sound chart secondary readings', () => {
   it('hides secondary readings with the remembered switch and restores them', () => {
     const { container } = renderSound('pao', 1);
     expect(cardOf(container, '泡')).toBeDefined();
-    const toggle = screen.getByRole('button', { name: 'Primary readings only' });
+    const toggle = screen.getByRole('button', { name: 'Secondary entries' });
     fireEvent.click(toggle);
     const showAll = screen.queryByRole('button', { name: /show all/i });
     if (showAll) fireEvent.click(showAll);
     expect(cardOf(container, '泡')).toBeUndefined();
     expect(container.querySelector('.sound-secondary-pill')).toBeNull();
     expect(localStorage.getItem('tutor.sound.primaryReadingsOnly')).toBe('1');
-    fireEvent.click(screen.getByRole('button', { name: 'Primary readings only' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Secondary entries' }));
     const again = screen.queryByRole('button', { name: /show all/i });
     if (again) fireEvent.click(again);
     expect(cardOf(container, '泡')).toBeDefined();
