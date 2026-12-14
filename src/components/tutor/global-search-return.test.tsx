@@ -21,12 +21,11 @@ function SearchWindow() {
   return <GlobalSearch open={open} onOpenChange={setOpen}/>;
 }
 
-it('restores applied results and expansion only when history returns to the exact Search entry', () => {
+it('restores applied results only when history returns to the exact Search entry', () => {
   window.history.replaceState({ __TSR_index: 800, __TSR_key: 'search' }, '', '/characters');
   render(<SearchWindow/>);
   fireEvent.change(screen.getByRole('textbox', { name: 'Search everything' }), { target: { value: 'water' } });
   fireEvent.click(screen.getByRole('button', { name: 'Apply' }));
-  fireEvent.click(screen.getByRole('button', { name: 'Show all results' }));
   const origin = historyEntry();
   fireEvent.click(screen.getByRole('option'));
   expect(detailTrail.get()[0]?.href).toBe(origin);
@@ -39,5 +38,5 @@ it('restores applied results and expansion only when history returns to the exac
   act(() => { routing.resolved?.(); });
   expect(screen.getByRole('textbox', { name: 'Search everything' })).toHaveValue('water');
   expect(screen.getAllByRole('option')).toHaveLength(1);
-  expect(screen.getByRole('button', { name: 'Compact window' })).toBeInTheDocument();
+  expect(screen.queryByRole('button', { name: 'Expand window' })).not.toBeInTheDocument();
 });

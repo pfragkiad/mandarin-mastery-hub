@@ -1,3 +1,9 @@
+# Global search paging and learner priority
+- [x] Order each match group by HSK level, then spoken and written frequency.
+- [x] Replace the 50-row cap with shared 10/20/50 pagination and preserve history return state.
+- [x] Add focused ordering/paging tests and verify wide and phone layouts.
+- [x] Remove Expand window; resizing belongs only to the existing handle.
+
 # Secondary readings in the Sound chart and readings form
 - [x] Mark secondary readings on Sound chart character cards (pill + readings form), keeping the exact reading, meaning and audio.
 - [x] Add the remembered "Primary readings only" switch; the arrival character stays listed.

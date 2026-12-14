@@ -7360,6 +7360,8 @@ html:root .global-search-results { max-height: min(560px, 60dvh); }
 html:root :is(.global-search-hint, .global-search .hero-search-empty) { font-size: var(--small-card-meaning-size, 14px); }
 html:root .global-search-foot { font-size: var(--card-pill-size, 13px); }
 html:root .global-search-foot button { font-size: var(--ui-control-size, 14px); }
+/* Search pages reuse the library pager without a second divider or oversized footer. */
+html:root .global-search-pager .catalog-pagination { flex: 1 1 auto; margin: 0; padding: 0; border: 0; }
 html:root .global-search .search-field input { font-size: var(--ui-control-size, 15px); }
 /* A dictionary reference inside a search translation: its small speaker keeps a clear gap from
    the tone-marked reading before it and the closing bracket after it. */

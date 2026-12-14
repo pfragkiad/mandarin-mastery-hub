@@ -1,7 +1,7 @@
 import { referenceCatalog, rowSearchText, type ReferenceKind, type RowSearchText } from './character-library';
 import { includeScript, type CharacterScript } from './learning-preferences';
 import { vocabularyKind, type Word } from './mandarin';
-import { usageRank } from './usage-frequency';
+import { usageRank, type RankSource } from './usage-frequency';
 import { cardMeaning, cardReadingSplit } from './glyph-presentation';
 import { characterMeaning } from './vocabulary-meaning';
 import { pinyinReadingMatches } from './pinyin-tones';
@@ -55,16 +55,18 @@ export const startSearchMode = (query: string, language: 'pinyin' | 'english', e
   containsHanzi(query) ? 'hanzi' : language === 'english' ? 'english' : exact ? 'exact' : 'pinyin';
 
 /** `phrases` (default on) lists phrases and idioms after everything else; `wordRank` supplies a
- * word's recorded frequency rank (lower = more frequent) once that lazy table is loaded. */
-export type SearchOptions = { phrases?: boolean; wordRank?: (word: Word) => number | null };
+ * word's recorded spoken frequency rank (lower = more frequent) once that lazy table is loaded.
+ * Characters use their selected spoken source, then Written; components/radicals have Written only. */
+export type SearchOptions = { phrases?: boolean; wordRank?: (word: Word) => number | null; characterRankSource?: RankSource };
 
 /**
  * Result order (owner rule): how a record matched decides first, frequency second.
  *   0 the written form is exactly the query · 1 a whole reading is the query (wei → wéi, wèi) or
  *   the written form contains it · 2 a reading contains it (wei → wēixìn) · 3 a whole word of the
  *   translation · 4 inside the translation · 5 other text (example sentence, source note).
- * Within one step words precede glyphs, each by its own recorded rank (word frequency; glyph
- * usage rank), unranked last in source order. Phrases and idioms follow everything else.
+ * Within one step words precede glyphs. Words order by lower recorded HSK level, then spoken
+ * frequency; characters by spoken then Written rank; components/radicals by Written exposure.
+ * Unlevelled/unranked records stay last in source order. Phrases and idioms follow everything else.
  */
 export function searchAll(items: Word[], query: string, includeTraditional = false, limit = 20, pinyinMode: SearchMode = 'any', options: SearchOptions = {}): SearchHit[] {
   query = normalizeHanziWhitespace(query);
@@ -121,21 +123,36 @@ export function searchAll(items: Word[], query: string, includeTraditional = fal
       .map(row => { const [hanzi, pinyin, meaning, note, script] = row; const readingSplit = cardReadingSplit(hanzi, pinyin, meaning); return { tier: refTier(row), hit: { kind, hanzi, pinyin, meaning: (kind === 'Character' ? characterMeaning : cardMeaning)(hanzi, pinyin, meaning), note, ...(script ? { script } : {}), ...(readingSplit ? { readingSplit } : {}) } }; }),
   );
   // Glyph kinds compare their recorded numeric ranks rather than catalogue group order.
-  const rank = (hit: SearchHit): number => {
+  // Only Characters have spoken sources; components/radicals keep their Written exposure rank.
+  const rank = (hit: SearchHit, source: RankSource = 'written'): number => {
     if (hit.kind === 'Word') return Infinity;
     const kind = hit.kind === 'Character' ? 'Characters' : hit.kind === 'Component' ? 'Components' : 'Radicals';
     const kangxiIndex = hit.kind === 'Radical' ? Number(hit.note.match(/\bRadical #(\d+)\b/i)?.[1]) : undefined;
-    return usageRank({ id: `${kind}:${hit.hanzi}`, hanzi: hit.hanzi, ...(kangxiIndex !== undefined ? { kangxiIndex } : {}) }, kind, includeTraditional) ?? Infinity;
+    return usageRank({ id: `${kind}:${hit.hanzi}`, hanzi: hit.hanzi, ...(kangxiIndex !== undefined ? { kangxiIndex } : {}) }, kind, includeTraditional, source) ?? Infinity;
   };
-  const isWord = (hit: SearchHit) => hit.kind === 'Word' && vocabularyKind(hit.word) === 'word';
+  const isWord = (hit: SearchHit): hit is Extract<SearchHit, { kind: 'Word' }> => hit.kind === 'Word' && vocabularyKind(hit.word) === 'word';
   const wordFrequency = (word: Word) => options.wordRank?.(word) ?? Infinity;
-  // Array.prototype.sort is stable: equal steps and ranks keep words before glyphs and
-  // their recorded source order.
+  const spokenSource: RankSource = options.characterRankSource === 'chipola' ? 'chipola' : 'subtlex';
+  const hskLevel = (hit: SearchHit) => hit.kind === 'Word' ? hit.word.entry?.hskLevel ?? Infinity : Infinity;
+  const spokenRank = (hit: SearchHit) => hit.kind === 'Word' ? wordFrequency(hit.word) : rank(hit, spokenSource);
+  const writtenRank = (hit: SearchHit) => hit.kind === 'Word' ? Infinity : rank(hit);
+  // Infinity - Infinity is NaN, so rank and unlevelled comparisons use an explicit ordering.
+  const order = (a: number, b: number) => a === b ? 0 : a < b ? -1 : 1;
+  // Match step remains the outer rule. Words then precede glyphs; lower HSK levels lead each
+  // word group, followed by higher spoken frequency and finally Written frequency. Stable ties
+  // retain source order, and no missing level or rank is inferred from another record.
   const ordered = [
-    ...wordHits.filter(isWord).map(hit => ({ hit, tier: hit.kind === 'Word' ? wordTier(hit.word) : 5, rank: hit.kind === 'Word' ? wordFrequency(hit.word) : Infinity })),
-    ...refHits.map(({ hit, tier }) => ({ hit, tier, rank: rank(hit) })),
-  ].sort((a, b) => a.tier - b.tier || Number(a.hit.kind !== 'Word') - Number(b.hit.kind !== 'Word') || a.rank - b.rank).map(({ hit }) => hit);
-  const phrases = options.phrases === false ? [] : wordHits.filter(hit => !isWord(hit))
-    .map(hit => ({ hit, tier: hit.kind === 'Word' ? wordTier(hit.word) : 5 })).sort((a, b) => a.tier - b.tier).map(({ hit }) => hit);
+    ...wordHits.filter(isWord).map(hit => ({ hit, tier: wordTier(hit.word) })),
+    ...refHits,
+  ].map(item => ({ ...item, hsk: hskLevel(item.hit), spoken: spokenRank(item.hit), written: writtenRank(item.hit) }))
+  .sort((a, b) => a.tier - b.tier
+      || Number(a.hit.kind !== 'Word') - Number(b.hit.kind !== 'Word')
+      || order(a.hsk, b.hsk)
+      || order(a.spoken, b.spoken)
+      || order(a.written, b.written)
+  ).map(({ hit }) => hit);
+  const phraseHits = wordHits.flatMap(hit => hit.kind === 'Word' && vocabularyKind(hit.word) !== 'word' ? [hit] : []);
+  const phrases = options.phrases === false ? [] : phraseHits
+    .sort((a, b) => wordTier(a.word) - wordTier(b.word) || order(hskLevel(a), hskLevel(b)));
   return [...ordered, ...phrases].slice(0, limit);
 }

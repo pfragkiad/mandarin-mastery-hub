@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { isSearchableQuery, searchAll, startSearchMode } from './site-search';
-import { words } from './mandarin';
+import { words, type Word } from './mandarin';
 import * as frequency from './usage-frequency';
 import { catalog } from './catalog-store';
 
@@ -97,6 +97,25 @@ describe('Header search across the library', () => {
       .flatMap(hit => hit.kind === 'Word' ? [hit.word.id] : []);
     expect(ids).toEqual(['c', 'r', 'p', 'm']);
   });
+  it('orders lower HSK levels first, then higher spoken frequency inside one match step', () => {
+    const base = { hanzi: '为', pinyin: 'zzwei', meaning: 'test', translation: '', type: 'noun', collection: 'test', level: '', sentence: '', entryKind: 'word' as const };
+    const levelled = (id: string, hskLevel: number | null): Word => hskLevel === null ? { ...base, id } : { ...base, id, entry: { hskLevel } as NonNullable<Word['entry']> };
+    const entries = [levelled('l3', 3), levelled('l1-rare', 1), levelled('unlevelled', null), levelled('l2', 2), levelled('l1-common', 1)];
+    const ranks: Record<string, number> = { 'l3': 1, 'l1-rare': 900, unlevelled: 1, l2: 2, 'l1-common': 5 };
+    const ids = searchAll(entries, 'zzwei', false, 100, 'any', { wordRank: word => ranks[word.id] ?? null })
+      .flatMap(hit => hit.kind === 'Word' ? [hit.word.id] : []);
+    expect(ids).toEqual(['l1-common', 'l1-rare', 'l2', 'l3', 'unlevelled']);
+  });
+  it('uses spoken character frequency before Written frequency without inventing a spoken rank', () => {
+    vi.spyOn(frequency, 'usageRank').mockImplementation((entry, kind, _traditional, source = 'written') => {
+      if (kind !== 'Characters' || (entry.hanzi !== '是' && entry.hanzi !== '示')) return null;
+      if (source === 'subtlex') return entry.hanzi === '是' ? 10 : null;
+      if (source === 'written') return entry.hanzi === '是' ? 500 : 1;
+      return null;
+    });
+    const hits = searchAll([], 'shi', false, 10000).flatMap(hit => hit.kind === 'Character' && (hit.hanzi === '是' || hit.hanzi === '示') ? [hit.hanzi] : []);
+    expect(hits).toEqual(['是', '示']);
+  });
   it('puts a rank 1 component before a rank 100 character and unranked glyphs', () => {
     vi.spyOn(frequency, 'usageRank').mockImplementation((entry, kind) =>
       entry.hanzi === '氵' && kind === 'Components' ? 1 : entry.hanzi === '水' && kind === 'Characters' ? 100 : null);
@@ -140,7 +159,7 @@ describe('Header search across the library', () => {
   it('caps the result list', () => {
     expect(searchAll(words, 'e', false, 8)).toHaveLength(8);
   });
-  it('returns every match without the 50-result preview cap for expansion', () => {
+  it('returns every match for pagination without the former 50-result preview cap', () => {
     const all = searchAll(words, 'e', false, Infinity);
     expect(all.length).toBeGreaterThan(50);
     expect(all.slice(0, 50)).toEqual(searchAll(words, 'e', false, 50));
