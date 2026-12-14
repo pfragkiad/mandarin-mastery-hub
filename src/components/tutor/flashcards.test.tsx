@@ -11,7 +11,10 @@ if (typeof globalThis.ResizeObserver === 'undefined') {
 }
 beforeEach(() => { bookmarks.saved = []; bookmarks.toggle.mockReset(); bookmarks.toggle.mockImplementation((id: string) => bookmarks.saved.push(id)); });
 const numbers = ['二', '三', '四', '五', '六', '七', '八', '九', '十', '百', '千'].map((hanzi, i) => ({ id: `number-${i}`, hanzi, pinyin: `èr-${i}`, meaning: `number ${i}`, collection: 'Numbers', level: 'Level 1' }));
-vi.mock('./workspace', () => ({ useWorkspace: () => ({ items: [{ id: 'hello', hanzi: '你好', pinyin: 'nǐ hǎo', meaning: 'hello', collection: 'Greetings', level: 'Level 1', audio: { url: 'https://example.com/hello.mp3', source: 'Test', license: 'Test' } }, ...numbers, { id: 'phrase-1', hanzi: '你好吗', pinyin: 'nǐ hǎo ma', meaning: 'how are you', collection: 'Greetings', level: 'Level 1', entryKind: 'phrase' }], saved: bookmarks.saved, toggleSaved: bookmarks.toggle, preferences: { includeTraditional: false }, catalogVersion: 1 }) }));
+// Match the real workspace's stable imported items: a fresh array on every
+// render repeatedly retriggers the course-deck effect's empty-state update.
+const workspaceItems = [{ id: 'hello', hanzi: '你好', pinyin: 'nǐ hǎo', meaning: 'hello', collection: 'Greetings', level: 'Level 1', audio: { url: 'https://example.com/hello.mp3', source: 'Test', license: 'Test' } }, ...numbers, { id: 'phrase-1', hanzi: '你好吗', pinyin: 'nǐ hǎo ma', meaning: 'how are you', collection: 'Greetings', level: 'Level 1', entryKind: 'phrase' }];
+vi.mock('./workspace', () => ({ useWorkspace: () => ({ items: workspaceItems, saved: bookmarks.saved, toggleSaved: bookmarks.toggle, preferences: { includeTraditional: false }, catalogVersion: 1 }) }));
 vi.mock('@/lib/audio', async importOriginal => ({ ...await importOriginal<typeof import('@/lib/audio')>(), playPronunciation: vi.fn() }));
 // The fixture's collections are not in the real taxonomy, so the shared facet helper lists them from the fixture (other facets stay real).
 vi.mock('@/lib/mandarin', async importOriginal => { const real = await importOriginal<typeof import('@/lib/mandarin')>(); const fixtureCollections = (items: { collection: string }[]) => ['Greetings', 'Numbers'].filter(name => items.some(w => w.collection === name)); return { ...real, collections: ['Greetings', 'Numbers'], collectionOptions: fixtureCollections, vocabularyFacetOptions: (items: Parameters<typeof real.vocabularyFacetOptions>[0], selection: Parameters<typeof real.vocabularyFacetOptions>[1]) => { const facets = real.vocabularyFacetOptions(items, selection); const inOthers = items.filter(w => (selection.level === 'All levels' || w.level === selection.level) && (selection.pos === 'All types' || real.partOfSpeechList(w).includes(selection.pos))); const listed = fixtureCollections(inOthers); return { ...facets, collections: selection.collection === 'All collections' || listed.includes(selection.collection) ? listed : [...listed, selection.collection] }; }, speak: vi.fn() }; });
@@ -137,14 +140,13 @@ describe('Unknown-card bookmarks', () => {
 });
 
 describe('Saved deck', () => {
-  it('deals only the category\'s bookmarked cards when Saved is selected', async () => {
+  it('deals only bookmarked cards from the Saved collection', async () => {
     bookmarks.saved = ['hello'];
     await renderWords();
     // Words holds 12 mocked words; only 你好 is bookmarked.
-    fireEvent.click(screen.getByRole('button', { name: /^Show only saved cards/ }));
-    fireEvent.click(screen.getByRole('button', { name: 'Apply' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Saved' }));
     fireEvent.click(await screen.findByRole('button', { name: 'Start · 1 card' }));
-    expect(screen.getByRole('button', { name: /Saved · Words · Chinese → English · 1 card/ })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Saved collection · Chinese → English · 1 card/ })).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Flip card' }));
     expect(screen.getByText('hello', { selector: '[aria-hidden="false"] .flash-word' })).toBeInTheDocument();
   });

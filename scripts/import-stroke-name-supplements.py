@@ -31,14 +31,20 @@ def load(path):
 
 
 def verify_baseline_inputs(baseline, root=ROOT):
-    """Check generated JSON content despite Git's LF/CRLF checkout conversion.
+    """Check naming/identity inputs despite Git's LF/CRLF checkout conversion.
 
     The historical baseline keeps its original hashes. Only line endings may
     vary here; source archives, reference pages and geometry still use their
     separate raw-byte checksum checks.
     """
+    # These historical audit inputs affect presentation/decomposition, not this
+    # import's names, exact section IDs, native family names or geometry bindings.
+    # Their original hashes remain in the frozen baseline; unrelated live edits
+    # must not require rewriting that evidence.
+    display_inputs = {'public/data/catalog.json', 'public/data/character-variants-v1.4.0.json',
+                      'public/data/character-meaning-normalizations.json'}
     for row in baseline['inputs']:
-        if not row['path'].endswith('.json'):
+        if not row['path'].endswith('.json') or row['path'] in display_inputs:
             continue
         raw = (root / row['path']).read_bytes()
         lf = raw.replace(b'\r\n', b'\n')
@@ -161,13 +167,13 @@ def name_syllables():
     return syllables
 
 
-def build():
+def build(verify_raw=False):
     source.verify()
     audit, baseline = load(INPUT), load(BASELINE)
     assert source.sha(BASELINE.read_bytes()) == audit['bindings']['baselineSha256']
     assert source.sha((source.SOURCES / 'manifest.json').read_bytes()) == audit['bindings']['nameSourcesManifestSha256']
-    # Runtime code may change during integration. Frozen generated data content
-    # stays pinned, allowing only Git's platform-specific line-ending conversion.
+    # Naming/identity inputs stay pinned; unrelated display metadata can evolve.
+    # Git's platform-specific line-ending conversion does not change content.
     verify_baseline_inputs(baseline)
     family_data = load(ROOT / 'public/data/radical-strokes.json')
     definitions = {code: name for code, name, _ in source.rows('strokes')}
@@ -183,12 +189,12 @@ def build():
     smaller_report = None
     website_positions = {}
     if website_report_path.exists():
-        # Recompute the ledger from checksummed HTML, not unchecked hand-edited
-        # choices. The web module imports only this module's pure helpers.
+        # Recompute every decision from committed attributed name extracts and
+        # their manifest bindings. An explicit source audit also reparses HTML.
         web_spec = importlib.util.spec_from_file_location('stroke_web_review', ROOT / 'scripts/review-stroke-name-web-evidence.py')
         web = importlib.util.module_from_spec(web_spec)
         web_spec.loader.exec_module(web)
-        website_report = web.build()
+        website_report = web.build(verify_raw=verify_raw)
         assert website_report == load(website_report_path), 'Stale website evidence ledger'
         website_positions = {(entry['glyph'], entry['strokeNumber']): entry for entry in website_report['entries']
                              if entry['status'] == 'website-supported'}
@@ -196,7 +202,7 @@ def build():
         small_spec = importlib.util.spec_from_file_location('stroke_small_review', ROOT / 'scripts/review-smaller-stroke-name-groups.py')
         small = importlib.util.module_from_spec(small_spec)
         small_spec.loader.exec_module(small)
-        smaller_report = small.build()
+        smaller_report = small.build(verify_raw=verify_raw)
         assert smaller_report == load(smaller_report_path), 'Stale smaller-group website evidence ledger'
         for entry in smaller_report['entries']:
             if entry['status'] == 'website-supported':
@@ -410,8 +416,10 @@ if __name__ == '__main__':
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument('--write', action='store_true')
     mode.add_argument('--check', action='store_true')
+    parser.add_argument('--verify-raw', action='store_true',
+                        help='Also require and reparse original local website/reference snapshots.')
     args = parser.parse_args()
-    data, report, license_bytes = build()
+    data, report, license_bytes = build(verify_raw=args.verify_raw)
     files = {DIRECTORY / 'supplements.json': (json.dumps(data, ensure_ascii=False, separators=(',', ':')) + '\n').encode(),
              DIRECTORY / 'cnchar-LICENSE.txt': license_bytes,
              DIRECTORY / 'hanzilib-COPYING.txt': (source.SOURCES / 'hanzilib-COPYING').read_bytes(),

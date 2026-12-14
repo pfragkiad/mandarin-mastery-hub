@@ -1,13 +1,15 @@
 # Stroke-name integration verification
 
-Verified against the current working tree on 2026-12-14. Existing unrelated
+Verification history on 2026-12-14. The initial checks below used the populated
+research checkout and did not establish clean-checkout portability. The later
+delivery follow-up below records that separate verification. Existing unrelated
 `package.json` changes and the supplied lockfile were left untouched.
 
 - TypeScript: `node node_modules/typescript/bin/tsc --noEmit --pretty false` passes.
 - Core lookup, supplement, fallback, radical and practice-mode suites: 45 tests
   pass across five files. Exact-position website attribution, stale hash/count
   rejection, retained alternatives and existing-source priority are covered.
-- Python policy/baseline tests: ten pass. Website-evidence tests: seven pass. The three
+- Python policy/baseline tests: thirteen pass. Website-evidence tests: nine pass. The three
   smaller-group tests pass, covering the frozen 408-position scope and rejection
   of matching-count website sequences that contradict Hanzi Writer's drawing.
   The offline
@@ -67,5 +69,51 @@ Regression coverage verifies both checkout directions, all ten real baseline JSO
 inputs exported with LF endings, and rejection of changed glyphs or names.
 Original source/reference and geometry checks remain byte-exact. Full import,
 review-batch and frontend handover checks pass; supplemental runtime data and
-the frozen baseline are unchanged by this fix. The full import check requires
-the locally downloaded reference snapshots; the frontend handover check does not.
+the frozen baseline are unchanged by this fix. At that point the full import check
+still required locally downloaded snapshots, and no clean-checkout run had been
+performed. That limitation was missed in the delivery summary.
+
+## Clean-checkout delivery follow-up
+
+The second frontend report was reproduced in a detached checkout with Git's LF
+checkout setting and no downloaded website HTML or official reference archive.
+Only the tracked delivery inputs and separately installed declared dependencies
+were available. The previously passing populated-checkout checks were insufficient:
+
+- The importer tried to read ignored website snapshots. Normal checks now rebuild
+  every website choice from committed, attributed per-page name extracts and verify
+  their manifest/report bindings, exact glyph/count/order and raw geometry hashes.
+  They do not claim to reparse original website bytes. `--verify-raw` explicitly
+  requires and reparses the original local snapshots; missing or changed bytes
+  fail. No website pages were redistributed and no source choices were changed.
+- The review-batch failure was the supplementary outline for 牜. Scanning every
+  frozen glyph's geometry found ten supplementary files whose recorded CRLF bytes
+  had been stored as LF by Git. The same issue affected the stroke-definition
+  source checksum in the generated runtime sidecar. All eleven assets now retain
+  their original checksum-matching bytes through `.gitattributes`; geometry checks
+  remain byte-exact. Their content differs from the earlier Git blobs only in
+  line endings. Neither the frozen baseline nor runtime name data was repinned.
+- `python scripts/check-stroke-name-delivery.py` runs all six current generator
+  checks, four Python suites and both Node viewer suites, with no downloads.
+  It runs every selected command and returns failure if any command fails.
+  `--app` adds the complete app test suite, TypeScript and production build;
+  `--verify-raw` adds the original-source audit.
+- All eleven standard delivery commands pass in the isolated checkout. The four
+  Python suites contain 30 tests; the Node viewer suites contain four tests.
+  The same eleven commands with `--verify-raw` pass in the populated research
+  checkout, including all original HTML/reference byte checks and reparsing.
+- TypeScript passes in the isolated checkout. Complete app-suite/build results
+  are recorded below after the run finishes; earlier focused passes are not a
+  claim that the whole app suite passes.
+- The importer no longer freezes live catalogue presentation/decomposition
+  metadata, script-variant reviews or meaning normalizations. They are historical
+  audit context, not inputs to assigning or binding these supplemental names.
+  Their original hashes remain in the unchanged baseline. Naming/identity tables,
+  pinned library facts and exact geometry remain guarded; a regression test
+  accepts display-only metadata updates and rejects changed naming tables.
+- The first complete app attempt was blocked by the Flashcards test's workspace
+  mock returning a new vocabulary array on every render. Diagnostic sampling
+  found the repeated course-deck effect/state update. The mock now keeps stable
+  imported items, matching the real workspace, and its Saved test uses the current
+  Saved collection control. All 23 tests in that suite pass. Production app code
+  was unchanged. The entire app suite was restarted after this fixture correction.

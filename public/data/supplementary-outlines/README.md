@@ -8,4 +8,8 @@ Generate files and the manifest with `python scripts/import-supplementary-outlin
 
 Preserve geometry, medians, source glyph, regional style, and license metadata together. Only the listed owner-reviewed mapping may connect a source outline to a form. Never fill a missing form with a similar glyph or infer paths from IDS structure.
 
+These JSON files are checksum-bound geometry. `public/data/.gitattributes` keeps
+their original bytes on every checkout, including recorded line endings. Do not
+normalize them while validating a stroke binding.
+
 See [the public data guide](../README.md), [the TypeScript data guide](../../../src/data/README.md), and [catalog.md](../catalog.md) for the surrounding loading contract.

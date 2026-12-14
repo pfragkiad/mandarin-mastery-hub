@@ -7,12 +7,17 @@ baseline/material reports are frozen pre-import evidence: preserve those inputs
 rather than overwriting them by rerunning the old live-adapter audit. Use
 `python scripts/import-stroke-name-supplements.py --check` for the integrated data
 and `python scripts/build-stroke-name-review-batches.py --check` for review outputs.
-The importer accepts LF or CRLF checkouts of the frozen generated JSON inputs;
-all other content remains checksum-bound. Do not refresh the historical baseline
+The importer accepts LF or CRLF checkouts of frozen naming/identity JSON inputs;
+their other content remains checksum-bound. Unrelated shared catalogue metadata,
+script-variant reviews and meaning normalizations can evolve independently of
+the naming evidence. Their historical hashes remain in the snapshot. Do not refresh the historical baseline
 to fix a checkout line-ending difference. Original source and geometry checksums
-still use exact bytes. Full import checks require the local reference snapshots
-described in [web-review/](web-review/README.md); the frontend handover check does
-not require those downloads.
+still use exact bytes. Normal import checks rebuild from the committed attributed
+name extracts, exact geometry and pinned library sources, without website HTML.
+Add `--verify-raw` to also require and reparse the original local snapshots
+described in [web-review/](web-review/README.md); missing or changed snapshots fail.
+Run all current stroke checks with `python scripts/check-stroke-name-delivery.py`;
+add `--app` for the whole app test suite, TypeScript and the production build.
 The [visual batch viewer](../../../reports/stroke-name-review-batches.html)
 separates remaining whole-character disagreements from mapped-donor comparisons.
 

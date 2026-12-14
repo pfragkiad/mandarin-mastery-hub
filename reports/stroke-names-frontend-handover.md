@@ -162,8 +162,25 @@ Keep the frozen pre-import baseline, raw source bytes/checksums and exact IDs;
 do not regenerate the old live-adapter baseline over the evidence. Refer to the
 verification report for checks actually executed and any release limitations.
 
-Frozen generated JSON input validation accepts LF or CRLF checkouts while
-rejecting changed content. The historical baseline is unchanged; original source
-and geometry checksums still require exact bytes. Full import checks need the
-local website snapshots documented in the offline source guide. The handover
-check above works from the committed delivery without those downloads.
+Frozen naming/identity JSON validation accepts LF or CRLF checkouts while
+rejecting changed naming inputs. Unrelated shared catalogue metadata, script
+variant reviews and meaning normalizations can evolve without repinning naming
+evidence; their historical hashes remain in the baseline. The baseline is
+unchanged; original source
+and geometry checksums still require exact bytes. Normal generator checks rebuild
+from the committed attributed name extracts and their manifest/report bindings,
+without website HTML. Add `--verify-raw` to the import/review commands to also
+require and reparse the original local website/reference snapshots. This explicit
+source audit fails on missing or changed originals; normal output checks do not
+claim to revalidate those bytes.
+
+Run every current stroke-name generator check and Python/Node regression suite:
+
+```text
+python scripts/check-stroke-name-delivery.py
+```
+
+Add `--app` for the complete app test suite, TypeScript and the production build.
+Add `--verify-raw` for the archived-source audit. All selected checks run even
+after a failure, and any failure gives a nonzero exit code. See the verification
+report for the actual clean-checkout results and remaining failures.

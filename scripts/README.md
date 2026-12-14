@@ -1,5 +1,14 @@
 # Importers and font builders
 
+`python scripts/check-stroke-name-delivery.py` runs all six current stroke-name
+generator checks, all four Python suites and both Node viewer suites. It requires
+only committed inputs, Python and Node. `--app` also runs the entire app test
+suite, TypeScript and the production build using installed app dependencies.
+`--verify-raw` additionally requires the original local website/reference archive
+and checks its exact bytes and parsed names. Every selected command runs even
+after a failure, and the final exit code reflects every result. Browser tests
+use JSDOM storage, with Node's competing web storage disabled in all workers.
+
 `python scripts/build-stroke-name-frontend-handover.py --write` / `--check`
 generates the final frontend handover and exact asset/code bindings from current
 naming data. It does not execute tests or assert deployment; executed results
@@ -23,10 +32,11 @@ through the existing complementary stroke-name pipeline.
 
 `python scripts/review-stroke-name-web-evidence.py --acquire` collects dictionary
 pages for the frozen 531-position, three-pair review. `--write` / `--check` verify
-original HTML bytes and exact glyph/count/order compatibility offline, producing
+committed name extracts and exact glyph/count/order compatibility offline, producing
 `reports/stroke-name-web-review.json/md`. Both dictionaries must publish the same
 single detailed name; source slashes and order mismatches abstain. Official naming
 charts are preserved separately and animation availability never supplies a name.
+Add `--verify-raw` to require and reparse the original local HTML/reference bytes.
 Regression tests: `python scripts/stroke-name-web-review.test.py`.
 See [the inputs](../importer/data/stroke-names/web-review/README.md).
 

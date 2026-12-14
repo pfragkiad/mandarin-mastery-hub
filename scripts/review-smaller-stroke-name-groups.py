@@ -31,8 +31,8 @@ def freeze_scope():
                       'groups': groups})
 
 
-def build():
-    return web.build(TARGETS, MANIFEST, verify_median_order=True)
+def build(verify_raw=False):
+    return web.build(TARGETS, MANIFEST, verify_median_order=True, verify_raw=verify_raw)
 
 
 def markdown(data):
@@ -57,12 +57,13 @@ if __name__ == '__main__':
     mode = parser.add_mutually_exclusive_group(required=True)
     for name in ['acquire', 'write', 'check']:
         mode.add_argument('--' + name, action='store_true')
+    parser.add_argument('--verify-raw', action='store_true', help='Require and reparse the original local source snapshots.')
     args = parser.parse_args()
     if args.acquire:
         freeze_scope()
         web.acquire(TARGETS, MANIFEST, seed_manifest=web.MANIFEST, raw_directory='raw/smaller', extra_glyphs=web.EXTRA_GLYPHS)
     else:
-        data = build()
+        data = build(verify_raw=args.verify_raw)
         files = {REPORT: (json.dumps(data, ensure_ascii=False, indent=2) + '\n').encode(),
                  REPORT.with_suffix('.md'): markdown(data).encode(), REPORT.with_suffix('.csv'): web.spreadsheet(data)}
         for path, raw in files.items():
@@ -70,4 +71,4 @@ if __name__ == '__main__':
                 path.write_bytes(raw)
             else:
                 assert path.read_bytes() == raw, f'Stale smaller-group review: {path}'
-        print(json.dumps(data['summary'], ensure_ascii=False, indent=2))
+        print(json.dumps(data['summary'], indent=2))

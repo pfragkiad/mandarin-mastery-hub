@@ -19,6 +19,15 @@ The generated [CSV](../../../../reports/stroke-name-web-review.csv) supports spr
 The complementary importer consumes only validated website-supported positions;
 the app still keeps original records first and estimates as a basic last fallback.
 
+Normal `--write` / `--check` rebuilds from the committed per-page name extracts
+and verifies the frozen scope, manifest/report bindings, exact glyph, complete
+sequence and raw geometry hashes. It needs no local HTML or external downloads.
+This verifies the delivery against the recorded extracts; it does not revalidate
+original website bytes. Add `--verify-raw` to the initial, smaller, longer or
+supplement importer command to also check and reparse all original snapshots,
+including the referenced official materials. Missing or changed originals fail
+explicitly. Do not treat a normal output check as a new raw-source audit.
+
 Consumers: the review generator, complementary stroke importer and batch report.
 No website HTML or complete dictionary entries are runtime assets.
 

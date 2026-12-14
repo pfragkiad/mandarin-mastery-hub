@@ -10,6 +10,41 @@ spec.loader.exec_module(policy)
 
 
 class StrokeNameBaselineTests(unittest.TestCase):
+    def test_display_metadata_updates_do_not_repin_naming_evidence(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            (root / 'public/data').mkdir(parents=True)
+            paths = ['public/data/catalog.json', 'public/data/character-variants-v1.4.0.json',
+                     'public/data/character-meaning-normalizations.json', 'public/data/strokes.json']
+            frozen = b'{"version":1}\r\n'
+            baseline = {'inputs': [{'path': path, 'sha256': policy.source.sha(frozen)} for path in paths]}
+            for path in paths:
+                (root / path).write_bytes(b'{"version":2}\n' if path != paths[-1] else frozen)
+            policy.verify_baseline_inputs(baseline, root)
+            (root / paths[-1]).write_bytes(b'{"version":2}\n')
+            with self.assertRaisesRegex(AssertionError, 'public/data/strokes.json'):
+                policy.verify_baseline_inputs(baseline, root)
+
+    def test_runtime_source_input_hashes_match_delivered_bytes(self):
+        runtime = policy.load(policy.DIRECTORY / 'supplements.json')
+        for key, path in {
+                'strokeNameDefinitionsSha256': 'public/data/radical-families-source.json',
+                'strokeNamesCatalogueSha256': 'public/data/strokes.json',
+                'sourceManifestSha256': 'importer/data/stroke-names/manifest.json',
+                'websiteReviewSha256': 'reports/stroke-name-web-review.json',
+                'smallerWebsiteReviewSha256': 'reports/stroke-name-smaller-groups-web-review.json'}.items():
+            with self.subTest(path=path):
+                self.assertEqual(policy.source.sha((policy.ROOT / path).read_bytes()), runtime['inputs'][key])
+
+    def test_all_reviewed_supplementary_geometry_keeps_exact_frozen_bytes(self):
+        baseline = policy.load(policy.BASELINE)
+        geometries = {row['geometry']['path']: row['geometry'] for row in baseline['glyphs']
+                      if row['geometry'] and row['geometry']['path'].startswith('public/data/supplementary-outlines/')}
+        self.assertEqual(len(geometries), 10)
+        for path, geometry in geometries.items():
+            with self.subTest(path=path):
+                self.assertEqual(policy.source.sha((policy.ROOT / path).read_bytes()), geometry['sha256'])
+
     def test_frozen_hash_accepts_lf_and_crlf_checkouts_in_both_directions(self):
         lf = '{"glyph":"魚","names":["横撇"]}\n'.encode()
         crlf = lf.replace(b'\n', b'\r\n')

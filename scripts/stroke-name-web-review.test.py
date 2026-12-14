@@ -1,7 +1,9 @@
 """Checks that website alternatives and incompatible order cannot become choices."""
 import importlib.util
 from pathlib import Path
+import tempfile
 import unittest
+from unittest.mock import patch
 
 spec = importlib.util.spec_from_file_location('stroke_web', Path(__file__).with_name('review-stroke-name-web-evidence.py'))
 web = importlib.util.module_from_spec(spec)
@@ -39,8 +41,10 @@ class WebEvidenceTests(unittest.TestCase):
         self.assertEqual(checked['assessedBasicStrokes'], 0)
         self.assertEqual(checked['unassessedStrokes'], 2)
 
-    def test_downloaded_ledgers_recompute_from_original_bytes(self):
-        data = web.build()
+    def test_committed_extracts_reproduce_ledger_without_raw_snapshots(self):
+        with patch.object(web, 'verify_snapshot', side_effect=AssertionError('Raw files are not delivery inputs')):
+            data = web.build()
+        self.assertEqual(data, web.policy.load(web.REPORT))
         self.assertEqual(data['summary']['targetPositions'], 531)
         self.assertEqual(data['summary']['targetGlyphs'], 396)
         for entry in data['entries']:
@@ -48,6 +52,25 @@ class WebEvidenceTests(unittest.TestCase):
                 eligible = [e for e in entry['evidence'] if e['eligible']]
                 self.assertEqual(len(eligible), 2)
                 self.assertTrue(all(e['name'] == entry['selectedName'] for e in eligible))
+
+    def test_raw_audit_requires_missing_snapshots_instead_of_skipping_them(self):
+        with tempfile.TemporaryDirectory() as temporary, patch.object(web, 'ROOT', Path(temporary)):
+            with self.assertRaisesRegex(FileNotFoundError, 'Raw-source verification needs'):
+                web.verify_snapshot({'path': 'missing.html', 'sha256': '0' * 64})
+
+    def test_raw_audit_rejects_changed_bytes_and_wrong_extracted_names(self):
+        raw = '<title>木_</title><th>笔顺名称</th><td>横 竖 撇 捺</td>'.encode()
+        page = {'path': 'page.html', 'source': 'gushiju', 'glyph': '木',
+                'sha256': web.sha(raw), 'bytes': len(raw), 'names': ['横', '竖', '撇', '捺']}
+        with tempfile.TemporaryDirectory() as temporary, patch.object(web, 'ROOT', Path(temporary)):
+            path = Path(temporary) / 'page.html'
+            path.write_bytes(raw)
+            web.verify_page(page)
+            with self.assertRaises(AssertionError):
+                web.verify_page({**page, 'names': ['横', '竖', '撇', '点']})
+            path.write_bytes(raw + b'\n')
+            with self.assertRaises(AssertionError):
+                web.verify_page(page)
 
 
 if __name__ == '__main__':

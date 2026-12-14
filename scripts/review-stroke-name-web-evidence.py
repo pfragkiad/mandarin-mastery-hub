@@ -3,7 +3,8 @@
 Source pages stay offline with byte checksums. Detailed names must match the
 exact glyph, complete count and whole-sequence five-category order of an
 audited candidate. Agreement between websites does not imply independence.
-Run --acquire (network), then --write / --check (offline).
+Run --acquire (network), then --write / --check from committed name extracts.
+Add --verify-raw to reparse the locally preserved original source snapshots.
 """
 import argparse
 from collections import Counter
@@ -34,6 +35,24 @@ spec.loader.exec_module(policy)
 
 def sha(raw):
     return hashlib.sha256(raw).hexdigest()
+
+
+def verify_snapshot(resource):
+    """Require exact original bytes for an explicitly requested source audit."""
+    path = ROOT / resource['path']
+    if not path.is_file():
+        raise FileNotFoundError(f"Raw-source verification needs {resource['path']}; "
+                                'restore the archived snapshot before using --verify-raw')
+    raw = path.read_bytes()
+    assert sha(raw) == resource['sha256'], resource['path']
+    assert 'bytes' not in resource or len(raw) == resource['bytes'], resource['path']
+    return raw
+
+
+def verify_page(page):
+    raw = verify_snapshot(page)
+    if page.get('names'):
+        assert parse(page['source'], page['glyph'], raw) == page['names'], page['path']
 
 
 def save(path, data):
@@ -181,18 +200,15 @@ def median_order_check(names, medians):
             'unassessedStrokes': unassessed, 'rejectedPositions': rejected}
 
 
-def build(targets_path=TARGETS, manifest_path=MANIFEST, verify_median_order=False):
+def build(targets_path=TARGETS, manifest_path=MANIFEST, verify_median_order=False, verify_raw=False):
     targets, manifest = policy.load(targets_path), policy.load(manifest_path)
     assert manifest['targetsSha256'] == sha(targets_path.read_bytes())
     assert targets['auditSha256'] == sha(policy.INPUT.read_bytes())
     audit = {row['glyph']: row for row in policy.load(policy.INPUT)['records']}
     pages = {}
     for page in manifest['pages']:
-        if page.get('sha256'):
-            raw = (ROOT / page['path']).read_bytes()
-            assert sha(raw) == page['sha256'] and len(raw) == page['bytes'], page['path']
-            if page.get('names'):
-                assert parse(page['source'], page['glyph'], raw) == page['names']
+        if verify_raw and page.get('sha256'):
+            verify_page(page)
         pages[(page['glyph'], page['source'])] = page
     entries = []
     for group in targets['groups']:
@@ -239,7 +255,8 @@ def build(targets_path=TARGETS, manifest_path=MANIFEST, verify_median_order=Fals
         if item['id'] not in ['cn-gf2001', 'tw-teacher-strokes', 'tw-stroke-names-1', 'tw-stroke-names-2']:
             continue
         path = materials_path.parent / item['file']
-        assert sha(path.read_bytes()) == item['sha256']
+        if verify_raw:
+            verify_snapshot({**item, 'path': path.relative_to(ROOT).as_posix()})
         official.append({'id': item['id'], 'url': item['requestedUrl'],
                          'path': path.relative_to(ROOT).as_posix(), 'sha256': item['sha256'],
                          'scope': 'stroke-type naming reference; not a per-occurrence name table'})
@@ -313,11 +330,13 @@ if __name__ == '__main__':
     mode = parser.add_mutually_exclusive_group(required=True)
     for name in ['acquire', 'write', 'check']:
         mode.add_argument('--' + name, action='store_true')
+    parser.add_argument('--verify-raw', action='store_true',
+                        help='Also verify and reparse original local HTML/reference snapshots; never downloads or skips missing files.')
     args = parser.parse_args()
     if args.acquire:
         acquire()
     else:
-        data = build()
+        data = build(verify_raw=args.verify_raw)
         files = {REPORT: (json.dumps(data, ensure_ascii=False, indent=2) + '\n').encode(),
                  REPORT.with_suffix('.md'): markdown(data).encode(), REPORT.with_suffix('.csv'): spreadsheet(data)}
         for path, raw in files.items():
@@ -325,4 +344,4 @@ if __name__ == '__main__':
                 path.write_bytes(raw)
             else:
                 assert path.read_bytes() == raw, f'Stale website review: {path}'
-        print(json.dumps(data['summary'], ensure_ascii=False, indent=2))
+        print(json.dumps(data['summary'], indent=2))

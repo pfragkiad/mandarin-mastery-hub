@@ -149,7 +149,7 @@ def reference_comparison(position, pages, audit):
             'appliedToRuntime': False, 'independentlyCertified': False}
 
 
-def build():
+def build(verify_raw=False):
     targets = policy.load(TARGETS)
     assert web.sha(policy.INPUT.read_bytes()) == targets['auditSha256']
     # Keep the original review reproducible after the owner changes the policy.
@@ -161,11 +161,8 @@ def build():
         manifest = policy.load(MANIFEST)
         assert manifest['targetsSha256'] == web.sha(TARGETS.read_bytes())
         for page in manifest['pages']:
-            if page.get('sha256'):
-                raw = (ROOT / page['path']).read_bytes()
-                assert web.sha(raw) == page['sha256'] and len(raw) == page['bytes']
-                if page.get('names'):
-                    assert web.parse(page['source'], page['glyph'], raw) == page['names']
+            if verify_raw and page.get('sha256'):
+                web.verify_page(page)
             pages[(page['glyph'], page['source'])] = page
     geometries, positions, groups = {}, [], []
     for group in targets['groups']:
@@ -201,9 +198,9 @@ def build():
                 'singleDisplayedChoiceAtEveryStroke': len(single_choices), 'withSlashAlternatives': len(covered - single_choices),
                 'independentCorrectnessReviewClaimed': False}
     terminology = policy.load(TERMINOLOGY) if TERMINOLOGY.exists() else {'resources': []}
-    for resource in terminology['resources']:
-        raw = (ROOT / resource['path']).read_bytes()
-        assert web.sha(raw) == resource['sha256'] and len(raw) == resource['bytes']
+    if verify_raw:
+        for resource in terminology['resources']:
+            web.verify_snapshot(resource)
     return {'format': 'longer-stroke-name-priority-review', 'schemaVersion': 1,
             'policy': 'Gather exact-position longer-name decisions and compare explicit sources; findings require review and never mutate runtime names or approvals.',
             'inputs': {'targetsSha256': web.sha(TARGETS.read_bytes()), 'auditSha256': targets['auditSha256'],
@@ -315,6 +312,7 @@ if __name__ == '__main__':
     mode = parser.add_mutually_exclusive_group(required=True)
     for name in ['acquire', 'write', 'check']:
         mode.add_argument('--' + name, action='store_true')
+    parser.add_argument('--verify-raw', action='store_true', help='Require and reparse the original local source snapshots.')
     args = parser.parse_args()
     if args.acquire:
         freeze_scope()
@@ -331,7 +329,7 @@ if __name__ == '__main__':
             assert TARGETS.exists(), 'Gather the frozen review scope before checking'
         else:
             freeze_scope()
-        data = build()
+        data = build(verify_raw=args.verify_raw)
         outputs = {'json': (json.dumps(data, ensure_ascii=False, separators=(',', ':')) + '\n').encode(),
                    'md': markdown(data).encode(), 'csv': spreadsheet(data), 'html': html(data).encode()}
         for extension, raw in outputs.items():
@@ -340,4 +338,4 @@ if __name__ == '__main__':
                 path.write_bytes(raw)
             else:
                 assert path.read_bytes() == raw, f'Stale longer-name review: {path}'
-        print(json.dumps(data['summary'], ensure_ascii=False, indent=2))
+        print(json.dumps(data['summary'], indent=2))

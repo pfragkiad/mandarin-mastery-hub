@@ -10,3 +10,7 @@ translation-senses.json -text
 hanzi-writer-data/*.json -text
 hanzi-writer-data/*.TXT -text
 hanzi-writer-data/upstream-README.md -text
+# Supplementary outlines also have raw-byte bindings in reviewed stroke evidence.
+supplementary-outlines/*.json -text whitespace=cr-at-eol
+# The recorded family definitions are raw-byte inputs to the stroke-name sidecar.
+radical-families-source.json -text whitespace=cr-at-eol

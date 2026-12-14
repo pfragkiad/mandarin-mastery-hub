@@ -26,7 +26,8 @@ def build():
         if not row['geometry']:
             continue
         raw = (ROOT / row['geometry']['path']).read_bytes()
-        assert policy.source.sha(raw) == row['geometry']['sha256']
+        assert policy.source.sha(raw) == row['geometry']['sha256'], (
+            f"{row['glyph']}: geometry bytes differ from the frozen binding: {row['geometry']['path']}")
         data = json.loads(raw)
         candidates = [candidate for candidate in row['candidates'] if candidate['countMatches'] is True]
         for i in range(len(data['strokes'])):
