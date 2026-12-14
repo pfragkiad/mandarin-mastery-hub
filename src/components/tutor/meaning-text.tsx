@@ -2,7 +2,7 @@ import { vocabularyData } from '@/lib/data-contract';
 import { parsePinyin, toneMark } from '@/lib/pinyin-guide';
 import { MeaningReading } from './meaning-reading';
 import { Fragment } from 'react';
-import { isCantoneseUsage, pronunciationNote, REVIEWED_USAGE_LABELS, translationQualifier } from '@/lib/translation-senses';
+import { isCantoneseUsage, pronunciationNote, REVIEWED_USAGE_LABELS, showUsageLabelPill, translationQualifier } from '@/lib/translation-senses';
 
 /** Display-only conversion of explicitly numbered dictionary readings. Unsupported
  * bracket content stays literal; no reading is derived from a neighbouring glyph. */
@@ -86,8 +86,10 @@ export function MeaningText({ text, sentence = false, qualifierPills = false }: 
     const found = qualifierPills
       ? translationQualifier(part, before(index)) ?? (parts.slice(index + 1).join('').trim() ? null : pronunciationNote(part))
       : null;
-    // Cards pill only the labels the readings form itself shows as pills.
-    const qualifier = qualifierPills === 'senses' && found !== null && !REVIEWED_USAGE_LABELS.has(found) && pronunciationNote(part) === null ? null : found;
+    // Cards pill only short labels the readings form itself shows as pills. Long explanatory
+    // notes remain italic prose in both places; pronunciation chips keep their compact audio.
+    const pronunciation = pronunciationNote(part);
+    const qualifier = found !== null && (pronunciation !== null || showUsageLabelPill(found)) && (qualifierPills !== 'senses' || pronunciation !== null || REVIEWED_USAGE_LABELS.has(found)) ? found : null;
     const regional = qualifier !== null && /^Taiwan(?:\s|$)/i.test(qualifier);
     const cantonese = qualifier !== null && isCantoneseUsage(qualifier);
     const label = qualifier === 'Taiwan reading' ? 'Taiwan' : cantonese ? 'Cantonese' : qualifier ?? part;

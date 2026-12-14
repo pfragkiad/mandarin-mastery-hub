@@ -1,4 +1,7 @@
 # Current request
+- [x] Capped usage-label pills at 40 characters, leaving longer explanations as italic prose in cards and All readings; component/radical cards use the primary reading's authored first meaning only when their displayed own/fallback text exactly matches that validated reading. Component 一 shows “one” +2 meanings, radical 几 remains “small table”; desktop/phone browser checks and 49 focused tests pass.
+
+# Wider grid cards
 - [x] Widened the shared container from 1510px to 1580px and the wide-grid card width floor from 380px to 400px; Glyphs, Vocabulary and Start now reach about 487px per card at 1946px, with no wrapped controls, overflow or page errors at wide, medium and phone widths; five column-fit tests pass.
 
 # Primary card meanings

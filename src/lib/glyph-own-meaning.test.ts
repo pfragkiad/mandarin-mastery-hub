@@ -40,6 +40,13 @@ describe('radicals and components keep their own translation', () => {
     expect(changed).toEqual([]);
   });
 
+  it('component 一 leads with the primary meaning of primary yī, not every sense', () => {
+    const one = entry('Components', '一');
+    expect(glyphLead('Components', '一', one.pinyin, one.meaning)).toEqual({
+      lead: 'one', more: 2, full: 'one; a, an; alone',
+    });
+  });
+
   it('a component form with its own translation shows it; one without keeps its family\'s', () => {
     expect(radicalVariantFallback('⺗')?.meaning).toBe('heart; mind; soul');
     expect(radicalVariantFallback('氵')?.meaning).toBe('water');

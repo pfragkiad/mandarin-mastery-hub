@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { REVIEWED_USAGE_LABELS } from './translation-senses';
+import { MAX_USAGE_LABEL_PILL_LENGTH, REVIEWED_USAGE_LABELS, showUsageLabelPill } from './translation-senses';
 
 describe('card usage-label pills', () => {
   it('lists exactly the labels the reviewed readings data records', () => {
@@ -20,5 +20,13 @@ describe('card usage-label pills', () => {
     expect(REVIEWED_USAGE_LABELS.has('pronoun')).toBe(true);
     expect(REVIEWED_USAGE_LABELS.has('used after an attribute when it modifies a noun')).toBe(false);
     expect(REVIEWED_USAGE_LABELS.has('possessive particle')).toBe(false);
+  });
+
+  it('limits pills to 40 characters and keeps longer explanations as prose', () => {
+    expect(MAX_USAGE_LABEL_PILL_LENGTH).toBe(40);
+    expect(showUsageLabelPill('bound form')).toBe(true);
+    expect(showUsageLabelPill('x'.repeat(40))).toBe(true);
+    expect(showUsageLabelPill('x'.repeat(41))).toBe(false);
+    expect(showUsageLabelPill('alternative reading; for greater clarity when spelling out numbers digit by digit')).toBe(false);
   });
 });

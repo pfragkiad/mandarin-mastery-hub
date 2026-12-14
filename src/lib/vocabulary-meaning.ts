@@ -77,7 +77,13 @@ export function glyphMeaning(kind: string, glyph: string, pinyin: string, meanin
 export function glyphLead(kind: string, glyph: string, pinyin: string, meaning: string): { lead: string; more: number; full: string } {
   if (/^Characters?$/.test(kind)) return characterLead(glyph, pinyin, meaning);
   const full = glyphMeaning(kind, glyph, pinyin, meaning);
-  return { ...leadingSense(full), full };
+  const primary = primaryReadings(glyph, pinyin).pinyin;
+  const recorded = readingMeaning(glyph, primary);
+  // Components/radicals also lead with the primary meaning of their primary reading, but
+  // only when their displayed own/fallback text exactly matches that validated reading.
+  // A distinct record such as radical 几 ("small table") can never inherit 几's lexical senses.
+  const reviewed = recorded !== undefined && full === orderedSenseText(recorded) ? reviewedReadingLead(glyph, primary) : null;
+  return { ...(reviewed ?? leadingSense(full)), full };
 }
 
 /** Split at separators outside brackets, trimming parts and dropping empty ones. */

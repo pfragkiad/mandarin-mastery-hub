@@ -5,7 +5,7 @@ import { MeaningText } from './meaning-text';
 import { PointedParts } from './pointed-meaning';
 import type { MeaningPart } from '@/lib/meaning-pointers';
 import { groupReadingMeanings } from '@/lib/catalog-store';
-import { groupedTranslationSenses, isCantoneseUsage, supplementaryReadingUsage, withoutCantoneseQualifier, type TranslationSense } from '@/lib/translation-senses';
+import { groupedTranslationSenses, isCantoneseUsage, showUsageLabelPill, supplementaryReadingUsage, withoutCantoneseQualifier, type TranslationSense } from '@/lib/translation-senses';
 import { matchingReviewedTranslation, type ReviewedTranslationReading } from '@/lib/reviewed-translation-senses';
 
 type ReadingItem = { reading: string; meaning: string; parts?: MeaningPart[] | null };
@@ -121,7 +121,7 @@ export function ReadingMeanings({ items, sourceItems = [], speaker, className, t
             {/* Regional/dialect scope belongs with usage, never inside the pinyin label. */}
             {firstSense && row.exact?.region === 'tw' && <><span lang="en" className="word-hsk-id phrase-style-pill translation-qualifier translation-region">Taiwan</span> </>}
             {firstSense && cantonese && <><span lang="en" className="word-hsk-id phrase-style-pill translation-qualifier translation-cantonese">Cantonese</span> </>}
-            {labels?.filter(label => !isCantoneseUsage(label)).map(label => <Fragment key={label}><span className="word-hsk-id phrase-style-pill translation-qualifier">{label}</span> </Fragment>)}
+            {labels?.filter(label => !isCantoneseUsage(label)).map(label => <Fragment key={label}>{showUsageLabelPill(label) ? <span className="word-hsk-id phrase-style-pill translation-qualifier">{label}</span> : <em className="italic"> ({label})</em>} </Fragment>)}
             {glosses.map(({ text, source, originalText }, index) => {
               const pointer = row.items[source]?.parts?.find(part => part.text === (originalText ?? text));
               const shown = cantonese ? withoutCantoneseQualifier(text) : text;
