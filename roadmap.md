@@ -1295,3 +1295,13 @@
 ## Word meanings pill
 - [x] "+N meanings" on word grid cards and word detail cards, each entry keeping its own senses
 - [x] Same "+N meanings" pill on hint cards (hero and small rows) and small grid cards, for characters and words
+
+## Global search results form (7 points, 2026-12-14)
+- [x] 1 Grey kind pills at the shared pill size
+- [x] 2 Larger hanzi/pinyin/translation
+- [x] 3 Formatted translations: tone-marked pinyin + audio
+- [x] 4 Primary entry with +N meanings / +N readings
+- [x] 5 Pinyin matches before translation matches
+- [x] 6 High-frequency entries first
+- [x] 7 Pill to include phrases/idioms
+- [x] Search window uses the standard (Comfortable) sizes/components throughout: box, buttons, hint, foot, pills

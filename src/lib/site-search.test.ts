@@ -72,14 +72,30 @@ describe('Header search across the library', () => {
     expect(hits[0]?.kind).toBe('Word');
     expect(hits[0]?.kind === 'Word' ? hits[0].word.hanzi : '').toBe('你好');
   });
-  it('lists words first, glyphs next and explicit phrases last', () => {
+  // Owner rule: how a record matched decides first (exact written form, whole reading, part of
+  // a reading, translation), then words before glyphs, then frequency; phrases come last.
+  it('lists the exact written form first, then words, glyphs and explicit phrases last', () => {
     const word = { id: 'search-word', hanzi: '水词', pinyin: 'shui', meaning: 'water word', translation: '', type: 'noun', collection: 'test', level: '', sentence: '', entryKind: 'word' as const };
     const phrase = { ...word, id: 'search-phrase', hanzi: '水短语', entryKind: 'phrase' as const };
     const hits = searchAll([phrase, word], '水', false, 10000);
-    expect(hits[0]).toEqual({ kind: 'Word', word });
-    expect(hits.slice(1, -1).length).toBeGreaterThan(0);
-    expect(hits.slice(1, -1).every(hit => hit.kind !== 'Word')).toBe(true);
+    const at = hits.findIndex(hit => hit.kind === 'Word');
+    expect(hits[at]).toEqual({ kind: 'Word', word });
+    expect(hits.slice(0, at).length).toBeGreaterThan(0);
+    expect(hits.slice(0, at).every(hit => hit.kind !== 'Word' && hit.hanzi === '水')).toBe(true);
+    expect(hits.slice(at + 1, -1).every(hit => hit.kind !== 'Word')).toBe(true);
     expect(hits.at(-1)).toEqual({ kind: 'Word', word: phrase });
+    expect(searchAll([phrase, word], '水', false, 10000, 'any', { phrases: false }).some(hit => hit.kind === 'Word' && hit.word.id === 'search-phrase')).toBe(false);
+  });
+  it('puts reading matches before translation matches, whole readings first, most frequent first', () => {
+    const base = { translation: '', type: 'noun', collection: 'test', level: '', sentence: '', entryKind: 'word' as const };
+    const meaningOnly = { ...base, id: 'm', hanzi: '甲乙', pinyin: 'jiǎyǐ', meaning: 'zzwei thing' };
+    const partial = { ...base, id: 'p', hanzi: '丙丁', pinyin: 'zzweixìn', meaning: 'letter' };
+    const rare = { ...base, id: 'r', hanzi: '戊', pinyin: 'zzwei', meaning: 'rare' };
+    const common = { ...base, id: 'c', hanzi: '己', pinyin: 'zzwei', meaning: 'common' };
+    const ranks: Record<string, number> = { r: 900, c: 3 };
+    const ids = searchAll([meaningOnly, partial, rare, common], 'zzwei', false, 10000, 'any', { wordRank: word => ranks[word.id] ?? null })
+      .flatMap(hit => hit.kind === 'Word' ? [hit.word.id] : []);
+    expect(ids).toEqual(['c', 'r', 'p', 'm']);
   });
   it('puts a rank 1 component before a rank 100 character and unranked glyphs', () => {
     vi.spyOn(frequency, 'usageRank').mockImplementation((entry, kind) =>

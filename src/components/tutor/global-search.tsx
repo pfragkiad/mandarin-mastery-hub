@@ -6,11 +6,17 @@ import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/compone
 import { searchAll, type GlobalPinyinMode } from '@/lib/site-search';
 import { SearchHitContent } from './search-hit-content';
 import { IncrementalList } from './incremental-list';
-import { PinyinSearchInput } from './filter-form';
+import { FilterWideningToggle, PinyinSearchInput } from './filter-form';
+import { defaultWordRankSource, wordFrequencyStore, wordRank } from '@/lib/word-frequency';
 import { DetailSheetResizeHandle, useDetailSheetResize } from './detail-sheet';
 import { useWorkspace } from './workspace';
 import { detailTrail, historyEntry } from '@/lib/detail-trail';
 import { overviewWordDestination } from '@/lib/overview';
+
+const PHRASES_KEY = 'tutor.search.phrases';
+/** A click on a row's own control (speaker, readings pill, sound link) or inside a popup it
+ * opened must not open the result. Popups are portaled, so they are outside the row element. */
+const rowControl = (target: EventTarget, row: HTMLElement) => !(target instanceof Node) || !row.contains(target) || (target instanceof Element && target.closest('button, a, [role="button"]') !== null);
 
 /**
  * "Search everything" window opened from the header (or Ctrl/⌘K).
@@ -41,13 +47,17 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
     detailTrail.sync(historyEntry());
     onOpenChange(true);
   }), [router, onOpenChange]);
-  const { preferences, items, catalogVersion, vocabularySearchWords, ensureVocabularySearch } = useWorkspace();
+  const { preferences, items, catalogVersion, vocabularySearchWords, ensureVocabularySearch, ensureWordFrequency, wordFrequencyVersion = 0 } = useWorkspace();
+  // Phrases and idioms are an opt-in part of the results (owner rule), remembered on this device.
+  const [withPhrases, setWithPhrases] = useState(false);
+  useEffect(() => { try { setWithPhrases(window.localStorage.getItem(PHRASES_KEY) === '1'); } catch { /* storage unavailable */ } }, []);
+  const togglePhrases = () => setWithPhrases(value => { try { window.localStorage.setItem(PHRASES_KEY, value ? '0' : '1'); } catch { /* storage unavailable */ } scrollTop.current = 0; return !value; });
   const [expanded, setExpanded] = useState(false);
   const resize = useDetailSheetResize('tutor-search-width', 'tutor-search-height', expanded);
   useEffect(() => {
-    if (open) ensureVocabularySearch();
+    if (open) { ensureVocabularySearch(); ensureWordFrequency?.(); }
     else if (returnEntry.current === null) setExpanded(false);
-  }, [open, ensureVocabularySearch]);
+  }, [open, ensureVocabularySearch, ensureWordFrequency]);
   useEffect(() => {
     if (!open) return;
     const frame = requestAnimationFrame(() => { if (results.current) results.current.scrollTop = scrollTop.current; });
@@ -67,8 +77,10 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
   // Keep one ordered result set for both window sizes, including lazy catalogue
   // hydration. Expansion removes only the preview cap, not matching or ordering.
   const searchItems = vocabularySearchWords ?? items;
-  // eslint-disable-next-line react-hooks/exhaustive-deps -- catalogVersion re-runs the search when lazy catalogue data lands
-  const allHits = useMemo(() => searchAll(searchItems, applied.query, preferences.includeTraditional, Infinity, applied.py), [searchItems, applied, preferences.includeTraditional, catalogVersion]);
+  // Words order by their recorded frequency once that lazy table is here (same source as cards).
+  const rankSource = defaultWordRankSource(preferences.wordRankSource);
+  // eslint-disable-next-line react-hooks/exhaustive-deps -- catalogVersion / wordFrequencyVersion re-run the search when lazy data lands
+  const allHits = useMemo(() => searchAll(searchItems, applied.query, preferences.includeTraditional, Infinity, applied.py, { phrases: withPhrases, ...(wordFrequencyStore.loaded ? { wordRank: word => wordRank(word, rankSource) } : {}) }), [searchItems, applied, preferences.includeTraditional, catalogVersion, withPhrases, wordFrequencyVersion, rankSource]);
   const hits = expanded ? allHits : allHits.slice(0, 50);
   const close = () => { returnEntry.current = null; scrollTop.current = 0; setResultChunk(80); onOpenChange(false); setQuery(''); setApplied({ query: '', py }); };
   const openHit = (hit: (typeof hits)[number]) => {
@@ -94,7 +106,9 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
       e.preventDefault();
       if (changed) apply(); else if (hits[0]) openHit(hits[0]);
     }}/>{/* Apply appears only while there is something valid and new to search. */}{changed && <Button type="submit" variant="outline" className="global-search-apply"><Check/>Apply</Button>}{/* Can't type it? Draw it: opens the Hanzi finder. */}<Button type="button" variant="outline" className="global-search-draw" title="Draw a character to find it" aria-label="Draw a character to find it" onClick={() => { close(); navigate({ to: '/finder' }); }}><PenLine/><span className="sr-only sm:not-sr-only">Draw</span></Button></form>
-    {applied.query.trim() === '' ? <p className="global-search-hint">Type, then press Apply or Enter to search. Press Enter again to open the first result.</p> : hits.length ? <div ref={results} className="global-search-results" role="listbox" aria-label="Search results"><IncrementalList items={hits} resetKey={applied} chunk={resultChunk} renderItem={hit => <Button variant="ghost" type="button" key={hit.kind === 'Word' ? `w-${hit.word.id}` : `${hit.kind}-${hit.hanzi}`} className="hero-search-hit" role="option" aria-selected={false} onClick={() => openHit(hit)}><SearchHitContent hit={hit}/></Button>}/></div> : <p className="hero-search-empty">No matches yet — try a character, pinyin, or English meaning.</p>}
+    {/* A result filter, not search text: it applies at once and is remembered. */}
+    <div className="global-search-options"><FilterWideningToggle active={withPhrases} onToggle={togglePhrases} label="Phrases & idioms" title={withPhrases ? 'Phrases and idioms are listed after words and glyphs' : 'Also list phrases and idioms, after words and glyphs'}/></div>
+    {applied.query.trim() === '' ? <p className="global-search-hint">Type, then press Apply or Enter to search. Press Enter again to open the first result.</p> : hits.length ? <div ref={results} className="global-search-results" role="listbox" aria-label="Search results"><IncrementalList items={hits} resetKey={applied} chunk={resultChunk} renderItem={hit => <div key={hit.kind === 'Word' ? `w-${hit.word.id}` : `${hit.kind}-${hit.hanzi}`} className="hero-search-hit search-hit" role="option" tabIndex={0} aria-selected={false} onClick={event => { if (!rowControl(event.target, event.currentTarget)) openHit(hit); }} onKeyDown={event => { if (event.key === 'Enter' && event.target === event.currentTarget) openHit(hit); }}><SearchHitContent hit={hit} interactive/></div>}/></div> : <p className="hero-search-empty">No matches yet — try a character, pinyin, or English meaning.</p>}
     {applied.query.trim() !== '' && hits.length > 0 && <div className="global-search-foot"><span>{!expanded && allHits.length > 50 ? `50 of ${allHits.length.toLocaleString()} matches` : `${allHits.length.toLocaleString()} ${allHits.length === 1 ? 'match' : 'matches'}`}</span><Button variant="ghost" type="button" aria-expanded={expanded} onClick={() => setExpanded(value => !value)}>{expanded ? <Minimize2/> : <Maximize2/>}{expanded ? 'Compact window' : 'Show all results'}</Button></div>}
     <DetailSheetResizeHandle resize={resize} label="Resize search window" corner/>
   </DialogContent></Dialog>;

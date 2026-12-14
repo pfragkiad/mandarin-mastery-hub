@@ -1,10 +1,31 @@
-import { vocabularyKind } from '@/lib/mandarin';
+import { vocabularyKind, type Word } from '@/lib/mandarin';
 import { formatHskLevel } from '@/lib/data-contract';
 import type { SearchHit } from '@/lib/site-search';
+import { wordLead } from '@/lib/vocabulary-meaning';
+import { MeaningText } from './meaning-text';
+import { useWorkspace } from './workspace';
+import { characterAudioRequest } from '@/lib/catalog-store';
+import { ExamplePronunciation } from './example-pronunciation';
+import { GlyphReadingSpeaker, MultiReadingSpeakers, WordMeaningsBadge, hasReadingOptions } from './reading-speakers';
+
+/** A word row's own speaker. Compact search rows carry no recording: take the exact same
+ * record's attachment once the library has it (by ID); a one-character word may otherwise play
+ * that exact character reading's recording, as it does everywhere else. */
+function WordHitSpeaker({ word }: { word: Word }) {
+  const { items } = useWorkspace();
+  const audio = word.audio ?? items.find(item => item.id === word.id)?.audio ?? null;
+  return <ExamplePronunciation request={!audio && Array.from(word.hanzi).length === 1 ? characterAudioRequest(word.hanzi, word.pinyin) : { text: word.hanzi, reading: word.pinyin, audio }} label={word.hanzi}/>;
+}
 
 /** Shared result contents for Start and global search. Script is copied from
- * the exact result record; the type badge stays separate from Traditional. */
-export function SearchHitContent({ hit }: { hit: SearchHit }) {
+ * the exact result record; the type badge stays separate from Traditional.
+ * Every row leads like the record's own card: a word with its first sense, a glyph with its
+ * primary reading and translation (the hit already carries that text).
+ * `interactive` (Search everything, whose rows are not links) adds what cards have beside the
+ * reading: the exact reading's speaker, the "+N meanings" / "+N readings" pill, and dictionary
+ * references in the translation shown as tone-marked pinyin with their own speaker. Start's
+ * rows are single links, so they keep plain text. */
+export function SearchHitContent({ hit, interactive = false }: { hit: SearchHit; interactive?: boolean }) {
   const record = hit.kind === 'Word' ? hit.word : hit;
   const traditional = record.script === 'Traditional';
   const hskLevel = hit.kind === 'Word' ? hit.word.entry?.hskLevel ?? null : null;
@@ -13,17 +34,23 @@ export function SearchHitContent({ hit }: { hit: SearchHit }) {
   // the meaning line is one clamped row, so the prefix would eat the translation's space.
   const kind = hit.kind === 'Word' ? vocabularyKind(hit.word) : hit.kind;
   const pos = hit.kind === 'Word' && kind === 'word' && hit.word.type && hit.word.type !== 'Unspecified' ? hit.word.type : null;
+  const lead = hit.kind === 'Word' ? wordLead(hit.word) : { lead: hit.meaning, more: 0 };
+  const wordSpeaker = interactive && hit.kind === 'Word' ? <WordHitSpeaker word={hit.word}/> : null;
   return <>
     {/* Badges come first so float:right pins them on line 1 while hanzi, pinyin and meaning flow inline beside and below them. */}
     <span className="search-hit-badges">
       {hskLevel != null && <span className="word-hsk-id hsk-level-pill" title="HSK 3.0 level in the syllabus">HSK {formatHskLevel(hskLevel)}</span>}
       {traditional && <span className="word-hsk-id traditional-pill">Traditional</span>}
-      <span className="hit-kind">{hit.kind === 'Word' ? vocabularyKind(hit.word) : hit.kind}</span>
+      <span className="word-hsk-id hit-kind">{kind}</span>
     </span>
     <strong lang="zh-CN" className={traditional ? 'traditional-character' : undefined}>{record.hanzi}</strong>
-    <span className="pinyin">{record.pinyin}</span>
+    {!interactive ? <span className="pinyin">{record.pinyin}</span>
+      : hit.kind === 'Word' ? <span className="search-hit-reading"><span className="pinyin">{hit.word.pinyin}</span>{hit.word.pinyin && wordSpeaker}{lead.more > 0 && <WordMeaningsBadge hanzi={hit.word.hanzi} pinyin={hit.word.pinyin} meaning={hit.word.meaning} more={lead.more} speaker={wordSpeaker}/>}</span>
+      : hit.pinyin ? <span className="search-hit-reading">{hasReadingOptions(hit.hanzi, hit.pinyin)
+        ? <MultiReadingSpeakers spoken={hit.hanzi} reading={hit.pinyin} variant="example"/>
+        : <><span className="pinyin">{hit.pinyin}</span><GlyphReadingSpeaker spoken={hit.hanzi} reading={hit.pinyin} variant="example"/></>}</span> : null}
     {/* Words show their recorded part of speech before the meaning, and their recorded HSK
         level as a pill, so same-headword entries (点 HSK 1 noun vs HSK 2 verb) differ at a glance. */}
-    <span className="hit-meaning" title={record.meaning}>{pos && <span className="hit-pos">({pos}) </span>}{record.meaning}</span>
+    <span className="hit-meaning" title={record.meaning}>{pos && <span className="hit-pos">({pos}) </span>}{interactive ? <MeaningText text={lead.lead}/> : lead.lead}</span>
   </>;
 }

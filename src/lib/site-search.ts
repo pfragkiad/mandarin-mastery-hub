@@ -54,7 +54,19 @@ export const isSearchableQuery = (query: string) => {
 export const startSearchMode = (query: string, language: 'pinyin' | 'english', exact: boolean): SearchMode =>
   containsHanzi(query) ? 'hanzi' : language === 'english' ? 'english' : exact ? 'exact' : 'pinyin';
 
-export function searchAll(items: Word[], query: string, includeTraditional = false, limit = 20, pinyinMode: SearchMode = 'any'): SearchHit[] {
+/** `phrases` (default on) lists phrases and idioms after everything else; `wordRank` supplies a
+ * word's recorded frequency rank (lower = more frequent) once that lazy table is loaded. */
+export type SearchOptions = { phrases?: boolean; wordRank?: (word: Word) => number | null };
+
+/**
+ * Result order (owner rule): how a record matched decides first, frequency second.
+ *   0 the written form is exactly the query · 1 a whole reading is the query (wei → wéi, wèi) or
+ *   the written form contains it · 2 a reading contains it (wei → wēixìn) · 3 a whole word of the
+ *   translation · 4 inside the translation · 5 other text (example sentence, source note).
+ * Within one step words precede glyphs, each by its own recorded rank (word frequency; glyph
+ * usage rank), unranked last in source order. Phrases and idioms follow everything else.
+ */
+export function searchAll(items: Word[], query: string, includeTraditional = false, limit = 20, pinyinMode: SearchMode = 'any', options: SearchOptions = {}): SearchHit[] {
   query = normalizeHanziWhitespace(query);
   const q = normalize(query.trim());
   if (!q) return [];
@@ -73,9 +85,24 @@ export function searchAll(items: Word[], query: string, includeTraditional = fal
   const wordHits: SearchHit[] = items
     // Keep free-text discovery while sharing tone-number matching with library filters.
     .filter(w => includeScript(w.script, includeTraditional) && wordMatch(w))
-    .map(word => { const text = wordSearchText(word); return { word, rank: text.hanzi === q ? 0 : text.meaningWords.includes(q) ? 1 : text.hanziPinyinMeaning.includes(q) ? 2 : 3 }; })
-    .sort((a, b) => a.rank - b.rank)
-    .map(({ word }) => ({ kind: 'Word' as const, word }));
+    .map(word => ({ kind: 'Word' as const, word }));
+  const wordTier = (word: Word) => {
+    const text = wordSearchText(word);
+    if (text.hanzi === q) return 0;
+    if (hanQuery) return word.hanzi.includes(written) ? 1 : 5;
+    if (pinyinMode !== 'english' && pinyinReadingMatches(word.pinyin, query, true)) return 1;
+    if (pinyinMode !== 'english' && pinyinReadingMatches(word.pinyin, query, false)) return 2;
+    return text.meaningWords.includes(q) ? 3 : text.meaning.includes(q) ? 4 : 5;
+  };
+  const refTier = (row: (typeof referenceCatalog)[number]['entries'][number]) => {
+    const [hanzi, pinyin, meaning, note] = row;
+    const text = rowSearchText(row, hanzi, pinyin, meaning, note);
+    if (hanzi === written) return 0;
+    if (hanQuery) return text.written.includes(written) ? 1 : 5;
+    if (pinyinMode !== 'english' && text.readings.some(reading => pinyinReadingMatches(reading, query, true))) return 1;
+    if (pinyinMode !== 'english' && (text.normalizedPinyin.includes(q) || text.readings.some(reading => pinyinReadingMatches(reading, query, false)))) return 2;
+    return text.meaning.split(/[^a-z]+/).includes(q) ? 3 : text.meaning.includes(q) ? 4 : 5;
+  };
   // Mirror the library filters: 'any' keeps loose tone-number reading matches on
   // top of free text; 'pinyin' matches readings loosely; 'exact' whole readings only.
   // Hanzi mode also accepts the row's sourced radical search glyphs (e.g. 氵 for
@@ -86,25 +113,29 @@ export function searchAll(items: Word[], query: string, includeTraditional = fal
     : pinyinMode === 'any'
       ? text.normalizedPinyin.includes(q) || text.readings.some(reading => pinyinReadingMatches(reading, query, false))
       : text.readings.some(reading => pinyinReadingMatches(reading, query, pinyinMode === 'exact'));
-  const refHits: SearchHit[] = referenceCatalog.flatMap(({ kind, entries }) =>
+  const refHits: { hit: SearchHit; tier: number }[] = referenceCatalog.flatMap(({ kind, entries }) =>
     entries
       // Free-text fields belong only to unrestricted search; Pinyin/Exact must
       // not admit translation or source-note matches for reference entries.
       .filter(row => { const [hanzi, pinyin, meaning, note, script] = row; if (!includeScript(script, includeTraditional)) return false; const text = rowSearchText(row, hanzi, pinyin, meaning, note); return refMatch(text) || (pinyinMode === 'any' && (hanQuery ? text.written.includes(written) : text.text.includes(q))); })
-      .map(([hanzi, pinyin, meaning, note, script]) => { const readingSplit = cardReadingSplit(hanzi, pinyin, meaning); return { kind, hanzi, pinyin, meaning: (kind === 'Character' ? characterMeaning : cardMeaning)(hanzi, pinyin, meaning), note, ...(script ? { script } : {}), ...(readingSplit ? { readingSplit } : {}) }; }),
+      .map(row => { const [hanzi, pinyin, meaning, note, script] = row; const readingSplit = cardReadingSplit(hanzi, pinyin, meaning); return { tier: refTier(row), hit: { kind, hanzi, pinyin, meaning: (kind === 'Character' ? characterMeaning : cardMeaning)(hanzi, pinyin, meaning), note, ...(script ? { script } : {}), ...(readingSplit ? { readingSplit } : {}) } }; }),
   );
-  // Words lead, phrases follow all glyphs. Compare the recorded numeric ranks
-  // across glyph kinds rather than letting catalogue groups dictate priority.
-  // Unranked glyphs stay last within that middle group; ties stay source-ordered.
+  // Glyph kinds compare their recorded numeric ranks rather than catalogue group order.
   const rank = (hit: SearchHit): number => {
     if (hit.kind === 'Word') return Infinity;
     const kind = hit.kind === 'Character' ? 'Characters' : hit.kind === 'Component' ? 'Components' : 'Radicals';
     const kangxiIndex = hit.kind === 'Radical' ? Number(hit.note.match(/\bRadical #(\d+)\b/i)?.[1]) : undefined;
     return usageRank({ id: `${kind}:${hit.hanzi}`, hanzi: hit.hanzi, ...(kangxiIndex !== undefined ? { kangxiIndex } : {}) }, kind, includeTraditional) ?? Infinity;
   };
-  const rankedRefs = refHits.map(hit => ({ hit, rank: rank(hit) }))
-    .sort((a, b) => a.rank - b.rank).map(({ hit }) => hit);
-  const words = wordHits.filter(hit => hit.kind === 'Word' && vocabularyKind(hit.word) === 'word');
-  const phrases = wordHits.filter(hit => hit.kind === 'Word' && vocabularyKind(hit.word) === 'phrase');
-  return [...words, ...rankedRefs, ...phrases].slice(0, limit);
+  const isWord = (hit: SearchHit) => hit.kind === 'Word' && vocabularyKind(hit.word) === 'word';
+  const wordFrequency = (word: Word) => options.wordRank?.(word) ?? Infinity;
+  // Array.prototype.sort is stable: equal steps and ranks keep words before glyphs and
+  // their recorded source order.
+  const ordered = [
+    ...wordHits.filter(isWord).map(hit => ({ hit, tier: hit.kind === 'Word' ? wordTier(hit.word) : 5, rank: hit.kind === 'Word' ? wordFrequency(hit.word) : Infinity })),
+    ...refHits.map(({ hit, tier }) => ({ hit, tier, rank: rank(hit) })),
+  ].sort((a, b) => a.tier - b.tier || Number(a.hit.kind !== 'Word') - Number(b.hit.kind !== 'Word') || a.rank - b.rank).map(({ hit }) => hit);
+  const phrases = options.phrases === false ? [] : wordHits.filter(hit => !isWord(hit))
+    .map(hit => ({ hit, tier: hit.kind === 'Word' ? wordTier(hit.word) : 5 })).sort((a, b) => a.tier - b.tier).map(({ hit }) => hit);
+  return [...ordered, ...phrases].slice(0, limit);
 }
