@@ -24,6 +24,15 @@ export function ReadingsPopup({ count, glyph, items, sourceItems = [], overview,
 }) {
   const [open, setOpen] = useState(false);
   const [narrow, setNarrow] = useState(false);
+  // The form's height is capped to the space on its side, so the positioner never flips it by
+  // itself; choose the roomier side when it opens, so a pill near the bottom opens upwards
+  // instead of into a short scrolling box.
+  const [side, setSide] = useState<'top' | 'bottom'>('bottom');
+  const placeFrom = (element: HTMLElement) => {
+    const rect = element.getBoundingClientRect();
+    const below = window.innerHeight - rect.bottom;
+    setSide(below < 420 && rect.top > below ? 'top' : 'bottom');
+  };
   const [reviewed, setReviewed] = useState<ReviewedTranslationFile | null>(null);
   const [settled, setSettled] = useState(false);
   useEffect(() => {
@@ -43,7 +52,7 @@ export function ReadingsPopup({ count, glyph, items, sourceItems = [], overview,
   }, []);
   useEffect(() => { setOpen(false); }, [glyph]);
   const label = `+${count} ${count === 1 ? 'reading' : 'readings'}`;
-  const trigger = <Button variant="outline" size="sm" className="more-readings-badge" aria-label={`All readings of ${glyph}: ${label}`} onClick={event => event.stopPropagation()}>{label}</Button>;
+  const trigger = <Button variant="outline" size="sm" className="more-readings-badge" aria-label={`All readings of ${glyph}: ${label}`} onPointerDown={event => placeFrom(event.currentTarget)} onKeyDown={event => placeFrom(event.currentTarget)} onClick={event => event.stopPropagation()}>{label}</Button>;
   // Cantonese text stays in its own entry below; classifier lists stay with their reading.
   const overviewText = overview ? supplementaryReadingUsage(overview.meaning).main.trim() : '';
   const content = !settled
@@ -58,7 +67,7 @@ export function ReadingsPopup({ count, glyph, items, sourceItems = [], overview,
   </Sheet>;
   return <Popover open={open} onOpenChange={setOpen}>
     <PopoverTrigger asChild>{trigger}</PopoverTrigger>
-    <PopoverContent className="readings-form" align="start" aria-label={`All readings of ${glyph}`} onClick={event => event.stopPropagation()}>
+    <PopoverContent className="readings-form" align="start" side={side} aria-label={`All readings of ${glyph}`} onClick={event => event.stopPropagation()}>
       <div className="readings-form-heading"><h3>All readings · {glyph}</h3><Button variant="ghost" size="icon" aria-label="Close all readings" onClick={() => setOpen(false)}><X/></Button></div>{content}
     </PopoverContent>
   </Popover>;
