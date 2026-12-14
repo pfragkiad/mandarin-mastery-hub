@@ -140,8 +140,9 @@ function HowellGlyph({ glyph, self, marked }: { glyph: string; self: boolean; ma
   return <span className="howell-glyph-wrap">
     {tile}{marked && <HashMark/>}
     {pinyin && <span className="howell-glyph-reading">(
+      {/* Inline prose keeps the reading/audio only; additional readings belong in the record card. */}
       {hasReadingOptions(record.hint.spoken, pinyin)
-        ? <MultiReadingSpeakers spoken={record.hint.spoken} reading={pinyin} variant="example"/>
+        ? <MultiReadingSpeakers spoken={record.hint.spoken} reading={pinyin} variant="example" showMoreReadings={false}/>
         : <><span className="pinyin">{pinyin}</span><GlyphReadingSpeaker spoken={record.hint.spoken} reading={pinyin} variant="example"/></>}
     )</span>}
   </span>;

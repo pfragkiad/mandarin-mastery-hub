@@ -5695,8 +5695,9 @@ a.howell-glyph:hover, a.howell-glyph:focus-visible { border-color: var(--card-in
 .howell-glyph.is-self { border-style: dashed; }
 .howell-glyph-reading { display: inline-flex; align-items: center; gap: 1px; font-size: 11px; color: var(--muted-foreground); }
 .howell-glyph-reading .pinyin { font-size: 11px; }
-.howell-glyph-reading button { width: 20px; height: 20px; }
-.howell-glyph-reading button svg { width: 12px; height: 12px; }
+/* Size only inline speakers, never other controls inside a reading wrapper. */
+.howell-glyph-reading button.example-listen { width: 20px; height: 20px; }
+.howell-glyph-reading button.example-listen svg { width: 12px; height: 12px; }
 html:root .howell { font-size: 15px; }
 html:root .howell-label { font-size: 11px; }
 html:root .howell-glyph { font-size: 23px; }
