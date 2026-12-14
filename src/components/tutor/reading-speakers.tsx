@@ -8,7 +8,7 @@ import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { TileSpeaker } from './tile-speaker';
 import { SoundChartLink } from './sound-chart-link';
 import { ReadingsPopup } from './readings-popup';
-import { glyphLead } from '@/lib/vocabulary-meaning';
+import { exactReadingLead, glyphLead } from '@/lib/vocabulary-meaning';
 import type { ReactNode } from 'react';
 
 // One speaker per recorded reading of a glyph ("liào / liǎo" → liào 🔊 / liǎo 🔊).
@@ -95,11 +95,11 @@ export function MultiReadingSpeakers({ spoken, reading, variant, textClassName =
  * the record's section (Characters by default; Radicals and Components read their own text). The form lists that
  * reading's own senses. Records that
  * keep every reading (发, 干) never get it. */
-export function CharacterMeaningsBadge({ glyph, reading, meaning, kind = 'Characters', chartFrom, onError }: { glyph: string; reading: string; meaning: string; kind?: string | undefined; chartFrom?: string | undefined; onError?: ((message: string | null) => void) | undefined }) {
-  const primary = primaryReadings(glyph, reading).pinyin;
+export function CharacterMeaningsBadge({ glyph, reading, meaning, kind = 'Characters', specificReading, chartFrom, onError }: { glyph: string; reading: string; meaning: string; kind?: string | undefined; /** Exact sound being browsed; its senses replace the overall primary reading's. */ specificReading?: string | undefined; chartFrom?: string | undefined; onError?: ((message: string | null) => void) | undefined }) {
+  const primary = specificReading ?? primaryReadings(glyph, reading).pinyin;
   if (isMultiReading(primary)) return null;
   const speaker = (each: string) => <AudioControlGroup><GlyphReadingSpeaker spoken={glyph} reading={each} variant="tile" onError={onError}/>{chartFrom && <SoundChartLink reading={each} from={chartFrom} variant="tile"/>}</AudioControlGroup>;
-  const lead = glyphLead(kind, glyph, reading, meaning);
+  const lead = specificReading ? exactReadingLead(glyph, specificReading, meaning) : glyphLead(kind, glyph, reading, meaning);
   return lead.more > 0 ? <ReadingsPopup meanings count={lead.more} glyph={glyph} items={[{ reading: primary, meaning: lead.full }]} speaker={speaker}/> : null;
 }
 

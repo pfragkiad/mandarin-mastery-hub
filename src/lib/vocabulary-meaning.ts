@@ -1,4 +1,5 @@
 import { cardMeaning } from './glyph-presentation';
+import { readingMeaning } from './catalog-store';
 import { vocabularyKind, type Word } from './mandarin';
 import { TRANSLATION_SEPARATOR } from './data-contract';
 import { leadingSense, orderedSenseText } from './translation-senses';
@@ -26,6 +27,14 @@ export function characterMeaning(glyph: string, pinyin: string, meaning: string)
  */
 export function characterLead(glyph: string, pinyin: string, meaning: string): { lead: string; more: number; full: string } {
   const full = characterMeaning(glyph, pinyin, meaning);
+  return { ...leadingSense(full), full };
+}
+
+/** The first/main sense of one exact displayed reading, rather than the character's overall
+ * primary reading. Sound chart cards use this for secondary sounds too (乐 under yuè shows
+ * "music", never lè's "happy"); without a validated reading split, the record's own text stays. */
+export function exactReadingLead(glyph: string, reading: string, fallback: string): { lead: string; more: number; full: string } {
+  const full = orderedSenseText(readingMeaning(glyph, reading) ?? fallback);
   return { ...leadingSense(full), full };
 }
 

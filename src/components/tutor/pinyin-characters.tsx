@@ -23,14 +23,15 @@ import { libraryEntries, type LibraryKind } from '@/lib/character-library';
 import { sectionIcons } from '@/lib/section-icons';
 import type { ExampleTab } from '@/lib/detail-example-tabs';
 import { rememberSoundDetail } from '@/lib/detail-trail';
-import { characterAudioRequest, isPrimaryReading, primaryReading, readingMeaning } from '@/lib/catalog-store';
+import { characterAudioRequest, isPrimaryReading, primaryReading } from '@/lib/catalog-store';
+import { exactReadingLead } from '@/lib/vocabulary-meaning';
 import { toneMark, type Tone } from '@/lib/pinyin-guide';
 import { groupScriptForms, groupSoundForms, libraryDestinations, radicalDestinations, syllableCharacters } from '@/lib/syllable-characters';
 import { kindRankSource, usageOrder, usageRank } from '@/lib/usage-frequency';
 import { UsageLabel } from './usage-label';
 import { ExampleCardMeta, SentenceHints } from './sentence-section';
 import { ExamplePronunciation } from './example-pronunciation';
-import { MoreReadingsBadge, splitReadings } from './reading-speakers';
+import { CharacterMeaningsBadge, MoreReadingsBadge, splitReadings } from './reading-speakers';
 import { SoundExampleGlyph } from './sound-example-glyph';
 import { CopyHanzi } from './copy-hanzi';
 import { TileStampHint } from './tile-stamp-hint';
@@ -122,13 +123,14 @@ function SoundKindSection({ kind, id, label, noun, icon, base, tone, backLabel, 
     if (tone === null || !entries.length) return [];
     return syllableCharacters(entries, base, tone, includeTraditional, rankSource);
   }, [entries, base, tone, includeTraditional, rankSource, usageLoaded]);
-  // A multi-reading character (了 le / liǎo) shows the reviewed meaning of the reading this
-  // sound card is about; without a reviewed split it keeps its combined dictionary meaning.
-  const shownMeaning = (entry: (typeof entries)[number]) => (tone !== null ? readingMeaning(entry.hanzi, toneMark(base, tone)) : undefined) ?? entry.meaning;
+  const shownReading = tone !== null ? toneMark(base, tone).normalize('NFC') : '';
+  // Keep the exact sound being browsed, but lead with that reading's own first/main sense in
+  // the readings form's order. Thus secondary 乐 yuè shows "music" (+1 meaning), not lè's
+  // "happy" or yuè's trailing surname. Grouping still compares each form's complete text.
+  const shownMeaning = (entry: (typeof entries)[number]) => exactReadingLead(entry.hanzi, shownReading, entry.meaning).full;
   // Ordinary script pairs and exact radical-family forms share one sound entry only
   // with identical recorded meanings. Keep both form hints and count the shared entries.
   const allRows = useMemo(() => (kind === 'Characters' ? groupSoundForms(matches, shownMeaning, glyph => radicalCard(glyph)?.entry.id) : groupScriptForms(matches, shownMeaning)), [matches, base, tone, radicalCard, kind]);
-  const shownReading = tone !== null ? toneMark(base, tone).normalize('NFC') : '';
   const secondaryRow = (row: (typeof allRows)[number]) => { const first = row.forms[0]; return Boolean(first && isSecondarySoundReading(first.hanzi, shownReading)); };
   const secondaryCount = useMemo(() => allRows.filter(secondaryRow).length, [allRows, shownReading]);
   useEffect(() => { onSecondaryCount(kind, secondaryCount); }, [kind, secondaryCount, onSecondaryCount]);
@@ -151,6 +153,7 @@ function SoundKindSection({ kind, id, label, noun, icon, base, tone, backLabel, 
           const first = forms[0];
           if (!first) return null;
           const meaning = shownMeaning(first);
+          const lead = exactReadingLead(first.hanzi, shownReading, first.meaning);
           // One rank per card: a simplified/traditional pair shows the simplified form's only
           // (owner rule — the traditional rank stays reachable in its details).
           const ranked = forms.find(form => form.script !== 'Traditional') ?? first;
@@ -206,7 +209,7 @@ function SoundKindSection({ kind, id, label, noun, icon, base, tone, backLabel, 
             <span className="glyph-usage-facts-row">
               <span className="example-pinyin-row"><span className="pinyin">{reading}</span><ExamplePronunciation request={characterAudioRequest(first.hanzi, spokenReading)} label={`character ${first.hanzi}`}/></span>
             </span>
-            {meaning && <SmallGridMeaning text={meaning}/>}
+            {meaning && <SmallGridMeaning text={lead.lead} after={<CharacterMeaningsBadge glyph={first.hanzi} reading={first.pinyin} meaning={first.meaning} kind={kind} specificReading={shownReading}/>}/>}
             {secondary && <span className="sound-secondary-reading">
               <span className="word-hsk-id phrase-style-pill sound-secondary-pill" title={`${reading} is a secondary reading of ${first.hanzi}; its primary reading is ${primaryReading(first.hanzi)}.`}>Secondary reading</span>
               <MoreReadingsBadge count={otherReadings} spoken={first.hanzi} reading={first.pinyin}/>

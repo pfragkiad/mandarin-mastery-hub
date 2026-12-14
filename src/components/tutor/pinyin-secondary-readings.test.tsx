@@ -57,6 +57,16 @@ describe('Sound chart secondary readings', () => {
     expect(card?.querySelector(`button[aria-label^="All readings of ${glyph}"]`)).not.toBeNull();
   });
 
+  it('leads a secondary reading with its own first sense and offers its other meanings', () => {
+    const { container } = renderSound('yue', 4);
+    const card = cardOf(container, '乐');
+    const meaning = card?.querySelector('.glyph-usage-meaning')?.textContent;
+    expect(meaning).toContain('music');
+    expect(meaning).not.toContain('happy');
+    expect(meaning).not.toContain('surname Yue');
+    expect(card?.querySelector('.glyph-usage-meaning .more-readings-badge')).toHaveAttribute('aria-label', 'All meanings of 乐: +1 meaning');
+  });
+
   it('does not mark a character under its primary reading', () => {
     const { container } = renderSound('jue', 2);
     const card = cardOf(container, '觉');
