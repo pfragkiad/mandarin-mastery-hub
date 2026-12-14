@@ -5,6 +5,10 @@ import { useEffect, useState } from 'react';
 import { LICENSE_GROUPS } from '@/lib/license-information';
 import { loadTatoebaContributors } from '@/lib/character-tatoeba-examples';
 
+// Keep individual attribution and its renderer intact for later restoration;
+// the current license display credits Tatoeba contributors collectively.
+const SHOW_TATOEBA_CONTRIBUTOR_NAMES = false;
+
 /** Credit line naming every Tatoeba contributor whose sentence or translation the app shows.
  *  Loaded only while the popup is open (it mounts with the dialog); shows a short waiting
  *  line meanwhile and a plain fallback if the list cannot be read. */
@@ -41,7 +45,9 @@ export function LicenseInformation() {
                   <span className="license-name">{entry.url ? <a href={entry.url} target="_blank" rel="noopener noreferrer">{entry.name}</a> : entry.name}</span>
                   <p>{entry.use}</p>
                   {entry.credits?.map(credit => <p className="license-credit" key={credit}>{credit}</p>)}
-                  {entry.contributors === 'tatoeba' && <TatoebaContributors/>}
+                  {entry.contributors === 'tatoeba' && (SHOW_TATOEBA_CONTRIBUTOR_NAMES
+                    ? <TatoebaContributors/>
+                    : <p className="license-credit">Sentences and translations by Tatoeba contributors.</p>)}
                 </div>
                 <span className="license-terms">{entry.licenseUrl ? <a href={entry.licenseUrl} target="_blank" rel="noopener noreferrer">{entry.license}</a> : entry.license}</span>
               </li>)}</ul>
