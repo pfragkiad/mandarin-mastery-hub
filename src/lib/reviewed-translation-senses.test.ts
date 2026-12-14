@@ -36,6 +36,30 @@ describe('source-bound editorial translation senses', () => {
     expect(groupedTranslationSenses([main.originalText], main, main.pinyin, [other])).toHaveLength(6);
   });
 
+  it('preserves 南 nā meaning when its only sense also appears under Taiwan ná', () => {
+    const readings = data.entries['南'];
+    const main = readings?.['nā'];
+    const taiwan = readings?.['ná'];
+    if (!main || !taiwan) throw new Error('Missing reviewed 南 readings');
+    const senses = groupedTranslationSenses([main.originalText], main, main.pinyin, [main, taiwan]);
+    expect(senses).toHaveLength(1);
+    expect(senses[0]?.glosses.map(gloss => gloss.text)).toEqual(['used in 南無 / 南无 (nā mó)']);
+    expect(main.region).toBeNull();
+  });
+
+  it('leaves none of the 3,260 reviewed readings without a displayed meaning', () => {
+    let checked = 0;
+    for (const readings of Object.values(data.entries)) {
+      const siblings = Object.values(readings).filter(record => matchingReviewedTranslation(record, record.pinyin, [record.originalText]));
+      for (const record of siblings) {
+        const senses = groupedTranslationSenses([record.originalText], record, record.pinyin, siblings);
+        expect(senses.length, `${record.pinyin}: ${record.originalText}`).toBeGreaterThan(0);
+        checked += 1;
+      }
+    }
+    expect(checked).toBe(3260);
+  });
+
   it('separates finishing from understanding without changing either gloss', () => {
     const record = data.entries['了']!['liǎo']!;
     expect(groupedTranslationSenses([record.originalText], record, 'liǎo').map(sense => sense.glosses.map(gloss => gloss.text)))

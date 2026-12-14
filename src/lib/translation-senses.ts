@@ -74,19 +74,24 @@ export function groupedTranslationSenses(meanings: string[], reviewed?: Reviewed
   // Hide an annotated regional repeat only when this popup contains a validated,
   // explicitly Taiwan-scoped sibling with the same glosses and labels. This changes
   // presentation/counts, not the complete source partition or its review flags.
-  if (exact) return exact.senses.filter(sense => !siblings.some(sibling =>
+  // Never leave a recorded reading without a meaning: if every sense matches,
+  // retain its original senses rather than implying that only Taiwan uses them.
+  if (exact) {
+    const distinct = exact.senses.filter(sense => !siblings.some(sibling =>
     sibling.region === 'tw' && sibling.pinyin !== reading
     && sense.notes.some(note => note.text === `Taiwan pr. [${pinyinNumbered(sibling.pinyin)}]`)
     && sibling.senses.some(other => JSON.stringify(other.glosses) === JSON.stringify(sense.glosses)
       && JSON.stringify(other.labels) === JSON.stringify(sense.labels))
-  )).map(sense => ({
+    ));
+    return (distinct.length ? distinct : exact.senses).map(sense => ({
     glosses: sense.glosses.map((text, index) => {
       const unitIndex = sense.sourceUnits[index];
       const originalText = unitIndex === undefined ? undefined : exact.sourceUnits[unitIndex]?.text;
       return { text, source: 0, ...(originalText === undefined ? {} : { originalText }) };
     }),
     labels: sense.labels, notes: [...new Set(sense.notes.map(note => note.text))],
-  }));
+    }));
+  }
   const senses: (TranslationSense & { rank: number })[] = [];
   let open: TranslationSense | null = null;
   meanings.forEach((meaning, source) => {
