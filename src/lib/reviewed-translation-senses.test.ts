@@ -8,6 +8,34 @@ const data = JSON.parse(readFileSync('public/data/translation-senses.json', 'utf
 afterEach(() => vi.unstubAllGlobals());
 
 describe('source-bound editorial translation senses', () => {
+  it('shows 会 moment only under huǐ when its exact Taiwan reading is present', () => {
+    const readings = data.entries['会'];
+    const main = readings?.['huì'];
+    const taiwan = readings?.['huǐ'];
+    if (!main || !taiwan) throw new Error('Missing reviewed 会 readings');
+    const senses = groupedTranslationSenses([main.originalText], main, main.pinyin, [main, taiwan]);
+    expect(senses).toHaveLength(5);
+    expect(senses.some(sense => sense.glosses.some(gloss => gloss.text === 'a moment'))).toBe(false);
+    const regional = groupedTranslationSenses([taiwan.originalText], taiwan, taiwan.pinyin, [main, taiwan]);
+    expect(regional).toHaveLength(1);
+    expect(regional[0]?.glosses.map(gloss => gloss.text)).toEqual(['a moment']);
+    expect(taiwan.region).toBe('tw');
+    expect(main.senses).toHaveLength(6);
+  });
+
+  it('keeps annotated senses if the exact regional sibling is absent or differs', () => {
+    const readings = data.entries['会'];
+    const main = readings?.['huì'];
+    const taiwan = readings?.['huǐ'];
+    if (!main || !taiwan) throw new Error('Missing reviewed 会 readings');
+    expect(groupedTranslationSenses([main.originalText], main, main.pinyin)).toHaveLength(6);
+    const other = structuredClone(taiwan);
+    const sense = other.senses[0];
+    if (!sense) throw new Error('Missing Taiwan sense');
+    sense.glosses = ['a different meaning'];
+    expect(groupedTranslationSenses([main.originalText], main, main.pinyin, [other])).toHaveLength(6);
+  });
+
   it('separates finishing from understanding without changing either gloss', () => {
     const record = data.entries['了']!['liǎo']!;
     expect(groupedTranslationSenses([record.originalText], record, 'liǎo').map(sense => sense.glosses.map(gloss => gloss.text)))

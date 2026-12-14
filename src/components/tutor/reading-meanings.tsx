@@ -45,14 +45,19 @@ export function ReadingMeanings({ items, speaker, className, translationPopup = 
     void document.fonts?.ready.then(measure);
     return () => observer?.disconnect();
   });
+  const groups = samePinyinGroups(items);
+  const validatedReadings = groups.flatMap(group => {
+    const exact = matchingReviewedTranslation(reviewed?.[group.reading], group.reading, group.items.map(item => item.meaning));
+    return exact ? [exact] : [];
+  });
   if (translationPopup) return <Accordion type="single" collapsible className="reading-meanings readings-popup-list">
-    {samePinyinGroups(items).map(group => {
+    {groups.map(group => {
       // Senses are a display grouping of the recorded glosses; each gloss keeps its own
       // exact pointer link, and a pronunciation note follows its sense as a chip.
       const meanings = group.items.map(item => item.meaning);
       const exact = matchingReviewedTranslation(reviewed?.[group.reading], group.reading, meanings);
       const metadata = exact ? [...exact.pronunciationNotes, ...exact.measure_words, ...(exact.catalogueNotes ?? [])].sort((a, b) => a.sourceUnit - b.sourceUnit) : [];
-      const senses = groupedTranslationSenses(meanings, exact ?? undefined, group.reading);
+      const senses = groupedTranslationSenses(meanings, exact ?? undefined, group.reading, validatedReadings);
       const sense = ({ glosses, notes, labels }: TranslationSense, firstSense = false) => <>
         {/* Reading-wide regional scope belongs with usage, never inside the pinyin label.
             Sense-specific Taiwan notes remain attached only to their own meanings. */}

@@ -1,4 +1,5 @@
 import { matchingReviewedTranslation, type ReviewedTranslationReading } from './reviewed-translation-senses';
+import { pinyinNumbered } from './pinyin-tones';
 
 /** Recorded gloss boundaries: semicolons inside recorded parentheses stay in their
  * original sense. Unbalanced parentheses fail closed to the unchanged complete text. */
@@ -68,10 +69,22 @@ const opensSense = (gloss: string) => /^classifier\b/i.test(gloss) || translatio
  * near-synonyms. A whole-gloss pronunciation note annotates the preceding sense. Surnames
  * and variant pointers stand alone and are listed after the meanings (variant pointers
  * last), so the first sense is a meaning. Recorded text is never rewritten. */
-export function groupedTranslationSenses(meanings: string[], reviewed?: ReviewedTranslationReading, reading = ''): TranslationSense[] {
+export function groupedTranslationSenses(meanings: string[], reviewed?: ReviewedTranslationReading, reading = '', siblings: ReviewedTranslationReading[] = []): TranslationSense[] {
   const exact = matchingReviewedTranslation(reviewed, reading, meanings);
-  if (exact) return exact.senses.map(sense => ({
-    glosses: sense.glosses.map((text, index) => ({ text, source: 0, originalText: exact.sourceUnits[sense.sourceUnits[index]!]!.text })),
+  // Hide an annotated regional repeat only when this popup contains a validated,
+  // explicitly Taiwan-scoped sibling with the same glosses and labels. This changes
+  // presentation/counts, not the complete source partition or its review flags.
+  if (exact) return exact.senses.filter(sense => !siblings.some(sibling =>
+    sibling.region === 'tw' && sibling.pinyin !== reading
+    && sense.notes.some(note => note.text === `Taiwan pr. [${pinyinNumbered(sibling.pinyin)}]`)
+    && sibling.senses.some(other => JSON.stringify(other.glosses) === JSON.stringify(sense.glosses)
+      && JSON.stringify(other.labels) === JSON.stringify(sense.labels))
+  )).map(sense => ({
+    glosses: sense.glosses.map((text, index) => {
+      const unitIndex = sense.sourceUnits[index];
+      const originalText = unitIndex === undefined ? undefined : exact.sourceUnits[unitIndex]?.text;
+      return { text, source: 0, ...(originalText === undefined ? {} : { originalText }) };
+    }),
     labels: sense.labels, notes: [...new Set(sense.notes.map(note => note.text))],
   }));
   const senses: (TranslationSense & { rank: number })[] = [];
