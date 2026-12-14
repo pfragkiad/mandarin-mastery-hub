@@ -410,7 +410,7 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
             <span className="lesson-hint-word-facts">
               {paired ? <PairedReadings rows={paired} plain className="lesson-hint-paired" speaker={reading => <GlyphReadingSpeaker spoken={row.spoken} reading={reading} variant="example"/>}/> : <>
               {!reuseHeroReading && <span className="lesson-hint-word-pronunciation">{inlineReading}</span>}
-              {row.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={row.meaning} qualifierPills="senses"/>{row.kind === 'Characters' && record && <CharacterMeaningsBadge glyph={row.glyph} reading={record.pinyin} meaning={record.meaning}/>}</span>}
+              {row.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={row.meaning} qualifierPills="senses"/>{record && <CharacterMeaningsBadge glyph={row.glyph} reading={record.pinyin} meaning={record.meaning} kind={row.kind}/>}</span>}
               {/* Keep the shared popup control on its own line below the translation. */}
               {(row.kind === 'Characters' ? primary.added > 0 : hasMoreBadge(row.spoken, row.pinyin)) && <span className="lesson-hint-more-readings"><MoreReadingsBadge count={primary.added} spoken={row.spoken} reading={row.pinyin}/></span>}</>}
             </span>

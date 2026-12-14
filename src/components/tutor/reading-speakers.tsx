@@ -8,7 +8,7 @@ import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { TileSpeaker } from './tile-speaker';
 import { SoundChartLink } from './sound-chart-link';
 import { ReadingsPopup } from './readings-popup';
-import { characterLead } from '@/lib/vocabulary-meaning';
+import { glyphLead } from '@/lib/vocabulary-meaning';
 import type { ReactNode } from 'react';
 
 // One speaker per recorded reading of a glyph ("liào / liǎo" → liào 🔊 / liǎo 🔊).
@@ -89,16 +89,17 @@ export function MultiReadingSpeakers({ spoken, reading, variant, textClassName =
   </span>;
 }
 
-/** "+N meanings" after a Characters card's translation (grid, small and hint cards), which
- * shows only the first sense of the primary reading (characterLead). Inputs: the exact glyph
- * with its record's reading and meaning (recorded row or library entry). The form lists that
+/** "+N meanings" after a glyph card's translation (grid, small, hint cards and breakdown
+ * rows), which shows only the first sense of the record's own meaning (glyphLead). Inputs: the
+ * exact glyph with its record's reading and meaning (recorded row or library entry) and `kind`,
+ * the record's section (Characters by default; Radicals and Components read their own text). The form lists that
  * reading's own senses. Records that
  * keep every reading (发, 干) never get it. */
-export function CharacterMeaningsBadge({ glyph, reading, meaning, chartFrom, onError }: { glyph: string; reading: string; meaning: string; chartFrom?: string | undefined; onError?: ((message: string | null) => void) | undefined }) {
+export function CharacterMeaningsBadge({ glyph, reading, meaning, kind = 'Characters', chartFrom, onError }: { glyph: string; reading: string; meaning: string; kind?: string | undefined; chartFrom?: string | undefined; onError?: ((message: string | null) => void) | undefined }) {
   const primary = primaryReadings(glyph, reading).pinyin;
   if (isMultiReading(primary)) return null;
   const speaker = (each: string) => <AudioControlGroup><GlyphReadingSpeaker spoken={glyph} reading={each} variant="tile" onError={onError}/>{chartFrom && <SoundChartLink reading={each} from={chartFrom} variant="tile"/>}</AudioControlGroup>;
-  const lead = characterLead(glyph, reading, meaning);
+  const lead = glyphLead(kind, glyph, reading, meaning);
   return lead.more > 0 ? <ReadingsPopup meanings count={lead.more} glyph={glyph} items={[{ reading: primary, meaning: lead.full }]} speaker={speaker}/> : null;
 }
 

@@ -63,12 +63,17 @@ export function primaryReadingMeaning(glyph: string, pinyin: string, meaning: st
 }
 
 /** Card translation uses the displayed reading's reviewed meaning when available; source
- * definitions remain intact and character-wide Unihan text belongs in All readings. */
-export function cardMeaning(glyph: string, pinyin: string, meaning: string): string {
+ * definitions remain intact and character-wide Unihan text belongs in All readings.
+ * Owner rule (2026-12-14): a Radicals or Components record never inherits the same-glyph
+ * character's reviewed dictionary meaning — radical 几 keeps its own "small table", never
+ * "how many" — unless that record has no translation of its own. `kind` is the record's
+ * section (singular or plural); it defaults to Characters. */
+export function cardMeaning(glyph: string, pinyin: string, meaning: string, kind = 'Characters'): string {
+  const ownOnly = !/^Characters?$/.test(kind) && meaning.trim() !== '';
   // A reviewed definition must also reach the lead card when the imported English
   // was empty (e.g. 箢); additional readings still live in the existing popup.
   const missingMeaning = meaning === '' ? cardReadingSplit(glyph, pinyin, meaning)?.[0]?.meaning : undefined;
-  const recorded = primaryReadingMeaning(glyph, pinyin, meaning) ?? definitionSupplement(glyph, pinyin, meaning)?.meaning ?? missingMeaning ?? componentFormMeaning(glyph, pinyin, meaning) ?? radicalNoteMeaning(glyph, meaning) ?? characterMeaningNormalization(glyph, pinyin, meaning)?.meaning ?? meaning;
+  const recorded = (ownOnly ? undefined : primaryReadingMeaning(glyph, pinyin, meaning)) ?? definitionSupplement(glyph, pinyin, meaning)?.meaning ?? missingMeaning ?? componentFormMeaning(glyph, pinyin, meaning) ?? radicalNoteMeaning(glyph, meaning) ?? characterMeaningNormalization(glyph, pinyin, meaning, kind)?.meaning ?? meaning;
   // Explicit Cantonese senses and CL lists live in their own same-pinyin popup entries;
   // mixed main cards show only the ordinary meanings. Source records stay unchanged.
   const main = supplementaryReadingUsage(recorded).main;
@@ -176,7 +181,7 @@ export function glyphPresentation(glyph: string, kind: string, pinyin = '', mean
     label, canonicalRadical, characterRadical, component, componentName, characterPinyin, definition, componentReview,
     reading: componentName?.pinyin ?? characterPinyin,
     readingFallback: component ? 'Component name not recorded' : 'Pinyin not recorded',
-    meaning: pureForm ? reviewed?.meaning ?? (identity.radicals.length ? variantMeaning(identity.radicals.map(item => item.glyph)) : 'Component form; meaning not recorded') : cardMeaning(glyph, pinyin, meaning),
+    meaning: pureForm ? reviewed?.meaning ?? (identity.radicals.length ? variantMeaning(identity.radicals.map(item => item.glyph)) : 'Component form; meaning not recorded') : cardMeaning(glyph, pinyin, meaning, kind),
     speech: pureForm ? componentName?.text ?? null : glyph,
     codePoint: codePoint === undefined ? '' : `U+${codePoint.toString(16).toUpperCase().padStart(4, '0')}`,
     source: definition ? `English definition: ${definition.source} ${definition.note} Original imported English definition was empty.` : formReference ? `${formReference.evidence.source}. Meaning and reading of the linked ${formReference.target.glyph} record are shown with the original form note; this form's own recorded reading is retained.` : pureForm ? `${source}${componentName ? ` · ${componentName.source}` : ''}` : normalization ? `Reviewed English gloss shared by ${normalization.simplified} / ${normalization.traditional}. Original recorded definition: ${normalization.originalMeaning}` : null,

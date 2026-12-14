@@ -32,7 +32,7 @@ export function RadicalIdentityCards({ radicals }: { radicals: RadicalLink[] }) 
       // Reviewed per-reading meanings (干 gān / gàn) join with " / " like the grid card (cardMeaning
       // fails closed to the recorded text); no related-character pointers on a radical.
       const record = glyphIndex()[radical.glyph];
-      const meaning = record?.meaning ? cardMeaning(radical.glyph, record.pinyin, record.meaning) : undefined;
+      const meaning = record?.meaning ? cardMeaning(radical.glyph, record.pinyin, record.meaning, record.kind) : undefined;
       // Render the bare decomposition entry (tile + reading/audio/pill + meaning) without a card wrapper or chevron.
       return <SentenceHints key={radical.id} backLabel={radical.glyph}><div className="decomposition-part kangxi-identity-item"><SoundExampleGlyph glyph={radical.glyph} className="is-radical" fallback={destination
           ? <Button asChild variant="ghost" className="decomposition-glyph is-radical"><Link to="/characters" search={destination} resetScroll={false} title={openDetailsHint(radical.glyph, destination.tab)} aria-label={`Kangxi radical ${radical.number} · ${openDetailsHint(radical.glyph, destination.tab)}`}><strong lang="zh-CN">{radical.glyph}</strong></Link></Button>

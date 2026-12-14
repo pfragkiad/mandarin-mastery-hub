@@ -2,8 +2,8 @@ import { referenceCatalog, rowSearchText, type ReferenceKind, type RowSearchText
 import { includeScript, type CharacterScript } from './learning-preferences';
 import { vocabularyKind, type Word } from './mandarin';
 import { usageRank, type RankSource } from './usage-frequency';
-import { cardMeaning, cardReadingSplit } from './glyph-presentation';
-import { characterMeaning } from './vocabulary-meaning';
+import { cardReadingSplit } from './glyph-presentation';
+import { glyphMeaning } from './vocabulary-meaning';
 import { pinyinReadingMatches } from './pinyin-tones';
 import { normalizeHanziWhitespace } from './hanzi-whitespace';
 
@@ -120,7 +120,7 @@ export function searchAll(items: Word[], query: string, includeTraditional = fal
       // Free-text fields belong only to unrestricted search; Pinyin/Exact must
       // not admit translation or source-note matches for reference entries.
       .filter(row => { const [hanzi, pinyin, meaning, note, script] = row; if (!includeScript(script, includeTraditional)) return false; const text = rowSearchText(row, hanzi, pinyin, meaning, note); return refMatch(text) || (pinyinMode === 'any' && (hanQuery ? text.written.includes(written) : text.text.includes(q))); })
-      .map(row => { const [hanzi, pinyin, meaning, note, script] = row; const readingSplit = cardReadingSplit(hanzi, pinyin, meaning); return { tier: refTier(row), hit: { kind, hanzi, pinyin, meaning: (kind === 'Character' ? characterMeaning : cardMeaning)(hanzi, pinyin, meaning), note, ...(script ? { script } : {}), ...(readingSplit ? { readingSplit } : {}) } }; }),
+      .map(row => { const [hanzi, pinyin, meaning, note, script] = row; const readingSplit = cardReadingSplit(hanzi, pinyin, meaning); return { tier: refTier(row), hit: { kind, hanzi, pinyin, meaning: glyphMeaning(kind, hanzi, pinyin, meaning), note, ...(script ? { script } : {}), ...(readingSplit ? { readingSplit } : {}) } }; }),
   );
   // Glyph kinds compare their recorded numeric ranks rather than catalogue group order.
   // Only Characters have spoken sources; components/radicals keep their Written exposure rank.

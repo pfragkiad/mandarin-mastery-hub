@@ -199,7 +199,7 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
   const chartLinks = preferences.soundChartLinks !== false;
   const hanzi = word ? word.hanzi : entry?.hanzi;
   const pinyin = word ? word.pinyin : entry?.pinyin || '—';
-  const meaning = word ? word.meaning : entry ? (cardMeaning(entry.hanzi, entry.pinyin, entry.meaning) || '—') : '—';
+  const meaning = word ? word.meaning : entry ? (cardMeaning(entry.hanzi, entry.pinyin, entry.meaning, category) || '—') : '—';
   // Glyph picks wear the same identity ink as their library cards (purple traditional,
   // gold radical, green character, text-colour component); Words/Phrases keep the accent.
   const bodyId = `discovery-body-${category}`;

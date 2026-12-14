@@ -2,8 +2,8 @@ import { Link } from '@tanstack/react-router';
 import { ChevronRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import type { LibraryEntry } from '@/lib/character-library';
-import { cardMeaning, glyphRadicalLinks } from '@/lib/glyph-presentation';
-import { characterLead } from '@/lib/vocabulary-meaning';
+import { glyphRadicalLinks } from '@/lib/glyph-presentation';
+import { glyphLead } from '@/lib/vocabulary-meaning';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { catalog, characterAudioRequest } from '@/lib/catalog-store';
 import { kindRankSource, usageOrder, usageRank } from '@/lib/usage-frequency';
@@ -74,9 +74,8 @@ export function CharacterSmallCard({ entry, kind, sameLabel, headerNote, masked 
         {preferences.pinyin && entry.pinyin && <span className="glyph-usage-facts-row">
           <span className="example-pinyin-row">{hasReadingOptions(entry.hanzi, entry.pinyin) ? <MultiReadingSpeakers spoken={entry.hanzi} reading={entry.pinyin} variant="example"/> : <><span className="pinyin">{entry.pinyin}</span><ExamplePronunciation request={characterAudioRequest(entry.hanzi, entry.pinyin)} label={masked ? 'this character' : `character ${entry.hanzi}`}/></>}</span>
         </span>}
-        {entry.id.startsWith('Characters:')
-          ? <SmallGridMeaning text={characterLead(entry.hanzi, entry.pinyin, entry.meaning).lead} after={masked ? undefined : <CharacterMeaningsBadge glyph={entry.hanzi} reading={entry.pinyin} meaning={entry.meaning}/>}/>
-          : <SmallGridMeaning text={cardMeaning(entry.hanzi, entry.pinyin, entry.meaning)}/>}</>}
+        {/* Every section leads with the first sense of the record's own translation. */}
+        <SmallGridMeaning text={glyphLead(kind, entry.hanzi, entry.pinyin, entry.meaning).lead} after={masked ? undefined : <CharacterMeaningsBadge glyph={entry.hanzi} reading={entry.pinyin} meaning={entry.meaning} kind={kind}/>}/></>}
       </span>
     </DetailExampleReference>
     {/* The "Same as …" note exists twice and CSS shows one: in the header when this row's cards

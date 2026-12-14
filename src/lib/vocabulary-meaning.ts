@@ -29,6 +29,22 @@ export function characterLead(glyph: string, pinyin: string, meaning: string): {
   return { ...leadingSense(full), full };
 }
 
+/**
+ * The translation any glyph record shows, by section. Characters: characterMeaning. Radicals
+ * and Components: the record's own translation in the same sense order, never the same-glyph
+ * character's dictionary meaning unless the record has none (cardMeaning's `kind` rule).
+ */
+export function glyphMeaning(kind: string, glyph: string, pinyin: string, meaning: string): string {
+  return /^Characters?$/.test(kind) ? characterMeaning(glyph, pinyin, meaning) : orderedSenseText(cardMeaning(glyph, pinyin, meaning, kind));
+}
+
+/** characterLead for a record of any section: first sense, further-sense count and full text
+ *  of its glyphMeaning — what grid, small, hint and breakdown rows lead with. */
+export function glyphLead(kind: string, glyph: string, pinyin: string, meaning: string): { lead: string; more: number; full: string } {
+  const full = glyphMeaning(kind, glyph, pinyin, meaning);
+  return { ...leadingSense(full), full };
+}
+
 /** Split at separators outside brackets, trimming parts and dropping empty ones. */
 export function splitTopLevel(text: string, separator: RegExp): string[] {
   const parts: string[] = [];
