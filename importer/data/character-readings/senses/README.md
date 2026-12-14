@@ -61,9 +61,12 @@ lossless-preservation requirements still apply. In particular:
   describe residual uncertainty; they must never disappear merely to finish a count.
 
 Generate/check with `python scripts/import-translation-senses.py --write` / `--check`.
-The runtime handoff is [translation-senses.json](../../../../public/data/translation-senses.json);
-the complete pending/reviewed inventory is [the review audit](../../../../reports/catalogue-translation-sense-review.json).
-The runtime file is a complementary presentation sidecar, not a replacement for
+The full lazy runtime handoff is [translation-senses.json](../../../../public/data/translation-senses.json).
+The same compiler also generates [translation-sense-leads.json](../../../../public/data/translation-sense-leads.json),
+a compact catalogue-loaded list of authored sense text and exact source English so every
+character card leads with the primary meaning of its primary reading. The complete
+pending/reviewed inventory is [the review audit](../../../../reports/catalogue-translation-sense-review.json).
+These runtime files are complementary presentation sidecars, not replacements for
 the catalogue or the cumulative additions audit.
 
 All 3,260 reading records now have an authored partition. Thirty-eight keep

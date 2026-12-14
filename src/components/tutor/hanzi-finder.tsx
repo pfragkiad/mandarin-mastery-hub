@@ -9,7 +9,7 @@ import { finderDestination, finderRecord, FINDER_SCOPES, type FinderScope } from
 import { accuracyGrade } from '@/lib/accuracy-grade';
 import { glyphCardInk, isRadicalGlyph } from '@/lib/card-ink';
 import { glyphPresentation } from '@/lib/glyph-presentation';
-import { glyphMeaning } from '@/lib/vocabulary-meaning';
+import { glyphLead } from '@/lib/vocabulary-meaning';
 import { radicalVariantFallback, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
 import { characterRecording, playCharacter } from '@/lib/catalog-store';
 import { detailTrail } from '@/lib/detail-trail';
@@ -267,7 +267,7 @@ export function FinderHitTile({ hit, onOpen, onSimilar }: { hit: FinderHit; onOp
       : <button type="button" className="finder-hit-open finder-hit-glyph-open" title={`Open ${hit.glyph} in ${hit.kind}`} onClick={onOpen}><FinderHitGlyph glyph={hit.glyph} traditional={hit.entry.script === 'Traditional'}/></button>}
     <button type="button" className="finder-hit-open finder-hit-text" title={`Open ${hit.glyph} in ${hit.kind}`} onClick={onOpen}>
     <RecordReading glyph={hit.glyph} kind={hit.kind} entry={hit.entry} textClassName="finder-hit-pinyin"/>
-    <span className="finder-hit-meaning">{glyphMeaning(hit.kind, hit.glyph, hit.entry.pinyin, hit.entry.meaning)}</span>
+    <span className="finder-hit-meaning">{glyphLead(hit.kind, hit.glyph, hit.entry.pinyin, hit.entry.meaning).lead}</span>
     <span className="hit-kind">{hit.kindLabel}</span>
     </button>
   </div>;

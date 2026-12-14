@@ -127,6 +127,15 @@ class TranslationSenseTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'fingerprint'):
             module.compile_reading(selected, module.gloss_units(selected['recordedMeaning']))
 
+    def test_compact_card_handoff_preserves_authored_first_sense_and_labels(self):
+        outputs = module.build()
+        leads = outputs[module.LEADS]
+        yao = leads['entries']['要']['yào']
+        self.assertEqual(yao['senses'][0], 'to want')
+        self.assertEqual(len(yao['senses']) - 1, 8)
+        self.assertEqual(yao['senses'][-1], '(bound form) important')
+        self.assertEqual(yao['originalText'], outputs[module.RUNTIME]['entries']['要']['yào']['originalText'])
+
     def test_current_full_inventory_does_not_claim_pending_readings_reviewed(self):
         outputs = module.build()
         audit = outputs[module.AUDIT]

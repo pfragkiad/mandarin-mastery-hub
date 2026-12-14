@@ -50,6 +50,17 @@ describe('Radical grid card badges', () => {
     expect(screen.queryByLabelText('In a character available')).toBeNull();
   });
 
+  it('要’s real grid card leads with yào’s primary meaning and eight further senses', async () => {
+    const entry = libraryEntries('Characters').find(item => item.hanzi === '要');
+    if (!entry) throw new Error('Missing character 要');
+    await shown(entry, 'Characters');
+    const card = screen.getByRole('button', { name: /^View 要/ });
+    const meaning = card.querySelector('.catalog-entry-meaning');
+    expect(meaning?.textContent).toContain('to want');
+    expect(meaning?.textContent).toContain('+8 meanings');
+    expect(meaning?.textContent).not.toContain('to need');
+  });
+
   // The badge itself is untouched for other kinds: a character still advertises its phrase.
   it('keeps the example badge on other kinds', async () => {
     const entry = libraryEntries('Characters').find(item => item.hanzi === '一');

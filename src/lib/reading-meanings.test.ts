@@ -219,7 +219,20 @@ describe('primary entry order and first meaning', () => {
   it('shows only the first meaning of 的 and counts the rest', () => {
     const row = catalog.characters.find(item => item[0] === '的')!;
     const lead = characterLead(row[0], row[1], row[2]);
-    expect(lead.lead).toBe("of; ~'s (possessive particle)");
+    expect(lead.lead).toBe("of; ~'s (possessive particle); (used after an attribute when it modifies a noun)");
     expect(lead.more).toBeGreaterThan(0);
+  });
+  it('要 leads with yào’s authored primary meaning and counts all eight further senses', () => {
+    const row = catalog.characters.find(item => item[0] === '要')!;
+    const lead = characterLead(row[0], row[1], row[2]);
+    expect(primaryReadings(row[0], row[1]).pinyin).toBe('yào');
+    expect(lead).toEqual({ lead: 'to want', more: 8, full: 'to want; to need; to ask for; will; shall; about to; need to; should; if (same as 要是 (yào shi)); (bound form) important' });
+  });
+  it('a changed source meaning fails closed instead of using a stale reviewed lead', () => {
+    const row = catalog.characters.find(item => item[0] === '要')!;
+    const record = catalog.readingMeanings['要']!;
+    const original = record.readings['yào']!;
+    record.readings['yào'] = `${original}; corrected`;
+    try { expect(characterLead(row[0], row[1], row[2]).lead).not.toBe('to want'); } finally { record.readings['yào'] = original; }
   });
 });

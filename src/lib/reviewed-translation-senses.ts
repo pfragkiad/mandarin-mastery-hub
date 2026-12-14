@@ -12,6 +12,18 @@ export type ReviewedTranslationReading = {
 };
 export type ReviewedTranslationFile = { schemaVersion: number; entries: Record<string, Record<string, ReviewedTranslationReading>> };
 
+/** Compact catalogue-loaded handoff: authored sense boundaries only, with exact source
+ * English for stale-row validation. The complete review above remains lazy. */
+export type ReviewedTranslationSenseLead = { originalText: string; senses: string[] };
+export type ReviewedTranslationSenseLeadFile = { schemaVersion: number; reviewSha256: string; entries: Record<string, Record<string, ReviewedTranslationSenseLead>> };
+
+/** Accept a compact lead only while its exact source meaning is unchanged. */
+export function matchingReviewedSenseLead(record: ReviewedTranslationSenseLead | undefined, meaning: string): string[] | null {
+  if (!record || record.originalText !== meaning || !Array.isArray(record.senses) || !record.senses.length
+    || record.senses.some(sense => typeof sense !== 'string' || !sense.trim())) return null;
+  return record.senses;
+}
+
 let pending: Promise<ReviewedTranslationFile | null> | undefined;
 /** Share one lazy request. Failed requests may retry when the popup opens again. */
 export function loadReviewedTranslationSenses(): Promise<ReviewedTranslationFile | null> {

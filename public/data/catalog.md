@@ -36,6 +36,7 @@ Deploy the shared file and all section files together with the updated loader. C
 | `public/data/strokes.json` | `{ "strokes": [...] }` | 38 stroke-type rows, including recorded symbols, readings, descriptions, and source notes. These are not handwriting paths. |
 | `public/data/catalog.json` | Shared fields described below | Import metadata, decompositions, pronunciation bindings, and reviewed annotations shared across sections. |
 | `public/data/character-meaning-normalizations.json` | `{ schemaVersion, reviewSha256, pairs }` | Separate editorial English gloss decisions for reviewed script pairs. Base catalogue imports must preserve this sidecar. |
+| `public/data/translation-sense-leads.json` | `{ schemaVersion, reviewSha256, entries }` | Compact authored sense text plus exact source English for card leads/counts. Loaded with the catalogue; the complete `translation-senses.json` remains lazy. Generate/check with `scripts/import-translation-senses.py`. |
 
 The shared `catalog.json` fields are:
 
@@ -97,14 +98,15 @@ rules change; the catalogue source files remain authoritative.
 
 ## Browser loading and the shared interface
 
-`loadCatalog()` in `src/lib/catalog-store.ts` fetches the shared file, all four row files, and the existing required sidecars concurrently. Loading remains lazy at the catalogue level: the JSON files are fetched at runtime and are never imported into page bundles. This migration does not introduce independent per-tab loading, because cross-section search, lookups, and practice need a coherent catalogue.
+`loadCatalog()` in `src/lib/catalog-store.ts` fetches the shared file, all four row files, the existing required sidecars and compact `translation-sense-leads.json` concurrently. Loading remains lazy at the catalogue level: the JSON files are fetched at runtime and are never imported into page bundles. The complete reviewed `translation-senses.json` still loads only when All readings opens. This migration does not introduce independent per-tab loading, because cross-section search, lookups, and practice need a coherent catalogue.
 
 `CatalogFile` describes the shared JSON payload. `CharacterFile`, `RadicalFile`, `ComponentFile`, and `StrokeFile` describe the section payloads. `CatalogData` is the in-memory join of `CatalogFile` with the character, radical, and component rows. Hydration receives strokes as the existing separate fourth argument:
 
 ```ts
 hydrateCatalog(
   { ...metadata, characters: characters.characters, radicals: radicals.radicals, components: components.components,
-    meaningNormalizations: meaningNormalizations.pairs }, // separately fetched editorial sidecar
+    meaningNormalizations: meaningNormalizations.pairs, // separately fetched editorial sidecar
+    translationSenseLeads: senseLeads }, // compact authored card leads; full sense review stays lazy
   radicalIdentities,
   radicalStrokes,
   strokeCatalog,

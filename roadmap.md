@@ -1,3 +1,6 @@
+# Current request
+- [x] Applied “primary meaning of the primary reading” to ALL character cards: grid, small cards, quick hints, Start, Search, Finder, Flashcards, Sound chart and Practice tiles use authored compact leads/counts; 要 shows “to want” +8 meanings, its popup lists nine reviewed senses, detail headings and paired related-character exceptions stay intact. Real-card/browser checks, generator checks and focused suites pass; four unrelated current-record hint-navigation tests still fail on their existing Trace/Recall expectations.
+
 # Global search paging and learner priority
 - [x] Order each match group by HSK level, then spoken and written frequency.
 - [x] Replace the 50-row cap with shared 10/20/50 pagination and preserve history return state.

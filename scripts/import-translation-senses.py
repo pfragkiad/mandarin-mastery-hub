@@ -20,6 +20,9 @@ sys.dont_write_bytecode = True
 ROOT = Path(__file__).resolve().parents[1]
 INPUT = ROOT / 'importer/data/character-readings/senses'
 RUNTIME = 'public/data/translation-senses.json'
+# Compact, catalogue-loaded first-sense handoff for every card. The complete review
+# stays lazy; this file retains only exact source text and rendered sense boundaries.
+LEADS = 'public/data/translation-sense-leads.json'
 AUDIT = 'reports/catalogue-translation-sense-review.json'
 RANK = {'lexical': 0, 'domain': 1, 'grammar': 2, 'historical': 3, 'name': 4, 'reference': 5}
 LABELS = {'literary', 'colloquial', 'coll.', 'formal', 'slang', 'archaic', 'dialect',
@@ -375,11 +378,25 @@ def build():
                'reviewedSenses': sum(len(reading['senses']) for readings in records.values() for reading in readings.values()),
                'lowConfidenceReviewedReadings': sum(reading['review'] for readings in records.values() for reading in readings.values())}
     runtime = {'schemaVersion': 1, 'reviewSha256': sha(plan_bytes), 'entries': records}
+    # Cards need the authored first sense synchronously, without fetching the full
+    # multi-megabyte review. Keep exact originalText for the browser's stale-row guard;
+    # labels remain visible qualifier pills and synonym groups retain their semicolons.
+    leads = {}
+    for glyph, readings in records.items():
+        leads[glyph] = {}
+        for pinyin, reading in readings.items():
+            rendered = []
+            for sense in reading['senses']:
+                labels = ' '.join(f'({label})' for label in sense['labels'])
+                text = '; '.join(sense['glosses'])
+                rendered.append(f'{labels} {text}'.strip())
+            leads[glyph][pinyin] = {'originalText': reading['originalText'], 'senses': rendered}
+    lead_runtime = {'schemaVersion': 1, 'reviewSha256': sha(plan_bytes), 'entries': leads}
     audit = {'schemaVersion': 1, 'date': plan['date'], 'scope': plan['scope'],
              'guidelinesSha256': plan['guidelinesSha256'], 'reviewSha256': sha(plan_bytes),
              'sourceAuditSha256': sha(source_bytes), 'summary': summary,
              'status': 'complete' if not summary['pendingReadings'] else 'in-progress', 'entries': inventory}
-    return {RUNTIME: runtime, AUDIT: audit}
+    return {RUNTIME: runtime, LEADS: lead_runtime, AUDIT: audit}
 
 
 def main():

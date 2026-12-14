@@ -11,6 +11,7 @@ import type { RadicalStrokeFile } from './radical-strokes';
 import { hydrateUsageOrder, type UsageOrderFile } from './usage-frequency';
 import { hydrateCharacterVariants, type CharacterVariantFile } from './character-variants';
 import { supplementaryReadingUsage } from './translation-senses';
+import type { ReviewedTranslationSenseLeadFile } from './reviewed-translation-senses';
 
 export type CatalogRow = [string, string, string, string, CharacterScript?];
 export type CharacterFile = { characters: CatalogRow[] };
@@ -41,6 +42,8 @@ export type DefinitionSupplementFile = { schemaVersion: number; reviewSha256: st
 export type CatalogData = CatalogFile & CharacterFile & RadicalFile & ComponentFile & {
   /** Independent editorial sidecar, preserved when a base catalogue is reimported. */
   meaningNormalizations?: import('./character-meaning-normalization').MeaningNormalizationRecord[];
+  /** Compact authored sense boundaries, fetched separately from the full lazy review. */
+  translationSenseLeads?: ReviewedTranslationSenseLeadFile;
 };
 export type MeaningNormalizationFile = { schemaVersion: number; reviewSha256: string; pairs: NonNullable<CatalogData['meaningNormalizations']> };
 
@@ -81,6 +84,7 @@ export const catalog = {
   meaningPointers: {} as NonNullable<CatalogFile['meaningPointers']>,
   definitionSupplements: { schemaVersion: 1, reviewSha256: '', records: {} } as DefinitionSupplementFile,
   meaningNormalizations: [] as NonNullable<CatalogData['meaningNormalizations']>,
+  translationSenseLeads: { schemaVersion: 1, reviewSha256: '', entries: {} } as ReviewedTranslationSenseLeadFile,
   radicalIdentities: { schemaVersion: 1, sources: {}, identities: {} } as RadicalIdentityFile,
   radicalStrokes: { schemaVersion: 1, source: '', records: {} } as RadicalStrokeFile,
 };
@@ -233,6 +237,7 @@ export function hydrateCatalog(data: CatalogData, identities?: RadicalIdentityFi
   catalog.meaningPointers = data.meaningPointers ?? {};
   catalog.definitionSupplements = data.definitionSupplements ?? { schemaVersion: 1, reviewSha256: '', records: {} };
   catalog.meaningNormalizations = data.meaningNormalizations ?? [];
+  catalog.translationSenseLeads = data.translationSenseLeads ?? { schemaVersion: 1, reviewSha256: '', entries: {} };
   readingUsageGlyphs = new Set();
   for (const row of [...catalog.characters, ...catalog.radicals, ...catalog.components]) if (containsReadingUsage(row[2])) readingUsageGlyphs.add(row[0]);
   for (const [glyph, record] of Object.entries(catalog.readingMeanings)) if (Object.values(record.readings).some(containsReadingUsage)) readingUsageGlyphs.add(glyph);
@@ -311,10 +316,11 @@ export function loadCatalog(): Promise<void> {
     fetch('/data/character-variants-v1.4.0.json').then(r => { if (!r.ok) throw new Error(`character variants ${r.status}`); return r.json() as Promise<CharacterVariantFile>; }),
     fetch('/data/strokes.json').then(r => { if (!r.ok) throw new Error(`strokes ${r.status}`); return r.json() as Promise<StrokeFile>; }),
     fetch('/data/character-meaning-normalizations.json').then(r => { if (!r.ok) throw new Error(`character-meaning-normalizations ${r.status}`); return r.json() as Promise<MeaningNormalizationFile>; }),
-  ]).then(([data, characters, radicals, components, identities, strokes, usage, variants, strokeCatalog, meanings]) => {
+    fetch('/data/translation-sense-leads.json').then(r => { if (!r.ok) throw new Error(`translation-sense-leads ${r.status}`); return r.json() as Promise<ReviewedTranslationSenseLeadFile>; }),
+  ]).then(([data, characters, radicals, components, identities, strokes, usage, variants, strokeCatalog, meanings, senseLeads]) => {
     // Commit only after every required file succeeds, so consumers never see a partial catalogue.
     hydrateUsageOrder(usage); hydrateCharacterVariants(variants);
-    hydrateCatalog({ ...data, characters: characters.characters, radicals: radicals.radicals, components: components.components, meaningNormalizations: meanings.pairs }, identities, strokes, strokeCatalog);
+    hydrateCatalog({ ...data, characters: characters.characters, radicals: radicals.radicals, components: components.components, meaningNormalizations: meanings.pairs, translationSenseLeads: senseLeads }, identities, strokes, strokeCatalog);
   }).catch(err => { pending = null; throw err; });
   return pending;
 }

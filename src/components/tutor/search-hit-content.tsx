@@ -1,12 +1,12 @@
 import { vocabularyKind, type Word } from '@/lib/mandarin';
 import { formatHskLevel } from '@/lib/data-contract';
 import type { SearchHit } from '@/lib/site-search';
-import { wordLead } from '@/lib/vocabulary-meaning';
+import { glyphLead, wordLead } from '@/lib/vocabulary-meaning';
 import { MeaningText } from './meaning-text';
 import { useWorkspace } from './workspace';
 import { characterAudioRequest } from '@/lib/catalog-store';
 import { ExamplePronunciation } from './example-pronunciation';
-import { GlyphReadingSpeaker, MultiReadingSpeakers, WordMeaningsBadge, hasReadingOptions } from './reading-speakers';
+import { CharacterMeaningsBadge, GlyphReadingSpeaker, MultiReadingSpeakers, WordMeaningsBadge, hasReadingOptions } from './reading-speakers';
 
 /** A word row's own speaker. Compact search rows carry no recording: take the exact same
  * record's attachment once the library has it (by ID); a one-character word may otherwise play
@@ -34,7 +34,7 @@ export function SearchHitContent({ hit, interactive = false }: { hit: SearchHit;
   // the meaning line is one clamped row, so the prefix would eat the translation's space.
   const kind = hit.kind === 'Word' ? vocabularyKind(hit.word) : hit.kind;
   const pos = hit.kind === 'Word' && kind === 'word' && hit.word.type && hit.word.type !== 'Unspecified' ? hit.word.type : null;
-  const lead = hit.kind === 'Word' ? wordLead(hit.word) : { lead: hit.meaning, more: 0 };
+  const lead = hit.kind === 'Word' ? wordLead(hit.word) : glyphLead(hit.kind, hit.hanzi, hit.pinyin, hit.meaning);
   const wordSpeaker = interactive && hit.kind === 'Word' ? <WordHitSpeaker word={hit.word}/> : null;
   return <>
     {/* Badges come first so float:right pins them on line 1 while hanzi, pinyin and meaning flow inline beside and below them. */}
@@ -51,6 +51,6 @@ export function SearchHitContent({ hit, interactive = false }: { hit: SearchHit;
         : <><span className="pinyin">{hit.pinyin}</span><GlyphReadingSpeaker spoken={hit.hanzi} reading={hit.pinyin} variant="example"/></>}</span> : null}
     {/* Words show their recorded part of speech before the meaning, and their recorded HSK
         level as a pill, so same-headword entries (点 HSK 1 noun vs HSK 2 verb) differ at a glance. */}
-    <span className="hit-meaning" title={record.meaning}>{pos && <span className="hit-pos">({pos}) </span>}{interactive ? <MeaningText text={lead.lead}/> : lead.lead}</span>
+    <span className="hit-meaning" title={record.meaning}>{pos && <span className="hit-pos">({pos}) </span>}{interactive ? <MeaningText text={lead.lead}/> : lead.lead}{interactive && hit.kind !== 'Word' && <CharacterMeaningsBadge glyph={hit.hanzi} reading={hit.pinyin} meaning={hit.meaning} kind={hit.kind}/>}</span>
   </>;
 }

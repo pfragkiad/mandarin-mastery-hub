@@ -265,8 +265,10 @@ sentence release registry without changing the frozen original numbering audit.
 
 `import-translation-senses.py --write` / `--check` compiles explicit, exact-reading
 editorial partitions from `importer/data/character-readings/senses/review.json`
-into the lazy `public/data/translation-senses.json` and the complete pending/reviewed
-audit. It never rewrites catalogue glosses, readings or recordings. Test lossless
+into the lazy `public/data/translation-senses.json`, the catalogue-loaded compact
+`public/data/translation-sense-leads.json` (first authored sense and count for every
+character card), and the complete pending/reviewed audit. It never rewrites catalogue
+glosses, readings or recordings. Test lossless
 ownership, metadata and source guards with `import-translation-senses.test.py`.
 `audit-translation-sense-benchmark.py --write` / `--check` compares the frozen
 pre-fix heuristic with the separately authored 50-reading benchmark.

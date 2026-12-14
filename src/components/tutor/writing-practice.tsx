@@ -20,6 +20,7 @@ import { PracticeModeTabs, PracticeRowActions } from './practice-mode-tabs';
 import { practiceModeOptions, type PracticeMode } from '@/lib/practice-mode';
 import { leniency } from '@/lib/handwriting-strictness';
 import { vocabularyKind, words } from '@/lib/mandarin';
+import { glyphLead } from '@/lib/vocabulary-meaning';
 import { glyphDecomposition, glyphScript, libraryDestination, libraryEntries, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
 import { CardDetailsAction } from './record-card-footer';
 import { pureComponentForm } from '@/lib/glyph-presentation';
@@ -1629,7 +1630,7 @@ function WordCharacterStrip({ characters, repeats, focus, hideGlyphs, mode, prog
   // and its Strokes | Decomposition | Etymology drawer alike.
   // The card keeps one height for the whole word: the other characters' translations are
   // stacked hidden in its translation cell (TileFact.sizers), never measured by script.
-  const meaningOf = (c: string) => records.get(c)?.meaning || undefined;
+  const meaningOf = (c: string) => { const record = records.get(c); return record ? glyphLead('Characters', record.hanzi, record.pinyin, record.meaning).lead : undefined; };
   const [open, setOpen] = useState(false);
   const count = characters.length;
   // `menu` renders a tile for the dropdown list: never the live/loading tile, the practised

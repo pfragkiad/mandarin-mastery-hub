@@ -491,8 +491,8 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
   const [audioError, setAudioError] = useState<string | null>(null);
   const info = glyphPresentation(entry.hanzi, kind, entry.pinyin, entry.meaning);
   // Reviewed per-reading meanings (干 gān / gàn) show every reading's senses on the grid card.
-  // Characters cards lead with the same-glyph HSK word's translation (vocabulary-meaning.ts).
-  // Cards show the first sense of the record's own translation; "+N meanings" follows it.
+  // Characters use the authored primary meaning of their primary reading (vocabulary-meaning.ts).
+  // Cards show that first sense of the record's own translation; "+N meanings" follows it.
   // Radicals and Components read their own text, never the same-glyph character's (glyphLead).
   const leadOnly = kind !== 'Strokes' && !info.component && !fallback;
   const splitMeaning = !info.component && !fallback ? glyphLead(kind, entry.hanzi, entry.pinyin, entry.meaning).lead : info.meaning;
@@ -552,9 +552,9 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
   // differ, joined by " / " in tile order, traditional ones purple; identical, already-covered or empty ones collapse
   // (预 / 預 keeps one line). Components and radical family cards keep their single family meaning.
   const formMeanings = kind === 'Characters' && multiStrokes ? multiStrokes.reduce<{ text: string; recorded: string; traditional: boolean }[]>((list, form, index) => {
-    // Forms collapse by their own recorded translations: the head's shown text may lead with its
-    // HSK word (vocabulary-meaning.ts), which a traditional form sharing the head's recorded
-    // translation (这 / 這) must not repeat. A further form adds only the terms the earlier forms
+    // Forms collapse by their own recorded translations: the head leads with its primary
+    // reading's authored meaning (vocabulary-meaning.ts), which a traditional form sharing the
+    // head's recorded translation (这 / 這) must not repeat. A further form adds only the terms the earlier forms
     // don't already give (会 / 會 → "… meeting / an organization"; uniqueFormSenses), and nothing
     // when all of them are covered.
     const recorded = index === 0 ? entry.meaning : libraryRecords('Characters').get(form.glyph)?.meaning ?? '';

@@ -1,8 +1,10 @@
 import { cardMeaning } from './glyph-presentation';
-import { readingMeaning } from './catalog-store';
+import { catalog, primaryReadings, readingMeaning } from './catalog-store';
 import { vocabularyKind, type Word } from './mandarin';
 import { TRANSLATION_SEPARATOR } from './data-contract';
-import { leadingSense, orderedSenseText } from './translation-senses';
+import { isCantoneseUsage, leadingSense, orderedSenseText } from './translation-senses';
+import { matchingReviewedSenseLead } from './reviewed-translation-senses';
+import { scriptGroup } from './character-variants';
 
 /**
  * Character translations. Owner rule (2026-12-14): a Characters record never inherits a
@@ -19,15 +21,37 @@ export function characterMeaning(glyph: string, pinyin: string, meaning: string)
   return orderedSenseText(cardMeaning(glyph, pinyin, meaning));
 }
 
+/** Authored senses for one exact reading from the compact catalogue handoff. Validation binds
+ * the complete recorded English, so an edited/stale review never selects a card's translation.
+ * Cantonese-only entries and self/script-form pointers follow the same visibility rules as
+ * cardMeaning; the full popup still owns pronunciation notes and source metadata. */
+function reviewedReadingLead(glyph: string, reading: string): { lead: string; more: number } | null {
+  if (reading.includes('/')) return null;
+  const recorded = readingMeaning(glyph, reading);
+  if (recorded === undefined) return null;
+  const senses = matchingReviewedSenseLead(catalog.translationSenseLeads.entries[glyph]?.[reading], recorded);
+  if (!senses) return null;
+  const withoutCantonese = senses.some(sense => !isCantoneseUsage(sense)) ? senses.filter(sense => !isCantoneseUsage(sense)) : senses;
+  const ownForms = scriptGroup(glyph);
+  const visible = withoutCantonese.filter(sense => {
+    const forms = sense.match(/\p{Script=Han}/gu) ?? [];
+    return !(/^(?:\([^)]*\)\s*)*(?:[a-z]+ )?variant of\b/i.test(sense) && forms.length > 0 && forms.every(form => ownForms.includes(form)));
+  });
+  const kept = visible.length ? visible : withoutCantonese;
+  const first = kept[0];
+  return first ? { lead: first, more: kept.length - 1 } : null;
+}
+
 /**
- * What a Characters record leads with on grid cards, small cards and hint cards: the first sense
- * of its characterMeaning, and how many further senses the card leaves out (的 "of; ~'s
- * (possessive particle)" +N). Senses follow the readings form's own grouping, so a plain run of
- * glosses ("because of; for; to") is one sense and stays whole. Detail headings keep the full text.
+ * What a Characters record leads with on every grid, small, hint and search card: the authored
+ * primary sense of its primary reading, plus the number of further senses. Only records outside
+ * the reviewed handoff use the conservative fallback grouping. Detail headings keep full text.
  */
 export function characterLead(glyph: string, pinyin: string, meaning: string): { lead: string; more: number; full: string } {
   const full = characterMeaning(glyph, pinyin, meaning);
-  return { ...leadingSense(full), full };
+  const primary = primaryReadings(glyph, pinyin).pinyin;
+  const reviewed = reviewedReadingLead(glyph, primary);
+  return { ...(reviewed ?? leadingSense(full)), full };
 }
 
 /** The first/main sense of one exact displayed reading, rather than the character's overall
@@ -35,7 +59,8 @@ export function characterLead(glyph: string, pinyin: string, meaning: string): {
  * "music", never lè's "happy"); without a validated reading split, the record's own text stays. */
 export function exactReadingLead(glyph: string, reading: string, fallback: string): { lead: string; more: number; full: string } {
   const full = orderedSenseText(readingMeaning(glyph, reading) ?? fallback);
-  return { ...leadingSense(full), full };
+  const reviewed = reviewedReadingLead(glyph, reading);
+  return { ...(reviewed ?? leadingSense(full)), full };
 }
 
 /**
@@ -50,6 +75,7 @@ export function glyphMeaning(kind: string, glyph: string, pinyin: string, meanin
 /** characterLead for a record of any section: first sense, further-sense count and full text
  *  of its glyphMeaning — what grid, small, hint and breakdown rows lead with. */
 export function glyphLead(kind: string, glyph: string, pinyin: string, meaning: string): { lead: string; more: number; full: string } {
+  if (/^Characters?$/.test(kind)) return characterLead(glyph, pinyin, meaning);
   const full = glyphMeaning(kind, glyph, pinyin, meaning);
   return { ...leadingSense(full), full };
 }
