@@ -1349,4 +1349,6 @@
 ## One primary entry on radicals, components, breakdown rows and all small cards (2026-12-14)
 - [x] Radicals and components show their own translation; the same-glyph character's meaning only when they have none (owner's answer: "Their own translation").
 - [x] First meaning + "+N meanings" pill on radical and component grid cards, small cards, hint rows and breakdown rows; search, finder and flashcards use the same text. Word cards keep their own entry.
-- [ ] Component forms with a family (⺗ shows 心's translation, not its own "heart; mind; soul"): keep or use own? Blocked: waiting for the owner's answer; family translation kept.
+- [x] Component forms with their own translation (⺗ "heart; mind; soul") show it; forms without keep the family's (owner's answer).
+- [x] All small cards show the primary entry and the primary reading (owner, 22:34): audited; character, component, radical and word small cards, hint rows and breakdown rows share the lead + primary reading. Sound chart cards keep the reading of their sound; the graphical "structural variant of" sentence keeps its approved wording.
+- [x] Vite/zod check: build OK here on vite 8.4.2 and zod 4.6.7, lock files consistent; nothing downgraded (owner told).

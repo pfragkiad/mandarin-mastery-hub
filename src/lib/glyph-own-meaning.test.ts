@@ -4,7 +4,7 @@ import { catalog, hydrateCatalog } from '@/lib/catalog-store';
 import { readCatalog } from '@/test/catalog-fixture';
 import { hydrateCharacterVariants } from '@/lib/character-variants';
 import { displayMeaning } from '@/lib/glyph-presentation';
-import { libraryEntries } from '@/lib/character-library';
+import { libraryEntries, radicalVariantFallback } from '@/lib/character-library';
 import { glyphLead, glyphMeaning } from '@/lib/vocabulary-meaning';
 
 // Owner rule (2026-12-14): radicals and components show their own translation; the same-glyph
@@ -38,5 +38,13 @@ describe('radicals and components keep their own translation', () => {
       return own.trim() !== '' && glyphMeaning('Radicals', item.hanzi, item.pinyin, item.meaning) !== displayMeaning(own);
     }).map(item => item.hanzi);
     expect(changed).toEqual([]);
+  });
+
+  it('a component form with its own translation shows it; one without keeps its family\'s', () => {
+    expect(radicalVariantFallback('⺗')?.meaning).toBe('heart; mind; soul');
+    expect(radicalVariantFallback('氵')?.meaning).toBe('water');
+    // 亻 records only "radical number 9", 氺 nothing: both keep the family's translation.
+    expect(radicalVariantFallback('亻')?.meaning).toBe('man; people; mankind; someone else');
+    expect(radicalVariantFallback('氺')?.meaning).toBe('water, liquid, lotion, juice');
   });
 });

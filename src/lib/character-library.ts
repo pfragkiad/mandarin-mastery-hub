@@ -3,7 +3,7 @@ import { includeScript, type CharacterScript } from './learning-preferences';
 import { kindFromId, sortByUsage, usageOrder, usageRank, usageRankMatches, type RankSource } from './usage-frequency';
 import { radicalIdentity, radicalSearchGlyphs } from './radical-identities';
 import { radicalFamily, radicalForms, radicalForm, radicalFormStrokeCount, type RadicalForm } from './radical-strokes';
-import { cardReadingSplit, displayMeaning, glyphPresentation, pureComponentForm } from './glyph-presentation';
+import { cardReadingSplit, displayMeaning, glyphPresentation, ownComponentFormMeaning, pureComponentForm } from './glyph-presentation';
 import { componentFormMeaning } from './component-form-references';
 import { pinyinReadingMatches } from './pinyin-tones';
 import { contextualVariantIdentity } from './radical-contextual-identity';
@@ -277,6 +277,14 @@ export function libraryDestination(glyph: string, includeTraditional = false) {
  * identity (radical #96's 王-shaped jade component) presents that identity instead of the
  * look-alike character's own reading — the standalone record itself is never changed. */
 export function radicalVariantFallback(glyph: string, ownPinyin = '', familyId?: number, formKey?: string): { headingGlyph: string; pinyin: string; spoken: string; reading: string | null; meaning: string; sourceNote?: string; sourceUrl?: string } | null {
+  const family = familyVariantFallback(glyph, ownPinyin, familyId, formKey);
+  // Owner rule (2026-12-14): a component form's own recorded translation wins over its family's
+  // (⺗ "heart; mind; soul"); reading and audio still follow the family. A reviewed contextual
+  // identity (王 as 玉's jade form) keeps its reviewed meaning: the look-alike's own text is another word.
+  const own = family && !contextualVariantIdentity(familyId, formKey, glyph) ? ownComponentFormMeaning(glyph) : '';
+  return family && own ? { ...family, meaning: own } : family;
+}
+function familyVariantFallback(glyph: string, ownPinyin = '', familyId?: number, formKey?: string): { headingGlyph: string; pinyin: string; spoken: string; reading: string | null; meaning: string; sourceNote?: string; sourceUrl?: string } | null {
   const contextual = contextualVariantIdentity(familyId, formKey, glyph);
   if (contextual) {
     // Fail closed unless the reviewed parent is this family's recorded heading.

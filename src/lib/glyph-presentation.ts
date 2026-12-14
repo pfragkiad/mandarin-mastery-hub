@@ -97,10 +97,23 @@ export function cardReadingSplit(glyph: string, pinyin: string, meaning: string)
   return split && combined !== undefined && (meaning === combined || meaning === displayMeaning(combined)) && readings.length === split.length && split.every((item, index) => item.reading === readings[index]) ? split : null;
 }
 
+let ownFormCache: { version: number; rows: Map<string, string> } | undefined;
+/** A Components record's own recorded translation without index notes ("radical number 61",
+ * "simplified Kangxi radical 149", "variant of Kangxi radical 146"), or '' when nothing else is
+ * recorded. Owner rule (2026-12-14): a component form with such text (⺗ "heart; mind; soul")
+ * shows it instead of its family's translation; forms without it keep the family's. */
+export function ownComponentFormMeaning(glyph: string): string {
+  if (ownFormCache?.version !== catalog.version) ownFormCache = { version: catalog.version, rows: new Map(catalog.components.map(row => [row[0], row[2] ?? ''])) };
+  return (ownFormCache.rows.get(glyph) ?? '').split(/;\s*/).map(part => part.trim())
+    .filter(part => part && !/^(?:(?:simplified|variant\s+of)\s+)?(?:(?:simplified\s+form\s+of\s+(?:the\s+)?)?Kang[xz]i\s+)?rad(?:ical)?\.?\s*(?:no\.?|number)?\s*#?\s*\d+$/i.test(part)).join('; ');
+}
+
 /** Variant translations lead with the original's own translation, then the component-form
  * note in lowercase; MeaningText keeps only the component-form note italicised. */
-export function variantMeaning(glyphs: string[]): string {
-  const originals = [...new Set(glyphs.map(glyph => {
+export function variantMeaning(glyphs: string[], form?: string): string {
+  // The form's own recorded translation, when it has one, replaces the family's (owner rule).
+  const own = form ? ownComponentFormMeaning(form) : '';
+  const originals = own ? [own] : [...new Set(glyphs.map(glyph => {
     const heading = radicalForms(glyph)[0]?.family.kangxiHeading ?? glyph;
     return displayMeaning(catalog.radicals.find(row => row[0] === heading)?.[2] ?? '').split(/;\s*/).filter(part => !/^(?:Kang[xz]i )?radical\s*#?\s*\d+$/i.test(part.trim())).join('; ');
   }).filter(Boolean))];
@@ -181,7 +194,7 @@ export function glyphPresentation(glyph: string, kind: string, pinyin = '', mean
     label, canonicalRadical, characterRadical, component, componentName, characterPinyin, definition, componentReview,
     reading: componentName?.pinyin ?? characterPinyin,
     readingFallback: component ? 'Component name not recorded' : 'Pinyin not recorded',
-    meaning: pureForm ? reviewed?.meaning ?? (identity.radicals.length ? variantMeaning(identity.radicals.map(item => item.glyph)) : 'Component form; meaning not recorded') : cardMeaning(glyph, pinyin, meaning, kind),
+    meaning: pureForm ? reviewed?.meaning ?? (identity.radicals.length ? variantMeaning(identity.radicals.map(item => item.glyph), glyph) : 'Component form; meaning not recorded') : cardMeaning(glyph, pinyin, meaning, kind),
     speech: pureForm ? componentName?.text ?? null : glyph,
     codePoint: codePoint === undefined ? '' : `U+${codePoint.toString(16).toUpperCase().padStart(4, '0')}`,
     source: definition ? `English definition: ${definition.source} ${definition.note} Original imported English definition was empty.` : formReference ? `${formReference.evidence.source}. Meaning and reading of the linked ${formReference.target.glyph} record are shown with the original form note; this form's own recorded reading is retained.` : pureForm ? `${source}${componentName ? ` · ${componentName.source}` : ''}` : normalization ? `Reviewed English gloss shared by ${normalization.simplified} / ${normalization.traditional}. Original recorded definition: ${normalization.originalMeaning}` : null,
