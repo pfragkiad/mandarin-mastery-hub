@@ -63,7 +63,7 @@ export function MoreReadingsBadge({ count, spoken, reading, chartFrom, onError }
  *  Back returns to that glyph; tile and header variants only.
  *  Readings added later by review are left out and counted in a "+N readings" badge
  *  (primaryReadings), so every surface shows the same short line. */
-export function MultiReadingSpeakers({ spoken, reading, variant, textClassName = 'pinyin', prefix, onError, chartFrom }: { spoken: string; reading: string; variant: ReadingSpeakerVariant; textClassName?: string; prefix?: string | undefined; onError?: ((message: string | null) => void) | undefined; chartFrom?: string | undefined }) {
+export function MultiReadingSpeakers({ spoken, reading, variant, textClassName = 'pinyin', prefix, onError, chartFrom, showMoreReadings = true }: { spoken: string; reading: string; variant: ReadingSpeakerVariant; textClassName?: string; prefix?: string | undefined; onError?: ((message: string | null) => void) | undefined; chartFrom?: string | undefined; showMoreReadings?: boolean }) {
   const primary = primaryReadings(spoken, reading);
   const parts = splitReadings(primary.pinyin);
   return <span className="multi-reading" role="group" aria-label={`Readings of ${spoken}`}>
@@ -76,6 +76,6 @@ export function MultiReadingSpeakers({ spoken, reading, variant, textClassName =
           : <GlyphReadingSpeaker spoken={spoken} reading={part} variant={variant} onError={onError}/>}
       </span>
     </Fragment>)}
-    <MoreReadingsBadge count={primary.added} spoken={spoken} reading={reading} chartFrom={chartFrom} onError={onError}/>
+    {showMoreReadings && <MoreReadingsBadge count={primary.added} spoken={spoken} reading={reading} chartFrom={chartFrom} onError={onError}/>}
   </span>;
 }

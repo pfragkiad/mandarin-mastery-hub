@@ -371,7 +371,7 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
         const reuseHeroReading = !row.componentName && hintReadingMatchesHero(row.glyph, primary.pinyin, heroReading);
         const inlineReading = row.pinyin
           ? (isMultiReading(row.pinyin)
-            ? <MultiReadingSpeakers spoken={row.spoken} reading={row.pinyin} variant="example"/>
+            ? <MultiReadingSpeakers spoken={row.spoken} reading={row.pinyin} variant="example" showMoreReadings={false}/>
             : <><span className="pinyin">{row.pinyin}</span><GlyphReadingSpeaker spoken={row.spoken} reading={row.pinyin} variant="example"/></>)
           : row.componentName ? <span className="pinyin">Name · {row.componentName}</span> : null;
         // A character whose senses belong to different related characters (发 → 發 / 髮) pairs
@@ -395,10 +395,10 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
           <span className="lesson-hint-word-row">
             <span className="lesson-hint-word-facts">
               {paired ? <PairedReadings rows={paired} plain className="lesson-hint-paired" speaker={reading => <GlyphReadingSpeaker spoken={row.spoken} reading={reading} variant="example"/>}/> : <>
-              {reuseHeroReading
-                ? <MoreReadingsBadge count={primary.added} spoken={row.spoken} reading={row.pinyin}/>
-                : <span className="lesson-hint-word-pronunciation">{inlineReading}</span>}
-              {row.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={row.meaning}/></span>}</>}
+              {!reuseHeroReading && <span className="lesson-hint-word-pronunciation">{inlineReading}</span>}
+              {row.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={row.meaning}/></span>}
+              {/* Keep the shared popup control on its own line below the translation. */}
+              {primary.added > 0 && <span className="lesson-hint-more-readings"><MoreReadingsBadge count={primary.added} spoken={row.spoken} reading={row.pinyin}/></span>}</>}
             </span>
           </span>
         </DetailExampleReference>;

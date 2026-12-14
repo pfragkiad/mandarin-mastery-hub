@@ -4981,6 +4981,8 @@ html:root .lesson-hint-word > .lesson-hint-word-arrow svg { width: 16px; height:
 .lesson-hint-word .lesson-hint-word-row:not(:has(.lesson-hint-word-hanzi)) .lesson-hint-word-facts { display: flex; width: 100%; }
 .lesson-hint-word .lesson-hint-word-row:not(:has(.lesson-hint-word-hanzi)) :is(.lesson-hint-word-pronunciation, .lesson-hint-word-meaning) { grid-area: auto; }
 .lesson-hint-word-facts { display: flex; align-items: center; flex-wrap: wrap; gap: 2px 8px; min-width: 0; }
+.lesson-hint-more-readings { display: flex; flex-basis: 100%; min-width: 0; }
+.lesson-hint-more-readings .more-readings-badge { pointer-events: auto; }
 .lesson-hint-word-pronunciation { display: inline-flex; align-items: center; flex-wrap: wrap; min-width: 0; }
 /* fitDetailExample tries the shared small text steps first, then moves the entire facts
    block below Hanzi when pinyin + audio + translation cannot share one uncut line. */
