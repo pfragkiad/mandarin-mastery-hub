@@ -1,4 +1,5 @@
 # Current request
+- [x] Kept full primary-reading meanings in details only and first meanings on cards (Sound chart: selected reading); component-owned translations remain independent. Hint reading and meaning counts sit side by side; browser-verified 一’s three hint kinds and full component detail, 19 focused tests pass.
 - [x] Capped usage-label pills at 40 characters, leaving longer explanations as italic prose in cards and All readings; component/radical cards use the primary reading's authored first meaning only when their displayed own/fallback text exactly matches that validated reading. Component 一 shows “one” +2 meanings, radical 几 remains “small table”; desktop/phone browser checks and 49 focused tests pass.
 
 # Wider grid cards
