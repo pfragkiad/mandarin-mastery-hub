@@ -1239,3 +1239,9 @@
 - [x] Show semicolon-separated meanings as a numbered list with existing-style usage-label pills; exact meanings, character links and embedded audio preserved; verified 和 at 1402/390px with no errors or overflow.
 - [x] Apply pills only to labels at the start of a semicolon-separated entry, never to notes within an entry; live literary/math labels and inline Taiwan pronunciation verified.
 - [x] Show single translation entries directly without a dropdown; verified hú directly and hé's numbered popup at both widths; 43 focused tests pass and preview build OK.
+
+## Reading popup alignment
+- [x] Reduce the readings count pill to the shared 12px pill text size; verified actual rendered size.
+- [x] Right-align numbered meaning markers at their periods; verified one- and two-digit markers share an edge.
+- [x] Align translation chevrons directly beneath Close in wide popups and narrow sheets; measured matching axes at 1402/390px.
+- [x] Vertically centre translations and chevrons with each row's pinyin and audio group when side by side; measured centres agree within 0.02px, no preview errors.

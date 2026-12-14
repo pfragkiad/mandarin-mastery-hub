@@ -7219,24 +7219,26 @@ html:root .record-metadata-drawer .catalog-facts { margin-top: 10px; }
 .reading-meaning > span:last-child { min-width: 0; overflow-wrap: anywhere; }
 html:root .reading-meanings :is(.reading-meaning-label, .reading-meaning-reading, .pinyin) { font-size: inherit; line-height: inherit; }
 /* "+5 readings": quiet outlined count after the primary reading, same on every surface. */
-html:root .more-readings-badge { flex: none; align-self: center; padding: 0 7px; border: 1px solid var(--border); border-radius: 999px; color: var(--muted-foreground); font-family: var(--font-sans, inherit); font-size: inherit; font-weight: 500; line-height: inherit; letter-spacing: 0; white-space: nowrap; }
+html:root .more-readings-badge { flex: none; align-self: center; padding: 0 7px; border: 1px solid var(--border); border-radius: 999px; color: var(--muted-foreground); font-family: var(--font-sans, inherit); font-size: var(--card-pill-size); font-weight: var(--card-pill-weight); line-height: var(--card-pill-line); letter-spacing: 0; white-space: nowrap; }
 
 /* All readings shares existing card/popup tokens, while translation previews never change
    the exact meaning stored in their popover. One row and speaker per exact pinyin. */
-html:root button.more-readings-badge[data-ui-button] { height: auto; min-height: 0; padding: 2px 9px; font-size: inherit !important; line-height: inherit; border-radius: var(--form-radius); }
-.readings-form { width: min(560px, calc(100vw - 32px)); max-height: min(75dvh, var(--radix-popover-content-available-height, 75dvh)); overflow-y: auto; padding: 18px; border-radius: var(--form-radius); background: var(--card); color: var(--foreground); box-shadow: var(--shadow-popover); container-type: inline-size; }
+html:root button.more-readings-badge.more-readings-badge[data-ui-button] { height: auto; min-height: 0; padding: 2px 9px; font-size: var(--card-pill-size) !important; line-height: var(--card-pill-line); border-radius: var(--form-radius); }
+.readings-form { --readings-action-size: 36px; width: min(560px, calc(100vw - 32px)); max-height: min(75dvh, var(--radix-popover-content-available-height, 75dvh)); overflow-y: auto; padding: 18px; border-radius: var(--form-radius); background: var(--card); color: var(--foreground); box-shadow: var(--shadow-popover); container-type: inline-size; }
 .readings-form h3 { margin: 0 0 16px; padding-right: 24px; font-size: var(--small-card-meaning-size); font-weight: 600; }
 .readings-sheet { width: 100%; max-height: 80dvh; border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
 .readings-popup-list { margin-top: 14px; row-gap: 14px; }
-.readings-popup-list .reading-meaning { grid-template-columns: minmax(120px, max-content) minmax(0, 1fr); align-items: start; }
+.readings-popup-list .reading-meaning { grid-template-columns: minmax(120px, max-content) minmax(0, 1fr); align-items: center; }
 .readings-popup-list .reading-meaning-reading { gap: var(--pronunciation-group-gap); justify-content: space-between; }
-html:root button.reading-translation-trigger[data-ui-button] { min-width: 0; height: auto; min-height: 0; padding: 0; justify-content: space-between; gap: 8px; font-size: inherit !important; line-height: inherit; font-weight: inherit; text-align: left; white-space: normal; }
+/* The final fixed track shares the Close button's axis, even when preview text wraps. */
+html:root button.reading-translation-trigger.reading-translation-trigger[data-ui-button] { display: grid; grid-template-columns: minmax(0, 1fr) var(--readings-action-size); align-items: center; width: 100%; min-width: 0; height: auto; min-height: 0; padding: 0; gap: 8px; font-size: inherit !important; line-height: inherit; font-weight: inherit; text-align: left; white-space: normal; }
 .reading-translation-trigger > span { min-width: 0; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
-.reading-translation-trigger > svg { flex: none; width: 14px; height: 14px; }
+.reading-translation-trigger > svg { justify-self: center; width: 14px; height: 14px; }
 .reading-translation-popover { width: min(420px, calc(100vw - 32px)); max-width: min(420px, calc(100vw - 32px)); }
 .reading-translation-popover p { margin: 0; font-size: var(--small-card-meaning-size); line-height: var(--small-card-meaning-line); }
-.translation-senses { margin: 0; padding-left: 26px; list-style: decimal; font-size: var(--small-card-meaning-size); line-height: var(--small-card-meaning-line); }
-.translation-senses > li { padding-left: 6px; margin-block: 10px; }
+.translation-senses { margin: 0; padding: 0; list-style: none; counter-reset: translation-sense; font-size: var(--small-card-meaning-size); line-height: var(--small-card-meaning-line); }
+.translation-senses > li { position: relative; counter-increment: translation-sense; padding-left: calc(3ch + 12px); margin-block: 10px; }
+.translation-senses > li::before { content: counter(translation-sense) '.'; position: absolute; left: 0; top: 0; width: 3ch; text-align: right; font-variant-numeric: tabular-nums; color: var(--muted-foreground); }
 .translation-senses > li:first-child { margin-top: 0; }
 .translation-senses > li:last-child { margin-bottom: 0; }
 .translation-senses > li::marker { color: var(--muted-foreground); }
@@ -7246,5 +7248,5 @@ html:root .translation-qualifier.word-hsk-id { display: inline; white-space: nor
 
 .readings-form-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .readings-form-heading h3 { margin: 0; padding-right: 0; }
-
-html:root .detail-sheet .catalog-detail-head button.more-readings-badge[data-ui-button] { font-size: var(--detail-pinyin-size) !important; line-height: 1.5; }
+.readings-form-heading > button { flex: none; width: var(--readings-action-size); height: var(--readings-action-size); }
+.readings-sheet > .close-x { right: 18px; width: var(--readings-action-size); height: var(--readings-action-size); display: inline-flex; align-items: center; justify-content: center; }
