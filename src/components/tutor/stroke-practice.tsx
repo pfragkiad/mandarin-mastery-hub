@@ -1,5 +1,6 @@
+import { AudioPlaybackIcon } from './audio-playback-icon';
 import { useEffect, useRef, useState } from 'react';
-import { Check, MoveUpRight, Pause, Play, RotateCcw, Volume2 } from 'lucide-react';
+import { Check, MoveUpRight, Pause, Play, RotateCcw } from 'lucide-react';
 import { PracticeHeader } from './practice-header';
 import type HanziWriter from 'hanzi-writer';
 import { Button } from '@/components/ui/button';
@@ -136,7 +137,7 @@ export function StrokePractice({ glyph, mode: selectedMode, onModeChange, embedd
   }, [practiceMode, ready, glyph]);
 
   if (!entry) return <p className="library-note">{catalogVersion ? 'This stroke is not in the library.' : 'Loading stroke data…'}</p>;
-  const readingLine = <>{entry.pinyin ? <span className="pinyin">{entry.pinyin}</span> : <span className="pinyin">Pinyin not recorded</span>}<Button variant="ghost" size="icon" className={`practice-listen${audioAvailable ? '' : ' audio-tts-only'}`} disabled={!audioAvailable} aria-label={audioAvailable ? `Listen to ${strokeName ?? glyph}` : `No audio available for ${strokeName ?? glyph}`} title={audioAvailable ? recording ? 'Listen to pronunciation' : 'Mandarin speech · no recording for this stroke name' : undefined} onClick={listen}><Volume2/></Button></>;
+  const readingLine = <>{entry.pinyin ? <span className="pinyin">{entry.pinyin}</span> : <span className="pinyin">Pinyin not recorded</span>}<Button variant="ghost" size="icon" className={`practice-listen${audioAvailable ? '' : ' audio-tts-only'}`} disabled={!audioAvailable} aria-label={audioAvailable ? `Listen to ${strokeName ?? glyph}` : `No audio available for ${strokeName ?? glyph}`} title={audioAvailable ? recording ? 'Listen to pronunciation' : 'Mandarin speech · no recording for this stroke name' : undefined} onClick={listen}><AudioPlaybackIcon text={strokeName} reading={reading}/></Button></>;
   const writing = <>
   {/* One centred column like character Practice: the writing card holds the canvas and the
       Play/Reset row with the Arrows switch beside them, and nothing below that row. */}

@@ -1,7 +1,8 @@
+import { AudioPlaybackIcon } from './audio-playback-icon';
 import { PronunciationSpeedControl } from './pronunciation-speed-control';
 import { SLOW_SPEED } from '@/lib/practice-speed';
 import { STRICTNESS_LEVELS, leniency } from '@/lib/handwriting-strictness';
-import { Info, Moon, Sun, Volume2 } from 'lucide-react';
+import { Info, Moon, Sun } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Switch } from '@/components/ui/switch';
 import { useEffect, useState } from 'react';
@@ -61,7 +62,7 @@ export function PreferencesPage() {
   <section className="settings-section"><h2>Pronunciation & audio</h2>
    <div className="settings-row"><div><label id="slow-setting-label">Pronunciation speed</label><p>Choose normal speed, slower playback or the slowest pace for recordings and Mandarin speech.</p></div><PronunciationSpeedControl id="slow-setting" value={preferences.slow} onChange={slow => setPreferences({...preferences,slow})}/></div>
    <div className="settings-row"><div><label id="tts-engine-label">Mandarin speech</label><p>Recordings play first. Missing multi-character recordings may use Fish Audio, then your device voice; single syllables use recordings or your device voice. Fish receives only the Mandarin text you play and uses its free model. Speech may choose the wrong reading.</p></div><span className="writer-speed-options" role="group" aria-labelledby="tts-engine-label">{([{ value: 'fish', label: 'Fish + device' }, { value: 'browser', label: 'Device only' }] as const).map(option => <Button key={option.value} variant="ghost" size="sm" type="button" className={(preferences.ttsEngine ?? 'fish') === option.value ? 'active' : ''} aria-pressed={(preferences.ttsEngine ?? 'fish') === option.value} onClick={() => setPreferences({...preferences,ttsEngine:option.value})}>{option.label}</Button>)}</span></div>
-   <div className="settings-row"><div><label>Mandarin audio</label><p>{preferences.ttsEngine !== 'browser' ? 'Tries Fish when available, then your device voice.' : 'Uses your device’s Mandarin voice.'}</p>{audioError && <p role="status">{audioError}</p>}</div><Button variant="outline" size="sm" onClick={async () => setAudioError(audioMessage(await playPronunciation({ text: '你好，欢迎学习中文。', reading: 'nǐ hǎo' }, preferences.slow)))}><Volume2/>Try audio</Button></div>
+   <div className="settings-row"><div><label>Mandarin audio</label><p>{preferences.ttsEngine !== 'browser' ? 'Tries Fish when available, then your device voice.' : 'Uses your device’s Mandarin voice.'}</p>{audioError && <p role="status">{audioError}</p>}</div><Button variant="outline" size="sm" onClick={async () => setAudioError(audioMessage(await playPronunciation({ text: '你好，欢迎学习中文。', reading: 'nǐ hǎo' }, preferences.slow)))}><AudioPlaybackIcon text="你好，欢迎学习中文。" reading="nǐ hǎo"/>Try audio</Button></div>
   </section>
   <section className="settings-section"><h2>Reset preferences</h2>
    <div className="settings-row"><div><label>Restore defaults</label><p>Restore the default preferences.</p></div><Button variant="outline" size="sm" onClick={() => setPreferences(defaultPreferences)}>Reset preferences</Button></div>

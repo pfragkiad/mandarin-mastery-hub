@@ -1,6 +1,6 @@
+import { AudioPlaybackIcon } from './audio-playback-icon';
 import { AudioControlGroup } from './audio-control-group';
 import { Fragment, useState } from 'react';
-import { Volume2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { characterRecording, hasRecordedReadingUsage, playCharacter, primaryReadings, readingPopupData } from '@/lib/catalog-store';
 import { useWorkspace } from './workspace';
@@ -63,7 +63,7 @@ export function GlyphReadingSpeaker({ spoken, reading, variant, onError }: { spo
   const title = available ? recording ? `Listen to ${reading} · Recording` : `${reading} · Mandarin speech · no recording` : undefined;
   const control = variant === 'tile'
     ? <TileSpeaker available={available} hasRecording={Boolean(recording)} label={label} unavailableLabel={`No audio available for ${spoken} ${reading}`} {...(title ? { title } : {})} onActivate={() => { void play(); }}/>
-    : <Button variant="ghost" size="icon" className={`${buttonClass[variant]}${recording ? '' : ' audio-tts-only'}`} disabled={!available} aria-label={available ? label : `No audio available for ${spoken} ${reading}`} title={title} onClick={() => void play()}>{variant === 'inline' ? <Volume2 size={13}/> : <Volume2/>}</Button>;
+    : <Button variant="ghost" size="icon" className={`${buttonClass[variant]}${recording ? '' : ' audio-tts-only'}`} disabled={!available} aria-label={available ? label : `No audio available for ${spoken} ${reading}`} title={title} onClick={() => void play()}><AudioPlaybackIcon text={spoken} reading={reading} {...(variant === 'inline' ? { size: 13 } : {})}/></Button>;
   return <>{control}{!onError && error && <span role="status" className="example-audio-error">{error}</span>}</>;
 }
 

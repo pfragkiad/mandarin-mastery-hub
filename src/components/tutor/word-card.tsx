@@ -1,3 +1,4 @@
+import { AudioPlaybackIcon } from './audio-playback-icon';
 import { AudioControlGroup } from './audio-control-group';
 import { isPlainCardDoubleClick } from './card-peek';
 import { MeaningText } from './meaning-text';
@@ -5,7 +6,7 @@ import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNod
 import { RecallHeadword, recallHeadwordComplete } from './practice-header';
 import { RecallRevealTarget, requestRecallReveal } from './recall-reveal';
 import { IdiomForms } from './script-forms';
-import { Volume2, Quote } from 'lucide-react';
+import { Quote } from 'lucide-react';
 import { Link, useSearch } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
 import { vocabularyKind, wordCollections, words as vocabularyWords, type Word } from '@/lib/mandarin';
@@ -187,7 +188,7 @@ export function WordDetailContent({ word, onNavigate, rankSource, guest }: { wor
   const recallComplete = recall && recallHeadwordComplete(studied.hanzi, recallRevealed);
   useRequestedCardTab(guest?.cardKey ?? `word-${word.id}`, card.setView);
   const pairing = usePhrasePairing(word.hanzi, word.pinyin, vocabularyKind(word) === 'phrase' || vocabularyKind(word) === 'idiom' || Array.from(word.hanzi.replace(/\s/g, '')).length > 1);
-  const speaker = <Button variant="ghost" size="icon" className={hasRecording ? '' : 'audio-tts-only'} disabled={!audioAvailable} aria-label={audioAvailable ? `Listen to ${word.hanzi}` : `No audio available for ${word.hanzi}`} title={audioAvailable ? `Listen · ${source}` : undefined} onClick={() => listen()}><Volume2/></Button>;
+  const speaker = <Button variant="ghost" size="icon" className={hasRecording ? '' : 'audio-tts-only'} disabled={!audioAvailable} aria-label={audioAvailable ? `Listen to ${word.hanzi}` : `No audio available for ${word.hanzi}`} title={audioAvailable ? `Listen · ${source}` : undefined} onClick={() => listen()}><AudioPlaybackIcon text={request.text} reading={request.reading}/></Button>;
   // Every heading is a hint target: multi-character headings per character, one-character
   // words as a whole, so 八 reaches its Character/Component/Radical cards in one tap.
   const headwordHints = true;

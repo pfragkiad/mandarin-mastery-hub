@@ -1,7 +1,8 @@
+import { AudioPlaybackIcon } from './audio-playback-icon';
 import { MeaningText } from './meaning-text';
 import { useEffect, useRef, useState } from 'react';
 import type HanziWriter from 'hanzi-writer';
-import { ArrowRight, Eye, EyeOff, Play, RotateCcw, SkipForward, Volume2 } from 'lucide-react';
+import { ArrowRight, Eye, EyeOff, Play, RotateCcw, SkipForward } from 'lucide-react';
 import { PracticeIcon } from './practice-icons';
 import { Link } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
@@ -164,7 +165,7 @@ export function DrawingBoard({ entry, last = false, onFinish, onSettle, restored
   const replay = () => { void writer.current?.animateCharacter(); };
   return <section className="drawing-board">
     <div className="drawing-prompt">
-      <div className="flash-pinyin-row">{!entry.word && Array.from(prompt.hanzi).length === 1 && isMultiReading(prompt.pinyin) ? <MultiReadingSpeakers spoken={prompt.hanzi} reading={prompt.pinyin} variant="header" textClassName="pinyin flash-pinyin" onError={message => setAudioError(Boolean(message))}/> : <><span className="pinyin flash-pinyin">{prompt.pinyin}</span><Button variant="ghost" size="icon" disabled={!audioAvailable} className={audioAvailable ? '' : 'audio-tts-only'} aria-label="Listen to prompt" title="Listen to pronunciation" onClick={async () => setAudioError(Boolean(audioMessage(await playPronunciation(request, preferences.slow))))}><Volume2/></Button></>}</div>
+      <div className="flash-pinyin-row">{!entry.word && Array.from(prompt.hanzi).length === 1 && isMultiReading(prompt.pinyin) ? <MultiReadingSpeakers spoken={prompt.hanzi} reading={prompt.pinyin} variant="header" textClassName="pinyin flash-pinyin" onError={message => setAudioError(Boolean(message))}/> : <><span className="pinyin flash-pinyin">{prompt.pinyin}</span><Button variant="ghost" size="icon" disabled={!audioAvailable} className={audioAvailable ? '' : 'audio-tts-only'} aria-label="Listen to prompt" title="Listen to pronunciation" onClick={async () => setAudioError(Boolean(audioMessage(await playPronunciation(request, preferences.slow))))}><AudioPlaybackIcon text={request.text} reading={request.reading}/></Button></>}</div>
       <p className="drawing-meaning"><MeaningText text={prompt.meaning}/></p>
       {audioError && <p className="meaning-missing" role="status">Audio isn’t available in this browser.</p>}
     </div>

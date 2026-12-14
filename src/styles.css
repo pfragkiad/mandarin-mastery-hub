@@ -7366,3 +7366,8 @@ html:root .global-search .search-field input { font-size: var(--ui-control-size,
 /* A dictionary reference inside a search translation: its small speaker keeps a clear gap from
    the tone-marked reading before it and the closing bracket after it. */
 html:root .search-hit .hit-meaning .meaning-reading .tile-speaker { width: 26px; min-width: 26px; height: 26px; margin-inline: 5px 3px; }
+
+/* Shared audio preparation replaces the speaker without changing its size or colour. */
+.audio-preparation-spinner { animation: audio-preparation-turn 1s linear infinite; }
+@keyframes audio-preparation-turn { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .audio-preparation-spinner { animation: none; } }

@@ -1,3 +1,4 @@
+import { AudioPlaybackIcon } from './audio-playback-icon';
 import { courses as pickerCourses, CourseLessonPickerBody, NO_LESSONS, parseCourseValue, courseCollectionSummary, courseLessonsList } from './course-lesson-collection';
 import { loadCourseLessonDeck, parseLessonContent, parseLessonIdsParam, type LessonFlashcardContent } from '@/lib/course-lesson-deck';
 import { courses as allCourses } from '@/lib/lesson-curricula';
@@ -19,7 +20,7 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { WORD_RANK_SOURCES, WORD_USAGE_GROUPS, defaultWordRankSource, parseWordRankSource, parseWordUsageFilter, wordFrequencyStore, wordRank, wordRankMaximum, wordRankMatches, wordUsageGroupLabel } from '@/lib/word-frequency';
 import { useFlashcardSession, type FlashCard } from './flashcard-session';
 import { detailTrail } from '@/lib/detail-trail';
-import { RotateCcw, Volume2, Check, X, Play, Target, BookText, Bookmark, BookOpen } from 'lucide-react';
+import { RotateCcw, Check, X, Play, Target, BookText, Bookmark, BookOpen } from 'lucide-react';
 import { cardLessons, lessonCourseIds, lessonDeckGroups, lessonDeckIds, lessonDeckKind, lessonDeckTitle, type LessonDeckGroup } from '@/lib/flashcard-lessons';
 import { Link } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
@@ -408,7 +409,7 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
               <Button variant="ghost" className="flash-face-flip" onClick={() => patch({ flipped: true })} aria-label="Card answer"/>
               {/* Only on the answer side, so opening details never gives the answer away. */}
               {!card.id.startsWith('lesson:') && <CardDetailsAction hanzi={card.hanzi} className="flash-details" renderLink={content => <Link {...detailsFor(card)} onClick={rememberReturn}>{content}</Link>}/>}
-              <div className="flash-pinyin-row">{!card.audio && Array.from(card.hanzi).length === 1 && isMultiReading(card.pinyin) ? <MultiReadingSpeakers spoken={card.hanzi} reading={card.pinyin} variant="header" textClassName="pinyin flash-pinyin"/> : <><span className="pinyin flash-pinyin">{card.pinyin}</span><Button variant="ghost" size="icon" className={audioAvailable ? '' : 'audio-tts-only'} disabled={!audioAvailable} title={audioAvailable ? `Listen · ${source}` : undefined} aria-label={audioAvailable ? `Listen to ${card.hanzi}` : `No audio available for ${card.hanzi}`} onClick={() => playPronunciation(request, preferences.slow)}><Volume2/></Button></>}</div>
+              <div className="flash-pinyin-row">{!card.audio && Array.from(card.hanzi).length === 1 && isMultiReading(card.pinyin) ? <MultiReadingSpeakers spoken={card.hanzi} reading={card.pinyin} variant="header" textClassName="pinyin flash-pinyin"/> : <><span className="pinyin flash-pinyin">{card.pinyin}</span><Button variant="ghost" size="icon" className={audioAvailable ? '' : 'audio-tts-only'} disabled={!audioAvailable} title={audioAvailable ? `Listen · ${source}` : undefined} aria-label={audioAvailable ? `Listen to ${card.hanzi}` : `No audio available for ${card.hanzi}`} onClick={() => playPronunciation(request, preferences.slow)}><AudioPlaybackIcon text={request.text} reading={request.reading}/></Button></>}</div>
               <LessonHintsProvider enabled={flipped} backLabel="Flashcards"><span className="flash-big" lang="zh-CN" style={{ '--flash-chars': Array.from(card.hanzi).length } as React.CSSProperties}><HintGlyphs text={card.hanzi}/></span></LessonHintsProvider><span className="flash-word"><MeaningText text={card.meaning}/></span>
               {/* Lessons that teach this exact record (answer side only, like Details). */}
               {cardLessons(card).length > 0 && <div className="flash-lessons" aria-label="Lessons">{cardLessons(card).map(l => <Link key={l.id} to="/lessons/$lessonId" params={{ lessonId: l.id }} onClick={rememberReturn} className="flash-lesson-link" title={`Open the lesson ${l.title}`}><BookText aria-hidden="true"/><span>{l.title}</span></Link>)}</div>}

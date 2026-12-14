@@ -32,9 +32,9 @@ describe('Search everything pagination', () => {
       render(<GlobalSearch open onOpenChange={vi.fn()}/>);
       fireEvent.change(screen.getByRole('textbox', { name: 'Search everything' }), { target: { value: 'test' } });
       fireEvent.click(screen.getByRole('button', { name: 'Apply' }));
-      expect(screen.getAllByRole('tab').map(tab => tab.textContent)).toEqual(['In a word (1)', 'In a character (23)', 'In a component (0)', 'In a radical (1)', 'In a phrase (1)', 'In an idiom (1)']);
+      expect(screen.getAllByRole('tab').map(tab => tab.textContent)).toEqual(['In a word (1)', 'In a character (23)', 'In a radical (1)', 'In a phrase (1)', 'In an idiom (1)']);
       expect(screen.getByRole('tab', { name: 'In a word (1)' })).toHaveAttribute('aria-selected', 'true');
-      expect(screen.getByRole('tab', { name: 'In a component (0)' })).toBeDisabled();
+      expect(screen.queryByRole('tab', { name: /In a component/ })).not.toBeInTheDocument();
       expect(screen.getAllByRole('option')).toHaveLength(1);
       fireEvent.click(screen.getByRole('tab', { name: 'In a character (23)' }));
       expect(screen.getAllByRole('option')).toHaveLength(10);
@@ -51,6 +51,7 @@ describe('Search everything pagination', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Apply' }));
 
     expect(screen.getAllByRole('option')).toHaveLength(10);
+    expect(screen.getAllByRole('tab').map(tab => tab.textContent)).toEqual(['In a character (23)']);
     expect(screen.queryByRole('button', { name: 'Expand window' })).not.toBeInTheDocument();
     expect(screen.queryByRole('button', { name: 'Compact window' })).not.toBeInTheDocument();
     expect(screen.getByText('1–10 of 23')).toBeInTheDocument();

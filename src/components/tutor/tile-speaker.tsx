@@ -1,4 +1,4 @@
-import { Volume2 } from 'lucide-react';
+import { AudioPlaybackIcon } from './audio-playback-icon';
 import type { SyntheticEvent } from 'react';
 
 /** Speaker control embedded inside a clickable card tile. The tile itself is a real
@@ -27,5 +27,5 @@ export function TileSpeaker({ available, hasRecording, label, unavailableLabel, 
     className={`tile-speaker${hasRecording ? '' : ' audio-tts-only'}`}
     onClick={activate}
     onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') activate(event); }}
-  ><Volume2/></span>;
+  ><AudioPlaybackIcon label={label}/></span>;
 }

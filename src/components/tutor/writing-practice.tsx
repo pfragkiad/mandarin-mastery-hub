@@ -1,3 +1,4 @@
+import { AudioPlaybackIcon } from './audio-playback-icon';
 import { practiceOrigin } from '@/lib/practice-return';
 import { alignDetailSection } from '@/lib/detail-section-scroll';
 import { MeaningText } from './meaning-text';
@@ -1543,7 +1544,7 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus: request
     : undefined;
   const characterReading = info.speech && isMultiReading(info.reading)
     ? <MultiReadingSpeakers spoken={info.speech} reading={info.reading} variant="practice" prefix={info.componentName ? 'Component name · ' : undefined} onError={message => setAudioError(Boolean(message))}/>
-    : <>{info.reading ? <span className="pinyin">{info.componentName ? `Component name · ${info.reading}` : info.reading}</span> : <span className="pinyin">{info.readingFallback}</span>}<Button variant="ghost" size="icon" className={`practice-listen${audioAvailable ? '' : ' audio-tts-only'}`} disabled={!audioAvailable} aria-label={audioAvailable ? `Listen to ${character}` : `No audio available for ${character}`} title={audioAvailable ? recording ? 'Listen to pronunciation' : 'Mandarin speech · no recording for this character' : undefined} onClick={listen}><Volume2/></Button></>;
+    : <>{info.reading ? <span className="pinyin">{info.componentName ? `Component name · ${info.reading}` : info.reading}</span> : <span className="pinyin">{info.readingFallback}</span>}<Button variant="ghost" size="icon" className={`practice-listen${audioAvailable ? '' : ' audio-tts-only'}`} disabled={!audioAvailable} aria-label={audioAvailable ? `Listen to ${character}` : `No audio available for ${character}`} title={audioAvailable ? recording ? 'Listen to pronunciation' : 'Mandarin speech · no recording for this character' : undefined} onClick={listen}><AudioPlaybackIcon text={info.speech} reading={reading}/></Button></>;
   // Rank (for glyphs) or HSK/identity pills (for words) lead the top row before the kind pill,
   // reusing UsageLabel and WordIdentityPills so Practice matches the library and detail cards.
   // Traditional is named by the form switch when shown, so its pill appears only without tiles.
@@ -1752,5 +1753,5 @@ function WordReading({ word, pinyin, onError }: { word: (typeof words)[number] |
   const request = word ? { ...characterAudioRequest(word.hanzi, word.pinyin), audio: word.audio ?? null } : null;
   const available = usePronunciationAvailability(Boolean(request && audioCandidates(request).some(candidate => candidate.kind === 'recording')), word?.pinyin, request?.text);
   if (!word || !request) return null;
-  return <><span className="pinyin">{pinyin ?? word.pinyin}</span><Button variant="ghost" size="icon" className={`practice-listen${available ? '' : ' audio-tts-only'}`} disabled={!available} aria-label={available ? `Listen to ${word.hanzi}` : `No audio available for ${word.hanzi}`} title={available ? 'Listen to pronunciation' : undefined} onClick={async () => onError(Boolean(audioMessage(await playPronunciation(request, preferences.slow))))}><Volume2/></Button></>;
+  return <><span className="pinyin">{pinyin ?? word.pinyin}</span><Button variant="ghost" size="icon" className={`practice-listen${available ? '' : ' audio-tts-only'}`} disabled={!available} aria-label={available ? `Listen to ${word.hanzi}` : `No audio available for ${word.hanzi}`} title={available ? 'Listen to pronunciation' : undefined} onClick={async () => onError(Boolean(audioMessage(await playPronunciation(request, preferences.slow))))}><AudioPlaybackIcon text={request.text} reading={request.reading}/></Button></>;
 }

@@ -8,7 +8,7 @@ vi.mock('./use-pronunciation-availability', () => ({ usePronunciationAvailabilit
 afterEach(() => { cleanup(); vi.clearAllMocks(); });
 it('uses the exact component reading for 木', () => {
   render(<ComponentPronunciation glyph="木"/>);
-  fireEvent.click(screen.getByRole('button', { name: 'Listen to 木' }));
+  fireEvent.click(screen.getByRole('button', { name: 'Listen to 木 mù' }));
   expect(playCharacter).toHaveBeenCalledWith('木', false, 'mù');
 });
 it('uses the recorded family fallback for ⻗', () => {

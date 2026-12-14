@@ -1,5 +1,6 @@
+import { AudioPlaybackIcon } from './audio-playback-icon';
 import { useLayoutEffect, useRef, useState, type CSSProperties, type ReactNode, type SyntheticEvent } from 'react';
-import { Image as ImageIcon, Volume2 } from 'lucide-react';
+import { Image as ImageIcon } from 'lucide-react';
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from '@/components/ui/dialog';
 import type { Mnemonic } from '@/lib/mnemonics';
 import { RadicalForms } from './radical-forms';
@@ -51,7 +52,7 @@ export function MnemonicPicture({ mnemonic, className, alt = '', lazy = false, c
     {/* The popup repeats the card's facts on the picture's empty top area, right of the drawn
         hanzi, so the artwork stays the focus; the cropped preview never shows them. */}
     {!crop && facts && <span className="mnemonic-picture-facts">
-      {facts.pinyin && <span className="mnemonic-picture-pinyin pinyin">{facts.pinyin}{facts.onListen && <button type="button" className="mnemonic-picture-listen" aria-label={facts.listenLabel ?? `Listen to ${mnemonic.glyph}`} title="Listen" onClick={facts.onListen}><Volume2/></button>}</span>}
+      {facts.pinyin && <span className="mnemonic-picture-pinyin pinyin">{facts.pinyin}{facts.onListen && <button type="button" className="mnemonic-picture-listen" aria-label={facts.listenLabel ?? `Listen to ${mnemonic.glyph}`} title="Listen" onClick={facts.onListen}><AudioPlaybackIcon label={facts.listenLabel ?? `Listen to ${mnemonic.glyph}`}/></button>}</span>}
       {facts.meaning && <FittedMeaning meaning={facts.meaning}/>}
     </span>}
   </span>;

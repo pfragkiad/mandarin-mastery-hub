@@ -1,4 +1,4 @@
-import { Volume2 } from 'lucide-react';
+import { AudioPlaybackIcon } from './audio-playback-icon';
 import { useEffect, useRef, useState } from 'react';
 import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip';
 import { Button } from '@/components/ui/button';
@@ -64,5 +64,5 @@ export function ComponentPronunciation({ glyph, position, owner, showMeaning = f
     : pronunciation;
   // Several recorded readings (" / ") each get their own speaker for that exact reading.
   if (spoken && reading && pinyin === reading && hasReadingOptions(spoken, reading)) return withMeaning(<span className="component-pronunciation"><MultiReadingSpeakers spoken={spoken} reading={reading} variant="inline"/></span>);
-  return withMeaning(<span className="component-pronunciation">{pinyin && <span className="pinyin">{pinyin}</span>}<Button variant="ghost" size="icon" className={`decomposition-listen${recording ? '' : ' audio-tts-only'}`} disabled={!available} aria-label={available ? `Listen to ${spoken ?? glyph}` : `No audio available for ${glyph}`} title={available ? 'Listen to component pronunciation' : 'No recorded component pronunciation'} onClick={() => { if (spoken) void playCharacter(spoken, preferences.slow, reading); }}><Volume2 size={13}/></Button></span>);
+  return withMeaning(<span className="component-pronunciation">{pinyin && <span className="pinyin">{pinyin}</span>}<Button variant="ghost" size="icon" className={`decomposition-listen${recording ? '' : ' audio-tts-only'}`} disabled={!available} aria-label={available ? `Listen to ${spoken ?? glyph}` : `No audio available for ${glyph}`} title={available ? 'Listen to component pronunciation' : 'No recorded component pronunciation'} onClick={() => { if (spoken) void playCharacter(spoken, preferences.slow, reading); }}><AudioPlaybackIcon text={spoken} reading={reading} size={13}/></Button></span>);
 }

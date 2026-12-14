@@ -14,6 +14,27 @@ export type AudioRequest = { text: string; audio?: AudioAttachment | null; readi
 export type AudioCandidate = { kind: 'recording'; tier: 'attached' | 'character-reading' | 'radical-reading'; attachment: AudioAttachment; label: string } | { kind: 'tts'; label: 'Browser TTS' | 'Fish Audio' };
 export type PlayResult = { ok: true; candidate: AudioCandidate; warning?: 'fish-failed' | 'fish-invalid-text' } | { ok: false; candidate: AudioCandidate | null; reason: 'recording-failed' | 'no-mandarin-voice' | 'unsupported' | 'fish-failed' | 'fish-invalid-text' | 'stopped'; canUseTts: boolean };
 
+/** Shared preparation state, independent of page/card ownership. Tokens prevent an
+ * older request from clearing feedback for its replacement. Never stores credentials. */
+type AudioPreparation = { text: string; reading?: string | null | undefined };
+let preparation: AudioPreparation | null = null;
+const preparationListeners = new Set<() => void>();
+export const audioPreparation = () => preparation;
+export function subscribeAudioPreparation(listener: () => void) {
+  preparationListeners.add(listener);
+  return () => { preparationListeners.delete(listener); };
+}
+function beginPreparation(request: AudioPreparation) {
+  preparation = request;
+  preparationListeners.forEach(listener => listener());
+  return request;
+}
+function finishPreparation(request: AudioPreparation | null) {
+  if (preparation !== request) return;
+  preparation = null;
+  preparationListeners.forEach(listener => listener());
+}
+
 let ttsEngine: 'browser' | 'fish' = 'browser';
 let fishConfigured = false;
 let engineGeneration = 0;
@@ -136,7 +157,7 @@ let speaking: SpeechSynthesisUtterance | null = null;
 // onEnd fires once when the utterance finishes, errors or is cancelled, so callers
 // (stroke Play) can wait for the spoken name. A timeout guards browsers whose
 // speech engine never reports the end; if speech can't start, onEnd is not called.
-export function speakTts(text: string, rate = NORMAL_RATE, onEnd?: () => void): PlayResult {
+export function speakTts(text: string, rate = NORMAL_RATE, onEnd?: () => void, reading?: string | null): PlayResult {
   const candidate: AudioCandidate = { kind: 'tts', label: 'Browser TTS' };
   if (typeof window === 'undefined' || !('speechSynthesis' in window)) return { ok: false, candidate, reason: 'unsupported', canUseTts: false };
   if (!voices.length) voices = window.speechSynthesis.getVoices();
@@ -154,14 +175,19 @@ export function speakTts(text: string, rate = NORMAL_RATE, onEnd?: () => void): 
   const u = new SpeechSynthesisUtterance(text);
   u.lang = voice.lang; u.voice = voice; u.rate = clampRate(rate);
   speaking = u;
-  const clear = () => { if (speaking === u) speaking = null; };
+  const waiting = beginPreparation({ text, reading });
+  const clear = () => { finishPreparation(waiting); if (speaking === u) speaking = null; };
+  // Also settle preparation when a device accepts speech but never reports start.
+  const preparationGuard = window.setTimeout(() => finishPreparation(waiting), 4000 + text.length * 600);
+  const clearPreparation = () => { window.clearTimeout(preparationGuard); finishPreparation(waiting); };
+  u.onstart = clearPreparation;
   if (onEnd) {
     let done = false;
-    const finish = () => { if (done) return; done = true; window.clearTimeout(guard); clear(); onEnd(); };
+    const finish = () => { if (done) return; done = true; window.clearTimeout(guard); clearPreparation(); clear(); onEnd(); };
     const guard = window.setTimeout(finish, 4000 + text.length * 600);
     u.onend = finish; u.onerror = finish;
   } else {
-    u.onend = clear; u.onerror = clear;
+    u.onend = () => { clearPreparation(); clear(); }; u.onerror = () => { clearPreparation(); clear(); };
   }
   if (busy) window.setTimeout(() => { if (speaking === u) synth.speak(u); }, 60);
   else synth.speak(u);
@@ -177,7 +203,7 @@ async function playFish(text: string, rate: number): Promise<PlayResult> {
   if (!fishEligible(text) || text.length > 300 || !/\p{Script=Han}/u.test(text) || !/^[\p{Script=Han}\p{P}\p{N}\p{Z}\s]+$/u.test(text)) {
     return { ok: false, candidate, reason: 'fish-invalid-text', canUseTts: false };
   }
-  stopRecording();
+  stopRecording(false);
   const controller = new AbortController();
   pendingFish = controller;
   try {
@@ -212,7 +238,7 @@ async function playFish(text: string, rate: number): Promise<PlayResult> {
 // the previous recording instead of layering multiple pronunciations.
 async function playRecording(c: Extract<AudioCandidate, { kind: 'recording' }>, rate: number): Promise<PlayResult> {
   try {
-    stopRecording();
+    stopRecording(false);
     const el = new Audio(c.attachment.url);
     el.playbackRate = clampRate(rate);
     current = el;
@@ -274,7 +300,8 @@ export async function playRecordingAt(url: string, rate: number, onSettle: (how:
 }
 
 /** Stop whichever recording is playing. */
-export function stopRecording() {
+export function stopRecording(clearPreparation = true) {
+  if (clearPreparation) finishPreparation(preparation);
   pendingFish?.abort();
   pendingFish = null;
   current?.pause();
@@ -286,12 +313,23 @@ export function stopRecording() {
 /** Silence everything: the shared recording element and any browser TTS utterance.
  *  A cancelled utterance still fires its onEnd guard, so chained callers settle. */
 export function stopAllAudio() {
+  finishPreparation(preparation);
   stopRecording();
   speaking = null;
   if (typeof window !== 'undefined' && 'speechSynthesis' in window) window.speechSynthesis.cancel();
 }
 
 export async function playPronunciation(req: AudioRequest, slow: PronunciationSpeed = false, preferTts = false): Promise<PlayResult> {
+  const waiting = beginPreparation({ text: req.text, reading: req.reading });
+  try {
+    return await preparePronunciation(req, slow, preferTts);
+  } finally {
+    // Browser speech replaces this token and settles on its actual start event.
+    finishPreparation(waiting);
+  }
+}
+
+async function preparePronunciation(req: AudioRequest, slow: PronunciationSpeed, preferTts: boolean): Promise<PlayResult> {
   const rate = pronunciationRate(slow);
   if (!standaloneTtsReading(req.reading)) {
     const recording = recordingCandidates(req)[0];
@@ -306,14 +344,14 @@ export async function playPronunciation(req: AudioRequest, slow: PronunciationSp
   if (!preferTts && ttsEngine === 'fish' && fishConfigured && fishEligible(req.text)) {
     const fish = await playFish(req.text, rate);
     if (fish.ok || fish.reason === 'stopped') return fish;
-    const browser = speakTts(req.text, rate);
+    const browser = speakTts(req.text, rate, undefined, req.reading);
     if (browser.ok && (fish.reason === 'fish-failed' || fish.reason === 'fish-invalid-text')) {
       console.warn('Fish Audio was unavailable; using the browser Mandarin voice.');
       return { ...browser, warning: fish.reason };
     }
     return fish;
   }
-  return speakTts(req.text, rate);
+  return speakTts(req.text, rate, undefined, req.reading);
 }
 
 export function audioMessage(r: PlayResult) {

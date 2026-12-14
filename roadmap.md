@@ -1314,3 +1314,10 @@
 
 ## Search result tabs (2026-12-14)
 - [x] Six kind tabs (word, character, component, radical, phrase, idiom), each with its own order and pages; replaces the Phrases & idioms pill
+
+## Global audio preparation feedback
+- [x] Show one shared animated waiting circle on pronunciation controls while Fish Audio/TTS prepares playback, across every page.
+- [x] Verify delayed playback, failure and cancellation without changing audio eligibility or navigation; delayed device/recording playback checked at wide/narrow widths.
+
+## Global Search empty tabs
+- [x] Hide all result-kind tabs with zero results, preserving selection and independent pagination; verified wei, midships and no results at wide/narrow widths.
