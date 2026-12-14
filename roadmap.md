@@ -1290,3 +1290,4 @@
 - [x] Move 'Primary readings only' into the sound card tab bar
 - [x] Make 'Primary readings only' a pill
 - [x] Rename the switch to a 'Secondary entries' pill, on by default
+- [x] Right-align the View-as dropdown only when it lists several word entries

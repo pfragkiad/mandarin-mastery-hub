@@ -142,7 +142,9 @@ export function RecordKindSwitch({ glyph, label, current, hideWhenAlone = false 
     <DropdownMenuTrigger asChild>
       <button type="button" className="practice-kind record-kind-switch" title="Show this form's other entries" aria-label={`View as: ${label}`}><span className="record-kind-purpose">View as:</span>{label}<ChevronDown aria-hidden="true"/></button>
     </DropdownMenuTrigger>
-    <DropdownMenuContent align="end" className={`record-kind-menu${repeated.size ? ' record-kind-menu-with-notes' : ''}`}>
+    {/* The wide list with readings and meanings (several entries of one kind) hangs from the
+        button's right edge so it stays inside the card; the short kind-only list stays left-aligned. */}
+    <DropdownMenuContent align={repeated.size ? 'end' : 'start'} className={`record-kind-menu${repeated.size ? ' record-kind-menu-with-notes' : ''}`}>
       {options.map(option => <DropdownMenuItem key={option.key} disabled={option.current} data-current={option.current || undefined} className="record-kind-option" onSelect={() => open(option)}>
         <span className="record-kind-option-label">{option.label}</span>
         {/* Kind names only (owner). Reading and meaning appear solely to tell apart entries
