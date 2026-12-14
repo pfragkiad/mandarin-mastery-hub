@@ -25,8 +25,10 @@ for (const file of [...new Set(Object.values(index.records).map(record => record
     if (!character.associations?.some(item => item.glyph === glyph && (item.kind === 'Characters' || item.kind === 'Components'))) continue;
     const variants = (character.relatedFormSuggestions ?? [])
       .filter(item => item.recordId == null && item.entryIds?.length > 0 && sourceHeadwords[item.glyph])
-      .map(item => item.glyph);
-    if (variants.length) forms[glyph] = [...new Set(variants)].sort();
+      // The link kind is the recorded Unihan field only (kTraditionalVariant → "traditional",
+      // otherwise "unicode"), matching the detail card's tile labels.
+      .map(item => [item.glyph, item.recordedNotes?.[item.glyph]?.explanation?.includes('kTraditionalVariant') ? 'traditional' : 'unicode']);
+    if (variants.length) forms[glyph] = [...new Map(variants).entries()].sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0));
   }
 }
 const sorted = Object.fromEntries(Object.keys(forms).sort().map(glyph => [glyph, forms[glyph]]));

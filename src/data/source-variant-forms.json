@@ -3,772 +3,1540 @@
  "etymologyVersion": "1.3.0",
  "forms": {
   "为": [
-   "爲"
+   [
+    "爲",
+    "traditional"
+   ]
   ],
   "乡": [
-   "鄕"
+   [
+    "鄕",
+    "unicode"
+   ]
   ],
   "伛": [
-   "傴"
+   [
+    "傴",
+    "traditional"
+   ]
   ],
   "伪": [
-   "僞"
+   [
+    "僞",
+    "traditional"
+   ]
   ],
   "俦": [
-   "儔"
+   [
+    "儔",
+    "traditional"
+   ]
   ],
   "值": [
-   "値"
+   [
+    "値",
+    "unicode"
+   ]
   ],
   "偽": [
-   "僞"
+   [
+    "僞",
+    "traditional"
+   ]
   ],
   "偾": [
-   "僨"
+   [
+    "僨",
+    "traditional"
+   ]
   ],
   "傧": [
-   "儐"
+   [
+    "儐",
+    "traditional"
+   ]
   ],
   "刭": [
-   "剄"
+   [
+    "剄",
+    "traditional"
+   ]
   ],
   "刿": [
-   "劌"
+   [
+    "劌",
+    "traditional"
+   ]
   ],
   "剀": [
-   "剴"
+   [
+    "剴",
+    "traditional"
+   ]
   ],
   "劢": [
-   "勱"
+   [
+    "勱",
+    "traditional"
+   ]
   ],
   "厣": [
-   "厴"
+   [
+    "厴",
+    "traditional"
+   ]
   ],
   "哓": [
-   "嘵"
+   [
+    "嘵",
+    "traditional"
+   ]
   ],
   "哜": [
-   "嚌"
+   [
+    "嚌",
+    "traditional"
+   ]
   ],
   "嗫": [
-   "囁"
+   [
+    "囁",
+    "traditional"
+   ]
   ],
   "嘤": [
-   "嚶"
+   [
+    "嚶",
+    "traditional"
+   ]
   ],
   "圹": [
-   "壙"
+   [
+    "壙",
+    "traditional"
+   ]
   ],
   "垆": [
-   "壚"
+   [
+    "壚",
+    "traditional"
+   ]
   ],
   "垲": [
-   "塏"
+   [
+    "塏",
+    "traditional"
+   ]
   ],
   "埘": [
-   "塒"
+   [
+    "塒",
+    "traditional"
+   ]
   ],
   "埚": [
-   "堝"
+   [
+    "堝",
+    "traditional"
+   ]
   ],
   "填": [
-   "塡"
+   [
+    "塡",
+    "unicode"
+   ]
   ],
   "妫": [
-   "嬀"
+   [
+    "嬀",
+    "traditional"
+   ]
   ],
   "姗": [
-   "姍"
+   [
+    "姍",
+    "traditional"
+   ]
   ],
   "媪": [
-   "媼"
+   [
+    "媼",
+    "traditional"
+   ]
   ],
   "嫱": [
-   "嬙"
+   [
+    "嬙",
+    "traditional"
+   ]
   ],
   "峤": [
-   "嶠"
+   [
+    "嶠",
+    "traditional"
+   ]
   ],
   "帻": [
-   "幘"
+   [
+    "幘",
+    "traditional"
+   ]
   ],
   "怃": [
-   "憮"
+   [
+    "憮",
+    "traditional"
+   ]
   ],
   "怿": [
-   "懌"
+   [
+    "懌",
+    "traditional"
+   ]
   ],
   "恽": [
-   "惲"
+   [
+    "惲",
+    "traditional"
+   ]
   ],
   "悫": [
-   "愨"
+   [
+    "愨",
+    "traditional"
+   ]
   ],
   "愦": [
-   "憒"
+   [
+    "憒",
+    "traditional"
+   ]
   ],
   "懔": [
-   "懍"
+   [
+    "懍",
+    "traditional"
+   ]
   ],
   "戬": [
-   "戩"
+   [
+    "戩",
+    "traditional"
+   ]
   ],
   "挢": [
-   "撟"
+   [
+    "撟",
+    "traditional"
+   ]
   ],
   "掼": [
-   "摜"
+   [
+    "摜",
+    "traditional"
+   ]
   ],
   "枧": [
-   "梘"
+   [
+    "梘",
+    "traditional"
+   ]
   ],
   "枨": [
-   "棖"
+   [
+    "棖",
+    "traditional"
+   ]
   ],
   "柽": [
-   "檉"
+   [
+    "檉",
+    "traditional"
+   ]
   ],
   "栊": [
-   "櫳"
+   [
+    "櫳",
+    "traditional"
+   ]
   ],
   "栌": [
-   "櫨"
+   [
+    "櫨",
+    "traditional"
+   ]
   ],
   "桠": [
-   "椏"
+   [
+    "椏",
+    "traditional"
+   ]
   ],
   "椟": [
-   "櫝"
+   [
+    "櫝",
+    "traditional"
+   ]
   ],
   "椠": [
-   "槧"
+   [
+    "槧",
+    "traditional"
+   ]
   ],
   "榇": [
-   "櫬"
+   [
+    "櫬",
+    "traditional"
+   ]
   ],
   "樯": [
-   "檣"
+   [
+    "檣",
+    "traditional"
+   ]
   ],
   "欤": [
-   "歟"
+   [
+    "歟",
+    "traditional"
+   ]
   ],
   "殁": [
-   "歿"
+   [
+    "歿",
+    "traditional"
+   ]
   ],
   "毵": [
-   "毿"
+   [
+    "毿",
+    "traditional"
+   ]
   ],
   "泶": [
-   "澩"
+   [
+    "澩",
+    "traditional"
+   ]
   ],
   "泺": [
-   "濼"
+   [
+    "濼",
+    "traditional"
+   ]
   ],
   "浍": [
-   "澮"
+   [
+    "澮",
+    "traditional"
+   ]
   ],
   "涠": [
-   "潿"
+   [
+    "潿",
+    "traditional"
+   ]
   ],
   "潋": [
-   "瀲"
+   [
+    "瀲",
+    "traditional"
+   ]
   ],
   "潴": [
-   "瀦"
+   [
+    "瀦",
+    "traditional"
+   ]
   ],
   "灏": [
-   "灝"
+   [
+    "灝",
+    "traditional"
+   ]
   ],
   "炜": [
-   "煒"
+   [
+    "煒",
+    "traditional"
+   ]
   ],
   "為": [
-   "爲"
+   [
+    "爲",
+    "traditional"
+   ]
   ],
   "烨": [
-   "燁"
+   [
+    "燁",
+    "traditional"
+   ]
   ],
   "狞": [
-   "獰"
+   [
+    "獰",
+    "traditional"
+   ]
   ],
   "狯": [
-   "獪"
+   [
+    "獪",
+    "traditional"
+   ]
   ],
   "猃": [
-   "獫"
+   [
+    "獫",
+    "traditional"
+   ]
   ],
   "獭": [
-   "獺"
+   [
+    "獺",
+    "traditional"
+   ]
   ],
   "珐": [
-   "琺"
+   [
+    "琺",
+    "traditional"
+   ]
   ],
   "珲": [
-   "琿"
+   [
+    "琿",
+    "traditional"
+   ]
   ],
   "瓒": [
-   "瓚"
+   [
+    "瓚",
+    "traditional"
+   ]
   ],
   "疖": [
-   "癤"
+   [
+    "癤",
+    "traditional"
+   ]
   ],
   "疡": [
-   "瘍"
+   [
+    "瘍",
+    "traditional"
+   ]
   ],
   "瘗": [
-   "瘞"
+   [
+    "瘞",
+    "traditional"
+   ]
   ],
   "瘘": [
-   "瘻"
+   [
+    "瘻",
+    "traditional"
+   ]
   ],
   "瘿": [
-   "癭"
+   [
+    "癭",
+    "traditional"
+   ]
   ],
   "皲": [
-   "皸"
+   [
+    "皸",
+    "traditional"
+   ]
   ],
   "砀": [
-   "碭"
+   [
+    "碭",
+    "traditional"
+   ]
   ],
   "砗": [
-   "硨"
+   [
+    "硨",
+    "traditional"
+   ]
   ],
   "砺": [
-   "礪"
+   [
+    "礪",
+    "traditional"
+   ]
   ],
   "砻": [
-   "礱"
+   [
+    "礱",
+    "traditional"
+   ]
   ],
   "砾": [
-   "礫"
+   [
+    "礫",
+    "traditional"
+   ]
   ],
   "硗": [
-   "磽"
+   [
+    "磽",
+    "traditional"
+   ]
   ],
   "硙": [
-   "磑"
+   [
+    "磑",
+    "traditional"
+   ]
   ],
   "碛": [
-   "磧"
+   [
+    "磧",
+    "traditional"
+   ]
   ],
   "窭": [
-   "窶"
+   [
+    "窶",
+    "traditional"
+   ]
   ],
   "笕": [
-   "筧"
+   [
+    "筧",
+    "traditional"
+   ]
   ],
   "箦": [
-   "簀"
+   [
+    "簀",
+    "traditional"
+   ]
   ],
   "篓": [
-   "簍"
+   [
+    "簍",
+    "traditional"
+   ]
   ],
   "籴": [
-   "糴"
+   [
+    "糴",
+    "traditional"
+   ]
   ],
   "粜": [
-   "糶"
+   [
+    "糶",
+    "traditional"
+   ]
   ],
   "糁": [
-   "糝"
+   [
+    "糝",
+    "traditional"
+   ]
   ],
   "糇": [
-   "餱"
+   [
+    "餱",
+    "traditional"
+   ]
   ],
   "絷": [
-   "縶"
+   [
+    "縶",
+    "traditional"
+   ]
   ],
   "纩": [
-   "纊"
+   [
+    "纊",
+    "traditional"
+   ]
   ],
   "纴": [
-   "紝"
+   [
+    "紝",
+    "traditional"
+   ]
   ],
   "绁": [
-   "紲"
+   [
+    "紲",
+    "traditional"
+   ]
   ],
   "绂": [
-   "紱"
+   [
+    "紱",
+    "traditional"
+   ]
   ],
   "绐": [
-   "紿"
+   [
+    "紿",
+    "traditional"
+   ]
   ],
   "绔": [
-   "絝"
+   [
+    "絝",
+    "traditional"
+   ]
   ],
   "绠": [
-   "綆"
+   [
+    "綆",
+    "traditional"
+   ]
   ],
   "绡": [
-   "綃"
+   [
+    "綃",
+    "traditional"
+   ]
   ],
   "绨": [
-   "綈"
+   [
+    "綈",
+    "traditional"
+   ]
   ],
   "绫": [
-   "綾"
+   [
+    "綾",
+    "traditional"
+   ]
   ],
   "绾": [
-   "綰"
+   [
+    "綰",
+    "traditional"
+   ]
   ],
   "缁": [
-   "緇"
+   [
+    "緇",
+    "traditional"
+   ]
   ],
   "缃": [
-   "緗"
+   [
+    "緗",
+    "traditional"
+   ]
   ],
   "缇": [
-   "緹"
+   [
+    "緹",
+    "traditional"
+   ]
   ],
   "缋": [
-   "繢"
+   [
+    "繢",
+    "traditional"
+   ]
   ],
   "缌": [
-   "緦"
+   [
+    "緦",
+    "traditional"
+   ]
   ],
   "缏": [
-   "緶"
+   [
+    "緶",
+    "traditional"
+   ]
   ],
   "缒": [
-   "縋"
+   [
+    "縋",
+    "traditional"
+   ]
   ],
   "缗": [
-   "緡"
+   [
+    "緡",
+    "traditional"
+   ]
   ],
   "缣": [
-   "縑"
+   [
+    "縑",
+    "traditional"
+   ]
   ],
   "缧": [
-   "縲"
+   [
+    "縲",
+    "traditional"
+   ]
   ],
   "缫": [
-   "繅"
+   [
+    "繅",
+    "traditional"
+   ]
   ],
   "缵": [
-   "纘"
+   [
+    "纘",
+    "traditional"
+   ]
   ],
   "缽": [
-   "鉢"
+   [
+    "鉢",
+    "traditional"
+   ]
   ],
   "聍": [
-   "聹"
+   [
+    "聹",
+    "traditional"
+   ]
   ],
   "膑": [
-   "臏"
+   [
+    "臏",
+    "traditional"
+   ]
   ],
   "舣": [
-   "艤"
+   [
+    "艤",
+    "traditional"
+   ]
   ],
   "舻": [
-   "艫"
+   [
+    "艫",
+    "traditional"
+   ]
   ],
   "苌": [
-   "萇"
+   [
+    "萇",
+    "traditional"
+   ]
   ],
   "茑": [
-   "蔦"
+   [
+    "蔦",
+    "traditional"
+   ]
   ],
   "荦": [
-   "犖"
+   [
+    "犖",
+    "traditional"
+   ]
   ],
   "荨": [
-   "蕁"
+   [
+    "蕁",
+    "traditional"
+   ]
   ],
   "荩": [
-   "藎"
+   [
+    "藎",
+    "traditional"
+   ]
   ],
   "荪": [
-   "蓀"
+   [
+    "蓀",
+    "traditional"
+   ]
   ],
   "莶": [
-   "薟"
+   [
+    "薟",
+    "traditional"
+   ]
   ],
   "蒇": [
-   "蕆"
+   [
+    "蕆",
+    "traditional"
+   ]
   ],
   "蒌": [
-   "蔞"
+   [
+    "蔞",
+    "traditional"
+   ]
   ],
   "虬": [
-   "虯"
+   [
+    "虯",
+    "traditional"
+   ]
   ],
   "蚬": [
-   "蜆"
+   [
+    "蜆",
+    "traditional"
+   ]
   ],
   "觌": [
-   "覿"
+   [
+    "覿",
+    "traditional"
+   ]
   ],
   "觏": [
-   "覯"
+   [
+    "覯",
+    "traditional"
+   ]
   ],
   "觯": [
-   "觶"
+   [
+    "觶",
+    "traditional"
+   ]
   ],
   "讦": [
-   "訐"
+   [
+    "訐",
+    "traditional"
+   ]
   ],
   "讵": [
-   "詎"
+   [
+    "詎",
+    "traditional"
+   ]
   ],
   "诂": [
-   "詁"
+   [
+    "詁",
+    "traditional"
+   ]
   ],
   "诎": [
-   "詘"
+   [
+    "詘",
+    "traditional"
+   ]
   ],
   "诔": [
-   "誄"
+   [
+    "誄",
+    "traditional"
+   ]
   ],
   "诜": [
-   "詵"
+   [
+    "詵",
+    "traditional"
+   ]
   ],
   "诤": [
-   "諍"
+   [
+    "諍",
+    "traditional"
+   ]
   ],
   "诰": [
-   "誥"
+   [
+    "誥",
+    "traditional"
+   ]
   ],
   "诹": [
-   "諏"
+   [
+    "諏",
+    "traditional"
+   ]
   ],
   "谂": [
-   "諗"
+   [
+    "諗",
+    "traditional"
+   ]
   ],
   "谇": [
-   "誶"
+   [
+    "誶",
+    "traditional"
+   ]
   ],
   "谖": [
-   "諼"
+   [
+    "諼",
+    "traditional"
+   ]
   ],
   "谝": [
-   "諞"
+   [
+    "諞",
+    "traditional"
+   ]
   ],
   "谠": [
-   "讜"
+   [
+    "讜",
+    "traditional"
+   ]
   ],
   "谡": [
-   "謖"
+   [
+    "謖",
+    "traditional"
+   ]
   ],
   "贗": [
-   "贋"
+   [
+    "贋",
+    "traditional"
+   ]
   ],
   "贳": [
-   "貰"
+   [
+    "貰",
+    "traditional"
+   ]
   ],
   "贶": [
-   "貺"
+   [
+    "貺",
+    "traditional"
+   ]
   ],
   "赆": [
-   "贐"
+   [
+    "贐",
+    "traditional"
+   ]
   ],
   "赇": [
-   "賕"
+   [
+    "賕",
+    "traditional"
+   ]
   ],
   "赓": [
-   "賡"
+   [
+    "賡",
+    "traditional"
+   ]
   ],
   "赙": [
-   "賻"
+   [
+    "賻",
+    "traditional"
+   ]
   ],
   "赝": [
-   "贋"
+   [
+    "贋",
+    "traditional"
+   ]
   ],
   "跸": [
-   "蹕"
+   [
+    "蹕",
+    "traditional"
+   ]
   ],
   "轵": [
-   "軹"
+   [
+    "軹",
+    "traditional"
+   ]
   ],
   "轹": [
-   "轢"
+   [
+    "轢",
+    "traditional"
+   ]
   ],
   "轺": [
-   "軺"
+   [
+    "軺",
+    "traditional"
+   ]
   ],
   "辁": [
-   "輇"
+   [
+    "輇",
+    "traditional"
+   ]
   ],
   "辂": [
-   "輅"
+   [
+    "輅",
+    "traditional"
+   ]
   ],
   "辎": [
-   "輜"
+   [
+    "輜",
+    "traditional"
+   ]
   ],
   "辏": [
-   "輳"
+   [
+    "輳",
+    "traditional"
+   ]
   ],
   "辚": [
-   "轔"
+   [
+    "轔",
+    "traditional"
+   ]
   ],
   "逦": [
-   "邐"
+   [
+    "邐",
+    "traditional"
+   ]
   ],
   "邬": [
-   "鄔"
+   [
+    "鄔",
+    "traditional"
+   ]
   ],
   "郐": [
-   "鄶"
+   [
+    "鄶",
+    "traditional"
+   ]
   ],
   "郦": [
-   "酈"
+   [
+    "酈",
+    "traditional"
+   ]
   ],
   "鄉": [
-   "鄕"
+   [
+    "鄕",
+    "unicode"
+   ]
   ],
   "酾": [
-   "釃"
+   [
+    "釃",
+    "traditional"
+   ]
   ],
   "錾": [
-   "鏨"
+   [
+    "鏨",
+    "traditional"
+   ]
   ],
   "鎮": [
-   "鎭"
+   [
+    "鎭",
+    "unicode"
+   ]
   ],
   "钣": [
-   "鈑"
+   [
+    "鈑",
+    "traditional"
+   ]
   ],
   "钤": [
-   "鈐"
+   [
+    "鈐",
+    "traditional"
+   ]
   ],
   "钫": [
-   "鈁"
+   [
+    "鈁",
+    "traditional"
+   ]
   ],
   "钲": [
-   "鉦"
+   [
+    "鉦",
+    "traditional"
+   ]
   ],
   "钵": [
-   "鉢"
+   [
+    "鉢",
+    "traditional"
+   ]
   ],
   "铊": [
-   "鉈"
+   [
+    "鉈",
+    "traditional"
+   ]
   ],
   "铍": [
-   "鈹"
+   [
+    "鈹",
+    "traditional"
+   ]
   ],
   "铎": [
-   "鐸"
+   [
+    "鐸",
+    "traditional"
+   ]
   ],
   "铗": [
-   "鋏"
+   [
+    "鋏",
+    "traditional"
+   ]
   ],
   "铙": [
-   "鐃"
+   [
+    "鐃",
+    "traditional"
+   ]
   ],
   "铿": [
-   "鏗"
+   [
+    "鏗",
+    "traditional"
+   ]
   ],
   "锊": [
-   "鋝"
+   [
+    "鋝",
+    "traditional"
+   ]
   ],
   "锏": [
-   "鐧"
+   [
+    "鐧",
+    "traditional"
+   ]
   ],
   "锑": [
-   "銻"
+   [
+    "銻",
+    "traditional"
+   ]
   ],
   "锓": [
-   "鋟"
+   [
+    "鋟",
+    "traditional"
+   ]
   ],
   "锖": [
-   "錆"
+   [
+    "錆",
+    "traditional"
+   ]
   ],
   "锬": [
-   "錟"
+   [
+    "錟",
+    "traditional"
+   ]
   ],
   "锴": [
-   "鍇"
+   [
+    "鍇",
+    "traditional"
+   ]
   ],
   "锵": [
-   "鏘"
+   [
+    "鏘",
+    "traditional"
+   ]
   ],
   "锷": [
-   "鍔"
+   [
+    "鍔",
+    "traditional"
+   ]
   ],
   "锸": [
-   "鍤"
+   [
+    "鍤",
+    "traditional"
+   ]
   ],
   "锾": [
-   "鍰"
+   [
+    "鍰",
+    "traditional"
+   ]
   ],
   "镀": [
-   "鍍"
+   [
+    "鍍",
+    "traditional"
+   ]
   ],
   "镂": [
-   "鏤"
+   [
+    "鏤",
+    "traditional"
+   ]
   ],
   "镆": [
-   "鏌"
+   [
+    "鏌",
+    "traditional"
+   ]
   ],
   "镇": [
-   "鎭"
+   [
+    "鎭",
+    "unicode"
+   ]
   ],
   "镌": [
-   "鐫"
+   [
+    "鐫",
+    "traditional"
+   ]
   ],
   "镒": [
-   "鎰"
+   [
+    "鎰",
+    "traditional"
+   ]
   ],
   "镗": [
-   "鏜"
+   [
+    "鏜",
+    "traditional"
+   ]
   ],
   "镘": [
-   "鏝"
+   [
+    "鏝",
+    "traditional"
+   ]
   ],
   "镛": [
-   "鏞"
+   [
+    "鏞",
+    "traditional"
+   ]
   ],
   "镝": [
-   "鏑"
+   [
+    "鏑",
+    "traditional"
+   ]
   ],
   "镞": [
-   "鏃"
+   [
+    "鏃",
+    "traditional"
+   ]
   ],
   "镟": [
-   "鏇"
+   [
+    "鏇",
+    "traditional"
+   ]
   ],
   "镡": [
-   "鐔"
+   [
+    "鐔",
+    "traditional"
+   ]
   ],
   "镦": [
-   "鐓"
+   [
+    "鐓",
+    "traditional"
+   ]
   ],
   "镫": [
-   "鐙"
+   [
+    "鐙",
+    "traditional"
+   ]
   ],
   "闶": [
-   "閌"
+   [
+    "閌",
+    "traditional"
+   ]
   ],
   "闼": [
-   "闥"
+   [
+    "闥",
+    "traditional"
+   ]
   ],
   "阇": [
-   "闍"
+   [
+    "闍",
+    "traditional"
+   ]
   ],
   "阍": [
-   "閽"
+   [
+    "閽",
+    "traditional"
+   ]
   ],
   "阕": [
-   "闋"
+   [
+    "闋",
+    "traditional"
+   ]
   ],
   "阗": [
-   "闐"
+   [
+    "闐",
+    "traditional"
+   ]
   ],
   "雠": [
-   "讎"
+   [
+    "讎",
+    "traditional"
+   ]
   ],
   "霭": [
-   "靄"
+   [
+    "靄",
+    "traditional"
+   ]
   ],
   "靥": [
-   "靨"
+   [
+    "靨",
+    "traditional"
+   ]
   ],
   "鞯": [
-   "韉"
+   [
+    "韉",
+    "traditional"
+   ]
   ],
   "韫": [
-   "韞"
+   [
+    "韞",
+    "traditional"
+   ]
   ],
   "頹": [
-   "頽"
+   [
+    "頽",
+    "traditional"
+   ]
   ],
   "颍": [
-   "潁"
+   [
+    "潁",
+    "traditional"
+   ]
   ],
   "颓": [
-   "頽"
+   [
+    "頽",
+    "traditional"
+   ]
   ],
   "驵": [
-   "駔"
+   [
+    "駔",
+    "traditional"
+   ]
   ],
   "骀": [
-   "駘"
+   [
+    "駘",
+    "traditional"
+   ]
   ],
   "骁": [
-   "驍"
+   [
+    "驍",
+    "traditional"
+   ]
   ],
   "骐": [
-   "騏"
+   [
+    "騏",
+    "traditional"
+   ]
   ],
   "骖": [
-   "驂"
+   [
+    "驂",
+    "traditional"
+   ]
   ],
   "骜": [
-   "驁"
+   [
+    "驁",
+    "traditional"
+   ]
   ],
   "骠": [
-   "驃"
+   [
+    "驃",
+    "traditional"
+   ]
   ],
   "骢": [
-   "驄"
+   [
+    "驄",
+    "traditional"
+   ]
   ],
   "髅": [
-   "髏"
+   [
+    "髏",
+    "traditional"
+   ]
   ],
   "鱷": [
-   "鰐"
+   [
+    "鰐",
+    "traditional"
+   ]
   ],
   "鲂": [
-   "魴"
+   [
+    "魴",
+    "traditional"
+   ]
   ],
   "鲅": [
-   "鮁"
+   [
+    "鮁",
+    "traditional"
+   ]
   ],
   "鲇": [
-   "鮎"
+   [
+    "鮎",
+    "traditional"
+   ]
   ],
   "鲋": [
-   "鮒"
+   [
+    "鮒",
+    "traditional"
+   ]
   ],
   "鲐": [
-   "鮐"
+   [
+    "鮐",
+    "traditional"
+   ]
   ],
   "鲒": [
-   "鮚"
+   [
+    "鮚",
+    "traditional"
+   ]
   ],
   "鲕": [
-   "鮞"
+   [
+    "鮞",
+    "traditional"
+   ]
   ],
   "鲠": [
-   "鯁"
+   [
+    "鯁",
+    "traditional"
+   ]
   ],
   "鲧": [
-   "鯀"
+   [
+    "鯀",
+    "traditional"
+   ]
   ],
   "鳄": [
-   "鰐"
+   [
+    "鰐",
+    "traditional"
+   ]
   ],
   "鳅": [
-   "鰍"
+   [
+    "鰍",
+    "traditional"
+   ]
   ],
   "鳆": [
-   "鰒"
+   [
+    "鰒",
+    "traditional"
+   ]
   ],
   "鳇": [
-   "鰉"
+   [
+    "鰉",
+    "traditional"
+   ]
   ],
   "鳎": [
-   "鰨"
+   [
+    "鰨",
+    "traditional"
+   ]
   ],
   "鳐": [
-   "鰩"
+   [
+    "鰩",
+    "traditional"
+   ]
   ],
   "鸲": [
-   "鴝"
+   [
+    "鴝",
+    "traditional"
+   ]
   ],
   "鹇": [
-   "鷳"
+   [
+    "鷳",
+    "traditional"
+   ]
   ],
   "黉": [
-   "黌"
+   [
+    "黌",
+    "traditional"
+   ]
   ],
   "黪": [
-   "黲"
+   [
+    "黲",
+    "traditional"
+   ]
   ],
   "龀": [
-   "齔"
+   [
+    "齔",
+    "traditional"
+   ]
   ],
   "龆": [
-   "齠"
+   [
+    "齠",
+    "traditional"
+   ]
   ]
  }
 }

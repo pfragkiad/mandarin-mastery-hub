@@ -1328,3 +1328,4 @@
 - [ ] "Historical variant" label only from verified rows of the audit file. Blocked: owner is running the audit.
 - [x] Searching 爲 (and the other source-only variants) finds the linked records in Glyphs search and Search everything.
 - [x] Reword the pair note: "No usage scope or regional note is recorded for this pair…" everywhere it appears.
+- [x] Grid card shows source-only variants as inert greyed boxes (greyed purple = traditional variant, grey = Unicode variant), no stroke count; detail tile uses the same inks.
