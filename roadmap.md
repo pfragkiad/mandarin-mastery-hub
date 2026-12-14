@@ -1321,3 +1321,7 @@
 
 ## Global Search empty tabs
 - [x] Hide all result-kind tabs with zero results, preserving selection and independent pagination; verified wei, midships and no results at wide/narrow widths.
+
+## Source-only variant tile in the form selector (2026-12-14)
+- [x] Audit request written: reports/etymology-variant-historical-audit.md (248 forms, 260 links).
+- [ ] Non-selectable white tile for source-only variant forms (爲 on 为/為). Labels proposed by owner: "Traditional variant form" (kTraditionalVariant), "Unicode variant form" (kZVariant). Blocked: owner is auditing historical status first; build after they confirm labels/results.
