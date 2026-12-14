@@ -7281,7 +7281,10 @@ html:root .translation-qualifier.word-hsk-id { display: inline; white-space: nor
 html:root .translation-qualifier.word-hsk-id.translation-region { display: inline-flex; align-items: center; white-space: nowrap; color: var(--sound-link); border-color: color-mix(in oklab, var(--sound-link) 40%, transparent); }
 /* Cantonese usage parallels the cyan Taiwan pill, using the established China-red token. */
 html:root .translation-qualifier.word-hsk-id.translation-cantonese { display: inline-flex; align-items: center; white-space: nowrap; color: var(--hsk-level); border-color: color-mix(in oklab, var(--hsk-level) 45%, transparent); }
-.reading-classifier .translation-qualifier { cursor: help; }
+/* Classifier usage has its own magenta role, independent of script and region colours. */
+:root { --classifier-ink: oklch(.48 .19 325); }
+:root.dark { --classifier-ink: oklch(.79 .15 325); }
+html:root .reading-classifier .translation-qualifier.word-hsk-id { display: inline-flex; align-items: center; white-space: nowrap; color: var(--classifier-ink); border-color: color-mix(in oklab, var(--classifier-ink) 45%, transparent); cursor: help; }
 /* A reading inside a label chip keeps the chip's height: its speaker drops the usual
    bordered capsule and shrinks to the chip's line, so it never overlaps the chip outline. */
 html:root .translation-qualifier.translation-qualifier .tile-speaker { width: 18px; min-width: 18px; height: 18px; margin: 0 0 0 3px; padding: 0; border: 0; background: none; vertical-align: middle; }
