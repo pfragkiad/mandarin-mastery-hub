@@ -4,7 +4,7 @@ import fs from 'fs';
 import { hydrateCatalog } from './catalog-store';
 import { hydrateUsageOrder } from './usage-frequency';
 import { libraryEntries } from './character-library';
-import { characterDestinations, pairScriptForms, groupScriptForms, groupSoundForms, radicalDestinations, radicalsFirst, syllableCharacters } from './syllable-characters';
+import { characterDestinations, pairScriptForms, groupScriptForms, groupSoundForms, radicalDestinations, syllableCharacters } from './syllable-characters';
 import { hydrateCharacterVariants } from './character-variants';
 import { usageRank } from './usage-frequency';
 
@@ -61,16 +61,26 @@ describe('Sound chart "In a character"', () => {
     expect(characterDestinations(entries).get(first!.id)).toMatchObject({ tab: 'Characters', id: 'Characters:是' });
   });
 
-  it('ranks a radical character by its radical family and lists radicals first', () => {
+  it('resolves a radical character to its radical card but orders the character tab by character rank', () => {
     const radicalCard = radicalDestinations(libraryEntries('Radicals'));
     const card = radicalCard('丿');
     expect(card?.search).toMatchObject({ tab: 'Radicals', id: 'Radicals:丿' });
     expect(card && usageRank(card.entry, 'Radicals', false)).toEqual(expect.any(Number));
     expect(radicalCard('马')?.search).toMatchObject({ tab: 'Radicals', id: 'Radicals:馬', variant: '187-0' });
     expect(radicalCard('玛')).toBeUndefined();
-    const rows = syllableCharacters(libraryEntries('Characters'), 'pie', 3);
-    const ordered = radicalsFirst(rows, entry => { const r = radicalCard(entry.hanzi); return r ? usageRank(r.entry, 'Radicals', false) : undefined; });
-    expect(ordered[0]?.hanzi).toBe('丿');
+    // 是 (character rank 3) leads shì; the radical characters 示/氏/士 fall later by their character rank.
+    const order = syllableCharacters(libraryEntries('Characters'), 'shi', 4).map(e => e.hanzi);
+    expect(order.indexOf('是')).toBeLessThan(order.indexOf('示'));
+    expect(order.indexOf('事')).toBeLessThan(order.indexOf('示'));
+  });
+
+  it('lists radicals and components reading the sound in their own libraries, by their own rank', () => {
+    const radicals = syllableCharacters(libraryEntries('Radicals'), 'shi', 4);
+    expect(radicals.map(e => e.hanzi)).toContain('示');
+    const ranks = radicals.map(e => usageRank(e, 'Radicals', false)).filter((r): r is number => r !== null);
+    expect(ranks).toEqual([...ranks].sort((a, b) => a - b));
+    const components = syllableCharacters(libraryEntries('Components'), 'shi', 4);
+    expect(components.every(e => e.id.startsWith('Components:'))).toBe(true);
   });
 });
 

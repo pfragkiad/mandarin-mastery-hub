@@ -6,20 +6,26 @@
 // full list is expanded; it collapses again for every new syllable or tone.
 // The catalogue loads lazily in the workspace; catalogVersion re-runs the lookup once
 // it arrives. Matching is exact (src/lib/syllable-characters.ts) — never inferred.
+// Three tabs, one per library, each ordered by that library's own supplied rank so the
+// ranks on a tab are comparable: In a character (character rank — a radical character
+// sits where its character rank puts it), In a component, In a radical (family rank).
+// "Primary readings only" is one remembered switch shared by all three tabs.
 // Simplified + traditional forms of an ordinary script pair that both read this sound
 // with the same recorded meaning share one row (groupScriptForms); each box still opens
 // its own record and different ranks are listed per box.
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { glyphRadicalLinks } from '@/lib/glyph-presentation';
-import { ChevronRight, Puzzle } from 'lucide-react';
+import { ChevronRight, Puzzle, type LucideIcon } from 'lucide-react';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { Link, useSearch } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
-import { libraryEntries } from '@/lib/character-library';
+import { libraryEntries, type LibraryKind } from '@/lib/character-library';
+import { sectionIcons } from '@/lib/section-icons';
+import type { ExampleTab } from '@/lib/detail-example-tabs';
 import { rememberSoundDetail } from '@/lib/detail-trail';
 import { characterAudioRequest, isPrimaryReading, primaryReading, readingMeaning } from '@/lib/catalog-store';
 import { toneMark, type Tone } from '@/lib/pinyin-guide';
-import { characterDestinations, groupSoundForms, radicalDestinations, radicalsFirst, syllableCharacters } from '@/lib/syllable-characters';
+import { groupScriptForms, groupSoundForms, libraryDestinations, radicalDestinations, syllableCharacters } from '@/lib/syllable-characters';
 import { kindRankSource, usageOrder, usageRank } from '@/lib/usage-frequency';
 import { UsageLabel } from './usage-label';
 import { ExampleCardMeta, SentenceHints } from './sentence-section';
@@ -33,7 +39,7 @@ import { useWorkspace } from './workspace';
 import { ExpandableCharacterGrid } from './expandable-character-grid';
 import { DetailExampleReference } from './detail-example-reference';
 import { SmallGridMeaning } from './small-grid-meaning';
-import { ExampleSection, ExampleTabs } from './example-tabs';
+import { ExampleSection, ExampleTabs, useExampleTab } from './example-tabs';
 
 /** Characters shown before "Show all". */
 export const SYLLABLE_CHARACTERS_SHOWN = 5;
@@ -63,42 +69,68 @@ function SoundCharacterCard({ selected, children }: { selected: boolean; childre
   return <div ref={card} tabIndex={selected ? -1 : undefined} className={`glyph-usage-example glyph-parent-card${selected ? ' is-selected' : ''}`}>{children}</div>;
 }
 
+type SoundKind = 'Characters' | 'Components' | 'Radicals';
+const SOUND_TABS: { kind: SoundKind; id: ExampleTab; label: string; noun: string; icon: LucideIcon }[] = [
+  { kind: 'Characters', id: 'character', label: 'In a character', noun: 'character', icon: Puzzle },
+  { kind: 'Components', id: 'component', label: 'In a component', noun: 'component', icon: sectionIcons.Components },
+  { kind: 'Radicals', id: 'radical', label: 'In a radical', noun: 'radical', icon: sectionIcons.Radicals },
+];
+
 export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: string; tone: Tone | null; backLabel: string; onLeave: () => void }) {
+  // Learner switch shared by all three tabs: hide glyphs that read this sound only as a
+  // secondary reading. Read after mount so the server and first client render agree;
+  // remembered across sounds.
+  const [primaryOnly, setPrimaryOnlyState] = useState(false);
+  useEffect(() => { try { setPrimaryOnlyState(localStorage.getItem(PRIMARY_ONLY_KEY) === '1'); } catch { /* storage unavailable */ } }, []);
+  const setPrimaryOnly = (value: boolean) => { setPrimaryOnlyState(value); try { localStorage.setItem(PRIMARY_ONLY_KEY, value ? '1' : '0'); } catch { /* ignore */ } };
+  // Each tab reports how many of its rows are secondary readings; the switch shows when any has one.
+  const [secondaryCounts, setSecondaryCounts] = useState<Partial<Record<SoundKind, number>>>({});
+  const report = useMemo(() => (kind: SoundKind, count: number) => setSecondaryCounts(current => (current[kind] === count ? current : { ...current, [kind]: count })), []);
+  const anySecondary = tone !== null && Object.values(secondaryCounts).some(count => (count ?? 0) > 0);
+  // Keep tab + panel in one block, as in record details: the player's flex gap must
+  // not add another boundary gap. The shared example scope also styles docked cards.
+  return <SentenceHints backLabel={backLabel}><div className="pinyin-characters detail-examples"><ExampleTabs key={`${base}:${tone}`}>
+    {anySecondary && <div className="sound-reading-filter"><FilterWideningToggle active={primaryOnly} onToggle={() => setPrimaryOnly(!primaryOnly)} label="Primary readings only" title={primaryOnly ? 'Showing only characters, components and radicals whose main reading is this sound. Click to include secondary readings.' : 'Hide characters, components and radicals that read this sound only as a secondary reading.'}/></div>}
+    {SOUND_TABS.map(tab => <SoundKindSection key={tab.kind} {...tab} base={base} tone={tone} backLabel={backLabel} onLeave={onLeave} primaryOnly={primaryOnly} onSecondaryCount={report}/>)}
+  </ExampleTabs></div></SentenceHints>;
+}
+
+/** One tab of the sound card: the records of one library reading exactly this sound, in that
+ *  library's own rank order. Inputs: the library kind and its tab identity, the sound, the
+ *  shared primary-only choice, and a callback reporting its secondary-reading row count. */
+function SoundKindSection({ kind, id, label, noun, icon, base, tone, backLabel, onLeave, primaryOnly, onSecondaryCount }: { kind: SoundKind; id: ExampleTab; label: string; noun: string; icon: LucideIcon; base: string; tone: Tone | null; backLabel: string; onLeave: () => void; primaryOnly: boolean; onSecondaryCount: (kind: SoundKind, count: number) => void }) {
+  const active = useExampleTab() === id;
   const search = useSearch({ strict: false });
   const { preferences, catalogVersion } = useWorkspace();
   const includeTraditional = preferences.includeTraditional;
   // catalogVersion is 0 until the lazily fetched catalogue is installed.
-  const entries = useMemo(() => (catalogVersion ? libraryEntries('Characters') : []), [catalogVersion]);
-  const destinations = useMemo(() => characterDestinations(entries, includeTraditional), [entries, includeTraditional]);
-  // A character that is itself a Kangxi radical (exact sourced identity) opens its radical card.
-  const radicalCard = useMemo(() => (catalogVersion ? radicalDestinations(libraryEntries('Radicals'), includeTraditional) : () => undefined), [catalogVersion, includeTraditional]);
-  const destinationFor = (entry: (typeof entries)[number]) => radicalCard(entry.hanzi)?.search ?? destinations.get(entry.id) ?? { tab: 'Characters' as const, id: entry.id };
-  // A radical row's rank is its radical family's supplied rank (Radicals scope), never the
-  // character-corpus rank; radical rows come first, then ordinary characters by their rank.
-  const rankFor = (entry: (typeof entries)[number]) => {
-    const radical = radicalCard(entry.hanzi);
-    return radical ? { kind: 'Radicals' as const, rank: usageRank(radical.entry, 'Radicals', includeTraditional) } : { kind: 'Characters' as const, rank: usageRank(entry, 'Characters', includeTraditional, kindRankSource('Characters', preferences.rankSource)) };
-  };
+  const entries = useMemo(() => (catalogVersion ? libraryEntries(kind as LibraryKind) : []), [catalogVersion, kind]);
+  const destinations = useMemo(() => libraryDestinations(entries, kind, includeTraditional), [entries, kind, includeTraditional]);
+  // On the character tab a character that is itself a Kangxi radical (exact sourced identity)
+  // still opens its radical card; the other tabs open their own library's record.
+  const radicalCard = useMemo(() => (catalogVersion && kind === 'Characters' ? radicalDestinations(libraryEntries('Radicals'), includeTraditional) : () => undefined), [catalogVersion, kind, includeTraditional]);
+  const destinationFor = (entry: (typeof entries)[number]) => radicalCard(entry.hanzi)?.search ?? destinations.get(entry.id) ?? { tab: kind, id: entry.id };
+  // Which card a tile opens and how it is inked.
+  const tileKind = (glyph: string): SoundKind => (kind === 'Characters' && radicalCard(glyph) ? 'Radicals' : kind);
+  // Every row's rank comes from this tab's own library scope, so the ranks on one tab are
+  // comparable: a radical character on the character tab shows its character rank.
+  const rankSource = kindRankSource(kind, preferences.rankSource);
+  const rankFor = (entry: (typeof entries)[number]) => ({ kind, rank: usageRank(entry, kind, includeTraditional, rankSource) });
   const usageLoaded = usageOrder.loaded;
   const matches = useMemo(() => {
     if (tone === null || !entries.length) return [];
-    const found = syllableCharacters(entries, base, tone, includeTraditional);
-    return radicalsFirst(found, entry => { const radical = radicalCard(entry.hanzi); return radical ? usageRank(radical.entry, 'Radicals', includeTraditional) : undefined; });
-  }, [entries, base, tone, includeTraditional, radicalCard, usageLoaded]);
+    return syllableCharacters(entries, base, tone, includeTraditional, rankSource);
+  }, [entries, base, tone, includeTraditional, rankSource, usageLoaded]);
   // A multi-reading character (了 le / liǎo) shows the reviewed meaning of the reading this
   // sound card is about; without a reviewed split it keeps its combined dictionary meaning.
   const shownMeaning = (entry: (typeof entries)[number]) => (tone !== null ? readingMeaning(entry.hanzi, toneMark(base, tone)) : undefined) ?? entry.meaning;
   // Ordinary script pairs and exact radical-family forms share one sound entry only
   // with identical recorded meanings. Keep both form hints and count the shared entries.
-  const allRows = useMemo(() => groupSoundForms(matches, shownMeaning, glyph => radicalCard(glyph)?.entry.id), [matches, base, tone, radicalCard]);
-  // Learner switch: hide characters that read this sound only as a secondary reading. Read
-  // after mount so the server and first client render agree; remembered across sounds.
-  const [primaryOnly, setPrimaryOnlyState] = useState(false);
-  useEffect(() => { try { setPrimaryOnlyState(localStorage.getItem(PRIMARY_ONLY_KEY) === '1'); } catch { /* storage unavailable */ } }, []);
-  const setPrimaryOnly = (value: boolean) => { setPrimaryOnlyState(value); try { localStorage.setItem(PRIMARY_ONLY_KEY, value ? '1' : '0'); } catch { /* ignore */ } };
+  const allRows = useMemo(() => (kind === 'Characters' ? groupSoundForms(matches, shownMeaning, glyph => radicalCard(glyph)?.entry.id) : groupScriptForms(matches, shownMeaning)), [matches, base, tone, radicalCard, kind]);
   const shownReading = tone !== null ? toneMark(base, tone).normalize('NFC') : '';
   const secondaryRow = (row: (typeof allRows)[number]) => { const first = row.forms[0]; return Boolean(first && isSecondarySoundReading(first.hanzi, shownReading)); };
   const secondaryCount = useMemo(() => allRows.filter(secondaryRow).length, [allRows, shownReading]);
+  useEffect(() => { onSecondaryCount(kind, secondaryCount); }, [kind, secondaryCount, onSecondaryCount]);
   // The character the learner arrived from always stays listed, even as a secondary reading.
   const rows = useMemo(() => (primaryOnly ? allRows.filter(row => !secondaryRow(row) || row.forms.some(form => form.hanzi === search.focus)) : allRows), [allRows, primaryOnly, shownReading, search.focus]);
   // Resolve the actual form inside a grouped row, never a similar glyph or its
@@ -107,16 +139,13 @@ export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: s
   const selectedKey = rows[selectedIndex]?.key;
   const rankOf = (entry: (typeof entries)[number]) => rankFor(entry);
 
-  // Keep tab + panel in one block, as in record details: the player's flex gap must
-  // not add another boundary gap. The shared example scope also styles docked cards.
-  return <SentenceHints backLabel={backLabel}><div className="pinyin-characters detail-examples"><ExampleTabs key={`${base}:${tone}`}><ExampleSection id="character" label="In a character" icon={Puzzle} count={tone === null || !catalogVersion ? undefined : rows.length}>
-    {tone === null ? <p className="library-note">Click a tone to see its characters.</p>
-      : !catalogVersion ? <p className="library-note">Loading characters…</p>
-      : !matches.length ? <p className="library-note">No character in the dictionary reads <span lang="zh-Latn-pinyin">{toneMark(base, tone)}</span>.</p>
+  return <ExampleSection id={id} label={label} icon={icon} count={tone === null || !catalogVersion ? undefined : rows.length}>
+    {!active ? null : tone === null ? <p className="library-note">Click a tone to see its {noun}s.</p>
+      : !catalogVersion ? <p className="library-note">Loading {noun}s…</p>
+      : !matches.length ? <p className="library-note">No {noun} in the dictionary reads <span lang="zh-Latn-pinyin">{toneMark(base, tone)}</span>.</p>
       : <>
-        {secondaryCount > 0 && <div className="sound-reading-filter"><FilterWideningToggle active={primaryOnly} onToggle={() => setPrimaryOnly(!primaryOnly)} label="Primary readings only" title={primaryOnly ? 'Showing only characters whose main reading is this sound. Click to include secondary readings.' : 'Hide characters that read this sound only as a secondary reading.'}/></div>}
-        {!rows.length && <p className="library-note">No character has <span lang="zh-Latn-pinyin">{shownReading}</span> as its primary reading.</p>}
-        <ExpandableCharacterGrid key={`${base}:${tone}:${includeTraditional}:${primaryOnly}:${search.focus ?? ''}`} initialCount={SYLLABLE_CHARACTERS_SHOWN} totalCount={rows.length} defaultExpanded={selectedIndex >= SYLLABLE_CHARACTERS_SHOWN} {...(selectedKey ? { selectedKey } : {})} cards={rows.map(({ key, forms }) => {
+        {!rows.length && <p className="library-note">No {noun} has <span lang="zh-Latn-pinyin">{shownReading}</span> as its primary reading.</p>}
+        <ExpandableCharacterGrid key={`${kind}:${base}:${tone}:${includeTraditional}:${primaryOnly}:${search.focus ?? ''}`} initialCount={SYLLABLE_CHARACTERS_SHOWN} totalCount={rows.length} defaultExpanded={selectedIndex >= SYLLABLE_CHARACTERS_SHOWN} {...(selectedKey ? { selectedKey } : {})} cards={rows.map(({ key, forms }) => {
           // All forms in a row record the same meaning (groupScriptForms), so one line serves them.
           const first = forms[0];
           if (!first) return null;
@@ -141,7 +170,7 @@ export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: s
           // and meaning, and the shared readings form shows its primary reading and the rest.
           const secondary = isSecondarySoundReading(first.hanzi, reading);
           const otherReadings = splitReadings(first.pinyin).length - 1;
-          const primaryKind = radicalCard(first.hanzi) ? 'Radicals' : 'Characters';
+          const primaryKind = tileKind(first.hanzi);
           const primaryHint = openDetailsHint(first.hanzi, primaryKind);
           const arrow = <Link to="/characters" search={destinationFor(first)} resetScroll={false} className="detail-arrow-link small-card-target" title={primaryHint} aria-label={primaryHint}
             onClick={() => { onLeave(); rememberSoundDetail(backLabel); }}>
@@ -158,12 +187,12 @@ export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: s
             // right of the boxes) or the script alone (the purple box / Traditional pill
             // already show it). A Kangxi radical character opens its radical card, every
             // other form opens its own character details — the same rule as destinationFor.
-            const kind = radicalCard(entry.hanzi) ? 'Radicals' : 'Characters';
-            const target = kind === 'Radicals' ? 'radical details' : 'character details';
-            const className = `${traditional ? 'traditional-character' : ''}${kind === 'Radicals' ? ' is-radical' : ''}`;
-            const stamp = <TileStampHint radicals={glyphRadicalLinks(entry.hanzi).map(radical => radical.number)} traditional={traditional} glyph={entry.hanzi} kind={kind}/>;
+            const opens = tileKind(entry.hanzi);
+            const target = opens === 'Radicals' ? 'radical details' : opens === 'Components' ? 'component details' : 'character details';
+            const className = `${traditional ? 'traditional-character' : ''}${opens === 'Radicals' ? ' is-radical' : ''}`;
+            const stamp = <TileStampHint radicals={glyphRadicalLinks(entry.hanzi).map(radical => radical.number)} traditional={traditional} glyph={entry.hanzi} kind={opens}/>;
             const fallback = <Button asChild variant="ghost" className={`decomposition-glyph ${className}`}><Link to="/characters" search={destinationFor(entry)} resetScroll={false} lang={traditional ? 'zh-TW' : 'zh-CN'}
-              title={openDetailsHint(entry.hanzi, kind)}
+              title={openDetailsHint(entry.hanzi, opens)}
               aria-label={`${entry.hanzi}${traditional && forms.length > 1 ? ' (traditional form)' : ''}${meaning ? `, ${meaning}` : ''} · open its ${target}`}
               // The details window's Back returns to this exact sound (syllable + tone in the URL).
               onClick={() => { onLeave(); rememberSoundDetail(backLabel); }}>
@@ -185,5 +214,5 @@ export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: s
           </DetailExampleReference>
         </SoundCharacterCard>; })}/>
       </>}
-  </ExampleSection></ExampleTabs></div></SentenceHints>;
+  </ExampleSection>;
 }

@@ -5,6 +5,7 @@
 // match each listed reading on its own. Nothing is inferred from the glyph or a word.
 import { filterLibrary, LIBRARY_PAGE_SIZE, type LibraryEntry } from './character-library';
 import type { Tone } from './pinyin-guide';
+import type { RankSource } from './usage-frequency';
 import { radicalIdentity } from './radical-identities';
 import { radicalFamily } from './radical-strokes';
 import { scriptGroup, scriptHead } from './character-variants';
@@ -75,21 +76,13 @@ export function groupSoundForms<T extends { id: string; hanzi: string }>(rows: T
   return out;
 }
 
-/** Characters-tab entries reading exactly `base` in `tone`, most used first (supplied corpus ranks). */
-export function syllableCharacters(entries: LibraryEntry[], base: string, tone: Tone, includeTraditional = false): LibraryEntry[] {
-  return filterLibrary(entries, `${base}${tone}`, '', false, includeTraditional, undefined, undefined, true, true);
+/** One library's entries (the list's own kind decides the rank scope) reading exactly `base` in `tone`, most used first (supplied corpus ranks). */
+export function syllableCharacters(entries: LibraryEntry[], base: string, tone: Tone, includeTraditional = false, rankSource: RankSource = 'written'): LibraryEntry[] {
+  return filterLibrary(entries, `${base}${tone}`, '', false, includeTraditional, undefined, undefined, true, true, false, false, rankSource);
 }
 
 export type RadicalCardSearch = { tab: 'Radicals'; id: string; page?: number; variant?: string };
 type RadicalCard = { search: RadicalCardSearch; entry: LibraryEntry };
-
-/** Sound-card order: characters that resolve to a radical card come first (by the radical
- *  family's own supplied rank, unranked radicals after ranked ones), then ordinary
- *  characters in their existing order. Stable, so equal ranks keep catalogue order. */
-export function radicalsFirst<T>(rows: T[], radicalRank: (row: T) => number | null | undefined): T[] {
-  const key = (row: T) => { const rank = radicalRank(row); return rank === undefined ? 2 : rank === null ? 1 : 0; };
-  return [...rows].sort((a, b) => key(a) - key(b) || (key(a) === 0 ? (radicalRank(a) as number) - (radicalRank(b) as number) : 0));
-}
 
 /** Resolver from a character to its radical card, so a character that is itself a Kangxi
  *  radical opens the Radicals tab instead of Characters. Resolution, exact only:
@@ -122,13 +115,15 @@ export function radicalDestinations(radicalEntries: LibraryEntry[], includeTradi
   };
 }
 
-/** Characters-tab URL search for every visible entry (exact record ID plus its grid page), built once per list. */
-export function characterDestinations(entries: LibraryEntry[], includeTraditional = false) {
+/** URL search of one library tab for every visible entry (exact record ID plus its grid page), built once per list. */
+export function libraryDestinations<K extends string>(entries: LibraryEntry[], tab: K, includeTraditional = false) {
   const visible = filterLibrary(entries, '', '', false, includeTraditional);
-  const out = new Map<string, { tab: 'Characters'; id: string; page?: number }>();
+  const out = new Map<string, { tab: K; id: string; page?: number }>();
   visible.forEach((entry, index) => {
     const page = Math.floor(index / LIBRARY_PAGE_SIZE) + 1;
-    out.set(entry.id, { tab: 'Characters', id: entry.id, ...(page > 1 ? { page } : {}) });
+    out.set(entry.id, { tab, id: entry.id, ...(page > 1 ? { page } : {}) });
   });
   return out;
 }
+/** Characters-tab destinations (libraryDestinations for the Characters library). */
+export const characterDestinations = (entries: LibraryEntry[], includeTraditional = false) => libraryDestinations(entries, 'Characters' as const, includeTraditional);
