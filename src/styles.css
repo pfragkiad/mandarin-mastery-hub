@@ -7308,15 +7308,16 @@ html:root .translation-qualifier.translation-qualifier .tile-speaker > svg.lucid
 @container (max-width: 440px) { .readings-popup-list .reading-translation-metadata { padding-left: calc(3ch + 12px); } }
 
 /* Character-wide original gloss above the per-reading rows: label line, then the text. */
-.readings-overview { display: grid; gap: 4px; margin: 12px 0 2px; padding: 10px 12px; border: 1px solid var(--border); border-radius: var(--form-radius); font-size: var(--small-card-meaning-size); line-height: 1.45; }
+/* Unihan character overview: the first row of the readings list, on the same pinyin / speaker /
+   translation columns as the entries below; its caption spans the row above them. */
+.readings-popup-list .reading-meaning.readings-overview { row-gap: 0; }
+.readings-overview-label { grid-column: 1 / -1; }
+.readings-popup-list .readings-overview-text { grid-column: 3; grid-row: 2 / span var(--overview-readings, 1); }
+@container (max-width: 440px) { .readings-popup-list .readings-overview-text { grid-row: auto; } }
 .readings-overview-label { color: var(--muted-foreground); font-size: var(--card-pill-size); font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
 /* Sound chart: secondary-reading marker + readings form under the translation, clickable
    above the card-wide link; the switch sits above the character grid. */
 .sound-secondary-reading { position: relative; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 4px; pointer-events: auto; }
-/* The overview's own recorded reading(s): pinyin beside its speaker, like a card heading. */
-.readings-overview-readings { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
-.readings-form .readings-overview-reading .pinyin { font-size: var(--small-card-meaning-size); }
-.readings-overview-reading { display: inline-flex; align-items: center; gap: var(--pronunciation-group-gap); }
 /* Secondary-reading marker: neon red, distinct from the China-red HSK/Cantonese pills. */
 :root { --secondary-reading-ink: oklch(.56 .25 22); }
 :root.dark { --secondary-reading-ink: oklch(.7 .25 22); }

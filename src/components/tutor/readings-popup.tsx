@@ -1,4 +1,4 @@
-import { useEffect, useState, type ReactNode } from 'react';
+import { useEffect, useState, type CSSProperties, type ReactNode } from 'react';
 import { X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
@@ -62,7 +62,7 @@ export function ReadingsPopup({ count, glyph, items, sourceItems = [], overview,
   const overviewText = overview ? supplementaryReadingUsage(overview.meaning).main.trim() : '';
   const content = !settled
     ? <SectionPlaceholder heading={null} label="Readings" shape="text" rows={Math.min(4, Math.max(2, count))}/>
-    : <>{overviewText && <div className="readings-overview"><span className="readings-overview-label">Character overview (Unihan)</span><span className="readings-overview-readings">{overview?.readings.map((reading, index) => <span key={reading} className="readings-overview-reading">{index > 0 && <span className="pinyin" aria-hidden="true">/</span>}<span className="pinyin" lang="zh-Latn-pinyin">{reading}</span>{speaker(reading)}</span>)}</span><span lang="en"><MeaningText text={overviewText}/></span></div>}<ReadingMeanings items={items} sourceItems={sourceItems} speaker={speaker} translationPopup expandSingle={meanings} reviewed={reviewed?.entries[glyph]}/></>;
+    : <><ReadingMeanings header={overviewText && overview ? <div className="reading-meaning readings-overview" style={{ '--overview-readings': Math.max(1, overview.readings.length) } as CSSProperties}><span className="readings-overview-label">Character overview (Unihan)</span>{overview.readings.map(reading => <span key={reading} className="reading-meaning-label"><span className="reading-meaning-reading"><span className="pinyin" lang="zh-Latn-pinyin">{reading}</span><span className="reading-meaning-audio">{speaker(reading)}</span></span></span>)}<span lang="en" className="reading-first-sense reading-single-sense readings-overview-text"><span className="translation-sense-number" aria-hidden="true"/><span className="translation-sense-text"><MeaningText text={overviewText}/></span></span></div> : undefined} items={items} sourceItems={sourceItems} speaker={speaker} translationPopup expandSingle={meanings} reviewed={reviewed?.entries[glyph]}/></>;
   if (narrow) return <Sheet open={open} onOpenChange={setOpen}>
     {/* A real Button keeps the same shared pill styling in both presentations. */}
     <Button variant="outline" size="sm" className="more-readings-badge" aria-label={`${title} of ${glyph}: ${label}`} onClick={event => { event.stopPropagation(); setOpen(true); }}>{label}</Button>
