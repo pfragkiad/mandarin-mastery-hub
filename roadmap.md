@@ -1249,3 +1249,6 @@
 ## Single-open reading accordion
 - [x] Replace nested translation popups with an inline single-open accordion, preserving single-entry plain text, numbered senses, pills, audio and chevron alignment; verified switching and closing at 1402/390px, 22 focused tests pass and preview build OK.
 - [x] Restore the shared pinyin-to-audio gap without stretching it to fill the label column; all six readings measure 8px in both form sizes, no overflow or runtime errors.
+
+## Plain right-aligned sense numbers
+- [x] Remove dots from sense numbers, retaining a shared right edge and left-aligned translations; verified all 13 markers at 1402/390px, preview build OK.

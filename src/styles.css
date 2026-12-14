@@ -7239,8 +7239,8 @@ html:root button.reading-translation-trigger.reading-translation-trigger { displ
 .reading-accordion-item > [role='region'] { grid-column: 1 / -1; min-width: 0; }
 .reading-translation-content { padding: 14px 0 0; }
 .translation-senses { margin: 0; padding: 0; list-style: none; counter-reset: translation-sense; font-size: var(--small-card-meaning-size); line-height: var(--small-card-meaning-line); }
-.translation-senses > li { position: relative; counter-increment: translation-sense; padding-left: calc(3ch + 12px); margin-block: 10px; }
-.translation-senses > li::before { content: counter(translation-sense) '.'; position: absolute; left: 0; top: 0; width: 3ch; text-align: right; font-variant-numeric: tabular-nums; color: var(--muted-foreground); }
+.translation-senses > li { position: relative; counter-increment: translation-sense; padding-left: calc(3ch + 12px); margin-block: 10px; text-align: left; }
+.translation-senses > li::before { content: counter(translation-sense); position: absolute; left: 0; top: 0; width: 3ch; text-align: right; font-variant-numeric: tabular-nums; color: var(--muted-foreground); }
 .translation-senses > li:first-child { margin-top: 0; }
 .translation-senses > li:last-child { margin-bottom: 0; }
 .translation-senses > li::marker { color: var(--muted-foreground); }
