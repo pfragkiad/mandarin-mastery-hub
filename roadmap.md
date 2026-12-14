@@ -1345,3 +1345,8 @@
 - [x] Card's first meaning follows the readings form order: surnames and variant notes last, never the lead.
 - [x] Characters never inherit a word's translation: cards and details show only the character's own primary meaning (old word-lead rule removed).
 - [x] Verified 1-to-1 Simplified/Traditional pairs (书 / 書) get an (i) beside the form selector saying how the pair was verified.
+
+## One primary entry on radicals, components, breakdown rows and all small cards (2026-12-14)
+- [ ] Radicals and components: which translation is "primary" (the character's entry, or their own recorded one)? Blocked: waiting for the owner's answer (question asked with radical 几).
+- [ ] Then: first meaning + "+N meanings" pill on radical and component grid cards, every small card type, hint rows and decomposition (breakdown) rows; only word cards keep their own entry.
+- [ ] Component forms with a family (⺗ shows 心's translation): keep or use own? Ask again after the answer above if still open.
