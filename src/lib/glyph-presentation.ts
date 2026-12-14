@@ -5,6 +5,7 @@ import { componentFormMeaning, componentFormReference } from './component-form-r
 import { characterMeaningNormalization } from './character-meaning-normalization';
 import { supplementaryReadingUsage } from './translation-senses';
 import { componentPresentationReview } from './component-presentation-review';
+import { scriptGroup } from './character-variants';
 
 // Exact Unicode 17.0 NamesList entries and attributed component descriptions;
 // never classify from appearance or missing pinyin.
@@ -52,17 +53,17 @@ export function displayMeaning(meaning: string): string {
   return parts.length ? parts.join('; ') : meaning;
 }
 
-/** The reviewed meaning of the one reading a card leads with, when the record's original row
- * joined several readings under one combined translation (差 "chà / chā": chà's own senses,
- * without chā's or chāi's). Undefined for every other record, which keeps its own translation. */
+/** Use the exact reviewed meaning of the displayed primary reading, including readings
+ * added after a single-pinyin Unihan import. Character-wide definitions must not be paired
+ * with one pronunciation. Keep paired related-character presentation and stale-review guards. */
 export function primaryReadingMeaning(glyph: string, pinyin: string, meaning: string): string | undefined {
-  const lead = primaryReadings(glyph, pinyin).lead;
-  return lead ? cardReadingSplit(glyph, pinyin, meaning)?.find(item => item.reading === lead.normalize('NFC'))?.meaning : undefined;
+  const shown = primaryReadings(glyph, pinyin).pinyin;
+  if (shown.includes('/')) return undefined;
+  return cardReadingSplit(glyph, pinyin, meaning)?.find(item => item.reading === shown.normalize('NFC'))?.meaning;
 }
 
-/** Card translation: the record's own original translation, or the lead reading's own reviewed
- * meaning when the original joined several readings (primaryReadingMeaning). Other reviewed
- * per-reading senses stay behind the "+N readings" pill, so cards never grow with added readings. */
+/** Card translation uses the displayed reading's reviewed meaning when available; source
+ * definitions remain intact and character-wide Unihan text belongs in All readings. */
 export function cardMeaning(glyph: string, pinyin: string, meaning: string): string {
   // A reviewed definition must also reach the lead card when the imported English
   // was empty (e.g. 箢); additional readings still live in the existing popup.
@@ -70,7 +71,15 @@ export function cardMeaning(glyph: string, pinyin: string, meaning: string): str
   const recorded = primaryReadingMeaning(glyph, pinyin, meaning) ?? definitionSupplement(glyph, pinyin, meaning)?.meaning ?? missingMeaning ?? componentFormMeaning(glyph, pinyin, meaning) ?? radicalNoteMeaning(glyph, meaning) ?? characterMeaningNormalization(glyph, pinyin, meaning)?.meaning ?? meaning;
   // Explicit Cantonese senses and CL lists live in their own same-pinyin popup entries;
   // mixed main cards show only the ordinary meanings. Source records stay unchanged.
-  return displayMeaning(supplementaryReadingUsage(recorded).main);
+  const main = supplementaryReadingUsage(recorded).main;
+  // Exact self/script-form pointers are already represented by the form selector; they
+  // are not lexical senses. Keep a pointer-only entry rather than erasing its translation.
+  const ownForms = scriptGroup(glyph);
+  const kept = main.split('; ').filter(part => {
+    const forms = part.match(/\p{Script=Han}/gu) ?? [];
+    return !(/^(?:[a-z]+ )?variant of\b/i.test(part) && forms.length > 0 && forms.every(form => ownForms.includes(form)));
+  });
+  return displayMeaning(kept.length ? kept.join('; ') : main);
 }
 
 /** The reviewed per-reading split the Advanced drawer may show for this exact record, or null. */

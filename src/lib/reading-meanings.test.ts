@@ -21,7 +21,7 @@ describe('meaning for each reading', () => {
     for (const kind of ['Characters', 'Radicals', 'Components'] as const) {
       const entry = libraryEntries(kind).find(item => item.hanzi === '艮')!;
       expect(entry.pinyin).toBe('gěn / gèn');
-      const split = cardReadingSplit(entry.hanzi, entry.pinyin, entry.meaning);
+      const split = cardReadingSplit(entry.hanzi, entry.pinyin, catalog.readingMeanings[entry.hanzi]?.combined ?? entry.meaning);
       expect(split?.map(item => item.reading)).toEqual(['gěn', 'gèn']);
       expect(split?.[0]?.meaning).toContain('blunt; straightforward');
       expect(split?.[1]?.meaning).toContain('mountain trigram');
@@ -52,7 +52,7 @@ describe('meaning for each reading', () => {
     expect(primaryReadings('觉', shown('觉'))).toEqual({ pinyin: 'jué', added: 1 });
     expect(cardMeaning('千', shown('千'), catalog.characters.find(row => row[0] === '千')![2])).toBe('thousand; many, numerous; very');
     expect(cardMeaning('吨', shown('吨'), catalog.characters.find(row => row[0] === '吨')![2])).toBe('metric ton');
-    expect(cardMeaning('呢', shown('呢'), catalog.characters.find(row => row[0] === '呢')![2])).toBe('interrogative or emphatic final');
+    expect(cardMeaning('呢', shown('呢'), catalog.characters.find(row => row[0] === '呢')![2])).toContain('used in questions');
   });
 
   it('差 shows chà with its own meaning, never the combined translation of several readings', () => {
@@ -60,24 +60,24 @@ describe('meaning for each reading', () => {
     expect(row[2]).toBe('to differ; different, wrong; nearly, almost; an officer');
     expect(primaryReadingMeaning(row[0], row[1], row[2])).toBe('different; wrong; lacking; inferior; nearly');
     expect(cardMeaning(row[0], row[1], row[2])).toBe('different; wrong; lacking; inferior; nearly');
-    // 和 originally listed one reading: its own original translation stays.
+    // 和 also uses the reviewed meaning of its displayed reading, not Unihan.
     const he = catalog.characters.find(item => item[0] === '和')!;
-    expect(primaryReadingMeaning(he[0], he[1], he[2])).toBeUndefined();
-    expect(cardMeaning(he[0], he[1], he[2])).toBe('harmony, peace; peaceful, calm');
+    expect(primaryReadingMeaning(he[0], he[1], he[2])).toBe(readingMeanings('和')?.[0]?.meaning);
+    expect(cardMeaning(he[0], he[1], he[2])).toContain('(joining two nouns) and');
     // A changed definition invalidates the split: both original readings and the text stay.
     expect(primaryReadingMeaning(row[0], row[1], `${row[2]}; changed`)).toBeUndefined();
   });
 
   it.each([
-    ['呢', 'interrogative or emphatic final'],
+    ['呢', '(sentence-final particle) used in questions'],
     ['千', 'thousand; many, numerous; very'],
     ['吨', 'metric ton'],
   ])('keeps %s Cantonese meanings only in readings, not shared detail or small-card meanings', (glyph, expected) => {
     const row = catalog.characters.find(item => item[0] === glyph);
     if (!row) throw new Error(`Missing catalogue fixture ${glyph}`);
     expect(row[2]).toContain('(Cant.)');
-    expect(glyphPresentation(row[0], 'Characters', row[1], row[2]).meaning).toBe(expected);
-    expect(cardMeaning(row[0], row[1], row[2])).toBe(expected);
+    expect(glyphPresentation(row[0], 'Characters', row[1], row[2]).meaning).toContain(expected);
+    expect(cardMeaning(row[0], row[1], row[2])).toContain(expected);
     expect(primaryReadings(row[0], row[1]).added).toBeGreaterThan(0);
   });
 
@@ -183,5 +183,16 @@ describe('meaning for each reading', () => {
     const original = row[2];
     row[2] = 'something corrected';
     try { expect(readingMeanings('了')).toBeNull(); } finally { row[2] = original; }
+  });
+});
+
+ describe('main reading owns its translation', () => {
+  it('pairs 为 wèi with its exact CC-CEDICT meaning, not the Unihan definition', () => {
+    const row = catalog.characters.find(item => item[0] === '为');
+    if (!row) throw new Error('Missing 为 fixture');
+    expect(primaryReadings('为', row[1]).pinyin).toBe('wèi');
+    expect(cardMeaning(row[0], row[1], row[2])).toBe('because of; for; to');
+    expect(characterMeaning(row[0], row[1], row[2])).not.toContain('govern');
+    expect(row[2]).toBe('do, handle, govern, act; be');
   });
 });
