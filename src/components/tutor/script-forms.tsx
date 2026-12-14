@@ -1,4 +1,4 @@
-import { useId, useState, type CSSProperties } from 'react';
+import { useEffect, useId, useState, type CSSProperties } from 'react';
 import { openDetailsHint, practiceHint, switchFormHint } from '@/lib/tile-hints';
 import { formSwitchColumns } from '@/lib/form-switch-columns';
 import { Link } from '@tanstack/react-router';
@@ -7,6 +7,7 @@ import { Button } from '@/components/ui/button';
 import { SourceInfo } from '@/components/tutor/source-info';
 import { associationNote, characterVariants, CONTEXT_DEPENDENT, relatedGroup, scriptGroup, type AssociationNote } from '@/lib/character-variants';
 import { componentCardGlyphs, componentFamilyGroup } from '@/lib/component-families';
+import { resolveEtymology, type RelatedForm } from '@/lib/etymology';
 import { FormSwitchThumb } from './form-switch-thumb';
 import { catalog } from '@/lib/catalog-store';
 import { libraryEntries, type LibraryEntry } from '@/lib/character-library';
@@ -47,17 +48,38 @@ export function cardFormRecords(glyph: string, kind: ScriptFormKind, includeTrad
   return componentCardGlyphs(glyph, includeTraditional).flatMap(form => { const entry = records.get(form); return entry ? [entry] : []; });
 }
 
+/** Source-only Unihan variants (not in characters.json, e.g. 爲 for 为/為) for Characters detail cards. */
+function useSourceVariants(glyph: string, enabled: boolean): RelatedForm[] {
+  const [state, setState] = useState<{ glyph: string; items: RelatedForm[] } | null>(null);
+  const known = state?.glyph === glyph;
+  useEffect(() => {
+    if (!enabled || known) return;
+    let live = true;
+    void resolveEtymology({ recordId: `Characters:${glyph}`, glyph }).then(view => {
+      if (!live) return;
+      const items = view?.status === 'no-exact-headword' ? view.related.filter(item => item.recordId === null) : [];
+      setState({ glyph, items });
+    });
+    return () => { live = false; };
+  }, [glyph, enabled, known]);
+  return enabled && known ? state.items : [];
+}
+
 // `grouping`: 'script' (default) offers only Simplified/Traditional partners; 'card' offers
 // everything the Components card shows, including the radical-family forms (刀 刂 ⺈), whose
 // tiles read Main form / Variant. Each tile still opens that exact form's own record.
 export function ScriptForms({ glyph, kind = 'Characters', destination = 'reference', mode, hideLabel = false, grouping = 'script', layout = 'tiles', hideGlyph = false }: { glyph: string; kind?: ScriptFormKind; destination?: 'reference' | 'practice'; mode?: PracticeMode; hideLabel?: boolean; grouping?: 'script' | 'card'; layout?: 'tiles' | 'switch'; hideGlyph?: boolean }) {
   const { preferences } = useWorkspace();
   const forms = grouping === 'card' ? cardFormRecords(glyph, kind, preferences.includeTraditional) : scriptFormRecords(glyph, kind);
+  const sourceVariants = useSourceVariants(glyph, kind === 'Characters' && destination === 'reference' && layout === 'switch' && preferences.includeTraditional);
   const family = grouping === 'card' && kind === 'Components' ? componentFamilyGroup(glyph) : undefined;
-  if (forms.length < 2) return null;
+  const totalForms = forms.length + sourceVariants.length;
+  if (totalForms < 2) return null;
   const formLabel = (hanzi: string, script: string | undefined) => script === 'Traditional' ? 'Traditional' : family ? (hanzi === family.head ? 'Main form' : 'Variant') : 'Simplified';
-  const switchNote = layout === 'switch' && hideLabel ? scriptFormsSwitchNote(forms, family) : null;
-  const formList = <div className={`radical-form-list${layout === 'switch' && forms.length > 4 ? ' is-balanced' : ''}`} role="group" aria-label={`Script forms of ${glyph}`} style={layout === 'switch' ? { '--form-switch-cols': formSwitchColumns(forms.length) } as CSSProperties : undefined}>
+  const baseSwitchNote = layout === 'switch' && hideLabel ? scriptFormsSwitchNote(forms, family) : null;
+  const sourceVariantNote = sourceVariants.length > 0 ? <>Forms marked “Not in catalogue” are Unihan variants with etymology notes only — they have no character entry, stroke geometry or audio in the catalogue, so they cannot be opened.</> : null;
+  const switchNote = baseSwitchNote && sourceVariantNote ? <>{baseSwitchNote}<br/>{sourceVariantNote}</> : baseSwitchNote ?? sourceVariantNote;
+  const formList = <div className={`radical-form-list${layout === 'switch' && totalForms > 4 ? ' is-balanced' : ''}`} role="group" aria-label={`Script forms of ${glyph}`} style={layout === 'switch' ? { '--form-switch-cols': formSwitchColumns(totalForms) } as CSSProperties : undefined}>
     {/* Practice's tray: one frame that slides to the chosen form instead of a border appearing. */}
     {layout === 'switch' && <FormSwitchThumb/>}
     {forms.map(entry => {
@@ -75,6 +97,15 @@ export function ScriptForms({ glyph, kind = 'Characters', destination = 'referen
           ? <Link to="/strokes" search={prev => { const { focus: _focus, family: _family, variant: _variant, ...rest } = prev as Record<string, unknown>; return { ...rest, character: entry.hanzi, ...(mode ? { mode } : {}) }; }} replace resetScroll={false} aria-current={selected ? 'true' : undefined} title={practiceHint(entry.hanzi, selected)} aria-label={`${scriptName} form · ${practiceHint(entry.hanzi, selected)}`}>{content}</Link>
           : <Link to="/characters" search={prev => { const { variant: _variant, ...rest } = prev as CharactersSearch; return { ...rest, id: entry.id }; }} replace resetScroll={false} data-replace="true" aria-current={selected ? 'true' : undefined} title={switchFormHint(entry.hanzi, selected)} aria-label={`${scriptName} form · ${switchFormHint(entry.hanzi, selected)}`}>{content}</Link>}
       </Button>;
+    })}
+    {sourceVariants.map(variant => {
+      const isTraditional = variant.explanation?.includes('kTraditionalVariant') ?? false;
+      const kindLabel = isTraditional ? 'Traditional variant' : 'Unicode variant';
+      const reason = 'Not in the character catalogue (no stroke, audio or usage data) — shown for etymology reference only';
+      return <span key={`source:${variant.glyph}`} role="note" aria-disabled="true" title={reason} aria-label={`${variant.glyph} · ${kindLabel} · ${reason}`} className={`radical-form-choice is-unavailable${isTraditional ? ' is-traditional' : ''}`}>
+        <FormSwitchGlyph glyph={variant.glyph} hidden={hideGlyph}/>
+        <span className="form-switch-text"><b>{kindLabel}</b><small>Not in catalogue</small></span>
+      </span>;
     })}
   </div>;
   return <div className={`radical-family-section script-forms${layout === 'switch' ? ' form-switch' : ''}`}>

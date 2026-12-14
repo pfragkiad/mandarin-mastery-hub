@@ -340,7 +340,7 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource, gues
   // Characters/Components with other script (or component-family) forms follow the same
   // pattern: the record's own hanzi in the title and Practice's form switch below the meaning
   // (each tile opens that form's own record); any form-group note sits beside the switch.
-  const scriptGrouped = (kind === 'Characters' || kind === 'Components') && cardFormRecords(entry.hanzi, kind, preferences.includeTraditional).length > 1;
+  const scriptGrouped = kind === 'Characters' || (kind === 'Components' && cardFormRecords(entry.hanzi, kind, preferences.includeTraditional).length > 1);
   const scriptSwitch = scriptGrouped ? <ScriptForms glyph={entry.hanzi} kind={kind as 'Characters' | 'Components'} grouping="card" hideLabel layout="switch" hideGlyph={recall}/> : undefined;
   // Memory picture: the shown form's own picture first; otherwise a radical family shares its one
   // picture across every form (owner's choice: #162 shows 辶's picture on 辵 too), labelled with the

@@ -1925,6 +1925,8 @@ html .search-field .search-modes .search-toggle { position: static; transform: n
 .radical-form-choice small { font-size: 9px; line-height: 1.4; color: var(--muted-foreground); text-align: center; }
 .radical-form-choice.is-selected { background: var(--secondary); border-color: var(--primary); color: var(--primary); }
 .radical-form-choice.is-traditional strong { color: var(--traditional); }
+.radical-form-choice.is-unavailable { cursor: default; opacity: .65; }
+.radical-form-choice.is-unavailable:hover { background: transparent; border-color: transparent; }
 /* Related written forms (context-dependent associations) and recorded pair notes. */
 .detail-sheet .related-forms { max-width: min(100%, calc(2 * (var(--form-switch-tile-max) + 6px) + 8px)); }
 .related-forms .radical-form-list { grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); }

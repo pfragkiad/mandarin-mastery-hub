@@ -249,9 +249,11 @@ function SourceVariantEtymology({ view, variant, headless }: { view: EtymologyVi
   const resolved = useSourceHeadwordView(variant.glyph, true);
   if (resolved === undefined) return <LoadingLines/>;
   if (!resolved || !etymologyHasContent(resolved)) return null;
+  const isTraditional = variant.explanation?.includes('kTraditionalVariant') ?? false;
+  const kindLabel = isTraditional ? 'traditional variant' : 'Unicode variant';
   return <div className="etymology-inherited">
-    {!headless && <div className="etymology-inherited-row"><span className="decomposition-glyph decomposition-glyph-static"><strong lang="zh-CN">{view.glyph}</strong></span><ArrowRight className="etymology-pair-arrow" aria-label="source variant"/><span className="decomposition-glyph decomposition-glyph-static"><strong lang="zh-CN">{variant.glyph}</strong></span></div>}
-    <p className="glyph-usage-meaning etymology-inherited-note">No entry for <span lang="zh-CN">{view.glyph}</span> in Howell or Shuowen Jiezi. These notes are for its variant form <span lang="zh-CN">{variant.glyph}</span>:</p>
+    {!headless && <div className="etymology-inherited-row"><span className="decomposition-glyph decomposition-glyph-static"><strong lang="zh-CN">{view.glyph}</strong></span><ArrowRight className="etymology-pair-arrow" aria-label={kindLabel}/><span className={`decomposition-glyph decomposition-glyph-static${isTraditional ? ' traditional-character' : ''}`}><strong lang="zh-CN">{variant.glyph}</strong></span></div>}
+    <p className="glyph-usage-meaning etymology-inherited-note">No entry for <span lang="zh-CN">{view.glyph}</span> in Howell or Shuowen Jiezi. These notes are for its {kindLabel} form <span lang="zh-CN" className={isTraditional ? 'traditional-character' : undefined}>{variant.glyph}</span>:</p>
     <EtymologyPanel view={resolved}/>
   </div>;
 }
