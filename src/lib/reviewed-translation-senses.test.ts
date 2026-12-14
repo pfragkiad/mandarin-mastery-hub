@@ -47,6 +47,55 @@ describe('source-bound editorial translation senses', () => {
     expect(main.region).toBeNull();
   });
 
+  it('removes both 听 Taiwan repeats from tīng while retaining them under tìng', () => {
+    const readings = data.entries['听'];
+    const main = readings?.['tīng'];
+    const taiwan = readings?.['tìng'];
+    if (!main || !taiwan) throw new Error('Missing reviewed 听 readings');
+    const siblings = Object.values(readings ?? {});
+    const senses = groupedTranslationSenses([main.originalText], main, main.pinyin, siblings);
+    expect(senses).toHaveLength(4);
+    expect(senses.flatMap(sense => sense.glosses.map(gloss => gloss.text))).not.toContain('to let be');
+    expect(senses.flatMap(sense => sense.glosses.map(gloss => gloss.text))).not.toContain('to administer');
+    expect(groupedTranslationSenses([taiwan.originalText], taiwan, taiwan.pinyin, siblings)).toHaveLength(2);
+  });
+
+  it('removes 和 conjunction from hé but preserves the single-sense huó reading', () => {
+    const readings = data.entries['和'];
+    const main = readings?.['hé'];
+    const powder = readings?.['huó'];
+    if (!main || !powder) throw new Error('Missing reviewed 和 readings');
+    const siblings = Object.values(readings ?? {});
+    const senses = groupedTranslationSenses([main.originalText], main, main.pinyin, siblings);
+    expect(senses).toHaveLength(8);
+    expect(senses[0]?.glosses.map(gloss => gloss.text)).toEqual(['to make peace']);
+    expect(groupedTranslationSenses([powder.originalText], powder, powder.pinyin, siblings)).toHaveLength(1);
+  });
+
+  it('recognizes sense-scoped Taiwan usage without labeling all of 著 zhuó regional', () => {
+    const readings = data.entries['著'];
+    const main = readings?.['zhāo'];
+    const target = readings?.['zhuó'];
+    if (!main || !target) throw new Error('Missing reviewed 著 readings');
+    const senses = groupedTranslationSenses([main.originalText], main, main.pinyin, Object.values(readings ?? {}));
+    expect(senses).toHaveLength(3);
+    expect(senses.flatMap(sense => sense.glosses.map(gloss => gloss.text))).not.toContain('a move in chess');
+    expect(target.region).toBeNull();
+    expect(target.senses.find(sense => sense.glosses.includes('a move in chess'))?.notes.map(note => note.text)).toContain('Taiwan reading');
+  });
+
+  it('rejects an invalid regional sibling as evidence to remove a meaning', () => {
+    const readings = data.entries['会'];
+    const main = readings?.['huì'];
+    const taiwan = readings?.['huǐ'];
+    if (!main || !taiwan) throw new Error('Missing reviewed 会 readings');
+    const invalid = structuredClone(taiwan);
+    const unit = invalid.sourceUnits[0];
+    if (!unit) throw new Error('Missing reviewed source unit');
+    unit.text = 'a changed source unit';
+    expect(groupedTranslationSenses([main.originalText], main, main.pinyin, [invalid])).toHaveLength(6);
+  });
+
   it('leaves none of the 3,260 reviewed readings without a displayed meaning', () => {
     let checked = 0;
     for (const readings of Object.values(data.entries)) {

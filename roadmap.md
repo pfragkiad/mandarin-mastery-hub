@@ -1262,6 +1262,7 @@
 - [x] Move Admin access into its own section immediately before License information; verified in Preferences.
 
 ## Translation-sense continuation verification
+- [x] Extend Taiwan-repeat cleanup to exact sense-scoped matches: 61 repeats hidden across 59 reading rows, 87 single-sense rows retained to avoid losing meanings; all 3,260 readings and 38 flags preserved. Twelve wide/narrow popup checks, two natural audio playbacks and 80 focused/coverage tests pass.
 - [x] Confirm checkout includes main through 3ab2deb4 without changing dependencies.
 - [x] Check desktop/small-screen previews, counts, expansion, metadata and independent audio for 艮、和、得、当、行、了、的、着 and 唫 yín; 42 expansions and 18 natural recording playbacks pass, with 38 flags preserved.
 - [x] Run focused review/presentation tests and record findings in reports/translation-sense-frontend-verification.md, including checkout-hash and older 车 test caveats.

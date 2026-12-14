@@ -60,10 +60,33 @@ retain their independently controlled reading and audio. 会、和、唫 were ch
 at both widths, with no Taiwan text in any pinyin label and cyan pills inside
 the relevant meaning cells. All 32 affected review/meaning tests pass.
 
-会 is not a duplicated reading record: huì includes “a moment” with an explicit
-Taiwan huǐ pronunciation note, while huǐ is its own recorded regional reading of
-that same meaning. The source records both presentations. Neither the reading
-nor the meaning was deleted or silently merged during this presentation change.
+会 is not a duplicated reading record: the source huì includes “a moment” with an
+explicit Taiwan huǐ pronunciation note, while huǐ is its own recorded regional
+reading. The popup now omits that repeated sixth sense under huì and keeps it
+under huǐ with its cyan Taiwan usage pill. Both source records remain unchanged.
+
+## Cross-reading Taiwan-repeat cleanup
+
+- Match the explicitly recorded Taiwan pronunciation to a visible, validated
+  sibling reading. The matched sense must contain every exact gloss and the same
+  labels; there is no fuzzy meaning or synonym matching.
+- Taiwan scope may belong to the matching sense rather than the whole reading.
+  This handles 著 zhāo → zhuó without labeling all zhuó meanings Taiwan-only.
+- The complete audit now hides 61 repeated senses across 59 reading rows. 听 tīng
+  has four displayed senses; its two regional meanings remain under tìng. 和 hé
+  has eight displayed senses and leads with “to make peace”; the conjunction
+  remains under hàn. 削 xuē retains “to pare” and no expansion control.
+- Retain 87 one-sense rows whose removal would leave their recorded pronunciation
+  without a meaning, including 南 nā and 和 huó. This is intentionally not complete
+  elimination of every cross-reading repeated meaning.
+- All 3,260 readings retain a displayed meaning, with the 38 review flags and
+  source data unchanged. Exact-pinyin/exact-English validation remains unchanged.
+- Twelve live popup checks passed for 听、和、会、削、著、南 at 1430px and 390px,
+  including counts, expansion and row overflow. 听 playback reached playing and
+  ended at both widths without navigating or expanding a row; no page errors.
+- Forty sense/compatibility tests, 28 accordion/meaning/pointer tests and 12
+  reading-coverage tests pass. The source compiler check passes and the automatic
+  preview build reports build OK; no publication was performed.
 
 ## Validation caveats
 

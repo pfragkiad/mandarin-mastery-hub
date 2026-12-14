@@ -72,17 +72,26 @@ const opensSense = (gloss: string) => /^classifier\b/i.test(gloss) || translatio
 export function groupedTranslationSenses(meanings: string[], reviewed?: ReviewedTranslationReading, reading = '', siblings: ReviewedTranslationReading[] = []): TranslationSense[] {
   const exact = matchingReviewedTranslation(reviewed, reading, meanings);
   // Hide an annotated regional repeat only when this popup contains a validated,
-  // explicitly Taiwan-scoped sibling with the same glosses and labels. This changes
+  // Taiwan-scoped sibling sense containing the same exact glosses and labels. Scope
+  // can belong to that sense rather than the entire reading. This changes
   // presentation/counts, not the complete source partition or its review flags.
   // Never leave a recorded reading without a meaning: if every sense matches,
   // retain its original senses rather than implying that only Taiwan uses them.
   if (exact) {
-    const distinct = exact.senses.filter(sense => !siblings.some(sibling =>
-    sibling.region === 'tw' && sibling.pinyin !== reading
-    && sense.notes.some(note => note.text === `Taiwan pr. [${pinyinNumbered(sibling.pinyin)}]`)
-    && sibling.senses.some(other => JSON.stringify(other.glosses) === JSON.stringify(sense.glosses)
-      && JSON.stringify(other.labels) === JSON.stringify(sense.labels))
-    ));
+    const distinct = exact.senses.filter(sense => !siblings.some(sibling => {
+      // Callers validate visible siblings against their actual catalogue text; also
+      // reject malformed partitions here before using them as deduplication evidence.
+      if (sibling.pinyin === reading || !matchingReviewedTranslation(sibling, sibling.pinyin, [sibling.originalText])) return false;
+      const target = pinyinNumbered(sibling.pinyin).toLowerCase();
+      const namesTarget = sense.notes.some(note => {
+        const recorded = /^Taiwan pr\. \[([^\]]+)\]$/i.exec(note.text)?.[1];
+        return recorded?.toLowerCase() === target;
+      });
+      return namesTarget && sibling.senses.some(other =>
+        (sibling.region === 'tw' || other.notes.some(note => /^Taiwan reading$/i.test(note.text)))
+        && sense.glosses.every(gloss => other.glosses.includes(gloss))
+        && JSON.stringify(other.labels) === JSON.stringify(sense.labels));
+    }));
     return (distinct.length ? distinct : exact.senses).map(sense => ({
     glosses: sense.glosses.map((text, index) => {
       const unitIndex = sense.sourceUnits[index];
