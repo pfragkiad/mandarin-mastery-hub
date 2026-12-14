@@ -1333,3 +1333,15 @@
 - [x] Source-only variant box: ghost dashed border on grid card + detail selector; grid box not clickable, no hint. Owner still to confirm it shows in their preview.
 - [x] Card/detail main meaning uses its own validated reading meaning; Unihan remains character-wide inside All readings without pinyin/audio.
 - [x] All readings: drop 'variant of X / Y (pinyin)' senses when X/Y are the card's own script forms (为: variant of 為 / 为).
+
+## Primary entry on every card + label pills (2026-12-14)
+- [x] Grid, small and hint cards show only the main reading's meaning (no other reading's word lead), same as details.
+- [x] Usage labels opening a sense ((pronoun), (bound form)) render as the shared small pill on grid, small, hint cards and detail headings.
+- [x] Check owner's Simplified–Traditional pair notes (verified 1-to-1 vs. noted pairs) in the app.
+- [x] Card pills must match the readings form exactly (only labels the form shows as pills; notes like "(as part of compound words)" stay prose).
+- [x] Character grid cards, small cards and hint cards show only the first meaning, with a "+N meanings" pill for the rest.
+- [x] "+N meanings" pill follows the translation (not the pinyin row) on character grid, small and hint cards.
+- [x] Word cards (grid, small, hint): "+N meanings" pill follows the translation too.
+- [x] Card's first meaning follows the readings form order: surnames and variant notes last, never the lead.
+- [x] Characters never inherit a word's translation: cards and details show only the character's own primary meaning (old word-lead rule removed).
+- [x] Verified 1-to-1 Simplified/Traditional pairs (书 / 書) get an (i) beside the form selector saying how the pair was verified.

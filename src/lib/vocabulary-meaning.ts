@@ -1,116 +1,32 @@
-import { cardMeaning, cardReadingSplit } from './glyph-presentation';
-import { getVocabularyRevision, vocabularyKind, words, type Word } from './mandarin';
+import { cardMeaning } from './glyph-presentation';
+import { vocabularyKind, type Word } from './mandarin';
 import { TRANSLATION_SEPARATOR } from './data-contract';
-import { characterMeaningNormalization } from './character-meaning-normalization';
-import { groupedTranslationSenses, leadingSense } from './translation-senses';
+import { leadingSense, orderedSenseText } from './translation-senses';
 
 /**
- * Vocabulary-led character translations: when a Characters record's exact glyph is also an HSK
- * vocabulary word (和 hé "and; with") whose translation differs from the glyph's own, the
- * word's translation leads and the glyph's senses follow ("and; with; harmony, peace; peaceful,
- * calm"). Display-only — no record is rewritten.
- *
- * Rules:
- * - Exact glyph match on single-character vocabulary words (never phrases), whose reading is
- *   exactly one of the record's readings; a word read differently (长 cháng on a zhǎng card) is
- *   skipped so the card's pinyin never fronts another reading's meaning.
- * - Explicit source-bound equivalent script pairs may share the simplified glyph's
- *   vocabulary lead (character-meaning-normalization); arbitrary forms never do.
- * - Glyph comma terms that the vocabulary already gives are removed (爱 → "love; like; be fond
- *   of"), and a glyph sense left empty disappears.
- * - Dictionary words without an HSK level (the spoken-frequency import) lead only with their
- *   first ordinary meaning (谢 → "to thank", not its four senses), and only when no HSK word
- *   records that reading. Names and surnames (capitalised reading, 谢 Xiè "surname Xie") and
- *   pointer glosses ("variant of …", "used in …") never lead; the whole entry stays on its own
- *   word card. The meanings left out sit behind the "+N meanings" pill (dictionaryMeanings).
- *   HSK words keep leading in full — one glyph may be several HSK word cards, each
- *   with its own assigned translation, and all of them still count.
- * - Records with a reviewed per-reading split (了 le / liǎo) keep that split unchanged.
+ * Character translations. Owner rule (2026-12-14): a Characters record never inherits a
+ * vocabulary word's translation, HSK or dictionary — it shows only its own primary meaning
+ * (glyph-presentation cardMeaning: the primary reading's reviewed meaning, else the record's
+ * own text). Word entries keep their own leads below (wordLead / wordEntryLead).
  */
-let index: Map<string, Word[]> | null = null;
-let indexedRevision = -1;
-type VocabularyLead = { pinyin: string; meaning: string; /** Lead taken from a non-HSK dictionary word (first meaning only). */ dictionary?: boolean; /** That word's complete recorded meaning list. */ full?: string };
-/** Glosses that describe a relationship or a name rather than a meaning a card can lead with. */
-const NON_LEADING_GLOSS = /^(?:\([^)]*\)\s*)*(?:surname\b|(?:old |erhua |archaic |japanese )?variant of\b|used in\b|see\b|abbr\. for\b|same as\b)/i;
-/** Leads a Characters record may show for this exact glyph (see module comment). */
-function vocabularyLeads(glyph: string): VocabularyLead[] {
-  return vocabularyWords(glyph).flatMap((word): VocabularyLead[] => {
-    if (word.entry?.hskLevel != null || !word.entry) return [{ pinyin: word.pinyin, meaning: word.meaning }];
-    // A capitalised reading is the dictionary's marking of a proper noun (Xiè, the surname).
-    if (word.pinyin !== word.pinyin.toLowerCase()) return [];
-    const first = word.entry.meanings.map(text => text.trim()).find(text => text && !NON_LEADING_GLOSS.test(text));
-    return first ? [{ pinyin: word.pinyin, meaning: first, dictionary: true, full: word.entry.meanings.map(text => text.trim()).filter(Boolean).join(TRANSLATION_SEPARATOR) }] : [];
-  });
-}
-function vocabularyWords(glyph: string): Word[] {
-  // Parts arrive independently; rebuild even when a later load replaces records
-  // without changing their count. Never require the complete vocabulary download.
-  const revision = getVocabularyRevision();
-  if (!index || indexedRevision !== revision) {
-    indexedRevision = revision;
-    index = new Map();
-    for (const word of words) {
-      if (vocabularyKind(word) === 'phrase' || Array.from(word.hanzi).length !== 1) continue;
-      index.set(word.hanzi, [...(index.get(word.hanzi) ?? []), word]);
-    }
-  }
-  const matches = index.get(glyph) ?? [];
-  // Prefer the earliest recorded HSK entry for each exact reading, so a later
-  // variant/dictionary sense cannot displace that word's primary translation.
-  return matches.filter(word => !matches.some(other =>
-    norm(other.pinyin) === norm(word.pinyin) && other.entry?.hskLevel != null &&
-    (word.entry?.hskLevel == null || other.entry.hskLevel < word.entry.hskLevel)));
-}
-
-/**
- * The dictionary words behind a character's trimmed lead (谢 "to thank"): each matching word's
- * exact reading with its complete recorded meanings, and `more`, how many further senses the
- * card leaves out — counted with the readings form's own sense grouping, so the "+N meanings"
- * pill and the numbered list it opens always agree. Empty when nothing is left out.
- */
-let meaningsCache = new Map<string, { items: { reading: string; meaning: string }[]; more: number }>();
-let meaningsRevision = -1;
-export function dictionaryMeanings(glyph: string, readings: string): { items: { reading: string; meaning: string }[]; more: number } {
-  const revision = getVocabularyRevision();
-  if (meaningsRevision !== revision) { meaningsRevision = revision; meaningsCache = new Map(); }
-  const key = `${glyph}\u0000${readings}`;
-  const cached = meaningsCache.get(key);
-  if (cached) return cached;
-  const recorded = new Set(readings.split('/').map(norm).filter(Boolean));
-  const items = vocabularyLeads(glyph).filter(lead => lead.dictionary && lead.full && recorded.has(norm(lead.pinyin))).map(lead => ({ reading: lead.pinyin, meaning: lead.full as string }));
-  const more = items.reduce((sum, item) => sum + Math.max(0, groupedTranslationSenses([item.meaning]).length - 1), 0);
-  const result = more > 0 ? { items, more } : { items: [], more: 0 };
-  meaningsCache.set(key, result);
-  return result;
-}
-
 const norm = (text: string) => text.normalize('NFC').trim().toLowerCase();
 
-/** The vocabulary-led text for a meaning already prepared for display (see module comment). */
-export function vocabularyLedMeaning(glyph: string, readings: string, meaning: string, vocabulary: VocabularyLead[] = vocabularyLeads(glyph)): string {
-  const recorded = new Set(readings.split('/').map(norm).filter(Boolean));
-  const leading = [...new Set(vocabulary.filter(word => recorded.has(norm(word.pinyin)) && word.meaning.trim()).map(word => word.meaning.trim()))];
-  if (!leading.length || leading.length === 1 && norm(leading[0] ?? '') === norm(meaning)) return meaning;
-  const vocab = leading.join(TRANSLATION_SEPARATOR);
-  const given = new Set(leading.flatMap(text => splitTopLevel(text, /[·;,]/)).map(norm));
-  // A dictionary lead reads "to thank" where the glyph records "thank": compare those loosely
-  // (termKey), so the same word is not printed twice. HSK leads keep their exact comparison.
-  const loose = new Set(vocabulary.filter(word => word.dictionary && recorded.has(norm(word.pinyin))).flatMap(word => splitTopLevel(word.meaning.replace(/^(?:\([^)]*\)\s*)+/, ''), /[·;,]/)).map(termKey));
-  const rest = splitTopLevel(meaning, /[;；]/)
-    .map(sense => splitTopLevel(sense, /[,，]/).filter(term => !given.has(norm(term)) && !loose.has(termKey(term))).join(', '))
-    .filter(Boolean);
-  return rest.length ? `${vocab}; ${rest.join('; ')}` : vocab;
+/** The translation a Characters record shows wherever it appears (cards, details, Finder,
+ *  Flashcards, search, lesson hints, Practice): its own primary meaning in the readings form's
+ *  sense order, so surnames and variant notes follow the meanings ("surname He" never leads). */
+export function characterMeaning(glyph: string, pinyin: string, meaning: string): string {
+  return orderedSenseText(cardMeaning(glyph, pinyin, meaning));
 }
 
-/** The translation a Characters record shows wherever it appears (cards, details, Finder,
- *  Flashcards, search, lesson hints, Practice): cardMeaning, led by its vocabulary word. */
-export function characterMeaning(glyph: string, pinyin: string, meaning: string): string {
-  const shown = cardMeaning(glyph, pinyin, meaning);
-  // Explicitly reviewed equivalent pairs share their simplified form's vocabulary lead,
-  // checked against this exact reading as usual. This does not resolve other script forms,
-  // rewrite a word, or lend a component any lexical pronunciation.
-  const vocabularyGlyph = characterMeaningNormalization(glyph, pinyin, meaning)?.simplified ?? glyph;
-  return cardReadingSplit(glyph, pinyin, meaning) ? shown : vocabularyLedMeaning(vocabularyGlyph, pinyin, shown);
+/**
+ * What a Characters record leads with on grid cards, small cards and hint cards: the first sense
+ * of its characterMeaning, and how many further senses the card leaves out (的 "of; ~'s
+ * (possessive particle)" +N). Senses follow the readings form's own grouping, so a plain run of
+ * glosses ("because of; for; to") is one sense and stays whole. Detail headings keep the full text.
+ */
+export function characterLead(glyph: string, pinyin: string, meaning: string): { lead: string; more: number; full: string } {
+  const full = characterMeaning(glyph, pinyin, meaning);
+  return { ...leadingSense(full), full };
 }
 
 /** Split at separators outside brackets, trimming parts and dropping empty ones. */

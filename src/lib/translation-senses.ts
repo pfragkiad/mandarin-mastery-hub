@@ -42,6 +42,13 @@ export function translationQualifier(part: string, precedingText = ''): string |
   return usageLabel(part);
 }
 
+/** Every usage label the reviewed readings data records for a sense (translation-senses.json,
+ * which loads only when All readings opens). Cards read their text without that file, so they
+ * turn a bracketed note into a pill only when it is exactly one of these labels and opens a
+ * sense; every other note stays italic prose, as in the readings form.
+ * translation-sense-labels.test.ts fails when the data gains a label missing here. */
+export const REVIEWED_USAGE_LABELS: ReadonlySet<string> = new Set(["after a numeral", "after a verb", "anatomy", "archaic", "before an adjective", "bound form", "Buddhism", "Cantonese", "chemistry", "Chinese chess", "classical", "classifier", "colloquial", "computing", "dialect", "dialectal sentence particle", "directional complement", "discourse particle", "drawing attention to", "fandom slang", "figurative", "formal", "gaming", "Han Dian historical entry", "historical", "historical dictionary sense", "historical Guoyu sense", "historical/component use", "in classical novels", "in fixed expressions", "in giving distances", "indicating a source", "indicating agreement", "indicating any indirect relation", "intensifier", "intensifier in a comparison", "interjection", "interjection expressing disapproval, commiseration etc", "interjection expressing surprise", "interjection expressing surprise, sorrow, regret, disappointment etc", "interjection showing disapproval", "Internet", "Internet slang", "joining two nouns", "legal", "linguistics", "literary", "loanword", "math.", "medicine", "metalwork", "metonym", "military", "music", "negative prefix for verbs", "noun suffix", "old barbarian dialects", "onomatopoeia", "particle used for emphasis", "pastry", "physics", "polite", "prefix", "printing", "pronoun", "scoffing or dismissive interjection", "sentence-final particle", "Sichuan dialect", "slang", "specifier", "sports", "suffix", "Taiwan", "Taiwan MOE dialectal use", "TCM", "used in bird names", "used in comparison", "used in the passive voice", "verb complement", "when used before a noun of location", "Wu dialect"]);
+
 const PRONUNCIATION_NOTE = /^[A-Za-z][A-Za-z .]*\bpr\.\s*\[[^\]]+\]$/;
 /** "Taiwan pr. [huo4]": a recorded note about how the preceding meaning is pronounced,
  * never a meaning itself. Returns the note without parentheses, or null for anything else. */
@@ -170,6 +177,16 @@ export function leadingSense(meaning: string): { lead: string; more: number } {
   const first = senses[0];
   if (!first || senses.length < 2) return { lead: meaning, more: 0 };
   return { lead: first.glosses.map(gloss => gloss.text).join('; '), more: senses.length - 1 };
+}
+
+/** One translation text in the readings form's own sense order: meanings first, then surnames,
+ * variant pointers last ("surname He; (joining two nouns) and" → "(joining two nouns) and; …;
+ * surname He"). Display-only; a text with a free-standing pronunciation note stays as recorded,
+ * because that note belongs to the sense it follows. */
+export function orderedSenseText(meaning: string): string {
+  const senses = groupedTranslationSenses([meaning]);
+  if (senses.length < 2 || senses.some(sense => sense.notes.length)) return meaning;
+  return senses.map(sense => sense.glosses.map(gloss => gloss.text).join('; ')).join('; ');
 }
 
 /** Expansion is useful only when the exact-pinyin group holds more than one sense. */

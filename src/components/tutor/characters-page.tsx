@@ -19,7 +19,7 @@ import { ComponentFormReference } from './component-form-reference';
 import { Fragment, memo, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { useSideFit } from './use-side-fit';
 import { useSenseTrim } from './use-sense-trim';
-import { characterMeaning, uniqueFormSenses, vocabularyLedMeaning } from '@/lib/vocabulary-meaning';
+import { characterLead, characterMeaning, uniqueFormSenses } from '@/lib/vocabulary-meaning';
 import { useCardTopRowFit } from './use-card-top-row-fit';
 import { useCardFooterFit } from './use-card-footer-fit';
 import { RadicalPill } from './radical-pill';
@@ -93,7 +93,7 @@ import { libraryFilterOptions } from '@/lib/library-filter-options';
 import { RadicalForms } from './radical-forms';
 import { ScriptForms, RelatedWrittenForms, cardFormRecords } from './script-forms';
 import { sourceVariantForms, sourceVariantLabel } from '@/lib/source-variant-forms';
-import { MultiReadingSpeakers, hasReadingOptions, splitReadings } from './reading-speakers';
+import { CharacterMeaningsBadge, MultiReadingSpeakers, hasReadingOptions, splitReadings } from './reading-speakers';
 import { SoundChartLink } from './sound-chart-link';
 import { componentCardGlyphs, componentCardHead } from '@/lib/component-families';
 import { collapseScriptForms, scriptGroup, scriptHead } from '@/lib/character-variants';
@@ -321,9 +321,9 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource, gues
   // row of readings above one joined translation. Radical cards pair the lines without links.
   const pairedReadings = perReading && spoken && reading && !(!fallback && info.componentName) ? pairedReadingRows(entry.hanzi, entry.pinyin, entry.meaning, kind !== 'Radicals') : null;
   const pointedMeaning = (kind === 'Characters' || kind === 'Components') && !fallback ? meaningPointers(entry.hanzi, entry.meaning) : null;
-  // A plain Characters translation leads with its same-glyph HSK word (vocabulary-meaning.ts);
-  // reviewed per-reading splits and related-character pointers keep their own presentation.
-  const shownMeaning = kind === 'Characters' && !fallback && !perReading && !pointedMeaning ? vocabularyLedMeaning(entry.hanzi, entry.pinyin, info.meaning) : info.meaning;
+  // A Characters heading shows the character's own primary meaning in the readings form's
+  // order (surnames and variant notes last); related-character pointers keep their own presentation.
+  const shownMeaning = kind === 'Characters' && !fallback && !pointedMeaning ? characterMeaning(entry.hanzi, entry.pinyin, info.meaning) : info.meaning;
   const percentage = usagePercentage(heading.hanzi, kind, preferences.includeTraditional, heading.kangxiIndex);
   // Radical cards: the title shows the selected form as one plain hanzi (pinyin above, its own
   // translation below), and the family's forms follow in Practice's form switch — same tiles,
@@ -492,7 +492,9 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
   const info = glyphPresentation(entry.hanzi, kind, entry.pinyin, entry.meaning);
   // Reviewed per-reading meanings (干 gān / gàn) show every reading's senses on the grid card.
   // Characters cards lead with the same-glyph HSK word's translation (vocabulary-meaning.ts).
-  const splitMeaning = !info.component && !fallback ? (kind === 'Characters' ? characterMeaning : cardMeaning)(entry.hanzi, entry.pinyin, entry.meaning) : info.meaning;
+  // Characters cards show the first sense only; "+N meanings" follows the translation.
+  const leadOnly = kind === 'Characters' && !info.component && !fallback;
+  const splitMeaning = !info.component && !fallback ? (kind === 'Characters' ? characterLead(entry.hanzi, entry.pinyin, entry.meaning).lead : cardMeaning(entry.hanzi, entry.pinyin, entry.meaning)) : info.meaning;
   const tileMeaning = kind === 'Components' && fallback?.meaning ? (/component form of/i.test(info.meaning) ? info.meaning : `${fallback.meaning}; ${info.meaning}`) : kind === 'Radicals' || kind === 'Components' ? stripKangxiLabel(splitMeaning) : splitMeaning;
   const componentRadical = kind === 'Components' ? radicalIdentity(entry.hanzi).radicals : info.characterRadical ? [info.characterRadical] : [];
   const hasPinyin = Boolean(info.reading || fallback?.pinyin);
@@ -565,7 +567,7 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
   // replaces both the pinyin line and the translation; "→ 髮" stays unlinked inside the tile.
   const pairedReadings = formMeanings.length <= 1 && !info.component && !info.componentName && !fallback && spoken && kind !== 'Strokes' ? pairedReadingRows(entry.hanzi, entry.pinyin, entry.meaning, kind !== 'Radicals') : null;
   const pointerLines = formMeanings.length <= 1 && !info.component && !fallback && kind !== 'Strokes' && kind !== 'Radicals' ? cardMeaningPointers(entry.hanzi, entry.pinyin, entry.meaning) : null;
-  const meaningText = pointerLines ? <>{pointerLines.map((line, index) => <Fragment key={index}>{index > 0 && ' / '}<PointedParts parts={line} plain/></Fragment>)}</> : formMeanings.length > 1 ? <>{formMeanings.map((item, index) => <Fragment key={item.text}>{index > 0 && ' / '}<span className={item.traditional ? 'traditional-character' : undefined}><MeaningText text={item.text}/></span></Fragment>)}</> : <MeaningText text={tileMeaning}/>;
+  const meaningText = pointerLines ? <>{pointerLines.map((line, index) => <Fragment key={index}>{index > 0 && ' / '}<PointedParts parts={line} plain/></Fragment>)}</> : formMeanings.length > 1 ? <>{formMeanings.map((item, index) => <Fragment key={item.text}>{index > 0 && ' / '}<span className={item.traditional ? 'traditional-character' : undefined}><MeaningText text={item.text} qualifierPills="senses"/></span></Fragment>)}</> : <MeaningText text={tileMeaning} qualifierPills="senses"/>;
   // Every card body first tries the side layout: the form boxes in one row
   // on the left, pinyin+audio over the translation on the right. useSideFit marks it data-stacked
   // when the boxes, the one-line pinyin or the two-line translation would be cut there, and CSS then
@@ -577,7 +579,7 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
   // the first; the popup, tooltip and detail card keep them all.
   const plainMeaning = !pointerLines && formMeanings.length <= 1;
   const trimmedMeaning = useSenseTrim(tileRef, plainMeaning ? tileMeaning : '');
-  const cardMeaningText = plainMeaning ? <MeaningText text={trimmedMeaning}/> : meaningText;
+  const cardMeaningText = plainMeaning ? <MeaningText text={trimmedMeaning} qualifierPills="senses"/> : meaningText;
   useSideFit(tileRef, !pairedReadings, [tileMeaning, displayedForms.length, sourceVariants.length, preferences.font, preferences.pinyin, preferences.meaning, preferences.includeTraditional], { shrinkText: true, rowSync: true });
   // A row too narrow for its labels gets two attempts before it drops one onto a second line:
   // first the gold Radical pill's abbreviated "Rad. #N", then a smaller header font
@@ -601,7 +603,7 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
   const hasStrokeDrawing = kind === 'Strokes' && Boolean(strokeExamples[primaryForm]);
   const tile = <Button ref={tileRef} variant="ghost" className="word-open catalog-entry" aria-label={label} aria-pressed={selected} onPointerEnter={() => setEngaged(true)} onPointerLeave={() => setEngaged(false)} onFocus={() => setEngaged(true)} onBlur={() => setEngaged(false)} onClick={() => onSelect(entry.id)}>
       <span className="word-character">{pairedReadings ? mnemonicButton && <span className="pinyin">{mnemonicButton}</span> : hasPinyin && spoken && reading && kind !== 'Strokes' && hasReadingOptions(spoken, reading) ? <span className="pinyin"><MultiReadingSpeakers spoken={spoken} reading={reading} variant="tile" textClassName="pinyin-text" prefix={!fallback && info.componentName ? 'Name · ' : undefined} onError={setAudioError} chartFrom={preferences.soundChartLinks !== false ? entry.hanzi : undefined}/>{mnemonicButton}</span> : hasPinyin ? <span className="pinyin"><span className="pinyin-text">{fallback ? fallback.pinyin : info.componentName ? `Name · ${info.reading}` : info.reading}</span><AudioControlGroup><TileSpeaker available={audioAvailable} hasRecording={Boolean(recording)} label={`Listen to ${spoken ?? entry.hanzi}`} unavailableLabel={`No audio available for ${spoken ?? entry.hanzi}`} title={recording ? 'Listen · Recording' : 'Mandarin speech · no recording'} onActivate={async () => setAudioError(spoken ? await playCharacter(spoken, preferences.slow, reading) : null)}/>{kind !== 'Strokes' && reading && preferences.soundChartLinks !== false && <SoundChartLink reading={reading} from={entry.hanzi} variant="tile"/>}</AudioControlGroup>{mnemonicButton}</span> : <span className="pinyin"><span className="tile-absent">{info.component ? 'name not recorded' : 'no pinyin'}</span><AudioControlGroup><TileSpeaker available={audioAvailable} hasRecording={Boolean(recording)} label={`Listen to ${spoken ?? entry.hanzi}`} unavailableLabel={`No audio available for ${spoken ?? entry.hanzi}`} title={recording ? 'Listen · Recording' : 'Mandarin speech · no recording'} onActivate={async () => setAudioError(spoken ? await playCharacter(spoken, preferences.slow, reading) : null)}/></AudioControlGroup>{mnemonicButton}</span>}<span className="tile-hanzi-row" style={{ '--forms-per-row': Math.min(6, displayedForms.length + sourceVariants.length + (hasStrokeDrawing ? 1 : 0)) } as CSSProperties}><strong lang="zh-CN" className={`tile-form ${kind === 'Strokes' ? 'stroke-glyph-tile ' : ''}${(family ? radicalFormIsTraditional(primaryForm, family.id, true) : entry.script === 'Traditional') ? 'traditional-character' : ''}${radicalTile ? ' is-radical' : ''}`}>{hintGlyph(primaryForm, primaryForm)}<CopyHanzi text={primaryForm}/></strong>{displayedForms.slice(1).map(glyph => <span key={glyph} lang="zh-CN" className={`tile-form ${(family ? radicalFormIsTraditional(glyph, family.id, false) : historicalRadicalHeading(glyph, entry.kangxiIndex) || glyphScript(glyph) === 'Traditional') ? 'traditional-character' : ''}${radicalTile ? ' is-radical' : ''}`}>{hintGlyph(glyph, shownGlyph(glyph))}<CopyHanzi text={glyph}/></span>)}{sourceVariants.map(form => <span key={`source:${form.glyph}`} lang="zh-CN" className={`tile-form is-source-variant${form.link === 'traditional' ? ' traditional-character' : ''}`} title={`${form.glyph} · ${sourceVariantLabel(form.link)} · not in catalogue`} aria-disabled="true" onClick={event => { event.preventDefault(); event.stopPropagation(); }} onPointerDown={event => event.stopPropagation()}>{form.glyph}</span>)}{hasStrokeDrawing && <StrokeDrawingTile glyph={primaryForm}/>}</span></span>
-      {pairedReadings ? <PairedReadings rows={pairedReadings} plain className="catalog-entry-paired" speaker={each => <AudioControlGroup><GlyphReadingSpeaker spoken={spoken as string} reading={each} variant="tile" onError={setAudioError}/>{preferences.soundChartLinks !== false && <SoundChartLink reading={each} from={entry.hanzi} variant="tile"/>}</AudioControlGroup>}/> : hasMeaning ? <span className="word-meaning catalog-entry-meaning">{cardMeaningText}</span> : <span className="tile-absent catalog-entry-meaning">no meaning</span>}
+      {pairedReadings ? <PairedReadings rows={pairedReadings} plain className="catalog-entry-paired" speaker={each => <AudioControlGroup><GlyphReadingSpeaker spoken={spoken as string} reading={each} variant="tile" onError={setAudioError}/>{preferences.soundChartLinks !== false && <SoundChartLink reading={each} from={entry.hanzi} variant="tile"/>}</AudioControlGroup>}/> : hasMeaning ? <span className="word-meaning catalog-entry-meaning">{cardMeaningText}{leadOnly && <><CharacterMeaningsBadge glyph={entry.hanzi} reading={entry.pinyin} meaning={entry.meaning} onError={setAudioError} chartFrom={preferences.soundChartLinks !== false ? entry.hanzi : undefined}/></>}</span> : <span className="tile-absent catalog-entry-meaning">no meaning</span>}
     </Button>;
   const strokesText = multiStrokes ? <>{multiStrokes.map((form, index) => <Fragment key={form.glyph}>{index > 0 && ' / '}<span className={form.traditional ? 'traditional-character' : undefined} title={form.strokes === undefined ? `Stroke count not recorded for ${form.glyph}` : `${form.glyph}: ${form.strokes} strokes`}>{form.strokes ?? '–'}</span></Fragment>)} {multiStrokes.every(form => form.strokes === 1) ? 'stroke' : 'strokes'}</> : <><span className={entry.script === 'Traditional' ? 'traditional-character' : undefined}>{entry.strokes}</span> {entry.strokes === 1 ? 'stroke' : 'strokes'}</>;
   const hasStrokes = multiStrokes ? multiStrokes.some(form => form.strokes !== undefined) : entry.strokes !== undefined;

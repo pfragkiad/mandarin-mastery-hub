@@ -236,8 +236,8 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
           {!readingsInMeaning && <span className="catalog-detail-pinyin-row">
             <span className="catalog-detail-reading">{pinyinContent ?? <><span className="pinyin">{pinyin || pinyinFallback}</span>{audio}{chartLink}</>}{readingExtra}</span>
           </span>}
-          {!meaningContent && <h2><MeaningText text={meaning || meaningFallback}/></h2>}
-          {(meaningContent || readingsInMeaning) && (meaningContent ?? <h2><MeaningText text={meaning || meaningFallback}/></h2>)}
+          {!meaningContent && <h2><MeaningText text={meaning || meaningFallback} qualifierPills="senses"/></h2>}
+          {(meaningContent || readingsInMeaning) && (meaningContent ?? <h2><MeaningText text={meaning || meaningFallback} qualifierPills="senses"/></h2>)}
         </div>
       </DetailExampleReference>
     </div>
@@ -262,7 +262,7 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
             </div>}
             {!infoBelow && stateCorner}
           </div>}
-          {meaningContent ?? <h2><MeaningText text={meaning || meaningFallback}/></h2>}
+          {meaningContent ?? <h2><MeaningText text={meaning || meaningFallback} qualifierPills="senses"/></h2>}
           {pillsBelow && canMovePills && identityPills}
           {!summaryBelow && summary}
         </div>

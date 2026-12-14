@@ -116,7 +116,8 @@ export function ScriptForms({ glyph, kind = 'Characters', destination = 'referen
 }
 
 /** Caveat/provenance shown beside the form-switch tray (top right) when applicable:
- *  script pairs without a recorded usage qualification or 1-to-1 verification, or component-family groups. */
+ *  script pairs without a recorded usage qualification, verified 1-to-1 pairs (how they were
+ *  checked), or component-family groups. */
 function scriptFormsSwitchNote(forms: LibraryEntry[], family: ReturnType<typeof componentFamilyGroup>) {
   const missingQualification = forms.slice(1).some(entry =>
     !associationNote(forms[0]!.hanzi, entry.hanzi) && !verifiedOneToOneRow(forms[0]!.hanzi, entry.hanzi)
@@ -124,7 +125,11 @@ function scriptFormsSwitchNote(forms: LibraryEntry[], family: ReturnType<typeof 
   if (family) {
     return <>Forms of Kangxi radical #{family.familyId} that share its reading · {catalog.radicalStrokes.source}{forms.some(entry => entry.script === 'Traditional') && missingQualification ? <><br/>No usage scope or regional note is recorded for this pair. That does not prove the forms are interchangeable in every context.</> : null}</>;
   }
-  if (!missingQualification) return null;
+  if (!missingQualification) {
+    // Verified pairs (书 / 書) say so beside the selector instead of showing no note at all.
+    const rows = forms.slice(1).map(entry => verifiedOneToOneRow(forms[0]!.hanzi, entry.hanzi)).filter((row): row is string => Boolean(row));
+    return rows.length ? <>Checked as a one-to-one Simplified ↔ Traditional pair: 2013 《通用规范汉字表》 Appendix 1 (row {rows.join(', ')}) and OpenCC 1.4.2, with no Taiwan or Hong Kong form difference.</> : null;
+  }
   return <>No usage scope or regional note is recorded for this pair. That does not prove the forms are interchangeable in every context.</>;
 }
 

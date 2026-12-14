@@ -1,41 +1,12 @@
 import { describe, expect, it } from 'vitest';
 import { words } from './mandarin';
-import { characterMeaning, dictionaryMeanings, wordEntryLead, wordLead, uniqueFormSenses, vocabularyLedMeaning } from './vocabulary-meaning';
+import { characterMeaning, wordEntryLead, wordLead, uniqueFormSenses } from './vocabulary-meaning';
 
-describe('vocabulary-led character translations', () => {
-  it('puts the same-glyph vocabulary translation before the character translation (和)', () => {
-    expect(characterMeaning('和', 'hé', 'harmony, peace; peaceful, calm')).toBe('and; with; harmony, peace; peaceful, calm');
-  });
-  it('removes character meanings the vocabulary already gives (爱, 八)', () => {
-    expect(vocabularyLedMeaning('爱', 'ài', 'love, be fond of, like', [{ pinyin: 'ài', meaning: 'love; like' }])).toBe('love; like; be fond of');
-    expect(vocabularyLedMeaning('八', 'bā', 'eight; all around, all sides', [{ pinyin: 'bā', meaning: 'eight' }])).toBe('eight; all around, all sides');
-  });
-  it('leaves an identical translation unchanged', () => {
-    expect(vocabularyLedMeaning('x', 'a', 'same', [{ pinyin: 'a', meaning: 'same' }])).toBe('same');
-  });
-  // Owner rule: a non-HSK dictionary word leads a character with its first ordinary meaning
-  // only — never its surname entry or its whole sense list; HSK words keep leading in full.
-  it('leads 谢 with "to thank" only, without the surname or the other dictionary senses', () => {
-    const shown = characterMeaning('谢', 'xiè', 'thank; decline');
-    expect(shown).toBe('to thank; decline');
-    expect(shown).not.toContain('surname');
-    expect(shown).not.toContain('wither');
-  });
-  // Owner rule: the dictionary meanings a character card leaves out sit behind "+N meanings".
-  it('counts the three further dictionary senses of 谢 and none for an HSK-led character (和)', () => {
-    const further = dictionaryMeanings('谢', 'xiè');
-    expect(further.more).toBe(3);
-    expect(further.items).toHaveLength(1);
-    expect(further.items[0]?.reading).toBe('xiè');
-    expect(further.items[0]?.meaning).toContain('to wither');
-    expect(further.items[0]?.meaning).not.toContain('surname');
-    expect(dictionaryMeanings('和', 'hé').more).toBe(0);
-  });
-  it('keeps every HSK word translation of the same glyph and reading', () => {
-    expect(vocabularyLedMeaning('会', 'huì', 'assemble', [{ pinyin: 'huì', meaning: 'can; know how' }, { pinyin: 'huì', meaning: 'meeting' }])).toBe('can; know how; meeting; assemble');
-  });
-  it('never fronts a word read differently from the card', () => {
-    expect(vocabularyLedMeaning('长', 'zhǎng', 'grow; chief', [{ pinyin: 'cháng', meaning: 'long' }])).toBe('grow; chief');
+// Owner rule: a character never inherits a same-glyph word's translation.
+describe('character translations stay the character\'s own', () => {
+  it('keeps 和 and 谢 free of their word entries\' translations', () => {
+    expect(characterMeaning('和', 'hé', 'harmony, peace; peaceful, calm')).toBe('harmony, peace; peaceful, calm');
+    expect(characterMeaning('谢', 'xiè', 'thank; decline')).toBe('thank; decline');
   });
 });
 

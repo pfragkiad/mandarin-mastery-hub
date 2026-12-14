@@ -2,7 +2,7 @@ import { vocabularyData } from '@/lib/data-contract';
 import { parsePinyin, toneMark } from '@/lib/pinyin-guide';
 import { MeaningReading } from './meaning-reading';
 import { Fragment } from 'react';
-import { isCantoneseUsage, pronunciationNote, translationQualifier } from '@/lib/translation-senses';
+import { isCantoneseUsage, pronunciationNote, REVIEWED_USAGE_LABELS, translationQualifier } from '@/lib/translation-senses';
 
 /** Display-only conversion of explicitly numbered dictionary readings. Unsupported
  * bracket content stays literal; no reading is derived from a neighbouring glyph. */
@@ -65,13 +65,29 @@ export function trimTranslationPeriod(text: string): string {
  * Form descriptions and parenthesised spans render italic; surrounding meanings stay upright.
  * `sentence` keeps a full-sentence translation (example sentences) exactly as recorded.
  */
-export function MeaningText({ text, sentence = false, qualifierPills = false }: { text: string; sentence?: boolean; qualifierPills?: boolean }) {
+export function MeaningText({ text, sentence = false, qualifierPills = false }: { text: string; sentence?: boolean; qualifierPills?: boolean | 'senses' }) {
   const parts = meaningParts(sentence ? text : trimTranslationPeriod(text));
+  // 'senses' (cards): the text joins several senses with "; ", so a label opens an entry when it
+  // follows the last top-level separator ("this; these; (bound form) this"). Separators inside
+  // brackets sit in their own bracketed part and never count.
+  const before = (index: number) => {
+    if (qualifierPills !== 'senses') return parts.slice(0, index).join('');
+    let text = '';
+    for (let i = index - 1; i >= 0; i -= 1) {
+      const part = parts[i] ?? '';
+      const cut = /^[（(]/.test(part) ? -1 : Math.max(part.lastIndexOf(';'), part.lastIndexOf('；'), part.lastIndexOf('·'));
+      if (cut >= 0) return part.slice(cut + 1) + text;
+      text = part + text;
+    }
+    return text;
+  };
   return <>{parts.map((part, index) => {
     // Chips: labels opening the entry, plus a pronunciation note closing it ("(Taiwan pr. [han4])").
-    const qualifier = qualifierPills
-      ? translationQualifier(part, parts.slice(0, index).join('')) ?? (parts.slice(index + 1).join('').trim() ? null : pronunciationNote(part))
+    const found = qualifierPills
+      ? translationQualifier(part, before(index)) ?? (parts.slice(index + 1).join('').trim() ? null : pronunciationNote(part))
       : null;
+    // Cards pill only the labels the readings form itself shows as pills.
+    const qualifier = qualifierPills === 'senses' && found !== null && !REVIEWED_USAGE_LABELS.has(found) && pronunciationNote(part) === null ? null : found;
     const regional = qualifier !== null && /^Taiwan(?:\s|$)/i.test(qualifier);
     const cantonese = qualifier !== null && isCantoneseUsage(qualifier);
     const label = qualifier === 'Taiwan reading' ? 'Taiwan' : cantonese ? 'Cantonese' : qualifier ?? part;

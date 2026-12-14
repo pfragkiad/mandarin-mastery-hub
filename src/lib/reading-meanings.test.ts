@@ -4,7 +4,7 @@ import fs from 'fs';
 import { catalog, groupReadingMeanings, hydrateCatalog, primaryReadings, readingMeaning, readingMeanings, type CatalogData } from './catalog-store';
 import { cardMeaning, cardReadingSplit, glyphPresentation, primaryReadingMeaning } from './glyph-presentation';
 import { pairedReadingRows } from './meaning-pointers';
-import { characterMeaning } from './vocabulary-meaning';
+import { characterLead, characterMeaning } from './vocabulary-meaning';
 import { libraryEntries } from './character-library';
 import { hydrateCharacterVariants, type CharacterVariantFile } from './character-variants';
 
@@ -194,5 +194,32 @@ describe('meaning for each reading', () => {
     expect(cardMeaning(row[0], row[1], row[2])).toBe('because of; for; to');
     expect(characterMeaning(row[0], row[1], row[2])).not.toContain('govern');
     expect(row[2]).toBe('do, handle, govern, act; be');
+  });
+});
+
+describe('one primary entry on every card', () => {
+  it('gives 为 the same wèi meaning from the recorded row and from the library entry', () => {
+    const row = catalog.characters.find(item => item[0] === '为')!;
+    const entry = libraryEntries('Characters').find(item => item.hanzi === '为')!;
+    expect(characterMeaning(row[0], row[1], row[2])).toBe('because of; for; to');
+    expect(characterMeaning(entry.hanzi, entry.pinyin, entry.meaning)).toBe('because of; for; to');
+  });
+});
+
+describe('primary entry order and first meaning', () => {
+  it('never leads 和 or 王 with a surname', () => {
+    for (const glyph of ['和', '王']) {
+      const row = catalog.characters.find(item => item[0] === glyph)!;
+      const full = characterMeaning(row[0], row[1], row[2]);
+      expect(full).not.toMatch(/^surname\b/);
+      expect(full).toMatch(/surname/);
+      expect(characterLead(row[0], row[1], row[2]).lead).not.toMatch(/surname/);
+    }
+  });
+  it('shows only the first meaning of 的 and counts the rest', () => {
+    const row = catalog.characters.find(item => item[0] === '的')!;
+    const lead = characterLead(row[0], row[1], row[2]);
+    expect(lead.lead).toBe("of; ~'s (possessive particle)");
+    expect(lead.more).toBeGreaterThan(0);
   });
 });

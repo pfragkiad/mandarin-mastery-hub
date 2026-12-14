@@ -81,7 +81,7 @@ describe('Reading accordion', () => {
     expect(Array.from(container.querySelectorAll('.translation-senses .translation-sense-number')).map(el => el.textContent)).toEqual(['2', '3']);
     expect(Array.from(container.querySelectorAll('.translation-senses .translation-sense-text')).map(el => el.textContent)).toEqual(['(math.) sum', '(sports) to draw; to tie']);
   });
-  it('allows only one translation entry open at a time, including closing the active entry', () => {
+  it('keeps several translation entries open at once, each closing on its own', () => {
     render(<ReadingMeanings translationPopup items={[
       { reading: 'hé', meaning: 'and; (math.) sum' },
       { reading: 'huò', meaning: 'mix; classifier for rinses' },
@@ -91,7 +91,7 @@ describe('Reading accordion', () => {
     fireEvent.click(first);
     expect(first.getAttribute('aria-expanded')).toBe('true');
     fireEvent.click(second);
-    expect(first.getAttribute('aria-expanded')).toBe('false');
+    expect(first.getAttribute('aria-expanded')).toBe('true');
     expect(second.getAttribute('aria-expanded')).toBe('true');
     fireEvent.click(second);
     expect(second.getAttribute('aria-expanded')).toBe('false');

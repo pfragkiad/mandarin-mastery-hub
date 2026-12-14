@@ -2,7 +2,7 @@ import { catalog } from './catalog-store';
 import { libraryEntries, radicalVariantEntry, radicalVariantFallback, savedGlyphDestination, type LibraryKind } from './character-library';
 import { glyphPresentation, glyphRadicalLinks } from './glyph-presentation';
 import { radicalForms } from './radical-strokes';
-import { characterMeaning } from './vocabulary-meaning';
+import { characterLead } from './vocabulary-meaning';
 import { kindRankSource, usageRank, type RankSource } from './usage-frequency';
 import { glyphRecordInk } from './record-ink';
 import type { CardInk } from './card-ink';
@@ -59,7 +59,7 @@ function hintForEntry(kind: LibraryKind, entry: ReturnType<typeof libraryEntries
   const fallback = kind === 'Radicals' && entry.radicalVariant
     ? radicalVariantFallback(glyph, entry.pinyin, entry.kangxiIndex, entry.radicalVariant)
     : kind === 'Components' && !entry.pinyin ? radicalVariantFallback(glyph, '') : null;
-  const meaning = kind === 'Characters' && row ? characterMeaning(glyph, row[1], row[2]) : fallback ? `${fallback.meaning}; component form of ${fallback.headingGlyph}` : entry.meaning;
+  const meaning = kind === 'Characters' && row ? characterLead(glyph, row[1], row[2]).lead : fallback ? `${fallback.meaning}; component form of ${fallback.headingGlyph}` : entry.meaning;
   return {
     glyph, kind, id: entry.id,
     pinyin: fallback?.pinyin ?? entry.pinyin,

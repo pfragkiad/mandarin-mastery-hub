@@ -45,7 +45,6 @@ import { WordIdentityPills } from './word-identity-pills';
 import { kindRankSource, usageOrder, usageRank } from '@/lib/usage-frequency';
 import { glyphCardInk, isRadicalGlyph } from '@/lib/card-ink';
 import { cardReadingSplit, glyphPresentation } from '@/lib/glyph-presentation';
-import { vocabularyLedMeaning } from '@/lib/vocabulary-meaning';
 import { nextStepIndex } from '@/lib/step-playback';
 import { StrokeDirectionHints } from './stroke-direction-hints';
 import type { MedianPoint } from '@/lib/stroke-directions';
@@ -1457,11 +1456,10 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus: request
   // the same translation the reference detail card shows (e.g. 訁 follows 讠/言).
   const variantMeaning = familyId ? radicalVariantMeaning(character, ownInfo.meaning, familyId) : null;
   const info = fallback ? { ...ownInfo, reading: fallback.pinyin, speech: fallback.spoken, ...(fallback.meaning ? { meaning: `${fallback.meaning}; component form of ${fallback.headingGlyph}` } : {}) } : variantMeaning ? { ...ownInfo, meaning: variantMeaning } : ownInfo;
-  // A plain character translation leads with its same-glyph HSK word, exactly like its card
-  // (vocabulary-meaning.ts); the separate "HSK word" line stays only for a word read differently
-  // from every recorded reading (长 cháng on a zhǎng record), which the card never combines.
+  // A character keeps its own translation (never a word's); plainCharacter still decides
+  // whether the separate "HSK word" line repeats a reading already shown.
   const plainCharacter = fact?.kind === 'Character' && !fallback && !variantMeaning && !cardReadingSplit(character, fact.pinyin, fact.meaning);
-  const practiceMeaning = plainCharacter ? vocabularyLedMeaning(character, info.reading, info.meaning) : info.meaning;
+  const practiceMeaning = info.meaning;
   const wordReadingShown = plainCharacter && Boolean(fact?.word) && info.reading.split('/').some(part => part.trim().normalize('NFC') === fact?.word?.pinyin.trim().normalize('NFC'));
   // Glyphs such as 丷 have both a Characters and a Components record; Practice is per glyph,
   // so it labels the record the learner opened it from (the Components tab), not a guess.

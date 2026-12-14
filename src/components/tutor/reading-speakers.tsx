@@ -8,7 +8,7 @@ import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { TileSpeaker } from './tile-speaker';
 import { SoundChartLink } from './sound-chart-link';
 import { ReadingsPopup } from './readings-popup';
-import { dictionaryMeanings } from '@/lib/vocabulary-meaning';
+import { characterLead } from '@/lib/vocabulary-meaning';
 import type { ReactNode } from 'react';
 
 // One speaker per recorded reading of a glyph ("liào / liǎo" → liào 🔊 / liǎo 🔊).
@@ -26,21 +26,10 @@ export const splitReadings = (reading: string | null | undefined) => (reading ??
 export const isMultiReading = (reading: string | null | undefined) => splitReadings(reading).length > 1;
 /** Use the shared multi-reading control whenever a record has either several pinyin readings
  * or additional same-pinyin Cantonese/classifier entries, so its count pill is never hidden. */
-export const hasReadingOptions = (glyph: string, reading: string | null | undefined) => isMultiReading(reading) || Boolean(reading && hasRecordedReadingUsage(glyph) && primaryReadings(glyph, reading).added) || Boolean(reading && furtherMeanings(glyph, reading));
+export const hasReadingOptions = (glyph: string, reading: string | null | undefined) => isMultiReading(reading) || Boolean(reading && hasRecordedReadingUsage(glyph) && primaryReadings(glyph, reading).added);
 
-/** Whether a glyph row has anything behind its pill: further readings or further meanings. */
-export const hasMoreBadge = (glyph: string, reading: string) => primaryReadings(glyph, reading).added > 0 || Boolean(furtherMeanings(glyph, reading));
-
-/** Further dictionary meanings of a character whose card leads with only the first one
- * (谢 "to thank" → "+3 meanings"). Only for an exact Characters record with this reading whose
- * row is a single reading; the form adds that record's own translation as the overview. */
-function furtherMeanings(glyph: string, reading: string) {
-  if (isMultiReading(reading)) return null;
-  const found = dictionaryMeanings(glyph, reading);
-  if (!found.more) return null;
-  const own = readingPopupData(glyph, reading);
-  return { ...found, overview: own?.items[0]?.meaning.trim() ? { readings: [reading], meaning: own.items[0].meaning.trim() } : undefined };
-}
+/** Whether a glyph row has further readings behind its pill. */
+export const hasMoreBadge = (glyph: string, reading: string) => primaryReadings(glyph, reading).added > 0;
 
 export type ReadingSpeakerVariant = 'header' | 'tile' | 'inline' | 'example' | 'practice';
 
@@ -70,11 +59,7 @@ export function GlyphReadingSpeaker({ spoken, reading, variant, onError }: { spo
 /** Shared count opens exact per-reading translations instead of extending the record card. */
 export function MoreReadingsBadge({ count, spoken, reading, chartFrom, onError }: { count: number; spoken: string; reading: string; chartFrom?: string | undefined; onError?: ((message: string | null) => void) | undefined }) {
   const speaker = (each: string) => <AudioControlGroup><GlyphReadingSpeaker spoken={spoken} reading={each} variant="tile" onError={onError}/>{chartFrom && <SoundChartLink reading={each} from={chartFrom} variant="tile"/>}</AudioControlGroup>;
-  if (count < 1) {
-    // No further reading: the same pill and form list the dictionary meanings the card left out.
-    const further = furtherMeanings(spoken, reading);
-    return further ? <ReadingsPopup meanings count={further.more} glyph={spoken} items={further.items} {...(further.overview ? { overview: further.overview } : {})} speaker={speaker}/> : null;
-  }
+  if (count < 1) return null;
   const data = readingPopupData(spoken, reading);
   // An ambiguous/contextual component reading must never borrow lexical translations.
   if (!data) return <span className="more-readings-badge">+{count} {count === 1 ? 'reading' : 'readings'}</span>;
@@ -102,6 +87,19 @@ export function MultiReadingSpeakers({ spoken, reading, variant, textClassName =
     </Fragment>)}
     {showMoreReadings && <MoreReadingsBadge count={primary.added} spoken={spoken} reading={reading} chartFrom={chartFrom} onError={onError}/>}
   </span>;
+}
+
+/** "+N meanings" after a Characters card's translation (grid, small and hint cards), which
+ * shows only the first sense of the primary reading (characterLead). Inputs: the exact glyph
+ * with its record's reading and meaning (recorded row or library entry). The form lists that
+ * reading's own senses. Records that
+ * keep every reading (发, 干) never get it. */
+export function CharacterMeaningsBadge({ glyph, reading, meaning, chartFrom, onError }: { glyph: string; reading: string; meaning: string; chartFrom?: string | undefined; onError?: ((message: string | null) => void) | undefined }) {
+  const primary = primaryReadings(glyph, reading).pinyin;
+  if (isMultiReading(primary)) return null;
+  const speaker = (each: string) => <AudioControlGroup><GlyphReadingSpeaker spoken={glyph} reading={each} variant="tile" onError={onError}/>{chartFrom && <SoundChartLink reading={each} from={chartFrom} variant="tile"/>}</AudioControlGroup>;
+  const lead = characterLead(glyph, reading, meaning);
+  return lead.more > 0 ? <ReadingsPopup meanings count={lead.more} glyph={glyph} items={[{ reading: primary, meaning: lead.full }]} speaker={speaker}/> : null;
 }
 
 /** "+N meanings" for one vocabulary word entry whose card leads with its first sense only.

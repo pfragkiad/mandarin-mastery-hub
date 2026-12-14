@@ -58,8 +58,8 @@ export function WordSmallCard({ word, lessonText, sameLabel, footer }: {
         <CopyHanzi text={hanzi}/>
       </span>
       <span className="glyph-usage-facts">
-        {preferences.pinyin && pinyin && <span className="glyph-usage-facts-row"><span className="example-pinyin-row"><span className="pinyin">{pinyin}</span><ExamplePronunciation request={{ text: hanzi, reading: pinyin, audio: word && sameReading(word.pinyin, pinyin) ? word.audio ?? null : null }} label={hanzi}/>{word && lead && lead.more > 0 && <WordMeaningsBadge hanzi={word.hanzi} pinyin={word.pinyin} meaning={word.meaning} more={lead.more} speaker={<ExamplePronunciation request={{ text: word.hanzi, reading: word.pinyin, audio: word.audio ?? null }} label={word.hanzi}/>}/>}</span></span>}
-        <span className={lessonText ? 'lesson-translation' : undefined}><SmallGridMeaning text={meaning}/></span>
+        {preferences.pinyin && pinyin && <span className="glyph-usage-facts-row"><span className="example-pinyin-row"><span className="pinyin">{pinyin}</span><ExamplePronunciation request={{ text: hanzi, reading: pinyin, audio: word && sameReading(word.pinyin, pinyin) ? word.audio ?? null : null }} label={hanzi}/></span></span>}
+        <span className={lessonText ? 'lesson-translation' : undefined}><SmallGridMeaning text={meaning} after={word && lead && lead.more > 0 ? <WordMeaningsBadge hanzi={word.hanzi} pinyin={word.pinyin} meaning={word.meaning} more={lead.more} speaker={<ExamplePronunciation request={{ text: word.hanzi, reading: word.pinyin, audio: word.audio ?? null }} label={word.hanzi}/>}/> : undefined}/></span>
       </span>
     </DetailExampleReference>
     {sameLabel && <p className="small-card-same-footer exact-glyph-label">{sameLabel}</p>}

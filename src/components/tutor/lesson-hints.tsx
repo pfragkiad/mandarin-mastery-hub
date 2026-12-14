@@ -10,7 +10,7 @@ import { vocabularyKind, type Word } from '@/lib/mandarin';
 import { wordInk } from '@/lib/card-ink';
 import { useSentenceWords } from './use-sentence-words';
 import { useWorkspace } from './workspace';
-import { GlyphReadingSpeaker, MoreReadingsBadge, MultiReadingSpeakers, WordMeaningsBadge, hasMoreBadge, hasReadingOptions } from './reading-speakers';
+import { CharacterMeaningsBadge, GlyphReadingSpeaker, MoreReadingsBadge, MultiReadingSpeakers, WordMeaningsBadge, hasMoreBadge, hasReadingOptions } from './reading-speakers';
 import { wordEntryLead } from '@/lib/vocabulary-meaning';
 import { ExamplePronunciation } from './example-pronunciation';
 import { MeaningText } from './meaning-text';
@@ -349,7 +349,7 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
             <span className="lesson-hint-word-pronunciation"><span className="pinyin">{word.pinyin}</span>
               {word.pinyin && <ExamplePronunciation request={{ text: word.hanzi, reading: word.pinyin, audio: word.audio ?? null }} label={word.hanzi}/>}
             </span>
-            {word.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={hintWordLead(word).lead}/></span>}
+            {word.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={hintWordLead(word).lead} qualifierPills="senses"/></span>}
               {hintWordLead(word).more > 0 && <span className="lesson-hint-more-readings"><WordMeaningsBadge hanzi={word.hanzi} pinyin={word.pinyin} meaning={word.meaning} more={hintWordLead(word).more} speaker={<ExamplePronunciation request={{ text: word.hanzi, reading: word.pinyin, audio: word.audio ?? null }} label={word.hanzi}/>}/></span>}
           </span>
         </span>
@@ -372,7 +372,7 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
               {!reuseHeroReading && <span className="lesson-hint-word-pronunciation"><span className="pinyin">{entry.pinyin}</span>
                 {entry.pinyin && <ExamplePronunciation request={{ text: entry.hanzi, reading: entry.pinyin, audio: entry.audio ?? null }} label={entry.hanzi}/>}
               </span>}
-              {entry.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={hintWordLead(entry).lead}/></span>}
+              {entry.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={hintWordLead(entry).lead} qualifierPills="senses"/></span>}
               {hintWordLead(entry).more > 0 && <span className="lesson-hint-more-readings"><WordMeaningsBadge hanzi={entry.hanzi} pinyin={entry.pinyin} meaning={entry.meaning} more={hintWordLead(entry).more} speaker={<ExamplePronunciation request={{ text: entry.hanzi, reading: entry.pinyin, audio: entry.audio ?? null }} label={entry.hanzi}/>}/></span>}
             </span>
           </span>
@@ -410,9 +410,9 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
             <span className="lesson-hint-word-facts">
               {paired ? <PairedReadings rows={paired} plain className="lesson-hint-paired" speaker={reading => <GlyphReadingSpeaker spoken={row.spoken} reading={reading} variant="example"/>}/> : <>
               {!reuseHeroReading && <span className="lesson-hint-word-pronunciation">{inlineReading}</span>}
-              {row.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={row.meaning}/></span>}
+              {row.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={row.meaning} qualifierPills="senses"/>{row.kind === 'Characters' && record && <CharacterMeaningsBadge glyph={row.glyph} reading={record.pinyin} meaning={record.meaning}/>}</span>}
               {/* Keep the shared popup control on its own line below the translation. */}
-              {hasMoreBadge(row.spoken, row.pinyin) && <span className="lesson-hint-more-readings"><MoreReadingsBadge count={primary.added} spoken={row.spoken} reading={row.pinyin}/></span>}</>}
+              {(row.kind === 'Characters' ? primary.added > 0 : hasMoreBadge(row.spoken, row.pinyin)) && <span className="lesson-hint-more-readings"><MoreReadingsBadge count={primary.added} spoken={row.spoken} reading={row.pinyin}/></span>}</>}
             </span>
           </span>
         </DetailExampleReference>;
