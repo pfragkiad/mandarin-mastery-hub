@@ -1,0 +1,2005 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "guidelinesSha256": "d60ef6199b0c171dfcd628243671bbd6cffddd6f036d97103b18c88ae264b55d",
+  "scope": "Frozen manual partitions of the original 50 benchmark reading/English inputs, before subsequent source-meaning additions. The live review may gain newly verified senses without changing this experimental reference.",
+  "entries": [
+    {
+      "glyph": "了",
+      "pinyin": "le",
+      "recordedMeaning": "particle of completed action",
+      "meaningSha256": "70898d915868d650926ca8f3cc7611c5322539a93219842a5ed68e341d67aa98",
+      "sourcesByReading": [
+        {
+          "sourceId": "retained-multi-reading-review",
+          "kind": "source-reviewed-summary",
+          "exampleGlyph": "了",
+          "summary": "particle of completed action",
+          "references": [
+            {
+              "label": "Taiwan MOE 《重編國語辭典修訂本》 — 了 (le particle; liǎo finish/understand)",
+              "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=3550"
+            }
+          ],
+          "sourceFile": "importer/data/character-readings/sources/retained-multi-reading-review.json",
+          "sourceSha256": "b89ec4b6d6749764d3c740a7fff771327c9ee53a262b963ff6b0ff78d2c33b7c"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0
+          ],
+          "kind": "particle",
+          "category": "grammar"
+        }
+      ],
+      "rationale": "Completed-action particle; one grammatical function.",
+      "benchmark": true
+    },
+    {
+      "glyph": "了",
+      "pinyin": "liǎo",
+      "recordedMeaning": "to finish; to understand (as in 了解)",
+      "meaningSha256": "62c7136d53fa4157dbb2831e95b23949e98ce4066661ba6fba98c340844e7961",
+      "sourcesByReading": [
+        {
+          "sourceId": "retained-multi-reading-review",
+          "kind": "source-reviewed-summary",
+          "exampleGlyph": "了",
+          "summary": "to finish; to understand (as in 了解)",
+          "references": [
+            {
+              "label": "Taiwan MOE 《重編國語辭典修訂本》 — 了 (le particle; liǎo finish/understand)",
+              "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=3550"
+            }
+          ],
+          "sourceFile": "importer/data/character-readings/sources/retained-multi-reading-review.json",
+          "sourceSha256": "b89ec4b6d6749764d3c740a7fff771327c9ee53a262b963ff6b0ff78d2c33b7c"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0
+          ]
+        },
+        {
+          "units": [
+            1
+          ]
+        }
+      ],
+      "rationale": "Finishing and understanding require separate learner meanings.",
+      "benchmark": true
+    },
+    {
+      "glyph": "了",
+      "pinyin": "liào",
+      "recordedMeaning": "unofficial variant of 瞭 (liào)",
+      "meaningSha256": "5437e588136f20f587154c09c2e6930f93457e50a6b0d24eecc0ee6b74523e99",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "瞭 了 [liao4] /unofficial variant of 瞭[liao4]/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E4%BA%86"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0
+          ]
+        }
+      ],
+      "rationale": "A single unofficial-variant pointer, not a lexical definition.",
+      "benchmark": true
+    },
+    {
+      "glyph": "行",
+      "pinyin": "xíng",
+      "recordedMeaning": "to walk; to go; to travel; to do; to perform; temporary or makeshift (bound form); current or in circulation; capable; OK; behavior or conduct (mainland reading); about to (literary)",
+      "meaningSha256": "e19fb8b69c31e9c9323dfe90fb22d7ffb597eb416e4a97efd46a7a5c2244eea1",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "行 行 [xing2] /(bound form) to walk; to go; to travel/(literary) trip; journey; visit/(bound form) temporary; makeshift/(bound form) current; in circulation/(bound form) to do; to perform/capable; competent/all right; OK!; will do/behavior; conduct (Taiwan pr. [xing4])/(literary) about to; soon/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%A1%8C"
+        },
+        {
+          "sourceId": "coverage-web-review",
+          "kind": "browser-verified-summary",
+          "exampleGlyph": "行",
+          "summary": "to walk; to go; to travel; to do; to perform; temporary or makeshift (bound form); current or in circulation; capable; OK; behavior or conduct (mainland reading); about to (literary)",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu entries",
+              "url": "https://zdic.net/hans/%E8%A1%8C"
+            }
+          ],
+          "sourceFile": "importer/data/character-readings/coverage-review.json",
+          "sourceSha256": "b118f12a29a9e5c5f91c25e5f0b0c89439c62ccf259adfbed943f278313f3a86"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "units": [
+            3,
+            4
+          ]
+        },
+        {
+          "units": [
+            5
+          ],
+          "category": "grammar"
+        },
+        {
+          "units": [
+            6
+          ]
+        },
+        {
+          "units": [
+            7
+          ]
+        },
+        {
+          "units": [
+            8
+          ]
+        },
+        {
+          "units": [
+            9
+          ]
+        },
+        {
+          "units": [
+            10
+          ],
+          "category": "historical"
+        }
+      ],
+      "rationale": "Separate locomotion, doing, temporary use, circulation, capability, approval, behavior and prospective use.",
+      "benchmark": true
+    },
+    {
+      "glyph": "行",
+      "pinyin": "háng",
+      "recordedMeaning": "row; line; trade or profession; commercial firm; to rank among siblings by age; classifier for rows or lines; row in data tables (Taiwan: column)",
+      "meaningSha256": "58029b710a50703416ec9b4362957a850ef57bb5c157200d55b57e4dc0ebd52f",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "行 行 [hang2] /(bound form) row; line/(bound form) line of business; trade; profession/(bound form) commercial firm/(bound form) to rank (first, second etc) among one's siblings (by age)/(in data tables) row; (Tw) column/classifier for rows or lines/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%A1%8C"
+        },
+        {
+          "sourceId": "coverage-web-review",
+          "kind": "browser-verified-summary",
+          "exampleGlyph": "行",
+          "summary": "row; line; trade or profession; commercial firm; to rank among siblings by age; classifier for rows or lines; row in data tables (Taiwan: column)",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu entries",
+              "url": "https://zdic.net/hans/%E8%A1%8C"
+            }
+          ],
+          "sourceFile": "importer/data/character-readings/coverage-review.json",
+          "sourceSha256": "b118f12a29a9e5c5f91c25e5f0b0c89439c62ccf259adfbed943f278313f3a86"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0,
+            1
+          ]
+        },
+        {
+          "units": [
+            2
+          ]
+        },
+        {
+          "units": [
+            3
+          ]
+        },
+        {
+          "units": [
+            4
+          ]
+        },
+        {
+          "units": [
+            5
+          ]
+        },
+        {
+          "units": [
+            6
+          ],
+          "category": "domain"
+        }
+      ],
+      "rationale": "Rows, profession, firm, sibling ranking, classifier and table terminology are distinct; a classifier cannot absorb the following data-table sense.",
+      "benchmark": true
+    },
+    {
+      "glyph": "行",
+      "pinyin": "héng",
+      "recordedMeaning": "used in 道行 (spiritual cultivation or acquired skill)",
+      "meaningSha256": "758aab4632238903809ffa61ae0d3c84275cf09b9fec69bc14d357a29644d5b6",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "行 行 [heng2] /used in 道行[dao4 heng2]/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%A1%8C"
+        },
+        {
+          "sourceId": "coverage-web-review",
+          "kind": "browser-verified-summary",
+          "exampleGlyph": "行",
+          "summary": "used in 道行 (spiritual cultivation or acquired skill)",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu entries",
+              "url": "https://zdic.net/hans/%E8%A1%8C"
+            }
+          ],
+          "sourceFile": "importer/data/character-readings/coverage-review.json",
+          "sourceSha256": "b118f12a29a9e5c5f91c25e5f0b0c89439c62ccf259adfbed943f278313f3a86"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0
+          ]
+        }
+      ],
+      "rationale": "Single compound-bound use; keep the exact compound context.",
+      "benchmark": true
+    },
+    {
+      "glyph": "行",
+      "pinyin": "hàng",
+      "recordedMeaning": "firm; strong (literary, in 行行)",
+      "meaningSha256": "586b6766440532aeab4af71fd50fd45607bcbae8018b2ef70fbb9c3441c19ccc",
+      "sourcesByReading": [
+        {
+          "sourceId": "coverage-web-review",
+          "kind": "browser-verified-summary",
+          "exampleGlyph": "行",
+          "summary": "firm; strong (literary, in 行行)",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu entries",
+              "url": "https://zdic.net/hans/%E8%A1%8C"
+            }
+          ],
+          "sourceFile": "importer/data/character-readings/coverage-review.json",
+          "sourceSha256": "b118f12a29a9e5c5f91c25e5f0b0c89439c62ccf259adfbed943f278313f3a86"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0,
+            1
+          ],
+          "category": "historical"
+        }
+      ],
+      "rationale": "Firm and strong are near-synonyms in this recorded literary compound.",
+      "benchmark": true
+    },
+    {
+      "glyph": "行",
+      "pinyin": "xìng",
+      "recordedMeaning": "behavior; conduct (Taiwan reading)",
+      "meaningSha256": "bc6a26cf6dac3ba6ab3c4d6ab88c4354c0f13bdcf53b6379ace19a222f903866",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "行 行 [xing2] /(bound form) to walk; to go; to travel/(literary) trip; journey; visit/(bound form) temporary; makeshift/(bound form) current; in circulation/(bound form) to do; to perform/capable; competent/all right; OK!; will do/behavior; conduct (Taiwan pr. [xing4])/(literary) about to; soon/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%A1%8C"
+        },
+        {
+          "sourceId": "coverage-web-review",
+          "kind": "browser-verified-summary",
+          "exampleGlyph": "行",
+          "summary": "behavior; conduct (Taiwan reading)",
+          "references": [
+            {
+              "label": "Han Dian basic, detailed and Guoyu entries",
+              "url": "https://zdic.net/hans/%E8%A1%8C"
+            }
+          ],
+          "sourceFile": "importer/data/character-readings/coverage-review.json",
+          "sourceSha256": "b118f12a29a9e5c5f91c25e5f0b0c89439c62ccf259adfbed943f278313f3a86"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rationale": "Behavior and conduct are synonyms; the recorded qualifier scopes this Taiwan reading.",
+      "benchmark": true,
+      "region": "tw"
+    },
+    {
+      "glyph": "的",
+      "pinyin": "de",
+      "recordedMeaning": "of; ~'s (possessive particle); (used after an attribute when it modifies a noun); (used at the end of a declarative sentence for emphasis); (used after a noun, verb or adjective to form a nominal expression, as in 皮革的 (pí gé de) \"one made of leather\" or 跑堂兒的 / 跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的 (xīn de) \"new one\"); also pr. [di4] or [di5] in poetry and songs",
+      "meaningSha256": "57792deb1ba7f9f438cb1442a25f1a005d4eb04abf24029341686bec3af48899",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "的 的 [de5] /of; ~'s (possessive particle)/(used after an attribute when it modifies a noun)/(used at the end of a declarative sentence for emphasis)/(used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\")/also pr. [di4] or [di5] in poetry and songs/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%9A%84"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0,
+            1,
+            2
+          ],
+          "category": "grammar",
+          "kind": "particle"
+        },
+        {
+          "units": [
+            3
+          ],
+          "category": "grammar",
+          "kind": "particle"
+        },
+        {
+          "units": [
+            4
+          ],
+          "category": "grammar",
+          "kind": "particle"
+        }
+      ],
+      "rationale": "Attributive/possessive use, sentence-final emphasis and nominalization are separate grammatical functions; the final pronunciation notice is reading-level metadata.",
+      "benchmark": true,
+      "metadata": [
+        {
+          "unit": 5,
+          "kind": "pronunciation",
+          "scope": "reading"
+        }
+      ]
+    },
+    {
+      "glyph": "的",
+      "pinyin": "dī",
+      "recordedMeaning": "(bound form) a taxi; a cab (abbr. for 的士 (dī shì))",
+      "meaningSha256": "dd574fed0125a83aa86b420e10ba4dab734a016ef97d9d6a65f6d45c735c578f",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "的 的 [di1] /(bound form) a taxi; a cab (abbr. for 的士[di1 shi4])/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%9A%84"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rationale": "Taxi and cab are synonyms; the inline abbreviation explains their source and stays contextual.",
+      "benchmark": true
+    },
+    {
+      "glyph": "的",
+      "pinyin": "dí",
+      "recordedMeaning": "really and truly",
+      "meaningSha256": "a75546007fc22b715eccc358d97f6d1484d5f2cf81bc8313b6c6cbf7a1d44a0f",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "的 的 [di2] /really and truly/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%9A%84"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0
+          ]
+        }
+      ],
+      "rationale": "Single emphatic truth gloss.",
+      "benchmark": true
+    },
+    {
+      "glyph": "的",
+      "pinyin": "dì",
+      "recordedMeaning": "(bound form) bull's-eye; target",
+      "meaningSha256": "fa2d573c1ffe0ae9f0a007b601b33a107bdf9c0d2e66e5bde17c7da5ea81cafc",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "的 的 [di4] /(bound form) bull's-eye; target/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%9A%84"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rationale": "Bull’s-eye and target denote the same recorded concept.",
+      "benchmark": true
+    },
+    {
+      "glyph": "的",
+      "pinyin": "di",
+      "recordedMeaning": "(alternative reading; in poetry and songs) of; ~'s (possessive particle); (alternative reading; in poetry and songs) (used after an attribute when it modifies a noun); (alternative reading; in poetry and songs) (used at the end of a declarative sentence for emphasis); (alternative reading; in poetry and songs) (used after a noun, verb or adjective to form a nominal expression, as in 皮革的 (pí gé de) \"one made of leather\" or 跑堂兒的 / 跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的 (xīn de) \"new one\")",
+      "meaningSha256": "2894f2eb7182e091f2e6be4d705dc2635c40f7ac5f4f0bf1b4c3fb26b9e2d301",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "的 的 [de5] /of; ~'s (possessive particle)/(used after an attribute when it modifies a noun)/(used at the end of a declarative sentence for emphasis)/(used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\")/also pr. [di4] or [di5] in poetry and songs/"
+          ],
+          "reviewedNoteScopes": [
+            {
+              "entry": "的 的 [de5] /of; ~'s (possessive particle)/(used after an attribute when it modifies a noun)/(used at the end of a declarative sentence for emphasis)/(used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\")/also pr. [di4] or [di5] in poetry and songs/",
+              "senseIndex": 4,
+              "numbered": "di5",
+              "scope": "selected-senses",
+              "meaningSenseIndexes": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "contextQualifier": "in poetry and songs"
+            }
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%9A%84"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0,
+            1,
+            2
+          ],
+          "category": "grammar",
+          "kind": "particle"
+        },
+        {
+          "units": [
+            3
+          ],
+          "category": "grammar",
+          "kind": "particle"
+        },
+        {
+          "units": [
+            4
+          ],
+          "category": "grammar",
+          "kind": "particle"
+        }
+      ],
+      "rationale": "Same independently sourced poetry/song uses: attributive, sentence-final emphasis and nominalization; preserve their repeated conditions.",
+      "benchmark": true
+    },
+    {
+      "glyph": "和",
+      "pinyin": "hé",
+      "recordedMeaning": "old variant of 和 (hé); surname He; (joining two nouns) and; together with; with (Taiwan pr. [han4]); (math.) sum; to make peace; (sports) to draw; to tie; (bound form) harmonious; (bound form) Japan; Japanese; (literary) harmonious (variant of 和 (hé))",
+      "meaningSha256": "585dc6fe1e82ef8ef8e941b415168e7a57d9fc74bd207f84d3ec70bee0c6ea68",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "咊 和 [he2] /old variant of 和[he2]/",
+            "和 和 [He2] /surname He/",
+            "和 和 [he2] /(joining two nouns) and; together with; with (Taiwan pr. [han4])/(math.) sum/to make peace/(sports) to draw; to tie/(bound form) harmonious/(bound form) Japan; Japanese/",
+            "龢 和 [he2] /(literary) harmonious (variant of 和[he2])/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%92%8C"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            2,
+            3,
+            4
+          ],
+          "primary": true
+        },
+        {
+          "units": [
+            6
+          ]
+        },
+        {
+          "units": [
+            5
+          ]
+        },
+        {
+          "units": [
+            7,
+            8
+          ]
+        },
+        {
+          "units": [
+            9
+          ]
+        },
+        {
+          "units": [
+            10,
+            11
+          ]
+        },
+        {
+          "units": [
+            12
+          ]
+        },
+        {
+          "units": [
+            1
+          ]
+        },
+        {
+          "units": [
+            0
+          ]
+        }
+      ],
+      "rationale": "Conjunction first as explicitly required by the owner; peace-making, mathematical sum, sports draw, bound adjective, Japan, literary use, surname and variant stay distinct.",
+      "benchmark": true
+    },
+    {
+      "glyph": "和",
+      "pinyin": "hè",
+      "recordedMeaning": "to compose a poem in reply (to sb's poem) using the same rhyme sequence; to join in the singing; to chime in with others",
+      "meaningSha256": "feed0e44fc88ca7491d84f44671bfe8d4b702cc46e5e12467ec5aef4fe35185f",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "和 和 [he4] /to compose a poem in reply (to sb's poem) using the same rhyme sequence/to join in the singing/to chime in with others/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%92%8C"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0
+          ]
+        },
+        {
+          "units": [
+            1
+          ]
+        },
+        {
+          "units": [
+            2
+          ]
+        }
+      ],
+      "rationale": "Poetic reply, joining singing and chiming in with others are different contextual activities.",
+      "benchmark": true
+    },
+    {
+      "glyph": "和",
+      "pinyin": "hú",
+      "recordedMeaning": "to complete a set in mahjong or playing cards",
+      "meaningSha256": "c911ac7a5c2108a3952c00e99c0f459074fa87bb914e37da5ad1e9dea51778eb",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "和 和 [hu2] /to complete a set in mahjong or playing cards/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%92%8C"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0
+          ]
+        }
+      ],
+      "rationale": "Single mahjong/cards completion use.",
+      "benchmark": true
+    },
+    {
+      "glyph": "和",
+      "pinyin": "huó",
+      "recordedMeaning": "to combine a powdery substance (flour, plaster etc) with water; Taiwan pr. [huo4]",
+      "meaningSha256": "6e64be88bcf83b7a9d98f8f2fa170b497877ec0309ab0ff5b83f20cd7247582d",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "和 和 [huo2] /to combine a powdery substance (flour, plaster etc) with water/Taiwan pr. [huo4]/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%92%8C"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0
+          ]
+        }
+      ],
+      "rationale": "Single mixing-with-water meaning; Taiwan pronunciation is an attached note.",
+      "benchmark": true,
+      "metadata": [
+        {
+          "unit": 1,
+          "kind": "pronunciation",
+          "sense": 0
+        }
+      ]
+    },
+    {
+      "glyph": "和",
+      "pinyin": "huò",
+      "recordedMeaning": "to mix (ingredients) together; to blend; classifier for rinses of clothes; classifier for boilings of medicinal herbs",
+      "meaningSha256": "8672a9dec2b2076667cbb6835e9a4ead8eafa36c021fc5a92d1f90068ac9d41f",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "和 和 [huo4] /to mix (ingredients) together/to blend/classifier for rinses of clothes/classifier for boilings of medicinal herbs/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%92%8C"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0,
+            1
+          ]
+        },
+        {
+          "units": [
+            2
+          ]
+        },
+        {
+          "units": [
+            3
+          ]
+        }
+      ],
+      "rationale": "Mix and blend are synonyms; each recorded classifier use stands alone.",
+      "benchmark": true
+    },
+    {
+      "glyph": "和",
+      "pinyin": "hàn",
+      "recordedMeaning": "(Taiwan reading) (joining two nouns) and; together with; with",
+      "meaningSha256": "31f643b48a2effa819816b84b05d9aa98ed5f6b2273488b54eff5769234d40f7",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "和 和 [he2] /(joining two nouns) and; together with; with (Taiwan pr. [han4])/(math.) sum/to make peace/(sports) to draw; to tie/(bound form) harmonious/(bound form) Japan; Japanese/"
+          ],
+          "reviewedNoteScopes": [
+            {
+              "entry": "和 和 [he2] /(joining two nouns) and; together with; with (Taiwan pr. [han4])/(math.) sum/to make peace/(sports) to draw; to tie/(bound form) harmonious/(bound form) Japan; Japanese/",
+              "senseIndex": 0,
+              "numbered": "han4",
+              "scope": "selected-senses",
+              "meaningSenseIndexes": [
+                0
+              ]
+            }
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%92%8C"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "rationale": "And, together with and with share the stated conjunction function; Taiwan is reading-level region.",
+      "benchmark": true,
+      "region": "tw"
+    },
+    {
+      "glyph": "得",
+      "pinyin": "dé",
+      "recordedMeaning": "to obtain; to get; to gain; to catch (a disease); proper; suitable; proud; contented; to allow; to permit; ready; finished",
+      "meaningSha256": "1d567797ea284d36f75cbdfafa797f9ac8a7cc96f18999476f055793b64a1cfe",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "得 得 [de2] /to obtain/to get/to gain/to catch (a disease)/proper/suitable/proud/contented/to allow/to permit/ready/finished/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%BE%97"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "units": [
+            3
+          ]
+        },
+        {
+          "units": [
+            4,
+            5
+          ]
+        },
+        {
+          "units": [
+            6
+          ]
+        },
+        {
+          "units": [
+            7
+          ]
+        },
+        {
+          "units": [
+            8,
+            9
+          ]
+        },
+        {
+          "units": [
+            10
+          ]
+        },
+        {
+          "units": [
+            11
+          ]
+        }
+      ],
+      "rationale": "Obtain/get/gain group; catching disease, suitability, pride, contentment, permission, readiness and completion are separate.",
+      "benchmark": true
+    },
+    {
+      "glyph": "得",
+      "pinyin": "dè",
+      "recordedMeaning": "used in 得瑟 (dè se)",
+      "meaningSha256": "37ccb78e6dad5001bb93f2bfd241774e625fc26473a0bd399dc153bf89e1fb17",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "得 得 [de4] /used in 得瑟[de4 se5]/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%BE%97"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0
+          ]
+        }
+      ],
+      "rationale": "One explicitly recorded compound use.",
+      "benchmark": true
+    },
+    {
+      "glyph": "得",
+      "pinyin": "de",
+      "recordedMeaning": "structural particle: used after a verb (or adjective as main verb), linking it to following phrase indicating effect, degree, possibility etc",
+      "meaningSha256": "853070f175204793e4bc5fd39dba93d1907a050e88e72ead603a457a73713899",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "得 得 [de5] /structural particle: used after a verb (or adjective as main verb), linking it to following phrase indicating effect, degree, possibility etc/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%BE%97"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0
+          ],
+          "kind": "particle",
+          "category": "grammar"
+        }
+      ],
+      "rationale": "One structural-particle description with its own scope intact.",
+      "benchmark": true
+    },
+    {
+      "glyph": "得",
+      "pinyin": "děi",
+      "recordedMeaning": "to have to; must; ought to; to need to",
+      "meaningSha256": "68349c7326b53f6654c66ca7701d8f791c9911bab9347529b3ab57b65013f41c",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "得 得 [dei3] /to have to/must/ought to/to need to/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%BE%97"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "units": [
+            2
+          ]
+        }
+      ],
+      "rationale": "Have to/must/need to express necessity; ought to is a weaker recommendation and remains separate.",
+      "benchmark": true
+    },
+    {
+      "glyph": "着",
+      "pinyin": "zhe",
+      "recordedMeaning": "variant of 著 / 着 (zhe); aspect particle indicating action in progress or ongoing state",
+      "meaningSha256": "d5e85bd0d29b44a19a9a82d6bbfbf4cacf29bf9720da5f37e12909d2904fbf15",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "着 着 [zhe5] /variant of 著|着[zhe5]/",
+            "著 着 [zhe5] /aspect particle indicating action in progress or ongoing state/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%9D%80"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            1
+          ],
+          "kind": "particle",
+          "category": "grammar"
+        },
+        {
+          "units": [
+            0
+          ]
+        }
+      ],
+      "rationale": "Aspect particle leads; the exact-form variant pointer remains last.",
+      "benchmark": true
+    },
+    {
+      "glyph": "着",
+      "pinyin": "zhāo",
+      "recordedMeaning": "variant of 著 / 着 (zhāo); a move in chess (Taiwan pr. [zhuo2]); trick; tactic; (dialect) okay; all right; (dialect) to put in; to add",
+      "meaningSha256": "09c9254a2f206fcd24238a6e1003495353c05abf818600e109e82077a05a1aa5",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "着 着 [zhao1] /variant of 著|着[zhao1]/",
+            "著 着 [zhao1] /a move in chess (Taiwan pr. [zhuo2])/trick; tactic/(dialect) okay; all right/(dialect) to put in; to add/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%9D%80"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            1
+          ]
+        },
+        {
+          "units": [
+            2,
+            3
+          ]
+        },
+        {
+          "units": [
+            4,
+            5
+          ]
+        },
+        {
+          "units": [
+            6,
+            7
+          ]
+        },
+        {
+          "units": [
+            0
+          ]
+        }
+      ],
+      "rationale": "Chess move, trick/tactic, dialectal approval and dialectal adding are separate; Taiwan zhuo2 scopes the chess move only.",
+      "benchmark": true
+    },
+    {
+      "glyph": "着",
+      "pinyin": "zháo",
+      "recordedMeaning": "variant of 著 / 着 (zháo); to touch; to come in contact with; to feel; to be affected by; to catch fire; to burn; (coll.) to fall asleep; (after a verb) hitting the mark; succeeding in",
+      "meaningSha256": "c36beedbb377e942768c534a15ea86daa2ab13a0289e9bf92278719f4e8c4a8a",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "着 着 [zhao2] /variant of 著|着[zhao2]/",
+            "著 着 [zhao2] /to touch/to come in contact with/to feel/to be affected by/to catch fire/to burn/(coll.) to fall asleep/(after a verb) hitting the mark/succeeding in/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%9D%80"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "units": [
+            4
+          ]
+        },
+        {
+          "units": [
+            5,
+            6
+          ]
+        },
+        {
+          "units": [
+            7
+          ]
+        },
+        {
+          "units": [
+            8,
+            9
+          ]
+        },
+        {
+          "units": [
+            0
+          ]
+        }
+      ],
+      "rationale": "Physical contact/feeling, being affected, burning, sleeping and successful result complement are distinct, with the variant last.",
+      "benchmark": true
+    },
+    {
+      "glyph": "着",
+      "pinyin": "zhuó",
+      "recordedMeaning": "variant of 著 / 着 (zhuó); to wear (clothes); to contact; to use; to apply",
+      "meaningSha256": "0cb1c062cc128dc10cff66d1149bb7b8ce6f2ee114b0e8c02e0fbfcdf5c7e496",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "着 着 [zhuo2] /variant of 著|着[zhuo2]/",
+            "著 着 [zhuo2] /to wear (clothes)/to contact/to use/to apply/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%9D%80"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            1
+          ]
+        },
+        {
+          "units": [
+            2
+          ]
+        },
+        {
+          "units": [
+            3,
+            4
+          ]
+        },
+        {
+          "units": [
+            0
+          ]
+        }
+      ],
+      "rationale": "Wearing, contacting and using/applying are distinct; do not promote the variant pointer.",
+      "benchmark": true
+    },
+    {
+      "glyph": "当",
+      "pinyin": "dāng",
+      "recordedMeaning": "(onom.) dong; ding dong (bell); to be; to act as; manage; withstand; when; during; ought; should; match equally; equal; same; obstruct; just at (a time or place); on the spot; right; just at",
+      "meaningSha256": "c5a5d3450fafe967adf2b863e019e1a08af4636fe54715eba7f14c52851ffdf7",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "噹 当 [dang1] /(onom.) dong/ding dong (bell)/",
+            "當 当 [dang1] /to be/to act as/manage/withstand/when/during/ought/should/match equally/equal/same/obstruct/just at (a time or place)/on the spot/right/just at/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%BD%93"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            2,
+            3
+          ]
+        },
+        {
+          "units": [
+            4
+          ]
+        },
+        {
+          "units": [
+            5
+          ]
+        },
+        {
+          "units": [
+            6,
+            7
+          ]
+        },
+        {
+          "units": [
+            8,
+            9
+          ]
+        },
+        {
+          "units": [
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "units": [
+            13
+          ]
+        },
+        {
+          "units": [
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "units": [
+            0,
+            1
+          ],
+          "kind": "onomatopoeia"
+        }
+      ],
+      "rationale": "Separate role, managing, withstanding, time, obligation, matching, obstructing, exact-location/time emphasis and the bell sound; the initial sound label must not leak onto all lexical uses.",
+      "benchmark": true
+    },
+    {
+      "glyph": "当",
+      "pinyin": "dàng",
+      "recordedMeaning": "at or in the very same...; suitable; adequate; fitting; proper; to replace; to regard as; to think; to pawn; (coll.) to fail (a student)",
+      "meaningSha256": "90bda1bdc7c36a456ba9d073d59cc88ad631cafe0ae85d869ff5dce6420a714c",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "當 当 [dang4] /at or in the very same.../suitable/adequate/fitting/proper/to replace/to regard as/to think/to pawn/(coll.) to fail (a student)/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%BD%93"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0
+          ]
+        },
+        {
+          "units": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "units": [
+            5
+          ]
+        },
+        {
+          "units": [
+            6,
+            7
+          ]
+        },
+        {
+          "units": [
+            8
+          ]
+        },
+        {
+          "units": [
+            9
+          ]
+        }
+      ],
+      "rationale": "Same-position use, suitability, replacing, regarding/thinking, pawning and colloquial failing are separate.",
+      "benchmark": true
+    },
+    {
+      "glyph": "卜",
+      "pinyin": "bo",
+      "recordedMeaning": "used in 萝卜 / 蘿蔔 (radish)",
+      "meaningSha256": "efa56a01da8f701bb9a873c5e00f664e49bea0d4153b635c0175e667b8351403",
+      "sourcesByReading": [
+        {
+          "sourceId": "retained-multi-reading-review",
+          "kind": "source-reviewed-summary",
+          "exampleGlyph": "卜",
+          "summary": "used in 萝卜 / 蘿蔔 (radish)",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%8D%9C"
+            },
+            {
+              "label": "Han Dian dictionary",
+              "url": "https://www.zdic.net/hans/%E5%8D%9C"
+            }
+          ],
+          "sourceFile": "importer/data/character-readings/sources/retained-multi-reading-review.json",
+          "sourceSha256": "b89ec4b6d6749764d3c740a7fff771327c9ee53a262b963ff6b0ff78d2c33b7c"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0
+          ]
+        }
+      ],
+      "rationale": "One radish-compound context.",
+      "benchmark": true
+    },
+    {
+      "glyph": "卜",
+      "pinyin": "bǔ",
+      "recordedMeaning": "fortune telling; to divine; to prophesy",
+      "meaningSha256": "93d65c05ea952bc84999ff9627fc0e7be0d8c424cca66634ff5303218e740369",
+      "sourcesByReading": [
+        {
+          "sourceId": "retained-multi-reading-review",
+          "kind": "source-reviewed-summary",
+          "exampleGlyph": "卜",
+          "summary": "fortune telling; to divine; to prophesy",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%8D%9C"
+            },
+            {
+              "label": "Han Dian dictionary",
+              "url": "https://www.zdic.net/hans/%E5%8D%9C"
+            }
+          ],
+          "sourceFile": "importer/data/character-readings/sources/retained-multi-reading-review.json",
+          "sourceSha256": "b89ec4b6d6749764d3c740a7fff771327c9ee53a262b963ff6b0ff78d2c33b7c"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "rationale": "Fortune telling, divining and prophesying share the same recorded activity.",
+      "benchmark": true
+    },
+    {
+      "glyph": "卜",
+      "pinyin": "bó",
+      "recordedMeaning": "used in 蘿蔔 / 萝卜 (luó bo)",
+      "meaningSha256": "4450344229e4cfd539cd588e4d892e017359eaffd62bd49cc1ff4b3684490337",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "蔔 卜 [bo2] /used in 蘿蔔|萝卜[luo2 bo5]/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%8D%9C"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0
+          ]
+        }
+      ],
+      "rationale": "One radish-compound context; preserve this exact source pronunciation.",
+      "benchmark": true
+    },
+    {
+      "glyph": "发",
+      "pinyin": "fā",
+      "recordedMeaning": "issue, dispatch, send out",
+      "meaningSha256": "dd57d1543bd80f910679a3f6e7270af03680d68b8d9cea60950937e91603bae2",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "發 发 [fa1] /to send out/to show (one's feeling)/to issue/to develop/to make a bundle of money/classifier for gunshots (rounds)/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%8F%91"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0
+          ]
+        }
+      ],
+      "rationale": "Issue, dispatch and send out are paraphrases of the recorded sending meaning.",
+      "benchmark": true
+    },
+    {
+      "glyph": "发",
+      "pinyin": "fà",
+      "recordedMeaning": "hair",
+      "meaningSha256": "4dc2159bba05da394c3b94c6f54354db1f1f43b321ac4bbdfc2f658237858c70",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "髮 发 [fa4] /hair/Taiwan pr. [fa3]/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%8F%91"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0
+          ]
+        }
+      ],
+      "rationale": "One hair meaning.",
+      "benchmark": true
+    },
+    {
+      "glyph": "发",
+      "pinyin": "fǎ",
+      "recordedMeaning": "hair",
+      "meaningSha256": "4dc2159bba05da394c3b94c6f54354db1f1f43b321ac4bbdfc2f658237858c70",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "髮 发 [fa4] /hair/Taiwan pr. [fa3]/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%8F%91"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0
+          ]
+        }
+      ],
+      "rationale": "Same hair meaning under the independently recorded Taiwan tone; no invented semantic distinction.",
+      "benchmark": true
+    },
+    {
+      "glyph": "呷",
+      "pinyin": "xiā",
+      "recordedMeaning": "to sip; to drink",
+      "meaningSha256": "f1120a21ed4be1797f424655dc382f75b90fba54174a3b8671954bf8b067edb2",
+      "sourcesByReading": [
+        {
+          "sourceId": "retained-multi-reading-review",
+          "kind": "source-reviewed-summary",
+          "exampleGlyph": "呷",
+          "summary": "to sip; to drink",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%91%B7"
+            }
+          ],
+          "sourceFile": "importer/data/character-readings/sources/retained-multi-reading-review.json",
+          "sourceSha256": "b89ec4b6d6749764d3c740a7fff771327c9ee53a262b963ff6b0ff78d2c33b7c"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rationale": "Sip and drink describe the same recorded drinking activity at different specificity.",
+      "benchmark": true
+    },
+    {
+      "glyph": "呷",
+      "pinyin": "xiá",
+      "recordedMeaning": "to sip; to drink",
+      "meaningSha256": "f1120a21ed4be1797f424655dc382f75b90fba54174a3b8671954bf8b067edb2",
+      "sourcesByReading": [
+        {
+          "sourceId": "retained-multi-reading-review",
+          "kind": "source-reviewed-summary",
+          "exampleGlyph": "呷",
+          "summary": "to sip; to drink",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%91%B7"
+            }
+          ],
+          "sourceFile": "importer/data/character-readings/sources/retained-multi-reading-review.json",
+          "sourceSha256": "b89ec4b6d6749764d3c740a7fff771327c9ee53a262b963ff6b0ff78d2c33b7c"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rationale": "Same recorded drinking gloss; readings remain independent.",
+      "benchmark": true
+    },
+    {
+      "glyph": "呷",
+      "pinyin": "gā",
+      "recordedMeaning": "used in 呷呷 (gā gā)",
+      "meaningSha256": "8615d1309c76a20a1f62283b2174f55b252fc9d5324e2705e22fe671f1ae8921",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "呷 呷 [ga1] /used in 呷呷[ga1 ga1]/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%91%B7"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0
+          ]
+        }
+      ],
+      "rationale": "Single explicitly written compound.",
+      "benchmark": true
+    },
+    {
+      "glyph": "嗯",
+      "pinyin": "ǹg",
+      "recordedMeaning": "interjection expressing agreement or assent",
+      "meaningSha256": "e6be98759eff013e87c80d4c1fcee8e8a6cd73c8718dd73864c4a18c6148bef6",
+      "sourcesByReading": [
+        {
+          "sourceId": "retained-multi-reading-review",
+          "kind": "source-reviewed-summary",
+          "exampleGlyph": "嗯",
+          "summary": "interjection expressing agreement or assent",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%97%AF"
+            },
+            {
+              "label": "Han Dian dictionary",
+              "url": "https://www.zdic.net/hans/%E5%97%AF"
+            }
+          ],
+          "sourceFile": "importer/data/character-readings/sources/retained-multi-reading-review.json",
+          "sourceSha256": "b89ec4b6d6749764d3c740a7fff771327c9ee53a262b963ff6b0ff78d2c33b7c"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0
+          ],
+          "kind": "interjection",
+          "category": "grammar"
+        }
+      ],
+      "rationale": "Single assent interjection description.",
+      "benchmark": true
+    },
+    {
+      "glyph": "嗯",
+      "pinyin": "en",
+      "recordedMeaning": "interjection expressing agreement, a question, surprise or disapproval",
+      "meaningSha256": "83e7f24c4fe8c325fa2d5628e1037ebc48aa07b04cf71dff8c49830a62c086d0",
+      "sourcesByReading": [
+        {
+          "sourceId": "retained-multi-reading-review",
+          "kind": "source-reviewed-summary",
+          "exampleGlyph": "嗯",
+          "summary": "interjection expressing agreement, a question, surprise or disapproval",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%97%AF"
+            },
+            {
+              "label": "Han Dian dictionary",
+              "url": "https://www.zdic.net/hans/%E5%97%AF"
+            }
+          ],
+          "sourceFile": "importer/data/character-readings/sources/retained-multi-reading-review.json",
+          "sourceSha256": "b89ec4b6d6749764d3c740a7fff771327c9ee53a262b963ff6b0ff78d2c33b7c"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0
+          ],
+          "kind": "interjection",
+          "category": "grammar"
+        }
+      ],
+      "rationale": "Single descriptive gloss listing interjection contexts; no textual boundary justifies fabricated numbered subentries.",
+      "benchmark": true
+    },
+    {
+      "glyph": "嗯",
+      "pinyin": "ēn",
+      "recordedMeaning": "(a groaning sound)",
+      "meaningSha256": "433bcd65a079b7649b922e9291d42e0d7f3c5d39932ef5179a8d6ad510556bb2",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "嗯 嗯 [en1] /(a groaning sound)/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%97%AF"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0
+          ]
+        }
+      ],
+      "rationale": "Parenthesized sound description is the meaning itself, not an empty label.",
+      "benchmark": true
+    },
+    {
+      "glyph": "嗯",
+      "pinyin": "èn",
+      "recordedMeaning": "(nonverbal grunt as interjection); OK, yeah; what?",
+      "meaningSha256": "682d25d227e8266dc99080aafc9ef85d9be76295b66efbf5f57a82b6fe808ee6",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "嗯 嗯 [en4] /(nonverbal grunt as interjection)/OK, yeah/what?/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%97%AF"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0,
+            1
+          ],
+          "kind": "interjection",
+          "category": "grammar"
+        },
+        {
+          "units": [
+            2
+          ],
+          "kind": "interjection",
+          "category": "grammar"
+        }
+      ],
+      "rationale": "The nonverbal-grunt qualifier remains with acknowledgement; questioning is separate.",
+      "benchmark": true
+    },
+    {
+      "glyph": "嘸",
+      "pinyin": "fǔ",
+      "recordedMeaning": "perplexed; astonished",
+      "meaningSha256": "62312e0097a857eae134ee78ca7cc81366595b67cf9e26fbcb8b67013ce842b2",
+      "sourcesByReading": [
+        {
+          "sourceId": "retained-multi-reading-review",
+          "kind": "source-reviewed-summary",
+          "exampleGlyph": "嘸",
+          "summary": "perplexed; astonished",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%98%B8"
+            },
+            {
+              "label": "Han Dian dictionary",
+              "url": "https://www.zdic.net/hans/%E5%98%B8"
+            }
+          ],
+          "sourceFile": "importer/data/character-readings/sources/retained-multi-reading-review.json",
+          "sourceSha256": "b89ec4b6d6749764d3c740a7fff771327c9ee53a262b963ff6b0ff78d2c33b7c"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0
+          ]
+        },
+        {
+          "units": [
+            1
+          ]
+        }
+      ],
+      "rationale": "Perplexity and astonishment are not interchangeable meanings.",
+      "benchmark": true
+    },
+    {
+      "glyph": "嘸",
+      "pinyin": "wǔ",
+      "recordedMeaning": "perplexed; astonished",
+      "meaningSha256": "62312e0097a857eae134ee78ca7cc81366595b67cf9e26fbcb8b67013ce842b2",
+      "sourcesByReading": [
+        {
+          "sourceId": "retained-multi-reading-review",
+          "kind": "source-reviewed-summary",
+          "exampleGlyph": "嘸",
+          "summary": "perplexed; astonished",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%98%B8"
+            },
+            {
+              "label": "Han Dian dictionary",
+              "url": "https://www.zdic.net/hans/%E5%98%B8"
+            }
+          ],
+          "sourceFile": "importer/data/character-readings/sources/retained-multi-reading-review.json",
+          "sourceSha256": "b89ec4b6d6749764d3c740a7fff771327c9ee53a262b963ff6b0ff78d2c33b7c"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0
+          ]
+        },
+        {
+          "units": [
+            1
+          ]
+        }
+      ],
+      "rationale": "Same explicit distinction under the second independently sourced reading.",
+      "benchmark": true
+    },
+    {
+      "glyph": "嘸",
+      "pinyin": "ḿ",
+      "recordedMeaning": "dialectal equivalent of 沒有 / 没有 (méi yǒu)",
+      "meaningSha256": "3c5155fcdb39a77af77562664cf45486c38b83aabd4b37a16e22bbd8546cc641",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "嘸 呒 [m2] /dialectal equivalent of 沒有|没有[mei2 you3]/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%98%B8"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0
+          ]
+        }
+      ],
+      "rationale": "A dialectal equivalence with exact target and pinyin; no borrowed target readings.",
+      "benchmark": true
+    },
+    {
+      "glyph": "差",
+      "pinyin": "chà",
+      "recordedMeaning": "different; wrong; lacking; inferior; nearly",
+      "meaningSha256": "f5d762eaffdb1ac4175f3767d93b2ab8fd19e6144192e923e02dd751da753a0b",
+      "sourcesByReading": [
+        {
+          "sourceId": "retained-multi-reading-review",
+          "kind": "source-reviewed-summary",
+          "exampleGlyph": "差",
+          "summary": "different; wrong; lacking; inferior; nearly",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%B7%AE"
+            }
+          ],
+          "sourceFile": "importer/data/character-readings/sources/retained-multi-reading-review.json",
+          "sourceSha256": "b89ec4b6d6749764d3c740a7fff771327c9ee53a262b963ff6b0ff78d2c33b7c"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0
+          ]
+        },
+        {
+          "units": [
+            1
+          ]
+        },
+        {
+          "units": [
+            2
+          ]
+        },
+        {
+          "units": [
+            3
+          ]
+        },
+        {
+          "units": [
+            4
+          ]
+        }
+      ],
+      "rationale": "Difference, wrongness, lack, inferiority and near-completion are distinct.",
+      "benchmark": true
+    },
+    {
+      "glyph": "差",
+      "pinyin": "chā",
+      "recordedMeaning": "difference; discrepancy; to differ; slightly",
+      "meaningSha256": "7a900e923df4317a60b80b6eb46063b2692e30d9809282369f2ae773717f425d",
+      "sourcesByReading": [
+        {
+          "sourceId": "retained-multi-reading-review",
+          "kind": "source-reviewed-summary",
+          "exampleGlyph": "差",
+          "summary": "difference; discrepancy; to differ; slightly",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%B7%AE"
+            }
+          ],
+          "sourceFile": "importer/data/character-readings/sources/retained-multi-reading-review.json",
+          "sourceSha256": "b89ec4b6d6749764d3c740a7fff771327c9ee53a262b963ff6b0ff78d2c33b7c"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0,
+            1
+          ]
+        },
+        {
+          "units": [
+            2
+          ]
+        },
+        {
+          "units": [
+            3
+          ]
+        }
+      ],
+      "rationale": "Difference/discrepancy form one noun sense; differing and slightly are separate grammatical uses.",
+      "benchmark": true
+    },
+    {
+      "glyph": "差",
+      "pinyin": "chāi",
+      "recordedMeaning": "to send (on an errand); (archaic) person sent on such an errand; job; official post",
+      "meaningSha256": "a629395949cd43cdc6f36ca90f51d7697c7aa7de4dad469edff981b7016852ae",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "差 差 [chai1] /to send (on an errand)/(archaic) person sent on such an errand/job; official post/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%B7%AE"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0
+          ]
+        },
+        {
+          "units": [
+            2,
+            3
+          ]
+        },
+        {
+          "units": [
+            1
+          ]
+        }
+      ],
+      "rationale": "Sending on an errand, a job/post, and the archaic person-sent meaning are separate; historical use follows modern meanings.",
+      "benchmark": true
+    },
+    {
+      "glyph": "差",
+      "pinyin": "cī",
+      "recordedMeaning": "used in 參差 / 参差 (cēn cī)",
+      "meaningSha256": "2316658d851bf1d9e8b349a47be3ffb35a6b969c1089498a9b5de3800b492f3c",
+      "sourcesByReading": [
+        {
+          "sourceId": "cc-cedict",
+          "kind": "exact-headword-or-explicit-alternate",
+          "entries": [
+            "差 差 [ci1] /used in 參差|参差[cen1 ci1]/"
+          ],
+          "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+          "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%B7%AE"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0
+          ]
+        }
+      ],
+      "rationale": "Single compound-bound use.",
+      "benchmark": true
+    },
+    {
+      "glyph": "柏",
+      "pinyin": "bǎi",
+      "recordedMeaning": "cypress; cedar",
+      "meaningSha256": "dddf560f520d18fdb6e9912c29c3016ddf9014f107307eaf954c3120215c43af",
+      "sourcesByReading": [
+        {
+          "sourceId": "retained-multi-reading-review",
+          "kind": "source-reviewed-summary",
+          "exampleGlyph": "柏",
+          "summary": "cypress; cedar",
+          "references": [
+            {
+              "label": "CC-CEDICT entry",
+              "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E6%9F%8F"
+            }
+          ],
+          "sourceFile": "importer/data/character-readings/sources/retained-multi-reading-review.json",
+          "sourceSha256": "b89ec4b6d6749764d3c740a7fff771327c9ee53a262b963ff6b0ff78d2c33b7c"
+        }
+      ],
+      "groups": [
+        {
+          "units": [
+            0
+          ]
+        },
+        {
+          "units": [
+            1
+          ]
+        }
+      ],
+      "rationale": "Cypress and cedar name different tree categories; do not declare them synonyms solely because the source lists both.",
+      "benchmark": true
+    }
+  ]
+}

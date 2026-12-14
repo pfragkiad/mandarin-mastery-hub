@@ -1,12 +1,41 @@
 import { fireEvent, render, screen } from '@testing-library/react';
+import { readFileSync } from 'node:fs';
 import { describe, expect, it, vi } from 'vitest';
 import { ReadingMeanings } from './reading-meanings';
+import type { ReviewedTranslationReading } from '@/lib/reviewed-translation-senses';
+import type { ReviewedTranslationFile } from '@/lib/reviewed-translation-senses';
 
 vi.mock('./meaning-text', () => ({ MeaningText: ({ text }: { text: string }) => <>{text}</> }));
 vi.mock('./pointed-meaning', () => ({ PointedParts: () => null }));
 vi.mock('@/lib/catalog-store', () => ({ groupReadingMeanings: () => [] }));
 
 describe('Reading accordion', () => {
+  it('keeps measure words and catalogue identifiers outside the numbered sense count', () => {
+    const data = JSON.parse(readFileSync('public/data/translation-senses.json', 'utf8')) as ReviewedTranslationFile;
+    const record = data.entries['鳥']!['niǎo']!;
+    const { container } = render(<ReadingMeanings translationPopup items={[{ reading: record.pinyin, meaning: record.originalText }]} reviewed={{ [record.pinyin]: record }}/>);
+    const trigger = screen.getByRole('button', { name: 'Translations for niǎo' });
+    expect(trigger.querySelector('.reading-more-senses')?.textContent).toBe('+2 more');
+    expect(container.querySelector('.reading-translation-metadata')?.textContent).toContain('Kangxi radical 196');
+    expect(container.querySelector('.reading-translation-metadata')?.textContent).toContain('CL:');
+    expect(container.querySelector('.reading-translation-metadata .translation-sense-number')).toBeNull();
+  });
+  it('uses the exact reviewed partition for the first sense and remaining count', () => {
+    const reviewed = {
+      pinyin: 'liǎo', region: null, originalText: 'to finish; to understand (as in 了解)',
+      sourceUnits: [{ text: 'to finish', start: 0, end: 9 }, { text: 'to understand (as in 了解)', start: 11, end: 35 }],
+      senses: [
+        { kind: 'meaning', labels: [], glosses: ['to finish'], sourceUnits: [0], notes: [] },
+        { kind: 'meaning', labels: [], glosses: ['to understand (as in 了解)'], sourceUnits: [1], notes: [] },
+      ], measure_words: [], pronunciationNotes: [], confidence: 'high', review: false,
+    } satisfies ReviewedTranslationReading;
+    render(<ReadingMeanings translationPopup items={[{ reading: 'liǎo', meaning: reviewed.originalText }]} reviewed={{ liǎo: reviewed }}/>);
+    const trigger = screen.getByRole('button', { name: 'Translations for liǎo' });
+    expect(trigger.querySelector('.translation-sense-text')?.textContent).toBe('to finish');
+    expect(trigger.querySelector('.reading-more-senses')?.textContent).toBe('+1 more');
+    fireEvent.click(trigger);
+    expect(screen.getByText('to understand (as in 了解)')).toBeTruthy();
+  });
   it('keeps the first indexed meaning visible and expands only the remaining meanings', () => {
     const { container } = render(<ReadingMeanings translationPopup items={[
       { reading: 'hé', meaning: 'and; together with; (math.) sum; (sports) to draw; to tie' },

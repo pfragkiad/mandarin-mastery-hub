@@ -6,6 +6,7 @@ import { PointedParts } from './pointed-meaning';
 import type { MeaningPart } from '@/lib/meaning-pointers';
 import { groupReadingMeanings } from '@/lib/catalog-store';
 import { groupedTranslationSenses, type TranslationSense } from '@/lib/translation-senses';
+import { matchingReviewedTranslation, type ReviewedTranslationReading } from '@/lib/reviewed-translation-senses';
 
 // Rows of the shared All readings popup for a character whose dictionary meaning has an
 // owner-reviewed split by reading (了: le "particle of completed action", liǎo "to finish;
@@ -19,7 +20,7 @@ import { groupedTranslationSenses, type TranslationSense } from '@/lib/translati
 // expand at a time. Speakers stay outside the trigger so playback never changes expansion.
 // No React state: a DOM measurement publishes the widest pinyin + audio label so every
 // translation starts at one shared edge.
-export function ReadingMeanings({ items, speaker, className, translationPopup = false }: { items: { reading: string; meaning: string; parts?: MeaningPart[] | null }[]; speaker?: ((reading: string) => ReactNode) | undefined; className?: string | undefined; translationPopup?: boolean }) {
+export function ReadingMeanings({ items, speaker, className, translationPopup = false, reviewed }: { items: { reading: string; meaning: string; parts?: MeaningPart[] | null }[]; speaker?: ((reading: string) => ReactNode) | undefined; className?: string | undefined; translationPopup?: boolean; reviewed?: Record<string, ReviewedTranslationReading> | undefined }) {
   const ref = useRef<HTMLDivElement>(null);
   useLayoutEffect(() => {
     const element = ref.current;
@@ -48,17 +49,21 @@ export function ReadingMeanings({ items, speaker, className, translationPopup = 
     {samePinyinGroups(items).map(group => {
       // Senses are a display grouping of the recorded glosses; each gloss keeps its own
       // exact pointer link, and a pronunciation note follows its sense as a chip.
-      const senses = groupedTranslationSenses(group.items.map(item => item.meaning));
-      const sense = ({ glosses, notes }: TranslationSense) => <>
-        {glosses.map(({ text, source }, index) => {
-          const pointer = group.items[source]?.parts?.find(part => part.text === text);
-          return <Fragment key={index}>{index > 0 && '; '}{pointer ? <PointedParts parts={[pointer]} qualifierPills/> : <MeaningText text={text} qualifierPills/>}</Fragment>;
+      const meanings = group.items.map(item => item.meaning);
+      const exact = matchingReviewedTranslation(reviewed?.[group.reading], group.reading, meanings);
+      const metadata = exact ? [...exact.pronunciationNotes, ...exact.measure_words, ...(exact.catalogueNotes ?? [])].sort((a, b) => a.sourceUnit - b.sourceUnit) : [];
+      const senses = groupedTranslationSenses(meanings, exact ?? undefined, group.reading);
+      const sense = ({ glosses, notes, labels }: TranslationSense) => <>
+        {labels?.map(label => <Fragment key={label}><span className="word-hsk-id phrase-style-pill translation-qualifier">{label}</span> </Fragment>)}
+        {glosses.map(({ text, source, originalText }, index) => {
+          const pointer = group.items[source]?.parts?.find(part => part.text === (originalText ?? text));
+          return <Fragment key={index}>{index > 0 && '; '}{pointer ? <PointedParts parts={[{ ...pointer, text }]} qualifierPills={!exact}/> : <MeaningText text={text} qualifierPills={!exact}/>}</Fragment>;
         })}
         {notes.map((note, index) => <Fragment key={index}> <MeaningText text={`(${note})`} qualifierPills/></Fragment>)}
       </>;
       const first = senses[0];
       return <AccordionItem value={group.reading} className="reading-meaning reading-accordion-item" key={group.reading}>
-      <span className="reading-meaning-label"><span className="reading-meaning-reading"><span className="pinyin" lang="zh-Latn-pinyin">{group.reading}</span><span className="reading-meaning-audio">{speaker?.(group.reading)}</span></span></span>
+      <span className="reading-meaning-label"><span className="reading-meaning-reading"><span className="pinyin" lang="zh-Latn-pinyin">{group.reading}{exact?.region === 'tw' && <span lang="en" className="phrase-style-pill reading-region">Taiwan</span>}</span><span className="reading-meaning-audio">{speaker?.(group.reading)}</span></span></span>
       {first && senses.length > 1 ? <>
         {/* The count sits in the trigger's own right-hand track beside the chevron, so it
             never wraps under the preview; the closed preview is clamped by CSS. */}
@@ -67,6 +72,7 @@ export function ReadingMeanings({ items, speaker, className, translationPopup = 
           <ol className="translation-senses" start={2}>{senses.slice(1).map((item, index) => <li key={index}><span className="translation-sense-number">{index + 2}</span><span className="translation-sense-text">{sense(item)}</span></li>)}</ol>
         </AccordionContent>
       </> : first && <span className="reading-first-sense reading-single-sense">{/* Empty number cell: text shares the numbered rows' left edge. */}<span className="translation-sense-number" aria-hidden="true"/><span className="translation-sense-text">{sense(first)}</span></span>}
+      {metadata.length > 0 && <span className="reading-translation-content reading-translation-metadata">{metadata.map((note, index) => <Fragment key={index}>{index > 0 && '; '}<MeaningText text={note.text}/></Fragment>)}</span>}
     </AccordionItem>; })}
   </Accordion>;
   return <div ref={ref} className={`reading-meanings pointed-meaning${className ? ` ${className}` : ''}`}>

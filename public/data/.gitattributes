@@ -5,6 +5,7 @@ character-tatoeba-examples.json -text
 character-sentence-index.json -text
 usage-order.json -text
 word-frequency.json -text
+translation-senses.json -text
 # Geometry/enrichment bindings hash original upstream bytes, on every platform.
 hanzi-writer-data/*.json -text
 hanzi-writer-data/*.TXT -text

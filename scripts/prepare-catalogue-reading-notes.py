@@ -44,6 +44,19 @@ def note_senses(selection):
     labels = {'Taiwan pr.': 'Taiwan reading', 'also pr.': 'alternative reading',
               'colloquial pr.': 'colloquial reading', 'ancient pr.': 'historical reading', 'old pr.': 'older reading'}
     qualifier = labels.get(bound[0][1], bound[0][1])
+    if selection.get('qualifierLabel'):
+        require(selection['qualifierLabel'] == 'common reading' and
+                (bound[0][1].lower().endswith('pronounced') or bound[0][1].lower() == 'commonly pr.'),
+                'Qualifier display alias must retain the explicit source pronunciation scope')
+        qualifier = selection['qualifierLabel']
+    embedded_context = selection.get('embeddedContext')
+    if embedded_context:
+        raw_context = embedded_context['text']
+        require(raw_context.startswith('(') and raw_context.endswith(')') and raw_context in notice and
+                NOTICE.sub('', raw_context).strip(' ();,') == embedded_context['context'],
+                'Embedded pronunciation context must retain its exact source wording')
+        require(any(value[0] in raw_context for value in bound), 'Embedded context does not contain the selected notice')
+        qualifier += '; ' + embedded_context['context']
     context = selection.get('contextQualifier')
     if context:
         require(NOTICE.sub('', notice).strip(' ();,') == context,
@@ -59,6 +72,8 @@ def note_senses(selection):
         selected = [senses[value] for value in indexes]
     cleaned = []
     for sense in selected:
+        if embedded_context:
+            sense = sense.replace(embedded_context['text'], '')
         # Parentheses enclosing only a notice disappear; meaningful qualifiers stay.
         sense = re.sub(r'\((?:' + NOTICE.pattern + r')\)', '', sense, flags=re.I)
         sense = NOTICE.sub('', sense).strip(' ;,')
@@ -116,21 +131,32 @@ def build(root=ROOT):
             individual = {row[1]: [{'sourceId': 'retained-original-import', 'kind': 'retained-imported-reading',
                           'summary': row[2], 'verification': 'original-import-retained-not-independently-reverified'}]}
         additions = {}
+        existing_readings = set(meanings)
         for selection in selected['notes']:
             line = selection['entry']
             require(line in lines and glyph in line.split(' ', 2)[:2], f'{glyph}: selected note lacks exact headword evidence')
             qualifier, senses = note_senses(selection)
             reading = headwords.accented_pinyin(selection['numbered'])
-            require(reading not in meanings, f'{glyph} {reading}: new note would replace an existing reading')
+            if reading in meanings:
+                # The full-review continuation also reconciles senses of an
+                # already present alternate. Never replace its previous gloss:
+                # this path requires an explicit append decision and exact prior text.
+                require(selection.get('existingReadingAction') == 'append-qualified-senses' and
+                        selection.get('retainedMeaning') == meanings[reading],
+                        f'{glyph} {reading}: an existing reading needs an exact-text append review')
+            else:
+                require(not selection.get('existingReadingAction'), f'{glyph} {reading}: append review does not bind an existing reading')
             addition = additions.setdefault(reading, {'senses': [], 'entries': [], 'scopes': []})
             addition['senses'] += [f'({qualifier}) {sense}' for sense in senses]
             addition['entries'].append(line)
             addition['scopes'].append(selection)
         require(additions, f'{glyph}: no additional pronunciation')
         for reading, addition in additions.items():
-            meanings[reading] = '; '.join(dict.fromkeys(addition['senses']))
-            individual[reading] = [{'sourceId': 'cc-cedict', 'kind': 'exact-headword-or-explicit-alternate',
-                                    'entries': list(dict.fromkeys(addition['entries'])), 'reviewedNoteScopes': addition['scopes']}]
+            added_meaning = '; '.join(dict.fromkeys(addition['senses']))
+            meanings[reading] = meanings[reading] + '; ' + added_meaning if reading in existing_readings else added_meaning
+            extra_source = {'sourceId': 'cc-cedict', 'kind': 'exact-headword-or-explicit-alternate',
+                            'entries': list(dict.fromkeys(addition['entries'])), 'reviewedNoteScopes': addition['scopes']}
+            individual[reading] = individual.get(reading, []) + [extra_source] if reading in existing_readings else [extra_source]
         url = 'https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=' + quote(glyph)
         attribution = ((previous_record['source'] + ' ') if previous_record else
                        'Original imported reading and meaning retained without independent re-verification. ')
@@ -142,17 +168,20 @@ def build(root=ROOT):
                              any(value[0] == glyph and value[1:3] == row[1:3] for value in section)}, f'{glyph}: sibling tuples changed')
         audio = copy.deepcopy((selected.get('priorReadingRevision') or {}).get('readingAudio', {}))
         for reading in additions:
+            if reading in existing_readings:
+                continue  # Meaning-only reconciliation never changes recording bindings.
             ids = {id for values in catalog['readingAudio'].values() for py, id in values.items() if py == reading and id in catalog['audio']}
             if reading_importer.numbered(reading)[-1] != '5' and len(ids) == 1 and 'cmn-syl-yan2' not in ids:
                 audio[reading] = next(iter(ids))
-        item.update({'status': 'shared' if len(set(meanings.values())) == 1 else 'distinct', 'date': plan['date'],
+        review_date = selected.get('date', plan['date'])
+        item.update({'status': 'shared' if len(set(meanings.values())) == 1 else 'distinct', 'date': review_date,
                      'readings': meanings, 'note': note, 'source': attribution,
                      'approvedBy': 'project-owner-requested dictionary-source augmentation; sense scope retained',
                      'readingEvidence': {reading: list(dict.fromkeys(value['sourceId'] for value in evidence)) for reading, evidence in individual.items()},
                      'references': copy.deepcopy(selected.get('priorReferences', [])) + [{'label': 'CC-CEDICT exact pronunciation notices', 'url': url}],
                      'readingRevision': {'glyph': glyph, 'previous': row[1], 'reading': ' / '.join(meanings), 'recordedRow': row,
                                          'recordedSections': siblings, 'readingAudio': audio, 'source': attribution, 'sourceUrl': url,
-                                         'date': plan['date'], 'approvedBy': 'project-owner-requested dictionary-source augmentation'}})
+                                         'date': review_date, 'approvedBy': 'project-owner-requested dictionary-source augmentation'}})
         if selected.get('priorReadingRevision'):
             item['supersedesReadingRevision'] = selected['priorReadingRevision']
         if selected.get('supersedesAppliedRevision'):
@@ -190,6 +219,7 @@ def main():
         if args.write:
             review['entries'][glyph] = expected
     if args.write:
+        review['updated'] = max(review.get('updated', review['date']), max(item['date'] for item in generated.values()))
         (INPUT / 'review.json').write_bytes((json.dumps(review, ensure_ascii=False, indent=2) + '\n').replace('\n', '\r\n').encode('utf8'))
         manifest['reviewSha256'] = hashlib.sha256((INPUT / 'review.json').read_bytes()).hexdigest()
         (INPUT / 'manifest.json').write_bytes((json.dumps(manifest, ensure_ascii=False, indent=2) + '\n').replace('\n', '\r\n').encode('utf8'))

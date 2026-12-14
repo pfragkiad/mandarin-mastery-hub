@@ -1,0 +1,1451 @@
+{
+  "schemaVersion": 1,
+  "baselineCommit": "d1982092",
+  "algorithm": "src/lib/translation-senses.ts groupedTranslationSenses before editorial integration",
+  "algorithmSha256": "da10a94cc2045d769342fc17b4f05427902193a02ada389542cfd757806a0255",
+  "entries": [
+    {
+      "glyph": "了",
+      "pinyin": "le",
+      "meaningSha256": "70898d915868d650926ca8f3cc7611c5322539a93219842a5ed68e341d67aa98",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "particle of completed action",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "了",
+      "pinyin": "liǎo",
+      "meaningSha256": "62c7136d53fa4157dbb2831e95b23949e98ce4066661ba6fba98c340844e7961",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "to finish",
+              "source": 0
+            },
+            {
+              "text": "to understand (as in 了解)",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "了",
+      "pinyin": "liào",
+      "meaningSha256": "5437e588136f20f587154c09c2e6930f93457e50a6b0d24eecc0ee6b74523e99",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "unofficial variant of 瞭 (liào)",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "行",
+      "pinyin": "xíng",
+      "meaningSha256": "e19fb8b69c31e9c9323dfe90fb22d7ffb597eb416e4a97efd46a7a5c2244eea1",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "to walk",
+              "source": 0
+            },
+            {
+              "text": "to go",
+              "source": 0
+            },
+            {
+              "text": "to travel",
+              "source": 0
+            },
+            {
+              "text": "to do",
+              "source": 0
+            },
+            {
+              "text": "to perform",
+              "source": 0
+            },
+            {
+              "text": "temporary or makeshift (bound form)",
+              "source": 0
+            },
+            {
+              "text": "current or in circulation",
+              "source": 0
+            },
+            {
+              "text": "capable",
+              "source": 0
+            },
+            {
+              "text": "OK",
+              "source": 0
+            },
+            {
+              "text": "behavior or conduct (mainland reading)",
+              "source": 0
+            },
+            {
+              "text": "about to (literary)",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "行",
+      "pinyin": "háng",
+      "meaningSha256": "58029b710a50703416ec9b4362957a850ef57bb5c157200d55b57e4dc0ebd52f",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "row",
+              "source": 0
+            },
+            {
+              "text": "line",
+              "source": 0
+            },
+            {
+              "text": "trade or profession",
+              "source": 0
+            },
+            {
+              "text": "commercial firm",
+              "source": 0
+            },
+            {
+              "text": "to rank among siblings by age",
+              "source": 0
+            }
+          ],
+          "notes": []
+        },
+        {
+          "glosses": [
+            {
+              "text": "classifier for rows or lines",
+              "source": 0
+            },
+            {
+              "text": "row in data tables (Taiwan: column)",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "行",
+      "pinyin": "héng",
+      "meaningSha256": "758aab4632238903809ffa61ae0d3c84275cf09b9fec69bc14d357a29644d5b6",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "used in 道行 (spiritual cultivation or acquired skill)",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "行",
+      "pinyin": "hàng",
+      "meaningSha256": "586b6766440532aeab4af71fd50fd45607bcbae8018b2ef70fbb9c3441c19ccc",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "firm",
+              "source": 0
+            },
+            {
+              "text": "strong (literary, in 行行)",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "行",
+      "pinyin": "xìng",
+      "meaningSha256": "bc6a26cf6dac3ba6ab3c4d6ab88c4354c0f13bdcf53b6379ace19a222f903866",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "behavior",
+              "source": 0
+            },
+            {
+              "text": "conduct (Taiwan reading)",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "的",
+      "pinyin": "de",
+      "meaningSha256": "57792deb1ba7f9f438cb1442a25f1a005d4eb04abf24029341686bec3af48899",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "of",
+              "source": 0
+            },
+            {
+              "text": "~'s (possessive particle)",
+              "source": 0
+            }
+          ],
+          "notes": []
+        },
+        {
+          "glosses": [
+            {
+              "text": "(used after an attribute when it modifies a noun)",
+              "source": 0
+            }
+          ],
+          "notes": []
+        },
+        {
+          "glosses": [
+            {
+              "text": "(used at the end of a declarative sentence for emphasis)",
+              "source": 0
+            },
+            {
+              "text": "(used after a noun, verb or adjective to form a nominal expression, as in 皮革的 (pí gé de) \"one made of leather\" or 跑堂兒的 / 跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的 (xīn de) \"new one\")",
+              "source": 0
+            },
+            {
+              "text": "also pr. [di4] or [di5] in poetry and songs",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "的",
+      "pinyin": "dī",
+      "meaningSha256": "dd574fed0125a83aa86b420e10ba4dab734a016ef97d9d6a65f6d45c735c578f",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "(bound form) a taxi",
+              "source": 0
+            },
+            {
+              "text": "a cab (abbr. for 的士 (dī shì))",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "的",
+      "pinyin": "dí",
+      "meaningSha256": "a75546007fc22b715eccc358d97f6d1484d5f2cf81bc8313b6c6cbf7a1d44a0f",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "really and truly",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "的",
+      "pinyin": "dì",
+      "meaningSha256": "fa2d573c1ffe0ae9f0a007b601b33a107bdf9c0d2e66e5bde17c7da5ea81cafc",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "(bound form) bull's-eye",
+              "source": 0
+            },
+            {
+              "text": "target",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "的",
+      "pinyin": "di",
+      "meaningSha256": "2894f2eb7182e091f2e6be4d705dc2635c40f7ac5f4f0bf1b4c3fb26b9e2d301",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "(alternative reading; in poetry and songs) of",
+              "source": 0
+            },
+            {
+              "text": "~'s (possessive particle)",
+              "source": 0
+            }
+          ],
+          "notes": []
+        },
+        {
+          "glosses": [
+            {
+              "text": "(alternative reading; in poetry and songs) (used after an attribute when it modifies a noun)",
+              "source": 0
+            }
+          ],
+          "notes": []
+        },
+        {
+          "glosses": [
+            {
+              "text": "(alternative reading; in poetry and songs) (used at the end of a declarative sentence for emphasis)",
+              "source": 0
+            }
+          ],
+          "notes": []
+        },
+        {
+          "glosses": [
+            {
+              "text": "(alternative reading; in poetry and songs) (used after a noun, verb or adjective to form a nominal expression, as in 皮革的 (pí gé de) \"one made of leather\" or 跑堂兒的 / 跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的 (xīn de) \"new one\")",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "和",
+      "pinyin": "hé",
+      "meaningSha256": "585dc6fe1e82ef8ef8e941b415168e7a57d9fc74bd207f84d3ec70bee0c6ea68",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "(joining two nouns) and",
+              "source": 0
+            },
+            {
+              "text": "together with",
+              "source": 0
+            },
+            {
+              "text": "with (Taiwan pr. [han4])",
+              "source": 0
+            }
+          ],
+          "notes": []
+        },
+        {
+          "glosses": [
+            {
+              "text": "(math.) sum",
+              "source": 0
+            },
+            {
+              "text": "to make peace",
+              "source": 0
+            }
+          ],
+          "notes": []
+        },
+        {
+          "glosses": [
+            {
+              "text": "(sports) to draw",
+              "source": 0
+            },
+            {
+              "text": "to tie",
+              "source": 0
+            }
+          ],
+          "notes": []
+        },
+        {
+          "glosses": [
+            {
+              "text": "(bound form) harmonious",
+              "source": 0
+            }
+          ],
+          "notes": []
+        },
+        {
+          "glosses": [
+            {
+              "text": "(bound form) Japan",
+              "source": 0
+            },
+            {
+              "text": "Japanese",
+              "source": 0
+            }
+          ],
+          "notes": []
+        },
+        {
+          "glosses": [
+            {
+              "text": "(literary) harmonious (variant of 和 (hé))",
+              "source": 0
+            }
+          ],
+          "notes": []
+        },
+        {
+          "glosses": [
+            {
+              "text": "surname He",
+              "source": 0
+            }
+          ],
+          "notes": []
+        },
+        {
+          "glosses": [
+            {
+              "text": "old variant of 和 (hé)",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "和",
+      "pinyin": "hè",
+      "meaningSha256": "feed0e44fc88ca7491d84f44671bfe8d4b702cc46e5e12467ec5aef4fe35185f",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "to compose a poem in reply (to sb's poem) using the same rhyme sequence",
+              "source": 0
+            },
+            {
+              "text": "to join in the singing",
+              "source": 0
+            },
+            {
+              "text": "to chime in with others",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "和",
+      "pinyin": "hú",
+      "meaningSha256": "c911ac7a5c2108a3952c00e99c0f459074fa87bb914e37da5ad1e9dea51778eb",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "to complete a set in mahjong or playing cards",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "和",
+      "pinyin": "huó",
+      "meaningSha256": "6e64be88bcf83b7a9d98f8f2fa170b497877ec0309ab0ff5b83f20cd7247582d",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "to combine a powdery substance (flour, plaster etc) with water",
+              "source": 0
+            }
+          ],
+          "notes": [
+            "Taiwan pr. [huo4]"
+          ]
+        }
+      ]
+    },
+    {
+      "glyph": "和",
+      "pinyin": "huò",
+      "meaningSha256": "8672a9dec2b2076667cbb6835e9a4ead8eafa36c021fc5a92d1f90068ac9d41f",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "to mix (ingredients) together",
+              "source": 0
+            },
+            {
+              "text": "to blend",
+              "source": 0
+            }
+          ],
+          "notes": []
+        },
+        {
+          "glosses": [
+            {
+              "text": "classifier for rinses of clothes",
+              "source": 0
+            }
+          ],
+          "notes": []
+        },
+        {
+          "glosses": [
+            {
+              "text": "classifier for boilings of medicinal herbs",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "和",
+      "pinyin": "hàn",
+      "meaningSha256": "31f643b48a2effa819816b84b05d9aa98ed5f6b2273488b54eff5769234d40f7",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "(Taiwan reading) (joining two nouns) and",
+              "source": 0
+            },
+            {
+              "text": "together with",
+              "source": 0
+            },
+            {
+              "text": "with",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "得",
+      "pinyin": "dé",
+      "meaningSha256": "1d567797ea284d36f75cbdfafa797f9ac8a7cc96f18999476f055793b64a1cfe",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "to obtain",
+              "source": 0
+            },
+            {
+              "text": "to get",
+              "source": 0
+            },
+            {
+              "text": "to gain",
+              "source": 0
+            },
+            {
+              "text": "to catch (a disease)",
+              "source": 0
+            },
+            {
+              "text": "proper",
+              "source": 0
+            },
+            {
+              "text": "suitable",
+              "source": 0
+            },
+            {
+              "text": "proud",
+              "source": 0
+            },
+            {
+              "text": "contented",
+              "source": 0
+            },
+            {
+              "text": "to allow",
+              "source": 0
+            },
+            {
+              "text": "to permit",
+              "source": 0
+            },
+            {
+              "text": "ready",
+              "source": 0
+            },
+            {
+              "text": "finished",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "得",
+      "pinyin": "dè",
+      "meaningSha256": "37ccb78e6dad5001bb93f2bfd241774e625fc26473a0bd399dc153bf89e1fb17",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "used in 得瑟 (dè se)",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "得",
+      "pinyin": "de",
+      "meaningSha256": "853070f175204793e4bc5fd39dba93d1907a050e88e72ead603a457a73713899",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "structural particle: used after a verb (or adjective as main verb), linking it to following phrase indicating effect, degree, possibility etc",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "得",
+      "pinyin": "děi",
+      "meaningSha256": "68349c7326b53f6654c66ca7701d8f791c9911bab9347529b3ab57b65013f41c",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "to have to",
+              "source": 0
+            },
+            {
+              "text": "must",
+              "source": 0
+            },
+            {
+              "text": "ought to",
+              "source": 0
+            },
+            {
+              "text": "to need to",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "着",
+      "pinyin": "zhe",
+      "meaningSha256": "d5e85bd0d29b44a19a9a82d6bbfbf4cacf29bf9720da5f37e12909d2904fbf15",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "aspect particle indicating action in progress or ongoing state",
+              "source": 0
+            }
+          ],
+          "notes": []
+        },
+        {
+          "glosses": [
+            {
+              "text": "variant of 著 / 着 (zhe)",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "着",
+      "pinyin": "zhāo",
+      "meaningSha256": "09c9254a2f206fcd24238a6e1003495353c05abf818600e109e82077a05a1aa5",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "a move in chess (Taiwan pr. [zhuo2])",
+              "source": 0
+            },
+            {
+              "text": "trick",
+              "source": 0
+            },
+            {
+              "text": "tactic",
+              "source": 0
+            }
+          ],
+          "notes": []
+        },
+        {
+          "glosses": [
+            {
+              "text": "(dialect) okay",
+              "source": 0
+            },
+            {
+              "text": "all right",
+              "source": 0
+            }
+          ],
+          "notes": []
+        },
+        {
+          "glosses": [
+            {
+              "text": "(dialect) to put in",
+              "source": 0
+            },
+            {
+              "text": "to add",
+              "source": 0
+            }
+          ],
+          "notes": []
+        },
+        {
+          "glosses": [
+            {
+              "text": "variant of 著 / 着 (zhāo)",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "着",
+      "pinyin": "zháo",
+      "meaningSha256": "c36beedbb377e942768c534a15ea86daa2ab13a0289e9bf92278719f4e8c4a8a",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "to touch",
+              "source": 0
+            },
+            {
+              "text": "to come in contact with",
+              "source": 0
+            },
+            {
+              "text": "to feel",
+              "source": 0
+            },
+            {
+              "text": "to be affected by",
+              "source": 0
+            },
+            {
+              "text": "to catch fire",
+              "source": 0
+            },
+            {
+              "text": "to burn",
+              "source": 0
+            }
+          ],
+          "notes": []
+        },
+        {
+          "glosses": [
+            {
+              "text": "(coll.) to fall asleep",
+              "source": 0
+            }
+          ],
+          "notes": []
+        },
+        {
+          "glosses": [
+            {
+              "text": "(after a verb) hitting the mark",
+              "source": 0
+            },
+            {
+              "text": "succeeding in",
+              "source": 0
+            }
+          ],
+          "notes": []
+        },
+        {
+          "glosses": [
+            {
+              "text": "variant of 著 / 着 (zháo)",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "着",
+      "pinyin": "zhuó",
+      "meaningSha256": "0cb1c062cc128dc10cff66d1149bb7b8ce6f2ee114b0e8c02e0fbfcdf5c7e496",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "to wear (clothes)",
+              "source": 0
+            },
+            {
+              "text": "to contact",
+              "source": 0
+            },
+            {
+              "text": "to use",
+              "source": 0
+            },
+            {
+              "text": "to apply",
+              "source": 0
+            }
+          ],
+          "notes": []
+        },
+        {
+          "glosses": [
+            {
+              "text": "variant of 著 / 着 (zhuó)",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "当",
+      "pinyin": "dāng",
+      "meaningSha256": "c5a5d3450fafe967adf2b863e019e1a08af4636fe54715eba7f14c52851ffdf7",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "(onom.) dong",
+              "source": 0
+            },
+            {
+              "text": "ding dong (bell)",
+              "source": 0
+            },
+            {
+              "text": "to be",
+              "source": 0
+            },
+            {
+              "text": "to act as",
+              "source": 0
+            },
+            {
+              "text": "manage",
+              "source": 0
+            },
+            {
+              "text": "withstand",
+              "source": 0
+            },
+            {
+              "text": "when",
+              "source": 0
+            },
+            {
+              "text": "during",
+              "source": 0
+            },
+            {
+              "text": "ought",
+              "source": 0
+            },
+            {
+              "text": "should",
+              "source": 0
+            },
+            {
+              "text": "match equally",
+              "source": 0
+            },
+            {
+              "text": "equal",
+              "source": 0
+            },
+            {
+              "text": "same",
+              "source": 0
+            },
+            {
+              "text": "obstruct",
+              "source": 0
+            },
+            {
+              "text": "just at (a time or place)",
+              "source": 0
+            },
+            {
+              "text": "on the spot",
+              "source": 0
+            },
+            {
+              "text": "right",
+              "source": 0
+            },
+            {
+              "text": "just at",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "当",
+      "pinyin": "dàng",
+      "meaningSha256": "90bda1bdc7c36a456ba9d073d59cc88ad631cafe0ae85d869ff5dce6420a714c",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "at or in the very same...",
+              "source": 0
+            },
+            {
+              "text": "suitable",
+              "source": 0
+            },
+            {
+              "text": "adequate",
+              "source": 0
+            },
+            {
+              "text": "fitting",
+              "source": 0
+            },
+            {
+              "text": "proper",
+              "source": 0
+            },
+            {
+              "text": "to replace",
+              "source": 0
+            },
+            {
+              "text": "to regard as",
+              "source": 0
+            },
+            {
+              "text": "to think",
+              "source": 0
+            },
+            {
+              "text": "to pawn",
+              "source": 0
+            }
+          ],
+          "notes": []
+        },
+        {
+          "glosses": [
+            {
+              "text": "(coll.) to fail (a student)",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "卜",
+      "pinyin": "bo",
+      "meaningSha256": "efa56a01da8f701bb9a873c5e00f664e49bea0d4153b635c0175e667b8351403",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "used in 萝卜 / 蘿蔔 (radish)",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "卜",
+      "pinyin": "bǔ",
+      "meaningSha256": "93d65c05ea952bc84999ff9627fc0e7be0d8c424cca66634ff5303218e740369",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "fortune telling",
+              "source": 0
+            },
+            {
+              "text": "to divine",
+              "source": 0
+            },
+            {
+              "text": "to prophesy",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "卜",
+      "pinyin": "bó",
+      "meaningSha256": "4450344229e4cfd539cd588e4d892e017359eaffd62bd49cc1ff4b3684490337",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "used in 蘿蔔 / 萝卜 (luó bo)",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "发",
+      "pinyin": "fā",
+      "meaningSha256": "dd57d1543bd80f910679a3f6e7270af03680d68b8d9cea60950937e91603bae2",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "issue, dispatch, send out",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "发",
+      "pinyin": "fà",
+      "meaningSha256": "4dc2159bba05da394c3b94c6f54354db1f1f43b321ac4bbdfc2f658237858c70",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "hair",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "发",
+      "pinyin": "fǎ",
+      "meaningSha256": "4dc2159bba05da394c3b94c6f54354db1f1f43b321ac4bbdfc2f658237858c70",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "hair",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "呷",
+      "pinyin": "xiā",
+      "meaningSha256": "f1120a21ed4be1797f424655dc382f75b90fba54174a3b8671954bf8b067edb2",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "to sip",
+              "source": 0
+            },
+            {
+              "text": "to drink",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "呷",
+      "pinyin": "xiá",
+      "meaningSha256": "f1120a21ed4be1797f424655dc382f75b90fba54174a3b8671954bf8b067edb2",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "to sip",
+              "source": 0
+            },
+            {
+              "text": "to drink",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "呷",
+      "pinyin": "gā",
+      "meaningSha256": "8615d1309c76a20a1f62283b2174f55b252fc9d5324e2705e22fe671f1ae8921",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "used in 呷呷 (gā gā)",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "嗯",
+      "pinyin": "ǹg",
+      "meaningSha256": "e6be98759eff013e87c80d4c1fcee8e8a6cd73c8718dd73864c4a18c6148bef6",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "interjection expressing agreement or assent",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "嗯",
+      "pinyin": "en",
+      "meaningSha256": "83e7f24c4fe8c325fa2d5628e1037ebc48aa07b04cf71dff8c49830a62c086d0",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "interjection expressing agreement, a question, surprise or disapproval",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "嗯",
+      "pinyin": "ēn",
+      "meaningSha256": "433bcd65a079b7649b922e9291d42e0d7f3c5d39932ef5179a8d6ad510556bb2",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "(a groaning sound)",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "嗯",
+      "pinyin": "èn",
+      "meaningSha256": "682d25d227e8266dc99080aafc9ef85d9be76295b66efbf5f57a82b6fe808ee6",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "(nonverbal grunt as interjection)",
+              "source": 0
+            },
+            {
+              "text": "OK, yeah",
+              "source": 0
+            },
+            {
+              "text": "what?",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "嘸",
+      "pinyin": "fǔ",
+      "meaningSha256": "62312e0097a857eae134ee78ca7cc81366595b67cf9e26fbcb8b67013ce842b2",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "perplexed",
+              "source": 0
+            },
+            {
+              "text": "astonished",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "嘸",
+      "pinyin": "wǔ",
+      "meaningSha256": "62312e0097a857eae134ee78ca7cc81366595b67cf9e26fbcb8b67013ce842b2",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "perplexed",
+              "source": 0
+            },
+            {
+              "text": "astonished",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "嘸",
+      "pinyin": "ḿ",
+      "meaningSha256": "3c5155fcdb39a77af77562664cf45486c38b83aabd4b37a16e22bbd8546cc641",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "dialectal equivalent of 沒有 / 没有 (méi yǒu)",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "差",
+      "pinyin": "chà",
+      "meaningSha256": "f5d762eaffdb1ac4175f3767d93b2ab8fd19e6144192e923e02dd751da753a0b",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "different",
+              "source": 0
+            },
+            {
+              "text": "wrong",
+              "source": 0
+            },
+            {
+              "text": "lacking",
+              "source": 0
+            },
+            {
+              "text": "inferior",
+              "source": 0
+            },
+            {
+              "text": "nearly",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "差",
+      "pinyin": "chā",
+      "meaningSha256": "7a900e923df4317a60b80b6eb46063b2692e30d9809282369f2ae773717f425d",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "difference",
+              "source": 0
+            },
+            {
+              "text": "discrepancy",
+              "source": 0
+            },
+            {
+              "text": "to differ",
+              "source": 0
+            },
+            {
+              "text": "slightly",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "差",
+      "pinyin": "chāi",
+      "meaningSha256": "a629395949cd43cdc6f36ca90f51d7697c7aa7de4dad469edff981b7016852ae",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "to send (on an errand)",
+              "source": 0
+            }
+          ],
+          "notes": []
+        },
+        {
+          "glosses": [
+            {
+              "text": "(archaic) person sent on such an errand",
+              "source": 0
+            },
+            {
+              "text": "job",
+              "source": 0
+            },
+            {
+              "text": "official post",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "差",
+      "pinyin": "cī",
+      "meaningSha256": "2316658d851bf1d9e8b349a47be3ffb35a6b969c1089498a9b5de3800b492f3c",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "used in 參差 / 参差 (cēn cī)",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "glyph": "柏",
+      "pinyin": "bǎi",
+      "meaningSha256": "dddf560f520d18fdb6e9912c29c3016ddf9014f107307eaf954c3120215c43af",
+      "grouping": [
+        {
+          "glosses": [
+            {
+              "text": "cypress",
+              "source": 0
+            },
+            {
+              "text": "cedar",
+              "source": 0
+            }
+          ],
+          "notes": []
+        }
+      ]
+    }
+  ]
+}

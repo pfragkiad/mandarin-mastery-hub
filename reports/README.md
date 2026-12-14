@@ -1,7 +1,27 @@
 # Audit and review reports
 
+[2026-12-14 continuation](catalogue-translation-sense-continuation.md) summarizes
+the full guideline review after pulling d1982092. Its
+[changes-only JSON](catalogue-translation-sense-changes.json) excludes unchanged
+readings and retains before/after senses plus exact per-reading sources.
+The [existing-reading notice audit](catalogue-pronunciation-existing-note-candidates.json)
+separates its 110 corrected targets from the complete 141-case disposition log.
+Generate/check with `scripts/audit-translation-sense-changes.mjs` and
+`scripts/audit-existing-reading-notes.mjs` (`--write` / `--check`).
+
+[Translation-sense review](catalogue-translation-sense-review.json) inventories
+all 3,260 reading/translation records in the added-entry audit, distinguishing
+authored semantic partitions from pending records. It retains exact original
+English, source-unit offsets, per-reading evidence, metadata and display order.
+The [50-reading benchmark](catalogue-translation-sense-benchmark.json) compares
+the frozen old heuristic with manually authored partitions, including all readings
+of 和、得、当、行、了、的、着. These are AI editorial decisions, not independent
+linguistic certification. Generate/check with `scripts/import-translation-senses.py`
+and `scripts/audit-translation-sense-benchmark.py`; see the
+[source and review guide](../importer/data/character-readings/senses/README.md).
+
 [Incremental pronunciation audit after eadda1b3](catalogue-pronunciation-incremental-eadda1b3.json)
-is the fixed snapshot of the latest continuation: two exact Components records
+is the fixed snapshot of an earlier continuation: two exact Components records
 (了 and 发) receive four additional reading bindings, using their already reviewed
 Character meanings and sources. It records before/after pinyin, per-reading
 evidence and existing audio IDs, source-report hashes, audit corrections,

@@ -66,10 +66,21 @@ class ReadingAuditTests(unittest.TestCase):
 
     def test_retained_multi_reading_meanings_keep_their_original_attribution(self):
         snapshot = json.loads((module.ROOT / module.INPUT / 'sources/retained-multi-reading-review.json').read_bytes())
+        notices = json.loads((module.ROOT / module.INPUT / 'pronunciation-note-selections.json').read_bytes())
+        allowed = {(entry['glyph'], entry['targetReading']): entry for entry in notices['existingPronunciationNoticeReviews']
+                   if entry['disposition'] == 'append-qualified-senses'}
         for item in snapshot['examples']:
             current = self.catalog['readingMeanings'][item['glyph']]
             for reading, meaning in item['previousRuntimeRecord']['readings'].items():
-                self.assertEqual(current['readings'][reading], meaning)
+                if current['readings'][reading] != meaning:
+                    addition = allowed[(item['glyph'], reading)]
+                    self.assertEqual(addition['existingMeaning'], meaning)
+                    self.assertTrue(current['readings'][reading].startswith(meaning + '; '))
+                    case = next(case for case in self.report['cases'] if case['glyph'] == item['glyph'])
+                    self.assertTrue(any(addition['sourceLine'] in binding.get('entries', [])
+                                        for binding in case['additionalInformation']['sourcesByReading'][reading]))
+                else:
+                    self.assertEqual(current['readings'][reading], meaning)
                 self.assertEqual(item['readingsReviewed'][reading]['summary'], meaning)
                 self.assertTrue(item['readingsReviewed'][reading]['references'])
         self.assertEqual(self.catalog['readingMeanings']['了']['readings']['liào'], 'unofficial variant of 瞭 (liào)')

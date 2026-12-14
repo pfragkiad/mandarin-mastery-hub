@@ -1,0 +1,5 @@
+# Exact editorial source and review fingerprints must survive every checkout.
+editorial-guidelines.txt -text
+review.json -text
+benchmark-baseline.json -text
+benchmark-review.json -text

@@ -1,3 +1,5 @@
+import { matchingReviewedTranslation, type ReviewedTranslationReading } from './reviewed-translation-senses';
+
 /** Recorded gloss boundaries: semicolons inside recorded parentheses stay in their
  * original sense. Unbalanced parentheses fail closed to the unchanged complete text. */
 export function translationSenses(text: string): string[] {
@@ -49,9 +51,11 @@ export function pronunciationNote(part: string): string | null {
 
 export interface TranslationSense {
   /** Recorded glosses in source order; `source` is the index of the meaning they came from. */
-  glosses: { text: string; source: number }[];
+  glosses: { text: string; source: number; originalText?: string }[];
   /** Pronunciation notes recorded as their own gloss, shown after the sense they annotate. */
   notes: string[];
+  /** Source-reviewed usage labels are separate from the unchanged recorded text. */
+  labels?: string[];
 }
 
 const SURNAME = /^surname\b/i;
@@ -64,7 +68,12 @@ const opensSense = (gloss: string) => /^classifier\b/i.test(gloss) || translatio
  * near-synonyms. A whole-gloss pronunciation note annotates the preceding sense. Surnames
  * and variant pointers stand alone and are listed after the meanings (variant pointers
  * last), so the first sense is a meaning. Recorded text is never rewritten. */
-export function groupedTranslationSenses(meanings: string[]): TranslationSense[] {
+export function groupedTranslationSenses(meanings: string[], reviewed?: ReviewedTranslationReading, reading = ''): TranslationSense[] {
+  const exact = matchingReviewedTranslation(reviewed, reading, meanings);
+  if (exact) return exact.senses.map(sense => ({
+    glosses: sense.glosses.map((text, index) => ({ text, source: 0, originalText: exact.sourceUnits[sense.sourceUnits[index]!]!.text })),
+    labels: sense.labels, notes: [...new Set(sense.notes.map(note => note.text))],
+  }));
   const senses: (TranslationSense & { rank: number })[] = [];
   let open: TranslationSense | null = null;
   meanings.forEach((meaning, source) => {

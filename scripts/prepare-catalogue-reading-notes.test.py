@@ -51,6 +51,13 @@ class PronunciationNoteTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'exact conditional source wording'):
             module.note_senses(value)
 
+    def test_embedded_pronunciation_context_moves_to_metadata_without_dangling_prose(self):
+        value = {'entry': '媛 媛 [yuan4] /(bound form) beautiful woman (in practice, often pronounced [yuan2])/Taiwan pr. [yuan2]/',
+                 'senseIndex': 0, 'numbered': 'yuan2', 'scope': 'selected-senses', 'meaningSenseIndexes': [0],
+                 'qualifierLabel': 'common reading',
+                 'embeddedContext': {'text': '(in practice, often pronounced [yuan2])', 'context': 'in practice'}}
+        self.assertEqual(module.note_senses(value), ('common reading; in practice', ['(bound form) beautiful woman']))
+
     def test_all_selected_augmentations_preserve_prior_meanings_and_add_only_sourced_readings(self):
         plan = json.loads(module.PLAN.read_bytes())
         generated = module.build()
@@ -59,13 +66,44 @@ class PronunciationNoteTests(unittest.TestCase):
             old = plan['entries'][glyph].get('priorRuntimeRecord')
             if old:
                 for reading, meaning in old['readings'].items():
-                    self.assertEqual(item['readings'][reading], meaning)
+                    appended = any(note.get('existingReadingAction') == 'append-qualified-senses' and
+                                   module.headwords.accented_pinyin(note['numbered']) == reading
+                                   for note in plan['entries'][glyph]['notes'])
+                    if appended:
+                        self.assertTrue(item['readings'][reading].startswith(meaning + '; '))
+                    else:
+                        self.assertEqual(item['readings'][reading], meaning)
             baseline = set(old['readings']) if old else {item['recorded'][1]}
             for reading in set(item['readings']) - baseline:
                 evidence = item['additionalInformation']['sourcesByReading'][reading]
                 self.assertEqual([source['sourceId'] for source in evidence], ['cc-cedict'])
                 self.assertTrue(all(module.reading_importer.attests_reading(line, reading) for line in evidence[0]['entries']))
                 self.assertTrue(evidence[0]['reviewedNoteScopes'])
+
+    def test_existing_reading_meaning_additions_keep_exact_notice_scope_and_audio(self):
+        rows = module.build()
+        meaning = rows['唫']['readings']['yín']
+        self.assertIn('to stutter', meaning)
+        self.assertIn("to shut one's mouth", meaning)
+        self.assertIn('old variant of 吟', meaning)
+        meaning = rows['供']['readings']['gōng']
+        self.assertIn('(Taiwan reading) to confess', meaning)
+        self.assertNotIn('offerings', meaning)
+        for glyph in ('著', '着'):
+            self.assertIn('(Taiwan reading) a move in chess', rows[glyph]['readings']['zhuó'])
+            self.assertNotIn('to put in', rows[glyph]['readings']['zhuó'])
+        for glyph in ('載', '载'):
+            meaning = rows[glyph]['readings']['zài']
+            self.assertIn('(Taiwan reading) to record in writing', meaning)
+            self.assertNotIn('year', meaning)
+        plan = json.loads(module.PLAN.read_bytes())
+        for glyph, selected in plan['entries'].items():
+            if not selected.get('supersedesAppliedRevision'):
+                continue
+            old = selected['supersedesAppliedRevision']
+            new = rows[glyph]['readingRevision']
+            for field in ('reading', 'previous', 'recordedRow', 'recordedSections', 'readingAudio'):
+                self.assertEqual(new[field], old[field], f'{glyph}: {field}')
 
 
 if __name__ == '__main__':

@@ -1,0 +1,84 @@
+Editorial Guidelines: Structuring Multi-Sense Character Translations
+1. Goal & Context
+Raw dictionary entries (such as CC-CEDICT) lump synonyms, grammatical tags, regional accents, surnames, and cross-references into one continuous semicolon-separated string. When an app treats every semicolon as a separate meaning, entries become severely inflated (e.g., showing "+12 more" when there are really only 3 or 4 distinct meanings).
+
+These guidelines specify how to break down and format translations into distinct senses and standardized metadata parts.
+
+2. The 5 Distinct Components of an Entry
+Every translation block for a specific reading is made up of up to five different types of content:
+
+Component	Definition	Formatting Rule	Example
+1. Primary Lexical Sense	A distinct conceptual meaning of the word/character.	Synonyms within the same sense are joined by ; . Different senses are separate items.	and; together with; with
+2. Usage / Domain Qualifier	Grammatical, register, or technical field tags.	Put in parentheses at the very start of that sense.	(math.) sum
+(literary) gentle; mild
+3. Pronunciation / Regional Note	Annotations about regional or colloquial readings. Never treat these as separate meanings.	Place at the end of the sense it qualifies, enclosed in parentheses.	trick; move in chess (Taiwan pr. [zhuo2])
+4. Surnames	Proper-noun family names.	Kept as their own entry, ordered after lexical meanings.	surname He
+5. Variant Pointers	Cross-references to another traditional, simplified, or archaic form.	Kept as their own entry, placed last.	old variant of 和 (hé)
+3. What Counts as a "Sense" vs. a "Synonym Gloss"?
+Rule A: Semicolons inside a sense vs. new sense boundaries
+Same Sense (synonyms): If several words describe the same underlying concept, keep them in one sense separated by semicolons.
+
+Correct (1 sense): to mix (ingredients) together; to blend
+Incorrect (2 senses): Sense 1: to mix (ingredients) together / Sense 2: to blend
+Correct (1 sense): and; together with; with
+Incorrect (3 senses): Sense 1: and / Sense 2: together with / Sense 3: with
+Different Sense: If the concept, part of speech, or usage shifts, split it into a new sense.
+
+Sense 1: and; together with; with (conjunction)
+Sense 2: harmonious; peaceful; calm (adjective)
+Sense 3: to make peace; to mediate (verb)
+Rule B: Classifiers always start a new sense
+Any measure-word usage must be its own sense:
+Format: classifier for: <categories> (e.g., classifier for birds, animals or pairs of shoes)
+4. Usage Labels & Domain Qualifiers (Chips/Pills)
+To allow the frontend to render clean label tags, domain and register tags must sit at the beginning of the sense, enclosed in parentheses (...).
+
+Approved Standard Labels:
+Registers: (literary), (colloquial), (formal), (slang), (archaic), (dialect), (humorous), (derogatory)
+Grammar & Scope: (bound form), (joining two nouns), (used after a verb), (onomatopoeia), (modal particle)
+Domains: (math.), (sports), (music), (medicine), (chemistry), (botany), (Buddhism), (linguistics)
+Important: Do not bury domain tags in the middle of a sentence (e.g., write (math.) sum, not sum in mathematics).
+
+5. Ordering Hierarchy
+The order of senses within any reading should strictly follow this priority:
+
+Most common/frequent everyday lexical meanings (what the learner needs first on flashcards and grids).
+Specialized / domain-specific / technical meanings (e.g. math, sports, chemistry).
+Bound forms, grammatical particles & classifiers.
+Literary, archaic, or dialect-only meanings.
+Proper names / Surnames (surname ...).
+Cross-reference variant pointers (variant of ..., old variant of ...) (always last).
+Why this order matters: The UI shows the first sense on overview cards and collapses the rest. If old variant of 和 or surname He sits at index 1, learners see a technical pointer instead of "and; together with".
+
+6. Real-World Examples
+Example 1: 和 (hé)
+Raw source: old variant of 和 (hé); surname He; (joining two nouns) and; together with; with; harmonious; peace; calm; to mediate; (math.) sum; (sports) to tie; draw
+Correct structured senses:
+(joining two nouns) and; together with; with (conjunction — Primary)
+harmonious; peace; calm (adjective)
+to mediate; to reconcile (verb)
+(math.) sum (domain)
+(sports) to tie; draw (domain)
+surname He (proper noun)
+old variant of 和 (hé) (variant pointer — last)
+Example 2: 着 (zháo)
+Raw source: variant of 著 / 着 (zháo); to touch; to come in contact with; to feel; to be affected by; to catch fire; to fall asleep; (coll.) to burn
+Correct structured senses:
+to touch; to come in contact with; to feel (physical contact)
+to be affected by; to catch fire; to fall asleep (state change)
+(colloquial) to burn (register)
+variant of 著 / 着 (zháo) (variant pointer — last)
+Example 3: huó (和 / 活) — Regional reading note
+Raw source: soft; warm; to mix; Taiwan pr. [huo4]
+Correct structured senses:
+Taiwan pr. [huo4] is an accent/regional note, not a sense.
+Correct:
+soft; warm
+to mix (Taiwan pr. [huo4])
+Summary Checklist for the Data Editor
+ Does sense 1 represent the most common modern lexical meaning?
+ Are synonyms grouped together with semicolons inside one sense instead of being split into 5+ numbered items?
+ Are register and domain tags enclosed in parentheses at the very start of the sense?
+ Are regional pronunciations (Taiwan pr. [...]) attached to the relevant sense rather than listed as standalone senses?
+ Are surname ... entries placed after the regular dictionary definitions?
+ Are variant of ... pointers placed at the very end of the list?

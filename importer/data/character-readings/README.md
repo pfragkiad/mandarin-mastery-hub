@@ -1,5 +1,12 @@
 # Character reading and meaning sources
 
+The ongoing [editorial sense review](senses/README.md) applies the owner's latest
+guidelines to every reading in the added-entry audit. It keeps dictionary wording,
+pronunciation evidence and recordings intact while recording explicit semantic
+partitions, metadata and source/display order separately. Its pending/reviewed
+coverage and 50-reading benchmark are independent of the earlier pronunciation
+coverage pass.
+
 This offline audit covers every Characters tuple with multiple explicitly recorded
 readings, plus exact owner-requested missing-reading revisions. It distinguishes different meanings, overlapping regional usage, shared
 meanings, and unresolved exact-reading discrepancies. Original character rows,
@@ -141,6 +148,25 @@ records and revisions. The headword compiler accepts a later note augmentation
 only when its complete `supersedesHeadwordReview` matches the earlier decision;
 the normal importer validates the current evidence and exact tuples independently.
 Run `python scripts/prepare-catalogue-reading-notes.test.py` for scope checks.
+
+The 2026-12-14 continuation also reviews notice-linked meanings when the target
+pinyin is already present. The selection file retains 141 explicit dispositions:
+26 already covered, one corroborated by the same reviewed source entry, and 114
+notice scopes applied to 110 reading entries. These are qualified meanings or
+compound-use contexts, not 114 new lexical senses. Existing-reading selections
+require `existingReadingAction: append-qualified-senses` and an exact
+`retainedMeaning`; previous English remains an exact prefix, evidence is appended,
+and pinyin/order/recording bindings stay unchanged. `embeddedContext` preserves
+the source's exact surrounding context when an embedded pronunciation note moves
+into metadata, avoiding dangling prose. Previous decisions/revisions remain in
+the snapshots and supersession fields.
+
+Generate/check the [existing-reading notice audit](../../../reports/catalogue-pronunciation-existing-note-candidates.json)
+with `node scripts/audit-existing-reading-notes.mjs --write` / `--check` after
+the ordinary reading importer. Its `corrections` list contains only the 110
+changed targets; the complete 141-case disposition log is diagnostic. Each target
+retains the exact CC-CEDICT entry, selected source indexes, qualifier and source
+checksum. The source archive is unchanged.
 
 The same pinned selection file retains six exact-source manual dispositions for
 pronunciation-wording flags: Taiwanese Tai-lo references, readings already present,

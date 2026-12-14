@@ -156,6 +156,18 @@ Level 5 1.0.7; Level 6 1.0.1. Word-number migration checks use the current
 sentence release registry without changing the frozen original numbering audit.
 ## Source-scoped pronunciation notices
 
+`import-translation-senses.py --write` / `--check` compiles explicit, exact-reading
+editorial partitions from `importer/data/character-readings/senses/review.json`
+into the lazy `public/data/translation-senses.json` and the complete pending/reviewed
+audit. It never rewrites catalogue glosses, readings or recordings. Test lossless
+ownership, metadata and source guards with `import-translation-senses.test.py`.
+`audit-translation-sense-benchmark.py --write` / `--check` compares the frozen
+pre-fix heuristic with the separately authored 50-reading benchmark.
+`audit-translation-sense-changes.mjs --write` / `--check` runs the frozen d1982092
+heuristic and writes only changed entries, with before/after groups, metadata,
+English additions and source evidence. It verifies raw catalogue/source content
+and exact pinyin/audio identities against that pulled baseline.
+
 `prepare-catalogue-reading-notes.py --write` / `--check` compiles the explicit,
 checksum-bound selections in
 [`pronunciation-note-selections.json`](../importer/data/character-readings/pronunciation-note-selections.json).
@@ -163,3 +175,8 @@ It preserves previous reviews and exact tuples, keeps whole-entry notes separate
 from notes about particular senses, and attaches only existing exact-tone audio.
 Then run `import-reading-meanings.py` and the meaning-normalization check.
 `prepare-catalogue-reading-notes.test.py` verifies scope and prior-meaning retention.
+An existing reading may append qualified meanings only with an explicit
+`existingReadingAction` and exact prior English; this path preserves its pinyin
+and audio. `audit-existing-reading-notes.mjs --write` / `--check` validates all
+141 manually dispositioned notice cases against the pinned source and generated
+output. Its correction list contains only the 110 changed targets.
