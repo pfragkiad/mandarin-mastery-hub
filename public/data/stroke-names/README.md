@@ -21,6 +21,11 @@ standard library plus Node). Inputs and checksums are documented in the
 The Python package source is preserved in the local reference collection and
 available as the pinned [hanzilib 0.0.12 distribution](https://pypi.org/project/hanzilib/0.0.12/).
 No additional runtime npm/Python package is installed by this import.
+The frozen generated JSON input checks allow Git's LF/CRLF conversion only;
+changed content still fails. Historical baseline, source and geometry hashes
+remain untouched. Full import regeneration needs the local website snapshots;
+`python scripts/build-stroke-name-frontend-handover.py --check` checks the
+delivered frontend handoff without those offline downloads.
 
 ## Runtime contract
 

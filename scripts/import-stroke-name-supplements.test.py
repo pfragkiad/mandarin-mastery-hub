@@ -1,11 +1,49 @@
 """Regression checks for owner-requested complexity and geometry arbitration."""
 import importlib.util
 from pathlib import Path
+import tempfile
 import unittest
 
 spec = importlib.util.spec_from_file_location('stroke_policy', Path(__file__).with_name('import-stroke-name-supplements.py'))
 policy = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(policy)
+
+
+class StrokeNameBaselineTests(unittest.TestCase):
+    def test_frozen_hash_accepts_lf_and_crlf_checkouts_in_both_directions(self):
+        lf = '{"glyph":"魚","names":["横撇"]}\n'.encode()
+        crlf = lf.replace(b'\n', b'\r\n')
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            for frozen in (lf, crlf):
+                baseline = {'inputs': [{'path': 'catalog.json', 'sha256': policy.source.sha(frozen)}]}
+                for checkout in (lf, crlf):
+                    with self.subTest(frozen=frozen, checkout=checkout):
+                        (root / 'catalog.json').write_bytes(checkout)
+                        policy.verify_baseline_inputs(baseline, root)
+
+    def test_all_real_baseline_json_inputs_accept_lf_checkout(self):
+        baseline = policy.load(policy.BASELINE)
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            for row in baseline['inputs']:
+                if row['path'].endswith('.json'):
+                    target = root / row['path']
+                    target.parent.mkdir(parents=True, exist_ok=True)
+                    target.write_bytes((policy.ROOT / row['path']).read_bytes().replace(b'\r\n', b'\n'))
+            policy.verify_baseline_inputs(baseline, root)
+
+    def test_changed_name_or_exact_glyph_still_fails(self):
+        frozen = '{"glyph":"魚","names":["横撇"]}\r\n'.encode()
+        baseline = {'inputs': [{'path': 'catalog.json', 'sha256': policy.source.sha(frozen)}]}
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            for changed in ('{"glyph":"魚","names":["横"]}\n',
+                            '{"glyph":"鱼","names":["横撇"]}\n'):
+                with self.subTest(changed=changed):
+                    (root / 'catalog.json').write_bytes(changed.encode())
+                    with self.assertRaisesRegex(AssertionError, 'catalog.json: frozen baseline content changed'):
+                        policy.verify_baseline_inputs(baseline, root)
 
 
 class StrokeNamePolicyTests(unittest.TestCase):

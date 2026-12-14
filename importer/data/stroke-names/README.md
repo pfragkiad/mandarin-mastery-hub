@@ -7,6 +7,12 @@ baseline/material reports are frozen pre-import evidence: preserve those inputs
 rather than overwriting them by rerunning the old live-adapter audit. Use
 `python scripts/import-stroke-name-supplements.py --check` for the integrated data
 and `python scripts/build-stroke-name-review-batches.py --check` for review outputs.
+The importer accepts LF or CRLF checkouts of the frozen generated JSON inputs;
+all other content remains checksum-bound. Do not refresh the historical baseline
+to fix a checkout line-ending difference. Original source and geometry checksums
+still use exact bytes. Full import checks require the local reference snapshots
+described in [web-review/](web-review/README.md); the frontend handover check does
+not require those downloads.
 The [visual batch viewer](../../../reports/stroke-name-review-batches.html)
 separates remaining whole-character disagreements from mapped-donor comparisons.
 

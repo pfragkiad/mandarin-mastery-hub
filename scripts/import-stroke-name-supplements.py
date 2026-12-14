@@ -30,6 +30,22 @@ def load(path):
     return json.loads(path.read_text(encoding='utf-8'))
 
 
+def verify_baseline_inputs(baseline, root=ROOT):
+    """Check generated JSON content despite Git's LF/CRLF checkout conversion.
+
+    The historical baseline keeps its original hashes. Only line endings may
+    vary here; source archives, reference pages and geometry still use their
+    separate raw-byte checksum checks.
+    """
+    for row in baseline['inputs']:
+        if not row['path'].endswith('.json'):
+            continue
+        raw = (root / row['path']).read_bytes()
+        lf = raw.replace(b'\r\n', b'\n')
+        hashes = {source.sha(data) for data in (raw, lf, lf.replace(b'\n', b'\r\n'))}
+        assert row['sha256'] in hashes, f"{row['path']}: frozen baseline content changed (beyond LF/CRLF)"
+
+
 def spelling(name):
     # Stroke-name typography only; target glyphs and raw source names stay exact.
     return name.translate(str.maketrans({'橫': '横', '豎': '竖', '鉤': '钩', '彎': '弯', '點': '点'})).replace('点2', '点')
@@ -150,11 +166,9 @@ def build():
     audit, baseline = load(INPUT), load(BASELINE)
     assert source.sha(BASELINE.read_bytes()) == audit['bindings']['baselineSha256']
     assert source.sha((source.SOURCES / 'manifest.json').read_bytes()) == audit['bindings']['nameSourcesManifestSha256']
-    # Runtime implementation changes are expected during integration. The frozen
-    # audit's on-disk catalogue/identity inputs must still be exactly unchanged.
-    for row in baseline['inputs']:
-        if row['path'].endswith('.json'):
-            assert source.sha((ROOT / row['path']).read_bytes()) == row['sha256'], row['path']
+    # Runtime code may change during integration. Frozen generated data content
+    # stays pinned, allowing only Git's platform-specific line-ending conversion.
+    verify_baseline_inputs(baseline)
     family_data = load(ROOT / 'public/data/radical-strokes.json')
     definitions = {code: name for code, name, _ in source.rows('strokes')}
     explicit = {(row[0], int(row[2])): row[1] for row in source.rows('strokeorder')}

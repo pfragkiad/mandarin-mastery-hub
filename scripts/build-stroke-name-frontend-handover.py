@@ -212,6 +212,12 @@ reviews have their own generators documented in [scripts/README.md](../scripts/R
 Keep the frozen pre-import baseline, raw source bytes/checksums and exact IDs;
 do not regenerate the old live-adapter baseline over the evidence. Refer to the
 verification report for checks actually executed and any release limitations.
+
+Frozen generated JSON input validation accepts LF or CRLF checkouts while
+rejecting changed content. The historical baseline is unchanged; original source
+and geometry checksums still require exact bytes. Full import checks need the
+local website snapshots documented in the offline source guide. The handover
+check above works from the committed delivery without those downloads.
 '''
 
 

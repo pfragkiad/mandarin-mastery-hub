@@ -7,7 +7,7 @@ Verified against the current working tree on 2026-12-14. Existing unrelated
 - Core lookup, supplement, fallback, radical and practice-mode suites: 45 tests
   pass across five files. Exact-position website attribution, stale hash/count
   rejection, retained alternatives and existing-source priority are covered.
-- Python policy tests: seven pass. Website-evidence tests: seven pass. The three
+- Python policy/baseline tests: ten pass. Website-evidence tests: seven pass. The three
   smaller-group tests pass, covering the frozen 408-position scope and rejection
   of matching-count website sequences that contradict Hanzi Writer's drawing.
   The offline
@@ -57,3 +57,15 @@ No live position uses the retired `more-complex-name` resolution. All 731 earlie
 source-supported supplemental selections are byte-for-byte unchanged, and original
 source records and geometry hashes remain intact. The longer-name inventory now
 uses the preserved pre-correction runtime bytes solely as an offline audit input.
+
+The frontend follow-up exposed a checkout-dependent baseline check: Git stores
+the catalogue with LF endings, while its frozen hash was captured with CRLF.
+The original assertion fails on the committed catalogue bytes; converting only
+those line endings reproduces the frozen hash. The importer now checks both LF
+and CRLF forms of generated JSON inputs without changing the historical baseline.
+Regression coverage verifies both checkout directions, all ten real baseline JSON
+inputs exported with LF endings, and rejection of changed glyphs or names.
+Original source/reference and geometry checks remain byte-exact. Full import,
+review-batch and frontend handover checks pass; supplemental runtime data and
+the frozen baseline are unchanged by this fix. The full import check requires
+the locally downloaded reference snapshots; the frontend handover check does not.
