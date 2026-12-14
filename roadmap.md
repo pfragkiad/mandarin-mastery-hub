@@ -1,4 +1,7 @@
 # Current request
+- [x] Widened the shared container from 1510px to 1580px and the wide-grid card width floor from 380px to 400px; Glyphs, Vocabulary and Start now reach about 487px per card at 1946px, with no wrapped controls, overflow or page errors at wide, medium and phone widths; five column-fit tests pass.
+
+# Primary card meanings
 - [x] Applied “primary meaning of the primary reading” to ALL character cards: grid, small cards, quick hints, Start, Search, Finder, Flashcards, Sound chart and Practice tiles use authored compact leads/counts; 要 shows “to want” +8 meanings, its popup lists nine reviewed senses, detail headings and paired related-character exceptions stay intact. Real-card/browser checks, generator checks and focused suites pass; four unrelated current-record hint-navigation tests still fail on their existing Trace/Recall expectations.
 
 # Global search paging and learner priority

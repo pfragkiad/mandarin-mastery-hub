@@ -1880,7 +1880,7 @@ html .search-field .search-modes .search-toggle { position: static; transform: n
 .word-open { user-select: text; -webkit-user-select: text; }
 
 /* Header and content share one bounded workspace, including wide screens. */
-.workspace { --workspace-width: 1510px; --workspace-gutter: 42px; }
+.workspace { --workspace-width: 1580px; --workspace-gutter: 42px; }
 .main-content { max-width: var(--workspace-width); padding-inline: var(--workspace-gutter); }
 .topbar { padding-inline: max(var(--workspace-gutter), calc((100% - var(--workspace-width)) / 2 + var(--workspace-gutter))); }
 @media (max-width: 1150px) { .workspace { --workspace-gutter: 27px; } }
@@ -2930,8 +2930,8 @@ html:root .catalog-pagination { gap: 8px; }
    never stretches across a large screen. */
 html:root .overview-discovery-row { grid-template-columns: minmax(0, 1fr); gap: 18px; }
 /* From 701px up Comfortable Start cards follow the Comfortable library grids exactly: two per
-   row, and three once each can be at least 380px wide. */
-@media (min-width:701px) { html:root .overview-discovery-row { grid-template-columns: repeat(auto-fill, minmax(min(calc((100% - 18px) / 2), max(380px, calc((100% - 36px) / 3))), 1fr)); } }
+   row, and three once each can be at least 400px wide. */
+@media (min-width:701px) { html:root .overview-discovery-row { grid-template-columns: repeat(auto-fill, minmax(min(calc((100% - 18px) / 2), max(400px, calc((100% - 36px) / 3))), 1fr)); } }
 html:root .discovery-tile { padding: 20px; row-gap: 12px; }
 html:root .discovery-tile-count strong { font-size: 24px; }
 html:root .discovery-tile-count span { font-size: var(--ui-label-size); }
@@ -5387,14 +5387,14 @@ html:root .card-rail-bookmark svg { width: 18px; height: 18px; }
 .word-card .word-level-wrap[data-radical-short] .radical-pill-short { display: inline; }
 
 /* Comfortable libraries (Glyphs, Words, Phrases): from 700px up, two cards per row, and a
-   third once each of three cards can be at least 380px wide (wide screens). The track
-   minimum is min(half the row, max(380px, a third of the row)), so this rule never rises
+   third once each of three cards can be at least 400px wide (wide screens). The track
+   minimum is min(half the row, max(400px, a third of the row)), so this rule never rises
    above three columns; use-footer-fit-columns.ts may still lower the count (down to one)
    whenever the cards' Details/Trace/Recall buttons would wrap. */
 @media (min-width: 700px) {
   .catalog-results .catalog-entry-grid.library-list-view,
   .vocab-grid.vocab-word-grid.library-list-view,
-  .vocab-grid.vocab-phrase-grid.library-list-view { grid-template-columns: repeat(auto-fill, minmax(min(calc((100% - 18px) / 2), max(380px, calc((100% - 36px) / 3))), 1fr)); gap: 18px; }
+  .vocab-grid.vocab-phrase-grid.library-list-view { grid-template-columns: repeat(auto-fill, minmax(min(calc((100% - 18px) / 2), max(400px, calc((100% - 36px) / 3))), 1fr)); gap: 18px; }
   /* Comfortable graphical cards need room for both complete reference rows; keep
      at most two columns and fall back to one when the available space is too narrow. */
   .catalog-results .catalog-entry-grid.graphical-entry-grid.library-list-view { grid-template-columns: repeat(auto-fill, minmax(min(100%, max(480px, calc((100% - 18px) / 2))), 1fr)); }
